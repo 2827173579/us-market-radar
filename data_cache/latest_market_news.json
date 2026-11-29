@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1795961071.095,
-  "updated_at_et": "11-29 09:04 ET",
-  "updated_at_kst": "23:04 KST",
+  "updated_at_ts": 1795962943.983,
+  "updated_at_et": "11-29 09:35 ET",
+  "updated_at_kst": "23:35 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261129222105985800",
+      "title": "【欧佩克+声明未提及石油产量配额变动，重申致力于市场稳定】 11月29日讯，欧佩克+七个…",
+      "summary": "【欧佩克+声明未提及石油产量配额变动，重申致力于市场稳定】 11月29日讯，欧佩克+七个成员国在月度产油政策会议结束后发布声明，声明中未提及任何石油产量配额变动。此前欧佩克+代表透露，欧佩克+已达成原则性协议，将在第一季度维持原油产量配额不变。声明重申《合作宣言》对维护全球能源市场稳定的重要作用，并强调保障国际海上航道安全和能源运输畅通。七国对能源基础设施遭袭表示担忧，指出设施修复耗时且成本高昂，可能影响全球供应能力。能源运输中断以及航运、保险成本飙升，正阻碍原油和石油产品运输，并加剧全球通胀压力。七国表示，将继续与生产国、消费国及国际能源组织沟通，推动改善全球航运状况，并通过联合部长级监督委员会持续评估市场形势。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1795962065.0,
+      "time_et": "11-29 09:21 ET",
+      "time_bj": "22:21 BJ",
+      "time_kst": "23:21 KST",
+      "time_display": "09:21 ET / 22:21 BJ"
+    },
     {
       "id": "20261129203613435800",
       "title": "下周重要事件与数据预告——美国非农、黄仁勋听证会、特斯拉股东大会",
@@ -767,11 +780,32 @@
     ],
     "NVDA": [
       {
-        "title": "Is Nvidia a generational buying opportunity — or the AI trade's biggest trap?",
-        "url": "https://finance.yahoo.com/technology/article/is-nvidia-a-generational-buying-opportunity--or-the-ai-trades-biggest-trap-110000612.html?.tsrc=rss",
+        "title": "Nvidia Stock Fell Below $150 Again, Even With Jensen Huang Back. Is It a Bargain Buy?",
+        "url": "https://www.fool.com/investing/2026/11/29/nvidia-stock-fell-below-usd150-again-even-with-jensen-huang-back-is-it-a-bargain-buy/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-29 06:00 ET",
-        "pub_ts": 1795950000.0
+        "time": "11-29 09:02 ET",
+        "pub_ts": 1795960921.0
+      },
+      {
+        "title": "Can Nebius Reach $500 per Share by 2030?",
+        "url": "https://www.fool.com/investing/2026/11/29/can-nebius-reach-usd500-per-share-by-2030/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 08:56 ET",
+        "pub_ts": 1795960562.0
+      },
+      {
+        "title": "Dow Jones Futures Due After Big Market Rally; Nvidia CEO Jensen Huang Heads To Congress",
+        "url": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-due-after.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 08:49 ET",
+        "pub_ts": 1795960156.0
+      },
+      {
+        "title": "Musk Says Superintelligent AI Erases Software Moats. What That Means for Nvidia’s CUDA Edge.",
+        "url": "https://247wallst.com/investing/2026/11/29/musk-says-superintelligent-ai-erases-software-moats-what-that-means-for-nvidias-cuda-edge/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 08:46 ET",
+        "pub_ts": 1795960013.0
       },
       {
         "title": "Prediction: A Year-End Rally Will Be Driven by These 3 Artificial Intelligence (AI) Stocks",
@@ -779,27 +813,6 @@
         "source": "Yahoo Finance",
         "time": "11-29 08:25 ET",
         "pub_ts": 1795958702.0
-      },
-      {
-        "title": "I Predicted the S&P 500 Correction. Here’s What I Think Comes Next.",
-        "url": "https://www.fool.com/investing/2026/11/29/i-predicted-the-sp-500-correction-heres-what-i-think-comes-next/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 08:11 ET",
-        "pub_ts": 1795957862.0
-      },
-      {
-        "title": "Prediction: Here's What $1,000 Invested in Nvidia Could Be Worth by 2030",
-        "url": "https://www.fool.com/investing/2026/11/29/prediction-heres-what-1000-invested-in-nvidia-coul/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 08:05 ET",
-        "pub_ts": 1795957500.0
-      },
-      {
-        "title": "The Stock Market Fear Index Is Sending a Clear Signal to Investors: The Pain Might Not Be Over, but Buy Anyway",
-        "url": "https://www.fool.com/investing/2026/11/29/the-stock-market-fear-index-is-sending-a-clear-signal-to-investors/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 07:50 ET",
-        "pub_ts": 1795956602.0
       }
     ],
     "TSM": [
@@ -989,6 +1002,13 @@
     ],
     "MSFT": [
       {
+        "title": "Musk Calls Cloud Giants ‘Slowpokes.’ What It Means for Amazon, Microsoft and Google.",
+        "url": "https://247wallst.com/investing/2026/11/29/musk-calls-cloud-giants-slowpokes-what-it-means-for-amazon-microsoft-and-google/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 09:17 ET",
+        "pub_ts": 1795961843.0
+      },
+      {
         "title": "Big Short’s Steve Eisman: 70% of Microsoft, Amazon and Google’s AI Revenue Is From “Just Anthropic and OpenAI”",
         "url": "https://www.tikr.com/blog/big-shorts-steve-eisman-70-of-microsoft-amazon-and-googles-ai-revenue-is-from-just-anthropic-and-openai?ref=yahoofinance&tlnk=yf-261129-f7p3w239&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1015,16 +1035,16 @@
         "source": "Yahoo Finance",
         "time": "11-28 08:25 ET",
         "pub_ts": 1795872300.0
-      },
-      {
-        "title": "Intel (INTC) Expands Foundry Deal With A Major Cloud Customer",
-        "url": "https://finance.yahoo.com/technology/articles/intel-intc-expands-foundry-deal-130853190.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-28 08:08 ET",
-        "pub_ts": 1795871333.0
       }
     ],
     "GOOGL": [
+      {
+        "title": "Musk Says Google “Has Expressed Interest in Renting More Compute” From SpaceX. That’s Good News for SpaceX’s Biggest Business",
+        "url": "https://www.tikr.com/blog/musk-says-google-has-expressed-interest-in-renting-more-compute-from-spacex-thats-good-news-for-spacexs-biggest-business?ref=yahoofinance&tlnk=yf-261129-p3f8x9f5&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 09:05 ET",
+        "pub_ts": 1795961155.0
+      },
       {
         "title": "Musk Says Superintelligent AI Erases Software Moats. What That Means for Nvidia’s CUDA Edge.",
         "url": "https://247wallst.com/investing/2026/11/29/musk-says-superintelligent-ai-erases-software-moats-what-that-means-for-nvidias-cuda-edge/?.tsrc=rss",
@@ -1052,13 +1072,6 @@
         "source": "Yahoo Finance",
         "time": "11-29 07:35 ET",
         "pub_ts": 1795955717.0
-      },
-      {
-        "title": "Once Upon a Time, Google Helped Create SpaceX Starlink. Google's Next Move: Use Blue Origin to Put AI in Space.",
-        "url": "https://www.fool.com/investing/2026/11/29/google-helped-create-spacex-starlink-next-move-use-blue-origin-to-put-ai-in-space/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 07:27 ET",
-        "pub_ts": 1795955222.0
       }
     ],
     "ASML": [
@@ -1322,6 +1335,20 @@
     ],
     "NBIS": [
       {
+        "title": "Nvidia-Backed Neoclouds CoreWeave, Nebius Face Nasdaq 100 Axe",
+        "url": "https://finance.yahoo.com/m/43ef927e-4aea-3539-8018-bdf5c43fc34a/nvidia-backed-neoclouds.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 09:02 ET",
+        "pub_ts": 1795960954.0
+      },
+      {
+        "title": "Can Nebius Reach $500 per Share by 2030?",
+        "url": "https://www.fool.com/investing/2026/11/29/can-nebius-reach-usd500-per-share-by-2030/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 08:56 ET",
+        "pub_ts": 1795960562.0
+      },
+      {
         "title": "Nebius Group (NBIS) Stock Fair Value Moves Lower After Analysts Flag Delays And Funding Risk",
         "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-group-nbis-stock-fair-130609258.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1341,20 +1368,6 @@
         "source": "Yahoo Finance",
         "time": "11-26 15:08 ET",
         "pub_ts": 1795723729.0
-      },
-      {
-        "title": "CoreWeave Has the Backlog Lead, Nebius Has the Leverage Edge: Who Wins the Next $100B?",
-        "url": "https://247wallst.com/investing/2026/11/26/coreweave-has-the-backlog-lead-nebius-has-the-leverage-edge-who-wins-the-next-100b/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-26 10:45 ET",
-        "pub_ts": 1795707923.0
-      },
-      {
-        "title": "Jensen Huang's return, neocloud risk, and a holiday retail rally",
-        "url": "https://finance.yahoo.com/video/jensen-huangs-return-neocloud-risk-and-a-holiday-retail-rally-222042649.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-25 16:00 ET",
-        "pub_ts": 1795640400.0
       }
     ],
     "NOW": [
@@ -2987,6 +3000,13 @@
     ],
     "WMT": [
       {
+        "title": "Walmart Is a Great Business. Is It a Great Stock for 2027?",
+        "url": "https://www.fool.com/investing/2026/11/29/walmart-is-a-great-business-is-it-a-great-stock-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 09:07 ET",
+        "pub_ts": 1795961222.0
+      },
+      {
         "title": "My Top 2 Dividend Stocks to Hold Through Any Market Downturn",
         "url": "https://www.fool.com/investing/2026/11/29/my-top-2-dividend-stocks-to-hold-through-any-market-downturn/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3013,13 +3033,6 @@
         "source": "Yahoo Finance",
         "time": "11-28 13:05 ET",
         "pub_ts": 1795889102.0
-      },
-      {
-        "title": "Walmart Is Now a $1 Trillion Stock at 51 Times Earnings. Time to Take Profits?",
-        "url": "https://247wallst.com/investing/2026/11/28/walmart-is-now-a-1-trillion-stock-at-51-times-earnings-time-to-take-profits/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-28 12:22 ET",
-        "pub_ts": 1795886523.0
       }
     ],
     "XOM": [
@@ -3181,87 +3194,87 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1795960578.4011576,
-    "IWM": 1795960578.4011576,
-    "SOXX": 1795960578.4011576,
-    "SPY": 1795960578.4011576,
-    "QQQ": 1795960776.5049367,
-    "KORU": 1795960578.4011576,
-    "SOXL": 1795960578.4011576,
-    "SMH": 1795960578.4011576,
-    "KSTR": 1795960578.4011576,
-    "TLT": 1795960776.5049367,
-    "SQQQ": 1795960776.5049367,
-    "GLD": 1795960776.5049367,
-    "IGV": 1795960578.4011576,
-    "SOXS": 1795960776.5049367,
-    "VIXY": 1795960776.5049367,
-    "NVDA": 1795960060.374888,
-    "TSM": 1795960776.5049367,
-    "AMD": 1795960776.5049367,
-    "AVGO": 1795960776.5049367,
-    "AMAT": 1795960776.5049367,
-    "QCOM": 1795960776.5049367,
-    "MSFT": 1795959680.866835,
-    "GOOGL": 1795960776.5049367,
-    "ASML": 1795960776.5049367,
-    "KOSPI": 1795960578.4011576,
-    "META": 1795960776.5049367,
-    "AAPL": 1795960776.5049367,
-    "AMZN": 1795960776.5049367,
-    "PLTR": 1795960776.5049367,
-    "CRWV": 1795959934.2940328,
-    "NBIS": 1795960776.5049367,
-    "NOW": 1795960776.5049367,
-    "BE": 1795960930.3621113,
-    "APLD": 1795960930.3621113,
-    "VST": 1795960930.3621113,
-    "COHR": 1795960930.3621113,
-    "CRDO": 1795960930.3621113,
-    "MRVL": 1795960930.3621113,
-    "AXTI": 1795959934.2940328,
-    "AAOI": 1795959934.2940328,
-    "LITE": 1795960930.3621113,
-    "GLW": 1795959934.2940328,
-    "ASTS": 1795959934.2940328,
-    "FN": 1795959934.2940328,
-    "SPCX": 1795959934.2940328,
-    "RKLB": 1795959934.2940328,
-    "FLY": 1795959934.2940328,
-    "LUNR": 1795959934.2940328,
-    "NASA": 1795959934.2940328,
-    "KO": 1795960060.374888,
-    "INTC": 1795960060.374888,
-    "AXP": 1795960060.374888,
-    "VRT": 1795960060.374888,
-    "DELL": 1795959934.2940328,
-    "CEG": 1795960060.374888,
-    "TSLA": 1795959934.2940328,
-    "HPE": 1795960060.374888,
-    "OKLO": 1795960060.374888,
-    "FPS": 1795960060.374888,
-    "MU": 1795960060.374888,
-    "SKHY": 1795960060.374888,
-    "WDC": 1795960060.374888,
-    "STX": 1795960578.4011576,
-    "MSTR": 1795960284.2688563,
-    "SNDK": 1795960284.2688563,
-    "CRWD": 1795960284.2688563,
-    "BTC-USD": 1795960578.4011576,
-    "COIN": 1795960284.2688563,
-    "LLY": 1795960060.374888,
-    "ORCL": 1795960578.4011576,
-    "MRNA": 1795960578.4011576,
-    "MCD": 1795960776.5049367,
-    "NKE": 1795960578.4011576,
-    "V": 1795960578.4011576,
-    "JPM": 1795960578.4011576,
-    "WMT": 1795960776.5049367,
-    "XOM": 1795960776.5049367,
-    "PEP": 1795960578.4011576,
-    "CAT": 1795960776.5049367,
-    "ANT": 1795960776.5049367,
-    "XAUUSD": 1795960776.5049367
+    "DIA": 1795962100.2871373,
+    "IWM": 1795962100.2871373,
+    "SOXX": 1795962100.2871373,
+    "SPY": 1795962100.2871373,
+    "QQQ": 1795962293.1688306,
+    "KORU": 1795962100.2871373,
+    "SOXL": 1795962100.2871373,
+    "SMH": 1795962100.2871373,
+    "KSTR": 1795962100.2871373,
+    "TLT": 1795962293.1688306,
+    "SQQQ": 1795962293.1688306,
+    "GLD": 1795962293.1688306,
+    "IGV": 1795962100.2871373,
+    "SOXS": 1795962293.1688306,
+    "VIXY": 1795962293.1688306,
+    "NVDA": 1795961576.2829072,
+    "TSM": 1795962293.1688306,
+    "AMD": 1795962293.1688306,
+    "AVGO": 1795962293.1688306,
+    "AMAT": 1795962293.1688306,
+    "QCOM": 1795962293.1688306,
+    "MSFT": 1795962721.3671017,
+    "GOOGL": 1795962293.1688306,
+    "ASML": 1795962293.1688306,
+    "KOSPI": 1795962100.2871373,
+    "META": 1795962293.1688306,
+    "AAPL": 1795962293.1688306,
+    "AMZN": 1795962293.1688306,
+    "PLTR": 1795962293.1688306,
+    "CRWV": 1795961501.70544,
+    "NBIS": 1795962293.1688306,
+    "NOW": 1795962293.1688306,
+    "BE": 1795962502.171116,
+    "APLD": 1795962502.171116,
+    "VST": 1795962502.171116,
+    "COHR": 1795962502.171116,
+    "CRDO": 1795962502.171116,
+    "MRVL": 1795962502.171116,
+    "AXTI": 1795961501.70544,
+    "AAOI": 1795961501.70544,
+    "LITE": 1795962502.171116,
+    "GLW": 1795961501.70544,
+    "ASTS": 1795961501.70544,
+    "FN": 1795961501.70544,
+    "SPCX": 1795961501.70544,
+    "RKLB": 1795961501.70544,
+    "FLY": 1795961501.70544,
+    "LUNR": 1795961501.70544,
+    "NASA": 1795961501.70544,
+    "KO": 1795961576.2829072,
+    "INTC": 1795961576.2829072,
+    "AXP": 1795961576.2829072,
+    "VRT": 1795961576.2829072,
+    "DELL": 1795961501.70544,
+    "CEG": 1795961576.2829072,
+    "TSLA": 1795961501.70544,
+    "HPE": 1795961576.2829072,
+    "OKLO": 1795961576.2829072,
+    "FPS": 1795961576.2829072,
+    "MU": 1795961576.2829072,
+    "SKHY": 1795961576.2829072,
+    "WDC": 1795961576.2829072,
+    "STX": 1795962100.2871373,
+    "MSTR": 1795961837.999038,
+    "SNDK": 1795961837.999038,
+    "CRWD": 1795961837.999038,
+    "BTC-USD": 1795962100.2871373,
+    "COIN": 1795961837.999038,
+    "LLY": 1795961576.2829072,
+    "ORCL": 1795962100.2871373,
+    "MRNA": 1795962100.2871373,
+    "MCD": 1795962293.1688306,
+    "NKE": 1795962100.2871373,
+    "V": 1795962100.2871373,
+    "JPM": 1795962100.2871373,
+    "WMT": 1795962293.1688306,
+    "XOM": 1795962293.1688306,
+    "PEP": 1795962100.2871373,
+    "CAT": 1795962293.1688306,
+    "ANT": 1795962293.1688306,
+    "XAUUSD": 1795962293.1688306
   },
   "opex_shield": {
     "date": "2026-11-29",
@@ -3280,7 +3293,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (07:36 ET / 20:36 BJ) [非农] [CPI] [PPI]：1. 周一 ：①数据： 中国11月官方制造业PMI ；瑞士11月KOF经济领先指标；英国10月央行抵押贷款许可；德国11月CPI月率初值；加拿大9月GDP月率；美国11月芝加哥PMI、美国1",
+    "detail": "⚡ 最新核心快讯 (09:21 ET / 22:21 BJ) [原油]：【欧佩克+声明未提及石油产量配额变动，重申致力于市场稳定】 11月29日讯，欧佩克+七个成员国在月度产油政策会议结束后发布声明，声明中未提及任何石油产量配额变动。此前欧佩克+代表透露，欧佩克",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
