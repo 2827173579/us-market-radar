@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1795979583.761,
-  "updated_at_et": "11-29 14:13 ET",
-  "updated_at_kst": "04:13 KST",
+  "updated_at_ts": 1795981392.173,
+  "updated_at_et": "11-29 14:43 ET",
+  "updated_at_kst": "04:43 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261130033443174800",
+      "title": "华尔街日报：63%的委内瑞拉人对特朗普持负面看法，高于1月份的49%。",
+      "summary": "华尔街日报：63%的委内瑞拉人对特朗普持负面看法，高于1月份的49%。",
+      "keywords": [
+        "特朗普"
+      ],
+      "pub_ts": 1795980883.0,
+      "time_et": "11-29 14:34 ET",
+      "time_bj": "03:34 BJ",
+      "time_kst": "04:34 KST",
+      "time_display": "14:34 ET / 03:34 BJ"
+    },
     {
       "id": "20261130000000001800",
       "title": "【今日重点关注的财经数据与事件：2026年11月30日 周一】 ① 09:05 日本央行…",
@@ -813,18 +826,18 @@
         "pub_ts": 1795975126.0
       },
       {
+        "title": "Dow Jones Futures: Does New Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To Congress.",
+        "url": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures%3A-does-new.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 14:03 ET",
+        "pub_ts": 1795979001.0
+      },
+      {
         "title": "Broadcom Is the Real Winner as TPUs Beat Nvidia on Performance per Dollar",
         "url": "https://www.tikr.com/blog/broadcom-is-the-real-winner-as-tpus-beat-nvidia-on-performance-per-dollar?ref=yahoofinance&tlnk=yf-261129-97r82662&.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-29 12:50 ET",
         "pub_ts": 1795974631.0
-      },
-      {
-        "title": "Dow Jones Futures Due, Does New Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To Congress.",
-        "url": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-due%2C-does.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 12:31 ET",
-        "pub_ts": 1795973505.0
       },
       {
         "title": "A Once-in-a-Generation Opportunity: Here's Why I'm Buying Nvidia Stock Now",
@@ -1028,6 +1041,13 @@
     ],
     "MSFT": [
       {
+        "title": "Apple, Microsoft, and Google share their best Cyber Monday deals",
+        "url": "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 14:17 ET",
+        "pub_ts": 1795979820.0
+      },
+      {
         "title": "Billionaire Steve Cohen’s Point72 Grew Its Microsoft Stake From 31,522 Shares to 2.06 Million",
         "url": "https://247wallst.com/investing/2026/11/29/billionaire-steve-cohens-point72-grew-its-microsoft-stake-from-31522-shares-to-2-06-million/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1054,16 +1074,16 @@
         "source": "Yahoo Finance",
         "time": "11-29 10:00 ET",
         "pub_ts": 1795964400.0
-      },
-      {
-        "title": "Musk Calls Cloud Giants ‘Slowpokes.’ What It Means for Amazon, Microsoft and Google.",
-        "url": "https://247wallst.com/investing/2026/11/29/musk-calls-cloud-giants-slowpokes-what-it-means-for-amazon-microsoft-and-google/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 09:17 ET",
-        "pub_ts": 1795961843.0
       }
     ],
     "GOOGL": [
+      {
+        "title": "Apple, Microsoft, and Google share their best Cyber Monday deals",
+        "url": "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 14:17 ET",
+        "pub_ts": 1795979820.0
+      },
       {
         "title": "Alphabet Just Shared Bad News For Broadcom Investors. Here’s Why I’m Not Selling.",
         "url": "https://www.fool.com/investing/2026/11/29/alphabet-just-shared-bad-news-for-broadcom-investors-here-s-why-i-m-not-selling/?.tsrc=rss",
@@ -1091,13 +1111,6 @@
         "source": "Yahoo Finance",
         "time": "11-29 12:08 ET",
         "pub_ts": 1795972110.0
-      },
-      {
-        "title": "Elon Musk says Google interested in renting more computing capacity from SpaceX",
-        "url": "https://nypost.com/2026/11/29/business/elon-musk-google-interested-in-renting-computing-capacity-from-spacex/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 12:08 ET",
-        "pub_ts": 1795972102.0
       }
     ],
     "ASML": [
@@ -1213,6 +1226,13 @@
     ],
     "AAPL": [
       {
+        "title": "Apple, Microsoft, and Google share their best Cyber Monday deals",
+        "url": "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 14:17 ET",
+        "pub_ts": 1795979820.0
+      },
+      {
         "title": "The Phone Company That Started Building Cars",
         "url": "https://thehustle.videonest.co/videos/2499230/the-phone-company-that-started-building-cars-_uzgW4yRte?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1239,16 +1259,16 @@
         "source": "Yahoo Finance",
         "time": "11-28 10:55 ET",
         "pub_ts": 1795881302.0
-      },
-      {
-        "title": "Apple's Biggest Advantage in the AI Agent Race Could Be Meta's Biggest Risk",
-        "url": "https://www.marketbeat.com/articles/apples-biggest-advantage-in-the-ai-agent-race-could-be-metas-biggest-risk/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-28 10:55 ET",
-        "pub_ts": 1795881300.0
       }
     ],
     "AMZN": [
+      {
+        "title": "Billionaire Stephen Mandel’s Lone Pine Opened a $1.39 Billion Amazon Stake That Ranks as Its Largest",
+        "url": "https://247wallst.com/investing/2026/11/29/billionaire-stephen-mandels-lone-pine-opened-a-1-39-billion-amazon-stake-that-ranks-as-its-largest/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 14:18 ET",
+        "pub_ts": 1795979904.0
+      },
       {
         "title": "Amazon has a SpaceX problem that just became much bigger",
         "url": "https://www.thestreet.com/latest-news/amazon-has-a-spacex-problem-that-just-became-much-bigger?.tsrc=rss",
@@ -1276,13 +1296,6 @@
         "source": "Yahoo Finance",
         "time": "11-29 11:33 ET",
         "pub_ts": 1795969982.0
-      },
-      {
-        "title": "Not Alphabet. Not Meta. This Is the Magnificent Seven Stock I’d Buy Right Now.",
-        "url": "https://www.fool.com/investing/2026/11/29/not-alphabet-not-meta-this-is-the-magnificent-seven-stock-id-buy-right-now/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 10:35 ET",
-        "pub_ts": 1795966501.0
       }
     ],
     "PLTR": [
@@ -1879,6 +1892,13 @@
     ],
     "SPCX": [
       {
+        "title": "Five Concerns That Have SpaceX Stock Stuck. (And Their Answers.)",
+        "url": "https://finance.yahoo.com/m/454c5eec-c6a2-3e12-9071-5dc72f467a49/five-concerns-that-have.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 13:55 ET",
+        "pub_ts": 1795978500.0
+      },
+      {
         "title": "Amazon has a SpaceX problem that just became much bigger",
         "url": "https://www.thestreet.com/latest-news/amazon-has-a-spacex-problem-that-just-became-much-bigger?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1905,13 +1925,6 @@
         "source": "Yahoo Finance",
         "time": "11-29 10:00 ET",
         "pub_ts": 1795964400.0
-      },
-      {
-        "title": "Musk Calls Cloud Giants ‘Slowpokes.’ What It Means for Amazon, Microsoft and Google.",
-        "url": "https://247wallst.com/investing/2026/11/29/musk-calls-cloud-giants-slowpokes-what-it-means-for-amazon-microsoft-and-google/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 09:17 ET",
-        "pub_ts": 1795961843.0
       }
     ],
     "RKLB": [
@@ -2286,6 +2299,13 @@
     ],
     "TSLA": [
       {
+        "title": "Samsung Turned Down Musk’s Offer to Finance New Memory Fabs. That’s Good News for Micron",
+        "url": "https://www.tikr.com/blog/samsung-turned-down-musks-offer-to-finance-new-memory-fabs-thats-good-news-for-micron?ref=yahoofinance&tlnk=yf-261129-mfxx4jh2&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 13:58 ET",
+        "pub_ts": 1795978698.0
+      },
+      {
         "title": "Musk Calls Model Y “the Best-Selling Car on Earth.” In Europe, It Trails Only a Car a Third Its Price",
         "url": "https://www.tikr.com/blog/musk-calls-model-y-the-best-selling-car-on-earth-in-europe-it-trails-only-a-car-a-third-its-price?ref=yahoofinance&tlnk=yf-261129-57mpmh42&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2312,13 +2332,6 @@
         "source": "Yahoo Finance",
         "time": "11-28 12:33 ET",
         "pub_ts": 1795887206.0
-      },
-      {
-        "title": "Elon Musk’s SpaceX Could Fall Below $100 on Tesla Merger, Former Goldman Sachs CIO Warn",
-        "url": "https://247wallst.com/investing/2026/11/28/elon-musks-spacex-could-fall-below-100-on-tesla-merger-former-goldman-sachs-cio-warn/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-28 11:01 ET",
-        "pub_ts": 1795881708.0
       }
     ],
     "HPE": [
@@ -2434,6 +2447,20 @@
     ],
     "MU": [
       {
+        "title": "Samsung Turned Down Musk’s Offer to Finance New Memory Fabs. That’s Good News for Micron",
+        "url": "https://www.tikr.com/blog/samsung-turned-down-musks-offer-to-finance-new-memory-fabs-thats-good-news-for-micron?ref=yahoofinance&tlnk=yf-261129-mfxx4jh2&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 13:58 ET",
+        "pub_ts": 1795978698.0
+      },
+      {
+        "title": "Micron and SK Hynix Post the Same 80% Margins. Why Is One So Much Cheaper?",
+        "url": "https://www.fool.com/investing/2026/11/29/micron-and-sk-hynix-post-the-same-80-margins-why-is-one-so-much-cheaper/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 13:57 ET",
+        "pub_ts": 1795978621.0
+      },
+      {
         "title": "Goldman Sees Memory Taking Nearly 40% of Hyperscaler Capex in 2028. That’s Good News for Micron",
         "url": "https://www.tikr.com/blog/goldman-sees-memory-taking-nearly-40-of-hyperscaler-capex-in-2028-thats-good-news-for-micron?ref=yahoofinance&tlnk=yf-261129-qj5hmjf3&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2453,23 +2480,16 @@
         "source": "Yahoo Finance",
         "time": "11-29 04:07 ET",
         "pub_ts": 1795943222.0
-      },
-      {
-        "title": "Micron's Dec. 17 Report Matters Less Than Its Forecast for the Next Quarter",
-        "url": "https://www.fool.com/investing/2026/11/28/microns-dec-17-report-matters-less-than-its-forecast-for-the-next-quarter/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-28 19:57 ET",
-        "pub_ts": 1795913822.0
-      },
-      {
-        "title": "Billionaire-Led Hedge Funds Kept Gobbling Up Micron Stock in Q3",
-        "url": "https://www.barchart.com/story/news/9045230/billionaire-led-hedge-funds-kept-gobbling-up-micron-stock-in-q3?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-28 13:30 ET",
-        "pub_ts": 1795890603.0
       }
     ],
     "SKHY": [
+      {
+        "title": "Micron and SK Hynix Post the Same 80% Margins. Why Is One So Much Cheaper?",
+        "url": "https://www.fool.com/investing/2026/11/29/micron-and-sk-hynix-post-the-same-80-margins-why-is-one-so-much-cheaper/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 13:57 ET",
+        "pub_ts": 1795978621.0
+      },
       {
         "title": "South Korean stocks face uncertain 2027 as AI-driven rally unravels",
         "url": "https://finance.yahoo.com/markets/stocks/articles/south-korean-stocks-face-uncertain-041821257.html?.tsrc=rss",
@@ -2497,13 +2517,6 @@
         "source": "Yahoo Finance",
         "time": "11-27 08:58 ET",
         "pub_ts": 1795787920.0
-      },
-      {
-        "title": "Micron Technology Has a New Threat -- Huawei Is Coming for the AI Memory Market",
-        "url": "https://finance.yahoo.com/technology/ai/articles/micron-technology-threat-huawei-coming-111412741.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-27 06:14 ET",
-        "pub_ts": 1795778052.0
       }
     ],
     "WDC": [
@@ -2841,6 +2854,13 @@
     ],
     "MRNA": [
       {
+        "title": "Goldman Sachs sends a strong signal on Moderna's 675% run",
+        "url": "https://www.thestreet.com/investing/stocks/mrna-moderna-goldman-sachs-maintains-modernas-12-month-price-target-after-analyst-day?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 14:03 ET",
+        "pub_ts": 1795978980.0
+      },
+      {
         "title": "Moderna Soars 17% in a Week as Money Rotates Into Biotech. Now Comes the Kidney Cancer Test",
         "url": "https://www.tikr.com/blog/moderna-soars-17-in-a-week-as-money-rotates-into-biotech-now-comes-the-kidney-cancer-test?ref=yahoofinance&tlnk=yf-261128-8m38cq2w&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2867,13 +2887,6 @@
         "source": "Yahoo Finance",
         "time": "11-27 06:05 ET",
         "pub_ts": 1795777509.0
-      },
-      {
-        "title": "Invesco S&P 500 Equal Weight (RSP) Buys $2.7 Million More Moderna on Nov. 25",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/invesco-p-500-equal-weight-110341275.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-27 06:03 ET",
-        "pub_ts": 1795777421.0
       }
     ],
     "MCD": [
@@ -3220,87 +3233,87 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1795978994.7664502,
-    "IWM": 1795978994.7664502,
-    "SOXX": 1795978994.7664502,
-    "SPY": 1795978994.7664502,
-    "QQQ": 1795979134.0007248,
-    "KORU": 1795978994.7664502,
-    "SOXL": 1795978994.7664502,
-    "SMH": 1795978994.7664502,
-    "KSTR": 1795978994.7664502,
-    "TLT": 1795979134.0007248,
-    "SQQQ": 1795979134.0007248,
-    "GLD": 1795979134.0007248,
-    "IGV": 1795978994.7664502,
-    "SOXS": 1795979134.0007248,
-    "VIXY": 1795979134.0007248,
-    "NVDA": 1795978500.7006192,
-    "TSM": 1795979134.0007248,
-    "AMD": 1795979134.0007248,
-    "AVGO": 1795979134.0007248,
-    "AMAT": 1795979134.0007248,
-    "QCOM": 1795979134.0007248,
-    "MSFT": 1795978093.0792866,
-    "GOOGL": 1795979134.0007248,
-    "ASML": 1795979134.0007248,
-    "KOSPI": 1795978994.7664502,
-    "META": 1795979134.0007248,
-    "AAPL": 1795979134.0007248,
-    "AMZN": 1795979134.0007248,
-    "PLTR": 1795979134.0007248,
-    "CRWV": 1795978416.694635,
-    "NBIS": 1795979134.0007248,
-    "NOW": 1795979134.0007248,
-    "BE": 1795979522.870963,
-    "APLD": 1795979522.870963,
-    "VST": 1795979522.870963,
-    "COHR": 1795979522.870963,
-    "CRDO": 1795979522.870963,
-    "MRVL": 1795979522.870963,
-    "AXTI": 1795978416.694635,
-    "AAOI": 1795978416.694635,
-    "LITE": 1795979522.870963,
-    "GLW": 1795978416.694635,
-    "ASTS": 1795978416.694635,
-    "FN": 1795978416.694635,
-    "SPCX": 1795978416.694635,
-    "RKLB": 1795978416.694635,
-    "FLY": 1795978416.694635,
-    "LUNR": 1795978416.694635,
-    "NASA": 1795978416.694635,
-    "KO": 1795978500.7006192,
-    "INTC": 1795978500.7006192,
-    "AXP": 1795978500.7006192,
-    "VRT": 1795978500.7006192,
-    "DELL": 1795978416.694635,
-    "CEG": 1795978500.7006192,
-    "TSLA": 1795978416.694635,
-    "HPE": 1795978500.7006192,
-    "OKLO": 1795978500.7006192,
-    "FPS": 1795978500.7006192,
-    "MU": 1795978500.7006192,
-    "SKHY": 1795978500.7006192,
-    "WDC": 1795978500.7006192,
-    "STX": 1795978994.7664502,
-    "MSTR": 1795978711.6804378,
-    "SNDK": 1795978711.6804378,
-    "CRWD": 1795978711.6804378,
-    "BTC-USD": 1795978994.7664502,
-    "COIN": 1795978711.6804378,
-    "LLY": 1795978500.7006192,
-    "ORCL": 1795978994.7664502,
-    "MRNA": 1795978994.7664502,
-    "MCD": 1795979134.0007248,
-    "NKE": 1795978994.7664502,
-    "V": 1795978994.7664502,
-    "JPM": 1795978994.7664502,
-    "WMT": 1795979134.0007248,
-    "XOM": 1795979134.0007248,
-    "PEP": 1795978994.7664502,
-    "CAT": 1795979134.0007248,
-    "ANT": 1795979134.0007248,
-    "XAUUSD": 1795979134.0007248
+    "DIA": 1795980521.8634682,
+    "IWM": 1795980521.8634682,
+    "SOXX": 1795980521.8634682,
+    "SPY": 1795980521.8634682,
+    "QQQ": 1795980641.6830084,
+    "KORU": 1795980521.8634682,
+    "SOXL": 1795980521.8634682,
+    "SMH": 1795980521.8634682,
+    "KSTR": 1795980521.8634682,
+    "TLT": 1795980641.6830084,
+    "SQQQ": 1795980641.6830084,
+    "GLD": 1795980641.6830084,
+    "IGV": 1795980521.8634682,
+    "SOXS": 1795980641.6830084,
+    "VIXY": 1795980641.6830084,
+    "NVDA": 1795980075.1000535,
+    "TSM": 1795980641.6830084,
+    "AMD": 1795980641.6830084,
+    "AVGO": 1795980641.6830084,
+    "AMAT": 1795980641.6830084,
+    "QCOM": 1795980641.6830084,
+    "MSFT": 1795981184.0626647,
+    "GOOGL": 1795980641.6830084,
+    "ASML": 1795980641.6830084,
+    "KOSPI": 1795980521.8634682,
+    "META": 1795980641.6830084,
+    "AAPL": 1795980641.6830084,
+    "AMZN": 1795980641.6830084,
+    "PLTR": 1795980641.6830084,
+    "CRWV": 1795979926.356472,
+    "NBIS": 1795980641.6830084,
+    "NOW": 1795980641.6830084,
+    "BE": 1795981050.7938545,
+    "APLD": 1795981050.7938545,
+    "VST": 1795981050.7938545,
+    "COHR": 1795981050.7938545,
+    "CRDO": 1795981050.7938545,
+    "MRVL": 1795981050.7938545,
+    "AXTI": 1795979926.356472,
+    "AAOI": 1795979926.356472,
+    "LITE": 1795981050.7938545,
+    "GLW": 1795979926.356472,
+    "ASTS": 1795979926.356472,
+    "FN": 1795979926.356472,
+    "SPCX": 1795979926.356472,
+    "RKLB": 1795979926.356472,
+    "FLY": 1795979926.356472,
+    "LUNR": 1795979926.356472,
+    "NASA": 1795979926.356472,
+    "KO": 1795980075.1000535,
+    "INTC": 1795980075.1000535,
+    "AXP": 1795980075.1000535,
+    "VRT": 1795980075.1000535,
+    "DELL": 1795979926.356472,
+    "CEG": 1795980075.1000535,
+    "TSLA": 1795979926.356472,
+    "HPE": 1795980075.1000535,
+    "OKLO": 1795980075.1000535,
+    "FPS": 1795980075.1000535,
+    "MU": 1795980075.1000535,
+    "SKHY": 1795980075.1000535,
+    "WDC": 1795980075.1000535,
+    "STX": 1795980521.8634682,
+    "MSTR": 1795980225.8706105,
+    "SNDK": 1795980225.8706105,
+    "CRWD": 1795980225.8706105,
+    "BTC-USD": 1795980521.8634682,
+    "COIN": 1795980225.8706105,
+    "LLY": 1795980075.1000535,
+    "ORCL": 1795980521.8634682,
+    "MRNA": 1795980521.8634682,
+    "MCD": 1795980641.6830084,
+    "NKE": 1795980521.8634682,
+    "V": 1795980521.8634682,
+    "JPM": 1795980521.8634682,
+    "WMT": 1795980641.6830084,
+    "XOM": 1795980641.6830084,
+    "PEP": 1795980521.8634682,
+    "CAT": 1795980641.6830084,
+    "ANT": 1795980641.6830084,
+    "XAUUSD": 1795980641.6830084
   },
   "opex_shield": {
     "date": "2026-11-29",
@@ -3319,7 +3332,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (11:00 ET / 00:00 BJ) [CPI]：【今日重点关注的财经数据与事件：2026年11月30日 周一】 ① 09:05 日本央行行长植田和男发表讲话 ② 09:30 中国11月官方制造业PMI ③ 16:00 瑞士11月KOF经济",
+    "detail": "⚡ 最新核心快讯 (14:34 ET / 03:34 BJ) [特朗普]：华尔街日报：63%的委内瑞拉人对特朗普持负面看法，高于1月份的49%。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
