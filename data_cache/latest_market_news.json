@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1795992398.368,
-  "updated_at_et": "11-29 17:46 ET",
-  "updated_at_kst": "07:46 KST",
+  "updated_at_ts": 1795994243.588,
+  "updated_at_et": "11-29 18:17 ET",
+  "updated_at_kst": "08:17 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261130065000000800",
+      "title": "【今日重点关注的财经数据与事件：2026年11月30日 周一】 ① 09:05 日本央行…",
+      "summary": "【今日重点关注的财经数据与事件：2026年11月30日 周一】 ① 09:05 日本央行行长植田和男发表讲话 ② 09:30 中国11月官方制造业PMI ③ 16:00 瑞士11月KOF经济领先指标 ④ 17:30 英国10月央行抵押贷款许可 ⑤ 21:00 德国11月CPI月率初值 ⑥ 21:30 加拿大9月GDP月率 ⑦ 22:30 欧洲央行行长拉加德发言 ⑧ 22:45 美国11月芝加哥PMI ⑨ 23:30 美国11月达拉斯联储商业活动指数 ⑩ 次日00:30 欧洲央行行长拉加德发表讲话",
+      "keywords": [
+        "CPI"
+      ],
+      "pub_ts": 1795992600.0,
+      "time_et": "11-29 17:50 ET",
+      "time_bj": "06:50 BJ",
+      "time_kst": "07:50 KST",
+      "time_display": "17:50 ET / 06:50 BJ"
+    },
     {
       "id": "20261130063221949800",
       "title": "整理：昨日今晨重要新闻汇总（2026-11-30）",
@@ -860,6 +873,27 @@
     ],
     "NVDA": [
       {
+        "title": "Dow Jones Futures: Does Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To Congress.",
+        "url": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures%3A-does.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 17:57 ET",
+        "pub_ts": 1795993037.0
+      },
+      {
+        "title": "How to Size Up Nvidia as GTC Opens in Washington",
+        "url": "https://www.fool.com/investing/2026/11/29/how-to-size-up-nvidia-as-gtc-opens-in-washington/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 17:46 ET",
+        "pub_ts": 1795992361.0
+      },
+      {
+        "title": "Instead of Rushing to Buy Nvidia, Here Are 3 Artificial Intelligence (AI) Stocks Down More Than 50% to Buy Instead",
+        "url": "https://www.fool.com/investing/2026/11/29/rush-buy-nvidia-artificial-intelligence-ai-stocks-down-to-buy-nvts-crdo-cls/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 17:44 ET",
+        "pub_ts": 1795992295.0
+      },
+      {
         "title": "Billionaire Investor Bill Ackman Has Invested 32% of Pershing Square's $20.5 Billion Stock Portfolio in Just 3 Artificial Intelligence (AI) Stocks",
         "url": "https://www.fool.com/investing/2026/11/29/billionaire-investor-bill-ackman-has-invested-32-of-pershing-square-s-usd20-5-billion-stock-portfolio-in-just-3-artificial-intelligence-ai-stocks/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -872,27 +906,6 @@
         "source": "Yahoo Finance",
         "time": "11-29 17:09 ET",
         "pub_ts": 1795990159.0
-      },
-      {
-        "title": "\"Big Short\" Investor Steve Eisman Recommends These 4 Types of Investments to Navigate the S&P 500 Correction",
-        "url": "https://www.fool.com/investing/2026/11/29/big-short-investor-steve-eisman-recommends-these-4-types-of-investments-to-navigate-the-s-and-p-500-correction/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 17:05 ET",
-        "pub_ts": 1795989902.0
-      },
-      {
-        "title": "Elon Musk Just Delivered a 5-Word Verdict on Jensen Huang's Return. Tesla and SpaceX Investors Should Pay Attention.",
-        "url": "https://www.fool.com/investing/2026/11/29/elon-musk-just-delivered-a-5-word-verdict-on-jensen-huangs-return-tesla-and-spacex-investors-should-pay-attention/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 16:35 ET",
-        "pub_ts": 1795988102.0
-      },
-      {
-        "title": "Stock Futures Poised to Trade Ahead of Jobs Report, Huang’s Capitol Hill Trip",
-        "url": "https://finance.yahoo.com/m/591d3bdd-7825-3224-8a39-d0d3410b1391/stock-futures-poised-to-trade.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 16:24 ET",
-        "pub_ts": 1795987440.0
       }
     ],
     "TSM": [
@@ -1140,18 +1153,18 @@
         "pub_ts": 1795987202.0
       },
       {
+        "title": "California’s billionaire tax failed, but the real wealth-tax experiment is happening in Florida — ‘the laws of economics remain undefeated’",
+        "url": "https://finance.yahoo.com/economy/policy/articles/california-billionaire-tax-failed-real-201121600.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 15:11 ET",
+        "pub_ts": 1795983081.0
+      },
+      {
         "title": "Apple, Microsoft, and Google share their best Cyber Monday deals",
         "url": "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-29 14:17 ET",
         "pub_ts": 1795979820.0
-      },
-      {
-        "title": "Alphabet Just Shared Bad News For Broadcom Investors. Here’s Why I’m Not Selling.",
-        "url": "https://www.fool.com/investing/2026/11/29/alphabet-just-shared-bad-news-for-broadcom-investors-here-s-why-i-m-not-selling/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 13:20 ET",
-        "pub_ts": 1795976402.0
       }
     ],
     "ASML": [
@@ -1304,6 +1317,13 @@
     ],
     "AMZN": [
       {
+        "title": "Amazon owns James Bond, so why does 007 keep leaving Prime Video?",
+        "url": "https://www.thestreet.com/entertainment/amazon-owns-james-bond-so-why-does-007-keep-leaving-prime-video?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 17:33 ET",
+        "pub_ts": 1795991580.0
+      },
+      {
         "title": "Gene Munster Says AI Stock Owners “Will Be More Than Rewarded a Year From Now”",
         "url": "https://247wallst.com/investing/2026/11/29/gene-munster-says-ai-stock-owners-will-be-more-than-rewarded-a-year-from-now/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1330,13 +1350,6 @@
         "source": "Yahoo Finance",
         "time": "11-29 12:47 ET",
         "pub_ts": 1795974420.0
-      },
-      {
-        "title": "Coupang vs. Target: Which Retail Stock Is a Better Buy for 2027?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/11/29/coupang-vs-target-which-retail-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 12:32 ET",
-        "pub_ts": 1795973536.0
       }
     ],
     "PLTR": [
@@ -2118,6 +2131,13 @@
     ],
     "KO": [
       {
+        "title": "Coca-Cola vs. Starbucks: Two Iconic Brands, but One Generates Nearly 6 Times More Profit. Which Stock Wins in 2027?",
+        "url": "https://www.fool.com/coverage/better-buy/2026/11/29/coca-cola-vs-starbucks-two-iconic-brands-but-one-generates-nearly-6-times-more-profit-which-stock-wins-in-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 17:48 ET",
+        "pub_ts": 1795992537.0
+      },
+      {
         "title": "Meet the Dividend Stock That Warren Buffett Backed for Decades. Here's Why Greg Abel Is Still Holding.",
         "url": "https://www.fool.com/investing/2026/11/29/meet-the-dividend-stock-that-warren-buffett-backed-for-decades-heres-why-greg-abel-is-still-holding/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2144,13 +2164,6 @@
         "source": "Yahoo Finance",
         "time": "11-27 22:41 ET",
         "pub_ts": 1795837318.0
-      },
-      {
-        "title": "Coca-Cola (KO) Hands 75% Of Its African Bottler To A Bigger Franchise Partner",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-hands-75-161050734.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-27 11:10 ET",
-        "pub_ts": 1795795850.0
       }
     ],
     "INTC": [
@@ -2673,6 +2686,13 @@
     ],
     "SNDK": [
       {
+        "title": "SanDisk rebounds 16%. Is the worst over?",
+        "url": "https://www.thestreet.com/investing/stocks/sndk-sandisk-stock-jumps-16-as-memory-stocks-rebound-from-the-ai-selloff-and-off-a-key-support-level?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 17:47 ET",
+        "pub_ts": 1795992420.0
+      },
+      {
         "title": "Sandisk Just Did Its 8-for-1 Stock Split. Now Is the Time to Buy.",
         "url": "https://www.fool.com/investing/2026/11/29/sandisk-just-did-its-8-for-1-stock-split-now-is-the-time-to-buy/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2699,16 +2719,16 @@
         "source": "Yahoo Finance",
         "time": "11-28 04:33 ET",
         "pub_ts": 1795858382.0
-      },
-      {
-        "title": "SanDisk (SNDK) Just Unleashed Another Massive Rally",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-just-unleashed-another-061428326.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-28 01:14 ET",
-        "pub_ts": 1795846468.0
       }
     ],
     "CRWD": [
+      {
+        "title": "CrowdStrike Is Buying Zscaler for $43.9 Billion. Don’t Get Too Comfortable Yet.",
+        "url": "https://www.barchart.com/story/news/9049162/crowdstrike-is-buying-zscaler-for-43-9-billion-dont-get-too-comfortable-yet?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 11:30 ET",
+        "pub_ts": 1795969803.0
+      },
       {
         "title": "CrowdStrike Stocks Climb 1.86% as $43.9 Billion Zscaler Deal Value Slips",
         "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-stocks-climb-1-86-180326160.html?.tsrc=rss",
@@ -2736,13 +2756,6 @@
         "source": "Yahoo Finance",
         "time": "11-27 08:35 ET",
         "pub_ts": 1795786536.0
-      },
-      {
-        "title": "What Does Zscaler (ZS) Joining A $43.9 Billion Deal Mean For Investors?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/does-zscaler-zs-joining-43-130941963.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-27 08:09 ET",
-        "pub_ts": 1795784981.0
       }
     ],
     "BTC-USD": [
@@ -3274,87 +3287,87 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1795991241.5800872,
-    "IWM": 1795991241.5800872,
-    "SOXX": 1795991241.5800872,
-    "SPY": 1795991241.5800872,
-    "QQQ": 1795991406.9992347,
-    "KORU": 1795991241.5800872,
-    "SOXL": 1795991241.5800872,
-    "SMH": 1795991241.5800872,
-    "KSTR": 1795991241.5800872,
-    "TLT": 1795991406.9992347,
-    "SQQQ": 1795991406.9992347,
-    "GLD": 1795991406.9992347,
-    "IGV": 1795991241.5800872,
-    "SOXS": 1795991406.9992347,
-    "VIXY": 1795991406.9992347,
-    "NVDA": 1795992328.0617256,
-    "TSM": 1795991406.9992347,
-    "AMD": 1795991406.9992347,
-    "AVGO": 1795991406.9992347,
-    "AMAT": 1795991406.9992347,
-    "QCOM": 1795991406.9992347,
-    "MSFT": 1795991960.6068623,
-    "GOOGL": 1795991406.9992347,
-    "ASML": 1795991406.9992347,
-    "KOSPI": 1795991241.5800872,
-    "META": 1795991406.9992347,
-    "AAPL": 1795991406.9992347,
-    "AMZN": 1795991406.9992347,
-    "PLTR": 1795991406.9992347,
-    "CRWV": 1795992254.4714842,
-    "NBIS": 1795991406.9992347,
-    "NOW": 1795991406.9992347,
-    "BE": 1795991767.0039394,
-    "APLD": 1795991767.0039394,
-    "VST": 1795991767.0039394,
-    "COHR": 1795991767.0039394,
-    "CRDO": 1795991767.0039394,
-    "MRVL": 1795991767.0039394,
-    "AXTI": 1795992254.4714842,
-    "AAOI": 1795992254.4714842,
-    "LITE": 1795991767.0039394,
-    "GLW": 1795992254.4714842,
-    "ASTS": 1795992254.4714842,
-    "FN": 1795992254.4714842,
-    "SPCX": 1795992254.4714842,
-    "RKLB": 1795992254.4714842,
-    "FLY": 1795992254.4714842,
-    "LUNR": 1795992254.4714842,
-    "NASA": 1795992254.4714842,
-    "KO": 1795992328.0617256,
-    "INTC": 1795992328.0617256,
-    "AXP": 1795992328.0617256,
-    "VRT": 1795992328.0617256,
-    "DELL": 1795992254.4714842,
-    "CEG": 1795992328.0617256,
-    "TSLA": 1795992254.4714842,
-    "HPE": 1795992328.0617256,
-    "OKLO": 1795992328.0617256,
-    "FPS": 1795992328.0617256,
-    "MU": 1795992328.0617256,
-    "SKHY": 1795992328.0617256,
-    "WDC": 1795992328.0617256,
-    "STX": 1795991241.5800872,
-    "MSTR": 1795991048.089563,
-    "SNDK": 1795991048.089563,
-    "CRWD": 1795991048.089563,
-    "BTC-USD": 1795991241.5800872,
-    "COIN": 1795991048.089563,
-    "LLY": 1795992328.0617256,
-    "ORCL": 1795991241.5800872,
-    "MRNA": 1795991241.5800872,
-    "MCD": 1795991406.9992347,
-    "NKE": 1795991241.5800872,
-    "V": 1795991241.5800872,
-    "JPM": 1795991241.5800872,
-    "WMT": 1795991406.9992347,
-    "XOM": 1795991406.9992347,
-    "PEP": 1795991241.5800872,
-    "CAT": 1795991406.9992347,
-    "ANT": 1795991406.9992347,
-    "XAUUSD": 1795991406.9992347
+    "DIA": 1795992763.2956517,
+    "IWM": 1795992763.2956517,
+    "SOXX": 1795992763.2956517,
+    "SPY": 1795992763.2956517,
+    "QQQ": 1795992918.662929,
+    "KORU": 1795992763.2956517,
+    "SOXL": 1795992763.2956517,
+    "SMH": 1795992763.2956517,
+    "KSTR": 1795992763.2956517,
+    "TLT": 1795992918.662929,
+    "SQQQ": 1795992918.662929,
+    "GLD": 1795992918.662929,
+    "IGV": 1795992763.2956517,
+    "SOXS": 1795992918.662929,
+    "VIXY": 1795992918.662929,
+    "NVDA": 1795993832.4841807,
+    "TSM": 1795992918.662929,
+    "AMD": 1795992918.662929,
+    "AVGO": 1795992918.662929,
+    "AMAT": 1795992918.662929,
+    "QCOM": 1795992918.662929,
+    "MSFT": 1795993515.182702,
+    "GOOGL": 1795992918.662929,
+    "ASML": 1795992918.662929,
+    "KOSPI": 1795992763.2956517,
+    "META": 1795992918.662929,
+    "AAPL": 1795992918.662929,
+    "AMZN": 1795992918.662929,
+    "PLTR": 1795992918.662929,
+    "CRWV": 1795993763.881936,
+    "NBIS": 1795992918.662929,
+    "NOW": 1795992918.662929,
+    "BE": 1795993309.0610116,
+    "APLD": 1795993309.0610116,
+    "VST": 1795993309.0610116,
+    "COHR": 1795993309.0610116,
+    "CRDO": 1795993309.0610116,
+    "MRVL": 1795993309.0610116,
+    "AXTI": 1795993763.881936,
+    "AAOI": 1795993763.881936,
+    "LITE": 1795993309.0610116,
+    "GLW": 1795993763.881936,
+    "ASTS": 1795993763.881936,
+    "FN": 1795993763.881936,
+    "SPCX": 1795993763.881936,
+    "RKLB": 1795993763.881936,
+    "FLY": 1795993763.881936,
+    "LUNR": 1795993763.881936,
+    "NASA": 1795993763.881936,
+    "KO": 1795993832.4841807,
+    "INTC": 1795993832.4841807,
+    "AXP": 1795993832.4841807,
+    "VRT": 1795993832.4841807,
+    "DELL": 1795993763.881936,
+    "CEG": 1795993832.4841807,
+    "TSLA": 1795993763.881936,
+    "HPE": 1795993832.4841807,
+    "OKLO": 1795993832.4841807,
+    "FPS": 1795993832.4841807,
+    "MU": 1795993832.4841807,
+    "SKHY": 1795993832.4841807,
+    "WDC": 1795993832.4841807,
+    "STX": 1795992763.2956517,
+    "MSTR": 1795994127.671806,
+    "SNDK": 1795994127.671806,
+    "CRWD": 1795994127.671806,
+    "BTC-USD": 1795992763.2956517,
+    "COIN": 1795994127.671806,
+    "LLY": 1795993832.4841807,
+    "ORCL": 1795992763.2956517,
+    "MRNA": 1795992763.2956517,
+    "MCD": 1795992918.662929,
+    "NKE": 1795992763.2956517,
+    "V": 1795992763.2956517,
+    "JPM": 1795992763.2956517,
+    "WMT": 1795992918.662929,
+    "XOM": 1795992918.662929,
+    "PEP": 1795992763.2956517,
+    "CAT": 1795992918.662929,
+    "ANT": 1795992918.662929,
+    "XAUUSD": 1795992918.662929
   },
   "opex_shield": {
     "date": "2026-11-29",
@@ -3373,7 +3386,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (17:32 ET / 06:32 BJ) [芯片] [特朗普] [中东]：国内新闻 1. 返回舱成功着陆，神舟二十三号载人飞行任务取得圆满成功。 2. 国台办发言人就台湾地区“九合一”选举结果答记者问。 3. 证券、基金公司积极运用互换便利工具，实际投放金额已超1",
+    "detail": "⚡ 最新核心快讯 (17:50 ET / 06:50 BJ) [CPI]：【今日重点关注的财经数据与事件：2026年11月30日 周一】 ① 09:05 日本央行行长植田和男发表讲话 ② 09:30 中国11月官方制造业PMI ③ 16:00 瑞士11月KOF经济",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
