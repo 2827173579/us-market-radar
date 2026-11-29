@@ -243,9 +243,25 @@
     "2026-11-28:AXP/QCOM:5M_ENTRY": {
       "device": "PC",
       "ts": 1795924956.2458382
+    },
+    "2026-11-29:DEFENSIVE_FLIGHT:blue:+0.8": {
+      "device": "PC",
+      "ts": 1795928433.3951821
+    },
+    "2026-11-29:VIX_REGIME:BACKWARDATION_BRAKE": {
+      "device": "PC",
+      "ts": 1795928434.2748752
+    },
+    "2026-11-29:VXN_TECH_DELEVERAGING": {
+      "device": "PC",
+      "ts": 1795928435.7534423
+    },
+    "2026-11-29:AXP/QCOM:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1795928560.660086
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1795928037.790337,
-  "updated_at": "2026-11-29T04:53:57.790387+00:00"
+  "last_heartbeat_ts": 1795929854.2910128,
+  "updated_at": "2026-11-29T05:24:14.291063+00:00"
 }
