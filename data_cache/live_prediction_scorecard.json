@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-11-28 00:03:32",
+  "updated_at": "2026-11-29 00:04:08",
   "win_rate_7d_pct": 100.0,
-  "win_rate_30d_pct": 65.3,
-  "long_win_rate_7d_pct": 6.8,
+  "win_rate_30d_pct": 64.9,
+  "long_win_rate_7d_pct": 7.5,
   "short_win_rate_7d_pct": 100.0,
-  "long_win_rate_30d_pct": 26.6,
-  "short_win_rate_30d_pct": 65.3,
+  "long_win_rate_30d_pct": 27.5,
+  "short_win_rate_30d_pct": 64.9,
   "sample_count_7d": 3,
-  "sample_count_30d": 95,
+  "sample_count_30d": 94,
   "avg_return_7d_pct": 8.85,
-  "avg_return_30d_pct": 2.41,
-  "window_7d_range": "2026-11-17~2026-11-23",
-  "window_30d_range": "2026-10-25~2026-11-23",
+  "avg_return_30d_pct": 2.4,
+  "window_7d_range": "2026-11-18~2026-11-24",
+  "window_30d_range": "2026-10-26~2026-11-24",
   "is_degraded": false,
   "warning_text": "✅ 模型近期实盘命中稳健",
-  "reconciled_live_count": 2,
+  "reconciled_live_count": 3,
   "reconciled_live_records": [
     {
       "ticker": "BTC-USD",
@@ -35,6 +35,16 @@
       "settle_price": 59875.3,
       "realized_return_pct": -13.05,
       "is_win": false
+    },
+    {
+      "ticker": "BTC-USD",
+      "pred_date": "2026-11-24",
+      "settle_date": "2026-11-29",
+      "direction": "SHORT",
+      "entry_price": 61281.31,
+      "settle_price": 59259.87,
+      "realized_return_pct": 3.3,
+      "is_win": true
     }
   ],
   "pending_predictions": [
@@ -478,13 +488,6 @@
       "direction": "SHORT",
       "pred_prob_pct": 58.9,
       "entry_price": 273.24
-    },
-    {
-      "ticker": "BTC-USD",
-      "pred_date": "2026-11-24",
-      "direction": "SHORT",
-      "pred_prob_pct": 56.6,
-      "entry_price": 61281.31
     },
     {
       "ticker": "XOM",
@@ -1871,17 +1874,156 @@
       "direction": "SHORT",
       "pred_prob_pct": 58.2,
       "entry_price": 322.96
+    },
+    {
+      "ticker": "COIN",
+      "pred_date": "2026-11-29",
+      "direction": "SHORT",
+      "pred_prob_pct": 56.5,
+      "entry_price": 107.04
+    },
+    {
+      "ticker": "MSTR",
+      "pred_date": "2026-11-29",
+      "direction": "SHORT",
+      "pred_prob_pct": 55.9,
+      "entry_price": 81.62
+    },
+    {
+      "ticker": "BE",
+      "pred_date": "2026-11-29",
+      "direction": "SHORT",
+      "pred_prob_pct": 55.2,
+      "entry_price": 163.02
+    },
+    {
+      "ticker": "COHR",
+      "pred_date": "2026-11-29",
+      "direction": "SHORT",
+      "pred_prob_pct": 56.2,
+      "entry_price": 223.79
+    },
+    {
+      "ticker": "CEG",
+      "pred_date": "2026-11-29",
+      "direction": "SHORT",
+      "pred_prob_pct": 66.6,
+      "entry_price": 238.1
+    },
+    {
+      "ticker": "VST",
+      "pred_date": "2026-11-29",
+      "direction": "SHORT",
+      "pred_prob_pct": 55.0,
+      "entry_price": 122.65
+    },
+    {
+      "ticker": "TSLA",
+      "pred_date": "2026-11-29",
+      "direction": "SHORT",
+      "pred_prob_pct": 62.9,
+      "entry_price": 400.0
+    },
+    {
+      "ticker": "FN",
+      "pred_date": "2026-11-29",
+      "direction": "SHORT",
+      "pred_prob_pct": 61.2,
+      "entry_price": 307.59
+    },
+    {
+      "ticker": "LLY",
+      "pred_date": "2026-11-29",
+      "direction": "SHORT",
+      "pred_prob_pct": 62.1,
+      "entry_price": 1392.38
+    },
+    {
+      "ticker": "META",
+      "pred_date": "2026-11-29",
+      "direction": "SHORT",
+      "pred_prob_pct": 61.0,
+      "entry_price": 628.96
+    },
+    {
+      "ticker": "V",
+      "pred_date": "2026-11-29",
+      "direction": "SHORT",
+      "pred_prob_pct": 60.6,
+      "entry_price": 429.56
+    },
+    {
+      "ticker": "CRWD",
+      "pred_date": "2026-11-29",
+      "direction": "SHORT",
+      "pred_prob_pct": 56.3,
+      "entry_price": 217.2
+    },
+    {
+      "ticker": "JPM",
+      "pred_date": "2026-11-29",
+      "direction": "SHORT",
+      "pred_prob_pct": 55.3,
+      "entry_price": 322.96
+    },
+    {
+      "ticker": "AAPL",
+      "pred_date": "2026-11-29",
+      "direction": "SHORT",
+      "pred_prob_pct": 63.7,
+      "entry_price": 358.54
+    },
+    {
+      "ticker": "ORCL",
+      "pred_date": "2026-11-29",
+      "direction": "SHORT",
+      "pred_prob_pct": 60.3,
+      "entry_price": 107.13
+    },
+    {
+      "ticker": "AVGO",
+      "pred_date": "2026-11-29",
+      "direction": "SHORT",
+      "pred_prob_pct": 55.1,
+      "entry_price": 312.34
+    },
+    {
+      "ticker": "PLTR",
+      "pred_date": "2026-11-29",
+      "direction": "SHORT",
+      "pred_prob_pct": 58.3,
+      "entry_price": 172.17
+    },
+    {
+      "ticker": "ASML",
+      "pred_date": "2026-11-29",
+      "direction": "SHORT",
+      "pred_prob_pct": 61.4,
+      "entry_price": 1325.82
+    },
+    {
+      "ticker": "BTC-USD",
+      "pred_date": "2026-11-29",
+      "direction": "SHORT",
+      "pred_prob_pct": 65.3,
+      "entry_price": 59259.87
+    },
+    {
+      "ticker": "TSM",
+      "pred_date": "2026-11-29",
+      "direction": "SHORT",
+      "pred_prob_pct": 61.6,
+      "entry_price": 353.34
+    },
+    {
+      "ticker": "MCD",
+      "pred_date": "2026-11-29",
+      "direction": "SHORT",
+      "pred_prob_pct": 57.0,
+      "entry_price": 282.62
     }
   ],
   "daily_breakdown_30d": [
-    {
-      "date": "2026-10-25",
-      "win_rate_pct": 100.0,
-      "long_win_rate_pct": 0.0,
-      "short_win_rate_pct": 100.0,
-      "sample_count": 1,
-      "avg_return_pct": 3.59
-    },
     {
       "date": "2026-10-26",
       "win_rate_pct": 43.5,
@@ -1941,7 +2083,7 @@
     {
       "date": "2026-11-02",
       "win_rate_pct": 100.0,
-      "long_win_rate_pct": 17.6,
+      "long_win_rate_pct": 18.8,
       "short_win_rate_pct": 100.0,
       "sample_count": 4,
       "avg_return_pct": 5.13
@@ -1957,7 +2099,7 @@
     {
       "date": "2026-11-04",
       "win_rate_pct": 7.1,
-      "long_win_rate_pct": 4.8,
+      "long_win_rate_pct": 5.0,
       "short_win_rate_pct": 0.0,
       "sample_count": 28,
       "avg_return_pct": -4.66
@@ -1965,7 +2107,7 @@
     {
       "date": "2026-11-05",
       "win_rate_pct": 50.0,
-      "long_win_rate_pct": 62.5,
+      "long_win_rate_pct": 58.8,
       "short_win_rate_pct": 0.0,
       "sample_count": 2,
       "avg_return_pct": 1.3
@@ -1973,7 +2115,7 @@
     {
       "date": "2026-11-06",
       "win_rate_pct": 75.0,
-      "long_win_rate_pct": 83.3,
+      "long_win_rate_pct": 80.0,
       "short_win_rate_pct": 0.0,
       "sample_count": 28,
       "avg_return_pct": 4.65
@@ -1997,7 +2139,7 @@
     {
       "date": "2026-11-09",
       "win_rate_pct": 67.9,
-      "long_win_rate_pct": 82.4,
+      "long_win_rate_pct": 78.9,
       "short_win_rate_pct": 0.0,
       "sample_count": 28,
       "avg_return_pct": 4.44
@@ -2029,7 +2171,7 @@
     {
       "date": "2026-11-13",
       "win_rate_pct": 14.3,
-      "long_win_rate_pct": 14.3,
+      "long_win_rate_pct": 13.0,
       "short_win_rate_pct": 0.0,
       "sample_count": 28,
       "avg_return_pct": -3.74
@@ -2061,7 +2203,7 @@
     {
       "date": "2026-11-17",
       "win_rate_pct": 71.4,
-      "long_win_rate_pct": 0.0,
+      "long_win_rate_pct": 5.0,
       "short_win_rate_pct": 0.0,
       "sample_count": 7,
       "avg_return_pct": 3.66
@@ -2069,7 +2211,7 @@
     {
       "date": "2026-11-18",
       "win_rate_pct": 100.0,
-      "long_win_rate_pct": 4.8,
+      "long_win_rate_pct": 5.0,
       "short_win_rate_pct": 100.0,
       "sample_count": 3,
       "avg_return_pct": 8.85
@@ -2077,7 +2219,7 @@
     {
       "date": "2026-11-19",
       "win_rate_pct": 50.0,
-      "long_win_rate_pct": 9.5,
+      "long_win_rate_pct": 6.2,
       "short_win_rate_pct": 0.0,
       "sample_count": 6,
       "avg_return_pct": 2.38
@@ -2113,6 +2255,14 @@
       "short_win_rate_pct": 0.0,
       "sample_count": 1,
       "avg_return_pct": -4.75
+    },
+    {
+      "date": "2026-11-24",
+      "win_rate_pct": 0.0,
+      "long_win_rate_pct": 0.0,
+      "short_win_rate_pct": 0.0,
+      "sample_count": 1,
+      "avg_return_pct": -0.82
     }
   ]
 }
