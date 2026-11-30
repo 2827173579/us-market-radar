@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796072401.266,
-  "updated_at_et": "11-30 16:00 ET",
-  "updated_at_kst": "06:00 KST",
+  "updated_at_ts": 1796072480.868,
+  "updated_at_et": "11-30 16:01 ET",
+  "updated_at_kst": "06:01 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261201050017613800",
+      "title": "知情人士：英伟达(NVDA.O)CEO黄仁勋预计不会在本周于华盛顿举行的GTC大会期间出…",
+      "summary": "知情人士：英伟达(NVDA.O)CEO黄仁勋预计不会在本周于华盛顿举行的GTC大会期间出席公开活动。",
+      "keywords": [
+        "英伟达"
+      ],
+      "pub_ts": 1796072417.0,
+      "time_et": "11-30 16:00 ET",
+      "time_bj": "05:00 BJ",
+      "time_kst": "06:00 KST",
+      "time_display": "16:00 ET / 05:00 BJ"
+    },
     {
       "id": "20261201020330784800",
       "title": "熟悉英伟达董事会想法的人士透露，英伟达(NVDA.O)董事会目前不计划进行全面调整。",
@@ -331,20 +344,6 @@
       "time_bj": "17:02 BJ",
       "time_kst": "18:02 KST",
       "time_display": "04:02 ET / 17:02 BJ"
-    },
-    {
-      "id": "20261130165510457800",
-      "title": "中东供应风险重返定价，油价反弹难掩库存与柴油分化｜原油头条",
-      "summary": "沙特吉赞炼厂遇袭叠加全球风险偏好回暖，推动布伦特近月合约反弹至96美元附近。但美国商业原油累库、机构对柴油供需平衡分歧加剧，显示地缘溢价仍难掩基本面结构性分化。",
-      "keywords": [
-        "中东",
-        "原油"
-      ],
-      "pub_ts": 1796028910.0,
-      "time_et": "11-30 03:55 ET",
-      "time_bj": "16:55 BJ",
-      "time_kst": "17:55 KST",
-      "time_display": "03:55 ET / 16:55 BJ"
     }
   ],
   "ticker_news": {
@@ -3390,7 +3389,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (13:03 ET / 02:03 BJ) [英伟达]：熟悉英伟达董事会想法的人士透露，英伟达(NVDA.O)董事会目前不计划进行全面调整。",
+    "detail": "⚡ 最新核心快讯 (16:00 ET / 05:00 BJ) [英伟达]：知情人士：英伟达(NVDA.O)CEO黄仁勋预计不会在本周于华盛顿举行的GTC大会期间出席公开活动。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
