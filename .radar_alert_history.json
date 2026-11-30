@@ -18,8 +18,8 @@
       "last_notified_at": 0.0
     },
     "DIA": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796081672.466736
     },
     "AXP": {
       "state": "NORMAL",
@@ -34,8 +34,8 @@
       "last_notified_at": 1796080794.0924222
     },
     "AVGO": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796081178.0570054
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "KSTR": {
       "state": "NORMAL",
@@ -98,8 +98,8 @@
       "last_notified_at": 1796080661.4808488
     },
     "CEG": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796080333.3602512
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     }
   },
   "position_peaks": {}
