@@ -1,9 +1,25 @@
 {
-  "updated_at_ts": 1796054409.77,
-  "updated_at_et": "11-30 11:00 ET",
-  "updated_at_kst": "01:00 KST",
+  "updated_at_ts": 1796054558.067,
+  "updated_at_et": "11-30 11:02 ET",
+  "updated_at_kst": "01:02 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261201000000001800",
+      "title": "【今日重点关注的财经数据与事件：2026年12月1日 周二】 ① 待定 黄仁勋出席美国众…",
+      "summary": "【今日重点关注的财经数据与事件：2026年12月1日 周二】 ① 待定 黄仁勋出席美国众议院听证会 ② 00:30 欧洲央行行长拉加德发表讲话 ③ 07:30 日本10月失业率 ④ 09:45 中国11月RatingDog制造业 PMI ⑤ 15:00 英国11月Nationwide房价指数月率 ⑥ 15:30 瑞士10月实际零售销售年率 ⑦ 16:15 澳洲联储主席布洛克参加炉边谈话 ⑧ 16:50 法国11月制造业PMI终值 ⑨ 16:55 德国11月制造业PMI终值 ⑩ 17:00 欧元区11月制造业PMI终值 ⑪ 17:30 英国11月制造业PMI终值 ⑫ 18:00 欧元区11月CPI年率初值 ⑬ 18:00 欧元区11月CPI月率初值 ⑭ 22:45 美国11月标普全球制造业 PMI 终值 ⑮ 23:00 美国11月ISM制造业 PMI ⑯ 23:00 美国10月JOLTs职位空缺 ⑰ 23:00 美国10月营建支出月率 ⑱ 23:00 美联储理事鲍曼作证词 ⑲ 次日05:30 美国至11月27日当周API原油库存",
+      "keywords": [
+        "美联储",
+        "CPI",
+        "原油",
+        "标普"
+      ],
+      "pub_ts": 1796054400.0,
+      "time_et": "11-30 11:00 ET",
+      "time_bj": "00:00 BJ",
+      "time_kst": "01:00 KST",
+      "time_display": "11:00 ET / 00:00 BJ"
+    },
     {
       "id": "20261130232912546800",
       "title": "整理：欧盘美盘重要新闻汇总（2026-11-30）",
@@ -332,20 +348,6 @@
       "time_bj": "15:38 BJ",
       "time_kst": "16:38 KST",
       "time_display": "02:38 ET / 15:38 BJ"
-    },
-    {
-      "id": "20261130152336762800",
-      "title": "国际现货黄金或在此处再度吸引空头，美元见顶仍有较高门槛 | Live分析更新中",
-      "summary": "3700关口再度遇阻，金价是否重回空头主导？美国底层消费能力“哑火”，美联储的加息之路料难以延续……",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796023416.0,
-      "time_et": "11-30 02:23 ET",
-      "time_bj": "15:23 BJ",
-      "time_kst": "16:23 KST",
-      "time_display": "02:23 ET / 15:23 BJ"
     }
   ],
   "ticker_news": {
@@ -913,25 +915,25 @@
         "pub_ts": 1796052447.0
       },
       {
-        "title": "Amazon takes aim at Microsoft and Nvidia as its cloud conference kicks off",
-        "url": "https://finance.yahoo.com/technology/article/amazon-takes-aim-at-microsoft-and-nvidia-as-its-cloud-conference-kicks-off-151806551.html?.tsrc=rss",
+        "title": "This Billionaire Investor Has 17% of His Portfolio in This One AI Stock",
+        "url": "https://www.fool.com/investing/2026/11/30/this-billionaire-investor-has-17-of-his-portfolio-in-this-one-ai-stock/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 10:18 ET",
-        "pub_ts": 1796051886.0
+        "time": "11-30 10:50 ET",
+        "pub_ts": 1796053802.0
       },
       {
-        "title": "Cyber Monday and the fight inside the White House over Nvidia",
-        "url": "https://finance.yahoo.com/video/cyber-monday-and-the-fight-inside-the-white-house-over-nvidia-145728103.html?.tsrc=rss",
+        "title": "Wait for $125–$135 to Buy Nvidia If Margins Slide to 68%",
+        "url": "https://247wallst.com/investing/2026/11/30/wait-for-125-135-to-buy-nvidia-if-margins-slide-to-68/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 09:57 ET",
-        "pub_ts": 1796050648.0
+        "time": "11-30 10:45 ET",
+        "pub_ts": 1796053542.0
       },
       {
-        "title": "Global Drone Simulator Market Report 2026: Size, Share, Trends, and Forecast to 2030 | Capitalize on AI and Virtual Flight Testing with Boeing, Lockheed Martin, NVIDIA, and CAE",
-        "url": "https://finance.yahoo.com/technology/articles/global-drone-simulator-market-report-152600195.html?.tsrc=rss",
+        "title": "Global Embedded Graphics Processing Unit (GPU) Module Market Report 2026 | NVIDIA, Intel, AMD and Advantech Accelerate Edge AI, Robotics and Rugged Modules Toward $6.56B by 2030",
+        "url": "https://finance.yahoo.com/technology/articles/global-embedded-graphics-processing-unit-154500815.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 10:26 ET",
-        "pub_ts": 1796052360.0
+        "time": "11-30 10:45 ET",
+        "pub_ts": 1796053500.0
       }
     ],
     "TSM": [
@@ -1424,6 +1426,13 @@
         "pub_ts": 1796045894.0
       },
       {
+        "title": "CoreWeave Rises 5% on Cheaper $4.3 Billion Loan Backed by Its Meta Contract",
+        "url": "https://www.tikr.com/blog/coreweave-rises-5-on-cheaper-4-3-billion-loan-backed-by-its-meta-contract?ref=yahoofinance&tlnk=yf-261130-86666m8g&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 10:34 ET",
+        "pub_ts": 1796052847.0
+      },
+      {
         "title": "Wall Street’s AI Borrowing Binge Looks Like the Telecom Boom. Here’s How That One Ended.",
         "url": "https://247wallst.com/investing/2026/11/30/wall-streets-ai-borrowing-binge-looks-like-the-telecom-boom-heres-how-that-one-ended/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1443,13 +1452,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 08:25 ET",
         "pub_ts": 1796045118.0
-      },
-      {
-        "title": "CoreWeave seeks $4.3 billion loan to finance GPU infrastructure for Meta contract",
-        "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-seeks-4-3-billion-132322211.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 08:23 ET",
-        "pub_ts": 1796045002.0
       }
     ],
     "NBIS": [
@@ -1935,6 +1937,13 @@
     ],
     "FN": [
       {
+        "title": "Fabrinet vs. MaxLinear: Which AI Networking Stock Is the Better Buy?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/fabrinet-vs-maxlinear-ai-networking-143400587.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 09:34 ET",
+        "pub_ts": 1796049240.0
+      },
+      {
         "title": "Are Options Traders Betting on a Big Move in Fabrinet Stock?",
         "url": "https://finance.yahoo.com/markets/options/articles/options-traders-betting-big-move-120800584.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1961,16 +1970,16 @@
         "source": "Yahoo Finance",
         "time": "11-24 08:55 ET",
         "pub_ts": 1795528502.0
-      },
-      {
-        "title": "Fabrinet Stock Gets An AI Infrastructure Boost",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/fabrinet-stock-gets-ai-infrastructure-081144543.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-21 03:11 ET",
-        "pub_ts": 1795248704.0
       }
     ],
     "SPCX": [
+      {
+        "title": "Elon Musk's companies are one big AI bet, but is Grok falling behind?",
+        "url": "https://finance.yahoo.com/video/elon-musks-companies-are-one-big-ai-bet-but-is-grok-falling-behind-154436902.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 10:44 ET",
+        "pub_ts": 1796053476.0
+      },
       {
         "title": "Tesla–SpaceX merger could happen before the end of the year: WSJ",
         "url": "https://finance.yahoo.com/video/teslaspacex-merger-could-happen-before-the-end-of-the-year-wsj-150331518.html?.tsrc=rss",
@@ -1998,13 +2007,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 09:50 ET",
         "pub_ts": 1796050214.0
-      },
-      {
-        "title": "Arete Downgrades AT&T and Verizon on SpaceX Wireless Threat",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/arete-downgrades-t-verizon-spacex-144957204.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 09:49 ET",
-        "pub_ts": 1796050197.0
       }
     ],
     "RKLB": [
@@ -2158,17 +2160,24 @@
     "KO": [
       {
         "title": "Acorns CEO: Cash isn't safe. The real risk is not investing",
-        "url": "https://finance.yahoo.com/video/acorns-ceo-cash-isnt-safe-120000334.html?.tsrc=rss",
+        "url": "https://finance.yahoo.com/video/acorns-ceo-cash-isnt-safe-the-real-risk-is-not-investing-153845394.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 07:00 ET",
         "pub_ts": 1796040000.0
       },
       {
         "title": "Acorns CEO: You should get to decide where your tax dollars go",
-        "url": "https://finance.yahoo.com/video/acorns-ceo-decide-where-tax-110000465.html?.tsrc=rss",
+        "url": "https://finance.yahoo.com/video/acorns-ceo-you-should-get-to-decide-where-your-tax-dollars-go-153852375.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 06:00 ET",
         "pub_ts": 1796036400.0
+      },
+      {
+        "title": "I'd Put $1,000 Into This Dividend King to Start December and Never Sell",
+        "url": "https://www.fool.com/investing/2026/11/30/id-put-usd1000-into-this-dividend-king-to-start-december-and-never-sell/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 10:50 ET",
+        "pub_ts": 1796053801.0
       },
       {
         "title": "4 Dividend Aristocrats Powering SCHD’s Unstoppable Payouts",
@@ -2183,22 +2192,36 @@
         "source": "Yahoo Finance",
         "time": "11-30 08:33 ET",
         "pub_ts": 1796045630.0
-      },
-      {
-        "title": "Coca-Cola, Chevron and Caterpillar Keep Raising Dividends Through Different Economic Cycles",
-        "url": "https://247wallst.com/investing/2026/11/30/coca-cola-chevron-and-caterpillar-keep-raising-dividends-through-different-economic-cycles/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 07:17 ET",
-        "pub_ts": 1796041069.0
       }
     ],
     "INTC": [
       {
         "title": "Acorns CEO: You should get to decide where your tax dollars go",
-        "url": "https://finance.yahoo.com/video/acorns-ceo-decide-where-tax-110000465.html?.tsrc=rss",
+        "url": "https://finance.yahoo.com/video/acorns-ceo-you-should-get-to-decide-where-your-tax-dollars-go-153852375.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 06:00 ET",
         "pub_ts": 1796036400.0
+      },
+      {
+        "title": "Global Embedded Graphics Processing Unit (GPU) Module Market Report 2026 | NVIDIA, Intel, AMD and Advantech Accelerate Edge AI, Robotics and Rugged Modules Toward $6.56B by 2030",
+        "url": "https://finance.yahoo.com/technology/articles/global-embedded-graphics-processing-unit-154500815.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 10:45 ET",
+        "pub_ts": 1796053500.0
+      },
+      {
+        "title": "Global Edge Artificial Intelligence (AI) Processor Market Report 2026 | Capitalize on 18.3% CAGR Through 2030 as NVIDIA, Intel, Qualcomm and NXP Accelerate Low-Power On-Device AI",
+        "url": "https://finance.yahoo.com/technology/ai/articles/global-edge-artificial-intelligence-ai-154400480.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 10:44 ET",
+        "pub_ts": 1796053440.0
+      },
+      {
+        "title": "Global Hybrid Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 17.5% CAGR Through 2030 as NVIDIA, AMD, Intel, Apple and Arm Accelerate AI, Edge and Cloud Computing",
+        "url": "https://finance.yahoo.com/technology/ai/articles/global-hybrid-graphics-processing-unit-154300178.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 10:43 ET",
+        "pub_ts": 1796053380.0
       },
       {
         "title": "How Much Should Intel Stock's Friday Rise Count?",
@@ -2206,27 +2229,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 10:00 ET",
         "pub_ts": 1796050832.0
-      },
-      {
-        "title": "HPE Introduces Mission-critical Systems With Analytics and Enhanced Data Protection",
-        "url": "https://finance.yahoo.com/technology/articles/hpe-introduces-mission-critical-systems-140000142.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 09:00 ET",
-        "pub_ts": 1796047200.0
-      },
-      {
-        "title": "SK Hynix Plans Ohio Chip Fab, Potentially Putting Intel's Delayed Campus To Use: Report",
-        "url": "https://stocktwits.com/news-articles/markets/equity/sk-hynix-plans-ohio-chip-fab-potentially-putting-intel-delayed-campus-to-use/cNR4gmFR9FF?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 07:20 ET",
-        "pub_ts": 1796041222.0
-      },
-      {
-        "title": "SanDisk’s 85.1% Flash Margins Trump Intel’s $1.9B Foundry Loss—For Now",
-        "url": "https://247wallst.com/investing/2026/11/30/sandisks-85-1-flash-margins-trump-intels-1-9b-foundry-loss-for-now/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 07:15 ET",
-        "pub_ts": 1796040954.0
       }
     ],
     "AXP": [
@@ -2313,7 +2315,7 @@
       },
       {
         "title": "Why some on Wall Street say the AI trade has 'permanently changed'",
-        "url": "https://finance.yahoo.com/video/why-wall-street-ai-trade-130000439.html?.tsrc=rss",
+        "url": "https://finance.yahoo.com/video/why-some-on-wall-street-say-the-ai-trade-has-permanently-changed-153837839.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 08:00 ET",
         "pub_ts": 1796043600.0
@@ -2379,6 +2381,13 @@
     ],
     "TSLA": [
       {
+        "title": "Elon Musk's companies are one big AI bet, but is Grok falling behind?",
+        "url": "https://finance.yahoo.com/video/elon-musks-companies-are-one-big-ai-bet-but-is-grok-falling-behind-154436902.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 10:44 ET",
+        "pub_ts": 1796053476.0
+      },
+      {
         "title": "Tesla–SpaceX merger could happen before the end of the year: WSJ",
         "url": "https://finance.yahoo.com/video/teslaspacex-merger-could-happen-before-the-end-of-the-year-wsj-150331518.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2400,18 +2409,11 @@
         "pub_ts": 1796047190.0
       },
       {
-        "title": "Was Tesla Stock's Friday Rise Mostly Tesla's Own?",
-        "url": "https://www.trefis.com/stock/tsla/articles/629807/was-tesla-stock-s-friday-rise-mostly-tesla-s-own/2026-11-30?.tsrc=rss",
+        "title": "Tesla At $400 Is A Bet, Not Today's Cash",
+        "url": "https://www.trefis.com/stock/tsla/articles/629623/tesla-at-400-is-a-bet-not-today-s-cash/2026-11-30?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 10:13 ET",
-        "pub_ts": 1796051586.0
-      },
-      {
-        "title": "Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX",
-        "url": "https://finance.yahoo.com/m/6c8a6a38-976a-39ed-85e7-28202f0402eb/tesla-upgraded-for-%27speeding.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 10:04 ET",
-        "pub_ts": 1796051087.0
+        "time": "11-30 10:33 ET",
+        "pub_ts": 1796052784.0
       }
     ],
     "HPE": [
@@ -2534,6 +2536,13 @@
         "pub_ts": 1796050159.0
       },
       {
+        "title": "Is Micron Stock Cheap Or A Record-Margin Trap?",
+        "url": "https://www.trefis.com/stock/mu/articles/629667/is-micron-stock-cheap-or-a-record-margin-trap/2026-11-30?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 10:27 ET",
+        "pub_ts": 1796052470.0
+      },
+      {
         "title": "Micron Soars 7% as Memory Rebound Extends: KB Securities Says AI Demand Is “Still Being Underestimated”",
         "url": "https://www.tikr.com/blog/micron-soars-7-as-memory-rebound-extends-kb-securities-says-ai-demand-is-still-being-underestimated?ref=yahoofinance&tlnk=yf-261130-g7v63cvw&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2553,13 +2562,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 09:05 ET",
         "pub_ts": 1796047502.0
-      },
-      {
-        "title": "Micron vs Nvidia: Is the Memory Maker a Better Buy Than the AI Chip Giant?",
-        "url": "https://247wallst.com/investing/2026/11/30/micron-vs-nvidia-is-the-memory-maker-a-better-buy-than-the-ai-chip-giant/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 09:02 ET",
-        "pub_ts": 1796047323.0
       }
     ],
     "SKHY": [
@@ -2569,6 +2571,13 @@
         "source": "Yahoo Finance",
         "time": "11-30 09:49 ET",
         "pub_ts": 1796050159.0
+      },
+      {
+        "title": "SK hynix shares jump 7% as buybacks double and Ohio factory plan emerges",
+        "url": "https://www.proactiveinvestors.com/companies/news/1102663/sk-hynix-shares-jump-7-as-buybacks-double-and-ohio-factory-plan-emerges-1102663.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 10:13 ET",
+        "pub_ts": 1796051580.0
       },
       {
         "title": "SK Hynix Doubled Its Daily Buyback to $628 Million. Could It Really Retire Half Its Stock by 2027?",
@@ -2590,13 +2599,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 08:39 ET",
         "pub_ts": 1796045953.0
-      },
-      {
-        "title": "Here's How SK hynix's Long-Term Agreements Support Earnings Growth",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/heres-sk-hynixs-long-term-123400098.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 07:34 ET",
-        "pub_ts": 1796042040.0
       }
     ],
     "WDC": [
@@ -3328,7 +3330,7 @@
     "IGV": 1796053168.194772,
     "SOXS": 1796053168.194772,
     "VIXY": 1796053168.194772,
-    "NVDA": 1796053001.6675906,
+    "NVDA": 1796054558.0669785,
     "TSM": 1796053168.194772,
     "AMD": 1796053245.4570837,
     "AVGO": 1796053245.4570837,
@@ -3342,7 +3344,7 @@
     "AAPL": 1796053245.4570837,
     "AMZN": 1796053245.4570837,
     "PLTR": 1796053245.4570837,
-    "CRWV": 1796053001.6675906,
+    "CRWV": 1796054558.0669785,
     "NBIS": 1796053245.4570837,
     "NOW": 1796053245.4570837,
     "BE": 1796053855.5777004,
@@ -3351,29 +3353,29 @@
     "COHR": 1796053855.5777004,
     "CRDO": 1796053855.5777004,
     "MRVL": 1796053855.5777004,
-    "AXTI": 1796053001.6675906,
-    "AAOI": 1796053001.6675906,
+    "AXTI": 1796054558.0669785,
+    "AAOI": 1796054558.0669785,
     "LITE": 1796053855.5777004,
-    "GLW": 1796053001.6675906,
-    "ASTS": 1796053001.6675906,
-    "FN": 1796053001.6675906,
-    "SPCX": 1796053001.6675906,
-    "RKLB": 1796053001.6675906,
-    "FLY": 1796053001.6675906,
-    "LUNR": 1796053001.6675906,
-    "NASA": 1796053001.6675906,
-    "KO": 1796053001.6675906,
-    "INTC": 1796053001.6675906,
-    "AXP": 1796053001.6675906,
-    "VRT": 1796053001.6675906,
-    "DELL": 1796053001.6675906,
-    "CEG": 1796053001.6675906,
-    "TSLA": 1796053001.6675906,
-    "HPE": 1796053001.6675906,
-    "OKLO": 1796053001.6675906,
-    "FPS": 1796053001.6675906,
-    "MU": 1796053001.6675906,
-    "SKHY": 1796053001.6675906,
+    "GLW": 1796054558.0669785,
+    "ASTS": 1796054558.0669785,
+    "FN": 1796054558.0669785,
+    "SPCX": 1796054558.0669785,
+    "RKLB": 1796054558.0669785,
+    "FLY": 1796054558.0669785,
+    "LUNR": 1796054558.0669785,
+    "NASA": 1796054558.0669785,
+    "KO": 1796054558.0669785,
+    "INTC": 1796054558.0669785,
+    "AXP": 1796054558.0669785,
+    "VRT": 1796054558.0669785,
+    "DELL": 1796054558.0669785,
+    "CEG": 1796054558.0669785,
+    "TSLA": 1796054558.0669785,
+    "HPE": 1796054558.0669785,
+    "OKLO": 1796054558.0669785,
+    "FPS": 1796054558.0669785,
+    "MU": 1796054558.0669785,
+    "SKHY": 1796054558.0669785,
     "WDC": 1796053001.6675906,
     "STX": 1796053168.194772,
     "MSTR": 1796053084.5697966,
@@ -3412,7 +3414,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (10:29 ET / 23:29 BJ) [关税] [苹果] [特朗普]：国内新闻 1. 商务部发布对部分腿式机器人相关物项实施出口管制的决定。 2. 财政部：1-10月，全国国有及国有控股企业营业总收入同比下降3.2%，利润总额同比增长1.3%。 国际新闻 1.",
+    "detail": "⚡ 最新核心快讯 (11:00 ET / 00:00 BJ) [美联储] [CPI] [原油]：【今日重点关注的财经数据与事件：2026年12月1日 周二】 ① 待定 黄仁勋出席美国众议院听证会 ② 00:30 欧洲央行行长拉加德发表讲话 ③ 07:30 日本10月失业率 ④ 09:4",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
