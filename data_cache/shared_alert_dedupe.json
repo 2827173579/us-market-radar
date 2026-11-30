@@ -927,9 +927,13 @@
     "2026-11-30:NKE/QCOM/QQQ/SPY:5M_ENTRY": {
       "device": "PC",
       "ts": 1796054010.0382962
+    },
+    "2026-11-30:COHR/FLY:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796054101.9005077
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796053952.933081,
-  "updated_at": "2026-11-30T15:53:30.038348+00:00"
+  "last_heartbeat_ts": 1796054031.6242898,
+  "updated_at": "2026-11-30T15:55:01.900571+00:00"
 }
