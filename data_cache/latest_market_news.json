@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796076054.485,
-  "updated_at_et": "11-30 17:00 ET",
-  "updated_at_kst": "07:00 KST",
+  "updated_at_ts": 1796076138.96,
+  "updated_at_et": "11-30 17:02 ET",
+  "updated_at_kst": "07:02 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -896,6 +896,20 @@
     ],
     "NVDA": [
       {
+        "title": "Stock Market Today: Dow Rallies As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)",
+        "url": "https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 16:52 ET",
+        "pub_ts": 1796075558.0
+      },
+      {
+        "title": "Nvidia Strengthens Export Controls Before Congressional Grilling",
+        "url": "https://finance.yahoo.com/m/f77f8177-77d3-3b94-a55a-d9f2695e3282/nvidia-strengthens-export.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 16:37 ET",
+        "pub_ts": 1796074679.0
+      },
+      {
         "title": "Sector Update: Tech Stocks Gain Late Afternoon",
         "url": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-gain-afternoon-205455354.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -915,20 +929,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 15:48 ET",
         "pub_ts": 1796071714.0
-      },
-      {
-        "title": "Wall Street tech stocks suffer worst November in 18 years",
-        "url": "https://uk.finance.yahoo.com/news/wall-street-tech-stocks-suffer-204247617.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 15:42 ET",
-        "pub_ts": 1796071367.0
-      },
-      {
-        "title": "This Is the Simplest ETF Strategy for Building a $1 Million Portfolio Without Picking a Single Individual Stock",
-        "url": "https://www.fool.com/investing/2026/11/30/this-is-the-simplest-etf-strategy-for-building-a-1-million-portfolio-without-picking-a-single-individual-stock/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 15:35 ET",
-        "pub_ts": 1796070902.0
       }
     ],
     "TSM": [
@@ -1969,18 +1969,18 @@
     ],
     "SPCX": [
       {
-        "title": "Could Tesla's China exposure be a roadblock to possible SpaceX merger?",
-        "url": "https://finance.yahoo.com/video/could-teslas-china-exposure-be-a-roadblock-to-possible-spacex-merger-181241998.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 13:12 ET",
-        "pub_ts": 1796062361.0
-      },
-      {
         "title": "Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX",
         "url": "https://finance.yahoo.com/m/6c8a6a38-976a-39ed-85e7-28202f0402eb/tesla-upgraded-for-%27speeding.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 16:04 ET",
         "pub_ts": 1796072698.0
+      },
+      {
+        "title": "Did SpaceX and Anthropic IPOs Drive Bitcoin’s Selloff?",
+        "url": "https://www.coinage.media/2026/the-anthropic-ipo-isnt-why-bitcoin-is-falling-abra-ceo?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 15:17 ET",
+        "pub_ts": 1796069820.0
       },
       {
         "title": "3 AI Stocks Retail Investors May Watch If SpaceX And Tesla Merge",
@@ -2191,13 +2191,6 @@
     ],
     "INTC": [
       {
-        "title": "Acorns CEO: You should get to decide where your tax dollars go",
-        "url": "https://finance.yahoo.com/video/acorns-ceo-you-should-get-to-decide-where-your-tax-dollars-go-153852375.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 06:00 ET",
-        "pub_ts": 1796036400.0
-      },
-      {
         "title": "How Risky Is Intel Stock If The Market Turns?",
         "url": "https://www.trefis.com/stock/intc/articles/629581/how-risky-is-intel-stock-if-the-market-turns/2026-11-30?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2224,6 +2217,13 @@
         "source": "Yahoo Finance",
         "time": "11-30 10:44 ET",
         "pub_ts": 1796053440.0
+      },
+      {
+        "title": "Global Hybrid Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 17.5% CAGR Through 2030 as NVIDIA, AMD, Intel, Apple and Arm Accelerate AI, Edge and Cloud Computing",
+        "url": "https://finance.yahoo.com/technology/ai/articles/global-hybrid-graphics-processing-unit-154300178.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 10:43 ET",
+        "pub_ts": 1796053380.0
       }
     ],
     "AXP": [
@@ -3325,7 +3325,7 @@
     "IGV": 1796074795.3004518,
     "SOXS": 1796074795.3004518,
     "VIXY": 1796074795.3004518,
-    "NVDA": 1796074566.0903568,
+    "NVDA": 1796076138.9595175,
     "TSM": 1796074795.3004518,
     "AMD": 1796074880.077396,
     "AVGO": 1796074880.077396,
@@ -3339,7 +3339,7 @@
     "AAPL": 1796074880.077396,
     "AMZN": 1796074880.077396,
     "PLTR": 1796074880.077396,
-    "CRWV": 1796074566.0903568,
+    "CRWV": 1796076138.9595175,
     "NBIS": 1796074880.077396,
     "NOW": 1796074880.077396,
     "BE": 1796075441.0106652,
@@ -3348,29 +3348,29 @@
     "COHR": 1796075441.0106652,
     "CRDO": 1796075441.0106652,
     "MRVL": 1796075441.0106652,
-    "AXTI": 1796074566.0903568,
-    "AAOI": 1796074566.0903568,
+    "AXTI": 1796076138.9595175,
+    "AAOI": 1796076138.9595175,
     "LITE": 1796075441.0106652,
-    "GLW": 1796074566.0903568,
-    "ASTS": 1796074566.0903568,
-    "FN": 1796074566.0903568,
-    "SPCX": 1796074566.0903568,
-    "RKLB": 1796074566.0903568,
-    "FLY": 1796074566.0903568,
-    "LUNR": 1796074566.0903568,
-    "NASA": 1796074566.0903568,
-    "KO": 1796074566.0903568,
-    "INTC": 1796074566.0903568,
-    "AXP": 1796074566.0903568,
-    "VRT": 1796074566.0903568,
-    "DELL": 1796074566.0903568,
-    "CEG": 1796074566.0903568,
-    "TSLA": 1796074566.0903568,
-    "HPE": 1796074566.0903568,
-    "OKLO": 1796074566.0903568,
-    "FPS": 1796074566.0903568,
-    "MU": 1796074566.0903568,
-    "SKHY": 1796074566.0903568,
+    "GLW": 1796076138.9595175,
+    "ASTS": 1796076138.9595175,
+    "FN": 1796076138.9595175,
+    "SPCX": 1796076138.9595175,
+    "RKLB": 1796076138.9595175,
+    "FLY": 1796076138.9595175,
+    "LUNR": 1796076138.9595175,
+    "NASA": 1796076138.9595175,
+    "KO": 1796076138.9595175,
+    "INTC": 1796076138.9595175,
+    "AXP": 1796076138.9595175,
+    "VRT": 1796076138.9595175,
+    "DELL": 1796076138.9595175,
+    "CEG": 1796076138.9595175,
+    "TSLA": 1796076138.9595175,
+    "HPE": 1796076138.9595175,
+    "OKLO": 1796076138.9595175,
+    "FPS": 1796076138.9595175,
+    "MU": 1796076138.9595175,
+    "SKHY": 1796076138.9595175,
     "WDC": 1796074795.3004518,
     "STX": 1796074795.3004518,
     "MSTR": 1796074795.3004518,
