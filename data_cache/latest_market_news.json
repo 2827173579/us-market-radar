@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796066985.481,
-  "updated_at_et": "11-30 14:29 ET",
-  "updated_at_kst": "04:29 KST",
+  "updated_at_ts": 1796067078.378,
+  "updated_at_et": "11-30 14:31 ET",
+  "updated_at_kst": "04:31 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -2785,6 +2785,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "Blackstone Sells 1,500-Unit Portfolio To Cardone Capital For $480M",
+        "url": "https://www.bisnow.com/news/national/multifamily/blackstone-sells-1-500-unit-portfolio-to-cardone-capital-for-record-480m?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 13:57 ET",
+        "pub_ts": 1796065036.0
+      },
+      {
+        "title": "Sector Update: Financial Stocks Ease Monday Afternoon",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-ease-monday-185534455.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 13:55 ET",
+        "pub_ts": 1796064934.0
+      },
+      {
         "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
         "url": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2804,20 +2818,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 13:00 ET",
         "pub_ts": 1796061600.0
-      },
-      {
-        "title": "Market Expert Andrew Almeida Expect Market Choppiness to Persist into December",
-        "url": "https://finance.yahoo.com/video/market-expert-andrew-almeida-expect-173739420.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 12:37 ET",
-        "pub_ts": 1796060259.0
-      },
-      {
-        "title": "MSTR vs. XYZ: Which Bitcoin-Linked Stock Is the Better Investment Now?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/mstr-vs-xyz-bitcoin-linked-173600102.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 12:36 ET",
-        "pub_ts": 1796060160.0
       }
     ],
     "COIN": [
@@ -2827,6 +2827,13 @@
         "source": "Yahoo Finance",
         "time": "11-30 12:00 ET",
         "pub_ts": 1796058000.0
+      },
+      {
+        "title": "Should Buy Rating Require Action From Coinbase (COIN) Investors?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/buy-rating-require-action-coinbase-190837327.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 14:08 ET",
+        "pub_ts": 1796065717.0
       },
       {
         "title": "Elon Musk Says He’s Heard an AI Lab May Have Cracked the Encryption That Protects the Internet",
@@ -2848,13 +2855,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 10:08 ET",
         "pub_ts": 1796051286.0
-      },
-      {
-        "title": "Security Expert Warns AI May Break “Many, if Not All” Encryption Schemes. That’s a Big Risk for Coinbase",
-        "url": "https://www.tikr.com/blog/security-expert-warns-ai-may-break-many-if-not-all-encryption-schemes-thats-a-big-risk-for-coinbase?ref=yahoofinance&tlnk=yf-261130-7c3p7x4m&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 09:42 ET",
-        "pub_ts": 1796049722.0
       }
     ],
     "LLY": [
@@ -3312,23 +3312,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796065533.870568,
-    "IWM": 1796065533.870568,
-    "SOXX": 1796065533.870568,
-    "SPY": 1796065533.870568,
-    "QQQ": 1796065533.870568,
-    "KORU": 1796065533.870568,
-    "SOXL": 1796065533.870568,
-    "SMH": 1796065533.870568,
-    "KSTR": 1796065533.870568,
-    "TLT": 1796065533.870568,
-    "SQQQ": 1796065533.870568,
-    "GLD": 1796065533.870568,
-    "IGV": 1796065533.870568,
-    "SOXS": 1796065533.870568,
-    "VIXY": 1796065533.870568,
+    "DIA": 1796067078.3775175,
+    "IWM": 1796067078.3775175,
+    "SOXX": 1796067078.3775175,
+    "SPY": 1796067078.3775175,
+    "QQQ": 1796067078.3775175,
+    "KORU": 1796067078.3775175,
+    "SOXL": 1796067078.3775175,
+    "SMH": 1796067078.3775175,
+    "KSTR": 1796067078.3775175,
+    "TLT": 1796067078.3775175,
+    "SQQQ": 1796067078.3775175,
+    "GLD": 1796067078.3775175,
+    "IGV": 1796067078.3775175,
+    "SOXS": 1796067078.3775175,
+    "VIXY": 1796067078.3775175,
     "NVDA": 1796066837.0602431,
-    "TSM": 1796065533.870568,
+    "TSM": 1796067078.3775175,
     "AMD": 1796065602.8888373,
     "AVGO": 1796065602.8888373,
     "AMAT": 1796065602.8888373,
@@ -3336,7 +3336,7 @@
     "MSFT": 1796066110.1955247,
     "GOOGL": 1796065602.8888373,
     "ASML": 1796065602.8888373,
-    "KOSPI": 1796065533.870568,
+    "KOSPI": 1796067078.3775175,
     "META": 1796065602.8888373,
     "AAPL": 1796065602.8888373,
     "AMZN": 1796065602.8888373,
@@ -3373,14 +3373,14 @@
     "FPS": 1796066837.0602431,
     "MU": 1796066837.0602431,
     "SKHY": 1796066837.0602431,
-    "WDC": 1796065533.870568,
-    "STX": 1796065533.870568,
-    "MSTR": 1796065533.870568,
-    "SNDK": 1796065533.870568,
-    "CRWD": 1796065533.870568,
-    "BTC-USD": 1796065533.870568,
-    "COIN": 1796065533.870568,
-    "LLY": 1796065533.870568,
+    "WDC": 1796067078.3775175,
+    "STX": 1796067078.3775175,
+    "MSTR": 1796067078.3775175,
+    "SNDK": 1796067078.3775175,
+    "CRWD": 1796067078.3775175,
+    "BTC-USD": 1796067078.3775175,
+    "COIN": 1796067078.3775175,
+    "LLY": 1796067078.3775175,
     "ORCL": 1796065749.7661848,
     "MRNA": 1796065602.8888373,
     "MCD": 1796065602.8888373,
