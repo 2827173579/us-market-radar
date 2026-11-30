@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796028005.302,
-  "updated_at_et": "11-30 03:40 ET",
-  "updated_at_kst": "17:40 KST",
+  "updated_at_ts": 1796028076.285,
+  "updated_at_et": "11-30 03:41 ET",
+  "updated_at_kst": "17:41 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -894,11 +894,25 @@
     ],
     "NVDA": [
       {
+        "title": "Asian markets extend gains as tech firms build on recovery",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-extend-gains-tech-024123882.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 03:25 ET",
+        "pub_ts": 1796027109.0
+      },
+      {
         "title": "Anthropic's IPO Was Supposed to Boost the AI Trade. Nvidia's Rebound Did Instead. Here's What I'm Doing With ANT.",
         "url": "https://www.fool.com/investing/2026/11/30/anthropic-s-ipo-was-supposed-to-boost-the-ai-trade-nvidia-s-rebound-did-instead-here-s-what-i-m-doing-with-ant/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 03:07 ET",
         "pub_ts": 1796026022.0
+      },
+      {
+        "title": "Amazon Wants to Take on Nvidia’s AI Chip Empire with Trainium, But There’s One Big Problem: Developers Are Hooked on CUDA",
+        "url": "https://finance.yahoo.com/technology/ai/articles/amazon-wants-nvidia-ai-chip-072848366.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 02:28 ET",
+        "pub_ts": 1796023728.0
       },
       {
         "title": "Nvidia's Biggest Stock Holding Isn't a Chipmaker. With Jensen Huang Back, That Bet Looks Even Bigger. (SPCX)",
@@ -908,25 +922,11 @@
         "pub_ts": 1796023502.0
       },
       {
-        "title": "Asian markets extend gains as tech firms build on recovery",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-extend-gains-tech-024123882.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 02:17 ET",
-        "pub_ts": 1796023052.0
-      },
-      {
         "title": "Jensen Huang's Comeback Proves Nvidia's Biggest Strength Is Also Its Biggest Risk",
         "url": "https://www.fool.com/investing/2026/11/30/jensen-huang-comeback-proves-nvidia-biggest-strength-is-also-its-biggest-risk/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 01:35 ET",
         "pub_ts": 1796020502.0
-      },
-      {
-        "title": "Jensen Huang’s Congress Hearings, Reports From Marvell And Salesforce To Keep AI Investors Busy This Week",
-        "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-s-congress-hearings-reports-from-marvell-and-salesforce-to-keep-ai-investors-busy-this-week/cNR45u1R9FG?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 01:15 ET",
-        "pub_ts": 1796019300.0
       }
     ],
     "TSM": [
@@ -1967,6 +1967,13 @@
     ],
     "SPCX": [
       {
+        "title": "SpaceX’s Falcon 9 Shift Could Strand Satellites, Deutsche Bank Warns — RKLB And FLY Could Cash In On A 3-Year Gap",
+        "url": "https://stocktwits.com/news-articles/markets/equity/spacex-falcon-9-strand-satellites-deutsche-bank-rklb-fly-cash-in-3-year-gap/cNR4eTrR9FI?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 03:16 ET",
+        "pub_ts": 1796026565.0
+      },
+      {
         "title": "Nvidia's Biggest Stock Holding Isn't a Chipmaker. With Jensen Huang Back, That Bet Looks Even Bigger. (SPCX)",
         "url": "https://www.fool.com/investing/2026/11/30/nvidias-biggest-stock-holding-isnt-a-chipmaker-with-jensen-huang-back-that-bet-looks-even-bigger-spcx/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1993,16 +2000,16 @@
         "source": "Yahoo Finance",
         "time": "11-29 23:06 ET",
         "pub_ts": 1796011587.0
-      },
-      {
-        "title": "‘How to Become a Trillionaire’: Adam Schiff Mocks Elon Musk Over Pentagon Deals As Trump Weighs In On Iran Starlink Claims",
-        "url": "https://finance.yahoo.com/technology/articles/become-trillionaire-adam-schiff-mocks-034036686.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 22:40 ET",
-        "pub_ts": 1796010036.0
       }
     ],
     "RKLB": [
+      {
+        "title": "SpaceX’s Falcon 9 Shift Could Strand Satellites, Deutsche Bank Warns — RKLB And FLY Could Cash In On A 3-Year Gap",
+        "url": "https://stocktwits.com/news-articles/markets/equity/spacex-falcon-9-strand-satellites-deutsche-bank-rklb-fly-cash-in-3-year-gap/cNR4eTrR9FI?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 03:16 ET",
+        "pub_ts": 1796026565.0
+      },
       {
         "title": "Deutsche Bank Sees a 2030 “Launch Deficit” if SpaceX Keeps Starship for Itself. That’s Rocket Lab’s Opening",
         "url": "https://www.tikr.com/blog/deutsche-bank-sees-a-2030-launch-deficit-if-spacex-keeps-starship-for-itself-thats-rocket-labs-opening?ref=yahoofinance&tlnk=yf-261129-vqwxhw93&.tsrc=rss",
@@ -2030,13 +2037,6 @@
         "source": "Yahoo Finance",
         "time": "11-27 09:04 ET",
         "pub_ts": 1795788292.0
-      },
-      {
-        "title": "Rocket Lab Secures $515 Million in Neutron Launch Orders Ahead of 2027 Debut",
-        "url": "https://finance.yahoo.com/technology/articles/rocket-lab-secures-515-million-113935296.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-27 06:39 ET",
-        "pub_ts": 1795779575.0
       }
     ],
     "FLY": [
@@ -2522,6 +2522,13 @@
     ],
     "MU": [
       {
+        "title": "MU, SNDK, SKHY Jump Overnight: Analyst Says AI Could Gobble Up A Third Of DRAM Wafer Capacity Next Year",
+        "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-analyst-ai-gobble-up-third-dram-wafer-capacity-next-year/cNR4emBR9FJ?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 03:35 ET",
+        "pub_ts": 1796027758.0
+      },
+      {
         "title": "Samsung Turned Down Musk’s Offer to Finance New Memory Fabs. That’s Good News for Micron",
         "url": "https://www.tikr.com/blog/samsung-turned-down-musks-offer-to-finance-new-memory-fabs-thats-good-news-for-micron?ref=yahoofinance&tlnk=yf-261129-mfxx4jh2&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2548,22 +2555,29 @@
         "source": "Yahoo Finance",
         "time": "11-29 04:32 ET",
         "pub_ts": 1795944722.0
-      },
-      {
-        "title": "Micron Stock Has Fallen About 47% Since June. Here's My Price Target for the End of 2030.",
-        "url": "https://www.fool.com/investing/2026/11/29/micron-stock-has-fallen-about-47-since-june-here-s-my-price-target-for-the-end-of-2030/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 04:07 ET",
-        "pub_ts": 1795943222.0
       }
     ],
     "SKHY": [
+      {
+        "title": "MU, SNDK, SKHY Jump Overnight: Analyst Says AI Could Gobble Up A Third Of DRAM Wafer Capacity Next Year",
+        "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-analyst-ai-gobble-up-third-dram-wafer-capacity-next-year/cNR4emBR9FJ?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 03:35 ET",
+        "pub_ts": 1796027758.0
+      },
       {
         "title": "Why Is SKHY Up 6% Overnight?",
         "url": "https://stocktwits.com/news-articles/markets/equity/why-is-skhy-up-6-overnight/cNR44B0R9F3?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 02:47 ET",
         "pub_ts": 1796024824.0
+      },
+      {
+        "title": "SK Hynix Stock Rises Nearly 9% in Seoul as KOSPI Rallies: Dow Futures Gain 153 Points",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stock-rises-nearly-071451004.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 02:14 ET",
+        "pub_ts": 1796022891.0
       },
       {
         "title": "Micron and SK Hynix Post the Same 80% Margins. Why Is One So Much Cheaper?",
@@ -2578,20 +2592,6 @@
         "source": "Yahoo Finance",
         "time": "11-28 23:18 ET",
         "pub_ts": 1795925901.0
-      },
-      {
-        "title": "Binance to reinvest dividends on SK hynix, Goldman Sachs and Zoom bStocks",
-        "url": "https://www.coinspeaker.com/binance-bstocks-dividends-reinvestment/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-28 18:21 ET",
-        "pub_ts": 1795908082.0
-      },
-      {
-        "title": "This Beaten-Down AI Stock Looks Dirt Cheap at 4 Times Earnings With 130% Upside",
-        "url": "https://www.barchart.com/story/news/9034648/this-beaten-down-ai-stock-looks-dirt-cheap-at-4-times-earnings-with-130-upside?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-27 11:30 ET",
-        "pub_ts": 1795797004.0
       }
     ],
     "WDC": [
@@ -3323,7 +3323,7 @@
     "IGV": 1796026830.9698486,
     "SOXS": 1796026830.9698486,
     "VIXY": 1796026830.9698486,
-    "NVDA": 1796026522.5183911,
+    "NVDA": 1796028076.2853835,
     "TSM": 1796026830.9698486,
     "AMD": 1796026981.4994507,
     "AVGO": 1796026981.4994507,
@@ -3337,7 +3337,7 @@
     "AAPL": 1796026981.4994507,
     "AMZN": 1796026981.4994507,
     "PLTR": 1796026981.4994507,
-    "CRWV": 1796026522.5183911,
+    "CRWV": 1796028076.2853835,
     "NBIS": 1796026981.4994507,
     "NOW": 1796026981.4994507,
     "BE": 1796027392.6812556,
@@ -3346,30 +3346,30 @@
     "COHR": 1796027392.6812556,
     "CRDO": 1796027392.6812556,
     "MRVL": 1796027392.6812556,
-    "AXTI": 1796026522.5183911,
-    "AAOI": 1796026522.5183911,
+    "AXTI": 1796028076.2853835,
+    "AAOI": 1796028076.2853835,
     "LITE": 1796027392.6812556,
-    "GLW": 1796026522.5183911,
-    "ASTS": 1796026522.5183911,
-    "FN": 1796026522.5183911,
-    "SPCX": 1796026522.5183911,
-    "RKLB": 1796026522.5183911,
-    "FLY": 1796026522.5183911,
-    "LUNR": 1796026522.5183911,
-    "NASA": 1796026522.5183911,
-    "KO": 1796026522.5183911,
-    "INTC": 1796026522.5183911,
-    "AXP": 1796026522.5183911,
-    "VRT": 1796026522.5183911,
-    "DELL": 1796026522.5183911,
-    "CEG": 1796026522.5183911,
-    "TSLA": 1796026522.5183911,
-    "HPE": 1796026522.5183911,
-    "OKLO": 1796026522.5183911,
-    "FPS": 1796026522.5183911,
-    "MU": 1796026522.5183911,
-    "SKHY": 1796026522.5183911,
-    "WDC": 1796026522.5183911,
+    "GLW": 1796028076.2853835,
+    "ASTS": 1796028076.2853835,
+    "FN": 1796028076.2853835,
+    "SPCX": 1796028076.2853835,
+    "RKLB": 1796028076.2853835,
+    "FLY": 1796028076.2853835,
+    "LUNR": 1796028076.2853835,
+    "NASA": 1796028076.2853835,
+    "KO": 1796028076.2853835,
+    "INTC": 1796028076.2853835,
+    "AXP": 1796028076.2853835,
+    "VRT": 1796028076.2853835,
+    "DELL": 1796028076.2853835,
+    "CEG": 1796028076.2853835,
+    "TSLA": 1796028076.2853835,
+    "HPE": 1796028076.2853835,
+    "OKLO": 1796028076.2853835,
+    "FPS": 1796028076.2853835,
+    "MU": 1796028076.2853835,
+    "SKHY": 1796028076.2853835,
+    "WDC": 1796028076.2853835,
     "STX": 1796026830.9698486,
     "MSTR": 1796026662.5794606,
     "SNDK": 1796026662.5794606,
