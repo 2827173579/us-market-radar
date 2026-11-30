@@ -883,9 +883,17 @@
     "2026-11-30:DEFENSIVE_FLIGHT:green:-2.9": {
       "device": "PC",
       "ts": 1796051252.9721587
+    },
+    "2026-11-30:morning_settle": {
+      "device": "PC",
+      "ts": 1796051756.5337043
+    },
+    "2026-11-30:INTRADAY_CORRIDOR:SPY:BELOW_P25": {
+      "device": "PC",
+      "ts": 1796051801.0572927
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796051648.9418652,
-  "updated_at": "2026-11-30T15:14:08.941909+00:00"
+  "last_heartbeat_ts": 1796051730.7940686,
+  "updated_at": "2026-11-30T15:16:41.057337+00:00"
 }
