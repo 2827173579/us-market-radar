@@ -863,9 +863,13 @@
     "2026-11-30:DEFENSIVE_FLIGHT:green:-3.5": {
       "device": "PC",
       "ts": 1796050300.1306098
+    },
+    "2026-11-30:QCOM/IGV:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796050484.961174
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796050320.2951179,
-  "updated_at": "2026-11-30T14:52:00.295192+00:00"
+  "last_heartbeat_ts": 1796050387.9662063,
+  "updated_at": "2026-11-30T14:54:44.961218+00:00"
 }
