@@ -34,8 +34,8 @@
       "last_notified_at": 1796040105.6824498
     },
     "AVGO": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796041752.5879476
     },
     "KSTR": {
       "state": "NORMAL",
@@ -60,6 +60,10 @@
     "COHR": {
       "state": "WATCHLIST_ENTRY_READY",
       "last_notified_at": 1796041475.1827717
+    },
+    "IGV": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796041752.5879476
     }
   },
   "position_peaks": {}
