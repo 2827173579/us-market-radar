@@ -811,9 +811,17 @@
     "2026-11-30:DEFENSIVE_FLIGHT:blue:-0.3": {
       "device": "PC",
       "ts": 1796049039.1941793
+    },
+    "2026-11-30:COHR/KSTR:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796049124.006875
+    },
+    "2026-11-30:DEFENSIVE_FLIGHT:blue:-1.2": {
+      "device": "PC",
+      "ts": 1796049126.188898
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796048972.1734486,
-  "updated_at": "2026-11-30T14:30:39.194232+00:00"
+  "last_heartbeat_ts": 1796049059.1279407,
+  "updated_at": "2026-11-30T14:32:06.188944+00:00"
 }
