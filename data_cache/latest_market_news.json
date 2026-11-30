@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796043606.999,
-  "updated_at_et": "11-30 08:00 ET",
-  "updated_at_kst": "22:00 KST",
+  "updated_at_ts": 1796043696.203,
+  "updated_at_et": "11-30 08:01 ET",
+  "updated_at_kst": "22:01 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -2707,11 +2707,25 @@
     ],
     "SNDK": [
       {
+        "title": "AI Stocks Celebrate as ChatGPT Turns 4. The Party Could Get Messy.",
+        "url": "https://finance.yahoo.com/m/1533a880-72e6-3ba5-ac44-96d6f90dbed6/ai-stocks-celebrate-as.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 07:39 ET",
+        "pub_ts": 1796042340.0
+      },
+      {
         "title": "SanDisk’s 85.1% Flash Margins Trump Intel’s $1.9B Foundry Loss—For Now",
         "url": "https://247wallst.com/investing/2026/11/30/sandisks-85-1-flash-margins-trump-intels-1-9b-foundry-loss-for-now/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 07:15 ET",
         "pub_ts": 1796040954.0
+      },
+      {
+        "title": "Sandisk, Coherent, Anthropic, Tesla, SpaceX, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/4a072573-9a19-34e3-a391-eb52241e56b7/sandisk%2C-coherent%2C-anthropic%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 06:10 ET",
+        "pub_ts": 1796037000.0
       },
       {
         "title": "MU, SNDK, SKHY Jump Overnight: Analyst Says AI Could Gobble Up A Third Of DRAM Wafer Capacity Next Year",
@@ -2726,20 +2740,6 @@
         "source": "Yahoo Finance",
         "time": "11-29 17:47 ET",
         "pub_ts": 1795992420.0
-      },
-      {
-        "title": "Sandisk Just Did Its 8-for-1 Stock Split. Now Is the Time to Buy.",
-        "url": "https://www.fool.com/investing/2026/11/29/sandisk-just-did-its-8-for-1-stock-split-now-is-the-time-to-buy/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 15:39 ET",
-        "pub_ts": 1795984742.0
-      },
-      {
-        "title": "Goldman Sees Memory Taking Nearly 40% of Hyperscaler Capex in 2028. That’s Good News for Micron",
-        "url": "https://www.tikr.com/blog/goldman-sees-memory-taking-nearly-40-of-hyperscaler-capex-in-2028-thats-good-news-for-micron?ref=yahoofinance&tlnk=yf-261129-qj5hmjf3&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 12:47 ET",
-        "pub_ts": 1795974459.0
       }
     ],
     "CRWD": [
@@ -2818,6 +2818,13 @@
     ],
     "COIN": [
       {
+        "title": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022",
+        "url": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 07:42 ET",
+        "pub_ts": 1796042546.0
+      },
+      {
         "title": "Coinbase Brings Trading to ChatGPT. Is Robinhood Facing a New Rival?",
         "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-brings-trading-chatgpt-robinhood-114500097.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2844,13 +2851,6 @@
         "source": "Yahoo Finance",
         "time": "11-28 10:02 ET",
         "pub_ts": 1795878120.0
-      },
-      {
-        "title": "A New Catalyst for Coinbase?",
-        "url": "https://www.fool.com/investing/2026/11/28/a-new-catalyst-for-coinbase/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-28 09:20 ET",
-        "pub_ts": 1795875602.0
       }
     ],
     "LLY": [
@@ -3371,12 +3371,12 @@
     "SKHY": 1796043606.9985504,
     "WDC": 1796043606.9985504,
     "STX": 1796042268.7774696,
-    "MSTR": 1796042178.1693454,
-    "SNDK": 1796042178.1693454,
-    "CRWD": 1796042178.1693454,
+    "MSTR": 1796043696.2029326,
+    "SNDK": 1796043696.2029326,
+    "CRWD": 1796043696.2029326,
     "BTC-USD": 1796042268.7774696,
-    "COIN": 1796042178.1693454,
-    "LLY": 1796042178.1693454,
+    "COIN": 1796043696.2029326,
+    "LLY": 1796043696.2029326,
     "ORCL": 1796042268.7774696,
     "MRNA": 1796042268.7774696,
     "MCD": 1796042443.3975935,
