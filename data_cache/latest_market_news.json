@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1795999744.601,
-  "updated_at_et": "11-29 19:49 ET",
-  "updated_at_kst": "09:49 KST",
+  "updated_at_ts": 1796000434.293,
+  "updated_at_et": "11-29 20:00 ET",
+  "updated_at_kst": "10:00 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261130090007061800",
+      "title": "早盘开盘，国内期货主力合约涨多跌少，沪锡涨超6%，氢氧化锂涨超4%，烧碱、沪银涨近4%，…",
+      "summary": "早盘开盘，国内期货主力合约涨多跌少，沪锡涨超6%，氢氧化锂涨超4%，烧碱、沪银涨近4%，碳酸锂、沪金涨超2%，纯碱、氧化铝、铁矿石涨超1%。跌幅方面，低硫燃料油（LU）跌近3%，纯苯、SC原油、液化石油气（LPG）跌超2%，沥青、对二甲苯跌超1%，苯乙烯（EB）、瓶片跌近1%。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796000407.0,
+      "time_et": "11-29 20:00 ET",
+      "time_bj": "09:00 BJ",
+      "time_kst": "10:00 KST",
+      "time_display": "20:00 ET / 09:00 BJ"
+    },
     {
       "id": "20261130081729307800",
       "title": "【本周重要事件与数据预告：非农、黄仁勋听证会、特斯拉股东大会】 1. 周一： ①数据： …",
@@ -894,8 +907,15 @@
         "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
         "url": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-rise-after.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-29 19:20 ET",
-        "pub_ts": 1795998002.0
+        "time": "11-29 19:37 ET",
+        "pub_ts": 1795999041.0
+      },
+      {
+        "title": "U.S. Export Controls Create a $70 Billion Opening for Nvidia’s Chinese Competitors",
+        "url": "https://247wallst.com/investing/2026/11/29/u-s-export-controls-create-a-70-billion-opening-for-nvidias-chinese-competitors/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 19:34 ET",
+        "pub_ts": 1795998858.0
       },
       {
         "title": "Meet the Industrial Stock That Soared 18% the Day Jensen Huang Returned",
@@ -917,13 +937,6 @@
         "source": "Yahoo Finance",
         "time": "11-29 18:04 ET",
         "pub_ts": 1795993440.0
-      },
-      {
-        "title": "How to Size Up Nvidia as GTC Opens in Washington",
-        "url": "https://www.fool.com/investing/2026/11/29/how-to-size-up-nvidia-as-gtc-opens-in-washington/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 17:46 ET",
-        "pub_ts": 1795992361.0
       }
     ],
     "TSM": [
@@ -1967,8 +1980,8 @@
         "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
         "url": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-rise-after.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-29 19:20 ET",
-        "pub_ts": 1795998002.0
+        "time": "11-29 19:37 ET",
+        "pub_ts": 1795999041.0
       },
       {
         "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
@@ -2392,18 +2405,18 @@
         "pub_ts": 1795978698.0
       },
       {
+        "title": "Is Tesla Stock Underperforming the Nasdaq?",
+        "url": "https://www.barchart.com/story/news/9049608/is-tesla-stock-underperforming-the-nasdaq?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 13:35 ET",
+        "pub_ts": 1795977325.0
+      },
+      {
         "title": "Musk Calls Model Y “the Best-Selling Car on Earth.” In Europe, It Trails Only a Car a Third Its Price",
         "url": "https://www.tikr.com/blog/musk-calls-model-y-the-best-selling-car-on-earth-in-europe-it-trails-only-a-car-a-third-its-price?ref=yahoofinance&tlnk=yf-261129-57mpmh42&.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-29 12:59 ET",
         "pub_ts": 1795975180.0
-      },
-      {
-        "title": "Great News for Tesla Investors (and Why Its Robotaxi Service Could Hugely Scale Up in 2027)",
-        "url": "https://www.fool.com/investing/2026/11/29/great-news-for-tesla-investors-and-why-its-robotaxi-could-hugely-scale-up-in-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 08:35 ET",
-        "pub_ts": 1795959302.0
       }
     ],
     "HPE": [
@@ -2688,18 +2701,18 @@
         "pub_ts": 1795812096.0
       },
       {
-        "title": "Why Has Strategy Stock Trailed Dropbox?",
-        "url": "https://www.trefis.com/stock/mstr/articles/628944/why-has-strategy-stock-trailed-dropbox/2026-11-25?.tsrc=rss",
+        "title": "Before the bell: Wall Street goes Black Friday shopping. Is Bitcoin on the list?",
+        "url": "https://www.thestreet.com/crypto/markets/before-the-bell-wall-street-goes-black-friday-shopping-is-bitcoin-on-the-list?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-25 17:10 ET",
-        "pub_ts": 1795644642.0
+        "time": "11-27 11:00 ET",
+        "pub_ts": 1795795200.0
       },
       {
-        "title": "The Tech Market Correction Is Over, According to Morgan Stanley. Here Are 2 Crypto Stocks to Watch in 2027.",
-        "url": "https://www.fool.com/investing/2026/11/28/the-tech-market-correction-is-over-according-to-mo/?.tsrc=rss",
+        "title": "Strategy Just Bought Bitcoin for the 4th Straight Week. So Why Aren't Crypto Investors Bullish on MSTR Stock?",
+        "url": "https://www.fool.com/investing/2026/11/27/strategy-just-bought-bitcoin-for-the-4th-straight-week-so-why-aren-t-crypto-investors-bullish-on-mstr-stock/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-28 10:02 ET",
-        "pub_ts": 1795878120.0
+        "time": "11-27 09:03 ET",
+        "pub_ts": 1795788192.0
       }
     ],
     "SNDK": [
@@ -3320,7 +3333,7 @@
     "IGV": 1795999005.8620772,
     "SOXS": 1795999005.8620772,
     "VIXY": 1795999005.8620772,
-    "NVDA": 1795998588.903359,
+    "NVDA": 1796000135.3799953,
     "TSM": 1795999005.8620772,
     "AMD": 1795999083.101733,
     "AVGO": 1795999083.101733,
@@ -3334,7 +3347,7 @@
     "AAPL": 1795999083.101733,
     "AMZN": 1795999083.101733,
     "PLTR": 1795999083.101733,
-    "CRWV": 1795998588.903359,
+    "CRWV": 1796000135.3799953,
     "NBIS": 1795999083.101733,
     "NOW": 1795999083.101733,
     "BE": 1795999379.288321,
@@ -3343,37 +3356,37 @@
     "COHR": 1795999379.288321,
     "CRDO": 1795999379.288321,
     "MRVL": 1795999379.288321,
-    "AXTI": 1795998588.903359,
-    "AAOI": 1795998588.903359,
+    "AXTI": 1796000135.3799953,
+    "AAOI": 1796000135.3799953,
     "LITE": 1795999379.288321,
-    "GLW": 1795998588.903359,
-    "ASTS": 1795998588.903359,
-    "FN": 1795998588.903359,
-    "SPCX": 1795998588.903359,
-    "RKLB": 1795998588.903359,
-    "FLY": 1795998588.903359,
-    "LUNR": 1795998588.903359,
-    "NASA": 1795998588.903359,
-    "KO": 1795998588.903359,
-    "INTC": 1795998588.903359,
-    "AXP": 1795998588.903359,
-    "VRT": 1795998588.903359,
-    "DELL": 1795998588.903359,
-    "CEG": 1795998588.903359,
-    "TSLA": 1795998588.903359,
-    "HPE": 1795998588.903359,
-    "OKLO": 1795998588.903359,
-    "FPS": 1795998588.903359,
-    "MU": 1795998588.903359,
-    "SKHY": 1795998588.903359,
-    "WDC": 1795998588.903359,
+    "GLW": 1796000135.3799953,
+    "ASTS": 1796000135.3799953,
+    "FN": 1796000135.3799953,
+    "SPCX": 1796000135.3799953,
+    "RKLB": 1796000135.3799953,
+    "FLY": 1796000135.3799953,
+    "LUNR": 1796000135.3799953,
+    "NASA": 1796000135.3799953,
+    "KO": 1796000135.3799953,
+    "INTC": 1796000135.3799953,
+    "AXP": 1796000135.3799953,
+    "VRT": 1796000135.3799953,
+    "DELL": 1796000135.3799953,
+    "CEG": 1796000135.3799953,
+    "TSLA": 1796000135.3799953,
+    "HPE": 1796000135.3799953,
+    "OKLO": 1796000135.3799953,
+    "FPS": 1796000135.3799953,
+    "MU": 1796000135.3799953,
+    "SKHY": 1796000135.3799953,
+    "WDC": 1796000135.3799953,
     "STX": 1795999005.8620772,
-    "MSTR": 1795998750.2830408,
-    "SNDK": 1795998750.2830408,
-    "CRWD": 1795998750.2830408,
+    "MSTR": 1796000268.490331,
+    "SNDK": 1796000268.490331,
+    "CRWD": 1796000268.490331,
     "BTC-USD": 1795999005.8620772,
-    "COIN": 1795998750.2830408,
-    "LLY": 1795998750.2830408,
+    "COIN": 1796000268.490331,
+    "LLY": 1796000268.490331,
     "ORCL": 1795999005.8620772,
     "MRNA": 1795999005.8620772,
     "MCD": 1795999083.101733,
@@ -3404,7 +3417,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (19:17 ET / 08:17 BJ) [非农] [CPI] [PPI]：【本周重要事件与数据预告：非农、黄仁勋听证会、特斯拉股东大会】 1. 周一： ①数据： 中国11月官方制造业PMI ；瑞士11月KOF经济领先指标；英国10月央行抵押贷款许可；德国11月CP",
+    "detail": "⚡ 最新核心快讯 (20:00 ET / 09:00 BJ) [原油]：早盘开盘，国内期货主力合约涨多跌少，沪锡涨超6%，氢氧化锂涨超4%，烧碱、沪银涨近4%，碳酸锂、沪金涨超2%，纯碱、氧化铝、铁矿石涨超1%。跌幅方面，低硫燃料油（LU）跌近3%，纯苯、SC原",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
