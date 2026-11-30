@@ -783,9 +783,13 @@
     "2026-11-30:META/AVGO/SPY/IWM:5M_ENTRY": {
       "device": "PC",
       "ts": 1796048454.6377552
+    },
+    "2026-11-30:pre_market": {
+      "device": "PC",
+      "ts": 1796048525.6628973
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796048381.068131,
-  "updated_at": "2026-11-30T14:20:54.637800+00:00"
+  "last_heartbeat_ts": 1796048476.796722,
+  "updated_at": "2026-11-30T14:22:05.662937+00:00"
 }
