@@ -899,9 +899,13 @@
     "2026-11-30:DEFENSIVE_FLIGHT:green:-2.4": {
       "device": "PC",
       "ts": 1796052299.048847
+    },
+    "2026-11-30:KSTR/IGV:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796052363.7652314
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796052223.6770937,
-  "updated_at": "2026-11-30T15:24:59.048892+00:00"
+  "last_heartbeat_ts": 1796052319.5516798,
+  "updated_at": "2026-11-30T15:26:03.765275+00:00"
 }
