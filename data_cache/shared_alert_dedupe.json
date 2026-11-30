@@ -1251,9 +1251,17 @@
     "2026-11-30:META/LUNR/SPCX/AVGO/FLY/AXP/QQQ/SPY/DIA:5M_ENTRY": {
       "device": "PC",
       "ts": 1796067700.0050554
+    },
+    "2026-11-30:afternoon": {
+      "device": "PC",
+      "ts": 1796067977.9111516
+    },
+    "2026-11-30:META/SPCX/DIA:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796068020.3112617
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796067861.22047,
-  "updated_at": "2026-11-30T19:45:22.157617+00:00"
+  "last_heartbeat_ts": 1796067946.398414,
+  "updated_at": "2026-11-30T19:47:00.311309+00:00"
 }
