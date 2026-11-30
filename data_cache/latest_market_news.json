@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796003181.988,
-  "updated_at_et": "11-29 20:46 ET",
-  "updated_at_kst": "10:46 KST",
+  "updated_at_ts": 1796003263.402,
+  "updated_at_et": "11-29 20:47 ET",
+  "updated_at_kst": "10:47 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -901,8 +901,22 @@
         "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
         "url": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-rise-after.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-29 20:05 ET",
-        "pub_ts": 1796000700.0
+        "time": "11-29 20:32 ET",
+        "pub_ts": 1796002343.0
+      },
+      {
+        "title": "3 Artificial Intelligence Stocks I’d Buy Before Nvidia, Even After Jensen Huang’s Return",
+        "url": "https://www.fool.com/investing/2026/11/29/3-artificial-intelligence-stocks-id-buy-before-nvidia-even-after-jensen-huangs-return/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 20:20 ET",
+        "pub_ts": 1796001602.0
+      },
+      {
+        "title": "‘I Have Not Felt This Gut Punched Since 2008,’ Says ‘Big Short’ Investor Steve Eisman. He Wants Nvidia’s Board to Resign for Rehiring Jensen Huang and Says 60% of the S&P 500 Now Rides on One Trade",
+        "url": "https://247wallst.com/investing/2026/11/29/i-have-not-felt-this-gut-punched-since-2008-says-big-short-investor-steve-eisman-he-wants-nvidias-board-to-resign-for-rehiring-jensen-huang-and-says-60-of-the-sp-500-now-rides-on-one-trad/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 20:17 ET",
+        "pub_ts": 1796001420.0
       },
       {
         "title": "U.S. Export Controls Create a $70 Billion Opening for Nvidia’s Chinese Competitors",
@@ -917,20 +931,6 @@
         "source": "Yahoo Finance",
         "time": "11-29 18:50 ET",
         "pub_ts": 1795996202.0
-      },
-      {
-        "title": "Nvidia Is Down 30% Over the Past Month. Is This a Buying Opportunity or Is More Downside Ahead?",
-        "url": "https://www.fool.com/investing/2026/11/29/nvidia-is-down-30-in-from-time-frame-is-this-a-buying-opportunity-or-is-more-downside-ahead/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 18:25 ET",
-        "pub_ts": 1795994702.0
-      },
-      {
-        "title": "Stock Futures Edge Higher Ahead of Jobs Report, Huang’s Capitol Hill Trip",
-        "url": "https://finance.yahoo.com/m/591d3bdd-7825-3224-8a39-d0d3410b1391/stock-futures-edge-higher.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 18:04 ET",
-        "pub_ts": 1795993440.0
       }
     ],
     "TSM": [
@@ -1974,8 +1974,8 @@
         "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
         "url": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-rise-after.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-29 20:05 ET",
-        "pub_ts": 1796000700.0
+        "time": "11-29 20:32 ET",
+        "pub_ts": 1796002343.0
       },
       {
         "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
@@ -2378,6 +2378,13 @@
     ],
     "TSLA": [
       {
+        "title": "Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO Thinks Elon Musk Should Wait Before Agreeing On Terms",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tesla-spacex-merger-reportedly-cost-320b-more-starcloud-ceo-elon-musk-wait-terms/cNREUbbR9nV?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 20:22 ET",
+        "pub_ts": 1796001763.0
+      },
+      {
         "title": "Tesla makes surprising move beyond electric cars",
         "url": "https://www.thestreet.com/investing/tesla-humanoid-robot-surprising-move-beyond-electric-cars?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2404,13 +2411,6 @@
         "source": "Yahoo Finance",
         "time": "11-29 13:35 ET",
         "pub_ts": 1795977325.0
-      },
-      {
-        "title": "Musk Calls Model Y “the Best-Selling Car on Earth.” In Europe, It Trails Only a Car a Third Its Price",
-        "url": "https://www.tikr.com/blog/musk-calls-model-y-the-best-selling-car-on-earth-in-europe-it-trails-only-a-car-a-third-its-price?ref=yahoofinance&tlnk=yf-261129-57mpmh42&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 12:59 ET",
-        "pub_ts": 1795975180.0
       }
     ],
     "HPE": [
@@ -3327,7 +3327,7 @@
     "IGV": 1796002039.6933558,
     "SOXS": 1796002039.6933558,
     "VIXY": 1796002039.6933558,
-    "NVDA": 1796001704.782401,
+    "NVDA": 1796003263.4017835,
     "TSM": 1796002039.6933558,
     "AMD": 1796002117.2702124,
     "AVGO": 1796002117.2702124,
@@ -3341,7 +3341,7 @@
     "AAPL": 1796002117.2702124,
     "AMZN": 1796002117.2702124,
     "PLTR": 1796002117.2702124,
-    "CRWV": 1796001704.782401,
+    "CRWV": 1796003263.4017835,
     "NBIS": 1796002117.2702124,
     "NOW": 1796002117.2702124,
     "BE": 1796002492.6747737,
@@ -3350,30 +3350,30 @@
     "COHR": 1796002492.6747737,
     "CRDO": 1796002492.6747737,
     "MRVL": 1796002492.6747737,
-    "AXTI": 1796001704.782401,
-    "AAOI": 1796001704.782401,
+    "AXTI": 1796003263.4017835,
+    "AAOI": 1796003263.4017835,
     "LITE": 1796002492.6747737,
-    "GLW": 1796001704.782401,
-    "ASTS": 1796001704.782401,
-    "FN": 1796001704.782401,
-    "SPCX": 1796001704.782401,
-    "RKLB": 1796001704.782401,
-    "FLY": 1796001704.782401,
-    "LUNR": 1796001704.782401,
-    "NASA": 1796001704.782401,
-    "KO": 1796001704.782401,
-    "INTC": 1796001704.782401,
-    "AXP": 1796001704.782401,
-    "VRT": 1796001704.782401,
-    "DELL": 1796001704.782401,
-    "CEG": 1796001704.782401,
-    "TSLA": 1796001704.782401,
-    "HPE": 1796001704.782401,
-    "OKLO": 1796001704.782401,
-    "FPS": 1796001704.782401,
-    "MU": 1796001704.782401,
-    "SKHY": 1796001704.782401,
-    "WDC": 1796001704.782401,
+    "GLW": 1796003263.4017835,
+    "ASTS": 1796003263.4017835,
+    "FN": 1796003263.4017835,
+    "SPCX": 1796003263.4017835,
+    "RKLB": 1796003263.4017835,
+    "FLY": 1796003263.4017835,
+    "LUNR": 1796003263.4017835,
+    "NASA": 1796003263.4017835,
+    "KO": 1796003263.4017835,
+    "INTC": 1796003263.4017835,
+    "AXP": 1796003263.4017835,
+    "VRT": 1796003263.4017835,
+    "DELL": 1796003263.4017835,
+    "CEG": 1796003263.4017835,
+    "TSLA": 1796003263.4017835,
+    "HPE": 1796003263.4017835,
+    "OKLO": 1796003263.4017835,
+    "FPS": 1796003263.4017835,
+    "MU": 1796003263.4017835,
+    "SKHY": 1796003263.4017835,
+    "WDC": 1796003263.4017835,
     "STX": 1796002039.6933558,
     "MSTR": 1796001789.9765615,
     "SNDK": 1796001789.9765615,
