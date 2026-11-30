@@ -919,9 +919,13 @@
     "2026-11-30:PLTR/COHR/QCOM/QQQ:5M_ENTRY": {
       "device": "PC",
       "ts": 1796053783.9172194
+    },
+    "2026-11-30:META/SPY/DIA:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796053867.8591475
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796053725.32506,
-  "updated_at": "2026-11-30T15:49:43.917263+00:00"
+  "last_heartbeat_ts": 1796053805.3614857,
+  "updated_at": "2026-11-30T15:51:07.859200+00:00"
 }
