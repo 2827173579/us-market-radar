@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796006301.388,
-  "updated_at_et": "11-29 21:38 ET",
-  "updated_at_kst": "11:38 KST",
+  "updated_at_ts": 1796006385.064,
+  "updated_at_et": "11-29 21:39 ET",
+  "updated_at_kst": "11:39 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -901,8 +901,8 @@
         "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
         "url": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-rise-after.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-29 21:02 ET",
-        "pub_ts": 1796004158.0
+        "time": "11-29 21:22 ET",
+        "pub_ts": 1796005350.0
       },
       {
         "title": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus",
@@ -1971,11 +1971,25 @@
     ],
     "SPCX": [
       {
+        "title": "If SpaceX Buys Tesla at a 30% Premium, a $10,000 Tesla Stake Would Turn Into This Many SpaceX Shares",
+        "url": "https://www.fool.com/investing/2026/11/29/if-spacex-buys-tesla-at-a-30-premium-a-10000-tesla-stake-would-turn-into-this-many-spacex-shares/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 21:25 ET",
+        "pub_ts": 1796005502.0
+      },
+      {
         "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
         "url": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-rise-after.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-29 21:02 ET",
-        "pub_ts": 1796004158.0
+        "time": "11-29 21:22 ET",
+        "pub_ts": 1796005350.0
+      },
+      {
+        "title": "3 AI Stocks With Revenue Growth Over 14%",
+        "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-020848411.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 21:08 ET",
+        "pub_ts": 1796004528.0
       },
       {
         "title": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus",
@@ -1990,20 +2004,6 @@
         "source": "Yahoo Finance",
         "time": "11-29 20:48 ET",
         "pub_ts": 1796003282.0
-      },
-      {
-        "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-        "url": "https://finance.yahoo.com/technology/articles/india-astrobase-raises-75m-build-000000286.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 19:00 ET",
-        "pub_ts": 1795996800.0
-      },
-      {
-        "title": "Elon Musk Just Delivered a 5-Word Verdict on Jensen Huang's Return. Tesla and SpaceX Investors Should Pay Attention.",
-        "url": "https://www.fool.com/investing/2026/11/29/elon-musk-just-delivered-a-5-word-verdict-on-jensen-huangs-return-tesla-and-spacex-investors-should-pay-attention/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 16:35 ET",
-        "pub_ts": 1795988102.0
       }
     ],
     "RKLB": [
@@ -2378,6 +2378,13 @@
     ],
     "TSLA": [
       {
+        "title": "If SpaceX Buys Tesla at a 30% Premium, a $10,000 Tesla Stake Would Turn Into This Many SpaceX Shares",
+        "url": "https://www.fool.com/investing/2026/11/29/if-spacex-buys-tesla-at-a-30-premium-a-10000-tesla-stake-would-turn-into-this-many-spacex-shares/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 21:25 ET",
+        "pub_ts": 1796005502.0
+      },
+      {
         "title": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus",
         "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-build-on-thanksgiving-rally-as-nvidia-hearing-jobs-report-loom-tsla-spcx-mrk-jnj-abbv-ma-stocks-in-focus/cNREUrOR9n8?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2404,13 +2411,6 @@
         "source": "Yahoo Finance",
         "time": "11-29 17:17 ET",
         "pub_ts": 1795990620.0
-      },
-      {
-        "title": "Elon Musk Just Delivered a 5-Word Verdict on Jensen Huang's Return. Tesla and SpaceX Investors Should Pay Attention.",
-        "url": "https://www.fool.com/investing/2026/11/29/elon-musk-just-delivered-a-5-word-verdict-on-jensen-huangs-return-tesla-and-spacex-investors-should-pay-attention/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 16:35 ET",
-        "pub_ts": 1795988102.0
       }
     ],
     "HPE": [
@@ -3327,7 +3327,7 @@
     "IGV": 1796005132.402611,
     "SOXS": 1796005132.402611,
     "VIXY": 1796005132.402611,
-    "NVDA": 1796004815.8927696,
+    "NVDA": 1796006385.0640266,
     "TSM": 1796005132.402611,
     "AMD": 1796005315.8678825,
     "AVGO": 1796005315.8678825,
@@ -3341,7 +3341,7 @@
     "AAPL": 1796005315.8678825,
     "AMZN": 1796005315.8678825,
     "PLTR": 1796005315.8678825,
-    "CRWV": 1796004815.8927696,
+    "CRWV": 1796006385.0640266,
     "NBIS": 1796005315.8678825,
     "NOW": 1796005315.8678825,
     "BE": 1796005650.3910794,
@@ -3350,30 +3350,30 @@
     "COHR": 1796005650.3910794,
     "CRDO": 1796005650.3910794,
     "MRVL": 1796005650.3910794,
-    "AXTI": 1796004815.8927696,
-    "AAOI": 1796004815.8927696,
+    "AXTI": 1796006385.0640266,
+    "AAOI": 1796006385.0640266,
     "LITE": 1796005650.3910794,
-    "GLW": 1796004815.8927696,
-    "ASTS": 1796004815.8927696,
-    "FN": 1796004815.8927696,
-    "SPCX": 1796004815.8927696,
-    "RKLB": 1796004815.8927696,
-    "FLY": 1796004815.8927696,
-    "LUNR": 1796004815.8927696,
-    "NASA": 1796004815.8927696,
-    "KO": 1796004815.8927696,
-    "INTC": 1796004815.8927696,
-    "AXP": 1796004815.8927696,
-    "VRT": 1796004815.8927696,
-    "DELL": 1796004815.8927696,
-    "CEG": 1796004815.8927696,
-    "TSLA": 1796004815.8927696,
-    "HPE": 1796004815.8927696,
-    "OKLO": 1796004815.8927696,
-    "FPS": 1796004815.8927696,
-    "MU": 1796004815.8927696,
-    "SKHY": 1796004815.8927696,
-    "WDC": 1796004815.8927696,
+    "GLW": 1796006385.0640266,
+    "ASTS": 1796006385.0640266,
+    "FN": 1796006385.0640266,
+    "SPCX": 1796006385.0640266,
+    "RKLB": 1796006385.0640266,
+    "FLY": 1796006385.0640266,
+    "LUNR": 1796006385.0640266,
+    "NASA": 1796006385.0640266,
+    "KO": 1796006385.0640266,
+    "INTC": 1796006385.0640266,
+    "AXP": 1796006385.0640266,
+    "VRT": 1796006385.0640266,
+    "DELL": 1796006385.0640266,
+    "CEG": 1796006385.0640266,
+    "TSLA": 1796006385.0640266,
+    "HPE": 1796006385.0640266,
+    "OKLO": 1796006385.0640266,
+    "FPS": 1796006385.0640266,
+    "MU": 1796006385.0640266,
+    "SKHY": 1796006385.0640266,
+    "WDC": 1796006385.0640266,
     "STX": 1796005132.402611,
     "MSTR": 1796004898.1817868,
     "SNDK": 1796004898.1817868,
