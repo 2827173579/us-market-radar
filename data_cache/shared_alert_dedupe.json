@@ -602,7 +602,7 @@
     },
     "2026-11-30:QQQ:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796047447.4957118
+      "ts": 1796050213.4606695
     },
     "2026-11-30:AVGO/QQQ/SPY:5M_ENTRY": {
       "device": "PC",
@@ -855,9 +855,13 @@
     "2026-11-30:COHR/QCOM:5M_ENTRY": {
       "device": "PC",
       "ts": 1796050132.8406541
+    },
+    "2026-11-30:INTRADAY_CORRIDOR:SOXL:ABOVE_P75": {
+      "device": "PC",
+      "ts": 1796050216.3567953
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796050088.5237443,
-  "updated_at": "2026-11-30T14:48:52.840699+00:00"
+  "last_heartbeat_ts": 1796050154.6352782,
+  "updated_at": "2026-11-30T14:50:16.356842+00:00"
 }
