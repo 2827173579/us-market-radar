@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796023665.403,
-  "updated_at_et": "11-30 02:27 ET",
-  "updated_at_kst": "16:27 KST",
+  "updated_at_ts": 1796023748.18,
+  "updated_at_et": "11-30 02:29 ET",
+  "updated_at_kst": "16:29 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -708,18 +708,39 @@
     ],
     "SQQQ": [
       {
-        "title": "TQQQ ETF Logs Longest Inflow Streak in Years as Investors Bet on Tech Rebound",
-        "url": "https://finnhub.io/api/news?id=4cece0df4830ca0844bf498f5df951c93e7bc42c7da5dc8a395a4c494d2be589",
-        "source": "Benzinga",
-        "time": "11-27 11:20 ET",
-        "pub_ts": 1795796406.0
+        "title": "The Zacks Analyst Blog Highlights SQQQ, PSQ, QID, TECS, BERZ and SOXS",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-sqqq-064200433.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "07-31 02:42 ET",
+        "pub_ts": 1785480120.0
       },
       {
-        "title": "SQQQ ETF Shares Rebound, Rise Over 6% After Key Trading Signal",
-        "url": "https://finnhub.io/api/news?id=80e297442a4f9d3507e555560a113902bd5951913f1605beccc8adf447426c34",
-        "source": "Benzinga",
-        "time": "11-23 11:12 ET",
-        "pub_ts": 1795450349.0
+        "title": "SQQQ’s Silent Killer: How Daily Resets Have Erased 99.97% Since Launch",
+        "url": "https://247wallst.com/investing/2026/06/19/sqqqs-silent-killer-how-daily-resets-have-erased-99-97-since-launch/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "06-19 20:14 ET",
+        "pub_ts": 1781914443.0
+      },
+      {
+        "title": "One Bad Day: A levered-QQQ ETF Case Study",
+        "url": "http://www.etf.com/sections/equity/one-bad-day-levered-qqq-etf-case-study?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-09 20:03 ET",
+        "pub_ts": 1794272597.0
+      },
+      {
+        "title": "These Inverse ETFs Deserve Attention Amid Tech Stock Slide",
+        "url": "https://finance.yahoo.com/markets/options/articles/inverse-etfs-deserve-attention-amid-165900992.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-06 11:59 ET",
+        "pub_ts": 1793984340.0
+      },
+      {
+        "title": "AI Safety Concerns Surge: ETFs to Watch as Tech Faces New Risks",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ai-safety-concerns-surge-etfs-151500159.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "09-14 11:15 ET",
+        "pub_ts": 1789398900.0
       }
     ],
     "GLD": [
@@ -2759,6 +2780,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Bitcoin steadies above $60k but set for deep November losses",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-steadies-above-60k-set-070345820.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 02:03 ET",
+        "pub_ts": 1796022225.0
+      },
+      {
         "title": "Bitcoin’s AI Security Debate Heats Up: Cathie Wood Backs ‘Anti-Fragile’ Thesis As Hackers Target Crypto Infrastructure",
         "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-cathie-wood-ai-security-anti-fragile-crypto/cNR4d93R9Fc?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2785,13 +2813,6 @@
         "source": "Yahoo Finance",
         "time": "11-29 16:07 ET",
         "pub_ts": 1795986431.0
-      },
-      {
-        "title": "Prediction: Can XRP Reach $10 by 2030?",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/11/29/prediction-can-xrp-reach-10-by-2030/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 15:03 ET",
-        "pub_ts": 1795982599.0
       }
     ],
     "COIN": [
@@ -3286,23 +3307,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796022173.6769297,
-    "IWM": 1796022173.6769297,
-    "SOXX": 1796022173.6769297,
-    "SPY": 1796022173.6769297,
-    "QQQ": 1796022173.6769297,
-    "KORU": 1796022173.6769297,
-    "SOXL": 1796022173.6769297,
-    "SMH": 1796022173.6769297,
-    "KSTR": 1796022173.6769297,
-    "TLT": 1796022173.6769297,
-    "SQQQ": 1796022173.6769297,
-    "GLD": 1796022173.6769297,
-    "IGV": 1796022173.6769297,
-    "SOXS": 1796022173.6769297,
-    "VIXY": 1796022173.6769297,
+    "DIA": 1796023748.1796362,
+    "IWM": 1796023748.1796362,
+    "SOXX": 1796023748.1796362,
+    "SPY": 1796023748.1796362,
+    "QQQ": 1796023748.1796362,
+    "KORU": 1796023748.1796362,
+    "SOXL": 1796023748.1796362,
+    "SMH": 1796023748.1796362,
+    "KSTR": 1796023748.1796362,
+    "TLT": 1796023748.1796362,
+    "SQQQ": 1796023748.1796362,
+    "GLD": 1796023748.1796362,
+    "IGV": 1796023748.1796362,
+    "SOXS": 1796023748.1796362,
+    "VIXY": 1796023748.1796362,
     "NVDA": 1796023487.0636387,
-    "TSM": 1796022173.6769297,
+    "TSM": 1796023748.1796362,
     "AMD": 1796022347.662081,
     "AVGO": 1796022347.662081,
     "AMAT": 1796022347.662081,
@@ -3310,7 +3331,7 @@
     "MSFT": 1796022910.5033455,
     "GOOGL": 1796022347.662081,
     "ASML": 1796022347.662081,
-    "KOSPI": 1796022173.6769297,
+    "KOSPI": 1796023748.1796362,
     "META": 1796022347.662081,
     "AAPL": 1796022347.662081,
     "AMZN": 1796022347.662081,
@@ -3348,22 +3369,22 @@
     "MU": 1796023487.0636387,
     "SKHY": 1796023487.0636387,
     "WDC": 1796023487.0636387,
-    "STX": 1796022173.6769297,
+    "STX": 1796023748.1796362,
     "MSTR": 1796023594.3892303,
     "SNDK": 1796023594.3892303,
     "CRWD": 1796023594.3892303,
-    "BTC-USD": 1796022173.6769297,
+    "BTC-USD": 1796023748.1796362,
     "COIN": 1796023594.3892303,
     "LLY": 1796023594.3892303,
-    "ORCL": 1796022173.6769297,
-    "MRNA": 1796022173.6769297,
+    "ORCL": 1796023748.1796362,
+    "MRNA": 1796023748.1796362,
     "MCD": 1796022347.662081,
-    "NKE": 1796022173.6769297,
-    "V": 1796022173.6769297,
-    "JPM": 1796022173.6769297,
+    "NKE": 1796023748.1796362,
+    "V": 1796023748.1796362,
+    "JPM": 1796023748.1796362,
     "WMT": 1796022347.662081,
     "XOM": 1796022347.662081,
-    "PEP": 1796022173.6769297,
+    "PEP": 1796023748.1796362,
     "CAT": 1796022347.662081,
     "ANT": 1796022347.662081,
     "XAUUSD": 1796022347.662081
