@@ -54,8 +54,12 @@
       "last_notified_at": 1796039298.87778
     },
     "QQQ": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796039483.0009434
+    },
+    "COHR": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796039483.0009434
     }
   },
   "position_peaks": {}

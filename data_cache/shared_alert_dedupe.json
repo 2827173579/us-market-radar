@@ -607,9 +607,17 @@
     "2026-11-30:AVGO/QQQ/SPY:5M_ENTRY": {
       "device": "PC",
       "ts": 1796039209.0550005
+    },
+    "2026-11-30:COHR/QQQ:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796039484.0897095
+    },
+    "2026-11-30:DEFENSIVE_FLIGHT:green:-3.7": {
+      "device": "PC",
+      "ts": 1796039486.8563278
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796039321.3304632,
-  "updated_at": "2026-11-30T11:48:41.330507+00:00"
+  "last_heartbeat_ts": 1796039416.6697173,
+  "updated_at": "2026-11-30T11:51:26.856372+00:00"
 }
