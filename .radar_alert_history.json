@@ -18,8 +18,8 @@
       "last_notified_at": 0.0
     },
     "DIA": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796056804.9050853
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "AXP": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -46,20 +46,20 @@
       "last_notified_at": 1795827688.49788
     },
     "SPCX": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796056804.9050853
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "META": {
       "state": "NORMAL",
       "last_notified_at": 0.0
     },
     "QQQ": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796056804.9050853
-    },
-    "COHR": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "COHR": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796056876.791073
     },
     "IGV": {
       "state": "WATCHLIST_ENTRY_READY",
