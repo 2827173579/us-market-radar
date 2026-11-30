@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796035841.774,
-  "updated_at_et": "11-30 05:50 ET",
-  "updated_at_kst": "19:50 KST",
+  "updated_at_ts": 1796035929.601,
+  "updated_at_et": "11-30 05:52 ET",
+  "updated_at_kst": "19:52 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261130185055955800",
+      "title": "【特朗普称以色列组建稳定政府前不宜再打击伊朗】 11月30日讯，据AXIOS报道，美国总…",
+      "summary": "【特朗普称以色列组建稳定政府前不宜再打击伊朗】 11月30日讯，据AXIOS报道，美国总统特朗普当地时间周日晚间表示，他认为，以色列在组建一个拥有明确执政授权的稳定政府之前，不应对伊朗发动新一轮打击。这可能使内塔尼亚胡为保住执政地位所作的最后努力受挫。以色列方面的消息人士称，目前领导看守政府的内塔尼亚胡可能在几天内下台。特朗普在简短采访中说：“要对伊朗发动打击，得先弄清楚由谁执政。”他补充说，内塔尼亚胡声称伊朗正试图研发化学武器，但特朗普对这一威胁是否迫在眉睫表示怀疑。被问及是否已批准内塔尼亚胡对伊朗发动新一轮打击时，特朗普说没有。",
+      "keywords": [
+        "特朗普"
+      ],
+      "pub_ts": 1796035855.0,
+      "time_et": "11-30 05:50 ET",
+      "time_bj": "18:50 BJ",
+      "time_kst": "19:50 KST",
+      "time_display": "05:50 ET / 18:50 BJ"
+    },
     {
       "id": "20261130184355896800",
       "title": "据Axios：美国总统特朗普表示，以色列不应在新政府成立前打击伊朗。",
@@ -330,20 +343,6 @@
       "time_bj": "13:54 BJ",
       "time_kst": "14:54 KST",
       "time_display": "00:54 ET / 13:54 BJ"
-    },
-    {
-      "id": "20261130135128866800",
-      "title": "整理：每日全球大宗商品市场要闻速递（2026-11-30）",
-      "summary": "能源： 1. 英国工党内部围绕罗丝班克油田项目出现严重分歧。 2. 诺瓦克：俄罗斯计划增加燃料进口，扩大国内市场供应。 3. 科威特增加12月石脑油FOB招标供应，计划出售5万吨。 4. 日本石油协会会长：预计2027年日本与中东产油国签订的原油定期合同占比相较2026年不会出现大幅变化。 5. 日本经济产业省：日本10月成品油总销量同比下降1.5%，汽油销量同比下降2.4%，煤油销量同比下降10.1%；原油进口同比增长4.4%。 农业/矿业/贵金属： 1. 欧盟考虑对废旧电池的出口实施更严格的管控。 2. 黄金行业呼吁严打规模达900亿美元的非法黄金贸易。 3. 黑海地区再遭袭击，航运风险上升推动小麦价格走高。 全球航运局势： 1. 巴拿马与沙特阿拉伯和美国达成一致，抵制全球航运碳税。 其他： 1. 美国地质勘探局：美国阿拉斯加州阿图站东南偏东293公里处发生7.5级地震，震源深度31公里。美国海啸预警系统发布预警。",
-      "keywords": [
-        "中东",
-        "原油"
-      ],
-      "pub_ts": 1796017888.0,
-      "time_et": "11-30 00:51 ET",
-      "time_bj": "13:51 BJ",
-      "time_kst": "14:51 KST",
-      "time_display": "00:51 ET / 13:51 BJ"
     }
   ],
   "ticker_news": {
@@ -897,39 +896,39 @@
     ],
     "NVDA": [
       {
+        "title": "Five things to watch in markets in the week ahead",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/five-things-watch-markets-week-104009127.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 05:40 ET",
+        "pub_ts": 1796035209.0
+      },
+      {
+        "title": "Wall Street Says the Stock Market's Return Will Crush the Long-Term Average in the Next Year",
+        "url": "https://www.fool.com/investing/2026/11/30/stock-market-return-will-crush-long-term-average/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 05:32 ET",
+        "pub_ts": 1796034722.0
+      },
+      {
+        "title": "Nasdaq Futures Rise As Tech Stocks Extend Gains — NVDA, SKHY, MRVL, SNDK In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-rise-as-tech-stocks-extend-gains-nvda-skhy-mrvl-sndk-in-focus/cNR4aSiR9FL?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 05:25 ET",
+        "pub_ts": 1796034341.0
+      },
+      {
+        "title": "US Stock Futures Rise as AI Sentiment Improves, Nvidia CEO Prepares for Congressional Hearings and SpaceX-Tesla Merger Talks Advance: Dow Jones, S&P, Nasdaq, Wall Street",
+        "url": "https://investorshub.advfn.com/market-news/article/40837/us-stock-futures-rise-as-ai-sentiment-improves-nvidia-ceo-prepares-for-congressional-hearings-and-spacex-tesla-merger-talks-advance-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 05:21 ET",
+        "pub_ts": 1796034087.0
+      },
+      {
         "title": "After Jensen Huang's Return as CEO, Here's My Prediction for Nvidia Stock by the End of the Year",
         "url": "https://www.fool.com/investing/2026/11/30/after-jensen-huangs-return-as-ceo-heres-my-prediction-for-nvidia-stock-by-the-end-of-the-year/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 05:15 ET",
         "pub_ts": 1796033702.0
-      },
-      {
-        "title": "Forget the Nvidia/Jensen Huang Saga: The Bond Market Has Been Sounding a Warning About the AI Trade for Months",
-        "url": "https://www.fool.com/investing/2026/11/30/forget-nvidia-jensen-huang-saga-bond-market-sounding-warning-about-ai-trade-for-months/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 04:26 ET",
-        "pub_ts": 1796030762.0
-      },
-      {
-        "title": "Billionaire Stanley Druckenmiller Sold Nvidia and Palantir Stock Earlier in the AI Boom. He Just Bought 1 of Them Back.",
-        "url": "https://www.fool.com/investing/2026/11/30/billionaire-stanley-druckenmiller-sold-nvidia-and-palantir-stock-earlier-in-the-ai-boom-he-just-bought-1-of-them-back/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 04:22 ET",
-        "pub_ts": 1796030522.0
-      },
-      {
-        "title": "Nebius and CoreWeave Soared After Jensen Huang Was Reinstated as Nvidia CEO. Here’s Why.",
-        "url": "https://www.fool.com/investing/2026/11/30/nebius-and-coreweave-soared-after-jensen-huang-was-reinstated-as-nvidia-ceo-here-s-why/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 04:05 ET",
-        "pub_ts": 1796029502.0
-      },
-      {
-        "title": "Markets extend gains as technology firms build on recovery",
-        "url": "https://www.euronews.com/2026/11/30/markets-extend-gains-as-technology-firms-build-on-recovery?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 04:01 ET",
-        "pub_ts": 1796029312.0
       }
     ],
     "TSM": [
@@ -1429,6 +1428,13 @@
         "pub_ts": 1796022448.0
       },
       {
+        "title": "Anthropic Is Headed for the Nasdaq-100 as CoreWeave Gets Cut. Can Index Buying Offset Its Lock-Up Expiries?",
+        "url": "https://www.tikr.com/blog/anthropic-is-headed-for-the-nasdaq-100-as-coreweave-gets-cut-can-index-buying-offset-its-lock-up-expiries?ref=yahoofinance&tlnk=yf-261130-mhjvr8rw&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 23:14 ET",
+        "pub_ts": 1796012051.0
+      },
+      {
         "title": "Nebius, CoreWeave Risk Being Booted Out Of Nasdaq-100 As Neocloud Selloff Deepens",
         "url": "https://stocktwits.com/news-articles/markets/equity/nebius-core-weave-risk-being-booted-out-of-nasdaq-100-as-neocloud-selloff-deepens/cNREUsUR9no?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1441,13 +1447,6 @@
         "source": "Yahoo Finance",
         "time": "11-29 12:53 ET",
         "pub_ts": 1795974789.0
-      },
-      {
-        "title": "Big Short’s Steve Eisman Slams CoreWeave: “I Would Not Trust One Word This Management Says”",
-        "url": "https://www.tikr.com/blog/big-shorts-steve-eisman-slams-coreweave-i-would-not-trust-one-word-this-management-says?ref=yahoofinance&tlnk=yf-261129-3j2q42w5&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 12:50 ET",
-        "pub_ts": 1795974648.0
       }
     ],
     "NBIS": [
@@ -1748,6 +1747,13 @@
     ],
     "AXTI": [
       {
+        "title": "Zacks.com featured highlights include AXT, Arrow Electronics and Viavi Solutions",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-axt-092700498.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 04:27 ET",
+        "pub_ts": 1796030820.0
+      },
+      {
         "title": "AXT Inc. (AXTI) Joins the Market’s Biggest Winners",
         "url": "https://finance.yahoo.com/markets/stocks/articles/axt-inc-axti-joins-market-062350204.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1774,13 +1780,6 @@
         "source": "Yahoo Finance",
         "time": "11-23 23:40 ET",
         "pub_ts": 1795495200.0
-      },
-      {
-        "title": "Can AXTI Convert Its $500M InP Backlog Into Sustained Revenue Growth?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/axti-convert-500m-inp-backlog-153700574.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-19 10:37 ET",
-        "pub_ts": 1795102620.0
       }
     ],
     "AAOI": [
@@ -1970,6 +1969,13 @@
     ],
     "SPCX": [
       {
+        "title": "US Stock Futures Rise as AI Sentiment Improves, Nvidia CEO Prepares for Congressional Hearings and SpaceX-Tesla Merger Talks Advance: Dow Jones, S&P, Nasdaq, Wall Street",
+        "url": "https://investorshub.advfn.com/market-news/article/40837/us-stock-futures-rise-as-ai-sentiment-improves-nvidia-ceo-prepares-for-congressional-hearings-and-spacex-tesla-merger-talks-advance-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 05:21 ET",
+        "pub_ts": 1796034087.0
+      },
+      {
         "title": "Anthropic Just Broke a SpaceX Record. History Says the Stock Will Do This Next.",
         "url": "https://www.fool.com/investing/2026/11/30/anthropic-broke-spacex-record-stock-do-this-next/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1984,25 +1990,18 @@
         "pub_ts": 1796032800.0
       },
       {
+        "title": "Musk Backs a Rebuttal to Yann LeCun: Orbital Compute Can Come In at “a Fraction of Terrestrial Cost”",
+        "url": "https://www.tikr.com/blog/musk-backs-a-rebuttal-to-yann-lecun-orbital-compute-can-come-in-at-a-fraction-of-terrestrial-cost?ref=yahoofinance&tlnk=yf-261130-377pc259&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 04:50 ET",
+        "pub_ts": 1796032213.0
+      },
+      {
         "title": "Futures rise amid renewed AI optimism; Huang saga in focus - what’s moving markets",
         "url": "https://finance.yahoo.com/markets/stocks/articles/futures-rise-amid-renewed-ai-093841231.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 04:38 ET",
         "pub_ts": 1796031521.0
-      },
-      {
-        "title": "If SpaceX Absorbs Tesla, What Happens to Your Tesla Shares?",
-        "url": "https://www.fool.com/investing/2026/11/30/if-spacex-absorbs-tesla-what-happens-to-your-tesla-shares/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 04:15 ET",
-        "pub_ts": 1796030102.0
-      },
-      {
-        "title": "Market Chatter: SpaceX, Tesla Nearing Potential All-Stock Merger Deal",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-spacex-tesla-nearing-090919481.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 04:09 ET",
-        "pub_ts": 1796029759.0
       }
     ],
     "RKLB": [
@@ -2562,6 +2561,27 @@
     ],
     "SKHY": [
       {
+        "title": "SK hynix Is Growing More Than 10 Times Faster Than Apple. But Which Stock Is the Better Buy for 2027?",
+        "url": "https://www.fool.com/coverage/better-buy/2026/11/30/sk-hynix-is-growing-more-than-10-times-faster-than-apple-but-which-stock-is-the-better-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 05:40 ET",
+        "pub_ts": 1796035202.0
+      },
+      {
+        "title": "Market Chatter: SK Hynix Plans Ohio DRAM Plant, Seeks US Government Talks",
+        "url": "https://finance.yahoo.com/technology/articles/market-chatter-sk-hynix-plans-102619547.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 05:26 ET",
+        "pub_ts": 1796034379.0
+      },
+      {
+        "title": "Nasdaq Futures Rise As Tech Stocks Extend Gains — NVDA, SKHY, MRVL, SNDK In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-rise-as-tech-stocks-extend-gains-nvda-skhy-mrvl-sndk-in-focus/cNR4aSiR9FL?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 05:25 ET",
+        "pub_ts": 1796034341.0
+      },
+      {
         "title": "MU, SNDK, SKHY Jump Overnight: Analyst Says AI Could Gobble Up A Third Of DRAM Wafer Capacity Next Year",
         "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-analyst-ai-gobble-up-third-dram-wafer-capacity-next-year/cNR4emBR9FJ?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2574,27 +2594,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 02:47 ET",
         "pub_ts": 1796024824.0
-      },
-      {
-        "title": "SK Hynix Stock Rises Nearly 9% in Seoul as KOSPI Rallies: Dow Futures Gain 153 Points",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stock-rises-nearly-071451004.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 02:14 ET",
-        "pub_ts": 1796022891.0
-      },
-      {
-        "title": "Micron and SK Hynix Post the Same 80% Margins. Why Is One So Much Cheaper?",
-        "url": "https://www.fool.com/investing/2026/11/29/micron-and-sk-hynix-post-the-same-80-margins-why-is-one-so-much-cheaper/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 13:57 ET",
-        "pub_ts": 1795978621.0
-      },
-      {
-        "title": "South Korean stocks face uncertain 2027 as AI-driven rally unravels",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/south-korean-stocks-face-uncertain-041821257.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-28 23:18 ET",
-        "pub_ts": 1795925901.0
       }
     ],
     "WDC": [
@@ -3326,7 +3325,7 @@
     "IGV": 1796034551.358265,
     "SOXS": 1796034551.358265,
     "VIXY": 1796034551.358265,
-    "NVDA": 1796034367.4705222,
+    "NVDA": 1796035929.6008625,
     "TSM": 1796034551.358265,
     "AMD": 1796034729.956734,
     "AVGO": 1796034729.956734,
@@ -3340,7 +3339,7 @@
     "AAPL": 1796034729.956734,
     "AMZN": 1796034729.956734,
     "PLTR": 1796034729.956734,
-    "CRWV": 1796034367.4705222,
+    "CRWV": 1796035929.6008625,
     "NBIS": 1796034729.956734,
     "NOW": 1796034729.956734,
     "BE": 1796035148.5827885,
@@ -3349,30 +3348,30 @@
     "COHR": 1796035148.5827885,
     "CRDO": 1796035148.5827885,
     "MRVL": 1796035148.5827885,
-    "AXTI": 1796034367.4705222,
-    "AAOI": 1796034367.4705222,
+    "AXTI": 1796035929.6008625,
+    "AAOI": 1796035929.6008625,
     "LITE": 1796035148.5827885,
-    "GLW": 1796034367.4705222,
-    "ASTS": 1796034367.4705222,
-    "FN": 1796034367.4705222,
-    "SPCX": 1796034367.4705222,
-    "RKLB": 1796034367.4705222,
-    "FLY": 1796034367.4705222,
-    "LUNR": 1796034367.4705222,
-    "NASA": 1796034367.4705222,
-    "KO": 1796034367.4705222,
-    "INTC": 1796034367.4705222,
-    "AXP": 1796034367.4705222,
-    "VRT": 1796034367.4705222,
-    "DELL": 1796034367.4705222,
-    "CEG": 1796034367.4705222,
-    "TSLA": 1796034367.4705222,
-    "HPE": 1796034367.4705222,
-    "OKLO": 1796034367.4705222,
-    "FPS": 1796034367.4705222,
-    "MU": 1796034367.4705222,
-    "SKHY": 1796034367.4705222,
-    "WDC": 1796034367.4705222,
+    "GLW": 1796035929.6008625,
+    "ASTS": 1796035929.6008625,
+    "FN": 1796035929.6008625,
+    "SPCX": 1796035929.6008625,
+    "RKLB": 1796035929.6008625,
+    "FLY": 1796035929.6008625,
+    "LUNR": 1796035929.6008625,
+    "NASA": 1796035929.6008625,
+    "KO": 1796035929.6008625,
+    "INTC": 1796035929.6008625,
+    "AXP": 1796035929.6008625,
+    "VRT": 1796035929.6008625,
+    "DELL": 1796035929.6008625,
+    "CEG": 1796035929.6008625,
+    "TSLA": 1796035929.6008625,
+    "HPE": 1796035929.6008625,
+    "OKLO": 1796035929.6008625,
+    "FPS": 1796035929.6008625,
+    "MU": 1796035929.6008625,
+    "SKHY": 1796035929.6008625,
+    "WDC": 1796035929.6008625,
     "STX": 1796034551.358265,
     "MSTR": 1796034458.574718,
     "SNDK": 1796034458.574718,
@@ -3410,7 +3409,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (05:43 ET / 18:43 BJ) [特朗普]：据Axios：美国总统特朗普表示，以色列不应在新政府成立前打击伊朗。",
+    "detail": "⚡ 最新核心快讯 (05:50 ET / 18:50 BJ) [特朗普]：【特朗普称以色列组建稳定政府前不宜再打击伊朗】 11月30日讯，据AXIOS报道，美国总统特朗普当地时间周日晚间表示，他认为，以色列在组建一个拥有明确执政授权的稳定政府之前，不应对伊朗发动新",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
