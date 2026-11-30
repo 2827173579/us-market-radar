@@ -1487,9 +1487,13 @@
     "2026-11-30:QQQ/SPY/DIA:5M_ENTRY": {
       "device": "PC",
       "ts": 1796079694.6749916
+    },
+    "2026-11-30:CEG/SPCX/CRWD/SPY/DIA/MSTR:5M_ENTRY+STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796079838.349094
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796079715.488668,
-  "updated_at": "2026-11-30T23:02:43.680434+00:00"
+  "last_heartbeat_ts": 1796079785.1009965,
+  "updated_at": "2026-11-30T23:03:58.349139+00:00"
 }
