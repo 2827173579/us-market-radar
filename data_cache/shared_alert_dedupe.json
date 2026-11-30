@@ -1519,9 +1519,13 @@
     "2026-11-30:CRWD/SPY/ASTS:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
       "ts": 1796080663.5402293
+    },
+    "2026-11-30:CRWD/NKE/DIA:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796080880.717049
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796080751.2833962,
-  "updated_at": "2026-11-30T23:19:55.291007+00:00"
+  "last_heartbeat_ts": 1796080816.5072422,
+  "updated_at": "2026-11-30T23:21:20.717097+00:00"
 }
