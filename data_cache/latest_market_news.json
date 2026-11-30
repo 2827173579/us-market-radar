@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796058125.174,
-  "updated_at_et": "11-30 12:02 ET",
-  "updated_at_kst": "02:02 KST",
+  "updated_at_ts": 1796058203.164,
+  "updated_at_et": "11-30 12:03 ET",
+  "updated_at_kst": "02:03 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261201010308580800",
+      "title": "英伟达(NVDA.O)：宣布将在以色列人工智能工厂部署超过20万颗NVIDIA GPU，…",
+      "summary": "英伟达(NVDA.O)：宣布将在以色列人工智能工厂部署超过20万颗NVIDIA GPU，相关设施将于2030年前陆续投入运营。",
+      "keywords": [
+        "英伟达"
+      ],
+      "pub_ts": 1796058188.0,
+      "time_et": "11-30 12:03 ET",
+      "time_bj": "01:03 BJ",
+      "time_kst": "02:03 KST",
+      "time_display": "12:03 ET / 01:03 BJ"
+    },
     {
       "id": "20261201010104897800",
       "title": "英伟达(NVDA.O)宣布在以色列大规模建设人工智能基础设施，并与Crusoe、High…",
@@ -333,20 +346,6 @@
       "time_bj": "16:14 BJ",
       "time_kst": "17:14 KST",
       "time_display": "03:14 ET / 16:14 BJ"
-    },
-    {
-      "id": "20261130160944408800",
-      "title": "洛克菲勒国际主席向沃什喊话：应加息50个基点，终结“美联储看跌期权”！",
-      "summary": "面对连续67个月超标的顽固通胀，洛克菲勒国际主席公开喊话沃什：别向市场低头，下周直接加息50个基点，彻底终结“美联储看跌期权”！点击查看...",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796026184.0,
-      "time_et": "11-30 03:09 ET",
-      "time_bj": "16:09 BJ",
-      "time_kst": "17:09 KST",
-      "time_display": "03:09 ET / 16:09 BJ"
     }
   ],
   "ticker_news": {
@@ -3413,7 +3412,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (12:01 ET / 01:01 BJ) [英伟达]：英伟达(NVDA.O)宣布在以色列大规模建设人工智能基础设施，并与Crusoe、Highrise AI、Nebius 及SDS AI等本地和全球合作伙伴展开合作。",
+    "detail": "⚡ 最新核心快讯 (12:03 ET / 01:03 BJ) [英伟达]：英伟达(NVDA.O)：宣布将在以色列人工智能工厂部署超过20万颗NVIDIA GPU，相关设施将于2030年前陆续投入运营。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
