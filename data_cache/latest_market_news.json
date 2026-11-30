@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796008379.865,
-  "updated_at_et": "11-29 22:12 ET",
-  "updated_at_kst": "12:12 KST",
+  "updated_at_ts": 1796008479.204,
+  "updated_at_et": "11-29 22:14 ET",
+  "updated_at_kst": "12:14 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261130111333743800",
+      "title": "【多只芯片ETF涨超9%】 11月30日讯，芯片ETF华夏、芯片ETF汇添富、芯片ETF…",
+      "summary": "【多只芯片ETF涨超9%】 11月30日讯，芯片ETF华夏、芯片ETF汇添富、芯片ETF广发、芯片ETF富国等多只ETF涨超9%。",
+      "keywords": [
+        "芯片"
+      ],
+      "pub_ts": 1796008413.0,
+      "time_et": "11-29 22:13 ET",
+      "time_bj": "11:13 BJ",
+      "time_kst": "12:13 KST",
+      "time_display": "22:13 ET / 11:13 BJ"
+    },
     {
       "id": "20261130110701161800",
       "title": "整理：每日存储市场要闻速递（2026-11-30）",
@@ -331,20 +344,6 @@
       "time_bj": "08:41 BJ",
       "time_kst": "09:41 KST",
       "time_display": "19:41 ET / 08:41 BJ"
-    },
-    {
-      "id": "20261129083519239800",
-      "title": "整理：昨日今晨重要新闻汇总（2026-11-29）",
-      "summary": "国内新闻 1. 神舟二十三号和神舟二十四号航天员完成在轨交接。 2. 香港：将于明年首季正式启用“香港黄金中央清算系统”。 3. 今年前10个月物流业总收入12.3万亿元，同比增长4.2%。 4. 乘联分会崔东树：1-10月汽车产量同比降4%，收入增1.9%，利润降26%。 国际新闻 1. 英媒：乌克兰计划彻底摧毁克里米亚大桥。 2. 马斯克：谷歌已表示有意向SpaceX租用更多算力。 3. 韩国股票融资余额降至25万亿韩元，创13个月新低。 4. 泽连斯基改口：袭击利比亚俄军舰艇前未与欧洲伙伴协调。 5. 美媒：伊朗曾利用“星链”支持针对美军的袭击 6. 韩国证券市场稳定基金有望扩大至20万亿韩元左右。 7. 特朗普称美国证交会很快将强制用SI指代AI。 8. 美国联合忠诚银行被关闭，为两年多来美最大银行倒闭案。 9. 特朗普家族支持的World Liberty金融产品隔夜暴跌约50%。 10. 中东局势— ①据悉本月早些时候，美军在英国皇家空军基地击退6架无人机威胁，但机器未被回收。 ②伊拉克国家安全顾问访问德黑兰，将与伊朗方面讨论安全协议、地区局势等问题。 ③伊朗伊斯兰革命卫队推出新型无人机。 ④美国制裁与封锁加剧贬值压力，伊朗里亚尔逼近300万兑1美元。 ⑤胡塞武装称打击了沙特多处设施 包括炼油厂。",
-      "keywords": [
-        "特朗普",
-        "中东"
-      ],
-      "pub_ts": 1795912519.0,
-      "time_et": "11-28 19:35 ET",
-      "time_bj": "08:35 BJ",
-      "time_kst": "09:35 KST",
-      "time_display": "19:35 ET / 08:35 BJ"
     }
   ],
   "ticker_news": {
@@ -3266,39 +3265,39 @@
     ],
     "ANT": [
       {
-        "title": "Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this week",
-        "url": "https://finance.yahoo.com/technology/article/nvidia-the-openai-crystal-ball-and-a-curiously-strong-us-consumer-what-to-watch-this-week-175846096.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 12:58 ET",
-        "pub_ts": 1795975126.0
-      },
-      {
-        "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
-        "url": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-rise-after.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 21:33 ET",
-        "pub_ts": 1796005995.0
+        "title": "Five Concerns That Have SpaceX Stock Stuck. (And Their Answers.)",
+        "url": "https://finnhub.io/api/news?id=d2a766a65c6747ebd5d0922ded7e75369225e603330d7f6e6e91dfc72d78ce6e",
+        "source": "Yahoo",
+        "time": "11-29 13:55 ET",
+        "pub_ts": 1795978500.0
       },
       {
         "title": "Nasdaq Just Won Two of History’s Biggest IPOs. SpaceX and Anthropic Are the Big Whales.",
-        "url": "https://www.barchart.com/story/news/9049604/nasdaq-just-won-two-of-historys-biggest-ipos-spacex-and-anthropic-are-the-big-whales?.tsrc=rss",
-        "source": "Yahoo Finance",
+        "url": "https://finnhub.io/api/news?id=037b8bda9e58fbcc20e93eec6024cf5d272e05f7170518d6b4f5b722e1d00f58",
+        "source": "Yahoo",
         "time": "11-29 13:30 ET",
         "pub_ts": 1795977003.0
       },
       {
         "title": "One Eli Lilly Drug Is “Outselling the Top AI Lab on the Planet.” And It Actually Makes Money",
-        "url": "https://www.tikr.com/blog/one-eli-lilly-drug-is-outselling-the-top-ai-lab-on-the-planet-and-it-actually-makes-money?ref=yahoofinance&tlnk=yf-261129-97qp4rfc&.tsrc=rss",
-        "source": "Yahoo Finance",
+        "url": "https://finnhub.io/api/news?id=48230b433e6c95e2fac31953606768423bfcf68ba2c4748e864e456c1320f753",
+        "source": "Yahoo",
         "time": "11-29 13:20 ET",
         "pub_ts": 1795976415.0
       },
       {
-        "title": "AI-Driven Hedge Fund Spends $49,315 a Day On Claude — and Still Lost 65% Last Quarter",
-        "url": "https://247wallst.com/investing/2026/11/29/ai-driven-hedge-fund-spends-49315-a-day-on-claude-and-still-lost-65-last-quarter/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 12:03 ET",
-        "pub_ts": 1795971836.0
+        "title": "Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this week",
+        "url": "https://finnhub.io/api/news?id=b98282cd030c82ee510f8ce08a47801d4e22a47e2240a95558147d8a9ca6944d",
+        "source": "Yahoo",
+        "time": "11-29 12:58 ET",
+        "pub_ts": 1795975126.0
+      },
+      {
+        "title": "Broadcom Is the Real Winner as TPUs Beat Nvidia on Performance per Dollar",
+        "url": "https://finnhub.io/api/news?id=47a12b1f8fc402cad8ad5397f8b857956b35eed6b60367730ed85c65efc9ebd6",
+        "source": "Yahoo",
+        "time": "11-29 12:50 ET",
+        "pub_ts": 1795974631.0
       }
     ],
     "XAUUSD": [
@@ -3329,21 +3328,21 @@
     "VIXY": 1796008236.6560485,
     "NVDA": 1796008020.7557173,
     "TSM": 1796008236.6560485,
-    "AMD": 1796006884.9877648,
-    "AVGO": 1796006884.9877648,
-    "AMAT": 1796006884.9877648,
-    "QCOM": 1796006884.9877648,
+    "AMD": 1796008479.2042246,
+    "AVGO": 1796008479.2042246,
+    "AMAT": 1796008479.2042246,
+    "QCOM": 1796008479.2042246,
     "MSFT": 1796007491.9882736,
-    "GOOGL": 1796006884.9877648,
-    "ASML": 1796006884.9877648,
+    "GOOGL": 1796008479.2042246,
+    "ASML": 1796008479.2042246,
     "KOSPI": 1796008236.6560485,
-    "META": 1796006884.9877648,
-    "AAPL": 1796006884.9877648,
-    "AMZN": 1796006884.9877648,
-    "PLTR": 1796006884.9877648,
+    "META": 1796008479.2042246,
+    "AAPL": 1796008479.2042246,
+    "AMZN": 1796008479.2042246,
+    "PLTR": 1796008479.2042246,
     "CRWV": 1796008020.7557173,
-    "NBIS": 1796006884.9877648,
-    "NOW": 1796006884.9877648,
+    "NBIS": 1796008479.2042246,
+    "NOW": 1796008479.2042246,
     "BE": 1796007361.5978682,
     "APLD": 1796007361.5978682,
     "VST": 1796007361.5978682,
@@ -3383,16 +3382,16 @@
     "LLY": 1796008130.0630276,
     "ORCL": 1796008236.6560485,
     "MRNA": 1796008236.6560485,
-    "MCD": 1796006884.9877648,
+    "MCD": 1796008479.2042246,
     "NKE": 1796008236.6560485,
     "V": 1796008236.6560485,
     "JPM": 1796008236.6560485,
-    "WMT": 1796006884.9877648,
-    "XOM": 1796006884.9877648,
+    "WMT": 1796008479.2042246,
+    "XOM": 1796008479.2042246,
     "PEP": 1796008236.6560485,
-    "CAT": 1796006884.9877648,
-    "ANT": 1796006884.9877648,
-    "XAUUSD": 1796006884.9877648
+    "CAT": 1796008479.2042246,
+    "ANT": 1796008479.2042246,
+    "XAUUSD": 1796008479.2042246
   },
   "opex_shield": {
     "date": "2026-11-29",
@@ -3411,7 +3410,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (22:07 ET / 11:07 BJ) [芯片]：1. 机构：需求能见度低、供应链转趋保守，2028年DRAM合约价走跌风险升温。 2. SK海力士员工人均全年奖金或近400万元。 3. 三星、SK海力士探索DRAM新型存储单元结构，传统电",
+    "detail": "⚡ 最新核心快讯 (22:13 ET / 11:13 BJ) [芯片]：【多只芯片ETF涨超9%】 11月30日讯，芯片ETF华夏、芯片ETF汇添富、芯片ETF广发、芯片ETF富国等多只ETF涨超9%。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
