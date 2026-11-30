@@ -1684,12 +1684,17 @@ def build_ledger_embed_dict(
 def build_copy_embed_dict(
     copy_ledger_path: str = DEFAULT_COPY_LEDGER_PATH,
     kol_ledger_path: str = DEFAULT_KOL_COPY_LEDGER_PATH,
+    snapshot: Optional[Dict[str, Any]] = None,
+    snapshot_path: Optional[str] = None,
 ) -> Dict[str, Any]:
     """V5.5 `/copy` 命令只读视图：同台对比展示 V5.4 稳健轨 vs V5.5 激进 KOL 狙击轨账本。"""
     if copy_trade_kol_engine is not None:
+        snap_doc = snapshot if isinstance(snapshot, dict) else (load_radar_snapshot(snapshot_path) if snapshot_path else {})
+        kol_idle_reason = str((snap_doc or {}).get("kol_idle_reason") or "").strip()
         return copy_trade_kol_engine.build_dual_track_copy_embed_dict(
             steady_path=copy_ledger_path,
             kol_path=kol_ledger_path,
+            kol_idle_reason=kol_idle_reason,
         )
     if copy_trade_engine is None:
         return {
@@ -1779,10 +1784,12 @@ if _DISCORD_PY_AVAILABLE:
             @self.tree.command(name="copy", description="对比查看 $1,000 双轨模拟跟单账本（V5.4稳健 vs V5.5激进KOL狙击）")
             @app_commands.checks.cooldown(1, BOT_COOLDOWN_SECONDS, key=lambda i: i.user.id)
             async def copy_cmd(interaction: discord.Interaction):
+                snap = load_radar_snapshot(bot_ref.snapshot_path)
                 emb = _embed_from_dict(
                     build_copy_embed_dict(
                         copy_ledger_path=bot_ref.copy_ledger_path,
                         kol_ledger_path=bot_ref.kol_ledger_path,
+                        snapshot=snap,
                     )
                 )
                 await interaction.response.send_message(embed=emb)

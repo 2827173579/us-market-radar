@@ -5966,6 +5966,7 @@ def build_latest_radar_snapshot(
     market_temperature: Optional[Dict[str, Any]] = None,
     apac_doc: Optional[Dict[str, Any]] = None,
     apac_ml_doc: Optional[Dict[str, Any]] = None,
+    kol_idle_reason: str = "",
 ) -> Dict[str, Any]:
     """构建供 Discord 交互机器人零 API 压力只读消费的轻量全市场快照。"""
     sess = str(session_code or "REGULAR").strip().upper() or "REGULAR"
@@ -6601,6 +6602,7 @@ def build_latest_radar_snapshot(
         },
         "apac_ashare_items": _apac_items_compact,
         "resilient_leaders_top5": top5_out,
+        "kol_idle_reason": str(kol_idle_reason or "").strip(),
         "ticker_count": len(tickers_out),
         "tickers": tickers_out,
     }
@@ -9163,6 +9165,7 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
         print(f"  [!] 📒 V5.4 模拟跟单引擎降级跳过: {_ct_err}")
 
     # 6.946 V5.5.1 独立 $1,000 激进 KOL 狙击轨状态机 (双轨并行，物理隔离至 copy_trade_ledger_kol.json；含延展时段防插针止损；干跑绝不写盘/外发)
+    _kol_idle_reason = ""
     try:
         import copy_trade_kol_engine as _kol_eng
         _kol_fut = locals().get("_fut_snap") or (
@@ -9240,6 +9243,7 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
             ),
         )
         _kol_ldg = _kol_res.get("ledger") or {}
+        _kol_idle_reason = str(_kol_res.get("idle_reason") or "").strip()
         print(
             f"[+] ⚡ V5.8 KOL 狙击轨 ({session_code}): 净值 ${_kol_ldg.get('total_equity', 1000.0):,.2f} "
             f"({_kol_ldg.get('total_return_pct', 0.0):+.2f}%) | 持仓 {len(_kol_ldg.get('open_positions') or [])}/2 | "
@@ -9284,6 +9288,7 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
             market_temperature=_market_temperature,
             apac_doc=_apac_doc,
             apac_ml_doc=_apac_ml_doc,
+            kol_idle_reason=_kol_idle_reason,
         )
         _snap_written = write_latest_radar_snapshot(_snap_obj)
         print(f"[+] 📦 轻量只读快照已更新: {_snap_written} ({_snap_obj.get('ticker_count', 0)} 只标的)")

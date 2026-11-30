@@ -544,6 +544,119 @@ class TestCopyTradeKolEngineV551(unittest.TestCase):
         self.assertEqual([c["ticker"] for c in c_short], ["META", "AMD"])
         self.assertAlmostEqual(c_short[0]["sl_price"], round(511.0 * (1.0 + 0.006), 2), places=2)
 
+    def test_14_idle_reason_plain_cn_and_zero_jargon(self):
+        """验证空仓时 idle_reason 准确生成、单行<=55字、零英文代码黑话、且不写入账本 JSON。"""
+        jargon = ("BEAR_DEFENSE", "long_regime_blocked", "OVERNIGHT_APAC_PILOT", "BULLISH", "BEARISH", "NEUTRAL", "REGULAR", "OVERNIGHT")
+
+        # 1) 夜盘信号打架：亚盘偏多 vs 美股空头防守(广度 20.5%)
+        ai_clash = {
+            "market_regime": "BEAR_DEFENSE",
+            "breadth_ma20_pct": 20.5,
+            "vix_regime": {"vix_state": "ELEVATED_CAUTION", "vix_hard_brake": False},
+            "by_ticker": {
+                "QQQ": {"calibrated_win_rate_pct": 47.2, "calibrated_short_win_rate_pct": 52.8},
+                "SOXX": {"calibrated_win_rate_pct": 47.0, "calibrated_short_win_rate_pct": 53.0},
+                "SOXS": {"calibrated_win_rate_pct": 53.0, "calibrated_short_win_rate_pct": 47.0},
+            },
+        }
+        q_ov = {
+            "QQQ": {"last": 500.0, "ext_price": 501.0, "has_realtime": True},
+            "SOXX": {"last": 220.0, "ext_price": 221.0, "has_realtime": True},
+        }
+        with tempfile.TemporaryDirectory() as td:
+            kol_path = os.path.join(td, "kol.json")
+            res_clash = kol.run_kol_copy_trade_cycle(
+                ai_predictions=ai_clash,
+                live_quotes=q_ov,
+                market_regime="BEAR_DEFENSE",
+                apac_chip_sentiment={"chip_group": {"bias": "BULLISH", "score": 72.0}},
+                session_code="OVERNIGHT",
+                market_session="OVERNIGHT",
+                now_et=_et(2026, 11, 29, 21, 18),
+                ledger_path=kol_path,
+                dry_run=True,
+            )
+            r1 = res_clash.get("idle_reason", "")
+            self.assertTrue(r1)
+            self.assertLessEqual(len(r1), 55)
+            self.assertIn("亚盘偏多", r1)
+            self.assertIn("美股空头防守", r1)
+            self.assertIn("20.5%", r1)
+            self.assertIn("47.2%", r1)
+            self.assertNotIn("idle_reason", res_clash["ledger"])
+            for j in jargon:
+                self.assertNotIn(j, r1)
+
+            # 2) 非交易时段 + 亚盘中性
+            res_off = kol.run_kol_copy_trade_cycle(
+                ai_predictions=ai_clash,
+                live_quotes=q_ov,
+                market_regime="NEUTRAL_CHOP",
+                apac_chip_sentiment={"chip_group": {"bias": "NEUTRAL", "score": 50.0}},
+                session_code="PRE_MARKET",
+                market_session="PRE_MARKET",
+                now_et=_et(2026, 11, 30, 8, 30),
+                ledger_path=kol_path,
+                dry_run=True,
+            )
+            r2 = res_off.get("idle_reason", "")
+            self.assertTrue(r2)
+            self.assertLessEqual(len(r2), 55)
+            self.assertIn("09:45–15:20", r2)
+            self.assertIn("中性观望", r2)
+            for j in jargon:
+                self.assertNotIn(j, r2)
+
+            # 3) 正盘扫描中门槛未过
+            res_reg = kol.run_kol_copy_trade_cycle(
+                ai_predictions={"market_regime": "NEUTRAL_CHOP", "by_ticker": {"NVDA": {"calibrated_win_rate_pct": 49.5, "calibrated_short_win_rate_pct": 44.0}}},
+                live_quotes={"NVDA": {"active_price": 150.0, "last": 150.0, "has_realtime": True}},
+                market_regime="NEUTRAL_CHOP",
+                session_code="REGULAR",
+                market_session="REGULAR",
+                now_et=_et(2026, 11, 30, 10, 30),
+                ledger_path=kol_path,
+                dry_run=True,
+            )
+            r3 = res_reg.get("idle_reason", "")
+            self.assertTrue(r3)
+            self.assertLessEqual(len(r3), 55)
+            self.assertIn("正盘扫描中", r3)
+            self.assertIn("49.5%", r3)
+            for j in jargon:
+                self.assertNotIn(j, r3)
+
+    def test_15_copy_embed_renders_kol_idle_reason_and_graceful_fallback(self):
+        """验证 /copy 卡片在空仓有/无 kol_idle_reason 时均正常渲染且无裸 --- 横线。"""
+        import discord_radar_bot as bot
+
+        sample_reason = "亚盘偏多 vs 美股空头防守(广度 20.5%) · 最高多头胜率 47.2% < 52%"
+        with tempfile.TemporaryDirectory() as td:
+            steady_path = os.path.join(td, "steady.json")
+            kol_path = os.path.join(td, "kol.json")
+            # 有拦截原因
+            emb_with = bot.build_copy_embed_dict(
+                copy_ledger_path=steady_path,
+                kol_ledger_path=kol_path,
+                snapshot={"kol_idle_reason": sample_reason},
+            )
+            kol_field_with = next(f["value"] for f in emb_with["fields"] if "V5.8 KOL" in f["name"])
+            self.assertIn("• 空仓观望中（等待过关结构信号）", kol_field_with)
+            self.assertIn(f"• 拦截原因：{sample_reason}", kol_field_with)
+            for f in emb_with["fields"]:
+                for ln in f["value"].splitlines():
+                    self.assertNotEqual(ln.strip(), "---")
+
+            # 缺失/空字段优雅回退
+            emb_empty = bot.build_copy_embed_dict(
+                copy_ledger_path=steady_path,
+                kol_ledger_path=kol_path,
+                snapshot={},
+            )
+            kol_field_empty = next(f["value"] for f in emb_empty["fields"] if "V5.8 KOL" in f["name"])
+            self.assertIn("• 空仓观望中（等待过关结构信号）", kol_field_empty)
+            self.assertNotIn("拦截原因", kol_field_empty)
+
 
 if __name__ == "__main__":
     unittest.main()

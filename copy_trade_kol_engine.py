@@ -1781,9 +1781,159 @@ def run_kol_copy_trade_cycle(
         "partials_now": partials_now,
         "closed_now": closed_now,
         "alerts_sent": alerts_sent,
+        "idle_reason": _compute_kol_idle_reason(
+            open_positions=ledger.get("open_positions") or [],
+            norm_session=norm_session,
+            is_regular_session=is_regular_session,
+            in_sniper_window=in_sniper_window,
+            entries_today=entries_today,
+            slot_cd_ok=slot_cd_ok,
+            ai_predictions=ai_predictions,
+            live_quotes=live_quotes,
+            apac_chip_sentiment=apac_chip_sentiment,
+            market_regime=market_regime,
+            vix_regime=vix_regime,
+            pending_confirm=ledger.get("overnight_pending_confirm"),
+        ),
         "dry_run": eff_dry_run,
         "persisted": not eff_dry_run,
     }
+
+
+def _compute_kol_idle_reason(
+    open_positions: Optional[List[Dict[str, Any]]] = None,
+    norm_session: str = "",
+    is_regular_session: bool = False,
+    in_sniper_window: bool = False,
+    entries_today: int = 0,
+    slot_cd_ok: bool = True,
+    ai_predictions: Optional[Dict[str, Any]] = None,
+    live_quotes: Optional[Dict[str, Dict[str, Any]]] = None,
+    apac_chip_sentiment: Optional[Dict[str, Any]] = None,
+    market_regime: str = "",
+    vix_regime: Optional[Dict[str, Any]] = None,
+    pending_confirm: Optional[Dict[str, Any]] = None,
+) -> str:
+    """
+    纯只读诊断摘要：仅在 V5.8 空仓 (0/2) 时生成单行大白话拦截原因 (<= 55 字，零英文代码黑话)。
+    不修改账本，不影响任何交易或风控逻辑。
+    """
+    if open_positions:
+        return ""
+
+    ai_doc = ai_predictions if isinstance(ai_predictions, dict) else {}
+    by_ticker = ai_doc.get("by_ticker") if isinstance(ai_doc.get("by_ticker"), dict) else {}
+    regime_u = str(market_regime or ai_doc.get("market_regime") or "NEUTRAL_CHOP").strip().upper()
+    vr = vix_regime if isinstance(vix_regime, dict) else (ai_doc.get("vix_regime") if isinstance(ai_doc.get("vix_regime"), dict) else {})
+    vix_hard_brake = bool(vr.get("vix_hard_brake", False)) or (str(vr.get("vix_state") or "").upper() == "BACKWARDATION_BRAKE")
+    panic_clearing = bool(vr.get("panic_clearing_active", False)) or (str(vr.get("vix_state") or "").upper() == "PANIC_CLEARING")
+    long_blocked = bool((regime_u == "BEAR_DEFENSE" or vix_hard_brake) and (not panic_clearing))
+
+    breadth_val = cte._safe_float(ai_doc.get("breadth_ma20_pct"), None)
+    breadth_tag = f"(广度 {breadth_val:.1f}%)" if breadth_val is not None else ""
+
+    cg = apac_chip_sentiment.get("chip_group") if isinstance(apac_chip_sentiment, dict) and isinstance(apac_chip_sentiment.get("chip_group"), dict) else {}
+    chip_bias = str(
+        cg.get("bias")
+        or (apac_chip_sentiment.get("soxx_lead_bias") if isinstance(apac_chip_sentiment, dict) else "")
+        or "NEUTRAL"
+    ).strip().upper()
+
+    sess_u = str(norm_session or "").strip().upper()
+    reason = ""
+
+    if sess_u == "OVERNIGHT":
+        pend = pending_confirm if isinstance(pending_confirm, dict) else {}
+        if pend.get("ticker"):
+            p_dir = "做多" if str(pend.get("direction") or "").upper() == "LONG" else "做空"
+            reason = f"夜盘共振待二次确认 · {pend.get('ticker')}{p_dir}观察中"
+        elif chip_bias not in ("BULLISH", "BEARISH"):
+            reason = "非正盘窗口 (美东 09:45–15:20) · 亚盘风向中性观望"
+        elif chip_bias == "BULLISH":
+            max_pl = 0.0
+            valid_ext = 0
+            for tk in OVERNIGHT_PILOT_WHITELIST:
+                if tk in cte.INVERSE_ETFS:
+                    continue
+                lv = (live_quotes or {}).get(tk) if isinstance(live_quotes, dict) else None
+                if isinstance(lv, dict):
+                    px, q_ok = _resolve_effective_quote_price(lv, is_extended=True)
+                    if q_ok and px > 0:
+                        valid_ext += 1
+                ai_item = by_ticker.get(tk) if isinstance(by_ticker, dict) else None
+                if isinstance(ai_item, dict):
+                    pl = cte._safe_float(ai_item.get("calibrated_win_rate_pct"), 0.0)
+                    if pl > max_pl:
+                        max_pl = pl
+            if long_blocked:
+                regime_lbl = f"美股空头防守{breadth_tag}" if regime_u == "BEAR_DEFENSE" else "恐慌高位刹车"
+                if max_pl > 0:
+                    reason = f"亚盘偏多 vs {regime_lbl} · 最高多头胜率 {max_pl:.1f}% < 52%"
+                else:
+                    reason = f"亚盘偏多 vs {regime_lbl} · 暂禁做多观望"
+            elif valid_ext == 0:
+                reason = "夜盘亚盘偏多 · 暂无有效盘外实时报价"
+            elif max_pl > 0:
+                reason = f"夜盘亚盘偏多 · 最高多头胜率 {max_pl:.1f}% 未达 52% 门槛"
+            else:
+                reason = "夜盘亚盘偏多 · 暂无达标共振候选"
+        else:
+            # BEARISH 亚盘芯片偏空
+            max_bear_p = 0.0
+            valid_ext = 0
+            for tk in OVERNIGHT_PILOT_WHITELIST:
+                lv = (live_quotes or {}).get(tk) if isinstance(live_quotes, dict) else None
+                if isinstance(lv, dict):
+                    px, q_ok = _resolve_effective_quote_price(lv, is_extended=True)
+                    if q_ok and px > 0:
+                        valid_ext += 1
+                ai_item = by_ticker.get(tk) if isinstance(by_ticker, dict) else None
+                if isinstance(ai_item, dict):
+                    if tk in cte.INVERSE_ETFS:
+                        p_val = cte._safe_float(ai_item.get("calibrated_win_rate_pct"), 0.0)
+                    else:
+                        p_val = cte._safe_float(ai_item.get("calibrated_short_win_rate_pct"), 0.0)
+                    if p_val > max_bear_p:
+                        max_bear_p = p_val
+            if valid_ext == 0:
+                reason = "夜盘亚盘偏空 · 暂无有效盘外实时报价"
+            elif max_bear_p > 0:
+                reason = f"夜盘亚盘偏空 · 最高空头共振胜率 {max_bear_p:.1f}% 未达门槛"
+            else:
+                reason = "夜盘亚盘偏空 · 暂无达标共振候选"
+    elif is_regular_session:
+        if not in_sniper_window:
+            reason = "非正盘狙击窗 (美东 09:45–15:20) · 暂不开新仓"
+        elif entries_today >= MAX_NEW_ENTRIES_PER_DAY:
+            reason = f"今日开仓已达上限 ({MAX_NEW_ENTRIES_PER_DAY}笔) · 休战观望"
+        elif not slot_cd_ok:
+            reason = "平仓后 30 分钟冷却中 · 暂不开新仓"
+        else:
+            best_p = 0.0
+            for tk in KOL_CORE_WHITELIST:
+                ai_item = by_ticker.get(tk) if isinstance(by_ticker, dict) else None
+                if not isinstance(ai_item, dict):
+                    continue
+                pl = cte._safe_float(ai_item.get("calibrated_win_rate_pct"), 0.0)
+                ps = cte._safe_float(ai_item.get("calibrated_short_win_rate_pct"), 0.0)
+                cand_p = pl if (not long_blocked or tk in cte.SAFE_HAVEN_LONG_EXEMPT) else 0.0
+                if tk not in V57_NO_SHORT_INVERSE_ETFS and tk not in cte.NON_SHORTABLE_TICKERS:
+                    cand_p = max(cand_p, ps)
+                if cand_p > best_p:
+                    best_p = cand_p
+            if best_p > 0:
+                reason = f"正盘扫描中 · 当前最高共振胜率 {best_p:.1f}% 未达入场门槛"
+            else:
+                reason = "正盘扫描中 · 暂无过关结构信号"
+    else:
+        if chip_bias == "BULLISH":
+            reason = "非正盘窗口 (美东 09:45–15:20) · 亚盘偏多等待开盘"
+        elif chip_bias == "BEARISH":
+            reason = "非正盘窗口 (美东 09:45–15:20) · 亚盘偏空等待开盘"
+        else:
+            reason = "非正盘窗口 (美东 09:45–15:20) · 亚盘风向中性观望"
+
+    return reason[:55]
 
 
 def build_dual_track_copy_embed_dict(
@@ -1792,6 +1942,7 @@ def build_dual_track_copy_embed_dict(
     steady_path: Optional[str] = None,
     kol_path: Optional[str] = None,
     now_et: Optional[datetime] = None,
+    kol_idle_reason: str = "",
 ) -> Dict[str, Any]:
     """生成 Discord `/copy` 双轨同台 PK 卡片（🛡️ V5.4 稳健轨 vs ⚡ V5.5 激进 KOL 狙击轨，严禁“建议股数”）。"""
     cur_et = cte._to_et_datetime(now_et)
@@ -1827,7 +1978,12 @@ def build_dual_track_copy_embed_dict(
 
     def _fmt_open_list(positions: List[Dict[str, Any]], is_kol: bool) -> List[str]:
         if not positions:
-            return ["• 空仓观望中（等待过关结构信号）"]
+            idle_lines = ["• 空仓观望中（等待过关结构信号）"]
+            if is_kol:
+                reason_txt = str(kol_idle_reason or "").strip()
+                if reason_txt:
+                    idle_lines.append(f"• 拦截原因：{reason_txt}")
+            return idle_lines
         out = []
         for p in positions:
             d_ic = "🔴空" if str(p.get("direction")).upper() == "SHORT" else "🟢多"
