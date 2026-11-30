@@ -10,8 +10,8 @@
       "last_notified_at": 1796063947.8660364
     },
     "QCOM": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796064016.4660444
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "AMZN": {
       "state": "NORMAL",
@@ -66,8 +66,8 @@
       "last_notified_at": 1796063947.8660364
     },
     "NKE": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796064168.4680033
     },
     "MSFT": {
       "state": "NORMAL",
@@ -78,8 +78,8 @@
       "last_notified_at": 1796064088.8883164
     },
     "CRWD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796064088.8883164
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     }
   },
   "position_peaks": {}
