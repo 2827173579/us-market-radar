@@ -2,16 +2,16 @@
   "weather": "",
   "targets": {
     "PLTR": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796064759.4652312
     },
     "SPY": {
       "state": "WATCHLIST_ENTRY_READY",
       "last_notified_at": 1796064684.9872904
     },
     "QCOM": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796064759.4652312
     },
     "AMZN": {
       "state": "NORMAL",
@@ -58,24 +58,24 @@
       "last_notified_at": 1796064684.9872904
     },
     "COHR": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796064684.9872904
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "IGV": {
       "state": "WATCHLIST_ENTRY_READY",
       "last_notified_at": 1796063947.8660364
     },
     "NKE": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796064759.4652312
     },
     "MSFT": {
       "state": "NORMAL",
       "last_notified_at": 0.0
     },
     "LUNR": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796064684.9872904
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "CRWD": {
       "state": "WATCHLIST_ENTRY_READY",
