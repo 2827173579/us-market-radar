@@ -542,7 +542,7 @@
     },
     "2026-11-30:SPY:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796038586.2442074
+      "ts": 1796042630.0320935
     },
     "2026-11-30:DEFENSIVE_FLIGHT:green:-3.1": {
       "device": "PC",
@@ -675,9 +675,13 @@
     "2026-11-30:AVGO/IWM:5M_ENTRY": {
       "device": "PC",
       "ts": 1796042551.491634
+    },
+    "2026-11-30:DEFENSIVE_FLIGHT:green:-3.2": {
+      "device": "PC",
+      "ts": 1796042635.2552276
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796042488.1989167,
-  "updated_at": "2026-11-30T12:42:31.491679+00:00"
+  "last_heartbeat_ts": 1796042573.383643,
+  "updated_at": "2026-11-30T12:43:55.255276+00:00"
 }
