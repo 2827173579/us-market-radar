@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796028319.669,
-  "updated_at_et": "11-30 03:45 ET",
-  "updated_at_kst": "17:45 KST",
+  "updated_at_ts": 1796028386.474,
+  "updated_at_et": "11-30 03:46 ET",
+  "updated_at_kst": "17:46 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -2781,6 +2781,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Hilbert Group AB (OSTO:HILB B) (Q3 2026) Earnings Call Highlights: Fee-Paying Assets Jump 55% ...",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/hilbert-group-ab-osto-hilb-082027022.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 03:20 ET",
+        "pub_ts": 1796026827.0
+      },
+      {
         "title": "Hilbert Group Update: Deribit Outage Hits One Strategy; All Other Strategies Positive",
         "url": "https://finance.yahoo.com/markets/options/articles/hilbert-group-deribit-outage-hits-073000828.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2807,13 +2814,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 02:03 ET",
         "pub_ts": 1796022225.0
-      },
-      {
-        "title": "Bitcoin’s AI Security Debate Heats Up: Cathie Wood Backs ‘Anti-Fragile’ Thesis As Hackers Target Crypto Infrastructure",
-        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-cathie-wood-ai-security-anti-fragile-crypto/cNR4d93R9Fc?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 01:32 ET",
-        "pub_ts": 1796020335.0
       }
     ],
     "COIN": [
@@ -3077,6 +3077,13 @@
     ],
     "JPM": [
       {
+        "title": "JPMorgan's Batra Sees AI Rally Extending Into 2027",
+        "url": "https://finance.yahoo.com/video/jpmorgans-batra-sees-ai-rally-074559250.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 02:45 ET",
+        "pub_ts": 1796024759.0
+      },
+      {
         "title": "JPMorgan, Barclays Left Failed COP Eyeing ‘Significant’ Opportunities",
         "url": "https://finance.yahoo.com/energy/articles/jpmorgan-barclays-left-failed-cop-140000983.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3103,13 +3110,6 @@
         "source": "Yahoo Finance",
         "time": "11-27 09:33 ET",
         "pub_ts": 1795790039.0
-      },
-      {
-        "title": "Exploits Arrive in “10 to 15 Minutes,” Patches in 45 Days, per Cisco’s Jeetu Patel. Cue CrowdStrike",
-        "url": "https://www.tikr.com/blog/exploits-arrive-in-10-to-15-minutes-patches-in-45-days-per-ciscos-jeetu-patel-cue-crowdstrike?ref=yahoofinance&tlnk=yf-261127-27866rp2&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-27 08:35 ET",
-        "pub_ts": 1795786536.0
       }
     ],
     "WMT": [
@@ -3308,23 +3308,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796026830.9698486,
-    "IWM": 1796026830.9698486,
-    "SOXX": 1796026830.9698486,
-    "SPY": 1796026830.9698486,
-    "QQQ": 1796026830.9698486,
-    "KORU": 1796026830.9698486,
-    "SOXL": 1796026830.9698486,
-    "SMH": 1796026830.9698486,
-    "KSTR": 1796026830.9698486,
-    "TLT": 1796026830.9698486,
-    "SQQQ": 1796026830.9698486,
-    "GLD": 1796026830.9698486,
-    "IGV": 1796026830.9698486,
-    "SOXS": 1796026830.9698486,
-    "VIXY": 1796026830.9698486,
+    "DIA": 1796028386.473511,
+    "IWM": 1796028386.473511,
+    "SOXX": 1796028386.473511,
+    "SPY": 1796028386.473511,
+    "QQQ": 1796028386.473511,
+    "KORU": 1796028386.473511,
+    "SOXL": 1796028386.473511,
+    "SMH": 1796028386.473511,
+    "KSTR": 1796028386.473511,
+    "TLT": 1796028386.473511,
+    "SQQQ": 1796028386.473511,
+    "GLD": 1796028386.473511,
+    "IGV": 1796028386.473511,
+    "SOXS": 1796028386.473511,
+    "VIXY": 1796028386.473511,
     "NVDA": 1796028076.2853835,
-    "TSM": 1796026830.9698486,
+    "TSM": 1796028386.473511,
     "AMD": 1796026981.4994507,
     "AVGO": 1796026981.4994507,
     "AMAT": 1796026981.4994507,
@@ -3332,7 +3332,7 @@
     "MSFT": 1796027547.2959125,
     "GOOGL": 1796026981.4994507,
     "ASML": 1796026981.4994507,
-    "KOSPI": 1796026830.9698486,
+    "KOSPI": 1796028386.473511,
     "META": 1796026981.4994507,
     "AAPL": 1796026981.4994507,
     "AMZN": 1796026981.4994507,
@@ -3370,22 +3370,22 @@
     "MU": 1796028076.2853835,
     "SKHY": 1796028076.2853835,
     "WDC": 1796028076.2853835,
-    "STX": 1796026830.9698486,
+    "STX": 1796028386.473511,
     "MSTR": 1796028236.2680776,
     "SNDK": 1796028236.2680776,
     "CRWD": 1796028236.2680776,
-    "BTC-USD": 1796026830.9698486,
+    "BTC-USD": 1796028386.473511,
     "COIN": 1796028236.2680776,
     "LLY": 1796028236.2680776,
-    "ORCL": 1796026830.9698486,
-    "MRNA": 1796026830.9698486,
+    "ORCL": 1796028386.473511,
+    "MRNA": 1796028386.473511,
     "MCD": 1796026981.4994507,
-    "NKE": 1796026830.9698486,
-    "V": 1796026830.9698486,
-    "JPM": 1796026830.9698486,
+    "NKE": 1796028386.473511,
+    "V": 1796028386.473511,
+    "JPM": 1796028386.473511,
     "WMT": 1796026981.4994507,
     "XOM": 1796026981.4994507,
-    "PEP": 1796026830.9698486,
+    "PEP": 1796028386.473511,
     "CAT": 1796026981.4994507,
     "ANT": 1796026981.4994507,
     "XAUUSD": 1796026981.4994507
