@@ -1,9 +1,35 @@
 {
-  "updated_at_ts": 1796022064.975,
-  "updated_at_et": "11-30 02:01 ET",
-  "updated_at_kst": "16:01 KST",
+  "updated_at_ts": 1796022173.677,
+  "updated_at_et": "11-30 02:02 ET",
+  "updated_at_kst": "16:02 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261130150218571800",
+      "title": "金价结束两周连跌，下个接力的会是谁？",
+      "summary": "连跌两周后，上周金价终于反弹超3%，可第一段涨起来了，后面谁来续上？本周非农登场前，这场接力还有一个悬念。",
+      "keywords": [
+        "非农"
+      ],
+      "pub_ts": 1796022138.0,
+      "time_et": "11-30 02:02 ET",
+      "time_bj": "15:02 BJ",
+      "time_kst": "16:02 KST",
+      "time_display": "02:02 ET / 15:02 BJ"
+    },
+    {
+      "id": "20261130150059127800",
+      "title": "午盘收盘，国内期货主力合约涨多跌少，沪锡、沪银涨近6%，聚乙烯、聚乙烯月均、氧化铝、多晶…",
+      "summary": "午盘收盘，国内期货主力合约涨多跌少，沪锡、沪银涨近6%，聚乙烯、聚乙烯月均、氧化铝、多晶硅涨超3%，甲醇、燃料油涨近3%。跌幅方面，苹果跌超2%，集运欧线、焦煤、PTA跌超1%，对二甲苯、尿素跌近1%。",
+      "keywords": [
+        "苹果"
+      ],
+      "pub_ts": 1796022059.0,
+      "time_et": "11-30 02:00 ET",
+      "time_bj": "15:00 BJ",
+      "time_kst": "16:00 KST",
+      "time_display": "02:00 ET / 15:00 BJ"
+    },
     {
       "id": "20261130144527704800",
       "title": "【中韩半导体ETF连续2日涨停】 11月30日讯，中韩半导体ETF触及涨停，继上周五涨停…",
@@ -316,32 +342,6 @@
       "time_bj": "10:43 BJ",
       "time_kst": "11:43 KST",
       "time_display": "21:43 ET / 10:43 BJ"
-    },
-    {
-      "id": "20261130104232413800",
-      "title": "【3只股票型ETF成交破百亿】 11月30日讯，今日市场显著放量成交，3只股票型ETF成…",
-      "summary": "【3只股票型ETF成交破百亿】 11月30日讯，今日市场显著放量成交，3只股票型ETF成交均破百亿：中韩半导体ETF华泰柏瑞(513310)成交额160亿元，当前涨幅为4.88%，科创半导体ETF华夏(588170)成交额102亿元，当前涨幅为2.44%，创业板ETF易方达(159915)成交额100亿元，当前涨跌幅为-1.25%，科创50ETF华夏成交额91亿元，当前涨跌幅为-1.38%。",
-      "keywords": [
-        "半导体"
-      ],
-      "pub_ts": 1796006552.0,
-      "time_et": "11-29 21:42 ET",
-      "time_bj": "10:42 BJ",
-      "time_kst": "11:42 KST",
-      "time_display": "21:42 ET / 10:42 BJ"
-    },
-    {
-      "id": "20261130103639807800",
-      "title": "欧佩克+内部裂痕持续扩大，原油过剩定价现阶段还太早了...",
-      "summary": "布伦特净多仓降至13万手，投机空头加仓创三月新高；欧佩克+周末会议暗示内部裂痕进一步扩大，防过剩的机制正在松动，市场却已把过剩定价完毕......",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796006199.0,
-      "time_et": "11-29 21:36 ET",
-      "time_bj": "10:36 BJ",
-      "time_kst": "11:36 KST",
-      "time_display": "21:36 ET / 10:36 BJ"
     }
   ],
   "ticker_news": {
@@ -710,39 +710,18 @@
     ],
     "SQQQ": [
       {
-        "title": "The Zacks Analyst Blog Highlights SQQQ, PSQ, QID, TECS, BERZ and SOXS",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-sqqq-064200433.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "07-31 02:42 ET",
-        "pub_ts": 1785480120.0
+        "title": "TQQQ ETF Logs Longest Inflow Streak in Years as Investors Bet on Tech Rebound",
+        "url": "https://finnhub.io/api/news?id=4cece0df4830ca0844bf498f5df951c93e7bc42c7da5dc8a395a4c494d2be589",
+        "source": "Benzinga",
+        "time": "11-27 11:20 ET",
+        "pub_ts": 1795796406.0
       },
       {
-        "title": "SQQQ’s Silent Killer: How Daily Resets Have Erased 99.97% Since Launch",
-        "url": "https://247wallst.com/investing/2026/06/19/sqqqs-silent-killer-how-daily-resets-have-erased-99-97-since-launch/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "06-19 20:14 ET",
-        "pub_ts": 1781914443.0
-      },
-      {
-        "title": "One Bad Day: A levered-QQQ ETF Case Study",
-        "url": "http://www.etf.com/sections/equity/one-bad-day-levered-qqq-etf-case-study?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-09 20:03 ET",
-        "pub_ts": 1794272597.0
-      },
-      {
-        "title": "These Inverse ETFs Deserve Attention Amid Tech Stock Slide",
-        "url": "https://finance.yahoo.com/markets/options/articles/inverse-etfs-deserve-attention-amid-165900992.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-06 11:59 ET",
-        "pub_ts": 1793984340.0
-      },
-      {
-        "title": "AI Safety Concerns Surge: ETFs to Watch as Tech Faces New Risks",
-        "url": "https://finance.yahoo.com/technology/ai/articles/ai-safety-concerns-surge-etfs-151500159.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "09-14 11:15 ET",
-        "pub_ts": 1789398900.0
+        "title": "SQQQ ETF Shares Rebound, Rise Over 6% After Key Trading Signal",
+        "url": "https://finnhub.io/api/news?id=80e297442a4f9d3507e555560a113902bd5951913f1605beccc8adf447426c34",
+        "source": "Benzinga",
+        "time": "11-23 11:12 ET",
+        "pub_ts": 1795450349.0
       }
     ],
     "GLD": [
@@ -2782,6 +2761,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Bitcoin’s AI Security Debate Heats Up: Cathie Wood Backs ‘Anti-Fragile’ Thesis As Hackers Target Crypto Infrastructure",
+        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-cathie-wood-ai-security-anti-fragile-crypto/cNR4d93R9Fc?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 01:32 ET",
+        "pub_ts": 1796020335.0
+      },
+      {
         "title": "Bitcoin ETFs See Worst Month Since Launch With Over $5B In Outflows: Analyst Warns ‘Headwinds Are Just Too Great’ For Risk Assets",
         "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-et-fs-see-worst-month-since-launch-with-over-5-b-in-outflows-analyst-warns-headwinds-are-just-too-great-for-risk-assets/cNREzAlR9nY?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2808,13 +2794,6 @@
         "source": "Yahoo Finance",
         "time": "11-29 15:03 ET",
         "pub_ts": 1795982599.0
-      },
-      {
-        "title": "Ethereum vs Bitcoin: Which Could Recover Faster in 2027?",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/11/29/ethereum-vs-bitcoin-which-could-recover-faster-in-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 14:13 ET",
-        "pub_ts": 1795979633.0
       }
     ],
     "COIN": [
@@ -3309,23 +3288,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796020612.9654832,
-    "IWM": 1796020612.9654832,
-    "SOXX": 1796020612.9654832,
-    "SPY": 1796020612.9654832,
-    "QQQ": 1796020612.9654832,
-    "KORU": 1796020612.9654832,
-    "SOXL": 1796020612.9654832,
-    "SMH": 1796020612.9654832,
-    "KSTR": 1796020612.9654832,
-    "TLT": 1796020612.9654832,
-    "SQQQ": 1796020612.9654832,
-    "GLD": 1796020612.9654832,
-    "IGV": 1796020612.9654832,
-    "SOXS": 1796020612.9654832,
-    "VIXY": 1796020612.9654832,
+    "DIA": 1796022173.6769297,
+    "IWM": 1796022173.6769297,
+    "SOXX": 1796022173.6769297,
+    "SPY": 1796022173.6769297,
+    "QQQ": 1796022173.6769297,
+    "KORU": 1796022173.6769297,
+    "SOXL": 1796022173.6769297,
+    "SMH": 1796022173.6769297,
+    "KSTR": 1796022173.6769297,
+    "TLT": 1796022173.6769297,
+    "SQQQ": 1796022173.6769297,
+    "GLD": 1796022173.6769297,
+    "IGV": 1796022173.6769297,
+    "SOXS": 1796022173.6769297,
+    "VIXY": 1796022173.6769297,
     "NVDA": 1796021981.660835,
-    "TSM": 1796020612.9654832,
+    "TSM": 1796022173.6769297,
     "AMD": 1796020777.1591375,
     "AVGO": 1796020777.1591375,
     "AMAT": 1796020777.1591375,
@@ -3333,7 +3312,7 @@
     "MSFT": 1796021399.1703606,
     "GOOGL": 1796020777.1591375,
     "ASML": 1796020777.1591375,
-    "KOSPI": 1796020612.9654832,
+    "KOSPI": 1796022173.6769297,
     "META": 1796020777.1591375,
     "AAPL": 1796020777.1591375,
     "AMZN": 1796020777.1591375,
@@ -3371,22 +3350,22 @@
     "MU": 1796021981.660835,
     "SKHY": 1796021981.660835,
     "WDC": 1796021981.660835,
-    "STX": 1796020612.9654832,
+    "STX": 1796022173.6769297,
     "MSTR": 1796022064.9747539,
     "SNDK": 1796022064.9747539,
     "CRWD": 1796022064.9747539,
-    "BTC-USD": 1796020612.9654832,
+    "BTC-USD": 1796022173.6769297,
     "COIN": 1796022064.9747539,
     "LLY": 1796022064.9747539,
-    "ORCL": 1796020612.9654832,
-    "MRNA": 1796020612.9654832,
+    "ORCL": 1796022173.6769297,
+    "MRNA": 1796022173.6769297,
     "MCD": 1796020777.1591375,
-    "NKE": 1796020612.9654832,
-    "V": 1796020612.9654832,
-    "JPM": 1796020612.9654832,
+    "NKE": 1796022173.6769297,
+    "V": 1796022173.6769297,
+    "JPM": 1796022173.6769297,
     "WMT": 1796020777.1591375,
     "XOM": 1796020777.1591375,
-    "PEP": 1796020612.9654832,
+    "PEP": 1796022173.6769297,
     "CAT": 1796020777.1591375,
     "ANT": 1796020777.1591375,
     "XAUUSD": 1796020777.1591375
@@ -3408,7 +3387,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (01:45 ET / 14:45 BJ) [半导体]：【中韩半导体ETF连续2日涨停】 11月30日讯，中韩半导体ETF触及涨停，继上周五涨停后连续第二个交易日涨停。当前成交额为425亿，创单只股票型ETF历史第二成交额。该ETF位居今日股票型",
+    "detail": "⚡ 最新核心快讯 (02:02 ET / 15:02 BJ) [非农]：连跌两周后，上周金价终于反弹超3%，可第一段涨起来了，后面谁来续上？本周非农登场前，这场接力还有一个悬念。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
