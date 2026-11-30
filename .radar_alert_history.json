@@ -22,12 +22,12 @@
       "last_notified_at": 0.0
     },
     "AXP": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796057019.7902064
     },
     "FLY": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796057019.7902064
     },
     "IWM": {
       "state": "NORMAL",
@@ -54,12 +54,12 @@
       "last_notified_at": 0.0
     },
     "QQQ": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796056941.882911
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "COHR": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796056876.791073
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "IGV": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -72,6 +72,10 @@
     "MSFT": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "LUNR": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796057019.7902064
     }
   },
   "position_peaks": {}
