@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796062971.268,
-  "updated_at_et": "11-30 13:22 ET",
-  "updated_at_kst": "03:22 KST",
+  "updated_at_ts": 1796063039.899,
+  "updated_at_et": "11-30 13:23 ET",
+  "updated_at_kst": "03:23 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1141,18 +1141,18 @@
         "pub_ts": 1796050648.0
       },
       {
+        "title": "Microsoft-Backed OpenAI Challenges India's AI Copyright Ruling",
+        "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-backed-openai-challenges-indias-180004819.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 13:00 ET",
+        "pub_ts": 1796061604.0
+      },
+      {
         "title": "Microsoft Has Grown Its Dividend Over 650% Since 2009. These 3 Tech Stocks Keep Paying More",
         "url": "https://247wallst.com/investing/2026/11/30/microsoft-has-grown-its-dividend-over-650-since-2009-these-3-tech-stocks-keep-paying-more/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 11:47 ET",
         "pub_ts": 1796057221.0
-      },
-      {
-        "title": "Own Amazon Stock? Watch Its Free Cash Flow",
-        "url": "https://www.trefis.com/stock/amzn/articles/629668/own-amazon-stock-watch-its-free-cash-flow/2026-11-30?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 10:39 ET",
-        "pub_ts": 1796053158.0
       }
     ],
     "GOOGL": [
@@ -1675,6 +1675,13 @@
     ],
     "CRDO": [
       {
+        "title": "What Makes Credo Technology Group Holding Ltd (CRDO) an AI Beneficiary",
+        "url": "https://finance.yahoo.com/technology/ai/articles/makes-credo-technology-group-holding-181226085.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 13:12 ET",
+        "pub_ts": 1796062346.0
+      },
+      {
         "title": "Credo Stock Is Cheaper Than In June, Not Cheap",
         "url": "https://www.trefis.com/stock/crdo/articles/629669/credo-stock-is-cheaper-than-in-june-not-cheap/2026-11-30?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1701,13 +1708,6 @@
         "source": "Yahoo Finance",
         "time": "11-27 08:47 ET",
         "pub_ts": 1795787250.0
-      },
-      {
-        "title": "Credo Technology Group Holding (CRDO) Could Be 50% Below Fair Value After Marvell Settlement",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-group-holding-crdo-012531407.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-26 20:25 ET",
-        "pub_ts": 1795742731.0
       }
     ],
     "MRVL": [
@@ -1823,6 +1823,20 @@
     ],
     "LITE": [
       {
+        "title": "Lumentum Stocks Jump 5.40% as Optical Networking Joins AI Rebound",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-stocks-jump-5-40-180058487.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 13:00 ET",
+        "pub_ts": 1796061658.0
+      },
+      {
+        "title": "Lumentum (LITE): Indiscriminate Pullback Creates Attractive Entry in AI Photonics Leader",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-indiscriminate-pullback-creates-175445295.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 12:54 ET",
+        "pub_ts": 1796061285.0
+      },
+      {
         "title": "Marvell’s Worst November Since 2000 Is Lumentum’s Problem. Here’s the Number That Matters",
         "url": "https://www.tikr.com/blog/marvells-worst-november-since-2000-is-lumentums-problem-heres-the-number-that-matters?ref=yahoofinance&tlnk=yf-261129-jwrwj7wg&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1842,20 +1856,6 @@
         "source": "Yahoo Finance",
         "time": "11-27 14:09 ET",
         "pub_ts": 1795806592.0
-      },
-      {
-        "title": "Lumentum (LITE): Indiscriminate Pullback Creates Attractive Entry in AI Photonics Leader",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-indiscriminate-pullback-creates-175445295.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 12:54 ET",
-        "pub_ts": 1796061285.0
-      },
-      {
-        "title": "Coherent Cascaded 40% Lower Over 6 Months: This Massive Bank Predicts 96% Gains From Here",
-        "url": "https://247wallst.com/investing/2026/11/30/coherent-cascaded-40-lower-over-6-months-this-massive-bank-predicts-96-gains-from-here/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 12:45 ET",
-        "pub_ts": 1796060756.0
       }
     ],
     "GLW": [
@@ -3333,7 +3333,7 @@
     "AVGO": 1796062559.780844,
     "AMAT": 1796062559.780844,
     "QCOM": 1796062559.780844,
-    "MSFT": 1796061539.5857375,
+    "MSFT": 1796063039.8988996,
     "GOOGL": 1796062559.780844,
     "ASML": 1796062559.780844,
     "KOSPI": 1796062452.86913,
@@ -3344,15 +3344,15 @@
     "CRWV": 1796062233.8657374,
     "NBIS": 1796062559.780844,
     "NOW": 1796062559.780844,
-    "BE": 1796061539.5857375,
-    "APLD": 1796061539.5857375,
-    "VST": 1796061539.5857375,
-    "COHR": 1796061539.5857375,
-    "CRDO": 1796061539.5857375,
-    "MRVL": 1796061539.5857375,
+    "BE": 1796063039.8988996,
+    "APLD": 1796063039.8988996,
+    "VST": 1796063039.8988996,
+    "COHR": 1796063039.8988996,
+    "CRDO": 1796063039.8988996,
+    "MRVL": 1796063039.8988996,
     "AXTI": 1796062233.8657374,
     "AAOI": 1796062233.8657374,
-    "LITE": 1796061539.5857375,
+    "LITE": 1796063039.8988996,
     "GLW": 1796062233.8657374,
     "ASTS": 1796062233.8657374,
     "FN": 1796062233.8657374,
