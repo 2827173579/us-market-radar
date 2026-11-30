@@ -1059,9 +1059,25 @@
     "2026-11-30:NKE/DIA:5M_ENTRY": {
       "device": "PC",
       "ts": 1796059505.4434237
+    },
+    "2026-11-30:FLY/AXP/IWM:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796059572.481856
+    },
+    "2026-11-30:VIX_INTRADAY_REBOUND:SPY": {
+      "device": "PC",
+      "ts": 1796059575.0037334
+    },
+    "2026-11-30:VIX_INTRADAY_REBOUND:QQQ": {
+      "device": "PC",
+      "ts": 1796059577.2476199
+    },
+    "2026-11-30:VIX_INTRADAY_REBOUND:SOXL": {
+      "device": "PC",
+      "ts": 1796059578.8275776
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796059449.3051987,
-  "updated_at": "2026-11-30T17:25:05.443470+00:00"
+  "last_heartbeat_ts": 1796059526.8798513,
+  "updated_at": "2026-11-30T17:26:18.827621+00:00"
 }
