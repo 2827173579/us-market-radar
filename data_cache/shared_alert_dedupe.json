@@ -1391,9 +1391,13 @@
     "2026-11-30:PLTR/COHR/CRWD/DIA:5M_ENTRY": {
       "device": "PC",
       "ts": 1796073592.7897677
+    },
+    "2026-11-30:META/SPCX:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796073664.1219501
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796073534.1252809,
-  "updated_at": "2026-11-30T21:19:52.789813+00:00"
+  "last_heartbeat_ts": 1796073614.0616283,
+  "updated_at": "2026-11-30T21:21:04.121996+00:00"
 }
