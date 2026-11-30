@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796023404.797,
-  "updated_at_et": "11-30 02:23 ET",
-  "updated_at_kst": "16:23 KST",
+  "updated_at_ts": 1796023487.064,
+  "updated_at_et": "11-30 02:24 ET",
+  "updated_at_kst": "16:24 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261130152336762800",
+      "title": "国际现货黄金或在此处再度吸引空头，美元见顶仍有较高门槛 | Live分析更新中",
+      "summary": "3700关口再度遇阻，金价是否重回空头主导？美国底层消费能力“哑火”，美联储的加息之路料难以延续……",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796023416.0,
+      "time_et": "11-30 02:23 ET",
+      "time_bj": "15:23 BJ",
+      "time_kst": "16:23 KST",
+      "time_display": "02:23 ET / 15:23 BJ"
+    },
     {
       "id": "20261130150959392800",
       "title": "【A股收评：双创指数大涨超5% 消费板块持续爆发】 11月30日讯，A股三大指数今日集体…",
@@ -326,21 +340,6 @@
       "time_bj": "11:07 BJ",
       "time_kst": "12:07 KST",
       "time_display": "22:07 ET / 11:07 BJ"
-    },
-    {
-      "id": "20261130110209558800",
-      "title": "历史数据敲响警钟：美股在加息周期中的反弹，更容易演变为“二次探底”",
-      "summary": "机构数据显示，标普500历史上7次反弹后再度跌入15%以上的调整区间，其中5次发生在美联储加息期间，令当前反弹面临额外政策风险。点击查看...",
-      "keywords": [
-        "美联储",
-        "加息",
-        "标普"
-      ],
-      "pub_ts": 1796007729.0,
-      "time_et": "11-29 22:02 ET",
-      "time_bj": "11:02 BJ",
-      "time_kst": "12:02 KST",
-      "time_display": "22:02 ET / 11:02 BJ"
     }
   ],
   "ticker_news": {
@@ -873,6 +872,13 @@
     ],
     "NVDA": [
       {
+        "title": "Asian markets extend gains as tech firms build on recovery",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-extend-gains-tech-024123882.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 02:17 ET",
+        "pub_ts": 1796023052.0
+      },
+      {
         "title": "Jensen Huang's Comeback Proves Nvidia's Biggest Strength Is Also Its Biggest Risk",
         "url": "https://www.fool.com/investing/2026/11/30/jensen-huang-comeback-proves-nvidia-biggest-strength-is-also-its-biggest-risk/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -899,13 +905,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 00:20 ET",
         "pub_ts": 1796016002.0
-      },
-      {
-        "title": "Markets extend gains as technology firms build on recovery",
-        "url": "https://www.euronews.com/2026/11/30/markets-extend-gains-as-technology-firms-build-on-recovery?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 00:15 ET",
-        "pub_ts": 1796015705.0
       }
     ],
     "TSM": [
@@ -1391,6 +1390,13 @@
     ],
     "CRWV": [
       {
+        "title": "Goldman Sachs’ $101 Target Says CoreWeave’s Selloff Went Too Far",
+        "url": "https://www.tikr.com/blog/goldman-sachs-101-target-says-coreweaves-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261130-vq5vq92q&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 02:07 ET",
+        "pub_ts": 1796022448.0
+      },
+      {
         "title": "Nebius, CoreWeave Risk Being Booted Out Of Nasdaq-100 As Neocloud Selloff Deepens",
         "url": "https://stocktwits.com/news-articles/markets/equity/nebius-core-weave-risk-being-booted-out-of-nasdaq-100-as-neocloud-selloff-deepens/cNREUsUR9no?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1417,13 +1423,6 @@
         "source": "Yahoo Finance",
         "time": "11-29 09:02 ET",
         "pub_ts": 1795960954.0
-      },
-      {
-        "title": "CoreWeave (CRWV) Now Faces Tighter US Rules On AI Chip Access",
-        "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-crwv-now-faces-tighter-090631054.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 04:06 ET",
-        "pub_ts": 1795943191.0
       }
     ],
     "NBIS": [
@@ -1946,6 +1945,13 @@
     ],
     "SPCX": [
       {
+        "title": "SpaceX Beats Anthropic As Traders’ Long-Term Bet — But Anthropic Could Hit A $90B Run Rate And Reignite AI Stocks, Says Analyst",
+        "url": "https://stocktwits.com/news-articles/markets/equity/spacex-beats-anthropic-traders-long-term-bet-anthropic-90b-run-rate-reignite-ai-stocks-analyst/cNR4E7iR9F2?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 02:07 ET",
+        "pub_ts": 1796022455.0
+      },
+      {
         "title": "Tesla Shareholders May Demand 20% Premium in SpaceX Merger: Shay Boloor Says Vertical Integration ‘Unlike Anything We’ve Seen Before’",
         "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-shareholders-may-demand-20-054018122.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1972,13 +1978,6 @@
         "source": "Yahoo Finance",
         "time": "11-29 22:32 ET",
         "pub_ts": 1796009550.0
-      },
-      {
-        "title": "If SpaceX Buys Tesla at a 30% Premium, a $10,000 Tesla Stake Would Turn Into This Many SpaceX Shares",
-        "url": "https://www.fool.com/investing/2026/11/29/if-spacex-buys-tesla-at-a-30-premium-a-10000-tesla-stake-would-turn-into-this-many-spacex-shares/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 21:25 ET",
-        "pub_ts": 1796005502.0
       }
     ],
     "RKLB": [
@@ -3302,7 +3301,7 @@
     "IGV": 1796022173.6769297,
     "SOXS": 1796022173.6769297,
     "VIXY": 1796022173.6769297,
-    "NVDA": 1796021981.660835,
+    "NVDA": 1796023487.0636387,
     "TSM": 1796022173.6769297,
     "AMD": 1796022347.662081,
     "AVGO": 1796022347.662081,
@@ -3316,7 +3315,7 @@
     "AAPL": 1796022347.662081,
     "AMZN": 1796022347.662081,
     "PLTR": 1796022347.662081,
-    "CRWV": 1796021981.660835,
+    "CRWV": 1796023487.0636387,
     "NBIS": 1796022347.662081,
     "NOW": 1796022347.662081,
     "BE": 1796022813.390672,
@@ -3325,30 +3324,30 @@
     "COHR": 1796022813.390672,
     "CRDO": 1796022813.390672,
     "MRVL": 1796022813.390672,
-    "AXTI": 1796021981.660835,
-    "AAOI": 1796021981.660835,
+    "AXTI": 1796023487.0636387,
+    "AAOI": 1796023487.0636387,
     "LITE": 1796022813.390672,
-    "GLW": 1796021981.660835,
-    "ASTS": 1796021981.660835,
-    "FN": 1796021981.660835,
-    "SPCX": 1796021981.660835,
-    "RKLB": 1796021981.660835,
-    "FLY": 1796021981.660835,
-    "LUNR": 1796021981.660835,
-    "NASA": 1796021981.660835,
-    "KO": 1796021981.660835,
-    "INTC": 1796021981.660835,
-    "AXP": 1796021981.660835,
-    "VRT": 1796021981.660835,
-    "DELL": 1796021981.660835,
-    "CEG": 1796021981.660835,
-    "TSLA": 1796021981.660835,
-    "HPE": 1796021981.660835,
-    "OKLO": 1796021981.660835,
-    "FPS": 1796021981.660835,
-    "MU": 1796021981.660835,
-    "SKHY": 1796021981.660835,
-    "WDC": 1796021981.660835,
+    "GLW": 1796023487.0636387,
+    "ASTS": 1796023487.0636387,
+    "FN": 1796023487.0636387,
+    "SPCX": 1796023487.0636387,
+    "RKLB": 1796023487.0636387,
+    "FLY": 1796023487.0636387,
+    "LUNR": 1796023487.0636387,
+    "NASA": 1796023487.0636387,
+    "KO": 1796023487.0636387,
+    "INTC": 1796023487.0636387,
+    "AXP": 1796023487.0636387,
+    "VRT": 1796023487.0636387,
+    "DELL": 1796023487.0636387,
+    "CEG": 1796023487.0636387,
+    "TSLA": 1796023487.0636387,
+    "HPE": 1796023487.0636387,
+    "OKLO": 1796023487.0636387,
+    "FPS": 1796023487.0636387,
+    "MU": 1796023487.0636387,
+    "SKHY": 1796023487.0636387,
+    "WDC": 1796023487.0636387,
     "STX": 1796022173.6769297,
     "MSTR": 1796022064.9747539,
     "SNDK": 1796022064.9747539,
@@ -3386,7 +3385,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (02:09 ET / 15:09 BJ) [半导体]：【A股收评：双创指数大涨超5% 消费板块持续爆发】 11月30日讯，A股三大指数今日集体上涨，截至收盘，上证指数涨1.89%，深证成指涨3.14%，创业板指涨4.02%，北证50涨5.04%",
+    "detail": "⚡ 最新核心快讯 (02:23 ET / 15:23 BJ) [美联储] [加息]：3700关口再度遇阻，金价是否重回空头主导？美国底层消费能力“哑火”，美联储的加息之路料难以延续……",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
