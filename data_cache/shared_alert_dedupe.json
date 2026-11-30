@@ -631,9 +631,13 @@
     "2026-11-30:AVGO/SPY/IWM:5M_ENTRY": {
       "device": "PC",
       "ts": 1796040107.1111577
+    },
+    "2026-11-30:META/PLTR/COHR/QQQ/SPY:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796040356.8164132
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796040206.8958526,
-  "updated_at": "2026-11-30T12:03:26.895899+00:00"
+  "last_heartbeat_ts": 1796040287.57405,
+  "updated_at": "2026-11-30T12:05:56.816459+00:00"
 }
