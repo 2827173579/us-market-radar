@@ -1103,9 +1103,17 @@
     "2026-11-30:META/NKE:5M_ENTRY": {
       "device": "PC",
       "ts": 1796060770.4595194
+    },
+    "2026-11-30:SPCX/AVGO/AXP/QQQ/SPY/DIA/IWM:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796061056.370914
+    },
+    "2026-11-30:DEFENSIVE_FLIGHT:green:-4.6": {
+      "device": "PC",
+      "ts": 1796061058.9024162
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796060922.3394935,
-  "updated_at": "2026-11-30T17:49:48.648819+00:00"
+  "last_heartbeat_ts": 1796061010.5260656,
+  "updated_at": "2026-11-30T17:50:58.902474+00:00"
 }
