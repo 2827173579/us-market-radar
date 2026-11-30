@@ -30,12 +30,12 @@
       "last_notified_at": 0.0
     },
     "IWM": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796038677.275572
-    },
-    "AVGO": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "AVGO": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796039566.8694725
     },
     "KSTR": {
       "state": "NORMAL",
@@ -58,8 +58,8 @@
       "last_notified_at": 1796039483.0009434
     },
     "COHR": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796039483.0009434
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     }
   },
   "position_peaks": {}
