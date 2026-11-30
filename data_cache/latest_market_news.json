@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796063940.1,
-  "updated_at_et": "11-30 13:39 ET",
-  "updated_at_kst": "03:39 KST",
+  "updated_at_ts": 1796064004.757,
+  "updated_at_et": "11-30 13:40 ET",
+  "updated_at_kst": "03:40 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -498,6 +498,13 @@
     ],
     "QQQ": [
       {
+        "title": "Exchange-Traded Funds, US Equities Rise After Midday",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-182717670.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 13:27 ET",
+        "pub_ts": 1796063237.0
+      },
+      {
         "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Monday as Tech Stocks Extend Recovery",
         "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140850790.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -524,13 +531,6 @@
         "source": "Yahoo Finance",
         "time": "11-28 08:34 ET",
         "pub_ts": 1795872842.0
-      },
-      {
-        "title": "Exchange-Traded Funds Higher as US Equities Advance in Friday Trading",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-172712881.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-27 12:27 ET",
-        "pub_ts": 1795800432.0
       }
     ],
     "KORU": [
@@ -2600,6 +2600,13 @@
     ],
     "WDC": [
       {
+        "title": "Western Digital Stocks Surge 8.96% as Storage Names Extend Rebound",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-stocks-surge-8-181944185.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 13:19 ET",
+        "pub_ts": 1796062784.0
+      },
+      {
         "title": "SanDisk Rallies 5% as KB Says AI Memory Demand Is Still Underestimated; Seagate Jumps 6%, Western Digital Gains 5%",
         "url": "https://247wallst.com/investing/2026/11/30/sandisk-rallies-5-as-kb-says-ai-memory-demand-is-still-underestimated-seagate-jumps-6-western-digital-gains-5/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2626,16 +2633,16 @@
         "source": "Yahoo Finance",
         "time": "11-27 07:12 ET",
         "pub_ts": 1795781520.0
-      },
-      {
-        "title": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
-        "url": "https://www.fool.com/investing/2026/11/29/stanley-druckenmiller-sell-alphabet-stock-buy-ai-stock-soar-112/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 04:32 ET",
-        "pub_ts": 1795944722.0
       }
     ],
     "STX": [
+      {
+        "title": "Seagate Technology Holdings (STX) Could Be 56% Undervalued Following Its UBS Conference Appearance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-technology-holdings-stx-could-180704860.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 13:07 ET",
+        "pub_ts": 1796062024.0
+      },
       {
         "title": "Can Seagate Stock Repeat Its Five-Year Run?",
         "url": "https://www.trefis.com/stock/stx/articles/629758/can-seagate-stock-repeat-its-five-year-run/2026-11-30?.tsrc=rss",
@@ -2663,19 +2670,12 @@
         "source": "Yahoo Finance",
         "time": "11-26 12:45 ET",
         "pub_ts": 1795715150.0
-      },
-      {
-        "title": "Why Is Seagate (STX) Down 32.3% Since Last Earnings Report?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/why-seagate-stx-down-32-153018072.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-26 10:30 ET",
-        "pub_ts": 1795707018.0
       }
     ],
     "MSTR": [
       {
         "title": "Bitcoin closes its worst month since 2022 as Trump's token sinks",
-        "url": "https://finance.yahoo.com/video/bitcoin-closes-worst-month-since-170000861.html?.tsrc=rss",
+        "url": "https://finance.yahoo.com/video/bitcoin-closes-its-worst-month-since-2022-as-trumps-token-sinks-183645687.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 12:00 ET",
         "pub_ts": 1796058000.0
@@ -2718,35 +2718,42 @@
         "pub_ts": 1796050159.0
       },
       {
+        "title": "Western Digital Stocks Surge 8.96% as Storage Names Extend Rebound",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-stocks-surge-8-181944185.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 13:19 ET",
+        "pub_ts": 1796062784.0
+      },
+      {
+        "title": "Sandisk Stocks Jump 7.17% as KB Securities Says AI Memory Demand Is Underestimated",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-stocks-jump-7-17-181836643.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 13:18 ET",
+        "pub_ts": 1796062716.0
+      },
+      {
+        "title": "SanDisk Shares Jump as Buyers Lock In Memory Supply Through 2029",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-shares-jump-buyers-lock-180831829.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 13:08 ET",
+        "pub_ts": 1796062111.0
+      },
+      {
         "title": "Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today’s Market",
         "url": "https://finance.yahoo.com/m/4a072573-9a19-34e3-a391-eb52241e56b7/anthropic%2C-sandisk%2C-tesla%2C.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 12:42 ET",
         "pub_ts": 1796060520.0
-      },
-      {
-        "title": "Where Will Sandisk Stock Be in 1 Year?",
-        "url": "https://www.fool.com/investing/2026/11/30/where-will-sandisk-stock-be-in-1-year/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 10:57 ET",
-        "pub_ts": 1796054222.0
-      },
-      {
-        "title": "This Billionaire Investor Has 17% of His Portfolio in This One AI Stock",
-        "url": "https://www.fool.com/investing/2026/11/30/this-billionaire-investor-has-17-of-his-portfolio-in-this-one-ai-stock/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 10:50 ET",
-        "pub_ts": 1796053802.0
-      },
-      {
-        "title": "Why I Can’t Stop Buying SanDisk Before Its Dec. 2 UBS 2027 NAND Briefing",
-        "url": "https://247wallst.com/investing/2026/11/30/why-i-cant-stop-buying-sandisk-before-its-dec-2-ubs-2027-nand-briefing/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 10:45 ET",
-        "pub_ts": 1796053518.0
       }
     ],
     "CRWD": [
+      {
+        "title": "CrowdStrike Shares Jump After Unveiling Major AI Security Upgrades",
+        "url": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-shares-jump-unveiling-major-181737824.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 13:17 ET",
+        "pub_ts": 1796062657.0
+      },
       {
         "title": "Vercel’s CEO Says “My Main Customer Is an Agent.” That’s the Bet Behind CrowdStrike’s $43.9 Billion Zscaler Deal",
         "url": "https://www.tikr.com/blog/vercels-ceo-says-my-main-customer-is-an-agent-thats-the-bet-behind-crowdstrikes-43-9-billion-zscaler-deal?ref=yahoofinance&tlnk=yf-261130-6m5mgvx7&.tsrc=rss",
@@ -2774,16 +2781,16 @@
         "source": "Yahoo Finance",
         "time": "11-30 08:04 ET",
         "pub_ts": 1796043840.0
-      },
-      {
-        "title": "4 Top-Ranked Liquid Stocks to Add to Portfolio for Solid Returns",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/4-top-ranked-liquid-stocks-122200923.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 07:22 ET",
-        "pub_ts": 1796041320.0
       }
     ],
     "BTC-USD": [
+      {
+        "title": "Binance's emergency fund is fresh out of bitcoin, but there is some good news",
+        "url": "https://finance.yahoo.com/video/binances-emergency-fund-is-fresh-out-of-bitcoin-but-there-is-some-good-news-183632659.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 13:00 ET",
+        "pub_ts": 1796061600.0
+      },
       {
         "title": "Market Expert Andrew Almeida Expect Market Choppiness to Persist into December",
         "url": "https://finance.yahoo.com/video/market-expert-andrew-almeida-expect-173739420.html?.tsrc=rss",
@@ -2793,7 +2800,7 @@
       },
       {
         "title": "Bitcoin closes its worst month since 2022 as Trump's token sinks",
-        "url": "https://finance.yahoo.com/video/bitcoin-closes-worst-month-since-170000861.html?.tsrc=rss",
+        "url": "https://finance.yahoo.com/video/bitcoin-closes-its-worst-month-since-2022-as-trumps-token-sinks-183645687.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 12:00 ET",
         "pub_ts": 1796058000.0
@@ -2811,19 +2818,12 @@
         "source": "Yahoo Finance",
         "time": "11-30 11:43 ET",
         "pub_ts": 1796056980.0
-      },
-      {
-        "title": "Before the bell: Bitcoin is having its worst month since 2022",
-        "url": "https://www.thestreet.com/crypto/markets/before-the-bell-bitcoin-is-having-its-worst-month-since-2022?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 11:37 ET",
-        "pub_ts": 1796056668.0
       }
     ],
     "COIN": [
       {
         "title": "Bitcoin closes its worst month since 2022 as Trump's token sinks",
-        "url": "https://finance.yahoo.com/video/bitcoin-closes-worst-month-since-170000861.html?.tsrc=rss",
+        "url": "https://finance.yahoo.com/video/bitcoin-closes-its-worst-month-since-2022-as-trumps-token-sinks-183645687.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 12:00 ET",
         "pub_ts": 1796058000.0
@@ -3312,23 +3312,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796062452.86913,
-    "IWM": 1796062452.86913,
-    "SOXX": 1796062452.86913,
-    "SPY": 1796062452.86913,
-    "QQQ": 1796062452.86913,
-    "KORU": 1796062452.86913,
-    "SOXL": 1796062452.86913,
-    "SMH": 1796062452.86913,
-    "KSTR": 1796062452.86913,
-    "TLT": 1796062452.86913,
-    "SQQQ": 1796062452.86913,
-    "GLD": 1796062452.86913,
-    "IGV": 1796062452.86913,
-    "SOXS": 1796062452.86913,
-    "VIXY": 1796062452.86913,
+    "DIA": 1796064004.7574334,
+    "IWM": 1796064004.7574334,
+    "SOXX": 1796064004.7574334,
+    "SPY": 1796064004.7574334,
+    "QQQ": 1796064004.7574334,
+    "KORU": 1796064004.7574334,
+    "SOXL": 1796064004.7574334,
+    "SMH": 1796064004.7574334,
+    "KSTR": 1796064004.7574334,
+    "TLT": 1796064004.7574334,
+    "SQQQ": 1796064004.7574334,
+    "GLD": 1796064004.7574334,
+    "IGV": 1796064004.7574334,
+    "SOXS": 1796064004.7574334,
+    "VIXY": 1796064004.7574334,
     "NVDA": 1796063789.570699,
-    "TSM": 1796062452.86913,
+    "TSM": 1796064004.7574334,
     "AMD": 1796062559.780844,
     "AVGO": 1796062559.780844,
     "AMAT": 1796062559.780844,
@@ -3336,7 +3336,7 @@
     "MSFT": 1796063039.8988996,
     "GOOGL": 1796062559.780844,
     "ASML": 1796062559.780844,
-    "KOSPI": 1796062452.86913,
+    "KOSPI": 1796064004.7574334,
     "META": 1796062559.780844,
     "AAPL": 1796062559.780844,
     "AMZN": 1796062559.780844,
@@ -3373,14 +3373,14 @@
     "FPS": 1796063789.570699,
     "MU": 1796063789.570699,
     "SKHY": 1796063789.570699,
-    "WDC": 1796062452.86913,
-    "STX": 1796062452.86913,
-    "MSTR": 1796062452.86913,
-    "SNDK": 1796062452.86913,
-    "CRWD": 1796062452.86913,
-    "BTC-USD": 1796062452.86913,
-    "COIN": 1796062452.86913,
-    "LLY": 1796062452.86913,
+    "WDC": 1796064004.7574334,
+    "STX": 1796064004.7574334,
+    "MSTR": 1796064004.7574334,
+    "SNDK": 1796064004.7574334,
+    "CRWD": 1796064004.7574334,
+    "BTC-USD": 1796064004.7574334,
+    "COIN": 1796064004.7574334,
+    "LLY": 1796064004.7574334,
     "ORCL": 1796062671.767372,
     "MRNA": 1796062559.780844,
     "MCD": 1796062559.780844,
