@@ -679,9 +679,13 @@
     "2026-11-30:DEFENSIVE_FLIGHT:green:-3.2": {
       "device": "PC",
       "ts": 1796042635.2552276
+    },
+    "2026-11-30:META/DIA:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796042984.256272
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796042823.7304533,
-  "updated_at": "2026-11-30T12:47:03.730496+00:00"
+  "last_heartbeat_ts": 1796042899.6664128,
+  "updated_at": "2026-11-30T12:49:44.256319+00:00"
 }
