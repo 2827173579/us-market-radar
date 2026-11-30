@@ -2,12 +2,12 @@
   "weather": "",
   "targets": {
     "PLTR": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796063234.6697795
     },
     "SPY": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796063234.6697795
     },
     "QCOM": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -18,8 +18,8 @@
       "last_notified_at": 0.0
     },
     "DIA": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796063234.6697795
     },
     "AXP": {
       "state": "NORMAL",
@@ -38,8 +38,8 @@
       "last_notified_at": 0.0
     },
     "KSTR": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796063234.6697795
     },
     "DELL": {
       "state": "STOP_LOSS",
@@ -66,8 +66,8 @@
       "last_notified_at": 1796060310.4671688
     },
     "NKE": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796063234.6697795
     },
     "MSFT": {
       "state": "NORMAL",
