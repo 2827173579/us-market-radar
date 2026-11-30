@@ -754,7 +754,7 @@
     },
     "2026-11-30:PLTR/IWM:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796046146.8312078
+      "ts": 1796079938.4341679
     },
     "2026-11-30:AVGO/FLY/QQQ/SPY:5M_ENTRY": {
       "device": "PC",
@@ -1491,9 +1491,13 @@
     "2026-11-30:CEG/SPCX/CRWD/SPY/DIA/MSTR:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
       "ts": 1796079838.349094
+    },
+    "2026-11-30:DEFENSIVE_FLIGHT:blue:-0.4": {
+      "device": "PC",
+      "ts": 1796079941.044894
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796079785.1009965,
-  "updated_at": "2026-11-30T23:03:58.349139+00:00"
+  "last_heartbeat_ts": 1796079859.044198,
+  "updated_at": "2026-11-30T23:05:41.044938+00:00"
 }
