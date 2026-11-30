@@ -415,9 +415,17 @@
     "JIN10_FLASH:20261130125014270800": {
       "device": "PC",
       "ts": 1796014258.9701228
+    },
+    "2026-11-30:VIX_REGIME:BACKWARDATION_BRAKE": {
+      "device": "PC",
+      "ts": 1796014825.245438
+    },
+    "2026-11-30:VXN_TECH_DELEVERAGING": {
+      "device": "PC",
+      "ts": 1796014826.8852355
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796014676.3470576,
-  "updated_at": "2026-11-30T04:59:00.709484+00:00"
+  "last_heartbeat_ts": 1796014761.656701,
+  "updated_at": "2026-11-30T05:00:26.885280+00:00"
 }
