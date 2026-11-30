@@ -1511,9 +1511,17 @@
     "2026-11-30:SPCX/AVGO/IWM:5M_ENTRY": {
       "device": "PC",
       "ts": 1796080586.7780557
+    },
+    "JIN10_FLASH:20261201071515672800": {
+      "device": "PC",
+      "ts": 1796080589.7579706
+    },
+    "2026-11-30:CRWD/SPY/ASTS:5M_ENTRY+STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796080663.5402293
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796080540.1634424,
-  "updated_at": "2026-11-30T23:16:26.778099+00:00"
+  "last_heartbeat_ts": 1796080608.0542169,
+  "updated_at": "2026-11-30T23:17:43.540274+00:00"
 }

@@ -6,8 +6,8 @@
       "last_notified_at": 1796080101.459737
     },
     "SPY": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796080661.4808488
     },
     "QCOM": {
       "state": "NORMAL",
@@ -78,8 +78,8 @@
       "last_notified_at": 0.0
     },
     "CRWD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796080661.4808488
     },
     "RKLB": {
       "state": "NORMAL",
@@ -95,7 +95,7 @@
     },
     "ASTS": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796073425.081945
+      "last_notified_at": 1796080661.4808488
     },
     "CEG": {
       "state": "WATCHLIST_ENTRY_READY",
