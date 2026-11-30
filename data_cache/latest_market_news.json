@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796068768.806,
-  "updated_at_et": "11-30 14:59 ET",
-  "updated_at_kst": "04:59 KST",
+  "updated_at_ts": 1796068847.6,
+  "updated_at_et": "11-30 15:00 ET",
+  "updated_at_kst": "05:00 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -3118,18 +3118,18 @@
     ],
     "WMT": [
       {
-        "title": "Acorns CEO: You should get to decide where your tax dollars go",
-        "url": "https://finance.yahoo.com/video/acorns-ceo-you-should-get-to-decide-where-your-tax-dollars-go-153852375.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 06:00 ET",
-        "pub_ts": 1796036400.0
-      },
-      {
         "title": "Amazon Is in Talks to Let Meta’s AI Shop Its Site, and Walmart Already Said Yes. What It Means for Both Stocks",
         "url": "https://247wallst.com/investing/2026/11/30/amazon-is-in-talks-to-let-metas-ai-shop-its-site-and-walmart-already-said-yes-what-it-means-for-both-stocks/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 13:33 ET",
         "pub_ts": 1796063639.0
+      },
+      {
+        "title": "Abercrombie, Walmart, and Other Black Friday Winners",
+        "url": "https://finance.yahoo.com/m/cbf74071-7d69-397d-9ac9-9a8f36d56ce1/abercrombie%2C-walmart%2C-and.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 13:21 ET",
+        "pub_ts": 1796062860.0
       },
       {
         "title": "Walmart Moves Toward Its Best Quarter Ever",
@@ -3221,7 +3221,7 @@
       },
       {
         "title": "Jones Soda Announces Appointment of Dr. Marianne O'Shea to Board of Directors",
-        "url": "https://finance.yahoo.com/news/jones-soda-announces-appointment-dr-123000682.html?.tsrc=rss",
+        "url": "https://finance.yahoo.com/healthcare/articles/jones-soda-announces-appointment-dr-123000993.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 07:30 ET",
         "pub_ts": 1796041800.0
@@ -3266,11 +3266,18 @@
     ],
     "ANT": [
       {
-        "title": "Anthropic stock adds $350B in three days and heads for a record close",
-        "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-stock-adds-350b-in-three-days-and-heads-for-a-record-close-191243998.html?.tsrc=rss",
+        "title": "Anthropic stock adds $350B in 3 days and heads for a record close",
+        "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-stock-adds-350b-in-3-days-and-heads-for-a-record-close-193715468.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 14:12 ET",
         "pub_ts": 1796065963.0
+      },
+      {
+        "title": "Anthropic pauses new AI model training to improve safety: A closer look",
+        "url": "https://finance.yahoo.com/video/anthropic-pauses-new-ai-model-training-to-improve-safety-a-closer-look-184234252.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 13:42 ET",
+        "pub_ts": 1796064154.0
       },
       {
         "title": "Anthropic CEO recommends 60-day AI safety wait but adopts just 14 days as self-improving models loom",
@@ -3292,13 +3299,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 14:08 ET",
         "pub_ts": 1796065723.0
-      },
-      {
-        "title": "Sector Update: Healthcare Stocks Decline Monday Afternoon",
-        "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-decline-monday-185053793.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 13:50 ET",
-        "pub_ts": 1796064653.0
       }
     ],
     "XAUUSD": [
@@ -3381,18 +3381,18 @@
     "BTC-USD": 1796068617.3009136,
     "COIN": 1796068617.3009136,
     "LLY": 1796068617.3009136,
-    "ORCL": 1796067317.3628364,
+    "ORCL": 1796068847.6001163,
     "MRNA": 1796068687.0949643,
     "MCD": 1796068687.0949643,
-    "NKE": 1796067317.3628364,
-    "V": 1796067317.3628364,
-    "JPM": 1796067317.3628364,
-    "WMT": 1796067317.3628364,
-    "XOM": 1796067317.3628364,
-    "PEP": 1796067317.3628364,
-    "CAT": 1796067317.3628364,
-    "ANT": 1796067317.3628364,
-    "XAUUSD": 1796067317.3628364
+    "NKE": 1796068847.6001163,
+    "V": 1796068847.6001163,
+    "JPM": 1796068847.6001163,
+    "WMT": 1796068847.6001163,
+    "XOM": 1796068847.6001163,
+    "PEP": 1796068847.6001163,
+    "CAT": 1796068847.6001163,
+    "ANT": 1796068847.6001163,
+    "XAUUSD": 1796068847.6001163
   },
   "opex_shield": {
     "date": "2026-11-30",

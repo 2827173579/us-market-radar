@@ -1279,9 +1279,17 @@
     "2026-11-30:RKLB:5M_ENTRY": {
       "device": "PC",
       "ts": 1796068777.8976088
+    },
+    "KOL_ADDON:2026-11-30:KOL_MSTR_SHORT_2026-11-30_3": {
+      "device": "PC",
+      "ts": 1796068857.6997478
+    },
+    "2026-11-30:META/SPCX/AVGO/COHR/FLY/AXP/QQQ/SPY/DIA:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796068860.5045445
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796068727.5114794,
-  "updated_at": "2026-11-30T19:59:37.897652+00:00"
+  "last_heartbeat_ts": 1796068800.0973606,
+  "updated_at": "2026-11-30T20:01:00.504591+00:00"
 }
