@@ -650,7 +650,7 @@
     },
     "2026-11-30:FLY:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796065078.6720903
+      "ts": 1796072016.756014
     },
     "2026-11-30:META/AVGO/COHR:5M_ENTRY": {
       "device": "PC",
@@ -1335,9 +1335,13 @@
     "2026-11-30:SPCX/AVGO/COHR/AXP/NKE/QQQ/SPY/DIA/IWM:5M_ENTRY": {
       "device": "PC",
       "ts": 1796071856.9228342
+    },
+    "copy_close:2026-11-30:VIXY_LONG_2026-11-30:SL_HIT": {
+      "device": "PC",
+      "ts": 1796072013.597298
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796071879.2355864,
-  "updated_at": "2026-11-30T20:52:20.670984+00:00"
+  "last_heartbeat_ts": 1796071961.7836037,
+  "updated_at": "2026-11-30T20:53:36.756058+00:00"
 }
