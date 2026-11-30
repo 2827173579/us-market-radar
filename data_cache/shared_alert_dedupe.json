@@ -1315,9 +1315,13 @@
     "2026-11-30:SPCX/NKE/DIA:5M_ENTRY": {
       "device": "PC",
       "ts": 1796070196.973666
+    },
+    "2026-11-30:META/LUNR/SPCX/AVGO/COHR/FLY/AXP/NKE/QQQ/SPY/DIA/IWM:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796070682.7262328
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796070540.574518,
-  "updated_at": "2026-11-30T20:29:00.574584+00:00"
+  "last_heartbeat_ts": 1796070623.636479,
+  "updated_at": "2026-11-30T20:31:22.726279+00:00"
 }
