@@ -643,9 +643,13 @@
     "2026-11-30:DEFENSIVE_FLIGHT:green:-2.6": {
       "device": "PC",
       "ts": 1796040600.9282846
+    },
+    "2026-11-30:META/AVGO/PLTR/COHR/QQQ/SPY:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796040680.0182996
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796040535.0731368,
-  "updated_at": "2026-11-30T12:10:00.928336+00:00"
+  "last_heartbeat_ts": 1796040620.3290567,
+  "updated_at": "2026-11-30T12:11:20.018353+00:00"
 }
