@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796058042.762,
-  "updated_at_et": "11-30 12:00 ET",
-  "updated_at_kst": "02:00 KST",
+  "updated_at_ts": 1796058125.174,
+  "updated_at_et": "11-30 12:02 ET",
+  "updated_at_kst": "02:02 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261201010104897800",
+      "title": "英伟达(NVDA.O)宣布在以色列大规模建设人工智能基础设施，并与Crusoe、High…",
+      "summary": "英伟达(NVDA.O)宣布在以色列大规模建设人工智能基础设施，并与Crusoe、Highrise AI、Nebius 及SDS AI等本地和全球合作伙伴展开合作。",
+      "keywords": [
+        "英伟达"
+      ],
+      "pub_ts": 1796058064.0,
+      "time_et": "11-30 12:01 ET",
+      "time_bj": "01:01 BJ",
+      "time_kst": "02:01 KST",
+      "time_display": "12:01 ET / 01:01 BJ"
+    },
     {
       "id": "20261201000229017800",
       "title": "美国财经媒体Semafor：英伟达(NVDA.O)正考虑对其董事会进行全面调整。",
@@ -334,19 +347,6 @@
       "time_bj": "16:09 BJ",
       "time_kst": "17:09 KST",
       "time_display": "03:09 ET / 16:09 BJ"
-    },
-    {
-      "id": "20261130160615186800",
-      "title": "瑞穗测算标普500指数下行情景，合理估值低至6500点",
-      "summary": "瑞穗的一份利率研究报告预计，如果美国债市隐含的通胀指标下降、标普500成分股盈利预期同步走弱，指数合理估值可能降至约6500点。",
-      "keywords": [
-        "标普"
-      ],
-      "pub_ts": 1796025975.0,
-      "time_et": "11-30 03:06 ET",
-      "time_bj": "16:06 BJ",
-      "time_kst": "17:06 KST",
-      "time_display": "03:06 ET / 16:06 BJ"
     }
   ],
   "ticker_news": {
@@ -3413,7 +3413,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (11:02 ET / 00:02 BJ) [英伟达]：美国财经媒体Semafor：英伟达(NVDA.O)正考虑对其董事会进行全面调整。",
+    "detail": "⚡ 最新核心快讯 (12:01 ET / 01:01 BJ) [英伟达]：英伟达(NVDA.O)宣布在以色列大规模建设人工智能基础设施，并与Crusoe、Highrise AI、Nebius 及SDS AI等本地和全球合作伙伴展开合作。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
