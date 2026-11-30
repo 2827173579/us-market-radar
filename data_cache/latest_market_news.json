@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796076290.77,
-  "updated_at_et": "11-30 17:04 ET",
-  "updated_at_kst": "07:04 KST",
+  "updated_at_ts": 1796076356.817,
+  "updated_at_et": "11-30 17:05 ET",
+  "updated_at_kst": "07:05 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -362,6 +362,13 @@
         "pub_ts": 1795187510.0
       },
       {
+        "title": "U.S. Stock Futures Build on Last Week’s Tech Recovery; All Eyes on Huang’s Congressional Hearings",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-build-last-214001540.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 16:40 ET",
+        "pub_ts": 1796074801.0
+      },
+      {
         "title": "Pre-Markets Up Ahead of \"Jobs Week\" Data",
         "url": "https://finance.yahoo.com/economy/articles/pre-markets-ahead-jobs-week-143000091.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -374,13 +381,6 @@
         "source": "Yahoo Finance",
         "time": "11-28 07:02 ET",
         "pub_ts": 1795867352.0
-      },
-      {
-        "title": "S&P 500, Nasdaq End Best Week In Over A Year As AI Optimism Makes Comeback — VZ, ANT, ADBE, TSLA In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-best-week-in-over-a-year-as-ai-optimism-makes-comeback/cNb6EtcR9VK?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-27 16:29 ET",
-        "pub_ts": 1795814986.0
       }
     ],
     "IWM": [
@@ -2804,18 +2804,18 @@
         "pub_ts": 1796069820.0
       },
       {
+        "title": "Did SpaceX and Anthropic IPOs Drive Bitcoin’s Selloff?",
+        "url": "https://www.coinage.media/2026/the-anthropic-ipo-isnt-why-bitcoin-is-falling-abra-ceo?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 15:17 ET",
+        "pub_ts": 1796069820.0
+      },
+      {
         "title": "Gold Is One of the Worst-Performing Major Assets of 2026. One CNBC Trader Says Now Is the Time to Buy It",
         "url": "https://247wallst.com/investing/2026/11/30/gold-is-one-of-the-worst-performing-major-assets-of-2026-one-cnbc-trader-says-now-is-the-time-to-buy-it/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 15:15 ET",
         "pub_ts": 1796069721.0
-      },
-      {
-        "title": "Strategy Dropped 39% in November. Can MSTR Stock Get Back to $200 in 2027?",
-        "url": "https://247wallst.com/investing/2026/11/30/strategy-dropped-39-in-november-can-mstr-stock-get-back-to-200-in-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 15:11 ET",
-        "pub_ts": 1796069487.0
       }
     ],
     "COIN": [
@@ -3310,23 +3310,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796074795.3004518,
-    "IWM": 1796074795.3004518,
-    "SOXX": 1796074795.3004518,
-    "SPY": 1796074795.3004518,
-    "QQQ": 1796074795.3004518,
-    "KORU": 1796074795.3004518,
-    "SOXL": 1796074795.3004518,
-    "SMH": 1796074795.3004518,
-    "KSTR": 1796074795.3004518,
-    "TLT": 1796074795.3004518,
-    "SQQQ": 1796074795.3004518,
-    "GLD": 1796074795.3004518,
-    "IGV": 1796074795.3004518,
-    "SOXS": 1796074795.3004518,
-    "VIXY": 1796074795.3004518,
+    "DIA": 1796076356.8168762,
+    "IWM": 1796076356.8168762,
+    "SOXX": 1796076356.8168762,
+    "SPY": 1796076356.8168762,
+    "QQQ": 1796076356.8168762,
+    "KORU": 1796076356.8168762,
+    "SOXL": 1796076356.8168762,
+    "SMH": 1796076356.8168762,
+    "KSTR": 1796076356.8168762,
+    "TLT": 1796076356.8168762,
+    "SQQQ": 1796076356.8168762,
+    "GLD": 1796076356.8168762,
+    "IGV": 1796076356.8168762,
+    "SOXS": 1796076356.8168762,
+    "VIXY": 1796076356.8168762,
     "NVDA": 1796076138.9595175,
-    "TSM": 1796074795.3004518,
+    "TSM": 1796076356.8168762,
     "AMD": 1796074880.077396,
     "AVGO": 1796074880.077396,
     "AMAT": 1796074880.077396,
@@ -3334,7 +3334,7 @@
     "MSFT": 1796075441.0106652,
     "GOOGL": 1796074880.077396,
     "ASML": 1796074880.077396,
-    "KOSPI": 1796074795.3004518,
+    "KOSPI": 1796076356.8168762,
     "META": 1796074880.077396,
     "AAPL": 1796074880.077396,
     "AMZN": 1796074880.077396,
@@ -3371,14 +3371,14 @@
     "FPS": 1796076138.9595175,
     "MU": 1796076138.9595175,
     "SKHY": 1796076138.9595175,
-    "WDC": 1796074795.3004518,
-    "STX": 1796074795.3004518,
-    "MSTR": 1796074795.3004518,
-    "SNDK": 1796074795.3004518,
-    "CRWD": 1796074795.3004518,
-    "BTC-USD": 1796074795.3004518,
-    "COIN": 1796074795.3004518,
-    "LLY": 1796074795.3004518,
+    "WDC": 1796076356.8168762,
+    "STX": 1796076356.8168762,
+    "MSTR": 1796076356.8168762,
+    "SNDK": 1796076356.8168762,
+    "CRWD": 1796076356.8168762,
+    "BTC-USD": 1796076356.8168762,
+    "COIN": 1796076356.8168762,
+    "LLY": 1796076356.8168762,
     "ORCL": 1796075030.4709344,
     "MRNA": 1796074880.077396,
     "MCD": 1796074880.077396,
