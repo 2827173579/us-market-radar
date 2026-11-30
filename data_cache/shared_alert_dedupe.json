@@ -891,9 +891,13 @@
     "2026-11-30:INTRADAY_CORRIDOR:SPY:BELOW_P25": {
       "device": "PC",
       "ts": 1796051801.0572927
+    },
+    "2026-11-30:MSFT/QQQ:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796052060.1222336
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796051902.3337097,
-  "updated_at": "2026-11-30T15:18:22.333772+00:00"
+  "last_heartbeat_ts": 1796051965.6169152,
+  "updated_at": "2026-11-30T15:21:00.122280+00:00"
 }
