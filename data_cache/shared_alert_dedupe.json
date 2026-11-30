@@ -723,9 +723,13 @@
     "2026-11-30:AXP/QQQ/SPY:5M_ENTRY": {
       "device": "PC",
       "ts": 1796044499.0169225
+    },
+    "2026-11-30:COHR/QQQ/SPY/IWM:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796044871.5593393
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796044704.6200569,
-  "updated_at": "2026-11-30T13:18:24.620103+00:00"
+  "last_heartbeat_ts": 1796044784.2640016,
+  "updated_at": "2026-11-30T13:21:11.559386+00:00"
 }
