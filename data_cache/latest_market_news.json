@@ -1,9 +1,24 @@
 {
-  "updated_at_ts": 1796026440.297,
-  "updated_at_et": "11-30 03:14 ET",
-  "updated_at_kst": "17:14 KST",
+  "updated_at_ts": 1796026522.518,
+  "updated_at_et": "11-30 03:15 ET",
+  "updated_at_kst": "17:15 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261130161428126800",
+      "title": "整理：每日投行/机构观点梳理（2026-11-30）",
+      "summary": "国外 1. 高盛警告：未来一周全球股市或面临约1000亿美元程序化抛售。 2. 瑞银：建议逢低买入白银，预计2027年将大幅反弹。 3. BlueBay：预计美联储12月加息25个基点，明年一季度再加息一次。 4. 华侨银行：黄金反弹之路或仍将波动。 5. 华侨银行：除非就业数据降温，否则美元料将获得支撑。 6. 丹斯克银行：法国预算谈判迟迟未果，国债面临更大抛压风险。 7. 摩根士丹利：将2027年底韩国KOSPI目标位设定在7000点，维持超配评级。 8. 德国商业银行：央行利率预期分化，2027年外汇市场波动性或上升。 国内 1. 中金公司：国常会释放明确稳市信号，A股修复时刻已然到来。 2. 华泰证券：市场进入修复观察期，建议沿超跌反弹思路布局。 3. 中信证券：‌恒生科技指数迎来月度级别的修复窗口。 4. 中信证券：当前时点有望稳定市场信心，科技板块后续反弹力度或更大。 5. 中信证券：AH上市仍处于火热状态，两地上市公司数量或仍将快速提升。 6. 中信证券：预计2027年国产芯片将满足更多大型模型的训练和推理需求。 7. 中信建投：国常会1个月内两提资本市场，政策底信号再强化。 8. 华泰证券：市场情绪修复，后续进一步反弹可期。 9. 华源证券：二级债基规模再创新高，债券配置占比回升。 10. 银河证券：2027年A股市场大概率呈现震荡博弈格局。 11. 国盛证券：资本市场平稳健康发展需要更多务实增量政策支持。 12. 华夏基金：稳市机制与资本市场改革并进，坚定看好A股中长期投资价值。 13. 开源证券：春季躁动抢跑的国内条件已基本具备，海外风险是最大的制约。",
+      "keywords": [
+        "美联储",
+        "加息",
+        "芯片"
+      ],
+      "pub_ts": 1796026468.0,
+      "time_et": "11-30 03:14 ET",
+      "time_bj": "16:14 BJ",
+      "time_kst": "17:14 KST",
+      "time_display": "03:14 ET / 16:14 BJ"
+    },
     {
       "id": "20261130160944408800",
       "title": "洛克菲勒国际主席向沃什喊话：应加息50个基点，终结“美联储看跌期权”！",
@@ -327,20 +342,6 @@
       "time_bj": "11:30 BJ",
       "time_kst": "12:30 KST",
       "time_display": "22:30 ET / 11:30 BJ"
-    },
-    {
-      "id": "20261130112725473800",
-      "title": "【多只芯片、半导体ETF掀涨停潮】 11月30日讯，芯片ETF华夏、芯片ETF汇添富、芯…",
-      "summary": "【多只芯片、半导体ETF掀涨停潮】 11月30日讯，芯片ETF华夏、芯片ETF汇添富、芯片ETF广发、芯片ETF富国等多只ETF触及涨停。半导体设备ETF广发、半导体设备ETF国泰、半导体设备ETF易方达等多只半导体设备ETF开盘触及涨停。",
-      "keywords": [
-        "芯片",
-        "半导体"
-      ],
-      "pub_ts": 1796009245.0,
-      "time_et": "11-29 22:27 ET",
-      "time_bj": "11:27 BJ",
-      "time_kst": "12:27 KST",
-      "time_display": "22:27 ET / 11:27 BJ"
     }
   ],
   "ticker_news": {
@@ -894,6 +895,13 @@
     ],
     "NVDA": [
       {
+        "title": "Anthropic's IPO Was Supposed to Boost the AI Trade. Nvidia's Rebound Did Instead. Here's What I'm Doing With ANT.",
+        "url": "https://www.fool.com/investing/2026/11/30/anthropic-s-ipo-was-supposed-to-boost-the-ai-trade-nvidia-s-rebound-did-instead-here-s-what-i-m-doing-with-ant/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 03:07 ET",
+        "pub_ts": 1796026022.0
+      },
+      {
         "title": "Nvidia's Biggest Stock Holding Isn't a Chipmaker. With Jensen Huang Back, That Bet Looks Even Bigger. (SPCX)",
         "url": "https://www.fool.com/investing/2026/11/30/nvidias-biggest-stock-holding-isnt-a-chipmaker-with-jensen-huang-back-that-bet-looks-even-bigger-spcx/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -920,13 +928,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 01:15 ET",
         "pub_ts": 1796019300.0
-      },
-      {
-        "title": "Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta",
-        "url": "https://www.fool.com/investing/2026/11/30/follow-the-smart-money-this-top-tech-billionaire-investor-just-bought-these-3-ai-stocks-after-dumping-microsoft-and-meta/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 00:50 ET",
-        "pub_ts": 1796017802.0
       }
     ],
     "TSM": [
@@ -2559,6 +2560,13 @@
     ],
     "SKHY": [
       {
+        "title": "Why Is SKHY Up 6% Overnight?",
+        "url": "https://stocktwits.com/news-articles/markets/equity/why-is-skhy-up-6-overnight/cNR44B0R9F3?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 02:47 ET",
+        "pub_ts": 1796024824.0
+      },
+      {
         "title": "Micron and SK Hynix Post the Same 80% Margins. Why Is One So Much Cheaper?",
         "url": "https://www.fool.com/investing/2026/11/29/micron-and-sk-hynix-post-the-same-80-margins-why-is-one-so-much-cheaper/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2585,13 +2593,6 @@
         "source": "Yahoo Finance",
         "time": "11-27 11:30 ET",
         "pub_ts": 1795797004.0
-      },
-      {
-        "title": "SanDisk Jumps 10% as Investors Return to Beaten-Down Memory Stocks; Micron and SK Hynix Rise 6% Despite TrendForce DRAM Warning",
-        "url": "https://247wallst.com/investing/2026/11/27/sandisk-jumps-10-as-investors-return-to-beaten-down-memory-stocks-micron-and-sk-hynix-rise-6-despite-trendforce-dram-warning/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-27 08:58 ET",
-        "pub_ts": 1795787920.0
       }
     ],
     "WDC": [
@@ -3323,7 +3324,7 @@
     "IGV": 1796025256.0032215,
     "SOXS": 1796025256.0032215,
     "VIXY": 1796025256.0032215,
-    "NVDA": 1796025000.863629,
+    "NVDA": 1796026522.5183911,
     "TSM": 1796025256.0032215,
     "AMD": 1796025429.373437,
     "AVGO": 1796025429.373437,
@@ -3337,7 +3338,7 @@
     "AAPL": 1796025429.373437,
     "AMZN": 1796025429.373437,
     "PLTR": 1796025429.373437,
-    "CRWV": 1796025000.863629,
+    "CRWV": 1796026522.5183911,
     "NBIS": 1796025429.373437,
     "NOW": 1796025429.373437,
     "BE": 1796025870.0692265,
@@ -3346,30 +3347,30 @@
     "COHR": 1796025870.0692265,
     "CRDO": 1796025870.0692265,
     "MRVL": 1796025870.0692265,
-    "AXTI": 1796025000.863629,
-    "AAOI": 1796025000.863629,
+    "AXTI": 1796026522.5183911,
+    "AAOI": 1796026522.5183911,
     "LITE": 1796025870.0692265,
-    "GLW": 1796025000.863629,
-    "ASTS": 1796025000.863629,
-    "FN": 1796025000.863629,
-    "SPCX": 1796025000.863629,
-    "RKLB": 1796025000.863629,
-    "FLY": 1796025000.863629,
-    "LUNR": 1796025000.863629,
-    "NASA": 1796025000.863629,
-    "KO": 1796025000.863629,
-    "INTC": 1796025000.863629,
-    "AXP": 1796025000.863629,
-    "VRT": 1796025000.863629,
-    "DELL": 1796025000.863629,
-    "CEG": 1796025000.863629,
-    "TSLA": 1796025000.863629,
-    "HPE": 1796025000.863629,
-    "OKLO": 1796025000.863629,
-    "FPS": 1796025000.863629,
-    "MU": 1796025000.863629,
-    "SKHY": 1796025000.863629,
-    "WDC": 1796025000.863629,
+    "GLW": 1796026522.5183911,
+    "ASTS": 1796026522.5183911,
+    "FN": 1796026522.5183911,
+    "SPCX": 1796026522.5183911,
+    "RKLB": 1796026522.5183911,
+    "FLY": 1796026522.5183911,
+    "LUNR": 1796026522.5183911,
+    "NASA": 1796026522.5183911,
+    "KO": 1796026522.5183911,
+    "INTC": 1796026522.5183911,
+    "AXP": 1796026522.5183911,
+    "VRT": 1796026522.5183911,
+    "DELL": 1796026522.5183911,
+    "CEG": 1796026522.5183911,
+    "TSLA": 1796026522.5183911,
+    "HPE": 1796026522.5183911,
+    "OKLO": 1796026522.5183911,
+    "FPS": 1796026522.5183911,
+    "MU": 1796026522.5183911,
+    "SKHY": 1796026522.5183911,
+    "WDC": 1796026522.5183911,
     "STX": 1796025256.0032215,
     "MSTR": 1796025109.171018,
     "SNDK": 1796025109.171018,
@@ -3407,7 +3408,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (03:09 ET / 16:09 BJ) [美联储] [加息]：面对连续67个月超标的顽固通胀，洛克菲勒国际主席公开喊话沃什：别向市场低头，下周直接加息50个基点，彻底终结“美联储看跌期权”！点击查看...",
+    "detail": "⚡ 最新核心快讯 (03:14 ET / 16:14 BJ) [美联储] [加息] [芯片]：国外 1. 高盛警告：未来一周全球股市或面临约1000亿美元程序化抛售。 2. 瑞银：建议逢低买入白银，预计2027年将大幅反弹。 3. BlueBay：预计美联储12月加息25个基点，明年",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
