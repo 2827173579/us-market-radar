@@ -895,9 +895,13 @@
     "2026-11-30:MSFT/QQQ:5M_ENTRY": {
       "device": "PC",
       "ts": 1796052060.1222336
+    },
+    "2026-11-30:DEFENSIVE_FLIGHT:green:-2.4": {
+      "device": "PC",
+      "ts": 1796052299.048847
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796052081.7079237,
-  "updated_at": "2026-11-30T15:23:21.435941+00:00"
+  "last_heartbeat_ts": 1796052223.6770937,
+  "updated_at": "2026-11-30T15:24:59.048892+00:00"
 }
