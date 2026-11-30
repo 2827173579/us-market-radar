@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796070672.159,
-  "updated_at_et": "11-30 15:31 ET",
-  "updated_at_kst": "05:31 KST",
+  "updated_at_ts": 1796070754.264,
+  "updated_at_et": "11-30 15:32 ET",
+  "updated_at_kst": "05:32 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1120,11 +1120,25 @@
     ],
     "MSFT": [
       {
+        "title": "Is Jensen Huang's week in Washington a clearing event?",
+        "url": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 13:55 ET",
+        "pub_ts": 1796064917.0
+      },
+      {
         "title": "Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
         "url": "https://finance.yahoo.com/video/jensen-huang-heads-to-capitol-hill-as-lisa-su-stacks-wins-153255767.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 10:32 ET",
         "pub_ts": 1796052775.0
+      },
+      {
+        "title": "Micron & 2 Profitable AI Stocks With Huge Upside Potential",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-2-profitable-ai-stocks-190000965.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 14:00 ET",
+        "pub_ts": 1796065200.0
       },
       {
         "title": "Tech Outages Are Disrupting Shoppers; Your Media Plan Might Be Next",
@@ -1139,20 +1153,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 13:00 ET",
         "pub_ts": 1796061604.0
-      },
-      {
-        "title": "Microsoft Has Grown Its Dividend Over 650% Since 2009. These 3 Tech Stocks Keep Paying More",
-        "url": "https://247wallst.com/investing/2026/11/30/microsoft-has-grown-its-dividend-over-650-since-2009-these-3-tech-stocks-keep-paying-more/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 11:47 ET",
-        "pub_ts": 1796057221.0
-      },
-      {
-        "title": "Own Amazon Stock? Watch Its Free Cash Flow",
-        "url": "https://www.trefis.com/stock/amzn/articles/629668/own-amazon-stock-watch-its-free-cash-flow/2026-11-30?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 10:39 ET",
-        "pub_ts": 1796053158.0
       }
     ],
     "GOOGL": [
@@ -1712,6 +1712,13 @@
     ],
     "MRVL": [
       {
+        "title": "Is Jensen Huang's week in Washington a clearing event?",
+        "url": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 13:55 ET",
+        "pub_ts": 1796064917.0
+      },
+      {
         "title": "Own Coherent Stock? Brace For Marvell's Report Day",
         "url": "https://www.trefis.com/stock/cohr/articles/629630/own-coherent-stock-brace-for-marvell-s-report-day/2026-11-30?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1738,13 +1745,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 09:45 ET",
         "pub_ts": 1796049950.0
-      },
-      {
-        "title": "6 Big Funds Sold Marvell Last Quarter. Should You Follow Them Before Earnings?",
-        "url": "https://www.tikr.com/blog/6-big-funds-sold-marvell-last-quarter-should-you-follow-them-before-earnings?ref=yahoofinance&tlnk=yf-261130-xjq92gg3&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 09:38 ET",
-        "pub_ts": 1796049536.0
       }
     ],
     "AXTI": [
@@ -3333,7 +3333,7 @@
     "AVGO": 1796070269.362421,
     "AMAT": 1796070269.362421,
     "QCOM": 1796070269.362421,
-    "MSFT": 1796069190.0702846,
+    "MSFT": 1796070754.26405,
     "GOOGL": 1796070269.362421,
     "ASML": 1796070269.362421,
     "KOSPI": 1796070183.5932999,
@@ -3344,15 +3344,15 @@
     "CRWV": 1796069952.1825762,
     "NBIS": 1796070269.362421,
     "NOW": 1796070269.362421,
-    "BE": 1796069190.0702846,
-    "APLD": 1796069190.0702846,
-    "VST": 1796069190.0702846,
-    "COHR": 1796069190.0702846,
-    "CRDO": 1796069190.0702846,
-    "MRVL": 1796069190.0702846,
+    "BE": 1796070754.26405,
+    "APLD": 1796070754.26405,
+    "VST": 1796070754.26405,
+    "COHR": 1796070754.26405,
+    "CRDO": 1796070754.26405,
+    "MRVL": 1796070754.26405,
     "AXTI": 1796069952.1825762,
     "AAOI": 1796069952.1825762,
-    "LITE": 1796069190.0702846,
+    "LITE": 1796070754.26405,
     "GLW": 1796069952.1825762,
     "ASTS": 1796069952.1825762,
     "FN": 1796069952.1825762,
