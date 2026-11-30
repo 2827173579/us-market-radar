@@ -1295,9 +1295,17 @@
     "2026-11-30:META/SPCX/AXP/CRWD/QQQ/SPY/IWM:5M_ENTRY": {
       "device": "PC",
       "ts": 1796069454.9796631
+    },
+    "2026-11-30:META/FLY/CRWD/QQQ/SPY/DIA:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796069679.121325
+    },
+    "2026-11-30:DEFENSIVE_FLIGHT:green:-3.3": {
+      "device": "PC",
+      "ts": 1796069682.998155
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796069551.9365168,
-  "updated_at": "2026-11-30T20:13:16.427909+00:00"
+  "last_heartbeat_ts": 1796069617.0979629,
+  "updated_at": "2026-11-30T20:14:42.998203+00:00"
 }
