@@ -867,9 +867,13 @@
     "2026-11-30:QCOM/IGV:5M_ENTRY": {
       "device": "PC",
       "ts": 1796050484.961174
+    },
+    "2026-11-30:INTRADAY_CORRIDOR:QQQ:BELOW_P25": {
+      "device": "PC",
+      "ts": 1796050793.3850186
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796050681.007796,
-  "updated_at": "2026-11-30T14:58:01.007839+00:00"
+  "last_heartbeat_ts": 1796050748.26769,
+  "updated_at": "2026-11-30T14:59:53.385076+00:00"
 }
