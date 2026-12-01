@@ -2603,9 +2603,13 @@
     "2026-12-01:DEFENSIVE_FLIGHT:green:-5.0": {
       "device": "PC",
       "ts": 1796139235.4998412
+    },
+    "2026-12-01:CRWD/DIA/TLT:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796139379.69686
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796139256.084924,
-  "updated_at": "2026-12-01T15:34:16.084970+00:00"
+  "last_heartbeat_ts": 1796139320.6303468,
+  "updated_at": "2026-12-01T15:36:19.696913+00:00"
 }
