@@ -3043,9 +3043,13 @@
     "2026-12-01:TSM/META/IWM:5M_ENTRY": {
       "device": "PC",
       "ts": 1796157395.3322294
+    },
+    "2026-12-01:QCOM/MCD:5M_ENTRY+TAKE_PROFIT": {
+      "device": "PC",
+      "ts": 1796157565.5122118
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796157416.4118319,
-  "updated_at": "2026-12-01T20:36:56.411882+00:00"
+  "last_heartbeat_ts": 1796157488.9857316,
+  "updated_at": "2026-12-01T20:39:25.512258+00:00"
 }
