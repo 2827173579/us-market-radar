@@ -2651,9 +2651,13 @@
     "2026-12-01:AXP/KSTR:5M_ENTRY": {
       "device": "PC",
       "ts": 1796141121.7193925
+    },
+    "2026-12-01:SPCX/SPY/DIA/TLT:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796141192.325915
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796141071.4813876,
-  "updated_at": "2026-12-01T16:05:21.719448+00:00"
+  "last_heartbeat_ts": 1796141145.0229046,
+  "updated_at": "2026-12-01T16:06:32.325961+00:00"
 }
