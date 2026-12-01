@@ -2935,9 +2935,17 @@
     "2026-12-01:META/LUNR/AXP/IWM/KSTR:5M_ENTRY": {
       "device": "PC",
       "ts": 1796151390.5899298
+    },
+    "2026-12-01:GOOGL/META/LUNR/AXP/SPY/DIA/IWM/KSTR:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796151691.4179013
+    },
+    "2026-12-01:DEFENSIVE_FLIGHT:green:-7.5": {
+      "device": "PC",
+      "ts": 1796151693.550823
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796151554.2453332,
-  "updated_at": "2026-12-01T18:59:14.245380+00:00"
+  "last_heartbeat_ts": 1796151633.7571194,
+  "updated_at": "2026-12-01T19:01:33.550869+00:00"
 }
