@@ -3323,9 +3323,17 @@
     "2026-12-01:DEFENSIVE_FLIGHT:yellow:+1.7": {
       "device": "PC",
       "ts": 1796166278.0981123
+    },
+    "2026-12-01:VST/GOOGL/DIA:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796166360.283568
+    },
+    "2026-12-01:DEFENSIVE_FLIGHT:red:+2.1": {
+      "device": "PC",
+      "ts": 1796166362.6875138
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796166233.2651896,
-  "updated_at": "2026-12-01T23:04:38.098164+00:00"
+  "last_heartbeat_ts": 1796166297.5585897,
+  "updated_at": "2026-12-01T23:06:02.687581+00:00"
 }
