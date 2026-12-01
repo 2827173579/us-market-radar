@@ -2611,9 +2611,13 @@
     "2026-12-01:SPCX/SPY/IWM/IGV:5M_ENTRY": {
       "device": "PC",
       "ts": 1796139762.3278759
+    },
+    "2026-12-01:QQQ/DIA/KSTR:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796139844.5921237
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796139697.8383431,
-  "updated_at": "2026-12-01T15:42:42.327923+00:00"
+  "last_heartbeat_ts": 1796139783.4028163,
+  "updated_at": "2026-12-01T15:44:04.592171+00:00"
 }
