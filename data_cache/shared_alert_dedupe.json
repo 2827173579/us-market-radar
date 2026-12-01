@@ -2675,9 +2675,13 @@
     "2026-12-01:SPCX/TLT:5M_ENTRY": {
       "device": "PC",
       "ts": 1796141496.1271317
+    },
+    "2026-12-01:AXP/MCD:5M_ENTRY+TAKE_PROFIT": {
+      "device": "PC",
+      "ts": 1796141560.647567
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796141452.0153105,
-  "updated_at": "2026-12-01T16:11:36.127176+00:00"
+  "last_heartbeat_ts": 1796141516.98042,
+  "updated_at": "2026-12-01T16:12:40.647628+00:00"
 }
