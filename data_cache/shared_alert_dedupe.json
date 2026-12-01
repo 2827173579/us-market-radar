@@ -3103,9 +3103,17 @@
     "2026-12-01:post_close": {
       "device": "PC",
       "ts": 1796159479.6757956
+    },
+    "2026-12-01:WDC/TSM/QCOM/LUNR/SPY:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796159803.0282278
+    },
+    "2026-12-01:DEFENSIVE_FLIGHT:yellow:+1.2": {
+      "device": "PC",
+      "ts": 1796159805.567974
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796159613.8936892,
-  "updated_at": "2026-12-01T21:13:33.893739+00:00"
+  "last_heartbeat_ts": 1796159690.7833915,
+  "updated_at": "2026-12-01T21:16:45.568019+00:00"
 }

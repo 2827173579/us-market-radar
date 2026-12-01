@@ -6,12 +6,12 @@
       "last_notified_at": 0.0
     },
     "SPY": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796159802.1638856
     },
     "QCOM": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796159802.1638856
     },
     "AMZN": {
       "state": "NORMAL",
@@ -74,8 +74,8 @@
       "last_notified_at": 0.0
     },
     "LUNR": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796159802.1638856
     },
     "CRWD": {
       "state": "NORMAL",
@@ -110,8 +110,8 @@
       "last_notified_at": 0.0
     },
     "GOOGL": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796158594.7892203
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "VST": {
       "state": "NORMAL",
@@ -122,8 +122,8 @@
       "last_notified_at": 0.0
     },
     "TSM": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796159802.1638856
     },
     "LLY": {
       "state": "NORMAL",
@@ -132,6 +132,10 @@
     "CRDO": {
       "state": "STOP_LOSS",
       "last_notified_at": 1796158993.39994
+    },
+    "WDC": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796159802.1638856
     }
   },
   "position_peaks": {}
