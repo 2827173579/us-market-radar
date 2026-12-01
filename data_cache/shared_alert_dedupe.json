@@ -2027,9 +2027,13 @@
     "2026-12-01:BE/FLY/KSTR:5M_ENTRY": {
       "device": "PC",
       "ts": 1796116290.4928937
+    },
+    "2026-12-01:DEFENSIVE_FLIGHT:blue:-1.5": {
+      "device": "PC",
+      "ts": 1796116389.028372
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796116222.072809,
-  "updated_at": "2026-12-01T09:11:30.492940+00:00"
+  "last_heartbeat_ts": 1796116312.153129,
+  "updated_at": "2026-12-01T09:13:09.028418+00:00"
 }
