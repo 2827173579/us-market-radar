@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796097598.08,
-  "updated_at_et": "11-30 22:59 ET",
-  "updated_at_kst": "12:59 KST",
+  "updated_at_ts": 1796097681.568,
+  "updated_at_et": "11-30 23:01 ET",
+  "updated_at_kst": "13:01 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261201120105298800",
+      "title": "美联储拟敲定华尔街银行资本新规，数十亿美元资金有望释放？",
+      "summary": "华尔街等待已久的资本松绑即将到来。部分银行资本要求有望下降4.8%，数十亿美元资金或重新流向贷款、回购和分红。",
+      "keywords": [
+        "美联储"
+      ],
+      "pub_ts": 1796097665.0,
+      "time_et": "11-30 23:01 ET",
+      "time_bj": "12:01 BJ",
+      "time_kst": "13:01 KST",
+      "time_display": "23:01 ET / 12:01 BJ"
+    },
     {
       "id": "20261201115701767800",
       "title": "整理：每日人工智能动态汇总（2026-12-01）",
@@ -337,20 +350,6 @@
       "time_bj": "02:03 BJ",
       "time_kst": "03:03 KST",
       "time_display": "13:03 ET / 02:03 BJ"
-    },
-    {
-      "id": "20261201010521745800",
-      "title": "【英伟达宣布在以色列大规模建设AI基础设施】 12月1日讯，英伟达(NVDA.O)宣布在…",
-      "summary": "【英伟达宣布在以色列大规模建设AI基础设施】 12月1日讯，英伟达(NVDA.O)宣布在以色列大规模建设人工智能基础设施，并与Crusoe、Highrise AI、Nebius 及SDS AI等本地和全球合作伙伴展开合作。人工智能工厂部署超过20万颗NVIDIA GPU，相关设施将于2030年前陆续投入运营。英伟达目前在以色列已拥有相当可观的业务布局。在第三季度，得益于其以色列分公司的营收贡献，英伟达甚至占据了以色列全国经济增长总额的一半。这家芯片设计巨头于2020年收购了以色列公司Mellanox，目前在以色列拥有约6000名员工。以色列在建设数据中心集群方面的进展相对缓慢，而此次新建的基础设施将有助于该国将人工智能技术应用于其传统优势领域，包括网络安全、生命科学和机器人技术。",
-      "keywords": [
-        "芯片",
-        "英伟达"
-      ],
-      "pub_ts": 1796058321.0,
-      "time_et": "11-30 12:05 ET",
-      "time_bj": "01:05 BJ",
-      "time_kst": "02:05 KST",
-      "time_display": "12:05 ET / 01:05 BJ"
     }
   ],
   "ticker_news": {
@@ -904,18 +903,18 @@
     ],
     "NVDA": [
       {
+        "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
+        "url": "https://finance.yahoo.com/m/931aa0a7-7c36-3fb3-8c5b-44795d9c2189/dow-jones-futures%3A-anthropic%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 22:34 ET",
+        "pub_ts": 1796096062.0
+      },
+      {
         "title": "Dow, S&P 500, Nasdaq Futures Climb After November Rout, AI Stocks Face A Test As Huang Heads To Congress: BE, LULU, IBRX, RBRK Stocks In Focus",
         "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-after-november-rout-be-lulu-ibrx-rbrk/cNPCxnfR98N?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 22:25 ET",
         "pub_ts": 1796095518.0
-      },
-      {
-        "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
-        "url": "https://finance.yahoo.com/m/931aa0a7-7c36-3fb3-8c5b-44795d9c2189/dow-jones-futures%3A-anthropic%2C.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 22:24 ET",
-        "pub_ts": 1796095453.0
       },
       {
         "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
@@ -1980,8 +1979,8 @@
         "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
         "url": "https://finance.yahoo.com/m/931aa0a7-7c36-3fb3-8c5b-44795d9c2189/dow-jones-futures%3A-anthropic%2C.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 22:24 ET",
-        "pub_ts": 1796095453.0
+        "time": "11-30 22:34 ET",
+        "pub_ts": 1796096062.0
       },
       {
         "title": "SpaceX vs. Anthropic: Which Is the Better Recent IPO to Buy?",
@@ -2169,13 +2168,6 @@
         "pub_ts": 1796052775.0
       },
       {
-        "title": "Acorns CEO: Cash isn't safe. The real risk is not investing",
-        "url": "https://finance.yahoo.com/video/acorns-ceo-cash-isnt-safe-the-real-risk-is-not-investing-153845394.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 07:00 ET",
-        "pub_ts": 1796040000.0
-      },
-      {
         "title": "What Could Derail Coca-Cola Stock From Here?",
         "url": "https://www.trefis.com/stock/ko/articles/629692/what-could-derail-coca-cola-stock-from-here/2026-11-30?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2195,6 +2187,13 @@
         "source": "Yahoo Finance",
         "time": "11-30 13:08 ET",
         "pub_ts": 1796062082.0
+      },
+      {
+        "title": "I'd Put $1,000 Into This Dividend King to Start December and Never Sell",
+        "url": "https://www.fool.com/investing/2026/11/30/id-put-usd1000-into-this-dividend-king-to-start-december-and-never-sell/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 10:50 ET",
+        "pub_ts": 1796053801.0
       }
     ],
     "INTC": [
@@ -2387,8 +2386,8 @@
         "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
         "url": "https://finance.yahoo.com/m/931aa0a7-7c36-3fb3-8c5b-44795d9c2189/dow-jones-futures%3A-anthropic%2C.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 22:24 ET",
-        "pub_ts": 1796095453.0
+        "time": "11-30 22:34 ET",
+        "pub_ts": 1796096062.0
       },
       {
         "title": "Michael Burry Wants ‘No Part’ Of A Tesla-SpaceX Merger — Kimbal Musk Says Deal Could Create An AI Winner",
@@ -2532,6 +2531,13 @@
     ],
     "MU": [
       {
+        "title": "Gavin Baker Says Fast Memory Expansion Would Be “Terrible.” Micron’s Capex Is Expected to Rise 78%",
+        "url": "https://www.tikr.com/blog/gavin-baker-says-fast-memory-expansion-would-be-terrible-microns-capex-is-expected-to-rise-78?ref=yahoofinance&tlnk=yf-261130-4xpx5jmr&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 17:10 ET",
+        "pub_ts": 1796076620.0
+      },
+      {
         "title": "Why Micron Stock Moved on Monday",
         "url": "https://www.fool.com/investing/2026/11/30/why-micron-stock-moved-on-monday/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2558,13 +2564,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 13:41 ET",
         "pub_ts": 1796064062.0
-      },
-      {
-        "title": "Broadcom, AMD and Micron Offer Nvidia’s AI Exposure “Without All the Drama,” per Gil Luria",
-        "url": "https://www.tikr.com/blog/broadcom-amd-and-micron-offer-nvidias-ai-exposure-without-all-the-drama-per-gil-luria?ref=yahoofinance&tlnk=yf-261130-4969fc6v&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 13:38 ET",
-        "pub_ts": 1796063929.0
       }
     ],
     "SKHY": [
@@ -3333,7 +3332,7 @@
     "IGV": 1796096625.3850691,
     "SOXS": 1796096625.3850691,
     "VIXY": 1796096625.3850691,
-    "NVDA": 1796096181.5643034,
+    "NVDA": 1796097681.568326,
     "TSM": 1796096625.3850691,
     "AMD": 1796096737.6570415,
     "AVGO": 1796096737.6570415,
@@ -3347,7 +3346,7 @@
     "AAPL": 1796096737.6570415,
     "AMZN": 1796096737.6570415,
     "PLTR": 1796096737.6570415,
-    "CRWV": 1796096181.5643034,
+    "CRWV": 1796097681.568326,
     "NBIS": 1796096737.6570415,
     "NOW": 1796096737.6570415,
     "BE": 1796097598.0796633,
@@ -3356,29 +3355,29 @@
     "COHR": 1796097598.0796633,
     "CRDO": 1796097598.0796633,
     "MRVL": 1796097598.0796633,
-    "AXTI": 1796096181.5643034,
-    "AAOI": 1796096181.5643034,
+    "AXTI": 1796097681.568326,
+    "AAOI": 1796097681.568326,
     "LITE": 1796097598.0796633,
-    "GLW": 1796096181.5643034,
-    "ASTS": 1796096181.5643034,
-    "FN": 1796096181.5643034,
-    "SPCX": 1796096181.5643034,
-    "RKLB": 1796096181.5643034,
-    "FLY": 1796096181.5643034,
-    "LUNR": 1796096181.5643034,
-    "NASA": 1796096181.5643034,
-    "KO": 1796096181.5643034,
-    "INTC": 1796096181.5643034,
-    "AXP": 1796096181.5643034,
-    "VRT": 1796096181.5643034,
-    "DELL": 1796096181.5643034,
-    "CEG": 1796096181.5643034,
-    "TSLA": 1796096181.5643034,
-    "HPE": 1796096181.5643034,
-    "OKLO": 1796096181.5643034,
-    "FPS": 1796096181.5643034,
-    "MU": 1796096181.5643034,
-    "SKHY": 1796096181.5643034,
+    "GLW": 1796097681.568326,
+    "ASTS": 1796097681.568326,
+    "FN": 1796097681.568326,
+    "SPCX": 1796097681.568326,
+    "RKLB": 1796097681.568326,
+    "FLY": 1796097681.568326,
+    "LUNR": 1796097681.568326,
+    "NASA": 1796097681.568326,
+    "KO": 1796097681.568326,
+    "INTC": 1796097681.568326,
+    "AXP": 1796097681.568326,
+    "VRT": 1796097681.568326,
+    "DELL": 1796097681.568326,
+    "CEG": 1796097681.568326,
+    "TSLA": 1796097681.568326,
+    "HPE": 1796097681.568326,
+    "OKLO": 1796097681.568326,
+    "FPS": 1796097681.568326,
+    "MU": 1796097681.568326,
+    "SKHY": 1796097681.568326,
     "WDC": 1796096625.3850691,
     "STX": 1796096625.3850691,
     "MSTR": 1796096625.3850691,
@@ -3417,7 +3416,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (22:57 ET / 11:57 BJ) [芯片] [英伟达] [苹果]：1. OpenAI告诫研究人员应规避涉及破解密码学的数学研究。 2. Anthropic CEO：已将下一代模型的预训练时间至少推迟六周。 3. 密码学专家小组CIRG：Anthropic发",
+    "detail": "⚡ 最新核心快讯 (23:01 ET / 12:01 BJ) [美联储]：华尔街等待已久的资本松绑即将到来。部分银行资本要求有望下降4.8%，数十亿美元资金或重新流向贷款、回购和分红。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
