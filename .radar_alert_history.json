@@ -18,8 +18,8 @@
       "last_notified_at": 0.0
     },
     "DIA": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796144560.070825
     },
     "AXP": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -54,8 +54,8 @@
       "last_notified_at": 0.0
     },
     "QQQ": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796144560.070825
     },
     "COHR": {
       "state": "NORMAL",
@@ -74,8 +74,8 @@
       "last_notified_at": 0.0
     },
     "LUNR": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796144471.4957511
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "CRWD": {
       "state": "NORMAL",
@@ -120,6 +120,10 @@
     "TLT": {
       "state": "WATCHLIST_ENTRY_READY",
       "last_notified_at": 1796144156.6975696
+    },
+    "TSM": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796144560.070825
     }
   },
   "position_peaks": {}
