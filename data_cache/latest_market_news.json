@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796088357.465,
-  "updated_at_et": "11-30 20:25 ET",
-  "updated_at_kst": "10:25 KST",
+  "updated_at_ts": 1796088461.465,
+  "updated_at_et": "11-30 20:27 ET",
+  "updated_at_kst": "10:27 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261201092708806800",
+      "title": "阿克曼看涨年底美股，押注美联储加息后口风转软！高盛发现对冲基金重返买方",
+      "summary": "亿万富翁投资人阿克曼预计，美联储12月加息后，沃什可能释放较温和信号，推动美股年底迎来新一轮牛市。高盛数据显示，对冲基金上周一个月来首次转为美股净买家。点击查看",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796088428.0,
+      "time_et": "11-30 20:27 ET",
+      "time_bj": "09:27 BJ",
+      "time_kst": "10:27 KST",
+      "time_display": "20:27 ET / 09:27 BJ"
+    },
     {
       "id": "20261201091243106800",
       "title": "整理：每日热门ETF要闻汇总（2026-12-01）",
@@ -336,20 +350,6 @@
       "time_bj": "20:57 BJ",
       "time_kst": "21:57 KST",
       "time_display": "07:57 ET / 20:57 BJ"
-    },
-    {
-      "id": "20261130205552211800",
-      "title": "DeepTalk：“市场大反弹”的背后，华尔街不敢公开讨论的债务死亡螺旋",
-      "summary": "特朗普亲自施压促成黄仁勋复职，英伟达单日狂飙31%拉动大盘全线翻红，散户高呼至暗时刻已过，华尔街传奇交易员却冷眼痛斥：这不过是权贵阶层自导自演……点击查看…",
-      "keywords": [
-        "英伟达",
-        "特朗普"
-      ],
-      "pub_ts": 1796043352.0,
-      "time_et": "11-30 07:55 ET",
-      "time_bj": "20:55 BJ",
-      "time_kst": "21:55 KST",
-      "time_display": "07:55 ET / 20:55 BJ"
     }
   ],
   "ticker_news": {
@@ -903,6 +903,13 @@
     ],
     "NVDA": [
       {
+        "title": "Is the Jensen Huang Rally a Dead-Cat Bounce? 3 Industrial Stocks I'd Buy Either Way.",
+        "url": "https://www.fool.com/investing/2026/11/30/is-the-jensen-huang-rally-a-dead-cat-bounce-3-industrial-stocks-id-buy-either-way/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 20:20 ET",
+        "pub_ts": 1796088002.0
+      },
+      {
         "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
         "url": "https://finance.yahoo.com/m/931aa0a7-7c36-3fb3-8c5b-44795d9c2189/dow-jones-futures%3A-anthropic%2C.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -929,13 +936,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 19:00 ET",
         "pub_ts": 1796083200.0
-      },
-      {
-        "title": "Nvidia-Backed CoreWeave May Exit Nasdaq 100; Nebius Makes The Cut",
-        "url": "https://finance.yahoo.com/m/43ef927e-4aea-3539-8018-bdf5c43fc34a/nvidia-backed-coreweave-may.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 17:49 ET",
-        "pub_ts": 1796078945.0
       }
     ],
     "TSM": [
@@ -1976,6 +1976,13 @@
     ],
     "SPCX": [
       {
+        "title": "Bloom Energy Rockets On Huge SpaceX AI Data Center Order",
+        "url": "https://finance.yahoo.com/m/f7616214-fafc-362b-b349-0f49be0e6c43/bloom-energy-rockets-on-huge.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 20:00 ET",
+        "pub_ts": 1796086829.0
+      },
+      {
         "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
         "url": "https://finance.yahoo.com/m/931aa0a7-7c36-3fb3-8c5b-44795d9c2189/dow-jones-futures%3A-anthropic%2C.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2002,13 +2009,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 16:04 ET",
         "pub_ts": 1796072698.0
-      },
-      {
-        "title": "Tesla–SpaceX merger premium scenarios: what Tesla holders could gain",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-merger-premium-scenarios-204848471.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 15:48 ET",
-        "pub_ts": 1796071728.0
       }
     ],
     "RKLB": [
@@ -2175,13 +2175,6 @@
         "pub_ts": 1796040000.0
       },
       {
-        "title": "Acorns CEO: You should get to decide where your tax dollars go",
-        "url": "https://finance.yahoo.com/video/acorns-ceo-you-should-get-to-decide-where-your-tax-dollars-go-153852375.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 06:00 ET",
-        "pub_ts": 1796036400.0
-      },
-      {
         "title": "What Could Derail Coca-Cola Stock From Here?",
         "url": "https://www.trefis.com/stock/ko/articles/629692/what-could-derail-coca-cola-stock-from-here/2026-11-30?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2194,6 +2187,13 @@
         "source": "Yahoo Finance",
         "time": "11-30 14:22 ET",
         "pub_ts": 1796066539.0
+      },
+      {
+        "title": "Warren Buffett Paid $1.3 Billion for Coca-Cola. Here's What It Now Pays Berkshire Hathaway in Yearly Dividends",
+        "url": "https://www.fool.com/investing/2026/11/30/warren-buffett-paid-13-billion-coca-cola-stock-what-now-pays-berkshire-hathaway-yearly-dividends/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 13:08 ET",
+        "pub_ts": 1796062082.0
       }
     ],
     "INTC": [
@@ -3332,7 +3332,7 @@
     "IGV": 1796087339.2825472,
     "SOXS": 1796087339.2825472,
     "VIXY": 1796087339.2825472,
-    "NVDA": 1796086940.5996099,
+    "NVDA": 1796088461.4652948,
     "TSM": 1796087339.2825472,
     "AMD": 1796087433.002903,
     "AVGO": 1796087433.002903,
@@ -3346,7 +3346,7 @@
     "AAPL": 1796087433.002903,
     "AMZN": 1796087433.002903,
     "PLTR": 1796087433.002903,
-    "CRWV": 1796086940.5996099,
+    "CRWV": 1796088461.4652948,
     "NBIS": 1796087433.002903,
     "NOW": 1796087433.002903,
     "BE": 1796088201.2867844,
@@ -3355,29 +3355,29 @@
     "COHR": 1796088201.2867844,
     "CRDO": 1796088201.2867844,
     "MRVL": 1796088201.2867844,
-    "AXTI": 1796086940.5996099,
-    "AAOI": 1796086940.5996099,
+    "AXTI": 1796088461.4652948,
+    "AAOI": 1796088461.4652948,
     "LITE": 1796088201.2867844,
-    "GLW": 1796086940.5996099,
-    "ASTS": 1796086940.5996099,
-    "FN": 1796086940.5996099,
-    "SPCX": 1796086940.5996099,
-    "RKLB": 1796086940.5996099,
-    "FLY": 1796086940.5996099,
-    "LUNR": 1796086940.5996099,
-    "NASA": 1796086940.5996099,
-    "KO": 1796086940.5996099,
-    "INTC": 1796086940.5996099,
-    "AXP": 1796086940.5996099,
-    "VRT": 1796086940.5996099,
-    "DELL": 1796086940.5996099,
-    "CEG": 1796086940.5996099,
-    "TSLA": 1796086940.5996099,
-    "HPE": 1796086940.5996099,
-    "OKLO": 1796086940.5996099,
-    "FPS": 1796086940.5996099,
-    "MU": 1796086940.5996099,
-    "SKHY": 1796086940.5996099,
+    "GLW": 1796088461.4652948,
+    "ASTS": 1796088461.4652948,
+    "FN": 1796088461.4652948,
+    "SPCX": 1796088461.4652948,
+    "RKLB": 1796088461.4652948,
+    "FLY": 1796088461.4652948,
+    "LUNR": 1796088461.4652948,
+    "NASA": 1796088461.4652948,
+    "KO": 1796088461.4652948,
+    "INTC": 1796088461.4652948,
+    "AXP": 1796088461.4652948,
+    "VRT": 1796088461.4652948,
+    "DELL": 1796088461.4652948,
+    "CEG": 1796088461.4652948,
+    "TSLA": 1796088461.4652948,
+    "HPE": 1796088461.4652948,
+    "OKLO": 1796088461.4652948,
+    "FPS": 1796088461.4652948,
+    "MU": 1796088461.4652948,
+    "SKHY": 1796088461.4652948,
     "WDC": 1796087339.2825472,
     "STX": 1796087339.2825472,
     "MSTR": 1796087339.2825472,
@@ -3416,7 +3416,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (20:12 ET / 09:12 BJ) [特朗普] [标普]：1. 两部门公布对部分腿式机器人相关物项实施出口管制的决定。 2. Anthropic CEO：已将下一代模型的预训练时间至少推迟六周。 3. 密码学专家小组CIRG：Anthropic发现",
+    "detail": "⚡ 最新核心快讯 (20:27 ET / 09:27 BJ) [美联储] [加息]：亿万富翁投资人阿克曼预计，美联储12月加息后，沃什可能释放较温和信号，推动美股年底迎来新一轮牛市。高盛数据显示，对冲基金上周一个月来首次转为美股净买家。点击查看",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
