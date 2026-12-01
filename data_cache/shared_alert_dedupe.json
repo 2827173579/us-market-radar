@@ -3007,9 +3007,13 @@
     "2026-12-01:TSM:5M_ENTRY": {
       "device": "PC",
       "ts": 1796155046.9439132
+    },
+    "2026-12-01:TSM/GOOGL/META/DIA/IWM:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796155288.361062
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796155147.8137743,
-  "updated_at": "2026-12-01T19:59:07.813821+00:00"
+  "last_heartbeat_ts": 1796155225.1169424,
+  "updated_at": "2026-12-01T20:01:28.361120+00:00"
 }
