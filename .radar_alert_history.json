@@ -34,8 +34,8 @@
       "last_notified_at": 1796085002.2568316
     },
     "AVGO": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796085757.2631025
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "KSTR": {
       "state": "NORMAL",
@@ -58,16 +58,16 @@
       "last_notified_at": 1796085757.2631025
     },
     "COHR": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796085914.1789987
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "IGV": {
       "state": "NORMAL",
       "last_notified_at": 0.0
     },
     "NKE": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796085914.1789987
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "MSFT": {
       "state": "NORMAL",
@@ -90,8 +90,8 @@
       "last_notified_at": 1796079832.7792594
     },
     "BE": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796086020.6628916
     },
     "ASTS": {
       "state": "STOP_LOSS",
