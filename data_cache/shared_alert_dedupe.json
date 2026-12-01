@@ -2799,9 +2799,17 @@
     "2026-12-01:LUNR/TLT:5M_ENTRY": {
       "device": "PC",
       "ts": 1796145949.576445
+    },
+    "2026-12-01:VST/SPY/DIA:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796146024.8979921
+    },
+    "2026-12-01:DEFENSIVE_FLIGHT:green:-6.8": {
+      "device": "PC",
+      "ts": 1796146027.5321445
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796145893.3298202,
-  "updated_at": "2026-12-01T17:25:49.576490+00:00"
+  "last_heartbeat_ts": 1796145970.655185,
+  "updated_at": "2026-12-01T17:27:07.532193+00:00"
 }
