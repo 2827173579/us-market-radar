@@ -2851,9 +2851,13 @@
     "2026-12-01:VST/QCOM/META/PLTR:5M_ENTRY": {
       "device": "PC",
       "ts": 1796148365.1629279
+    },
+    "2026-12-01:QCOM/RKLB/PLTR/SPY:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796148511.549949
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796148386.883179,
-  "updated_at": "2026-12-01T18:06:26.883236+00:00"
+  "last_heartbeat_ts": 1796148466.661147,
+  "updated_at": "2026-12-01T18:08:31.549994+00:00"
 }
