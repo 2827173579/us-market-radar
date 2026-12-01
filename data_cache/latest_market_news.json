@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796169415.587,
-  "updated_at_et": "12-01 18:56 ET",
-  "updated_at_kst": "08:56 KST",
+  "updated_at_ts": 1796169482.157,
+  "updated_at_et": "12-01 18:58 ET",
+  "updated_at_kst": "08:58 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -2790,6 +2790,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "Stock Market Today, Dec. 1: IREN Rallies as Investors Return to AI Infrastructure Names",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-iren-rallies-as-investors-return-to-ai-infrastructure-names/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 18:27 ET",
+        "pub_ts": 1796167635.0
+      },
+      {
+        "title": "Coinbase Says Anthropic's Quantum Research Leaves Bitcoin and Ethereum Security Intact",
+        "url": "https://www.cryptoprowl.com/releases/coinbase-says-anthropics-quantum-research-leaves-bitcoin-and-ethereum-security-intact-8170?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 18:24 ET",
+        "pub_ts": 1796167440.0
+      },
+      {
         "title": "Republicans Pass 11th-Hour Energy Bill: Why It Matters",
         "url": "https://finance.yahoo.com/m/64279bb8-1510-3f2e-a37a-2967a390ec4d/republicans-pass-11th-hour.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2797,32 +2811,18 @@
         "pub_ts": 1796167364.0
       },
       {
+        "title": "Trump Media & Technology Group (DJT) Clears Debt As Bitcoin Bets Raise The Value Question",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/trump-media-technology-group-djt-231849974.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 18:18 ET",
+        "pub_ts": 1796167129.0
+      },
+      {
         "title": "Crypto Market Today, Dec. 1: Bitcoin, Ethereum, and Solana Rally to Start December. Is Crypto Finally Turning a Corner?",
         "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/crypto-market-today-dec-1-bitcoin-ethereum-and-solana-rally-to-start-december-is-crypto-finally-turning-a-corner/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-01 17:29 ET",
         "pub_ts": 1796164165.0
-      },
-      {
-        "title": "Top 3 AI Infrastructure Stocks To Watch In December 2026",
-        "url": "https://finance.yahoo.com/technology/ai/articles/top-3-ai-infrastructure-stocks-221115081.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 17:11 ET",
-        "pub_ts": 1796163075.0
-      },
-      {
-        "title": "Strategy stock jumps despite MSCI drop",
-        "url": "https://www.thestreet.com/crypto/markets/strategy-stock-jumps-despite-msci-drop-?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 17:00 ET",
-        "pub_ts": 1796162400.0
-      },
-      {
-        "title": "Hut 8 Sparks Rally, Swaps American Bitcoin For $7.2 Bil AI Lease",
-        "url": "https://finance.yahoo.com/m/1bfb94fd-1c59-34e7-b3e3-f51aa6274a35/hut-8-sparks-rally%2C-swaps.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 16:55 ET",
-        "pub_ts": 1796162151.0
       }
     ],
     "COIN": [
@@ -3317,23 +3317,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796167926.9758542,
-    "IWM": 1796167926.9758542,
-    "SOXX": 1796167926.9758542,
-    "SPY": 1796167926.9758542,
+    "DIA": 1796169482.1573534,
+    "IWM": 1796169482.1573534,
+    "SOXX": 1796169482.1573534,
+    "SPY": 1796169482.1573534,
     "QQQ": 1796169052.870407,
-    "KORU": 1796167926.9758542,
-    "SOXL": 1796167926.9758542,
-    "SMH": 1796167926.9758542,
-    "KSTR": 1796167926.9758542,
-    "TLT": 1796167926.9758542,
-    "SQQQ": 1796167926.9758542,
-    "GLD": 1796167926.9758542,
-    "IGV": 1796167926.9758542,
-    "SOXS": 1796167926.9758542,
-    "VIXY": 1796167926.9758542,
+    "KORU": 1796169482.1573534,
+    "SOXL": 1796169482.1573534,
+    "SMH": 1796169482.1573534,
+    "KSTR": 1796169482.1573534,
+    "TLT": 1796169482.1573534,
+    "SQQQ": 1796169482.1573534,
+    "GLD": 1796169482.1573534,
+    "IGV": 1796169482.1573534,
+    "SOXS": 1796169482.1573534,
+    "VIXY": 1796169482.1573534,
     "NVDA": 1796169052.870407,
-    "TSM": 1796167926.9758542,
+    "TSM": 1796169482.1573534,
     "AMD": 1796168000.674057,
     "AVGO": 1796168000.674057,
     "AMAT": 1796168000.674057,
@@ -3341,7 +3341,7 @@
     "MSFT": 1796168603.0762525,
     "GOOGL": 1796168000.674057,
     "ASML": 1796168000.674057,
-    "KOSPI": 1796167926.9758542,
+    "KOSPI": 1796169482.1573534,
     "META": 1796168000.674057,
     "AAPL": 1796168000.674057,
     "AMZN": 1796168000.674057,
@@ -3378,12 +3378,12 @@
     "FPS": 1796169052.870407,
     "MU": 1796169052.870407,
     "SKHY": 1796169052.870407,
-    "WDC": 1796167926.9758542,
-    "STX": 1796167926.9758542,
-    "MSTR": 1796167926.9758542,
-    "SNDK": 1796167926.9758542,
-    "CRWD": 1796167926.9758542,
-    "BTC-USD": 1796167926.9758542,
+    "WDC": 1796169482.1573534,
+    "STX": 1796169482.1573534,
+    "MSTR": 1796169482.1573534,
+    "SNDK": 1796169482.1573534,
+    "CRWD": 1796169482.1573534,
+    "BTC-USD": 1796169482.1573534,
     "COIN": 1796168000.674057,
     "LLY": 1796168000.674057,
     "ORCL": 1796168000.674057,
