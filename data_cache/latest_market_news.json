@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796164758.577,
-  "updated_at_et": "12-01 17:39 ET",
-  "updated_at_kst": "07:39 KST",
+  "updated_at_ts": 1796164851.756,
+  "updated_at_et": "12-01 17:40 ET",
+  "updated_at_kst": "07:40 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -606,6 +606,13 @@
     ],
     "SMH": [
       {
+        "title": "Update: US Equity Indexes Rise as Communication Services, Technology Boost AI Trade; Treasury Yields Surge With Crude Oil",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-communication-221403740.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 17:14 ET",
+        "pub_ts": 1796163243.0
+      },
+      {
         "title": "Update: US Equity Indexes Advance as Communication Services, Technology Boost AI Trade",
         "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-communication-205246376.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -632,13 +639,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 06:19 ET",
         "pub_ts": 1796037546.0
-      },
-      {
-        "title": "3 Leveraged ETFs Show How an 18% Chip Sell-Off Can Turn Into a Nearly 50% Loss",
-        "url": "https://www.marketbeat.com/articles/3-leveraged-etfs-show-how-an-18-chip-sell-off-can-turn-into-a-nearly-50-loss/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-28 10:05 ET",
-        "pub_ts": 1795878300.0
       }
     ],
     "KSTR": [
@@ -2789,6 +2789,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "Crypto Market Today, Dec. 1: Bitcoin, Ethereum, and Solana Rally to Start December. Is Crypto Finally Turning a Corner?",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/crypto-market-today-dec-1-bitcoin-ethereum-and-solana-rally-to-start-december-is-crypto-finally-turning-a-corner/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 17:29 ET",
+        "pub_ts": 1796164165.0
+      },
+      {
+        "title": "Top 3 AI Infrastructure Stocks To Watch In December 2026",
+        "url": "https://finance.yahoo.com/technology/ai/articles/top-3-ai-infrastructure-stocks-221115081.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 17:11 ET",
+        "pub_ts": 1796163075.0
+      },
+      {
         "title": "Strategy stock jumps despite MSCI drop",
         "url": "https://www.thestreet.com/crypto/markets/strategy-stock-jumps-despite-msci-drop-?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2808,20 +2822,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 16:11 ET",
         "pub_ts": 1796159487.0
-      },
-      {
-        "title": "Sector Update: Financial Stocks Mixed Tuesday",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-mixed-tuesday-210516658.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 16:05 ET",
-        "pub_ts": 1796159116.0
-      },
-      {
-        "title": "Gold vs Bitcoin: which asset offers better value after the selloff",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-vs-bitcoin-asset-offers-205448071.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 15:54 ET",
-        "pub_ts": 1796158488.0
       }
     ],
     "COIN": [
@@ -3316,23 +3316,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796163264.4814055,
-    "IWM": 1796163264.4814055,
-    "SOXX": 1796163264.4814055,
-    "SPY": 1796163264.4814055,
+    "DIA": 1796164851.756032,
+    "IWM": 1796164851.756032,
+    "SOXX": 1796164851.756032,
+    "SPY": 1796164851.756032,
     "QQQ": 1796164513.9800231,
-    "KORU": 1796163264.4814055,
-    "SOXL": 1796163264.4814055,
-    "SMH": 1796163264.4814055,
-    "KSTR": 1796163264.4814055,
-    "TLT": 1796163264.4814055,
-    "SQQQ": 1796163264.4814055,
-    "GLD": 1796163264.4814055,
-    "IGV": 1796163264.4814055,
-    "SOXS": 1796163264.4814055,
-    "VIXY": 1796163264.4814055,
+    "KORU": 1796164851.756032,
+    "SOXL": 1796164851.756032,
+    "SMH": 1796164851.756032,
+    "KSTR": 1796164851.756032,
+    "TLT": 1796164851.756032,
+    "SQQQ": 1796164851.756032,
+    "GLD": 1796164851.756032,
+    "IGV": 1796164851.756032,
+    "SOXS": 1796164851.756032,
+    "VIXY": 1796164851.756032,
     "NVDA": 1796164513.9800231,
-    "TSM": 1796163264.4814055,
+    "TSM": 1796164851.756032,
     "AMD": 1796163431.9886494,
     "AVGO": 1796163431.9886494,
     "AMAT": 1796163431.9886494,
@@ -3340,7 +3340,7 @@
     "MSFT": 1796164048.901065,
     "GOOGL": 1796163431.9886494,
     "ASML": 1796163431.9886494,
-    "KOSPI": 1796163264.4814055,
+    "KOSPI": 1796164851.756032,
     "META": 1796163431.9886494,
     "AAPL": 1796163431.9886494,
     "AMZN": 1796163431.9886494,
@@ -3377,12 +3377,12 @@
     "FPS": 1796164513.9800231,
     "MU": 1796164513.9800231,
     "SKHY": 1796164513.9800231,
-    "WDC": 1796163264.4814055,
-    "STX": 1796163264.4814055,
-    "MSTR": 1796163264.4814055,
-    "SNDK": 1796163264.4814055,
-    "CRWD": 1796163264.4814055,
-    "BTC-USD": 1796163264.4814055,
+    "WDC": 1796164851.756032,
+    "STX": 1796164851.756032,
+    "MSTR": 1796164851.756032,
+    "SNDK": 1796164851.756032,
+    "CRWD": 1796164851.756032,
+    "BTC-USD": 1796164851.756032,
     "COIN": 1796163431.9886494,
     "LLY": 1796163431.9886494,
     "ORCL": 1796163431.9886494,
