@@ -3199,9 +3199,17 @@
     "2026-12-01:GOOGL/MRVL:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
       "ts": 1796162455.41733
+    },
+    "2026-12-01:WDC/QQQ/DIA:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796162603.8891215
+    },
+    "2026-12-01:DEFENSIVE_FLIGHT:yellow:+1.3": {
+      "device": "PC",
+      "ts": 1796162606.39146
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796162477.140725,
-  "updated_at": "2026-12-01T22:01:17.140773+00:00"
+  "last_heartbeat_ts": 1796162542.0723224,
+  "updated_at": "2026-12-01T22:03:26.391507+00:00"
 }
