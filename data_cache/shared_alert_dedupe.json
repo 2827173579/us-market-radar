@@ -2683,9 +2683,13 @@
     "2026-12-01:META/AXP/NKE/KSTR:5M_ENTRY": {
       "device": "PC",
       "ts": 1796141808.4719615
+    },
+    "2026-12-01:GOOGL/SPCX/NKE/SPY/DIA:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796142031.9524295
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796141914.3355231,
-  "updated_at": "2026-12-01T16:18:34.335590+00:00"
+  "last_heartbeat_ts": 1796141976.9556935,
+  "updated_at": "2026-12-01T16:20:31.952474+00:00"
 }
