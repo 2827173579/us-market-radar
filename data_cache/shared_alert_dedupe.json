@@ -1759,9 +1759,17 @@
     "2026-11-30:FLY/SPY/DIA:5M_ENTRY": {
       "device": "PC",
       "ts": 1796099244.7697
+    },
+    "2026-12-01:DIA:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796101211.5808775
+    },
+    "2026-12-01:DEFENSIVE_FLIGHT:blue:-0.4": {
+      "device": "PC",
+      "ts": 1796101213.9372153
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796101068.94323,
-  "updated_at": "2026-12-01T04:58:52.627351+00:00"
+  "last_heartbeat_ts": 1796101153.4509578,
+  "updated_at": "2026-12-01T05:00:13.937260+00:00"
 }
