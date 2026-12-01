@@ -2051,9 +2051,13 @@
     "2026-12-01:BE/SPY/MSTR:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
       "ts": 1796117217.4736533
+    },
+    "2026-12-01:META/KSTR:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796117738.7158034
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796117586.5931947,
-  "updated_at": "2026-12-01T09:33:06.593259+00:00"
+  "last_heartbeat_ts": 1796117674.3095472,
+  "updated_at": "2026-12-01T09:35:38.715847+00:00"
 }
