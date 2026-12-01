@@ -1703,9 +1703,13 @@
     "2026-11-30:CEG/FLY/DIA:5M_ENTRY": {
       "device": "PC",
       "ts": 1796094314.9792776
+    },
+    "2026-11-30:DEFENSIVE_FLIGHT:blue:-1.1": {
+      "device": "PC",
+      "ts": 1796094561.9365702
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796094422.258616,
-  "updated_at": "2026-12-01T03:07:02.258662+00:00"
+  "last_heartbeat_ts": 1796094492.5878816,
+  "updated_at": "2026-12-01T03:09:21.936619+00:00"
 }
