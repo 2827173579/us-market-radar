@@ -26,8 +26,8 @@
       "last_notified_at": 1796093051.359824
     },
     "FLY": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796094314.0930533
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "IWM": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -98,8 +98,8 @@
       "last_notified_at": 1796091897.9733162
     },
     "CEG": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796094314.0930533
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "MCD": {
       "state": "NORMAL",
@@ -111,7 +111,7 @@
     },
     "GOOGL": {
       "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796090738.6937716
+      "last_notified_at": 1796094399.7560456
     }
   },
   "position_peaks": {}
