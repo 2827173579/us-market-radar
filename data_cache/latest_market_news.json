@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796149336.96,
-  "updated_at_et": "12-01 13:22 ET",
-  "updated_at_kst": "03:22 KST",
+  "updated_at_ts": 1796149418.268,
+  "updated_at_et": "12-01 13:23 ET",
+  "updated_at_kst": "03:23 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -933,6 +933,13 @@
     ],
     "TSM": [
       {
+        "title": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
+        "url": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 12:06 ET",
+        "pub_ts": 1796144771.0
+      },
+      {
         "title": "The New Tariffs Spare Taiwan’s Chips. What It Means for Taiwan Semiconductor and Apple Stock",
         "url": "https://247wallst.com/investing/2026/12/01/the-new-tariffs-spare-taiwans-chips-what-it-means-for-taiwan-semiconductor-and-apple-stock/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -959,13 +966,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 09:26 ET",
         "pub_ts": 1796135160.0
-      },
-      {
-        "title": "Taiwan Semiconductor’s Selloff Looks Familiar. Here’s What Happened Last Time We Said Buy the Fear.",
-        "url": "https://247wallst.com/investing/2026/12/01/taiwan-semiconductors-selloff-looks-familiar-heres-what-happened-last-time-we-said-buy-the-fear/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 08:05 ET",
-        "pub_ts": 1796130301.0
       }
     ],
     "AMD": [
@@ -2686,28 +2686,35 @@
         "pub_ts": 1796139663.0
       },
       {
+        "title": "Here’s What Pressured Booking Holdings (BKNG) in Q3",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/pressured-booking-holdings-bkng-q3-180447435.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 13:04 ET",
+        "pub_ts": 1796148287.0
+      },
+      {
+        "title": "Expanded 2027 Insurance Coverage for Type 2 Patients Boosts DexCom (DXCM) Outlook",
+        "url": "https://finance.yahoo.com/healthcare/articles/expanded-2027-insurance-coverage-type-175442517.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 12:54 ET",
+        "pub_ts": 1796147682.0
+      },
+      {
         "title": "Strong Revenue Beats and Gemini AI Integration Improved Alphabet’s (GOOGL) Growth Outlook",
         "url": "https://finance.yahoo.com/markets/stocks/articles/strong-revenue-beats-gemini-ai-175032842.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-01 12:50 ET",
         "pub_ts": 1796147432.0
-      },
-      {
-        "title": "Early Adoption of Muse AI Assistant Expands Meta Platforms (META) Revenue Beyond Advertising",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/early-adoption-muse-ai-assistant-173633923.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 12:36 ET",
-        "pub_ts": 1796146593.0
-      },
-      {
-        "title": "Palo Alto Networks (PANW) Benefited from Robust Results and Positive Outlook",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-benefited-172218060.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 12:22 ET",
-        "pub_ts": 1796145738.0
       }
     ],
     "SNDK": [
+      {
+        "title": "Why is Nvidia stock up while Jensen Huang gets grilled in DC?",
+        "url": "https://finance.yahoo.com/video/why-is-nvidia-stock-up-while-jensen-huang-gets-grilled-in-dc-171334175.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 12:13 ET",
+        "pub_ts": 1796145214.0
+      },
       {
         "title": "Sandisk vs. Micron: Which Artificial Intelligence (AI) Memory Stock Would I Buy for 2027?",
         "url": "https://www.fool.com/investing/2026/12/01/sandisk-vs-micron-which-artificial-intelligence-ai-memory-stock-would-i-buy-for-2027/?.tsrc=rss",
@@ -2735,16 +2742,16 @@
         "source": "Yahoo Finance",
         "time": "12-01 08:14 ET",
         "pub_ts": 1796130840.0
-      },
-      {
-        "title": "Memory Selloff Gives Investors a Shot at Market’s High Flyers",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/memory-selloff-gives-investors-shot-100402451.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 05:04 ET",
-        "pub_ts": 1796119442.0
       }
     ],
     "CRWD": [
+      {
+        "title": "Why is Nvidia stock up while Jensen Huang gets grilled in DC?",
+        "url": "https://finance.yahoo.com/video/why-is-nvidia-stock-up-while-jensen-huang-gets-grilled-in-dc-171334175.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 12:13 ET",
+        "pub_ts": 1796145214.0
+      },
       {
         "title": "What Dario Amodei’s latest AI warning could mean for cybersecurity stocks",
         "url": "https://finance.yahoo.com/video/what-dario-amodeis-latest-ai-warning-could-mean-for-cybersecurity-stocks-150547338.html?.tsrc=rss",
@@ -2772,50 +2779,43 @@
         "source": "Yahoo Finance",
         "time": "12-01 08:46 ET",
         "pub_ts": 1796132760.0
-      },
-      {
-        "title": "CrowdStrike Expands Strategic Collaboration with AWS Through Multi-Billion-Dollar Commitment to Secure AI at Global Scale",
-        "url": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-expands-strategic-collaboration-aws-131000911.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 08:10 ET",
-        "pub_ts": 1796130600.0
       }
     ],
     "BTC-USD": [
+      {
+        "title": "To clear debt, Trump Media borrows $450M against Bitcoin",
+        "url": "https://www.thestreet.com/crypto/markets/to-clear-debt-trump-media-borrows-450m-against-bitcoin?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 13:03 ET",
+        "pub_ts": 1796148198.0
+      },
+      {
+        "title": "What Moved Applied Digital Stock On Monday?",
+        "url": "https://www.trefis.com/stock/apld/articles/630190/what-moved-applied-digital-stock-on-monday/2026-12-01?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 13:02 ET",
+        "pub_ts": 1796148134.0
+      },
+      {
+        "title": "CleanSpark Soars 11%, Riot Platforms Up 6% as Bitcoin Rebound Lifts Crypto Miners",
+        "url": "https://www.tikr.com/blog/cleanspark-soars-11-riot-platforms-up-6-as-bitcoin-rebound-lifts-crypto-miners?ref=yahoofinance&tlnk=yf-261201-5g63pxxm&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 12:59 ET",
+        "pub_ts": 1796147954.0
+      },
+      {
+        "title": "Nasdaq Climbs as Markets Continue to Stabilize",
+        "url": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 12:56 ET",
+        "pub_ts": 1796147760.0
+      },
       {
         "title": "Binance resolves unexpected withdrawal disruption",
         "url": "https://www.thestreet.com/crypto/markets/binance-suddenly-faces-withdrawal-disruption?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-01 12:52 ET",
         "pub_ts": 1796147537.0
-      },
-      {
-        "title": "Claude AI Predicts When Bitcoin Could Get Back to $100,000",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/01/claude-ai-predicts-when-bitcoin-could-get-back-to-100000/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 12:37 ET",
-        "pub_ts": 1796146655.0
-      },
-      {
-        "title": "Wintermute Warns Bitcoin Could Drop Below $60K as Buyers Stay on Sidelines",
-        "url": "https://www.cryptoprowl.com/releases/wintermute-warns-bitcoin-could-drop-below-60k-as-buyers-stay-on-sidelines-8166?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 12:19 ET",
-        "pub_ts": 1796145540.0
-      },
-      {
-        "title": "Cango Returns to Profit as Bitcoin Gains Boost Earnings",
-        "url": "https://www.cryptoprowl.com/releases/cango-returns-to-profit-as-bitcoin-gains-boost-earnings-8164?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 12:13 ET",
-        "pub_ts": 1796145180.0
-      },
-      {
-        "title": "Trump Media borrowed against Bitcoin to pay off its Bitcoin debt",
-        "url": "https://finance.yahoo.com/video/trump-media-borrowed-against-bitcoin-to-pay-off-its-bitcoin-debt-170458773.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 12:04 ET",
-        "pub_ts": 1796144698.0
       }
     ],
     "COIN": [
@@ -3310,23 +3310,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796147890.7823389,
-    "IWM": 1796147890.7823389,
-    "SOXX": 1796147890.7823389,
-    "SPY": 1796147890.7823389,
+    "DIA": 1796149418.268144,
+    "IWM": 1796149418.268144,
+    "SOXX": 1796149418.268144,
+    "SPY": 1796149418.268144,
     "QQQ": 1796148950.8952765,
-    "KORU": 1796147890.7823389,
-    "SOXL": 1796147890.7823389,
-    "SMH": 1796147890.7823389,
-    "KSTR": 1796147890.7823389,
-    "TLT": 1796147890.7823389,
-    "SQQQ": 1796147890.7823389,
-    "GLD": 1796147890.7823389,
-    "IGV": 1796147890.7823389,
-    "SOXS": 1796147890.7823389,
-    "VIXY": 1796147890.7823389,
+    "KORU": 1796149418.268144,
+    "SOXL": 1796149418.268144,
+    "SMH": 1796149418.268144,
+    "KSTR": 1796149418.268144,
+    "TLT": 1796149418.268144,
+    "SQQQ": 1796149418.268144,
+    "GLD": 1796149418.268144,
+    "IGV": 1796149418.268144,
+    "SOXS": 1796149418.268144,
+    "VIXY": 1796149418.268144,
     "NVDA": 1796148950.8952765,
-    "TSM": 1796147890.7823389,
+    "TSM": 1796149418.268144,
     "AMD": 1796148066.2751749,
     "AVGO": 1796148066.2751749,
     "AMAT": 1796148066.2751749,
@@ -3334,7 +3334,7 @@
     "MSFT": 1796148657.3894057,
     "GOOGL": 1796148066.2751749,
     "ASML": 1796148066.2751749,
-    "KOSPI": 1796147890.7823389,
+    "KOSPI": 1796149418.268144,
     "META": 1796148066.2751749,
     "AAPL": 1796148066.2751749,
     "AMZN": 1796148066.2751749,
@@ -3371,12 +3371,12 @@
     "FPS": 1796148950.8952765,
     "MU": 1796148950.8952765,
     "SKHY": 1796148950.8952765,
-    "WDC": 1796147890.7823389,
-    "STX": 1796147890.7823389,
-    "MSTR": 1796147890.7823389,
-    "SNDK": 1796147890.7823389,
-    "CRWD": 1796147890.7823389,
-    "BTC-USD": 1796147890.7823389,
+    "WDC": 1796149418.268144,
+    "STX": 1796149418.268144,
+    "MSTR": 1796149418.268144,
+    "SNDK": 1796149418.268144,
+    "CRWD": 1796149418.268144,
+    "BTC-USD": 1796149418.268144,
     "COIN": 1796148066.2751749,
     "LLY": 1796148066.2751749,
     "ORCL": 1796148066.2751749,
