@@ -2527,9 +2527,13 @@
     "2026-12-01:VIX_INTRADAY_REBOUND:SOXL": {
       "device": "PC",
       "ts": 1796137153.9087465
+    },
+    "2026-12-01:LUNR/NKE/DIA:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796137254.6622531
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796137102.7474673,
-  "updated_at": "2026-12-01T14:59:13.908899+00:00"
+  "last_heartbeat_ts": 1796137174.264064,
+  "updated_at": "2026-12-01T15:00:54.662298+00:00"
 }
