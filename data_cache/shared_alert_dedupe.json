@@ -2891,9 +2891,13 @@
     "2026-12-01:VST/RKLB/SPY:5M_ENTRY": {
       "device": "PC",
       "ts": 1796149772.1878648
+    },
+    "2026-12-01:QCOM/META/AXP/DIA:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796149853.8821108
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796149667.2688718,
-  "updated_at": "2026-12-01T18:29:32.187910+00:00"
+  "last_heartbeat_ts": 1796149793.5638747,
+  "updated_at": "2026-12-01T18:30:53.882157+00:00"
 }
