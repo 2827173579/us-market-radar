@@ -2086,7 +2086,7 @@
     },
     "2026-12-01:GOOGL/SPCX:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796118947.9342458
+      "ts": 1796140642.431166
     },
     "2026-12-01:BE/QQQ/SPY:5M_ENTRY": {
       "device": "PC",
@@ -2635,9 +2635,13 @@
     "2026-12-01:DEFENSIVE_FLIGHT:green:-5.6": {
       "device": "PC",
       "ts": 1796140574.088368
+    },
+    "KOL_CLOSE:2026-12-01:KOL_MU_SHORT_2026-12-01_1:SL_HIT": {
+      "device": "PC",
+      "ts": 1796140638.787858
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796140517.8389199,
-  "updated_at": "2026-12-01T15:56:14.088413+00:00"
+  "last_heartbeat_ts": 1796140594.0873427,
+  "updated_at": "2026-12-01T15:57:22.431214+00:00"
 }
