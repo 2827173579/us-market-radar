@@ -3051,9 +3051,13 @@
     "2026-12-01:QCOM/TLT/LLY:5M_ENTRY+TAKE_PROFIT": {
       "device": "PC",
       "ts": 1796157786.6523778
+    },
+    "2026-12-01:META/SPY/KSTR:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796157930.3772502
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796157808.5218384,
-  "updated_at": "2026-12-01T20:43:28.521886+00:00"
+  "last_heartbeat_ts": 1796157874.2035217,
+  "updated_at": "2026-12-01T20:45:30.377294+00:00"
 }
