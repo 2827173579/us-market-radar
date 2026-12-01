@@ -3187,9 +3187,13 @@
     "2026-12-01:DEFENSIVE_FLIGHT:blue:+0.9": {
       "device": "PC",
       "ts": 1796162141.4888077
+    },
+    "2026-12-01:WDC/TSM/RKLB:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796162209.9121003
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796162096.2711225,
-  "updated_at": "2026-12-01T21:55:41.488853+00:00"
+  "last_heartbeat_ts": 1796162161.5696182,
+  "updated_at": "2026-12-01T21:56:49.912153+00:00"
 }
