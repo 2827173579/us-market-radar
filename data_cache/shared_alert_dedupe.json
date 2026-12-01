@@ -1198,7 +1198,7 @@
     },
     "2026-11-30:CRWD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796078306.0658212
+      "ts": 1796083779.8538501
     },
     "2026-11-30:META/LUNR/SPCX/AVGO/PLTR/COHR/FLY/AXP/CRWD/NKE/QQQ/SPY/DIA/IWM/KSTR:5M_ENTRY": {
       "device": "PC",
@@ -1547,9 +1547,13 @@
     "2026-11-30:PLTR/BE/SPCX/CRWD/SPY:5M_ENTRY": {
       "device": "PC",
       "ts": 1796083599.3421693
+    },
+    "JIN10_FLASH:20261201080643031800": {
+      "device": "PC",
+      "ts": 1796083679.6324487
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796083621.7521396,
-  "updated_at": "2026-12-01T00:07:56.239949+00:00"
+  "last_heartbeat_ts": 1796083698.12189,
+  "updated_at": "2026-12-01T00:09:39.853896+00:00"
 }
