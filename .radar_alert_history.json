@@ -6,8 +6,8 @@
       "last_notified_at": 0.0
     },
     "SPY": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796156636.7820776
     },
     "QCOM": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -18,8 +18,8 @@
       "last_notified_at": 0.0
     },
     "DIA": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796156636.7820776
     },
     "AXP": {
       "state": "NORMAL",
@@ -118,12 +118,12 @@
       "last_notified_at": 0.0
     },
     "TLT": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796156571.0693526
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "TSM": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796156417.8755593
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     }
   },
   "position_peaks": {}
