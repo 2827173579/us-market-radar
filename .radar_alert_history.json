@@ -2,8 +2,8 @@
   "weather": "",
   "targets": {
     "PLTR": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796148803.7645912
     },
     "SPY": {
       "state": "NORMAL",
@@ -114,12 +114,12 @@
       "last_notified_at": 0.0
     },
     "VST": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796148362.8030984
-    },
-    "TLT": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "TLT": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796148803.7645912
     },
     "TSM": {
       "state": "NORMAL",
