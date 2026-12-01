@@ -3067,9 +3067,13 @@
     "2026-12-01:GOOGL/QCOM/TLT:5M_ENTRY": {
       "device": "PC",
       "ts": 1796158444.5244675
+    },
+    "2026-12-01:TSM/VST/GOOGL/DIA/KSTR:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796158596.16797
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796158466.0190005,
-  "updated_at": "2026-12-01T20:54:26.019064+00:00"
+  "last_heartbeat_ts": 1796158539.733234,
+  "updated_at": "2026-12-01T20:56:36.168016+00:00"
 }
