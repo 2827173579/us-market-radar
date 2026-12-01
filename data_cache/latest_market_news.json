@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796096104.966,
-  "updated_at_et": "11-30 22:35 ET",
-  "updated_at_kst": "12:35 KST",
+  "updated_at_ts": 1796096181.564,
+  "updated_at_et": "11-30 22:36 ET",
+  "updated_at_kst": "12:36 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -900,11 +900,25 @@
     ],
     "NVDA": [
       {
+        "title": "Dow, S&P 500, Nasdaq Futures Climb After November Rout, AI Stocks Face A Test As Huang Heads To Congress: BE, LULU, IBRX, RBRK Stocks In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-after-november-rout-be-lulu-ibrx-rbrk/cNPCxnfR98N?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 22:25 ET",
+        "pub_ts": 1796095518.0
+      },
+      {
         "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
         "url": "https://finance.yahoo.com/m/931aa0a7-7c36-3fb3-8c5b-44795d9c2189/dow-jones-futures%3A-anthropic%2C.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 21:53 ET",
-        "pub_ts": 1796093590.0
+        "time": "11-30 22:24 ET",
+        "pub_ts": 1796095453.0
+      },
+      {
+        "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
+        "url": "https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 22:20 ET",
+        "pub_ts": 1796095202.0
       },
       {
         "title": "Michael Burry Flags Nvidia Stock Risk After Report Of 40% Drop In AI Chip Rental Prices",
@@ -919,20 +933,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 21:35 ET",
         "pub_ts": 1796092502.0
-      },
-      {
-        "title": "3 Software Stocks Riding AI Demand Beyond Nvidia Stock",
-        "url": "https://finance.yahoo.com/technology/ai/articles/3-software-stocks-riding-ai-020900933.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 21:09 ET",
-        "pub_ts": 1796090940.0
-      },
-      {
-        "title": "The Stock Market Had Its Best Week Since April 2025. History Says What Comes Next.",
-        "url": "https://www.fool.com/investing/2026/11/30/the-stock-market-had-its-best-week-since-april-2025-history-says-what-comes-next/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 20:47 ET",
-        "pub_ts": 1796089622.0
       }
     ],
     "TSM": [
@@ -1976,8 +1976,15 @@
         "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
         "url": "https://finance.yahoo.com/m/931aa0a7-7c36-3fb3-8c5b-44795d9c2189/dow-jones-futures%3A-anthropic%2C.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 21:53 ET",
-        "pub_ts": 1796093590.0
+        "time": "11-30 22:24 ET",
+        "pub_ts": 1796095453.0
+      },
+      {
+        "title": "SpaceX vs. Anthropic: Which Is the Better Recent IPO to Buy?",
+        "url": "https://www.fool.com/investing/2026/11/30/spacex-vs-anthropic-which-is-the-better-recent-ipo-to-buy/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 22:07 ET",
+        "pub_ts": 1796094422.0
       },
       {
         "title": "Bloom Energy (BE) Just Had One of Its Biggest Days Yet",
@@ -1999,13 +2006,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 20:34 ET",
         "pub_ts": 1796088840.0
-      },
-      {
-        "title": "Bloom Energy Rockets On Huge SpaceX AI Data Center Order",
-        "url": "https://finance.yahoo.com/m/f7616214-fafc-362b-b349-0f49be0e6c43/bloom-energy-rockets-on-huge.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 20:00 ET",
-        "pub_ts": 1796086829.0
       }
     ],
     "RKLB": [
@@ -2383,8 +2383,8 @@
         "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
         "url": "https://finance.yahoo.com/m/931aa0a7-7c36-3fb3-8c5b-44795d9c2189/dow-jones-futures%3A-anthropic%2C.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 21:53 ET",
-        "pub_ts": 1796093590.0
+        "time": "11-30 22:24 ET",
+        "pub_ts": 1796095453.0
       },
       {
         "title": "Michael Burry Wants ‘No Part’ Of A Tesla-SpaceX Merger — Kimbal Musk Says Deal Could Create An AI Winner",
@@ -3329,7 +3329,7 @@
     "IGV": 1796095088.8049855,
     "SOXS": 1796095088.8049855,
     "VIXY": 1796095088.8049855,
-    "NVDA": 1796094633.4711945,
+    "NVDA": 1796096181.5643034,
     "TSM": 1796095088.8049855,
     "AMD": 1796095168.3593566,
     "AVGO": 1796095168.3593566,
@@ -3343,7 +3343,7 @@
     "AAPL": 1796095168.3593566,
     "AMZN": 1796095168.3593566,
     "PLTR": 1796095168.3593566,
-    "CRWV": 1796094633.4711945,
+    "CRWV": 1796096181.5643034,
     "NBIS": 1796095168.3593566,
     "NOW": 1796095168.3593566,
     "BE": 1796096034.0613232,
@@ -3352,29 +3352,29 @@
     "COHR": 1796096034.0613232,
     "CRDO": 1796096034.0613232,
     "MRVL": 1796096034.0613232,
-    "AXTI": 1796094633.4711945,
-    "AAOI": 1796094633.4711945,
+    "AXTI": 1796096181.5643034,
+    "AAOI": 1796096181.5643034,
     "LITE": 1796096034.0613232,
-    "GLW": 1796094633.4711945,
-    "ASTS": 1796094633.4711945,
-    "FN": 1796094633.4711945,
-    "SPCX": 1796094633.4711945,
-    "RKLB": 1796094633.4711945,
-    "FLY": 1796094633.4711945,
-    "LUNR": 1796094633.4711945,
-    "NASA": 1796094633.4711945,
-    "KO": 1796094633.4711945,
-    "INTC": 1796094633.4711945,
-    "AXP": 1796094633.4711945,
-    "VRT": 1796094633.4711945,
-    "DELL": 1796094633.4711945,
-    "CEG": 1796094633.4711945,
-    "TSLA": 1796094633.4711945,
-    "HPE": 1796094633.4711945,
-    "OKLO": 1796094633.4711945,
-    "FPS": 1796094633.4711945,
-    "MU": 1796094633.4711945,
-    "SKHY": 1796094633.4711945,
+    "GLW": 1796096181.5643034,
+    "ASTS": 1796096181.5643034,
+    "FN": 1796096181.5643034,
+    "SPCX": 1796096181.5643034,
+    "RKLB": 1796096181.5643034,
+    "FLY": 1796096181.5643034,
+    "LUNR": 1796096181.5643034,
+    "NASA": 1796096181.5643034,
+    "KO": 1796096181.5643034,
+    "INTC": 1796096181.5643034,
+    "AXP": 1796096181.5643034,
+    "VRT": 1796096181.5643034,
+    "DELL": 1796096181.5643034,
+    "CEG": 1796096181.5643034,
+    "TSLA": 1796096181.5643034,
+    "HPE": 1796096181.5643034,
+    "OKLO": 1796096181.5643034,
+    "FPS": 1796096181.5643034,
+    "MU": 1796096181.5643034,
+    "SKHY": 1796096181.5643034,
     "WDC": 1796095088.8049855,
     "STX": 1796095088.8049855,
     "MSTR": 1796095088.8049855,
