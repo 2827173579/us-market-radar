@@ -22,8 +22,8 @@
       "last_notified_at": 1796086863.8602645
     },
     "AXP": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796086958.9043734
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "FLY": {
       "state": "NORMAL",
@@ -102,8 +102,8 @@
       "last_notified_at": 1796083861.9714682
     },
     "MCD": {
-      "state": "TAKE_PROFIT",
-      "last_notified_at": 1796087067.783663
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     }
   },
   "position_peaks": {}
