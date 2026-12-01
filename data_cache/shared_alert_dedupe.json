@@ -3055,9 +3055,13 @@
     "2026-12-01:META/SPY/KSTR:5M_ENTRY": {
       "device": "PC",
       "ts": 1796157930.3772502
+    },
+    "2026-12-01:VST/GOOGL/QCOM/TLT:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796157995.929618
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796157874.2035217,
-  "updated_at": "2026-12-01T20:45:30.377294+00:00"
+  "last_heartbeat_ts": 1796157952.1332936,
+  "updated_at": "2026-12-01T20:46:35.929670+00:00"
 }
