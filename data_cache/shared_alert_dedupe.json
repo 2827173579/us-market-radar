@@ -2743,9 +2743,13 @@
     "2026-12-01:DEFENSIVE_FLIGHT:green:-6.7": {
       "device": "PC",
       "ts": 1796143844.0922346
+    },
+    "2026-12-01:SPCX/NKE:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796144078.430884
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796143943.616281,
-  "updated_at": "2026-12-01T16:52:23.616335+00:00"
+  "last_heartbeat_ts": 1796144022.3885963,
+  "updated_at": "2026-12-01T16:54:38.430938+00:00"
 }
