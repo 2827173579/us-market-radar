@@ -10,20 +10,20 @@
       "last_notified_at": 0.0
     },
     "QCOM": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796139921.3620803
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "AMZN": {
       "state": "NORMAL",
       "last_notified_at": 0.0
     },
     "DIA": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796139841.8068588
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "AXP": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796139231.2877321
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "FLY": {
       "state": "NORMAL",
@@ -46,16 +46,16 @@
       "last_notified_at": 1795827688.49788
     },
     "SPCX": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796139759.06744
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "META": {
       "state": "NORMAL",
       "last_notified_at": 0.0
     },
     "QQQ": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796139841.8068588
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "COHR": {
       "state": "NORMAL",
@@ -66,8 +66,8 @@
       "last_notified_at": 1796139759.06744
     },
     "NKE": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796138933.6010704
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "MSFT": {
       "state": "NORMAL",
@@ -78,8 +78,8 @@
       "last_notified_at": 0.0
     },
     "CRWD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796139921.3620803
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "RKLB": {
       "state": "NORMAL",
@@ -110,16 +110,16 @@
       "last_notified_at": 0.0
     },
     "GOOGL": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796139997.9988954
     },
     "VST": {
       "state": "NORMAL",
       "last_notified_at": 0.0
     },
     "TLT": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796139378.0653358
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     }
   },
   "position_peaks": {}
