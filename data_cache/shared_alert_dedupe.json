@@ -2963,9 +2963,13 @@
     "2026-12-01:DEFENSIVE_FLIGHT:green:-8.0": {
       "device": "PC",
       "ts": 1796152983.2868335
+    },
+    "2026-12-01:META/LUNR/DIA/KSTR/TLT:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796153190.067841
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796153070.3124392,
-  "updated_at": "2026-12-01T19:24:30.312486+00:00"
+  "last_heartbeat_ts": 1796153137.961209,
+  "updated_at": "2026-12-01T19:26:30.067886+00:00"
 }
