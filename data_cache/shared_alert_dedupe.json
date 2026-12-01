@@ -2843,9 +2843,13 @@
     "2026-12-01:QCOM/RKLB/LUNR/QQQ/SPY/DIA/IGV:5M_ENTRY": {
       "device": "PC",
       "ts": 1796148118.6791542
+    },
+    "2026-12-01:VST/IWM:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796148207.7877557
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796148006.780422,
-  "updated_at": "2026-12-01T18:01:58.681228+00:00"
+  "last_heartbeat_ts": 1796148140.4906647,
+  "updated_at": "2026-12-01T18:03:27.787802+00:00"
 }
