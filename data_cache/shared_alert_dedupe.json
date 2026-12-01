@@ -3207,9 +3207,13 @@
     "2026-12-01:DEFENSIVE_FLIGHT:yellow:+1.3": {
       "device": "PC",
       "ts": 1796162606.39146
+    },
+    "2026-12-01:TSM/DIA/KSTR:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796162749.0255585
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796162626.071217,
-  "updated_at": "2026-12-01T22:04:32.762702+00:00"
+  "last_heartbeat_ts": 1796162693.745439,
+  "updated_at": "2026-12-01T22:05:49.025605+00:00"
 }
