@@ -1587,9 +1587,13 @@
     "2026-11-30:COHR/DIA/IWM:5M_ENTRY": {
       "device": "PC",
       "ts": 1796085004.2523377
+    },
+    "2026-11-30:SPCX/AVGO/BE:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796085087.329832
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796084941.1660988,
-  "updated_at": "2026-12-01T00:30:04.252386+00:00"
+  "last_heartbeat_ts": 1796085038.0104256,
+  "updated_at": "2026-12-01T00:31:27.329877+00:00"
 }
