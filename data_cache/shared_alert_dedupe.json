@@ -3079,9 +3079,13 @@
     "2026-12-01:TSM/QQQ/TLT/LLY:5M_ENTRY+TAKE_PROFIT": {
       "device": "PC",
       "ts": 1796158911.5411088
+    },
+    "2026-12-01:SPY/IWM/CRDO:5M_ENTRY+STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796158994.7583501
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796158850.2436602,
-  "updated_at": "2026-12-01T21:01:51.541159+00:00"
+  "last_heartbeat_ts": 1796158934.6920662,
+  "updated_at": "2026-12-01T21:03:14.758395+00:00"
 }
