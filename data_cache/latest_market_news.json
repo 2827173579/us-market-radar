@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796159061.888,
-  "updated_at_et": "12-01 16:04 ET",
-  "updated_at_kst": "06:04 KST",
+  "updated_at_ts": 1796159399.759,
+  "updated_at_et": "12-01 16:09 ET",
+  "updated_at_kst": "06:09 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1120,11 +1120,25 @@
     ],
     "MSFT": [
       {
-        "title": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
-        "url": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html?.tsrc=rss",
+        "title": "Sector Update: Tech Stocks Gain Late Afternoon",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-gain-afternoon-205222364.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 12:06 ET",
-        "pub_ts": 1796144771.0
+        "time": "12-01 15:52 ET",
+        "pub_ts": 1796158342.0
+      },
+      {
+        "title": "Fund manager issues stark warning to investors fleeing AI stocks",
+        "url": "https://www.thestreet.com/investing/fund-manager-issues-stark-warning-to-investors-fleeing-ai-stocks?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 15:48 ET",
+        "pub_ts": 1796158088.0
+      },
+      {
+        "title": "Amazon takes aim at Microsoft with 3 everyday office tools",
+        "url": "https://www.thestreet.com/technology/amazon-takes-aim-at-microsoft-with-3-everyday-office-tools?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 15:47 ET",
+        "pub_ts": 1796158020.0
       },
       {
         "title": "Microsoft’s Copilot Daily Users Surge 5-Fold as Outage Hits Cloud Metric",
@@ -1139,20 +1153,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 14:09 ET",
         "pub_ts": 1796152146.0
-      },
-      {
-        "title": "Microsoft Stocks Slip 1.77% as Amazon Takes Aim at Office With AI Apps",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-slip-1-77-181547213.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 13:15 ET",
-        "pub_ts": 1796148947.0
-      },
-      {
-        "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 2 Pick.",
-        "url": "https://www.fool.com/investing/2026/12/01/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-2-pick/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 13:05 ET",
-        "pub_ts": 1796148301.0
       }
     ],
     "GOOGL": [
@@ -1534,6 +1534,13 @@
         "pub_ts": 1796144771.0
       },
       {
+        "title": "Bloom Energy (BE) Just Had One of Its Biggest Days Yet",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-just-had-one-024844496.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 15:43 ET",
+        "pub_ts": 1796157824.0
+      },
+      {
         "title": "SpaceX's AI Plans Could Be Worth Nearly 7 Times Bloom Energy's 2025 Revenue",
         "url": "https://www.fool.com/investing/2026/12/01/spacex-s-ai-plans-could-be-worth-nearly-7-times-bloom-energy-s-2025-revenue/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1553,13 +1560,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 14:16 ET",
         "pub_ts": 1796152561.0
-      },
-      {
-        "title": "Bloom Energy Surges 16% as SpaceX Eyes 4.3 GW Fuel Cell Deal",
-        "url": "https://finance.yahoo.com/energy/articles/bloom-energy-surges-16-spacex-183615188.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 13:36 ET",
-        "pub_ts": 1796150175.0
       }
     ],
     "APLD": [
@@ -1712,6 +1712,13 @@
     ],
     "MRVL": [
       {
+        "title": "Marvell earnings: key metrics to watch ahead of the print",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-earnings-key-metrics-watch-203703610.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 15:37 ET",
+        "pub_ts": 1796157423.0
+      },
+      {
         "title": "Marvell Stocks Jump 5.26% Hours Before Q3 Results and Lumentum Update",
         "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-stocks-jump-5-26-185540929.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1738,13 +1745,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 12:39 ET",
         "pub_ts": 1796146740.0
-      },
-      {
-        "title": "Here’s How Much Marvell Stock Is Expected to Move After Earnings",
-        "url": "https://www.investopedia.com/how-much-marvell-stock-is-expected-to-move-after-earnings-mrvl-lite-12291786?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 12:34 ET",
-        "pub_ts": 1796146483.0
       }
     ],
     "AXTI": [
@@ -3333,7 +3333,7 @@
     "AVGO": 1796158815.3009424,
     "AMAT": 1796158815.3009424,
     "QCOM": 1796158815.3009424,
-    "MSFT": 1796157842.6051123,
+    "MSFT": 1796159399.7591994,
     "GOOGL": 1796158815.3009424,
     "ASML": 1796158815.3009424,
     "KOSPI": 1796158662.2973504,
@@ -3344,15 +3344,15 @@
     "CRWV": 1796158283.0060148,
     "NBIS": 1796158815.3009424,
     "NOW": 1796158815.3009424,
-    "BE": 1796157842.6051123,
-    "APLD": 1796157842.6051123,
-    "VST": 1796157842.6051123,
-    "COHR": 1796157842.6051123,
-    "CRDO": 1796157842.6051123,
-    "MRVL": 1796157842.6051123,
+    "BE": 1796159399.7591994,
+    "APLD": 1796159399.7591994,
+    "VST": 1796159399.7591994,
+    "COHR": 1796159399.7591994,
+    "CRDO": 1796159399.7591994,
+    "MRVL": 1796159399.7591994,
     "AXTI": 1796158283.0060148,
     "AAOI": 1796158283.0060148,
-    "LITE": 1796157842.6051123,
+    "LITE": 1796159399.7591994,
     "GLW": 1796158283.0060148,
     "ASTS": 1796158283.0060148,
     "FN": 1796158283.0060148,
