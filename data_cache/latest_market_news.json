@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796101286.394,
-  "updated_at_et": "12-01 00:01 ET",
-  "updated_at_kst": "14:01 KST",
+  "updated_at_ts": 1796101384.871,
+  "updated_at_et": "12-01 00:03 ET",
+  "updated_at_kst": "14:03 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -3226,7 +3226,7 @@
       },
       {
         "title": "Jones Soda Announces Appointment of Dr. Marianne O'Shea to Board of Directors",
-        "url": "https://finance.yahoo.com/news/jones-soda-announces-appointment-dr-123000682.html?.tsrc=rss",
+        "url": "https://finance.yahoo.com/healthcare/articles/jones-soda-announces-appointment-dr-123000993.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 07:30 ET",
         "pub_ts": 1796041800.0
@@ -3285,6 +3285,13 @@
         "pub_ts": 1796076381.0
       },
       {
+        "title": "Anthropic claims it knows how to crack encryption that secures internet",
+        "url": "https://www.independent.co.uk/tech/anthropic-claude-internet-encryption-math-solved-b3094291.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 23:42 ET",
+        "pub_ts": 1796100175.0
+      },
+      {
         "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
         "url": "https://finance.yahoo.com/m/931aa0a7-7c36-3fb3-8c5b-44795d9c2189/dow-jones-futures%3A-anthropic%2C.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3297,13 +3304,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 22:20 ET",
         "pub_ts": 1796095202.0
-      },
-      {
-        "title": "Anthropic’s Quantum Research Raises Long-Term Questions, but Today’s Bitcoin Encryption Remains Secure",
-        "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-quantum-research-raises-long-031745776.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 22:17 ET",
-        "pub_ts": 1796095065.0
       }
     ],
     "XAUUSD": [
@@ -3334,21 +3334,21 @@
     "VIXY": 1796101286.3944433,
     "NVDA": 1796100769.573872,
     "TSM": 1796101286.3944433,
-    "AMD": 1796099808.4573047,
-    "AVGO": 1796099808.4573047,
-    "AMAT": 1796099808.4573047,
-    "QCOM": 1796099808.4573047,
+    "AMD": 1796101384.870911,
+    "AVGO": 1796101384.870911,
+    "AMAT": 1796101384.870911,
+    "QCOM": 1796101384.870911,
     "MSFT": 1796100687.6842997,
-    "GOOGL": 1796099808.4573047,
-    "ASML": 1796099808.4573047,
+    "GOOGL": 1796101384.870911,
+    "ASML": 1796101384.870911,
     "KOSPI": 1796101286.3944433,
-    "META": 1796099808.4573047,
-    "AAPL": 1796099808.4573047,
-    "AMZN": 1796099808.4573047,
-    "PLTR": 1796099808.4573047,
+    "META": 1796101384.870911,
+    "AAPL": 1796101384.870911,
+    "AMZN": 1796101384.870911,
+    "PLTR": 1796101384.870911,
     "CRWV": 1796100769.573872,
-    "NBIS": 1796099808.4573047,
-    "NOW": 1796099808.4573047,
+    "NBIS": 1796101384.870911,
+    "NOW": 1796101384.870911,
     "BE": 1796100687.6842997,
     "APLD": 1796100687.6842997,
     "VST": 1796100687.6842997,
@@ -3386,18 +3386,18 @@
     "BTC-USD": 1796101286.3944433,
     "COIN": 1796101286.3944433,
     "LLY": 1796101286.3944433,
-    "ORCL": 1796099808.4573047,
-    "MRNA": 1796099808.4573047,
-    "MCD": 1796099808.4573047,
-    "NKE": 1796099808.4573047,
-    "V": 1796099808.4573047,
-    "JPM": 1796099808.4573047,
-    "WMT": 1796099808.4573047,
-    "XOM": 1796099808.4573047,
-    "PEP": 1796099808.4573047,
-    "CAT": 1796099808.4573047,
-    "ANT": 1796099808.4573047,
-    "XAUUSD": 1796099808.4573047
+    "ORCL": 1796101384.870911,
+    "MRNA": 1796101384.870911,
+    "MCD": 1796101384.870911,
+    "NKE": 1796101384.870911,
+    "V": 1796101384.870911,
+    "JPM": 1796101384.870911,
+    "WMT": 1796101384.870911,
+    "XOM": 1796101384.870911,
+    "PEP": 1796101384.870911,
+    "CAT": 1796101384.870911,
+    "ANT": 1796101384.870911,
+    "XAUUSD": 1796101384.870911
   },
   "opex_shield": {
     "date": "2026-12-01",
