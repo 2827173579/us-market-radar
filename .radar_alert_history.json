@@ -7,7 +7,7 @@
     },
     "SPY": {
       "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796088282.5645168
+      "last_notified_at": 1796091897.9733162
     },
     "QCOM": {
       "state": "NORMAL",
@@ -18,12 +18,12 @@
       "last_notified_at": 0.0
     },
     "DIA": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796091897.9733162
     },
     "AXP": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796091897.9733162
     },
     "FLY": {
       "state": "NORMAL",
@@ -95,7 +95,7 @@
     },
     "ASTS": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796080661.4808488
+      "last_notified_at": 1796091897.9733162
     },
     "CEG": {
       "state": "NORMAL",
