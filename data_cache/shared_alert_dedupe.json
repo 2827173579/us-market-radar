@@ -2863,9 +2863,13 @@
     "2026-12-01:PLTR/TLT:5M_ENTRY": {
       "device": "PC",
       "ts": 1796148804.9428792
+    },
+    "2026-12-01:QCOM/RKLB/LUNR/AXP/SPY/DIA:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796148966.1930876
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796148825.9539673,
-  "updated_at": "2026-12-01T18:13:45.954015+00:00"
+  "last_heartbeat_ts": 1796148903.6655474,
+  "updated_at": "2026-12-01T18:16:06.193135+00:00"
 }
