@@ -2578,7 +2578,7 @@
     },
     "2026-12-01:TLT:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796147824.9546914
+      "ts": 1796148671.8565133
     },
     "2026-12-01:GOOGL/RKLB/LUNR/TLT:5M_ENTRY": {
       "device": "PC",
@@ -2855,9 +2855,13 @@
     "2026-12-01:QCOM/RKLB/PLTR/SPY:5M_ENTRY": {
       "device": "PC",
       "ts": 1796148511.549949
+    },
+    "2026-12-01:DEFENSIVE_FLIGHT:green:-6.9": {
+      "device": "PC",
+      "ts": 1796148674.4002795
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796148533.400222,
-  "updated_at": "2026-12-01T18:09:48.849466+00:00"
+  "last_heartbeat_ts": 1796148609.6630332,
+  "updated_at": "2026-12-01T18:11:14.400324+00:00"
 }
