@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796111380.057,
-  "updated_at_et": "12-01 02:49 ET",
-  "updated_at_kst": "16:49 KST",
+  "updated_at_ts": 1796111454.373,
+  "updated_at_et": "12-01 02:50 ET",
+  "updated_at_kst": "16:50 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261201154919984800",
+      "title": "俄乌停火预期远近同步降温，美联储明年1月加息与暂停仍在拉锯！｜市场赔率数据表",
+      "summary": "市场对美联储12月继续收紧已无悬念，但2027年1月加息25个基点与维持不变的分歧仍未消散。与此同时，今年底前俄乌停火概率跌至4.5%，地缘风险溢价难以消退。",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796111359.0,
+      "time_et": "12-01 02:49 ET",
+      "time_bj": "15:49 BJ",
+      "time_kst": "16:49 KST",
+      "time_display": "02:49 ET / 15:49 BJ"
+    },
     {
       "id": "20261201154759204800",
       "title": "美元兑日元USD/JPY短线下挫20点，消息面上，日本央行官员认为12月加息的可能性很高…",
@@ -331,20 +345,6 @@
       "time_bj": "09:42 BJ",
       "time_kst": "10:42 KST",
       "time_display": "20:42 ET / 09:42 BJ"
-    },
-    {
-      "id": "20261201092708806800",
-      "title": "阿克曼看涨年底美股，押注美联储加息后口风转软！高盛发现对冲基金重返买方",
-      "summary": "亿万富翁投资人阿克曼预计，美联储12月加息后，沃什可能释放较温和信号，推动美股年底迎来新一轮牛市。高盛数据显示，对冲基金上周一个月来首次转为美股净买家。点击查看",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796088428.0,
-      "time_et": "11-30 20:27 ET",
-      "time_bj": "09:27 BJ",
-      "time_kst": "10:27 KST",
-      "time_display": "20:27 ET / 09:27 BJ"
     }
   ],
   "ticker_news": {
@@ -1719,6 +1719,13 @@
         "pub_ts": 1796064917.0
       },
       {
+        "title": "MRVL Stock Rises Overnight Ahead Of Q3 Results: Lumentum Acquisition In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/mrvl-stock-rises-overnight-ahead-of-q3-results-lumentum-acquisition-in-focus/cNP6cMkR9oR?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 02:16 ET",
+        "pub_ts": 1796109413.0
+      },
+      {
         "title": "Own Coherent Stock? Brace For Marvell's Report Day",
         "url": "https://www.trefis.com/stock/cohr/articles/629630/own-coherent-stock-brace-for-marvell-s-report-day/2026-11-30?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1738,13 +1745,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 10:29 ET",
         "pub_ts": 1796052540.0
-      },
-      {
-        "title": "What Sent Marvell Stock Higher On Friday?",
-        "url": "https://www.trefis.com/stock/mrvl/articles/629772/what-sent-marvell-stock-higher-on-friday/2026-11-30?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 09:45 ET",
-        "pub_ts": 1796049950.0
       }
     ],
     "AXTI": [
@@ -1823,6 +1823,13 @@
     ],
     "LITE": [
       {
+        "title": "MRVL Stock Rises Overnight Ahead Of Q3 Results: Lumentum Acquisition In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/mrvl-stock-rises-overnight-ahead-of-q3-results-lumentum-acquisition-in-focus/cNP6cMkR9oR?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 02:16 ET",
+        "pub_ts": 1796109413.0
+      },
+      {
         "title": "Lumentum Stocks Jump 5.40% as Optical Networking Joins AI Rebound",
         "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-stocks-jump-5-40-180058487.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1842,13 +1849,6 @@
         "source": "Yahoo Finance",
         "time": "11-29 07:06 ET",
         "pub_ts": 1795953960.0
-      },
-      {
-        "title": "Coherent Jumps 12% as Optical Stocks Rebound From Wednesday’s AI Selloff; Applied Optoelectronics and Lumentum Rise 7%",
-        "url": "https://247wallst.com/investing/2026/11/27/coherent-jumps-12-as-optical-stocks-rebound-from-wednesdays-ai-selloff-applied-optoelectronics-and-lumentum-rise-7/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-27 12:06 ET",
-        "pub_ts": 1795799198.0
       },
       {
         "title": "Marvell Technology (MRVL) Could Be 58% Undervalued Following Its Penguin Solutions Tie Up",
@@ -3333,7 +3333,7 @@
     "AVGO": 1796110678.6942317,
     "AMAT": 1796110678.6942317,
     "QCOM": 1796110678.6942317,
-    "MSFT": 1796109920.6809063,
+    "MSFT": 1796111454.3734975,
     "GOOGL": 1796110678.6942317,
     "ASML": 1796110678.6942317,
     "KOSPI": 1796110507.8801656,
@@ -3344,15 +3344,15 @@
     "CRWV": 1796110114.9591868,
     "NBIS": 1796110678.6942317,
     "NOW": 1796110678.6942317,
-    "BE": 1796109920.6809063,
-    "APLD": 1796109920.6809063,
-    "VST": 1796109920.6809063,
-    "COHR": 1796109920.6809063,
-    "CRDO": 1796109920.6809063,
-    "MRVL": 1796109920.6809063,
+    "BE": 1796111454.3734975,
+    "APLD": 1796111454.3734975,
+    "VST": 1796111454.3734975,
+    "COHR": 1796111454.3734975,
+    "CRDO": 1796111454.3734975,
+    "MRVL": 1796111454.3734975,
     "AXTI": 1796110114.9591868,
     "AAOI": 1796110114.9591868,
-    "LITE": 1796109920.6809063,
+    "LITE": 1796111454.3734975,
     "GLW": 1796110114.9591868,
     "ASTS": 1796110114.9591868,
     "FN": 1796110114.9591868,
@@ -3411,7 +3411,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (02:47 ET / 15:47 BJ) [加息]：美元兑日元USD/JPY短线下挫20点，消息面上，日本央行官员认为12月加息的可能性很高。",
+    "detail": "⚡ 最新核心快讯 (02:49 ET / 15:49 BJ) [美联储] [加息]：市场对美联储12月继续收紧已无悬念，但2027年1月加息25个基点与维持不变的分歧仍未消散。与此同时，今年底前俄乌停火概率跌至4.5%，地缘风险溢价难以消退。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
