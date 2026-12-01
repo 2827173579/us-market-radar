@@ -118,12 +118,12 @@
       "last_notified_at": 1796161062.0826871
     },
     "TLT": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796162974.9738321
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "TSM": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796163278.60952
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "LLY": {
       "state": "NORMAL",
@@ -134,8 +134,8 @@
       "last_notified_at": 1796158993.39994
     },
     "WDC": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796163360.7035923
     },
     "MRVL": {
       "state": "STOP_LOSS",
