@@ -2035,9 +2035,13 @@
     "2026-12-01:DEFENSIVE_FLIGHT:green:-1.6": {
       "device": "PC",
       "ts": 1796116477.6007261
+    },
+    "2026-12-01:META/VST:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796116656.5476732
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796116498.4764557,
-  "updated_at": "2026-12-01T09:16:13.323298+00:00"
+  "last_heartbeat_ts": 1796116594.8839593,
+  "updated_at": "2026-12-01T09:17:36.547720+00:00"
 }

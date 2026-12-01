@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796116551.469,
-  "updated_at_et": "12-01 04:15 ET",
-  "updated_at_kst": "18:15 KST",
+  "updated_at_ts": 1796116631.171,
+  "updated_at_et": "12-01 04:17 ET",
+  "updated_at_kst": "18:17 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -2670,13 +2670,6 @@
     ],
     "MSTR": [
       {
-        "title": "Bitcoin closes its worst month since 2022 as Trump's token sinks",
-        "url": "https://finance.yahoo.com/video/bitcoin-closes-its-worst-month-since-2022-as-trumps-token-sinks-183645687.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 12:00 ET",
-        "pub_ts": 1796058000.0
-      },
-      {
         "title": "Strategy Buys $71.5M in Bitcoin Before MSCI Exit as Sygnum Sees Path to $128K",
         "url": "https://www.ccn.com/news/crypto/strategy-buys-bitcoin-before-msci-exit-sygnum-sees-path-128k/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2703,6 +2696,13 @@
         "source": "Yahoo Finance",
         "time": "11-30 15:11 ET",
         "pub_ts": 1796069487.0
+      },
+      {
+        "title": "MSTR vs. XYZ: Which Bitcoin-Linked Stock Is the Better Investment Now?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/mstr-vs-xyz-bitcoin-linked-173600102.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 12:36 ET",
+        "pub_ts": 1796060160.0
       }
     ],
     "SNDK": [
@@ -2818,13 +2818,6 @@
     ],
     "COIN": [
       {
-        "title": "Bitcoin closes its worst month since 2022 as Trump's token sinks",
-        "url": "https://finance.yahoo.com/video/bitcoin-closes-its-worst-month-since-2022-as-trumps-token-sinks-183645687.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 12:00 ET",
-        "pub_ts": 1796058000.0
-      },
-      {
         "title": "CME vs. Coinbase Global: Which Financial Stock Is a Better Buy for 2027?",
         "url": "https://www.fool.com/coverage/better-buy/2026/11/30/cme-vs-coinbase-global-which-financial-stock-is-a-better-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2851,6 +2844,13 @@
         "source": "Yahoo Finance",
         "time": "11-30 13:38 ET",
         "pub_ts": 1796063901.0
+      },
+      {
+        "title": "Bitcoin closes its worst month since 2022 as Trump's token sinks",
+        "url": "https://finance.yahoo.com/video/bitcoin-closes-its-worst-month-since-2022-as-trumps-token-sinks-183645687.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 12:00 ET",
+        "pub_ts": 1796058000.0
       }
     ],
     "LLY": [
@@ -3308,23 +3308,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796115116.257823,
-    "IWM": 1796115116.257823,
-    "SOXX": 1796115116.257823,
-    "SPY": 1796115116.257823,
-    "QQQ": 1796115116.257823,
-    "KORU": 1796115116.257823,
-    "SOXL": 1796115116.257823,
-    "SMH": 1796115116.257823,
-    "KSTR": 1796115116.257823,
-    "TLT": 1796115116.257823,
-    "SQQQ": 1796115116.257823,
-    "GLD": 1796115116.257823,
-    "IGV": 1796115116.257823,
-    "SOXS": 1796115116.257823,
-    "VIXY": 1796115116.257823,
+    "DIA": 1796116631.1714222,
+    "IWM": 1796116631.1714222,
+    "SOXX": 1796116631.1714222,
+    "SPY": 1796116631.1714222,
+    "QQQ": 1796116631.1714222,
+    "KORU": 1796116631.1714222,
+    "SOXL": 1796116631.1714222,
+    "SMH": 1796116631.1714222,
+    "KSTR": 1796116631.1714222,
+    "TLT": 1796116631.1714222,
+    "SQQQ": 1796116631.1714222,
+    "GLD": 1796116631.1714222,
+    "IGV": 1796116631.1714222,
+    "SOXS": 1796116631.1714222,
+    "VIXY": 1796116631.1714222,
     "NVDA": 1796116362.8041856,
-    "TSM": 1796115116.257823,
+    "TSM": 1796116631.1714222,
     "AMD": 1796115361.0033154,
     "AVGO": 1796115361.0033154,
     "AMAT": 1796115361.0033154,
@@ -3332,7 +3332,7 @@
     "MSFT": 1796116175.6902487,
     "GOOGL": 1796115361.0033154,
     "ASML": 1796115361.0033154,
-    "KOSPI": 1796115116.257823,
+    "KOSPI": 1796116631.1714222,
     "META": 1796115361.0033154,
     "AAPL": 1796115361.0033154,
     "AMZN": 1796115361.0033154,
@@ -3369,14 +3369,14 @@
     "FPS": 1796116362.8041856,
     "MU": 1796116362.8041856,
     "SKHY": 1796116362.8041856,
-    "WDC": 1796115116.257823,
-    "STX": 1796115116.257823,
-    "MSTR": 1796115116.257823,
-    "SNDK": 1796115116.257823,
-    "CRWD": 1796115116.257823,
-    "BTC-USD": 1796115116.257823,
-    "COIN": 1796115116.257823,
-    "LLY": 1796115116.257823,
+    "WDC": 1796116631.1714222,
+    "STX": 1796116631.1714222,
+    "MSTR": 1796116631.1714222,
+    "SNDK": 1796116631.1714222,
+    "CRWD": 1796116631.1714222,
+    "BTC-USD": 1796116631.1714222,
+    "COIN": 1796116631.1714222,
+    "LLY": 1796116631.1714222,
     "ORCL": 1796115361.0033154,
     "MRNA": 1796115361.0033154,
     "MCD": 1796115361.0033154,
