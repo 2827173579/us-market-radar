@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796165957.469,
-  "updated_at_et": "12-01 17:59 ET",
-  "updated_at_kst": "07:59 KST",
+  "updated_at_ts": 1796166023.965,
+  "updated_at_et": "12-01 18:00 ET",
+  "updated_at_kst": "08:00 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261202070003884800",
+      "title": "全球财经早餐 | 2026年12月2日",
+      "summary": "特朗普称已无意与伊朗达成协议，美政府考虑入股英伟达，美国职位空缺升至两年半高位，日元再度跌至干预警戒线……昨日今晨，全球都发生了哪些大事？",
+      "keywords": [
+        "英伟达",
+        "特朗普"
+      ],
+      "pub_ts": 1796166003.0,
+      "time_et": "12-01 18:00 ET",
+      "time_bj": "07:00 BJ",
+      "time_kst": "08:00 KST",
+      "time_display": "18:00 ET / 07:00 BJ"
+    },
     {
       "id": "20261202065000000800",
       "title": "【今日重点关注的财经数据与事件：2026年12月2日 周三】 ① 08:30 澳大利亚第…",
@@ -327,20 +341,6 @@
       "time_bj": "22:34 BJ",
       "time_kst": "23:34 KST",
       "time_display": "09:34 ET / 22:34 BJ"
-    },
-    {
-      "id": "20261201223322636800",
-      "title": "特朗普考虑收购英伟达股权，OpenAI融资遇阻推迟上市| Plus日报",
-      "summary": "特朗普考虑收购英伟达股权，韩股维稳基金启动门槛初定；英伟达携SpaceX布局太空算力，OpenAI推迟上市，Anthropic量子新算法暂不威胁现行密码标准..",
-      "keywords": [
-        "英伟达",
-        "特朗普"
-      ],
-      "pub_ts": 1796135602.0,
-      "time_et": "12-01 09:33 ET",
-      "time_bj": "22:33 BJ",
-      "time_kst": "23:33 KST",
-      "time_display": "09:33 ET / 22:33 BJ"
     }
   ],
   "ticker_news": {
@@ -911,8 +911,8 @@
         "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
         "url": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 17:28 ET",
-        "pub_ts": 1796164109.0
+        "time": "12-01 17:49 ET",
+        "pub_ts": 1796165342.0
       },
       {
         "title": "Nvidia Clashes With Politics As Mr. Huang Goes To Washington",
@@ -929,11 +929,11 @@
         "pub_ts": 1796163780.0
       },
       {
-        "title": "Top 3 AI Infrastructure Stocks To Watch In December 2026",
-        "url": "https://finance.yahoo.com/technology/ai/articles/top-3-ai-infrastructure-stocks-221115081.html?.tsrc=rss",
+        "title": "Intel Soars 6% as Chip Stocks Rebound From November Rout and Trump Eyes Nvidia Stake",
+        "url": "https://www.tikr.com/blog/intel-soars-6-as-chip-stocks-rebound-from-november-rout-and-trump-eyes-nvidia-stake?ref=yahoofinance&tlnk=yf-261201-wrw2m558&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 17:11 ET",
-        "pub_ts": 1796163075.0
+        "time": "12-01 17:18 ET",
+        "pub_ts": 1796163480.0
       }
     ],
     "TSM": [
@@ -2203,6 +2203,13 @@
         "pub_ts": 1796145214.0
       },
       {
+        "title": "Intel Soars 6% as Chip Stocks Rebound From November Rout and Trump Eyes Nvidia Stake",
+        "url": "https://www.tikr.com/blog/intel-soars-6-as-chip-stocks-rebound-from-november-rout-and-trump-eyes-nvidia-stake?ref=yahoofinance&tlnk=yf-261201-wrw2m558&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 17:18 ET",
+        "pub_ts": 1796163480.0
+      },
+      {
         "title": "AMD Soars 9% on Multiyear Waymo Chip Deal in One of Physical AI’s “Most Transformative Applications”",
         "url": "https://www.tikr.com/blog/amd-soars-9-on-multiyear-waymo-chip-deal-in-one-of-physical-ais-most-transformative-applications?ref=yahoofinance&tlnk=yf-261201-p23j3q8v&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2222,13 +2229,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 11:22 ET",
         "pub_ts": 1796142179.0
-      },
-      {
-        "title": "Intel (INTC) Unveiled Core Series 2 For Real Time Edge AI",
-        "url": "https://finance.yahoo.com/technology/ai/articles/intel-intc-unveiled-core-series-161333206.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 11:13 ET",
-        "pub_ts": 1796141613.0
       }
     ],
     "AXP": [
@@ -2395,6 +2395,13 @@
         "pub_ts": 1796144771.0
       },
       {
+        "title": "Musk Says FSD V15’s Leap Is “25 Times,” Not 25%. Tesla’s Robotaxi Rivals Should Pay Attention",
+        "url": "https://www.tikr.com/blog/musk-says-fsd-v15s-leap-is-25-times-not-25-teslas-robotaxi-rivals-should-pay-attention?ref=yahoofinance&tlnk=yf-261201-6pfj64r7&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 17:20 ET",
+        "pub_ts": 1796163630.0
+      },
+      {
         "title": "Will Tesla Stock Hit $500 in December? Here Are the Odds.",
         "url": "https://finance.yahoo.com/m/873d0f29-87c7-3d8e-a572-83036b0d42bd/will-tesla-stock-hit-%24500-in.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2407,13 +2414,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 14:28 ET",
         "pub_ts": 1796153301.0
-      },
-      {
-        "title": "Robotaxi Fleet 'Key Reason' Tesla Will Command Premium In SpaceX Merger: BofA",
-        "url": "https://finance.yahoo.com/m/2c1da05e-44a2-3e64-ae25-5078b8033a7c/robotaxi-fleet-%27key-reason%27.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 14:05 ET",
-        "pub_ts": 1796151940.0
       }
     ],
     "HPE": [
@@ -3319,7 +3319,7 @@
     "IWM": 1796164851.756032,
     "SOXX": 1796164851.756032,
     "SPY": 1796164851.756032,
-    "QQQ": 1796164513.9800231,
+    "QQQ": 1796166023.9645095,
     "KORU": 1796164851.756032,
     "SOXL": 1796164851.756032,
     "SMH": 1796164851.756032,
@@ -3330,7 +3330,7 @@
     "IGV": 1796164851.756032,
     "SOXS": 1796164851.756032,
     "VIXY": 1796164851.756032,
-    "NVDA": 1796164513.9800231,
+    "NVDA": 1796166023.9645095,
     "TSM": 1796164851.756032,
     "AMD": 1796164934.370906,
     "AVGO": 1796164934.370906,
@@ -3344,7 +3344,7 @@
     "AAPL": 1796164934.370906,
     "AMZN": 1796164934.370906,
     "PLTR": 1796164934.370906,
-    "CRWV": 1796164513.9800231,
+    "CRWV": 1796166023.9645095,
     "NBIS": 1796164934.370906,
     "NOW": 1796164934.370906,
     "BE": 1796165571.9762578,
@@ -3353,29 +3353,29 @@
     "COHR": 1796165571.9762578,
     "CRDO": 1796165571.9762578,
     "MRVL": 1796165571.9762578,
-    "AXTI": 1796164513.9800231,
-    "AAOI": 1796164513.9800231,
+    "AXTI": 1796166023.9645095,
+    "AAOI": 1796166023.9645095,
     "LITE": 1796165571.9762578,
-    "GLW": 1796164513.9800231,
-    "ASTS": 1796164513.9800231,
-    "FN": 1796164513.9800231,
-    "SPCX": 1796164513.9800231,
-    "RKLB": 1796164513.9800231,
-    "FLY": 1796164513.9800231,
-    "LUNR": 1796164513.9800231,
-    "NASA": 1796164513.9800231,
-    "KO": 1796164513.9800231,
-    "INTC": 1796164513.9800231,
-    "AXP": 1796164513.9800231,
-    "VRT": 1796164513.9800231,
-    "DELL": 1796164513.9800231,
-    "CEG": 1796164513.9800231,
-    "TSLA": 1796164513.9800231,
-    "HPE": 1796164513.9800231,
-    "OKLO": 1796164513.9800231,
-    "FPS": 1796164513.9800231,
-    "MU": 1796164513.9800231,
-    "SKHY": 1796164513.9800231,
+    "GLW": 1796166023.9645095,
+    "ASTS": 1796166023.9645095,
+    "FN": 1796166023.9645095,
+    "SPCX": 1796166023.9645095,
+    "RKLB": 1796166023.9645095,
+    "FLY": 1796166023.9645095,
+    "LUNR": 1796166023.9645095,
+    "NASA": 1796166023.9645095,
+    "KO": 1796166023.9645095,
+    "INTC": 1796166023.9645095,
+    "AXP": 1796166023.9645095,
+    "VRT": 1796166023.9645095,
+    "DELL": 1796166023.9645095,
+    "CEG": 1796166023.9645095,
+    "TSLA": 1796166023.9645095,
+    "HPE": 1796166023.9645095,
+    "OKLO": 1796166023.9645095,
+    "FPS": 1796166023.9645095,
+    "MU": 1796166023.9645095,
+    "SKHY": 1796166023.9645095,
     "WDC": 1796164851.756032,
     "STX": 1796164851.756032,
     "MSTR": 1796164851.756032,
@@ -3414,7 +3414,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (17:50 ET / 06:50 BJ) [CPI] [原油]：【今日重点关注的财经数据与事件：2026年12月2日 周三】 ① 08:30 澳大利亚第三季度GDP年率 ② 15:30 瑞士11月CPI月率 ③ 16:40 欧洲央行行长拉加德发表讲话 ④",
+    "detail": "⚡ 最新核心快讯 (18:00 ET / 07:00 BJ) [英伟达] [特朗普]：特朗普称已无意与伊朗达成协议，美政府考虑入股英伟达，美国职位空缺升至两年半高位，日元再度跌至干预警戒线……昨日今晨，全球都发生了哪些大事？",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
