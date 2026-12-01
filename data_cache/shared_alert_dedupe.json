@@ -1863,9 +1863,13 @@
     "2026-12-01:AVGO/QQQ/ASTS:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
       "ts": 1796106393.8810108
+    },
+    "2026-12-01:QQQ/SPY:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796106554.927934
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796106414.6297107,
-  "updated_at": "2026-12-01T06:26:54.629758+00:00"
+  "last_heartbeat_ts": 1796106496.9939566,
+  "updated_at": "2026-12-01T06:29:14.927981+00:00"
 }
