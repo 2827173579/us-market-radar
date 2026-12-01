@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796118045.486,
-  "updated_at_et": "12-01 04:40 ET",
-  "updated_at_kst": "18:40 KST",
+  "updated_at_ts": 1796118133.606,
+  "updated_at_et": "12-01 04:42 ET",
+  "updated_at_kst": "18:42 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -959,11 +959,11 @@
         "pub_ts": 1796017802.0
       },
       {
-        "title": "Seagate (STX) Is Giving Investors Another Reason to Cheer",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-stx-giving-investors-another-022333123.html?.tsrc=rss",
+        "title": "Market Chatter: Update: Amazon Prepares to Sell AI Chips to Outside Customers",
+        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-amazon-prepares-sell-091245252.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 21:23 ET",
-        "pub_ts": 1796091813.0
+        "time": "12-01 04:12 ET",
+        "pub_ts": 1796116365.0
       }
     ],
     "AMD": [
@@ -2633,6 +2633,13 @@
     ],
     "STX": [
       {
+        "title": "Seagate’s Inaugural 2026 State of Data Value™ Report Reveals a Costly Gap Between Data’s Strategic Value and Enterprise Data Decisions",
+        "url": "https://finance.yahoo.com/technology/ai/articles/seagate-inaugural-2026-state-data-093000097.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 04:30 ET",
+        "pub_ts": 1796117400.0
+      },
+      {
         "title": "Seagate (STX) Is Giving Investors Another Reason to Cheer",
         "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-stx-giving-investors-another-022333123.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2659,13 +2666,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 13:33 ET",
         "pub_ts": 1796063607.0
-      },
-      {
-        "title": "Seagate Technology Holdings (STX) Could Be 56% Undervalued Following Its UBS Conference Appearance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-technology-holdings-stx-could-180704860.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 13:07 ET",
-        "pub_ts": 1796062024.0
       }
     ],
     "MSTR": [
@@ -2781,6 +2781,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Tom Lee Expects Crypto to Recover in 2027, but Polymarket Bettors See a Longer Road to $100,000 Bitcoin",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63734512/tom-lee-expects-crypto-to-recover-in-2027-but-polymarket-bettors-see-a-longer-road-to-100000-bitcoin?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 04:29 ET",
+        "pub_ts": 1796117345.0
+      },
+      {
         "title": "Bitcoin ETFs Lost a Record $6.2 Billion: Which Two Altcoins Escaped?",
         "url": "https://beincrypto.com/near-hbar-etfs-bitcoin-record-outflows/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2807,13 +2814,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 01:52 ET",
         "pub_ts": 1796107944.0
-      },
-      {
-        "title": "Bitcoin rises above $60k after falling on Anthropic cryptography fears",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-above-60k-falling-063103813.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 01:31 ET",
-        "pub_ts": 1796106663.0
       }
     ],
     "COIN": [
@@ -3308,23 +3308,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796116631.1714222,
-    "IWM": 1796116631.1714222,
-    "SOXX": 1796116631.1714222,
-    "SPY": 1796116631.1714222,
-    "QQQ": 1796116631.1714222,
-    "KORU": 1796116631.1714222,
-    "SOXL": 1796116631.1714222,
-    "SMH": 1796116631.1714222,
-    "KSTR": 1796116631.1714222,
-    "TLT": 1796116631.1714222,
-    "SQQQ": 1796116631.1714222,
-    "GLD": 1796116631.1714222,
-    "IGV": 1796116631.1714222,
-    "SOXS": 1796116631.1714222,
-    "VIXY": 1796116631.1714222,
+    "DIA": 1796118133.6062639,
+    "IWM": 1796118133.6062639,
+    "SOXX": 1796118133.6062639,
+    "SPY": 1796118133.6062639,
+    "QQQ": 1796118133.6062639,
+    "KORU": 1796118133.6062639,
+    "SOXL": 1796118133.6062639,
+    "SMH": 1796118133.6062639,
+    "KSTR": 1796118133.6062639,
+    "TLT": 1796118133.6062639,
+    "SQQQ": 1796118133.6062639,
+    "GLD": 1796118133.6062639,
+    "IGV": 1796118133.6062639,
+    "SOXS": 1796118133.6062639,
+    "VIXY": 1796118133.6062639,
     "NVDA": 1796117869.6680596,
-    "TSM": 1796116631.1714222,
+    "TSM": 1796118133.6062639,
     "AMD": 1796116915.0967088,
     "AVGO": 1796116915.0967088,
     "AMAT": 1796116915.0967088,
@@ -3332,7 +3332,7 @@
     "MSFT": 1796117715.3219547,
     "GOOGL": 1796116915.0967088,
     "ASML": 1796116915.0967088,
-    "KOSPI": 1796116631.1714222,
+    "KOSPI": 1796118133.6062639,
     "META": 1796116915.0967088,
     "AAPL": 1796116915.0967088,
     "AMZN": 1796116915.0967088,
@@ -3369,14 +3369,14 @@
     "FPS": 1796117869.6680596,
     "MU": 1796117869.6680596,
     "SKHY": 1796117869.6680596,
-    "WDC": 1796116631.1714222,
-    "STX": 1796116631.1714222,
-    "MSTR": 1796116631.1714222,
-    "SNDK": 1796116631.1714222,
-    "CRWD": 1796116631.1714222,
-    "BTC-USD": 1796116631.1714222,
-    "COIN": 1796116631.1714222,
-    "LLY": 1796116631.1714222,
+    "WDC": 1796118133.6062639,
+    "STX": 1796118133.6062639,
+    "MSTR": 1796118133.6062639,
+    "SNDK": 1796118133.6062639,
+    "CRWD": 1796118133.6062639,
+    "BTC-USD": 1796118133.6062639,
+    "COIN": 1796118133.6062639,
+    "LLY": 1796118133.6062639,
     "ORCL": 1796116915.0967088,
     "MRNA": 1796116915.0967088,
     "MCD": 1796116915.0967088,
