@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796096525.009,
-  "updated_at_et": "11-30 22:42 ET",
-  "updated_at_kst": "12:42 KST",
+  "updated_at_ts": 1796096625.385,
+  "updated_at_et": "11-30 22:43 ET",
+  "updated_at_kst": "12:43 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -938,6 +938,13 @@
     ],
     "TSM": [
       {
+        "title": "Warning for TSMC: SemiAnalysis Sees “Order Cancellations and Freezes” After a US Rule on Chinese Chip Designers",
+        "url": "https://www.tikr.com/blog/warning-for-tsmc-semianalysis-sees-order-cancellations-and-freezes-after-a-us-rule-on-chinese-chip-designers?ref=yahoofinance&tlnk=yf-261130-53886x73&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 22:08 ET",
+        "pub_ts": 1796094481.0
+      },
+      {
         "title": "Nvidia vs. Taiwan Semiconductor: Which Is the Better Buy for 2027?",
         "url": "https://www.fool.com/investing/2026/11/30/nvidia-vs-taiwan-semiconductor-which-is-the-better-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -964,13 +971,6 @@
         "source": "Yahoo Finance",
         "time": "11-29 07:09 ET",
         "pub_ts": 1795954159.0
-      },
-      {
-        "title": "Taiwan, South Korea share chip whiplash but not the factory boom",
-        "url": "http://www.intellinews.com/taiwan-south-korea-share-chip-whiplash-but-not-the-factory-boom-488384/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-28 00:06 ET",
-        "pub_ts": 1795842379.0
       }
     ],
     "AMD": [
@@ -2788,6 +2788,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Cango Inc (CANG) (Q3 2026) Earnings Call Highlights: AI Infrastructure Revenue Begins as Mining ...",
+        "url": "https://finance.yahoo.com/technology/ai/articles/cango-inc-cang-q3-2026-032029890.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 22:20 ET",
+        "pub_ts": 1796095229.0
+      },
+      {
         "title": "Ethereum races 2029 deadline to protect your wallet",
         "url": "https://www.thestreet.com/crypto/technology/ethereum-races-2029-deadline-to-protect-your-wallet?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2814,13 +2821,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 15:26 ET",
         "pub_ts": 1796070362.0
-      },
-      {
-        "title": "The Anthropic IPO Isn’t Why Bitcoin Is Falling: Abra CEO",
-        "url": "https://www.coinage.media/2026/the-anthropic-ipo-isnt-why-bitcoin-is-falling-abra-ceo?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 15:17 ET",
-        "pub_ts": 1796069820.0
       }
     ],
     "COIN": [
@@ -3315,23 +3315,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796095088.8049855,
-    "IWM": 1796095088.8049855,
-    "SOXX": 1796095088.8049855,
-    "SPY": 1796095088.8049855,
-    "QQQ": 1796095088.8049855,
-    "KORU": 1796095088.8049855,
-    "SOXL": 1796095088.8049855,
-    "SMH": 1796095088.8049855,
-    "KSTR": 1796095088.8049855,
-    "TLT": 1796095088.8049855,
-    "SQQQ": 1796095088.8049855,
-    "GLD": 1796095088.8049855,
-    "IGV": 1796095088.8049855,
-    "SOXS": 1796095088.8049855,
-    "VIXY": 1796095088.8049855,
+    "DIA": 1796096625.3850691,
+    "IWM": 1796096625.3850691,
+    "SOXX": 1796096625.3850691,
+    "SPY": 1796096625.3850691,
+    "QQQ": 1796096625.3850691,
+    "KORU": 1796096625.3850691,
+    "SOXL": 1796096625.3850691,
+    "SMH": 1796096625.3850691,
+    "KSTR": 1796096625.3850691,
+    "TLT": 1796096625.3850691,
+    "SQQQ": 1796096625.3850691,
+    "GLD": 1796096625.3850691,
+    "IGV": 1796096625.3850691,
+    "SOXS": 1796096625.3850691,
+    "VIXY": 1796096625.3850691,
     "NVDA": 1796096181.5643034,
-    "TSM": 1796095088.8049855,
+    "TSM": 1796096625.3850691,
     "AMD": 1796095168.3593566,
     "AVGO": 1796095168.3593566,
     "AMAT": 1796095168.3593566,
@@ -3339,7 +3339,7 @@
     "MSFT": 1796096034.0613232,
     "GOOGL": 1796095168.3593566,
     "ASML": 1796095168.3593566,
-    "KOSPI": 1796095088.8049855,
+    "KOSPI": 1796096625.3850691,
     "META": 1796095168.3593566,
     "AAPL": 1796095168.3593566,
     "AMZN": 1796095168.3593566,
@@ -3376,14 +3376,14 @@
     "FPS": 1796096181.5643034,
     "MU": 1796096181.5643034,
     "SKHY": 1796096181.5643034,
-    "WDC": 1796095088.8049855,
-    "STX": 1796095088.8049855,
-    "MSTR": 1796095088.8049855,
-    "SNDK": 1796095088.8049855,
-    "CRWD": 1796095088.8049855,
-    "BTC-USD": 1796095088.8049855,
-    "COIN": 1796095088.8049855,
-    "LLY": 1796095088.8049855,
+    "WDC": 1796096625.3850691,
+    "STX": 1796096625.3850691,
+    "MSTR": 1796096625.3850691,
+    "SNDK": 1796096625.3850691,
+    "CRWD": 1796096625.3850691,
+    "BTC-USD": 1796096625.3850691,
+    "COIN": 1796096625.3850691,
+    "LLY": 1796096625.3850691,
     "ORCL": 1796095168.3593566,
     "MRNA": 1796095168.3593566,
     "MCD": 1796095168.3593566,
