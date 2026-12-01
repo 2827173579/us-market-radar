@@ -2735,9 +2735,17 @@
     "2026-12-01:META/QQQ/DIA:5M_ENTRY": {
       "device": "PC",
       "ts": 1796143612.6541686
+    },
+    "2026-12-01:QCOM/CRWD/TLT:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796143841.5391169
+    },
+    "2026-12-01:DEFENSIVE_FLIGHT:green:-6.7": {
+      "device": "PC",
+      "ts": 1796143844.0922346
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796143699.429756,
-  "updated_at": "2026-12-01T16:49:19.296568+00:00"
+  "last_heartbeat_ts": 1796143780.7297246,
+  "updated_at": "2026-12-01T16:50:44.092279+00:00"
 }
