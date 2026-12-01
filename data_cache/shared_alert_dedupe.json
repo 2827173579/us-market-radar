@@ -3211,9 +3211,13 @@
     "2026-12-01:TSM/DIA/KSTR:5M_ENTRY": {
       "device": "PC",
       "ts": 1796162749.0255585
+    },
+    "2026-12-01:META/LUNR/QQQ/IWM/TLT:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796162831.8224223
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796162693.745439,
-  "updated_at": "2026-12-01T22:05:49.025605+00:00"
+  "last_heartbeat_ts": 1796162769.7689867,
+  "updated_at": "2026-12-01T22:07:11.822478+00:00"
 }
