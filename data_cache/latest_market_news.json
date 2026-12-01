@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796105759.784,
-  "updated_at_et": "12-01 01:15 ET",
-  "updated_at_kst": "15:15 KST",
+  "updated_at_ts": 1796105858.901,
+  "updated_at_et": "12-01 01:17 ET",
+  "updated_at_kst": "15:17 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -2626,11 +2626,11 @@
         "pub_ts": 1795958264.0
       },
       {
-        "title": "SNDK, MU, WDC, Other Memory Stocks Rally As Investors Return To Beaten-Down AI Names",
-        "url": "https://stocktwits.com/news-articles/markets/equity/sndk-mu-wdc-other-memory-stocks-rally-as-investors-return-to-beaten-down-ai-names/cNbCupeR9ND?.tsrc=rss",
+        "title": "Seagate Technology Sees Widening Storage Gap, Plans Bigger Buybacks",
+        "url": "https://www.marketbeat.com/instant-alerts/event-seagate-technology-sees-widening-storage-gap-plans-bigger-buybacks-2026-11-30/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-27 08:19 ET",
-        "pub_ts": 1795785561.0
+        "time": "11-30 18:12 ET",
+        "pub_ts": 1796080330.0
       },
       {
         "title": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
@@ -2647,6 +2647,13 @@
         "source": "Yahoo Finance",
         "time": "11-30 21:23 ET",
         "pub_ts": 1796091813.0
+      },
+      {
+        "title": "Seagate Technology Sees Widening Storage Gap, Plans Bigger Buybacks",
+        "url": "https://www.marketbeat.com/instant-alerts/event-seagate-technology-sees-widening-storage-gap-plans-bigger-buybacks-2026-11-30/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 18:12 ET",
+        "pub_ts": 1796080330.0
       },
       {
         "title": "Seagate Stock Plunged 49%, but Hard-Drive Demand Isn’t Ending Anytime Soon",
@@ -2668,13 +2675,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 13:07 ET",
         "pub_ts": 1796062024.0
-      },
-      {
-        "title": "Can Seagate Stock Repeat Its Five-Year Run?",
-        "url": "https://www.trefis.com/stock/stx/articles/629758/can-seagate-stock-repeat-its-five-year-run/2026-11-30?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 09:37 ET",
-        "pub_ts": 1796049446.0
       }
     ],
     "MSTR": [
@@ -2700,18 +2700,18 @@
         "pub_ts": 1796050648.0
       },
       {
+        "title": "Michael Saylor Has 'No Need' To Sell Bitcoin Despite Strategy’s MSCI Exit, Says Analyst – But Bitcoin’s Next Move Is Key",
+        "url": "https://stocktwits.com/news-articles/markets/equity/michael-saylor-has-no-need-to-sell-bitcoin-despite-strategy-s-msci-exit-says-analyst-but-there-s-one-level-to-watch/cNP6buwR98x?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 01:02 ET",
+        "pub_ts": 1796104924.0
+      },
+      {
         "title": "Strategy Dropped 39% in November. Can MSTR Stock Get Back to $200 in 2027?",
         "url": "https://247wallst.com/investing/2026/11/30/strategy-dropped-39-in-november-can-mstr-stock-get-back-to-200-in-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 15:11 ET",
         "pub_ts": 1796069487.0
-      },
-      {
-        "title": "MSTR vs. XYZ: Which Bitcoin-Linked Stock Is the Better Investment Now?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/mstr-vs-xyz-bitcoin-linked-173600102.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 12:36 ET",
-        "pub_ts": 1796060160.0
       }
     ],
     "SNDK": [
@@ -2790,6 +2790,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Michael Saylor Has 'No Need' To Sell Bitcoin Despite Strategy’s MSCI Exit, Says Analyst – But Bitcoin’s Next Move Is Key",
+        "url": "https://stocktwits.com/news-articles/markets/equity/michael-saylor-has-no-need-to-sell-bitcoin-despite-strategy-s-msci-exit-says-analyst-but-there-s-one-level-to-watch/cNP6buwR98x?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 01:02 ET",
+        "pub_ts": 1796104924.0
+      },
+      {
         "title": "Bitcoin Re-enters Historical Bottom Zone As More Than Half Of Supply Sits At A Loss, Glassnode Warns Of Long Wait",
         "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-re-enters-historical-bottom-zone-as-more-than-half-of-supply-sits-at-a-loss-glassnode-warns-of-long-wait/cNPCzoKR98A?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2816,13 +2823,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 20:27 ET",
         "pub_ts": 1796088420.0
-      },
-      {
-        "title": "Could Buying Bitcoin Under $60,000 Set You Up for Life in 10 Years?",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/11/30/could-buying-bitcoin-under-60000-set-you-up-for-life-in-10-years/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 18:09 ET",
-        "pub_ts": 1796080165.0
       }
     ],
     "COIN": [
@@ -3317,23 +3317,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796104358.3023703,
-    "IWM": 1796104358.3023703,
-    "SOXX": 1796104358.3023703,
-    "SPY": 1796104358.3023703,
-    "QQQ": 1796104358.3023703,
-    "KORU": 1796104358.3023703,
-    "SOXL": 1796104358.3023703,
-    "SMH": 1796104358.3023703,
-    "KSTR": 1796104358.3023703,
-    "TLT": 1796104358.3023703,
-    "SQQQ": 1796104358.3023703,
-    "GLD": 1796104358.3023703,
-    "IGV": 1796104358.3023703,
-    "SOXS": 1796104358.3023703,
-    "VIXY": 1796104358.3023703,
+    "DIA": 1796105858.9008758,
+    "IWM": 1796105858.9008758,
+    "SOXX": 1796105858.9008758,
+    "SPY": 1796105858.9008758,
+    "QQQ": 1796105858.9008758,
+    "KORU": 1796105858.9008758,
+    "SOXL": 1796105858.9008758,
+    "SMH": 1796105858.9008758,
+    "KSTR": 1796105858.9008758,
+    "TLT": 1796105858.9008758,
+    "SQQQ": 1796105858.9008758,
+    "GLD": 1796105858.9008758,
+    "IGV": 1796105858.9008758,
+    "SOXS": 1796105858.9008758,
+    "VIXY": 1796105858.9008758,
     "NVDA": 1796105418.702711,
-    "TSM": 1796104358.3023703,
+    "TSM": 1796105858.9008758,
     "AMD": 1796104523.6694572,
     "AVGO": 1796104523.6694572,
     "AMAT": 1796104523.6694572,
@@ -3341,7 +3341,7 @@
     "MSFT": 1796105288.3913698,
     "GOOGL": 1796104523.6694572,
     "ASML": 1796104523.6694572,
-    "KOSPI": 1796104358.3023703,
+    "KOSPI": 1796105858.9008758,
     "META": 1796104523.6694572,
     "AAPL": 1796104523.6694572,
     "AMZN": 1796104523.6694572,
@@ -3378,14 +3378,14 @@
     "FPS": 1796105418.702711,
     "MU": 1796105418.702711,
     "SKHY": 1796105418.702711,
-    "WDC": 1796104358.3023703,
-    "STX": 1796104358.3023703,
-    "MSTR": 1796104358.3023703,
-    "SNDK": 1796104358.3023703,
-    "CRWD": 1796104358.3023703,
-    "BTC-USD": 1796104358.3023703,
-    "COIN": 1796104358.3023703,
-    "LLY": 1796104358.3023703,
+    "WDC": 1796105858.9008758,
+    "STX": 1796105858.9008758,
+    "MSTR": 1796105858.9008758,
+    "SNDK": 1796105858.9008758,
+    "CRWD": 1796105858.9008758,
+    "BTC-USD": 1796105858.9008758,
+    "COIN": 1796105858.9008758,
+    "LLY": 1796105858.9008758,
     "ORCL": 1796104523.6694572,
     "MRNA": 1796104523.6694572,
     "MCD": 1796104523.6694572,
