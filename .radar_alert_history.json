@@ -18,8 +18,8 @@
       "last_notified_at": 0.0
     },
     "DIA": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796109847.698106
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "AXP": {
       "state": "NORMAL",
@@ -54,8 +54,8 @@
       "last_notified_at": 1796107845.8918846
     },
     "QQQ": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796109933.9051747
     },
     "COHR": {
       "state": "NORMAL",
@@ -87,7 +87,7 @@
     },
     "MSTR": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796102706.891314
+      "last_notified_at": 1796109933.9051747
     },
     "BE": {
       "state": "NORMAL",
