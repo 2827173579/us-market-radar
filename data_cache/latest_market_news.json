@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796160009.763,
-  "updated_at_et": "12-01 16:20 ET",
-  "updated_at_kst": "06:20 KST",
+  "updated_at_ts": 1796160080.576,
+  "updated_at_et": "12-01 16:21 ET",
+  "updated_at_kst": "06:21 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261202052000002800",
+      "title": "美国至11月27日当周API原油库存将于十分钟后公布。",
+      "summary": "美国至11月27日当周API原油库存将于十分钟后公布。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796160000.0,
+      "time_et": "12-01 16:20 ET",
+      "time_bj": "05:20 BJ",
+      "time_kst": "06:20 KST",
+      "time_display": "16:20 ET / 05:20 BJ"
+    },
     {
       "id": "20261202050118745800",
       "title": "【美股收盘：三大股指收涨 Anthropic涨4%】 12月2日讯，美股周二收盘，道指初…",
@@ -325,19 +338,6 @@
       "time_bj": "21:49 BJ",
       "time_kst": "22:49 KST",
       "time_display": "08:49 ET / 21:49 BJ"
-    },
-    {
-      "id": "20261201213153884800",
-      "title": "布伦特原油日内大涨3%，现报93.35美元/桶。WTI原油日内上涨2.9%，现报84.9…",
-      "summary": "布伦特原油日内大涨3%，现报93.35美元/桶。WTI原油日内上涨2.9%，现报84.91美元/桶。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796131913.0,
-      "time_et": "12-01 08:31 ET",
-      "time_bj": "21:31 BJ",
-      "time_kst": "22:31 KST",
-      "time_display": "08:31 ET / 21:31 BJ"
     }
   ],
   "ticker_news": {
@@ -3411,7 +3411,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (16:01 ET / 05:01 BJ) [英伟达] [纳斯达克] [标普]：【美股收盘：三大股指收涨 Anthropic涨4%】 12月2日讯，美股周二收盘，道指初步收涨0.22%，标普500指数涨0.82%，纳指涨1.31%。SK海力士(SKHY.O)涨5%，英伟",
+    "detail": "⚡ 最新核心快讯 (16:20 ET / 05:20 BJ) [原油]：美国至11月27日当周API原油库存将于十分钟后公布。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {

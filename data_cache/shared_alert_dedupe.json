@@ -3127,9 +3127,13 @@
     "2026-12-01:DEFENSIVE_FLIGHT:yellow:+1.0": {
       "device": "PC",
       "ts": 1796160024.8536685
+    },
+    "2026-12-01:TSM/META/RKLB/QQQ/SPY:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796160091.5810945
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796159975.6483283,
-  "updated_at": "2026-12-01T21:20:24.853713+00:00"
+  "last_heartbeat_ts": 1796160044.7438445,
+  "updated_at": "2026-12-01T21:21:31.581140+00:00"
 }
