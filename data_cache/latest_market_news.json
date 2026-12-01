@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796110437.275,
-  "updated_at_et": "12-01 02:33 ET",
-  "updated_at_kst": "16:33 KST",
+  "updated_at_ts": 1796110507.88,
+  "updated_at_et": "12-01 02:35 ET",
+  "updated_at_kst": "16:35 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -2786,6 +2786,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "BlackRock Says Bitcoin Holders Keep Swapping Coins For IBIT Shares As Fund Bleeds Cash",
+        "url": "https://stocktwits.com/news-articles/markets/equity/black-rock-says-bitcoin-holders-keep-swapping-coins-for-ibit-shares-as-fund-bleeds-cash/cNP6c1uR9ob?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 02:04 ET",
+        "pub_ts": 1796108671.0
+      },
+      {
         "title": "Strategy Is Set to Be Dropped From MSCI’s Global Indexes. Index Funds May Have to Sell Over $1 Billion",
         "url": "https://www.tikr.com/blog/strategy-is-set-to-be-dropped-from-mscis-global-indexes-index-funds-may-have-to-sell-over-1-billion?ref=yahoofinance&tlnk=yf-261201-qrgh487q&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2812,13 +2819,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 23:42 ET",
         "pub_ts": 1796100165.0
-      },
-      {
-        "title": "Cango Inc (CANG) (Q3 2026) Earnings Call Highlights: AI Infrastructure Revenue Begins as Mining ...",
-        "url": "https://finance.yahoo.com/technology/ai/articles/cango-inc-cang-q3-2026-032029890.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 22:20 ET",
-        "pub_ts": 1796095229.0
       }
     ],
     "COIN": [
@@ -2860,13 +2860,6 @@
     ],
     "LLY": [
       {
-        "title": "Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
-        "url": "https://finance.yahoo.com/video/jensen-huang-heads-to-capitol-hill-as-lisa-su-stacks-wins-153255767.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 10:32 ET",
-        "pub_ts": 1796052775.0
-      },
-      {
         "title": "Eli Lilly pipeline offers $50B growth opportunity beyond obesity, says UBS",
         "url": "https://www.proactiveinvestors.com/companies/news/1102682/eli-lilly-pipeline-offers-50b-growth-opportunity-beyond-obesity-says-ubs-1102682.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2879,6 +2872,13 @@
         "source": "Yahoo Finance",
         "time": "11-30 13:00 ET",
         "pub_ts": 1796061619.0
+      },
+      {
+        "title": "Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
+        "url": "https://finance.yahoo.com/video/jensen-huang-heads-to-capitol-hill-as-lisa-su-stacks-wins-153255767.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 10:32 ET",
+        "pub_ts": 1796052775.0
       },
       {
         "title": "In National Advertising Division Challenge, SkinnyRx Voluntarily Discontinues Claims for Compounded Tirzepatide",
@@ -3313,23 +3313,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796108954.1647267,
-    "IWM": 1796108954.1647267,
-    "SOXX": 1796108954.1647267,
-    "SPY": 1796108954.1647267,
-    "QQQ": 1796108954.1647267,
-    "KORU": 1796108954.1647267,
-    "SOXL": 1796108954.1647267,
-    "SMH": 1796108954.1647267,
-    "KSTR": 1796108954.1647267,
-    "TLT": 1796108954.1647267,
-    "SQQQ": 1796108954.1647267,
-    "GLD": 1796108954.1647267,
-    "IGV": 1796108954.1647267,
-    "SOXS": 1796108954.1647267,
-    "VIXY": 1796108954.1647267,
+    "DIA": 1796110507.8801656,
+    "IWM": 1796110507.8801656,
+    "SOXX": 1796110507.8801656,
+    "SPY": 1796110507.8801656,
+    "QQQ": 1796110507.8801656,
+    "KORU": 1796110507.8801656,
+    "SOXL": 1796110507.8801656,
+    "SMH": 1796110507.8801656,
+    "KSTR": 1796110507.8801656,
+    "TLT": 1796110507.8801656,
+    "SQQQ": 1796110507.8801656,
+    "GLD": 1796110507.8801656,
+    "IGV": 1796110507.8801656,
+    "SOXS": 1796110507.8801656,
+    "VIXY": 1796110507.8801656,
     "NVDA": 1796110114.9591868,
-    "TSM": 1796108954.1647267,
+    "TSM": 1796110507.8801656,
     "AMD": 1796109136.5558004,
     "AVGO": 1796109136.5558004,
     "AMAT": 1796109136.5558004,
@@ -3337,7 +3337,7 @@
     "MSFT": 1796109920.6809063,
     "GOOGL": 1796109136.5558004,
     "ASML": 1796109136.5558004,
-    "KOSPI": 1796108954.1647267,
+    "KOSPI": 1796110507.8801656,
     "META": 1796109136.5558004,
     "AAPL": 1796109136.5558004,
     "AMZN": 1796109136.5558004,
@@ -3374,14 +3374,14 @@
     "FPS": 1796110114.9591868,
     "MU": 1796110114.9591868,
     "SKHY": 1796110114.9591868,
-    "WDC": 1796108954.1647267,
-    "STX": 1796108954.1647267,
-    "MSTR": 1796108954.1647267,
-    "SNDK": 1796108954.1647267,
-    "CRWD": 1796108954.1647267,
-    "BTC-USD": 1796108954.1647267,
-    "COIN": 1796108954.1647267,
-    "LLY": 1796108954.1647267,
+    "WDC": 1796110507.8801656,
+    "STX": 1796110507.8801656,
+    "MSTR": 1796110507.8801656,
+    "SNDK": 1796110507.8801656,
+    "CRWD": 1796110507.8801656,
+    "BTC-USD": 1796110507.8801656,
+    "COIN": 1796110507.8801656,
+    "LLY": 1796110507.8801656,
     "ORCL": 1796109136.5558004,
     "MRNA": 1796109136.5558004,
     "MCD": 1796109136.5558004,
