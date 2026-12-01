@@ -2659,9 +2659,17 @@
     "2026-12-01:GOOGL/NKE/IWM:5M_ENTRY": {
       "device": "PC",
       "ts": 1796141268.7158456
+    },
+    "2026-12-01:MCD:TAKE_PROFIT": {
+      "device": "PC",
+      "ts": 1796141347.0213315
+    },
+    "2026-12-01:DEFENSIVE_FLIGHT:green:-6.6": {
+      "device": "PC",
+      "ts": 1796141350.6272037
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796141214.0898592,
-  "updated_at": "2026-12-01T16:07:48.715893+00:00"
+  "last_heartbeat_ts": 1796141290.1531825,
+  "updated_at": "2026-12-01T16:09:10.627274+00:00"
 }
