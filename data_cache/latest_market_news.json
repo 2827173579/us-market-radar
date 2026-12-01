@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796157058.698,
-  "updated_at_et": "12-01 15:30 ET",
-  "updated_at_kst": "05:30 KST",
+  "updated_at_ts": 1796157138.91,
+  "updated_at_et": "12-01 15:32 ET",
+  "updated_at_kst": "05:32 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -459,6 +459,13 @@
         "pub_ts": 1796123224.0
       },
       {
+        "title": "This Overlooked ETF Is Outperforming the Market in 2026. Here's Why I'm Doubling Down.",
+        "url": "https://www.fool.com/investing/2026/12/01/overlooked-etf-outperforming-market-2026-why-im-doubling-down/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 15:20 ET",
+        "pub_ts": 1796156402.0
+      },
+      {
         "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday as Investors Return to Semiconductor, AI Stocks",
         "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141453228.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -478,13 +485,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 06:09 ET",
         "pub_ts": 1796123351.0
-      },
-      {
-        "title": "Four Years Since ChatGPT Launch: Here Are the 10 Best-Performing Tech Stocks",
-        "url": "https://finance.yahoo.com/technology/ai/articles/four-years-since-chatgpt-launch-110005238.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 06:00 ET",
-        "pub_ts": 1796122805.0
       }
     ],
     "QQQ": [
@@ -674,6 +674,13 @@
     ],
     "TLT": [
       {
+        "title": "Banks Just Pulled $65 Billion From the Fed’s Standing Repo Facility in 2 Days",
+        "url": "https://247wallst.com/investing/2026/12/01/banks-just-pulled-65-billion-from-the-feds-standing-repo-facility-in-2-days/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 15:17 ET",
+        "pub_ts": 1796156228.0
+      },
+      {
         "title": "Traders Now See the Fed Hiking Rates in December and Again in January",
         "url": "https://247wallst.com/investing/2026/12/01/traders-now-see-the-fed-hiking-rates-in-december-and-again-in-january/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -700,13 +707,6 @@
         "source": "Yahoo Finance",
         "time": "11-24 11:07 ET",
         "pub_ts": 1795536432.0
-      },
-      {
-        "title": "Hedge the Dollar and Treasuries Barely Beat Bunds",
-        "url": "https://www.trefis.com/stock/spx/articles/628625/hedge-the-dollar-and-treasuries-barely-beat-bunds/2026-11-24?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-24 10:52 ET",
-        "pub_ts": 1795535536.0
       }
     ],
     "SQQQ": [
@@ -2760,6 +2760,13 @@
         "pub_ts": 1796137547.0
       },
       {
+        "title": "CrowdStrike Buys Zscaler. Is the Combination Worth Owning?",
+        "url": "https://www.fool.com/investing/2026/12/01/crowdstrike-buys-zscaler-is-the-combination-worth-owning/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 15:05 ET",
+        "pub_ts": 1796155501.0
+      },
+      {
         "title": "CrowdStrike Stock Is Up 100% This Year. Time to Start Taking Profits?",
         "url": "https://247wallst.com/investing/2026/12/01/crowdstrike-stock-is-up-100-this-year-time-to-start-taking-profits/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2772,16 +2779,16 @@
         "source": "Yahoo Finance",
         "time": "12-01 12:13 ET",
         "pub_ts": 1796145190.0
-      },
-      {
-        "title": "Veterinary Device Security Monitoring Market 2026: Trends and 2030 Forecast | Capitalize on 12.5% CAGR as AI Security Accelerates: Palo Alto Networks, IDEXX, CrowdStrike and Armis",
-        "url": "https://finance.yahoo.com/healthcare/articles/veterinary-device-security-monitoring-market-144600169.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 09:46 ET",
-        "pub_ts": 1796136360.0
       }
     ],
     "BTC-USD": [
+      {
+        "title": "What Bitcoin Did the Month After Each of Its 5 Worst Months",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/01/what-bitcoin-did-the-month-after-each-of-its-5-worst-months/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 15:13 ET",
+        "pub_ts": 1796156024.0
+      },
       {
         "title": "Bitcoin Miners Are Chasing AI Money. They Are Also Keeping Their Mining Gear.",
         "url": "https://www.fool.com/investing/2026/12/01/bitcoin-miners-are-chasing-ai-money-they-are-also-keeping-their-mining-gear/?.tsrc=rss",
@@ -2809,13 +2816,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 14:23 ET",
         "pub_ts": 1796153025.0
-      },
-      {
-        "title": "Nasdaq Rises as Markets Continue to Stabilize",
-        "url": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 14:20 ET",
-        "pub_ts": 1796152800.0
       }
     ],
     "COIN": [
@@ -3310,23 +3310,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796155564.7798204,
-    "IWM": 1796155564.7798204,
-    "SOXX": 1796155564.7798204,
-    "SPY": 1796155564.7798204,
+    "DIA": 1796157138.9095573,
+    "IWM": 1796157138.9095573,
+    "SOXX": 1796157138.9095573,
+    "SPY": 1796157138.9095573,
     "QQQ": 1796156775.3963006,
-    "KORU": 1796155564.7798204,
-    "SOXL": 1796155564.7798204,
-    "SMH": 1796155564.7798204,
-    "KSTR": 1796155564.7798204,
-    "TLT": 1796155564.7798204,
-    "SQQQ": 1796155564.7798204,
-    "GLD": 1796155564.7798204,
-    "IGV": 1796155564.7798204,
-    "SOXS": 1796155564.7798204,
-    "VIXY": 1796155564.7798204,
+    "KORU": 1796157138.9095573,
+    "SOXL": 1796157138.9095573,
+    "SMH": 1796157138.9095573,
+    "KSTR": 1796157138.9095573,
+    "TLT": 1796157138.9095573,
+    "SQQQ": 1796157138.9095573,
+    "GLD": 1796157138.9095573,
+    "IGV": 1796157138.9095573,
+    "SOXS": 1796157138.9095573,
+    "VIXY": 1796157138.9095573,
     "NVDA": 1796156775.3963006,
-    "TSM": 1796155564.7798204,
+    "TSM": 1796157138.9095573,
     "AMD": 1796155791.384081,
     "AVGO": 1796155791.384081,
     "AMAT": 1796155791.384081,
@@ -3334,7 +3334,7 @@
     "MSFT": 1796156332.1789684,
     "GOOGL": 1796155791.384081,
     "ASML": 1796155791.384081,
-    "KOSPI": 1796155564.7798204,
+    "KOSPI": 1796157138.9095573,
     "META": 1796155791.384081,
     "AAPL": 1796155791.384081,
     "AMZN": 1796155791.384081,
@@ -3371,12 +3371,12 @@
     "FPS": 1796156775.3963006,
     "MU": 1796156775.3963006,
     "SKHY": 1796156775.3963006,
-    "WDC": 1796155564.7798204,
-    "STX": 1796155564.7798204,
-    "MSTR": 1796155564.7798204,
-    "SNDK": 1796155564.7798204,
-    "CRWD": 1796155564.7798204,
-    "BTC-USD": 1796155564.7798204,
+    "WDC": 1796157138.9095573,
+    "STX": 1796157138.9095573,
+    "MSTR": 1796157138.9095573,
+    "SNDK": 1796157138.9095573,
+    "CRWD": 1796157138.9095573,
+    "BTC-USD": 1796157138.9095573,
     "COIN": 1796155791.384081,
     "LLY": 1796155791.384081,
     "ORCL": 1796155791.384081,
