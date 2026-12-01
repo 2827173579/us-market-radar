@@ -611,13 +611,14 @@ class TestSentinelAdversarialScenario5FactorYRobustness(unittest.TestCase):
         self.assertIn("factor_y", res_analysis)
         self.assertEqual(res_analysis["factor_y"]["rsi_4h"], 50.0)
 
-        # Step 2: build_discord_payloads should not crash (Payload 1 3秒抄作业总台 is always sent)
+        # Step 2: build_discord_payloads should not crash (single consolidated compact card)
         p1, p2a, p2b = ds.build_discord_payloads(res_analysis)
-        self.assertIsNotNone(p1, "Payload 1 overview card is always generated")
+        self.assertIsNotNone(p1, "Payload 1 compact card is always generated")
         self.assertIsNotNone(p2a)
         self.assertIsNotNone(p2b)
-        self.assertEqual(len(p2a.get("embeds", [])), 3)
-        self.assertEqual(len(p2b.get("embeds", [])), 2)
+        self.assertEqual(len(p1.get("embeds", [])), 1)
+        self.assertEqual(len(p2a.get("embeds", [])), 0)
+        self.assertEqual(len(p2b.get("embeds", [])), 0)
 
         # Step 3: Divergence evaluation with extreme RSI divergence
         extreme_div_analysis = {

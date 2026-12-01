@@ -99,7 +99,7 @@ class TestSentinelEmpiricalLiveVerification(unittest.TestCase):
         self.assertGreaterEqual(len(tickers), 51, f"Expected at least 51 tickers, got {len(tickers)}")
 
         print(f"[Test 2] Dispatched HTTP requests count: {len(call_records)}")
-        self.assertGreaterEqual(len(call_records), 2, "Expected at least 2 payloads dispatched (Part 2A and Part 2B)")
+        self.assertEqual(len(call_records), 1, "Expected exactly 1 consolidated compact card payload dispatched")
 
         # Verify each request received HTTP 204 No Content (or 200 OK)
         for i, rec in enumerate(call_records):

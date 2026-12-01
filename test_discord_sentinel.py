@@ -724,33 +724,80 @@ class TestDiscordSentinelTier3(unittest.TestCase):
                     total += len(f.get("name", "")) + len(f.get("value", ""))
             return total
 
-        # Payload 1 (Strong Alert)
-        if payload_1:
-            p1_embeds = payload_1.get("embeds", [])
-            self.assertLessEqual(len(p1_embeds), 10, "Payload 1 exceeds 10 embeds")
-            p1_chars = calculate_payload_chars(payload_1)
-            self.assertLessEqual(p1_chars, 2000, f"Payload 1 chars {p1_chars} exceeds 2000")
+        # Payload 1 (Single Consolidated Compact Card: 20~25 lines, <= 2000 chars)
+        self.assertIsNotNone(payload_1, "Payload 1 compact card must be generated")
+        p1_embeds = payload_1.get("embeds", [])
+        self.assertEqual(len(p1_embeds), 1, f"Expected single consolidated embed, got {len(p1_embeds)}")
+        p1_desc = p1_embeds[0].get("description", "")
+        self.assertLessEqual(len(p1_desc), 4096, "Embed description exceeds 4096")
+        p1_chars = calculate_payload_chars(payload_1)
+        self.assertLessEqual(p1_chars, 2000, f"Payload 1 chars {p1_chars} exceeds 2000")
+        p1_lines = [ln for ln in p1_desc.splitlines() if ln.strip()]
+        self.assertLessEqual(len(p1_lines), 25, f"Compact card exceeds 25 lines: {len(p1_lines)}")
 
-        # Payload 2A (Tiers 1, 2, 3: 3 embeds consolidated, no 1/2 or 2/2)
+        # Payload 2A & 2B are intentionally empty placeholders (all consolidated into single card)
         p2a_embeds = payload_2a.get("embeds", [])
-        self.assertEqual(len(p2a_embeds), 3, f"Payload 2A should contain 3 embeds (Tier 1 + Tier 2 + Tier 3), got {len(p2a_embeds)}")
-        self.assertLessEqual(len(p2a_embeds), 10, "Payload 2A exceeds 10 embeds limit")
-        for embed in p2a_embeds:
-            self.assertLessEqual(len(embed.get("description", "")), 4096, "Embed description exceeds 4096")
-        p2a_chars = calculate_payload_chars(payload_2a)
-        self.assertLessEqual(p2a_chars, 5500, f"Payload 2A total chars {p2a_chars} exceeds safe limit 5500 (Discord ceiling 6000)")
-
-        # Payload 2B (Tiers 4, 5: 2 embeds consolidated, no 1/2 or 2/2)
         p2b_embeds = payload_2b.get("embeds", [])
-        self.assertEqual(len(p2b_embeds), 2, f"Payload 2B should contain 2 embeds (Tier 4 + Tier 5), got {len(p2b_embeds)}")
-        self.assertLessEqual(len(p2b_embeds), 10, "Payload 2B exceeds 10 embeds limit")
-        for embed in p2b_embeds:
-            self.assertLessEqual(len(embed.get("description", "")), 4096, "Embed description exceeds 4096")
-        p2b_chars = calculate_payload_chars(payload_2b)
-        self.assertLessEqual(p2b_chars, 5500, f"Payload 2B total chars {p2b_chars} exceeds safe limit 5500 (Discord ceiling 6000)")
+        self.assertEqual(len(p2a_embeds), 0, f"Payload 2A must be empty after single-card merge, got {len(p2a_embeds)}")
+        self.assertEqual(len(p2b_embeds), 0, f"Payload 2B must be empty after single-card merge, got {len(p2b_embeds)}")
 
-        # Total embeds across Part 2A and 2B must be exactly 5
-        self.assertEqual(len(p2a_embeds) + len(p2b_embeds), 5, "Message 2 total embeds across 2A and 2B must be 5")
+    def test_compact_single_card_rules_and_anomaly_filtering(self):
+        """
+        Verify all 3 compact single-card patrol rules:
+        1. No duplicate 3X决战台 / 点名榜, single embed dispatched.
+        2. No regular-trend stock list; single folded summary line at bottom.
+        3. Fixed 3 blocks: top weather, core battle pool (no wide S/R), top-5 filtered anomalies (space>=1.5%, R:R>=1.0).
+        """
+        analysis = create_synthetic_market_analysis(include_resonance=True, include_divergence=True)
+        # Inject explicit anomaly test cases:
+        # - AMD: valid strong bottom (space +5.0%, risk 2.0%, R:R 2.5) -> MUST PASS
+        # - MU: space < 1.5% (+1.0%) -> MUST BE FILTERED OUT
+        # - AVGO: R:R unbalanced (space +3.0%, risk 6.0%, R:R 0.5) -> MUST BE FILTERED OUT
+        # - 6 more valid anomalies -> verify strict Top-5 cap
+        tks = analysis["tickers"]
+        tks["SOXL"].update({"price": 39.88, "poc": 37.20, "support": 23.10, "resistance": 97.50, "pct_change": 2.1, "vwap_diff_pct": 0.8})
+        tks["AMD"] = {"price": 100.0, "poc": 99.0, "support": 98.0, "resistance": 105.0, "rsi_4h": 26.0, "rsi_1d": 32.0, "status": "🔥【双周期见底·黄金低吸区】", "display_name": "AMD"}
+        tks["MU"] = {"price": 100.0, "poc": 99.5, "support": 99.0, "resistance": 101.0, "rsi_4h": 28.0, "rsi_1d": 34.0, "status": "🔥【双周期见底·黄金低吸区】", "display_name": "MU"}
+        tks["AVGO"] = {"price": 100.0, "poc": 99.0, "support": 94.0, "resistance": 103.0, "rsi_4h": 55.0, "rsi_1d": 58.0, "status": "🚀【突破成功·右侧走强】", "display_name": "AVGO"}
+        for idx, sym in enumerate(["PLTR", "MRVL", "TSM", "AMAT", "LRCX", "COHR"]):
+            tks[sym] = {
+                "price": 100.0, "poc": 99.2, "support": 98.0, "resistance": 104.0 + idx,
+                "rsi_4h": 54.0, "rsi_1d": 56.0, "status": "🚀【突破成功·右侧走强】", "display_name": sym,
+            }
+
+        top_list, reg_cnt, filt_cnt = ds.screen_compact_focus_anomalies(tks)
+        top_syms = [x["sym"] for x in top_list]
+        self.assertLessEqual(len(top_list), 5, "Must cap anomalies at Top 5")
+        self.assertIn("AMD", top_syms, "Valid high-RR bottom AMD must pass")
+        self.assertNotIn("MU", top_syms, "MU with target space < 1.5% must be filtered out")
+        self.assertNotIn("AVGO", top_syms, "AVGO with unbalanced R:R < 1.0 must be filtered out")
+        self.assertGreater(reg_cnt, 20, "Regular non-focus stocks must be folded")
+        self.assertGreaterEqual(filt_cnt, 2, "Filtered/capped anomalies must be counted")
+
+        p1, p2a, p2b = ds.build_discord_payloads(analysis)
+        desc = p1["embeds"][0]["description"]
+        self.assertEqual(p1["username"], "小豆泥·板块巡检")
+        self.assertNotIn("3X多空杠杆决战台", desc)
+        self.assertNotIn("点名榜", desc)
+        self.assertNotIn("常规走势】", desc)
+        self.assertIn("核心作战池", desc)
+        self.assertIn("全场重点异动", desc)
+        self.assertIn("常规走势已折叠", desc)
+        # Ensure SOXL wide S/R ($23.10 / $97.50) is NOT printed in Core Battle Pool
+        self.assertNotIn("$23.10", desc)
+        self.assertNotIn("$97.50", desc)
+        self.assertIn("SOXL", desc)
+        self.assertIn("NVDA", desc)
+        self.assertIn("QQQ", desc)
+        self.assertIn("SOXX", desc)
+        self.assertLessEqual(len(desc.splitlines()), 25)
+
+        # Verify dispatch sends strictly 1 HTTP POST (mocked endpoint, isolated from outer dry-run env)
+        with patch.dict(os.environ, {"RADAR_DISABLE_EXTERNAL_ALERTS": ""}, clear=False), patch("requests.post") as mock_post:
+            mock_post.return_value = MagicMock(status_code=204)
+            ok = ds.dispatch_discord_messages("https://example.invalid/webhook", p1, p2a, p2b)
+            self.assertTrue(ok)
+            self.assertEqual(mock_post.call_count, 1, "Single compact card must issue exactly 1 webhook POST")
 
 
 # ==============================================================================

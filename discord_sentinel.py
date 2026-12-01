@@ -1036,149 +1036,310 @@ def format_vix_hub_summary_line(vix_regime: Optional[Dict[str, Any]]) -> str:
     return "🌡️ **恐慌中枢**：" + " | ".join(parts)
 
 
+CORE_BATTLE_TICKERS: Tuple[str, ...] = (
+    "SOXL", "SOXS", "SOXX", "QQQ", "NVDA", "TQQQ", "SQQQ"
+)
+ANOMALY_MIN_TARGET_SPACE_PCT: float = 1.5
+ANOMALY_MIN_RR_RATIO: float = 1.0
+ANOMALY_MAX_TOP_N: int = 5
+
+
+def _short_status_parts(status: str, is_decay: bool = False, is_cooling: bool = False) -> Tuple[str, str]:
+    """将详细状态压缩为 (图标, 短标签)，避免对多码点 Emoji 做字符串切片"""
+    st = str(status or "").strip()
+    if is_decay or "反向损耗" in st:
+        return "⚠️", "反向损耗"
+    if "见底" in st or "超卖" in st:
+        return "🔥", ("双周期见底·冷却" if is_cooling else "双周期见底")
+    if "触顶" in st:
+        return "🛑", "双周期触顶"
+    if "突破" in st:
+        return "🚀", "放量突破"
+    if "回踩主力成本" in st or "回踩" in st:
+        return "🎯", "回踩成本"
+    if "下方" in st or "破位" in st or "弱势" in st or "水下" in st:
+        return "⚠️", "下方偏弱"
+    if "顺风" in st or "多头" in st or "安全持股" in st:
+        return "📈", "上方顺风"
+    if "成本待补" in st:
+        return "⚪", "成本待补"
+    return "⚪", "成本观察"
+
+
+def _short_status_tag(status: str, is_decay: bool = False, is_cooling: bool = False) -> str:
+    """将详细状态压缩为手机单行短标签"""
+    icon, label = _short_status_parts(status, is_decay=is_decay, is_cooling=is_cooling)
+    return f"{icon}{label}"
+
+
+def _format_core_battle_line(sym: str, td: Dict[str, Any]) -> str:
+    """核心作战池单行：现价 | 状态 | 主力成本/日内强弱（不显示远期宽幅撑压）"""
+    disp = td.get("display_name") or ("BTC" if sym in ("BTC", "BTC-USD") else sym)
+    is_btc = (sym in ("BTC", "BTC-USD") or disp == "BTC")
+    price = float(td.get("price", 0.0) or 0.0)
+    poc = float(td.get("poc", 0.0) or 0.0)
+    rsi_4h = float(td.get("rsi_4h", 50.0) or 50.0)
+    st = str(td.get("status", "") or "")
+    is_decay = bool(td.get("is_decay_warning", False) or "反向损耗" in st)
+    is_cooling = bool(td.get("is_cooling", False))
+
+    p_str = fmt_price(price, is_btc)
+    tag = _short_status_tag(st, is_decay=is_decay, is_cooling=is_cooling)
+    poc_part = f"成本 {fmt_price(poc, is_btc)}" if poc > 0 else "成本待补"
+
+    # 日内强弱：优先真实日内涨跌幅 / VWAP位置，无日内字段时回退成本偏离 + 4H RSI
+    pct_val = td.get("pct_change")
+    vwap_diff = td.get("vwap_diff_pct")
+    strength_parts = []
+    if pct_val is not None:
+        try:
+            pv = float(pct_val)
+            if math.isfinite(pv):
+                strength_parts.append(f"日内 {pv:+.1f}%")
+        except (ValueError, TypeError):
+            pass
+    if vwap_diff is not None:
+        try:
+            vd = float(vwap_diff)
+            if math.isfinite(vd):
+                strength_parts.append("VWAP上" if vd >= 0 else "VWAP下")
+        except (ValueError, TypeError):
+            pass
+    elif td.get("price_gt_vwap") is not None and not strength_parts:
+        strength_parts.append("VWAP上" if bool(td.get("price_gt_vwap")) else "VWAP下")
+
+    if not strength_parts:
+        if poc > 0 and price > 0:
+            dev_pct = (price - poc) / poc * 100.0
+            strength_parts.append(f"偏离 {dev_pct:+.1f}%")
+        strength_parts.append(f"4H RSI {rsi_4h:.0f}")
+    elif len(strength_parts) == 1:
+        strength_parts.append(f"4H RSI {rsi_4h:.0f}")
+
+    strength_str = " · ".join(strength_parts)
+    return f"• **{disp}** {p_str} ｜ {tag} ｜ {poc_part} · {strength_str}"
+
+
+def screen_compact_focus_anomalies(
+    tickers: Dict[str, Any],
+    core_symbols: Tuple[str, ...] = CORE_BATTLE_TICKERS,
+    min_target_space_pct: float = ANOMALY_MIN_TARGET_SPACE_PCT,
+    min_rr: float = ANOMALY_MIN_RR_RATIO,
+    top_n: int = ANOMALY_MAX_TOP_N,
+) -> Tuple[List[Dict[str, Any]], int, int]:
+    """
+    合并第二~五梯队（及非核心标的）重点异动并做质量过滤：
+    - 剔除核心作战池标的（避免重复）和合成因子 Y
+    - 过滤距目标空间 < 1.5% 或潜在盈亏比 < 1.0 的失衡标的
+    - 按信号强度降序返回 (top_anomalies, regular_folded_count, filtered_anomaly_count)
+    """
+    core_set = set(core_symbols)
+    # 合并二~五梯队及不在核心池中的其余巡检标的
+    ordered_syms: List[str] = []
+    seen = set()
+    for tier_key in ("TIER_2_CORE", "TIER_3_CHIPS", "TIER_4_TECH", "TIER_5_DEFENSE", "TIER_1_3X"):
+        for s in SENTINEL_UNIVERSE_TIERS.get(tier_key, []):
+            if s not in seen and s not in core_set and s != "Y":
+                seen.add(s)
+                ordered_syms.append(s)
+    for s in tickers.keys():
+        if s not in seen and s not in core_set and s != "Y":
+            seen.add(s)
+            ordered_syms.append(s)
+
+    passed: List[Dict[str, Any]] = []
+    regular_count = 0
+    filtered_out_count = 0
+
+    for sym in ordered_syms:
+        td = tickers.get(sym)
+        if not isinstance(td, dict):
+            continue
+        price = float(td.get("price", 0.0) or 0.0)
+        if not math.isfinite(price) or price <= 0:
+            continue
+
+        if not is_focus_ticker(td):
+            regular_count += 1
+            continue
+
+        st = str(td.get("status", "") or "").strip()
+        sup = float(td.get("support", 0.0) or 0.0)
+        res = float(td.get("resistance", 0.0) or 0.0)
+        poc = float(td.get("poc", 0.0) or 0.0)
+        rsi_4h = float(td.get("rsi_4h", 50.0) or 50.0)
+        is_cooling = bool(td.get("is_cooling", False))
+        is_top_warn = ("触顶" in st)
+
+        if is_top_warn:
+            target_space_pct = ((price - sup) / price * 100.0) if (sup > 0 and price > sup) else 0.0
+            risk_pct = ((res - price) / price * 100.0) if (res > price) else 0.0
+        else:
+            target_space_pct = ((res - price) / price * 100.0) if (res > price) else 0.0
+            risk_pct = ((price - sup) / price * 100.0) if (sup > 0 and price > sup) else 0.0
+
+        rr_ratio = (target_space_pct / risk_pct) if (risk_pct > 1e-6) else 0.0
+
+        # 过滤规则：距目标空间 < 1.5% 或潜在盈亏比失衡 (< 1.0)
+        if target_space_pct < min_target_space_pct or risk_pct <= 0.0 or rr_ratio < min_rr:
+            filtered_out_count += 1
+            continue
+
+        # 综合信号强度评分
+        if "见底" in st or "超卖" in st:
+            if is_cooling:
+                base_score = 60.0
+            elif poc > 0 and price >= poc:
+                base_score = 100.0
+            else:
+                base_score = 86.0
+            rsi_bonus = max(0.0, 35.0 - rsi_4h) * 0.5
+        elif "突破" in st:
+            base_score = 92.0
+            rsi_bonus = max(0.0, min(rsi_4h - 50.0, 18.0)) * 0.25
+        elif is_top_warn:
+            base_score = 80.0
+            rsi_bonus = max(0.0, rsi_4h - 65.0) * 0.5
+        elif "回踩主力成本" in st:
+            base_score = 72.0
+            rsi_bonus = max(0.0, 48.0 - rsi_4h) * 0.3
+        else:
+            base_score = 65.0
+            rsi_bonus = 0.0
+
+        strength_score = base_score + min(rr_ratio, 4.0) * 5.0 + min(target_space_pct, 15.0) * 0.6 + rsi_bonus
+
+        passed.append({
+            "sym": sym,
+            "data": td,
+            "is_top_warn": is_top_warn,
+            "target_space_pct": target_space_pct,
+            "risk_pct": risk_pct,
+            "rr_ratio": rr_ratio,
+            "score": strength_score,
+        })
+
+    passed.sort(key=lambda x: (-x["score"], -x["rr_ratio"], x["sym"]))
+    if len(passed) > top_n:
+        filtered_out_count += len(passed) - top_n
+        passed = passed[:top_n]
+
+    return passed, regular_count, filtered_out_count
+
+
+def _format_compact_anomaly_line(rank: int, item: Dict[str, Any]) -> str:
+    """单行极简异动输出"""
+    sym = item["sym"]
+    td = item["data"]
+    disp = td.get("display_name") or ("BTC" if sym in ("BTC", "BTC-USD") else sym)
+    is_btc = (sym in ("BTC", "BTC-USD") or disp == "BTC")
+    price = float(td.get("price", 0.0) or 0.0)
+    poc = float(td.get("poc", 0.0) or 0.0)
+    st = str(td.get("status", "") or "")
+    is_cooling = bool(td.get("is_cooling", False))
+
+    p_str = fmt_price(price, is_btc)
+    icon, label = _short_status_parts(st, is_cooling=is_cooling)
+    poc_part = f"成本 {fmt_price(poc, is_btc)}" if poc > 0 else "成本待补"
+    sp = item["target_space_pct"]
+    rr = item["rr_ratio"]
+    if item["is_top_warn"]:
+        metric_str = f"回撤 -{sp:.1f}% · 盈亏比 {rr:.1f}"
+    else:
+        metric_str = f"空间 +{sp:.1f}% · 盈亏比 {rr:.1f}"
+
+    return f"{rank}. {icon} **{disp}** {p_str} ｜ {label} ｜ {poc_part} · {metric_str}"
+
+
 def build_message_1_embed(market_analysis: Dict[str, Any]) -> dict:
     """
-    Message 1: 小豆泥·量化哨兵 3 秒抄作业总台
-    - 边框颜色: 红色 0xE74C3C (decimal 15158332)
-    - 4 个大白话模块:
-      1. 📡 时段指引
-      2. 🎯 【今日 3 秒抓重点：点名榜】
-      3. 👑 【3X 杠杆多空决战台】
-      4. 🧭 【资金高低切风向标】
+    小豆泥·板块巡检 极简单卡作战台 (严格控制在 20~25 行以内，手机一屏看完):
+    1. 顶栏气象：时段 + VIX/VXN/期限比 + 芯片(SOXX) vs 防御(Y) 资金风向 + 一句话核心结论
+    2. 核心作战池：固定 SOXL/SOXS/SOXX/QQQ/NVDA (+ TQQQ/SQQQ)，现价 | 状态 | 主力成本/日内强弱（去远期撑压）
+    3. 全场重点异动 Top 5：合并二~五梯队异动，过滤空间<1.5%或盈亏比<1.0，单行输出 + 末尾折叠统计
     """
     tickers = market_analysis.get("tickers", {})
     factor_y = market_analysis.get("factor_y")
     if not factor_y or not isinstance(factor_y, dict):
         factor_y = compute_factor_y(tickers)
 
-    # 1. 📡 时段指引
+    # 1. 顶栏气象
     et_now = get_current_et_datetime()
     et_str = et_now.strftime("%H:%M ET")
     hm = et_now.hour * 60 + et_now.minute
     if 4 * 60 <= hm < 9 * 60 + 30:
-        session_title = f"🌅 盘前预热战报 ({et_str})"
+        session_title = f"🌅 盘前预热 ({et_str})"
     elif 9 * 60 + 30 <= hm < 12 * 60:
-        session_title = f"⚔️ 早盘冲锋排查 ({et_str})"
+        session_title = f"⚔️ 早盘冲锋 ({et_str})"
     elif 12 * 60 <= hm < 15 * 60:
-        session_title = f"🍲 盘中决战巡检 ({et_str})"
+        session_title = f"🍲 盘中巡检 ({et_str})"
     elif 15 * 60 <= hm < 16 * 60:
-        session_title = f"⚡ 尾盘收官决战 ({et_str})"
+        session_title = f"⚡ 尾盘决战 ({et_str})"
     elif 16 * 60 <= hm < 20 * 60:
-        session_title = f"🏁 全天清算复盘 ({et_str})"
+        session_title = f"🏁 收盘复盘 ({et_str})"
     else:
-        session_title = f"🌌 隔夜夜盘巡检 ({et_str})"
+        session_title = f"🌌 夜盘巡检 ({et_str})"
 
-    lines = []
-    lines.append(f"📡 **时段指引**：{session_title}")
-    vix_line = format_vix_hub_summary_line(market_analysis.get("vix_regime"))
-    if vix_line:
-        lines.append(vix_line)
-    lines.append("-------------------------")
-
-    # 2. 🎯 【今日 3 秒抓重点：点名榜】
-    lines.append("🎯 **【今日 3 秒抓重点：点名榜】**")
-    bottom_items = []
-    breakout_items = []
-    pullback_items = []
-    risk_items = []
-
-    for sym, td in tickers.items():
-        if sym == "Y":
-            continue
-        st = str(td.get("status", "") or "")
-        p = float(td.get("price", 0.0) or 0.0)
-        poc = float(td.get("poc", 0.0) or 0.0)
-        is_c = bool(td.get("is_cooling", False))
-        p_fmt = fmt_price(p, is_btc=(sym in ("BTC", "BTC-USD")))
-
-        if "见底" in st or "超卖" in st:
-            pos = "右侧企稳低吸" if poc <= 0 else ("紧贴主力成本区" if p >= poc else "超跌博反弹")
-            c_flag = "[⚠️暴跌冷却]" if is_c else ""
-            bottom_items.append(f"**{sym}**({p_fmt} {pos}{c_flag})")
-        elif "突破" in st:
-            breakout_items.append(f"**{sym}**({p_fmt} 放量突破)")
-        elif "回踩主力成本" in st:
-            pullback_items.append(f"**{sym}**({p_fmt} 踩线成本)")
-        elif "触顶" in st:
-            risk_items.append(f"**{sym}**({p_fmt} 触顶止盈)")
-        elif is_c:
-            risk_items.append(f"**{sym}**(暴跌冷却中)")
-
-    lines.append("· 🔥 **双周期见底（重点低吸）**：" + (", ".join(bottom_items) if bottom_items else "当前暂无极端见底标的"))
-    lines.append("· 🚀 **强势突破成功（右侧顺风）**：" + (", ".join(breakout_items) if breakout_items else "当前暂无放量突破标的，以防守低吸为主"))
-    lines.append("· 🎯 **回踩主力成本（防守观察）**：" + (", ".join(pullback_items[:8]) + (f" 等{len(pullback_items)}只" if len(pullback_items) > 8 else "") if pullback_items else "暂无刚好踩线标的"))
-    lines.append("· 🛑 **触顶/暴跌避雷（严禁追高）**：" + (", ".join(risk_items) if risk_items else "全场无极端过热触顶标的"))
-    lines.append("-------------------------")
-
-    # 3. 👑 【3X 杠杆多空决战台】
-    lines.append("👑 **【3X 杠杆多空决战台】**")
-    res_alerts = market_analysis.get("resonance_alerts", [])
-    if res_alerts:
-        for ra in res_alerts:
-            lines.append(f"· {ra}")
-    else:
-        soxl_rsi = float(tickers.get("SOXL", {}).get("rsi_4h", 50.0) or 50.0)
-        soxs_rsi = float(tickers.get("SOXS", {}).get("rsi_4h", 50.0) or 50.0)
-        if soxl_rsi >= soxs_rsi:
-            lines.append("· 💬 **人话结论**：多头 SOXL 相对顺风，反向 SOXS 面临磨损回避；未出双周期极值前不盲目追高。")
-        else:
-            lines.append("· 💬 **人话结论**：空头 SOXS 相对顺风，做多 SOXL 提防探底；未出极端见底共振前轻仓观望。")
-
-    for sym in ("SOXL", "SOXS", "TQQQ", "SQQQ"):
-        td = tickers.get(sym, {})
-        p = float(td.get("price", 0.0) or 0.0)
-        poc = float(td.get("poc", 0.0) or 0.0)
-        s = float(td.get("support", 0.0) or 0.0)
-        r = float(td.get("resistance", 0.0) or 0.0)
-        st = str(td.get("status", "") or "").strip()
-        
-        p_str = fmt_price(p)
-        poc_str = fmt_price(poc)
-        s_str = fmt_price(s)
-        r_str = fmt_price(r)
-
-        if "反向损耗" in st:
-            tag = "⚠️反向损耗回避"
-        elif "顺风" in st or "多头" in st:
-            tag = "📈上方顺风"
-        elif "水下" in st or "偏弱" in st or "弱势" in st:
-            tag = "⚠️下方偏弱"
-        elif "见底" in st:
-            tag = "🔥双周期见底"
-        elif "触顶" in st:
-            tag = "🛑双周期触顶"
-        elif "回踩" in st:
-            tag = "🎯回踩成本"
-        elif "突破" in st:
-            tag = "🚀放量突破"
-        else:
-            tag = st
-
-        lines.append(f"  - **{sym}**: 现 **{p_str}** ｜ 成本 {poc_str} ｜ 撑 {s_str} / 压 {r_str} ｜ {tag}")
-    lines.append("-------------------------")
-
-    # 4. 🧭 【资金高低切风向标（芯片 vs 防御股）】
-    lines.append("🧭 **【资金高低切风向标（芯片 vs 防御股）】**")
-    soxx_data = tickers.get("SOXX", {})
-    soxx_rsi = float(soxx_data.get("rsi_4h", 50.0) or 50.0)
+    soxx_rsi = float(tickers.get("SOXX", {}).get("rsi_4h", 50.0) or 50.0)
     fy_rsi = float(factor_y.get("rsi_4h", 50.0) or 50.0)
     diff = round(fy_rsi - soxx_rsi, 1)
 
-    lines.append(f"· 芯片(SOXX) 4H_RSI: **{soxx_rsi:.1f}** ｜ 防御股(Y) 4H_RSI: **{fy_rsi:.1f}** ｜ 利差: **{diff:+.1f}**")
-    if diff >= 25.0 and soxx_rsi <= 32.0:
-        lines.append("· 🎯 **【高低切警报触发】**：资金极度抱团防御避险，芯片被错杀至极限冰点！留意大资金卖防御、买芯片的高低切报复反弹！")
+    res_alerts = market_analysis.get("resonance_alerts", []) or []
+    soxl_rsi = float(tickers.get("SOXL", {}).get("rsi_4h", 50.0) or 50.0)
+    soxs_rsi = float(tickers.get("SOXS", {}).get("rsi_4h", 50.0) or 50.0)
+    if res_alerts:
+        core_verdict = str(res_alerts[0]).splitlines()[0].strip()
+    elif diff >= 25.0 and soxx_rsi <= 32.0:
+        core_verdict = "高低切警报触发：防御极度拥挤、芯片触及冰点，盯紧反抽机会。"
     elif soxx_rsi - fy_rsi >= 15.0:
-        lines.append("· 🚀 **【资金偏好狂欢】**：主力资金全力进攻芯片成长，避险资产遭冷落，科技顺风车继续前行！")
+        core_verdict = "资金全力进攻芯片成长，多头顺风为主，严禁盲目摸顶。"
+    elif soxl_rsi >= soxs_rsi:
+        core_verdict = "SOXL 相对占优、SOXS 面临损耗，芯片与防御均衡，按关键位操作。"
     else:
-        lines.append("· ⚖️ **【资金相对均衡】**：芯片与防御股之间资金流向均衡，未出现极端资金大逃亡或踩踏避险，按正常技术位操作。")
+        core_verdict = "SOXS 相对占优、做多 SOXL 提防探底，未出企稳信号前严控仓位。"
+
+    lines: List[str] = []
+    lines.append(f"📡 **时段气象**：{session_title}")
+    vix_line = format_vix_hub_summary_line(market_analysis.get("vix_regime"))
+    if vix_line:
+        lines.append(vix_line)
+    lines.append(f"🧭 **资金风向**：芯片(SOXX) 4H_RSI **{soxx_rsi:.1f}** vs 防御(Y) **{fy_rsi:.1f}** ｜ 利差 **{diff:+.1f}**")
+    lines.append(f"💬 **核心结论**：{core_verdict}")
+    lines.append("-------------------------")
+
+    # 2. 核心作战池
+    lines.append("🎯 **【核心作战池】**（现价 ｜ 状态 ｜ 主力成本/日内强弱）")
+    core_drawn = 0
+    for sym in CORE_BATTLE_TICKERS:
+        td = tickers.get(sym)
+        if isinstance(td, dict) and float(td.get("price", 0.0) or 0.0) > 0:
+            lines.append(_format_core_battle_line(sym, td))
+            core_drawn += 1
+    if core_drawn == 0:
+        lines.append("• 核心作战池行情暂缺，等待下一轮刷新")
+    lines.append("-------------------------")
+
+    # 3. 全场重点异动 Top 5（合并二~五梯队，去常规走势，过滤空间<1.5%及盈亏比失衡）
+    top_anomalies, regular_folded, filtered_anomalies = screen_compact_focus_anomalies(tickers)
+    lines.append("🔥 **【全场重点异动 · Top 5】**（已过滤空间<1.5%及盈亏比失衡）")
+    if top_anomalies:
+        for idx, item in enumerate(top_anomalies, 1):
+            lines.append(_format_compact_anomaly_line(idx, item))
+    else:
+        lines.append("• 当前无满足空间≥1.5%且盈亏比达标的重点异动")
+
+    if filtered_anomalies > 0:
+        lines.append(f"📦 *其余 {regular_folded} 只常规走势已折叠（另过滤 {filtered_anomalies} 只非优异动）*")
+    else:
+        lines.append(f"📦 *其余 {regular_folded} 只常规走势已折叠*")
 
     description = "\n".join(lines)
     embed = {
-        "title": "🚨 【美股盘面全景】小豆泥·3秒抄作业总台",
+        "title": "📡 【美股极简作战台】小豆泥·板块巡检",
         "color": 15158332,  # Red #E74C3C
         "description": description,
         "footer": {
-            "text": "小豆泥 (Xiaodouni) · 3秒抄作业总台 · 全周期定量巡检"
+            "text": "小豆泥·板块巡检 · 单卡极简版 · 手机一屏速览"
         }
     }
     return embed
@@ -1186,12 +1347,10 @@ def build_message_1_embed(market_analysis: Dict[str, Any]) -> dict:
 
 def build_discord_payloads(market_analysis: Dict[str, Any]) -> Tuple[Optional[dict], dict, dict]:
     """
-    构建符合 Discord 原生 Markdown 富文本卡片 (严格拒绝灰色代码块):
-    - 返回 (payload_1, payload_2a, payload_2b)
-    - 手机端极简瘦身: 五大梯队各合为 1 张完整卡片 (总共 5 个 Embed，取消 1/2 和 2/2)
-      * payload_1: 3秒抄作业总台 (1 embed, < 2,000 字符)
-      * payload_2a: 梯队 1~3 (3 embeds, ~1,800 字符)
-      * payload_2b: 梯队 4~5 (2 embeds, ~1,500 字符)
+    构建极简合并单卡 Discord 推送（彻底取消重复 3X 决战台、点名榜与常规走势刷屏）:
+    - 保持 3 元组返回契约 (payload_1, payload_2a, payload_2b) 兼容所有上游与测试调用方
+    - payload_1: 唯一的「小豆泥·板块巡检」单张卡片 (20~25 行，< 2,000 字符)
+    - payload_2a / payload_2b: 空 embeds 占位字典（dispatch_discord_messages 自动跳过，不发多余消息）
     """
     tickers = market_analysis.get("tickers", {})
     factor_y = market_analysis.get("factor_y")
@@ -1201,69 +1360,18 @@ def build_discord_payloads(market_analysis: Dict[str, Any]) -> Tuple[Optional[di
     # 仲裁 3X 杠杆 ETF 冲突
     resolve_3x_pair_conflicts(tickers)
 
-    # 1. Message 1 (3-Second Cheat Sheet)
-    embed_msg1 = build_message_1_embed(market_analysis)
+    embed_compact = build_message_1_embed(market_analysis)
     payload_1 = {
-        "username": "小豆泥·量化哨兵",
-        "embeds": [embed_msg1]
+        "username": "小豆泥·板块巡检",
+        "embeds": [embed_compact]
     }
-
-    # 2. Message 2 (5 Tiers Sector Inspection - 5 Consolidated Embeds, No 1/2 or 2/2)
-    # Tier 1 (1 embed): Gold (#F1C40F / 15844367)
-    t1_syms = SENTINEL_UNIVERSE_TIERS["TIER_1_3X"]
-    desc_t1 = format_tier_embed_description(t1_syms, tickers)
-    embed_t1 = {
-        "title": "👑 【置顶】3X多空杠杆决战台",
-        "color": 15844367,
-        "description": desc_t1
-    }
-
-    # Tier 2 (1 embed): Purple (#9B59B6 / 10181046)
-    t2_syms = SENTINEL_UNIVERSE_TIERS["TIER_2_CORE"]
-    desc_t2 = format_tier_embed_description(t2_syms, tickers)
-    embed_t2 = {
-        "title": "⚡ 【第二梯队】核心高弹性与重点池",
-        "color": 10181046,
-        "description": desc_t2
-    }
-
-    # Tier 3 (1 embed): Cyan Blue (#3498DB / 3447003)
-    t3_syms = SENTINEL_UNIVERSE_TIERS["TIER_3_CHIPS"]
-    desc_t3 = format_tier_embed_description(t3_syms, tickers)
-    embed_t3 = {
-        "title": "🖥️ 【第三梯队】芯片半导体与存储硬件",
-        "color": 3447003,
-        "description": desc_t3
-    }
-
-    # Tier 4 (1 embed): Blurple (#5865F2 / 5793266)
-    t4_syms = SENTINEL_UNIVERSE_TIERS["TIER_4_TECH"]
-    desc_t4 = format_tier_embed_description(t4_syms, tickers)
-    embed_t4 = {
-        "title": "🌐 【第四梯队】科技巨头、AI云与加密",
-        "color": 5793266,
-        "description": desc_t4
-    }
-
-    # Tier 5 (1 embed): Emerald (#2ECC71 / 3066993) with synthetic Y at top
-    t5_items = ["Y"] + SENTINEL_UNIVERSE_TIERS["TIER_5_DEFENSE"]
-    desc_t5 = format_tier_embed_description(t5_items, tickers)
-    embed_t5 = {
-        "title": "🛡️ 【第五梯队】神秘因子Y与宏观防御",
-        "color": 3066993,
-        "description": desc_t5
-    }
-
-    embeds_2a = [embed_t1, embed_t2, embed_t3]
-    embeds_2b = [embed_t4, embed_t5]
-
     payload_2a = {
         "username": "小豆泥·板块巡检",
-        "embeds": embeds_2a
+        "embeds": []
     }
     payload_2b = {
         "username": "小豆泥·板块巡检",
-        "embeds": embeds_2b
+        "embeds": []
     }
 
     return payload_1, payload_2a, payload_2b
@@ -1328,51 +1436,33 @@ def dispatch_discord_messages(
         print("[!] ⚠️ DISCORD_WEBHOOK_URL is empty, skipping dispatch.")
         return False
 
+    def _normalize_payload(raw_payload: Optional[Union[dict, List[dict]]], default_name: str) -> Optional[dict]:
+        if not raw_payload:
+            return None
+        if isinstance(raw_payload, list):
+            p_dict = {"username": default_name, "embeds": raw_payload}
+        elif isinstance(raw_payload, dict):
+            p_dict = dict(raw_payload)
+            p_dict.setdefault("username", default_name)
+        else:
+            return None
+        return p_dict if p_dict.get("embeds") else None
+
+    queue = [
+        p for p in (
+            _normalize_payload(payload_1, "小豆泥·板块巡检"),
+            _normalize_payload(payload_2a, "小豆泥·板块巡检"),
+            _normalize_payload(payload_2b, "小豆泥·板块巡检"),
+        )
+        if p is not None
+    ]
+
     success = True
-
-    # 1. Message 1 (Strong Alert)
-    if payload_1:
-        if isinstance(payload_1, list):
-            p1_dict = {"username": "小豆泥·量化哨兵", "embeds": payload_1}
-        elif isinstance(payload_1, dict):
-            p1_dict = dict(payload_1)
-            p1_dict.setdefault("username", "小豆泥·量化哨兵")
-        else:
-            p1_dict = None
-
-        if p1_dict and p1_dict.get("embeds"):
-            s1 = _post_with_retry(webhook_url, p1_dict)
-            success = success and s1
+    for idx, p_dict in enumerate(queue):
+        sent = _post_with_retry(webhook_url, p_dict)
+        success = success and sent
+        if idx < len(queue) - 1:
             time.sleep(1.0)
-
-    # 2. Message 2 Part A (Tiers 1-3)
-    if payload_2a:
-        if isinstance(payload_2a, list):
-            p2a_dict = {"username": "小豆泥·板块巡检", "embeds": payload_2a}
-        elif isinstance(payload_2a, dict):
-            p2a_dict = dict(payload_2a)
-            p2a_dict.setdefault("username", "小豆泥·板块巡检")
-        else:
-            p2a_dict = None
-
-        if p2a_dict and p2a_dict.get("embeds"):
-            s2a = _post_with_retry(webhook_url, p2a_dict)
-            success = success and s2a
-            time.sleep(1.0)
-
-    # 3. Message 2 Part B (Tiers 4-5)
-    if payload_2b:
-        if isinstance(payload_2b, list):
-            p2b_dict = {"username": "小豆泥·板块巡检", "embeds": payload_2b}
-        elif isinstance(payload_2b, dict):
-            p2b_dict = dict(payload_2b)
-            p2b_dict.setdefault("username", "小豆泥·板块巡检")
-        else:
-            p2b_dict = None
-
-        if p2b_dict and p2b_dict.get("embeds"):
-            s2b = _post_with_retry(webhook_url, p2b_dict)
-            success = success and s2b
 
     return success
 
@@ -1480,6 +1570,7 @@ def run_sentinel_scan(
             is_cooling = bool(drop_3d <= -0.15)
 
         price_gt_vwap = True
+        vwap_diff_pct = None
         if not df_1h.empty:
             try:
                 last_dt = df_1h.index[-1]
@@ -1488,6 +1579,8 @@ def run_sentinel_scan(
                 if vol_sum > 0:
                     vwap = (day_bars["Close"] * day_bars["Volume"]).sum() / vol_sum
                     price_gt_vwap = bool(active_price >= vwap)
+                    if vwap > 0:
+                        vwap_diff_pct = round((active_price - vwap) / vwap * 100.0, 2)
             except Exception:
                 price_gt_vwap = True
 
@@ -1516,6 +1609,9 @@ def run_sentinel_scan(
             "display_name": disp,
             "price_source": price_source,
             "is_cooling": is_cooling,
+            "pct_change": round(intraday_gain * 100.0, 2),
+            "price_gt_vwap": price_gt_vwap,
+            "vwap_diff_pct": vwap_diff_pct,
             "is_focus": is_focus_ticker({"status": status})
         }
 
@@ -1840,6 +1936,15 @@ def run_sentinel_cycle_safe(macro_data=None, stocks_sorted=None, weather_info=No
                 r1d = float(item.get("rsi") or 50.0)
                 st = item.get("status") or evaluate_rsi_state(r4, r1d, active_p, poc)
                 disp = "BTC" if sym in ("BTC", "BTC-USD") else sym
+                _pct_raw = item.get("pct_change") if item.get("pct_change") is not None else item.get("pct_chg")
+                _vwap_diff_raw = item.get("vwap_diff_pct")
+                if _vwap_diff_raw is None:
+                    try:
+                        _vw_val = float(item.get("vwap") or item.get("vwap_rth") or 0.0)
+                        if _vw_val > 0:
+                            _vwap_diff_raw = round((active_p - _vw_val) / _vw_val * 100.0, 2)
+                    except Exception:
+                        _vwap_diff_raw = None
                 tickers_res[sym] = {
                     "price": active_p,
                     "rsi_4h": r4,
@@ -1849,7 +1954,10 @@ def run_sentinel_cycle_safe(macro_data=None, stocks_sorted=None, weather_info=No
                     "resistance": r,
                     "status": st,
                     "display_name": disp,
-                    "price_source": "snapshot"
+                    "price_source": "snapshot",
+                    "pct_change": _pct_raw,
+                    "vwap_diff_pct": _vwap_diff_raw,
+                    "is_cooling": bool(item.get("is_cooling", False) or item.get("is_cooling_halt", False)),
                 }
 
             # 仅对快照中真正缺失的代码补抓真实 1H/1D 数据，复用 run_sentinel_scan 指标计算
