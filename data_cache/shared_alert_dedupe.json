@@ -2847,9 +2847,13 @@
     "2026-12-01:VST/IWM:5M_ENTRY": {
       "device": "PC",
       "ts": 1796148207.7877557
+    },
+    "2026-12-01:VST/QCOM/META/PLTR:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796148365.1629279
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796148230.004477,
-  "updated_at": "2026-12-01T18:04:35.003799+00:00"
+  "last_heartbeat_ts": 1796148296.645872,
+  "updated_at": "2026-12-01T18:06:05.162972+00:00"
 }
