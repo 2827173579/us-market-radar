@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796168529.797,
-  "updated_at_et": "12-01 18:42 ET",
-  "updated_at_kst": "08:42 KST",
+  "updated_at_ts": 1796168603.076,
+  "updated_at_et": "12-01 18:43 ET",
+  "updated_at_kst": "08:43 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1539,13 +1539,6 @@
         "pub_ts": 1796144771.0
       },
       {
-        "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
-        "url": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 18:10 ET",
-        "pub_ts": 1796166645.0
-      },
-      {
         "title": "Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal November. Is Wall Street Setting Up for a December Rally?",
         "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1565,43 +1558,50 @@
         "source": "Yahoo Finance",
         "time": "12-01 16:11 ET",
         "pub_ts": 1796159494.0
+      },
+      {
+        "title": "SpaceX Seeks Texas Air Permit for Fuel Cells to Power Planned Starbase Supercomputing Center",
+        "url": "https://www.powermag.com/spacex-seeks-texas-air-permit-for-fuel-cells-to-power-planned-starbase-supercomputing-center/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 16:08 ET",
+        "pub_ts": 1796159320.0
       }
     ],
     "APLD": [
       {
-        "title": "Applied Digital Soars 10% as Lake Street Calls Its ChronoScale Spin-Off a “Rapidly Scaling Neocloud”",
-        "url": "https://www.tikr.com/blog/applied-digital-soars-10-as-lake-street-calls-its-chronoscale-spin-off-a-rapidly-scaling-neocloud?ref=yahoofinance&tlnk=yf-261201-q2vwhvw4&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 16:28 ET",
-        "pub_ts": 1796160512.0
+        "title": "Does Applied Digital Stock's Rise Mean Anything?",
+        "url": "https://finnhub.io/api/news?id=65804878d19e16ba07c127959a689cbce6f92c51d3e7e20bb96872720565f3c2",
+        "source": "Yahoo",
+        "time": "11-30 11:47 ET",
+        "pub_ts": 1796057247.0
       },
       {
-        "title": "Why Applied Digital Stock Skyrocketed Today",
-        "url": "https://www.fool.com/investing/2026/12/01/why-applied-digital-stock-skyrocketed-today/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 15:07 ET",
-        "pub_ts": 1796155671.0
+        "title": "Nvidia Says a Gigawatt Earns Revenue “Approaching $50 Billion” a Year. CoreWeave Books About a Quarter of That",
+        "url": "https://finnhub.io/api/news?id=194b82aa09fd25cc5bb92861d65d13f6de61372d27100c62212c7cbef043ceba",
+        "source": "Yahoo",
+        "time": "11-30 11:05 ET",
+        "pub_ts": 1796054753.0
       },
       {
-        "title": "What Moved Applied Digital Stock On Monday?",
-        "url": "https://www.trefis.com/stock/apld/articles/630190/what-moved-applied-digital-stock-on-monday/2026-12-01?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 13:02 ET",
-        "pub_ts": 1796148134.0
+        "title": "How Low Can Cipher Digital Stock Go?",
+        "url": "https://finnhub.io/api/news?id=952ac6034433c2a1876913d89e771c6d1a17f823a84ca044fec6fe2a37bf0280",
+        "source": "Yahoo",
+        "time": "11-30 07:44 ET",
+        "pub_ts": 1796042663.0
       },
       {
-        "title": "Applied Digital (APLD) Stock May Look Overvalued Despite Its Huge AI Lease",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-apld-stock-may-171105880.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 12:11 ET",
-        "pub_ts": 1796145065.0
+        "title": "Plugging Into the Trillion-Dollar AI Real Estate Boom",
+        "url": "https://finnhub.io/api/news?id=74035767a6a357e47f7e535420465f5aa924cacafbbb9f2d11c1a32c922e6318",
+        "source": "Yahoo",
+        "time": "11-29 10:10 ET",
+        "pub_ts": 1795965000.0
       },
       {
-        "title": "Was Applied Digital's Rise The Company Or Its Industry?",
-        "url": "https://www.trefis.com/stock/apld/articles/630109/was-applied-digital-s-rise-the-company-or-its-industry/2026-12-01?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 11:40 ET",
-        "pub_ts": 1796143222.0
+        "title": "Jensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound",
+        "url": "https://finnhub.io/api/news?id=1e946c7ed56166156ab3ee7b1315baf919115c5ab1a1608025abfb50b0c5495c",
+        "source": "Yahoo",
+        "time": "11-28 12:29 ET",
+        "pub_ts": 1795886983.0
       }
     ],
     "VST": [
@@ -1680,6 +1680,13 @@
     ],
     "CRDO": [
       {
+        "title": "Credo Technology Group Holding Ltd (CRDO) (Q2 2027) Earnings Call Highlights: Record $540 ...",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-group-holding-ltd-232040739.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 18:20 ET",
+        "pub_ts": 1796167240.0
+      },
+      {
         "title": "Credo Technology Posts Beat-And-Raise Report, But Stock Drops Late",
         "url": "https://finance.yahoo.com/m/d132abed-17a5-3a43-ba3b-9d9071fe57cd/credo-technology-posts.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1706,13 +1713,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 16:11 ET",
         "pub_ts": 1796159483.0
-      },
-      {
-        "title": "Credo Technology Group Holding Ltd Reports Second Quarter of Fiscal Year 2027 Financial Results",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-group-holding-ltd-210500358.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 16:05 ET",
-        "pub_ts": 1796159100.0
       }
     ],
     "MRVL": [
@@ -1722,6 +1722,13 @@
         "source": "Yahoo Finance",
         "time": "12-01 16:24 ET",
         "pub_ts": 1796160257.0
+      },
+      {
+        "title": "Marvell Technology Q3 2027 Earnings: Recap of $MRVL Earnings Call, Stock Forecast",
+        "url": "https://www.thestreet.com/latest-news/marvell-technology-mrvl-stock-q3-2027-earnings-call-updates?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 18:18 ET",
+        "pub_ts": 1796167122.0
       },
       {
         "title": "Why Marvell Stock Is Falling After a Record Quarter, and Is the Stock a Buy?",
@@ -1743,13 +1750,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 17:15 ET",
         "pub_ts": 1796163359.0
-      },
-      {
-        "title": "Marvell Stock Falls After Earnings as Details of $115 Billion Lumentum Bet Emerge",
-        "url": "https://finance.yahoo.com/m/0c785892-a461-33a3-960b-ac15d115bfaf/marvell-stock-falls-after.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 17:13 ET",
-        "pub_ts": 1796163180.0
       }
     ],
     "AXTI": [
@@ -3338,7 +3338,7 @@
     "AVGO": 1796168000.674057,
     "AMAT": 1796168000.674057,
     "QCOM": 1796168000.674057,
-    "MSFT": 1796167097.9776435,
+    "MSFT": 1796168603.0762525,
     "GOOGL": 1796168000.674057,
     "ASML": 1796168000.674057,
     "KOSPI": 1796167926.9758542,
@@ -3349,15 +3349,15 @@
     "CRWV": 1796167538.3653967,
     "NBIS": 1796168000.674057,
     "NOW": 1796168000.674057,
-    "BE": 1796167097.9776435,
-    "APLD": 1796167097.9776435,
-    "VST": 1796167097.9776435,
-    "COHR": 1796167097.9776435,
-    "CRDO": 1796167097.9776435,
-    "MRVL": 1796167097.9776435,
+    "BE": 1796168603.0762525,
+    "APLD": 1796168603.0762525,
+    "VST": 1796168603.0762525,
+    "COHR": 1796168603.0762525,
+    "CRDO": 1796168603.0762525,
+    "MRVL": 1796168603.0762525,
     "AXTI": 1796167538.3653967,
     "AAOI": 1796167538.3653967,
-    "LITE": 1796167097.9776435,
+    "LITE": 1796168603.0762525,
     "GLW": 1796167538.3653967,
     "ASTS": 1796167538.3653967,
     "FN": 1796167538.3653967,
