@@ -6,8 +6,8 @@
       "last_notified_at": 0.0
     },
     "SPY": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796155366.2784266
     },
     "QCOM": {
       "state": "NORMAL",
@@ -63,7 +63,7 @@
     },
     "IGV": {
       "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796151764.187347
+      "last_notified_at": 1796155366.2784266
     },
     "NKE": {
       "state": "NORMAL",
