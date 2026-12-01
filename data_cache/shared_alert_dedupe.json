@@ -2511,9 +2511,25 @@
     "2026-12-01:DEFENSIVE_FLIGHT:green:-4.9": {
       "device": "PC",
       "ts": 1796137081.7008576
+    },
+    "2026-12-01:VIX_INTRADAY_REBOUND:SPY": {
+      "device": "PC",
+      "ts": 1796137151.9648683
+    },
+    "JIN10_FLASH:20261201225757020800": {
+      "device": "PC",
+      "ts": 1796137152.5750806
+    },
+    "2026-12-01:VIX_INTRADAY_REBOUND:QQQ": {
+      "device": "PC",
+      "ts": 1796137152.8599777
+    },
+    "2026-12-01:VIX_INTRADAY_REBOUND:SOXL": {
+      "device": "PC",
+      "ts": 1796137153.9087465
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796136729.5570662,
-  "updated_at": "2026-12-01T14:58:01.700901+00:00"
+  "last_heartbeat_ts": 1796137102.7474673,
+  "updated_at": "2026-12-01T14:59:13.908899+00:00"
 }

@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796137004.277,
-  "updated_at_et": "12-01 09:56 ET",
-  "updated_at_kst": "23:56 KST",
+  "updated_at_ts": 1796137136.214,
+  "updated_at_et": "12-01 09:58 ET",
+  "updated_at_kst": "23:58 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261201225757020800",
+      "title": "英伟达(NVDA.O)股价上涨4.3%，触及盘中高点。",
+      "summary": "英伟达(NVDA.O)股价上涨4.3%，触及盘中高点。",
+      "keywords": [
+        "英伟达"
+      ],
+      "pub_ts": 1796137077.0,
+      "time_et": "12-01 09:57 ET",
+      "time_bj": "22:57 BJ",
+      "time_kst": "23:57 KST",
+      "time_display": "09:57 ET / 22:57 BJ"
+    },
     {
       "id": "20261201225000001800",
       "title": "美国11月ISM制造业PMI、美国10月JOLTs职位空缺、美国10月营建支出月率、美联…",
@@ -321,19 +334,6 @@
       "time_bj": "19:32 BJ",
       "time_kst": "20:32 KST",
       "time_display": "06:32 ET / 19:32 BJ"
-    },
-    {
-      "id": "20261201190811342800",
-      "title": "英伟达(NVDA.O)盘前涨幅扩大至3.7%。",
-      "summary": "英伟达(NVDA.O)盘前涨幅扩大至3.7%。",
-      "keywords": [
-        "英伟达"
-      ],
-      "pub_ts": 1796123291.0,
-      "time_et": "12-01 06:08 ET",
-      "time_bj": "19:08 BJ",
-      "time_kst": "20:08 KST",
-      "time_display": "06:08 ET / 19:08 BJ"
     }
   ],
   "ticker_news": {
@@ -968,6 +968,13 @@
     ],
     "AMD": [
       {
+        "title": "Graphics Processing Unit (GPU) for Artificial Intelligence Market Global Report 2026 | Capitalize on 16.4% CAGR in Edge and Generative AI with NVIDIA, AMD, Intel, Biren and MetaX",
+        "url": "https://finance.yahoo.com/technology/ai/articles/graphics-processing-unit-gpu-artificial-143300761.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:33 ET",
+        "pub_ts": 1796135580.0
+      },
+      {
         "title": "Global Integrated Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 9.7% CAGR Through 2030 as NVIDIA, Intel, AMD, Apple and Qualcomm Accelerate AI and Edge",
         "url": "https://finance.yahoo.com/technology/articles/global-integrated-graphics-processing-unit-142400345.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -994,13 +1001,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 09:05 ET",
         "pub_ts": 1796133900.0
-      },
-      {
-        "title": "Premarket movers: Nvidia, AMD, Broadcom rise; Rubrik plunges 20%",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-nvidia-amd-broadcom-123756793.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 07:37 ET",
-        "pub_ts": 1796128676.0
       }
     ],
     "AVGO": [
@@ -1049,6 +1049,13 @@
         "pub_ts": 1796132945.0
       },
       {
+        "title": "Applied Materials Is Up 31% in a Year. Its CEO Sees 2027 Chip Equipment Demand Up “More Than 30%”",
+        "url": "https://www.tikr.com/blog/applied-materials-is-up-31-in-a-year-its-ceo-sees-2027-chip-equipment-demand-up-more-than-30?ref=yahoofinance&tlnk=yf-261201-24gqgxvx&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 03:00 ET",
+        "pub_ts": 1796112008.0
+      },
+      {
         "title": "Applied Materials Stocks Climb 3.49% as Chip-Equipment Makers Rally From Tokyo to Wall Street",
         "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-stocks-climb-3-182433128.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1068,13 +1075,6 @@
         "source": "Yahoo Finance",
         "time": "11-29 16:49 ET",
         "pub_ts": 1795988996.0
-      },
-      {
-        "title": "Jim Cramer's says another chip stock down 56% is \"comically cheap\"",
-        "url": "https://www.thestreet.com/investing/stocks/mu-micron-after-amat-jim-cramer-investing-club-micron-stock-down-56-comically-cheap?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-27 22:33 ET",
-        "pub_ts": 1795836780.0
       }
     ],
     "QCOM": [
@@ -1153,11 +1153,11 @@
     ],
     "GOOGL": [
       {
-        "title": "AI may have found a crack in quantum-proof encryption",
-        "url": "https://finance.yahoo.com/video/ai-may-found-crack-quantum-120000638.html?.tsrc=rss",
+        "title": "Prediction: Alphabet Stock Could Be One of 2027’s Biggest AI Winners",
+        "url": "https://247wallst.com/investing/2026/12/01/prediction-alphabet-stock-could-be-one-of-2027s-biggest-ai-winners/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 07:00 ET",
-        "pub_ts": 1796126400.0
+        "time": "12-01 09:33 ET",
+        "pub_ts": 1796135604.0
       },
       {
         "title": "Global In-App Content Filtering Market Report 2026 | Capitalize on $6.52B by 2030 as Apple, Google, Microsoft and Meta Accelerate AI Moderation and Cloud Compliance",
@@ -1165,6 +1165,13 @@
         "source": "Yahoo Finance",
         "time": "12-01 09:26 ET",
         "pub_ts": 1796135160.0
+      },
+      {
+        "title": "Alphabet Is About 12% Above the Price I’d Pay. Here’s Why I’m Waiting for $250.",
+        "url": "https://www.fool.com/investing/2026/12/01/alphabet-is-about-12-above-the-price-i-d-pay-here-s-why-i-m-waiting-for-usd250/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:23 ET",
+        "pub_ts": 1796134981.0
       },
       {
         "title": "Somos, Inc. Appoints Steve Brough as Chief Growth Officer",
@@ -1179,16 +1186,16 @@
         "source": "Yahoo Finance",
         "time": "12-01 08:57 ET",
         "pub_ts": 1796133477.0
-      },
-      {
-        "title": "Global X NYSE 100 ETF Begins Week with Nearly 2% Jump: NYSE Content Update",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/global-x-nyse-100-etf-135500345.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 08:55 ET",
-        "pub_ts": 1796133300.0
       }
     ],
     "ASML": [
+      {
+        "title": "ASML's Revenue Likely to Fall Due to the MATCH Act: Reason to Worry?",
+        "url": "https://finance.yahoo.com/technology/articles/asmls-revenue-likely-fall-due-134700717.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 08:47 ET",
+        "pub_ts": 1796132820.0
+      },
       {
         "title": "Taiwan Semiconductor Will Cross $200B in Annual Revenue Before ASML Reaches $60B—Making Foundry Scale the Faster Cash-Growth Bet",
         "url": "https://247wallst.com/investing/2026/12/01/taiwan-semiconductor-will-cross-200b-in-annual-revenue-before-asml-reaches-60b-making-foundry-scale-the-faster-cash-growth-bet/?.tsrc=rss",
@@ -1216,13 +1223,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 15:43 ET",
         "pub_ts": 1796071426.0
-      },
-      {
-        "title": "JPMorgan Names ASML Its Top European Chip Stock",
-        "url": "https://finance.yahoo.com/technology/articles/jpmorgan-names-asml-top-european-182723099.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 13:27 ET",
-        "pub_ts": 1796063243.0
       }
     ],
     "KOSPI": [
@@ -1264,6 +1264,13 @@
     ],
     "META": [
       {
+        "title": "Meta upgraded, Zillow downgraded: Wall Street's top analyst calls",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-upgraded-okta-downgraded-134312557.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:40 ET",
+        "pub_ts": 1796136022.0
+      },
+      {
         "title": "Global In-App Content Filtering Market Report 2026 | Capitalize on $6.52B by 2030 as Apple, Google, Microsoft and Meta Accelerate AI Moderation and Cloud Compliance",
         "url": "https://finance.yahoo.com/technology/ai/articles/global-app-content-filtering-market-142600502.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1290,13 +1297,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 05:05 ET",
         "pub_ts": 1796119502.0
-      },
-      {
-        "title": "Virtuix to Present Defense Buildout, M&A Plans, and Consumer Growth at Upcoming Investor Conferences",
-        "url": "https://finance.yahoo.com/technology/ai/articles/virtuix-present-defense-buildout-m-141700944.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 09:17 ET",
-        "pub_ts": 1796134620.0
       }
     ],
     "AAPL": [
@@ -1338,6 +1338,13 @@
     ],
     "AMZN": [
       {
+        "title": "Amazon vs. Shopify after Cyber Monday: valuation and earnings momentum compared",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-vs-shopify-cyber-monday-142330873.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:23 ET",
+        "pub_ts": 1796135010.0
+      },
+      {
         "title": "iCXeed Deepens AWS Specialisation with Four Major Accreditations in 2026",
         "url": "https://finance.yahoo.com/technology/ai/articles/icxeed-deepens-aws-specialisation-four-140000710.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1364,13 +1371,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 09:00 ET",
         "pub_ts": 1796133600.0
-      },
-      {
-        "title": "Amazon Shares Fall 1% Following Announcement of $13 Billion Convertible Notes Offering",
-        "url": "https://investorshub.advfn.com/market-news/article/41017/amazon-shares-fall-1-following-announcement-of-13-billion-convertible-notes-offering?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 08:52 ET",
-        "pub_ts": 1796133148.0
       }
     ],
     "PLTR": [
@@ -1486,6 +1486,20 @@
     ],
     "NOW": [
       {
+        "title": "Datadog vs. ServiceNow: Which Technology Stock Is a Better Buy for 2027?",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/01/datadog-vs-servicenow-which-technology-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:40 ET",
+        "pub_ts": 1796136002.0
+      },
+      {
+        "title": "Artificial Intelligence (AI) for Customer Service Market Report 2026 | Capture the $51.21B Market by 2030 as Microsoft, IBM, Oracle, Salesforce and ServiceNow Scale Generative AI",
+        "url": "https://finance.yahoo.com/technology/ai/articles/artificial-intelligence-ai-customer-market-142800267.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:28 ET",
+        "pub_ts": 1796135280.0
+      },
+      {
         "title": "Syndio Partners with ServiceNow to Turn Pay Transparency Requests Into a Routine HR ticket",
         "url": "https://finance.yahoo.com/economy/policy/articles/syndio-partners-servicenow-turn-pay-140000328.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1505,20 +1519,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 21:46 ET",
         "pub_ts": 1796093198.0
-      },
-      {
-        "title": "Has Buying The Dip In ServiceNow Stock Paid Off?",
-        "url": "https://www.trefis.com/stock/now/articles/629591/has-buying-the-dip-in-servicenow-stock-paid-off/2026-11-30?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 06:04 ET",
-        "pub_ts": 1796036640.0
-      },
-      {
-        "title": "ServiceNow’s Market Cap Just Fell Below $100 Billion",
-        "url": "https://247wallst.com/investing/2026/11/28/servicenows-market-cap-just-fell-below-100-billion/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-28 10:08 ET",
-        "pub_ts": 1795878485.0
       }
     ],
     "BE": [
@@ -2892,6 +2892,13 @@
     ],
     "ORCL": [
       {
+        "title": "Artificial Intelligence (AI) for Customer Service Market Report 2026 | Capture the $51.21B Market by 2030 as Microsoft, IBM, Oracle, Salesforce and ServiceNow Scale Generative AI",
+        "url": "https://finance.yahoo.com/technology/ai/articles/artificial-intelligence-ai-customer-market-142800267.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:28 ET",
+        "pub_ts": 1796135280.0
+      },
+      {
         "title": "Prediction: Oracle Stock Could Have 40% Upside as AI Demand Accelerates",
         "url": "https://247wallst.com/investing/2026/12/01/prediction-oracle-stock-could-have-40-upside-as-ai-demand-accelerates/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2918,13 +2925,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 05:09 ET",
         "pub_ts": 1796119747.0
-      },
-      {
-        "title": "Should You Buy Oracle Stock Before Dec. 14?",
-        "url": "https://www.fool.com/investing/2026/12/01/should-you-buy-oracle-stock-before-dec-14/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 04:20 ET",
-        "pub_ts": 1796116802.0
       }
     ],
     "MRNA": [
@@ -3217,7 +3217,7 @@
       },
       {
         "title": "Jones Soda Announces Appointment of Dr. Marianne O'Shea to Board of Directors",
-        "url": "https://finance.yahoo.com/news/jones-soda-announces-appointment-dr-123000682.html?.tsrc=rss",
+        "url": "https://finance.yahoo.com/healthcare/articles/jones-soda-announces-appointment-dr-123000993.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 07:30 ET",
         "pub_ts": 1796041800.0
@@ -3262,6 +3262,13 @@
     ],
     "ANT": [
       {
+        "title": "Robinhood, Coinbase Surge As Bitcoin Dodges Anthropic Bullet",
+        "url": "https://finance.yahoo.com/m/e924b8fa-8c8f-30c1-bbbf-3bae386a5eef/robinhood%2C-coinbase-surge-as.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:37 ET",
+        "pub_ts": 1796135850.0
+      },
+      {
         "title": "SEALSQ Finds No Practical Impact on Its Products from Anthropic’s Post-Quantum Cryptography Research",
         "url": "https://finance.yahoo.com/technology/ai/articles/sealsq-finds-no-practical-impact-142000443.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3288,13 +3295,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 08:53 ET",
         "pub_ts": 1796133205.0
-      },
-      {
-        "title": "Claim Ready Brings Household Financial Risk Intelligence to Anthropic's Claude",
-        "url": "https://finance.yahoo.com/technology/ai/articles/claim-ready-brings-household-financial-133300340.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 08:33 ET",
-        "pub_ts": 1796131980.0
       }
     ],
     "XAUUSD": [
@@ -3325,21 +3325,21 @@
     "VIXY": 1796137004.2770529,
     "NVDA": 1796136659.6976929,
     "TSM": 1796137004.2770529,
-    "AMD": 1796135532.8045762,
-    "AVGO": 1796135532.8045762,
-    "AMAT": 1796135532.8045762,
-    "QCOM": 1796135532.8045762,
+    "AMD": 1796137136.2139254,
+    "AVGO": 1796137136.2139254,
+    "AMAT": 1796137136.2139254,
+    "QCOM": 1796137136.2139254,
     "MSFT": 1796136392.1913748,
-    "GOOGL": 1796135532.8045762,
-    "ASML": 1796135532.8045762,
+    "GOOGL": 1796137136.2139254,
+    "ASML": 1796137136.2139254,
     "KOSPI": 1796137004.2770529,
-    "META": 1796135532.8045762,
-    "AAPL": 1796135532.8045762,
-    "AMZN": 1796135532.8045762,
-    "PLTR": 1796135532.8045762,
+    "META": 1796137136.2139254,
+    "AAPL": 1796137136.2139254,
+    "AMZN": 1796137136.2139254,
+    "PLTR": 1796137136.2139254,
     "CRWV": 1796136659.6976929,
-    "NBIS": 1796135532.8045762,
-    "NOW": 1796135532.8045762,
+    "NBIS": 1796137136.2139254,
+    "NOW": 1796137136.2139254,
     "BE": 1796136392.1913748,
     "APLD": 1796136392.1913748,
     "VST": 1796136392.1913748,
@@ -3377,18 +3377,18 @@
     "BTC-USD": 1796137004.2770529,
     "COIN": 1796137004.2770529,
     "LLY": 1796137004.2770529,
-    "ORCL": 1796135532.8045762,
-    "MRNA": 1796135532.8045762,
-    "MCD": 1796135532.8045762,
-    "NKE": 1796135532.8045762,
-    "V": 1796135532.8045762,
-    "JPM": 1796135532.8045762,
-    "WMT": 1796135532.8045762,
-    "XOM": 1796135532.8045762,
-    "PEP": 1796135532.8045762,
-    "CAT": 1796135532.8045762,
-    "ANT": 1796135532.8045762,
-    "XAUUSD": 1796135532.8045762
+    "ORCL": 1796137136.2139254,
+    "MRNA": 1796137136.2139254,
+    "MCD": 1796137136.2139254,
+    "NKE": 1796137136.2139254,
+    "V": 1796137136.2139254,
+    "JPM": 1796137136.2139254,
+    "WMT": 1796137136.2139254,
+    "XOM": 1796137136.2139254,
+    "PEP": 1796137136.2139254,
+    "CAT": 1796137136.2139254,
+    "ANT": 1796137136.2139254,
+    "XAUUSD": 1796137136.2139254
   },
   "opex_shield": {
     "date": "2026-12-01",
@@ -3407,7 +3407,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (09:50 ET / 22:50 BJ) [美联储]：美国11月ISM制造业PMI、美国10月JOLTs职位空缺、美国10月营建支出月率、美联储理事鲍曼在众议院金融服务委员会作证将于十分钟后公布。",
+    "detail": "⚡ 最新核心快讯 (09:57 ET / 22:57 BJ) [英伟达]：英伟达(NVDA.O)股价上涨4.3%，触及盘中高点。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
