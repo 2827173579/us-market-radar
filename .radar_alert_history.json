@@ -18,8 +18,8 @@
       "last_notified_at": 0.0
     },
     "DIA": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796085399.1670983
     },
     "AXP": {
       "state": "NORMAL",
@@ -54,12 +54,12 @@
       "last_notified_at": 1796085153.675221
     },
     "QQQ": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796085399.1670983
     },
     "COHR": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796085002.2568316
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "IGV": {
       "state": "NORMAL",

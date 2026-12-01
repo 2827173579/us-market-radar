@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796085294.961,
-  "updated_at_et": "11-30 19:34 ET",
-  "updated_at_kst": "09:34 KST",
+  "updated_at_ts": 1796085384.984,
+  "updated_at_et": "11-30 19:36 ET",
+  "updated_at_kst": "09:36 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -902,6 +902,13 @@
     ],
     "NVDA": [
       {
+        "title": "U.S. stock futures rise after Wall St logs deep Nov losses; Nvidia in focus",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-wall-002633603.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 19:26 ET",
+        "pub_ts": 1796084793.0
+      },
+      {
         "title": "Silicon Motion Joins NVIDIA MGX AI Factory Ecosystem to Deliver Reliable Boot Storage for Next-Generation AI Infrastructure",
         "url": "https://finance.yahoo.com/technology/ai/articles/silicon-motion-joins-nvidia-mgx-000000189.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -909,8 +916,8 @@
         "pub_ts": 1796083200.0
       },
       {
-        "title": "Nvidia-Backed CoreWeave To Exit Nasdaq 100; Nebius Makes The Cut",
-        "url": "https://finance.yahoo.com/m/43ef927e-4aea-3539-8018-bdf5c43fc34a/nvidia-backed-coreweave-to.html?.tsrc=rss",
+        "title": "Nvidia-Backed CoreWeave May Exit Nasdaq 100; Nebius Makes The Cut",
+        "url": "https://finance.yahoo.com/m/43ef927e-4aea-3539-8018-bdf5c43fc34a/nvidia-backed-coreweave-may.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 17:49 ET",
         "pub_ts": 1796078945.0
@@ -928,13 +935,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 17:15 ET",
         "pub_ts": 1796076900.0
-      },
-      {
-        "title": "Stock Market Today: Dow Gains As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)",
-        "url": "https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow-gains.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 16:52 ET",
-        "pub_ts": 1796075558.0
       }
     ],
     "TSM": [
@@ -1420,13 +1420,6 @@
     ],
     "CRWV": [
       {
-        "title": "Nvidia-Backed CoreWeave To Exit Nasdaq 100; Nebius Makes The Cut",
-        "url": "https://finance.yahoo.com/m/43ef927e-4aea-3539-8018-bdf5c43fc34a/nvidia-backed-coreweave-to.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 17:49 ET",
-        "pub_ts": 1796078945.0
-      },
-      {
         "title": "CoreWeave Magnifies Nvidia's Losses, Not Its Gains",
         "url": "https://www.trefis.com/stock/crwv/articles/629618/coreweave-magnifies-nvidia-s-losses-not-its-gains/2026-11-30?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1453,6 +1446,13 @@
         "source": "Yahoo Finance",
         "time": "11-30 12:36 ET",
         "pub_ts": 1796060213.0
+      },
+      {
+        "title": "CoreWeave launches $4.3B leveraged loan to finance GPUs",
+        "url": "https://pitchbook.com/news/articles/coreweave-launches-4-3b-leveraged-loan-to-finance-gpus?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 11:36 ET",
+        "pub_ts": 1796056606.0
       }
     ],
     "NBIS": [
@@ -2389,11 +2389,11 @@
         "pub_ts": 1796064917.0
       },
       {
-        "title": "Could Tesla's China exposure be a roadblock to possible SpaceX merger?",
-        "url": "https://finance.yahoo.com/video/could-teslas-china-exposure-be-a-roadblock-to-possible-spacex-merger-181241998.html?.tsrc=rss",
+        "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 6 Pick.",
+        "url": "https://www.fool.com/investing/2026/11/30/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-6-pick/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 13:12 ET",
-        "pub_ts": 1796062361.0
+        "time": "11-30 19:05 ET",
+        "pub_ts": 1796083501.0
       },
       {
         "title": "Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today’s Market",
@@ -3331,7 +3331,7 @@
     "IGV": 1796084236.9604218,
     "SOXS": 1796084236.9604218,
     "VIXY": 1796084236.9604218,
-    "NVDA": 1796083847.2829993,
+    "NVDA": 1796085384.9844577,
     "TSM": 1796084236.9604218,
     "AMD": 1796084324.1587515,
     "AVGO": 1796084324.1587515,
@@ -3345,7 +3345,7 @@
     "AAPL": 1796084324.1587515,
     "AMZN": 1796084324.1587515,
     "PLTR": 1796084324.1587515,
-    "CRWV": 1796083847.2829993,
+    "CRWV": 1796085384.9844577,
     "NBIS": 1796084324.1587515,
     "NOW": 1796084324.1587515,
     "BE": 1796085073.104734,
@@ -3354,29 +3354,29 @@
     "COHR": 1796085073.104734,
     "CRDO": 1796085073.104734,
     "MRVL": 1796085073.104734,
-    "AXTI": 1796083847.2829993,
-    "AAOI": 1796083847.2829993,
+    "AXTI": 1796085384.9844577,
+    "AAOI": 1796085384.9844577,
     "LITE": 1796085073.104734,
-    "GLW": 1796083847.2829993,
-    "ASTS": 1796083847.2829993,
-    "FN": 1796083847.2829993,
-    "SPCX": 1796083847.2829993,
-    "RKLB": 1796083847.2829993,
-    "FLY": 1796083847.2829993,
-    "LUNR": 1796083847.2829993,
-    "NASA": 1796083847.2829993,
-    "KO": 1796083847.2829993,
-    "INTC": 1796083847.2829993,
-    "AXP": 1796083847.2829993,
-    "VRT": 1796083847.2829993,
-    "DELL": 1796083847.2829993,
-    "CEG": 1796083847.2829993,
-    "TSLA": 1796083847.2829993,
-    "HPE": 1796083847.2829993,
-    "OKLO": 1796083847.2829993,
-    "FPS": 1796083847.2829993,
-    "MU": 1796083847.2829993,
-    "SKHY": 1796083847.2829993,
+    "GLW": 1796085384.9844577,
+    "ASTS": 1796085384.9844577,
+    "FN": 1796085384.9844577,
+    "SPCX": 1796085384.9844577,
+    "RKLB": 1796085384.9844577,
+    "FLY": 1796085384.9844577,
+    "LUNR": 1796085384.9844577,
+    "NASA": 1796085384.9844577,
+    "KO": 1796085384.9844577,
+    "INTC": 1796085384.9844577,
+    "AXP": 1796085384.9844577,
+    "VRT": 1796085384.9844577,
+    "DELL": 1796085384.9844577,
+    "CEG": 1796085384.9844577,
+    "TSLA": 1796085384.9844577,
+    "HPE": 1796085384.9844577,
+    "OKLO": 1796085384.9844577,
+    "FPS": 1796085384.9844577,
+    "MU": 1796085384.9844577,
+    "SKHY": 1796085384.9844577,
     "WDC": 1796084236.9604218,
     "STX": 1796084236.9604218,
     "MSTR": 1796084236.9604218,
