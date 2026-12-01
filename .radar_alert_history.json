@@ -34,8 +34,8 @@
       "last_notified_at": 1796103325.3720179
     },
     "AVGO": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796106392.782646
     },
     "KSTR": {
       "state": "NORMAL",
@@ -50,12 +50,12 @@
       "last_notified_at": 0.0
     },
     "META": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796106242.400334
-    },
-    "QQQ": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "QQQ": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796106392.782646
     },
     "COHR": {
       "state": "NORMAL",
@@ -95,7 +95,7 @@
     },
     "ASTS": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796099138.6857932
+      "last_notified_at": 1796106392.782646
     },
     "CEG": {
       "state": "WATCHLIST_ENTRY_READY",

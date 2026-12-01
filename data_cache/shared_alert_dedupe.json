@@ -1859,9 +1859,13 @@
     "2026-12-01:META/QQQ:5M_ENTRY": {
       "device": "PC",
       "ts": 1796106243.8570814
+    },
+    "2026-12-01:AVGO/QQQ/ASTS:5M_ENTRY+STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796106393.8810108
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796106264.5793178,
-  "updated_at": "2026-12-01T06:24:24.579364+00:00"
+  "last_heartbeat_ts": 1796106332.481628,
+  "updated_at": "2026-12-01T06:26:33.881057+00:00"
 }
