@@ -2903,9 +2903,13 @@
     "2026-12-01:TSM/GOOGL/IWM:5M_ENTRY": {
       "device": "PC",
       "ts": 1796150203.3189209
+    },
+    "2026-12-01:KSTR/TLT/MCD:5M_ENTRY+TAKE_PROFIT": {
+      "device": "PC",
+      "ts": 1796150278.6905212
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796150143.6296682,
-  "updated_at": "2026-12-01T18:36:43.318967+00:00"
+  "last_heartbeat_ts": 1796150224.8912098,
+  "updated_at": "2026-12-01T18:37:58.690580+00:00"
 }
