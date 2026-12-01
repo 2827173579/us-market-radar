@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796113129.262,
-  "updated_at_et": "12-01 03:18 ET",
-  "updated_at_kst": "17:18 KST",
+  "updated_at_ts": 1796113206.281,
+  "updated_at_et": "12-01 03:20 ET",
+  "updated_at_kst": "17:20 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261201161905749800",
+      "title": "整理：每日投行/机构观点梳理（2026-12-01）",
+      "summary": "国外 1. 高盛：预期2027年港股呈先低后高格局，恒指潜在上升空间约20%。 2. 大摩：建议买入美股，称牛市进入新一轮上涨阶段。 3. 大摩：美国芯片管制或拖累东南亚增长，仍看好部分地区股票。 4. 花旗：仍看好马来西亚股市，吉隆坡综合指数12个月目标为1800点。 国内 1. 中信证券：建议短期积极参与超跌板块。 2. 中信证券：美股科技市场仍存明显技术反弹机会。 3. 中信证券：调整后布局“杠铃中段”的行业龙头。 4. 中信证券：纺织制造板块边际改善初现 低估值高股息托底。 5. 招商证券：11月制造业景气小幅抬升，经济支撑因素正在累积。 6. 银河证券：人工智能仍为2027年通信行业投资主线。 7. 银河证券：建议出台新政策聚焦地产和A股，推动全面预期改善。 8. 银河证券：解决好短期的供需问题，中期的效率问题，长期的收入分配问题，AI才能持续健康发展。",
+      "keywords": [
+        "芯片"
+      ],
+      "pub_ts": 1796113145.0,
+      "time_et": "12-01 03:19 ET",
+      "time_bj": "16:19 BJ",
+      "time_kst": "17:19 KST",
+      "time_display": "03:19 ET / 16:19 BJ"
+    },
     {
       "id": "20261201161131344800",
       "title": "苹果、沃尔玛也不安全？“大空头”给12只“将军股”排了风险榜",
@@ -332,19 +345,6 @@
       "time_bj": "10:36 BJ",
       "time_kst": "11:36 KST",
       "time_display": "21:36 ET / 10:36 BJ"
-    },
-    {
-      "id": "20261201101227425800",
-      "title": "【中韩半导体ETF华泰柏瑞成交额达100亿元】 12月1日讯，截至目前，中韩半导体ETF…",
-      "summary": "【中韩半导体ETF华泰柏瑞成交额达100亿元】 12月1日讯，截至目前，中韩半导体ETF华泰柏瑞(513310)成交额达100亿元，最新涨幅为3.25%，昨日该ETF全天成交额433亿元创历史天量成交记录。",
-      "keywords": [
-        "半导体"
-      ],
-      "pub_ts": 1796091147.0,
-      "time_et": "11-30 21:12 ET",
-      "time_bj": "10:12 BJ",
-      "time_kst": "11:12 KST",
-      "time_display": "21:12 ET / 10:12 BJ"
     }
   ],
   "ticker_news": {
@@ -898,6 +898,20 @@
     ],
     "NVDA": [
       {
+        "title": "Europe outpaces the U.S. as AI-exposed markets bear the brunt",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/europe-outpaces-u-ai-exposed-080013493.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 03:00 ET",
+        "pub_ts": 1796112013.0
+      },
+      {
+        "title": "This Wall Street Bank Just Declared an End to the Stock Market Correction, and It Expects a New Record Before the End of the Year. Time To Buy?",
+        "url": "https://www.fool.com/investing/2026/12/01/this-wall-street-bank-just-declared-an-end-to-the-stock-market-correction-and-it-expects-a-new-record-before-the-end-of-the-year/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 02:50 ET",
+        "pub_ts": 1796111402.0
+      },
+      {
         "title": "Huang to Answer Questions on Ties to Alleged Spy, Trump",
         "url": "https://finance.yahoo.com/video/huang-answer-questions-ties-alleged-071429625.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -905,32 +919,18 @@
         "pub_ts": 1796109269.0
       },
       {
+        "title": "Zacks.com featured highlights include Micron, NVIDIA and Microsoft",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-micron-065600496.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 01:56 ET",
+        "pub_ts": 1796108160.0
+      },
+      {
         "title": "Zacks Investment Ideas feature highlights: Nvidia",
         "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-063700121.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-01 01:37 ET",
         "pub_ts": 1796107020.0
-      },
-      {
-        "title": "Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Best AI Stock To Buy Now",
-        "url": "https://www.fool.com/investing/2026/12/01/move-over-nvidia-this-top-wall-street-bank-thinks-this-is-the-best-ai-stock-to-buy-now/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 00:50 ET",
-        "pub_ts": 1796104202.0
-      },
-      {
-        "title": "NVDA Stock Faces A $150 Test, Analyst Warns — Here Are The Key Levels To Watch As Jensen Huang Heads To Congress",
-        "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-test-analyst-key-levels-to-watch-jensen-huang-congress/cNPC6QDR98r?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 00:06 ET",
-        "pub_ts": 1796101617.0
-      },
-      {
-        "title": "Did Nvidia’s AI Chips Reach China? Jensen Huang Faces Lawmakers Under Oath",
-        "url": "https://finance.yahoo.com/technology/ai/articles/did-nvidia-ai-chips-reach-042644341.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 23:26 ET",
-        "pub_ts": 1796099204.0
       }
     ],
     "TSM": [
@@ -2378,6 +2378,13 @@
     ],
     "TSLA": [
       {
+        "title": "Cathie Wood Defends Tesla Chair Robyn Denholm Ahead Of Shareholder Vote – TSLA Stock Faces Worst Year Since 2022",
+        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-defends-tesla-chair-robyn-denholm-shareholder-vote-tsla-stock-worst-year-since-2022/cNP657RR9o3?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 03:09 ET",
+        "pub_ts": 1796112562.0
+      },
+      {
         "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
         "url": "https://finance.yahoo.com/m/931aa0a7-7c36-3fb3-8c5b-44795d9c2189/dow-jones-futures%3A-anthropic%2C.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2404,13 +2411,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 20:42 ET",
         "pub_ts": 1796089379.0
-      },
-      {
-        "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 6 Pick.",
-        "url": "https://www.fool.com/investing/2026/11/30/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-6-pick/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 19:05 ET",
-        "pub_ts": 1796083501.0
       }
     ],
     "HPE": [
@@ -2526,6 +2526,13 @@
     ],
     "MU": [
       {
+        "title": "Zacks.com featured highlights include Micron, NVIDIA and Microsoft",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-micron-065600496.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 01:56 ET",
+        "pub_ts": 1796108160.0
+      },
+      {
         "title": "Should You Buy Micron Stock Before Dec. 9?",
         "url": "https://www.fool.com/investing/2026/12/01/should-you-buy-micron-stock-before-dec-9/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2552,13 +2559,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 15:21 ET",
         "pub_ts": 1796070093.0
-      },
-      {
-        "title": "Micron & 2 Profitable AI Stocks With Huge Upside Potential",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-2-profitable-ai-stocks-190000965.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 14:00 ET",
-        "pub_ts": 1796065200.0
       }
     ],
     "SKHY": [
@@ -3327,7 +3327,7 @@
     "IGV": 1796112061.996767,
     "SOXS": 1796112061.996767,
     "VIXY": 1796112061.996767,
-    "NVDA": 1796111638.761157,
+    "NVDA": 1796113206.2809756,
     "TSM": 1796112061.996767,
     "AMD": 1796112261.173868,
     "AVGO": 1796112261.173868,
@@ -3341,7 +3341,7 @@
     "AAPL": 1796112261.173868,
     "AMZN": 1796112261.173868,
     "PLTR": 1796112261.173868,
-    "CRWV": 1796111638.761157,
+    "CRWV": 1796113206.2809756,
     "NBIS": 1796112261.173868,
     "NOW": 1796112261.173868,
     "BE": 1796113061.7571068,
@@ -3350,29 +3350,29 @@
     "COHR": 1796113061.7571068,
     "CRDO": 1796113061.7571068,
     "MRVL": 1796113061.7571068,
-    "AXTI": 1796111638.761157,
-    "AAOI": 1796111638.761157,
+    "AXTI": 1796113206.2809756,
+    "AAOI": 1796113206.2809756,
     "LITE": 1796113061.7571068,
-    "GLW": 1796111638.761157,
-    "ASTS": 1796111638.761157,
-    "FN": 1796111638.761157,
-    "SPCX": 1796111638.761157,
-    "RKLB": 1796111638.761157,
-    "FLY": 1796111638.761157,
-    "LUNR": 1796111638.761157,
-    "NASA": 1796111638.761157,
-    "KO": 1796111638.761157,
-    "INTC": 1796111638.761157,
-    "AXP": 1796111638.761157,
-    "VRT": 1796111638.761157,
-    "DELL": 1796111638.761157,
-    "CEG": 1796111638.761157,
-    "TSLA": 1796111638.761157,
-    "HPE": 1796111638.761157,
-    "OKLO": 1796111638.761157,
-    "FPS": 1796111638.761157,
-    "MU": 1796111638.761157,
-    "SKHY": 1796111638.761157,
+    "GLW": 1796113206.2809756,
+    "ASTS": 1796113206.2809756,
+    "FN": 1796113206.2809756,
+    "SPCX": 1796113206.2809756,
+    "RKLB": 1796113206.2809756,
+    "FLY": 1796113206.2809756,
+    "LUNR": 1796113206.2809756,
+    "NASA": 1796113206.2809756,
+    "KO": 1796113206.2809756,
+    "INTC": 1796113206.2809756,
+    "AXP": 1796113206.2809756,
+    "VRT": 1796113206.2809756,
+    "DELL": 1796113206.2809756,
+    "CEG": 1796113206.2809756,
+    "TSLA": 1796113206.2809756,
+    "HPE": 1796113206.2809756,
+    "OKLO": 1796113206.2809756,
+    "FPS": 1796113206.2809756,
+    "MU": 1796113206.2809756,
+    "SKHY": 1796113206.2809756,
     "WDC": 1796112061.996767,
     "STX": 1796112061.996767,
     "MSTR": 1796112061.996767,
@@ -3411,7 +3411,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (03:11 ET / 16:11 BJ) [苹果]：“大空头”Michael Burry将知名大型股称为市场的“将军”，并警告：业务稳健，并不代表当前股价足够安全。点击查看…",
+    "detail": "⚡ 最新核心快讯 (03:19 ET / 16:19 BJ) [芯片]：国外 1. 高盛：预期2027年港股呈先低后高格局，恒指潜在上升空间约20%。 2. 大摩：建议买入美股，称牛市进入新一轮上涨阶段。 3. 大摩：美国芯片管制或拖累东南亚增长，仍看好部分地区",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
