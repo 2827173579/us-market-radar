@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796144629.156,
-  "updated_at_et": "12-01 12:03 ET",
-  "updated_at_kst": "02:03 KST",
+  "updated_at_ts": 1796144700.903,
+  "updated_at_et": "12-01 12:05 ET",
+  "updated_at_kst": "02:05 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -2680,6 +2680,13 @@
         "pub_ts": 1796139663.0
       },
       {
+        "title": "Strategy Stock Is Up After Its MSCI Exit. Here's Why That Isn't Odd.",
+        "url": "https://www.fool.com/investing/2026/12/01/strategy-stock-is-up-after-its-msci-exit-heres-why-that-isnt-odd/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 11:39 ET",
+        "pub_ts": 1796143158.0
+      },
+      {
         "title": "Before the bell: Crypto just did something Wall Street couldn't",
         "url": "https://www.thestreet.com/crypto/markets/before-the-bell-crypto-just-did-something-wall-street-couldnt?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2699,13 +2706,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 09:41 ET",
         "pub_ts": 1796136060.0
-      },
-      {
-        "title": "Strategy Soars 7% as Bitcoin Rebounds: Cryptographer Calls Anthropic Encryption Rumor “Silly to Begin With”",
-        "url": "https://www.tikr.com/blog/strategy-soars-7-as-bitcoin-rebounds-cryptographer-calls-anthropic-encryption-rumor-silly-to-begin-with?ref=yahoofinance&tlnk=yf-261201-cr949p25&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 09:33 ET",
-        "pub_ts": 1796135609.0
       }
     ],
     "SNDK": [
@@ -2784,6 +2784,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "Bitcoin rebounds as Anthropic releases closely watched research",
+        "url": "https://www.thestreet.com/crypto/markets/bitcoin-rebounds-as-anthropic-releases-closely-watched-research?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 11:40 ET",
+        "pub_ts": 1796143253.0
+      },
+      {
+        "title": "Strategy Stock Is Up After Its MSCI Exit. Here's Why That Isn't Odd.",
+        "url": "https://www.fool.com/investing/2026/12/01/strategy-stock-is-up-after-its-msci-exit-heres-why-that-isnt-odd/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 11:39 ET",
+        "pub_ts": 1796143158.0
+      },
+      {
         "title": "Cango (CANG) Q3 2026 Earnings Call Transcript",
         "url": "https://www.fool.com/earnings/call-transcripts/2026/12/01/cango-cang-q3-2026-earnings-call-transcript/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2803,20 +2817,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 11:05 ET",
         "pub_ts": 1796141120.0
-      },
-      {
-        "title": "Bitcoin's bear market is now the longest ever — and by far the shallowest",
-        "url": "https://finance.yahoo.com/markets/article/bitcoins-bear-market-is-now-the-longest-ever--and-by-far-the-shallowest-154103549.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 10:41 ET",
-        "pub_ts": 1796139663.0
-      },
-      {
-        "title": "Could XRP Ledger Lending Lift XRP Above $1 by Year-End?",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/01/could-xrp-ledger-lending-lift-xrp-above-1-by-year-end/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 11:03 ET",
-        "pub_ts": 1796141005.0
       }
     ],
     "COIN": [
@@ -3311,23 +3311,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796143177.7797804,
-    "IWM": 1796143177.7797804,
-    "SOXX": 1796143177.7797804,
-    "SPY": 1796143177.7797804,
+    "DIA": 1796144700.9026997,
+    "IWM": 1796144700.9026997,
+    "SOXX": 1796144700.9026997,
+    "SPY": 1796144700.9026997,
     "QQQ": 1796144308.0770402,
-    "KORU": 1796143177.7797804,
-    "SOXL": 1796143177.7797804,
-    "SMH": 1796143177.7797804,
-    "KSTR": 1796143177.7797804,
-    "TLT": 1796143177.7797804,
-    "SQQQ": 1796143177.7797804,
-    "GLD": 1796143177.7797804,
-    "IGV": 1796143177.7797804,
-    "SOXS": 1796143177.7797804,
-    "VIXY": 1796143177.7797804,
+    "KORU": 1796144700.9026997,
+    "SOXL": 1796144700.9026997,
+    "SMH": 1796144700.9026997,
+    "KSTR": 1796144700.9026997,
+    "TLT": 1796144700.9026997,
+    "SQQQ": 1796144700.9026997,
+    "GLD": 1796144700.9026997,
+    "IGV": 1796144700.9026997,
+    "SOXS": 1796144700.9026997,
+    "VIXY": 1796144700.9026997,
     "NVDA": 1796144308.0770402,
-    "TSM": 1796143177.7797804,
+    "TSM": 1796144700.9026997,
     "AMD": 1796143397.0964127,
     "AVGO": 1796143397.0964127,
     "AMAT": 1796143397.0964127,
@@ -3335,7 +3335,7 @@
     "MSFT": 1796143990.6698847,
     "GOOGL": 1796143397.0964127,
     "ASML": 1796143397.0964127,
-    "KOSPI": 1796143177.7797804,
+    "KOSPI": 1796144700.9026997,
     "META": 1796143397.0964127,
     "AAPL": 1796143397.0964127,
     "AMZN": 1796143397.0964127,
@@ -3372,14 +3372,14 @@
     "FPS": 1796144308.0770402,
     "MU": 1796144308.0770402,
     "SKHY": 1796144308.0770402,
-    "WDC": 1796143177.7797804,
-    "STX": 1796143177.7797804,
-    "MSTR": 1796143177.7797804,
-    "SNDK": 1796143177.7797804,
-    "CRWD": 1796143177.7797804,
-    "BTC-USD": 1796143177.7797804,
-    "COIN": 1796143177.7797804,
-    "LLY": 1796143177.7797804,
+    "WDC": 1796144700.9026997,
+    "STX": 1796144700.9026997,
+    "MSTR": 1796144700.9026997,
+    "SNDK": 1796144700.9026997,
+    "CRWD": 1796144700.9026997,
+    "BTC-USD": 1796144700.9026997,
+    "COIN": 1796144700.9026997,
+    "LLY": 1796144700.9026997,
     "ORCL": 1796143397.0964127,
     "MRNA": 1796143397.0964127,
     "MCD": 1796143397.0964127,
