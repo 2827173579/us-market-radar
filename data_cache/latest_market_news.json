@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796143103.183,
-  "updated_at_et": "12-01 11:38 ET",
-  "updated_at_kst": "01:38 KST",
+  "updated_at_ts": 1796143177.78,
+  "updated_at_et": "12-01 11:39 ET",
+  "updated_at_kst": "01:39 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261202003821591800",
+      "title": "美国总统特朗普谈英伟达(NVDA.O)干预：我们阻止了一场市场崩盘。",
+      "summary": "美国总统特朗普谈英伟达(NVDA.O)干预：我们阻止了一场市场崩盘。",
+      "keywords": [
+        "英伟达",
+        "特朗普"
+      ],
+      "pub_ts": 1796143101.0,
+      "time_et": "12-01 11:38 ET",
+      "time_bj": "00:38 BJ",
+      "time_kst": "01:38 KST",
+      "time_display": "11:38 ET / 00:38 BJ"
+    },
     {
       "id": "20261202003429016800",
       "title": "WTI原油站上87美元/桶，日内涨5.46%。",
@@ -323,19 +337,6 @@
       "time_bj": "21:01 BJ",
       "time_kst": "22:01 KST",
       "time_display": "08:01 ET / 21:01 BJ"
-    },
-    {
-      "id": "20261201210003405800",
-      "title": "夜盘开盘，国内期货主力合约涨多跌少，丙烯、沪银、低硫燃料油（LU）、聚丙烯、沪镍、合成橡…",
-      "summary": "夜盘开盘，国内期货主力合约涨多跌少，丙烯、沪银、低硫燃料油（LU）、聚丙烯、沪镍、合成橡胶涨超2%，甲醇、SC原油涨近2%。跌幅方面，豆一、淀粉小幅下跌。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796130003.0,
-      "time_et": "12-01 08:00 ET",
-      "time_bj": "21:00 BJ",
-      "time_kst": "22:00 KST",
-      "time_display": "08:00 ET / 21:00 BJ"
     }
   ],
   "ticker_news": {
@@ -933,6 +934,20 @@
     ],
     "TSM": [
       {
+        "title": "The New Tariffs Spare Taiwan’s Chips. What It Means for Taiwan Semiconductor and Apple Stock",
+        "url": "https://247wallst.com/investing/2026/12/01/the-new-tariffs-spare-taiwans-chips-what-it-means-for-taiwan-semiconductor-and-apple-stock/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 11:33 ET",
+        "pub_ts": 1796142788.0
+      },
+      {
+        "title": "Taiwan Semiconductor Manufacturing (TSM) Moved, So What Is Behind The Attention Now?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-moved-161422154.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 11:14 ET",
+        "pub_ts": 1796141662.0
+      },
+      {
         "title": "TSMC Is Over 24% Off Its High. I'd Buy the Dip.",
         "url": "https://www.fool.com/investing/2026/12/01/taiwan-semiconductor-tsmc-over-24-off-high-i-d-buy-the-dip/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -952,20 +967,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 08:05 ET",
         "pub_ts": 1796130301.0
-      },
-      {
-        "title": "Taiwan Semiconductor Will Cross $200B in Annual Revenue Before ASML Reaches $60B—Making Foundry Scale the Faster Cash-Growth Bet",
-        "url": "https://247wallst.com/investing/2026/12/01/taiwan-semiconductor-will-cross-200b-in-annual-revenue-before-asml-reaches-60b-making-foundry-scale-the-faster-cash-growth-bet/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 07:15 ET",
-        "pub_ts": 1796127315.0
-      },
-      {
-        "title": "Nvidia Shares Jump. Its New AI Deals Stretch From U.S. Factories to Space",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-shares-jump-ai-deals-121334339.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 07:13 ET",
-        "pub_ts": 1796127214.0
       }
     ],
     "AMD": [
@@ -2783,6 +2784,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "Cango (CANG) Q3 2026 Earnings Call Transcript",
+        "url": "https://www.fool.com/earnings/call-transcripts/2026/12/01/cango-cang-q3-2026-earnings-call-transcript/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 11:28 ET",
+        "pub_ts": 1796142487.0
+      },
+      {
+        "title": "Trump Media Just Paid Off All $883.5 Million of Its Notes, Using Its Bitcoin as Collateral",
+        "url": "https://247wallst.com/investing/2026/12/01/trump-media-just-paid-off-all-883-5-million-of-its-notes-using-its-bitcoin-as-collateral/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 11:07 ET",
+        "pub_ts": 1796141273.0
+      },
+      {
         "title": "Crypto breathes a sigh of relief after Anthropic's encryption disclosure",
         "url": "https://finance.yahoo.com/markets/crypto/article/crypto-breathes-a-sigh-of-relief-after-anthropics-encryption-disclosure-160520628.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2797,25 +2812,11 @@
         "pub_ts": 1796139663.0
       },
       {
-        "title": "Cipher Digital Soars 17% as Bitcoin Rebound Lifts Crypto Stocks",
-        "url": "https://www.tikr.com/blog/cipher-digital-soars-17-as-bitcoin-rebound-lifts-crypto-stocks?ref=yahoofinance&tlnk=yf-261201-cqc49mx3&.tsrc=rss",
+        "title": "Could XRP Ledger Lending Lift XRP Above $1 by Year-End?",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/01/could-xrp-ledger-lending-lift-xrp-above-1-by-year-end/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 10:58 ET",
-        "pub_ts": 1796140731.0
-      },
-      {
-        "title": "Trump Media Eyes Bitcoin Sales After Securing a $450 Million Loan",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/01/trump-media-eyes-bitcoin-sales-after-securing-a-450-million-loan/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 10:58 ET",
-        "pub_ts": 1796140693.0
-      },
-      {
-        "title": "Before the bell: Crypto just did something Wall Street couldn't",
-        "url": "https://www.thestreet.com/crypto/markets/before-the-bell-crypto-just-did-something-wall-street-couldnt?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 10:54 ET",
-        "pub_ts": 1796140454.0
+        "time": "12-01 11:03 ET",
+        "pub_ts": 1796141005.0
       }
     ],
     "COIN": [
@@ -3310,23 +3311,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796141632.0937743,
-    "IWM": 1796141632.0937743,
-    "SOXX": 1796141632.0937743,
-    "SPY": 1796141632.0937743,
+    "DIA": 1796143177.7797804,
+    "IWM": 1796143177.7797804,
+    "SOXX": 1796143177.7797804,
+    "SPY": 1796143177.7797804,
     "QQQ": 1796142794.1643345,
-    "KORU": 1796141632.0937743,
-    "SOXL": 1796141632.0937743,
-    "SMH": 1796141632.0937743,
-    "KSTR": 1796141632.0937743,
-    "TLT": 1796141632.0937743,
-    "SQQQ": 1796141632.0937743,
-    "GLD": 1796141632.0937743,
-    "IGV": 1796141632.0937743,
-    "SOXS": 1796141632.0937743,
-    "VIXY": 1796141632.0937743,
+    "KORU": 1796143177.7797804,
+    "SOXL": 1796143177.7797804,
+    "SMH": 1796143177.7797804,
+    "KSTR": 1796143177.7797804,
+    "TLT": 1796143177.7797804,
+    "SQQQ": 1796143177.7797804,
+    "GLD": 1796143177.7797804,
+    "IGV": 1796143177.7797804,
+    "SOXS": 1796143177.7797804,
+    "VIXY": 1796143177.7797804,
     "NVDA": 1796142794.1643345,
-    "TSM": 1796141632.0937743,
+    "TSM": 1796143177.7797804,
     "AMD": 1796141878.0867565,
     "AVGO": 1796141878.0867565,
     "AMAT": 1796141878.0867565,
@@ -3334,7 +3335,7 @@
     "MSFT": 1796142461.788373,
     "GOOGL": 1796141878.0867565,
     "ASML": 1796141878.0867565,
-    "KOSPI": 1796141632.0937743,
+    "KOSPI": 1796143177.7797804,
     "META": 1796141878.0867565,
     "AAPL": 1796141878.0867565,
     "AMZN": 1796141878.0867565,
@@ -3371,14 +3372,14 @@
     "FPS": 1796142794.1643345,
     "MU": 1796142794.1643345,
     "SKHY": 1796142794.1643345,
-    "WDC": 1796141632.0937743,
-    "STX": 1796141632.0937743,
-    "MSTR": 1796141632.0937743,
-    "SNDK": 1796141632.0937743,
-    "CRWD": 1796141632.0937743,
-    "BTC-USD": 1796141632.0937743,
-    "COIN": 1796141632.0937743,
-    "LLY": 1796141632.0937743,
+    "WDC": 1796143177.7797804,
+    "STX": 1796143177.7797804,
+    "MSTR": 1796143177.7797804,
+    "SNDK": 1796143177.7797804,
+    "CRWD": 1796143177.7797804,
+    "BTC-USD": 1796143177.7797804,
+    "COIN": 1796143177.7797804,
+    "LLY": 1796143177.7797804,
     "ORCL": 1796141878.0867565,
     "MRNA": 1796141878.0867565,
     "MCD": 1796141878.0867565,
@@ -3409,7 +3410,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (11:34 ET / 00:34 BJ) [原油]：WTI原油站上87美元/桶，日内涨5.46%。",
+    "detail": "⚡ 最新核心快讯 (11:38 ET / 00:38 BJ) [英伟达] [特朗普]：美国总统特朗普谈英伟达(NVDA.O)干预：我们阻止了一场市场崩盘。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
