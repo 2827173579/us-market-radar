@@ -2087,9 +2087,17 @@
     "2026-12-01:GOOGL/SPCX:5M_ENTRY": {
       "device": "PC",
       "ts": 1796118947.9342458
+    },
+    "2026-12-01:BE/QQQ/SPY:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796119192.3161051
+    },
+    "2026-12-01:DEFENSIVE_FLIGHT:green:-2.3": {
+      "device": "PC",
+      "ts": 1796119194.4606993
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796119061.2723718,
-  "updated_at": "2026-12-01T09:57:41.272423+00:00"
+  "last_heartbeat_ts": 1796119134.7320342,
+  "updated_at": "2026-12-01T09:59:54.460744+00:00"
 }
