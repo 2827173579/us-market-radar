@@ -2595,9 +2595,17 @@
     "2026-12-01:QQQ/SPY/KSTR:5M_ENTRY": {
       "device": "PC",
       "ts": 1796139160.9023385
+    },
+    "2026-12-01:GOOGL/LUNR/AXP:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796139232.144659
+    },
+    "2026-12-01:DEFENSIVE_FLIGHT:green:-5.0": {
+      "device": "PC",
+      "ts": 1796139235.4998412
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796139109.134915,
-  "updated_at": "2026-12-01T15:32:40.902384+00:00"
+  "last_heartbeat_ts": 1796139182.4234655,
+  "updated_at": "2026-12-01T15:33:55.499885+00:00"
 }
