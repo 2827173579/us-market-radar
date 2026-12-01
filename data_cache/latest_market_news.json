@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796160159.481,
-  "updated_at_et": "12-01 16:22 ET",
-  "updated_at_kst": "06:22 KST",
+  "updated_at_ts": 1796160222.658,
+  "updated_at_et": "12-01 16:23 ET",
+  "updated_at_kst": "06:23 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -602,6 +602,13 @@
     ],
     "SMH": [
       {
+        "title": "Update: US Equity Indexes Advance as Communication Services, Technology Boost AI Trade",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-communication-205246376.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 15:52 ET",
+        "pub_ts": 1796158366.0
+      },
+      {
         "title": "Update: Communication Services, Technology Push US Equity Indexes Higher Amid Soaring Treasury Yields",
         "url": "https://finance.yahoo.com/markets/stocks/articles/communication-services-technology-push-us-174254492.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -628,13 +635,6 @@
         "source": "Yahoo Finance",
         "time": "11-28 10:05 ET",
         "pub_ts": 1795878300.0
-      },
-      {
-        "title": "Renewed Tech Optimism Lifts Wall Street Pre-Bell; Asia, Europe Up",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/renewed-tech-optimism-lifts-wall-111258453.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-27 06:12 ET",
-        "pub_ts": 1795777978.0
       }
     ],
     "KSTR": [
@@ -942,6 +942,13 @@
         "pub_ts": 1796144771.0
       },
       {
+        "title": "TSMC vs ASML: which chip stock offers better value",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-vs-asml-chip-stock-210104801.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 16:01 ET",
+        "pub_ts": 1796158864.0
+      },
+      {
         "title": "ASML vs. Taiwan Semiconductor: Which Chip Stock Is a Better Buy for 2027?",
         "url": "https://www.fool.com/coverage/better-buy/2026/12/01/asml-vs-taiwan-semiconductor-which-chip-stock-is-a-better-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -961,13 +968,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 11:14 ET",
         "pub_ts": 1796141662.0
-      },
-      {
-        "title": "TSMC Is Over 24% Off Its High. I'd Buy the Dip.",
-        "url": "https://www.fool.com/investing/2026/12/01/taiwan-semiconductor-tsmc-over-24-off-high-i-d-buy-the-dip/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 09:35 ET",
-        "pub_ts": 1796135702.0
       }
     ],
     "AMD": [
@@ -2785,6 +2785,27 @@
     ],
     "BTC-USD": [
       {
+        "title": "BlackRock sees resilient demand despite billions exiting its ETF",
+        "url": "https://www.thestreet.com/crypto/markets/blackrock-sees-resilient-demand-despite-billions-exiting-its-etf?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 16:11 ET",
+        "pub_ts": 1796159487.0
+      },
+      {
+        "title": "Sector Update: Financial Stocks Mixed Tuesday",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-mixed-tuesday-210516658.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 16:05 ET",
+        "pub_ts": 1796159116.0
+      },
+      {
+        "title": "Gold vs Bitcoin: which asset offers better value after the selloff",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-vs-bitcoin-asset-offers-205448071.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 15:54 ET",
+        "pub_ts": 1796158488.0
+      },
+      {
         "title": "What's More Likely for Bitcoin in 2027: Falling to $20,000 or Rising Back Up to $100,000?",
         "url": "https://www.fool.com/investing/2026/12/01/what-s-more-likely-for-bitcoin-in-2027-falling-to-20-000-or-rising-back-up-to-100-000/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2797,27 +2818,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 15:13 ET",
         "pub_ts": 1796156024.0
-      },
-      {
-        "title": "Bitcoin Miners Are Chasing AI Money. They Are Also Keeping Their Mining Gear.",
-        "url": "https://www.fool.com/investing/2026/12/01/bitcoin-miners-are-chasing-ai-money-they-are-also-keeping-their-mining-gear/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 14:47 ET",
-        "pub_ts": 1796154421.0
-      },
-      {
-        "title": "American Bitcoin Shares Jump on Deal Worth Up to $460 Million With Hut 8",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/american-bitcoin-shares-jump-deal-194151274.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 14:41 ET",
-        "pub_ts": 1796154111.0
-      },
-      {
-        "title": "Strategy Stocks Jump 8.05% in First Session After MSCI Index Exit",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-stocks-jump-8-05-193459405.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 14:34 ET",
-        "pub_ts": 1796153699.0
       }
     ],
     "COIN": [
@@ -3312,23 +3312,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796158662.2973504,
-    "IWM": 1796158662.2973504,
-    "SOXX": 1796158662.2973504,
-    "SPY": 1796158662.2973504,
+    "DIA": 1796160222.6580548,
+    "IWM": 1796160222.6580548,
+    "SOXX": 1796160222.6580548,
+    "SPY": 1796160222.6580548,
     "QQQ": 1796159872.9569976,
-    "KORU": 1796158662.2973504,
-    "SOXL": 1796158662.2973504,
-    "SMH": 1796158662.2973504,
-    "KSTR": 1796158662.2973504,
-    "TLT": 1796158662.2973504,
-    "SQQQ": 1796158662.2973504,
-    "GLD": 1796158662.2973504,
-    "IGV": 1796158662.2973504,
-    "SOXS": 1796158662.2973504,
-    "VIXY": 1796158662.2973504,
+    "KORU": 1796160222.6580548,
+    "SOXL": 1796160222.6580548,
+    "SMH": 1796160222.6580548,
+    "KSTR": 1796160222.6580548,
+    "TLT": 1796160222.6580548,
+    "SQQQ": 1796160222.6580548,
+    "GLD": 1796160222.6580548,
+    "IGV": 1796160222.6580548,
+    "SOXS": 1796160222.6580548,
+    "VIXY": 1796160222.6580548,
     "NVDA": 1796159872.9569976,
-    "TSM": 1796158662.2973504,
+    "TSM": 1796160222.6580548,
     "AMD": 1796158815.3009424,
     "AVGO": 1796158815.3009424,
     "AMAT": 1796158815.3009424,
@@ -3336,7 +3336,7 @@
     "MSFT": 1796159399.7591994,
     "GOOGL": 1796158815.3009424,
     "ASML": 1796158815.3009424,
-    "KOSPI": 1796158662.2973504,
+    "KOSPI": 1796160222.6580548,
     "META": 1796158815.3009424,
     "AAPL": 1796158815.3009424,
     "AMZN": 1796158815.3009424,
@@ -3373,12 +3373,12 @@
     "FPS": 1796159872.9569976,
     "MU": 1796159872.9569976,
     "SKHY": 1796159872.9569976,
-    "WDC": 1796158662.2973504,
-    "STX": 1796158662.2973504,
-    "MSTR": 1796158662.2973504,
-    "SNDK": 1796158662.2973504,
-    "CRWD": 1796158662.2973504,
-    "BTC-USD": 1796158662.2973504,
+    "WDC": 1796160222.6580548,
+    "STX": 1796160222.6580548,
+    "MSTR": 1796160222.6580548,
+    "SNDK": 1796160222.6580548,
+    "CRWD": 1796160222.6580548,
+    "BTC-USD": 1796160222.6580548,
     "COIN": 1796158815.3009424,
     "LLY": 1796158815.3009424,
     "ORCL": 1796158815.3009424,
