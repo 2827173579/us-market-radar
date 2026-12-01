@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796134203.942,
+  "updated_at_ts": 1796134244.927,
   "updated_at_et": "12-01 09:10 ET",
   "updated_at_kst": "23:10 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261201221020829800",
+      "title": "WTI原油日内大涨4.00%，现报85.80美元/桶。",
+      "summary": "WTI原油日内大涨4.00%，现报85.80美元/桶。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796134220.0,
+      "time_et": "12-01 09:10 ET",
+      "time_bj": "22:10 BJ",
+      "time_kst": "23:10 KST",
+      "time_display": "09:10 ET / 22:10 BJ"
+    },
     {
       "id": "20261201215220995800",
       "title": "【腾讯将砍掉亏损业务买芯片】 12月1日讯，据接近腾讯的知情人士表示，公司要砍掉一些亏损…",
@@ -324,19 +337,6 @@
       "time_bj": "12:23 BJ",
       "time_kst": "13:23 KST",
       "time_display": "23:23 ET / 12:23 BJ"
-    },
-    {
-      "id": "20261201120105298800",
-      "title": "美联储拟敲定华尔街银行资本新规，数十亿美元资金有望释放？",
-      "summary": "华尔街等待已久的资本松绑即将到来。部分银行资本要求有望下降4.8%，数十亿美元资金或重新流向贷款、回购和分红。",
-      "keywords": [
-        "美联储"
-      ],
-      "pub_ts": 1796097665.0,
-      "time_et": "11-30 23:01 ET",
-      "time_bj": "12:01 BJ",
-      "time_kst": "13:01 KST",
-      "time_display": "23:01 ET / 12:01 BJ"
     }
   ],
   "ticker_news": {
@@ -897,39 +897,39 @@
     ],
     "NVDA": [
       {
-        "title": "Nvidia debuts space-based AI server for orbital data centers at GTC DC event",
-        "url": "https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html?.tsrc=rss",
+        "title": "Chip stocks rise amid Jensen Huang’s appearance before Congress",
+        "url": "https://finance.yahoo.com/markets/article/chip-stocks-rise-amid-jensen-huangs-appearance-before-congress-140520046.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 05:00 ET",
-        "pub_ts": 1796119200.0
+        "time": "12-01 09:05 ET",
+        "pub_ts": 1796133920.0
       },
       {
-        "title": "President Donald Trump's Investment Team Dumped Home Depot in September and Purchased Shares of Nvidia on 4 Separate Occasions",
-        "url": "https://www.fool.com/investing/2026/12/01/donald-trump-investment-team-dumped-home-depot-in-september-purchased-nvidia-on-4-separate-occasions/?.tsrc=rss",
+        "title": "Nvidia's Jensen Huang testifies before Congress: What if he pleads the Fifth?",
+        "url": "https://finance.yahoo.com/video/nvidias-jensen-huang-testifies-before-congress-what-if-he-pleads-the-fifth-140307036.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 04:26 ET",
-        "pub_ts": 1796117162.0
+        "time": "12-01 09:03 ET",
+        "pub_ts": 1796133787.0
       },
       {
-        "title": "Prediction: This Is Where Nvidia Stock Will Go From Here",
-        "url": "https://www.fool.com/investing/2026/12/01/prediction-this-is-where-nvidia-stock-will-go-from-here/?.tsrc=rss",
+        "title": "Nvidia (NVDA) is Officially the #4 Stock Among Hedge Funds",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-officially-4-stock-135754111.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 04:15 ET",
-        "pub_ts": 1796116502.0
+        "time": "12-01 08:57 ET",
+        "pub_ts": 1796133474.0
       },
       {
-        "title": "Market Chatter: Update: Amazon Prepares to Sell AI Chips to Outside Customers",
-        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-amazon-prepares-sell-091245252.html?.tsrc=rss",
+        "title": "Stock Market Today: Tech Futures Extend Gains; Nvidia Jumps Ahead Of Jensen Huang Hearing (Live Coverage)",
+        "url": "https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-tech.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 04:12 ET",
-        "pub_ts": 1796116365.0
+        "time": "12-01 08:53 ET",
+        "pub_ts": 1796133192.0
       },
       {
-        "title": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher as AI trade steadies",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html?.tsrc=rss",
+        "title": "Hirundo Releases Open Benchmark and Post-Training Data for Measuring and Mitigating Geopolitical Alignment in Open-Weight AI Models",
+        "url": "https://finance.yahoo.com/technology/ai/articles/hirundo-releases-open-benchmark-post-134800414.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 04:15 ET",
-        "pub_ts": 1796116513.0
+        "time": "12-01 08:48 ET",
+        "pub_ts": 1796132880.0
       }
     ],
     "TSM": [
@@ -1415,6 +1415,20 @@
     ],
     "CRWV": [
       {
+        "title": "CoreWeave to Power Qureight’s Chest Imaging Foundation Model for Lung and Heart Disease Research",
+        "url": "https://finance.yahoo.com/healthcare/articles/coreweave-power-qureight-chest-imaging-100000416.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 05:00 ET",
+        "pub_ts": 1796119200.0
+      },
+      {
+        "title": "Leopold Aschenbrenner Says an H100 Could Earn $100s/Hour Under Superintelligence. That’s the Bull Case for CoreWeave",
+        "url": "https://www.tikr.com/blog/leopold-aschenbrenner-says-an-h100-could-earn-100s-hour-under-superintelligence-thats-the-bull-case-for-coreweave?ref=yahoofinance&tlnk=yf-261201-5599pjg8&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 04:14 ET",
+        "pub_ts": 1796116498.0
+      },
+      {
         "title": "CoreWeave's $4.3 billion loan sends a warning to AI stock investors",
         "url": "https://www.thestreet.com/investing/stocks/coreweave-meta-loan-ai-debt-risk?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1434,20 +1448,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 13:27 ET",
         "pub_ts": 1796063261.0
-      },
-      {
-        "title": "CoreWeave Stocks Jump 8.36% as Neocloud Shares Rebound From AI Selloff",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-stocks-jump-8-36-182044868.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 13:20 ET",
-        "pub_ts": 1796062844.0
-      },
-      {
-        "title": "Did Earnings Report Focus Just Shift Morgan Stanley (MS) Investment Narrative?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/did-earnings-report-focus-just-180830904.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 13:08 ET",
-        "pub_ts": 1796062110.0
       }
     ],
     "NBIS": [
@@ -1526,39 +1526,39 @@
     ],
     "BE": [
       {
-        "title": "Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next.",
-        "url": "https://www.fool.com/investing/2026/12/01/bloom-energy-stock-has-dropped-at-least-10-in-4-of-the-last-5-decembers-history-says-what-came-next/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 03:34 ET",
-        "pub_ts": 1796114042.0
-      },
-      {
-        "title": "Bloom Energy (BE) Just Had One of Its Biggest Days Yet",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-just-had-one-024844496.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 21:48 ET",
-        "pub_ts": 1796093324.0
-      },
-      {
-        "title": "UBS spots golden buying opportunity in an energy stock down 50%",
-        "url": "https://www.thestreet.com/investing/stocks/be-bloom-energy-ubs-says-50-percent-stock-pullback-is-attractive-buying-opportunity?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 21:37 ET",
-        "pub_ts": 1796092620.0
-      },
-      {
-        "title": "Bloom Energy Retail Bulls Smell More Deals After SpaceX Buzz: ‘We Got Conviction’",
-        "url": "https://stocktwits.com/news-articles/markets/equity/bloom-energy-retail-bulls-smell-more-deals-after-space-x-buzz-we-got-conviction/cNPCuFCR98K?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 20:34 ET",
-        "pub_ts": 1796088840.0
-      },
-      {
         "title": "Bloom Energy Rockets On Huge SpaceX AI Data Center Order",
         "url": "https://finance.yahoo.com/m/f7616214-fafc-362b-b349-0f49be0e6c43/bloom-energy-rockets-on-huge.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 20:00 ET",
-        "pub_ts": 1796086829.0
+        "time": "12-01 09:02 ET",
+        "pub_ts": 1796133747.0
+      },
+      {
+        "title": "Bloom Energy Will Reach $7B in Annual Sales First—Even as NextEra Energy Holds a ~$127B Size Edge",
+        "url": "https://247wallst.com/investing/2026/12/01/bloom-energy-will-reach-7b-in-annual-sales-first-even-as-nextera-energy-holds-a-127b-size-edge/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 08:45 ET",
+        "pub_ts": 1796132720.0
+      },
+      {
+        "title": "SpaceX Deal Could Lock In Over 80% Of Bloom Energy’s Projected Output Through 2030, Add $11 In Cumulative EPS, Says Mizuho",
+        "url": "https://stocktwits.com/news-articles/markets/equity/spacex-deal-could-lock-in-over-80-of-bloom-energy-s-projected-output-through-2030-add-11-in-cumulative-eps-says-mizuho/cNP6fDeR9oY?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 08:34 ET",
+        "pub_ts": 1796132087.0
+      },
+      {
+        "title": "A SpaceX Permit Filing Sends Bloom Energy Stock Up 18%",
+        "url": "https://247wallst.com/investing/2026/12/01/a-spacex-permit-filing-sends-bloom-energy-stock-up-18/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 07:57 ET",
+        "pub_ts": 1796129841.0
+      },
+      {
+        "title": "Anthropic, Nvidia, Bloom, Marvell, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/8be73f57-9ca2-377e-b2e3-a519524dad17/anthropic%2C-nvidia%2C-bloom%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 07:09 ET",
+        "pub_ts": 1796126940.0
       }
     ],
     "APLD": [
@@ -1600,6 +1600,13 @@
     ],
     "VST": [
       {
+        "title": "Enphase Energy and Vistra Partner to Expand Whole-Home Battery Access in Texas",
+        "url": "https://finance.yahoo.com/energy/articles/enphase-energy-vistra-partner-expand-130000958.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 08:00 ET",
+        "pub_ts": 1796130000.0
+      },
+      {
         "title": "Raised EBITDA Outlook Might Change The Case For Investing In Vistra Stock (VST)",
         "url": "https://finance.yahoo.com/markets/stocks/articles/raised-ebitda-outlook-might-change-180859932.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1626,16 +1633,16 @@
         "source": "Yahoo Finance",
         "time": "11-26 09:03 ET",
         "pub_ts": 1795701821.0
-      },
-      {
-        "title": "What Are Wall Street Analysts' Target Price for Vistra Corp. Stock?",
-        "url": "https://www.barchart.com/story/news/9006879/what-are-wall-street-analysts-target-price-for-vistra-corp-stock?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-25 12:07 ET",
-        "pub_ts": 1795626461.0
       }
     ],
     "COHR": [
+      {
+        "title": "Here's How Much a $1000 Investment in Coherent Made 10 Years Ago Would Be Worth Today",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/heres-much-1000-investment-coherent-123003640.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 07:30 ET",
+        "pub_ts": 1796128203.0
+      },
       {
         "title": "Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today’s Market",
         "url": "https://finance.yahoo.com/m/4a072573-9a19-34e3-a391-eb52241e56b7/anthropic%2C-sandisk%2C-tesla%2C.html?.tsrc=rss",
@@ -1663,16 +1670,16 @@
         "source": "Yahoo Finance",
         "time": "11-30 11:28 ET",
         "pub_ts": 1796056130.0
-      },
-      {
-        "title": "What Is Driving Coherent Stock?",
-        "url": "https://www.trefis.com/stock/cohr/articles/629767/did-coherent-stock-outrun-its-whole-group-on-friday/2026-11-30?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 09:41 ET",
-        "pub_ts": 1796049698.0
       }
     ],
     "CRDO": [
+      {
+        "title": "Credo’s December 1 Report Tests Dan Niles’s Warning That Beat-and-Raise Fails Near the Top",
+        "url": "https://www.tikr.com/blog/credos-december-1-report-tests-dan-niless-warning-that-beat-and-raise-fails-near-the-top?ref=yahoofinance&tlnk=yf-261201-8fh68847&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 01:01 ET",
+        "pub_ts": 1796104866.0
+      },
       {
         "title": "What Makes Credo Technology Group Holding Ltd (CRDO) an AI Beneficiary",
         "url": "https://finance.yahoo.com/technology/ai/articles/makes-credo-technology-group-holding-181226085.html?.tsrc=rss",
@@ -1700,53 +1707,53 @@
         "source": "Yahoo Finance",
         "time": "11-30 08:15 ET",
         "pub_ts": 1796044508.0
-      },
-      {
-        "title": "AI Needs More Than Nvidia Chips. This Stock Could Benefit",
-        "url": "https://247wallst.com/investing/2026/11/27/ai-needs-more-than-nvidia-chips-this-stock-could-benefit/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-27 08:47 ET",
-        "pub_ts": 1795787250.0
       }
     ],
     "MRVL": [
       {
-        "title": "Is Jensen Huang's week in Washington a clearing event?",
-        "url": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html?.tsrc=rss",
+        "title": "Marvell’s Custom AI Chip Sales Double in 2027—Why the Selloff Toward $145 Unlocks a $295 Rebound",
+        "url": "https://247wallst.com/investing/2026/12/01/marvells-custom-ai-chip-sales-double-in-2027-why-the-selloff-toward-145-unlocks-a-295-rebound/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 13:55 ET",
-        "pub_ts": 1796064917.0
+        "time": "12-01 08:45 ET",
+        "pub_ts": 1796132717.0
       },
       {
-        "title": "Huang to meet with U.S. lawmakers; Marvell to report - what’s moving markets",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/huang-meet-u-lawmakers-marvell-092904774.html?.tsrc=rss",
+        "title": "Anthropic, Nvidia, Bloom, Marvell, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/8be73f57-9ca2-377e-b2e3-a519524dad17/anthropic%2C-nvidia%2C-bloom%2C.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 04:29 ET",
-        "pub_ts": 1796117344.0
+        "time": "12-01 07:09 ET",
+        "pub_ts": 1796126940.0
       },
       {
-        "title": "The Zacks Analyst Blog Highlights Nvidia, Anthropic and Marvell Technology",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nvidia-080500553.html?.tsrc=rss",
+        "title": "Own Marvell Or Broadcom? Watch Cash, Not AI Sales",
+        "url": "https://www.trefis.com/stock/avgo/articles/630006/own-marvell-or-broadcom-watch-cash-not-ai-sales/2026-12-01?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 03:05 ET",
-        "pub_ts": 1796112300.0
+        "time": "12-01 06:26 ET",
+        "pub_ts": 1796124363.0
       },
       {
-        "title": "MRVL Stock Rises Overnight Ahead Of Q3 Results: Lumentum Acquisition In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/mrvl-stock-rises-overnight-ahead-of-q3-results-lumentum-acquisition-in-focus/cNP6cMkR9oR?.tsrc=rss",
+        "title": "Marvell’s $115 Billion Lumentum Bet Will Overshadow Earnings",
+        "url": "https://finance.yahoo.com/m/0c785892-a461-33a3-960b-ac15d115bfaf/marvell%E2%80%99s-%24115-billion.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 02:16 ET",
-        "pub_ts": 1796109413.0
+        "time": "12-01 06:00 ET",
+        "pub_ts": 1796122800.0
       },
       {
-        "title": "Own Coherent Stock? Brace For Marvell's Report Day",
-        "url": "https://www.trefis.com/stock/cohr/articles/629630/own-coherent-stock-brace-for-marvell-s-report-day/2026-11-30?.tsrc=rss",
+        "title": "Stock Futures Tick Higher After November’s Choppy AI Trade — NVDA, MRVL, RBRK, NLST In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-tick-higher-after-november-s-choppy-ai-trade-nvda-mrvl-rbrk-nlst-in-focus/cNP6eTJR9of?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 11:28 ET",
-        "pub_ts": 1796056130.0
+        "time": "12-01 05:33 ET",
+        "pub_ts": 1796121197.0
       }
     ],
     "AXTI": [
+      {
+        "title": "AXT (AXTI): A Pure-Play AI Optical Play With China Risk",
+        "url": "https://finance.yahoo.com/technology/ai/articles/axt-axti-pure-play-ai-120610211.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 07:06 ET",
+        "pub_ts": 1796126770.0
+      },
       {
         "title": "Zacks.com featured highlights include AXT, Arrow Electronics and Viavi Solutions",
         "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-axt-092700498.html?.tsrc=rss",
@@ -1774,13 +1781,6 @@
         "source": "Yahoo Finance",
         "time": "11-25 00:33 ET",
         "pub_ts": 1795584834.0
-      },
-      {
-        "title": "AXT Inc. Just Exploded 24% After a Brutal Losing Streak",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/axt-inc-just-exploded-24-044000968.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-23 23:40 ET",
-        "pub_ts": 1795495200.0
       }
     ],
     "AAOI": [
@@ -1822,6 +1822,13 @@
     ],
     "LITE": [
       {
+        "title": "Marvell’s $115 Billion Lumentum Bet Will Overshadow Earnings",
+        "url": "https://finance.yahoo.com/m/0c785892-a461-33a3-960b-ac15d115bfaf/marvell%E2%80%99s-%24115-billion.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 06:00 ET",
+        "pub_ts": 1796122800.0
+      },
+      {
         "title": "MRVL Stock Rises Overnight Ahead Of Q3 Results: Lumentum Acquisition In Focus",
         "url": "https://stocktwits.com/news-articles/markets/equity/mrvl-stock-rises-overnight-ahead-of-q3-results-lumentum-acquisition-in-focus/cNP6cMkR9oR?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1843,21 +1850,21 @@
         "pub_ts": 1796061285.0
       },
       {
-        "title": "Marvell’s Worst November Since 2000 Is Lumentum’s Problem. Here’s the Number That Matters",
-        "url": "https://www.tikr.com/blog/marvells-worst-november-since-2000-is-lumentums-problem-heres-the-number-that-matters?ref=yahoofinance&tlnk=yf-261129-jwrwj7wg&.tsrc=rss",
+        "title": "Marvell’s Custom AI Chip Sales Double in 2027—Why the Selloff Toward $145 Unlocks a $295 Rebound",
+        "url": "https://247wallst.com/investing/2026/12/01/marvells-custom-ai-chip-sales-double-in-2027-why-the-selloff-toward-145-unlocks-a-295-rebound/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-29 07:06 ET",
-        "pub_ts": 1795953960.0
-      },
-      {
-        "title": "Marvell Technology (MRVL) Could Be 58% Undervalued Following Its Penguin Solutions Tie Up",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-technology-mrvl-could-58-190952326.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-27 14:09 ET",
-        "pub_ts": 1795806592.0
+        "time": "12-01 08:45 ET",
+        "pub_ts": 1796132717.0
       }
     ],
     "GLW": [
+      {
+        "title": "How U.S. Manufacturing Expansion Will Impact Corning (GLW) Stock",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/u-manufacturing-expansion-impact-corning-130847355.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 08:08 ET",
+        "pub_ts": 1796130527.0
+      },
       {
         "title": "Caterpillar vs. Corning: Which Industrials Stock Is a Better Buy for 2027?",
         "url": "https://www.fool.com/coverage/better-buy/2026/11/28/caterpillar-vs-corning-which-industrials-stock-is-a-better-buy-for-2027/?.tsrc=rss",
@@ -1885,16 +1892,16 @@
         "source": "Yahoo Finance",
         "time": "11-27 03:15 ET",
         "pub_ts": 1795767316.0
-      },
-      {
-        "title": "Corning’s 80-Million-Mile Fiber Deal Puts Its 2027 Expansion to the Test",
-        "url": "https://finance.yahoo.com/technology/articles/corning-80-million-mile-fiber-041319616.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-26 23:13 ET",
-        "pub_ts": 1795752799.0
       }
     ],
     "ASTS": [
+      {
+        "title": "AST SpaceMobile (ASTS): A Satellite Broadband Bet That Needs Time and Money",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-asts-satellite-broadband-120524594.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 07:05 ET",
+        "pub_ts": 1796126724.0
+      },
       {
         "title": "Why AST SpaceMobile Stock Just Popped",
         "url": "https://www.fool.com/investing/2026/11/30/why-ast-spacemobile-stock-just-popped/?.tsrc=rss",
@@ -1922,13 +1929,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 12:28 ET",
         "pub_ts": 1796059680.0
-      },
-      {
-        "title": "Is ASTS Stock Worth Buying While Its Revenue Multiple Stays High?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/asts-stock-worth-buying-while-172600014.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 12:26 ET",
-        "pub_ts": 1796059560.0
       }
     ],
     "FN": [
@@ -1970,39 +1970,39 @@
     ],
     "SPCX": [
       {
-        "title": "What History Says Happens to Big IPOs in Their First Year -- and What It Means for SpaceX",
-        "url": "https://www.fool.com/investing/2026/12/01/what-history-says-happens-to-big-ipos-in-their-first-year-and-what-it-means-for-spacex/?.tsrc=rss",
+        "title": "Bloom Energy Rockets On Huge SpaceX AI Data Center Order",
+        "url": "https://finance.yahoo.com/m/f7616214-fafc-362b-b349-0f49be0e6c43/bloom-energy-rockets-on-huge.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 04:50 ET",
-        "pub_ts": 1796118602.0
+        "time": "12-01 09:02 ET",
+        "pub_ts": 1796133747.0
       },
       {
-        "title": "Company News for Dec 1, 2026",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-1-2026-080400529.html?.tsrc=rss",
+        "title": "SpaceX Deal Could Lock In Over 80% Of Bloom Energy’s Projected Output Through 2030, Add $11 In Cumulative EPS, Says Mizuho",
+        "url": "https://stocktwits.com/news-articles/markets/equity/spacex-deal-could-lock-in-over-80-of-bloom-energy-s-projected-output-through-2030-add-11-in-cumulative-eps-says-mizuho/cNP6fDeR9oY?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 03:04 ET",
-        "pub_ts": 1796112240.0
+        "time": "12-01 08:34 ET",
+        "pub_ts": 1796132087.0
       },
       {
-        "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
-        "url": "https://finance.yahoo.com/m/931aa0a7-7c36-3fb3-8c5b-44795d9c2189/dow-jones-futures%3A-anthropic%2C.html?.tsrc=rss",
+        "title": "Elon Musk Hails SpaceX’s Nearly 1-Gigawatt Power Boost for Colossus 2, Says Starbase Is Moving Faster: ‘We Have an Epic Team Already There’",
+        "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-hails-spacex-nearly-130006604.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 22:34 ET",
-        "pub_ts": 1796096062.0
+        "time": "12-01 08:00 ET",
+        "pub_ts": 1796130006.0
       },
       {
-        "title": "Elon Musk's $3.5 Trillion SpaceX-Tesla Merger Gets a Five-Director Team — But They Face a Tough Test: Report",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-3-5-trillion-033018391.html?.tsrc=rss",
+        "title": "A SpaceX Permit Filing Sends Bloom Energy Stock Up 18%",
+        "url": "https://247wallst.com/investing/2026/12/01/a-spacex-permit-filing-sends-bloom-energy-stock-up-18/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 22:30 ET",
-        "pub_ts": 1796095818.0
+        "time": "12-01 07:57 ET",
+        "pub_ts": 1796129841.0
       },
       {
-        "title": "Kimbal Musk Sees Tesla-SpaceX Combine Among 'Few Winners' In AI, Backs Space Data Centers: 'If Anyone Can Do It, My Brother Can'",
-        "url": "https://finance.yahoo.com/technology/ai/articles/kimbal-musk-sees-tesla-spacex-033006870.html?.tsrc=rss",
+        "title": "Tesla Shareholders Don't Deserve a Takeover Premium From SpaceX, Merger Expert Says",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63738498/tesla-spacex-merger-takeover-premium?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 22:30 ET",
-        "pub_ts": 1796095806.0
+        "time": "12-01 07:51 ET",
+        "pub_ts": 1796129480.0
       }
     ],
     "RKLB": [
@@ -2044,6 +2044,13 @@
     ],
     "FLY": [
       {
+        "title": "Firefly Aerospace Completes Critical Design Review for Blue Ghost Mission to the Moon's South Pole",
+        "url": "https://finance.yahoo.com/technology/articles/firefly-aerospace-completes-critical-design-130000747.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 08:00 ET",
+        "pub_ts": 1796130000.0
+      },
+      {
         "title": "Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027?",
         "url": "https://www.fool.com/coverage/better-buy/2026/11/28/firefly-aerospace-vs-rocket-lab-which-space-infrastructure-stock-is-a-better-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2070,16 +2077,16 @@
         "source": "Yahoo Finance",
         "time": "11-25 11:57 ET",
         "pub_ts": 1795625831.0
-      },
-      {
-        "title": "Firefly Could Fill ‘Large Supply Gaps’ In Launch Market, Says Needham – Analyst Sees Over 100% Upside Potential In FLY Stock",
-        "url": "https://stocktwits.com/news-articles/markets/equity/firefly-could-fill-large-supply-gaps-in-launch-market-says-needham-analyst-sees-over-100-upside-potential-in-fly-stock/cNbHjilR9mk?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-25 10:12 ET",
-        "pub_ts": 1795619548.0
       }
     ],
     "LUNR": [
+      {
+        "title": "Intuitive Machines (LUNR): A Space Prime in the Making, but Growth Quality Is the Question",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/intuitive-machines-lunr-space-prime-120419041.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 07:04 ET",
+        "pub_ts": 1796126659.0
+      },
       {
         "title": "Rocket Lab Surges 8% as Cantor Calls It ‘Materially Undervalued,’ Keeps $111 Target; Intuitive Machines Jumps 12%, Planet Labs Rallies 6%",
         "url": "https://247wallst.com/investing/2026/11/30/rocket-lab-surges-8-as-cantor-calls-it-materially-undervalued-keeps-111-target-intuitive-machines-jumps-12-planet-labs-rallies-6/?.tsrc=rss",
@@ -2107,13 +2114,6 @@
         "source": "Yahoo Finance",
         "time": "11-27 13:08 ET",
         "pub_ts": 1795802936.0
-      },
-      {
-        "title": "Intuitive Machines (LUNR) Joined NASA’s New Lunar Infrastructure Contractor Group",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/intuitive-machines-lunr-joined-nasa-171637431.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-27 12:16 ET",
-        "pub_ts": 1795799797.0
       }
     ],
     "NASA": [
@@ -2155,6 +2155,27 @@
     ],
     "KO": [
       {
+        "title": "Here’s How Many Shares of Coca-Cola You’d Need for $2,000 a Month in Dividends. (Spoiler: It’s a Lot.)",
+        "url": "https://www.fool.com/investing/2026/12/01/here-s-how-many-shares-of-coca-cola-you-d-need-for-usd2-000-a-month-in-dividends-spoiler-it-s-a-lot/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 08:55 ET",
+        "pub_ts": 1796133302.0
+      },
+      {
+        "title": "2027 stock picks: 5 set and forget names for durable growth",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/2027-stock-picks-5-set-131317335.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 08:13 ET",
+        "pub_ts": 1796130797.0
+      },
+      {
+        "title": "The 1 Warren Buffett Dividend Stock I'd Buy With $1,000 and Hold for the Next 20 Years",
+        "url": "https://www.fool.com/investing/2026/12/01/the-1-warren-buffett-dividend-stock-id-buy-with-1000-and-hold-for-the-next-20-years/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 07:44 ET",
+        "pub_ts": 1796129042.0
+      },
+      {
         "title": "What Could Derail Coca-Cola Stock From Here?",
         "url": "https://www.trefis.com/stock/ko/articles/629692/what-could-derail-coca-cola-stock-from-here/2026-11-30?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2167,30 +2188,16 @@
         "source": "Yahoo Finance",
         "time": "11-30 14:22 ET",
         "pub_ts": 1796066539.0
-      },
-      {
-        "title": "Warren Buffett Paid $1.3 Billion for Coca-Cola. Here's What It Now Pays Berkshire Hathaway in Yearly Dividends",
-        "url": "https://www.fool.com/investing/2026/11/30/warren-buffett-paid-13-billion-coca-cola-stock-what-now-pays-berkshire-hathaway-yearly-dividends/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 13:08 ET",
-        "pub_ts": 1796062082.0
-      },
-      {
-        "title": "I'd Put $1,000 Into This Dividend King to Start December and Never Sell",
-        "url": "https://www.fool.com/investing/2026/11/30/id-put-usd1000-into-this-dividend-king-to-start-december-and-never-sell/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 10:50 ET",
-        "pub_ts": 1796053801.0
-      },
-      {
-        "title": "Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
-        "url": "https://finance.yahoo.com/video/jensen-huang-heads-to-capitol-hill-as-lisa-su-stacks-wins-153255767.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 10:32 ET",
-        "pub_ts": 1796052775.0
       }
     ],
     "INTC": [
+      {
+        "title": "Spectra Defense Technologies Advances Tactical Edge Processing With GPU-Enabled XSR Half Rack Solution",
+        "url": "https://finance.yahoo.com/technology/ai/articles/spectra-defense-technologies-advances-tactical-140000656.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:00 ET",
+        "pub_ts": 1796133600.0
+      },
       {
         "title": "Intel Stock Fell Again in November. History Says What December Usually Brings.",
         "url": "https://www.fool.com/investing/2026/12/01/intel-stock-fell-again-in-november-history-says-what-december-usually-brings/?.tsrc=rss",
@@ -2218,53 +2225,67 @@
         "source": "Yahoo Finance",
         "time": "11-30 12:03 ET",
         "pub_ts": 1796058189.0
-      },
-      {
-        "title": "Global Embedded Graphics Processing Unit (GPU) Module Market Report 2026 | NVIDIA, Intel, AMD and Advantech Accelerate Edge AI, Robotics and Rugged Modules Toward $6.56B by 2030",
-        "url": "https://finance.yahoo.com/technology/articles/global-embedded-graphics-processing-unit-154500815.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 10:45 ET",
-        "pub_ts": 1796053500.0
       }
     ],
     "AXP": [
       {
-        "title": "American Express and Raffles City Singapore Open Interlude, a New Lifestyle Space",
-        "url": "https://finance.yahoo.com/media-advertising/articles/american-express-raffles-city-singapore-050000290.html?.tsrc=rss",
+        "title": "Rare Earths Americas Reports Further Rare Earth Mineralisation in Georgia Ahead of Q1 2027 Resource Estimate",
+        "url": "https://investorshub.advfn.com/market-news/article/41001/rare-earths-americas-reports-further-rare-earth-mineralisation-in-georgia-ahead-of-q1-2027-resource-estimate?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 00:00 ET",
-        "pub_ts": 1796101200.0
+        "time": "12-01 08:36 ET",
+        "pub_ts": 1796132203.0
       },
       {
-        "title": "Is American Express Stock Underperforming the Dow?",
-        "url": "https://www.barchart.com/story/news/9056204/is-american-express-stock-underperforming-the-dow?.tsrc=rss",
+        "title": "The 1 Warren Buffett Dividend Stock I'd Buy With $1,000 and Hold for the Next 20 Years",
+        "url": "https://www.fool.com/investing/2026/12/01/the-1-warren-buffett-dividend-stock-id-buy-with-1000-and-hold-for-the-next-20-years/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 08:25 ET",
-        "pub_ts": 1796045148.0
+        "time": "12-01 07:44 ET",
+        "pub_ts": 1796129042.0
       },
       {
-        "title": "Amex Gold Mining and Abitibiwinni First Nation Advance Impact Benefit Agreement Negotiations for the Perron Gold Project",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/amex-gold-mining-abitibiwinni-first-120000606.html?.tsrc=rss",
+        "title": "Amex Gold Mining Strengthens Leadership Team to Support Development of the Perron Gold Project",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/amex-gold-mining-strengthens-leadership-120000630.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 07:00 ET",
-        "pub_ts": 1796040000.0
+        "time": "12-01 07:00 ET",
+        "pub_ts": 1796126400.0
       },
       {
-        "title": "The Zacks Analyst Blog Highlights Visa, Mastercard and American Express",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-visa-104100943.html?.tsrc=rss",
+        "title": "Credit Card Satisfaction Falls as Inflation Squeezes Small Businesses",
+        "url": "https://finance.yahoo.com/small-business/articles/credit-card-satisfaction-falls-inflation-120000067.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 05:41 ET",
-        "pub_ts": 1796035260.0
+        "time": "12-01 07:00 ET",
+        "pub_ts": 1796126400.0
       },
       {
-        "title": "American Express Expects Another Year of 10% Revenue Growth. Prediction: The Stock Hits $400 in 2028.",
-        "url": "https://www.fool.com/investing/2026/11/27/american-express-expects-another-year-of-10-revenue-growth-prediction-the-stock-hits-usd400-in-2028/?.tsrc=rss",
+        "title": "Hyperscale Data Reports $36 Million in Cash and Restricted Cash as Michigan AI Data Centre Targets December Energisation",
+        "url": "https://investorshub.advfn.com/market-news/article/40981/hyperscale-data-reports-36-million-in-cash-and-restricted-cash-as-michigan-ai-data-centre-targets-december-energisation?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-27 12:05 ET",
-        "pub_ts": 1795799102.0
+        "time": "12-01 06:51 ET",
+        "pub_ts": 1796125864.0
       }
     ],
     "VRT": [
+      {
+        "title": "Vertiv Marks 10 Years, Builds for the Next Era of AI Infrastructure",
+        "url": "https://finance.yahoo.com/technology/ai/articles/vertiv-marks-10-years-builds-132100486.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 08:21 ET",
+        "pub_ts": 1796131260.0
+      },
+      {
+        "title": "Hammerspace Powers First Super Intelligence Factory for U.S. Department of War High Performance Computing Modernization Program",
+        "url": "https://finance.yahoo.com/technology/ai/articles/hammerspace-powers-first-super-intelligence-130000137.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 08:00 ET",
+        "pub_ts": 1796130000.0
+      },
+      {
+        "title": "Big Short’s Steve Eisman: Vertiv Is Now Worth “$70 Billion,” the Same as Honeywell",
+        "url": "https://www.tikr.com/blog/big-shorts-steve-eisman-vertiv-is-now-worth-70-billion-the-same-as-honeywell?ref=yahoofinance&tlnk=yf-261201-22qcwr9h&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 04:16 ET",
+        "pub_ts": 1796116613.0
+      },
       {
         "title": "The Zacks Analyst Blog Highlights Nvidia, Anthropic and Marvell Technology",
         "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nvidia-080500553.html?.tsrc=rss",
@@ -2278,30 +2299,16 @@
         "source": "Yahoo Finance",
         "time": "11-30 10:08 ET",
         "pub_ts": 1796051335.0
-      },
-      {
-        "title": "Where Will Vertiv Stock Be in 5 Years?",
-        "url": "https://www.fool.com/investing/2026/11/30/where-will-vertiv-stock-be-in-5-years/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 09:50 ET",
-        "pub_ts": 1796050202.0
-      },
-      {
-        "title": "Vertiv Is 53% Below Its High While Anthropic Plans to Build Its Own Data Centers. Here’s Why I’d Buy Now.",
-        "url": "https://www.fool.com/investing/2026/11/30/vertiv-is-53-below-its-high-while-anthropic-plans-to-build-its-own-data-centers-here-s-why-i-d-buy-now/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 08:13 ET",
-        "pub_ts": 1796044382.0
-      },
-      {
-        "title": "Should 800V AI Power Expansion Require Action From Vertiv (VRT) Investors?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/800v-ai-power-expansion-require-091012310.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 04:10 ET",
-        "pub_ts": 1796029812.0
       }
     ],
     "DELL": [
+      {
+        "title": "Dell Stock Is Down 46%. Here's Why It's a Buy Before 2027.",
+        "url": "https://www.fool.com/investing/2026/12/01/dell-stock-down-46-why-it-s-a-buy-before-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 05:35 ET",
+        "pub_ts": 1796121302.0
+      },
       {
         "title": "Is Jensen Huang's week in Washington a clearing event?",
         "url": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html?.tsrc=rss",
@@ -2329,13 +2336,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 13:07 ET",
         "pub_ts": 1796062025.0
-      },
-      {
-        "title": "Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
-        "url": "https://finance.yahoo.com/video/jensen-huang-heads-to-capitol-hill-as-lisa-su-stacks-wins-153255767.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 10:32 ET",
-        "pub_ts": 1796052775.0
       }
     ],
     "CEG": [
@@ -2377,39 +2377,39 @@
     ],
     "TSLA": [
       {
-        "title": "The Zacks Analyst Blog Highlights Tesla, GE Vernova, Vertex and United Bancorp",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-tesla-082500960.html?.tsrc=rss",
+        "title": "Elon Musk moves closer to consolidating his AI business empire",
+        "url": "https://finance.yahoo.com/technology/article/elon-musk-moves-closer-to-consolidating-his-ai-business-empire-110000098.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 03:25 ET",
-        "pub_ts": 1796113500.0
+        "time": "12-01 06:00 ET",
+        "pub_ts": 1796122800.0
       },
       {
-        "title": "Cathie Wood Defends Tesla Chair Robyn Denholm Ahead Of Shareholder Vote – TSLA Stock Faces Worst Year Since 2022",
-        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-defends-tesla-chair-robyn-denholm-shareholder-vote-tsla-stock-worst-year-since-2022/cNP657RR9o3?.tsrc=rss",
+        "title": "Tesla Shareholders Don't Deserve a Takeover Premium From SpaceX, Merger Expert Says",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63738498/tesla-spacex-merger-takeover-premium?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 03:09 ET",
-        "pub_ts": 1796112562.0
+        "time": "12-01 07:51 ET",
+        "pub_ts": 1796129480.0
       },
       {
-        "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
-        "url": "https://finance.yahoo.com/m/931aa0a7-7c36-3fb3-8c5b-44795d9c2189/dow-jones-futures%3A-anthropic%2C.html?.tsrc=rss",
+        "title": "Tesla November sales surge in France, rise across most of Europe",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-november-sales-surge-france-123513709.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 22:34 ET",
-        "pub_ts": 1796096062.0
+        "time": "12-01 07:35 ET",
+        "pub_ts": 1796128513.0
       },
       {
-        "title": "Elon Musk's $3.5 Trillion SpaceX-Tesla Merger Gets a Five-Director Team — But They Face a Tough Test: Report",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-3-5-trillion-033018391.html?.tsrc=rss",
+        "title": "Tesla’s November Sales Soar 479% In France — Denmark, Sweden Show Sharp Growth, But Norway Bucks Trend",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tesla-november-sales-soar-in-france-denmark-sweden-show-sharp-growth-but-norway-bucks-trend/cNP6ae7R9oV?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 22:30 ET",
-        "pub_ts": 1796095818.0
+        "time": "12-01 07:31 ET",
+        "pub_ts": 1796128316.0
       },
       {
-        "title": "Kimbal Musk Sees Tesla-SpaceX Combine Among 'Few Winners' In AI, Backs Space Data Centers: 'If Anyone Can Do It, My Brother Can'",
-        "url": "https://finance.yahoo.com/technology/ai/articles/kimbal-musk-sees-tesla-spacex-033006870.html?.tsrc=rss",
+        "title": "Tesla’s $3.2 Billion of Free Cash Flow Covers “About One Month’s Cash Burn” at SpaceX, per Jim Chanos",
+        "url": "https://www.tikr.com/blog/tesla-free-cash-flow-spacex-cash-burn-chanos?ref=yahoofinance&tlnk=yf-261201-3qgmvq5w&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 22:30 ET",
-        "pub_ts": 1796095806.0
+        "time": "12-01 07:28 ET",
+        "pub_ts": 1796128115.0
       }
     ],
     "HPE": [
@@ -3326,7 +3326,7 @@
     "IGV": 1796133918.411801,
     "SOXS": 1796133918.411801,
     "VIXY": 1796133918.411801,
-    "NVDA": 1796119442.8658628,
+    "NVDA": 1796134244.926886,
     "TSM": 1796133918.411801,
     "AMD": 1796134203.9421608,
     "AVGO": 1796134203.9421608,
@@ -3340,33 +3340,33 @@
     "AAPL": 1796134203.9421608,
     "AMZN": 1796134203.9421608,
     "PLTR": 1796134203.9421608,
-    "CRWV": 1796119442.8658628,
+    "CRWV": 1796134244.926886,
     "NBIS": 1796134203.9421608,
     "NOW": 1796134203.9421608,
-    "BE": 1796119264.610666,
-    "APLD": 1796119264.610666,
-    "VST": 1796119264.610666,
-    "COHR": 1796119264.610666,
-    "CRDO": 1796119264.610666,
-    "MRVL": 1796119264.610666,
-    "AXTI": 1796119442.8658628,
-    "AAOI": 1796119442.8658628,
-    "LITE": 1796119264.610666,
-    "GLW": 1796119442.8658628,
-    "ASTS": 1796119442.8658628,
-    "FN": 1796119442.8658628,
-    "SPCX": 1796119442.8658628,
-    "RKLB": 1796119442.8658628,
-    "FLY": 1796119442.8658628,
-    "LUNR": 1796119442.8658628,
-    "NASA": 1796119442.8658628,
-    "KO": 1796119442.8658628,
-    "INTC": 1796119442.8658628,
-    "AXP": 1796119442.8658628,
-    "VRT": 1796119442.8658628,
-    "DELL": 1796119442.8658628,
+    "BE": 1796134244.926886,
+    "APLD": 1796134244.926886,
+    "VST": 1796134244.926886,
+    "COHR": 1796134244.926886,
+    "CRDO": 1796134244.926886,
+    "MRVL": 1796134244.926886,
+    "AXTI": 1796134244.926886,
+    "AAOI": 1796134244.926886,
+    "LITE": 1796134244.926886,
+    "GLW": 1796134244.926886,
+    "ASTS": 1796134244.926886,
+    "FN": 1796134244.926886,
+    "SPCX": 1796134244.926886,
+    "RKLB": 1796134244.926886,
+    "FLY": 1796134244.926886,
+    "LUNR": 1796134244.926886,
+    "NASA": 1796134244.926886,
+    "KO": 1796134244.926886,
+    "INTC": 1796134244.926886,
+    "AXP": 1796134244.926886,
+    "VRT": 1796134244.926886,
+    "DELL": 1796134244.926886,
     "CEG": 1796119442.8658628,
-    "TSLA": 1796119442.8658628,
+    "TSLA": 1796134244.926886,
     "HPE": 1796119442.8658628,
     "OKLO": 1796119442.8658628,
     "FPS": 1796119442.8658628,
@@ -3410,7 +3410,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (08:52 ET / 21:52 BJ) [芯片]：【腾讯将砍掉亏损业务买芯片】 12月1日讯，据接近腾讯的知情人士表示，公司要砍掉一些亏损业务，为明年采购芯片腾出资源。但是算力依然吃紧，腾讯总裁刘炽平在三季度业绩会上坦承，无论租赁还是自建算",
+    "detail": "⚡ 最新核心快讯 (09:10 ET / 22:10 BJ) [原油]：WTI原油日内大涨4.00%，现报85.80美元/桶。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
