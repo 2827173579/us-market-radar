@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796142714.067,
-  "updated_at_et": "12-01 11:31 ET",
-  "updated_at_kst": "01:31 KST",
+  "updated_at_ts": 1796142794.164,
+  "updated_at_et": "12-01 11:33 ET",
+  "updated_at_kst": "01:33 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261202003130792800",
+      "title": "布伦特原油突破95美元/桶，日内涨4.86%。",
+      "summary": "布伦特原油突破95美元/桶，日内涨4.86%。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796142690.0,
+      "time_et": "12-01 11:31 ET",
+      "time_bj": "00:31 BJ",
+      "time_kst": "01:31 KST",
+      "time_display": "11:31 ET / 00:31 BJ"
+    },
     {
       "id": "20261202000000001800",
       "title": "【今日重点关注的财经数据与事件：2026年12月2日 周三】 ① 05:30 美国至11…",
@@ -323,20 +336,6 @@
       "time_bj": "20:29 BJ",
       "time_kst": "21:29 KST",
       "time_display": "07:29 ET / 20:29 BJ"
-    },
-    {
-      "id": "20261201201407320800",
-      "title": "特朗普政府被曝考虑入股英伟达，但尚未展开正式磋商",
-      "summary": "据媒体援引白宫官员消息，特朗普已在私下讨论美国政府入股英伟达的可能性，但尚未正式提出这一设想。点击查看...",
-      "keywords": [
-        "英伟达",
-        "特朗普"
-      ],
-      "pub_ts": 1796127247.0,
-      "time_et": "12-01 07:14 ET",
-      "time_bj": "20:14 BJ",
-      "time_kst": "21:14 KST",
-      "time_display": "07:14 ET / 20:14 BJ"
     }
   ],
   "ticker_news": {
@@ -897,6 +896,13 @@
     ],
     "NVDA": [
       {
+        "title": "How big is Nvidia's China risk?",
+        "url": "https://finance.yahoo.com/video/how-big-is-nvidias-china-risk-162300555.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 11:23 ET",
+        "pub_ts": 1796142180.0
+      },
+      {
         "title": "3 reasons why Nvidia's board is so hard to shake up",
         "url": "https://finance.yahoo.com/video/3-reasons-why-nvidias-board-is-so-hard-to-shake-up-155853971.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -904,32 +910,25 @@
         "pub_ts": 1796140733.0
       },
       {
-        "title": "Why Cerebras Systems Stock Skyrocketed Today",
-        "url": "https://www.fool.com/investing/2026/12/01/why-cerebras-systems-stock-skyrocketed-today/?.tsrc=rss",
+        "title": "NVIDIA Says AI Demand Still Outstrips Supply Despite Export Controls",
+        "url": "https://www.marketbeat.com/instant-alerts/event-nvidia-says-ai-demand-still-outstrips-supply-despite-export-controls-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 10:51 ET",
-        "pub_ts": 1796140304.0
+        "time": "12-01 11:12 ET",
+        "pub_ts": 1796141576.0
       },
       {
-        "title": "Is Vanguard's Tech ETF (VGT) a Buy During the Nasdaq Correction?",
-        "url": "https://www.fool.com/investing/2026/12/01/is-vanguards-tech-etf-vgt-a-buy-during-the-nasdaq-correction/?.tsrc=rss",
+        "title": "Nebius Soars 12% After Making Nasdaq-100 Cut, Expanding Enterprise Reach: Nvidia Hails “A Strong Model”",
+        "url": "https://www.tikr.com/blog/nebius-soars-12-after-making-nasdaq-100-cut-expanding-enterprise-reach-nvidia-hails-a-strong-model?ref=yahoofinance&tlnk=yf-261201-r5536wvx&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 10:50 ET",
-        "pub_ts": 1796140202.0
+        "time": "12-01 11:12 ET",
+        "pub_ts": 1796141561.0
       },
       {
-        "title": "ASUS Unveils NVIDIA Vera RTX PRO Server with New XA P8N-E2X for Agentic AI at NVIDIA GTC Washington, D.C. 2026",
-        "url": "https://finance.yahoo.com/technology/ai/articles/asus-unveils-nvidia-vera-rtx-154600078.html?.tsrc=rss",
+        "title": "3 Absurdly Cheap Dividend Stocks to Buy in December 2026",
+        "url": "https://www.fool.com/investing/2026/12/01/3-absurdly-cheap-dividend-stocks-to-buy-in-december-2026/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 10:46 ET",
-        "pub_ts": 1796139960.0
-      },
-      {
-        "title": "Abdul El-Sayed wants to pause AI and tax AI stocks — Anthropic staff sent his fundraising committee $87,800",
-        "url": "https://finance.yahoo.com/technology/ai/articles/abdul-el-sayed-wants-pause-154500546.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 10:45 ET",
-        "pub_ts": 1796139900.0
+        "time": "12-01 11:11 ET",
+        "pub_ts": 1796141462.0
       }
     ],
     "TSM": [
@@ -1415,6 +1414,13 @@
     ],
     "CRWV": [
       {
+        "title": "Nebius Soars 12% After Making Nasdaq-100 Cut, Expanding Enterprise Reach: Nvidia Hails “A Strong Model”",
+        "url": "https://www.tikr.com/blog/nebius-soars-12-after-making-nasdaq-100-cut-expanding-enterprise-reach-nvidia-hails-a-strong-model?ref=yahoofinance&tlnk=yf-261201-r5536wvx&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 11:12 ET",
+        "pub_ts": 1796141561.0
+      },
+      {
         "title": "CoreWeave to Power Qureight’s Chest Imaging Foundation Model for Lung and Heart Disease Research",
         "url": "https://finance.yahoo.com/healthcare/articles/coreweave-power-qureight-chest-imaging-100000416.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1441,13 +1447,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 17:58 ET",
         "pub_ts": 1796079485.0
-      },
-      {
-        "title": "Is Sharon AI a Sleeper Neocloud? Plus, Hyperscalers $1.3T Commitments and MARA Closes on $1.5B Long Ridge Deal",
-        "url": "https://blockspace.media/podcast/is-sharon-ai-a-sleeper-neocloud-plus-hyperscalers-1-3t-commitments-and-mara-closes-on-1-5b-long-ridge-deal/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 15:15 ET",
-        "pub_ts": 1796069742.0
       }
     ],
     "NBIS": [
@@ -1984,11 +1983,18 @@
         "pub_ts": 1796136272.0
       },
       {
-        "title": "Nvidia partners with SpaceX on Kyber Galaxy AI infrastructure for orbital data centers",
-        "url": "https://finance.yahoo.com/video/nvidia-partners-with-spacex-on-kyber-galaxy-ai-infrastructure-for-orbital-data-centers-142453814.html?.tsrc=rss",
+        "title": "SpaceX Has Near-Term Opportunity to Monetize Starship, Oppenheimer Says",
+        "url": "https://finance.yahoo.com/technology/articles/spacex-near-term-opportunity-monetize-161227923.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 09:24 ET",
-        "pub_ts": 1796135093.0
+        "time": "12-01 11:12 ET",
+        "pub_ts": 1796141547.0
+      },
+      {
+        "title": "Bloom Energy Up on SpaceX News; Cerebras Moves on Partnership | Stock Movers",
+        "url": "https://finance.yahoo.com/video/bloom-energy-spacex-news-cerebras-155134059.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 10:51 ET",
+        "pub_ts": 1796140294.0
       },
       {
         "title": "Dan Loeb Is Betting Big on SpaceX: His Stake Grew 5.4x Last Quarter to $148 Million",
@@ -1996,16 +2002,16 @@
         "source": "Yahoo Finance",
         "time": "12-01 10:45 ET",
         "pub_ts": 1796139916.0
-      },
-      {
-        "title": "Satellite Direct-to-Device (D2D) Report Forecasts Operator Wholesale Revenue Growth from $0.91 Billion (2025) to $3.79 Billion by 2030, Profiling SpaceX, AST SpaceMobile, Globalstar & 11 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/articles/satellite-direct-device-d2d-report-154300651.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 10:43 ET",
-        "pub_ts": 1796139780.0
       }
     ],
     "RKLB": [
+      {
+        "title": "Rocket Lab’s $3.57 Billion Opportunity Could Make 2027 a Defining Year for Investors",
+        "url": "https://247wallst.com/investing/2026/12/01/rocket-labs-3-57-billion-opportunity-could-make-2027-a-defining-year-for-investors/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 11:04 ET",
+        "pub_ts": 1796141071.0
+      },
       {
         "title": "What Happens To Rocket Lab Stock If Neutron Slips Again?",
         "url": "https://www.trefis.com/stock/rklb/articles/630084/what-happens-to-rocket-lab-stock-if-neutron-slips-again/2026-12-01?.tsrc=rss",
@@ -2033,13 +2039,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 12:04 ET",
         "pub_ts": 1796058292.0
-      },
-      {
-        "title": "Rocket Lab Soars 6% as Deutsche Bank Warns of a 2030 SpaceX “Launch Deficit”",
-        "url": "https://www.tikr.com/blog/rocket-lab-soars-6-as-deutsche-bank-warns-of-a-2030-spacex-launch-deficit?ref=yahoofinance&tlnk=yf-261130-vmqhw6f3&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 11:41 ET",
-        "pub_ts": 1796056917.0
       }
     ],
     "FLY": [
@@ -2155,6 +2154,20 @@
     ],
     "KO": [
       {
+        "title": "Coca-Cola Is Knocking on $100. Here’s What Wall Street Thinks Happens Next.",
+        "url": "https://247wallst.com/investing/2026/12/01/coca-cola-is-knocking-on-100-heres-what-wall-street-thinks-happens-next/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 11:09 ET",
+        "pub_ts": 1796141393.0
+      },
+      {
+        "title": "Michael Burry Just Shorted Coca-Cola, A Stock Warren Buffett Has Held For More Than 35 Years. The ‘Big Short’ Investor Says Even Wall Street’s Safest Stocks Are Too Expensive",
+        "url": "https://247wallst.com/investing/2026/12/01/michael-burry-just-shorted-coca-cola-a-stock-warren-buffett-has-held-for-more-than-35-years-the-big-short-investor-says-even-wall-streets-safest-stocks-are-too-expensive/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 11:04 ET",
+        "pub_ts": 1796141093.0
+      },
+      {
         "title": "Coca-Cola's Price/Mix Growth Slows: Is Pricing Power Fading?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/coca-colas-price-mix-growth-140000334.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2174,29 +2187,29 @@
         "source": "Yahoo Finance",
         "time": "12-01 08:13 ET",
         "pub_ts": 1796130797.0
-      },
-      {
-        "title": "The 1 Warren Buffett Dividend Stock I'd Buy With $1,000 and Hold for the Next 20 Years",
-        "url": "https://www.fool.com/investing/2026/12/01/the-1-warren-buffett-dividend-stock-id-buy-with-1000-and-hold-for-the-next-20-years/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 07:44 ET",
-        "pub_ts": 1796129042.0
-      },
-      {
-        "title": "What Could Derail Coca-Cola Stock From Here?",
-        "url": "https://www.trefis.com/stock/ko/articles/629692/what-could-derail-coca-cola-stock-from-here/2026-11-30?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 15:06 ET",
-        "pub_ts": 1796069203.0
       }
     ],
     "INTC": [
+      {
+        "title": "Intel (INTC) Unveiled Core Series 2 For Real Time Edge AI",
+        "url": "https://finance.yahoo.com/technology/ai/articles/intel-intc-unveiled-core-series-161333206.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 11:13 ET",
+        "pub_ts": 1796141613.0
+      },
       {
         "title": "Wi-Fi Chipset Market Analysis and Strategy Outlook Report 2026-2034 Featuring Qualcomm Technologies, Broadcom, MediaTek, Intel, Texas Instruments, STMicroelectronics, Samsung Electronics, NXP Semiconductors, ON Semiconductor, Espressif Systems",
         "url": "https://finance.yahoo.com/technology/articles/wi-fi-chipset-market-analysis-150700196.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-01 10:07 ET",
         "pub_ts": 1796137620.0
+      },
+      {
+        "title": "Trump’s Team Told Intel Not to Make the “Mistake of Thinking That This Is a Negotiation.” Nvidia Should Take Note",
+        "url": "https://www.tikr.com/blog/trumps-team-told-intel-not-to-make-the-mistake-of-thinking-that-this-is-a-negotiation-nvidia-should-take-note?ref=yahoofinance&tlnk=yf-261201-5r2g98qw&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 10:01 ET",
+        "pub_ts": 1796137273.0
       },
       {
         "title": "Intel Stock Just Had Its Worst November Since 2008. Buy the Dip?",
@@ -2211,20 +2224,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 09:33 ET",
         "pub_ts": 1796135580.0
-      },
-      {
-        "title": "Global Integrated Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 9.7% CAGR Through 2030 as NVIDIA, Intel, AMD, Apple and Qualcomm Accelerate AI and Edge",
-        "url": "https://finance.yahoo.com/technology/articles/global-integrated-graphics-processing-unit-142400345.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 09:24 ET",
-        "pub_ts": 1796135040.0
-      },
-      {
-        "title": "Global Discrete Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on AI and Data Center Demand as NVIDIA, AMD, Intel, and ASUSTeK Drive a $52.34 Billion Market by 2030",
-        "url": "https://finance.yahoo.com/technology/articles/global-discrete-graphics-processing-unit-142300713.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 09:23 ET",
-        "pub_ts": 1796134980.0
       }
     ],
     "AXP": [
@@ -2384,6 +2383,13 @@
         "pub_ts": 1796136823.0
       },
       {
+        "title": "Will Tesla Stock Hit $500 in December? Here Are the Odds.",
+        "url": "https://finance.yahoo.com/m/873d0f29-87c7-3d8e-a572-83036b0d42bd/will-tesla-stock-hit-%24500-in.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 10:06 ET",
+        "pub_ts": 1796137560.0
+      },
+      {
         "title": "Tesla's Cybercab Fleet Is Growing Fast, but Top Analyst Says More Driverless Cars Won't Guarantee More Paying Riders: ‘It’s Demand That Drives Revenues and Earnings’",
         "url": "https://finance.yahoo.com/technology/articles/teslas-cybercab-fleet-growing-fast-143007082.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2396,13 +2402,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 09:21 ET",
         "pub_ts": 1796134877.0
-      },
-      {
-        "title": "Will Tesla Stock Hit $500 in December? Here Are the Odds.",
-        "url": "https://finance.yahoo.com/m/873d0f29-87c7-3d8e-a572-83036b0d42bd/will-tesla-stock-hit-%24500-in.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 08:20 ET",
-        "pub_ts": 1796131200.0
       },
       {
         "title": "Tesla Shareholders Don't Deserve a Takeover Premium From SpaceX, Merger Expert Says",
@@ -2525,11 +2524,25 @@
     ],
     "MU": [
       {
+        "title": "NXP Vs Micron: Which Stock Is The Better Buy?",
+        "url": "https://www.trefis.com/stock/nxpi/articles/630097/nxp-vs-micron-which-stock-is-the-better-buy/2026-12-01?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 10:56 ET",
+        "pub_ts": 1796140568.0
+      },
+      {
         "title": "Samsung and SK Hynix Are Sold Out Too: Here’s Why I Can’t Stop Buying Micron",
         "url": "https://247wallst.com/investing/2026/12/01/samsung-and-sk-hynix-are-sold-out-too-heres-why-i-cant-stop-buying-micron/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-01 10:45 ET",
         "pub_ts": 1796139938.0
+      },
+      {
+        "title": "China Is Claiming More of the Memory Market. What That Means for Micron Stock.",
+        "url": "https://finance.yahoo.com/m/16232a39-1fe6-3748-8e54-86cd9bb89f85/china-is-claiming-more-of-the.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 10:17 ET",
+        "pub_ts": 1796138220.0
       },
       {
         "title": "Micron, Sandisk, or SK Hynix? One Memory Stock Stands Out Under 4 Times Earnings",
@@ -2539,25 +2552,11 @@
         "pub_ts": 1796133422.0
       },
       {
-        "title": "Micron Stock Rises Again but China Is Gaining Memory Market Share",
-        "url": "https://finance.yahoo.com/m/16232a39-1fe6-3748-8e54-86cd9bb89f85/micron-stock-rises-again-but.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 08:18 ET",
-        "pub_ts": 1796131080.0
-      },
-      {
         "title": "HSBC’s framework flashes a Strong Buy signal: What it means for stocks",
         "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-framework-flashes-strong-buy-125907541.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-01 07:59 ET",
         "pub_ts": 1796129947.0
-      },
-      {
-        "title": "Nvidia Has Its Worst Month Since 2022. AMD and Micron Stocks Tumble in November",
-        "url": "https://finance.yahoo.com/news/nvidia-worst-month-since-2022-115140024.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 06:51 ET",
-        "pub_ts": 1796125900.0
       }
     ],
     "SKHY": [
@@ -3315,7 +3314,7 @@
     "IWM": 1796141632.0937743,
     "SOXX": 1796141632.0937743,
     "SPY": 1796141632.0937743,
-    "QQQ": 1796141254.368336,
+    "QQQ": 1796142794.1643345,
     "KORU": 1796141632.0937743,
     "SOXL": 1796141632.0937743,
     "SMH": 1796141632.0937743,
@@ -3326,7 +3325,7 @@
     "IGV": 1796141632.0937743,
     "SOXS": 1796141632.0937743,
     "VIXY": 1796141632.0937743,
-    "NVDA": 1796141254.368336,
+    "NVDA": 1796142794.1643345,
     "TSM": 1796141632.0937743,
     "AMD": 1796141878.0867565,
     "AVGO": 1796141878.0867565,
@@ -3340,7 +3339,7 @@
     "AAPL": 1796141878.0867565,
     "AMZN": 1796141878.0867565,
     "PLTR": 1796141878.0867565,
-    "CRWV": 1796141254.368336,
+    "CRWV": 1796142794.1643345,
     "NBIS": 1796141878.0867565,
     "NOW": 1796141878.0867565,
     "BE": 1796142461.788373,
@@ -3349,29 +3348,29 @@
     "COHR": 1796142461.788373,
     "CRDO": 1796142461.788373,
     "MRVL": 1796142461.788373,
-    "AXTI": 1796141254.368336,
-    "AAOI": 1796141254.368336,
+    "AXTI": 1796142794.1643345,
+    "AAOI": 1796142794.1643345,
     "LITE": 1796142461.788373,
-    "GLW": 1796141254.368336,
-    "ASTS": 1796141254.368336,
-    "FN": 1796141254.368336,
-    "SPCX": 1796141254.368336,
-    "RKLB": 1796141254.368336,
-    "FLY": 1796141254.368336,
-    "LUNR": 1796141254.368336,
-    "NASA": 1796141254.368336,
-    "KO": 1796141254.368336,
-    "INTC": 1796141254.368336,
-    "AXP": 1796141254.368336,
-    "VRT": 1796141254.368336,
-    "DELL": 1796141254.368336,
-    "CEG": 1796141254.368336,
-    "TSLA": 1796141254.368336,
-    "HPE": 1796141254.368336,
-    "OKLO": 1796141254.368336,
-    "FPS": 1796141254.368336,
-    "MU": 1796141254.368336,
-    "SKHY": 1796141254.368336,
+    "GLW": 1796142794.1643345,
+    "ASTS": 1796142794.1643345,
+    "FN": 1796142794.1643345,
+    "SPCX": 1796142794.1643345,
+    "RKLB": 1796142794.1643345,
+    "FLY": 1796142794.1643345,
+    "LUNR": 1796142794.1643345,
+    "NASA": 1796142794.1643345,
+    "KO": 1796142794.1643345,
+    "INTC": 1796142794.1643345,
+    "AXP": 1796142794.1643345,
+    "VRT": 1796142794.1643345,
+    "DELL": 1796142794.1643345,
+    "CEG": 1796142794.1643345,
+    "TSLA": 1796142794.1643345,
+    "HPE": 1796142794.1643345,
+    "OKLO": 1796142794.1643345,
+    "FPS": 1796142794.1643345,
+    "MU": 1796142794.1643345,
+    "SKHY": 1796142794.1643345,
     "WDC": 1796141632.0937743,
     "STX": 1796141632.0937743,
     "MSTR": 1796141632.0937743,
@@ -3410,7 +3409,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (11:00 ET / 00:00 BJ) [CPI] [原油]：【今日重点关注的财经数据与事件：2026年12月2日 周三】 ① 05:30 美国至11月27日当周API原油库存 ② 08:30 澳大利亚第三季度GDP年率 ③ 15:30 瑞士11月CP",
+    "detail": "⚡ 最新核心快讯 (11:31 ET / 00:31 BJ) [原油]：布伦特原油突破95美元/桶，日内涨4.86%。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
