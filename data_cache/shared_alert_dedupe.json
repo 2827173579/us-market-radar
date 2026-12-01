@@ -3331,9 +3331,13 @@
     "2026-12-01:DEFENSIVE_FLIGHT:red:+2.1": {
       "device": "PC",
       "ts": 1796166362.6875138
+    },
+    "2026-12-01:GOOGL/QCOM:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796166591.348694
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796166458.4113505,
-  "updated_at": "2026-12-01T23:07:38.411412+00:00"
+  "last_heartbeat_ts": 1796166527.29909,
+  "updated_at": "2026-12-01T23:09:51.348741+00:00"
 }
