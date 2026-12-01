@@ -2995,9 +2995,17 @@
     "2026-12-01:TSM/CRWD/SPY:5M_ENTRY": {
       "device": "PC",
       "ts": 1796154888.815483
+    },
+    "2026-12-01:META/DIA:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796154968.4252193
+    },
+    "2026-12-01:DEFENSIVE_FLIGHT:green:-8.6": {
+      "device": "PC",
+      "ts": 1796154970.9612863
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796154826.834495,
-  "updated_at": "2026-12-01T19:54:48.815544+00:00"
+  "last_heartbeat_ts": 1796154910.7503593,
+  "updated_at": "2026-12-01T19:56:10.961330+00:00"
 }
