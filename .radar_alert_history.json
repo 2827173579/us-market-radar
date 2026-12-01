@@ -6,8 +6,8 @@
       "last_notified_at": 0.0
     },
     "SPY": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796117216.1898615
     },
     "QCOM": {
       "state": "NORMAL",
@@ -87,11 +87,11 @@
     },
     "MSTR": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796109933.9051747
+      "last_notified_at": 1796117216.1898615
     },
     "BE": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796117216.1898615
     },
     "ASTS": {
       "state": "STOP_LOSS",
