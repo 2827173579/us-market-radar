@@ -2887,9 +2887,13 @@
     "2026-12-01:META/RKLB/LUNR/AXP/QQQ/SPY/DIA/TLT:5M_ENTRY": {
       "device": "PC",
       "ts": 1796149578.5036867
+    },
+    "2026-12-01:VST/RKLB/SPY:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796149772.1878648
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796149599.7040856,
-  "updated_at": "2026-12-01T18:26:39.704132+00:00"
+  "last_heartbeat_ts": 1796149667.2688718,
+  "updated_at": "2026-12-01T18:29:32.187910+00:00"
 }
