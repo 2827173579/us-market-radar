@@ -2687,9 +2687,17 @@
     "2026-12-01:GOOGL/SPCX/NKE/SPY/DIA:5M_ENTRY": {
       "device": "PC",
       "ts": 1796142031.9524295
+    },
+    "2026-12-01:CRWD/NKE/QQQ/DIA:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796142252.0510542
+    },
+    "2026-12-01:DEFENSIVE_FLIGHT:green:-6.0": {
+      "device": "PC",
+      "ts": 1796142254.4821153
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796142125.1175718,
-  "updated_at": "2026-12-01T16:22:56.514464+00:00"
+  "last_heartbeat_ts": 1796142197.5138931,
+  "updated_at": "2026-12-01T16:24:14.482160+00:00"
 }
