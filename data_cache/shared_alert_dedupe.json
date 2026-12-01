@@ -2483,9 +2483,25 @@
     "KOL_OPEN:2026-12-01:KOL_MU_SHORT_2026-12-01_1": {
       "device": "PC",
       "ts": 1796136500.848135
+    },
+    "KOL_OPEN:2026-12-01:KOL_AMAT_SHORT_2026-12-01_2": {
+      "device": "PC",
+      "ts": 1796136583.7930987
+    },
+    "2026-12-01:SPY/DIA:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796136587.1326127
+    },
+    "2026-12-01:INTRADAY_CORRIDOR:QQQ:ABOVE_P75": {
+      "device": "PC",
+      "ts": 1796136590.2543488
+    },
+    "2026-12-01:INTRADAY_CORRIDOR:SOXL:ABOVE_P75": {
+      "device": "PC",
+      "ts": 1796136591.602919
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796136436.7977486,
-  "updated_at": "2026-12-01T14:48:23.906023+00:00"
+  "last_heartbeat_ts": 1796136525.7192342,
+  "updated_at": "2026-12-01T14:49:51.602966+00:00"
 }
