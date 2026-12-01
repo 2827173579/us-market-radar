@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796135681.623,
-  "updated_at_et": "12-01 09:34 ET",
-  "updated_at_kst": "23:34 KST",
+  "updated_at_ts": 1796135722.984,
+  "updated_at_et": "12-01 09:35 ET",
+  "updated_at_kst": "23:35 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261201223500000800",
+      "title": "美国11月标普全球制造业PMI终值将于十分钟后公布。",
+      "summary": "美国11月标普全球制造业PMI终值将于十分钟后公布。",
+      "keywords": [
+        "标普"
+      ],
+      "pub_ts": 1796135700.0,
+      "time_et": "12-01 09:35 ET",
+      "time_bj": "22:35 BJ",
+      "time_kst": "23:35 KST",
+      "time_display": "09:35 ET / 22:35 BJ"
+    },
     {
       "id": "20261201223404829800",
       "title": "布伦特原油日内大涨4.00%，现报94.25美元/桶。",
@@ -323,19 +336,6 @@
       "time_bj": "14:14 BJ",
       "time_kst": "15:14 KST",
       "time_display": "01:14 ET / 14:14 BJ"
-    },
-    {
-      "id": "20261201140053046800",
-      "title": "SC原油主力合约日内涨幅扩大至2.00%，现报602.10元/桶。",
-      "summary": "SC原油主力合约日内涨幅扩大至2.00%，现报602.10元/桶。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796104853.0,
-      "time_et": "12-01 01:00 ET",
-      "time_bj": "14:00 BJ",
-      "time_kst": "15:00 KST",
-      "time_display": "01:00 ET / 14:00 BJ"
     }
   ],
   "ticker_news": {
@@ -970,6 +970,27 @@
     ],
     "AMD": [
       {
+        "title": "Global Integrated Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 9.7% CAGR Through 2030 as NVIDIA, Intel, AMD, Apple and Qualcomm Accelerate AI and Edge",
+        "url": "https://finance.yahoo.com/technology/articles/global-integrated-graphics-processing-unit-142400345.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:24 ET",
+        "pub_ts": 1796135040.0
+      },
+      {
+        "title": "Global Discrete Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on AI and Data Center Demand as NVIDIA, AMD, Intel, and ASUSTeK Drive a $52.34 Billion Market by 2030",
+        "url": "https://finance.yahoo.com/technology/articles/global-discrete-graphics-processing-unit-142300713.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:23 ET",
+        "pub_ts": 1796134980.0
+      },
+      {
+        "title": "NVIDIA Rises 4% Despite Michael Burry’s Warning on Falling AI Chip Rental Prices; AMD Gains 3%, Broadcom Advances 2%",
+        "url": "https://247wallst.com/investing/2026/12/01/nvidia-rises-4-despite-michael-burrys-warning-on-falling-ai-chip-rental-prices-amd-gains-3-broadcom-advances-2/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:09 ET",
+        "pub_ts": 1796134150.0
+      },
+      {
         "title": "Supermicro Launches 1U All-Flash DBox Built to Run the VAST AI OS, Delivering Nearly 3PB of High-Performance Storage for Large-Scale AI and Enterprise Workloads",
         "url": "https://finance.yahoo.com/technology/ai/articles/supermicro-launches-1u-flash-dbox-140500949.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -982,30 +1003,23 @@
         "source": "Yahoo Finance",
         "time": "12-01 07:37 ET",
         "pub_ts": 1796128676.0
-      },
-      {
-        "title": "Nvidia Has Its Worst Month Since 2022. AMD and Micron Stocks Tumble in November",
-        "url": "https://finance.yahoo.com/news/nvidia-worst-month-since-2022-115140024.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 06:51 ET",
-        "pub_ts": 1796125900.0
-      },
-      {
-        "title": "How AI Design Gains Will Impact AMD Stock Investors",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/ai-design-gains-impact-amd-060750186.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 01:07 ET",
-        "pub_ts": 1796105270.0
-      },
-      {
-        "title": "Advanced Micro Devices vs. NVIDIA: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/11/30/advanced-micro-devices-vs-nvidia-which-artificial-intelligence-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 15:48 ET",
-        "pub_ts": 1796071714.0
       }
     ],
     "AVGO": [
+      {
+        "title": "NVIDIA Rises 4% Despite Michael Burry’s Warning on Falling AI Chip Rental Prices; AMD Gains 3%, Broadcom Advances 2%",
+        "url": "https://247wallst.com/investing/2026/12/01/nvidia-rises-4-despite-michael-burrys-warning-on-falling-ai-chip-rental-prices-amd-gains-3-broadcom-advances-2/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:09 ET",
+        "pub_ts": 1796134150.0
+      },
+      {
+        "title": "Should You Buy Broadcom Stock Before Dec. 9? The Answer Might Surprise You.",
+        "url": "https://www.fool.com/investing/2026/12/01/should-buy-broadcom-stock-before-dec-9-answer-surprise-you/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:05 ET",
+        "pub_ts": 1796133902.0
+      },
       {
         "title": "Broadcom Stock Has a New Growth Catalyst for 2027",
         "url": "https://247wallst.com/investing/2026/12/01/broadcom-stock-has-a-new-growth-catalyst-for-2027/?.tsrc=rss",
@@ -1026,20 +1040,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 07:37 ET",
         "pub_ts": 1796128676.0
-      },
-      {
-        "title": "Follow Ray Dalio and Bridgewater’s Playbook on Broadcom—Hold Core Shares, Buy Between $310-$325",
-        "url": "https://247wallst.com/investing/2026/12/01/follow-ray-dalio-and-bridgewaters-playbook-on-broadcom-hold-core-shares-buy-between-310-325/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 07:15 ET",
-        "pub_ts": 1796127306.0
-      },
-      {
-        "title": "Own Marvell Or Broadcom? Watch Cash, Not AI Sales",
-        "url": "https://www.trefis.com/stock/avgo/articles/630006/own-marvell-or-broadcom-watch-cash-not-ai-sales/2026-12-01?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 06:26 ET",
-        "pub_ts": 1796124363.0
       }
     ],
     "AMAT": [
@@ -1081,11 +1081,25 @@
     ],
     "QCOM": [
       {
+        "title": "Global Integrated Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 9.7% CAGR Through 2030 as NVIDIA, Intel, AMD, Apple and Qualcomm Accelerate AI and Edge",
+        "url": "https://finance.yahoo.com/technology/articles/global-integrated-graphics-processing-unit-142400345.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:24 ET",
+        "pub_ts": 1796135040.0
+      },
+      {
         "title": "Sonatus Brings AI to the Entire Vehicle Lifecycle at CES 2027",
         "url": "https://finance.yahoo.com/technology/ai/articles/sonatus-brings-ai-entire-vehicle-140000164.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-01 09:00 ET",
         "pub_ts": 1796133600.0
+      },
+      {
+        "title": "Investors Heavily Search QUALCOMM Incorporated (QCOM): Here is What You Need to Know",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-qualcomm-incorporated-130006428.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 08:00 ET",
+        "pub_ts": 1796130006.0
       },
       {
         "title": "As Qualcomm Diversifies Revenue, Leadership Stability Is Likely to Support Growth",
@@ -1100,23 +1114,16 @@
         "source": "Yahoo Finance",
         "time": "11-30 14:10 ET",
         "pub_ts": 1796065818.0
-      },
-      {
-        "title": "Your Phone, Car and Thermostat All Run on These Chips: $90,000 Across These 3 Chipmakers Pays $1,580 a Year",
-        "url": "https://247wallst.com/investing/2026/11/30/your-phone-car-and-thermostat-all-run-on-these-chips-90000-across-these-3-chipmakers-pays-1580-a-year/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 12:16 ET",
-        "pub_ts": 1796058983.0
-      },
-      {
-        "title": "What Triggered The Rise In Qualcomm Stock?",
-        "url": "https://www.trefis.com/stock/qcom/articles/629779/what-triggered-the-rise-in-qualcomm-stock/2026-11-30?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 10:58 ET",
-        "pub_ts": 1796054286.0
       }
     ],
     "MSFT": [
+      {
+        "title": "Global In-App Content Filtering Market Report 2026 | Capitalize on $6.52B by 2030 as Apple, Google, Microsoft and Meta Accelerate AI Moderation and Cloud Compliance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/global-app-content-filtering-market-142600502.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:26 ET",
+        "pub_ts": 1796135160.0
+      },
       {
         "title": "Can Microsoft Stock Hit $680?",
         "url": "https://www.trefis.com/stock/msft/articles/630066/can-microsoft-stock-hit-680/2026-12-01?.tsrc=rss",
@@ -1144,13 +1151,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 05:09 ET",
         "pub_ts": 1796119740.0
-      },
-      {
-        "title": "Citi Cut Its Salesforce Target to $198 Ahead of Earnings. What to Expect",
-        "url": "https://247wallst.com/investing/2026/12/01/citi-cut-its-salesforce-target-to-198-ahead-of-earnings-what-to-expect/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 08:04 ET",
-        "pub_ts": 1796130247.0
       }
     ],
     "GOOGL": [
@@ -1160,6 +1160,20 @@
         "source": "Yahoo Finance",
         "time": "12-01 07:00 ET",
         "pub_ts": 1796126400.0
+      },
+      {
+        "title": "Global In-App Content Filtering Market Report 2026 | Capitalize on $6.52B by 2030 as Apple, Google, Microsoft and Meta Accelerate AI Moderation and Cloud Compliance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/global-app-content-filtering-market-142600502.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:26 ET",
+        "pub_ts": 1796135160.0
+      },
+      {
+        "title": "Somos, Inc. Appoints Steve Brough as Chief Growth Officer",
+        "url": "https://finance.yahoo.com/technology/articles/somos-inc-appoints-steve-brough-140300482.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:03 ET",
+        "pub_ts": 1796133780.0
       },
       {
         "title": "Alphabet Inc (GOOGL) is Officially the #5 Stock Among Hedge Funds",
@@ -1174,20 +1188,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 08:55 ET",
         "pub_ts": 1796133300.0
-      },
-      {
-        "title": "TTD Opens Measurement Kimono, Adds MMM To Free Data Stack",
-        "url": "https://www.mediapost.com/publications/article/419771/ttd-opens-measurement-kimono-adds-mmm-to-free-dat.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 08:52 ET",
-        "pub_ts": 1796133121.0
-      },
-      {
-        "title": "Broadcom Stock Has a New Growth Catalyst for 2027",
-        "url": "https://247wallst.com/investing/2026/12/01/broadcom-stock-has-a-new-growth-catalyst-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 08:47 ET",
-        "pub_ts": 1796132862.0
       }
     ],
     "ASML": [
@@ -1266,6 +1266,20 @@
     ],
     "META": [
       {
+        "title": "Global In-App Content Filtering Market Report 2026 | Capitalize on $6.52B by 2030 as Apple, Google, Microsoft and Meta Accelerate AI Moderation and Cloud Compliance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/global-app-content-filtering-market-142600502.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:26 ET",
+        "pub_ts": 1796135160.0
+      },
+      {
+        "title": "SpaceX-Tesla Merger Rumors Heat Up Ahead of a Key December Shareholder Meeting",
+        "url": "https://www.wallstreethorizon.com/blog/SpaceX-Tesla-Merger-Rumors-Heat-Up-Ahead-of-a-Key-December-Shareholder-Meeting?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:21 ET",
+        "pub_ts": 1796134877.0
+      },
+      {
         "title": "Meta stock: Scotiabank says AI risk-reward has flipped",
         "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-scotiabank-says-ai-134143816.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1280,28 +1294,28 @@
         "pub_ts": 1796119502.0
       },
       {
-        "title": "Canada's Data Center Boom Is Finally Here. But the Rules Are Changing",
-        "url": "https://www.bisnow.com/news/national/data-center-development/canadas-data-center-boom-is-finally-here-but-the-rules-are-changing?.tsrc=rss",
+        "title": "Virtuix to Present Defense Buildout, M&A Plans, and Consumer Growth at Upcoming Investor Conferences",
+        "url": "https://finance.yahoo.com/technology/ai/articles/virtuix-present-defense-buildout-m-141700944.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 15:43 ET",
-        "pub_ts": 1796071393.0
-      },
-      {
-        "title": "AppLovin Fell 40% in 2026 But is Up 60% Over a Month: This Well-Known Wall Street Pro Sees Another 45% Gains Ahead",
-        "url": "https://247wallst.com/investing/2026/12/01/applovin-fell-40-in-2026-but-is-up-60-over-a-month-this-well-known-wall-street-pro-sees-another-45-gains-ahead/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 08:45 ET",
-        "pub_ts": 1796132728.0
-      },
-      {
-        "title": "Tesla’s $3.2 Billion of Free Cash Flow Covers “About One Month’s Cash Burn” at SpaceX, per Jim Chanos",
-        "url": "https://www.tikr.com/blog/tesla-free-cash-flow-spacex-cash-burn-chanos?ref=yahoofinance&tlnk=yf-261201-3qgmvq5w&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 07:28 ET",
-        "pub_ts": 1796128115.0
+        "time": "12-01 09:17 ET",
+        "pub_ts": 1796134620.0
       }
     ],
     "AAPL": [
+      {
+        "title": "Global In-App Content Filtering Market Report 2026 | Capitalize on $6.52B by 2030 as Apple, Google, Microsoft and Meta Accelerate AI Moderation and Cloud Compliance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/global-app-content-filtering-market-142600502.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:26 ET",
+        "pub_ts": 1796135160.0
+      },
+      {
+        "title": "Global Integrated Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 9.7% CAGR Through 2030 as NVIDIA, Intel, AMD, Apple and Qualcomm Accelerate AI and Edge",
+        "url": "https://finance.yahoo.com/technology/articles/global-integrated-graphics-processing-unit-142400345.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:24 ET",
+        "pub_ts": 1796135040.0
+      },
       {
         "title": "Apple Says OpenAI Took at Least 481 Trade Secrets, and That’s “the Tip of the Iceberg”",
         "url": "https://247wallst.com/investing/2026/12/01/apple-says-openai-took-at-least-481-trade-secrets-and-thats-the-tip-of-the-iceberg/?.tsrc=rss",
@@ -1322,20 +1336,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 06:51 ET",
         "pub_ts": 1796125895.0
-      },
-      {
-        "title": "Apple Stock Faces Fresh Scrutiny After Major Insider Sale",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-faces-fresh-scrutiny-112901720.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 06:29 ET",
-        "pub_ts": 1796124541.0
-      },
-      {
-        "title": "Market Chatter: Apple Alleges OpenAI Stole at Least 481 Trade Secrets",
-        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-apple-alleges-openai-085936455.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 03:59 ET",
-        "pub_ts": 1796115576.0
       }
     ],
     "AMZN": [
@@ -1391,6 +1391,13 @@
         "pub_ts": 1796131243.0
       },
       {
+        "title": "Palantir Technologies Inc. (PLTR) Is a Trending Stock: Facts to Know Before Betting on It",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-inc-pltr-trending-130004241.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 08:00 ET",
+        "pub_ts": 1796130004.0
+      },
+      {
         "title": "Bernstein gets bullish on Palantir, sees path to $100B+ in ARR",
         "url": "https://finance.yahoo.com/markets/stocks/articles/bernstein-gets-bullish-palantir-sees-123118440.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1403,13 +1410,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 05:41 ET",
         "pub_ts": 1796121660.0
-      },
-      {
-        "title": "Palantir Lands a $300 Million Maven Deal in Poland. Michael Burry Still Holds Puts. Who’s Right?",
-        "url": "https://www.tikr.com/blog/palantir-lands-a-300-million-maven-deal-in-poland-michael-burry-still-holds-puts-whos-right?ref=yahoofinance&tlnk=yf-261201-xc5p7fxf&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 04:11 ET",
-        "pub_ts": 1796116290.0
       }
     ],
     "CRWV": [
@@ -2894,6 +2894,13 @@
     ],
     "ORCL": [
       {
+        "title": "Prediction: Oracle Stock Could Have 40% Upside as AI Demand Accelerates",
+        "url": "https://247wallst.com/investing/2026/12/01/prediction-oracle-stock-could-have-40-upside-as-ai-demand-accelerates/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:03 ET",
+        "pub_ts": 1796133790.0
+      },
+      {
         "title": "Is Oracle Stock a Buy Before Its December Earnings Report?",
         "url": "https://www.fool.com/investing/2026/12/01/is-oracle-stock-a-buy-before-its-december-earnings-report/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2920,13 +2927,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 04:20 ET",
         "pub_ts": 1796116802.0
-      },
-      {
-        "title": "Oracle stock is crumbling as investors rush to insure against potential debt disaster",
-        "url": "https://finance.yahoo.com/technology/article/oracle-stock-is-crumbling-as-investors-rush-to-insure-against-potential-debt-disaster-183546044.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 13:35 ET",
-        "pub_ts": 1796063746.0
       }
     ],
     "MRNA": [
@@ -3005,6 +3005,13 @@
     ],
     "NKE": [
       {
+        "title": "A 67-Year-Old With $1,250,000 in Nike, Clorox and Kimberly-Clark Collects $4,774 a Month in Dividends. How Safe Is Each Check?",
+        "url": "https://www.tikr.com/blog/a-67-year-old-with-1250000-in-nike-clorox-and-kimberly-clark-collects-5005-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261201-mw9cg6c5&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 08:51 ET",
+        "pub_ts": 1796133063.0
+      },
+      {
         "title": "Should You Avoid Nike Stock, Even at a 4.4% Yield?",
         "url": "https://www.fool.com/investing/2026/12/01/should-you-avoid-nike-stock-even-at-a-4-4-yield/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3031,13 +3038,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 13:48 ET",
         "pub_ts": 1796064529.0
-      },
-      {
-        "title": "Black Friday recap: Nike, Lululemon, & more of retail's biggest winners and losers",
-        "url": "https://finance.yahoo.com/video/black-friday-recap-nike-lululemon--more-of-retails-biggest-winners-and-losers-183717687.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 11:00 ET",
-        "pub_ts": 1796054400.0
       }
     ],
     "V": [
@@ -3079,6 +3079,13 @@
     ],
     "JPM": [
       {
+        "title": "J.P. Morgan Asset Management Debuts Insights IQ, an AI-Powered Tool for Financial Advisors",
+        "url": "https://finance.yahoo.com/technology/ai/articles/j-p-morgan-asset-management-140000630.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:00 ET",
+        "pub_ts": 1796133600.0
+      },
+      {
         "title": "J.P. Morgan names top European software picks as ’SaaSpocalypse’ theme fades",
         "url": "https://finance.yahoo.com/markets/stocks/articles/j-p-morgan-names-top-114735479.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3100,18 +3107,11 @@
         "pub_ts": 1796121489.0
       },
       {
-        "title": "JPMorgan cuts Lufthansa, sees Maersk most at risk in 2027 Europe transport outlook",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-cuts-lufthansa-sees-maersk-085620720.html?.tsrc=rss",
+        "title": "JPMorgan Sees the MATCH Act Cutting ASML’s 2028 Sales by 10%. Here’s What That Means for Its Estimates",
+        "url": "https://www.tikr.com/blog/jpmorgan-sees-the-match-act-cutting-asmls-2028-sales-by-10-heres-what-that-means-for-its-estimates?ref=yahoofinance&tlnk=yf-261201-q2qqmjp4&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 03:56 ET",
-        "pub_ts": 1796115380.0
-      },
-      {
-        "title": "JP Morgan picks top 7 EU telecom stocks for 2027",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jp-morgan-picks-top-7-064358972.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 01:43 ET",
-        "pub_ts": 1796107438.0
+        "time": "12-01 05:19 ET",
+        "pub_ts": 1796120374.0
       }
     ],
     "WMT": [
@@ -3153,11 +3153,11 @@
     ],
     "XOM": [
       {
-        "title": "How Is ExxonMobil’s Stock Performance Compared to Other Oil & Gas Stocks",
-        "url": "https://www.barchart.com/story/news/9035874/how-is-exxonmobils-stock-performance-compared-to-other-oil-gas-stocks?.tsrc=rss",
+        "title": "ExxonMobil Holdings (XOM) Gains On Oil And Dividend Strength, Is The Stock Still Cheap?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-holdings-xom-gains-oil-141231270.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-27 13:09 ET",
-        "pub_ts": 1795802990.0
+        "time": "12-01 09:12 ET",
+        "pub_ts": 1796134351.0
       },
       {
         "title": "Seven OPEC+ Producers End Meeting Without Disclosing 2027 Targets",
@@ -3227,6 +3227,13 @@
     ],
     "CAT": [
       {
+        "title": "Caterpillar Declines 37% in the Past 6 Months: How to Play the Stock?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-declines-37-past-6-131400348.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 08:14 ET",
+        "pub_ts": 1796130840.0
+      },
+      {
         "title": "This 3 Stock Combination Pays Dividends Nearly Every Month",
         "url": "https://finance.yahoo.com/markets/stocks/articles/3-stock-combination-pays-dividends-001100706.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3253,22 +3260,29 @@
         "source": "Yahoo Finance",
         "time": "11-30 07:16 ET",
         "pub_ts": 1796041005.0
-      },
-      {
-        "title": "What Could Walmart (WMT) Gain From Adding Joe Creed To Its Board?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/could-walmart-wmt-gain-adding-020735523.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 21:07 ET",
-        "pub_ts": 1796004455.0
       }
     ],
     "ANT": [
       {
-        "title": "AI may have found a crack in quantum-proof encryption",
-        "url": "https://finance.yahoo.com/video/ai-may-found-crack-quantum-120000638.html?.tsrc=rss",
+        "title": "SEALSQ Finds No Practical Impact on Its Products from Anthropic’s Post-Quantum Cryptography Research",
+        "url": "https://finance.yahoo.com/technology/ai/articles/sealsq-finds-no-practical-impact-142000443.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 07:00 ET",
-        "pub_ts": 1796126400.0
+        "time": "12-01 09:20 ET",
+        "pub_ts": 1796134800.0
+      },
+      {
+        "title": "Dan Ives Sees More Room For Anthropic’s AI Growth — Here’s What Other Analysts Say About ANT Stock’s Outlook",
+        "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-sees-more-room-for-anthropic-s-ai-growth-here-s-what-other-analysts-say-about-ant-stock-s-outlook/cNP6gciR9oA?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:18 ET",
+        "pub_ts": 1796134711.0
+      },
+      {
+        "title": "Anthropic, Nvidia, Bloom Energy, Marvell, Cerebras, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/8be73f57-9ca2-377e-b2e3-a519524dad17/anthropic%2C-nvidia%2C-bloom.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 08:57 ET",
+        "pub_ts": 1796133420.0
       },
       {
         "title": "Anthropic Says Unreleased Claude Models Found a Theoretical Attack on Post-Quantum Encryption",
@@ -3283,20 +3297,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 08:33 ET",
         "pub_ts": 1796131980.0
-      },
-      {
-        "title": "Linkhome Launches AI Mortgage Agent Using Anthropic’s Large Language Models",
-        "url": "https://finance.yahoo.com/technology/ai/articles/linkhome-launches-ai-mortgage-agent-130000817.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 08:00 ET",
-        "pub_ts": 1796130000.0
-      },
-      {
-        "title": "Anthropic vs Nvidia: The Battle of the Stock Market Influencers",
-        "url": "https://finance.yahoo.com/m/d2154768-f818-3e23-80b4-53de20f0c691/anthropic-vs-nvidia%3A-the.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 07:34 ET",
-        "pub_ts": 1796128440.0
       }
     ],
     "XAUUSD": [
@@ -3327,21 +3327,21 @@
     "VIXY": 1796135433.0590796,
     "NVDA": 1796134244.926886,
     "TSM": 1796135433.0590796,
-    "AMD": 1796134203.9421608,
-    "AVGO": 1796134203.9421608,
-    "AMAT": 1796134203.9421608,
-    "QCOM": 1796134203.9421608,
-    "MSFT": 1796134203.9421608,
-    "GOOGL": 1796134203.9421608,
-    "ASML": 1796134203.9421608,
+    "AMD": 1796135722.9836473,
+    "AVGO": 1796135722.9836473,
+    "AMAT": 1796135722.9836473,
+    "QCOM": 1796135722.9836473,
+    "MSFT": 1796135722.9836473,
+    "GOOGL": 1796135722.9836473,
+    "ASML": 1796135722.9836473,
     "KOSPI": 1796135433.0590796,
-    "META": 1796134203.9421608,
-    "AAPL": 1796134203.9421608,
-    "AMZN": 1796134203.9421608,
-    "PLTR": 1796134203.9421608,
+    "META": 1796135722.9836473,
+    "AAPL": 1796135722.9836473,
+    "AMZN": 1796135722.9836473,
+    "PLTR": 1796135722.9836473,
     "CRWV": 1796134244.926886,
-    "NBIS": 1796134203.9421608,
-    "NOW": 1796134203.9421608,
+    "NBIS": 1796135722.9836473,
+    "NOW": 1796135722.9836473,
     "BE": 1796134244.926886,
     "APLD": 1796134244.926886,
     "VST": 1796134244.926886,
@@ -3379,18 +3379,18 @@
     "BTC-USD": 1796135433.0590796,
     "COIN": 1796135433.0590796,
     "LLY": 1796135433.0590796,
-    "ORCL": 1796134203.9421608,
-    "MRNA": 1796134203.9421608,
-    "MCD": 1796134203.9421608,
-    "NKE": 1796134203.9421608,
-    "V": 1796134203.9421608,
-    "JPM": 1796134203.9421608,
-    "WMT": 1796134203.9421608,
-    "XOM": 1796134203.9421608,
-    "PEP": 1796134203.9421608,
-    "CAT": 1796134203.9421608,
-    "ANT": 1796134203.9421608,
-    "XAUUSD": 1796134203.9421608
+    "ORCL": 1796135722.9836473,
+    "MRNA": 1796135722.9836473,
+    "MCD": 1796135722.9836473,
+    "NKE": 1796135722.9836473,
+    "V": 1796135722.9836473,
+    "JPM": 1796135722.9836473,
+    "WMT": 1796135722.9836473,
+    "XOM": 1796135722.9836473,
+    "PEP": 1796135722.9836473,
+    "CAT": 1796135722.9836473,
+    "ANT": 1796135722.9836473,
+    "XAUUSD": 1796135722.9836473
   },
   "opex_shield": {
     "date": "2026-12-01",
@@ -3409,7 +3409,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (09:34 ET / 22:34 BJ) [原油]：布伦特原油日内大涨4.00%，现报94.25美元/桶。",
+    "detail": "⚡ 最新核心快讯 (09:35 ET / 22:35 BJ) [标普]：美国11月标普全球制造业PMI终值将于十分钟后公布。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
