@@ -2011,9 +2011,13 @@
     "2026-12-01:SPY/FN/MCD:5M_ENTRY+STOP_LOSS+TAKE_PROFIT": {
       "device": "PC",
       "ts": 1796116011.219942
+    },
+    "2026-12-01:BE/AXP/IGV:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796116102.7809405
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796115955.4831772,
-  "updated_at": "2026-12-01T09:06:51.220000+00:00"
+  "last_heartbeat_ts": 1796116032.7659724,
+  "updated_at": "2026-12-01T09:08:22.780987+00:00"
 }
