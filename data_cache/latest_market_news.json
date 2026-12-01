@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796145489.081,
-  "updated_at_et": "12-01 12:18 ET",
-  "updated_at_kst": "02:18 KST",
+  "updated_at_ts": 1796145555.264,
+  "updated_at_et": "12-01 12:19 ET",
+  "updated_at_kst": "02:19 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1119,6 +1119,20 @@
     ],
     "MSFT": [
       {
+        "title": "Anthropic Gains 3% as Dan Ives Starts Coverage at Outperform With $120 Target; Microsoft Slides 3%, Alphabet Ticks Up",
+        "url": "https://247wallst.com/investing/2026/12/01/anthropic-gains-3-as-dan-ives-starts-coverage-at-outperform-with-120-target-microsoft-slides-3-alphabet-ticks-up/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 12:02 ET",
+        "pub_ts": 1796144540.0
+      },
+      {
+        "title": "Run It. See It. Mekorma Payment Hub Brings Low-Touch Payment Processing and High Visibility to Microsoft Dynamics 365 Business Central",
+        "url": "https://finance.yahoo.com/technology/articles/run-see-mekorma-payment-hub-170100080.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 12:01 ET",
+        "pub_ts": 1796144460.0
+      },
+      {
         "title": "Microsoft Stock Is Approaching a Potential 2027 Breakout",
         "url": "https://247wallst.com/investing/2026/12/01/microsoft-stock-is-approaching-a-potential-2027-breakout/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1138,20 +1152,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 09:28 ET",
         "pub_ts": 1796135280.0
-      },
-      {
-        "title": "Global In-App Content Filtering Market Report 2026 | Capitalize on $6.52B by 2030 as Apple, Google, Microsoft and Meta Accelerate AI Moderation and Cloud Compliance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/global-app-content-filtering-market-142600502.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 09:26 ET",
-        "pub_ts": 1796135160.0
-      },
-      {
-        "title": "Expensify Launches Native Integration with Microsoft Dynamics 365 Business Central",
-        "url": "https://finance.yahoo.com/small-business/articles/expensify-launches-native-integration-microsoft-140000962.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 09:00 ET",
-        "pub_ts": 1796133600.0
       }
     ],
     "GOOGL": [
@@ -1540,6 +1540,13 @@
         "pub_ts": 1796136272.0
       },
       {
+        "title": "Why Bloom Energy Exploded Higher Today",
+        "url": "https://www.fool.com/investing/2026/12/01/why-bloom-energy-exploded-higher-today/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 12:04 ET",
+        "pub_ts": 1796144670.0
+      },
+      {
         "title": "Bloom Energy Rockets On Huge SpaceX AI Data Center Order",
         "url": "https://finance.yahoo.com/m/f7616214-fafc-362b-b349-0f49be0e6c43/bloom-energy-rockets-on-huge.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1552,16 +1559,16 @@
         "source": "Yahoo Finance",
         "time": "12-01 11:00 ET",
         "pub_ts": 1796140818.0
-      },
-      {
-        "title": "Bloom Energy Up on SpaceX News; Cerebras Moves on Partnership | Stock Movers",
-        "url": "https://finance.yahoo.com/video/bloom-energy-spacex-news-cerebras-155134059.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 10:51 ET",
-        "pub_ts": 1796140294.0
       }
     ],
     "APLD": [
+      {
+        "title": "Was Applied Digital's Rise The Company Or Its Industry?",
+        "url": "https://www.trefis.com/stock/apld/articles/630109/was-applied-digital-s-rise-the-company-or-its-industry/2026-12-01?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 11:40 ET",
+        "pub_ts": 1796143222.0
+      },
       {
         "title": "Nebius Jumps 8% on Multiyear GPU Deal and Expanded Partner Network, IREN Surges 10%; Applied Digital Rallies 9%",
         "url": "https://247wallst.com/investing/2026/12/01/nebius-jumps-8-on-multiyear-gpu-deal-and-expanded-partner-network-iren-surges-10-applied-digital-rallies-9/?.tsrc=rss",
@@ -1589,13 +1596,6 @@
         "source": "Yahoo Finance",
         "time": "11-26 12:08 ET",
         "pub_ts": 1795712888.0
-      },
-      {
-        "title": "“It’s Dead”: Applied Digital Has $11 Billion Riding on CoreWeave’s Record Credit Stress",
-        "url": "https://www.tikr.com/blog/its-dead-applied-digital-has-11-billion-riding-on-coreweaves-record-credit-stress?ref=yahoofinance&tlnk=yf-261126-j6cxr9m2&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-26 10:15 ET",
-        "pub_ts": 1795706110.0
       }
     ],
     "VST": [
@@ -3332,7 +3332,7 @@
     "AVGO": 1796144933.002212,
     "AMAT": 1796144933.002212,
     "QCOM": 1796144933.002212,
-    "MSFT": 1796143990.6698847,
+    "MSFT": 1796145555.2643535,
     "GOOGL": 1796144933.002212,
     "ASML": 1796144933.002212,
     "KOSPI": 1796144700.9026997,
@@ -3343,15 +3343,15 @@
     "CRWV": 1796144308.0770402,
     "NBIS": 1796144933.002212,
     "NOW": 1796144933.002212,
-    "BE": 1796143990.6698847,
-    "APLD": 1796143990.6698847,
-    "VST": 1796143990.6698847,
-    "COHR": 1796143990.6698847,
-    "CRDO": 1796143990.6698847,
-    "MRVL": 1796143990.6698847,
+    "BE": 1796145555.2643535,
+    "APLD": 1796145555.2643535,
+    "VST": 1796145555.2643535,
+    "COHR": 1796145555.2643535,
+    "CRDO": 1796145555.2643535,
+    "MRVL": 1796145555.2643535,
     "AXTI": 1796144308.0770402,
     "AAOI": 1796144308.0770402,
-    "LITE": 1796143990.6698847,
+    "LITE": 1796145555.2643535,
     "GLW": 1796144308.0770402,
     "ASTS": 1796144308.0770402,
     "FN": 1796144308.0770402,
