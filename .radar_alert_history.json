@@ -26,8 +26,8 @@
       "last_notified_at": 1796116101.484028
     },
     "FLY": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796117123.2768102
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "IWM": {
       "state": "NORMAL",
@@ -50,12 +50,12 @@
       "last_notified_at": 0.0
     },
     "META": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796117123.2768102
-    },
-    "QQQ": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "QQQ": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796117297.2967744
     },
     "COHR": {
       "state": "NORMAL",
