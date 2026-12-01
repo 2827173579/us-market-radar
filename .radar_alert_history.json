@@ -110,8 +110,8 @@
       "last_notified_at": 0.0
     },
     "GOOGL": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796162454.1767995
     },
     "VST": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -136,6 +136,10 @@
     "WDC": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "MRVL": {
+      "state": "STOP_LOSS",
+      "last_notified_at": 1796162454.1767995
     }
   },
   "position_peaks": {}

@@ -3195,9 +3195,13 @@
     "2026-12-01:META/RKLB:5M_ENTRY": {
       "device": "PC",
       "ts": 1796162372.238045
+    },
+    "2026-12-01:GOOGL/MRVL:5M_ENTRY+STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796162455.41733
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796162311.4472585,
-  "updated_at": "2026-12-01T21:59:32.238093+00:00"
+  "last_heartbeat_ts": 1796162392.9713764,
+  "updated_at": "2026-12-01T22:00:55.417546+00:00"
 }
