@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796113741.494,
-  "updated_at_et": "12-01 03:29 ET",
-  "updated_at_kst": "17:29 KST",
+  "updated_at_ts": 1796113822.205,
+  "updated_at_et": "12-01 03:30 ET",
+  "updated_at_kst": "17:30 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1009,13 +1009,6 @@
     ],
     "AVGO": [
       {
-        "title": "Wall Street goes Cyber Monday shopping for chip stocks — just not Nvidia",
-        "url": "https://finance.yahoo.com/markets/article/wall-street-goes-cyber-monday-shopping-for-chip-stocks--just-not-nvidia-160538333.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 11:05 ET",
-        "pub_ts": 1796054738.0
-      },
-      {
         "title": "Broadcom Stock Has Bounced About 11% off Its November Closing Low. Here's What I Think of It Now.",
         "url": "https://www.fool.com/investing/2026/11/30/broadcom-stock-has-bounced-about-11-off-its-november-closing-low-here-s-what-i-think-of-it-now/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1042,6 +1035,13 @@
         "source": "Yahoo Finance",
         "time": "11-30 13:34 ET",
         "pub_ts": 1796063688.0
+      },
+      {
+        "title": "Why Broadcom Stock Popped Today",
+        "url": "https://www.fool.com/investing/2026/11/30/why-broadcom-stock-popped-today/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 13:11 ET",
+        "pub_ts": 1796062307.0
       }
     ],
     "AMAT": [
@@ -1157,6 +1157,13 @@
     ],
     "GOOGL": [
       {
+        "title": "GDPR-compliant AI voice agent with two-way calling, PBX and CRM launched by Zadarma",
+        "url": "https://finance.yahoo.com/technology/ai/articles/gdpr-compliant-ai-voice-agent-082300594.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 03:23 ET",
+        "pub_ts": 1796113380.0
+      },
+      {
         "title": "Warren Buffett’s Successor, Greg Abel, Has 37% of Berkshire Hathaway’s $304 Billion Portfolio Invested in These 2 Artificial Intelligence (AI) Stocks",
         "url": "https://www.fool.com/investing/2026/12/01/warren-buffett-s-successor-greg-abel-has-37-of-berkshire-hathaway-s-usd304-billion-portfolio-invested-in-these-2-artificial-intelligence-ai-stocks/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1183,13 +1190,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 22:50 ET",
         "pub_ts": 1796097044.0
-      },
-      {
-        "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
-        "url": "https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 22:20 ET",
-        "pub_ts": 1796095202.0
       }
     ],
     "ASML": [
@@ -3221,7 +3221,7 @@
       },
       {
         "title": "Jones Soda Announces Appointment of Dr. Marianne O'Shea to Board of Directors",
-        "url": "https://finance.yahoo.com/healthcare/articles/jones-soda-announces-appointment-dr-123000993.html?.tsrc=rss",
+        "url": "https://finance.yahoo.com/news/jones-soda-announces-appointment-dr-123000682.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 07:30 ET",
         "pub_ts": 1796041800.0
@@ -3329,21 +3329,21 @@
     "VIXY": 1796113600.9672215,
     "NVDA": 1796113206.2809756,
     "TSM": 1796113600.9672215,
-    "AMD": 1796112261.173868,
-    "AVGO": 1796112261.173868,
-    "AMAT": 1796112261.173868,
-    "QCOM": 1796112261.173868,
+    "AMD": 1796113822.2052736,
+    "AVGO": 1796113822.2052736,
+    "AMAT": 1796113822.2052736,
+    "QCOM": 1796113822.2052736,
     "MSFT": 1796113061.7571068,
-    "GOOGL": 1796112261.173868,
-    "ASML": 1796112261.173868,
+    "GOOGL": 1796113822.2052736,
+    "ASML": 1796113822.2052736,
     "KOSPI": 1796113600.9672215,
-    "META": 1796112261.173868,
-    "AAPL": 1796112261.173868,
-    "AMZN": 1796112261.173868,
-    "PLTR": 1796112261.173868,
+    "META": 1796113822.2052736,
+    "AAPL": 1796113822.2052736,
+    "AMZN": 1796113822.2052736,
+    "PLTR": 1796113822.2052736,
     "CRWV": 1796113206.2809756,
-    "NBIS": 1796112261.173868,
-    "NOW": 1796112261.173868,
+    "NBIS": 1796113822.2052736,
+    "NOW": 1796113822.2052736,
     "BE": 1796113061.7571068,
     "APLD": 1796113061.7571068,
     "VST": 1796113061.7571068,
@@ -3381,18 +3381,18 @@
     "BTC-USD": 1796113600.9672215,
     "COIN": 1796113600.9672215,
     "LLY": 1796113600.9672215,
-    "ORCL": 1796112261.173868,
-    "MRNA": 1796112261.173868,
-    "MCD": 1796112261.173868,
-    "NKE": 1796112261.173868,
-    "V": 1796112261.173868,
-    "JPM": 1796112261.173868,
-    "WMT": 1796112261.173868,
-    "XOM": 1796112261.173868,
-    "PEP": 1796112261.173868,
-    "CAT": 1796112261.173868,
-    "ANT": 1796112261.173868,
-    "XAUUSD": 1796112261.173868
+    "ORCL": 1796113822.2052736,
+    "MRNA": 1796113822.2052736,
+    "MCD": 1796113822.2052736,
+    "NKE": 1796113822.2052736,
+    "V": 1796113822.2052736,
+    "JPM": 1796113822.2052736,
+    "WMT": 1796113822.2052736,
+    "XOM": 1796113822.2052736,
+    "PEP": 1796113822.2052736,
+    "CAT": 1796113822.2052736,
+    "ANT": 1796113822.2052736,
+    "XAUUSD": 1796113822.2052736
   },
   "opex_shield": {
     "date": "2026-12-01",
