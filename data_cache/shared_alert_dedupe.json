@@ -2559,9 +2559,17 @@
     "2026-12-01:DEFENSIVE_FLIGHT:green:-4.4": {
       "device": "PC",
       "ts": 1796137996.7148046
+    },
+    "KOL_ADDON:2026-12-01:KOL_MU_SHORT_2026-12-01_1": {
+      "device": "PC",
+      "ts": 1796138147.5732431
+    },
+    "2026-12-01:SPCX/RKLB/LUNR/TLT:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796138150.7857015
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796138016.5154603,
-  "updated_at": "2026-12-01T15:13:36.515623+00:00"
+  "last_heartbeat_ts": 1796138090.5766828,
+  "updated_at": "2026-12-01T15:15:50.785748+00:00"
 }
