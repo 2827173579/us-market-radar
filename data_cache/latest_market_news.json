@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796099052.903,
-  "updated_at_et": "11-30 23:24 ET",
-  "updated_at_kst": "13:24 KST",
+  "updated_at_ts": 1796099126.38,
+  "updated_at_et": "11-30 23:25 ET",
+  "updated_at_kst": "13:25 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261201122324668800",
+      "title": "黄金短期让位股票？渣打下调黄金评级至中性、上调股票至超配",
+      "summary": "渣打银行因美元走强、美联储鹰派预期及股市反弹，将黄金配置下调至中性，但仍维持5%黄金仓位。该行认为金价短期可能继续震荡，但3300美元附近存在坚实支撑。点击查看",
+      "keywords": [
+        "美联储"
+      ],
+      "pub_ts": 1796099004.0,
+      "time_et": "11-30 23:23 ET",
+      "time_bj": "12:23 BJ",
+      "time_kst": "13:23 KST",
+      "time_display": "23:23 ET / 12:23 BJ"
+    },
     {
       "id": "20261201120105298800",
       "title": "美联储拟敲定华尔街银行资本新规，数十亿美元资金有望释放？",
@@ -337,19 +350,6 @@
       "time_bj": "05:00 BJ",
       "time_kst": "06:00 KST",
       "time_display": "16:00 ET / 05:00 BJ"
-    },
-    {
-      "id": "20261201020330784800",
-      "title": "熟悉英伟达董事会想法的人士透露，英伟达(NVDA.O)董事会目前不计划进行全面调整。",
-      "summary": "熟悉英伟达董事会想法的人士透露，英伟达(NVDA.O)董事会目前不计划进行全面调整。",
-      "keywords": [
-        "英伟达"
-      ],
-      "pub_ts": 1796061810.0,
-      "time_et": "11-30 13:03 ET",
-      "time_bj": "02:03 BJ",
-      "time_kst": "03:03 KST",
-      "time_display": "13:03 ET / 02:03 BJ"
     }
   ],
   "ticker_news": {
@@ -1569,39 +1569,39 @@
     ],
     "APLD": [
       {
-        "title": "Jensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound",
-        "url": "https://finnhub.io/api/news?id=1e946c7ed56166156ab3ee7b1315baf919115c5ab1a1608025abfb50b0c5495c",
-        "source": "Yahoo",
-        "time": "11-28 12:29 ET",
-        "pub_ts": 1795886983.0
+        "title": "Plugging Into the Trillion-Dollar AI Real Estate Boom",
+        "url": "https://www.marketbeat.com/articles/plugging-into-the-trillion-dollar-ai-real-estate-boom/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-29 10:10 ET",
+        "pub_ts": 1795965000.0
       },
       {
-        "title": "What Could New China Chip Curbs Mean For Applied Digital (APLD)?",
-        "url": "https://finnhub.io/api/news?id=7c32f76b511df423b18512e8061ef2f643a5541f6a7fc84aef14053c5ada4b0f",
-        "source": "Yahoo",
-        "time": "11-28 10:10 ET",
-        "pub_ts": 1795878636.0
+        "title": "Applied Digital Just Tumbled 33% in a Month. Can APLD Stock Get Back to $20 in 2027?",
+        "url": "https://247wallst.com/investing/2026/11/26/applied-digital-just-tumbled-33-in-a-month-can-apld-stock-get-back-to-20-in-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-26 12:08 ET",
+        "pub_ts": 1795712888.0
       },
       {
-        "title": "Applied Digital Has Over $41 Billion in Leases but Needs Billions to Build",
-        "url": "https://finnhub.io/api/news?id=5bf19c5ecfd1b57c4a5854275d65010b70a46a690611da9e4f023eb9b7dd2053",
-        "source": "Yahoo",
-        "time": "11-27 15:29 ET",
-        "pub_ts": 1795811389.0
+        "title": "“It’s Dead”: Applied Digital Has $11 Billion Riding on CoreWeave’s Record Credit Stress",
+        "url": "https://www.tikr.com/blog/its-dead-applied-digital-has-11-billion-riding-on-coreweaves-record-credit-stress?ref=yahoofinance&tlnk=yf-261126-j6cxr9m2&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-26 10:15 ET",
+        "pub_ts": 1795706110.0
       },
       {
-        "title": "Nvidia, CoreWeave Face New U.S. Restrictions on China AI Chip Access",
-        "url": "https://finnhub.io/api/news?id=ef8add2c8729be56bbdaec444af4581a54a166d17a1a0a1f284c1f9852f6db03",
-        "source": "Yahoo",
-        "time": "11-27 12:23 ET",
-        "pub_ts": 1795800207.0
+        "title": "Lucid Capital Cut Its Applied Digital Target to $40 From $83. It Still Sees 227% Upside",
+        "url": "https://www.tikr.com/blog/lucid-capital-cut-its-applied-digital-target-to-40-from-83-it-still-sees-227-upside?ref=yahoofinance&tlnk=yf-261126-hxqmqqw8&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-26 06:20 ET",
+        "pub_ts": 1795692020.0
       },
       {
-        "title": "Neocloud firms face tighter terms than Nvidia’s old 50% AI chip cutoff",
-        "url": "https://finnhub.io/api/news?id=b170b9ce8bdd95eb770bb2f142afb1ac27a8e33eab759baaafe6552089abafb9",
-        "source": "Yahoo",
-        "time": "11-27 10:04 ET",
-        "pub_ts": 1795791840.0
+        "title": "Applied Digital Dropped 14% in a Week Despite a $5.4 Billion Lease. Lucid Still Sees 227% Upside",
+        "url": "https://www.tikr.com/blog/applied-digital-dropped-14-in-a-week-despite-a-5-4-billion-lease-lucid-still-sees-227-upside?ref=yahoofinance&tlnk=yf-261125-mhcw2483&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-25 18:37 ET",
+        "pub_ts": 1795649864.0
       }
     ],
     "VST": [
@@ -3338,7 +3338,7 @@
     "AVGO": 1796098269.7769344,
     "AMAT": 1796098269.7769344,
     "QCOM": 1796098269.7769344,
-    "MSFT": 1796097598.0796633,
+    "MSFT": 1796099126.379869,
     "GOOGL": 1796098269.7769344,
     "ASML": 1796098269.7769344,
     "KOSPI": 1796098179.1891932,
@@ -3349,15 +3349,15 @@
     "CRWV": 1796097681.568326,
     "NBIS": 1796098269.7769344,
     "NOW": 1796098269.7769344,
-    "BE": 1796097598.0796633,
-    "APLD": 1796097598.0796633,
-    "VST": 1796097598.0796633,
-    "COHR": 1796097598.0796633,
-    "CRDO": 1796097598.0796633,
-    "MRVL": 1796097598.0796633,
+    "BE": 1796099126.379869,
+    "APLD": 1796099126.379869,
+    "VST": 1796099126.379869,
+    "COHR": 1796099126.379869,
+    "CRDO": 1796099126.379869,
+    "MRVL": 1796099126.379869,
     "AXTI": 1796097681.568326,
     "AAOI": 1796097681.568326,
-    "LITE": 1796097598.0796633,
+    "LITE": 1796099126.379869,
     "GLW": 1796097681.568326,
     "ASTS": 1796097681.568326,
     "FN": 1796097681.568326,
@@ -3416,7 +3416,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (23:01 ET / 12:01 BJ) [美联储]：华尔街等待已久的资本松绑即将到来。部分银行资本要求有望下降4.8%，数十亿美元资金或重新流向贷款、回购和分红。",
+    "detail": "⚡ 最新核心快讯 (23:23 ET / 12:23 BJ) [美联储]：渣打银行因美元走强、美联储鹰派预期及股市反弹，将黄金配置下调至中性，但仍维持5%黄金仓位。该行认为金价短期可能继续震荡，但3300美元附近存在坚实支撑。点击查看",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
