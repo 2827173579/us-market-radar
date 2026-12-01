@@ -46,8 +46,8 @@
       "last_notified_at": 1795827688.49788
     },
     "SPCX": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796142473.5872593
     },
     "META": {
       "state": "NORMAL",
@@ -66,8 +66,8 @@
       "last_notified_at": 1796140801.6861064
     },
     "NKE": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796142251.1653914
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "MSFT": {
       "state": "NORMAL",
@@ -82,8 +82,8 @@
       "last_notified_at": 0.0
     },
     "RKLB": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796142391.0030162
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "MSTR": {
       "state": "STOP_LOSS",
