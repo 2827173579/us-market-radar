@@ -74,8 +74,8 @@
       "last_notified_at": 0.0
     },
     "LUNR": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796160368.8680446
     },
     "CRWD": {
       "state": "NORMAL",
@@ -106,12 +106,12 @@
       "last_notified_at": 1796157564.2984123
     },
     "FN": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796160019.8598871
-    },
-    "GOOGL": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "GOOGL": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796160368.8680446
     },
     "VST": {
       "state": "NORMAL",
