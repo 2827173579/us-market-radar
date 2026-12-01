@@ -1919,9 +1919,13 @@
     "2026-12-01:QQQ/MSTR:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
       "ts": 1796109935.8891802
+    },
+    "2026-12-01:META/AVGO:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796110196.7014492
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796110063.8646662,
-  "updated_at": "2026-12-01T07:27:43.864713+00:00"
+  "last_heartbeat_ts": 1796110149.2070599,
+  "updated_at": "2026-12-01T07:29:56.701497+00:00"
 }
