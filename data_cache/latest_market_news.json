@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796136570.994,
-  "updated_at_et": "12-01 09:49 ET",
-  "updated_at_kst": "23:49 KST",
+  "updated_at_ts": 1796136659.698,
+  "updated_at_et": "12-01 09:50 ET",
+  "updated_at_kst": "23:50 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261201225000001800",
+      "title": "美国11月ISM制造业PMI、美国10月JOLTs职位空缺、美国10月营建支出月率、美联…",
+      "summary": "美国11月ISM制造业PMI、美国10月JOLTs职位空缺、美国10月营建支出月率、美联储理事鲍曼在众议院金融服务委员会作证将于十分钟后公布。",
+      "keywords": [
+        "美联储"
+      ],
+      "pub_ts": 1796136600.0,
+      "time_et": "12-01 09:50 ET",
+      "time_bj": "22:50 BJ",
+      "time_kst": "23:50 KST",
+      "time_display": "09:50 ET / 22:50 BJ"
+    },
     {
       "id": "20261201224502206800",
       "title": "美国11月标普全球制造业PMI终值 53.8，前值54.5。",
@@ -321,20 +334,6 @@
       "time_bj": "19:08 BJ",
       "time_kst": "20:08 KST",
       "time_display": "06:08 ET / 19:08 BJ"
-    },
-    {
-      "id": "20261201185448387800",
-      "title": "美联储加息悬念转向会后指引，海峡封锁与天价运费重塑油市风险 | 每日市场观察12.01",
-      "summary": "12月加息25个基点已充分计价，但当期强通胀与远期通胀互换回落令沃什面临指引难题。与此同时，霍尔木兹海峡实质关闭推高油轮单程运费，隐性断供风险正向买家传导。",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796122488.0,
-      "time_et": "12-01 05:54 ET",
-      "time_bj": "18:54 BJ",
-      "time_kst": "19:54 KST",
-      "time_display": "05:54 ET / 18:54 BJ"
     }
   ],
   "ticker_news": {
@@ -488,6 +487,13 @@
     ],
     "QQQ": [
       {
+        "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday as Investors Return to Semiconductor, AI Stocks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141453228.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:14 ET",
+        "pub_ts": 1796134493.0
+      },
+      {
         "title": "Bought QQQ At The 2000 Top: How Long Underwater?",
         "url": "https://www.trefis.com/stock/qqq/articles/629977/bought-qqq-at-the-2000-top-how-long-underwater/2026-12-01?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -514,13 +520,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 13:27 ET",
         "pub_ts": 1796063237.0
-      },
-      {
-        "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Monday as Tech Stocks Extend Recovery",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140850790.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 09:08 ET",
-        "pub_ts": 1796047730.0
       }
     ],
     "KORU": [
@@ -895,39 +894,39 @@
     ],
     "NVDA": [
       {
-        "title": "Nvidia CEO Jensen Huang says he did not believe Alice Huang was a spy ahead of hearing",
-        "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-says-he-did-not-believe-alice-huang-was-a-spy-ahead-of-hearing-141513808.html?.tsrc=rss",
+        "title": "Nvidia CEO Jensen Huang testifies as company's GTC event kicks off in DC",
+        "url": "https://finance.yahoo.com/markets/stocks/live/nvidia-ceo-jensen-huang-testifies-as-companys-gtc-event-kicks-off-in-dc-143529681.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 09:15 ET",
-        "pub_ts": 1796134513.0
+        "time": "12-01 09:35 ET",
+        "pub_ts": 1796135729.0
       },
       {
-        "title": "Can orbital data centers even be valued yet?",
-        "url": "https://finance.yahoo.com/video/can-orbital-data-centers-even-be-valued-yet-141737264.html?.tsrc=rss",
+        "title": "Nvidia stock leads tech sector higher as Congress questions Jensen Huang: AlphaCheck",
+        "url": "https://finance.yahoo.com/markets/article/tech-stocks-rise-as-congress-questions-nvidia-ceo-jensen-huang-alphacheck-144840341.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 09:17 ET",
-        "pub_ts": 1796134657.0
+        "time": "12-01 09:48 ET",
+        "pub_ts": 1796136520.0
       },
       {
-        "title": "Chip stocks rise amid Jensen Huang's appearance before Congress",
-        "url": "https://finance.yahoo.com/markets/article/chip-stocks-rise-amid-jensen-huangs-appearance-before-congress-140520046.html?.tsrc=rss",
+        "title": "Jensen Huang says he didn't share sensitive info with alleged Chinese spy",
+        "url": "https://finance.yahoo.com/video/jensen-huang-says-he-didnt-share-sensitive-info-with-alleged-chinese-spy-144032362.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 09:05 ET",
-        "pub_ts": 1796133920.0
+        "time": "12-01 09:40 ET",
+        "pub_ts": 1796136032.0
       },
       {
-        "title": "Nvidia's Jensen Huang testifies before Congress: What if he pleads the Fifth?",
-        "url": "https://finance.yahoo.com/video/nvidias-jensen-huang-testifies-before-congress-what-if-he-pleads-the-fifth-140307036.html?.tsrc=rss",
+        "title": "Nvidia partners with SpaceX on Kyber Galaxy AI infrastructure for orbital data centers",
+        "url": "https://finance.yahoo.com/video/nvidia-partners-with-spacex-on-kyber-galaxy-ai-infrastructure-for-orbital-data-centers-142453814.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 09:03 ET",
-        "pub_ts": 1796133787.0
+        "time": "12-01 09:24 ET",
+        "pub_ts": 1796135093.0
       },
       {
-        "title": "NVIDIA Rises 4% Despite Michael Burry’s Warning on Falling AI Chip Rental Prices; AMD Gains 3%, Broadcom Advances 2%",
-        "url": "https://247wallst.com/investing/2026/12/01/nvidia-rises-4-despite-michael-burrys-warning-on-falling-ai-chip-rental-prices-amd-gains-3-broadcom-advances-2/?.tsrc=rss",
+        "title": "Jensen Huang: I did not share sensitive information with alleged Chinese spy",
+        "url": "https://uk.finance.yahoo.com/news/jensen-huang-did-not-share-144310462.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 09:09 ET",
-        "pub_ts": 1796134150.0
+        "time": "12-01 09:43 ET",
+        "pub_ts": 1796136190.0
       }
     ],
     "TSM": [
@@ -1434,18 +1433,18 @@
         "pub_ts": 1796089020.0
       },
       {
+        "title": "CoreWeave, Nebius risk Nasdaq 100 delisting. Here’s why",
+        "url": "https://blockspace.media/short/coreweave-nebius-risk-nasdaq-100-delisting-heres-why/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-30 17:58 ET",
+        "pub_ts": 1796079485.0
+      },
+      {
         "title": "CoreWeave Magnifies Nvidia's Losses, Not Its Gains",
         "url": "https://www.trefis.com/stock/crwv/articles/629618/coreweave-magnifies-nvidia-s-losses-not-its-gains/2026-11-30?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "11-30 15:01 ET",
         "pub_ts": 1796068907.0
-      },
-      {
-        "title": "Forget CoreWeave’s Stock Price for a Minute. Have You Seen What’s Happening to Its Bonds?",
-        "url": "https://www.barchart.com/story/news/9061845/forget-coreweaves-stock-price-for-a-minute-have-you-seen-whats-happening-to-its-bonds?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 13:27 ET",
-        "pub_ts": 1796063261.0
       }
     ],
     "NBIS": [
@@ -1857,6 +1856,13 @@
     ],
     "GLW": [
       {
+        "title": "Can Corning's Healthcare Innovations Create New Growth Opportunities?",
+        "url": "https://finance.yahoo.com/healthcare/articles/cornings-healthcare-innovations-create-growth-132100816.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 08:21 ET",
+        "pub_ts": 1796131260.0
+      },
+      {
         "title": "How U.S. Manufacturing Expansion Will Impact Corning (GLW) Stock",
         "url": "https://finance.yahoo.com/markets/stocks/articles/u-manufacturing-expansion-impact-corning-130847355.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1883,13 +1889,6 @@
         "source": "Yahoo Finance",
         "time": "11-27 08:30 ET",
         "pub_ts": 1795786203.0
-      },
-      {
-        "title": "Ken Fisher and 11 Other Big Funds Bought Corning Last Quarter, While 14 Sold. Who’s Right?",
-        "url": "https://www.tikr.com/blog/ken-fisher-big-funds-bought-corning-stock-last-quarter-14-sold?ref=yahoofinance&tlnk=yf-261127-hg68m3vh&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-27 03:15 ET",
-        "pub_ts": 1795767316.0
       }
     ],
     "ASTS": [
@@ -1968,39 +1967,39 @@
     ],
     "SPCX": [
       {
-        "title": "Can orbital data centers even be valued yet?",
-        "url": "https://finance.yahoo.com/video/can-orbital-data-centers-even-be-valued-yet-141737264.html?.tsrc=rss",
+        "title": "SpaceX and Bloom Energy are building a 4.3-gigawatt AI power plant",
+        "url": "https://finance.yahoo.com/video/spacex-and-bloom-energy-are-building-a-43-gigawatt-ai-power-plant-144432215.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 09:17 ET",
-        "pub_ts": 1796134657.0
+        "time": "12-01 09:44 ET",
+        "pub_ts": 1796136272.0
       },
       {
-        "title": "Bloom Energy Climbs 7% as Elon Musk’s SpaceX Taps It for 4.3 Gigawatts at Texas AI Campus; FuelCell Energy Rallies 7%, Plug Power Gains 3%",
-        "url": "https://247wallst.com/investing/2026/12/01/bloom-energy-climbs-7-as-elon-musks-spacex-taps-it-for-4-3-gigawatts-at-texas-ai-campus-fuelcell-energy-rallies-7-plug-power-gains-3/?.tsrc=rss",
+        "title": "Nvidia partners with SpaceX on Kyber Galaxy AI infrastructure for orbital data centers",
+        "url": "https://finance.yahoo.com/video/nvidia-partners-with-spacex-on-kyber-galaxy-ai-infrastructure-for-orbital-data-centers-142453814.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 09:06 ET",
-        "pub_ts": 1796133961.0
+        "time": "12-01 09:24 ET",
+        "pub_ts": 1796135093.0
       },
       {
         "title": "Bloom Energy Rockets On Huge SpaceX AI Data Center Order",
         "url": "https://finance.yahoo.com/m/f7616214-fafc-362b-b349-0f49be0e6c43/bloom-energy-rockets-on-huge.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 09:02 ET",
-        "pub_ts": 1796133747.0
+        "time": "12-01 09:35 ET",
+        "pub_ts": 1796135722.0
       },
       {
-        "title": "SpaceX Deal Could Lock In Over 80% Of Bloom Energy’s Projected Output Through 2030, Add $11 In Cumulative EPS, Says Mizuho",
-        "url": "https://stocktwits.com/news-articles/markets/equity/spacex-deal-could-lock-in-over-80-of-bloom-energy-s-projected-output-through-2030-add-11-in-cumulative-eps-says-mizuho/cNP6fDeR9oY?.tsrc=rss",
+        "title": "Bloom Energy Soars 13% on SpaceX’s 4.3GW Data Center Plan: Musk Eyes “8 to 10GW”",
+        "url": "https://www.tikr.com/blog/bloom-energy-soars-13-on-spacexs-4-3gw-data-center-plan-musk-eyes-8-to-10gw?ref=yahoofinance&tlnk=yf-261201-mq35g9vp&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 08:34 ET",
-        "pub_ts": 1796132087.0
+        "time": "12-01 09:32 ET",
+        "pub_ts": 1796135571.0
       },
       {
-        "title": "Elon Musk Hails SpaceX’s Nearly 1-Gigawatt Power Boost for Colossus 2, Says Starbase Is Moving Faster: ‘We Have an Epic Team Already There’",
-        "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-hails-spacex-nearly-130006604.html?.tsrc=rss",
+        "title": "Space data centres will stop us from seeing the sky, astronomers say",
+        "url": "https://www.independent.co.uk/tech/elon-musk-starlink-data-centres-space-b3094675.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 08:00 ET",
-        "pub_ts": 1796130006.0
+        "time": "12-01 09:25 ET",
+        "pub_ts": 1796135105.0
       }
     ],
     "RKLB": [
@@ -2190,6 +2189,27 @@
     ],
     "INTC": [
       {
+        "title": "Graphics Processing Unit (GPU) for Artificial Intelligence Market Global Report 2026 | Capitalize on 16.4% CAGR in Edge and Generative AI with NVIDIA, AMD, Intel, Biren and MetaX",
+        "url": "https://finance.yahoo.com/technology/ai/articles/graphics-processing-unit-gpu-artificial-143300761.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:33 ET",
+        "pub_ts": 1796135580.0
+      },
+      {
+        "title": "Global Integrated Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 9.7% CAGR Through 2030 as NVIDIA, Intel, AMD, Apple and Qualcomm Accelerate AI and Edge",
+        "url": "https://finance.yahoo.com/technology/articles/global-integrated-graphics-processing-unit-142400345.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:24 ET",
+        "pub_ts": 1796135040.0
+      },
+      {
+        "title": "Global Discrete Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on AI and Data Center Demand as NVIDIA, AMD, Intel, and ASUSTeK Drive a $52.34 Billion Market by 2030",
+        "url": "https://finance.yahoo.com/technology/articles/global-discrete-graphics-processing-unit-142300713.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:23 ET",
+        "pub_ts": 1796134980.0
+      },
+      {
         "title": "Spectra Defense Technologies Advances Tactical Edge Processing With GPU-Enabled XSR Half Rack Solution",
         "url": "https://finance.yahoo.com/technology/ai/articles/spectra-defense-technologies-advances-tactical-140000656.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2202,30 +2222,16 @@
         "source": "Yahoo Finance",
         "time": "12-01 04:01 ET",
         "pub_ts": 1796115662.0
-      },
-      {
-        "title": "Billionaire George Soros’ Fund Grew Its Intel Stake 2,730% to $340 Million, Making It the Top Holding",
-        "url": "https://247wallst.com/investing/2026/11/30/billionaire-george-soros-fund-grew-its-intel-stake-2730-to-340-million-making-it-the-top-holding/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 16:44 ET",
-        "pub_ts": 1796075073.0
-      },
-      {
-        "title": "How Risky Is Intel Stock If The Market Turns?",
-        "url": "https://www.trefis.com/stock/intc/articles/629581/how-risky-is-intel-stock-if-the-market-turns/2026-11-30?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 13:12 ET",
-        "pub_ts": 1796062352.0
-      },
-      {
-        "title": "The INTW 2X Intel ETF Just Gained 26% in a Week. Could the Bulls Double Their Money With This Leveraged INTC Fund?",
-        "url": "https://247wallst.com/investing/2026/11/30/the-intw-2x-intel-etf-just-gained-26-in-a-week-could-the-bulls-double-their-money-with-this-leveraged-intc-fund/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 12:03 ET",
-        "pub_ts": 1796058189.0
       }
     ],
     "AXP": [
+      {
+        "title": "What American Express Shares Strong Holiday Spending Means For Shareholders",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-shares-strong-holiday-141239691.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:12 ET",
+        "pub_ts": 1796134359.0
+      },
       {
         "title": "Rare Earths Americas Reports Further Rare Earth Mineralisation in Georgia Ahead of Q1 2027 Resource Estimate",
         "url": "https://investorshub.advfn.com/market-news/article/41001/rare-earths-americas-reports-further-rare-earth-mineralisation-in-georgia-ahead-of-q1-2027-resource-estimate?.tsrc=rss",
@@ -2253,13 +2259,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 07:00 ET",
         "pub_ts": 1796126400.0
-      },
-      {
-        "title": "Hyperscale Data Reports $36 Million in Cash and Restricted Cash as Michigan AI Data Centre Targets December Energisation",
-        "url": "https://investorshub.advfn.com/market-news/article/40981/hyperscale-data-reports-36-million-in-cash-and-restricted-cash-as-michigan-ai-data-centre-targets-december-energisation?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 06:51 ET",
-        "pub_ts": 1796125864.0
       }
     ],
     "VRT": [
@@ -2382,6 +2381,20 @@
         "pub_ts": 1796122800.0
       },
       {
+        "title": "SpaceX-Tesla Merger Rumors Heat Up Ahead of a Key December Shareholder Meeting",
+        "url": "https://www.wallstreethorizon.com/blog/SpaceX-Tesla-Merger-Rumors-Heat-Up-Ahead-of-a-Key-December-Shareholder-Meeting?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:21 ET",
+        "pub_ts": 1796134877.0
+      },
+      {
+        "title": "Will Tesla Stock Hit $500 in December? Here Are the Odds.",
+        "url": "https://finance.yahoo.com/m/873d0f29-87c7-3d8e-a572-83036b0d42bd/will-tesla-stock-hit-%24500-in.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 08:20 ET",
+        "pub_ts": 1796131200.0
+      },
+      {
         "title": "Tesla Shareholders Don't Deserve a Takeover Premium From SpaceX, Merger Expert Says",
         "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63738498/tesla-spacex-merger-takeover-premium?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2394,20 +2407,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 07:35 ET",
         "pub_ts": 1796128513.0
-      },
-      {
-        "title": "Tesla’s November Sales Soar 479% In France — Denmark, Sweden Show Sharp Growth, But Norway Bucks Trend",
-        "url": "https://stocktwits.com/news-articles/markets/equity/tesla-november-sales-soar-in-france-denmark-sweden-show-sharp-growth-but-norway-bucks-trend/cNP6ae7R9oV?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 07:31 ET",
-        "pub_ts": 1796128316.0
-      },
-      {
-        "title": "Tesla’s $3.2 Billion of Free Cash Flow Covers “About One Month’s Cash Burn” at SpaceX, per Jim Chanos",
-        "url": "https://www.tikr.com/blog/tesla-free-cash-flow-spacex-cash-burn-chanos?ref=yahoofinance&tlnk=yf-261201-3qgmvq5w&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 07:28 ET",
-        "pub_ts": 1796128115.0
       }
     ],
     "HPE": [
@@ -2530,18 +2529,18 @@
         "pub_ts": 1796133422.0
       },
       {
+        "title": "Micron Stock Rises Again but China Is Gaining Memory Market Share",
+        "url": "https://finance.yahoo.com/m/16232a39-1fe6-3748-8e54-86cd9bb89f85/micron-stock-rises-again-but.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 08:18 ET",
+        "pub_ts": 1796131080.0
+      },
+      {
         "title": "HSBC’s framework flashes a Strong Buy signal: What it means for stocks",
         "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-framework-flashes-strong-buy-125907541.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-01 07:59 ET",
         "pub_ts": 1796129947.0
-      },
-      {
-        "title": "Micron Stock Shrugs Off Rising Chinese Memory Competition",
-        "url": "https://finance.yahoo.com/m/16232a39-1fe6-3748-8e54-86cd9bb89f85/micron-stock-shrugs-off.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 06:53 ET",
-        "pub_ts": 1796125980.0
       },
       {
         "title": "Nvidia Has Its Worst Month Since 2022. AMD and Micron Stocks Tumble in November",
@@ -3313,7 +3312,7 @@
     "IWM": 1796135190.176607,
     "SOXX": 1796135190.176607,
     "SPY": 1796135190.176607,
-    "QQQ": 1796135092.1677067,
+    "QQQ": 1796136659.6976929,
     "KORU": 1796135190.176607,
     "SOXL": 1796135190.176607,
     "SMH": 1796135190.176607,
@@ -3324,7 +3323,7 @@
     "IGV": 1796135190.176607,
     "SOXS": 1796135190.176607,
     "VIXY": 1796135190.176607,
-    "NVDA": 1796135092.1677067,
+    "NVDA": 1796136659.6976929,
     "TSM": 1796135190.176607,
     "AMD": 1796135532.8045762,
     "AVGO": 1796135532.8045762,
@@ -3338,7 +3337,7 @@
     "AAPL": 1796135532.8045762,
     "AMZN": 1796135532.8045762,
     "PLTR": 1796135532.8045762,
-    "CRWV": 1796135092.1677067,
+    "CRWV": 1796136659.6976929,
     "NBIS": 1796135532.8045762,
     "NOW": 1796135532.8045762,
     "BE": 1796136392.1913748,
@@ -3347,29 +3346,29 @@
     "COHR": 1796136392.1913748,
     "CRDO": 1796136392.1913748,
     "MRVL": 1796136392.1913748,
-    "AXTI": 1796135092.1677067,
-    "AAOI": 1796135092.1677067,
+    "AXTI": 1796136659.6976929,
+    "AAOI": 1796136659.6976929,
     "LITE": 1796136392.1913748,
-    "GLW": 1796135092.1677067,
-    "ASTS": 1796135092.1677067,
-    "FN": 1796135092.1677067,
-    "SPCX": 1796135092.1677067,
-    "RKLB": 1796135092.1677067,
-    "FLY": 1796135092.1677067,
-    "LUNR": 1796135092.1677067,
-    "NASA": 1796135092.1677067,
-    "KO": 1796135092.1677067,
-    "INTC": 1796135092.1677067,
-    "AXP": 1796135092.1677067,
-    "VRT": 1796135092.1677067,
-    "DELL": 1796135092.1677067,
-    "CEG": 1796135092.1677067,
-    "TSLA": 1796135092.1677067,
-    "HPE": 1796135092.1677067,
-    "OKLO": 1796135092.1677067,
-    "FPS": 1796135092.1677067,
-    "MU": 1796135092.1677067,
-    "SKHY": 1796135092.1677067,
+    "GLW": 1796136659.6976929,
+    "ASTS": 1796136659.6976929,
+    "FN": 1796136659.6976929,
+    "SPCX": 1796136659.6976929,
+    "RKLB": 1796136659.6976929,
+    "FLY": 1796136659.6976929,
+    "LUNR": 1796136659.6976929,
+    "NASA": 1796136659.6976929,
+    "KO": 1796136659.6976929,
+    "INTC": 1796136659.6976929,
+    "AXP": 1796136659.6976929,
+    "VRT": 1796136659.6976929,
+    "DELL": 1796136659.6976929,
+    "CEG": 1796136659.6976929,
+    "TSLA": 1796136659.6976929,
+    "HPE": 1796136659.6976929,
+    "OKLO": 1796136659.6976929,
+    "FPS": 1796136659.6976929,
+    "MU": 1796136659.6976929,
+    "SKHY": 1796136659.6976929,
     "WDC": 1796135190.176607,
     "STX": 1796135190.176607,
     "MSTR": 1796135190.176607,
@@ -3408,7 +3407,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (09:45 ET / 22:45 BJ) [标普]：美国11月标普全球制造业PMI终值 53.8，前值54.5。",
+    "detail": "⚡ 最新核心快讯 (09:50 ET / 22:50 BJ) [美联储]：美国11月ISM制造业PMI、美国10月JOLTs职位空缺、美国10月营建支出月率、美联储理事鲍曼在众议院金融服务委员会作证将于十分钟后公布。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
