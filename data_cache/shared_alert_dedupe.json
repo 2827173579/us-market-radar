@@ -4047,9 +4047,13 @@
     "2026-12-02:DEFENSIVE_FLIGHT:red:+5.2": {
       "device": "PC",
       "ts": 1796222673.2090902
+    },
+    "2026-12-02:FN/BE/QQQ/IGV:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796222821.608923
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796222693.008814,
-  "updated_at": "2026-12-02T14:45:40.416339+00:00"
+  "last_heartbeat_ts": 1796222761.9264655,
+  "updated_at": "2026-12-02T14:47:01.608977+00:00"
 }
