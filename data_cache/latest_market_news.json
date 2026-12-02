@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796179832.508,
-  "updated_at_et": "12-01 21:50 ET",
-  "updated_at_kst": "11:50 KST",
+  "updated_at_ts": 1796179908.164,
+  "updated_at_et": "12-01 21:51 ET",
+  "updated_at_kst": "11:51 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -904,11 +904,25 @@
     ],
     "NVDA": [
       {
-        "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound; Warren Buffett Dies",
-        "url": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
+        "title": "Dow Jones Futures: Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+        "url": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-techs-fall.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 21:14 ET",
-        "pub_ts": 1796177644.0
+        "time": "12-01 21:44 ET",
+        "pub_ts": 1796179441.0
+      },
+      {
+        "title": "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking",
+        "url": "https://www.fool.com/investing/2026/12/01/beyond-nvidia-2-ai-stocks-the-market-is-overlooking/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 21:39 ET",
+        "pub_ts": 1796179141.0
+      },
+      {
+        "title": "Ives Backs Nvidia AI Trade Even If 20% of Data Centers Never Get Built",
+        "url": "https://beincrypto.com/ives-bullish-nvidia-ai-trade-huang/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 20:57 ET",
+        "pub_ts": 1796176620.0
       },
       {
         "title": "U.S. stock futures steady after Wall St logs strong start to December",
@@ -923,20 +937,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 19:44 ET",
         "pub_ts": 1796172297.0
-      },
-      {
-        "title": "Nvidia Says Micron Will Put Over $250 Billion Into U.S. Memory Manufacturing. That Competes With Its Buyback",
-        "url": "https://www.tikr.com/blog/nvidia-says-micron-will-put-over-250-billion-into-u-s-memory-manufacturing-that-competes-with-its-buyback?ref=yahoofinance&tlnk=yf-261201-vj5cp5jg&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 19:40 ET",
-        "pub_ts": 1796172049.0
-      },
-      {
-        "title": "Why Jensen Huang's Return to Nvidia Matters for Anthropic Stock Investors",
-        "url": "https://www.fool.com/investing/2026/12/01/why-jensen-huangs-return-to-nvidia-matters-for-anthropic-stock-investors/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 19:30 ET",
-        "pub_ts": 1796171402.0
       }
     ],
     "TSM": [
@@ -1977,11 +1977,11 @@
     ],
     "SPCX": [
       {
-        "title": "Tesla stock closes at a 5-month high, fueled by SpaceX merger talk",
-        "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-closes-at-a-5-month-high-fueled-by-spacex-merger-talk-213246037.html?.tsrc=rss",
+        "title": "Bloom Energy (BE) Is Suddenly Taking Wall Street by Storm. Here’s What’s Happening",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-suddenly-taking-wall-022032410.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 16:10 ET",
-        "pub_ts": 1796159448.0
+        "time": "12-01 21:20 ET",
+        "pub_ts": 1796178032.0
       },
       {
         "title": "Verizon (VZ) Stock Sees Modest Fair Value Cut As SpaceX Risk Splits Analysts",
@@ -3322,7 +3322,7 @@
     "IWM": 1796178755.4587238,
     "SOXX": 1796178755.4587238,
     "SPY": 1796178755.4587238,
-    "QQQ": 1796178355.0174825,
+    "QQQ": 1796179908.1638315,
     "KORU": 1796178755.4587238,
     "SOXL": 1796178755.4587238,
     "SMH": 1796178755.4587238,
@@ -3333,7 +3333,7 @@
     "IGV": 1796178755.4587238,
     "SOXS": 1796178755.4587238,
     "VIXY": 1796178755.4587238,
-    "NVDA": 1796178355.0174825,
+    "NVDA": 1796179908.1638315,
     "TSM": 1796178755.4587238,
     "AMD": 1796178853.7956522,
     "AVGO": 1796178853.7956522,
@@ -3347,7 +3347,7 @@
     "AAPL": 1796178853.7956522,
     "AMZN": 1796178853.7956522,
     "PLTR": 1796178853.7956522,
-    "CRWV": 1796178355.0174825,
+    "CRWV": 1796179908.1638315,
     "NBIS": 1796178853.7956522,
     "NOW": 1796178853.7956522,
     "BE": 1796179345.9150293,
@@ -3356,24 +3356,24 @@
     "COHR": 1796179345.9150293,
     "CRDO": 1796179345.9150293,
     "MRVL": 1796179345.9150293,
-    "AXTI": 1796178355.0174825,
-    "AAOI": 1796178355.0174825,
+    "AXTI": 1796179908.1638315,
+    "AAOI": 1796179908.1638315,
     "LITE": 1796179345.9150293,
-    "GLW": 1796178355.0174825,
-    "ASTS": 1796178355.0174825,
-    "FN": 1796178355.0174825,
-    "SPCX": 1796178355.0174825,
-    "RKLB": 1796178355.0174825,
-    "FLY": 1796178355.0174825,
-    "LUNR": 1796178355.0174825,
-    "NASA": 1796178355.0174825,
-    "KO": 1796178355.0174825,
-    "INTC": 1796178355.0174825,
-    "AXP": 1796178355.0174825,
-    "VRT": 1796178355.0174825,
-    "DELL": 1796178355.0174825,
+    "GLW": 1796179908.1638315,
+    "ASTS": 1796179908.1638315,
+    "FN": 1796179908.1638315,
+    "SPCX": 1796179908.1638315,
+    "RKLB": 1796179908.1638315,
+    "FLY": 1796179908.1638315,
+    "LUNR": 1796179908.1638315,
+    "NASA": 1796179908.1638315,
+    "KO": 1796179908.1638315,
+    "INTC": 1796179908.1638315,
+    "AXP": 1796179908.1638315,
+    "VRT": 1796179908.1638315,
+    "DELL": 1796179908.1638315,
     "CEG": 1796178434.4015784,
-    "TSLA": 1796178355.0174825,
+    "TSLA": 1796179908.1638315,
     "HPE": 1796178434.4015784,
     "OKLO": 1796178434.4015784,
     "FPS": 1796178434.4015784,
