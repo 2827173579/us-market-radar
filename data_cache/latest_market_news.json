@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796246453.491,
-  "updated_at_et": "12-02 16:20 ET",
-  "updated_at_kst": "06:20 KST",
+  "updated_at_ts": 1796246549.303,
+  "updated_at_et": "12-02 16:22 ET",
+  "updated_at_kst": "06:22 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -465,13 +465,6 @@
         "pub_ts": 1796223425.0
       },
       {
-        "title": "Is Jensen Huang Nvidia's biggest risk?",
-        "url": "https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 16:44 ET",
-        "pub_ts": 1796161475.0
-      },
-      {
         "title": "Elon Musk Is Putting SpaceX Shares Into Kids’ Trump Accounts, and Parents Are Rushing to Claim Them. Here’s What a Trump Account Could Be Worth When Today’s Newborn Turns 65",
         "url": "https://247wallst.com/investing/2026/12/02/musk-is-putting-spacex-shares-into-kids-trump-accounts-and-parents-are-rushing-to-claim-them-heres-what-a-trump-account-could-be-worth-when-todays-newborn-turns-65/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -484,6 +477,13 @@
         "source": "Yahoo Finance",
         "time": "12-02 10:20 ET",
         "pub_ts": 1796224856.0
+      },
+      {
+        "title": "Altria Is One of the Highest-Yielding Dividend Aristocrats: Here’s How Much $5,000 Has Grown in 10 Years",
+        "url": "https://247wallst.com/investing/2026/12/02/altria-is-one-of-the-highest-yielding-dividend-aristocrats-heres-how-much-5000-has-grown-in-10-years/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:47 ET",
+        "pub_ts": 1796222825.0
       }
     ],
     "QQQ": [
@@ -946,6 +946,13 @@
         "pub_ts": 1796225456.0
       },
       {
+        "title": "Ayar Labs and MediaTek Collaborate to Tape Out Portfolio of Optical Engines on TSMC’s COUPE Platform",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ayar-labs-mediatek-collaborate-tape-210000205.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 16:00 ET",
+        "pub_ts": 1796245200.0
+      },
+      {
         "title": "Qualcomm vs. Taiwan Semiconductor Manufacturing: Which Chip Stock Is a Better Buy for 2027?",
         "url": "https://www.fool.com/coverage/better-buy/2026/12/02/qualcomm-vs-taiwan-semiconductor-manufacturing-which-chip-stock-is-a-better-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -958,13 +965,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 15:42 ET",
         "pub_ts": 1796244162.0
-      },
-      {
-        "title": "Does TSMC Have “One of the Best Moats of All Time”? Its Gross Margin Is the Test",
-        "url": "https://www.tikr.com/blog/does-tsmc-have-one-of-the-best-moats-of-all-time-its-gross-margin-is-the-test?ref=yahoofinance&tlnk=yf-261202-68rhqr9f&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 15:35 ET",
-        "pub_ts": 1796243748.0
       }
     ],
     "AMD": [
@@ -2782,6 +2782,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "Sector Update: Financial Stocks Advance Late Afternoon",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-afternoon-210801847.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 16:08 ET",
+        "pub_ts": 1796245681.0
+      },
+      {
+        "title": "Core Scientific pulls $925 million first tranche of $1.125 billion AI loan",
+        "url": "https://www.coinspeaker.com/core-scientific-1125-billion-loan-ai-data-center/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 15:56 ET",
+        "pub_ts": 1796245002.0
+      },
+      {
         "title": "Metaplanet Expands Into U.S. With Nasdaq-Listed Bitcoin Treasury Superplanet",
         "url": "https://www.cryptoprowl.com/releases/metaplanet-expands-into-us-with-nasdaq-listed-bitcoin-treasury-superplanet-8185?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2801,20 +2815,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 13:45 ET",
         "pub_ts": 1796237102.0
-      },
-      {
-        "title": "Austin Campbell Says IBM May Have Had It Right With Hyperledger as DTCC Spreads Across Chains",
-        "url": "https://unchainedcrypto.com/austin-campbell-says-ibm-may-have-had-it-right-with-hyperledger-as-dtcc-spreads-across-chains/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 13:40 ET",
-        "pub_ts": 1796236800.0
-      },
-      {
-        "title": "Sector Update: Financial Stocks Advance in Afternoon Trading",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-afternoon-183622756.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 13:36 ET",
-        "pub_ts": 1796236582.0
       }
     ],
     "COIN": [
@@ -3346,23 +3346,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796245000.9752705,
-    "IWM": 1796245000.9752705,
-    "SOXX": 1796245000.9752705,
-    "SPY": 1796245000.9752705,
+    "DIA": 1796246549.3034048,
+    "IWM": 1796246549.3034048,
+    "SOXX": 1796246549.3034048,
+    "SPY": 1796246549.3034048,
     "QQQ": 1796246166.0836112,
-    "KORU": 1796245000.9752705,
-    "SOXL": 1796245000.9752705,
-    "SMH": 1796245000.9752705,
-    "KSTR": 1796245000.9752705,
-    "TLT": 1796245000.9752705,
-    "SQQQ": 1796245000.9752705,
-    "GLD": 1796245000.9752705,
-    "IGV": 1796245000.9752705,
-    "SOXS": 1796245000.9752705,
-    "VIXY": 1796245000.9752705,
+    "KORU": 1796246549.3034048,
+    "SOXL": 1796246549.3034048,
+    "SMH": 1796246549.3034048,
+    "KSTR": 1796246549.3034048,
+    "TLT": 1796246549.3034048,
+    "SQQQ": 1796246549.3034048,
+    "GLD": 1796246549.3034048,
+    "IGV": 1796246549.3034048,
+    "SOXS": 1796246549.3034048,
+    "VIXY": 1796246549.3034048,
     "NVDA": 1796246166.0836112,
-    "TSM": 1796245000.9752705,
+    "TSM": 1796246549.3034048,
     "AMD": 1796245338.4970229,
     "AVGO": 1796245338.4970229,
     "AMAT": 1796245338.4970229,
@@ -3370,7 +3370,7 @@
     "MSFT": 1796245777.3064518,
     "GOOGL": 1796245338.4970229,
     "ASML": 1796245338.4970229,
-    "KOSPI": 1796245000.9752705,
+    "KOSPI": 1796246549.3034048,
     "META": 1796245338.4970229,
     "AAPL": 1796245338.4970229,
     "AMZN": 1796245338.4970229,
@@ -3407,12 +3407,12 @@
     "FPS": 1796246166.0836112,
     "MU": 1796246166.0836112,
     "SKHY": 1796246166.0836112,
-    "WDC": 1796245000.9752705,
-    "STX": 1796245000.9752705,
-    "MSTR": 1796245000.9752705,
-    "SNDK": 1796245000.9752705,
-    "CRWD": 1796245000.9752705,
-    "BTC-USD": 1796245000.9752705,
+    "WDC": 1796246549.3034048,
+    "STX": 1796246549.3034048,
+    "MSTR": 1796246549.3034048,
+    "SNDK": 1796246549.3034048,
+    "CRWD": 1796246549.3034048,
+    "BTC-USD": 1796246549.3034048,
     "COIN": 1796245338.4970229,
     "LLY": 1796245338.4970229,
     "ORCL": 1796245338.4970229,
