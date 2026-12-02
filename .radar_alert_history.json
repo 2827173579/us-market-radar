@@ -46,8 +46,8 @@
       "last_notified_at": 1795827688.49788
     },
     "SPCX": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796226456.3554137
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "META": {
       "state": "NORMAL",
@@ -74,12 +74,12 @@
       "last_notified_at": 0.0
     },
     "LUNR": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796226296.8978581
-    },
-    "CRWD": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "CRWD": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796226677.2824743
     },
     "RKLB": {
       "state": "NORMAL",
@@ -90,8 +90,8 @@
       "last_notified_at": 1796173263.878803
     },
     "BE": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796226378.9938
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "ASTS": {
       "state": "STOP_LOSS",
@@ -118,8 +118,8 @@
       "last_notified_at": 0.0
     },
     "TLT": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796226677.2824743
     },
     "TSM": {
       "state": "NORMAL",
