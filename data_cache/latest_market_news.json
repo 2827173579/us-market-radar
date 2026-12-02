@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796209703.79,
-  "updated_at_et": "12-02 06:08 ET",
-  "updated_at_kst": "20:08 KST",
+  "updated_at_ts": 1796209776.182,
+  "updated_at_et": "12-02 06:09 ET",
+  "updated_at_kst": "20:09 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1004,11 +1004,11 @@
         "pub_ts": 1796202000.0
       },
       {
-        "title": "NVDA, AMD, MU, SMCI Slide Overnight: Retail Weighs DOJ’s Move To Subpoena Nvidia In China Chip-Smuggling Probes",
-        "url": "https://stocktwits.com/news-articles/markets/equity/nvda-amd-mu-smci-retail-doj-subpoena-nvidia-china-chip-smuggling-probes/cN5T9y4R9Y6?.tsrc=rss",
+        "title": "Nvidia’s Colette Kress Says CPU Demand Is “Far Outstripping Supply.” Good News for Intel and AMD",
+        "url": "https://www.tikr.com/blog/nvidias-colette-kress-says-cpu-demand-is-far-outstripping-supply-good-news-for-intel-and-amd?ref=yahoofinance&tlnk=yf-261202-9jm5rvqr&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 02:54 ET",
-        "pub_ts": 1796198051.0
+        "time": "12-02 03:37 ET",
+        "pub_ts": 1796200642.0
       }
     ],
     "AVGO": [
@@ -1161,11 +1161,18 @@
     ],
     "GOOGL": [
       {
-        "title": "Warren Buffett dies aged 96",
-        "url": "https://uk.finance.yahoo.com/news/warren-buffett-dies-aged-96-232509903.html?.tsrc=rss",
+        "title": "Apple Wins Appeal Against $502 Million Patent Fee in Optis Dispute",
+        "url": "https://finance.yahoo.com/technology/articles/apple-wins-appeal-against-502-110336843.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 18:25 ET",
-        "pub_ts": 1796167509.0
+        "time": "12-02 06:03 ET",
+        "pub_ts": 1796209416.0
+      },
+      {
+        "title": "The Equinix CEO checks 282 data centers before checking her email",
+        "url": "https://finance.yahoo.com/video/equinix-ceo-checks-282-data-110000304.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 06:00 ET",
+        "pub_ts": 1796209200.0
       },
       {
         "title": "Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning",
@@ -1187,13 +1194,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 19:05 ET",
         "pub_ts": 1796169942.0
-      },
-      {
-        "title": "Cathie Wood Just Bought $8 Million of Alphabet",
-        "url": "https://www.tikr.com/blog/cathie-wood-just-bought-8-million-of-alphabet?ref=yahoofinance&tlnk=yf-261202-g2c3phf3&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 04:16 ET",
-        "pub_ts": 1796202982.0
       }
     ],
     "ASML": [
@@ -1316,18 +1316,18 @@
         "pub_ts": 1796169942.0
       },
       {
+        "title": "Apple Wins Appeal Against $502 Million Patent Fee in Optis Dispute",
+        "url": "https://finance.yahoo.com/technology/articles/apple-wins-appeal-against-502-110336843.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 06:03 ET",
+        "pub_ts": 1796209416.0
+      },
+      {
         "title": "Apple (AAPL) Stock Sees Modest Fair Value Lift As Analysts Split On Margins",
         "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-sees-modest-001554726.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-01 19:15 ET",
         "pub_ts": 1796170554.0
-      },
-      {
-        "title": "This Will Be Nvidia's Stock Price in 2030, According to a Wall Street Analyst (Hint: It May Shock You)",
-        "url": "https://www.fool.com/investing/2026/12/02/this-will-be-nvidias-stock-price-2030-wall-street/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 05:32 ET",
-        "pub_ts": 1796207521.0
       },
       {
         "title": "Warren Buffett dies: Tributes and reactions mourning the 'Oracle of Omaha' pour in from Greg Abel, Tim Cook, and others",
@@ -1337,11 +1337,11 @@
         "pub_ts": 1796169313.0
       },
       {
-        "title": "Microsoft CEO Satya Nadella honors Warren Buffett",
-        "url": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-honors-warren-buffett-004356832.html?.tsrc=rss",
+        "title": "This Will Be Nvidia's Stock Price in 2030, According to a Wall Street Analyst (Hint: It May Shock You)",
+        "url": "https://www.fool.com/investing/2026/12/02/this-will-be-nvidias-stock-price-2030-wall-street/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 19:43 ET",
-        "pub_ts": 1796172236.0
+        "time": "12-02 05:32 ET",
+        "pub_ts": 1796207521.0
       }
     ],
     "AMZN": [
@@ -3048,6 +3048,13 @@
     ],
     "V": [
       {
+        "title": "Visa Has Had 5 Declines of 20% or More Since Going Public in 2008. It Set a New High After Each One.",
+        "url": "https://www.fool.com/investing/2026/12/02/visa-has-had-5-declines-of-20-or-more-since-going-public-in-2008-it-set-a-new-high-after-each-one/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 05:50 ET",
+        "pub_ts": 1796208602.0
+      },
+      {
         "title": "PSR tightens oversight of Mastercard and Visa’s UK card operations",
         "url": "https://www.electronicpaymentsinternational.com/news/psr-tightens-oversight-mastercard-visa-card-operations/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3074,13 +3081,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 15:04 ET",
         "pub_ts": 1796155497.0
-      },
-      {
-        "title": "How Much Of Visa Stock Rides On Its Bank Deals?",
-        "url": "https://www.trefis.com/stock/v/articles/630167/how-much-of-visa-stock-rides-on-its-bank-deals/2026-12-01?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 13:20 ET",
-        "pub_ts": 1796149239.0
       }
     ],
     "JPM": [
@@ -3333,21 +3333,21 @@
     "VIXY": 1796209528.1656864,
     "NVDA": 1796209073.6661263,
     "TSM": 1796209528.1656864,
-    "AMD": 1796208246.504837,
-    "AVGO": 1796208246.504837,
-    "AMAT": 1796208246.504837,
-    "QCOM": 1796208246.504837,
+    "AMD": 1796209776.1820886,
+    "AVGO": 1796209776.1820886,
+    "AMAT": 1796209776.1820886,
+    "QCOM": 1796209776.1820886,
     "MSFT": 1796208738.801097,
-    "GOOGL": 1796208246.504837,
-    "ASML": 1796208246.504837,
+    "GOOGL": 1796209776.1820886,
+    "ASML": 1796209776.1820886,
     "KOSPI": 1796209528.1656864,
-    "META": 1796208246.504837,
-    "AAPL": 1796208246.504837,
-    "AMZN": 1796208246.504837,
-    "PLTR": 1796208246.504837,
+    "META": 1796209776.1820886,
+    "AAPL": 1796209776.1820886,
+    "AMZN": 1796209776.1820886,
+    "PLTR": 1796209776.1820886,
     "CRWV": 1796209073.6661263,
-    "NBIS": 1796208246.504837,
-    "NOW": 1796208246.504837,
+    "NBIS": 1796209776.1820886,
+    "NOW": 1796209776.1820886,
     "BE": 1796208738.801097,
     "APLD": 1796208738.801097,
     "VST": 1796208738.801097,
@@ -3383,17 +3383,17 @@
     "SNDK": 1796209528.1656864,
     "CRWD": 1796209528.1656864,
     "BTC-USD": 1796209528.1656864,
-    "COIN": 1796208246.504837,
-    "LLY": 1796208246.504837,
-    "ORCL": 1796208246.504837,
-    "MRNA": 1796208246.504837,
-    "MCD": 1796208246.504837,
-    "NKE": 1796208246.504837,
-    "V": 1796208246.504837,
+    "COIN": 1796209776.1820886,
+    "LLY": 1796209776.1820886,
+    "ORCL": 1796209776.1820886,
+    "MRNA": 1796209776.1820886,
+    "MCD": 1796209776.1820886,
+    "NKE": 1796209776.1820886,
+    "V": 1796209776.1820886,
     "JPM": 1796208566.568766,
     "WMT": 1796208566.568766,
     "XOM": 1796208566.568766,
-    "PEP": 1796208246.504837,
+    "PEP": 1796209776.1820886,
     "CAT": 1796208566.568766,
     "ANT": 1796208738.801097,
     "XAUUSD": 1796208566.568766
