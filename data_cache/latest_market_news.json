@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796216370.602,
-  "updated_at_et": "12-02 07:59 ET",
-  "updated_at_kst": "21:59 KST",
+  "updated_at_ts": 1796216455.762,
+  "updated_at_et": "12-02 08:00 ET",
+  "updated_at_kst": "22:00 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261202210002000800",
+      "title": "夜盘开盘，国内期货主力合约涨多跌少，沪锡、液化石油气（LPG）涨超2%，纯苯、SC原油涨…",
+      "summary": "夜盘开盘，国内期货主力合约涨多跌少，沪锡、液化石油气（LPG）涨超2%，纯苯、SC原油涨近2%，纯碱、低硫燃料油（LU）、苯乙烯（EB）、瓶片涨超1%。跌幅方面，沪镍跌超1%。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796216402.0,
+      "time_et": "12-02 08:00 ET",
+      "time_bj": "21:00 BJ",
+      "time_kst": "22:00 KST",
+      "time_display": "08:00 ET / 21:00 BJ"
+    },
     {
       "id": "20261202205643429800",
       "title": "整理：每日美股市场要闻速递（2026-12-02）",
@@ -331,19 +344,6 @@
       "time_bj": "15:09 BJ",
       "time_kst": "16:09 KST",
       "time_display": "02:09 ET / 15:09 BJ"
-    },
-    {
-      "id": "20261202150044523800",
-      "title": "午盘收盘，国内期货主力合约涨多跌少，低硫燃料油（LU）涨超5%，SC原油涨近5%，集运欧…",
-      "summary": "午盘收盘，国内期货主力合约涨多跌少，低硫燃料油（LU）涨超5%，SC原油涨近5%，集运欧线、液化石油气（LPG）、沪锡涨超4%，氢氧化锂涨近4%，沥青、对二甲苯、纯苯涨超3%。跌幅方面，红枣跌近2%，菜籽、多晶硅、鸡蛋跌超1%，乙二醇（EG）、尿素跌近1%。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796194844.0,
-      "time_et": "12-02 02:00 ET",
-      "time_bj": "15:00 BJ",
-      "time_kst": "16:00 KST",
-      "time_display": "02:00 ET / 15:00 BJ"
     }
   ],
   "ticker_news": {
@@ -1540,6 +1540,13 @@
         "pub_ts": 1796206339.0
       },
       {
+        "title": "Musk Says Starbase Compute Power “Probably Reaches 8 to 10GW.” Bloom Energy’s 4.3GW Is Only the Start",
+        "url": "https://www.tikr.com/blog/musk-says-starbase-compute-power-probably-reaches-8-to-10gw-bloom-energys-4-3gw-is-only-the-start?ref=yahoofinance&tlnk=yf-261202-c2w7xx54&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 00:17 ET",
+        "pub_ts": 1796188659.0
+      },
+      {
         "title": "Musk Eyes “8 to 10GW” at Starbase. Oracle Needs the Same Bloom Fuel Cells",
         "url": "https://www.tikr.com/blog/musk-eyes-8-to-10gw-at-starbase-oracle-needs-the-same-bloom-fuel-cells?ref=yahoofinance&tlnk=yf-261202-qfj88gw6&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1559,13 +1566,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 20:14 ET",
         "pub_ts": 1796174062.0
-      },
-      {
-        "title": "Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal November. Is Wall Street Setting Up for a December Rally?",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 17:01 ET",
-        "pub_ts": 1796162462.0
       }
     ],
     "APLD": [
@@ -1681,6 +1681,13 @@
     ],
     "CRDO": [
       {
+        "title": "Credo's Revenue Doubles, but the Stock Still Falls",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/credos-revenue-doubles-stock-still-123400798.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 07:34 ET",
+        "pub_ts": 1796214840.0
+      },
+      {
         "title": "Credo Beats Expectations but a Shrinking Margin Weighs on the Stock",
         "url": "https://finance.yahoo.com/m/898e9d50-86b9-3a67-bbfb-670bc4e93530/credo-beats-expectations-but.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1707,13 +1714,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 20:14 ET",
         "pub_ts": 1796174041.0
-      },
-      {
-        "title": "Credo Technology Group Holding Ltd (CRDO) (Q2 2027) Earnings Call Highlights: Record $540 ...",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-group-holding-ltd-232040739.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 18:20 ET",
-        "pub_ts": 1796167240.0
       }
     ],
     "MRVL": [
@@ -3300,11 +3300,11 @@
         "pub_ts": 1796205002.0
       },
       {
-        "title": "3 Growth Stocks That Will Benefit From Anthropic's IPO",
-        "url": "https://www.fool.com/investing/2026/12/02/3-growth-stocks-that-will-benefit-from-anthropic-s-ipo/?.tsrc=rss",
+        "title": "Trump’s Former AI Czar Says Under Anthropic’s Rules “All Models Will Be Frontier Models.” Here’s Who Pays",
+        "url": "https://www.tikr.com/blog/trumps-former-ai-czar-says-under-anthropics-rules-all-models-will-be-frontier-models-heres-who-pays?ref=yahoofinance&tlnk=yf-261202-8mv77wjr&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 00:20 ET",
-        "pub_ts": 1796188802.0
+        "time": "12-02 00:38 ET",
+        "pub_ts": 1796189899.0
       }
     ],
     "XAUUSD": [
@@ -3339,7 +3339,7 @@
     "AVGO": 1796215946.957582,
     "AMAT": 1796215946.957582,
     "QCOM": 1796215946.957582,
-    "MSFT": 1796214932.3716803,
+    "MSFT": 1796216455.7621825,
     "GOOGL": 1796215946.957582,
     "ASML": 1796215946.957582,
     "KOSPI": 1796215679.879901,
@@ -3350,15 +3350,15 @@
     "CRWV": 1796215260.295428,
     "NBIS": 1796215946.957582,
     "NOW": 1796215946.957582,
-    "BE": 1796214932.3716803,
-    "APLD": 1796214932.3716803,
-    "VST": 1796214932.3716803,
-    "COHR": 1796214932.3716803,
-    "CRDO": 1796214932.3716803,
-    "MRVL": 1796214932.3716803,
+    "BE": 1796216455.7621825,
+    "APLD": 1796216455.7621825,
+    "VST": 1796216455.7621825,
+    "COHR": 1796216455.7621825,
+    "CRDO": 1796216455.7621825,
+    "MRVL": 1796216455.7621825,
     "AXTI": 1796215260.295428,
     "AAOI": 1796215260.295428,
-    "LITE": 1796214932.3716803,
+    "LITE": 1796216455.7621825,
     "GLW": 1796215260.295428,
     "ASTS": 1796215260.295428,
     "FN": 1796215260.295428,
@@ -3397,7 +3397,7 @@
     "XOM": 1796216295.9826324,
     "PEP": 1796215946.957582,
     "CAT": 1796216295.9826324,
-    "ANT": 1796214932.3716803,
+    "ANT": 1796216455.7621825,
     "XAUUSD": 1796216295.9826324
   },
   "opex_shield": {
@@ -3417,7 +3417,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (07:56 ET / 20:56 BJ) [英伟达] [苹果]：个股新闻 1. 据AXIOS：苹果(AAPL.O)正探索通过AI聊天机器人销售其产品。 2. 特斯拉(TSLA.O)：上海超级工厂也即将迎来第500万辆整车下线。 3. 埃克森美孚石油(XO",
+    "detail": "⚡ 最新核心快讯 (08:00 ET / 21:00 BJ) [原油]：夜盘开盘，国内期货主力合约涨多跌少，沪锡、液化石油气（LPG）涨超2%，纯苯、SC原油涨近2%，纯碱、低硫燃料油（LU）、苯乙烯（EB）、瓶片涨超1%。跌幅方面，沪镍跌超1%。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
