@@ -4267,9 +4267,13 @@
     "2026-12-02:DEFENSIVE_FLIGHT:red:+5.9": {
       "device": "PC",
       "ts": 1796228701.0422812
+    },
+    "2026-12-02:CRWD/VST/SPCX/IWM:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796228774.3597505
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796228649.9276881,
-  "updated_at": "2026-12-02T16:25:01.042329+00:00"
+  "last_heartbeat_ts": 1796228721.6574357,
+  "updated_at": "2026-12-02T16:26:14.359799+00:00"
 }
