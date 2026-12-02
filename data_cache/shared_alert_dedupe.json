@@ -4587,9 +4587,13 @@
     "2026-12-02:QCOM/VST/SPCX/CEG:5M_ENTRY": {
       "device": "PC",
       "ts": 1796243223.7566783
+    },
+    "2026-12-02:RKLB/LUNR/QQQ:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796243457.293316
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796243313.769227,
-  "updated_at": "2026-12-02T20:28:33.769275+00:00"
+  "last_heartbeat_ts": 1796243390.9466655,
+  "updated_at": "2026-12-02T20:30:57.293373+00:00"
 }
