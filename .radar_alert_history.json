@@ -90,8 +90,8 @@
       "last_notified_at": 1796173263.878803
     },
     "BE": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796224834.396786
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "ASTS": {
       "state": "STOP_LOSS",
@@ -114,12 +114,12 @@
       "last_notified_at": 0.0
     },
     "VST": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796224916.9629722
     },
     "TLT": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796224834.396786
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "TSM": {
       "state": "NORMAL",
