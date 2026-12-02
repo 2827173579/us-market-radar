@@ -4467,9 +4467,13 @@
     "2026-12-02:BLUE_BAND:SOXL:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
       "ts": 1796236468.735667
+    },
+    "2026-12-02:CEG/VST/QQQ/SPY/IWM:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796236536.713669
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796236403.6694493,
-  "updated_at": "2026-12-02T18:34:28.735713+00:00"
+  "last_heartbeat_ts": 1796236489.234749,
+  "updated_at": "2026-12-02T18:35:36.713717+00:00"
 }
