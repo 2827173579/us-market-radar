@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796211003.77,
-  "updated_at_et": "12-02 06:30 ET",
-  "updated_at_kst": "20:30 KST",
+  "updated_at_ts": 1796211089.562,
+  "updated_at_et": "12-02 06:31 ET",
+  "updated_at_kst": "20:31 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -606,6 +606,13 @@
     ],
     "SMH": [
       {
+        "title": "Huang Capitol Hill Show Triggers Tech Slump Pre-Bell; Asia Mixed, Europe Up",
+        "url": "https://finance.yahoo.com/technology/articles/huang-capitol-hill-show-triggers-111937247.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 06:19 ET",
+        "pub_ts": 1796210377.0
+      },
+      {
         "title": "Update: US Equity Indexes Rise as Communication Services, Technology Boost AI Trade; Treasury Yields Surge With Crude Oil",
         "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-communication-221403740.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -632,13 +639,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 22:11 ET",
         "pub_ts": 1796094662.0
-      },
-      {
-        "title": "Chip Still Hip on Wall Street Pre-Bell; Asia, Europe Up",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/chip-still-hip-wall-street-111906913.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 06:19 ET",
-        "pub_ts": 1796037546.0
       }
     ],
     "KSTR": [
@@ -2678,13 +2678,6 @@
     ],
     "MSTR": [
       {
-        "title": "Bitcoin's bear market is now the longest ever — and by far the shallowest",
-        "url": "https://finance.yahoo.com/markets/article/bitcoins-bear-market-is-now-the-longest-ever--and-by-far-the-shallowest-154103549.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 10:41 ET",
-        "pub_ts": 1796139663.0
-      },
-      {
         "title": "Bitcoin treasury stocks: bargains and risks after MSCI removal",
         "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-treasury-stocks-bargains-risks-070551003.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2711,6 +2704,13 @@
         "source": "Yahoo Finance",
         "time": "12-01 14:23 ET",
         "pub_ts": 1796153025.0
+      },
+      {
+        "title": "Bitcoin's bear market is now the longest ever — and by far the shallowest",
+        "url": "https://finance.yahoo.com/markets/article/bitcoins-bear-market-is-now-the-longest-ever--and-by-far-the-shallowest-154103549.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 10:41 ET",
+        "pub_ts": 1796139663.0
       }
     ],
     "SNDK": [
@@ -2789,6 +2789,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "Warren Buffett dies at 96, always warned against this investment",
+        "url": "https://www.thestreet.com/crypto/investing/warren-buffett-dies-at-96-always-warned-against-this-investment?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 06:20 ET",
+        "pub_ts": 1796210400.0
+      },
+      {
+        "title": "Warren Buffett Dies at 96: Why He Wouldn’t Pay $25 for All the Bitcoin in the World",
+        "url": "https://www.ccn.com/news/crypto/warren-buffett-dies-96wouldnt-pay-for-bitcoin-in-world/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 05:50 ET",
+        "pub_ts": 1796208610.0
+      },
+      {
         "title": "Bitcoin's Next Move Could Be A 'Prelude' To A 2028 Bull Run, Says Veteran Hedge Fund Manager James Lavish",
         "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-s-next-move-could-be-a-prelude-to-a-2028-bull-run-says-veteran-hedge-fund-manager-james-lavish/cN5TXN7R9pd?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2808,20 +2822,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 04:06 ET",
         "pub_ts": 1796202414.0
-      },
-      {
-        "title": "Coinbase Says Bitcoin And Ethereum Are Preparing For Quantum Threat, But One Network Is Further Ahead",
-        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/coinbase-bitcoin-and-ethereum-quantum-threat/cN5T9daR9Yu?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 02:23 ET",
-        "pub_ts": 1796196198.0
-      },
-      {
-        "title": "Bitcoin Has Always Been Highly Cyclical. History Says This Will Happen Next.",
-        "url": "https://www.fool.com/investing/2026/12/02/bitcoin-has-always-been-highly-cyclical-history-says-this-will-happen-next/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 02:20 ET",
-        "pub_ts": 1796196002.0
       }
     ],
     "COIN": [
@@ -3316,23 +3316,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796209528.1656864,
-    "IWM": 1796209528.1656864,
-    "SOXX": 1796209528.1656864,
-    "SPY": 1796209528.1656864,
+    "DIA": 1796211089.562092,
+    "IWM": 1796211089.562092,
+    "SOXX": 1796211089.562092,
+    "SPY": 1796211089.562092,
     "QQQ": 1796210590.5051098,
-    "KORU": 1796209528.1656864,
-    "SOXL": 1796209528.1656864,
-    "SMH": 1796209528.1656864,
-    "KSTR": 1796209528.1656864,
-    "TLT": 1796209528.1656864,
-    "SQQQ": 1796209528.1656864,
-    "GLD": 1796209528.1656864,
-    "IGV": 1796209528.1656864,
-    "SOXS": 1796209528.1656864,
-    "VIXY": 1796209528.1656864,
+    "KORU": 1796211089.562092,
+    "SOXL": 1796211089.562092,
+    "SMH": 1796211089.562092,
+    "KSTR": 1796211089.562092,
+    "TLT": 1796211089.562092,
+    "SQQQ": 1796211089.562092,
+    "GLD": 1796211089.562092,
+    "IGV": 1796211089.562092,
+    "SOXS": 1796211089.562092,
+    "VIXY": 1796211089.562092,
     "NVDA": 1796210590.5051098,
-    "TSM": 1796209528.1656864,
+    "TSM": 1796211089.562092,
     "AMD": 1796209776.1820886,
     "AVGO": 1796209776.1820886,
     "AMAT": 1796209776.1820886,
@@ -3340,7 +3340,7 @@
     "MSFT": 1796210270.5050788,
     "GOOGL": 1796209776.1820886,
     "ASML": 1796209776.1820886,
-    "KOSPI": 1796209528.1656864,
+    "KOSPI": 1796211089.562092,
     "META": 1796209776.1820886,
     "AAPL": 1796209776.1820886,
     "AMZN": 1796209776.1820886,
@@ -3377,12 +3377,12 @@
     "FPS": 1796210756.7929487,
     "MU": 1796210756.7929487,
     "SKHY": 1796210756.7929487,
-    "WDC": 1796209528.1656864,
-    "STX": 1796209528.1656864,
-    "MSTR": 1796209528.1656864,
-    "SNDK": 1796209528.1656864,
-    "CRWD": 1796209528.1656864,
-    "BTC-USD": 1796209528.1656864,
+    "WDC": 1796211089.562092,
+    "STX": 1796211089.562092,
+    "MSTR": 1796211089.562092,
+    "SNDK": 1796211089.562092,
+    "CRWD": 1796211089.562092,
+    "BTC-USD": 1796211089.562092,
     "COIN": 1796209776.1820886,
     "LLY": 1796209776.1820886,
     "ORCL": 1796209776.1820886,
