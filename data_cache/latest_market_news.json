@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796203255.079,
-  "updated_at_et": "12-02 04:20 ET",
-  "updated_at_kst": "18:20 KST",
+  "updated_at_ts": 1796203333.695,
+  "updated_at_et": "12-02 04:22 ET",
+  "updated_at_kst": "18:22 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -937,13 +937,6 @@
     ],
     "TSM": [
       {
-        "title": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
-        "url": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 12:06 ET",
-        "pub_ts": 1796144771.0
-      },
-      {
         "title": "TSMC vs ASML: which chip stock offers better value",
         "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-vs-asml-chip-stock-210104801.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -956,6 +949,13 @@
         "source": "Yahoo Finance",
         "time": "12-01 13:40 ET",
         "pub_ts": 1796150402.0
+      },
+      {
+        "title": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
+        "url": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 12:06 ET",
+        "pub_ts": 1796144771.0
       },
       {
         "title": "The New Tariffs Spare Taiwan’s Chips. What It Means for Taiwan Semiconductor and Apple Stock",
@@ -2683,13 +2683,6 @@
         "pub_ts": 1796139663.0
       },
       {
-        "title": "Trump Media borrowed against bitcoin to pay off its bitcoin debt",
-        "url": "https://finance.yahoo.com/video/trump-media-borrowed-against-bitcoin-to-pay-off-its-bitcoin-debt-170458773.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 12:04 ET",
-        "pub_ts": 1796144698.0
-      },
-      {
         "title": "Bitcoin treasury stocks: bargains and risks after MSCI removal",
         "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-treasury-stocks-bargains-risks-070551003.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2709,16 +2702,16 @@
         "source": "Yahoo Finance",
         "time": "12-01 14:34 ET",
         "pub_ts": 1796153699.0
+      },
+      {
+        "title": "If You Ran Strategy, What Would You Fix First?",
+        "url": "https://www.trefis.com/stock/mstr/articles/630189/if-you-ran-strategy-what-would-you-fix-first/2026-12-01?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 14:23 ET",
+        "pub_ts": 1796153025.0
       }
     ],
     "SNDK": [
-      {
-        "title": "Why is Nvidia stock up while Jensen Huang gets grilled in DC?",
-        "url": "https://finance.yahoo.com/video/why-is-nvidia-stock-up-while-jensen-huang-gets-grilled-in-dc-171334175.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 12:13 ET",
-        "pub_ts": 1796145214.0
-      },
       {
         "title": "Zacks Investment Ideas feature highlights: Western Digital and Sandisk",
         "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-064800578.html?.tsrc=rss",
@@ -2746,16 +2739,16 @@
         "source": "Yahoo Finance",
         "time": "12-01 14:06 ET",
         "pub_ts": 1796152018.0
+      },
+      {
+        "title": "Sandisk vs. Micron: Which Artificial Intelligence (AI) Memory Stock Would I Buy for 2027?",
+        "url": "https://www.fool.com/investing/2026/12/01/sandisk-vs-micron-which-artificial-intelligence-ai-memory-stock-would-i-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 12:28 ET",
+        "pub_ts": 1796146082.0
       }
     ],
     "CRWD": [
-      {
-        "title": "Why is Nvidia stock up while Jensen Huang gets grilled in DC?",
-        "url": "https://finance.yahoo.com/video/why-is-nvidia-stock-up-while-jensen-huang-gets-grilled-in-dc-171334175.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 12:13 ET",
-        "pub_ts": 1796145214.0
-      },
       {
         "title": "CrowdStrike Buys Zscaler. Is the Combination Worth Owning?",
         "url": "https://www.fool.com/investing/2026/12/01/crowdstrike-buys-zscaler-is-the-combination-worth-owning/?.tsrc=rss",
@@ -2769,6 +2762,13 @@
         "source": "Yahoo Finance",
         "time": "12-01 14:42 ET",
         "pub_ts": 1796154123.0
+      },
+      {
+        "title": "Why is Nvidia stock up while Jensen Huang gets grilled in DC?",
+        "url": "https://finance.yahoo.com/video/why-is-nvidia-stock-up-while-jensen-huang-gets-grilled-in-dc-171334175.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 12:13 ET",
+        "pub_ts": 1796145214.0
       },
       {
         "title": "CrowdStrike (CRWD) Lands Multi Billion Dollar AI Security Deal",
@@ -2786,6 +2786,20 @@
       }
     ],
     "BTC-USD": [
+      {
+        "title": "Gold Is Warning Of ‘The Mother Of All Financial Crises,’ Analyst Luke Gromen Says — Bitcoin Could Fall Further",
+        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/gold-is-warning-of-the-mother-of-all-financial-crises-analyst-luke-gromen-says-bitcoin-could-fall-further/cN5TQzQR9pT?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 04:08 ET",
+        "pub_ts": 1796202539.0
+      },
+      {
+        "title": "MARA Holdings (MARA) Finalized A $1.5 Billion Deal And Changed Its Direction",
+        "url": "https://finance.yahoo.com/technology/ai/articles/mara-holdings-mara-finalized-1-090654314.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 04:06 ET",
+        "pub_ts": 1796202414.0
+      },
       {
         "title": "Coinbase Says Bitcoin And Ethereum Are Preparing For Quantum Threat, But One Network Is Further Ahead",
         "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/coinbase-bitcoin-and-ethereum-quantum-threat/cN5T9daR9Yu?.tsrc=rss",
@@ -2806,20 +2820,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 02:05 ET",
         "pub_ts": 1796195151.0
-      },
-      {
-        "title": "Bitcoin falls below $60k as Dec recovery stalls on rate hike jitters",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-60k-dec-065852395.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 01:58 ET",
-        "pub_ts": 1796194732.0
-      },
-      {
-        "title": "Fireblocks Seeks OCC Bank Charter Amid Push Into Quantum-Resistant Bitcoin",
-        "url": "https://coingape.com/block-of-fame/pulse/fireblocks-seeks-occ-bank-charter-amid-push-into-quantum-resistant-bitcoin/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 01:55 ET",
-        "pub_ts": 1796194510.0
       }
     ],
     "COIN": [
@@ -3314,23 +3314,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796201787.6736786,
-    "IWM": 1796201787.6736786,
-    "SOXX": 1796201787.6736786,
-    "SPY": 1796201787.6736786,
+    "DIA": 1796203333.6949959,
+    "IWM": 1796203333.6949959,
+    "SOXX": 1796203333.6949959,
+    "SPY": 1796203333.6949959,
     "QQQ": 1796202903.1045,
-    "KORU": 1796201787.6736786,
-    "SOXL": 1796201787.6736786,
-    "SMH": 1796201787.6736786,
-    "KSTR": 1796201787.6736786,
-    "TLT": 1796201787.6736786,
-    "SQQQ": 1796201787.6736786,
-    "GLD": 1796201787.6736786,
-    "IGV": 1796201787.6736786,
-    "SOXS": 1796201787.6736786,
-    "VIXY": 1796201787.6736786,
+    "KORU": 1796203333.6949959,
+    "SOXL": 1796203333.6949959,
+    "SMH": 1796203333.6949959,
+    "KSTR": 1796203333.6949959,
+    "TLT": 1796203333.6949959,
+    "SQQQ": 1796203333.6949959,
+    "GLD": 1796203333.6949959,
+    "IGV": 1796203333.6949959,
+    "SOXS": 1796203333.6949959,
+    "VIXY": 1796203333.6949959,
     "NVDA": 1796202903.1045,
-    "TSM": 1796201787.6736786,
+    "TSM": 1796203333.6949959,
     "AMD": 1796202045.273889,
     "AVGO": 1796202045.273889,
     "AMAT": 1796202045.273889,
@@ -3338,7 +3338,7 @@
     "MSFT": 1796202508.3750238,
     "GOOGL": 1796202045.273889,
     "ASML": 1796202045.273889,
-    "KOSPI": 1796201787.6736786,
+    "KOSPI": 1796203333.6949959,
     "META": 1796202045.273889,
     "AAPL": 1796202045.273889,
     "AMZN": 1796202045.273889,
@@ -3375,12 +3375,12 @@
     "FPS": 1796203082.471691,
     "MU": 1796203082.471691,
     "SKHY": 1796203082.471691,
-    "WDC": 1796201787.6736786,
-    "STX": 1796201787.6736786,
-    "MSTR": 1796201787.6736786,
-    "SNDK": 1796201787.6736786,
-    "CRWD": 1796201787.6736786,
-    "BTC-USD": 1796201787.6736786,
+    "WDC": 1796203333.6949959,
+    "STX": 1796203333.6949959,
+    "MSTR": 1796203333.6949959,
+    "SNDK": 1796203333.6949959,
+    "CRWD": 1796203333.6949959,
+    "BTC-USD": 1796203333.6949959,
     "COIN": 1796202045.273889,
     "LLY": 1796202045.273889,
     "ORCL": 1796202045.273889,
