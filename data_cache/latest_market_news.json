@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796212774.161,
-  "updated_at_et": "12-02 06:59 ET",
-  "updated_at_kst": "20:59 KST",
+  "updated_at_ts": 1796212861.465,
+  "updated_at_et": "12-02 07:01 ET",
+  "updated_at_kst": "21:01 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261202195923781800",
+      "title": "华尔街预计美国经济明年放缓，AI投资红利将逐渐减弱",
+      "summary": "华尔街主要投行预计，随着人工智能投资增速放缓及财政刺激效应减弱，2027年美国经济增速将降至1.9%-2.5%，而通胀预计仍将高于美联储目标。点击查看...",
+      "keywords": [
+        "美联储"
+      ],
+      "pub_ts": 1796212763.0,
+      "time_et": "12-02 06:59 ET",
+      "time_bj": "19:59 BJ",
+      "time_kst": "20:59 KST",
+      "time_display": "06:59 ET / 19:59 BJ"
+    },
     {
       "id": "20261202194018684800",
       "title": "特朗普在伊朗拖时间，美联储明年要多加一次？",
@@ -330,19 +343,6 @@
       "time_bj": "14:10 BJ",
       "time_kst": "15:10 KST",
       "time_display": "01:10 ET / 14:10 BJ"
-    },
-    {
-      "id": "20261202134728000800",
-      "title": "WTI原油日内涨超1.00%，现报87.20美元/桶。布伦特原油日内涨幅达1.00%，现…",
-      "summary": "WTI原油日内涨超1.00%，现报87.20美元/桶。布伦特原油日内涨幅达1.00%，现报95.58美元/桶。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796190448.0,
-      "time_et": "12-02 00:47 ET",
-      "time_bj": "13:47 BJ",
-      "time_kst": "14:47 KST",
-      "time_display": "00:47 ET / 13:47 BJ"
     }
   ],
   "ticker_news": {
@@ -1294,27 +1294,27 @@
         "pub_ts": 1796204241.0
       },
       {
+        "title": "Evercore’s Mark Mahaney Sees Meta’s Muse Adding “At Least $45 Billion” a Year Starting in 2030. Here’s What It Takes",
+        "url": "https://www.tikr.com/blog/evercores-mark-mahaney-sees-metas-muse-adding-at-least-45-billion-a-year-starting-in-2030-heres-what-it-takes?ref=yahoofinance&tlnk=yf-261202-p3h5jjr2&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 03:59 ET",
+        "pub_ts": 1796201983.0
+      },
+      {
         "title": "Billionaire Peter Thiel Recently Dumped Most of His Utility Stocks and Loaded 35% of His Fund Into an Exchange-Traded Fund Betting Big on Artificial Intelligence (AI) Infrastructure",
         "url": "https://www.fool.com/investing/2026/12/02/billionaire-peter-thiel-recently-dumped-most-of-his-utility-stocks-and-loaded-35-of-his-fund-into-an-exchange-traded-fund-betting-big-on-artificial-intelligence-ai-infrastructure/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-02 03:05 ET",
         "pub_ts": 1796198701.0
-      },
-      {
-        "title": "Scotiabank Just Upgraded Meta and Raised Its Target to $750. Here’s What Changed",
-        "url": "https://www.tikr.com/blog/scotiabank-just-upgraded-meta-and-raised-its-target-to-750-heres-what-changed?ref=yahoofinance&tlnk=yf-261202-wjq7fv2c&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 23:29 ET",
-        "pub_ts": 1796185779.0
       }
     ],
     "AAPL": [
       {
-        "title": "Apple chair and former CEO Tim Cook says Buffett was 'one of a kind'",
-        "url": "https://finance.yahoo.com/technology/article/apple-chair-and-former-ceo-tim-cook-says-buffett-was-one-of-a-kind-000542396.html?.tsrc=rss",
+        "title": "Michael Burry calls shorting 'a nasty habit' like gambling and cigarettes — and opens shorts on Apple and 'safe' stocks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-calls-shorting-nasty-114500164.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 19:05 ET",
-        "pub_ts": 1796169942.0
+        "time": "12-02 06:45 ET",
+        "pub_ts": 1796211900.0
       },
       {
         "title": "Apple Wins Appeal Against $502 Million Patent Fee in Optis Dispute",
@@ -1331,11 +1331,11 @@
         "pub_ts": 1796170554.0
       },
       {
-        "title": "Warren Buffett dies: Tributes and reactions mourning the 'Oracle of Omaha' pour in from Greg Abel, Tim Cook, and others",
-        "url": "https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html?.tsrc=rss",
+        "title": "Warren Buffett Expected Berkshire to Rise After His Death. History Shows What Usually Happens When a Legend Leaves.",
+        "url": "https://247wallst.com/investing/2026/12/02/warren-buffett-expected-berkshire-to-rise-after-his-death-history-shows-what-usually-happens-when-a-legend-leaves/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 18:55 ET",
-        "pub_ts": 1796169313.0
+        "time": "12-02 06:27 ET",
+        "pub_ts": 1796210853.0
       },
       {
         "title": "This Will Be Nvidia's Stock Price in 2030, According to a Wall Street Analyst (Hint: It May Shock You)",
@@ -1346,6 +1346,20 @@
       }
     ],
     "AMZN": [
+      {
+        "title": "Prediction: This Move in 2027 Will Represent Amazon’s Next Big Thing",
+        "url": "https://www.fool.com/investing/2026/12/02/prediction-this-move-in-2027-will-represent-amazon-s-next-big-thing/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 06:25 ET",
+        "pub_ts": 1796210702.0
+      },
+      {
+        "title": "Amazon Commits Up to $100 Million to AI-Powered Discovery Labs Research Initiative",
+        "url": "https://investorshub.advfn.com/market-news/article/41065/amazon-commits-up-to-100-million-to-ai-powered-discovery-labs-research-initiative?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 06:17 ET",
+        "pub_ts": 1796210270.0
+      },
       {
         "title": "Coupang (CPNG) vs. AMZN and MELI: Is the Market Undervaluing a Scaled E-Commerce Platform After Its Data Breach?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/coupang-cpng-vs-amzn-meli-093840472.html?.tsrc=rss",
@@ -1366,23 +1380,16 @@
         "source": "Yahoo Finance",
         "time": "12-02 01:00 ET",
         "pub_ts": 1796191200.0
-      },
-      {
-        "title": "Amazon's Holiday Quarter Could Be Its Biggest Ever. Here's Why I'd Buy the Stock Before 2027.",
-        "url": "https://www.fool.com/investing/2026/12/02/amazon-s-holiday-quarter-could-be-its-biggest-ever-here-s-why-i-d-buy-the-stock-before-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 00:50 ET",
-        "pub_ts": 1796190602.0
-      },
-      {
-        "title": "What Bezos Is Really Selling With Amazon's AI Model That Trails a Chinese Rival",
-        "url": "https://beincrypto.com/bezos-amazon-ai-model-chinese-rival/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 00:42 ET",
-        "pub_ts": 1796190170.0
       }
     ],
     "PLTR": [
+      {
+        "title": "Palantir Just Got $15 Million Vote of Confidence From Billionaire Stanley Druckenmiller",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-just-got-15-million-113445533.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 06:34 ET",
+        "pub_ts": 1796211285.0
+      },
       {
         "title": "Palantir Unveils Major £1.34M Apprenticeship Pledge to Expand the Health and Social Care Workforce Across England",
         "url": "https://finance.yahoo.com/healthcare/articles/palantir-unveils-major-1-34m-110700480.html?.tsrc=rss",
@@ -1410,13 +1417,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 18:33 ET",
         "pub_ts": 1796167980.0
-      },
-      {
-        "title": "Why Stifel Analysts Are Betting on Palantir Stock Gaining at Least 15% from Here",
-        "url": "https://www.barchart.com/story/news/9088259/why-stifel-analysts-are-betting-on-palantir-stock-gaining-at-least-15-from-here?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 17:01 ET",
-        "pub_ts": 1796162491.0
       }
     ],
     "CRWV": [
@@ -2864,6 +2864,13 @@
     ],
     "LLY": [
       {
+        "title": "Lilly showcases growing hematology portfolio with new results for Jaypirca (pirtobrutinib) across CLL settings and updated data for first-in-class type II JAK2 inhibitor at 2026 ASH Annual Meeting",
+        "url": "https://finance.yahoo.com/healthcare/articles/lilly-showcases-growing-hematology-portfolio-114500046.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 06:45 ET",
+        "pub_ts": 1796211900.0
+      },
+      {
         "title": "Eli Lilly (LLY) Funds New Treatments as Drug Demand Expands",
         "url": "https://finance.yahoo.com/healthcare/articles/eli-lilly-lly-funds-treatments-035652557.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2890,13 +2897,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 13:30 ET",
         "pub_ts": 1796149856.0
-      },
-      {
-        "title": "Hims & Hers Just Dropped 44% in a Month. Is It Time to Sell, or Load Up?",
-        "url": "https://www.tikr.com/blog/hims-hers-just-dropped-44-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261201-c8mw9vvc&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 09:06 ET",
-        "pub_ts": 1796133979.0
       }
     ],
     "ORCL": [
@@ -3334,21 +3334,21 @@
     "VIXY": 1796212607.7967162,
     "NVDA": 1796212178.3969467,
     "TSM": 1796212607.7967162,
-    "AMD": 1796211343.2014616,
-    "AVGO": 1796211343.2014616,
-    "AMAT": 1796211343.2014616,
-    "QCOM": 1796211343.2014616,
+    "AMD": 1796212861.4648151,
+    "AVGO": 1796212861.4648151,
+    "AMAT": 1796212861.4648151,
+    "QCOM": 1796212861.4648151,
     "MSFT": 1796211827.497675,
-    "GOOGL": 1796211343.2014616,
-    "ASML": 1796211343.2014616,
+    "GOOGL": 1796212861.4648151,
+    "ASML": 1796212861.4648151,
     "KOSPI": 1796212607.7967162,
-    "META": 1796211343.2014616,
-    "AAPL": 1796211343.2014616,
-    "AMZN": 1796211343.2014616,
-    "PLTR": 1796211343.2014616,
+    "META": 1796212861.4648151,
+    "AAPL": 1796212861.4648151,
+    "AMZN": 1796212861.4648151,
+    "PLTR": 1796212861.4648151,
     "CRWV": 1796212178.3969467,
-    "NBIS": 1796211343.2014616,
-    "NOW": 1796211343.2014616,
+    "NBIS": 1796212861.4648151,
+    "NOW": 1796212861.4648151,
     "BE": 1796211827.497675,
     "APLD": 1796211827.497675,
     "VST": 1796211827.497675,
@@ -3384,17 +3384,17 @@
     "SNDK": 1796212607.7967162,
     "CRWD": 1796212607.7967162,
     "BTC-USD": 1796212607.7967162,
-    "COIN": 1796211343.2014616,
-    "LLY": 1796211343.2014616,
-    "ORCL": 1796211343.2014616,
-    "MRNA": 1796211343.2014616,
-    "MCD": 1796211343.2014616,
-    "NKE": 1796211343.2014616,
-    "V": 1796211343.2014616,
+    "COIN": 1796212861.4648151,
+    "LLY": 1796212861.4648151,
+    "ORCL": 1796212861.4648151,
+    "MRNA": 1796212861.4648151,
+    "MCD": 1796212861.4648151,
+    "NKE": 1796212861.4648151,
+    "V": 1796212861.4648151,
     "JPM": 1796211665.2814417,
     "WMT": 1796211665.2814417,
     "XOM": 1796211665.2814417,
-    "PEP": 1796211343.2014616,
+    "PEP": 1796212861.4648151,
     "CAT": 1796211665.2814417,
     "ANT": 1796211827.497675,
     "XAUUSD": 1796211665.2814417
@@ -3416,7 +3416,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (06:40 ET / 19:40 BJ) [美联储] [降息] [特朗普]：特朗普催着美联储降息，却把伊朗问题留到了1月，偏偏美联储也将在那时开会。白宫可以再等等，但市场等得起吗？这一个月，谁会先感到压力？一文帮你精细拆解>>",
+    "detail": "⚡ 最新核心快讯 (06:59 ET / 19:59 BJ) [美联储]：华尔街主要投行预计，随着人工智能投资增速放缓及财政刺激效应减弱，2027年美国经济增速将降至1.9%-2.5%，而通胀预计仍将高于美联储目标。点击查看...",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
