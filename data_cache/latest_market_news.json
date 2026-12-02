@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796237211.877,
-  "updated_at_et": "12-02 13:46 ET",
-  "updated_at_kst": "03:46 KST",
+  "updated_at_ts": 1796237287.598,
+  "updated_at_et": "12-02 13:48 ET",
+  "updated_at_kst": "03:48 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -2624,14 +2624,21 @@
         "pub_ts": 1796128440.0
       },
       {
-        "title": "Western Digital Stocks Surge 8.96% as Storage Names Extend Rebound",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-stocks-surge-8-181944185.html?.tsrc=rss",
+        "title": "Is Seagate Stock At Risk After A Record Margin?",
+        "url": "https://www.trefis.com/stock/stx/articles/630565/is-seagate-stock-at-risk-after-a-record-margin/2026-12-02?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-30 13:19 ET",
-        "pub_ts": 1796062784.0
+        "time": "12-02 13:21 ET",
+        "pub_ts": 1796235672.0
       }
     ],
     "STX": [
+      {
+        "title": "Is Seagate Stock At Risk After A Record Margin?",
+        "url": "https://www.trefis.com/stock/stx/articles/630565/is-seagate-stock-at-risk-after-a-record-margin/2026-12-02?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 13:21 ET",
+        "pub_ts": 1796235672.0
+      },
       {
         "title": "SanDisk Falls 5%, Micron Dips 2% as DOJ’s NVIDIA Subpoena in China Smuggling Probes Hits AI Chip Stocks; Seagate Slides 3%",
         "url": "https://247wallst.com/investing/2026/12/02/sandisk-falls-5-micron-dips-2-as-dojs-nvidia-subpoena-in-china-smuggling-probes-hits-ai-chip-stocks-seagate-slides-3/?.tsrc=rss",
@@ -2659,13 +2666,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 14:00 ET",
         "pub_ts": 1796151643.0
-      },
-      {
-        "title": "Did Seagate's Business Really Earn Its Stock's Rise?",
-        "url": "https://www.trefis.com/stock/stx/articles/630184/did-seagate-s-business-really-earn-its-stock-s-rise/2026-12-01?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 13:52 ET",
-        "pub_ts": 1796151141.0
       }
     ],
     "MSTR": [
@@ -2781,39 +2781,39 @@
     ],
     "BTC-USD": [
       {
+        "title": "Austin Campbell Says IBM May Have Had It Right With Hyperledger as DTCC Spreads Across Chains",
+        "url": "https://unchainedcrypto.com/austin-campbell-says-ibm-may-have-had-it-right-with-hyperledger-as-dtcc-spreads-across-chains/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 13:40 ET",
+        "pub_ts": 1796236800.0
+      },
+      {
+        "title": "Sector Update: Financial Stocks Advance in Afternoon Trading",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-afternoon-183622756.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 13:36 ET",
+        "pub_ts": 1796236582.0
+      },
+      {
+        "title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules",
+        "url": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 13:36 ET",
+        "pub_ts": 1796236563.0
+      },
+      {
+        "title": "Robert Kiyosaki revives Lehman warning: Prepare for biggest crash",
+        "url": "https://www.thestreet.com/crypto/markets/robert-kiyosaki-revives-lehman-warning-prepare-for-biggest-crash?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 13:30 ET",
+        "pub_ts": 1796236200.0
+      },
+      {
         "title": "If You Ran Strategy, What Would You Do?",
         "url": "https://www.trefis.com/stock/mstr/articles/630647/if-you-ran-strategy-what-would-you-do/2026-12-02?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-02 12:55 ET",
         "pub_ts": 1796234151.0
-      },
-      {
-        "title": "How Successful Crypto Traders Stay Profitable Even in Bear Markets",
-        "url": "https://beincrypto.com/how-best-crypto-traders-make-profitable-decisions/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 12:54 ET",
-        "pub_ts": 1796234041.0
-      },
-      {
-        "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
-        "url": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 12:36 ET",
-        "pub_ts": 1796232963.0
-      },
-      {
-        "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
-        "url": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 12:06 ET",
-        "pub_ts": 1796231163.0
-      },
-      {
-        "title": "Warren Buffett's greatest lesson for bitcoin holders",
-        "url": "https://finance.yahoo.com/video/warren-buffetts-greatest-lesson-bitcoin-170000005.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 12:00 ET",
-        "pub_ts": 1796230800.0
       }
     ],
     "COIN": [
@@ -3345,23 +3345,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796235753.9892082,
-    "IWM": 1796235753.9892082,
-    "SOXX": 1796235753.9892082,
-    "SPY": 1796235753.9892082,
+    "DIA": 1796237287.5979998,
+    "IWM": 1796237287.5979998,
+    "SOXX": 1796237287.5979998,
+    "SPY": 1796237287.5979998,
     "QQQ": 1796236894.3818023,
-    "KORU": 1796235753.9892082,
-    "SOXL": 1796235753.9892082,
-    "SMH": 1796235753.9892082,
-    "KSTR": 1796235753.9892082,
-    "TLT": 1796235753.9892082,
-    "SQQQ": 1796235753.9892082,
-    "GLD": 1796235753.9892082,
-    "IGV": 1796235753.9892082,
-    "SOXS": 1796235753.9892082,
-    "VIXY": 1796235753.9892082,
+    "KORU": 1796237287.5979998,
+    "SOXL": 1796237287.5979998,
+    "SMH": 1796237287.5979998,
+    "KSTR": 1796237287.5979998,
+    "TLT": 1796237287.5979998,
+    "SQQQ": 1796237287.5979998,
+    "GLD": 1796237287.5979998,
+    "IGV": 1796237287.5979998,
+    "SOXS": 1796237287.5979998,
+    "VIXY": 1796237287.5979998,
     "NVDA": 1796236894.3818023,
-    "TSM": 1796235753.9892082,
+    "TSM": 1796237287.5979998,
     "AMD": 1796235996.8683028,
     "AVGO": 1796235996.8683028,
     "AMAT": 1796235996.8683028,
@@ -3369,7 +3369,7 @@
     "MSFT": 1796236368.4740806,
     "GOOGL": 1796235996.8683028,
     "ASML": 1796235996.8683028,
-    "KOSPI": 1796235753.9892082,
+    "KOSPI": 1796237287.5979998,
     "META": 1796235996.8683028,
     "AAPL": 1796235996.8683028,
     "AMZN": 1796235996.8683028,
@@ -3406,12 +3406,12 @@
     "FPS": 1796236983.1884701,
     "MU": 1796236983.1884701,
     "SKHY": 1796236983.1884701,
-    "WDC": 1796235753.9892082,
-    "STX": 1796235753.9892082,
-    "MSTR": 1796235753.9892082,
-    "SNDK": 1796235753.9892082,
-    "CRWD": 1796235753.9892082,
-    "BTC-USD": 1796235753.9892082,
+    "WDC": 1796237287.5979998,
+    "STX": 1796237287.5979998,
+    "MSTR": 1796237287.5979998,
+    "SNDK": 1796237287.5979998,
+    "CRWD": 1796237287.5979998,
+    "BTC-USD": 1796237287.5979998,
     "COIN": 1796235996.8683028,
     "LLY": 1796235996.8683028,
     "ORCL": 1796235996.8683028,
