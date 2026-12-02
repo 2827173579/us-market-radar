@@ -4391,9 +4391,17 @@
     "2026-12-02:SR_ANCHOR:SOXS:S2:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796233254.0737662
+    },
+    "2026-12-02:QCOM/TLT:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796233541.223275
+    },
+    "2026-12-02:DEFENSIVE_FLIGHT:red:+3.9": {
+      "device": "PC",
+      "ts": 1796233544.5470994
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796233419.7334669,
-  "updated_at": "2026-12-02T17:43:39.733522+00:00"
+  "last_heartbeat_ts": 1796233483.0529652,
+  "updated_at": "2026-12-02T17:45:44.547147+00:00"
 }
