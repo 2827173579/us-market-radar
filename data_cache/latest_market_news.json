@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796198636.596,
-  "updated_at_et": "12-02 03:03 ET",
-  "updated_at_kst": "17:03 KST",
+  "updated_at_ts": 1796198714.48,
+  "updated_at_et": "12-02 03:05 ET",
+  "updated_at_kst": "17:05 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261202160300081800",
+      "title": "美媒爆料：俄罗斯协助伊朗研发洲际导弹，特朗普已获简报",
+      "summary": "西方官员称，俄罗斯专家正在协助伊朗研发洲际弹道导弹相关技术，特朗普已听取有关简报。但美国官员认为，伊朗获得洲际导弹仍可能需要数年。点击查看…",
+      "keywords": [
+        "特朗普"
+      ],
+      "pub_ts": 1796198580.0,
+      "time_et": "12-02 03:03 ET",
+      "time_bj": "16:03 BJ",
+      "time_kst": "17:03 KST",
+      "time_display": "03:03 ET / 16:03 BJ"
+    },
     {
       "id": "20261202154839825800",
       "title": "黄金围绕3600关口上下穿行，多头资金还在布局反弹",
@@ -321,19 +334,6 @@
       "time_bj": "10:17 BJ",
       "time_kst": "11:17 KST",
       "time_display": "21:17 ET / 10:17 BJ"
-    },
-    {
-      "id": "20261202100627084800",
-      "title": "古特雷斯批美国对伊朗动武是“明显误判”！提出核活动与霍尔木兹海峡妥协思路",
-      "summary": "联合国秘书长古特雷斯周二批评美国对伊朗发动军事打击是“明显的误判”，但仍认为美伊有机会通过协议停战。然而，特朗普同日表示，美国“不再需要达成协议”。点击查看",
-      "keywords": [
-        "特朗普"
-      ],
-      "pub_ts": 1796177187.0,
-      "time_et": "12-01 21:06 ET",
-      "time_bj": "10:06 BJ",
-      "time_kst": "11:06 KST",
-      "time_display": "21:06 ET / 10:06 BJ"
     }
   ],
   "ticker_news": {
@@ -2596,6 +2596,13 @@
     ],
     "WDC": [
       {
+        "title": "Zacks Investment Ideas feature highlights: Western Digital and Sandisk",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-064800578.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 01:48 ET",
+        "pub_ts": 1796194080.0
+      },
+      {
         "title": "Can Western Digital Stock Hit $480?",
         "url": "https://www.trefis.com/stock/wdc/articles/630069/can-western-digital-stock-hit-480/2026-12-01?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2622,13 +2629,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 14:11 ET",
         "pub_ts": 1796152269.0
-      },
-      {
-        "title": "What Sent Seagate Stock Higher On Monday?",
-        "url": "https://www.trefis.com/stock/stx/articles/630188/what-sent-seagate-stock-higher-on-monday/2026-12-01?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 14:00 ET",
-        "pub_ts": 1796151643.0
       }
     ],
     "STX": [
@@ -2714,6 +2714,13 @@
         "pub_ts": 1796145214.0
       },
       {
+        "title": "Zacks Investment Ideas feature highlights: Western Digital and Sandisk",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-064800578.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 01:48 ET",
+        "pub_ts": 1796194080.0
+      },
+      {
         "title": "MU, SNDK, SKHY Start December Hot — Micron Inks Deals Past 2031, Says Even Minimum Prices Can Beat Past Margin Highs",
         "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-micron-deals-2031-minimum-prices-beat-margin-highs/cN5TPWKR9Yh?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2733,13 +2740,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 14:06 ET",
         "pub_ts": 1796152018.0
-      },
-      {
-        "title": "Sandisk vs. Micron: Which Artificial Intelligence (AI) Memory Stock Would I Buy for 2027?",
-        "url": "https://www.fool.com/investing/2026/12/01/sandisk-vs-micron-which-artificial-intelligence-ai-memory-stock-would-i-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 12:28 ET",
-        "pub_ts": 1796146082.0
       }
     ],
     "CRWD": [
@@ -3308,23 +3308,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796197142.9992585,
-    "IWM": 1796197142.9992585,
-    "SOXX": 1796197142.9992585,
-    "SPY": 1796197142.9992585,
+    "DIA": 1796198714.4801118,
+    "IWM": 1796198714.4801118,
+    "SOXX": 1796198714.4801118,
+    "SPY": 1796198714.4801118,
     "QQQ": 1796198322.5032563,
-    "KORU": 1796197142.9992585,
-    "SOXL": 1796197142.9992585,
-    "SMH": 1796197142.9992585,
-    "KSTR": 1796197142.9992585,
-    "TLT": 1796197142.9992585,
-    "SQQQ": 1796197142.9992585,
-    "GLD": 1796197142.9992585,
-    "IGV": 1796197142.9992585,
-    "SOXS": 1796197142.9992585,
-    "VIXY": 1796197142.9992585,
+    "KORU": 1796198714.4801118,
+    "SOXL": 1796198714.4801118,
+    "SMH": 1796198714.4801118,
+    "KSTR": 1796198714.4801118,
+    "TLT": 1796198714.4801118,
+    "SQQQ": 1796198714.4801118,
+    "GLD": 1796198714.4801118,
+    "IGV": 1796198714.4801118,
+    "SOXS": 1796198714.4801118,
+    "VIXY": 1796198714.4801118,
     "NVDA": 1796198322.5032563,
-    "TSM": 1796197142.9992585,
+    "TSM": 1796198714.4801118,
     "AMD": 1796197412.8054252,
     "AVGO": 1796197412.8054252,
     "AMAT": 1796197412.8054252,
@@ -3332,7 +3332,7 @@
     "MSFT": 1796197891.575644,
     "GOOGL": 1796197412.8054252,
     "ASML": 1796197412.8054252,
-    "KOSPI": 1796197142.9992585,
+    "KOSPI": 1796198714.4801118,
     "META": 1796197412.8054252,
     "AAPL": 1796197412.8054252,
     "AMZN": 1796197412.8054252,
@@ -3369,12 +3369,12 @@
     "FPS": 1796198475.2888486,
     "MU": 1796198475.2888486,
     "SKHY": 1796198475.2888486,
-    "WDC": 1796197142.9992585,
-    "STX": 1796197142.9992585,
-    "MSTR": 1796197142.9992585,
-    "SNDK": 1796197142.9992585,
-    "CRWD": 1796197142.9992585,
-    "BTC-USD": 1796197142.9992585,
+    "WDC": 1796198714.4801118,
+    "STX": 1796198714.4801118,
+    "MSTR": 1796198714.4801118,
+    "SNDK": 1796198714.4801118,
+    "CRWD": 1796198714.4801118,
+    "BTC-USD": 1796198714.4801118,
     "COIN": 1796197412.8054252,
     "LLY": 1796197412.8054252,
     "ORCL": 1796197412.8054252,
@@ -3407,7 +3407,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (02:48 ET / 15:48 BJ) [非农]：黄金在非农前保持“箱体震荡”行情，多头资金增加少许反弹布局；白银资金争夺情绪升温，反弹不破...或都是震荡的一部分",
+    "detail": "⚡ 最新核心快讯 (03:03 ET / 16:03 BJ) [特朗普]：西方官员称，俄罗斯专家正在协助伊朗研发洲际弹道导弹相关技术，特朗普已听取有关简报。但美国官员认为，伊朗获得洲际导弹仍可能需要数年。点击查看…",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
