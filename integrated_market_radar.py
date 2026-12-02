@@ -9350,7 +9350,7 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
         except Exception as _ip_al_err:
             print(f"  [!] 💬 盘中走廊背离 Discord 推送异常: {_ip_al_err}")
 
-        # 7.85 QQQ / SOXX 蓝色波动带 (P25~P75) 四向穿越哨兵 (突破上沿 / 砸破上沿 / 砸破下沿 / 突破下沿)
+        # 7.85 QQQ / SOXX 蓝色波动带 (P25~P75) + 支撑阻力锚点哨兵 (直发 #聊天室)
         try:
             import corridor_band_sentinel
             _band_res = corridor_band_sentinel.dispatch_qqq_soxx_band_alerts(
@@ -9358,11 +9358,14 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
                 macro_data=macro_data,
                 stocks_data=stocks_sorted,
                 session_code=session_code,
+                sr_anchors=_sr_anchors_map if isinstance(locals().get("_sr_anchors_map"), dict) else None,
             )
             if _band_res.get("sent"):
                 print(f"  [+] 📡 蓝色波动带哨兵已推送: {[x['ticker'] + ':' + x['label'] for x in _band_res['sent']]}")
+            if _band_res.get("sr_sent"):
+                print(f"  [+] 📡 支撑阻力哨兵已推送: {[x['ticker'] + ':' + x['label'] + '(' + x['level_key'] + ')' for x in _band_res['sr_sent']]}")
         except Exception as _band_err:
-            print(f"  [!] 💬 QQQ/SOXX 蓝色波动带 Discord 推送异常: {_band_err}")
+            print(f"  [!] 💬 QQQ/SOXX 蓝色波动带/支撑阻力 Discord 推送异常: {_band_err}")
 
         # 7.9 策略 B：⚡ VIX 盘中真退潮 · 右侧窄止损博反抽 (严格倒挂禁令 + VIX<=-5% + 09:45~15:00 ET)
         try:

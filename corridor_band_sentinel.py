@@ -40,11 +40,53 @@ if hasattr(sys.stderr, "reconfigure"):
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DEFAULT_FORECAST_PATH = os.path.join(BASE_DIR, "data_cache", "intraday_path_forecasts.json")
 DEFAULT_SNAPSHOT_PATH = os.path.join(BASE_DIR, "data_cache", "latest_radar_snapshot.json")
+DEFAULT_SR_ANCHORS_PATH = os.path.join(BASE_DIR, "data_cache", "daily_sr_anchors.json")
 DEFAULT_STATE_PATH = os.path.join(BASE_DIR, "data_cache", "corridor_band_state.json")
 
 BAND_WATCH_TICKERS: Tuple[str, ...] = ("QQQ", "SOXX")
 BAND_HYSTERESIS_PCT: float = 0.0005  # 0.05% 回归滞回防贴线抖动
 BAND_EVENT_COOLDOWN_SEC: float = 180.0  # 同方向穿越冷却 3 分钟防连续刷屏
+
+# 支撑带 / 阻力位监控参数（与 V2.0 筹码点位 daily_sr_anchors.json 对齐）
+SR_NEAR_PCT_MAP: Dict[str, float] = {
+    "QQQ": 0.0035,   # 0.35% 内视为接近支撑/阻力
+    "SOXX": 0.0050,  # 0.50% 内视为接近支撑/阻力（半导体波动率更高）
+}
+SR_STRONG_BREAK_PCT_MAP: Dict[str, float] = {
+    "QQQ": 0.0025,   # 单次强突破/砸破确认阈值 0.25%
+    "SOXX": 0.0035,  # 单次强突破/砸破确认阈值 0.35%
+}
+SR_CONFIRM_MARGIN_PCT: float = 0.0005  # 连续 2 次轮询站稳/跌破的最小有效幅度 0.05%
+SR_CONFIRM_POLLS: int = 2              # 连续 2 次轮询确认突破/砸破（防 1 根毛刺假动作）
+SR_NEAR_REARM_MULT: float = 1.6        # 离开 1.6 倍接近阈值后才重新武装「接近」提醒
+SR_EVENT_COOLDOWN_SEC: float = 600.0   # 同一档位同类 S/R 提醒冷却 10 分钟
+
+SR_EVENT_META: Dict[str, Dict[str, Any]] = {
+    "NEAR_SUPPORT": {
+        "emoji": "🟡",
+        "label": "接近支撑带",
+        "color": 0xFBBF24,
+        "advice": "现价已贴近关键支撑带，重点观察承接与日内 VWAP/量能反应（企稳可看低吸，放量失守则严控止损）。",
+    },
+    "NEAR_RESISTANCE": {
+        "emoji": "🟠",
+        "label": "接近阻力位",
+        "color": 0xFB923C,
+        "advice": "现价已逼近上方关键阻力位，多单留意逢高分批止盈或移动保护，勿在阻力脸前盲目追高。",
+    },
+    "CONFIRMED_BREAK_RESISTANCE": {
+        "emoji": "🚀",
+        "label": "确认冲破阻力位",
+        "color": 0x00E676,
+        "advice": "价格连续站稳或放量冲破上方阻力，原阻力有望转化为支撑，顺势关注上行延续（回踩不破为佳）。",
+    },
+    "CONFIRMED_BREAK_SUPPORT": {
+        "emoji": "💥",
+        "label": "确认砸破支撑带",
+        "color": 0xF85149,
+        "advice": "价格连续失守或放量砸穿关键支撑带，警惕加速下探至下一档支撑，多单严格防守勿盲目接飞刀。",
+    },
+}
 
 EVENT_META: Dict[str, Dict[str, Any]] = {
     "BREAK_ABOVE_UPPER": {
@@ -243,6 +285,213 @@ def _build_linked_etf_line(ticker: str, quote_lookup: Dict[str, Any]) -> str:
     return "🔗 **关联 3X 杠杆**：" + " ｜ ".join(parts)
 
 
+def _extract_sr_levels(
+    ticker: str,
+    sr_anchors: Optional[Dict[str, Any]],
+    quote_lookup: Dict[str, Any],
+) -> Tuple[List[Tuple[str, float, str]], Optional[float]]:
+    """
+    从 daily_sr_anchors (或 quote_lookup) 提取 S2/S1/R1/R2 静态点位与日内 VWAP。
+    返回 (levels, vwap)，其中 levels 为按价格升序排列的 [(key, price, source), ...]。
+    """
+    tk_u = str(ticker or "").strip().upper()
+    anc: Dict[str, Any] = {}
+    if isinstance(sr_anchors, dict):
+        inner = sr_anchors.get("anchors") if isinstance(sr_anchors.get("anchors"), dict) else sr_anchors
+        cand = inner.get(tk_u) if isinstance(inner, dict) else None
+        if isinstance(cand, dict):
+            anc = cand
+
+    q = quote_lookup.get(tk_u) if isinstance(quote_lookup.get(tk_u), dict) else {}
+
+    def _pick(keys: Tuple[str, ...]) -> Optional[float]:
+        for src in (anc, q):
+            if not isinstance(src, dict):
+                continue
+            for k in keys:
+                v = _safe_float(src.get(k))
+                if v is not None and v > 0:
+                    return round(v, 2)
+        return None
+
+    def _pick_src(key: str) -> str:
+        raw = str((anc.get(key) if isinstance(anc, dict) else "") or "").strip().upper()
+        if raw == "REAL_CHIPS":
+            return "真实筹码"
+        if raw == "GAP_PULLBACK":
+            return "缺口回撤"
+        if raw == "ATR_ESTIMATE":
+            return "ATR估算"
+        return ""
+
+    specs = [
+        ("S2", ("anchor_s2", "s2"), _pick_src("s2_source")),
+        ("S1", ("anchor_s1", "s1"), _pick_src("s1_source")),
+        ("R1", ("anchor_r1", "r1"), _pick_src("r1_source")),
+        ("R2", ("anchor_r2", "r2"), _pick_src("r2_source")),
+    ]
+    levels: List[Tuple[str, float, str]] = []
+    seen_px: set = set()
+    for lv_key, keys, src_cn in specs:
+        px = _pick(keys)
+        if px is not None and px > 0 and px not in seen_px:
+            levels.append((lv_key, px, src_cn))
+            seen_px.add(px)
+    levels.sort(key=lambda x: x[1])
+
+    vwap = _safe_float(q.get("vwap")) if isinstance(q, dict) else None
+    if vwap is not None and vwap <= 0:
+        vwap = None
+    return levels, vwap
+
+
+def _format_sr_level_name(level_key: str, role: str) -> str:
+    """
+    根据点位类型与当前多空角色生成直观中文名称（支持顶底互换 旧R1/旧S1）。
+    role: "SUPPORT" 或 "RESISTANCE"
+    """
+    k = str(level_key or "").upper()
+    if role == "SUPPORT":
+        if k == "S1":
+            return "一级支撑 S1"
+        if k == "S2":
+            return "二级支撑 S2"
+        if k == "R1":
+            return "旧R1 互换支撑"
+        if k == "R2":
+            return "旧R2 互换支撑"
+        return f"支撑 {k}"
+    # RESISTANCE
+    if k == "R1":
+        return "一级阻力 R1"
+    if k == "R2":
+        return "二级阻力 R2"
+    if k == "S1":
+        return "旧S1 反压阻力"
+    if k == "S2":
+        return "旧S2 反压阻力"
+    return f"阻力 {k}"
+
+
+def _evaluate_sr_level_step(
+    lv_state: Optional[Dict[str, Any]],
+    cur_px: float,
+    lv_px: float,
+    near_pct: float,
+    strong_break_pct: float,
+    confirm_margin_pct: float = SR_CONFIRM_MARGIN_PCT,
+    confirm_polls: int = SR_CONFIRM_POLLS,
+) -> Tuple[Dict[str, Any], Optional[str], str]:
+    """
+    单档位 S/R 哨兵状态机（支持接近防刷屏重武装 + 连续2次轮询/强突破确认 + 顶底互换）。
+    返回 (new_lv_state, event_code_or_None, role_at_event)。
+    - side == "ABOVE": 现价在档位上方 -> 该档位当前充当 SUPPORT
+    - side == "BELOW": 现价在档位下方 -> 该档位当前充当 RESISTANCE
+    """
+    if cur_px <= 0 or lv_px <= 0:
+        return (dict(lv_state or {"side": "BELOW", "above_streak": 0, "below_streak": 0, "near_armed": True})), None, "RESISTANCE"
+
+    rel = (cur_px - lv_px) / lv_px
+    rearm_pct = near_pct * SR_NEAR_REARM_MULT
+
+    # 当日首次观测：只初始化相对位置（防止盘前跳空越过旧R1时误报“确认冲破阻力”）
+    if not isinstance(lv_state, dict) or lv_state.get("side") not in ("ABOVE", "BELOW"):
+        init_side = "ABOVE" if cur_px >= lv_px else "BELOW"
+        dist = abs(rel)
+        new_st = {
+            "side": init_side,
+            "above_streak": 0,
+            "below_streak": 0,
+            "near_armed": True,
+        }
+        if dist <= near_pct:
+            new_st["near_armed"] = False
+            if init_side == "ABOVE":
+                return new_st, "NEAR_SUPPORT", "SUPPORT"
+            return new_st, "NEAR_RESISTANCE", "RESISTANCE"
+        return new_st, None, ("SUPPORT" if init_side == "ABOVE" else "RESISTANCE")
+
+    side = str(lv_state["side"])
+    above_streak = int(lv_state.get("above_streak", 0) or 0)
+    below_streak = int(lv_state.get("below_streak", 0) or 0)
+    near_armed = bool(lv_state.get("near_armed", True))
+
+    if side == "BELOW":
+        # 该档位当前作为 RESISTANCE（阻力位）在现价上方
+        if cur_px > lv_px:
+            above_streak += 1
+            below_streak = 0
+            confirmed = (
+                (above_streak >= confirm_polls and rel >= confirm_margin_pct)
+                or (rel >= strong_break_pct)
+            )
+            if confirmed:
+                return (
+                    {"side": "ABOVE", "above_streak": 0, "below_streak": 0, "near_armed": False},
+                    "CONFIRMED_BREAK_RESISTANCE",
+                    "RESISTANCE",
+                )
+            return (
+                {"side": "BELOW", "above_streak": above_streak, "below_streak": 0, "near_armed": near_armed},
+                None,
+                "RESISTANCE",
+            )
+        # 仍在阻力下方
+        above_streak = 0
+        dist = (lv_px - cur_px) / lv_px
+        if dist > rearm_pct:
+            near_armed = True
+        elif dist <= near_pct and near_armed:
+            return (
+                {"side": "BELOW", "above_streak": 0, "below_streak": 0, "near_armed": False},
+                "NEAR_RESISTANCE",
+                "RESISTANCE",
+            )
+        return (
+            {"side": "BELOW", "above_streak": 0, "below_streak": 0, "near_armed": near_armed},
+            None,
+            "RESISTANCE",
+        )
+
+    # side == "ABOVE": 该档位当前作为 SUPPORT（支撑带）在现价下方
+    if cur_px < lv_px:
+        below_streak += 1
+        above_streak = 0
+        drop_rel = -rel
+        confirmed = (
+            (below_streak >= confirm_polls and drop_rel >= confirm_margin_pct)
+            or (drop_rel >= strong_break_pct)
+        )
+        if confirmed:
+            return (
+                {"side": "BELOW", "above_streak": 0, "below_streak": 0, "near_armed": False},
+                "CONFIRMED_BREAK_SUPPORT",
+                "SUPPORT",
+            )
+        return (
+            {"side": "ABOVE", "above_streak": 0, "below_streak": below_streak, "near_armed": near_armed},
+            None,
+            "SUPPORT",
+        )
+
+    # 仍在支撑上方
+    below_streak = 0
+    dist = (cur_px - lv_px) / lv_px
+    if dist > rearm_pct:
+        near_armed = True
+    elif dist <= near_pct and near_armed:
+        return (
+            {"side": "ABOVE", "above_streak": 0, "below_streak": 0, "near_armed": False},
+            "NEAR_SUPPORT",
+            "SUPPORT",
+        )
+    return (
+        {"side": "ABOVE", "above_streak": 0, "below_streak": 0, "near_armed": near_armed},
+        None,
+        "SUPPORT",
+    )
+
+
 def _post_discord_embed(
     webhook_url: str,
     embed: Dict[str, Any],
@@ -311,12 +560,20 @@ def dispatch_qqq_soxx_band_alerts(
     state_path: Optional[str] = None,
     tickers: Tuple[str, ...] = BAND_WATCH_TICKERS,
     cooldown_sec: float = BAND_EVENT_COOLDOWN_SEC,
+    sr_anchors: Optional[Dict[str, Any]] = None,
+    sr_cooldown_sec: float = SR_EVENT_COOLDOWN_SEC,
 ) -> Dict[str, Any]:
     """
-    监测 QQQ / SOXX 蓝色波动带 (P25~P75) 上下沿穿越并发送 Discord Embed。
-    返回 {"sent": [...], "transitions": [...], "blocked_reason": str}
+    监测 QQQ / SOXX 蓝色波动带 (P25~P75) 上下沿穿越 + 支撑带/阻力位接近与确认突破/砸破，并发送 Discord Embed。
+    返回 {"sent": [...], "transitions": [...], "sr_sent": [...], "sr_events": [...], "blocked_reason": str}
     """
-    res: Dict[str, Any] = {"sent": [], "transitions": [], "blocked_reason": ""}
+    res: Dict[str, Any] = {
+        "sent": [],
+        "transitions": [],
+        "sr_sent": [],
+        "sr_events": [],
+        "blocked_reason": "",
+    }
 
     cur_et = now_et or datetime.now(ET_TZ)
     if cur_et.weekday() >= 5:
@@ -336,19 +593,26 @@ def dispatch_qqq_soxx_band_alerts(
         res["blocked_reason"] = "OUTSIDE_0945_1550_ET"
         return res
 
-    if not isinstance(intraday_forecasts, dict):
-        res["blocked_reason"] = "NO_FORECAST_DATA"
-        return res
-    by_ticker = intraday_forecasts.get("by_ticker")
-    if not isinstance(by_ticker, dict) or not by_ticker:
-        res["blocked_reason"] = "EMPTY_FORECASTS"
-        return res
-
     day_et = cur_et.strftime("%Y-%m-%d")
-    doc_date = str(intraday_forecasts.get("forecast_date") or "")
-    if doc_date and doc_date != day_et:
-        res["blocked_reason"] = "STALE_FORECAST_DATE"
-        return res
+    forecasts_valid = True
+    by_ticker: Dict[str, Any] = {}
+    doc_date = ""
+    slots: List[str] = []
+    if not isinstance(intraday_forecasts, dict):
+        forecasts_valid = False
+        res["blocked_reason"] = "NO_FORECAST_DATA"
+    else:
+        by_ticker_raw = intraday_forecasts.get("by_ticker")
+        doc_date = str(intraday_forecasts.get("forecast_date") or "")
+        slots = intraday_forecasts.get("time_slots") or []
+        if not isinstance(by_ticker_raw, dict) or not by_ticker_raw:
+            forecasts_valid = False
+            res["blocked_reason"] = "EMPTY_FORECASTS"
+        elif doc_date and doc_date != day_et:
+            forecasts_valid = False
+            res["blocked_reason"] = "STALE_FORECAST_DATE"
+        else:
+            by_ticker = by_ticker_raw
 
     quote_lookup: Dict[str, Any] = {}
     if isinstance(stocks_data, (list, tuple)):
@@ -362,16 +626,28 @@ def dispatch_qqq_soxx_band_alerts(
         for k, v in macro_data.items():
             quote_lookup[str(k).upper()] = v
 
+    has_any_sr = False
+    for tk in tickers:
+        lvs, _ = _extract_sr_levels(tk, sr_anchors, quote_lookup)
+        if lvs:
+            has_any_sr = True
+            break
+
+    if not forecasts_valid and not has_any_sr:
+        return res
+    if has_any_sr and not forecasts_valid:
+        res["blocked_reason"] = ""
+
     st_file = state_path or DEFAULT_STATE_PATH
     state = _load_json(st_file)
     if state.get("date_et") != day_et:
-        state = {"date_et": day_et, "tickers": {}}
+        state = {"date_et": day_et, "tickers": {}, "sr_tickers": {}}
     tk_states = state.setdefault("tickers", {})
+    sr_states = state.setdefault("sr_tickers", {})
 
     wh_url = webhook_url if webhook_url is not None else get_band_webhook_url()
     bot_tok, bot_ch = get_band_bot_target()
     now_ts = time.time()
-    slots = intraday_forecasts.get("time_slots") or []
     state_dirty = False
 
     try:
@@ -381,7 +657,8 @@ def dispatch_qqq_soxx_band_alerts(
         shared_alert_state = None
         has_shared = False
 
-    for tk in tickers:
+    # ── Part A: 蓝色波动带 (P25~P75) 四向穿越监测 ──
+    for tk in (tickers if forecasts_valid else ()):
         item = by_ticker.get(tk)
         if not isinstance(item, dict) or str(item.get("status") or "").lower() != "ok":
             continue
@@ -497,6 +774,107 @@ def dispatch_qqq_soxx_band_alerts(
             "last_events": last_events,
         }
 
+    # ── Part B: 支撑带 / 阻力位 (S2/S1/R1/R2) 接近 & 确认冲破/砸破监测 ──
+    now_hm_et = cur_et.strftime("%H:%M")
+    for tk in tickers:
+        levels, vwap = _extract_sr_levels(tk, sr_anchors, quote_lookup)
+        if not levels:
+            continue
+
+        live_px, live_pct = _extract_quote_price_pct(tk, quote_lookup)
+        cur_px = live_px
+        if (cur_px is None or cur_px <= 0) and forecasts_valid:
+            item = by_ticker.get(tk)
+            if isinstance(item, dict):
+                div = item.get("divergence") or {}
+                cur_px = _safe_float(div.get("actual_price"))
+        if cur_px is None or cur_px <= 0:
+            continue
+
+        near_pct = SR_NEAR_PCT_MAP.get(tk, 0.0040)
+        strong_break_pct = SR_STRONG_BREAK_PCT_MAP.get(tk, 0.0030)
+        sr_rec = sr_states.get(tk) or {}
+        lv_map = dict(sr_rec.get("levels") or {})
+        sr_last_events = dict(sr_rec.get("last_events") or {})
+
+        level_summary = " ｜ ".join(f"{k} `${p:.2f}`" for k, p, _ in levels)
+        pct_day_s = f"（当日 `{live_pct:+.2f}%`）" if live_pct is not None else ""
+        vwap_part = f" ｜ 日内 VWAP `${vwap:.2f}` (`{((cur_px - vwap) / vwap * 100.0):+.2f}%`)" if (vwap and vwap > 0) else ""
+
+        for lv_key, lv_px, lv_src in levels:
+            prev_lv_st = lv_map.get(lv_key)
+            new_lv_st, sr_ev, role = _evaluate_sr_level_step(
+                prev_lv_st,
+                cur_px=cur_px,
+                lv_px=lv_px,
+                near_pct=near_pct,
+                strong_break_pct=strong_break_pct,
+            )
+            if prev_lv_st != new_lv_st:
+                state_dirty = True
+            lv_map[lv_key] = new_lv_st
+
+            if sr_ev is None:
+                continue
+
+            lv_name = _format_sr_level_name(lv_key, role)
+            ev_meta = SR_EVENT_META[sr_ev]
+            res["sr_events"].append({
+                "ticker": tk,
+                "level_key": lv_key,
+                "level_name": lv_name,
+                "level_price": lv_px,
+                "event": sr_ev,
+                "price": cur_px,
+            })
+
+            ev_key = f"{lv_key}:{sr_ev}"
+            last_sr_ts = float(sr_last_events.get(ev_key, 0.0) or 0.0)
+            dedupe_key = f"{day_et}:SR_ANCHOR:{tk}:{lv_key}:{sr_ev}"
+
+            cooldown_hit = (now_ts - last_sr_ts) < sr_cooldown_sec
+            shared_hit = bool(has_shared and shared_alert_state.is_sent(dedupe_key, max_age=sr_cooldown_sec))
+
+            if not cooldown_hit and not shared_hit:
+                diff_pct = ((cur_px - lv_px) / lv_px * 100.0) if lv_px > 0 else 0.0
+                src_tag = f" · {lv_src}" if lv_src else ""
+                title = f"{ev_meta['emoji']} 【{tk}】{ev_meta['label']}（{lv_name} ${lv_px:.2f}）"
+                desc_lines = [
+                    f"**{tk}** 在 `{now_hm_et} ET` 触发 **{ev_meta['label']}**",
+                    f"• **关键点位**：**{lv_name}** `${lv_px:.2f}`{src_tag}（现价相对点位 `{diff_pct:+.2f}%`）",
+                    f"• **实时现价**：**`${cur_px:.2f}`**{pct_day_s}{vwap_part}",
+                    f"• **当日筹码地图**：{level_summary}",
+                    f"• {_build_linked_etf_line(tk, quote_lookup)}",
+                    "",
+                    f"💡 {ev_meta['advice']}",
+                ]
+                embed = {
+                    "title": title,
+                    "description": "\n".join(desc_lines),
+                    "color": ev_meta["color"],
+                    "footer": {"text": f"小豆泥·支撑阻力哨兵 ({day_et} {now_hm_et} ET)"},
+                }
+                if _post_discord_embed(wh_url, embed, username="小豆泥·支撑阻力哨兵", bot_token=bot_tok, channel_id=bot_ch):
+                    sr_last_events[ev_key] = now_ts
+                    state_dirty = True
+                    if has_shared:
+                        shared_alert_state.mark(dedupe_key, "SR_SENTINEL")
+                    res["sr_sent"].append({
+                        "ticker": tk,
+                        "level_key": lv_key,
+                        "level_name": lv_name,
+                        "level_price": lv_px,
+                        "event": sr_ev,
+                        "label": ev_meta["label"],
+                        "price": cur_px,
+                    })
+
+        sr_states[tk] = {
+            "levels": lv_map,
+            "last_price": round(cur_px, 4),
+            "last_events": sr_last_events,
+        }
+
     if state_dirty or state.get("date_et") == day_et:
         _save_json_atomic(st_file, state)
 
@@ -504,16 +882,18 @@ def dispatch_qqq_soxx_band_alerts(
 
 
 def run_once_from_local_cache(dry_run: bool = False) -> Dict[str, Any]:
-    """从本地缓存快照读取数据并运行一次蓝色波动带检测（支持 --dry-run）。"""
+    """从本地缓存快照读取数据并运行一次蓝色波动带 + 支撑阻力检测（支持 --dry-run）。"""
     if dry_run:
         os.environ["RADAR_DISABLE_EXTERNAL_ALERTS"] = "1"
     forecasts = _load_json(DEFAULT_FORECAST_PATH)
     snap = _load_json(DEFAULT_SNAPSHOT_PATH)
+    sr_doc = _load_json(DEFAULT_SR_ANCHORS_PATH)
     tickers_map = snap.get("tickers") if isinstance(snap.get("tickers"), dict) else {}
     res = dispatch_qqq_soxx_band_alerts(
         intraday_forecasts=forecasts,
         macro_data=tickers_map,
         session_code=snap.get("session_code"),
+        sr_anchors=sr_doc,
     )
     print(f"[BandSentinel] result: {json.dumps(res, ensure_ascii=False)}")
     return res

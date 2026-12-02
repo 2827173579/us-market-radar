@@ -199,6 +199,138 @@ class TestCorridorBandSentinel(unittest.TestCase):
         self.assertEqual(captured[0]["auth"], "Bot test_bot_tok_123")
         self.assertIn("【QQQ】突破蓝色波动带上沿", captured[0]["payload"]["embeds"][0]["title"])
 
+    def _make_sr_anchors(self):
+        return {
+            "date_et": "2026-12-02",
+            "anchors": {
+                "QQQ": {
+                    "anchor_s2": 625.71,
+                    "anchor_s1": 641.70,
+                    "anchor_r1": 663.52,
+                    "anchor_r2": 676.49,
+                    "s2_source": "ATR_ESTIMATE",
+                    "s1_source": "ATR_ESTIMATE",
+                    "r1_source": "REAL_CHIPS",
+                    "r2_source": "REAL_CHIPS",
+                },
+                "SOXX": {
+                    "anchor_s2": 122.85,
+                    "anchor_s1": 130.00,
+                    "anchor_r1": 139.77,
+                    "anchor_r2": 146.20,
+                    "s2_source": "ATR_ESTIMATE",
+                    "s1_source": "REAL_CHIPS",
+                    "r1_source": "REAL_CHIPS",
+                    "r2_source": "REAL_CHIPS",
+                },
+            },
+        }
+
+    def test_sr_near_and_two_poll_confirmed_breakout_breakdown(self):
+        captured, fake_open = self._capture_posts()
+        sr = self._make_sr_anchors()
+        dt = datetime(2026, 12, 2, 11, 0, tzinfo=ET_TZ)
+
+        def _quotes(qqq_px, soxx_px):
+            return {
+                "QQQ": {"active_price": qqq_px, "pct_change": 0.85, "vwap": 662.10},
+                "SOXX": {"active_price": soxx_px, "pct_change": -1.20, "vwap": 132.50},
+                "TQQQ": {"active_price": 54.00, "pct_change": 2.50},
+                "SQQQ": {"active_price": 40.50, "pct_change": -2.45},
+                "SOXL": {"active_price": 42.10, "pct_change": -3.60},
+                "SOXS": {"active_price": 44.80, "pct_change": 3.55},
+            }
+
+        with patch("urllib.request.urlopen", side_effect=fake_open):
+            # Poll 1 (baseline init): QQQ=655 (between S1=641.70 & R1=663.52), SOXX=133 (between S1=130 & R1=139.77)
+            r0 = cbs.dispatch_qqq_soxx_band_alerts(
+                None, macro_data=_quotes(655.0, 133.0), now_et=dt, session_code="REGULAR",
+                state_path=self.state_file, sr_anchors=sr,
+            )
+            self.assertEqual(len(r0["sr_sent"]), 0)
+
+            # Poll 2: QQQ approaches R1 (662.0 vs 663.52 = -0.23% <= 0.35%); SOXX approaches S1 (130.50 vs 130.00 = +0.38% <= 0.50%)
+            r1 = cbs.dispatch_qqq_soxx_band_alerts(
+                None, macro_data=_quotes(662.0, 130.50), now_et=dt, session_code="REGULAR",
+                state_path=self.state_file, sr_anchors=sr,
+            )
+            self.assertEqual(len(r1["sr_sent"]), 2)
+            self.assertEqual(r1["sr_sent"][0]["event"], "NEAR_RESISTANCE")
+            self.assertEqual(r1["sr_sent"][1]["event"], "NEAR_SUPPORT")
+
+            # Poll 3: Still hovering near R1 / S1 -> must NOT spam again while near_armed is False
+            r2 = cbs.dispatch_qqq_soxx_band_alerts(
+                None, macro_data=_quotes(662.5, 130.40), now_et=dt, session_code="REGULAR",
+                state_path=self.state_file, sr_anchors=sr,
+            )
+            self.assertEqual(len(r2["sr_sent"]), 0)
+
+            # Poll 4: 1st poll tiny poke beyond R1 (664.0, +0.07% < 0.25%) & below S1 (129.80, -0.15% < 0.35%) -> wait for 2nd poll
+            r3 = cbs.dispatch_qqq_soxx_band_alerts(
+                None, macro_data=_quotes(664.0, 129.80), now_et=dt, session_code="REGULAR",
+                state_path=self.state_file, sr_anchors=sr,
+            )
+            self.assertEqual(len(r3["sr_sent"]), 0)
+
+            # Poll 5: 2nd consecutive poll holds above R1 (664.20) & below S1 (129.75) -> CONFIRMED!
+            r4 = cbs.dispatch_qqq_soxx_band_alerts(
+                None, macro_data=_quotes(664.20, 129.75), now_et=dt, session_code="REGULAR",
+                state_path=self.state_file, sr_anchors=sr,
+            )
+            self.assertEqual(len(r4["sr_sent"]), 2)
+            self.assertEqual(r4["sr_sent"][0]["event"], "CONFIRMED_BREAK_RESISTANCE")
+            self.assertEqual(r4["sr_sent"][1]["event"], "CONFIRMED_BREAK_SUPPORT")
+
+        titles = [p["embeds"][0]["title"] for p in captured]
+        descs = [p["embeds"][0]["description"] for p in captured]
+        self.assertTrue(any("【QQQ】接近阻力位" in t and "一级阻力 R1" in t for t in titles))
+        self.assertTrue(any("【SOXX】接近支撑带" in t and "一级支撑 S1" in t for t in titles))
+        self.assertTrue(any("【QQQ】确认冲破阻力位" in t and "一级阻力 R1" in t for t in titles))
+        self.assertTrue(any("【SOXX】确认砸破支撑带" in t and "一级支撑 S1" in t for t in titles))
+        self.assertIn("VWAP", descs[0])
+        self.assertIn("TQQQ", descs[0])
+        self.assertIn("SOXL", descs[1])
+
+    def test_sr_gap_over_old_r1_flipped_support_and_strong_breakdown(self):
+        captured, fake_open = self._capture_posts()
+        sr = self._make_sr_anchors()
+        dt = datetime(2026, 12, 2, 11, 5, tzinfo=ET_TZ)
+
+        with patch("urllib.request.urlopen", side_effect=fake_open):
+            # Poll 1: QQQ already gapped above R1=663.52 at 668.00 -> must NOT emit bogus CONFIRMED_BREAK_RESISTANCE
+            r0 = cbs.dispatch_qqq_soxx_band_alerts(
+                None,
+                macro_data={"QQQ": {"active_price": 668.00, "pct_change": 1.50, "vwap": 666.00}},
+                now_et=dt, session_code="REGULAR", state_path=self.state_file, sr_anchors=sr,
+                tickers=("QQQ",),
+            )
+            self.assertEqual(len(r0["sr_sent"]), 0)
+
+            # Poll 2: Pullback to 665.00 (+0.22% above 旧R1 663.52) -> NEAR_SUPPORT on 旧R1 互换支撑
+            r1 = cbs.dispatch_qqq_soxx_band_alerts(
+                None,
+                macro_data={"QQQ": {"active_price": 665.00, "pct_change": 1.04, "vwap": 666.00}},
+                now_et=dt, session_code="REGULAR", state_path=self.state_file, sr_anchors=sr,
+                tickers=("QQQ",),
+            )
+            self.assertEqual(len(r1["sr_sent"]), 1)
+            self.assertEqual(r1["sr_sent"][0]["event"], "NEAR_SUPPORT")
+            self.assertIn("旧R1", r1["sr_sent"][0]["level_name"])
+
+            # Poll 3: Strong breakdown below 旧R1 by -0.35% (661.20) -> immediate CONFIRMED_BREAK_SUPPORT
+            r2 = cbs.dispatch_qqq_soxx_band_alerts(
+                None,
+                macro_data={"QQQ": {"active_price": 661.20, "pct_change": 0.46, "vwap": 665.00}},
+                now_et=dt, session_code="REGULAR", state_path=self.state_file, sr_anchors=sr,
+                tickers=("QQQ",),
+            )
+            self.assertEqual(len(r2["sr_sent"]), 1)
+            self.assertEqual(r2["sr_sent"][0]["event"], "CONFIRMED_BREAK_SUPPORT")
+            self.assertIn("旧R1", r2["sr_sent"][0]["level_name"])
+
+        self.assertIn("旧R1 互换支撑", captured[0]["embeds"][0]["title"])
+        self.assertIn("确认砸破支撑带", captured[1]["embeds"][0]["title"])
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
