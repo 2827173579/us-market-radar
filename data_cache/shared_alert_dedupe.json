@@ -4619,9 +4619,13 @@
     "2026-12-02:SPCX/KSTR:5M_ENTRY": {
       "device": "PC",
       "ts": 1796244801.8909705
+    },
+    "2026-12-02:MSFT/META/VST/LUNR/CEG/QQQ/TLT:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796244936.3367007
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796244824.7786574,
-  "updated_at": "2026-12-02T20:54:28.987252+00:00"
+  "last_heartbeat_ts": 1796244890.657151,
+  "updated_at": "2026-12-02T20:55:36.336745+00:00"
 }
