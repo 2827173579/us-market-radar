@@ -4423,9 +4423,13 @@
     "2026-12-02:WDC/AXP:5M_ENTRY": {
       "device": "PC",
       "ts": 1796234416.1816926
+    },
+    "2026-12-02:BLUE_BAND:QQQ:FALL_BELOW_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796234495.5950496
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796234368.345692,
-  "updated_at": "2026-12-02T18:00:16.181739+00:00"
+  "last_heartbeat_ts": 1796234438.4909563,
+  "updated_at": "2026-12-02T18:01:35.595106+00:00"
 }
