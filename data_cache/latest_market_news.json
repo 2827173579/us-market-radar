@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796172813.096,
-  "updated_at_et": "12-01 19:53 ET",
-  "updated_at_kst": "09:53 KST",
+  "updated_at_ts": 1796172877.391,
+  "updated_at_et": "12-01 19:54 ET",
+  "updated_at_kst": "09:54 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -3087,6 +3087,20 @@
     ],
     "JPM": [
       {
+        "title": "J.P. Morgan’s AI Playbook for 2027: 5 Stocks to Watch and Why",
+        "url": "https://finance.yahoo.com/technology/ai/articles/j-p-morgan-ai-playbook-002237763.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 19:22 ET",
+        "pub_ts": 1796170957.0
+      },
+      {
+        "title": "Nebius Targets Up to $13 Billion in 2027 Sales. Can Capacity Catch Up?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nebius-targets-13-billion-2027-001849992.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 19:18 ET",
+        "pub_ts": 1796170729.0
+      },
+      {
         "title": "Anthropic Raised $91.6 Billion in Its IPO. Its Compute Bill Is Climbing",
         "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-raised-91-6-billion-001802600.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3106,20 +3120,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 19:16 ET",
         "pub_ts": 1796170607.0
-      },
-      {
-        "title": "AWS Sales Jumped 39%. Can Amazon’s AI Spending Pay Off?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/aws-sales-jumped-39-amazon-001534650.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 19:15 ET",
-        "pub_ts": 1796170534.0
-      },
-      {
-        "title": "JPMorgan rolls out auto-vote plan to make it easier for small investors to back board",
-        "url": "https://nypost.com/2026/12/01/business/jpmorgan-rolls-out-auto-vote-plan-to-make-it-easier-for-mom-and-pop-investors-to-back-board/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 16:49 ET",
-        "pub_ts": 1796161780.0
       }
     ],
     "WMT": [
@@ -3235,6 +3235,13 @@
     ],
     "CAT": [
       {
+        "title": "Caterpillar’s 2-Gigawatt Data Center Order Brings a 2027 Execution Test",
+        "url": "https://finance.yahoo.com/technology/ai/articles/caterpillar-2-gigawatt-data-center-002650386.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 19:26 ET",
+        "pub_ts": 1796171210.0
+      },
+      {
         "title": "What Has The Market Missed In CAT Stock's Drop?",
         "url": "https://www.trefis.com/stock/cat/articles/630170/what-has-the-market-missed-in-cat-stock-s-drop/2026-12-01?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3261,13 +3268,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 19:11 ET",
         "pub_ts": 1796083860.0
-      },
-      {
-        "title": "Stock Market Today: Dow Gains As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)",
-        "url": "https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow-gains.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 16:52 ET",
-        "pub_ts": 1796075558.0
       }
     ],
     "ANT": [
@@ -3392,13 +3392,13 @@
     "MCD": 1796172723.5701003,
     "NKE": 1796172723.5701003,
     "V": 1796172723.5701003,
-    "JPM": 1796171342.6568954,
-    "WMT": 1796171342.6568954,
-    "XOM": 1796171342.6568954,
+    "JPM": 1796172877.3911588,
+    "WMT": 1796172877.3911588,
+    "XOM": 1796172877.3911588,
     "PEP": 1796172723.5701003,
-    "CAT": 1796171342.6568954,
+    "CAT": 1796172877.3911588,
     "ANT": 1796171506.074551,
-    "XAUUSD": 1796171342.6568954
+    "XAUUSD": 1796172877.3911588
   },
   "opex_shield": {
     "date": "2026-12-01",
