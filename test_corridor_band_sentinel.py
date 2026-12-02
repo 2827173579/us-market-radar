@@ -350,7 +350,7 @@ class TestCorridorBandSentinel(unittest.TestCase):
         self.assertIn("支 `S1 $38.50`", panel)
         self.assertIn("阻 `R1 $42.80`", panel)
 
-    def test_3x_leveraged_etfs_blue_band_alerts_and_sr_isolation(self):
+    def test_3x_leveraged_etfs_blue_band_and_sr_alerts(self):
         captured, fake_open = self._capture_posts()
         slots = ["09:30", "09:35", "09:40", "09:45", "09:50"]
         forecasts = {
@@ -386,8 +386,8 @@ class TestCorridorBandSentinel(unittest.TestCase):
         sr = {
             "date_et": "2026-12-02",
             "anchors": {
-                "TQQQ": {"anchor_s1": 54.40, "anchor_r1": 54.60},
-                "SOXL": {"anchor_s1": 44.50, "anchor_r1": 44.70},
+                "TQQQ": {"anchor_s1": 50.0, "anchor_r1": 54.80},  # 54.5 is -0.55% <= 0.80% -> NEAR_RESISTANCE
+                "SOXL": {"anchor_s1": 40.0, "anchor_r1": 44.80},  # 44.6 is -0.45% <= 0.80% -> NEAR_RESISTANCE
             },
         }
         quotes = {
@@ -406,15 +406,17 @@ class TestCorridorBandSentinel(unittest.TestCase):
                 state_path=self.state_file, sr_anchors=sr,
             )
 
-        # All 4 leveraged ETFs trigger blue-band alerts, while S/R stays strictly isolated to QQQ/SOXX
+        # All 4 leveraged ETFs trigger blue-band alerts AND TQQQ/SOXL trigger 3X S/R near-resistance alerts
         self.assertEqual(len(res["sent"]), 4)
-        self.assertEqual(len(res["sr_sent"]), 0)
+        self.assertEqual(len(res["sr_sent"]), 2)
         titles = [p["embeds"][0]["title"] for p in captured]
         descs = [p["embeds"][0]["description"] for p in captured]
         self.assertTrue(any("【TQQQ · 3X杠杆】突破蓝色波动带上沿" in t for t in titles))
         self.assertTrue(any("【SQQQ · 3X杠杆】砸破蓝色波动带下沿" in t for t in titles))
         self.assertTrue(any("【SOXL · 3X杠杆】突破蓝色波动带上沿" in t for t in titles))
         self.assertTrue(any("【SOXS · 3X杠杆】突破蓝色波动带上沿" in t for t in titles))
+        self.assertTrue(any("【TQQQ · 3X杠杆】接近阻力位" in t for t in titles))
+        self.assertTrue(any("【SOXL · 3X杠杆】接近阻力位" in t for t in titles))
         # Inverse ETF gets tailored inverse advice, and linked panel points to parent index
         soxs_idx = next(i for i, t in enumerate(titles) if "SOXS" in t)
         self.assertIn("反向 3X 冲出 P75 上沿", descs[soxs_idx])

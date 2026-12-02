@@ -44,7 +44,7 @@ DEFAULT_SR_ANCHORS_PATH = os.path.join(BASE_DIR, "data_cache", "daily_sr_anchors
 DEFAULT_STATE_PATH = os.path.join(BASE_DIR, "data_cache", "corridor_band_state.json")
 
 BAND_WATCH_TICKERS: Tuple[str, ...] = ("QQQ", "SOXX", "TQQQ", "SQQQ", "SOXL", "SOXS")
-SR_WATCH_TICKERS: Tuple[str, ...] = ("QQQ", "SOXX")
+SR_WATCH_TICKERS: Tuple[str, ...] = ("QQQ", "SOXX", "TQQQ", "SQQQ", "SOXL", "SOXS")
 LEVERAGED_3X_TICKERS = frozenset({"TQQQ", "SQQQ", "SOXL", "SOXS"})
 INVERSE_3X_TICKERS = frozenset({"SQQQ", "SOXS"})
 BAND_HYSTERESIS_PCT: float = 0.0005  # 1X 标的 0.05% 回归滞回防贴线抖动
@@ -56,15 +56,25 @@ BAND_3X_COOLDOWN_SEC: float = 300.0  # 3X 杠杆同方向穿越冷却 5 分钟�
 SR_NEAR_PCT_MAP: Dict[str, float] = {
     "QQQ": 0.0035,   # 0.35% 内视为接近支撑/阻力
     "SOXX": 0.0050,  # 0.50% 内视为接近支撑/阻力（半导体波动率更高）
+    "TQQQ": 0.0080,  # 3X 杠杆 0.80% 内视为接近支撑/阻力
+    "SQQQ": 0.0080,
+    "SOXL": 0.0080,
+    "SOXS": 0.0080,
 }
 SR_STRONG_BREAK_PCT_MAP: Dict[str, float] = {
-    "QQQ": 0.0025,   # 单次强突破/砸破确认阈值 0.25%
-    "SOXX": 0.0035,  # 单次强突破/砸破确认阈值 0.35%
+    "QQQ": 0.0025,   # 1X 单次强突破/砸破确认阈值 0.25%
+    "SOXX": 0.0035,  # 1X 半导体单次强突破/砸破确认阈值 0.35%
+    "TQQQ": 0.0060,  # 3X 杠杆单次强突破/砸破确认阈值 0.60%
+    "SQQQ": 0.0060,
+    "SOXL": 0.0060,
+    "SOXS": 0.0060,
 }
-SR_CONFIRM_MARGIN_PCT: float = 0.0005  # 连续 2 次轮询站稳/跌破的最小有效幅度 0.05%
-SR_CONFIRM_POLLS: int = 2              # 连续 2 次轮询确认突破/砸破（防 1 根毛刺假动作）
-SR_NEAR_REARM_MULT: float = 1.6        # 离开 1.6 倍接近阈值后才重新武装「接近」提醒
-SR_EVENT_COOLDOWN_SEC: float = 600.0   # 同一档位同类 S/R 提醒冷却 10 分钟
+SR_CONFIRM_MARGIN_PCT: float = 0.0005     # 1X 连续 2 次轮询站稳/跌破最小有效幅度 0.05%
+SR_3X_CONFIRM_MARGIN_PCT: float = 0.0015  # 3X 连续 2 次轮询站稳/跌破最小有效幅度 0.15%
+SR_CONFIRM_POLLS: int = 2                 # 连续 2 次轮询确认突破/砸破（防 1 根毛刺假动作）
+SR_NEAR_REARM_MULT: float = 1.6           # 离开 1.6 倍接近阈值后才重新武装「接近」提醒
+SR_EVENT_COOLDOWN_SEC: float = 600.0      # 1X 同一档位同类 S/R 提醒冷却 10 分钟
+SR_3X_EVENT_COOLDOWN_SEC: float = 900.0   # 3X 同一档位同类 S/R 提醒冷却 15 分钟防刷屏
 
 SR_EVENT_META: Dict[str, Dict[str, Any]] = {
     "NEAR_SUPPORT": {
@@ -856,7 +866,7 @@ def dispatch_qqq_soxx_band_alerts(
             "last_events": last_events,
         }
 
-    # ── Part B: 支撑带 / 阻力位 (S2/S1/R1/R2) 接近 & 确认冲破/砸破监测（仅 QQQ / SOXX 防刷屏） ──
+    # ── Part B: 支撑带 / 阻力位 (S2/S1/R1/R2) 接近 & 确认冲破/砸破监测（1X 母指数 + 3X 杠杆） ──
     now_hm_et = cur_et.strftime("%H:%M")
     for tk in eff_sr_tickers:
         levels, vwap = _extract_sr_levels(tk, sr_anchors, quote_lookup)
@@ -873,8 +883,13 @@ def dispatch_qqq_soxx_band_alerts(
         if cur_px is None or cur_px <= 0:
             continue
 
-        near_pct = SR_NEAR_PCT_MAP.get(tk, 0.0040)
-        strong_break_pct = SR_STRONG_BREAK_PCT_MAP.get(tk, 0.0030)
+        is_3x = tk in LEVERAGED_3X_TICKERS
+        is_inv = tk in INVERSE_3X_TICKERS
+        near_pct = SR_NEAR_PCT_MAP.get(tk, 0.0080 if is_3x else 0.0040)
+        strong_break_pct = SR_STRONG_BREAK_PCT_MAP.get(tk, 0.0060 if is_3x else 0.0030)
+        confirm_margin = SR_3X_CONFIRM_MARGIN_PCT if is_3x else SR_CONFIRM_MARGIN_PCT
+        tk_sr_cd = SR_3X_EVENT_COOLDOWN_SEC if (is_3x and sr_cooldown_sec == SR_EVENT_COOLDOWN_SEC) else sr_cooldown_sec
+
         sr_rec = sr_states.get(tk) or {}
         lv_map = dict(sr_rec.get("levels") or {})
         sr_last_events = dict(sr_rec.get("last_events") or {})
@@ -891,6 +906,7 @@ def dispatch_qqq_soxx_band_alerts(
                 lv_px=lv_px,
                 near_pct=near_pct,
                 strong_break_pct=strong_break_pct,
+                confirm_margin_pct=confirm_margin,
             )
             if prev_lv_st != new_lv_st:
                 state_dirty = True
@@ -914,13 +930,25 @@ def dispatch_qqq_soxx_band_alerts(
             last_sr_ts = float(sr_last_events.get(ev_key, 0.0) or 0.0)
             dedupe_key = f"{day_et}:SR_ANCHOR:{tk}:{lv_key}:{sr_ev}"
 
-            cooldown_hit = (now_ts - last_sr_ts) < sr_cooldown_sec
-            shared_hit = bool(has_shared and shared_alert_state.is_sent(dedupe_key, max_age=sr_cooldown_sec))
+            cooldown_hit = (now_ts - last_sr_ts) < tk_sr_cd
+            shared_hit = bool(has_shared and shared_alert_state.is_sent(dedupe_key, max_age=tk_sr_cd))
 
             if not cooldown_hit and not shared_hit:
                 diff_pct = ((cur_px - lv_px) / lv_px * 100.0) if lv_px > 0 else 0.0
                 src_tag = f" · {lv_src}" if lv_src else ""
-                title = f"{ev_meta['emoji']} 【{tk}】{ev_meta['label']}（{lv_name} ${lv_px:.2f}）"
+                tk_tag = f"{tk} · 3X杠杆" if is_3x else tk
+                advice_txt = ev_meta["advice"]
+                if is_inv:
+                    if sr_ev == "NEAR_RESISTANCE":
+                        advice_txt = "反向 3X 逼近上方阻力位，对冲仓优先逢高分批锁利，勿在阻力脸前追空大盘。"
+                    elif sr_ev == "CONFIRMED_BREAK_RESISTANCE":
+                        advice_txt = "反向 3X 确认冲破上方阻力（对应母指数走弱），顺势持有对冲但注意分批止盈防反抽损耗。"
+                    elif sr_ev == "NEAR_SUPPORT":
+                        advice_txt = "反向 3X 回踩下方支撑带，留意母指数是否遇阻停滞（多单警惕二次回撤）。"
+                    elif sr_ev == "CONFIRMED_BREAK_SUPPORT":
+                        advice_txt = "反向 3X 确认砸穿支撑带（对应母指数走强），空单/对冲仓严控止损勿硬扛。"
+
+                title = f"{ev_meta['emoji']} 【{tk_tag}】{ev_meta['label']}（{lv_name} ${lv_px:.2f}）"
                 desc_lines = [
                     f"**{tk}** 在 `{now_hm_et} ET` 触发 **{ev_meta['label']}**",
                     f"• **关键点位**：**{lv_name}** `${lv_px:.2f}`{src_tag}（现价相对点位 `{diff_pct:+.2f}%`）",
@@ -928,7 +956,7 @@ def dispatch_qqq_soxx_band_alerts(
                     f"• **当日筹码地图**：{level_summary}",
                     f"• {_build_linked_etf_line(tk, quote_lookup, sr_anchors=sr_anchors)}",
                     "",
-                    f"💡 {ev_meta['advice']}",
+                    f"💡 {advice_txt}",
                 ]
                 embed = {
                     "title": title,
