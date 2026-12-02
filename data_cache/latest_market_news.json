@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796248759.392,
-  "updated_at_et": "12-02 16:59 ET",
-  "updated_at_kst": "06:59 KST",
+  "updated_at_ts": 1796248826.298,
+  "updated_at_et": "12-02 17:00 ET",
+  "updated_at_kst": "07:00 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1117,13 +1117,6 @@
     ],
     "MSFT": [
       {
-        "title": "What Warren Buffett knew that Jensen Huang still doesn't",
-        "url": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 10:48 ET",
-        "pub_ts": 1796226499.0
-      },
-      {
         "title": "Snowflake Expands Microsoft Collaboration with Multi-Billion Dollar Commitment to Accelerate the Agentic Enterprise",
         "url": "https://finance.yahoo.com/technology/ai/articles/snowflake-expands-microsoft-collaboration-multi-210700588.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1150,6 +1143,13 @@
         "source": "Yahoo Finance",
         "time": "12-02 12:13 ET",
         "pub_ts": 1796231580.0
+      },
+      {
+        "title": "Microsoft Stock At Risk Of Giving Up Gains Amid Potential 'AI Winter'. Is Microsoft A Sell Now?",
+        "url": "https://finance.yahoo.com/m/98e8763e-d8ac-31ea-b286-559233039086/microsoft-stock-at-risk-of.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 12:11 ET",
+        "pub_ts": 1796231514.0
       }
     ],
     "GOOGL": [
@@ -3367,7 +3367,7 @@
     "AVGO": 1796248461.6663659,
     "AMAT": 1796248461.6663659,
     "QCOM": 1796248461.6663659,
-    "MSFT": 1796247291.3881228,
+    "MSFT": 1796248826.297524,
     "GOOGL": 1796248461.6663659,
     "ASML": 1796248461.6663659,
     "KOSPI": 1796248096.0619981,
@@ -3378,15 +3378,15 @@
     "CRWV": 1796247727.707666,
     "NBIS": 1796248461.6663659,
     "NOW": 1796248461.6663659,
-    "BE": 1796247291.3881228,
-    "APLD": 1796247291.3881228,
-    "VST": 1796247291.3881228,
-    "COHR": 1796247291.3881228,
-    "CRDO": 1796247291.3881228,
-    "MRVL": 1796247291.3881228,
+    "BE": 1796248826.297524,
+    "APLD": 1796248826.297524,
+    "VST": 1796248826.297524,
+    "COHR": 1796248826.297524,
+    "CRDO": 1796248826.297524,
+    "MRVL": 1796248826.297524,
     "AXTI": 1796247727.707666,
     "AAOI": 1796247727.707666,
-    "LITE": 1796247291.3881228,
+    "LITE": 1796248826.297524,
     "GLW": 1796247727.707666,
     "ASTS": 1796247727.707666,
     "FN": 1796247727.707666,
@@ -3425,7 +3425,7 @@
     "XOM": 1796248535.3720713,
     "PEP": 1796248461.6663659,
     "CAT": 1796248535.3720713,
-    "ANT": 1796247291.3881228,
+    "ANT": 1796248826.297524,
     "XAUUSD": 1796248535.3720713,
     "TQQQ": 1796248163.659724
   },
