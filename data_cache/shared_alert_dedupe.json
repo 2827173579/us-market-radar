@@ -4471,9 +4471,13 @@
     "2026-12-02:CEG/VST/QQQ/SPY/IWM:5M_ENTRY": {
       "device": "PC",
       "ts": 1796236536.713669
+    },
+    "2026-12-02:CEG/VST:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796236696.1906145
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796236558.3218668,
-  "updated_at": "2026-12-02T18:36:55.061691+00:00"
+  "last_heartbeat_ts": 1796236636.6576157,
+  "updated_at": "2026-12-02T18:38:16.190661+00:00"
 }
