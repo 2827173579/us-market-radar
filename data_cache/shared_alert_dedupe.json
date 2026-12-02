@@ -4494,7 +4494,7 @@
     },
     "2026-12-02:CEG:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796243852.7756057
+      "ts": 1796245101.6221154
     },
     "2026-12-02:VST/CEG/SPY:5M_ENTRY": {
       "device": "PC",
@@ -4623,9 +4623,13 @@
     "2026-12-02:MSFT/META/VST/LUNR/CEG/QQQ/TLT:5M_ENTRY": {
       "device": "PC",
       "ts": 1796244936.3367007
+    },
+    "KOL_ADDON:2026-12-02:KOL_MU_SHORT_2026-12-02_1": {
+      "device": "PC",
+      "ts": 1796245098.461564
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796244958.2030346,
-  "updated_at": "2026-12-02T20:56:57.446984+00:00"
+  "last_heartbeat_ts": 1796245039.6322112,
+  "updated_at": "2026-12-02T20:58:21.622174+00:00"
 }
