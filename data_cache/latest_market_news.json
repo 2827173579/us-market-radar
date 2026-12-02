@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796181311.075,
-  "updated_at_et": "12-01 22:15 ET",
-  "updated_at_kst": "12:15 KST",
+  "updated_at_ts": 1796181426.675,
+  "updated_at_et": "12-01 22:17 ET",
+  "updated_at_kst": "12:17 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261202111512990800",
+      "title": "金价看空理由很足，资金却开始出现分歧！",
+      "summary": "美国职位空缺创新高、PMI超预期、加息押注升温，宏观面几乎一边倒地利空，可黄金ETF流向、欧洲基金回流都在给出不一样的暗示，现在见底环境凑到哪一步了？",
+      "keywords": [
+        "加息"
+      ],
+      "pub_ts": 1796181312.0,
+      "time_et": "12-01 22:15 ET",
+      "time_bj": "11:15 BJ",
+      "time_kst": "12:15 KST",
+      "time_display": "22:15 ET / 11:15 BJ"
+    },
     {
       "id": "20261202110712020800",
       "title": "美元本轮或是“被迫”上涨，市场对美联储政策路径有宽松转向？",
@@ -331,19 +344,6 @@
       "time_bj": "00:38 BJ",
       "time_kst": "01:38 KST",
       "time_display": "11:38 ET / 00:38 BJ"
-    },
-    {
-      "id": "20261202003429016800",
-      "title": "WTI原油站上87美元/桶，日内涨5.46%。",
-      "summary": "WTI原油站上87美元/桶，日内涨5.46%。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796142869.0,
-      "time_et": "12-01 11:34 ET",
-      "time_bj": "00:34 BJ",
-      "time_kst": "01:34 KST",
-      "time_display": "11:34 ET / 00:34 BJ"
     }
   ],
   "ticker_news": {
@@ -907,8 +907,8 @@
         "title": "Dow Jones Futures: Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
         "url": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-techs-fall.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 21:44 ET",
-        "pub_ts": 1796179441.0
+        "time": "12-01 22:04 ET",
+        "pub_ts": 1796180642.0
       },
       {
         "title": "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking",
@@ -2169,13 +2169,6 @@
         "pub_ts": 1796160083.0
       },
       {
-        "title": "Fund manager issues stark warning to investors fleeing AI stocks",
-        "url": "https://www.thestreet.com/investing/fund-manager-issues-stark-warning-to-investors-fleeing-ai-stocks?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 15:48 ET",
-        "pub_ts": 1796158088.0
-      },
-      {
         "title": "Warren Buffett, 'Oracle of Omaha,' Chairman Emertius of Berkshire Hathaway, Dies At 96",
         "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-apos-oracle-omaha-010956256.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2195,6 +2188,13 @@
         "source": "Yahoo Finance",
         "time": "12-01 20:01 ET",
         "pub_ts": 1796173281.0
+      },
+      {
+        "title": "Warren Buffett’s key milestones from his historic business career — from Coca-Cola to Goldman Sachs",
+        "url": "https://nypost.com/2026/12/01/business/warren-buffetts-key-milestones-from-his-historic-business-career-from-coca-cola-to-goldman-sachs/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 18:54 ET",
+        "pub_ts": 1796169291.0
       }
     ],
     "INTC": [
@@ -3322,7 +3322,7 @@
     "IWM": 1796180320.455739,
     "SOXX": 1796180320.455739,
     "SPY": 1796180320.455739,
-    "QQQ": 1796179908.1638315,
+    "QQQ": 1796181426.6751688,
     "KORU": 1796180320.455739,
     "SOXL": 1796180320.455739,
     "SMH": 1796180320.455739,
@@ -3333,7 +3333,7 @@
     "IGV": 1796180320.455739,
     "SOXS": 1796180320.455739,
     "VIXY": 1796180320.455739,
-    "NVDA": 1796179908.1638315,
+    "NVDA": 1796181426.6751688,
     "TSM": 1796180320.455739,
     "AMD": 1796180403.2560034,
     "AVGO": 1796180403.2560034,
@@ -3347,7 +3347,7 @@
     "AAPL": 1796180403.2560034,
     "AMZN": 1796180403.2560034,
     "PLTR": 1796180403.2560034,
-    "CRWV": 1796179908.1638315,
+    "CRWV": 1796181426.6751688,
     "NBIS": 1796180403.2560034,
     "NOW": 1796180403.2560034,
     "BE": 1796180908.998414,
@@ -3356,24 +3356,24 @@
     "COHR": 1796180908.998414,
     "CRDO": 1796180908.998414,
     "MRVL": 1796180908.998414,
-    "AXTI": 1796179908.1638315,
-    "AAOI": 1796179908.1638315,
+    "AXTI": 1796181426.6751688,
+    "AAOI": 1796181426.6751688,
     "LITE": 1796180908.998414,
-    "GLW": 1796179908.1638315,
-    "ASTS": 1796179908.1638315,
-    "FN": 1796179908.1638315,
-    "SPCX": 1796179908.1638315,
-    "RKLB": 1796179908.1638315,
-    "FLY": 1796179908.1638315,
-    "LUNR": 1796179908.1638315,
-    "NASA": 1796179908.1638315,
-    "KO": 1796179908.1638315,
-    "INTC": 1796179908.1638315,
-    "AXP": 1796179908.1638315,
-    "VRT": 1796179908.1638315,
-    "DELL": 1796179908.1638315,
+    "GLW": 1796181426.6751688,
+    "ASTS": 1796181426.6751688,
+    "FN": 1796181426.6751688,
+    "SPCX": 1796181426.6751688,
+    "RKLB": 1796181426.6751688,
+    "FLY": 1796181426.6751688,
+    "LUNR": 1796181426.6751688,
+    "NASA": 1796181426.6751688,
+    "KO": 1796181426.6751688,
+    "INTC": 1796181426.6751688,
+    "AXP": 1796181426.6751688,
+    "VRT": 1796181426.6751688,
+    "DELL": 1796181426.6751688,
     "CEG": 1796180010.7696846,
-    "TSLA": 1796179908.1638315,
+    "TSLA": 1796181426.6751688,
     "HPE": 1796180010.7696846,
     "OKLO": 1796180010.7696846,
     "FPS": 1796180010.7696846,
@@ -3417,7 +3417,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (22:07 ET / 11:07 BJ) [美联储]：隔夜美国数据看似强劲，底部并不牢固。市场对美联储的宽松预期已在计价中逐渐加重。美元本轮上涨或是被全球“流动性枯竭”所推动，这种强势往往不可持续......",
+    "detail": "⚡ 最新核心快讯 (22:15 ET / 11:15 BJ) [加息]：美国职位空缺创新高、PMI超预期、加息押注升温，宏观面几乎一边倒地利空，可黄金ETF流向、欧洲基金回流都在给出不一样的暗示，现在见底环境凑到哪一步了？",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
