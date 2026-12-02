@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796218581.508,
-  "updated_at_et": "12-02 08:36 ET",
-  "updated_at_kst": "22:36 KST",
+  "updated_at_ts": 1796218665.792,
+  "updated_at_et": "12-02 08:37 ET",
+  "updated_at_kst": "22:37 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261202213637924800",
+      "title": "据福克斯新闻：英伟达CEO黄仁勋周三现身国会山。",
+      "summary": "据福克斯新闻：英伟达CEO黄仁勋周三现身国会山。",
+      "keywords": [
+        "英伟达"
+      ],
+      "pub_ts": 1796218597.0,
+      "time_et": "12-02 08:36 ET",
+      "time_bj": "21:36 BJ",
+      "time_kst": "22:36 KST",
+      "time_display": "08:36 ET / 21:36 BJ"
+    },
     {
       "id": "20261202211527781800",
       "title": "【美国“小非农”低于预期】 12月2日讯，美国11月ADP就业人数增加7.6万人，低于市…",
@@ -332,19 +345,6 @@
       "time_bj": "15:21 BJ",
       "time_kst": "16:21 KST",
       "time_display": "02:21 ET / 15:21 BJ"
-    },
-    {
-      "id": "20261202152000000800",
-      "title": "瑞士11月CPI月率将于十分钟后公布。",
-      "summary": "瑞士11月CPI月率将于十分钟后公布。",
-      "keywords": [
-        "CPI"
-      ],
-      "pub_ts": 1796196000.0,
-      "time_et": "12-02 02:20 ET",
-      "time_bj": "15:20 BJ",
-      "time_kst": "16:20 KST",
-      "time_display": "02:20 ET / 15:20 BJ"
     }
   ],
   "ticker_news": {
@@ -3418,7 +3418,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (08:15 ET / 21:15 BJ) [非农]：【美国“小非农”低于预期】 12月2日讯，美国11月ADP就业人数增加7.6万人，低于市场预期的8.0万人。",
+    "detail": "⚡ 最新核心快讯 (08:36 ET / 21:36 BJ) [英伟达]：据福克斯新闻：英伟达CEO黄仁勋周三现身国会山。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
