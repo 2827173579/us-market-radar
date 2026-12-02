@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796220284.105,
-  "updated_at_et": "12-02 09:04 ET",
-  "updated_at_kst": "23:04 KST",
+  "updated_at_ts": 1796220373.593,
+  "updated_at_et": "12-02 09:06 ET",
+  "updated_at_kst": "23:06 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261202220424840800",
+      "title": "据The Information：马斯克旗下Terafab项目原计划于2025年年中启动…",
+      "summary": "据The Information：马斯克旗下Terafab项目原计划于2025年年中启动芯片生产，但目前面临延期。Terafab已与英特尔(INTC.O)就利用英特尔晶圆代工厂生产特斯拉人工智能芯片进行了磋商。",
+      "keywords": [
+        "芯片"
+      ],
+      "pub_ts": 1796220264.0,
+      "time_et": "12-02 09:04 ET",
+      "time_bj": "22:04 BJ",
+      "time_kst": "23:04 KST",
+      "time_display": "09:04 ET / 22:04 BJ"
+    },
     {
       "id": "20261202215735628800",
       "title": "26年后重返可转债市场！亚马逊一口气融资130亿美元",
@@ -330,19 +343,6 @@
       "time_bj": "15:38 BJ",
       "time_kst": "16:38 KST",
       "time_display": "02:38 ET / 15:38 BJ"
-    },
-    {
-      "id": "20261202153002112800",
-      "title": "瑞士11月CPI月率 -0.3%，预期-0.20%，前值0.20%。",
-      "summary": "瑞士11月CPI月率 -0.3%，预期-0.20%，前值0.20%。",
-      "keywords": [
-        "CPI"
-      ],
-      "pub_ts": 1796196602.0,
-      "time_et": "12-02 02:30 ET",
-      "time_bj": "15:30 BJ",
-      "time_kst": "16:30 KST",
-      "time_display": "02:30 ET / 15:30 BJ"
     }
   ],
   "ticker_news": {
@@ -940,6 +940,20 @@
     ],
     "TSM": [
       {
+        "title": "Chip Index Closes at 9,883.19 After a Month of Record Quarters",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/chip-index-closes-9-883-140000516.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:00 ET",
+        "pub_ts": 1796220000.0
+      },
+      {
+        "title": "Taiwan Semiconductor is Down 10% in 6 Months: This Wall Street Desk Says 165% Gains to Come",
+        "url": "https://247wallst.com/investing/2026/12/02/taiwan-semiconductor-is-down-10-in-6-months-this-wall-street-desk-says-165-gains-to-come/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 08:45 ET",
+        "pub_ts": 1796219125.0
+      },
+      {
         "title": "TSMC vs ASML: which chip stock offers better value",
         "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-vs-asml-chip-stock-210104801.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -959,20 +973,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 12:06 ET",
         "pub_ts": 1796144771.0
-      },
-      {
-        "title": "The New Tariffs Spare Taiwan’s Chips. What It Means for Taiwan Semiconductor and Apple Stock",
-        "url": "https://247wallst.com/investing/2026/12/01/the-new-tariffs-spare-taiwans-chips-what-it-means-for-taiwan-semiconductor-and-apple-stock/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 11:33 ET",
-        "pub_ts": 1796142788.0
-      },
-      {
-        "title": "Taiwan Semiconductor Manufacturing (TSM) Moved, So What Is Behind The Attention Now?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-moved-161422154.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 11:14 ET",
-        "pub_ts": 1796141662.0
       }
     ],
     "AMD": [
@@ -2649,6 +2649,13 @@
         "pub_ts": 1796217184.0
       },
       {
+        "title": "Seagate Just Dropped 14% in a Month. Analyst Mark Newman: “Our Top Pick Is Still Seagate”",
+        "url": "https://www.tikr.com/blog/seagate-stock-drop-mark-newman-top-pick?ref=yahoofinance&tlnk=yf-261202-89r5q9hq&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 06:40 ET",
+        "pub_ts": 1796211618.0
+      },
+      {
         "title": "What Sent Seagate Stock Higher On Monday?",
         "url": "https://www.trefis.com/stock/stx/articles/630188/what-sent-seagate-stock-higher-on-monday/2026-12-01?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2668,13 +2675,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 13:12 ET",
         "pub_ts": 1796148770.0
-      },
-      {
-        "title": "Seagate Technology Cratered Nearly 20% Over a Month: This Wall Street Team Expects It to Double From Here",
-        "url": "https://247wallst.com/investing/2026/12/01/seagate-technology-cratered-nearly-20-over-a-month-this-wall-street-team-expects-it-to-double-from-here/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 10:45 ET",
-        "pub_ts": 1796139907.0
       }
     ],
     "MSTR": [
@@ -2723,6 +2723,13 @@
         "pub_ts": 1796217216.0
       },
       {
+        "title": "Seagate Just Dropped 14% in a Month. Analyst Mark Newman: “Our Top Pick Is Still Seagate”",
+        "url": "https://www.tikr.com/blog/seagate-stock-drop-mark-newman-top-pick?ref=yahoofinance&tlnk=yf-261202-89r5q9hq&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 06:40 ET",
+        "pub_ts": 1796211618.0
+      },
+      {
         "title": "Zacks Investment Ideas feature highlights: Western Digital and Sandisk",
         "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-064800578.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2742,13 +2749,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 22:10 ET",
         "pub_ts": 1796181037.0
-      },
-      {
-        "title": "The Best 3 Tech Stocks to Buy for 2027",
-        "url": "https://www.fool.com/investing/2026/12/01/the-best-3-tech-stocks-to-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 16:57 ET",
-        "pub_ts": 1796162221.0
       }
     ],
     "CRWD": [
@@ -2790,6 +2790,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Bitfinex Lays Out What Could Send Bitcoin to $48,200 as BlackRock’s ETF Sheds $398M",
+        "url": "https://www.ccn.com/news/crypto/bitcoin-48200-bitfinex-two-triggers-etf-tracker-shows-314m-exit/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 08:49 ET",
+        "pub_ts": 1796219342.0
+      },
+      {
         "title": "Bitcoin dips below $60k as Dec recovery stalls on rate hike jitters",
         "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-60k-dec-065852395.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2816,13 +2823,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 06:20 ET",
         "pub_ts": 1796210400.0
-      },
-      {
-        "title": "Warren Buffett Dies at 96: Why He Wouldn’t Pay $25 for All the Bitcoin in the World",
-        "url": "https://www.ccn.com/news/crypto/warren-buffett-dies-96wouldnt-pay-for-bitcoin-in-world/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 05:50 ET",
-        "pub_ts": 1796208610.0
       }
     ],
     "COIN": [
@@ -3317,23 +3317,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796218840.2123373,
-    "IWM": 1796218840.2123373,
-    "SOXX": 1796218840.2123373,
-    "SPY": 1796218840.2123373,
+    "DIA": 1796220373.5930946,
+    "IWM": 1796220373.5930946,
+    "SOXX": 1796220373.5930946,
+    "SPY": 1796220373.5930946,
     "QQQ": 1796219894.4835532,
-    "KORU": 1796218840.2123373,
-    "SOXL": 1796218840.2123373,
-    "SMH": 1796218840.2123373,
-    "KSTR": 1796218840.2123373,
-    "TLT": 1796218840.2123373,
-    "SQQQ": 1796218840.2123373,
-    "GLD": 1796218840.2123373,
-    "IGV": 1796218840.2123373,
-    "SOXS": 1796218840.2123373,
-    "VIXY": 1796218840.2123373,
+    "KORU": 1796220373.5930946,
+    "SOXL": 1796220373.5930946,
+    "SMH": 1796220373.5930946,
+    "KSTR": 1796220373.5930946,
+    "TLT": 1796220373.5930946,
+    "SQQQ": 1796220373.5930946,
+    "GLD": 1796220373.5930946,
+    "IGV": 1796220373.5930946,
+    "SOXS": 1796220373.5930946,
+    "VIXY": 1796220373.5930946,
     "NVDA": 1796219894.4835532,
-    "TSM": 1796218840.2123373,
+    "TSM": 1796220373.5930946,
     "AMD": 1796219084.190504,
     "AVGO": 1796219084.190504,
     "AMAT": 1796219084.190504,
@@ -3341,7 +3341,7 @@
     "MSFT": 1796219524.8939056,
     "GOOGL": 1796219084.190504,
     "ASML": 1796219084.190504,
-    "KOSPI": 1796218840.2123373,
+    "KOSPI": 1796220373.5930946,
     "META": 1796219084.190504,
     "AAPL": 1796219084.190504,
     "AMZN": 1796219084.190504,
@@ -3378,12 +3378,12 @@
     "FPS": 1796220012.5921195,
     "MU": 1796220012.5921195,
     "SKHY": 1796220012.5921195,
-    "WDC": 1796218840.2123373,
-    "STX": 1796218840.2123373,
-    "MSTR": 1796218840.2123373,
-    "SNDK": 1796218840.2123373,
-    "CRWD": 1796218840.2123373,
-    "BTC-USD": 1796218840.2123373,
+    "WDC": 1796220373.5930946,
+    "STX": 1796220373.5930946,
+    "MSTR": 1796220373.5930946,
+    "SNDK": 1796220373.5930946,
+    "CRWD": 1796220373.5930946,
+    "BTC-USD": 1796220373.5930946,
     "COIN": 1796219084.190504,
     "LLY": 1796219084.190504,
     "ORCL": 1796219084.190504,
@@ -3416,7 +3416,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (08:57 ET / 21:57 BJ) [芯片]：亚马逊正在同时扩大融资规模和自研芯片布局，AI基础设施竞赛的投入仍在增加。",
+    "detail": "⚡ 最新核心快讯 (09:04 ET / 22:04 BJ) [芯片]：据The Information：马斯克旗下Terafab项目原计划于2025年年中启动芯片生产，但目前面临延期。Terafab已与英特尔(INTC.O)就利用英特尔晶圆代工厂生产特斯拉人工",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
