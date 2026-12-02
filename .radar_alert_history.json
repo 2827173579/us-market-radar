@@ -6,8 +6,8 @@
       "last_notified_at": 0.0
     },
     "SPY": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796169903.287077
     },
     "QCOM": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -18,8 +18,8 @@
       "last_notified_at": 0.0
     },
     "DIA": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796169903.287077
     },
     "AXP": {
       "state": "NORMAL",
@@ -54,8 +54,8 @@
       "last_notified_at": 1796168539.3808544
     },
     "QQQ": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796169903.287077
     },
     "COHR": {
       "state": "NORMAL",
@@ -63,11 +63,11 @@
     },
     "IGV": {
       "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796166128.658468
+      "last_notified_at": 1796169903.287077
     },
     "NKE": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796169903.287077
     },
     "MSFT": {
       "state": "NORMAL",
@@ -110,16 +110,16 @@
       "last_notified_at": 1796169496.6699483
     },
     "GOOGL": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796169903.287077
     },
     "VST": {
       "state": "WATCHLIST_ENTRY_READY",
       "last_notified_at": 1796167943.6774848
     },
     "TLT": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796168316.388408
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "TSM": {
       "state": "NORMAL",
@@ -139,7 +139,7 @@
     },
     "MRVL": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796162454.1767995
+      "last_notified_at": 1796169903.287077
     }
   },
   "position_peaks": {}

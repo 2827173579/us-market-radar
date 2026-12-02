@@ -3383,9 +3383,17 @@
     "2026-12-01:GOOGL/FN/NKE/QQQ/DIA:5M_ENTRY": {
       "device": "PC",
       "ts": 1796169348.2268784
+    },
+    "2026-12-01:GOOGL/NKE/QQQ/SPY/DIA/IGV/MRVL:5M_ENTRY+STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796169904.6076074
+    },
+    "2026-12-01:DEFENSIVE_FLIGHT:yellow:+1.5": {
+      "device": "PC",
+      "ts": 1796169907.1650026
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796169518.612319,
-  "updated_at": "2026-12-01T23:58:38.612373+00:00"
+  "last_heartbeat_ts": 1796169606.7614186,
+  "updated_at": "2026-12-02T00:05:07.165046+00:00"
 }
