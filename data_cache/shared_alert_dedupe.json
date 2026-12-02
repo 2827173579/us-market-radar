@@ -4575,9 +4575,13 @@
     "2026-12-02:AXP/TLT:5M_ENTRY": {
       "device": "PC",
       "ts": 1796242709.2162697
+    },
+    "2026-12-02:QCOM/VST/RKLB/LUNR/CEG/QQQ:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796242874.4277763
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796242731.8921075,
-  "updated_at": "2026-12-02T20:18:51.892156+00:00"
+  "last_heartbeat_ts": 1796242818.7167032,
+  "updated_at": "2026-12-02T20:21:14.427822+00:00"
 }
