@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796232537.574,
-  "updated_at_et": "12-02 12:28 ET",
-  "updated_at_kst": "02:28 KST",
+  "updated_at_ts": 1796232616.788,
+  "updated_at_et": "12-02 12:30 ET",
+  "updated_at_kst": "02:30 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -2596,6 +2596,13 @@
     ],
     "WDC": [
       {
+        "title": "Western Digital (WDC) Upgraded to Strong Buy: Here's What You Should Know",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-wdc-upgraded-strong-160004978.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 11:00 ET",
+        "pub_ts": 1796227204.0
+      },
+      {
         "title": "Zacks Investment Ideas feature highlights: Western Digital and Sandisk",
         "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-064800578.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2622,13 +2629,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 13:19 ET",
         "pub_ts": 1796062784.0
-      },
-      {
-        "title": "What Is Driving Micron Stock?",
-        "url": "https://www.trefis.com/stock/mu/articles/630197/what-is-driving-micron-stock/2026-12-01?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 14:11 ET",
-        "pub_ts": 1796152269.0
       }
     ],
     "STX": [
@@ -2751,6 +2751,13 @@
         "pub_ts": 1796226499.0
       },
       {
+        "title": "CrowdStrike Soars 10% in a Week, Palo Alto Up 12%, as Kurtz Calls AI Agents “the New Apex Predator”",
+        "url": "https://www.tikr.com/blog/crowdstrike-soars-10-in-a-week-palo-alto-up-12-as-kurtz-calls-ai-agents-the-new-apex-predator?ref=yahoofinance&tlnk=yf-261202-3fv2f4rh&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 12:06 ET",
+        "pub_ts": 1796231188.0
+      },
+      {
         "title": "Citizens JMP Just Downgraded Zscaler, and It’s Not About Its 20% Revenue Growth",
         "url": "https://www.tikr.com/blog/zscaler-stock-downgrade-citizens-jmp-crowdstrike-deal?ref=yahoofinance&tlnk=yf-261202-9fm72m44&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2770,22 +2777,29 @@
         "source": "Yahoo Finance",
         "time": "12-02 08:58 ET",
         "pub_ts": 1796219880.0
-      },
-      {
-        "title": "CrowdStrike CEO: Fortune 50 Customers Paused Frontier-Lab Rollouts Until They Were “Secured by CrowdStrike”",
-        "url": "https://www.tikr.com/blog/crowdstrike-ceo-fortune-50-customers-paused-frontier-lab-rollouts-until-they-were-secured-by-crowdstrike?ref=yahoofinance&tlnk=yf-261202-jw924878&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 23:25 ET",
-        "pub_ts": 1796185523.0
       }
     ],
     "BTC-USD": [
+      {
+        "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
+        "url": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 12:06 ET",
+        "pub_ts": 1796231163.0
+      },
       {
         "title": "Warren Buffett's greatest lesson for bitcoin holders",
         "url": "https://finance.yahoo.com/video/warren-buffetts-greatest-lesson-bitcoin-170000005.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-02 12:00 ET",
         "pub_ts": 1796230800.0
+      },
+      {
+        "title": "Is There A Risk Hiding In MARA Stock's Latest Report?",
+        "url": "https://www.trefis.com/stock/mara/articles/630574/is-there-a-risk-hiding-in-mara-stock-s-latest-report/2026-12-02?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 11:59 ET",
+        "pub_ts": 1796230751.0
       },
       {
         "title": "Amazon releases free AI model aimed at Anthropic",
@@ -2800,20 +2814,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 11:44 ET",
         "pub_ts": 1796229869.0
-      },
-      {
-        "title": "Ripple CEO Brad Garlinghouse Predicts Crypto Could Rally After the Anthropic IPO. Here's Why He's Right.",
-        "url": "https://www.fool.com/investing/2026/12/02/ripple-ceo-brad-garlinghouse-predicts-crypto-could-rally-after-the-anthropic-ipo-here-s-why-he-s-right-wrong/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 11:40 ET",
-        "pub_ts": 1796229601.0
-      },
-      {
-        "title": "Should CIFR Stock Investors Worry About This Number?",
-        "url": "https://www.trefis.com/stock/cifr/articles/630560/should-cifr-stock-investors-worry-about-this-number/2026-12-02?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 11:22 ET",
-        "pub_ts": 1796228541.0
       }
     ],
     "COIN": [
@@ -3345,23 +3345,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796231093.4788954,
-    "IWM": 1796231093.4788954,
-    "SOXX": 1796231093.4788954,
-    "SPY": 1796231093.4788954,
+    "DIA": 1796232616.7877295,
+    "IWM": 1796232616.7877295,
+    "SOXX": 1796232616.7877295,
+    "SPY": 1796232616.7877295,
     "QQQ": 1796232206.066157,
-    "KORU": 1796231093.4788954,
-    "SOXL": 1796231093.4788954,
-    "SMH": 1796231093.4788954,
-    "KSTR": 1796231093.4788954,
-    "TLT": 1796231093.4788954,
-    "SQQQ": 1796231093.4788954,
-    "GLD": 1796231093.4788954,
-    "IGV": 1796231093.4788954,
-    "SOXS": 1796231093.4788954,
-    "VIXY": 1796231093.4788954,
+    "KORU": 1796232616.7877295,
+    "SOXL": 1796232616.7877295,
+    "SMH": 1796232616.7877295,
+    "KSTR": 1796232616.7877295,
+    "TLT": 1796232616.7877295,
+    "SQQQ": 1796232616.7877295,
+    "GLD": 1796232616.7877295,
+    "IGV": 1796232616.7877295,
+    "SOXS": 1796232616.7877295,
+    "VIXY": 1796232616.7877295,
     "NVDA": 1796232206.066157,
-    "TSM": 1796231093.4788954,
+    "TSM": 1796232616.7877295,
     "AMD": 1796231386.8667293,
     "AVGO": 1796231386.8667293,
     "AMAT": 1796231386.8667293,
@@ -3369,7 +3369,7 @@
     "MSFT": 1796231764.3671622,
     "GOOGL": 1796231386.8667293,
     "ASML": 1796231386.8667293,
-    "KOSPI": 1796231093.4788954,
+    "KOSPI": 1796232616.7877295,
     "META": 1796231386.8667293,
     "AAPL": 1796231386.8667293,
     "AMZN": 1796231386.8667293,
@@ -3406,12 +3406,12 @@
     "FPS": 1796232352.5642512,
     "MU": 1796232352.5642512,
     "SKHY": 1796232352.5642512,
-    "WDC": 1796231093.4788954,
-    "STX": 1796231093.4788954,
-    "MSTR": 1796231093.4788954,
-    "SNDK": 1796231093.4788954,
-    "CRWD": 1796231093.4788954,
-    "BTC-USD": 1796231093.4788954,
+    "WDC": 1796232616.7877295,
+    "STX": 1796232616.7877295,
+    "MSTR": 1796232616.7877295,
+    "SNDK": 1796232616.7877295,
+    "CRWD": 1796232616.7877295,
+    "BTC-USD": 1796232616.7877295,
     "COIN": 1796231386.8667293,
     "LLY": 1796231386.8667293,
     "ORCL": 1796231386.8667293,
