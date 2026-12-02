@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "updated_at": 1796227752.1564555,
+  "updated_at": 1796228086.988206,
   "data": {
     "IWM": {
       "has_options": true,
@@ -1795,6 +1795,29 @@
       "exp_low": 104.63,
       "exp_high": 117.99,
       "exp_move_str": "±6.0% ($104.63~$117.99)"
+    },
+    "TQQQ": {
+      "has_options": true,
+      "options_exp": "2026-12-04",
+      "call_vol": 14739,
+      "put_vol": 19221,
+      "call_dollar": 712085.0,
+      "put_dollar": 626615.0,
+      "pcr": 1.3,
+      "dollar_pcr": 0.88,
+      "pcr_sentiment": "⚪ 资金多空均衡",
+      "pcr_color": "#9ca3af",
+      "top_call_info": "$53 Call (2,980张 · $268k)",
+      "top_call_val": 268200.0,
+      "call_wall": 53.0,
+      "top_put_info": "$52 Put (972张 · $128k)",
+      "top_put_val": 128304.0,
+      "put_wall": 52.0,
+      "iv_atm": 71.8,
+      "exp_move_pct": 4.3,
+      "exp_low": 50.08,
+      "exp_high": 54.57,
+      "exp_move_str": "±4.3% ($50.08~$54.57)"
     }
   }
 }

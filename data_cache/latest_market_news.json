@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796227994.757,
-  "updated_at_et": "12-02 11:13 ET",
-  "updated_at_kst": "01:13 KST",
+  "updated_at_ts": 1796228094.695,
+  "updated_at_et": "12-02 11:14 ET",
+  "updated_at_kst": "01:14 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -3305,6 +3305,43 @@
         "time": "09-05 03:27 ET",
         "pub_ts": 1788593220.0
       }
+    ],
+    "TQQQ": [
+      {
+        "title": "Proshares Trust (TQQQ) Adds Apple and Microsoft on Nov. 25",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/proshares-trust-tqqq-adds-apple-110356101.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-27 06:03 ET",
+        "pub_ts": 1795777436.0
+      },
+      {
+        "title": "Proshares Trust (TQQQ) Sells Apple and Nvidia on Nov. 23",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/proshares-trust-tqqq-sells-apple-110547396.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-25 06:05 ET",
+        "pub_ts": 1795604747.0
+      },
+      {
+        "title": "What ProShares Trust (TQQQ) Bought: Apple Leads on Friday",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/proshares-trust-tqqq-bought-apple-110432486.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-24 06:04 ET",
+        "pub_ts": 1795518272.0
+      },
+      {
+        "title": "ETFs Are Buying Palantir (PLTR) on Wednesday",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/etfs-buying-palantir-pltr-wednesday-110139493.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-27 06:01 ET",
+        "pub_ts": 1795777299.0
+      },
+      {
+        "title": "50 ETFs Add to Cisco (CSCO) Holdings on Nov. 25",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/50-etfs-add-cisco-csco-110123778.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-27 06:01 ET",
+        "pub_ts": 1795777283.0
+      }
     ]
   },
   "ticker_news_ts": {
@@ -3388,7 +3425,8 @@
     "PEP": 1796226814.3588967,
     "CAT": 1796226972.9976466,
     "ANT": 1796227135.2781825,
-    "XAUUSD": 1796226972.9976466
+    "XAUUSD": 1796226972.9976466,
+    "TQQQ": 1796228094.6952019
   },
   "opex_shield": {
     "date": "2026-12-02",
