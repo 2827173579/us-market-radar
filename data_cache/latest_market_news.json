@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796189049.398,
-  "updated_at_et": "12-02 00:24 ET",
-  "updated_at_kst": "14:24 KST",
+  "updated_at_ts": 1796189131.302,
+  "updated_at_et": "12-02 00:25 ET",
+  "updated_at_kst": "14:25 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -881,6 +881,20 @@
     ],
     "NVDA": [
       {
+        "title": "Is Nvidia Stock a Buy as the White House Reportedly Eyes a Stake in the Company?",
+        "url": "https://www.fool.com/investing/2026/12/01/is-nvidia-stock-a-buy-as-the-white-house-reportedly-eyes-a-stake-in-the-company/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 00:07 ET",
+        "pub_ts": 1796188021.0
+      },
+      {
+        "title": "Asian stocks lose momentum as Nvidia scrutiny revives AI trade jitters",
+        "url": "https://finance.yahoo.com/technology/ai/articles/asian-stocks-lose-momentum-nvidia-045452618.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 23:54 ET",
+        "pub_ts": 1796187292.0
+      },
+      {
         "title": "NOK Stock Kicks Off December With A Pop — Nokia, Nvidia Push AI-RAN Forward With Real-World Physical AI Trials",
         "url": "https://stocktwits.com/news-articles/markets/equity/nok-stock-nokia-nvidia-ai-ran-physical-ai-t-mobile-serve-robotics-trials/cN5T3V8R9Yl?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -900,20 +914,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 23:07 ET",
         "pub_ts": 1796184438.0
-      },
-      {
-        "title": "Bank of America sends a strong signal to Nvidia stock investors",
-        "url": "https://www.thestreet.com/investing/stocks/bank-of-america-sends-strong-signal-to-nvidia-stock-investors?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 23:07 ET",
-        "pub_ts": 1796184420.0
-      },
-      {
-        "title": "Nasdaq, S&P 500 Futures Slip After Strong December Start, Markets Watch Huang’s Congress Testimony: BRK.B, CRDO, NLST, BB Stocks In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-s-and-p-500-futures-slip-after-strong-december-start-markets-watch-huang-s-congress-testimony-brk-b-crdo-nlst-bb-stocks-in-focus/cN5TPDIR9Yi?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 22:29 ET",
-        "pub_ts": 1796182182.0
       }
     ],
     "TSM": [
@@ -2176,11 +2176,11 @@
     ],
     "INTC": [
       {
-        "title": "Why is Nvidia stock up while Jensen Huang gets grilled in DC?",
-        "url": "https://finance.yahoo.com/video/why-is-nvidia-stock-up-while-jensen-huang-gets-grilled-in-dc-171334175.html?.tsrc=rss",
+        "title": "Intel’s Custom Chip Run Rate Tops $5B Under CEO Lip-Bu Tan — Now It’s Coming For Arm’s Server Chip Designs",
+        "url": "https://stocktwits.com/news-articles/markets/equity/intel-custom-chip-run-rate-5b-ceo-lip-bu-tan-arm-server-chip-designs/cN5T4nHR9YZ?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 12:13 ET",
-        "pub_ts": 1796145214.0
+        "time": "12-02 00:12 ET",
+        "pub_ts": 1796188330.0
       },
       {
         "title": "Intel Sees Data Center Chip Shortage Lasting Into 2027 Despite Capacity Push",
@@ -3299,7 +3299,7 @@
     "IWM": 1796187874.6018696,
     "SOXX": 1796187874.6018696,
     "SPY": 1796187874.6018696,
-    "QQQ": 1796187610.9970834,
+    "QQQ": 1796189131.301661,
     "KORU": 1796187874.6018696,
     "SOXL": 1796187874.6018696,
     "SMH": 1796187874.6018696,
@@ -3310,7 +3310,7 @@
     "IGV": 1796187874.6018696,
     "SOXS": 1796187874.6018696,
     "VIXY": 1796187874.6018696,
-    "NVDA": 1796187610.9970834,
+    "NVDA": 1796189131.301661,
     "TSM": 1796187874.6018696,
     "AMD": 1796188091.5651965,
     "AVGO": 1796188091.5651965,
@@ -3324,7 +3324,7 @@
     "AAPL": 1796188091.5651965,
     "AMZN": 1796188091.5651965,
     "PLTR": 1796188091.5651965,
-    "CRWV": 1796187610.9970834,
+    "CRWV": 1796189131.301661,
     "NBIS": 1796188091.5651965,
     "NOW": 1796188091.5651965,
     "BE": 1796188689.4988286,
@@ -3333,24 +3333,24 @@
     "COHR": 1796188689.4988286,
     "CRDO": 1796188689.4988286,
     "MRVL": 1796188689.4988286,
-    "AXTI": 1796187610.9970834,
-    "AAOI": 1796187610.9970834,
+    "AXTI": 1796189131.301661,
+    "AAOI": 1796189131.301661,
     "LITE": 1796188689.4988286,
-    "GLW": 1796187610.9970834,
-    "ASTS": 1796187610.9970834,
-    "FN": 1796187610.9970834,
-    "SPCX": 1796187610.9970834,
-    "RKLB": 1796187610.9970834,
-    "FLY": 1796187610.9970834,
-    "LUNR": 1796187610.9970834,
-    "NASA": 1796187610.9970834,
-    "KO": 1796187610.9970834,
-    "INTC": 1796187610.9970834,
-    "AXP": 1796187610.9970834,
-    "VRT": 1796187610.9970834,
-    "DELL": 1796187610.9970834,
+    "GLW": 1796189131.301661,
+    "ASTS": 1796189131.301661,
+    "FN": 1796189131.301661,
+    "SPCX": 1796189131.301661,
+    "RKLB": 1796189131.301661,
+    "FLY": 1796189131.301661,
+    "LUNR": 1796189131.301661,
+    "NASA": 1796189131.301661,
+    "KO": 1796189131.301661,
+    "INTC": 1796189131.301661,
+    "AXP": 1796189131.301661,
+    "VRT": 1796189131.301661,
+    "DELL": 1796189131.301661,
     "CEG": 1796187794.7651055,
-    "TSLA": 1796187610.9970834,
+    "TSLA": 1796189131.301661,
     "HPE": 1796187794.7651055,
     "OKLO": 1796187794.7651055,
     "FPS": 1796187794.7651055,
