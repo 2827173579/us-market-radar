@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796203500.457,
-  "updated_at_et": "12-02 04:25 ET",
-  "updated_at_kst": "18:25 KST",
+  "updated_at_ts": 1796203584.857,
+  "updated_at_et": "12-02 04:26 ET",
+  "updated_at_kst": "18:26 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -981,6 +981,20 @@
         "pub_ts": 1796163770.0
       },
       {
+        "title": "HPE and AMD Accelerate Open, at-scale AI Infrastructure Solutions",
+        "url": "https://finance.yahoo.com/technology/ai/articles/hpe-amd-accelerate-open-scale-090000960.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 04:00 ET",
+        "pub_ts": 1796202000.0
+      },
+      {
+        "title": "AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers",
+        "url": "https://finance.yahoo.com/technology/ai/articles/amd-hpe-accelerate-ai-deployment-090000865.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 04:00 ET",
+        "pub_ts": 1796202000.0
+      },
+      {
         "title": "NVDA, AMD, MU, SMCI Slide Overnight: Retail Weighs DOJ’s Move To Subpoena Nvidia In China Chip-Smuggling Probes",
         "url": "https://stocktwits.com/news-articles/markets/equity/nvda-amd-mu-smci-retail-doj-subpoena-nvidia-china-chip-smuggling-probes/cN5T9y4R9Y6?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -993,20 +1007,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 23:00 ET",
         "pub_ts": 1796184022.0
-      },
-      {
-        "title": "AMD’s Data Center Sales Nearly Doubled. Now Helios Has to Scale",
-        "url": "https://finance.yahoo.com/technology/ai/articles/amd-data-center-sales-nearly-001647927.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 19:16 ET",
-        "pub_ts": 1796170607.0
-      },
-      {
-        "title": "What Core Scientific Holders Got Wrong Before The Slide",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/core-scientific-holders-got-wrong-231441887.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 18:14 ET",
-        "pub_ts": 1796166881.0
       }
     ],
     "AVGO": [
@@ -1166,11 +1166,18 @@
         "pub_ts": 1796167509.0
       },
       {
+        "title": "Apple chair and former CEO Tim Cook says Buffett was 'one of a kind'",
+        "url": "https://finance.yahoo.com/technology/article/apple-chair-and-former-ceo-tim-cook-says-buffett-was-one-of-a-kind-000542396.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 19:05 ET",
+        "pub_ts": 1796169942.0
+      },
+      {
         "title": "European AI stocks: Here are the 10 biggest winners since ChatGPT's launch",
         "url": "https://www.euronews.com/2026/12/02/european-ai-stocks-here-are-the-10-biggest-winners-since-chatgpts-launch?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 01:12 ET",
-        "pub_ts": 1796191974.0
+        "time": "12-02 04:07 ET",
+        "pub_ts": 1796202447.0
       },
       {
         "title": "Deutsche Bank doubles down on SpaceX as Google eyes more compute",
@@ -1185,13 +1192,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 20:07 ET",
         "pub_ts": 1796173620.0
-      },
-      {
-        "title": "Microsoft CEO Satya Nadella honors Warren Buffett",
-        "url": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-honors-warren-buffett-004356832.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 19:43 ET",
-        "pub_ts": 1796172236.0
       }
     ],
     "ASML": [
@@ -2824,6 +2824,13 @@
     ],
     "COIN": [
       {
+        "title": "CFTC names Coinbase, Goldman, CME and crypto firms for Dec. 15 24/7 trading roundtable",
+        "url": "https://cryptonews.com/news/cftc-24-7-trading-roundtable-participants/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 03:44 ET",
+        "pub_ts": 1796201055.0
+      },
+      {
         "title": "Coinbase Says Bitcoin And Ethereum Are Preparing For Quantum Threat, But One Network Is Further Ahead",
         "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/coinbase-bitcoin-and-ethereum-quantum-threat/cN5T9daR9Yu?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2850,13 +2857,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 13:19 ET",
         "pub_ts": 1796149198.0
-      },
-      {
-        "title": "Coinbase Stocks Jump 8.46% as Anthropic Encryption Fears Ease",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-stocks-jump-8-46-181347366.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 13:13 ET",
-        "pub_ts": 1796148827.0
       }
     ],
     "LLY": [
@@ -3331,21 +3331,21 @@
     "VIXY": 1796203333.6949959,
     "NVDA": 1796202903.1045,
     "TSM": 1796203333.6949959,
-    "AMD": 1796202045.273889,
-    "AVGO": 1796202045.273889,
-    "AMAT": 1796202045.273889,
-    "QCOM": 1796202045.273889,
+    "AMD": 1796203584.8566358,
+    "AVGO": 1796203584.8566358,
+    "AMAT": 1796203584.8566358,
+    "QCOM": 1796203584.8566358,
     "MSFT": 1796202508.3750238,
-    "GOOGL": 1796202045.273889,
-    "ASML": 1796202045.273889,
+    "GOOGL": 1796203584.8566358,
+    "ASML": 1796203584.8566358,
     "KOSPI": 1796203333.6949959,
-    "META": 1796202045.273889,
-    "AAPL": 1796202045.273889,
-    "AMZN": 1796202045.273889,
-    "PLTR": 1796202045.273889,
+    "META": 1796203584.8566358,
+    "AAPL": 1796203584.8566358,
+    "AMZN": 1796203584.8566358,
+    "PLTR": 1796203584.8566358,
     "CRWV": 1796202903.1045,
-    "NBIS": 1796202045.273889,
-    "NOW": 1796202045.273889,
+    "NBIS": 1796203584.8566358,
+    "NOW": 1796203584.8566358,
     "BE": 1796202508.3750238,
     "APLD": 1796202508.3750238,
     "VST": 1796202508.3750238,
@@ -3381,17 +3381,17 @@
     "SNDK": 1796203333.6949959,
     "CRWD": 1796203333.6949959,
     "BTC-USD": 1796203333.6949959,
-    "COIN": 1796202045.273889,
-    "LLY": 1796202045.273889,
-    "ORCL": 1796202045.273889,
-    "MRNA": 1796202045.273889,
-    "MCD": 1796202045.273889,
-    "NKE": 1796202045.273889,
-    "V": 1796202045.273889,
+    "COIN": 1796203584.8566358,
+    "LLY": 1796203584.8566358,
+    "ORCL": 1796203584.8566358,
+    "MRNA": 1796203584.8566358,
+    "MCD": 1796203584.8566358,
+    "NKE": 1796203584.8566358,
+    "V": 1796203584.8566358,
     "JPM": 1796202280.7812216,
     "WMT": 1796202280.7812216,
     "XOM": 1796202280.7812216,
-    "PEP": 1796202045.273889,
+    "PEP": 1796203584.8566358,
     "CAT": 1796202280.7812216,
     "ANT": 1796202508.3750238,
     "XAUUSD": 1796202280.7812216
