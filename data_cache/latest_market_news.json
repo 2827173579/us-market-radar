@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796236287.494,
-  "updated_at_et": "12-02 13:31 ET",
-  "updated_at_kst": "03:31 KST",
+  "updated_at_ts": 1796236368.474,
+  "updated_at_et": "12-02 13:32 ET",
+  "updated_at_kst": "03:32 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1597,6 +1597,13 @@
     ],
     "VST": [
       {
+        "title": "Sector Update: Energy",
+        "url": "https://finance.yahoo.com/energy/articles/sector-energy-182201597.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 13:22 ET",
+        "pub_ts": 1796235721.0
+      },
+      {
         "title": "Vistra and Diamondback partner with KKR unit on $2.3 billion Texas data center",
         "url": "https://finance.yahoo.com/energy/articles/vistra-diamondback-partner-kkr-unit-163235430.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1623,16 +1630,16 @@
         "source": "Yahoo Finance",
         "time": "12-02 07:00 ET",
         "pub_ts": 1796212800.0
-      },
-      {
-        "title": "Enphase Energy and Vistra Partner to Expand Whole-Home Battery Access in Texas",
-        "url": "https://finance.yahoo.com/energy/articles/enphase-energy-vistra-partner-expand-130000958.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 08:00 ET",
-        "pub_ts": 1796130000.0
       }
     ],
     "COHR": [
+      {
+        "title": "COHR Stock Down 36% in 6 Months: Is the Buying Opportunity Intact?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/cohr-stock-down-36-6-171500959.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 12:15 ET",
+        "pub_ts": 1796231700.0
+      },
       {
         "title": "Why Did Coherent Stock Move?",
         "url": "https://www.trefis.com/stock/cohr/articles/630651/why-did-coherent-stock-move/2026-12-02?.tsrc=rss",
@@ -1660,13 +1667,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 07:30 ET",
         "pub_ts": 1796128203.0
-      },
-      {
-        "title": "Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today’s Market",
-        "url": "https://finance.yahoo.com/m/4a072573-9a19-34e3-a391-eb52241e56b7/anthropic%2C-sandisk%2C-tesla%2C.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 16:53 ET",
-        "pub_ts": 1796075580.0
       }
     ],
     "CRDO": [
@@ -1722,6 +1722,13 @@
         "pub_ts": 1796223971.0
       },
       {
+        "title": "Marvell's Stock Price Staggered on Earnings Report, but Its Competitive Edge May Be Growing",
+        "url": "https://www.fool.com/investing/2026/12/02/marvell-s-stock-price-falls-but-its-competitive-edge-may-be-growing/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 13:10 ET",
+        "pub_ts": 1796235053.0
+      },
+      {
         "title": "Marvell Technology Faces Dilution Risk From Lumentum Deal, BofA Says",
         "url": "https://finance.yahoo.com/technology/articles/marvell-technology-faces-dilution-risk-175819038.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1734,13 +1741,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 12:36 ET",
         "pub_ts": 1796232960.0
-      },
-      {
-        "title": "Marvell (MRVL) Q3 2027 Earnings Call Transcript",
-        "url": "https://www.fool.com/earnings/call-transcripts/2026/12/02/marvell-mrvl-q3-2027-earnings-call-transcript/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 12:29 ET",
-        "pub_ts": 1796232542.0
       }
     ],
     "AXTI": [
@@ -3262,6 +3262,20 @@
     ],
     "ANT": [
       {
+        "title": "Nvidia vs. Anthropic: Why a 5-Star Analyst Sees 60% Upside in One AI Stock, and Just 8% in the Other",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-vs-anthropic-why-5-181449225.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 13:14 ET",
+        "pub_ts": 1796235289.0
+      },
+      {
+        "title": "Anthropic just made a move its AI rivals won't love",
+        "url": "https://www.thestreet.com/investing/stocks/anthropic-pushes-back-training-ai-model-rivals-wont-love?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 13:07 ET",
+        "pub_ts": 1796234820.0
+      },
+      {
         "title": "Capital Group Is Plugging In to Anthropic’s Claude for Financial Advisors",
         "url": "https://finance.yahoo.com/m/06223050-97a2-3bf8-95fb-957fb5fd5008/capital-group-is-plugging-in.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3281,20 +3295,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 11:48 ET",
         "pub_ts": 1796230132.0
-      },
-      {
-        "title": "Ripple CEO Brad Garlinghouse Predicts Crypto Could Rally After the Anthropic IPO. Here's Why He's Right.",
-        "url": "https://www.fool.com/investing/2026/12/02/ripple-ceo-brad-garlinghouse-predicts-crypto-could-rally-after-the-anthropic-ipo-here-s-why-he-s-right-wrong/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 11:40 ET",
-        "pub_ts": 1796229601.0
-      },
-      {
-        "title": "Not Anthropic. Not SpaceX. The Real Winners of the Artificial Intelligence (AI) IPO Wave Are These 3 Stocks.",
-        "url": "https://www.fool.com/investing/2026/12/02/not-anthropic-not-spacex-the-real-winners-of-the-artificial-intelligence-ai-ipo-wave-are-these-3-stocks/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 11:34 ET",
-        "pub_ts": 1796229242.0
       }
     ],
     "XAUUSD": [
@@ -3366,7 +3366,7 @@
     "AVGO": 1796235996.8683028,
     "AMAT": 1796235996.8683028,
     "QCOM": 1796235996.8683028,
-    "MSFT": 1796234867.6994188,
+    "MSFT": 1796236368.4740806,
     "GOOGL": 1796235996.8683028,
     "ASML": 1796235996.8683028,
     "KOSPI": 1796235753.9892082,
@@ -3377,15 +3377,15 @@
     "CRWV": 1796235332.2709606,
     "NBIS": 1796235996.8683028,
     "NOW": 1796235996.8683028,
-    "BE": 1796234867.6994188,
-    "APLD": 1796234867.6994188,
-    "VST": 1796234867.6994188,
-    "COHR": 1796234867.6994188,
-    "CRDO": 1796234867.6994188,
-    "MRVL": 1796234867.6994188,
+    "BE": 1796236368.4740806,
+    "APLD": 1796236368.4740806,
+    "VST": 1796236368.4740806,
+    "COHR": 1796236368.4740806,
+    "CRDO": 1796236368.4740806,
+    "MRVL": 1796236368.4740806,
     "AXTI": 1796235332.2709606,
     "AAOI": 1796235332.2709606,
-    "LITE": 1796234867.6994188,
+    "LITE": 1796236368.4740806,
     "GLW": 1796235332.2709606,
     "ASTS": 1796235332.2709606,
     "FN": 1796235332.2709606,
@@ -3424,7 +3424,7 @@
     "XOM": 1796236287.4938693,
     "PEP": 1796235996.8683028,
     "CAT": 1796236287.4938693,
-    "ANT": 1796234867.6994188,
+    "ANT": 1796236368.4740806,
     "XAUUSD": 1796236287.4938693,
     "TQQQ": 1796235837.8625944
   },
