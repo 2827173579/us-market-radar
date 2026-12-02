@@ -4531,9 +4531,13 @@
     "2026-12-02:VST/AXP/SPY:5M_ENTRY": {
       "device": "PC",
       "ts": 1796240455.427673
+    },
+    "2026-12-02:RKLB/LUNR/AXP/IGV:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796240612.259437
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796240482.0630805,
-  "updated_at": "2026-12-02T19:42:11.998026+00:00"
+  "last_heartbeat_ts": 1796240553.713924,
+  "updated_at": "2026-12-02T19:43:32.259485+00:00"
 }
