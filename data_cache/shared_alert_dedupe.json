@@ -4095,9 +4095,17 @@
     "2026-12-02:FN/QCOM/QQQ:5M_ENTRY": {
       "device": "PC",
       "ts": 1796223864.841909
+    },
+    "JIN10_FLASH:20261202230917067800": {
+      "device": "PC",
+      "ts": 1796224197.5557609
+    },
+    "2026-12-02:QCOM/LUNR/CRWD/NKE/QQQ/SPY/IGV/TLT:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796224270.647321
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796224136.985519,
-  "updated_at": "2026-12-02T15:08:56.985594+00:00"
+  "last_heartbeat_ts": 1796224215.0468073,
+  "updated_at": "2026-12-02T15:11:10.647367+00:00"
 }
