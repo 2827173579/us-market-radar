@@ -1,13 +1,26 @@
 {
-  "updated_at_ts": 1796225210.064,
-  "updated_at_et": "12-02 10:26 ET",
-  "updated_at_kst": "00:26 KST",
+  "updated_at_ts": 1796225281.77,
+  "updated_at_et": "12-02 10:28 ET",
+  "updated_at_kst": "00:28 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
+      "id": "20261202232635909800",
+      "title": "美股三大股指走势分化，纳指跌幅扩大至1%，标普500指数下跌0.2%，道指上涨0.7%。",
+      "summary": "美股三大股指走势分化，纳指跌幅扩大至1%，标普500指数下跌0.2%，道指上涨0.7%。",
+      "keywords": [
+        "标普"
+      ],
+      "pub_ts": 1796225195.0,
+      "time_et": "12-02 10:26 ET",
+      "time_bj": "23:26 BJ",
+      "time_kst": "00:26 KST",
+      "time_display": "10:26 ET / 23:26 BJ"
+    },
+    {
       "id": "20261202232534542800",
-      "title": "市场消息：英伟达CEO黄仁勋抵达华盛顿GTC大会现场。",
-      "summary": "市场消息：英伟达CEO黄仁勋抵达华盛顿GTC大会现场。",
+      "title": "市场消息：英伟达CEO黄仁勋抵达华盛顿GTC大会现场，计划在活动上发言。",
+      "summary": "市场消息：英伟达CEO黄仁勋抵达华盛顿GTC大会现场，计划在活动上发言。",
       "keywords": [
         "英伟达"
       ],
@@ -324,19 +337,6 @@
       "time_bj": "19:24 BJ",
       "time_kst": "20:24 KST",
       "time_display": "06:24 ET / 19:24 BJ"
-    },
-    {
-      "id": "20261202192106639800",
-      "title": "欧洲央行管委科赫尔：若前景不变则需加息。",
-      "summary": "欧洲央行管委科赫尔：若前景不变则需加息。",
-      "keywords": [
-        "加息"
-      ],
-      "pub_ts": 1796210466.0,
-      "time_et": "12-02 06:21 ET",
-      "time_bj": "19:21 BJ",
-      "time_kst": "20:21 KST",
-      "time_display": "06:21 ET / 19:21 BJ"
     }
   ],
   "ticker_news": {
@@ -971,6 +971,13 @@
     ],
     "AMD": [
       {
+        "title": "NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips",
+        "url": "https://247wallst.com/investing/2026/12/02/nvidia-falls-3-as-doj-subpoenas-it-in-china-chip-smuggling-probes-intel-slips-3-despite-topping-a-5b-custom-chip-run-rate-amd-dips/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:58 ET",
+        "pub_ts": 1796223492.0
+      },
+      {
         "title": "Own AMD? Watch Chip Stocks, Not Nvidia",
         "url": "https://www.trefis.com/stock/amd/articles/630416/own-amd-watch-chip-stocks-not-nvidia/2026-12-02?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -994,13 +1001,6 @@
       {
         "title": "HPE and AMD Accelerate Open, at-scale AI Infrastructure Solutions",
         "url": "https://finance.yahoo.com/technology/ai/articles/hpe-amd-accelerate-open-scale-090000960.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 04:00 ET",
-        "pub_ts": 1796202000.0
-      },
-      {
-        "title": "AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers",
-        "url": "https://finance.yahoo.com/technology/ai/articles/amd-hpe-accelerate-ai-deployment-090000865.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-02 04:00 ET",
         "pub_ts": 1796202000.0
@@ -1156,11 +1156,32 @@
     ],
     "GOOGL": [
       {
-        "title": "How Google went from an AI slump to number two",
-        "url": "https://finance.yahoo.com/video/google-went-ai-slump-number-120000112.html?.tsrc=rss",
+        "title": "TD Bank Group Appoints Jason Cowles Chief AI Officer",
+        "url": "https://finance.yahoo.com/technology/ai/articles/td-bank-group-appoints-jason-151500034.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 07:00 ET",
-        "pub_ts": 1796212800.0
+        "time": "12-02 10:15 ET",
+        "pub_ts": 1796224500.0
+      },
+      {
+        "title": "Google's AI race: 3 risks to its bullish AI case",
+        "url": "https://finance.yahoo.com/video/googles-ai-race-3-risks-to-its-bullish-ai-case-151339333.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 10:13 ET",
+        "pub_ts": 1796224419.0
+      },
+      {
+        "title": "Amazon Is Selling Its First Convertible Bonds Since the Dot-Com Era",
+        "url": "https://247wallst.com/investing/2026/12/02/amazon-is-selling-its-first-convertible-bonds-since-the-dot-com-era/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 10:08 ET",
+        "pub_ts": 1796224100.0
+      },
+      {
+        "title": "Amazon Prices a $13 Billion Convertible After a “Third Consecutive Quarter of Negative Cash Flow,” per Scott Galloway",
+        "url": "https://www.tikr.com/blog/amazon-prices-a-13-billion-convertible-after-a-third-consecutive-quarter-of-negative-cash-flow-per-scott-galloway?ref=yahoofinance&tlnk=yf-261202-w54pj748&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:50 ET",
+        "pub_ts": 1796223038.0
       },
       {
         "title": "What $1,000 in Bitcoin Since Buffett’s Rat Poison Remark Is Worth Now",
@@ -1168,27 +1189,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 09:33 ET",
         "pub_ts": 1796222024.0
-      },
-      {
-        "title": "Roblox Just Gained 35% in a Month While the Nasdaq Fell: Take Profits, or Buy More?",
-        "url": "https://www.tikr.com/blog/roblox-just-gained-35-in-a-month-while-the-nasdaq-fell-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261202-j29m8m9m&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 09:21 ET",
-        "pub_ts": 1796221275.0
-      },
-      {
-        "title": "The Market Is Missing Something Big About Amazon Stock. Here’s What Could Happen Next",
-        "url": "https://247wallst.com/investing/2026/12/02/the-market-is-missing-something-big-about-amazon-stock-heres-what-could-happen-next/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 09:03 ET",
-        "pub_ts": 1796220196.0
-      },
-      {
-        "title": "Wall Street remembers Warren Buffett, whose influence went beyond investing",
-        "url": "https://finance.yahoo.com/video/wall-street-remembers-warren-buffett-whose-influence-went-beyond-investing-135658042.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 08:56 ET",
-        "pub_ts": 1796219818.0
       }
     ],
     "ASML": [
@@ -1267,6 +1267,13 @@
     ],
     "META": [
       {
+        "title": "Luxury Presence Launches Done-for-You Social Media Management That Turns Agents' Stories and Local Knowledge Into Posts Worth Following",
+        "url": "https://finance.yahoo.com/media-advertising/articles/luxury-presence-launches-done-social-140000987.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:00 ET",
+        "pub_ts": 1796220000.0
+      },
+      {
         "title": "If You Invest $1,000 in Meta Today, Here’s What It Could Be Worth by 2029",
         "url": "https://247wallst.com/investing/2026/12/02/if-you-invest-1000-in-meta-today-heres-what-it-could-be-worth-by-2029/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1293,16 +1300,23 @@
         "source": "Yahoo Finance",
         "time": "12-02 04:37 ET",
         "pub_ts": 1796204241.0
-      },
-      {
-        "title": "Evercore’s Mark Mahaney Sees Meta’s Muse Adding “At Least $45 Billion” a Year Starting in 2030. Here’s What It Takes",
-        "url": "https://www.tikr.com/blog/evercores-mark-mahaney-sees-metas-muse-adding-at-least-45-billion-a-year-starting-in-2030-heres-what-it-takes?ref=yahoofinance&tlnk=yf-261202-p3h5jjr2&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 03:59 ET",
-        "pub_ts": 1796201983.0
       }
     ],
     "AAPL": [
+      {
+        "title": "His Brokerage Will Sell His Oldest Apple Shares First Unless He Changes One Setting. On a $50,000 Sale, That Setting Is the Difference Between a $41,000 Taxable Gain and a $6,000 One",
+        "url": "https://247wallst.com/personal-finance/2026/12/02/his-brokerage-will-sell-his-oldest-apple-shares-first-unless-he-changes-one-setting-on-a-50000-sale-that-setting-is-the-difference-between-a-41000-taxable-gain-and-a-6000-one/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 10:03 ET",
+        "pub_ts": 1796223810.0
+      },
+      {
+        "title": "OpenAI accuses Apple of sabotaging its hardware plans by flexing its supply chain muscle",
+        "url": "https://www.digitaltrends.com/home-theater/openai-apple-supply-chain-dispute/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 10:02 ET",
+        "pub_ts": 1796223733.0
+      },
       {
         "title": "Michael Burry Takes a Bearish Position on Apple, One of the Market’s “Generals.” Here’s What Its Buyback Shows",
         "url": "https://www.tikr.com/blog/michael-burry-bets-against-apple-one-of-the-markets-generals-heres-what-its-buyback-shows?ref=yahoofinance&tlnk=yf-261202-h35vpvjr&.tsrc=rss",
@@ -1323,20 +1337,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 08:00 ET",
         "pub_ts": 1796216411.0
-      },
-      {
-        "title": "Apple scores major victory in $502 million legal battle",
-        "url": "https://finance.yahoo.com/technology/articles/apple-scores-major-victory-502-123745355.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 07:37 ET",
-        "pub_ts": 1796215065.0
-      },
-      {
-        "title": "Michael Burry calls shorting 'a nasty habit' like gambling and cigarettes — and opens shorts on Apple and 'safe' stocks",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-calls-shorting-nasty-114500164.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 06:45 ET",
-        "pub_ts": 1796211900.0
       }
     ],
     "AMZN": [
@@ -1348,32 +1348,32 @@
         "pub_ts": 1796218200.0
       },
       {
+        "title": "Amazon Is Selling Its First Convertible Bonds Since the Dot-Com Era",
+        "url": "https://247wallst.com/investing/2026/12/02/amazon-is-selling-its-first-convertible-bonds-since-the-dot-com-era/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 10:08 ET",
+        "pub_ts": 1796224100.0
+      },
+      {
+        "title": "Tatari Closes Amazon Measurement Gap for TV Advertisers With New Sales Reporting",
+        "url": "https://finance.yahoo.com/media-advertising/articles/tatari-closes-amazon-measurement-gap-150000707.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 10:00 ET",
+        "pub_ts": 1796223600.0
+      },
+      {
+        "title": "Amazon Prices a $13 Billion Convertible After a “Third Consecutive Quarter of Negative Cash Flow,” per Scott Galloway",
+        "url": "https://www.tikr.com/blog/amazon-prices-a-13-billion-convertible-after-a-third-consecutive-quarter-of-negative-cash-flow-per-scott-galloway?ref=yahoofinance&tlnk=yf-261202-w54pj748&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:50 ET",
+        "pub_ts": 1796223038.0
+      },
+      {
         "title": "Amazon Debuts Open Weight A.I. Model",
         "url": "https://www.cryptoprowl.com/releases/amazon-debuts-open-weight-ai-model-8173?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-02 09:50 ET",
         "pub_ts": 1796223000.0
-      },
-      {
-        "title": "AMZN Stock Rises Pre-Market: Rosenblatt Sees AWS Margins Nearing 40% By 2028, Encouraged By Trainium Progress",
-        "url": "https://stocktwits.com/news-articles/markets/equity/amzn-stock-rises-pre-market-rosenblatt-sees-aws-margins-nearing-40-by-2028-encouraged-by-trainium-progress/cN5TmQUR9pZ?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 09:23 ET",
-        "pub_ts": 1796221435.0
-      },
-      {
-        "title": "Amazon Stock Clears Key Level As Analysts Offer Bullish Views On AI Chips, Ergo Model",
-        "url": "https://finance.yahoo.com/m/5f2ad0af-4ae6-384d-bdbb-5c5e2de38d12/amazon-stock-clears-key-level.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 09:22 ET",
-        "pub_ts": 1796221321.0
-      },
-      {
-        "title": "The Market Is Missing Something Big About Amazon Stock. Here’s What Could Happen Next",
-        "url": "https://247wallst.com/investing/2026/12/02/the-market-is-missing-something-big-about-amazon-stock-heres-what-could-happen-next/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 09:03 ET",
-        "pub_ts": 1796220196.0
       }
     ],
     "PLTR": [
@@ -2969,6 +2969,13 @@
     ],
     "MCD": [
       {
+        "title": "Chipotle Mexican Grill vs. McDonald's: Which Stock Is a Better Buy?",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/02/chipotle-mexican-grill-vs-mcdonald-s-which-stock-is-a-better-buy/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 10:03 ET",
+        "pub_ts": 1796223800.0
+      },
+      {
         "title": "McDonald’s Is Now a Dividend King. Buy the Stock Now to Start Collecting Dividends in March",
         "url": "https://www.fool.com/investing/2026/12/02/mcdonald-s-is-now-a-dividend-king-buy-the-stock-now-to-start-collecting-dividends-in-march/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2995,13 +3002,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 10:32 ET",
         "pub_ts": 1796052775.0
-      },
-      {
-        "title": "7 Big Funds Bought McDonald’s Last Quarter, While 8 Sold. Who’s Right?",
-        "url": "https://www.tikr.com/blog/7-big-funds-bought-mcdonalds-last-quarter-while-8-sold-whos-right?ref=yahoofinance&tlnk=yf-261130-4mwhrqr8&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 09:38 ET",
-        "pub_ts": 1796049507.0
       }
     ],
     "NKE": [
@@ -3328,21 +3328,21 @@
     "VIXY": 1796224905.9825773,
     "NVDA": 1796224463.7697072,
     "TSM": 1796224905.9825773,
-    "AMD": 1796223774.8027678,
-    "AVGO": 1796223774.8027678,
-    "AMAT": 1796223774.8027678,
-    "QCOM": 1796223774.8027678,
+    "AMD": 1796225281.7696593,
+    "AVGO": 1796225281.7696593,
+    "AMAT": 1796225281.7696593,
+    "QCOM": 1796225281.7696593,
     "MSFT": 1796224102.667543,
-    "GOOGL": 1796223774.8027678,
-    "ASML": 1796223774.8027678,
+    "GOOGL": 1796225281.7696593,
+    "ASML": 1796225281.7696593,
     "KOSPI": 1796224905.9825773,
-    "META": 1796223774.8027678,
-    "AAPL": 1796223774.8027678,
-    "AMZN": 1796223774.8027678,
-    "PLTR": 1796223774.8027678,
+    "META": 1796225281.7696593,
+    "AAPL": 1796225281.7696593,
+    "AMZN": 1796225281.7696593,
+    "PLTR": 1796225281.7696593,
     "CRWV": 1796224463.7697072,
-    "NBIS": 1796223774.8027678,
-    "NOW": 1796223774.8027678,
+    "NBIS": 1796225281.7696593,
+    "NOW": 1796225281.7696593,
     "BE": 1796224102.667543,
     "APLD": 1796224102.667543,
     "VST": 1796224102.667543,
@@ -3378,17 +3378,17 @@
     "SNDK": 1796224905.9825773,
     "CRWD": 1796224905.9825773,
     "BTC-USD": 1796224905.9825773,
-    "COIN": 1796223774.8027678,
-    "LLY": 1796223774.8027678,
-    "ORCL": 1796223774.8027678,
-    "MRNA": 1796223774.8027678,
-    "MCD": 1796223774.8027678,
-    "NKE": 1796223774.8027678,
-    "V": 1796223774.8027678,
+    "COIN": 1796225281.7696593,
+    "LLY": 1796225281.7696593,
+    "ORCL": 1796225281.7696593,
+    "MRNA": 1796225281.7696593,
+    "MCD": 1796225281.7696593,
+    "NKE": 1796225281.7696593,
+    "V": 1796225281.7696593,
     "JPM": 1796223933.370041,
     "WMT": 1796223933.370041,
     "XOM": 1796223933.370041,
-    "PEP": 1796223774.8027678,
+    "PEP": 1796225281.7696593,
     "CAT": 1796223933.370041,
     "ANT": 1796224102.667543,
     "XAUUSD": 1796223933.370041
@@ -3410,7 +3410,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (10:25 ET / 23:25 BJ) [英伟达]：市场消息：英伟达CEO黄仁勋抵达华盛顿GTC大会现场。",
+    "detail": "⚡ 最新核心快讯 (10:26 ET / 23:26 BJ) [标普]：美股三大股指走势分化，纳指跌幅扩大至1%，标普500指数下跌0.2%，道指上涨0.7%。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
