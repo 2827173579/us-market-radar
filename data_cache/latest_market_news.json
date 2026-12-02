@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796210501.888,
-  "updated_at_et": "12-02 06:21 ET",
-  "updated_at_kst": "20:21 KST",
+  "updated_at_ts": 1796210590.505,
+  "updated_at_et": "12-02 06:23 ET",
+  "updated_at_kst": "20:23 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261202192106639800",
+      "title": "欧洲央行管委科赫尔：若前景不变则需加息。",
+      "summary": "欧洲央行管委科赫尔：若前景不变则需加息。",
+      "keywords": [
+        "加息"
+      ],
+      "pub_ts": 1796210466.0,
+      "time_et": "12-02 06:21 ET",
+      "time_bj": "19:21 BJ",
+      "time_kst": "20:21 KST",
+      "time_display": "06:21 ET / 19:21 BJ"
+    },
     {
       "id": "20261202180821374800",
       "title": "整理：特朗普过去24小时都忙了什么？（2026-12-02）",
@@ -329,19 +342,6 @@
       "time_bj": "13:17 BJ",
       "time_kst": "14:17 KST",
       "time_display": "00:17 ET / 13:17 BJ"
-    },
-    {
-      "id": "20261202130508282800",
-      "title": "舒默保住领导权，民主党却要变天？承诺推行经济民粹主义，党内分歧难解",
-      "summary": "舒默成功连任参议院民主党领袖，承诺推动“经济民粹主义”和真正的经济变革，以回应党内左翼压力。特朗普对舒默胜出表示欢迎，称只要符合他的目标，愿与民主党达成协议。",
-      "keywords": [
-        "特朗普"
-      ],
-      "pub_ts": 1796187908.0,
-      "time_et": "12-02 00:05 ET",
-      "time_bj": "13:05 BJ",
-      "time_kst": "14:05 KST",
-      "time_display": "00:05 ET / 13:05 BJ"
     }
   ],
   "ticker_news": {
@@ -902,6 +902,13 @@
     ],
     "NVDA": [
       {
+        "title": "'The game of espionage has changed': How Silicon Valley is increasingly targeted by foreign intelligence",
+        "url": "https://finance.yahoo.com/markets/article/the-game-of-espionage-has-changed-how-silicon-valley-is-increasingly-targeted-by-foreign-intelligence-110000697.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 06:00 ET",
+        "pub_ts": 1796209200.0
+      },
+      {
         "title": "L&T Technology Services Unveils Multi-Organ Digital Twin Platform Powered by NVIDIA",
         "url": "https://finance.yahoo.com/healthcare/articles/l-t-technology-services-unveils-104500044.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -928,13 +935,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 05:32 ET",
         "pub_ts": 1796207521.0
-      },
-      {
-        "title": "Nvidia (NVDA) Stock Fell Again — and It's Fallen by 34% Over the Past 3 Months. Is It Finally a Bargain?",
-        "url": "https://www.fool.com/investing/2026/12/02/nvidia-nvda-stock-fell-again-and-it-s-fallen-by-34-over-the-past-3-months-is-it-finally-a-bargain/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 05:29 ET",
-        "pub_ts": 1796207342.0
       }
     ],
     "TSM": [
@@ -2197,6 +2197,20 @@
     ],
     "INTC": [
       {
+        "title": "Hiltzik: How a thuggish White House and feckless board led Intel to give 10% of its stock to Trump for free",
+        "url": "https://finance.yahoo.com/economy/policy/articles/hiltzik-thuggish-white-house-feckless-110000198.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 06:00 ET",
+        "pub_ts": 1796209200.0
+      },
+      {
+        "title": "Nvidia’s Colette Kress Says CPU Demand Is “Far Outstripping Supply.” Good News for Intel and AMD",
+        "url": "https://www.tikr.com/blog/nvidias-colette-kress-says-cpu-demand-is-far-outstripping-supply-good-news-for-intel-and-amd?ref=yahoofinance&tlnk=yf-261202-9jm5rvqr&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 03:37 ET",
+        "pub_ts": 1796200642.0
+      },
+      {
         "title": "Intel’s Custom Chip Run Rate Tops $5B Under CEO Lip-Bu Tan — Now It’s Coming For Arm’s Server Chip Designs",
         "url": "https://stocktwits.com/news-articles/markets/equity/intel-custom-chip-run-rate-5b-ceo-lip-bu-tan-arm-server-chip-designs/cN5T4nHR9YZ?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2216,20 +2230,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 17:18 ET",
         "pub_ts": 1796163480.0
-      },
-      {
-        "title": "AMD Soars 9% on Multiyear Waymo Chip Deal in One of Physical AI’s “Most Transformative Applications”",
-        "url": "https://www.tikr.com/blog/amd-soars-9-on-multiyear-waymo-chip-deal-in-one-of-physical-ais-most-transformative-applications?ref=yahoofinance&tlnk=yf-261201-p23j3q8v&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 15:32 ET",
-        "pub_ts": 1796157121.0
-      },
-      {
-        "title": "Congress Doesn't Have 'Acumen' to Get Answers on Huang, Says Riggleman",
-        "url": "https://finance.yahoo.com/video/congress-doesnt-acumen-answers-huang-195127073.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 14:51 ET",
-        "pub_ts": 1796154687.0
       }
     ],
     "AXP": [
@@ -3320,7 +3320,7 @@
     "IWM": 1796209528.1656864,
     "SOXX": 1796209528.1656864,
     "SPY": 1796209528.1656864,
-    "QQQ": 1796209073.6661263,
+    "QQQ": 1796210590.5051098,
     "KORU": 1796209528.1656864,
     "SOXL": 1796209528.1656864,
     "SMH": 1796209528.1656864,
@@ -3331,7 +3331,7 @@
     "IGV": 1796209528.1656864,
     "SOXS": 1796209528.1656864,
     "VIXY": 1796209528.1656864,
-    "NVDA": 1796209073.6661263,
+    "NVDA": 1796210590.5051098,
     "TSM": 1796209528.1656864,
     "AMD": 1796209776.1820886,
     "AVGO": 1796209776.1820886,
@@ -3345,7 +3345,7 @@
     "AAPL": 1796209776.1820886,
     "AMZN": 1796209776.1820886,
     "PLTR": 1796209776.1820886,
-    "CRWV": 1796209073.6661263,
+    "CRWV": 1796210590.5051098,
     "NBIS": 1796209776.1820886,
     "NOW": 1796209776.1820886,
     "BE": 1796210270.5050788,
@@ -3354,24 +3354,24 @@
     "COHR": 1796210270.5050788,
     "CRDO": 1796210270.5050788,
     "MRVL": 1796210270.5050788,
-    "AXTI": 1796209073.6661263,
-    "AAOI": 1796209073.6661263,
+    "AXTI": 1796210590.5051098,
+    "AAOI": 1796210590.5051098,
     "LITE": 1796210270.5050788,
-    "GLW": 1796209073.6661263,
-    "ASTS": 1796209073.6661263,
-    "FN": 1796209073.6661263,
-    "SPCX": 1796209073.6661263,
-    "RKLB": 1796209073.6661263,
-    "FLY": 1796209073.6661263,
-    "LUNR": 1796209073.6661263,
-    "NASA": 1796209073.6661263,
-    "KO": 1796209073.6661263,
-    "INTC": 1796209073.6661263,
-    "AXP": 1796209073.6661263,
-    "VRT": 1796209073.6661263,
-    "DELL": 1796209073.6661263,
+    "GLW": 1796210590.5051098,
+    "ASTS": 1796210590.5051098,
+    "FN": 1796210590.5051098,
+    "SPCX": 1796210590.5051098,
+    "RKLB": 1796210590.5051098,
+    "FLY": 1796210590.5051098,
+    "LUNR": 1796210590.5051098,
+    "NASA": 1796210590.5051098,
+    "KO": 1796210590.5051098,
+    "INTC": 1796210590.5051098,
+    "AXP": 1796210590.5051098,
+    "VRT": 1796210590.5051098,
+    "DELL": 1796210590.5051098,
     "CEG": 1796209253.6599922,
-    "TSLA": 1796209073.6661263,
+    "TSLA": 1796210590.5051098,
     "HPE": 1796209253.6599922,
     "OKLO": 1796209253.6599922,
     "FPS": 1796209253.6599922,
@@ -3415,7 +3415,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (05:08 ET / 18:08 BJ) [关税] [特朗普]：1. 要求埃森科特明确对伊战争中与美合作立场 ——据Axios报道，美国总统特朗普周二表示，他与以色列正直党领袖埃森科特进行了“一次非常愉快的交谈”。特朗普希望听到埃森科特承诺在对伊战争中与",
+    "detail": "⚡ 最新核心快讯 (06:21 ET / 19:21 BJ) [加息]：欧洲央行管委科赫尔：若前景不变则需加息。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
