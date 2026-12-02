@@ -4247,9 +4247,17 @@
     "2026-12-02:CRWD/VST/SPCX/QQQ/SPY/IWM/IGV:5M_ENTRY": {
       "device": "PC",
       "ts": 1796227699.7183065
+    },
+    "copy_close:2026-12-02:VIXY_LONG_2026-12-01:SL_HIT": {
+      "device": "PC",
+      "ts": 1796228009.1002004
+    },
+    "2026-12-02:QCOM/SPY:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796228012.5727036
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796227882.2601435,
-  "updated_at": "2026-12-02T16:11:22.260191+00:00"
+  "last_heartbeat_ts": 1796227960.2123132,
+  "updated_at": "2026-12-02T16:13:32.572749+00:00"
 }
