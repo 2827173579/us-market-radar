@@ -4207,9 +4207,13 @@
     "2026-12-02:DEFENSIVE_FLIGHT:red:+6.0": {
       "device": "PC",
       "ts": 1796225868.5123284
+    },
+    "2026-12-02:SPCX/LUNR/TLT:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796226032.336022
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796225891.1744187,
-  "updated_at": "2026-12-02T15:39:18.938943+00:00"
+  "last_heartbeat_ts": 1796225981.4790387,
+  "updated_at": "2026-12-02T15:40:32.336067+00:00"
 }
