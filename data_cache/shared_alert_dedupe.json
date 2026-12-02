@@ -4466,7 +4466,7 @@
     },
     "2026-12-02:BLUE_BAND:SOXL:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796242629.950824
+      "ts": 1796243618.7286968
     },
     "2026-12-02:CEG/VST/QQQ/SPY/IWM:5M_ENTRY": {
       "device": "PC",
@@ -4591,9 +4591,13 @@
     "2026-12-02:RKLB/LUNR/QQQ:5M_ENTRY": {
       "device": "PC",
       "ts": 1796243457.293316
+    },
+    "2026-12-02:VST/RKLB:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796243615.9614227
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796243479.4079802,
-  "updated_at": "2026-12-02T20:31:19.408142+00:00"
+  "last_heartbeat_ts": 1796243557.0620208,
+  "updated_at": "2026-12-02T20:33:38.728746+00:00"
 }
