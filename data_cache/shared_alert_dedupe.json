@@ -4327,9 +4327,13 @@
     "2026-12-02:META/VST/AXP/SPY:5M_ENTRY": {
       "device": "PC",
       "ts": 1796231246.9726999
+    },
+    "2026-12-02:SR_ANCHOR:SOXL:R1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796231332.5130181
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796231199.5615652,
-  "updated_at": "2026-12-02T17:07:26.972756+00:00"
+  "last_heartbeat_ts": 1796231269.838506,
+  "updated_at": "2026-12-02T17:08:52.513067+00:00"
 }
