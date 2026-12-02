@@ -1,9 +1,24 @@
 {
-  "updated_at_ts": 1796205863.096,
-  "updated_at_et": "12-02 05:04 ET",
-  "updated_at_kst": "19:04 KST",
+  "updated_at_ts": 1796205951.975,
+  "updated_at_et": "12-02 05:05 ET",
+  "updated_at_kst": "19:05 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261202180402270800",
+      "title": "科技股反弹遇上美债收益率破五，非农初值能否改写加息预期 | 每日市场观察12.02",
+      "summary": "科技股延续反弹，机构买盘仍显清淡，十年期美债收益率则升破5%。美国制造业数据强于预期，但周五非农初值仍可能大幅修订，失业率和修订值也会影响市场对加息路径的判断。",
+      "keywords": [
+        "加息",
+        "非农",
+        "美债"
+      ],
+      "pub_ts": 1796205842.0,
+      "time_et": "12-02 05:04 ET",
+      "time_bj": "18:04 BJ",
+      "time_kst": "19:04 KST",
+      "time_display": "05:04 ET / 18:04 BJ"
+    },
     {
       "id": "20261202170409760800",
       "title": "美股明星科技股盘前多数走低，英特尔(INTC.O)、AMD(AMD.O)跌超3%，美光科…",
@@ -326,20 +341,6 @@
       "time_bj": "12:17 BJ",
       "time_kst": "13:17 KST",
       "time_display": "23:17 ET / 12:17 BJ"
-    },
-    {
-      "id": "20261202115334969800",
-      "title": "整理：每日人工智能动态汇总（2026-12-02）",
-      "summary": "1. 腾讯将砍掉亏损业务买芯片。 2. 报道：OpenAI今年现金消耗预计高达450亿美元，较此前预测增加80%。 3. OpenAI的200亿美元融资遇阻，上市计划推迟至明年上半年。 4. DeepSeek开源生产级升腾推理代码：国产算力换挡提速。 5. 英伟达与SpaceX合作，将Vera Rubin NVL72计算平台引入太空。 6. 英伟达推出轨道数据中心基础设施，利用太空太阳能和辐射散热。 7. 英伟达宣布新一代Nemotron 4开源AI模型系列，首款模型将于2027年初发布。 8. 富士康将在休斯敦制造英伟达DSX POD，推进模块化SI算力部署。 9. OpenAI被曝洽谈部署自研推理芯片，首批方案规模约300兆瓦。 10. 报告：中国模型领跑全球开源AI，性能落后闭源模型2-5个月。 11. 亚马逊发布1.1万亿参数开放权重模型Ergo，面向编程和企业智能体。 12. 穆迪预计六家美国AI基础设施企业明年资本开支超1万亿美元。 13. 工业机器人融资平台Cenotian募资4800万美元，瞄准自动化部署。",
-      "keywords": [
-        "芯片",
-        "英伟达"
-      ],
-      "pub_ts": 1796183614.0,
-      "time_et": "12-01 22:53 ET",
-      "time_bj": "11:53 BJ",
-      "time_kst": "12:53 KST",
-      "time_display": "22:53 ET / 11:53 BJ"
     }
   ],
   "ticker_news": {
@@ -493,39 +494,39 @@
     ],
     "QQQ": [
       {
+        "title": "Stock Market Today: Chips Rally on Jensen Huang's Defense, but Lawmakers Call It \"Willful Blindness\"",
+        "url": "https://finnhub.io/api/news?id=ceb40db30928993028b20af789eca729bc46325640f60e3d3b746da1d4fca65c",
+        "source": "ChartMill",
+        "time": "12-02 04:21 ET",
+        "pub_ts": 1796203316.0
+      },
+      {
         "title": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade — AMD, NVDA, TSLA, CBRS In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-gain-on-support-from-revival-in-ai-trade-amd-nvda-tsla-cbrs-in-focus/cNP6pu2R9Y7?.tsrc=rss",
-        "source": "Yahoo Finance",
+        "url": "https://finnhub.io/api/news?id=0f47a206b73f5afb0ccbec743a9ac47d34f2335112103832399e1d0bebdf7145",
+        "source": "Yahoo",
         "time": "12-01 17:54 ET",
         "pub_ts": 1796165687.0
       },
       {
-        "title": "Nasdaq Correction: 1 Growth ETF I'd Buy With $1,000 Right Now",
-        "url": "https://www.fool.com/investing/2026/12/01/nasdaq-correction-1-growth-etf-i-d-buy-with-usd1-000-right-now/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 13:47 ET",
-        "pub_ts": 1796150822.0
+        "title": "10 Undervalued Silver Miners With Surging Operating Cash Flow",
+        "url": "https://finnhub.io/api/news?id=ee6a250718794a3027064db2340025c3f9397524e09be91fd2249c39b780a9a2",
+        "source": "SeekingAlpha",
+        "time": "12-01 15:33 ET",
+        "pub_ts": 1796157203.0
       },
       {
-        "title": "Exchange-Traded Funds, US Equities Rise After Midday",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181159593.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 13:11 ET",
-        "pub_ts": 1796148719.0
+        "title": "Job Openings Jump To 2.5-Year High In October",
+        "url": "https://finnhub.io/api/news?id=b06edb6ae4ed6586d937729019849e31677736f0d9ae573b734c447d87fad7c1",
+        "source": "SeekingAlpha",
+        "time": "12-01 14:50 ET",
+        "pub_ts": 1796154600.0
       },
       {
-        "title": "With the Nasdaq in a Correction, This Tech ETF Is the One I'd Buy Now",
-        "url": "https://www.fool.com/investing/2026/12/01/with-the-nasdaq-in-a-correction-this-tech-etf-is-the-one-id-buy-now/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 10:05 ET",
-        "pub_ts": 1796137502.0
-      },
-      {
-        "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday as Investors Return to Semiconductor, AI Stocks",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141453228.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 09:14 ET",
-        "pub_ts": 1796134493.0
+        "title": "‘Another Moment of Truth’: Dan Ives Says Nvidia CEO Jensen Huang’s Washington Trip Could Clear the ‘Black Cloud’ Over Tech Stocks",
+        "url": "https://finnhub.io/api/news?id=155b1d5b44c9271d5552676fe5dee0b4b7e8ab1d7e9c5968aac479ab6cc8df9f",
+        "source": "Yahoo",
+        "time": "12-01 14:00 ET",
+        "pub_ts": 1796151607.0
       }
     ],
     "KORU": [
@@ -3297,7 +3298,7 @@
     "IWM": 1796204918.893916,
     "SOXX": 1796204918.893916,
     "SPY": 1796204918.893916,
-    "QQQ": 1796204406.7740436,
+    "QQQ": 1796205951.9745271,
     "KORU": 1796204918.893916,
     "SOXL": 1796204918.893916,
     "SMH": 1796204918.893916,
@@ -3308,7 +3309,7 @@
     "IGV": 1796204918.893916,
     "SOXS": 1796204918.893916,
     "VIXY": 1796204918.893916,
-    "NVDA": 1796204406.7740436,
+    "NVDA": 1796205951.9745271,
     "TSM": 1796204918.893916,
     "AMD": 1796205091.7739556,
     "AVGO": 1796205091.7739556,
@@ -3322,7 +3323,7 @@
     "AAPL": 1796205091.7739556,
     "AMZN": 1796205091.7739556,
     "PLTR": 1796205091.7739556,
-    "CRWV": 1796204406.7740436,
+    "CRWV": 1796205951.9745271,
     "NBIS": 1796205091.7739556,
     "NOW": 1796205091.7739556,
     "BE": 1796205606.39945,
@@ -3331,24 +3332,24 @@
     "COHR": 1796205606.39945,
     "CRDO": 1796205606.39945,
     "MRVL": 1796205606.39945,
-    "AXTI": 1796204406.7740436,
-    "AAOI": 1796204406.7740436,
+    "AXTI": 1796205951.9745271,
+    "AAOI": 1796205951.9745271,
     "LITE": 1796205606.39945,
-    "GLW": 1796204406.7740436,
-    "ASTS": 1796204406.7740436,
-    "FN": 1796204406.7740436,
-    "SPCX": 1796204406.7740436,
-    "RKLB": 1796204406.7740436,
-    "FLY": 1796204406.7740436,
-    "LUNR": 1796204406.7740436,
-    "NASA": 1796204406.7740436,
-    "KO": 1796204406.7740436,
-    "INTC": 1796204406.7740436,
-    "AXP": 1796204406.7740436,
-    "VRT": 1796204406.7740436,
-    "DELL": 1796204406.7740436,
+    "GLW": 1796205951.9745271,
+    "ASTS": 1796205951.9745271,
+    "FN": 1796205951.9745271,
+    "SPCX": 1796205951.9745271,
+    "RKLB": 1796205951.9745271,
+    "FLY": 1796205951.9745271,
+    "LUNR": 1796205951.9745271,
+    "NASA": 1796205951.9745271,
+    "KO": 1796205951.9745271,
+    "INTC": 1796205951.9745271,
+    "AXP": 1796205951.9745271,
+    "VRT": 1796205951.9745271,
+    "DELL": 1796205951.9745271,
     "CEG": 1796204582.6033242,
-    "TSLA": 1796204406.7740436,
+    "TSLA": 1796205951.9745271,
     "HPE": 1796204582.6033242,
     "OKLO": 1796204582.6033242,
     "FPS": 1796204582.6033242,
@@ -3392,7 +3393,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (04:04 ET / 17:04 BJ) [英伟达] [台积电] [微软]：美股明星科技股盘前多数走低，英特尔(INTC.O)、AMD(AMD.O)跌超3%，美光科技(MU.O)、Anthropic(ANT.O)、英伟达(NVDA.O)跌超2%。SpaceX(SPC",
+    "detail": "⚡ 最新核心快讯 (05:04 ET / 18:04 BJ) [加息] [非农] [美债]：科技股延续反弹，机构买盘仍显清淡，十年期美债收益率则升破5%。美国制造业数据强于预期，但周五非农初值仍可能大幅修订，失业率和修订值也会影响市场对加息路径的判断。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
