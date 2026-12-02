@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796251819.368,
-  "updated_at_et": "12-02 17:50 ET",
-  "updated_at_kst": "07:50 KST",
+  "updated_at_ts": 1796251901.064,
+  "updated_at_et": "12-02 17:51 ET",
+  "updated_at_kst": "07:51 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261203065000001800",
+      "title": "【今日重点关注的财经数据与事件：2026年12月3日 周四】 ① 09:45 中国11月…",
+      "summary": "【今日重点关注的财经数据与事件：2026年12月3日 周四】 ① 09:45 中国11月RatingDog服务业PMI ② 16:50 法国11月服务业PMI终值 ③ 16:55 德国11月服务业PMI终值 ④ 17:00 欧元区11月服务业PMI终值 ⑤ 17:00 欧洲央行行长拉加德举行对话 ⑥ 17:30 英国11月服务业PMI终值 ⑦ 18:00 欧元区10月PPI月率 ⑧ 18:30 美国11月挑战者企业裁员人数 ⑨ 21:30 美国至11月28日当周初请失业金人数 ⑩ 22:45 美国11月标普全球服务业PMI终值 ⑪ 23:00 美国11月ISM非制造业PMI ⑫ 23:00 美国10月工厂订单月率 ⑬ 23:00 黄仁勋出席美国参议院听证会 ⑭ 23:30 美国至11月27日当周EIA天然气库存",
+      "keywords": [
+        "PPI",
+        "标普"
+      ],
+      "pub_ts": 1796251800.0,
+      "time_et": "12-02 17:50 ET",
+      "time_bj": "06:50 BJ",
+      "time_kst": "07:50 KST",
+      "time_display": "17:50 ET / 06:50 BJ"
+    },
     {
       "id": "20261203063223805800",
       "title": "整理：昨日今晨重要新闻汇总（2026-12-03）",
@@ -323,19 +337,6 @@
       "time_bj": "21:45 BJ",
       "time_kst": "22:45 KST",
       "time_display": "08:45 ET / 21:45 BJ"
-    },
-    {
-      "id": "20261202213637924800",
-      "title": "黄仁勋周三再度现身国会山",
-      "summary": "据福克斯新闻记者报道，英伟达CEO黄仁勋在昨日接受长达12小时的证词问询后，周三现身国会山。此次行程并未列入预定安排，目前尚不清楚黄仁勋为何再次返回国会山。不过，英伟达总法律顾问蒂姆·泰特今天将出席听证并作证。",
-      "keywords": [
-        "英伟达"
-      ],
-      "pub_ts": 1796218597.0,
-      "time_et": "12-02 08:36 ET",
-      "time_bj": "21:36 BJ",
-      "time_kst": "22:36 KST",
-      "time_display": "08:36 ET / 21:36 BJ"
     }
   ],
   "ticker_news": {
@@ -1125,6 +1126,13 @@
         "pub_ts": 1796248811.0
       },
       {
+        "title": "neuRealities Appoints Derrick Connell Chairman of Its Strategic Advisory Board, Adds Omar Ishrak, Dr. Richard S. Isaacs, and Dr. Ainsley MacLean",
+        "url": "https://finance.yahoo.com/healthcare/articles/neurealities-appoints-derrick-connell-chairman-222600065.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 17:26 ET",
+        "pub_ts": 1796250360.0
+      },
+      {
         "title": "Snowflake Expands Microsoft Collaboration with Multi-Billion Dollar Commitment to Accelerate the Agentic Enterprise",
         "url": "https://finance.yahoo.com/technology/ai/articles/snowflake-expands-microsoft-collaboration-multi-210700588.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1144,13 +1152,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 14:15 ET",
         "pub_ts": 1796238947.0
-      },
-      {
-        "title": "Peraton Names Rick Wagner as Chief Growth Officer",
-        "url": "https://finance.yahoo.com/technology/articles/peraton-names-rick-wagner-chief-171300608.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 12:13 ET",
-        "pub_ts": 1796231580.0
       }
     ],
     "GOOGL": [
@@ -1710,11 +1711,11 @@
     ],
     "MRVL": [
       {
-        "title": "Warren Buffett dies at 96: What the greatest investor taught us",
-        "url": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html?.tsrc=rss",
+        "title": "Stock Market Today, Dec. 2: Marvell Rises on Record Revenue and Raised Outlook",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-marvell-rises-on-record-revenue-and-raised-outlook/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 10:30 ET",
-        "pub_ts": 1796225456.0
+        "time": "12-02 17:30 ET",
+        "pub_ts": 1796250604.0
       },
       {
         "title": "Wall Street Is Missing the Bigger Picture on Marvell Technology's AI Surge",
@@ -3368,7 +3369,7 @@
     "AVGO": 1796251511.5948493,
     "AMAT": 1796251511.5948493,
     "QCOM": 1796251511.5948493,
-    "MSFT": 1796250380.156177,
+    "MSFT": 1796251901.0636404,
     "GOOGL": 1796251511.5948493,
     "ASML": 1796251511.5948493,
     "KOSPI": 1796251135.8687935,
@@ -3379,15 +3380,15 @@
     "CRWV": 1796250833.1556513,
     "NBIS": 1796251511.5948493,
     "NOW": 1796251511.5948493,
-    "BE": 1796250380.156177,
-    "APLD": 1796250380.156177,
-    "VST": 1796250380.156177,
-    "COHR": 1796250380.156177,
-    "CRDO": 1796250380.156177,
-    "MRVL": 1796250380.156177,
+    "BE": 1796251901.0636404,
+    "APLD": 1796251901.0636404,
+    "VST": 1796251901.0636404,
+    "COHR": 1796251901.0636404,
+    "CRDO": 1796251901.0636404,
+    "MRVL": 1796251901.0636404,
     "AXTI": 1796250833.1556513,
     "AAOI": 1796250833.1556513,
-    "LITE": 1796250380.156177,
+    "LITE": 1796251901.0636404,
     "GLW": 1796250833.1556513,
     "ASTS": 1796250833.1556513,
     "FN": 1796250833.1556513,
@@ -3426,7 +3427,7 @@
     "XOM": 1796251596.27626,
     "PEP": 1796251511.5948493,
     "CAT": 1796251596.27626,
-    "ANT": 1796250380.156177,
+    "ANT": 1796251901.0636404,
     "XAUUSD": 1796251596.27626,
     "TQQQ": 1796251204.3804138
   },
@@ -3447,7 +3448,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (17:32 ET / 06:32 BJ) [芯片] [特朗普] [中东]：国内新闻 1. 市场监管总局将强化重点领域反垄断监管执法。 2. 国务院国资委：组建中国特种化工集团有限公司。 3. 李强同主要国际经济组织负责人举行“1+10”对话会。 4. 富时中国A5",
+    "detail": "⚡ 最新核心快讯 (17:50 ET / 06:50 BJ) [PPI] [标普]：【今日重点关注的财经数据与事件：2026年12月3日 周四】 ① 09:45 中国11月RatingDog服务业PMI ② 16:50 法国11月服务业PMI终值 ③ 16:55 德国11月",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
