@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796173145.792,
-  "updated_at_et": "12-01 19:59 ET",
-  "updated_at_kst": "09:59 KST",
+  "updated_at_ts": 1796173238.303,
+  "updated_at_et": "12-01 20:00 ET",
+  "updated_at_kst": "10:00 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261202090003464800",
+      "title": "早盘开盘，国内期货主力合约涨多跌少，低硫燃料油（LU）、SC原油涨近4%，对二甲苯、集运…",
+      "summary": "早盘开盘，国内期货主力合约涨多跌少，低硫燃料油（LU）、SC原油涨近4%，对二甲苯、集运欧线、丙烯、PTA、合成橡胶、沪镍涨超2%。跌幅方面，红枣、多晶硅、鸡蛋跌超1%，铂、沪银、沪金跌近1%。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796173203.0,
+      "time_et": "12-01 20:00 ET",
+      "time_bj": "09:00 BJ",
+      "time_kst": "10:00 KST",
+      "time_display": "20:00 ET / 09:00 BJ"
+    },
     {
       "id": "20261202085148243800",
       "title": "日元跌破160！干预警报再响，交易员：日本可能先等美联储开完会",
@@ -331,19 +344,6 @@
       "time_bj": "22:45 BJ",
       "time_kst": "23:45 KST",
       "time_display": "09:45 ET / 22:45 BJ"
-    },
-    {
-      "id": "20261201223845340800",
-      "title": "英伟达(NVDA.O)首席财务官：没有证据表明人工智能支出正见顶。人工智能公司的计划和增…",
-      "summary": "英伟达(NVDA.O)首席财务官：没有证据表明人工智能支出正见顶。人工智能公司的计划和增长“完好无损”。",
-      "keywords": [
-        "英伟达"
-      ],
-      "pub_ts": 1796135925.0,
-      "time_et": "12-01 09:38 ET",
-      "time_bj": "22:38 BJ",
-      "time_kst": "23:38 KST",
-      "time_display": "09:38 ET / 22:38 BJ"
     }
   ],
   "ticker_news": {
@@ -1126,6 +1126,13 @@
     ],
     "MSFT": [
       {
+        "title": "Microsoft CEO Satya Nadella honors Warren Buffett",
+        "url": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-honors-warren-buffett-004356832.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 19:43 ET",
+        "pub_ts": 1796172236.0
+      },
+      {
         "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
         "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1152,13 +1159,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 17:08 ET",
         "pub_ts": 1796162914.0
-      },
-      {
-        "title": "Sector Update: Tech Stocks Gain Late Afternoon",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-gain-afternoon-205222364.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 15:52 ET",
-        "pub_ts": 1796158342.0
       }
     ],
     "GOOGL": [
@@ -1533,13 +1533,6 @@
     ],
     "BE": [
       {
-        "title": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
-        "url": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 12:06 ET",
-        "pub_ts": 1796144771.0
-      },
-      {
         "title": "Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal November. Is Wall Street Setting Up for a December Rally?",
         "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1566,43 +1559,50 @@
         "source": "Yahoo Finance",
         "time": "12-01 16:08 ET",
         "pub_ts": 1796159320.0
+      },
+      {
+        "title": "Bloom Energy (BE) Just Had One of Its Biggest Days Yet",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-just-had-one-024844496.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 15:43 ET",
+        "pub_ts": 1796157824.0
       }
     ],
     "APLD": [
       {
+        "title": "Stock Market Today, Dec. 1: IREN Rallies as Investors Return to AI Infrastructure Names",
+        "url": "https://finnhub.io/api/news?id=e016c19440b992a44a4d1d251672e7e8d8c96ca1d29ca1ff530a9a7ffbc494b7",
+        "source": "Yahoo",
+        "time": "12-01 18:27 ET",
+        "pub_ts": 1796167635.0
+      },
+      {
         "title": "Applied Digital Soars 10% as Lake Street Calls Its ChronoScale Spin-Off a “Rapidly Scaling Neocloud”",
-        "url": "https://www.tikr.com/blog/applied-digital-soars-10-as-lake-street-calls-its-chronoscale-spin-off-a-rapidly-scaling-neocloud?ref=yahoofinance&tlnk=yf-261201-q2vwhvw4&.tsrc=rss",
-        "source": "Yahoo Finance",
+        "url": "https://finnhub.io/api/news?id=b21a9a4845a53dd5bf75b797cb431f7f8ce51a93708e16ba00d0b06f2afdffb0",
+        "source": "Yahoo",
         "time": "12-01 16:28 ET",
         "pub_ts": 1796160512.0
       },
       {
         "title": "Why Applied Digital Stock Skyrocketed Today",
-        "url": "https://www.fool.com/investing/2026/12/01/why-applied-digital-stock-skyrocketed-today/?.tsrc=rss",
-        "source": "Yahoo Finance",
+        "url": "https://finnhub.io/api/news?id=4823b5a1d4bfac2d154579abaf49c4b006aae831181de3936aab5f7120a844c4",
+        "source": "Yahoo",
         "time": "12-01 15:07 ET",
         "pub_ts": 1796155671.0
       },
       {
         "title": "What Moved Applied Digital Stock On Monday?",
-        "url": "https://www.trefis.com/stock/apld/articles/630190/what-moved-applied-digital-stock-on-monday/2026-12-01?.tsrc=rss",
-        "source": "Yahoo Finance",
+        "url": "https://finnhub.io/api/news?id=2b60f01c133e585999ec9d891973d01c3f99a0c9a9be43a6b91c9fbab36584db",
+        "source": "Yahoo",
         "time": "12-01 13:02 ET",
         "pub_ts": 1796148134.0
       },
       {
         "title": "Applied Digital (APLD) Stock May Look Overvalued Despite Its Huge AI Lease",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-apld-stock-may-171105880.html?.tsrc=rss",
-        "source": "Yahoo Finance",
+        "url": "https://finnhub.io/api/news?id=3a53507937eec23c950c40056983e499d173d60262b459ee26a6d5204977492a",
+        "source": "Yahoo",
         "time": "12-01 12:11 ET",
         "pub_ts": 1796145065.0
-      },
-      {
-        "title": "Was Applied Digital's Rise The Company Or Its Industry?",
-        "url": "https://www.trefis.com/stock/apld/articles/630109/was-applied-digital-s-rise-the-company-or-its-industry/2026-12-01?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 11:40 ET",
-        "pub_ts": 1796143222.0
       }
     ],
     "VST": [
@@ -1732,6 +1732,13 @@
         "pub_ts": 1796170445.0
       },
       {
+        "title": "Marvell Stock Falls After Earnings as Details of $115 Billion Lumentum Bet Emerge",
+        "url": "https://finance.yahoo.com/m/0c785892-a461-33a3-960b-ac15d115bfaf/marvell-stock-falls-after.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 18:50 ET",
+        "pub_ts": 1796169000.0
+      },
+      {
         "title": "Marvell Technology Q3 2027 Earnings: Recap of $MRVL Earnings Call, Stock Forecast",
         "url": "https://www.thestreet.com/latest-news/marvell-technology-mrvl-stock-q3-2027-earnings-call-updates?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1744,13 +1751,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 18:08 ET",
         "pub_ts": 1796166538.0
-      },
-      {
-        "title": "MRVL Stock Drops 5% After-Hours As Q4 Sales Outlook Misses Lofty Wall Street Hopes",
-        "url": "https://stocktwits.com/news-articles/markets/equity/mrvl-stock-drops-5-after-hours-as-q4-sales-outlook-misses-lofty-wall-street-hopes/cNP6A5mR9YJ?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 18:04 ET",
-        "pub_ts": 1796166277.0
       }
     ],
     "AXTI": [
@@ -3339,7 +3339,7 @@
     "AVGO": 1796172723.5701003,
     "AMAT": 1796172723.5701003,
     "QCOM": 1796172723.5701003,
-    "MSFT": 1796171717.793776,
+    "MSFT": 1796173238.303463,
     "GOOGL": 1796172723.5701003,
     "ASML": 1796172723.5701003,
     "KOSPI": 1796172569.5593636,
@@ -3350,15 +3350,15 @@
     "CRWV": 1796172153.2822843,
     "NBIS": 1796172723.5701003,
     "NOW": 1796172723.5701003,
-    "BE": 1796171717.793776,
-    "APLD": 1796171717.793776,
-    "VST": 1796171717.793776,
-    "COHR": 1796171717.793776,
-    "CRDO": 1796171717.793776,
-    "MRVL": 1796171717.793776,
+    "BE": 1796173238.303463,
+    "APLD": 1796173238.303463,
+    "VST": 1796173238.303463,
+    "COHR": 1796173238.303463,
+    "CRDO": 1796173238.303463,
+    "MRVL": 1796173238.303463,
     "AXTI": 1796172153.2822843,
     "AAOI": 1796172153.2822843,
-    "LITE": 1796171717.793776,
+    "LITE": 1796173238.303463,
     "GLW": 1796172153.2822843,
     "ASTS": 1796172153.2822843,
     "FN": 1796172153.2822843,
@@ -3417,7 +3417,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (19:51 ET / 08:51 BJ) [美联储]：日元兑美元又跌破市场高度关注的160关口，交易员开始警惕日本再次干预，但有交易员猜测，日本至少要先评估美联储下周政策决定对美元的影响，才会采取行动。点击查看",
+    "detail": "⚡ 最新核心快讯 (20:00 ET / 09:00 BJ) [原油]：早盘开盘，国内期货主力合约涨多跌少，低硫燃料油（LU）、SC原油涨近4%，对二甲苯、集运欧线、丙烯、PTA、合成橡胶、沪镍涨超2%。跌幅方面，红枣、多晶硅、鸡蛋跌超1%，铂、沪银、沪金跌近1",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {

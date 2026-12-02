@@ -3439,9 +3439,13 @@
     "2026-12-01:TSM/FN/NKE/AXP:5M_ENTRY": {
       "device": "PC",
       "ts": 1796172991.829545
+    },
+    "2026-12-01:CEG/QQQ/IGV/ASTS/MSTR:5M_ENTRY+STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796173265.298676
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796173096.9231598,
-  "updated_at": "2026-12-02T00:59:39.467414+00:00"
+  "last_heartbeat_ts": 1796173200.7658815,
+  "updated_at": "2026-12-02T01:01:05.298730+00:00"
 }
