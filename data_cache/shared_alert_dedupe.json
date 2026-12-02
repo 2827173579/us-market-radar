@@ -4055,9 +4055,17 @@
     "2026-12-02:CRWD/QCOM:5M_ENTRY": {
       "device": "PC",
       "ts": 1796222900.707789
+    },
+    "2026-12-02:DEFENSIVE_FLIGHT:red:+4.2": {
+      "device": "PC",
+      "ts": 1796222978.0623794
+    },
+    "2026-12-02:INTRADAY_CORRIDOR:SOXL:ABOVE_P75": {
+      "device": "PC",
+      "ts": 1796222978.983152
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796222843.489277,
-  "updated_at": "2026-12-02T14:48:20.707839+00:00"
+  "last_heartbeat_ts": 1796222921.8580103,
+  "updated_at": "2026-12-02T14:49:38.983204+00:00"
 }
