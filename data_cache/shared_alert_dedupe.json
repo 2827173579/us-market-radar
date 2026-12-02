@@ -4503,9 +4503,13 @@
     "2026-12-02:CEG/VST/RKLB/AXP/QQQ/SPY/IWM/TLT:5M_ENTRY": {
       "device": "PC",
       "ts": 1796238075.502567
+    },
+    "2026-12-02:MSFT/QCOM:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796238546.3176377
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796238400.1871448,
-  "updated_at": "2026-12-02T19:07:27.498641+00:00"
+  "last_heartbeat_ts": 1796238469.6661332,
+  "updated_at": "2026-12-02T19:09:06.317682+00:00"
 }
