@@ -4431,9 +4431,13 @@
     "2026-12-02:BLUE_BAND:TQQQ:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
       "ts": 1796234575.1239946
+    },
+    "2026-12-02:META/QQQ:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796235463.3742783
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796235286.3361657,
-  "updated_at": "2026-12-02T18:14:46.336221+00:00"
+  "last_heartbeat_ts": 1796235366.043816,
+  "updated_at": "2026-12-02T18:17:43.374325+00:00"
 }
