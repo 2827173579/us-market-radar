@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796222361.356,
-  "updated_at_et": "12-02 09:39 ET",
-  "updated_at_kst": "23:39 KST",
+  "updated_at_ts": 1796222433.059,
+  "updated_at_et": "12-02 09:40 ET",
+  "updated_at_kst": "23:40 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -3086,6 +3086,13 @@
     ],
     "JPM": [
       {
+        "title": "Will Bond Rigging Settlement Change JPMorgan Stock Narrative",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bond-rigging-settlement-change-jpmorgan-141210512.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:12 ET",
+        "pub_ts": 1796220730.0
+      },
+      {
         "title": "AeroSafe Global Secures $80 Million Committed Credit Facility to Support Next Phase of Growth",
         "url": "https://finance.yahoo.com/healthcare/articles/aerosafe-global-secures-80-million-135300911.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3112,16 +3119,23 @@
         "source": "Yahoo Finance",
         "time": "12-02 06:00 ET",
         "pub_ts": 1796209200.0
-      },
-      {
-        "title": "Could Caterpillar Actually Climb 69%? Or Is J.P. Morgan Totally Wrong?",
-        "url": "https://www.tikr.com/blog/could-caterpillar-actually-climb-69-or-is-j-p-morgan-totally-wrong?ref=yahoofinance&tlnk=yf-261202-qwq75h37&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 02:47 ET",
-        "pub_ts": 1796197639.0
       }
     ],
     "WMT": [
+      {
+        "title": "Walmart's Advertising Business Booms: Can It Sustain the Momentum?",
+        "url": "https://finance.yahoo.com/media-advertising/articles/walmarts-advertising-business-booms-sustain-132500482.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 08:25 ET",
+        "pub_ts": 1796217900.0
+      },
+      {
+        "title": "Target, Walmart and BJ's Capex Plans Through Warren Buffett's Lens",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/target-walmart-bjs-capex-plans-131300607.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 08:13 ET",
+        "pub_ts": 1796217180.0
+      },
       {
         "title": "Walmart reopens next-generation store formats in Mexico",
         "url": "https://www.retail-insight-network.com/news/walmart-next-generation-store-formats-mexico/?.tsrc=rss",
@@ -3142,20 +3156,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 17:33 ET",
         "pub_ts": 1796164380.0
-      },
-      {
-        "title": "Walmart Will Add $48B in Sales This Year: How CEO John Furner Will Keep That Momentum Up",
-        "url": "https://wwd.com/business-news/financial/john-furner-walmart-growth-ai-retail-innovation-1239474366/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 17:32 ET",
-        "pub_ts": 1796164327.0
-      },
-      {
-        "title": "Walmart’s Core E-Commerce Breaks Even as CEO Bets on AI and Faster Delivery",
-        "url": "https://www.marketbeat.com/instant-alerts/event-walmarts-core-e-commerce-breaks-even-as-ceo-bets-on-ai-and-faster-delivery-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 17:12 ET",
-        "pub_ts": 1796163133.0
       }
     ],
     "XOM": [
@@ -3188,11 +3188,11 @@
         "pub_ts": 1796054700.0
       },
       {
-        "title": "Own Occidental? Watch Whether Oil Keeps Its Jump",
-        "url": "https://www.trefis.com/stock/oxy/articles/630419/own-occidental-watch-whether-oil-keeps-its-jump/2026-12-02?.tsrc=rss",
+        "title": "Sector Update: Energy Stocks Advance Pre-Bell Wednesday",
+        "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-pre-142230479.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 08:40 ET",
-        "pub_ts": 1796218813.0
+        "time": "12-02 09:22 ET",
+        "pub_ts": 1796221350.0
       }
     ],
     "PEP": [
@@ -3391,13 +3391,13 @@
     "MCD": 1796222202.9603188,
     "NKE": 1796222202.9603188,
     "V": 1796222202.9603188,
-    "JPM": 1796220906.0647566,
-    "WMT": 1796220906.0647566,
-    "XOM": 1796220906.0647566,
+    "JPM": 1796222433.0592165,
+    "WMT": 1796222433.0592165,
+    "XOM": 1796222433.0592165,
     "PEP": 1796222202.9603188,
-    "CAT": 1796220906.0647566,
+    "CAT": 1796222433.0592165,
     "ANT": 1796221074.9642024,
-    "XAUUSD": 1796220906.0647566
+    "XAUUSD": 1796222433.0592165
   },
   "opex_shield": {
     "date": "2026-12-02",
