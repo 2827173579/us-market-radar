@@ -1,0 +1,172 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Unit & Contract Tests for corridor_band_sentinel.py (QQQ & SOXX Blue Band Bot)."""
+
+import json
+import os
+import sys
+import tempfile
+import unittest
+from datetime import datetime
+from unittest.mock import patch
+
+try:
+    from zoneinfo import ZoneInfo
+    ET_TZ = ZoneInfo("America/New_York")
+except Exception:  # pragma: no cover
+    from datetime import timezone, timedelta
+    ET_TZ = timezone(timedelta(hours=-5))
+
+PROJECT_DIR = os.path.abspath(os.path.dirname(__file__))
+if PROJECT_DIR not in sys.path:
+    sys.path.insert(0, PROJECT_DIR)
+
+import corridor_band_sentinel as cbs
+import shared_alert_state
+
+
+class _DummyResp:
+    def __init__(self, status=204):
+        self.status = status
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, exc_type, exc_val, exc_tb):
+        return False
+
+
+class TestCorridorBandSentinel(unittest.TestCase):
+    WH_URL = "https://example.invalid/webhook/band"
+
+    def setUp(self):
+        self._tmp = tempfile.TemporaryDirectory()
+        self._orig_shared = shared_alert_state.SHARED_FILE
+        shared_alert_state.SHARED_FILE = os.path.join(self._tmp.name, "shared_alert_dedupe.json")
+        self.state_file = os.path.join(self._tmp.name, "band_state.json")
+        self.env_patch = patch.dict(
+            os.environ,
+            {
+                "DISCORD_CORRIDOR_BAND_WEBHOOK_URL": self.WH_URL,
+                "DISCORD_CLAW_WEBHOOK_URL": self.WH_URL,
+                "RADAR_DISABLE_EXTERNAL_ALERTS": "",
+            },
+            clear=False,
+        )
+        self.env_patch.start()
+
+    def tearDown(self):
+        self.env_patch.stop()
+        shared_alert_state.SHARED_FILE = self._orig_shared
+        self._tmp.cleanup()
+
+    def _capture_posts(self):
+        captured = []
+
+        def _fake_open(req, timeout=10):
+            captured.append(json.loads(req.data.decode("utf-8")))
+            return _DummyResp(204)
+
+        return captured, _fake_open
+
+    def _make_forecasts(self, qqq_px, soxx_px, prev_qqq=664.0, prev_soxx=140.0):
+        # slot 3=09:45, slot 4=09:50
+        slots = ["09:30", "09:35", "09:40", "09:45", "09:50"]
+        return {
+            "forecast_date": "2026-12-02",
+            "time_slots": slots,
+            "by_ticker": {
+                "QQQ": {
+                    "ticker": "QQQ",
+                    "forecast_date": "2026-12-02",
+                    "status": "ok",
+                    "latest_slot": 4,
+                    "p25_prices": [660.0, 660.0, 660.0, 660.0, 660.0],
+                    "p50_prices": [664.0, 664.0, 664.0, 664.0, 664.0],
+                    "p75_prices": [668.0, 668.0, 668.0, 668.0, 668.0],
+                    "actual_prices": [664.0, 664.0, 664.0, prev_qqq, qqq_px],
+                    "divergence": {"latest_slot": 4, "latest_time": "09:50", "actual_price": qqq_px},
+                },
+                "SOXX": {
+                    "ticker": "SOXX",
+                    "forecast_date": "2026-12-02",
+                    "status": "ok",
+                    "latest_slot": 4,
+                    "p25_prices": [136.0, 136.0, 136.0, 136.0, 136.0],
+                    "p50_prices": [140.0, 140.0, 140.0, 140.0, 140.0],
+                    "p75_prices": [143.0, 143.0, 143.0, 143.0, 143.0],
+                    "actual_prices": [140.0, 140.0, 140.0, prev_soxx, soxx_px],
+                    "divergence": {"latest_slot": 4, "latest_time": "09:50", "actual_price": soxx_px},
+                },
+            },
+        }
+
+    def test_four_band_crossings_and_linked_etfs(self):
+        captured, fake_open = self._capture_posts()
+        quotes = {
+            "TQQQ": {"active_price": 53.20, "pct_change": 2.40},
+            "SQQQ": {"active_price": 41.10, "pct_change": -2.35},
+            "SOXL": {"active_price": 44.50, "pct_change": 3.10},
+            "SOXS": {"active_price": 41.80, "pct_change": -3.05},
+        }
+        dt = datetime(2026, 12, 2, 10, 30, tzinfo=ET_TZ)
+
+        with patch("urllib.request.urlopen", side_effect=fake_open):
+            # Step 1: QQQ breaks ABOVE P75 (668 -> 669), SOXX breaks BELOW P25 (136 -> 135)
+            f1 = self._make_forecasts(qqq_px=669.0, soxx_px=135.0)
+            r1 = cbs.dispatch_qqq_soxx_band_alerts(
+                f1, macro_data=quotes, now_et=dt, session_code="REGULAR", state_path=self.state_file
+            )
+            self.assertEqual(len(r1["sent"]), 2)
+            self.assertEqual(r1["sent"][0]["event"], "BREAK_ABOVE_UPPER")
+            self.assertEqual(r1["sent"][1]["event"], "BREAK_BELOW_LOWER")
+
+            # Step 2: Tiny edge jitter inside hysteresis (<0.05%) must NOT fire reverse alerts
+            f2 = self._make_forecasts(qqq_px=667.90, soxx_px=136.02)
+            r2 = cbs.dispatch_qqq_soxx_band_alerts(
+                f2, macro_data=quotes, now_et=dt, session_code="REGULAR", state_path=self.state_file
+            )
+            self.assertEqual(len(r2["sent"]), 0)
+
+            # Step 3: QQQ falls back inside >0.05% (667.0 -> 砸破上沿), SOXX reclaims >0.05% (136.5 -> 突破下沿)
+            f3 = self._make_forecasts(qqq_px=667.0, soxx_px=136.5)
+            r3 = cbs.dispatch_qqq_soxx_band_alerts(
+                f3, macro_data=quotes, now_et=dt, session_code="REGULAR", state_path=self.state_file
+            )
+            self.assertEqual(len(r3["sent"]), 2)
+            self.assertEqual(r3["sent"][0]["event"], "FALL_BELOW_UPPER")
+            self.assertEqual(r3["sent"][1]["event"], "RECLAIM_ABOVE_LOWER")
+
+        titles = [p["embeds"][0]["title"] for p in captured]
+        descs = [p["embeds"][0]["description"] for p in captured]
+        self.assertTrue(any("【QQQ】突破蓝色波动带上沿" in t for t in titles))
+        self.assertTrue(any("【SOXX】砸破蓝色波动带下沿" in t for t in titles))
+        self.assertTrue(any("【QQQ】砸破蓝色波动带上沿" in t for t in titles))
+        self.assertTrue(any("【SOXX】突破蓝色波动带下沿" in t for t in titles))
+        self.assertIn("TQQQ", descs[0])
+        self.assertIn("SQQQ", descs[0])
+        self.assertIn("SOXL", descs[1])
+        self.assertIn("SOXS", descs[1])
+        self.assertEqual(captured[0]["username"], "小豆泥·蓝色波动带哨兵")
+
+    def test_time_gate_and_dry_run_guard(self):
+        captured, fake_open = self._capture_posts()
+        f1 = self._make_forecasts(qqq_px=669.0, soxx_px=135.0)
+        dt_pre = datetime(2026, 12, 2, 9, 40, tzinfo=ET_TZ)
+        dt_wknd = datetime(2026, 12, 5, 11, 0, tzinfo=ET_TZ)
+        dt_reg = datetime(2026, 12, 2, 10, 30, tzinfo=ET_TZ)
+
+        with patch("urllib.request.urlopen", side_effect=fake_open):
+            r_pre = cbs.dispatch_qqq_soxx_band_alerts(f1, now_et=dt_pre, session_code="REGULAR", state_path=self.state_file)
+            r_wknd = cbs.dispatch_qqq_soxx_band_alerts(f1, now_et=dt_wknd, session_code="WEEKEND", state_path=self.state_file)
+            self.assertEqual(r_pre["blocked_reason"], "OUTSIDE_0945_1550_ET")
+            self.assertEqual(r_wknd["blocked_reason"], "WEEKEND")
+
+            with patch.dict(os.environ, {"RADAR_DISABLE_EXTERNAL_ALERTS": "1"}, clear=False):
+                r_dry = cbs.dispatch_qqq_soxx_band_alerts(f1, now_et=dt_reg, session_code="REGULAR", state_path=self.state_file)
+                self.assertEqual(len(r_dry["sent"]), 0)
+        self.assertEqual(len(captured), 0)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

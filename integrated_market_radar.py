@@ -9350,6 +9350,20 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
         except Exception as _ip_al_err:
             print(f"  [!] 💬 盘中走廊背离 Discord 推送异常: {_ip_al_err}")
 
+        # 7.85 QQQ / SOXX 蓝色波动带 (P25~P75) 四向穿越哨兵 (突破上沿 / 砸破上沿 / 砸破下沿 / 突破下沿)
+        try:
+            import corridor_band_sentinel
+            _band_res = corridor_band_sentinel.dispatch_qqq_soxx_band_alerts(
+                intraday_forecasts=_ip_res,
+                macro_data=macro_data,
+                stocks_data=stocks_sorted,
+                session_code=session_code,
+            )
+            if _band_res.get("sent"):
+                print(f"  [+] 📡 蓝色波动带哨兵已推送: {[x['ticker'] + ':' + x['label'] for x in _band_res['sent']]}")
+        except Exception as _band_err:
+            print(f"  [!] 💬 QQQ/SOXX 蓝色波动带 Discord 推送异常: {_band_err}")
+
         # 7.9 策略 B：⚡ VIX 盘中真退潮 · 右侧窄止损博反抽 (严格倒挂禁令 + VIX<=-5% + 09:45~15:00 ET)
         try:
             dispatch_vix_intraday_rebound_alerts(
