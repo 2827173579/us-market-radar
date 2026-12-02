@@ -4351,9 +4351,13 @@
     "2026-12-02:VST/SPCX/QQQ/SPY/IGV:5M_ENTRY": {
       "device": "PC",
       "ts": 1796232285.2236526
+    },
+    "2026-12-02:QCOM/META/LUNR/AXP/IWM/TLT:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796232387.7314818
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796232239.3243122,
-  "updated_at": "2026-12-02T17:24:45.223701+00:00"
+  "last_heartbeat_ts": 1796232306.5102897,
+  "updated_at": "2026-12-02T17:26:27.731557+00:00"
 }
