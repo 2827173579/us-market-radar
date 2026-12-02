@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796224463.77,
-  "updated_at_et": "12-02 10:14 ET",
-  "updated_at_kst": "00:14 KST",
+  "updated_at_ts": 1796224545.787,
+  "updated_at_et": "12-02 10:15 ET",
+  "updated_at_kst": "00:15 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261202231436030800",
+      "title": "WTI原油日内涨幅扩大至2.00%，现报88.05美元/桶。布伦特原油日内上涨1.8%，…",
+      "summary": "WTI原油日内涨幅扩大至2.00%，现报88.05美元/桶。布伦特原油日内上涨1.8%，报96.31美元/桶。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796224476.0,
+      "time_et": "12-02 10:14 ET",
+      "time_bj": "23:14 BJ",
+      "time_kst": "00:14 KST",
+      "time_display": "10:14 ET / 23:14 BJ"
+    },
     {
       "id": "20261202231122627800",
       "title": "据美国财经媒体Semafor：英伟达CEO黄仁勋目前预计将出席英伟达GTC大会。",
@@ -328,19 +341,6 @@
       "time_bj": "16:53 BJ",
       "time_kst": "17:53 KST",
       "time_display": "03:53 ET / 16:53 BJ"
-    },
-    {
-      "id": "20261202165009382800",
-      "title": "油轮再遇袭吸引多头回流，原油累库与成品油去库加剧分化｜原油头条",
-      "summary": "受油轮再度受袭及沙特附近局势升温影响，原油多头资金重新入场。不过基本面仍现显著背离，过去4周全球原油累库约1400万桶，而年初至今成品油库存大减1.1亿桶。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796201409.0,
-      "time_et": "12-02 03:50 ET",
-      "time_bj": "16:50 BJ",
-      "time_kst": "17:50 KST",
-      "time_display": "03:50 ET / 16:50 BJ"
     }
   ],
   "ticker_news": {
@@ -3414,7 +3414,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (10:11 ET / 23:11 BJ) [英伟达]：据美国财经媒体Semafor：英伟达CEO黄仁勋目前预计将出席英伟达GTC大会。",
+    "detail": "⚡ 最新核心快讯 (10:14 ET / 23:14 BJ) [原油]：WTI原油日内涨幅扩大至2.00%，现报88.05美元/桶。布伦特原油日内上涨1.8%，报96.31美元/桶。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
