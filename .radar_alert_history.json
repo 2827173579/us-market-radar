@@ -6,8 +6,8 @@
       "last_notified_at": 0.0
     },
     "SPY": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796173456.669687
     },
     "QCOM": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -102,8 +102,8 @@
       "last_notified_at": 1796173263.878803
     },
     "MCD": {
-      "state": "TAKE_PROFIT",
-      "last_notified_at": 1796171987.078431
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "FN": {
       "state": "NORMAL",
