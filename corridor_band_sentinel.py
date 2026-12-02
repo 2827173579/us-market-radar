@@ -96,13 +96,29 @@ def _load_env_file(env_path: Optional[str] = None) -> None:
 _load_env_file()
 
 
+DEFAULT_CHATROOM_CHANNEL_ID = "1569503977027014749"  # 群里 #聊天室
+
+
 def get_band_webhook_url() -> str:
-    """优先使用专属波动带 Webhook，未配置时平滑回落到 DISCORD_CLAW_WEBHOOK_URL。"""
+    """仅当显式配置了专属波动带 Webhook 时才优先走 Webhook；否则优先用机器人直发 #聊天室。"""
     return (
         os.environ.get("DISCORD_CORRIDOR_BAND_WEBHOOK_URL", "").strip()
         or os.environ.get("DISCORD_CORRIDOR_WEBHOOK_URL", "").strip()
-        or os.environ.get("DISCORD_CLAW_WEBHOOK_URL", "").strip()
     )
+
+
+def get_band_bot_target() -> Tuple[str, str]:
+    """返回 (bot_token, channel_id)，默认直发群里 #聊天室 (1569503977027014749)。"""
+    tok = os.environ.get("DISCORD_BOT_TOKEN", "").strip()
+    ch_id = (
+        os.environ.get("DISCORD_CORRIDOR_BAND_CHANNEL_ID", "").strip()
+        or DEFAULT_CHATROOM_CHANNEL_ID
+    )
+    return tok, ch_id
+
+
+def get_fallback_claw_webhook_url() -> str:
+    return os.environ.get("DISCORD_CLAW_WEBHOOK_URL", "").strip()
 
 
 def _external_alerts_disabled() -> bool:
@@ -227,31 +243,62 @@ def _build_linked_etf_line(ticker: str, quote_lookup: Dict[str, Any]) -> str:
     return "🔗 **关联 3X 杠杆**：" + " ｜ ".join(parts)
 
 
-def _post_discord_embed(webhook_url: str, embed: Dict[str, Any], username: str = "小豆泥·蓝色波动带哨兵") -> bool:
+def _post_discord_embed(
+    webhook_url: str,
+    embed: Dict[str, Any],
+    username: str = "小豆泥·蓝色波动带哨兵",
+    bot_token: str = "",
+    channel_id: str = "",
+) -> bool:
     if _external_alerts_disabled():
         return False
-    if not webhook_url:
-        return False
-    payload = {
-        "username": username,
-        "embeds": [embed],
-    }
-    body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
-    req = urllib.request.Request(
-        webhook_url,
-        data=body,
-        headers={
-            "Content-Type": "application/json",
-            "User-Agent": "USMarketRadar-BandSentinel/1.0",
-        },
-        method="POST",
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=10) as resp:
-            return 200 <= getattr(resp, "status", 200) < 300
-    except Exception as e:
-        print(f"  [!] 💬 蓝色波动带 Discord 推送失败: {e}")
-        return False
+
+    # 1. 若显式配置了专属 Webhook，走 Webhook
+    if webhook_url:
+        payload = {"username": username, "embeds": [embed]}
+        req = urllib.request.Request(
+            webhook_url,
+            data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+            headers={
+                "Content-Type": "application/json",
+                "User-Agent": "USMarketRadar-BandSentinel/1.0",
+            },
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=10) as resp:
+                return 200 <= getattr(resp, "status", 200) < 300
+        except Exception as e:
+            print(f"  [!] 💬 蓝色波动带 Webhook 推送失败: {e}")
+            return False
+
+    # 2. 默认用群里的「量化」Discord 机器人直接发到 #聊天室
+    if bot_token and channel_id:
+        api_url = f"https://discord.com/api/v10/channels/{channel_id}/messages"
+        payload = {"embeds": [embed]}
+        req = urllib.request.Request(
+            api_url,
+            data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+            headers={
+                "Authorization": f"Bot {bot_token}",
+                "Content-Type": "application/json",
+                "User-Agent": "DiscordBot (https://github.com/2827173579/us-market-radar, 1.0)",
+            },
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=10) as resp:
+                return 200 <= getattr(resp, "status", 200) < 300
+        except Exception as e:
+            print(f"  [!] 💬 蓝色波动带 Bot 直发 #聊天室 失败: {e}")
+            return False
+
+    # 3. 无 Bot Token 时回落到 Claw Webhook
+    fb_wh = get_fallback_claw_webhook_url()
+    if fb_wh:
+        return _post_discord_embed(fb_wh, embed, username=username)
+
+    return False
 
 
 def dispatch_qqq_soxx_band_alerts(
@@ -322,6 +369,7 @@ def dispatch_qqq_soxx_band_alerts(
     tk_states = state.setdefault("tickers", {})
 
     wh_url = webhook_url if webhook_url is not None else get_band_webhook_url()
+    bot_tok, bot_ch = get_band_bot_target()
     now_ts = time.time()
     slots = intraday_forecasts.get("time_slots") or []
     state_dirty = False
@@ -428,7 +476,7 @@ def dispatch_qqq_soxx_band_alerts(
                 "color": meta["color"],
                 "footer": {"text": f"小豆泥·蓝色波动带哨兵 ({day_et} {slot_time} ET)"},
             }
-            if _post_discord_embed(wh_url, embed):
+            if _post_discord_embed(wh_url, embed, bot_token=bot_tok, channel_id=bot_ch):
                 last_events[event_code] = now_ts
                 state_dirty = True
                 if has_shared:

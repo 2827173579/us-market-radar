@@ -167,6 +167,38 @@ class TestCorridorBandSentinel(unittest.TestCase):
                 self.assertEqual(len(r_dry["sent"]), 0)
         self.assertEqual(len(captured), 0)
 
+    def test_chatroom_bot_api_routing_default(self):
+        captured = []
+
+        def _fake_open(req, timeout=10):
+            captured.append({
+                "url": req.full_url,
+                "auth": req.get_header("Authorization"),
+                "payload": json.loads(req.data.decode("utf-8")),
+            })
+            return _DummyResp(200)
+
+        f1 = self._make_forecasts(qqq_px=669.5, soxx_px=140.0)
+        dt = datetime(2026, 12, 2, 10, 30, tzinfo=ET_TZ)
+        with patch.dict(
+            os.environ,
+            {
+                "DISCORD_CORRIDOR_BAND_WEBHOOK_URL": "",
+                "DISCORD_CORRIDOR_WEBHOOK_URL": "",
+                "DISCORD_BOT_TOKEN": "test_bot_tok_123",
+                "DISCORD_CORRIDOR_BAND_CHANNEL_ID": "",
+                "RADAR_DISABLE_EXTERNAL_ALERTS": "",
+            },
+            clear=False,
+        ), patch("urllib.request.urlopen", side_effect=_fake_open):
+            res = cbs.dispatch_qqq_soxx_band_alerts(f1, now_et=dt, session_code="REGULAR", state_path=self.state_file)
+
+        self.assertEqual(len(res["sent"]), 1)
+        self.assertEqual(len(captured), 1)
+        self.assertEqual(captured[0]["url"], "https://discord.com/api/v10/channels/1569503977027014749/messages")
+        self.assertEqual(captured[0]["auth"], "Bot test_bot_tok_123")
+        self.assertIn("【QQQ】突破蓝色波动带上沿", captured[0]["payload"]["embeds"][0]["title"])
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
