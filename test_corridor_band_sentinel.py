@@ -350,6 +350,77 @@ class TestCorridorBandSentinel(unittest.TestCase):
         self.assertIn("支 `S1 $38.50`", panel)
         self.assertIn("阻 `R1 $42.80`", panel)
 
+    def test_3x_leveraged_etfs_blue_band_alerts_and_sr_isolation(self):
+        captured, fake_open = self._capture_posts()
+        slots = ["09:30", "09:35", "09:40", "09:45", "09:50"]
+        forecasts = {
+            "forecast_date": "2026-12-02",
+            "time_slots": slots,
+            "by_ticker": {
+                "TQQQ": {
+                    "ticker": "TQQQ", "forecast_date": "2026-12-02", "status": "ok", "latest_slot": 4,
+                    "p25_prices": [50.0] * 5, "p50_prices": [52.0] * 5, "p75_prices": [54.0] * 5,
+                    "actual_prices": [52.0, 52.0, 52.0, 52.0, 54.5],
+                    "divergence": {"latest_slot": 4, "latest_time": "09:50", "actual_price": 54.5},
+                },
+                "SQQQ": {
+                    "ticker": "SQQQ", "forecast_date": "2026-12-02", "status": "ok", "latest_slot": 4,
+                    "p25_prices": [40.0] * 5, "p50_prices": [42.0] * 5, "p75_prices": [44.0] * 5,
+                    "actual_prices": [42.0, 42.0, 42.0, 42.0, 39.5],
+                    "divergence": {"latest_slot": 4, "latest_time": "09:50", "actual_price": 39.5},
+                },
+                "SOXL": {
+                    "ticker": "SOXL", "forecast_date": "2026-12-02", "status": "ok", "latest_slot": 4,
+                    "p25_prices": [40.0] * 5, "p50_prices": [42.0] * 5, "p75_prices": [44.0] * 5,
+                    "actual_prices": [42.0, 42.0, 42.0, 42.0, 44.6],
+                    "divergence": {"latest_slot": 4, "latest_time": "09:50", "actual_price": 44.6},
+                },
+                "SOXS": {
+                    "ticker": "SOXS", "forecast_date": "2026-12-02", "status": "ok", "latest_slot": 4,
+                    "p25_prices": [40.0] * 5, "p50_prices": [42.0] * 5, "p75_prices": [44.0] * 5,
+                    "actual_prices": [42.0, 42.0, 42.0, 42.0, 44.8],
+                    "divergence": {"latest_slot": 4, "latest_time": "09:50", "actual_price": 44.8},
+                },
+            },
+        }
+        sr = {
+            "date_et": "2026-12-02",
+            "anchors": {
+                "TQQQ": {"anchor_s1": 54.40, "anchor_r1": 54.60},
+                "SOXL": {"anchor_s1": 44.50, "anchor_r1": 44.70},
+            },
+        }
+        quotes = {
+            "QQQ": {"active_price": 665.0, "pct_change": 0.90, "vwap": 664.0},
+            "SOXX": {"active_price": 141.0, "pct_change": -1.10, "vwap": 141.5},
+            "TQQQ": {"active_price": 54.5, "pct_change": 2.70, "vwap": 53.8},
+            "SQQQ": {"active_price": 39.5, "pct_change": -2.70, "vwap": 40.5},
+            "SOXL": {"active_price": 44.6, "pct_change": 3.20, "vwap": 43.2},
+            "SOXS": {"active_price": 44.8, "pct_change": 3.50, "vwap": 43.1},
+        }
+        dt = datetime(2026, 12, 2, 10, 45, tzinfo=ET_TZ)
+
+        with patch("urllib.request.urlopen", side_effect=fake_open):
+            res = cbs.dispatch_qqq_soxx_band_alerts(
+                forecasts, macro_data=quotes, now_et=dt, session_code="REGULAR",
+                state_path=self.state_file, sr_anchors=sr,
+            )
+
+        # All 4 leveraged ETFs trigger blue-band alerts, while S/R stays strictly isolated to QQQ/SOXX
+        self.assertEqual(len(res["sent"]), 4)
+        self.assertEqual(len(res["sr_sent"]), 0)
+        titles = [p["embeds"][0]["title"] for p in captured]
+        descs = [p["embeds"][0]["description"] for p in captured]
+        self.assertTrue(any("【TQQQ · 3X杠杆】突破蓝色波动带上沿" in t for t in titles))
+        self.assertTrue(any("【SQQQ · 3X杠杆】砸破蓝色波动带下沿" in t for t in titles))
+        self.assertTrue(any("【SOXL · 3X杠杆】突破蓝色波动带上沿" in t for t in titles))
+        self.assertTrue(any("【SOXS · 3X杠杆】突破蓝色波动带上沿" in t for t in titles))
+        # Inverse ETF gets tailored inverse advice, and linked panel points to parent index
+        soxs_idx = next(i for i, t in enumerate(titles) if "SOXS" in t)
+        self.assertIn("反向 3X 冲出 P75 上沿", descs[soxs_idx])
+        self.assertIn("关联母指数与镜像杠杆", descs[soxs_idx])
+        self.assertIn("SOXX", descs[soxs_idx])
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

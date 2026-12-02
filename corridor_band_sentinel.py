@@ -43,9 +43,14 @@ DEFAULT_SNAPSHOT_PATH = os.path.join(BASE_DIR, "data_cache", "latest_radar_snaps
 DEFAULT_SR_ANCHORS_PATH = os.path.join(BASE_DIR, "data_cache", "daily_sr_anchors.json")
 DEFAULT_STATE_PATH = os.path.join(BASE_DIR, "data_cache", "corridor_band_state.json")
 
-BAND_WATCH_TICKERS: Tuple[str, ...] = ("QQQ", "SOXX")
-BAND_HYSTERESIS_PCT: float = 0.0005  # 0.05% 回归滞回防贴线抖动
-BAND_EVENT_COOLDOWN_SEC: float = 180.0  # 同方向穿越冷却 3 分钟防连续刷屏
+BAND_WATCH_TICKERS: Tuple[str, ...] = ("QQQ", "SOXX", "TQQQ", "SQQQ", "SOXL", "SOXS")
+SR_WATCH_TICKERS: Tuple[str, ...] = ("QQQ", "SOXX")
+LEVERAGED_3X_TICKERS = frozenset({"TQQQ", "SQQQ", "SOXL", "SOXS"})
+INVERSE_3X_TICKERS = frozenset({"SQQQ", "SOXS"})
+BAND_HYSTERESIS_PCT: float = 0.0005  # 1X 标的 0.05% 回归滞回防贴线抖动
+BAND_3X_HYSTERESIS_PCT: float = 0.0015  # 3X 杠杆 0.15% 回归滞回防贴线洗盘
+BAND_EVENT_COOLDOWN_SEC: float = 180.0  # 1X 同方向穿越冷却 3 分钟
+BAND_3X_COOLDOWN_SEC: float = 300.0  # 3X 杠杆同方向穿越冷却 5 分钟防刷屏
 
 # 支撑带 / 阻力位监控参数（与 V2.0 筹码点位 daily_sr_anchors.json 对齐）
 SR_NEAR_PCT_MAP: Dict[str, float] = {
@@ -283,13 +288,17 @@ def _build_linked_etf_line(
     pairs = {
         "QQQ": ("TQQQ", "SQQQ"),
         "SOXX": ("SOXL", "SOXS"),
+        "TQQQ": ("QQQ", "SQQQ"),
+        "SQQQ": ("QQQ", "TQQQ"),
+        "SOXL": ("SOXX", "SOXS"),
+        "SOXS": ("SOXX", "SOXL"),
     }
-    bull_tk, bear_tk = pairs.get(ticker, ("", ""))
+    sub_a, sub_b = pairs.get(ticker, ("", ""))
     rich_lines: List[str] = []
     compact_parts: List[str] = []
     has_rich_detail = False
 
-    for sub in (bull_tk, bear_tk):
+    for sub in (sub_a, sub_b):
         if not sub:
             continue
         px, pct = _extract_quote_price_pct(sub, quote_lookup)
@@ -324,11 +333,12 @@ def _build_linked_etf_line(
         else:
             rich_lines.append(f"　▸ {base_s}")
 
+    label_hdr = "关联母指数与镜像杠杆" if ticker in LEVERAGED_3X_TICKERS else "关联 3X 杠杆战术点位"
     if not compact_parts:
-        return "🔗 **关联杠杆**：实时报价同步中"
+        return f"🔗 **{label_hdr}**：实时报价同步中"
     if has_rich_detail:
-        return "🔗 **关联 3X 杠杆战术点位**：\n" + "\n".join(rich_lines)
-    return "🔗 **关联 3X 杠杆**：" + " ｜ ".join(compact_parts)
+        return f"🔗 **{label_hdr}**：\n" + "\n".join(rich_lines)
+    return f"🔗 **关联 3X 杠杆**：" + " ｜ ".join(compact_parts)
 
 
 def _extract_sr_levels(
@@ -608,9 +618,12 @@ def dispatch_qqq_soxx_band_alerts(
     cooldown_sec: float = BAND_EVENT_COOLDOWN_SEC,
     sr_anchors: Optional[Dict[str, Any]] = None,
     sr_cooldown_sec: float = SR_EVENT_COOLDOWN_SEC,
+    sr_tickers: Optional[Tuple[str, ...]] = None,
+    lev_cooldown_sec: float = BAND_3X_COOLDOWN_SEC,
 ) -> Dict[str, Any]:
     """
-    监测 QQQ / SOXX 蓝色波动带 (P25~P75) 上下沿穿越 + 支撑带/阻力位接近与确认突破/砸破，并发送 Discord Embed。
+    监测 QQQ / SOXX / TQQQ / SQQQ / SOXL / SOXS 蓝色波动带 (P25~P75) 上下沿穿越，
+    以及 QQQ / SOXX 支撑带/阻力位接近与确认突破/砸破，并发送 Discord Embed。
     返回 {"sent": [...], "transitions": [...], "sr_sent": [...], "sr_events": [...], "blocked_reason": str}
     """
     res: Dict[str, Any] = {
@@ -672,8 +685,14 @@ def dispatch_qqq_soxx_band_alerts(
         for k, v in macro_data.items():
             quote_lookup[str(k).upper()] = v
 
+    eff_sr_tickers: Tuple[str, ...] = (
+        tuple(sr_tickers)
+        if sr_tickers is not None
+        else tuple(t for t in SR_WATCH_TICKERS if t in tickers)
+    )
+
     has_any_sr = False
-    for tk in tickers:
+    for tk in eff_sr_tickers:
         lvs, _ = _extract_sr_levels(tk, sr_anchors, quote_lookup)
         if lvs:
             has_any_sr = True
@@ -703,7 +722,7 @@ def dispatch_qqq_soxx_band_alerts(
         shared_alert_state = None
         has_shared = False
 
-    # ── Part A: 蓝色波动带 (P25~P75) 四向穿越监测 ──
+    # ── Part A: 蓝色波动带 (P25~P75) 四向穿越监测（1X 母指数 + 3X 杠杆 ETF） ──
     for tk in (tickers if forecasts_valid else ()):
         item = by_ticker.get(tk)
         if not isinstance(item, dict) or str(item.get("status") or "").lower() != "ok":
@@ -753,7 +772,12 @@ def dispatch_qqq_soxx_band_alerts(
             if prev_act and prev_p25 > 0 and prev_p75 > 0:
                 prev_zone = classify_band_zone(prev_act, prev_p25, prev_p75)
 
-        new_zone, event_code = evaluate_band_transition(prev_zone, cur_px, p25, p75)
+        is_3x = tk in LEVERAGED_3X_TICKERS
+        is_inv = tk in INVERSE_3X_TICKERS
+        tk_hyst = BAND_3X_HYSTERESIS_PCT if is_3x else BAND_HYSTERESIS_PCT
+        tk_cd = lev_cooldown_sec if is_3x else cooldown_sec
+
+        new_zone, event_code = evaluate_band_transition(prev_zone, cur_px, p25, p75, hyst_pct=tk_hyst)
         if prev_zone != new_zone:
             state_dirty = True
 
@@ -772,8 +796,8 @@ def dispatch_qqq_soxx_band_alerts(
         last_ev_ts = float(last_events.get(event_code, 0.0) or 0.0)
         dedupe_key = f"{day_et}:BLUE_BAND:{tk}:{event_code}"
 
-        cooldown_hit = (now_ts - last_ev_ts) < cooldown_sec
-        shared_hit = bool(has_shared and shared_alert_state.is_sent(dedupe_key, max_age=cooldown_sec))
+        cooldown_hit = (now_ts - last_ev_ts) < tk_cd
+        shared_hit = bool(has_shared and shared_alert_state.is_sent(dedupe_key, max_age=tk_cd))
 
         if not cooldown_hit and not shared_hit:
             meta = EVENT_META[event_code]
@@ -784,14 +808,26 @@ def dispatch_qqq_soxx_band_alerts(
             edge_px = p75 if "UPPER" in event_code else p25
             edge_diff = ((cur_px - edge_px) / edge_px * 100.0) if edge_px > 0 else 0.0
 
-            title = f"{meta['emoji']} 【{tk}】{meta['label']}"
+            tk_tag = f"{tk} · 3X杠杆" if is_3x else tk
+            advice_txt = meta["advice"]
+            if is_inv:
+                if event_code == "BREAK_ABOVE_UPPER":
+                    advice_txt = "反向 3X 冲出 P75 上沿（对应母指数承压走弱），对冲单注意逢高分批锁利、严防指数反抽与损耗。"
+                elif event_code == "FALL_BELOW_UPPER":
+                    advice_txt = "反向 3X 从 P75 上沿跌回蓝带以内，空头冲高动能减弱，谨防母指数反抽吞噬盈利。"
+                elif event_code == "BREAK_BELOW_LOWER":
+                    advice_txt = "反向 3X 砸穿 P25 下沿（对应母指数强势拉升），空单/对冲仓务必严控止损勿硬扛。"
+                elif event_code == "RECLAIM_ABOVE_LOWER":
+                    advice_txt = "反向 3X 从 P25 下方收回蓝带以内，母指数上攻节奏暂缓，多单留意移动保护。"
+
+            title = f"{meta['emoji']} 【{tk_tag}】{meta['label']}"
             desc_lines = [
                 f"**{tk}** 在 `{slot_time} ET` 触发 **{meta['label']}**",
                 f"• **实时现价**：**`${cur_px:.2f}`**{pct_day_s} ｜ 相对{edge_name} (`${edge_px:.2f}`): `{edge_diff:+.2f}%`",
                 f"• **蓝色波动带**：下沿 P25 `${p25:.2f}` ｜ 中位 P50 `${p50:.2f}` (`{pct_vs_p50:+.2f}%`) ｜ 上沿 P75 `${p75:.2f}`",
                 f"• {_build_linked_etf_line(tk, quote_lookup, sr_anchors=sr_anchors)}",
                 "",
-                f"💡 {meta['advice']}",
+                f"💡 {advice_txt}",
             ]
             embed = {
                 "title": title,
@@ -820,9 +856,9 @@ def dispatch_qqq_soxx_band_alerts(
             "last_events": last_events,
         }
 
-    # ── Part B: 支撑带 / 阻力位 (S2/S1/R1/R2) 接近 & 确认冲破/砸破监测 ──
+    # ── Part B: 支撑带 / 阻力位 (S2/S1/R1/R2) 接近 & 确认冲破/砸破监测（仅 QQQ / SOXX 防刷屏） ──
     now_hm_et = cur_et.strftime("%H:%M")
-    for tk in tickers:
+    for tk in eff_sr_tickers:
         levels, vwap = _extract_sr_levels(tk, sr_anchors, quote_lookup)
         if not levels:
             continue
