@@ -3543,9 +3543,13 @@
     "2026-12-01:KSTR/IGV/CRDO/MRVL:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
       "ts": 1796179111.8320794
+    },
+    "JIN10_FLASH:20261202104521815800": {
+      "device": "PC",
+      "ts": 1796179627.304634
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796179551.8166893,
-  "updated_at": "2026-12-02T02:45:51.816736+00:00"
+  "last_heartbeat_ts": 1796179642.90694,
+  "updated_at": "2026-12-02T02:47:22.906991+00:00"
 }
