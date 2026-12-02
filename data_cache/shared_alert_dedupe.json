@@ -4379,9 +4379,17 @@
     "2026-12-02:BLUE_BAND:SOXS:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
       "ts": 1796232952.5822937
+    },
+    "2026-12-02:QCOM/AXP:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796233172.2722986
+    },
+    "2026-12-02:BLUE_BAND:SOXX:FALL_BELOW_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796233175.643834
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796233034.0992389,
-  "updated_at": "2026-12-02T17:38:07.633696+00:00"
+  "last_heartbeat_ts": 1796233110.470503,
+  "updated_at": "2026-12-02T17:39:35.643880+00:00"
 }
