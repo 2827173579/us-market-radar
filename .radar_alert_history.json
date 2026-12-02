@@ -18,8 +18,8 @@
       "last_notified_at": 0.0
     },
     "DIA": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796193418.7813356
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "AXP": {
       "state": "NORMAL",
@@ -63,7 +63,7 @@
     },
     "IGV": {
       "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796190020.2891173
+      "last_notified_at": 1796193665.5974102
     },
     "NKE": {
       "state": "NORMAL",
@@ -131,7 +131,7 @@
     },
     "CRDO": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796186394.1868994
+      "last_notified_at": 1796193665.5974102
     },
     "WDC": {
       "state": "NORMAL",
@@ -139,7 +139,7 @@
     },
     "MRVL": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796186394.1868994
+      "last_notified_at": 1796193665.5974102
     }
   },
   "position_peaks": {}
