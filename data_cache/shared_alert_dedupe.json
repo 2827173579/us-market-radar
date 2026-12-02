@@ -4315,9 +4315,13 @@
     "2026-12-02:SR_ANCHOR:SOXL:R1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796230634.126341
+    },
+    "2026-12-02:QCOM/META/QQQ/SPY:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796230870.3782547
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796230737.2375865,
-  "updated_at": "2026-12-02T16:58:57.237633+00:00"
+  "last_heartbeat_ts": 1796230821.0751972,
+  "updated_at": "2026-12-02T17:01:10.378300+00:00"
 }
