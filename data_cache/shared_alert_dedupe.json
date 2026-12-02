@@ -3427,9 +3427,13 @@
     "2026-12-01:GOOGL/QCOM/NKE/TLT:5M_ENTRY": {
       "device": "PC",
       "ts": 1796172584.9372938
+    },
+    "2026-12-01:TSM/META/KSTR/IGV:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796172757.6514251
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796172605.9667292,
-  "updated_at": "2026-12-02T00:50:05.966776+00:00"
+  "last_heartbeat_ts": 1796172685.3368263,
+  "updated_at": "2026-12-02T00:52:37.651470+00:00"
 }
