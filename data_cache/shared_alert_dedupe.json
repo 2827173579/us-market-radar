@@ -4607,9 +4607,17 @@
     "2026-12-02:FN/VST/TLT:5M_ENTRY": {
       "device": "PC",
       "ts": 1796244371.8488476
+    },
+    "copy_close:2026-12-02:TLT_LONG_2026-11-24:T5_LOSS": {
+      "device": "PC",
+      "ts": 1796244713.126774
+    },
+    "2026-12-02:FN/META/CEG/QQQ/TLT:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796244718.859215
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796244527.575981,
-  "updated_at": "2026-12-02T20:49:44.790142+00:00"
+  "last_heartbeat_ts": 1796244605.360509,
+  "updated_at": "2026-12-02T20:51:58.859264+00:00"
 }
