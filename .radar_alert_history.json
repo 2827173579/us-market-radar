@@ -22,8 +22,8 @@
       "last_notified_at": 0.0
     },
     "AXP": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796208101.0589297
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "FLY": {
       "state": "NORMAL",
@@ -131,7 +131,7 @@
     },
     "CRDO": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796200936.487467
+      "last_notified_at": 1796208179.4069576
     },
     "WDC": {
       "state": "NORMAL",
@@ -139,7 +139,7 @@
     },
     "MRVL": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796200936.487467
+      "last_notified_at": 1796208179.4069576
     }
   },
   "position_peaks": {}
