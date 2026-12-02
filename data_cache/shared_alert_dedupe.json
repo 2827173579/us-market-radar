@@ -3735,9 +3735,13 @@
     "2026-12-02:CRDO/MRVL:STOP_LOSS": {
       "device": "PC",
       "ts": 1796200937.5567365
+    },
+    "2026-12-02:DEFENSIVE_FLIGHT:yellow:+1.1": {
+      "device": "PC",
+      "ts": 1796201159.777315
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796201028.0859709,
-  "updated_at": "2026-12-02T08:44:35.857650+00:00"
+  "last_heartbeat_ts": 1796201096.364252,
+  "updated_at": "2026-12-02T08:45:59.777360+00:00"
 }
