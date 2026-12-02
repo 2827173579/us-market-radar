@@ -4707,9 +4707,13 @@
     "2026-12-02:VST/CRDO:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
       "ts": 1796254564.0991504
+    },
+    "2026-12-02:VST/LUNR:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796254729.0862527
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796254585.925715,
-  "updated_at": "2026-12-02T23:36:25.925765+00:00"
+  "last_heartbeat_ts": 1796254664.3370922,
+  "updated_at": "2026-12-02T23:38:49.086298+00:00"
 }
