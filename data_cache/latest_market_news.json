@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796220821.974,
-  "updated_at_et": "12-02 09:13 ET",
-  "updated_at_kst": "23:13 KST",
+  "updated_at_ts": 1796220906.065,
+  "updated_at_et": "12-02 09:15 ET",
+  "updated_at_kst": "23:15 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261202221246437800",
+      "title": "【马斯克推进SpaceX与特斯拉合并 与英特尔洽谈AI芯片代工】 12月2日讯，据The…",
+      "summary": "【马斯克推进SpaceX与特斯拉合并 与英特尔洽谈AI芯片代工】 12月2日讯，据The Information报道，马斯克旗下SpaceX与特斯拉正推进芯片制造合资项目Terafab，两家公司员工已共同参与项目规划，企业边界日益模糊。若双方年底前向股东提交合并提案，Terafab可能成为推动合并的重要理由。该项目旨在为特斯拉自动驾驶汽车、人形机器人Optimus以及SpaceX轨道数据中心生产自研处理器和存储芯片。不过，项目进度面临挑战，原定今年年底交付的ASML极紫外光刻设备已推迟至明年初，主要因测试生产线尚未准备就绪。为降低项目延期风险，特斯拉近期还与英特尔讨论，考虑利用其晶圆厂生产AI芯片。目前双方尚未宣布达成任何协议，相关讨论仍处于初步阶段。",
+      "keywords": [
+        "芯片"
+      ],
+      "pub_ts": 1796220766.0,
+      "time_et": "12-02 09:12 ET",
+      "time_bj": "22:12 BJ",
+      "time_kst": "23:12 KST",
+      "time_display": "09:12 ET / 22:12 BJ"
+    },
     {
       "id": "20261202220424840800",
       "title": "据The Information：马斯克旗下Terafab项目原计划于2025年年中启动…",
@@ -330,19 +343,6 @@
       "time_bj": "15:48 BJ",
       "time_kst": "16:48 KST",
       "time_display": "02:48 ET / 15:48 BJ"
-    },
-    {
-      "id": "20261202153858518800",
-      "title": "【美媒：俄罗斯专家正在帮助伊朗发展洲际弹道导弹技术】 12月2日讯，据华尔街日报报道，西…",
-      "summary": "【美媒：俄罗斯专家正在帮助伊朗发展洲际弹道导弹技术】 12月2日讯，据华尔街日报报道，西方官员表示，俄罗斯导弹专家正在帮助伊朗制造洲际弹道导弹的关键部件。这类导弹未来可能使美国和整个欧洲都处于伊朗的打击范围之内。这些官员表示，俄罗斯主要国有航天企业、旗下火箭制造部门以及该国武器出口机构的工程师，正在与伊朗官员合作，帮助伊朗掌握相关技术，使其能够制造用于射程更远的火箭或导弹的发动机。这些官员称，俄罗斯正在向伊朗提供RD-250发动机相关技术。俄罗斯部分洲际弹道导弹使用这种发动机。美国官员表示，美国总统特朗普已听取有关俄罗斯支持伊朗导弹计划的简报。一些美国官员表示，尽管俄罗斯正在帮助伊朗，但莫斯科并未迅速向德黑兰提供研发洲际弹道导弹所需的部分技术诀窍，伊朗仍可能需要数年时间才能获得这种导弹。",
-      "keywords": [
-        "特朗普"
-      ],
-      "pub_ts": 1796197138.0,
-      "time_et": "12-02 02:38 ET",
-      "time_bj": "15:38 BJ",
-      "time_kst": "16:38 KST",
-      "time_display": "02:38 ET / 15:38 BJ"
     }
   ],
   "ticker_news": {
@@ -3086,6 +3086,20 @@
     ],
     "JPM": [
       {
+        "title": "AeroSafe Global Secures $80 Million Committed Credit Facility to Support Next Phase of Growth",
+        "url": "https://finance.yahoo.com/healthcare/articles/aerosafe-global-secures-80-million-135300911.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 08:53 ET",
+        "pub_ts": 1796219580.0
+      },
+      {
+        "title": "Jamie Dimon Urges More Caution On Risk Amid 'Very Complex Environment' Of Wars, Oil, Deficits",
+        "url": "https://stocktwits.com/news-articles/markets/equity/jamie-dimon-urges-more-caution-on-risk-amid-very-complex-environment-of-wars-oil-deficits/cN5TkOOR9pk?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 08:45 ET",
+        "pub_ts": 1796219105.0
+      },
+      {
         "title": "JP Morgan stays 'overweight' on European banks but says investors must be selective",
         "url": "https://www.proactiveinvestors.com/companies/news/1102813/jp-morgan-stays-overweight-on-european-banks-but-says-investors-must-be-selective-1102813.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3105,20 +3119,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 02:47 ET",
         "pub_ts": 1796197639.0
-      },
-      {
-        "title": "J.P. Morgan’s AI Playbook for 2027: 5 Stocks to Watch and Why",
-        "url": "https://finance.yahoo.com/technology/ai/articles/j-p-morgan-ai-playbook-002237763.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 19:22 ET",
-        "pub_ts": 1796170957.0
-      },
-      {
-        "title": "Nebius Targets Up to $13 Billion in 2027 Sales. Can Capacity Catch Up?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nebius-targets-13-billion-2027-001849992.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 19:18 ET",
-        "pub_ts": 1796170729.0
       }
     ],
     "WMT": [
@@ -3188,11 +3188,11 @@
         "pub_ts": 1796054700.0
       },
       {
-        "title": "ExxonMobil plans 10% production jump in 2027, to highest in at least 50 years",
-        "url": "https://finance.yahoo.com/energy/articles/exxonmobil-plans-10-production-jump-084445555.html?.tsrc=rss",
+        "title": "Own Occidental? Watch Whether Oil Keeps Its Jump",
+        "url": "https://www.trefis.com/stock/oxy/articles/630419/own-occidental-watch-whether-oil-keeps-its-jump/2026-12-02?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 03:44 ET",
-        "pub_ts": 1796201085.0
+        "time": "12-02 08:40 ET",
+        "pub_ts": 1796218813.0
       }
     ],
     "PEP": [
@@ -3234,6 +3234,13 @@
     ],
     "CAT": [
       {
+        "title": "Is Caterpillar Stock Paying You Enough For The Swings?",
+        "url": "https://www.trefis.com/stock/cat/articles/630418/is-caterpillar-stock-paying-you-enough-for-the-swings/2026-12-02?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 08:50 ET",
+        "pub_ts": 1796219450.0
+      },
+      {
         "title": "Could Caterpillar Actually Climb 69%? Or Is J.P. Morgan Totally Wrong?",
         "url": "https://www.tikr.com/blog/could-caterpillar-actually-climb-69-or-is-j-p-morgan-totally-wrong?ref=yahoofinance&tlnk=yf-261202-qwq75h37&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3260,13 +3267,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 11:16 ET",
         "pub_ts": 1796141798.0
-      },
-      {
-        "title": "Caterpillar Declines 37% in the Past 6 Months: How to Play the Stock?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-declines-37-past-6-131400348.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 08:14 ET",
-        "pub_ts": 1796130840.0
       }
     ],
     "ANT": [
@@ -3391,13 +3391,13 @@
     "MCD": 1796220638.705008,
     "NKE": 1796220638.705008,
     "V": 1796220638.705008,
-    "JPM": 1796219350.5969827,
-    "WMT": 1796219350.5969827,
-    "XOM": 1796219350.5969827,
+    "JPM": 1796220906.0647566,
+    "WMT": 1796220906.0647566,
+    "XOM": 1796220906.0647566,
     "PEP": 1796220638.705008,
-    "CAT": 1796219350.5969827,
+    "CAT": 1796220906.0647566,
     "ANT": 1796219524.8939056,
-    "XAUUSD": 1796219350.5969827
+    "XAUUSD": 1796220906.0647566
   },
   "opex_shield": {
     "date": "2026-12-02",
@@ -3416,7 +3416,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (09:04 ET / 22:04 BJ) [芯片]：据The Information：马斯克旗下Terafab项目原计划于2025年年中启动芯片生产，但目前面临延期。Terafab已与英特尔(INTC.O)就利用英特尔晶圆代工厂生产特斯拉人工",
+    "detail": "⚡ 最新核心快讯 (09:12 ET / 22:12 BJ) [芯片]：【马斯克推进SpaceX与特斯拉合并 与英特尔洽谈AI芯片代工】 12月2日讯，据The Information报道，马斯克旗下SpaceX与特斯拉正推进芯片制造合资项目Terafab，两家",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
