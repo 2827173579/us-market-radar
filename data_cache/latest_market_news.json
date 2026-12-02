@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796223319.115,
-  "updated_at_et": "12-02 09:55 ET",
-  "updated_at_kst": "23:55 KST",
+  "updated_at_ts": 1796223392.585,
+  "updated_at_et": "12-02 09:56 ET",
+  "updated_at_kst": "23:56 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -385,6 +385,13 @@
     ],
     "IWM": [
       {
+        "title": "Small Cap Dividend Stocks Built for a Choppy Market",
+        "url": "https://247wallst.com/investing/2026/12/02/small-cap-dividend-stocks-built-for-a-choppy-market/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:37 ET",
+        "pub_ts": 1796222268.0
+      },
+      {
         "title": "Should iShares Russell 2000 ETF (IWM) Be on Your Investing Radar?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/ishares-russell-2000-etf-iwm-102002937.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -411,13 +418,6 @@
         "source": "Yahoo Finance",
         "time": "11-26 04:04 ET",
         "pub_ts": 1795683880.0
-      },
-      {
-        "title": "When Small Caps Stumble, These Dividend Stocks Hold Up",
-        "url": "https://247wallst.com/investing/2026/12/01/when-small-caps-stumble-these-dividend-stocks-hold-up/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 09:41 ET",
-        "pub_ts": 1796136107.0
       }
     ],
     "SOXX": [
@@ -443,18 +443,18 @@
         "pub_ts": 1795690814.0
       },
       {
+        "title": "SMH vs. SOXX: Nvidia is the Tiebreaker Right Now",
+        "url": "https://www.fool.com/investing/2026/12/02/smh-vs-soxx-nvidia-is-tiebreaker-right-now/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:35 ET",
+        "pub_ts": 1796222102.0
+      },
+      {
         "title": "Chip stocks rise amid Jensen Huang's appearance before Congress",
         "url": "https://finance.yahoo.com/markets/article/chip-stocks-rise-amid-jensen-huangs-appearance-before-congress-140520046.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-01 09:05 ET",
         "pub_ts": 1796133920.0
-      },
-      {
-        "title": "Chip Stocks Haven’t Done This Since the 2008 Crash",
-        "url": "https://247wallst.com/investing/2026/11/30/chip-stocks-havent-done-this-since-the-2008-crash/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 08:37 ET",
-        "pub_ts": 1796045836.0
       }
     ],
     "SPY": [
@@ -607,6 +607,13 @@
     ],
     "SMH": [
       {
+        "title": "SMH vs. SOXX: Nvidia is the Tiebreaker Right Now",
+        "url": "https://www.fool.com/investing/2026/12/02/smh-vs-soxx-nvidia-is-tiebreaker-right-now/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:35 ET",
+        "pub_ts": 1796222102.0
+      },
+      {
         "title": "Huang Capitol Hill Show Triggers Tech Slump Pre-Bell; Asia Mixed, Europe Up",
         "url": "https://finance.yahoo.com/technology/articles/huang-capitol-hill-show-triggers-111937247.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -633,13 +640,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 12:42 ET",
         "pub_ts": 1796146974.0
-      },
-      {
-        "title": "VanEck Semiconductor ETF Just Had Its Worst Month of 2026. Here's Why I See It as the Best Buying Opportunity of the Year.",
-        "url": "https://www.fool.com/investing/2026/11/30/vaneck-semiconductor-etf-just-had-its-worst-month-of-2026-here-s-why-i-see-it-as-the-best-buying-opportunity-of-the-year/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 22:11 ET",
-        "pub_ts": 1796094662.0
       }
     ],
     "KSTR": [
@@ -2790,6 +2790,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "What $1,000 in Bitcoin Since Buffett’s Rat Poison Remark Is Worth Now",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/02/what-1000-in-bitcoin-since-buffetts-rat-poison-remark-is-worth-now/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:33 ET",
+        "pub_ts": 1796222024.0
+      },
+      {
+        "title": "CleanSpark Says Its Georgia AI Build Is Fully Funded. Texas Is Where Steve Eisman’s “Big Trouble” Call Could Stick",
+        "url": "https://www.tikr.com/blog/cleanspark-earnings-ai-buildout-funding-steve-eisman-neocloud?ref=yahoofinance&tlnk=yf-261202-vw2q7m69&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:33 ET",
+        "pub_ts": 1796221982.0
+      },
+      {
         "title": "Bitcoin Could Hit $48,200 After Two Triggers, Says Bitfinex, as BlackRock’s ETF Sheds $398M",
         "url": "https://www.ccn.com/news/crypto/bitcoin-48200-bitfinex-two-triggers-etf-tracker-shows-314m-exit/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2809,20 +2823,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 06:30 ET",
         "pub_ts": 1796211027.0
-      },
-      {
-        "title": "Bitcoin Falls Below $60,000 as Robert Kiyosaki Revives 2008 Lehman Warning",
-        "url": "https://beincrypto.com/bitcoin-below-60000-kiyosaki-lehman-warning/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 06:29 ET",
-        "pub_ts": 1796210944.0
-      },
-      {
-        "title": "Warren Buffett dies at 96, always warned against this investment",
-        "url": "https://www.thestreet.com/crypto/investing/warren-buffett-dies-at-96-always-warned-against-this-investment?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 06:20 ET",
-        "pub_ts": 1796210400.0
       }
     ],
     "COIN": [
@@ -3317,23 +3317,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796221892.3627527,
-    "IWM": 1796221892.3627527,
-    "SOXX": 1796221892.3627527,
-    "SPY": 1796221892.3627527,
+    "DIA": 1796223392.584706,
+    "IWM": 1796223392.584706,
+    "SOXX": 1796223392.584706,
+    "SPY": 1796223392.584706,
     "QQQ": 1796222960.8964913,
-    "KORU": 1796221892.3627527,
-    "SOXL": 1796221892.3627527,
-    "SMH": 1796221892.3627527,
-    "KSTR": 1796221892.3627527,
-    "TLT": 1796221892.3627527,
-    "SQQQ": 1796221892.3627527,
-    "GLD": 1796221892.3627527,
-    "IGV": 1796221892.3627527,
-    "SOXS": 1796221892.3627527,
-    "VIXY": 1796221892.3627527,
+    "KORU": 1796223392.584706,
+    "SOXL": 1796223392.584706,
+    "SMH": 1796223392.584706,
+    "KSTR": 1796223392.584706,
+    "TLT": 1796223392.584706,
+    "SQQQ": 1796223392.584706,
+    "GLD": 1796223392.584706,
+    "IGV": 1796223392.584706,
+    "SOXS": 1796223392.584706,
+    "VIXY": 1796223392.584706,
     "NVDA": 1796222960.8964913,
-    "TSM": 1796221892.3627527,
+    "TSM": 1796223392.584706,
     "AMD": 1796222202.9603188,
     "AVGO": 1796222202.9603188,
     "AMAT": 1796222202.9603188,
@@ -3341,7 +3341,7 @@
     "MSFT": 1796222590.455648,
     "GOOGL": 1796222202.9603188,
     "ASML": 1796222202.9603188,
-    "KOSPI": 1796221892.3627527,
+    "KOSPI": 1796223392.584706,
     "META": 1796222202.9603188,
     "AAPL": 1796222202.9603188,
     "AMZN": 1796222202.9603188,
@@ -3378,12 +3378,12 @@
     "FPS": 1796223127.7035186,
     "MU": 1796223127.7035186,
     "SKHY": 1796223127.7035186,
-    "WDC": 1796221892.3627527,
-    "STX": 1796221892.3627527,
-    "MSTR": 1796221892.3627527,
-    "SNDK": 1796221892.3627527,
-    "CRWD": 1796221892.3627527,
-    "BTC-USD": 1796221892.3627527,
+    "WDC": 1796223392.584706,
+    "STX": 1796223392.584706,
+    "MSTR": 1796223392.584706,
+    "SNDK": 1796223392.584706,
+    "CRWD": 1796223392.584706,
+    "BTC-USD": 1796223392.584706,
     "COIN": 1796222202.9603188,
     "LLY": 1796222202.9603188,
     "ORCL": 1796222202.9603188,
