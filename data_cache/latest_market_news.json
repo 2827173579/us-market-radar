@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796199349.56,
-  "updated_at_et": "12-02 03:15 ET",
-  "updated_at_kst": "17:15 KST",
+  "updated_at_ts": 1796199472.363,
+  "updated_at_et": "12-02 03:17 ET",
+  "updated_at_kst": "17:17 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261202161453310800",
+      "title": "整理：每日投行/机构观点梳理（2026-12-02）",
+      "summary": "国外 1. 瑞银：将2027年黄金年均价格预测从每盎司4800美元下调至4600美元。 2. 小摩：美联储加息前，债市已接近“最佳状态”。 3. 百达：美联储12月加息后或暂停收紧货币政策。 4. 杰富瑞：预计欧洲央行12月加息，后续是否加息取决于油价。 5. 荷兰国际：美元进一步上涨的空间有限。 6. 德商银行：预计明年油价将逐步下跌，到年中降至每桶75美元，到年底降至每桶65美元。 7. 加皇银行：英国五年期国债未来几个月表现有望改善。 8. 德商银行：欧元区核心通胀预计将重新回升。 9. 荷兰国际：低收益、高流动性货币表现或逊于风险敏感型货币。 10. 阿波罗全球管理：美联储12月加息可能犯下“重大错误”。 国内 1. 中金：全球能源市场有望走向供应冲击后的再平衡。 2. 华鑫证券：A股反弹行情已逐步展开。 3. 中信证券：天数天算提高遥感时效性，需求扩展组网加速。 4. 中信证券：部分建筑红利标的配置价值已经显现。 5. 中信证券：国内稀土供给受总量调控，氧化镨钕供需缺口有望扩大。 6. 中信证券：整体看好未来两个月煤炭板块在供给约束下的防御价值。 7. 中信建投：海外AI产业链企稳，国产算力迎来密集利好。 8. 银河证券：2027年纺织服装行业有望延续结构性改善态势。 9. 银河证券：2027年有色金属行业或将迎来周期拐点上行的投资机会。",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796199293.0,
+      "time_et": "12-02 03:14 ET",
+      "time_bj": "16:14 BJ",
+      "time_kst": "17:14 KST",
+      "time_display": "03:14 ET / 16:14 BJ"
+    },
     {
       "id": "20261202160629053800",
       "title": "贵金属下探风险全面升温，黄金12月跌破3500的概率高达...｜市场赔率数据表",
@@ -321,20 +335,6 @@
       "time_bj": "11:07 BJ",
       "time_kst": "12:07 KST",
       "time_display": "22:07 ET / 11:07 BJ"
-    },
-    {
-      "id": "20261202104521815800",
-      "title": "市场对美伊冲突 “定性降级”，原油难再现脉冲式上涨？",
-      "summary": "特朗普不再寻求达成协议的表态让风险溢价回归，但预测市场并不认为冲突会再次升级。随着“冲突”常态化以及供应量上升，油市将步入“上有顶下有底”的格局中...",
-      "keywords": [
-        "特朗普",
-        "原油"
-      ],
-      "pub_ts": 1796179521.0,
-      "time_et": "12-01 21:45 ET",
-      "time_bj": "10:45 BJ",
-      "time_kst": "11:45 KST",
-      "time_display": "21:45 ET / 10:45 BJ"
     }
   ],
   "ticker_news": {
@@ -1716,6 +1716,13 @@
         "pub_ts": 1796160257.0
       },
       {
+        "title": "MRVL Stock Slumps 8% Overnight Despite Strong Earnings: Morningstar Says The AI Bull Case For Marvell Is Far From Over",
+        "url": "https://stocktwits.com/news-articles/markets/equity/mrvl-stock-slumps-despite-strong-earnings-morningstar-says-the-ai-bull-case-for-marvell-is-far-from-over/cN5T9p4R9YC?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 02:45 ET",
+        "pub_ts": 1796197543.0
+      },
+      {
         "title": "Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11B In Additional Sales By 2031",
         "url": "https://stocktwits.com/news-articles/markets/equity/marvell-ceo-calls-scale-up-and-scale-in-key-to-lumentum-deal-sees-11-b-in-additional-sales-by-2031/cN5TTpWR9YQ?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1735,13 +1742,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 18:50 ET",
         "pub_ts": 1796169000.0
-      },
-      {
-        "title": "Marvell Technology Q3 2027 Earnings: Recap of $MRVL Earnings Call, Stock Forecast",
-        "url": "https://www.thestreet.com/latest-news/marvell-technology-mrvl-stock-q3-2027-earnings-call-updates?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 18:18 ET",
-        "pub_ts": 1796167122.0
       }
     ],
     "AXTI": [
@@ -3330,7 +3330,7 @@
     "AVGO": 1796198972.960883,
     "AMAT": 1796198972.960883,
     "QCOM": 1796198972.960883,
-    "MSFT": 1796197891.575644,
+    "MSFT": 1796199472.362842,
     "GOOGL": 1796198972.960883,
     "ASML": 1796198972.960883,
     "KOSPI": 1796198714.4801118,
@@ -3341,15 +3341,15 @@
     "CRWV": 1796198322.5032563,
     "NBIS": 1796198972.960883,
     "NOW": 1796198972.960883,
-    "BE": 1796197891.575644,
-    "APLD": 1796197891.575644,
-    "VST": 1796197891.575644,
-    "COHR": 1796197891.575644,
-    "CRDO": 1796197891.575644,
-    "MRVL": 1796197891.575644,
+    "BE": 1796199472.362842,
+    "APLD": 1796199472.362842,
+    "VST": 1796199472.362842,
+    "COHR": 1796199472.362842,
+    "CRDO": 1796199472.362842,
+    "MRVL": 1796199472.362842,
     "AXTI": 1796198322.5032563,
     "AAOI": 1796198322.5032563,
-    "LITE": 1796197891.575644,
+    "LITE": 1796199472.362842,
     "GLW": 1796198322.5032563,
     "ASTS": 1796198322.5032563,
     "FN": 1796198322.5032563,
@@ -3388,7 +3388,7 @@
     "XOM": 1796199268.2867415,
     "PEP": 1796198972.960883,
     "CAT": 1796199268.2867415,
-    "ANT": 1796197891.575644,
+    "ANT": 1796199472.362842,
     "XAUUSD": 1796199268.2867415
   },
   "opex_shield": {
@@ -3408,7 +3408,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (03:06 ET / 16:06 BJ) [加息] [美债]：市场交易重心转向跨年收紧的持续性，1月继续加息的赔率进一步挤压暂停空间。受美债收益率走高与资金分流压制，黄金12月下探3500美元及以下的概率单日再增5.5%。",
+    "detail": "⚡ 最新核心快讯 (03:14 ET / 16:14 BJ) [美联储] [加息]：国外 1. 瑞银：将2027年黄金年均价格预测从每盎司4800美元下调至4600美元。 2. 小摩：美联储加息前，债市已接近“最佳状态”。 3. 百达：美联储12月加息后或暂停收紧货币政策。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
