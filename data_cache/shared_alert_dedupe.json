@@ -3651,9 +3651,13 @@
     "2026-12-02:IGV/CRDO/MRVL:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
       "ts": 1796193666.9768457
+    },
+    "2026-12-02:TLT:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796194400.560018
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796194098.1718385,
-  "updated_at": "2026-12-02T06:49:07.449293+00:00"
+  "last_heartbeat_ts": 1796194168.094281,
+  "updated_at": "2026-12-02T06:53:20.560275+00:00"
 }
