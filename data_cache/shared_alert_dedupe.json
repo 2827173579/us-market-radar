@@ -4231,9 +4231,17 @@
     "2026-12-02:SPCX/LUNR/QQQ/IGV:5M_ENTRY": {
       "device": "PC",
       "ts": 1796227068.49632
+    },
+    "2026-12-02:CEG/LUNR:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796227306.3383427
+    },
+    "2026-12-02:DEFENSIVE_FLIGHT:red:+5.3": {
+      "device": "PC",
+      "ts": 1796227308.7136517
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796227167.2717087,
-  "updated_at": "2026-12-02T16:00:19.432082+00:00"
+  "last_heartbeat_ts": 1796227243.276598,
+  "updated_at": "2026-12-02T16:01:48.713712+00:00"
 }
