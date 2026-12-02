@@ -4451,9 +4451,13 @@
     "2026-12-02:QCOM/VST/SPCX/IGV:5M_ENTRY": {
       "device": "PC",
       "ts": 1796236012.4524653
+    },
+    "2026-12-02:VST/QQQ:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796236230.5511763
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796236099.7520397,
-  "updated_at": "2026-12-02T18:28:19.752280+00:00"
+  "last_heartbeat_ts": 1796236168.6756933,
+  "updated_at": "2026-12-02T18:30:30.551224+00:00"
 }
