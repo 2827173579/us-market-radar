@@ -3527,9 +3527,13 @@
     "2026-12-01:DIA/MCD:5M_ENTRY+TAKE_PROFIT": {
       "device": "PC",
       "ts": 1796177543.6578004
+    },
+    "2026-12-01:SPY/MCD:5M_ENTRY+TAKE_PROFIT": {
+      "device": "PC",
+      "ts": 1796177858.4376044
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796177702.253125,
-  "updated_at": "2026-12-02T02:16:20.039470+00:00"
+  "last_heartbeat_ts": 1796177801.1173506,
+  "updated_at": "2026-12-02T02:17:38.437650+00:00"
 }
