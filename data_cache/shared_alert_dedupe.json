@@ -3531,9 +3531,17 @@
     "2026-12-01:SPY/MCD:5M_ENTRY+TAKE_PROFIT": {
       "device": "PC",
       "ts": 1796177858.4376044
+    },
+    "JIN10_FLASH:20261202101720397800": {
+      "device": "PC",
+      "ts": 1796177946.277936
+    },
+    "2026-12-01:KSTR/MCD:5M_ENTRY+TAKE_PROFIT": {
+      "device": "PC",
+      "ts": 1796178047.9307156
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796177879.023229,
-  "updated_at": "2026-12-02T02:17:59.023283+00:00"
+  "last_heartbeat_ts": 1796177963.2134874,
+  "updated_at": "2026-12-02T02:20:47.930760+00:00"
 }
