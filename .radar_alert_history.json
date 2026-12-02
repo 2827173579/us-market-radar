@@ -54,8 +54,8 @@
       "last_notified_at": 0.0
     },
     "QQQ": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796172085.2553859
     },
     "COHR": {
       "state": "NORMAL",
@@ -106,24 +106,24 @@
       "last_notified_at": 1796171987.078431
     },
     "FN": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796172085.2553859
     },
     "GOOGL": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796172085.2553859
     },
     "VST": {
       "state": "WATCHLIST_ENTRY_READY",
       "last_notified_at": 1796171648.0971382
     },
     "TLT": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796171395.9738941
-    },
-    "TSM": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "TSM": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796172085.2553859
     },
     "LLY": {
       "state": "NORMAL",
