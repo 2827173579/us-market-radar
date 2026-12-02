@@ -22,8 +22,8 @@
       "last_notified_at": 0.0
     },
     "AXP": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796235767.8691328
     },
     "FLY": {
       "state": "NORMAL",
@@ -114,8 +114,8 @@
       "last_notified_at": 0.0
     },
     "VST": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796235613.0926201
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "TLT": {
       "state": "WATCHLIST_ENTRY_READY",
