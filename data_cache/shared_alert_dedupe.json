@@ -3766,7 +3766,7 @@
     },
     "2026-12-02:VST:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796232631.3290455
+      "ts": 1796235614.0101984
     },
     "2026-12-02:DEFENSIVE_FLIGHT:red:+5.1": {
       "device": "PC",
@@ -4418,7 +4418,7 @@
     },
     "2026-12-02:BLUE_BAND:TQQQ:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796234267.7342105
+      "ts": 1796235616.3693106
     },
     "2026-12-02:WDC/AXP:5M_ENTRY": {
       "device": "PC",
@@ -4438,6 +4438,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796235485.6236784,
-  "updated_at": "2026-12-02T18:18:56.280185+00:00"
+  "last_heartbeat_ts": 1796235557.6541688,
+  "updated_at": "2026-12-02T18:20:16.369373+00:00"
 }
