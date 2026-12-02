@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796202830.866,
-  "updated_at_et": "12-02 04:13 ET",
-  "updated_at_kst": "18:13 KST",
+  "updated_at_ts": 1796202903.105,
+  "updated_at_et": "12-02 04:15 ET",
+  "updated_at_kst": "18:15 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -900,6 +900,13 @@
     ],
     "NVDA": [
       {
+        "title": "European shares pause near 2-week highs as Nvidia scrutiny, ECB speeches temper",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-pause-near-2-085830621.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 03:58 ET",
+        "pub_ts": 1796201910.0
+      },
+      {
         "title": "NVDA, AMD, MU, SMCI Slide Overnight: Retail Weighs DOJ’s Move To Subpoena Nvidia In China Chip-Smuggling Probes",
         "url": "https://stocktwits.com/news-articles/markets/equity/nvda-amd-mu-smci-retail-doj-subpoena-nvidia-china-chip-smuggling-probes/cN5T9y4R9Y6?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -926,13 +933,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 01:51 ET",
         "pub_ts": 1796194282.0
-      },
-      {
-        "title": "Zacks Investment Ideas feature highlights: Advanced Energy, Nvidia and Taiwan Semi",
-        "url": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-064200511.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 01:42 ET",
-        "pub_ts": 1796193720.0
       }
     ],
     "TSM": [
@@ -1418,13 +1418,6 @@
     ],
     "CRWV": [
       {
-        "title": "Why is Nvidia stock up while Jensen Huang gets grilled in DC?",
-        "url": "https://finance.yahoo.com/video/why-is-nvidia-stock-up-while-jensen-huang-gets-grilled-in-dc-171334175.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 12:13 ET",
-        "pub_ts": 1796145214.0
-      },
-      {
         "title": "Jensen Huang’s Charity Has Pledged $350 Million to CoreWeave. What That Means for CRWV Stock.",
         "url": "https://www.barchart.com/story/news/9087447/jensen-huangs-charity-has-pledged-350-million-to-coreweave-what-that-means-for-crwv-stock?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1437,6 +1430,13 @@
         "source": "Yahoo Finance",
         "time": "12-01 14:15 ET",
         "pub_ts": 1796152521.0
+      },
+      {
+        "title": "Why is Nvidia stock up while Jensen Huang gets grilled in DC?",
+        "url": "https://finance.yahoo.com/video/why-is-nvidia-stock-up-while-jensen-huang-gets-grilled-in-dc-171334175.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 12:13 ET",
+        "pub_ts": 1796145214.0
       },
       {
         "title": "What Sent CoreWeave Stock Higher?",
@@ -2269,6 +2269,13 @@
     ],
     "VRT": [
       {
+        "title": "Zacks Industry Outlook Highlights Vertiv, TD SYNNEX and Jack Henry & Associates",
+        "url": "https://finance.yahoo.com/technology/ai/articles/zacks-industry-outlook-highlights-vertiv-074800098.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 02:48 ET",
+        "pub_ts": 1796197680.0
+      },
+      {
         "title": "BTM power sector outlook: GE Vernova, Vertiv, Williams and Liberty Energy compared",
         "url": "https://finance.yahoo.com/energy/articles/btm-power-sector-outlook-ge-212007581.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2295,13 +2302,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 13:12 ET",
         "pub_ts": 1796148729.0
-      },
-      {
-        "title": "3 IT Services Stocks to Buy Right Now From a Challenging Industry",
-        "url": "https://finance.yahoo.com/technology/articles/3-services-stocks-buy-now-135100054.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 08:51 ET",
-        "pub_ts": 1796133060.0
       }
     ],
     "DELL": [
@@ -3318,7 +3318,7 @@
     "IWM": 1796201787.6736786,
     "SOXX": 1796201787.6736786,
     "SPY": 1796201787.6736786,
-    "QQQ": 1796201384.364584,
+    "QQQ": 1796202903.1045,
     "KORU": 1796201787.6736786,
     "SOXL": 1796201787.6736786,
     "SMH": 1796201787.6736786,
@@ -3329,7 +3329,7 @@
     "IGV": 1796201787.6736786,
     "SOXS": 1796201787.6736786,
     "VIXY": 1796201787.6736786,
-    "NVDA": 1796201384.364584,
+    "NVDA": 1796202903.1045,
     "TSM": 1796201787.6736786,
     "AMD": 1796202045.273889,
     "AVGO": 1796202045.273889,
@@ -3343,7 +3343,7 @@
     "AAPL": 1796202045.273889,
     "AMZN": 1796202045.273889,
     "PLTR": 1796202045.273889,
-    "CRWV": 1796201384.364584,
+    "CRWV": 1796202903.1045,
     "NBIS": 1796202045.273889,
     "NOW": 1796202045.273889,
     "BE": 1796202508.3750238,
@@ -3352,24 +3352,24 @@
     "COHR": 1796202508.3750238,
     "CRDO": 1796202508.3750238,
     "MRVL": 1796202508.3750238,
-    "AXTI": 1796201384.364584,
-    "AAOI": 1796201384.364584,
+    "AXTI": 1796202903.1045,
+    "AAOI": 1796202903.1045,
     "LITE": 1796202508.3750238,
-    "GLW": 1796201384.364584,
-    "ASTS": 1796201384.364584,
-    "FN": 1796201384.364584,
-    "SPCX": 1796201384.364584,
-    "RKLB": 1796201384.364584,
-    "FLY": 1796201384.364584,
-    "LUNR": 1796201384.364584,
-    "NASA": 1796201384.364584,
-    "KO": 1796201384.364584,
-    "INTC": 1796201384.364584,
-    "AXP": 1796201384.364584,
-    "VRT": 1796201384.364584,
-    "DELL": 1796201384.364584,
+    "GLW": 1796202903.1045,
+    "ASTS": 1796202903.1045,
+    "FN": 1796202903.1045,
+    "SPCX": 1796202903.1045,
+    "RKLB": 1796202903.1045,
+    "FLY": 1796202903.1045,
+    "LUNR": 1796202903.1045,
+    "NASA": 1796202903.1045,
+    "KO": 1796202903.1045,
+    "INTC": 1796202903.1045,
+    "AXP": 1796202903.1045,
+    "VRT": 1796202903.1045,
+    "DELL": 1796202903.1045,
     "CEG": 1796201556.1750562,
-    "TSLA": 1796201384.364584,
+    "TSLA": 1796202903.1045,
     "HPE": 1796201556.1750562,
     "OKLO": 1796201556.1750562,
     "FPS": 1796201556.1750562,
