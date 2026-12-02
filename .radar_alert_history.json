@@ -10,8 +10,8 @@
       "last_notified_at": 1796222739.3154464
     },
     "QCOM": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796222896.8771107
     },
     "AMZN": {
       "state": "NORMAL",
@@ -78,8 +78,8 @@
       "last_notified_at": 0.0
     },
     "CRWD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796222896.8771107
     },
     "RKLB": {
       "state": "NORMAL",
@@ -90,8 +90,8 @@
       "last_notified_at": 1796173263.878803
     },
     "BE": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796222819.56661
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "ASTS": {
       "state": "STOP_LOSS",
