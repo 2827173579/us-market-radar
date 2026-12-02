@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796222123.205,
-  "updated_at_et": "12-02 09:35 ET",
-  "updated_at_kst": "23:35 KST",
+  "updated_at_ts": 1796222202.96,
+  "updated_at_et": "12-02 09:36 ET",
+  "updated_at_kst": "23:36 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261202223510821800",
+      "title": "英伟达(NVDA.O)盘初跌幅扩大至3%。",
+      "summary": "英伟达(NVDA.O)盘初跌幅扩大至3%。",
+      "keywords": [
+        "英伟达"
+      ],
+      "pub_ts": 1796222110.0,
+      "time_et": "12-02 09:35 ET",
+      "time_bj": "22:35 BJ",
+      "time_kst": "23:35 KST",
+      "time_display": "09:35 ET / 22:35 BJ"
+    },
     {
       "id": "20261202223043125800",
       "title": "美股开盘，道指涨0.2%，标普500指数跌0.1%，纳指跌0.4%。迈威尔科技(MRVL…",
@@ -330,20 +343,6 @@
       "time_bj": "16:14 BJ",
       "time_kst": "17:14 KST",
       "time_display": "03:14 ET / 16:14 BJ"
-    },
-    {
-      "id": "20261202160629053800",
-      "title": "贵金属下探风险全面升温，黄金12月跌破3500的概率高达...｜市场赔率数据表",
-      "summary": "市场交易重心转向跨年收紧的持续性，1月继续加息的赔率进一步挤压暂停空间。受美债收益率走高与资金分流压制，黄金12月下探3500美元及以下的概率单日再增5.5%。",
-      "keywords": [
-        "加息",
-        "美债"
-      ],
-      "pub_ts": 1796198789.0,
-      "time_et": "12-02 03:06 ET",
-      "time_bj": "16:06 BJ",
-      "time_kst": "17:06 KST",
-      "time_display": "03:06 ET / 16:06 BJ"
     }
   ],
   "ticker_news": {
@@ -978,11 +977,11 @@
     ],
     "AMD": [
       {
-        "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
-        "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html?.tsrc=rss",
+        "title": "Own AMD? Watch Chip Stocks, Not Nvidia",
+        "url": "https://www.trefis.com/stock/amd/articles/630416/own-amd-watch-chip-stocks-not-nvidia/2026-12-02?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 17:22 ET",
-        "pub_ts": 1796163770.0
+        "time": "12-02 08:55 ET",
+        "pub_ts": 1796219701.0
       },
       {
         "title": "AMD makes a major move in its battle with Nvidia",
@@ -1015,11 +1014,11 @@
     ],
     "AVGO": [
       {
-        "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
-        "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html?.tsrc=rss",
+        "title": "4 “Unstoppable” Dividend Stocks Wall Street Is Quietly Loading Up On for 2027",
+        "url": "https://247wallst.com/investing/2026/12/02/4-unstoppable-dividend-stocks-wall-street-is-quietly-loading-up-on-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 17:22 ET",
-        "pub_ts": 1796163770.0
+        "time": "12-02 09:02 ET",
+        "pub_ts": 1796220139.0
       },
       {
         "title": "Broadcom Stock Is Down 29% From Its Record. Buy Before Earnings?",
@@ -1170,6 +1169,20 @@
         "pub_ts": 1796212800.0
       },
       {
+        "title": "What $1,000 in Bitcoin Since Buffett’s Rat Poison Remark Is Worth Now",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/02/what-1000-in-bitcoin-since-buffetts-rat-poison-remark-is-worth-now/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:33 ET",
+        "pub_ts": 1796222024.0
+      },
+      {
+        "title": "The Market Is Missing Something Big About Amazon Stock. Here’s What Could Happen Next",
+        "url": "https://247wallst.com/investing/2026/12/02/the-market-is-missing-something-big-about-amazon-stock-heres-what-could-happen-next/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:03 ET",
+        "pub_ts": 1796220196.0
+      },
+      {
         "title": "Wall Street remembers Warren Buffett, whose influence went beyond investing",
         "url": "https://finance.yahoo.com/video/wall-street-remembers-warren-buffett-whose-influence-went-beyond-investing-135658042.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1182,20 +1195,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 08:23 ET",
         "pub_ts": 1796217797.0
-      },
-      {
-        "title": "Ora Raises $75M to Adapt the Internet for Its Most Important New User: The AI Agent",
-        "url": "https://finance.yahoo.com/technology/ai/articles/ora-raises-75m-adapt-internet-130500461.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 08:05 ET",
-        "pub_ts": 1796216700.0
-      },
-      {
-        "title": "How Much Would You Need to Invest in Alphabet to Generate $1,000 a Month?",
-        "url": "https://247wallst.com/investing/2026/12/02/how-much-would-you-need-to-invest-in-alphabet-to-generate-1000-a-month/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 08:03 ET",
-        "pub_ts": 1796216617.0
       }
     ],
     "ASML": [
@@ -1311,11 +1310,25 @@
     ],
     "AAPL": [
       {
+        "title": "Michael Burry Takes a Bearish Position on Apple, One of the Market’s “Generals.” Here’s What Its Buyback Shows",
+        "url": "https://www.tikr.com/blog/michael-burry-bets-against-apple-one-of-the-markets-generals-heres-what-its-buyback-shows?ref=yahoofinance&tlnk=yf-261202-h35vpvjr&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:09 ET",
+        "pub_ts": 1796220549.0
+      },
+      {
         "title": "Apple Wins UK Supreme Court Appeal Over $502M Patent Fee, Fresh Royalty Review Ordered",
         "url": "https://stocktwits.com/news-articles/markets/equity/apple-wins-uk-supreme-court-appeal-over-502-m-patent-fee-fresh-royalty-review-ordered/cN5Tko4R9pl?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-02 08:59 ET",
         "pub_ts": 1796219963.0
+      },
+      {
+        "title": "Michael Burry Shorts Apple, Costco, JPMorgan and 7 Other 'Safe' Stocks He Calls the 'Generals'",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-shorts-apple-costco-130011267.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 08:00 ET",
+        "pub_ts": 1796216411.0
       },
       {
         "title": "Apple scores major victory in $502 million legal battle",
@@ -1330,20 +1343,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 06:45 ET",
         "pub_ts": 1796211900.0
-      },
-      {
-        "title": "Apple Wins Appeal Against $502 Million Patent Fee in Optis Dispute",
-        "url": "https://finance.yahoo.com/technology/articles/apple-wins-appeal-against-502-110336843.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 06:03 ET",
-        "pub_ts": 1796209416.0
-      },
-      {
-        "title": "Skillful Craftsman Education Prepares Approximately 250 Casual Games for International Release Through URAY",
-        "url": "https://finance.yahoo.com/technology/ai/articles/skillful-craftsman-education-prepares-approximately-133000597.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 08:30 ET",
-        "pub_ts": 1796218200.0
       }
     ],
     "AMZN": [
@@ -1353,6 +1352,20 @@
         "source": "Yahoo Finance",
         "time": "12-02 08:30 ET",
         "pub_ts": 1796218200.0
+      },
+      {
+        "title": "Amazon Stock Clear Key Level As Analysts Offer Bullish Views On AI Chips, Ergo Model",
+        "url": "https://finance.yahoo.com/m/5f2ad0af-4ae6-384d-bdbb-5c5e2de38d12/amazon-stock-clear-key-level.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:22 ET",
+        "pub_ts": 1796221321.0
+      },
+      {
+        "title": "The Market Is Missing Something Big About Amazon Stock. Here’s What Could Happen Next",
+        "url": "https://247wallst.com/investing/2026/12/02/the-market-is-missing-something-big-about-amazon-stock-heres-what-could-happen-next/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:03 ET",
+        "pub_ts": 1796220196.0
       },
       {
         "title": "Potomac CEO Manish Khatta Shares Lessons on Business Ownership and Growth in New Book, \"Burn the Lifeboats\"",
@@ -1367,23 +1380,16 @@
         "source": "Yahoo Finance",
         "time": "12-02 07:06 ET",
         "pub_ts": 1796213177.0
-      },
-      {
-        "title": "YieldMax® ETFs Announces Weekly Distributions for Group 2 ETFs",
-        "url": "https://finance.yahoo.com/news/yieldmax-etfs-announces-weekly-distributions-115500889.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 06:55 ET",
-        "pub_ts": 1796212500.0
-      },
-      {
-        "title": "Prediction: This Move in 2027 Will Represent Amazon’s Next Big Thing",
-        "url": "https://www.fool.com/investing/2026/12/02/prediction-this-move-in-2027-will-represent-amazon-s-next-big-thing/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 06:25 ET",
-        "pub_ts": 1796210702.0
       }
     ],
     "PLTR": [
+      {
+        "title": "Innovation X Advisors Announces Six-Member Advisory Board",
+        "url": "https://finance.yahoo.com/technology/ai/articles/innovation-x-advisors-announces-six-140700924.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:07 ET",
+        "pub_ts": 1796220420.0
+      },
       {
         "title": "Palantir Just Got $15 Million Vote of Confidence From Billionaire Stanley Druckenmiller",
         "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-just-got-15-million-113445533.html?.tsrc=rss",
@@ -1411,13 +1417,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 23:26 ET",
         "pub_ts": 1796185583.0
-      },
-      {
-        "title": "5-star analyst sets Street-high Palantir stock target with catch",
-        "url": "https://www.thestreet.com/investing/stocks/palantir-technologies-pltr-stock-price-target-bernstein-analyst?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 18:33 ET",
-        "pub_ts": 1796167980.0
       }
     ],
     "CRWV": [
@@ -2828,6 +2827,13 @@
     ],
     "COIN": [
       {
+        "title": "Coinbase CEO Sees 99.999% of Transactions Going Agent-to-Agent. On Black Friday, Crypto Rails Barely Moved",
+        "url": "https://www.tikr.com/blog/coinbase-ai-agent-payments-armstrong-black-friday-crypto?ref=yahoofinance&tlnk=yf-261202-pg283882&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:05 ET",
+        "pub_ts": 1796220332.0
+      },
+      {
         "title": "Cathie Wood Just Bought $6 Million of Robinhood Markets",
         "url": "https://www.tikr.com/blog/cathie-wood-just-bought-6-million-of-robinhood-markets?ref=yahoofinance&tlnk=yf-261202-v4w6xjp4&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2854,16 +2860,16 @@
         "source": "Yahoo Finance",
         "time": "12-01 18:24 ET",
         "pub_ts": 1796167440.0
-      },
-      {
-        "title": "Coinbase swipes Peloton CAO",
-        "url": "https://www.cfodive.com/news/coinbase-swipes-peloton-cao-compensation-crypto/876050/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 15:02 ET",
-        "pub_ts": 1796155357.0
       }
     ],
     "LLY": [
+      {
+        "title": "Illumina secures expanded FDA approval for TruSight™ Oncology Comprehensive as a Companion Diagnostic for Eli Lilly's Retevmo®",
+        "url": "https://finance.yahoo.com/healthcare/articles/illumina-secures-expanded-fda-approval-141500557.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:15 ET",
+        "pub_ts": 1796220900.0
+      },
       {
         "title": "Lilly showcases growing hematology portfolio with new results for Jaypirca (pirtobrutinib) across CLL settings and updated data for first-in-class type II JAK2 inhibitor at 2026 ASH Annual Meeting",
         "url": "https://finance.yahoo.com/healthcare/articles/lilly-showcases-growing-hematology-portfolio-114500046.html?.tsrc=rss",
@@ -2891,16 +2897,16 @@
         "source": "Yahoo Finance",
         "time": "12-01 14:31 ET",
         "pub_ts": 1796153493.0
-      },
-      {
-        "title": "BofA Drops Blunt Verdict on Eli Lilly, Tesla, JPMorgan",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-drops-blunt-verdict-eli-183056907.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 13:30 ET",
-        "pub_ts": 1796149856.0
       }
     ],
     "ORCL": [
+      {
+        "title": "Can Oracle Stock Hit $160?",
+        "url": "https://www.trefis.com/stock/orcl/articles/630423/can-oracle-stock-hit-160/2026-12-02?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:05 ET",
+        "pub_ts": 1796220336.0
+      },
       {
         "title": "Baylor College of Medicine Signs Up for Oracle Health Data Intelligence Aiming to Accelerate Research",
         "url": "https://finance.yahoo.com/healthcare/articles/baylor-college-medicine-signs-oracle-140100564.html?.tsrc=rss",
@@ -2928,16 +2934,16 @@
         "source": "Yahoo Finance",
         "time": "12-01 16:45 ET",
         "pub_ts": 1796161502.0
-      },
-      {
-        "title": "Oracle Stock (ORCL) Looks Cheap Ahead of Earnings for a Very Expensive Reason",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-orcl-looks-cheap-205600194.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 15:56 ET",
-        "pub_ts": 1796158560.0
       }
     ],
     "MRNA": [
+      {
+        "title": "T. ROWE PRICE EXPLORES WHAT INVESTORS CAN LEARN FROM MODERNA CEO'S LONG-TERM BET ON MRNA AND THE NEXT FRONTIER IN CANCER TREATMENT",
+        "url": "https://finance.yahoo.com/healthcare/articles/t-rowe-price-explores-investors-143000095.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:30 ET",
+        "pub_ts": 1796221800.0
+      },
       {
         "title": "One S&P 500 Stock Dominated 2026 — And It's Not Sandisk Or Micron",
         "url": "https://finance.yahoo.com/m/380b9b72-4556-3cbe-8696-cf1a70a4417d/one-s%26p-500-stock-dominated.html?.tsrc=rss",
@@ -2965,13 +2971,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 04:22 ET",
         "pub_ts": 1796116922.0
-      },
-      {
-        "title": "Goldman Sachs sends a strong signal on Moderna's 675% run",
-        "url": "https://www.thestreet.com/investing/stocks/mrna-moderna-goldman-sachs-maintains-modernas-12-month-price-target-after-analyst-day?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-29 14:03 ET",
-        "pub_ts": 1795978980.0
       }
     ],
     "MCD": [
@@ -3050,6 +3049,13 @@
     ],
     "V": [
       {
+        "title": "Why Is Mastercard (MA) Being Forced To Reveal UK Card Profit Details?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-mastercard-ma-being-forced-141243065.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:12 ET",
+        "pub_ts": 1796220763.0
+      },
+      {
         "title": "barq and Visa Expand Their Collaboration to Advance Digital Payments in Saudi Arabia",
         "url": "https://finance.yahoo.com/technology/articles/barq-visa-expand-collaboration-advance-122500861.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3076,13 +3082,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 05:50 ET",
         "pub_ts": 1796208602.0
-      },
-      {
-        "title": "PSR tightens oversight of Mastercard and Visa’s UK card operations",
-        "url": "https://www.electronicpaymentsinternational.com/news/psr-tightens-oversight-mastercard-visa-card-operations/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 02:37 ET",
-        "pub_ts": 1796197053.0
       }
     ],
     "JPM": [
@@ -3335,21 +3334,21 @@
     "VIXY": 1796221892.3627527,
     "NVDA": 1796221441.0857558,
     "TSM": 1796221892.3627527,
-    "AMD": 1796220638.705008,
-    "AVGO": 1796220638.705008,
-    "AMAT": 1796220638.705008,
-    "QCOM": 1796220638.705008,
+    "AMD": 1796222202.9603188,
+    "AVGO": 1796222202.9603188,
+    "AMAT": 1796222202.9603188,
+    "QCOM": 1796222202.9603188,
     "MSFT": 1796221074.9642024,
-    "GOOGL": 1796220638.705008,
-    "ASML": 1796220638.705008,
+    "GOOGL": 1796222202.9603188,
+    "ASML": 1796222202.9603188,
     "KOSPI": 1796221892.3627527,
-    "META": 1796220638.705008,
-    "AAPL": 1796220638.705008,
-    "AMZN": 1796220638.705008,
-    "PLTR": 1796220638.705008,
+    "META": 1796222202.9603188,
+    "AAPL": 1796222202.9603188,
+    "AMZN": 1796222202.9603188,
+    "PLTR": 1796222202.9603188,
     "CRWV": 1796221441.0857558,
-    "NBIS": 1796220638.705008,
-    "NOW": 1796220638.705008,
+    "NBIS": 1796222202.9603188,
+    "NOW": 1796222202.9603188,
     "BE": 1796221074.9642024,
     "APLD": 1796221074.9642024,
     "VST": 1796221074.9642024,
@@ -3385,17 +3384,17 @@
     "SNDK": 1796221892.3627527,
     "CRWD": 1796221892.3627527,
     "BTC-USD": 1796221892.3627527,
-    "COIN": 1796220638.705008,
-    "LLY": 1796220638.705008,
-    "ORCL": 1796220638.705008,
-    "MRNA": 1796220638.705008,
-    "MCD": 1796220638.705008,
-    "NKE": 1796220638.705008,
-    "V": 1796220638.705008,
+    "COIN": 1796222202.9603188,
+    "LLY": 1796222202.9603188,
+    "ORCL": 1796222202.9603188,
+    "MRNA": 1796222202.9603188,
+    "MCD": 1796222202.9603188,
+    "NKE": 1796222202.9603188,
+    "V": 1796222202.9603188,
     "JPM": 1796220906.0647566,
     "WMT": 1796220906.0647566,
     "XOM": 1796220906.0647566,
-    "PEP": 1796220638.705008,
+    "PEP": 1796222202.9603188,
     "CAT": 1796220906.0647566,
     "ANT": 1796221074.9642024,
     "XAUUSD": 1796220906.0647566
@@ -3417,7 +3416,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (09:30 ET / 22:30 BJ) [英伟达] [标普]：美股开盘，道指涨0.2%，标普500指数跌0.1%，纳指跌0.4%。迈威尔科技(MRVL.O)下跌5.8%，Q4指引低于分析师最高预期。明星科技股涨跌不一，Anthropic(ANT.O)跌",
+    "detail": "⚡ 最新核心快讯 (09:35 ET / 22:35 BJ) [英伟达]：英伟达(NVDA.O)盘初跌幅扩大至3%。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
