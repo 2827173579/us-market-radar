@@ -106,12 +106,12 @@
       "last_notified_at": 1796171987.078431
     },
     "FN": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796172085.2553859
-    },
-    "GOOGL": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "GOOGL": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796172272.490699
     },
     "VST": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -122,8 +122,8 @@
       "last_notified_at": 0.0
     },
     "TSM": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796172272.490699
     },
     "LLY": {
       "state": "NORMAL",
