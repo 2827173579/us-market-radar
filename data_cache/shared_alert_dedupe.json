@@ -4411,9 +4411,17 @@
     "2026-12-02:QCOM/META/RKLB:5M_ENTRY": {
       "device": "PC",
       "ts": 1796234200.2999012
+    },
+    "2026-12-02:BLUE_BAND:QQQ:BREAK_ABOVE_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796234266.130732
+    },
+    "2026-12-02:BLUE_BAND:TQQQ:BREAK_ABOVE_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796234267.7342105
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796234142.0604808,
-  "updated_at": "2026-12-02T17:56:40.299948+00:00"
+  "last_heartbeat_ts": 1796234221.9400072,
+  "updated_at": "2026-12-02T17:57:47.734258+00:00"
 }
