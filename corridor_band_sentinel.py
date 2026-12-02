@@ -266,23 +266,69 @@ def _extract_quote_price_pct(symbol: str, quote_lookup: Dict[str, Any]) -> Tuple
     return px, pct
 
 
-def _build_linked_etf_line(ticker: str, quote_lookup: Dict[str, Any]) -> str:
+def _short_sr_tag(lv_key: str, role: str) -> str:
+    k = str(lv_key or "").upper()
+    if role == "SUPPORT" and k.startswith("R"):
+        return f"旧{k}"
+    if role == "RESISTANCE" and k.startswith("S"):
+        return f"旧{k}"
+    return k
+
+
+def _build_linked_etf_line(
+    ticker: str,
+    quote_lookup: Dict[str, Any],
+    sr_anchors: Optional[Dict[str, Any]] = None,
+) -> str:
     pairs = {
         "QQQ": ("TQQQ", "SQQQ"),
         "SOXX": ("SOXL", "SOXS"),
     }
     bull_tk, bear_tk = pairs.get(ticker, ("", ""))
-    parts: List[str] = []
+    rich_lines: List[str] = []
+    compact_parts: List[str] = []
+    has_rich_detail = False
+
     for sub in (bull_tk, bear_tk):
         if not sub:
             continue
         px, pct = _extract_quote_price_pct(sub, quote_lookup)
-        if px is not None:
-            pct_s = f" (`{pct:+.2f}%`)" if pct is not None else ""
-            parts.append(f"**{sub}** `${px:.2f}`{pct_s}")
-    if not parts:
+        if px is None:
+            continue
+        pct_s = f" (`{pct:+.2f}%`)" if pct is not None else ""
+        base_s = f"**{sub}** `${px:.2f}`{pct_s}"
+        compact_parts.append(base_s)
+
+        levels, vwap = _extract_sr_levels(sub, sr_anchors, quote_lookup)
+        extras: List[str] = []
+        if vwap is not None and vwap > 0:
+            v_rel = "上" if px >= vwap else "下"
+            extras.append(f"VWAP `${vwap:.2f}`({v_rel})")
+
+        if levels:
+            below = [(k, p) for k, p, _ in levels if p <= px]
+            above = [(k, p) for k, p, _ in levels if p > px]
+            sr_bits: List[str] = []
+            if below:
+                sk, sp = below[-1]
+                sr_bits.append(f"支 `{_short_sr_tag(sk, 'SUPPORT')} ${sp:.2f}`")
+            if above:
+                rk, rp = above[0]
+                sr_bits.append(f"阻 `{_short_sr_tag(rk, 'RESISTANCE')} ${rp:.2f}`")
+            if sr_bits:
+                extras.append(" / ".join(sr_bits))
+
+        if extras:
+            has_rich_detail = True
+            rich_lines.append(f"　▸ {base_s} ｜ " + " ｜ ".join(extras))
+        else:
+            rich_lines.append(f"　▸ {base_s}")
+
+    if not compact_parts:
         return "🔗 **关联杠杆**：实时报价同步中"
-    return "🔗 **关联 3X 杠杆**：" + " ｜ ".join(parts)
+    if has_rich_detail:
+        return "🔗 **关联 3X 杠杆战术点位**：\n" + "\n".join(rich_lines)
+    return "🔗 **关联 3X 杠杆**：" + " ｜ ".join(compact_parts)
 
 
 def _extract_sr_levels(
@@ -743,7 +789,7 @@ def dispatch_qqq_soxx_band_alerts(
                 f"**{tk}** 在 `{slot_time} ET` 触发 **{meta['label']}**",
                 f"• **实时现价**：**`${cur_px:.2f}`**{pct_day_s} ｜ 相对{edge_name} (`${edge_px:.2f}`): `{edge_diff:+.2f}%`",
                 f"• **蓝色波动带**：下沿 P25 `${p25:.2f}` ｜ 中位 P50 `${p50:.2f}` (`{pct_vs_p50:+.2f}%`) ｜ 上沿 P75 `${p75:.2f}`",
-                f"• {_build_linked_etf_line(tk, quote_lookup)}",
+                f"• {_build_linked_etf_line(tk, quote_lookup, sr_anchors=sr_anchors)}",
                 "",
                 f"💡 {meta['advice']}",
             ]
@@ -844,7 +890,7 @@ def dispatch_qqq_soxx_band_alerts(
                     f"• **关键点位**：**{lv_name}** `${lv_px:.2f}`{src_tag}（现价相对点位 `{diff_pct:+.2f}%`）",
                     f"• **实时现价**：**`${cur_px:.2f}`**{pct_day_s}{vwap_part}",
                     f"• **当日筹码地图**：{level_summary}",
-                    f"• {_build_linked_etf_line(tk, quote_lookup)}",
+                    f"• {_build_linked_etf_line(tk, quote_lookup, sr_anchors=sr_anchors)}",
                     "",
                     f"💡 {ev_meta['advice']}",
                 ]

@@ -331,6 +331,25 @@ class TestCorridorBandSentinel(unittest.TestCase):
         self.assertIn("旧R1 互换支撑", captured[0]["embeds"][0]["title"])
         self.assertIn("确认砸破支撑带", captured[1]["embeds"][0]["title"])
 
+    def test_linked_3x_tactical_panel_with_vwap_and_sr_levels(self):
+        sr = self._make_sr_anchors()
+        sr["anchors"]["TQQQ"] = {"anchor_s2": 48.0, "anchor_s1": 51.20, "anchor_r1": 55.80, "anchor_r2": 60.0}
+        sr["anchors"]["SQQQ"] = {"anchor_s2": 36.0, "anchor_s1": 38.50, "anchor_r1": 42.80, "anchor_r2": 46.0}
+        quotes = {
+            "TQQQ": {"active_price": 54.10, "pct_change": 2.50, "vwap": 53.60},
+            "SQQQ": {"active_price": 40.50, "pct_change": -2.45, "vwap": 41.05},
+        }
+        panel = cbs._build_linked_etf_line("QQQ", quotes, sr_anchors=sr)
+        self.assertIn("关联 3X 杠杆战术点位", panel)
+        self.assertIn("TQQQ", panel)
+        self.assertIn("VWAP `$53.60`(上)", panel)
+        self.assertIn("支 `S1 $51.20`", panel)
+        self.assertIn("阻 `R1 $55.80`", panel)
+        self.assertIn("SQQQ", panel)
+        self.assertIn("VWAP `$41.05`(下)", panel)
+        self.assertIn("支 `S1 $38.50`", panel)
+        self.assertIn("阻 `R1 $42.80`", panel)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
