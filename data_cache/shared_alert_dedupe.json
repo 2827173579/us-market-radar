@@ -4063,9 +4063,13 @@
     "2026-12-02:INTRADAY_CORRIDOR:SOXL:ABOVE_P75": {
       "device": "PC",
       "ts": 1796222978.983152
+    },
+    "2026-12-02:QCOM/SPCX:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796223167.1462984
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796222999.0113058,
-  "updated_at": "2026-12-02T14:50:56.967442+00:00"
+  "last_heartbeat_ts": 1796223080.4281526,
+  "updated_at": "2026-12-02T14:52:47.146345+00:00"
 }
