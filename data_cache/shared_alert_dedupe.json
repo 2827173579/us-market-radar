@@ -3415,9 +3415,13 @@
     "2026-12-01:TSM/GOOGL/FN/QQQ:5M_ENTRY": {
       "device": "PC",
       "ts": 1796172086.247593
+    },
+    "2026-12-01:TSM/META:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796172418.0672338
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796172295.3143463,
-  "updated_at": "2026-12-02T00:44:55.314396+00:00"
+  "last_heartbeat_ts": 1796172373.3031564,
+  "updated_at": "2026-12-02T00:46:58.067282+00:00"
 }
