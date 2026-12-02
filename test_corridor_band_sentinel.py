@@ -411,17 +411,46 @@ class TestCorridorBandSentinel(unittest.TestCase):
         self.assertEqual(len(res["sr_sent"]), 2)
         titles = [p["embeds"][0]["title"] for p in captured]
         descs = [p["embeds"][0]["description"] for p in captured]
-        self.assertTrue(any("【TQQQ · 3X杠杆】突破蓝色波动带上沿" in t for t in titles))
-        self.assertTrue(any("【SQQQ · 3X杠杆】砸破蓝色波动带下沿" in t for t in titles))
-        self.assertTrue(any("【SOXL · 3X杠杆】突破蓝色波动带上沿" in t for t in titles))
-        self.assertTrue(any("【SOXS · 3X杠杆】突破蓝色波动带上沿" in t for t in titles))
-        self.assertTrue(any("【TQQQ · 3X杠杆】接近阻力位" in t for t in titles))
-        self.assertTrue(any("【SOXL · 3X杠杆】接近阻力位" in t for t in titles))
-        # Inverse ETF gets tailored inverse advice, and linked panel points to parent index
+        self.assertTrue(any("【TQQQ · 3X】突破蓝色波动带上沿" in t for t in titles))
+        self.assertTrue(any("【SQQQ · 3X】砸破蓝色波动带下沿" in t for t in titles))
+        self.assertTrue(any("【SOXL · 3X】突破蓝色波动带上沿" in t for t in titles))
+        self.assertTrue(any("【SOXS · 3X】突破蓝色波动带上沿" in t for t in titles))
+        self.assertTrue(any("【TQQQ · 3X】接近阻力位" in t for t in titles))
+        self.assertTrue(any("【SOXL · 3X】接近阻力位" in t for t in titles))
+        # Compact 2-line card check & inverse tag
+        for d in descs:
+            self.assertLessEqual(len(d.splitlines()), 2)
         soxs_idx = next(i for i, t in enumerate(titles) if "SOXS" in t)
-        self.assertIn("反向 3X 冲出 P75 上沿", descs[soxs_idx])
-        self.assertIn("关联母指数与镜像杠杆", descs[soxs_idx])
+        self.assertIn("反向3X防损耗", descs[soxs_idx])
         self.assertIn("SOXX", descs[soxs_idx])
+
+    def test_sr_init_tiny_touch_above_r1_does_not_false_flip_to_old_r1_support(self):
+        """Regression for SOXL R1=$42.40: startup at $42.42 (+0.05%) then slip to $42.33 must NOT fire 旧R1 砸破支撑!"""
+        captured, fake_open = self._capture_posts()
+        sr = {"date_et": "2026-12-02", "anchors": {"SOXL": {"anchor_s1": 37.52, "anchor_r1": 42.40, "anchor_r2": 46.25}}}
+        dt = datetime(2026, 12, 2, 11, 55, tzinfo=ET_TZ)
+
+        with patch("urllib.request.urlopen", side_effect=fake_open):
+            # Poll 1: startup right at 42.42 (+0.05% < 0.60% strong_break) -> stays RESISTANCE R1, fires NEAR_RESISTANCE
+            r1 = cbs.dispatch_qqq_soxx_band_alerts(
+                None,
+                macro_data={"SOXL": {"active_price": 42.42, "pct_change": -7.1, "vwap": 42.50}},
+                now_et=dt, session_code="REGULAR", state_path=self.state_file, sr_anchors=sr,
+                tickers=("SOXL",),
+            )
+            self.assertEqual(len(r1["sr_sent"]), 1)
+            self.assertEqual(r1["sr_sent"][0]["event"], "NEAR_RESISTANCE")
+            self.assertIn("一级阻力 R1", r1["sr_sent"][0]["level_name"])
+
+            # Poll 2 & 3: slips back to 42.33 -> must NOT fire CONFIRMED_BREAK_SUPPORT on 旧R1!
+            for px in (42.33, 42.30):
+                r_next = cbs.dispatch_qqq_soxx_band_alerts(
+                    None,
+                    macro_data={"SOXL": {"active_price": px, "pct_change": -7.3, "vwap": 42.50}},
+                    now_et=dt, session_code="REGULAR", state_path=self.state_file, sr_anchors=sr,
+                    tickers=("SOXL",),
+                )
+                self.assertEqual(len(r_next["sr_sent"]), 0)
 
 
 if __name__ == "__main__":

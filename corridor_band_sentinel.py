@@ -439,6 +439,33 @@ def _format_sr_level_name(level_key: str, role: str) -> str:
     return f"阻力 {k}"
 
 
+def _build_compact_linked_line(
+    ticker: str,
+    quote_lookup: Dict[str, Any],
+) -> str:
+    pairs = {
+        "QQQ": ("TQQQ", "SQQQ"),
+        "SOXX": ("SOXL", "SOXS"),
+        "TQQQ": ("QQQ", "SQQQ"),
+        "SQQQ": ("QQQ", "TQQQ"),
+        "SOXL": ("SOXX", "SOXS"),
+        "SOXS": ("SOXX", "SOXL"),
+    }
+    sub_a, sub_b = pairs.get(ticker, ("", ""))
+    parts: List[str] = []
+    for sub in (sub_a, sub_b):
+        if not sub:
+            continue
+        px, pct = _extract_quote_price_pct(sub, quote_lookup)
+        if px is None:
+            continue
+        pct_s = f" (`{pct:+.2f}%`)" if pct is not None else ""
+        parts.append(f"**{sub}** `${px:.2f}`{pct_s}")
+    if not parts:
+        return "关联：实时报价同步中"
+    return "关联：" + " ｜ ".join(parts)
+
+
 def _evaluate_sr_level_step(
     lv_state: Optional[Dict[str, Any]],
     cur_px: float,
@@ -447,6 +474,7 @@ def _evaluate_sr_level_step(
     strong_break_pct: float,
     confirm_margin_pct: float = SR_CONFIRM_MARGIN_PCT,
     confirm_polls: int = SR_CONFIRM_POLLS,
+    level_key: str = "",
 ) -> Tuple[Dict[str, Any], Optional[str], str]:
     """
     单档位 S/R 哨兵状态机（支持接近防刷屏重武装 + 连续2次轮询/强突破确认 + 顶底互换）。
@@ -459,15 +487,23 @@ def _evaluate_sr_level_step(
 
     rel = (cur_px - lv_px) / lv_px
     rearm_pct = near_pct * SR_NEAR_REARM_MULT
+    lk_u = str(level_key or "").upper()
 
-    # 当日首次观测：只初始化相对位置（防止盘前跳空越过旧R1时误报“确认冲破阻力”）
+    # 当日首次观测：严格防“贴线摸高几分钱被误初始化为旧R1互换支撑”
+    # R1/R2 只有明显越过 strong_break_pct 才初始化为 ABOVE (旧R1支撑)；S1/S2 只有明显跌破 strong_break_pct 才初始化为 BELOW (旧S1阻力)
     if not isinstance(lv_state, dict) or lv_state.get("side") not in ("ABOVE", "BELOW"):
-        init_side = "ABOVE" if cur_px >= lv_px else "BELOW"
+        if lk_u.startswith("R"):
+            init_side = "ABOVE" if rel >= strong_break_pct else "BELOW"
+        elif lk_u.startswith("S"):
+            init_side = "BELOW" if (-rel) >= strong_break_pct else "ABOVE"
+        else:
+            init_side = "ABOVE" if cur_px >= lv_px else "BELOW"
+
         dist = abs(rel)
         new_st = {
             "side": init_side,
-            "above_streak": 0,
-            "below_streak": 0,
+            "above_streak": 1 if (init_side == "BELOW" and cur_px > lv_px) else 0,
+            "below_streak": 1 if (init_side == "ABOVE" and cur_px < lv_px) else 0,
             "near_armed": True,
         }
         if dist <= near_pct:
@@ -812,38 +848,23 @@ def dispatch_qqq_soxx_band_alerts(
         if not cooldown_hit and not shared_hit:
             meta = EVENT_META[event_code]
             slot_time = (slots[idx] if idx < len(slots) else "") or str(div.get("latest_time") or cur_et.strftime("%H:%M"))
-            pct_vs_p50 = ((cur_px - p50) / p50 * 100.0) if p50 > 0 else 0.0
-            pct_day_s = f"（当日 `{live_pct:+.2f}%`）" if live_pct is not None else ""
-            edge_name = "上沿 P75" if "UPPER" in event_code else "下沿 P25"
+            pct_day_s = f" (`{live_pct:+.2f}%`)" if live_pct is not None else ""
+            edge_short = "P75" if "UPPER" in event_code else "P25"
             edge_px = p75 if "UPPER" in event_code else p25
             edge_diff = ((cur_px - edge_px) / edge_px * 100.0) if edge_px > 0 else 0.0
 
-            tk_tag = f"{tk} · 3X杠杆" if is_3x else tk
-            advice_txt = meta["advice"]
-            if is_inv:
-                if event_code == "BREAK_ABOVE_UPPER":
-                    advice_txt = "反向 3X 冲出 P75 上沿（对应母指数承压走弱），对冲单注意逢高分批锁利、严防指数反抽与损耗。"
-                elif event_code == "FALL_BELOW_UPPER":
-                    advice_txt = "反向 3X 从 P75 上沿跌回蓝带以内，空头冲高动能减弱，谨防母指数反抽吞噬盈利。"
-                elif event_code == "BREAK_BELOW_LOWER":
-                    advice_txt = "反向 3X 砸穿 P25 下沿（对应母指数强势拉升），空单/对冲仓务必严控止损勿硬扛。"
-                elif event_code == "RECLAIM_ABOVE_LOWER":
-                    advice_txt = "反向 3X 从 P25 下方收回蓝带以内，母指数上攻节奏暂缓，多单留意移动保护。"
-
+            tk_tag = f"{tk} · 3X" if is_3x else tk
+            inv_note = " ｜ 反向3X防损耗" if is_inv else ""
             title = f"{meta['emoji']} 【{tk_tag}】{meta['label']}"
             desc_lines = [
-                f"**{tk}** 在 `{slot_time} ET` 触发 **{meta['label']}**",
-                f"• **实时现价**：**`${cur_px:.2f}`**{pct_day_s} ｜ 相对{edge_name} (`${edge_px:.2f}`): `{edge_diff:+.2f}%`",
-                f"• **蓝色波动带**：下沿 P25 `${p25:.2f}` ｜ 中位 P50 `${p50:.2f}` (`{pct_vs_p50:+.2f}%`) ｜ 上沿 P75 `${p75:.2f}`",
-                f"• {_build_linked_etf_line(tk, quote_lookup, sr_anchors=sr_anchors)}",
-                "",
-                f"💡 {advice_txt}",
+                f"现价 **`${cur_px:.2f}`**{pct_day_s} ｜ {edge_short} `${edge_px:.2f}` (`{edge_diff:+.2f}%`) ｜ 蓝带 `${p25:.2f}~${p75:.2f}`",
+                f"{_build_compact_linked_line(tk, quote_lookup)}{inv_note}",
             ]
             embed = {
                 "title": title,
                 "description": "\n".join(desc_lines),
                 "color": meta["color"],
-                "footer": {"text": f"小豆泥·蓝色波动带哨兵 ({day_et} {slot_time} ET)"},
+                "footer": {"text": f"蓝带哨兵 · {slot_time} ET"},
             }
             if _post_discord_embed(wh_url, embed, bot_token=bot_tok, channel_id=bot_ch):
                 last_events[event_code] = now_ts
@@ -894,9 +915,12 @@ def dispatch_qqq_soxx_band_alerts(
         lv_map = dict(sr_rec.get("levels") or {})
         sr_last_events = dict(sr_rec.get("last_events") or {})
 
-        level_summary = " ｜ ".join(f"{k} `${p:.2f}`" for k, p, _ in levels)
-        pct_day_s = f"（当日 `{live_pct:+.2f}%`）" if live_pct is not None else ""
-        vwap_part = f" ｜ 日内 VWAP `${vwap:.2f}` (`{((cur_px - vwap) / vwap * 100.0):+.2f}%`)" if (vwap and vwap > 0) else ""
+        pct_day_s = f" (`{live_pct:+.2f}%`)" if live_pct is not None else ""
+        vwap_part = (
+            f" ｜ VWAP `${vwap:.2f}`({'上' if cur_px >= vwap else '下'})"
+            if (vwap and vwap > 0)
+            else ""
+        )
 
         for lv_key, lv_px, lv_src in levels:
             prev_lv_st = lv_map.get(lv_key)
@@ -907,6 +931,7 @@ def dispatch_qqq_soxx_band_alerts(
                 near_pct=near_pct,
                 strong_break_pct=strong_break_pct,
                 confirm_margin_pct=confirm_margin,
+                level_key=lv_key,
             )
             if prev_lv_st != new_lv_st:
                 state_dirty = True
@@ -935,34 +960,18 @@ def dispatch_qqq_soxx_band_alerts(
 
             if not cooldown_hit and not shared_hit:
                 diff_pct = ((cur_px - lv_px) / lv_px * 100.0) if lv_px > 0 else 0.0
-                src_tag = f" · {lv_src}" if lv_src else ""
-                tk_tag = f"{tk} · 3X杠杆" if is_3x else tk
-                advice_txt = ev_meta["advice"]
-                if is_inv:
-                    if sr_ev == "NEAR_RESISTANCE":
-                        advice_txt = "反向 3X 逼近上方阻力位，对冲仓优先逢高分批锁利，勿在阻力脸前追空大盘。"
-                    elif sr_ev == "CONFIRMED_BREAK_RESISTANCE":
-                        advice_txt = "反向 3X 确认冲破上方阻力（对应母指数走弱），顺势持有对冲但注意分批止盈防反抽损耗。"
-                    elif sr_ev == "NEAR_SUPPORT":
-                        advice_txt = "反向 3X 回踩下方支撑带，留意母指数是否遇阻停滞（多单警惕二次回撤）。"
-                    elif sr_ev == "CONFIRMED_BREAK_SUPPORT":
-                        advice_txt = "反向 3X 确认砸穿支撑带（对应母指数走强），空单/对冲仓严控止损勿硬扛。"
-
+                tk_tag = f"{tk} · 3X" if is_3x else tk
+                inv_note = " ｜ 反向3X防损耗" if is_inv else ""
                 title = f"{ev_meta['emoji']} 【{tk_tag}】{ev_meta['label']}（{lv_name} ${lv_px:.2f}）"
                 desc_lines = [
-                    f"**{tk}** 在 `{now_hm_et} ET` 触发 **{ev_meta['label']}**",
-                    f"• **关键点位**：**{lv_name}** `${lv_px:.2f}`{src_tag}（现价相对点位 `{diff_pct:+.2f}%`）",
-                    f"• **实时现价**：**`${cur_px:.2f}`**{pct_day_s}{vwap_part}",
-                    f"• **当日筹码地图**：{level_summary}",
-                    f"• {_build_linked_etf_line(tk, quote_lookup, sr_anchors=sr_anchors)}",
-                    "",
-                    f"💡 {advice_txt}",
+                    f"现价 **`${cur_px:.2f}`**{pct_day_s}{vwap_part} ｜ 距 {lv_key} `{diff_pct:+.2f}%`",
+                    f"{_build_compact_linked_line(tk, quote_lookup)}{inv_note}",
                 ]
                 embed = {
                     "title": title,
                     "description": "\n".join(desc_lines),
                     "color": ev_meta["color"],
-                    "footer": {"text": f"小豆泥·支撑阻力哨兵 ({day_et} {now_hm_et} ET)"},
+                    "footer": {"text": f"支撑阻力哨兵 · {now_hm_et} ET"},
                 }
                 if _post_discord_embed(wh_url, embed, username="小豆泥·支撑阻力哨兵", bot_token=bot_tok, channel_id=bot_ch):
                     sr_last_events[ev_key] = now_ts
