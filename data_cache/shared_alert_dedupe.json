@@ -4067,9 +4067,17 @@
     "2026-12-02:QCOM/SPCX:5M_ENTRY": {
       "device": "PC",
       "ts": 1796223167.1462984
+    },
+    "2026-12-02:CRWD/QQQ:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796223250.509581
+    },
+    "2026-12-02:INTRADAY_CORRIDOR:QQQ:ABOVE_P75": {
+      "device": "PC",
+      "ts": 1796223253.4113708
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796223080.4281526,
-  "updated_at": "2026-12-02T14:52:47.146345+00:00"
+  "last_heartbeat_ts": 1796223188.8158128,
+  "updated_at": "2026-12-02T14:54:13.411417+00:00"
 }
