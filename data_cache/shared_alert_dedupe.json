@@ -3987,9 +3987,13 @@
     "2026-12-02:META/IWM:5M_ENTRY": {
       "device": "PC",
       "ts": 1796221745.3308544
+    },
+    "2026-12-02:QCOM/GOOGL/NKE/DIA/IGV:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796221827.6625867
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796221688.6602924,
-  "updated_at": "2026-12-02T14:29:05.330901+00:00"
+  "last_heartbeat_ts": 1796221767.0459807,
+  "updated_at": "2026-12-02T14:30:27.662632+00:00"
 }
