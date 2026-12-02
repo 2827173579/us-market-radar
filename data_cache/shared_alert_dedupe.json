@@ -3539,9 +3539,13 @@
     "2026-12-01:KSTR/MCD:5M_ENTRY+TAKE_PROFIT": {
       "device": "PC",
       "ts": 1796178047.9307156
+    },
+    "2026-12-01:KSTR/IGV/CRDO/MRVL:5M_ENTRY+STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796179111.8320794
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796178960.136579,
-  "updated_at": "2026-12-02T02:36:00.136626+00:00"
+  "last_heartbeat_ts": 1796179062.5047987,
+  "updated_at": "2026-12-02T02:38:31.832124+00:00"
 }
