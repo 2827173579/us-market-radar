@@ -4390,7 +4390,7 @@
     },
     "2026-12-02:SR_ANCHOR:SOXS:S2:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
-      "ts": 1796233254.0737662
+      "ts": 1796235698.4464626
     },
     "2026-12-02:QCOM/TLT:5M_ENTRY": {
       "device": "PC",
@@ -4435,9 +4435,21 @@
     "2026-12-02:META/QQQ:5M_ENTRY": {
       "device": "PC",
       "ts": 1796235463.3742783
+    },
+    "KOL_CLOSE:2026-12-02:KOL_NVDA_SHORT_2026-12-01_3:TRAIL_TP": {
+      "device": "PC",
+      "ts": 1796235690.496092
+    },
+    "KOL_OPEN:2026-12-02:KOL_MU_SHORT_2026-12-02_1": {
+      "device": "PC",
+      "ts": 1796235692.7471035
+    },
+    "2026-12-02:CEG/TLT:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796235695.835364
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796235557.6541688,
-  "updated_at": "2026-12-02T18:20:16.369373+00:00"
+  "last_heartbeat_ts": 1796235637.3009913,
+  "updated_at": "2026-12-02T18:21:38.446509+00:00"
 }
