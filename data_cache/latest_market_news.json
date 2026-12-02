@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796250300.381,
-  "updated_at_et": "12-02 17:25 ET",
-  "updated_at_kst": "07:25 KST",
+  "updated_at_ts": 1796250380.156,
+  "updated_at_et": "12-02 17:26 ET",
+  "updated_at_kst": "07:26 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1116,6 +1116,13 @@
     ],
     "MSFT": [
       {
+        "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
+        "url": "https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 17:00 ET",
+        "pub_ts": 1796248811.0
+      },
+      {
         "title": "Snowflake Expands Microsoft Collaboration with Multi-Billion Dollar Commitment to Accelerate the Agentic Enterprise",
         "url": "https://finance.yahoo.com/technology/ai/articles/snowflake-expands-microsoft-collaboration-multi-210700588.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1142,13 +1149,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 12:13 ET",
         "pub_ts": 1796231580.0
-      },
-      {
-        "title": "Microsoft Stock At Risk Of Giving Up Gains Amid Potential 'AI Winter'. Is Microsoft A Sell Now?",
-        "url": "https://finance.yahoo.com/m/98e8763e-d8ac-31ea-b286-559233039086/microsoft-stock-at-risk-of.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 12:11 ET",
-        "pub_ts": 1796231514.0
       }
     ],
     "GOOGL": [
@@ -3269,6 +3269,20 @@
         "pub_ts": 1796236730.0
       },
       {
+        "title": "Anthropic: Historic Growth & A Bullish IPO Setup",
+        "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-historic-growth-bullish-ipo-210700687.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 16:07 ET",
+        "pub_ts": 1796245620.0
+      },
+      {
+        "title": "Anthropic CFO sells $75M in stock after IPO",
+        "url": "https://www.cfodive.com/news/anthropic-cfo-sells-75m-stock-ipo-compensation-ai-ipo/876201/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 15:18 ET",
+        "pub_ts": 1796242688.0
+      },
+      {
         "title": "Google Overtook Anthropic in AI Model Spending on OpenRouter “for the First Time in 2026.” That’s Great News for Alphabet",
         "url": "https://www.tikr.com/blog/google-overtook-anthropic-in-ai-model-spending-on-openrouter-for-the-first-time-in-2026-thats-great-news-for-alphabet?ref=yahoofinance&tlnk=yf-261202-fvp9qgch&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3281,20 +3295,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 14:37 ET",
         "pub_ts": 1796240231.0
-      },
-      {
-        "title": "Anthropic Stock (ANT) Forecast: Baird Assigns a Buy Rating Despite Certain Risks",
-        "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-stock-ant-forecast-baird-193000563.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 14:30 ET",
-        "pub_ts": 1796239800.0
-      },
-      {
-        "title": "Anthropic Just Rallied 34% in a Week. The Bulls Say ANT Stock Will Never Touch $100 Again. Are They Right?",
-        "url": "https://247wallst.com/investing/2026/12/02/anthropic-just-rallied-34-in-a-week-the-bulls-say-ant-stock-will-never-touch-100-again-are-they-right/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 13:53 ET",
-        "pub_ts": 1796237634.0
       }
     ],
     "XAUUSD": [
@@ -3366,7 +3366,7 @@
     "AVGO": 1796249986.760634,
     "AMAT": 1796249986.760634,
     "QCOM": 1796249986.760634,
-    "MSFT": 1796248826.297524,
+    "MSFT": 1796250380.156177,
     "GOOGL": 1796249986.760634,
     "ASML": 1796249986.760634,
     "KOSPI": 1796249625.1891263,
@@ -3377,15 +3377,15 @@
     "CRWV": 1796249282.969404,
     "NBIS": 1796249986.760634,
     "NOW": 1796249986.760634,
-    "BE": 1796248826.297524,
-    "APLD": 1796248826.297524,
-    "VST": 1796248826.297524,
-    "COHR": 1796248826.297524,
-    "CRDO": 1796248826.297524,
-    "MRVL": 1796248826.297524,
+    "BE": 1796250380.156177,
+    "APLD": 1796250380.156177,
+    "VST": 1796250380.156177,
+    "COHR": 1796250380.156177,
+    "CRDO": 1796250380.156177,
+    "MRVL": 1796250380.156177,
     "AXTI": 1796249282.969404,
     "AAOI": 1796249282.969404,
-    "LITE": 1796248826.297524,
+    "LITE": 1796250380.156177,
     "GLW": 1796249282.969404,
     "ASTS": 1796249282.969404,
     "FN": 1796249282.969404,
@@ -3424,7 +3424,7 @@
     "XOM": 1796250066.182578,
     "PEP": 1796249986.760634,
     "CAT": 1796250066.182578,
-    "ANT": 1796248826.297524,
+    "ANT": 1796250380.156177,
     "XAUUSD": 1796250066.182578,
     "TQQQ": 1796249692.2841733
   },
