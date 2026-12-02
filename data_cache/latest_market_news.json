@@ -1,9 +1,36 @@
 {
-  "updated_at_ts": 1796221814.361,
-  "updated_at_et": "12-02 09:30 ET",
-  "updated_at_kst": "23:30 KST",
+  "updated_at_ts": 1796221892.363,
+  "updated_at_et": "12-02 09:31 ET",
+  "updated_at_kst": "23:31 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261202223043125800",
+      "title": "美股开盘，道指涨0.2%，标普500指数跌0.1%，纳指跌0.4%。迈威尔科技(MRVL…",
+      "summary": "美股开盘，道指涨0.2%，标普500指数跌0.1%，纳指跌0.4%。迈威尔科技(MRVL.O)下跌5.8%，Q4指引低于分析师最高预期。明星科技股涨跌不一，Anthropic(ANT.O)跌2.8%，美光科技(MU.O)跌0.7%，英伟达(NVDA.O)跌2%，亚马逊(AMZN.O)涨1.2%。",
+      "keywords": [
+        "英伟达",
+        "标普"
+      ],
+      "pub_ts": 1796221843.0,
+      "time_et": "12-02 09:30 ET",
+      "time_bj": "22:30 BJ",
+      "time_kst": "23:30 KST",
+      "time_display": "09:30 ET / 22:30 BJ"
+    },
+    {
+      "id": "20261202223027726800",
+      "title": "【期货盯盘神器专属文章】原油走强、中国连续采购与基金空头回补共振，CBOT玉米、大豆、小…",
+      "summary": "【期货盯盘神器专属文章】原油走强、中国连续采购与基金空头回补共振，CBOT玉米、大豆、小麦集体上涨！但出口疲软与南美丰产仍构成逆风，反弹持续性或存疑？",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796221827.0,
+      "time_et": "12-02 09:30 ET",
+      "time_bj": "22:30 BJ",
+      "time_kst": "23:30 KST",
+      "time_display": "09:30 ET / 22:30 BJ"
+    },
     {
       "id": "20261202221246437800",
       "title": "【马斯克推进SpaceX与特斯拉合并 与英特尔洽谈AI芯片代工】 12月2日讯，据The…",
@@ -317,32 +344,6 @@
       "time_bj": "16:06 BJ",
       "time_kst": "17:06 KST",
       "time_display": "03:06 ET / 16:06 BJ"
-    },
-    {
-      "id": "20261202160300081800",
-      "title": "美媒爆料：俄罗斯协助伊朗研发洲际导弹，特朗普已获简报",
-      "summary": "西方官员称，俄罗斯专家正在协助伊朗研发洲际弹道导弹相关技术，特朗普已听取有关简报。但美国官员认为，伊朗获得洲际导弹仍可能需要数年。点击查看…",
-      "keywords": [
-        "特朗普"
-      ],
-      "pub_ts": 1796198580.0,
-      "time_et": "12-02 03:03 ET",
-      "time_bj": "16:03 BJ",
-      "time_kst": "17:03 KST",
-      "time_display": "03:03 ET / 16:03 BJ"
-    },
-    {
-      "id": "20261202154839825800",
-      "title": "黄金围绕3600关口上下穿行，多头资金还在布局反弹",
-      "summary": "黄金在非农前保持“箱体震荡”行情，多头资金增加少许反弹布局；白银资金争夺情绪升温，反弹不破...或都是震荡的一部分",
-      "keywords": [
-        "非农"
-      ],
-      "pub_ts": 1796197719.0,
-      "time_et": "12-02 02:48 ET",
-      "time_bj": "15:48 BJ",
-      "time_kst": "16:48 KST",
-      "time_display": "02:48 ET / 15:48 BJ"
     }
   ],
   "ticker_news": {
@@ -392,6 +393,13 @@
         "pub_ts": 1796206802.0
       },
       {
+        "title": "Russell 2000 Today: What Small-Cap Investors Need to Know Before the Opening Bell",
+        "url": "https://247wallst.com/investing/2026/12/02/russell-2000-today-what-small-cap-investors-need-to-know-before-the-opening-bell/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:15 ET",
+        "pub_ts": 1796220935.0
+      },
+      {
         "title": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
         "url": "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -411,13 +419,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 09:41 ET",
         "pub_ts": 1796136107.0
-      },
-      {
-        "title": "Bought a Fund at 65 Without Realizing It Was Leveraged? These 3 ETFs Give You the Same Market Without the Daily Reset",
-        "url": "https://247wallst.com/investing/etf/2026/11/30/bought-a-fund-at-65-without-realizing-it-was-leveraged-these-3-etfs-give-you-the-same-market-without-the-daily-reset/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 17:43 ET",
-        "pub_ts": 1796078617.0
       }
     ],
     "SOXX": [
@@ -466,6 +467,13 @@
         "pub_ts": 1796161475.0
       },
       {
+        "title": "Exchange-Traded Funds, Equity Futures Mixed Pre-Bell Wednesday as Investors Reassess AI Stocks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140305948.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:03 ET",
+        "pub_ts": 1796220185.0
+      },
+      {
         "title": "This Overlooked ETF Is Outperforming the Market in 2026. Here's Why I'm Doubling Down.",
         "url": "https://www.fool.com/investing/2026/12/01/overlooked-etf-outperforming-market-2026-why-im-doubling-down/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -473,25 +481,18 @@
         "pub_ts": 1796156402.0
       },
       {
-        "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday as Investors Return to Semiconductor, AI Stocks",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141453228.html?.tsrc=rss",
+        "title": "Russell 2000 Today: What Small-Cap Investors Need to Know Before the Opening Bell",
+        "url": "https://247wallst.com/investing/2026/12/02/russell-2000-today-what-small-cap-investors-need-to-know-before-the-opening-bell/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 09:14 ET",
-        "pub_ts": 1796134493.0
+        "time": "12-02 09:15 ET",
+        "pub_ts": 1796220935.0
       },
       {
-        "title": "4 Well Known Grocery Brands Quietly Paying Investors Steady Passive Income Dividends",
-        "url": "https://247wallst.com/investing/2026/12/01/4-well-known-grocery-brands-quietly-paying-investors-steady-passive-income-dividends/?.tsrc=rss",
+        "title": "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
+        "url": "https://247wallst.com/investing/2026/12/02/sp-500-today-what-investors-need-to-know-before-the-stock-market-opens/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 08:24 ET",
-        "pub_ts": 1796131478.0
-      },
-      {
-        "title": "Sell Your 60/40 When Stocks And Bonds Both Fall?",
-        "url": "https://www.trefis.com/stock/spy/articles/630388/sell-your-60-40-when-stocks-and-bonds-both-fall/2026-12-02?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 08:19 ET",
-        "pub_ts": 1796217546.0
+        "time": "12-02 09:15 ET",
+        "pub_ts": 1796220921.0
       }
     ],
     "QQQ": [
@@ -2642,6 +2643,13 @@
     ],
     "STX": [
       {
+        "title": "SanDisk Falls 5%, Micron Dips 2% as DOJ’s NVIDIA Subpoena in China Smuggling Probes Hits AI Chip Stocks; Seagate Slides 3%",
+        "url": "https://247wallst.com/investing/2026/12/02/sandisk-falls-5-micron-dips-2-as-dojs-nvidia-subpoena-in-china-smuggling-probes-hits-ai-chip-stocks-seagate-slides-3/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:11 ET",
+        "pub_ts": 1796220716.0
+      },
+      {
         "title": "Seagate’s CEO Is Selling $50 Million of Stock With Shares Down 48% From the High",
         "url": "https://247wallst.com/investing/2026/12/02/seagates-ceo-is-selling-50-million-of-stock-with-shares-down-48-from-the-high/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2668,16 +2676,16 @@
         "source": "Yahoo Finance",
         "time": "12-01 13:52 ET",
         "pub_ts": 1796151141.0
-      },
-      {
-        "title": "What Is Seagate Technology Holdings (STX) Warning Investors About In Enterprise Data?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/seagate-technology-holdings-stx-warning-181250872.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 13:12 ET",
-        "pub_ts": 1796148770.0
       }
     ],
     "MSTR": [
+      {
+        "title": "Full Production of Vera Rubin Platform Strengthens NVIDIA Corporation (NVDA)",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/full-production-vera-rubin-platform-141554103.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:15 ET",
+        "pub_ts": 1796220954.0
+      },
       {
         "title": "These 5 Tech Stocks Were November's Biggest Losers",
         "url": "https://finance.yahoo.com/markets/stocks/articles/5-tech-stocks-were-novembers-131336096.html?.tsrc=rss",
@@ -2705,16 +2713,16 @@
         "source": "Yahoo Finance",
         "time": "12-01 14:34 ET",
         "pub_ts": 1796153699.0
-      },
-      {
-        "title": "If You Ran Strategy, What Would You Fix First?",
-        "url": "https://www.trefis.com/stock/mstr/articles/630189/if-you-ran-strategy-what-would-you-fix-first/2026-12-01?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 14:23 ET",
-        "pub_ts": 1796153025.0
       }
     ],
     "SNDK": [
+      {
+        "title": "SanDisk Falls 5%, Micron Dips 2% as DOJ’s NVIDIA Subpoena in China Smuggling Probes Hits AI Chip Stocks; Seagate Slides 3%",
+        "url": "https://247wallst.com/investing/2026/12/02/sandisk-falls-5-micron-dips-2-as-dojs-nvidia-subpoena-in-china-smuggling-probes-hits-ai-chip-stocks-seagate-slides-3/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:11 ET",
+        "pub_ts": 1796220716.0
+      },
       {
         "title": "These 5 Tech Stocks Were November's Biggest Losers",
         "url": "https://finance.yahoo.com/markets/stocks/articles/5-tech-stocks-were-novembers-131336096.html?.tsrc=rss",
@@ -2742,16 +2750,16 @@
         "source": "Yahoo Finance",
         "time": "12-01 22:34 ET",
         "pub_ts": 1796182496.0
-      },
-      {
-        "title": "MU, SNDK, SKHY Start December Hot — Micron Inks Deals Past 2031, Says Even Minimum Prices Can Beat Past Margin Highs",
-        "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-micron-deals-2031-minimum-prices-beat-margin-highs/cN5TPWKR9Yh?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 22:10 ET",
-        "pub_ts": 1796181037.0
       }
     ],
     "CRWD": [
+      {
+        "title": "Citizens JMP Just Downgraded Zscaler, and It’s Not About Its 20% Revenue Growth",
+        "url": "https://www.tikr.com/blog/zscaler-stock-downgrade-citizens-jmp-crowdstrike-deal?ref=yahoofinance&tlnk=yf-261202-9fm72m44&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:05 ET",
+        "pub_ts": 1796220335.0
+      },
       {
         "title": "CrowdStrike CEO: Fortune 50 Customers Paused Frontier-Lab Rollouts Until They Were “Secured by CrowdStrike”",
         "url": "https://www.tikr.com/blog/crowdstrike-ceo-fortune-50-customers-paused-frontier-lab-rollouts-until-they-were-secured-by-crowdstrike?ref=yahoofinance&tlnk=yf-261202-jw924878&.tsrc=rss",
@@ -2779,18 +2787,11 @@
         "source": "Yahoo Finance",
         "time": "12-01 12:13 ET",
         "pub_ts": 1796145214.0
-      },
-      {
-        "title": "CrowdStrike (CRWD) Lands Multi Billion Dollar AI Security Deal",
-        "url": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-crwd-lands-multi-billion-171310067.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 12:13 ET",
-        "pub_ts": 1796145190.0
       }
     ],
     "BTC-USD": [
       {
-        "title": "Bitfinex Lays Out What Could Send Bitcoin to $48,200 as BlackRock’s ETF Sheds $398M",
+        "title": "Bitcoin Could Hit $48,200 After Two Triggers, Says Bitfinex, as BlackRock’s ETF Sheds $398M",
         "url": "https://www.ccn.com/news/crypto/bitcoin-48200-bitfinex-two-triggers-etf-tracker-shows-314m-exit/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-02 08:49 ET",
@@ -3317,23 +3318,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796220373.5930946,
-    "IWM": 1796220373.5930946,
-    "SOXX": 1796220373.5930946,
-    "SPY": 1796220373.5930946,
+    "DIA": 1796221892.3627527,
+    "IWM": 1796221892.3627527,
+    "SOXX": 1796221892.3627527,
+    "SPY": 1796221892.3627527,
     "QQQ": 1796221441.0857558,
-    "KORU": 1796220373.5930946,
-    "SOXL": 1796220373.5930946,
-    "SMH": 1796220373.5930946,
-    "KSTR": 1796220373.5930946,
-    "TLT": 1796220373.5930946,
-    "SQQQ": 1796220373.5930946,
-    "GLD": 1796220373.5930946,
-    "IGV": 1796220373.5930946,
-    "SOXS": 1796220373.5930946,
-    "VIXY": 1796220373.5930946,
+    "KORU": 1796221892.3627527,
+    "SOXL": 1796221892.3627527,
+    "SMH": 1796221892.3627527,
+    "KSTR": 1796221892.3627527,
+    "TLT": 1796221892.3627527,
+    "SQQQ": 1796221892.3627527,
+    "GLD": 1796221892.3627527,
+    "IGV": 1796221892.3627527,
+    "SOXS": 1796221892.3627527,
+    "VIXY": 1796221892.3627527,
     "NVDA": 1796221441.0857558,
-    "TSM": 1796220373.5930946,
+    "TSM": 1796221892.3627527,
     "AMD": 1796220638.705008,
     "AVGO": 1796220638.705008,
     "AMAT": 1796220638.705008,
@@ -3341,7 +3342,7 @@
     "MSFT": 1796221074.9642024,
     "GOOGL": 1796220638.705008,
     "ASML": 1796220638.705008,
-    "KOSPI": 1796220373.5930946,
+    "KOSPI": 1796221892.3627527,
     "META": 1796220638.705008,
     "AAPL": 1796220638.705008,
     "AMZN": 1796220638.705008,
@@ -3378,12 +3379,12 @@
     "FPS": 1796221561.4768927,
     "MU": 1796221561.4768927,
     "SKHY": 1796221561.4768927,
-    "WDC": 1796220373.5930946,
-    "STX": 1796220373.5930946,
-    "MSTR": 1796220373.5930946,
-    "SNDK": 1796220373.5930946,
-    "CRWD": 1796220373.5930946,
-    "BTC-USD": 1796220373.5930946,
+    "WDC": 1796221892.3627527,
+    "STX": 1796221892.3627527,
+    "MSTR": 1796221892.3627527,
+    "SNDK": 1796221892.3627527,
+    "CRWD": 1796221892.3627527,
+    "BTC-USD": 1796221892.3627527,
     "COIN": 1796220638.705008,
     "LLY": 1796220638.705008,
     "ORCL": 1796220638.705008,
@@ -3416,7 +3417,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (09:12 ET / 22:12 BJ) [芯片]：【马斯克推进SpaceX与特斯拉合并 与英特尔洽谈AI芯片代工】 12月2日讯，据The Information报道，马斯克旗下SpaceX与特斯拉正推进芯片制造合资项目Terafab，两家",
+    "detail": "⚡ 最新核心快讯 (09:30 ET / 22:30 BJ) [英伟达] [标普]：美股开盘，道指涨0.2%，标普500指数跌0.1%，纳指跌0.4%。迈威尔科技(MRVL.O)下跌5.8%，Q4指引低于分析师最高预期。明星科技股涨跌不一，Anthropic(ANT.O)跌",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {

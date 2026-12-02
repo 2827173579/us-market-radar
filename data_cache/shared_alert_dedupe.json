@@ -3991,9 +3991,29 @@
     "2026-12-02:QCOM/GOOGL/NKE/DIA/IGV:5M_ENTRY": {
       "device": "PC",
       "ts": 1796221827.6625867
+    },
+    "KOL_ADDON:2026-12-02:KOL_NVDA_SHORT_2026-12-01_3": {
+      "device": "PC",
+      "ts": 1796221903.3204176
+    },
+    "2026-12-02:SPCX/QQQ/SPY/KSTR:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796221906.1956863
+    },
+    "2026-12-02:DEFENSIVE_FLIGHT:red:+3.0": {
+      "device": "PC",
+      "ts": 1796221908.858033
+    },
+    "JIN10_FLASH:20261202223027726800": {
+      "device": "PC",
+      "ts": 1796221909.4980648
+    },
+    "2026-12-02:VIX_REGIME:WASHOUT_BOTTOM_WINDOW": {
+      "device": "PC",
+      "ts": 1796221909.7858694
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796221767.0459807,
-  "updated_at": "2026-12-02T14:30:27.662632+00:00"
+  "last_heartbeat_ts": 1796221850.1331952,
+  "updated_at": "2026-12-02T14:31:49.785917+00:00"
 }
