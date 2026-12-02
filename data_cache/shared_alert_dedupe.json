@@ -4563,9 +4563,13 @@
     "2026-12-02:DEFENSIVE_FLIGHT:red:+3.3": {
       "device": "PC",
       "ts": 1796241479.7527215
+    },
+    "2026-12-02:QCOM/LUNR/QQQ:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796241881.079758
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796241760.9279993,
-  "updated_at": "2026-12-02T20:02:40.928048+00:00"
+  "last_heartbeat_ts": 1796241831.1534855,
+  "updated_at": "2026-12-02T20:04:41.079806+00:00"
 }
