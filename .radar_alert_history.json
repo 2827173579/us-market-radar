@@ -106,8 +106,8 @@
       "last_notified_at": 0.0
     },
     "FN": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796215203.5724843
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "GOOGL": {
       "state": "NORMAL",
@@ -131,7 +131,7 @@
     },
     "CRDO": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796208179.4069576
+      "last_notified_at": 1796215433.8834567
     },
     "WDC": {
       "state": "NORMAL",
@@ -139,7 +139,7 @@
     },
     "MRVL": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796208179.4069576
+      "last_notified_at": 1796215433.8834567
     }
   },
   "position_peaks": {}
