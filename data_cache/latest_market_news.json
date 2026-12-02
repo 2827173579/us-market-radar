@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796184385.899,
-  "updated_at_et": "12-01 23:06 ET",
-  "updated_at_kst": "13:06 KST",
+  "updated_at_ts": 1796184475.362,
+  "updated_at_et": "12-01 23:07 ET",
+  "updated_at_kst": "13:07 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -907,8 +907,8 @@
         "title": "Dow Jones Futures: Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
         "url": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-techs-fall.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 22:29 ET",
-        "pub_ts": 1796182197.0
+        "time": "12-01 22:54 ET",
+        "pub_ts": 1796183646.0
       },
       {
         "title": "Nasdaq, S&P 500 Futures Slip After Strong December Start, Markets Watch Huang’s Congress Testimony: BRK.B, CRDO, NLST, BB Stocks In Focus",
@@ -1977,6 +1977,13 @@
     ],
     "SPCX": [
       {
+        "title": "Tesla, SpaceX, and Rocket Lab Stock: Only 1 Is a Buy to Me",
+        "url": "https://www.fool.com/investing/2026/12/01/tesla-spacex-and-rocket-lab-stock-only-1-is-a-buy-to-me/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 22:33 ET",
+        "pub_ts": 1796182382.0
+      },
+      {
         "title": "SpaceX Gets Approval for 1 Million Orbital Data Centers. Here's My No. 1 Concern.",
         "url": "https://www.fool.com/investing/2026/12/01/spacex-gets-approval-for-1-million-orbital-data-centers-here-s-my-no-1-concern/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2003,16 +2010,16 @@
         "source": "Yahoo Finance",
         "time": "12-01 20:14 ET",
         "pub_ts": 1796174062.0
-      },
-      {
-        "title": "The FCC Just Gave SpaceX the Green Light to Launch 1 Million Orbital Artificial Intelligence (AI) Data Centers Into Space. Is SpaceX Stock a Buy Right Now?",
-        "url": "https://www.fool.com/investing/2026/12/01/the-fcc-just-gave-spacex-the-green-light-to-launch-1-million-orbital-artificial-intelligence-ai-data-centers-into-space-is-spacex-stock-a-buy-right-now/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 19:44 ET",
-        "pub_ts": 1796172249.0
       }
     ],
     "RKLB": [
+      {
+        "title": "Tesla, SpaceX, and Rocket Lab Stock: Only 1 Is a Buy to Me",
+        "url": "https://www.fool.com/investing/2026/12/01/tesla-spacex-and-rocket-lab-stock-only-1-is-a-buy-to-me/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 22:33 ET",
+        "pub_ts": 1796182382.0
+      },
       {
         "title": "RKLB Stock Slips Overnight: Rocket Lab CFO Files To Sell $7.6M In Shares — Traders Weigh Upside Against SpaceX",
         "url": "https://stocktwits.com/news-articles/markets/equity/rklb-stock-rocketlab-cfo-sell-shares-traders-weigh-upside-against-spacex/cN5TRWGR9Yf?.tsrc=rss",
@@ -2040,13 +2047,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 08:55 ET",
         "pub_ts": 1796133302.0
-      },
-      {
-        "title": "Are Rocket Lab’s Neutron Deals Really Pricing Over $64 Million a Launch? Here’s the Upside Scenario",
-        "url": "https://www.tikr.com/blog/are-rocket-labs-neutron-deals-really-pricing-over-64-million-a-launch-heres-the-upside-scenario?ref=yahoofinance&tlnk=yf-261201-4gpxq2pm&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 01:53 ET",
-        "pub_ts": 1796108013.0
       }
     ],
     "FLY": [
@@ -2398,6 +2398,13 @@
         "pub_ts": 1796159448.0
       },
       {
+        "title": "Tesla, SpaceX, and Rocket Lab Stock: Only 1 Is a Buy to Me",
+        "url": "https://www.fool.com/investing/2026/12/01/tesla-spacex-and-rocket-lab-stock-only-1-is-a-buy-to-me/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 22:33 ET",
+        "pub_ts": 1796182382.0
+      },
+      {
         "title": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade — AMD, NVDA, TSLA, CBRS In Focus",
         "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-gain-on-support-from-revival-in-ai-trade-amd-nvda-tsla-cbrs-in-focus/cNP6pu2R9Y7?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2410,13 +2417,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 17:20 ET",
         "pub_ts": 1796163630.0
-      },
-      {
-        "title": "Gary Black Warns Self-Driving Is Becoming “More of a Commodity.” That’s a Problem for Tesla’s 194x P/E",
-        "url": "https://www.tikr.com/blog/gary-black-warns-self-driving-is-becoming-more-of-a-commodity-thats-a-problem-for-teslas-168x-p-e?ref=yahoofinance&tlnk=yf-261201-m6vqq2h2&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 16:11 ET",
-        "pub_ts": 1796159461.0
       }
     ],
     "HPE": [
@@ -3322,7 +3322,7 @@
     "IWM": 1796183335.9948566,
     "SOXX": 1796183335.9948566,
     "SPY": 1796183335.9948566,
-    "QQQ": 1796182952.472414,
+    "QQQ": 1796184475.3624384,
     "KORU": 1796183335.9948566,
     "SOXL": 1796183335.9948566,
     "SMH": 1796183335.9948566,
@@ -3333,7 +3333,7 @@
     "IGV": 1796183335.9948566,
     "SOXS": 1796183335.9948566,
     "VIXY": 1796183335.9948566,
-    "NVDA": 1796182952.472414,
+    "NVDA": 1796184475.3624384,
     "TSM": 1796183335.9948566,
     "AMD": 1796183471.0754983,
     "AVGO": 1796183471.0754983,
@@ -3347,7 +3347,7 @@
     "AAPL": 1796183471.0754983,
     "AMZN": 1796183471.0754983,
     "PLTR": 1796183471.0754983,
-    "CRWV": 1796182952.472414,
+    "CRWV": 1796184475.3624384,
     "NBIS": 1796183471.0754983,
     "NOW": 1796183471.0754983,
     "BE": 1796183967.5024114,
@@ -3356,24 +3356,24 @@
     "COHR": 1796183967.5024114,
     "CRDO": 1796183967.5024114,
     "MRVL": 1796183967.5024114,
-    "AXTI": 1796182952.472414,
-    "AAOI": 1796182952.472414,
+    "AXTI": 1796184475.3624384,
+    "AAOI": 1796184475.3624384,
     "LITE": 1796183967.5024114,
-    "GLW": 1796182952.472414,
-    "ASTS": 1796182952.472414,
-    "FN": 1796182952.472414,
-    "SPCX": 1796182952.472414,
-    "RKLB": 1796182952.472414,
-    "FLY": 1796182952.472414,
-    "LUNR": 1796182952.472414,
-    "NASA": 1796182952.472414,
-    "KO": 1796182952.472414,
-    "INTC": 1796182952.472414,
-    "AXP": 1796182952.472414,
-    "VRT": 1796182952.472414,
-    "DELL": 1796182952.472414,
+    "GLW": 1796184475.3624384,
+    "ASTS": 1796184475.3624384,
+    "FN": 1796184475.3624384,
+    "SPCX": 1796184475.3624384,
+    "RKLB": 1796184475.3624384,
+    "FLY": 1796184475.3624384,
+    "LUNR": 1796184475.3624384,
+    "NASA": 1796184475.3624384,
+    "KO": 1796184475.3624384,
+    "INTC": 1796184475.3624384,
+    "AXP": 1796184475.3624384,
+    "VRT": 1796184475.3624384,
+    "DELL": 1796184475.3624384,
     "CEG": 1796183124.5006928,
-    "TSLA": 1796182952.472414,
+    "TSLA": 1796184475.3624384,
     "HPE": 1796183124.5006928,
     "OKLO": 1796183124.5006928,
     "FPS": 1796183124.5006928,
