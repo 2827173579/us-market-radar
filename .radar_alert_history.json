@@ -38,8 +38,8 @@
       "last_notified_at": 0.0
     },
     "KSTR": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796240376.081875
     },
     "DELL": {
       "state": "STOP_LOSS",
@@ -114,8 +114,8 @@
       "last_notified_at": 0.0
     },
     "VST": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796239909.2029262
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "TLT": {
       "state": "WATCHLIST_ENTRY_READY",
