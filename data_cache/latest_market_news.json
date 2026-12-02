@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796175122.305,
-  "updated_at_et": "12-01 20:32 ET",
-  "updated_at_kst": "10:32 KST",
+  "updated_at_ts": 1796175256.167,
+  "updated_at_et": "12-01 20:34 ET",
+  "updated_at_kst": "10:34 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261202093257979800",
+      "title": "【期货热点追踪】美伊和谈预期落空与霍尔木兹海峡油轮触雷引发风险溢价回归，SC原油期货早盘…",
+      "summary": "【期货热点追踪】美伊和谈预期落空与霍尔木兹海峡油轮触雷引发风险溢价回归，SC原油期货早盘高开大涨逾4%！点击阅读。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796175177.0,
+      "time_et": "12-01 20:32 ET",
+      "time_bj": "09:32 BJ",
+      "time_kst": "10:32 KST",
+      "time_display": "20:32 ET / 09:32 BJ"
+    },
     {
       "id": "20261202092814910800",
       "title": "A股半导体板块竞价活跃，龙图光罩涨超13%，清溢光电涨超7%，路维光电、杰华特、盛科通信…",
@@ -332,19 +345,6 @@
       "time_bj": "22:59 BJ",
       "time_kst": "23:59 KST",
       "time_display": "09:59 ET / 22:59 BJ"
-    },
-    {
-      "id": "20261201225757020800",
-      "title": "英伟达(NVDA.O)股价上涨4.3%，触及盘中高点。",
-      "summary": "英伟达(NVDA.O)股价上涨4.3%，触及盘中高点。",
-      "keywords": [
-        "英伟达"
-      ],
-      "pub_ts": 1796137077.0,
-      "time_et": "12-01 09:57 ET",
-      "time_bj": "22:57 BJ",
-      "time_kst": "23:57 KST",
-      "time_display": "09:57 ET / 22:57 BJ"
     }
   ],
   "ticker_news": {
@@ -915,8 +915,8 @@
         "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound; Warren Buffett Dies",
         "url": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 19:52 ET",
-        "pub_ts": 1796172724.0
+        "time": "12-01 20:18 ET",
+        "pub_ts": 1796174291.0
       },
       {
         "title": "Nvidia Says Micron Will Put Over $250 Billion Into U.S. Memory Manufacturing. That Competes With Its Buyback",
@@ -1756,6 +1756,13 @@
     ],
     "AXTI": [
       {
+        "title": "AXT (AXTI) Puts AI Optical Demand In Focus As Valuation Questions Return",
+        "url": "https://finance.yahoo.com/technology/ai/articles/axt-axti-puts-ai-optical-011356886.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 20:13 ET",
+        "pub_ts": 1796174036.0
+      },
+      {
         "title": "Does AXT (AXTI) Look Expensive After Its Sharp Sector Rally?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/does-axt-axti-look-expensive-211643366.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1782,13 +1789,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 04:27 ET",
         "pub_ts": 1796030820.0
-      },
-      {
-        "title": "AXT Inc. (AXTI) Joins the Market’s Biggest Winners",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/axt-inc-axti-joins-market-062350204.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-28 01:23 ET",
-        "pub_ts": 1795847030.0
       }
     ],
     "AAOI": [
@@ -1985,6 +1985,13 @@
         "pub_ts": 1796159448.0
       },
       {
+        "title": "BE Stock Hits Over 1-Month High On SpaceX Deal Buzz — Ross Gerber Calls Bloom ‘Critical To The AI Buildout’",
+        "url": "https://stocktwits.com/news-articles/markets/equity/be-stock-hits-over-1-month-high-on-space-x-deal-buzz-ross-gerber-calls-bloom-critical-to-the-ai-buildout/cN5TbaPR9Y9?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 20:14 ET",
+        "pub_ts": 1796174062.0
+      },
+      {
         "title": "The FCC Just Gave SpaceX the Green Light to Launch 1 Million Orbital Artificial Intelligence (AI) Data Centers Into Space. Is SpaceX Stock a Buy Right Now?",
         "url": "https://www.fool.com/investing/2026/12/01/the-fcc-just-gave-spacex-the-green-light-to-launch-1-million-orbital-artificial-intelligence-ai-data-centers-into-space-is-spacex-stock-a-buy-right-now/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2004,13 +2011,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 18:16 ET",
         "pub_ts": 1796166961.0
-      },
-      {
-        "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-        "url": "https://finance.yahoo.com/technology/articles/spacex-planning-launch-19-billion-213112416.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 16:31 ET",
-        "pub_ts": 1796160672.0
       }
     ],
     "RKLB": [
@@ -2191,11 +2191,11 @@
         "pub_ts": 1796141393.0
       },
       {
-        "title": "Michael Burry Just Shorted Coca-Cola, A Stock Warren Buffett Has Held For More Than 35 Years. The ‘Big Short’ Investor Says Even Wall Street’s Safest Stocks Are Too Expensive",
-        "url": "https://247wallst.com/investing/2026/12/01/michael-burry-just-shorted-coca-cola-a-stock-warren-buffett-has-held-for-more-than-35-years-the-big-short-investor-says-even-wall-streets-safest-stocks-are-too-expensive/?.tsrc=rss",
+        "title": "Warren Buffett, 'Oracle of Omaha,' Chairman Emertius of Berkshire Hathaway, Dies At 96",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-apos-oracle-omaha-010956256.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 11:04 ET",
-        "pub_ts": 1796141093.0
+        "time": "12-01 20:09 ET",
+        "pub_ts": 1796173796.0
       }
     ],
     "INTC": [
@@ -3323,7 +3323,7 @@
     "IWM": 1796174141.5806592,
     "SOXX": 1796174141.5806592,
     "SPY": 1796174141.5806592,
-    "QQQ": 1796173703.17026,
+    "QQQ": 1796175256.167043,
     "KORU": 1796174141.5806592,
     "SOXL": 1796174141.5806592,
     "SMH": 1796174141.5806592,
@@ -3334,7 +3334,7 @@
     "IGV": 1796174141.5806592,
     "SOXS": 1796174141.5806592,
     "VIXY": 1796174141.5806592,
-    "NVDA": 1796173703.17026,
+    "NVDA": 1796175256.167043,
     "TSM": 1796174141.5806592,
     "AMD": 1796174231.057832,
     "AVGO": 1796174231.057832,
@@ -3348,7 +3348,7 @@
     "AAPL": 1796174231.057832,
     "AMZN": 1796174231.057832,
     "PLTR": 1796174231.057832,
-    "CRWV": 1796173703.17026,
+    "CRWV": 1796175256.167043,
     "NBIS": 1796174231.057832,
     "NOW": 1796174231.057832,
     "BE": 1796174764.4696643,
@@ -3357,24 +3357,24 @@
     "COHR": 1796174764.4696643,
     "CRDO": 1796174764.4696643,
     "MRVL": 1796174764.4696643,
-    "AXTI": 1796173703.17026,
-    "AAOI": 1796173703.17026,
+    "AXTI": 1796175256.167043,
+    "AAOI": 1796175256.167043,
     "LITE": 1796174764.4696643,
-    "GLW": 1796173703.17026,
-    "ASTS": 1796173703.17026,
-    "FN": 1796173703.17026,
-    "SPCX": 1796173703.17026,
-    "RKLB": 1796173703.17026,
-    "FLY": 1796173703.17026,
-    "LUNR": 1796173703.17026,
-    "NASA": 1796173703.17026,
-    "KO": 1796173703.17026,
-    "INTC": 1796173703.17026,
-    "AXP": 1796173703.17026,
-    "VRT": 1796173703.17026,
-    "DELL": 1796173703.17026,
+    "GLW": 1796175256.167043,
+    "ASTS": 1796175256.167043,
+    "FN": 1796175256.167043,
+    "SPCX": 1796175256.167043,
+    "RKLB": 1796175256.167043,
+    "FLY": 1796175256.167043,
+    "LUNR": 1796175256.167043,
+    "NASA": 1796175256.167043,
+    "KO": 1796175256.167043,
+    "INTC": 1796175256.167043,
+    "AXP": 1796175256.167043,
+    "VRT": 1796175256.167043,
+    "DELL": 1796175256.167043,
     "CEG": 1796173703.17026,
-    "TSLA": 1796173703.17026,
+    "TSLA": 1796175256.167043,
     "HPE": 1796173703.17026,
     "OKLO": 1796173703.17026,
     "FPS": 1796173703.17026,
@@ -3418,7 +3418,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (20:28 ET / 09:28 BJ) [半导体]：A股半导体板块竞价活跃，龙图光罩涨超13%，清溢光电涨超7%，路维光电、杰华特、盛科通信、伟测科技等跟涨。",
+    "detail": "⚡ 最新核心快讯 (20:32 ET / 09:32 BJ) [原油]：【期货热点追踪】美伊和谈预期落空与霍尔木兹海峡油轮触雷引发风险溢价回归，SC原油期货早盘高开大涨逾4%！点击阅读。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
