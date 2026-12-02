@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796212526.886,
-  "updated_at_et": "12-02 06:55 ET",
-  "updated_at_kst": "20:55 KST",
+  "updated_at_ts": 1796212607.797,
+  "updated_at_et": "12-02 06:56 ET",
+  "updated_at_kst": "20:56 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -385,6 +385,13 @@
     ],
     "IWM": [
       {
+        "title": "Should iShares Russell 2000 ETF (IWM) Be on Your Investing Radar?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/ishares-russell-2000-etf-iwm-102002937.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 05:20 ET",
+        "pub_ts": 1796206802.0
+      },
+      {
         "title": "A Third of the Russell 2000 Loses Money. This Small-Cap ETF Screens Most of Them Out",
         "url": "https://247wallst.com/investing/etf/2026/11/26/a-third-of-the-russell-2000-loses-money-this-small-cap-etf-screens-most-of-them-out/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -411,13 +418,6 @@
         "source": "Yahoo Finance",
         "time": "11-27 10:03 ET",
         "pub_ts": 1795791793.0
-      },
-      {
-        "title": "iShares Russell 2000 (IWM) Adds Community Financial and Hope Bancorp on Nov. 25",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/ishares-russell-2000-iwm-adds-110405784.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-27 06:04 ET",
-        "pub_ts": 1795777445.0
       }
     ],
     "SOXX": [
@@ -2790,6 +2790,27 @@
     ],
     "BTC-USD": [
       {
+        "title": "Bitcoin dips below $60k as Dec recovery stalls on rate hike jitters",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-60k-dec-065852395.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 01:58 ET",
+        "pub_ts": 1796194732.0
+      },
+      {
+        "title": "Binance’s Abu Dhabi Custodian Uses Bitcoin Blockchain to Serve Hack Freeze Orders",
+        "url": "https://unchainedcrypto.com/binances-abu-dhabi-custodian-uses-bitcoin-blockchain-to-serve-hack-freeze-orders/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 06:30 ET",
+        "pub_ts": 1796211027.0
+      },
+      {
+        "title": "Bitcoin Falls Below $60,000 as Robert Kiyosaki Revives 2008 Lehman Warning",
+        "url": "https://beincrypto.com/bitcoin-below-60000-kiyosaki-lehman-warning/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 06:29 ET",
+        "pub_ts": 1796210944.0
+      },
+      {
         "title": "Warren Buffett dies at 96, always warned against this investment",
         "url": "https://www.thestreet.com/crypto/investing/warren-buffett-dies-at-96-always-warned-against-this-investment?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2802,27 +2823,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 05:50 ET",
         "pub_ts": 1796208610.0
-      },
-      {
-        "title": "Bitcoin's Next Move Could Be A 'Prelude' To A 2028 Bull Run, Says Veteran Hedge Fund Manager James Lavish",
-        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-s-next-move-could-be-a-prelude-to-a-2028-bull-run-says-veteran-hedge-fund-manager-james-lavish/cN5TXN7R9pd?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 04:33 ET",
-        "pub_ts": 1796204012.0
-      },
-      {
-        "title": "Gold Is Warning Of ‘The Mother Of All Financial Crises,’ Analyst Luke Gromen Says — Bitcoin Could Fall Further",
-        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/gold-is-warning-of-the-mother-of-all-financial-crises-analyst-luke-gromen-says-bitcoin-could-fall-further/cN5TQzQR9pT?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 04:08 ET",
-        "pub_ts": 1796202539.0
-      },
-      {
-        "title": "MARA Holdings (MARA) Finalized A $1.5 Billion Deal And Changed Its Direction",
-        "url": "https://finance.yahoo.com/technology/ai/articles/mara-holdings-mara-finalized-1-090654314.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 04:06 ET",
-        "pub_ts": 1796202414.0
       }
     ],
     "COIN": [
@@ -3317,23 +3317,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796211089.562092,
-    "IWM": 1796211089.562092,
-    "SOXX": 1796211089.562092,
-    "SPY": 1796211089.562092,
+    "DIA": 1796212607.7967162,
+    "IWM": 1796212607.7967162,
+    "SOXX": 1796212607.7967162,
+    "SPY": 1796212607.7967162,
     "QQQ": 1796212178.3969467,
-    "KORU": 1796211089.562092,
-    "SOXL": 1796211089.562092,
-    "SMH": 1796211089.562092,
-    "KSTR": 1796211089.562092,
-    "TLT": 1796211089.562092,
-    "SQQQ": 1796211089.562092,
-    "GLD": 1796211089.562092,
-    "IGV": 1796211089.562092,
-    "SOXS": 1796211089.562092,
-    "VIXY": 1796211089.562092,
+    "KORU": 1796212607.7967162,
+    "SOXL": 1796212607.7967162,
+    "SMH": 1796212607.7967162,
+    "KSTR": 1796212607.7967162,
+    "TLT": 1796212607.7967162,
+    "SQQQ": 1796212607.7967162,
+    "GLD": 1796212607.7967162,
+    "IGV": 1796212607.7967162,
+    "SOXS": 1796212607.7967162,
+    "VIXY": 1796212607.7967162,
     "NVDA": 1796212178.3969467,
-    "TSM": 1796211089.562092,
+    "TSM": 1796212607.7967162,
     "AMD": 1796211343.2014616,
     "AVGO": 1796211343.2014616,
     "AMAT": 1796211343.2014616,
@@ -3341,7 +3341,7 @@
     "MSFT": 1796211827.497675,
     "GOOGL": 1796211343.2014616,
     "ASML": 1796211343.2014616,
-    "KOSPI": 1796211089.562092,
+    "KOSPI": 1796212607.7967162,
     "META": 1796211343.2014616,
     "AAPL": 1796211343.2014616,
     "AMZN": 1796211343.2014616,
@@ -3378,12 +3378,12 @@
     "FPS": 1796212274.6694012,
     "MU": 1796212274.6694012,
     "SKHY": 1796212274.6694012,
-    "WDC": 1796211089.562092,
-    "STX": 1796211089.562092,
-    "MSTR": 1796211089.562092,
-    "SNDK": 1796211089.562092,
-    "CRWD": 1796211089.562092,
-    "BTC-USD": 1796211089.562092,
+    "WDC": 1796212607.7967162,
+    "STX": 1796212607.7967162,
+    "MSTR": 1796212607.7967162,
+    "SNDK": 1796212607.7967162,
+    "CRWD": 1796212607.7967162,
+    "BTC-USD": 1796212607.7967162,
     "COIN": 1796211343.2014616,
     "LLY": 1796211343.2014616,
     "ORCL": 1796211343.2014616,
