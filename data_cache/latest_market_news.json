@@ -1,13 +1,13 @@
 {
-  "updated_at_ts": 1796218752.856,
-  "updated_at_et": "12-02 08:39 ET",
-  "updated_at_kst": "22:39 KST",
+  "updated_at_ts": 1796218840.212,
+  "updated_at_et": "12-02 08:40 ET",
+  "updated_at_kst": "22:40 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
       "id": "20261202213637924800",
-      "title": "据福克斯新闻：英伟达CEO黄仁勋周三现身国会山。",
-      "summary": "据福克斯新闻：英伟达CEO黄仁勋周三现身国会山。",
+      "title": "黄仁勋周三再度现身国会山",
+      "summary": "据福克斯新闻记者报道，英伟达CEO黄仁勋在昨日接受长达12小时的证词问询后，周三现身国会山。此次行程并未列入预定安排，目前尚不清楚黄仁勋为何再次返回国会山。不过，英伟达总法律顾问蒂姆·泰特今天将出席听证并作证。",
       "keywords": [
         "英伟达"
       ],
@@ -489,11 +489,11 @@
         "pub_ts": 1796131478.0
       },
       {
-        "title": "There’s a Time to Hedge. Now Isn’t It.",
-        "url": "https://finance.yahoo.com/m/cef66e0c-2f3d-35ea-8e3e-8f00a09941f9/there%E2%80%99s-a-time-to-hedge.-now.html?.tsrc=rss",
+        "title": "Sell Your 60/40 When Stocks And Bonds Both Fall?",
+        "url": "https://www.trefis.com/stock/spy/articles/630388/sell-your-60-40-when-stocks-and-bonds-both-fall/2026-12-02?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 05:15 ET",
-        "pub_ts": 1796206500.0
+        "time": "12-02 08:19 ET",
+        "pub_ts": 1796217546.0
       }
     ],
     "QQQ": [
@@ -2644,6 +2644,13 @@
     ],
     "STX": [
       {
+        "title": "Seagate’s CEO Is Selling $50 Million of Stock With Shares Down 48% From the High",
+        "url": "https://247wallst.com/investing/2026/12/02/seagates-ceo-is-selling-50-million-of-stock-with-shares-down-48-from-the-high/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 08:13 ET",
+        "pub_ts": 1796217184.0
+      },
+      {
         "title": "What Sent Seagate Stock Higher On Monday?",
         "url": "https://www.trefis.com/stock/stx/articles/630188/what-sent-seagate-stock-higher-on-monday/2026-12-01?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2670,16 +2677,16 @@
         "source": "Yahoo Finance",
         "time": "12-01 10:45 ET",
         "pub_ts": 1796139907.0
-      },
-      {
-        "title": "How Can Rapid HAMR Adoption Strengthen Seagate's Competitive Edge?",
-        "url": "https://finance.yahoo.com/technology/articles/rapid-hamr-adoption-strengthen-seagates-122600880.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 07:26 ET",
-        "pub_ts": 1796127960.0
       }
     ],
     "MSTR": [
+      {
+        "title": "These 5 Tech Stocks Were November's Biggest Losers",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/5-tech-stocks-were-novembers-131336096.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 08:13 ET",
+        "pub_ts": 1796217216.0
+      },
       {
         "title": "Bitcoin treasury stocks: bargains and risks after MSCI removal",
         "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-treasury-stocks-bargains-risks-070551003.html?.tsrc=rss",
@@ -2707,16 +2714,16 @@
         "source": "Yahoo Finance",
         "time": "12-01 14:23 ET",
         "pub_ts": 1796153025.0
-      },
-      {
-        "title": "Bitcoin's bear market is now the longest ever — and by far the shallowest",
-        "url": "https://finance.yahoo.com/markets/article/bitcoins-bear-market-is-now-the-longest-ever--and-by-far-the-shallowest-154103549.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 10:41 ET",
-        "pub_ts": 1796139663.0
       }
     ],
     "SNDK": [
+      {
+        "title": "These 5 Tech Stocks Were November's Biggest Losers",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/5-tech-stocks-were-novembers-131336096.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 08:13 ET",
+        "pub_ts": 1796217216.0
+      },
       {
         "title": "Zacks Investment Ideas feature highlights: Western Digital and Sandisk",
         "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-064800578.html?.tsrc=rss",
@@ -2744,13 +2751,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 16:57 ET",
         "pub_ts": 1796162221.0
-      },
-      {
-        "title": "What Is Behind The Move In Sandisk Stock?",
-        "url": "https://www.trefis.com/stock/sndk/articles/630195/what-is-behind-the-move-in-sandisk-stock-2/2026-12-01?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 14:06 ET",
-        "pub_ts": 1796152018.0
       }
     ],
     "CRWD": [
@@ -3319,23 +3319,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796217256.686914,
-    "IWM": 1796217256.686914,
-    "SOXX": 1796217256.686914,
-    "SPY": 1796217256.686914,
+    "DIA": 1796218840.2123373,
+    "IWM": 1796218840.2123373,
+    "SOXX": 1796218840.2123373,
+    "SPY": 1796218840.2123373,
     "QQQ": 1796218337.576919,
-    "KORU": 1796217256.686914,
-    "SOXL": 1796217256.686914,
-    "SMH": 1796217256.686914,
-    "KSTR": 1796217256.686914,
-    "TLT": 1796217256.686914,
-    "SQQQ": 1796217256.686914,
-    "GLD": 1796217256.686914,
-    "IGV": 1796217256.686914,
-    "SOXS": 1796217256.686914,
-    "VIXY": 1796217256.686914,
+    "KORU": 1796218840.2123373,
+    "SOXL": 1796218840.2123373,
+    "SMH": 1796218840.2123373,
+    "KSTR": 1796218840.2123373,
+    "TLT": 1796218840.2123373,
+    "SQQQ": 1796218840.2123373,
+    "GLD": 1796218840.2123373,
+    "IGV": 1796218840.2123373,
+    "SOXS": 1796218840.2123373,
+    "VIXY": 1796218840.2123373,
     "NVDA": 1796218337.576919,
-    "TSM": 1796217256.686914,
+    "TSM": 1796218840.2123373,
     "AMD": 1796217518.7598393,
     "AVGO": 1796217518.7598393,
     "AMAT": 1796217518.7598393,
@@ -3343,7 +3343,7 @@
     "MSFT": 1796217999.5849347,
     "GOOGL": 1796217518.7598393,
     "ASML": 1796217518.7598393,
-    "KOSPI": 1796217256.686914,
+    "KOSPI": 1796218840.2123373,
     "META": 1796217518.7598393,
     "AAPL": 1796217518.7598393,
     "AMZN": 1796217518.7598393,
@@ -3380,12 +3380,12 @@
     "FPS": 1796218420.0778122,
     "MU": 1796218420.0778122,
     "SKHY": 1796218420.0778122,
-    "WDC": 1796217256.686914,
-    "STX": 1796217256.686914,
-    "MSTR": 1796217256.686914,
-    "SNDK": 1796217256.686914,
-    "CRWD": 1796217256.686914,
-    "BTC-USD": 1796217256.686914,
+    "WDC": 1796218840.2123373,
+    "STX": 1796218840.2123373,
+    "MSTR": 1796218840.2123373,
+    "SNDK": 1796218840.2123373,
+    "CRWD": 1796218840.2123373,
+    "BTC-USD": 1796218840.2123373,
     "COIN": 1796217518.7598393,
     "LLY": 1796217518.7598393,
     "ORCL": 1796217518.7598393,
@@ -3418,7 +3418,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (08:36 ET / 21:36 BJ) [英伟达]：据福克斯新闻：英伟达CEO黄仁勋周三现身国会山。",
+    "detail": "⚡ 最新核心快讯 (08:36 ET / 21:36 BJ) [英伟达]：据福克斯新闻记者报道，英伟达CEO黄仁勋在昨日接受长达12小时的证词问询后，周三现身国会山。此次行程并未列入预定安排，目前尚不清楚黄仁勋为何再次返回国会山。不过，英伟达总法律顾问蒂姆·泰特今",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
