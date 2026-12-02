@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796173618.386,
-  "updated_at_et": "12-01 20:06 ET",
-  "updated_at_kst": "10:06 KST",
+  "updated_at_ts": 1796173703.17,
+  "updated_at_et": "12-01 20:08 ET",
+  "updated_at_kst": "10:08 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -914,8 +914,22 @@
         "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound; Warren Buffett Dies",
         "url": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 19:27 ET",
-        "pub_ts": 1796171270.0
+        "time": "12-01 19:52 ET",
+        "pub_ts": 1796172724.0
+      },
+      {
+        "title": "Nvidia Says Micron Will Put Over $250 Billion Into U.S. Memory Manufacturing. That Competes With Its Buyback",
+        "url": "https://www.tikr.com/blog/nvidia-says-micron-will-put-over-250-billion-into-u-s-memory-manufacturing-that-competes-with-its-buyback?ref=yahoofinance&tlnk=yf-261201-vj5cp5jg&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 19:40 ET",
+        "pub_ts": 1796172049.0
+      },
+      {
+        "title": "Why Jensen Huang's Return to Nvidia Matters for Anthropic Stock Investors",
+        "url": "https://www.fool.com/investing/2026/12/01/why-jensen-huangs-return-to-nvidia-matters-for-anthropic-stock-investors/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 19:30 ET",
+        "pub_ts": 1796171402.0
       },
       {
         "title": "What Does Cerebras Systems (CBRS) Partnership Mean For Its AI Infrastructure Push?",
@@ -923,20 +937,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 19:19 ET",
         "pub_ts": 1796170758.0
-      },
-      {
-        "title": "The unfolding Jensen Huang scandal: a timeline",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-ceo-jensen-huang-affair-170419585.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 18:45 ET",
-        "pub_ts": 1796168758.0
-      },
-      {
-        "title": "Morgan Stanley’s Mike Wilson: “The Next Leg of the Bull Market Is Beginning.” Broadcom, Not Nvidia, Leads It",
-        "url": "https://www.tikr.com/blog/morgan-stanleys-mike-wilson-the-next-leg-of-the-bull-market-is-beginning-broadcom-not-nvidia-leads-it?ref=yahoofinance&tlnk=yf-261201-32358888&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 18:45 ET",
-        "pub_ts": 1796168746.0
       }
     ],
     "TSM": [
@@ -1984,6 +1984,13 @@
         "pub_ts": 1796159448.0
       },
       {
+        "title": "The FCC Just Gave SpaceX the Green Light to Launch 1 Million Orbital Artificial Intelligence (AI) Data Centers Into Space. Is SpaceX Stock a Buy Right Now?",
+        "url": "https://www.fool.com/investing/2026/12/01/the-fcc-just-gave-spacex-the-green-light-to-launch-1-million-orbital-artificial-intelligence-ai-data-centers-into-space-is-spacex-stock-a-buy-right-now/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 19:44 ET",
+        "pub_ts": 1796172249.0
+      },
+      {
         "title": "Anthropic and SpaceX Are Both Below Their IPO Prices. Are They Smart Buys Now?",
         "url": "https://www.fool.com/investing/2026/12/01/anthropic-and-spacex-are-both-below-their-ipo-prices-are-they-smart-buys-now/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2003,13 +2010,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 16:31 ET",
         "pub_ts": 1796160672.0
-      },
-      {
-        "title": "SpaceX Seeks Texas Air Permit for Fuel Cells to Power Planned Starbase Supercomputing Center",
-        "url": "https://www.powermag.com/spacex-seeks-texas-air-permit-for-fuel-cells-to-power-planned-starbase-supercomputing-center/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 16:08 ET",
-        "pub_ts": 1796159320.0
       }
     ],
     "RKLB": [
@@ -2532,11 +2532,11 @@
     ],
     "MU": [
       {
-        "title": "Why is Nvidia stock up while Jensen Huang gets grilled in DC?",
-        "url": "https://finance.yahoo.com/video/why-is-nvidia-stock-up-while-jensen-huang-gets-grilled-in-dc-171334175.html?.tsrc=rss",
+        "title": "Nvidia Says Micron Will Put Over $250 Billion Into U.S. Memory Manufacturing. That Competes With Its Buyback",
+        "url": "https://www.tikr.com/blog/nvidia-says-micron-will-put-over-250-billion-into-u-s-memory-manufacturing-that-competes-with-its-buyback?ref=yahoofinance&tlnk=yf-261201-vj5cp5jg&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 12:13 ET",
-        "pub_ts": 1796145214.0
+        "time": "12-01 19:40 ET",
+        "pub_ts": 1796172049.0
       },
       {
         "title": "Micron Has Deals for Most of Its 2027 HBM Supply. Now It Has to Ramp Up Production",
@@ -3322,7 +3322,7 @@
     "IWM": 1796172569.5593636,
     "SOXX": 1796172569.5593636,
     "SPY": 1796172569.5593636,
-    "QQQ": 1796172153.2822843,
+    "QQQ": 1796173703.17026,
     "KORU": 1796172569.5593636,
     "SOXL": 1796172569.5593636,
     "SMH": 1796172569.5593636,
@@ -3333,7 +3333,7 @@
     "IGV": 1796172569.5593636,
     "SOXS": 1796172569.5593636,
     "VIXY": 1796172569.5593636,
-    "NVDA": 1796172153.2822843,
+    "NVDA": 1796173703.17026,
     "TSM": 1796172569.5593636,
     "AMD": 1796172723.5701003,
     "AVGO": 1796172723.5701003,
@@ -3347,7 +3347,7 @@
     "AAPL": 1796172723.5701003,
     "AMZN": 1796172723.5701003,
     "PLTR": 1796172723.5701003,
-    "CRWV": 1796172153.2822843,
+    "CRWV": 1796173703.17026,
     "NBIS": 1796172723.5701003,
     "NOW": 1796172723.5701003,
     "BE": 1796173238.303463,
@@ -3356,29 +3356,29 @@
     "COHR": 1796173238.303463,
     "CRDO": 1796173238.303463,
     "MRVL": 1796173238.303463,
-    "AXTI": 1796172153.2822843,
-    "AAOI": 1796172153.2822843,
+    "AXTI": 1796173703.17026,
+    "AAOI": 1796173703.17026,
     "LITE": 1796173238.303463,
-    "GLW": 1796172153.2822843,
-    "ASTS": 1796172153.2822843,
-    "FN": 1796172153.2822843,
-    "SPCX": 1796172153.2822843,
-    "RKLB": 1796172153.2822843,
-    "FLY": 1796172153.2822843,
-    "LUNR": 1796172153.2822843,
-    "NASA": 1796172153.2822843,
-    "KO": 1796172153.2822843,
-    "INTC": 1796172153.2822843,
-    "AXP": 1796172153.2822843,
-    "VRT": 1796172153.2822843,
-    "DELL": 1796172153.2822843,
-    "CEG": 1796172153.2822843,
-    "TSLA": 1796172153.2822843,
-    "HPE": 1796172153.2822843,
-    "OKLO": 1796172153.2822843,
-    "FPS": 1796172153.2822843,
-    "MU": 1796172153.2822843,
-    "SKHY": 1796172153.2822843,
+    "GLW": 1796173703.17026,
+    "ASTS": 1796173703.17026,
+    "FN": 1796173703.17026,
+    "SPCX": 1796173703.17026,
+    "RKLB": 1796173703.17026,
+    "FLY": 1796173703.17026,
+    "LUNR": 1796173703.17026,
+    "NASA": 1796173703.17026,
+    "KO": 1796173703.17026,
+    "INTC": 1796173703.17026,
+    "AXP": 1796173703.17026,
+    "VRT": 1796173703.17026,
+    "DELL": 1796173703.17026,
+    "CEG": 1796173703.17026,
+    "TSLA": 1796173703.17026,
+    "HPE": 1796173703.17026,
+    "OKLO": 1796173703.17026,
+    "FPS": 1796173703.17026,
+    "MU": 1796173703.17026,
+    "SKHY": 1796173703.17026,
     "WDC": 1796172569.5593636,
     "STX": 1796172569.5593636,
     "MSTR": 1796172569.5593636,
