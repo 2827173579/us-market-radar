@@ -1,9 +1,24 @@
 {
-  "updated_at_ts": 1796250754.389,
-  "updated_at_et": "12-02 17:32 ET",
-  "updated_at_kst": "07:32 KST",
+  "updated_at_ts": 1796250833.156,
+  "updated_at_et": "12-02 17:33 ET",
+  "updated_at_kst": "07:33 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261203063223805800",
+      "title": "整理：昨日今晨重要新闻汇总（2026-12-03）",
+      "summary": "国内新闻 1. 市场监管总局将强化重点领域反垄断监管执法。 2. 国务院国资委：组建中国特种化工集团有限公司。 3. 李强同主要国际经济组织负责人举行“1+10”对话会。 4. 富时中国A50指数季度调整：纳入江苏银行、宁波银行等8股。 5. 中办、国办：到2030年免费教育范围稳步扩大，普通高中学位供给持续增加。 国际新闻 1. 据悉白宫高官哈塞特将于周五召开会议讨论通胀问题，或推动资本利得按通胀指数化。 2. 美国11月ADP就业人数增加7.6万人，低于市场预期。 3. 马斯克推进SpaceX与特斯拉合并，与英特尔洽谈AI芯片代工。 4. 日媒：日美财长明晚将举行线上会谈，双方将讨论日元汇率。 5. 美国国家安全局敦促立即升级加密技术，称“对手”已经开始收集加密数据待日后解密。 6. 中东局势— ①美媒：美伊海峡交火烈度升级，日均需拦截10几架伊朗无人机，近期频繁“防御性”打击伊朗。 ②美媒：俄罗斯协助伊朗研发洲际导弹，特朗普已获简报。 ③美财政部：“经济弃儿行动”实施百日，伊朗政权面临多重经济压力。 ④消息人士：以色列摩萨德局长戈夫曼反对由以方单独打击伊朗。 ⑤伊朗威胁称，若本国设施遭袭，将摧毁地区能源基础设施。",
+      "keywords": [
+        "芯片",
+        "特朗普",
+        "中东"
+      ],
+      "pub_ts": 1796250743.0,
+      "time_et": "12-02 17:32 ET",
+      "time_bj": "06:32 BJ",
+      "time_kst": "07:32 KST",
+      "time_display": "17:32 ET / 06:32 BJ"
+    },
     {
       "id": "20261203060433638800",
       "title": "冲突情况： 1. 伊朗议长“承认”美国封锁效果，称其危害甚于战争。 2. 伊朗外交部：伊…",
@@ -321,19 +336,6 @@
       "time_bj": "21:36 BJ",
       "time_kst": "22:36 KST",
       "time_display": "08:36 ET / 21:36 BJ"
-    },
-    {
-      "id": "20261202211527781800",
-      "title": "【美国“小非农”低于预期】 12月2日讯，美国11月ADP就业人数增加7.6万人，低于市…",
-      "summary": "【美国“小非农”低于预期】 12月2日讯，美国11月ADP就业人数增加7.6万人，低于市场预期的8.0万人。",
-      "keywords": [
-        "非农"
-      ],
-      "pub_ts": 1796217327.0,
-      "time_et": "12-02 08:15 ET",
-      "time_bj": "21:15 BJ",
-      "time_kst": "22:15 KST",
-      "time_display": "08:15 ET / 21:15 BJ"
     }
   ],
   "ticker_news": {
@@ -894,6 +896,13 @@
     ],
     "NVDA": [
       {
+        "title": "Rental prices for Nvidia H100 and B200 chips are spiking this year, data shows",
+        "url": "https://finance.yahoo.com/video/rental-prices-for-nvidia-h100-and-b200-chips-are-spiking-this-year-data-shows-220754419.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 17:07 ET",
+        "pub_ts": 1796249274.0
+      },
+      {
         "title": "Jensen Huang gets his swagger back at Nvidia's GTC",
         "url": "https://finance.yahoo.com/video/jensen-huang-gets-his-swagger-back-at-nvidias-gtc-213647600.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -901,32 +910,25 @@
         "pub_ts": 1796247407.0
       },
       {
-        "title": "Signet Jewelers Limited Q3 2027 Earnings Call Summary",
-        "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-signet-jewelers-limited-q3-2027-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+        "title": "Dan Ives Calls Jensen Huang’s Surprise GTC Appearance A ‘Show of Confidence’: ‘No Black Leather Jacket, But The Message Was Clear’",
+        "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-jensen-huang-s-surprise-gtc-appearance-a-show-of-confidence-no-black-leather-jacket-but-the-message-was-clear/cN5TxPYR9qT?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 16:50 ET",
-        "pub_ts": 1796248226.0
+        "time": "12-02 17:21 ET",
+        "pub_ts": 1796250095.0
       },
       {
-        "title": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
-        "url": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss",
+        "title": "Update: Communication Services, Technology Weigh on US Equity Indexes as Nvidia CEO Undergoes Scrutiny",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/communication-services-technology-weigh-us-221300192.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 16:48 ET",
-        "pub_ts": 1796248124.0
+        "time": "12-02 17:13 ET",
+        "pub_ts": 1796249580.0
       },
       {
-        "title": "Macy's, Inc. Q3 2026 Earnings Call Summary",
-        "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-macys-inc-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+        "title": "Nvidia Falls As Jensen Huang Makes Surprise Appearance At Event",
+        "url": "https://finance.yahoo.com/m/63d5b39a-aba9-32b4-98e7-c32a6a7a031e/nvidia-falls-as-jensen-huang.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 16:48 ET",
-        "pub_ts": 1796248102.0
-      },
-      {
-        "title": "Sprinklr, Inc. Q3 2027 Earnings Call Summary",
-        "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-sprinklr-inc-q3-2027-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 16:45 ET",
-        "pub_ts": 1796247900.0
+        "time": "12-02 17:09 ET",
+        "pub_ts": 1796249359.0
       }
     ],
     "TSM": [
@@ -2078,6 +2080,13 @@
     ],
     "LUNR": [
       {
+        "title": "Intuitive Machines vs. Redwire: Intuitive Machines Had Higher Revenue in 4 of 8 Quarters",
+        "url": "https://www.fool.com/coverage/charts/2026/12/02/intuitive-machines-vs-redwire-intuitive-machines-had-higher-revenue-in-4-of-8-quarters/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 17:20 ET",
+        "pub_ts": 1796250046.0
+      },
+      {
         "title": "Intuitive Machines (LUNR): A Space Prime in the Making, but Growth Quality Is the Question",
         "url": "https://finance.yahoo.com/markets/stocks/articles/intuitive-machines-lunr-space-prime-120419041.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2104,13 +2113,6 @@
         "source": "Yahoo Finance",
         "time": "11-27 14:14 ET",
         "pub_ts": 1795806840.0
-      },
-      {
-        "title": "Intuitive Machines (LUNR) Could Be 8% Undervalued As START Review Clears",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/intuitive-machines-lunr-could-8-180856389.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-27 13:08 ET",
-        "pub_ts": 1795802936.0
       }
     ],
     "NASA": [
@@ -2240,6 +2242,13 @@
         "pub_ts": 1796225456.0
       },
       {
+        "title": "American Express Stock Closed at $10.26 in March 2009. $10,000 Invested Then Is Worth About $313,000.",
+        "url": "https://www.fool.com/investing/2026/12/02/american-express-stock-closed-at-usd10-26-in-march-2009-usd10-000-invested-then-is-worth-about-usd313-000/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 17:15 ET",
+        "pub_ts": 1796249702.0
+      },
+      {
         "title": "5 Warren Buffett Dividend Stocks That Earn Far More Than They Pay Out",
         "url": "https://247wallst.com/investing/2026/12/02/5-warren-buffett-dividend-stocks-that-earn-far-more-than-they-pay-out/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2252,13 +2261,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 10:13 ET",
         "pub_ts": 1796224427.0
-      },
-      {
-        "title": "American Express (AXP) After Warren Buffett’s Passing Raises A Big Ownership Question",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-axp-warren-buffett-141133910.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 09:11 ET",
-        "pub_ts": 1796220693.0
       }
     ],
     "VRT": [
@@ -3349,7 +3351,7 @@
     "IWM": 1796249625.1891263,
     "SOXX": 1796249625.1891263,
     "SPY": 1796249625.1891263,
-    "QQQ": 1796249282.969404,
+    "QQQ": 1796250833.1556513,
     "KORU": 1796249625.1891263,
     "SOXL": 1796249625.1891263,
     "SMH": 1796249625.1891263,
@@ -3360,7 +3362,7 @@
     "IGV": 1796249625.1891263,
     "SOXS": 1796249625.1891263,
     "VIXY": 1796249625.1891263,
-    "NVDA": 1796249282.969404,
+    "NVDA": 1796250833.1556513,
     "TSM": 1796249625.1891263,
     "AMD": 1796249986.760634,
     "AVGO": 1796249986.760634,
@@ -3374,7 +3376,7 @@
     "AAPL": 1796249986.760634,
     "AMZN": 1796249986.760634,
     "PLTR": 1796249986.760634,
-    "CRWV": 1796249282.969404,
+    "CRWV": 1796250833.1556513,
     "NBIS": 1796249986.760634,
     "NOW": 1796249986.760634,
     "BE": 1796250380.156177,
@@ -3383,29 +3385,29 @@
     "COHR": 1796250380.156177,
     "CRDO": 1796250380.156177,
     "MRVL": 1796250380.156177,
-    "AXTI": 1796249282.969404,
-    "AAOI": 1796249282.969404,
+    "AXTI": 1796250833.1556513,
+    "AAOI": 1796250833.1556513,
     "LITE": 1796250380.156177,
-    "GLW": 1796249282.969404,
-    "ASTS": 1796249282.969404,
-    "FN": 1796249282.969404,
-    "SPCX": 1796249282.969404,
-    "RKLB": 1796249282.969404,
-    "FLY": 1796249282.969404,
-    "LUNR": 1796249282.969404,
-    "NASA": 1796249282.969404,
-    "KO": 1796249282.969404,
-    "INTC": 1796249282.969404,
-    "AXP": 1796249282.969404,
-    "VRT": 1796249282.969404,
-    "DELL": 1796249282.969404,
-    "CEG": 1796249282.969404,
-    "TSLA": 1796249282.969404,
-    "HPE": 1796249282.969404,
-    "OKLO": 1796249282.969404,
-    "FPS": 1796249282.969404,
-    "MU": 1796249282.969404,
-    "SKHY": 1796249282.969404,
+    "GLW": 1796250833.1556513,
+    "ASTS": 1796250833.1556513,
+    "FN": 1796250833.1556513,
+    "SPCX": 1796250833.1556513,
+    "RKLB": 1796250833.1556513,
+    "FLY": 1796250833.1556513,
+    "LUNR": 1796250833.1556513,
+    "NASA": 1796250833.1556513,
+    "KO": 1796250833.1556513,
+    "INTC": 1796250833.1556513,
+    "AXP": 1796250833.1556513,
+    "VRT": 1796250833.1556513,
+    "DELL": 1796250833.1556513,
+    "CEG": 1796250833.1556513,
+    "TSLA": 1796250833.1556513,
+    "HPE": 1796250833.1556513,
+    "OKLO": 1796250833.1556513,
+    "FPS": 1796250833.1556513,
+    "MU": 1796250833.1556513,
+    "SKHY": 1796250833.1556513,
     "WDC": 1796249625.1891263,
     "STX": 1796249625.1891263,
     "MSTR": 1796249625.1891263,
@@ -3445,7 +3447,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (17:04 ET / 06:04 BJ) [中东]：冲突情况： 1. 伊朗议长“承认”美国封锁效果，称其危害甚于战争。 2. 伊朗外交部：伊朗有权采取一切必要措施应对美国海上封锁和经济制裁。 3. 据伊朗媒体报道，伊朗武装部队总参谋长阿卜杜拉",
+    "detail": "⚡ 最新核心快讯 (17:32 ET / 06:32 BJ) [芯片] [特朗普] [中东]：国内新闻 1. 市场监管总局将强化重点领域反垄断监管执法。 2. 国务院国资委：组建中国特种化工集团有限公司。 3. 李强同主要国际经济组织负责人举行“1+10”对话会。 4. 富时中国A5",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
