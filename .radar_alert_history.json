@@ -6,8 +6,8 @@
       "last_notified_at": 0.0
     },
     "SPY": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796175920.3858745
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "QCOM": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -38,8 +38,8 @@
       "last_notified_at": 0.0
     },
     "KSTR": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796176215.066733
     },
     "DELL": {
       "state": "STOP_LOSS",
@@ -119,7 +119,7 @@
     },
     "TLT": {
       "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796172583.9985104
+      "last_notified_at": 1796176215.066733
     },
     "TSM": {
       "state": "NORMAL",
