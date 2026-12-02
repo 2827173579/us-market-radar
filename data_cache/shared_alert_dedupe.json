@@ -4303,9 +4303,17 @@
     "2026-12-02:DEFENSIVE_FLIGHT:red:+5.0": {
       "device": "PC",
       "ts": 1796230301.3637915
+    },
+    "2026-12-02:SR_ANCHOR:TQQQ:S1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796230477.9920926
+    },
+    "2026-12-02:SR_ANCHOR:SOXL:R1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796230479.4038355
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796230322.5646045,
-  "updated_at": "2026-12-02T16:52:02.564652+00:00"
+  "last_heartbeat_ts": 1796230423.7698178,
+  "updated_at": "2026-12-02T16:54:39.403884+00:00"
 }
