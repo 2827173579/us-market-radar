@@ -3642,7 +3642,7 @@
     },
     "2026-12-02:AXP/IWM:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796227219.4320345
+      "ts": 1796230626.873613
     },
     "JIN10_FLASH:20261202143608112800": {
       "device": "PC",
@@ -4311,9 +4311,13 @@
     "2026-12-02:SR_ANCHOR:SOXL:R1:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796230479.4038355
+    },
+    "2026-12-02:SR_ANCHOR:SOXL:R1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796230634.126341
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796230503.2398157,
-  "updated_at": "2026-12-02T16:55:54.930408+00:00"
+  "last_heartbeat_ts": 1796230577.4861069,
+  "updated_at": "2026-12-02T16:57:14.126396+00:00"
 }
