@@ -3819,9 +3819,13 @@
     "2026-12-02:DEFENSIVE_FLIGHT:red:+4.0": {
       "device": "PC",
       "ts": 1796213710.7891278
+    },
+    "2026-12-02:AXP/NKE/TLT:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796213803.8079114
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796213655.4163976,
-  "updated_at": "2026-12-02T12:15:10.789185+00:00"
+  "last_heartbeat_ts": 1796213730.3107886,
+  "updated_at": "2026-12-02T12:16:43.807958+00:00"
 }
