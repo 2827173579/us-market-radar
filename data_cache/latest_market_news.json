@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796170985.466,
-  "updated_at_et": "12-01 19:23 ET",
-  "updated_at_kst": "09:23 KST",
+  "updated_at_ts": 1796171160.273,
+  "updated_at_et": "12-01 19:26 ET",
+  "updated_at_kst": "09:26 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261202082403515800",
+      "title": "新闻交易员：市场都在押注加息，聪明钱却在等政策翻车",
+      "summary": "近端押加息，远端却防政策急转弯。利率市场已经有人在给经济硬着陆买保险。以色列可能换人，但中东风险并没换剧本。点击查看...",
+      "keywords": [
+        "加息",
+        "中东"
+      ],
+      "pub_ts": 1796171043.0,
+      "time_et": "12-01 19:24 ET",
+      "time_bj": "08:24 BJ",
+      "time_kst": "09:24 KST",
+      "time_display": "19:24 ET / 08:24 BJ"
+    },
     {
       "id": "20261202071949168800",
       "title": "加息声浪中反向下注：交易员大额期权押注美联储最早2027年底降息",
@@ -330,19 +344,6 @@
       "time_bj": "22:37 BJ",
       "time_kst": "23:37 KST",
       "time_display": "09:37 ET / 22:37 BJ"
-    },
-    {
-      "id": "20261201223500000800",
-      "title": "美国11月标普全球制造业PMI终值将于十分钟后公布。",
-      "summary": "美国11月标普全球制造业PMI终值将于十分钟后公布。",
-      "keywords": [
-        "标普"
-      ],
-      "pub_ts": 1796135700.0,
-      "time_et": "12-01 09:35 ET",
-      "time_bj": "22:35 BJ",
-      "time_kst": "23:35 KST",
-      "time_display": "09:35 ET / 22:35 BJ"
     }
   ],
   "ticker_news": {
@@ -984,6 +985,13 @@
         "pub_ts": 1796163770.0
       },
       {
+        "title": "AMD’s Data Center Sales Nearly Doubled. Now Helios Has to Scale",
+        "url": "https://finance.yahoo.com/technology/ai/articles/amd-data-center-sales-nearly-001647927.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 19:16 ET",
+        "pub_ts": 1796170607.0
+      },
+      {
         "title": "What Core Scientific Holders Got Wrong Before The Slide",
         "url": "https://finance.yahoo.com/markets/stocks/articles/core-scientific-holders-got-wrong-231441887.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1003,13 +1011,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 17:14 ET",
         "pub_ts": 1796163243.0
-      },
-      {
-        "title": "AMD’s AI Growth Could Outrun Wall Street’s Forecasts",
-        "url": "https://finance.yahoo.com/technology/ai/articles/amd-ai-growth-could-outrun-214600050.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 16:46 ET",
-        "pub_ts": 1796161560.0
       }
     ],
     "AVGO": [
@@ -1028,6 +1029,13 @@
         "pub_ts": 1796156626.0
       },
       {
+        "title": "Broadcom Sees $21.7 Billion in Quarterly AI Chip Sales. What About Margins?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-sees-21-7-billion-001721827.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 19:17 ET",
+        "pub_ts": 1796170641.0
+      },
+      {
         "title": "Morgan Stanley’s Mike Wilson: “The Next Leg of the Bull Market Is Beginning.” Broadcom, Not Nvidia, Leads It",
         "url": "https://www.tikr.com/blog/morgan-stanleys-mike-wilson-the-next-leg-of-the-bull-market-is-beginning-broadcom-not-nvidia-leads-it?ref=yahoofinance&tlnk=yf-261201-32358888&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1040,13 +1048,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 15:49 ET",
         "pub_ts": 1796158158.0
-      },
-      {
-        "title": "Broadcom Stocks Jump 5.46% as $21.7 Billion AI Quarter Looms",
-        "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-stocks-jump-5-46-192948839.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 14:29 ET",
-        "pub_ts": 1796153388.0
       }
     ],
     "AMAT": [
@@ -1169,6 +1170,20 @@
         "pub_ts": 1796167509.0
       },
       {
+        "title": "Apple chair and former CEO Tim Cook says Buffett was 'one of a kind'",
+        "url": "https://finance.yahoo.com/technology/article/apple-chair-and-former-ceo-tim-cook-says-buffett-was-one-of-a-kind-000542396.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 19:05 ET",
+        "pub_ts": 1796169942.0
+      },
+      {
+        "title": "5 Best Quality Stocks to Buy and Hold for the Next 10 Years",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-quality-stocks-buy-000820494.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 19:08 ET",
+        "pub_ts": 1796170100.0
+      },
+      {
         "title": "Morgan Stanley’s Mike Wilson: “The Next Leg of the Bull Market Is Beginning.” Broadcom, Not Nvidia, Leads It",
         "url": "https://www.tikr.com/blog/morgan-stanleys-mike-wilson-the-next-leg-of-the-bull-market-is-beginning-broadcom-not-nvidia-leads-it?ref=yahoofinance&tlnk=yf-261201-32358888&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1181,20 +1196,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 18:37 ET",
         "pub_ts": 1796168257.0
-      },
-      {
-        "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
-        "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 17:22 ET",
-        "pub_ts": 1796163770.0
-      },
-      {
-        "title": "Musk Says FSD V15’s Leap Is “25 Times,” Not 25%. Tesla’s Robotaxi Rivals Should Pay Attention",
-        "url": "https://www.tikr.com/blog/musk-says-fsd-v15s-leap-is-25-times-not-25-teslas-robotaxi-rivals-should-pay-attention?ref=yahoofinance&tlnk=yf-261201-6pfj64r7&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 17:20 ET",
-        "pub_ts": 1796163630.0
       }
     ],
     "ASML": [
@@ -1310,6 +1311,13 @@
     ],
     "AAPL": [
       {
+        "title": "Apple chair and former CEO Tim Cook says Buffett was 'one of a kind'",
+        "url": "https://finance.yahoo.com/technology/article/apple-chair-and-former-ceo-tim-cook-says-buffett-was-one-of-a-kind-000542396.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 19:05 ET",
+        "pub_ts": 1796169942.0
+      },
+      {
         "title": "Is Apple the Safe Haven in This AI Sell-Off?",
         "url": "https://www.fool.com/investing/2026/12/01/is-apple-the-safe-haven-in-this-ai-sell-off/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1336,13 +1344,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 16:35 ET",
         "pub_ts": 1796160902.0
-      },
-      {
-        "title": "Scoop: Apple explores selling its products through AI chatbots",
-        "url": "https://www.axios.com/2026/12/01/apple-retail-products-agentic-commerce#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 16:08 ET",
-        "pub_ts": 1796159287.0
       }
     ],
     "AMZN": [
@@ -1352,6 +1353,13 @@
         "source": "Yahoo Finance",
         "time": "12-01 16:46 ET",
         "pub_ts": 1796161592.0
+      },
+      {
+        "title": "AWS Sales Jumped 39%. Can Amazon’s AI Spending Pay Off?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/aws-sales-jumped-39-amazon-001534650.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 19:15 ET",
+        "pub_ts": 1796170534.0
       },
       {
         "title": "Amazon Launches Discovery Labs to Find New Materials Faster",
@@ -1373,13 +1381,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 16:58 ET",
         "pub_ts": 1796162335.0
-      },
-      {
-        "title": "Chamath on Anthropic’s $104 Billion Loss: “Essentially, Ant Was Profitable.” Here’s What That Means for Amazon and Alphabet",
-        "url": "https://www.tikr.com/blog/chamath-on-anthropics-104-billion-loss-essentially-ant-was-profitable-heres-what-that-means-for-amazon-and-alphabet?ref=yahoofinance&tlnk=yf-261201-gq492jfr&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 16:57 ET",
-        "pub_ts": 1796162266.0
       }
     ],
     "PLTR": [
@@ -3334,21 +3335,21 @@
     "VIXY": 1796170985.465803,
     "NVDA": 1796170578.7820852,
     "TSM": 1796170985.465803,
-    "AMD": 1796169554.7003129,
-    "AVGO": 1796169554.7003129,
-    "AMAT": 1796169554.7003129,
-    "QCOM": 1796169554.7003129,
+    "AMD": 1796171160.2725782,
+    "AVGO": 1796171160.2725782,
+    "AMAT": 1796171160.2725782,
+    "QCOM": 1796171160.2725782,
     "MSFT": 1796170123.5821817,
-    "GOOGL": 1796169554.7003129,
-    "ASML": 1796169554.7003129,
+    "GOOGL": 1796171160.2725782,
+    "ASML": 1796171160.2725782,
     "KOSPI": 1796170985.465803,
-    "META": 1796169554.7003129,
-    "AAPL": 1796169554.7003129,
-    "AMZN": 1796169554.7003129,
-    "PLTR": 1796169554.7003129,
+    "META": 1796171160.2725782,
+    "AAPL": 1796171160.2725782,
+    "AMZN": 1796171160.2725782,
+    "PLTR": 1796171160.2725782,
     "CRWV": 1796170578.7820852,
-    "NBIS": 1796169554.7003129,
-    "NOW": 1796169554.7003129,
+    "NBIS": 1796171160.2725782,
+    "NOW": 1796171160.2725782,
     "BE": 1796170123.5821817,
     "APLD": 1796170123.5821817,
     "VST": 1796170123.5821817,
@@ -3384,17 +3385,17 @@
     "SNDK": 1796170985.465803,
     "CRWD": 1796170985.465803,
     "BTC-USD": 1796170985.465803,
-    "COIN": 1796169554.7003129,
-    "LLY": 1796169554.7003129,
-    "ORCL": 1796169554.7003129,
-    "MRNA": 1796169554.7003129,
-    "MCD": 1796169554.7003129,
-    "NKE": 1796169554.7003129,
-    "V": 1796169554.7003129,
+    "COIN": 1796171160.2725782,
+    "LLY": 1796171160.2725782,
+    "ORCL": 1796171160.2725782,
+    "MRNA": 1796171160.2725782,
+    "MCD": 1796171160.2725782,
+    "NKE": 1796171160.2725782,
+    "V": 1796171160.2725782,
     "JPM": 1796169554.7003129,
     "WMT": 1796169554.7003129,
     "XOM": 1796169554.7003129,
-    "PEP": 1796169554.7003129,
+    "PEP": 1796171160.2725782,
     "CAT": 1796169554.7003129,
     "ANT": 1796169868.274192,
     "XAUUSD": 1796169554.7003129
@@ -3416,7 +3417,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (18:19 ET / 07:19 BJ) [美联储] [降息] [加息]：利率期货押注美联储未来数月继续加息，期权市场却出现一笔规模约4000万美元的反向交易：押注持续紧缩最终可能损害经济，迫使美联储在2027年底前后降息。点击查看",
+    "detail": "⚡ 最新核心快讯 (19:24 ET / 08:24 BJ) [加息] [中东]：近端押加息，远端却防政策急转弯。利率市场已经有人在给经济硬着陆买保险。以色列可能换人，但中东风险并没换剧本。点击查看...",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
