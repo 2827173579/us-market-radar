@@ -3895,9 +3895,13 @@
     "2026-12-02:MSFT/TLT:5M_ENTRY": {
       "device": "PC",
       "ts": 1796218363.097919
+    },
+    "2026-12-02:DEFENSIVE_FLIGHT:red:+2.9": {
+      "device": "PC",
+      "ts": 1796218441.8061707
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796218296.50993,
-  "updated_at": "2026-12-02T13:32:43.097965+00:00"
+  "last_heartbeat_ts": 1796218384.821668,
+  "updated_at": "2026-12-02T13:34:01.806229+00:00"
 }
