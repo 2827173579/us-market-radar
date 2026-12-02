@@ -3641,7 +3641,7 @@ def compute_4h_resonance_signals(
 
 
 DEFAULT_TIME_CYCLE_TICKERS: List[str] = [
-    'SOXL', 'SOXX', 'SOXS', 'SMH', 'QQQ', 'SQQQ',
+    'SOXL', 'SOXX', 'SOXS', 'SMH', 'QQQ', 'TQQQ', 'SQQQ',
     'NVDA', 'TSM', 'MU', 'AMD', 'AVGO', 'MRVL',
     'INTC', 'SNDK', 'KORU', 'BTC-USD', 'TSLA', 'PLTR', 'META', 'AAPL', 'AMZN'
 ]
@@ -5817,7 +5817,7 @@ def generate_report_tables(
             and bool((latest_df['Bias_MA50'] == 1.0).all())
         )
         has_live_structure = ('Bias_MA50' in latest_df.columns) and (not _is_synthetic_const_placeholder)
-        pure_etf_15 = {'QQQ', 'SPY', 'DIA', 'IWM', 'SMH', 'SOXX', 'SOXL', 'KORU', 'IGV', 'TLT', 'GLD', 'VIXY', 'SQQQ', 'SOXS'}
+        pure_etf_15 = {'QQQ', 'TQQQ', 'SPY', 'DIA', 'IWM', 'SMH', 'SOXX', 'SOXL', 'KORU', 'IGV', 'TLT', 'GLD', 'VIXY', 'SQQQ', 'SOXS'}
         is_70_pool = (len(latest_df) > 28)
 
         raw_hist_bars_map: Dict[str, int] = {}
@@ -7788,7 +7788,7 @@ def render_html_dashboard(tables_data: Dict, output_path: str = 'predict_radar_5
 
     # 生成 Table 4-A 做多排行榜与全域 70 标的 HTML (默认展示 Top 5，支持展开全池与按赛道/ETF筛选)
     t4_rows_html = ""
-    pure_etf_set = {'QQQ', 'SPY', 'DIA', 'IWM', 'SMH', 'SOXX', 'SOXL', 'KORU', 'KOSPI', 'KSTR', 'IGV', 'TLT', 'GLD', 'VIXY', 'SQQQ', 'SOXS'}
+    pure_etf_set = {'QQQ', 'TQQQ', 'SPY', 'DIA', 'IWM', 'SMH', 'SOXX', 'SOXL', 'KORU', 'KOSPI', 'KSTR', 'IGV', 'TLT', 'GLD', 'VIXY', 'SQQQ', 'SOXS'}
     etf_count = 0
     for r in all_live:
         rk = int(r['rank'])
@@ -10890,6 +10890,7 @@ EXTENDED_RADAR_SECTOR_MAP: Dict[str, Tuple[str, str]] = {
     'CAT':  ('Energy_Power', '传统行业龙头'),
     # 宏观基准与对冲 ETF
     'QQQ': ('Semiconductors', '大盘与宏观ETF'),
+    'TQQQ': ('Semiconductors', '纳指3倍做多'),
     'SPY':  ('Enterprise_SaaS', '大盘与宏观ETF'),
     'DIA':  ('Enterprise_SaaS', '大盘与宏观ETF'),
     'IWM':  ('Neo_Cloud', '大盘与宏观ETF'),

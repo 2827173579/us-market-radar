@@ -49,7 +49,7 @@ def _assert_clean_embed(testcase: unittest.TestCase, emb_dict: dict) -> None:
 def _build_full_79_pool_fixture(session_code: str = "REGULAR"):
     etf_map = radar.MONITORED_TARGETS["ETFS"]
     stock_map = radar.MONITORED_TARGETS["STOCKS"]
-    assert len(etf_map) == 16 and len(stock_map) == 65
+    assert len(etf_map) == 17 and len(stock_map) == 65
 
     macro_data = {}
     for idx, (tk, meta) in enumerate(etf_map.items()):
@@ -286,7 +286,7 @@ class TestDiscordRadarBot(unittest.TestCase):
 
             loaded = bot.load_radar_snapshot(snap_path)
             self.assertIsNotNone(loaded)
-            self.assertEqual(loaded["ticker_count"], 81)
+            self.assertEqual(loaded["ticker_count"], 82)
             expected_pool = set(radar.MONITORED_TARGETS["ETFS"]) | set(radar.MONITORED_TARGETS["STOCKS"])
             self.assertEqual(set(loaded["tickers"].keys()), expected_pool)
             for idx_sym in ("^VIX", "^VXN", "^VIX3M", "^VVIX", "^TNX"):

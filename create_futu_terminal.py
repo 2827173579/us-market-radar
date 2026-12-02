@@ -541,8 +541,8 @@ def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_
                     _panel_last_close = _pdf.sort_values("Date").groupby("Ticker")["Close"].last().to_dict()
             except Exception:
                 _panel_last_close = {}
-            pure_etf_set = {"QQQ", "SPY", "DIA", "IWM", "SMH", "SOXX", "SOXL", "KORU", "KOSPI", "KSTR", "IGV", "TLT", "GLD", "VIXY", "SQQQ", "SOXS"}
-            offensive_lev_etfs = {"SOXL", "KORU"}
+            pure_etf_set = {"QQQ", "TQQQ", "SPY", "DIA", "IWM", "SMH", "SOXX", "SOXL", "KORU", "KOSPI", "KSTR", "IGV", "TLT", "GLD", "VIXY", "SQQQ", "SOXS"}
+            offensive_lev_etfs = {"TQQQ", "SOXL", "KORU"}
             _exempt_regime_set = {"SQQQ", "SOXS", "VIXY", "TLT", "GLD", "XAUUSD", "KOSPI"}
             _active_regime = str(
                 (weather_info.get("market_regime") if isinstance(weather_info, dict) else None)
@@ -5329,9 +5329,10 @@ def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_
             })
             .catch(() => {});
 
-        // TradingView 交易所标的代码映射 (全量 81 只)
+        // TradingView 交易所标的代码映射 (全量 82 只)
         const SYMBOL_MAP = {
             "QQQ": "NASDAQ:QQQ",
+            "TQQQ": "NASDAQ:TQQQ",
             "SPY": "AMEX:SPY",
             "DIA": "AMEX:DIA",
             "IWM": "AMEX:IWM",
@@ -6605,7 +6606,7 @@ def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_
                 else if (filter === "take_profit" && (m.is_take_profit || (m.signal && (m.signal.includes("止盈") || m.signal.includes("超买") || m.signal.includes("冲顶"))))) match = true;
                 else if (filter === "stop" && (m.is_stop || m.is_deep_pullback || (m.signal && (m.signal.includes("破位") || m.signal.includes("跌破") || m.signal.includes("回踩"))))) match = true;
                 else if (filter === "芯片与半导体" && (t === "SMH" || t === "SOXX" || t === "SOXL" || t === "SOXS" || t === "KORU" || t === "KOSPI" || t === "KSTR")) match = true;
-                else if (filter === "云与软件" && (t === "QQQ" || t === "IGV" || t === "SQQQ")) match = true;
+                else if (filter === "云与软件" && (t === "QQQ" || t === "TQQQ" || t === "IGV" || t === "SQQQ")) match = true;
                 else if (filter === "数字资产" && (t === "BTC-USD" || m.cat === "数字资产")) match = true;
                 else if (filter === "大宗商品" && (t === "GLD" || m.cat === "大宗商品")) match = true;
 

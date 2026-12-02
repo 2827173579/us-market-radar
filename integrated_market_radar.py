@@ -64,6 +64,7 @@ if sys.platform == "win32":
 MONITORED_TARGETS = {
     "ETFS": {
         "QQQ": {"name": "纳指100ETF", "sub": "科技大盘Beta", "cat": "大盘基准"},
+        "TQQQ": {"name": "3倍做多纳指", "sub": "纳指100三倍正向杠杆", "cat": "正向杠杆"},
         "SPY":  {"name": "标普500", "sub": "美股全市场基石", "cat": "大盘基准"},
         "DIA":  {"name": "道琼斯蓝筹", "sub": "美国30大工业蓝筹基石", "cat": "大盘基准"},
         "IWM":  {"name": "罗素2000", "sub": "小盘流动性温度计", "cat": "小盘弹性"},

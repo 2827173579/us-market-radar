@@ -233,7 +233,9 @@ class TestV56ApacAshareAndKstr(unittest.TestCase):
         etfs = radar.MONITORED_TARGETS["ETFS"]
         stocks = radar.MONITORED_TARGETS["STOCKS"]
         self.assertIn("KSTR", etfs)
-        self.assertEqual(len(etfs) + len(stocks), 81)
+        self.assertIn("TQQQ", etfs)
+        self.assertEqual(len(etfs) + len(stocks), 82)
+        self.assertIn("TQQQ", ml5.EXTENDED_RADAR_SECTOR_MAP)
         self.assertIn("KSTR", ml5.EXTENDED_RADAR_SECTOR_MAP)
         for ap_tk in aaf.APAC_ASHARE_TICKER_SET:
             self.assertNotIn(ap_tk, etfs)
