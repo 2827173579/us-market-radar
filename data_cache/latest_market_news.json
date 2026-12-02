@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796210187.689,
-  "updated_at_et": "12-02 06:16 ET",
-  "updated_at_kst": "20:16 KST",
+  "updated_at_ts": 1796210270.505,
+  "updated_at_et": "12-02 06:17 ET",
+  "updated_at_kst": "20:17 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1131,13 +1131,6 @@
         "pub_ts": 1796172236.0
       },
       {
-        "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
-        "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 17:22 ET",
-        "pub_ts": 1796163770.0
-      },
-      {
         "title": "Is TD SYNNEX (SNX) Undervalued After Its Microsoft AI Push?",
         "url": "https://finance.yahoo.com/technology/ai/articles/td-synnex-snx-undervalued-microsoft-090803853.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1150,6 +1143,13 @@
         "source": "Yahoo Finance",
         "time": "12-02 03:10 ET",
         "pub_ts": 1796199017.0
+      },
+      {
+        "title": "Trump’s Immigration Crackdown Bars Microsoft From Sponsoring Green Cards. That’s a Cost Problem for Its Engineers",
+        "url": "https://www.tikr.com/blog/trumps-immigration-crackdown-bars-microsoft-from-sponsoring-green-cards-thats-a-cost-problem-for-its-engineers?ref=yahoofinance&tlnk=yf-261202-x9mgrgj4&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 23:34 ET",
+        "pub_ts": 1796186077.0
       },
       {
         "title": "Satya Nadella’s Microsoft Offered 60,000 Employees a Buyout. A 57-Year-Old Who Takes It Could Owe $9,000 for Rolling Her $1 Million 401(k) Into an IRA",
@@ -3277,6 +3277,13 @@
         "pub_ts": 1796163770.0
       },
       {
+        "title": "How to Invest in Anthropic Stock Without Buying the IPO",
+        "url": "https://www.fool.com/investing/2026/12/02/how-to-invest-in-anthropic-stock-without-buying-the-ipo/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 06:02 ET",
+        "pub_ts": 1796209322.0
+      },
+      {
         "title": "Should You Invest in Anthropic Stock or Stick With an ETF? Here's My Take.",
         "url": "https://www.fool.com/investing/2026/12/02/should-you-invest-in-anthropic-stock-or-stick-with-an-etf-heres-my-take/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3296,13 +3303,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 22:50 ET",
         "pub_ts": 1796183401.0
-      },
-      {
-        "title": "Is OpenAI Accidentally Making the Case for Anthropic?",
-        "url": "https://www.fool.com/investing/2026/12/01/is-openai-accidentally-making-the-case-for-anthropic/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 19:50 ET",
-        "pub_ts": 1796172602.0
       }
     ],
     "XAUUSD": [
@@ -3337,7 +3337,7 @@
     "AVGO": 1796209776.1820886,
     "AMAT": 1796209776.1820886,
     "QCOM": 1796209776.1820886,
-    "MSFT": 1796208738.801097,
+    "MSFT": 1796210270.5050788,
     "GOOGL": 1796209776.1820886,
     "ASML": 1796209776.1820886,
     "KOSPI": 1796209528.1656864,
@@ -3348,15 +3348,15 @@
     "CRWV": 1796209073.6661263,
     "NBIS": 1796209776.1820886,
     "NOW": 1796209776.1820886,
-    "BE": 1796208738.801097,
-    "APLD": 1796208738.801097,
-    "VST": 1796208738.801097,
-    "COHR": 1796208738.801097,
-    "CRDO": 1796208738.801097,
-    "MRVL": 1796208738.801097,
+    "BE": 1796210270.5050788,
+    "APLD": 1796210270.5050788,
+    "VST": 1796210270.5050788,
+    "COHR": 1796210270.5050788,
+    "CRDO": 1796210270.5050788,
+    "MRVL": 1796210270.5050788,
     "AXTI": 1796209073.6661263,
     "AAOI": 1796209073.6661263,
-    "LITE": 1796208738.801097,
+    "LITE": 1796210270.5050788,
     "GLW": 1796209073.6661263,
     "ASTS": 1796209073.6661263,
     "FN": 1796209073.6661263,
@@ -3395,7 +3395,7 @@
     "XOM": 1796210098.160782,
     "PEP": 1796209776.1820886,
     "CAT": 1796210098.160782,
-    "ANT": 1796208738.801097,
+    "ANT": 1796210270.5050788,
     "XAUUSD": 1796210098.160782
   },
   "opex_shield": {
