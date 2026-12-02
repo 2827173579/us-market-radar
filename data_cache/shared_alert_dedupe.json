@@ -3563,9 +3563,13 @@
     "2026-12-01:IWM/MCD:5M_ENTRY+TAKE_PROFIT": {
       "device": "PC",
       "ts": 1796183055.3287294
+    },
+    "2026-12-01:IWM/KSTR/TLT:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796183486.776728
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796183230.2555845,
-  "updated_at": "2026-12-02T03:47:10.255657+00:00"
+  "last_heartbeat_ts": 1796183430.170485,
+  "updated_at": "2026-12-02T03:51:26.776775+00:00"
 }
