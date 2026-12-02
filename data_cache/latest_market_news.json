@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796219778.659,
-  "updated_at_et": "12-02 08:56 ET",
-  "updated_at_kst": "22:56 KST",
+  "updated_at_ts": 1796219894.484,
+  "updated_at_et": "12-02 08:58 ET",
+  "updated_at_kst": "22:58 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261202215735628800",
+      "title": "26年后重返可转债市场！亚马逊一口气融资130亿美元",
+      "summary": "亚马逊正在同时扩大融资规模和自研芯片布局，AI基础设施竞赛的投入仍在增加。",
+      "keywords": [
+        "芯片"
+      ],
+      "pub_ts": 1796219855.0,
+      "time_et": "12-02 08:57 ET",
+      "time_bj": "21:57 BJ",
+      "time_kst": "22:57 KST",
+      "time_display": "08:57 ET / 21:57 BJ"
+    },
     {
       "id": "20261202214513113800",
       "title": "美国“小非农”出炉：优于前值却低于预期，就业降温了？",
@@ -330,19 +343,6 @@
       "time_bj": "15:30 BJ",
       "time_kst": "16:30 KST",
       "time_display": "02:30 ET / 15:30 BJ"
-    },
-    {
-      "id": "20261202152952116800",
-      "title": "美元正在变成“AI概念股”？25万亿海外资金正成最大变量！",
-      "summary": "AI投资热潮正通过吸引海外资本、推动美国经济增长及强化加息预期助力美元重返近20个月高位。但这也意味着，美元指数的命运已与AI资本支出深度捆绑……点击查看...",
-      "keywords": [
-        "加息"
-      ],
-      "pub_ts": 1796196592.0,
-      "time_et": "12-02 02:29 ET",
-      "time_bj": "15:29 BJ",
-      "time_kst": "16:29 KST",
-      "time_display": "02:29 ET / 15:29 BJ"
     }
   ],
   "ticker_news": {
@@ -903,39 +903,39 @@
     ],
     "NVDA": [
       {
-        "title": "Nvidia's CEO fiasco highlights corporate governance failures",
-        "url": "https://finance.yahoo.com/technology/article/nvidias-ceo-fiasco-highlights-corporate-governance-failures-125257080.html?.tsrc=rss",
+        "title": "Huang acknowledges AI chips have been diverted to China in congressional hearing",
+        "url": "https://finance.yahoo.com/markets/article/huang-acknowledges-ai-chips-have-been-diverted-to-china-in-congressional-hearing-135351716.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 07:52 ET",
-        "pub_ts": 1796215977.0
+        "time": "12-02 08:53 ET",
+        "pub_ts": 1796219631.0
+      },
+      {
+        "title": "How Nvidia and Amazon are chasing China's open-source AI lead",
+        "url": "https://finance.yahoo.com/video/nvidia-amazon-chasing-chinas-open-133000021.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 08:30 ET",
+        "pub_ts": 1796218200.0
       },
       {
         "title": "Stock Market Today: Dow Jones Rises, Nasdaq Falls As Lawmakers Criticize Nvidia CEO Huang (Live Coverage)",
         "url": "https://finance.yahoo.com/m/d067d4ee-72f9-3b9e-ae66-71dfd0b6b0c8/stock-market-today%3A-dow-jones.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 08:27 ET",
-        "pub_ts": 1796218077.0
+        "time": "12-02 08:50 ET",
+        "pub_ts": 1796219404.0
       },
       {
-        "title": "Should You Buy Nvidia Stock Before Jensen Huang's Dec. 3 Senate Hearing? Here's What I'm Doing.",
-        "url": "https://www.fool.com/investing/2026/12/02/should-you-buy-nvidia-stock-before-jensen-huang-s-dec-3-senate-hearing-here-s-what-i-m-doing/?.tsrc=rss",
+        "title": "Use Nvidia’s Bounce to Exit Above $170—Why $157 Still Carries Too Much Regulatory Risk",
+        "url": "https://247wallst.com/investing/2026/12/02/use-nvidias-bounce-to-exit-above-170-why-157-still-carries-too-much-regulatory-risk/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 08:19 ET",
-        "pub_ts": 1796217542.0
+        "time": "12-02 08:45 ET",
+        "pub_ts": 1796219158.0
       },
       {
-        "title": "Nasdaq Futures Weaken as Investors Parse Nvidia CEO’s Testimony",
-        "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-weaken-as-investors-parse-nvidia-ceos-testimony-7acfdcf5?.tsrc=rss",
+        "title": "Can You Wait Years For Nvidia To Recover?",
+        "url": "https://www.trefis.com/stock/nvda/articles/630387/can-you-wait-years-for-nvidia-to-recover/2026-12-02?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 08:17 ET",
-        "pub_ts": 1796217420.0
-      },
-      {
-        "title": "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
-        "url": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures-rise%2C-techs.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 08:15 ET",
-        "pub_ts": 1796217306.0
+        "time": "12-02 08:33 ET",
+        "pub_ts": 1796218434.0
       }
     ],
     "TSM": [
@@ -1428,6 +1428,13 @@
         "pub_ts": 1796216394.0
       },
       {
+        "title": "Can Qureight Deal Boost CRWV's Position in the AI Healthcare Market?",
+        "url": "https://finance.yahoo.com/healthcare/articles/qureight-deal-boost-crwvs-position-122300273.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 07:23 ET",
+        "pub_ts": 1796214180.0
+      },
+      {
         "title": "CoreWeave (CRWV) Powers Medical AI Platform For Lung And Heart Disease Research",
         "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-crwv-powers-medical-ai-121208827.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1447,13 +1454,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 16:21 ET",
         "pub_ts": 1796160113.0
-      },
-      {
-        "title": "What Is Driving The Move In CoreWeave Stock?",
-        "url": "https://www.trefis.com/stock/crwv/articles/630198/what-is-driving-the-move-in-coreweave-stock/2026-12-01?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 14:15 ET",
-        "pub_ts": 1796152521.0
       }
     ],
     "NBIS": [
@@ -1791,39 +1791,39 @@
     ],
     "AAOI": [
       {
+        "title": "These 5 Tech Stocks Were November's Biggest Losers",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/5-tech-stocks-were-novembers-131336096.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 08:13 ET",
+        "pub_ts": 1796217216.0
+      },
+      {
         "title": "How Long Can Applied Optoelectronics Keep Burning Cash?",
-        "url": "https://finnhub.io/api/news?id=d3fca2ae22958bbe12b37393bc0056744f02cca1985a784275dd83baa340e30e",
-        "source": "Yahoo",
+        "url": "https://www.trefis.com/stock/aaoi/articles/630108/how-long-can-applied-optoelectronics-keep-burning-cash/2026-12-01?.tsrc=rss",
+        "source": "Yahoo Finance",
         "time": "12-01 11:27 ET",
         "pub_ts": 1796142461.0
       },
       {
         "title": "Applied Optoelectronics Is Up 31% in a Week. Can AAOI Stock Get Back to $80?",
-        "url": "https://finnhub.io/api/news?id=1bb83c6104b8ff80c230ffbd5495d43809400b98dee79eb1762d2710a1585648",
-        "source": "Yahoo",
+        "url": "https://247wallst.com/investing/2026/11/30/applied-optoelectronics-is-up-31-in-a-week-can-aaoi-stock-get-back-to-80/?.tsrc=rss",
+        "source": "Yahoo Finance",
         "time": "11-30 10:02 ET",
         "pub_ts": 1796050977.0
       },
       {
-        "title": "Lindblad, Summit Therapeutics, Western Digital And Other Big Stocks Moving Higher On Monday",
-        "url": "https://finnhub.io/api/news?id=fbed605f7b7279d7e929e75b754708f8b347e1e25502644e2c69831e092ec625",
-        "source": "Benzinga",
-        "time": "11-30 06:17 ET",
-        "pub_ts": 1796037426.0
-      },
-      {
         "title": "Coherent Jumps 12% as Optical Stocks Rebound From Wednesday’s AI Selloff; Applied Optoelectronics and Lumentum Rise 7%",
-        "url": "https://finnhub.io/api/news?id=9532cb77ebe7bc819d9ded3fc36555a3ae63dc33a6cb1f108a7ebeaa615bb9a1",
-        "source": "Yahoo",
+        "url": "https://247wallst.com/investing/2026/11/27/coherent-jumps-12-as-optical-stocks-rebound-from-wednesdays-ai-selloff-applied-optoelectronics-and-lumentum-rise-7/?.tsrc=rss",
+        "source": "Yahoo Finance",
         "time": "11-27 12:06 ET",
         "pub_ts": 1795799198.0
       },
       {
-        "title": "Corning shares are trading lower after the company reported Q1 financial results and issued Q2 sales guidance below estimates.",
-        "url": "https://finnhub.io/api/news?id=c954b68e7a6d5cb8146fc4a50d3bc8b5fac59d105af5c70d152432b65a3f784e",
-        "source": "Benzinga",
-        "time": "11-27 07:20 ET",
-        "pub_ts": 1795782052.0
+        "title": "Applied Optoelectronics (AAOI) Has the Orders. Does It Have the Parts?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/applied-optoelectronics-aaoi-orders-does-144805709.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-26 09:48 ET",
+        "pub_ts": 1795704485.0
       }
     ],
     "LITE": [
@@ -1976,6 +1976,13 @@
     ],
     "SPCX": [
       {
+        "title": "CRDO Stock Gets Hit With Price Target Cuts, JPMorgan Says ‘Execution Is Now Clearly In Question’: Jefferies Says SpaceX Demand Didn't Show Up in Guidance",
+        "url": "https://stocktwits.com/news-articles/markets/equity/crdo-stock-gets-price-target-cuts-jp-morgan-execution-is-now-clearly-in-question/cN5Tk2JR9pj?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 08:36 ET",
+        "pub_ts": 1796218593.0
+      },
+      {
         "title": "Elon Musk's ambitious Starlink expansion hits a new roadblock",
         "url": "https://finance.yahoo.com/technology/articles/elon-musks-ambitious-starlink-expansion-122343941.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2002,13 +2009,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 06:50 ET",
         "pub_ts": 1796212200.0
-      },
-      {
-        "title": "SpaceX's $24 Billion AI Supercomputer Plan Sends Space Stocks Higher",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/spacexs-24-billion-ai-supercomputer-113759613.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 06:37 ET",
-        "pub_ts": 1796211479.0
       }
     ],
     "RKLB": [
@@ -2161,6 +2161,13 @@
     ],
     "KO": [
       {
+        "title": "The Strategy Behind Coca-Cola’s Planned 8% Revenue Drop in 2027",
+        "url": "https://247wallst.com/investing/2026/12/02/the-strategy-behind-coca-colas-planned-8-revenue-drop-in-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 08:33 ET",
+        "pub_ts": 1796218434.0
+      },
+      {
         "title": "Which ETFs Hold Coca Cola As Buffett’s Berkshire Era Ends?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/etfs-hold-coca-cola-buffett-131130992.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2187,13 +2194,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 03:25 ET",
         "pub_ts": 1796199902.0
-      },
-      {
-        "title": "Coca-Cola Is the Third Best-Performing Dow Stock of 2026. Can It Keep the Streak Going in 2027?",
-        "url": "https://www.fool.com/investing/2026/12/02/coca-cola-is-the-third-best-performing-dow-stock-of-2026-can-it-keep-the-streak-going-in-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 01:20 ET",
-        "pub_ts": 1796192402.0
       }
     ],
     "INTC": [
@@ -2309,13 +2309,6 @@
     ],
     "DELL": [
       {
-        "title": "Is Jensen Huang Nvidia's biggest risk?",
-        "url": "https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 16:44 ET",
-        "pub_ts": 1796161475.0
-      },
-      {
         "title": "Aible Minimum Viable Agency(TM), Built on NVIDIA and Benchmarked Across Dell Technologies, HPE, and Independent Testing, Delivers 1,000 Times More Cost-Efficient AI Agents at Scale",
         "url": "https://finance.yahoo.com/technology/ai/articles/aible-minimum-viable-agency-tm-130000578.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2335,6 +2328,13 @@
         "source": "Yahoo Finance",
         "time": "12-01 17:01 ET",
         "pub_ts": 1796162462.0
+      },
+      {
+        "title": "Is Jensen Huang Nvidia's biggest risk?",
+        "url": "https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 16:44 ET",
+        "pub_ts": 1796161475.0
       },
       {
         "title": "Dell Technologies (DELL) Supports Texas Weather Forecasting Infrastructure",
@@ -2390,6 +2390,13 @@
         "pub_ts": 1796215000.0
       },
       {
+        "title": "Tesla To Release Cybercab In Miami; Stock Dips",
+        "url": "https://finance.yahoo.com/m/665f45de-4996-36cc-b628-79b65241baf7/tesla-to-release-cybercab-in.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 08:31 ET",
+        "pub_ts": 1796218277.0
+      },
+      {
         "title": "Ranking the \"Magnificent Seven\" From Most to Least Attractive, Based on Future Cash Flow",
         "url": "https://www.fool.com/investing/2026/12/02/ranking-the-magnificent-seven-from-most-to-least-attractive-based-on-future-cash-flow/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2409,13 +2416,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 07:05 ET",
         "pub_ts": 1796213102.0
-      },
-      {
-        "title": "Tesla says FSD V15 is 25x safer, but there's a catch",
-        "url": "https://www.thestreet.com/automotive/tesla-says-fsd-v15-is-25x-safer-but-theres-a-catch?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 07:03 ET",
-        "pub_ts": 1796212980.0
       }
     ],
     "HPE": [
@@ -3321,7 +3321,7 @@
     "IWM": 1796218840.2123373,
     "SOXX": 1796218840.2123373,
     "SPY": 1796218840.2123373,
-    "QQQ": 1796218337.576919,
+    "QQQ": 1796219894.4835532,
     "KORU": 1796218840.2123373,
     "SOXL": 1796218840.2123373,
     "SMH": 1796218840.2123373,
@@ -3332,7 +3332,7 @@
     "IGV": 1796218840.2123373,
     "SOXS": 1796218840.2123373,
     "VIXY": 1796218840.2123373,
-    "NVDA": 1796218337.576919,
+    "NVDA": 1796219894.4835532,
     "TSM": 1796218840.2123373,
     "AMD": 1796219084.190504,
     "AVGO": 1796219084.190504,
@@ -3346,7 +3346,7 @@
     "AAPL": 1796219084.190504,
     "AMZN": 1796219084.190504,
     "PLTR": 1796219084.190504,
-    "CRWV": 1796218337.576919,
+    "CRWV": 1796219894.4835532,
     "NBIS": 1796219084.190504,
     "NOW": 1796219084.190504,
     "BE": 1796219524.8939056,
@@ -3355,24 +3355,24 @@
     "COHR": 1796219524.8939056,
     "CRDO": 1796219524.8939056,
     "MRVL": 1796219524.8939056,
-    "AXTI": 1796218337.576919,
-    "AAOI": 1796218337.576919,
+    "AXTI": 1796219894.4835532,
+    "AAOI": 1796219894.4835532,
     "LITE": 1796219524.8939056,
-    "GLW": 1796218337.576919,
-    "ASTS": 1796218337.576919,
-    "FN": 1796218337.576919,
-    "SPCX": 1796218337.576919,
-    "RKLB": 1796218337.576919,
-    "FLY": 1796218337.576919,
-    "LUNR": 1796218337.576919,
-    "NASA": 1796218337.576919,
-    "KO": 1796218337.576919,
-    "INTC": 1796218337.576919,
-    "AXP": 1796218337.576919,
-    "VRT": 1796218337.576919,
-    "DELL": 1796218337.576919,
+    "GLW": 1796219894.4835532,
+    "ASTS": 1796219894.4835532,
+    "FN": 1796219894.4835532,
+    "SPCX": 1796219894.4835532,
+    "RKLB": 1796219894.4835532,
+    "FLY": 1796219894.4835532,
+    "LUNR": 1796219894.4835532,
+    "NASA": 1796219894.4835532,
+    "KO": 1796219894.4835532,
+    "INTC": 1796219894.4835532,
+    "AXP": 1796219894.4835532,
+    "VRT": 1796219894.4835532,
+    "DELL": 1796219894.4835532,
     "CEG": 1796218420.0778122,
-    "TSLA": 1796218337.576919,
+    "TSLA": 1796219894.4835532,
     "HPE": 1796218420.0778122,
     "OKLO": 1796218420.0778122,
     "FPS": 1796218420.0778122,
@@ -3416,7 +3416,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (08:45 ET / 21:45 BJ) [非农]：美国ADP私营部门就业新增7.6万人，虽好于前值6.7万，却未达8万预期，招聘动能要冷却了吗？大非农登场前，美元与利率前景再添变数。点击查看…",
+    "detail": "⚡ 最新核心快讯 (08:57 ET / 21:57 BJ) [芯片]：亚马逊正在同时扩大融资规模和自研芯片布局，AI基础设施竞赛的投入仍在增加。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
