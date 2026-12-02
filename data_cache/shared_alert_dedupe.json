@@ -4331,9 +4331,17 @@
     "2026-12-02:SR_ANCHOR:SOXL:R1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796231332.5130181
+    },
+    "2026-12-02:SPCX:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796231480.887099
+    },
+    "2026-12-02:BLUE_BAND:SQQQ:BREAK_BELOW_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796231482.9790843
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796231352.9462929,
-  "updated_at": "2026-12-02T17:10:00.865805+00:00"
+  "last_heartbeat_ts": 1796231423.5562887,
+  "updated_at": "2026-12-02T17:11:22.979130+00:00"
 }
