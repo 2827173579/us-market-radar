@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796253385.21,
-  "updated_at_et": "12-02 18:16 ET",
-  "updated_at_kst": "08:16 KST",
+  "updated_at_ts": 1796253456.485,
+  "updated_at_et": "12-02 18:17 ET",
+  "updated_at_kst": "08:17 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1119,11 +1119,25 @@
     ],
     "MSFT": [
       {
+        "title": "Jensen Huang returns to offense ahead of his Senate testimony",
+        "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 17:16 ET",
+        "pub_ts": 1796249787.0
+      },
+      {
         "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
         "url": "https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-02 17:00 ET",
         "pub_ts": 1796248811.0
+      },
+      {
+        "title": "Snowflake Stock Surges After Revenue Beat and Fresh Microsoft Bet",
+        "url": "https://finance.yahoo.com/m/eb0f7552-f421-3145-8ad4-cceb4adc4fa9/snowflake-stock-surges-after.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 17:54 ET",
+        "pub_ts": 1796252040.0
       },
       {
         "title": "neuRealities Appoints Derrick Connell Chairman of Its Strategic Advisory Board, Adds Omar Ishrak, Dr. Richard S. Isaacs, and Dr. Ainsley MacLean",
@@ -1138,20 +1152,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 16:07 ET",
         "pub_ts": 1796245620.0
-      },
-      {
-        "title": "“We Let the World Down”: Microsoft’s Outlook Outage Could Cost Nearly $500 Million",
-        "url": "https://247wallst.com/investing/2026/12/02/we-let-the-world-down-microsofts-outlook-outage-could-cost-nearly-500-million/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 16:02 ET",
-        "pub_ts": 1796245356.0
-      },
-      {
-        "title": "Microsoft (MSFT) Is Under Fresh Pressure In AI Office Software",
-        "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-under-fresh-pressure-191547394.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 14:15 ET",
-        "pub_ts": 1796238947.0
       }
     ],
     "GOOGL": [
@@ -1711,6 +1711,13 @@
     ],
     "MRVL": [
       {
+        "title": "3 AI Chip Stocks Just Flashed the Same Warning. Here's What Investors Should Do",
+        "url": "https://www.fool.com/investing/2026/12/02/3-ai-chip-stocks-just-flashed-the-same-warning-here-s-what-investors-should-do/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 17:56 ET",
+        "pub_ts": 1796252172.0
+      },
+      {
         "title": "Stock Market Today, Dec. 2: Marvell Rises on Record Revenue and Raised Outlook",
         "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-marvell-rises-on-record-revenue-and-raised-outlook/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1737,13 +1744,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 13:10 ET",
         "pub_ts": 1796235053.0
-      },
-      {
-        "title": "Marvell Technology Faces Dilution Risk From Lumentum Deal, BofA Says",
-        "url": "https://finance.yahoo.com/technology/articles/marvell-technology-faces-dilution-risk-175819038.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 12:58 ET",
-        "pub_ts": 1796234299.0
       }
     ],
     "AXTI": [
@@ -3265,6 +3265,13 @@
     ],
     "ANT": [
       {
+        "title": "Jensen Huang returns to offense ahead of his Senate testimony",
+        "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 17:16 ET",
+        "pub_ts": 1796249787.0
+      },
+      {
         "title": "'Reality checks' are coming for OpenAI, Anthropic next year, expert says",
         "url": "https://finance.yahoo.com/technology/article/reality-checks-are-coming-for-openai-anthropic-next-year-expert-says-183850301.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3291,13 +3298,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 15:16 ET",
         "pub_ts": 1796242577.0
-      },
-      {
-        "title": "Anthropic IPO: 3 ETFs That Could Soon Include ANT Stock",
-        "url": "https://www.fool.com/investing/2026/12/02/anthropic-ipo-3-etfs-could-soon-include-ant-stock/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 14:37 ET",
-        "pub_ts": 1796240231.0
       }
     ],
     "XAUUSD": [
@@ -3369,7 +3369,7 @@
     "AVGO": 1796253069.762623,
     "AMAT": 1796253069.762623,
     "QCOM": 1796253069.762623,
-    "MSFT": 1796251901.0636404,
+    "MSFT": 1796253456.4850192,
     "GOOGL": 1796253069.762623,
     "ASML": 1796253069.762623,
     "KOSPI": 1796252680.6914468,
@@ -3380,15 +3380,15 @@
     "CRWV": 1796252370.7768695,
     "NBIS": 1796253069.762623,
     "NOW": 1796253069.762623,
-    "BE": 1796251901.0636404,
-    "APLD": 1796251901.0636404,
-    "VST": 1796251901.0636404,
-    "COHR": 1796251901.0636404,
-    "CRDO": 1796251901.0636404,
-    "MRVL": 1796251901.0636404,
+    "BE": 1796253456.4850192,
+    "APLD": 1796253456.4850192,
+    "VST": 1796253456.4850192,
+    "COHR": 1796253456.4850192,
+    "CRDO": 1796253456.4850192,
+    "MRVL": 1796253456.4850192,
     "AXTI": 1796252370.7768695,
     "AAOI": 1796252370.7768695,
-    "LITE": 1796251901.0636404,
+    "LITE": 1796253456.4850192,
     "GLW": 1796252370.7768695,
     "ASTS": 1796252370.7768695,
     "FN": 1796252370.7768695,
@@ -3427,7 +3427,7 @@
     "XOM": 1796253149.982798,
     "PEP": 1796253069.762623,
     "CAT": 1796253149.982798,
-    "ANT": 1796251901.0636404,
+    "ANT": 1796253456.4850192,
     "XAUUSD": 1796253149.982798,
     "TQQQ": 1796252762.9850752
   },
