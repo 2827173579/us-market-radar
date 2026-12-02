@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796184842.367,
-  "updated_at_et": "12-01 23:14 ET",
-  "updated_at_kst": "13:14 KST",
+  "updated_at_ts": 1796184978.783,
+  "updated_at_et": "12-01 23:16 ET",
+  "updated_at_kst": "13:16 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -985,6 +985,13 @@
         "pub_ts": 1796163770.0
       },
       {
+        "title": "AMD Warns Memory Crunch Will Hit PC Sales In 2027 — Sees ‘Insatiable Demand’ For Computing Power",
+        "url": "https://stocktwits.com/news-articles/markets/equity/amd-memory-crunch-hit-pc-sales-2027-insatiable-demand-computing-power/cN5TdqWR9YK?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 23:00 ET",
+        "pub_ts": 1796184022.0
+      },
+      {
         "title": "AMD’s Data Center Sales Nearly Doubled. Now Helios Has to Scale",
         "url": "https://finance.yahoo.com/technology/ai/articles/amd-data-center-sales-nearly-001647927.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1004,13 +1011,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 17:54 ET",
         "pub_ts": 1796165687.0
-      },
-      {
-        "title": "Update: US Equity Indexes Rise as Communication Services, Technology Boost AI Trade; Treasury Yields Surge With Crude Oil",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-communication-221403740.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 17:14 ET",
-        "pub_ts": 1796163243.0
       }
     ],
     "AVGO": [
@@ -1348,6 +1348,13 @@
     ],
     "AMZN": [
       {
+        "title": "Amazon Founder Jeff Bezos Just Delivered Great News for Anthropic",
+        "url": "https://www.fool.com/investing/2026/12/01/amazon-founder-jeff-bezos-just-delivered-great-news-for-anthropic/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 22:50 ET",
+        "pub_ts": 1796183401.0
+      },
+      {
         "title": "Amazon.com, Inc. Announces Pricing of $13 Billion 0.75% Convertible Senior Notes",
         "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-inc-announces-pricing-033800448.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1374,13 +1381,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 20:25 ET",
         "pub_ts": 1796174700.0
-      },
-      {
-        "title": "Blackstone Plans $720 Million CMBS for Amazon-Leased Data Center",
-        "url": "https://finance.yahoo.com/real-estate/articles/blackstone-plans-720-million-cmbs-003937953.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 19:39 ET",
-        "pub_ts": 1796171977.0
       }
     ],
     "PLTR": [
@@ -1390,6 +1390,13 @@
         "source": "Yahoo Finance",
         "time": "12-01 18:33 ET",
         "pub_ts": 1796167980.0
+      },
+      {
+        "title": "Why Stifel Analysts Are Betting on Palantir Stock Gaining at Least 15% from Here",
+        "url": "https://www.barchart.com/story/news/9088259/why-stifel-analysts-are-betting-on-palantir-stock-gaining-at-least-15-from-here?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 17:01 ET",
+        "pub_ts": 1796162491.0
       },
       {
         "title": "Stocks Climb Buoyed By AI Trade as Nvidia Gains on Report of Trump Admin Considering a Stake in the Company",
@@ -1411,13 +1418,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 14:09 ET",
         "pub_ts": 1796152142.0
-      },
-      {
-        "title": "Palantir Stock Jumps 6% on Five-Year AI Deal With Italian Drugmaker",
-        "url": "https://finance.yahoo.com/technology/ai/articles/palantir-stock-jumps-6-five-184012353.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 13:40 ET",
-        "pub_ts": 1796150412.0
       }
     ],
     "CRWV": [
@@ -2865,6 +2865,13 @@
     ],
     "LLY": [
       {
+        "title": "Eli Lilly (LLY) Funds New Treatments as Drug Demand Expands",
+        "url": "https://finance.yahoo.com/healthcare/articles/eli-lilly-lly-funds-treatments-035652557.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 22:56 ET",
+        "pub_ts": 1796183812.0
+      },
+      {
         "title": "Eli Lilly: 3 Key Takeaways for Long-Term Investors",
         "url": "https://www.fool.com/earnings/takeaways/2026/12/01/eli-lilly-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2891,13 +2898,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 09:06 ET",
         "pub_ts": 1796133979.0
-      },
-      {
-        "title": "Biolojic Design Announces Multi-Target Collaboration with Lilly to Discover and Develop Multibody Therapeutics Using Biolojic’s AI-Driven Design Platform",
-        "url": "https://finance.yahoo.com/healthcare/articles/biolojic-design-announces-multi-target-120000287.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 07:00 ET",
-        "pub_ts": 1796126400.0
       }
     ],
     "ORCL": [
@@ -3335,21 +3335,21 @@
     "VIXY": 1796184842.367348,
     "NVDA": 1796184475.3624384,
     "TSM": 1796184842.367348,
-    "AMD": 1796183471.0754983,
-    "AVGO": 1796183471.0754983,
-    "AMAT": 1796183471.0754983,
-    "QCOM": 1796183471.0754983,
+    "AMD": 1796184978.7826867,
+    "AVGO": 1796184978.7826867,
+    "AMAT": 1796184978.7826867,
+    "QCOM": 1796184978.7826867,
     "MSFT": 1796183967.5024114,
-    "GOOGL": 1796183471.0754983,
-    "ASML": 1796183471.0754983,
+    "GOOGL": 1796184978.7826867,
+    "ASML": 1796184978.7826867,
     "KOSPI": 1796184842.367348,
-    "META": 1796183471.0754983,
-    "AAPL": 1796183471.0754983,
-    "AMZN": 1796183471.0754983,
-    "PLTR": 1796183471.0754983,
+    "META": 1796184978.7826867,
+    "AAPL": 1796184978.7826867,
+    "AMZN": 1796184978.7826867,
+    "PLTR": 1796184978.7826867,
     "CRWV": 1796184475.3624384,
-    "NBIS": 1796183471.0754983,
-    "NOW": 1796183471.0754983,
+    "NBIS": 1796184978.7826867,
+    "NOW": 1796184978.7826867,
     "BE": 1796183967.5024114,
     "APLD": 1796183967.5024114,
     "VST": 1796183967.5024114,
@@ -3385,17 +3385,17 @@
     "SNDK": 1796184842.367348,
     "CRWD": 1796184842.367348,
     "BTC-USD": 1796184842.367348,
-    "COIN": 1796183471.0754983,
-    "LLY": 1796183471.0754983,
-    "ORCL": 1796183471.0754983,
-    "MRNA": 1796183471.0754983,
-    "MCD": 1796183471.0754983,
-    "NKE": 1796183471.0754983,
-    "V": 1796183471.0754983,
+    "COIN": 1796184978.7826867,
+    "LLY": 1796184978.7826867,
+    "ORCL": 1796184978.7826867,
+    "MRNA": 1796184978.7826867,
+    "MCD": 1796184978.7826867,
+    "NKE": 1796184978.7826867,
+    "V": 1796184978.7826867,
     "JPM": 1796183706.1659489,
     "WMT": 1796183706.1659489,
     "XOM": 1796183706.1659489,
-    "PEP": 1796183471.0754983,
+    "PEP": 1796184978.7826867,
     "CAT": 1796183706.1659489,
     "ANT": 1796183967.5024114,
     "XAUUSD": 1796183706.1659489
