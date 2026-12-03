@@ -5039,9 +5039,13 @@
     "2026-12-03:XAUUSD:5M_ENTRY": {
       "device": "PC",
       "ts": 1796283366.1099718
+    },
+    "2026-12-03:MSFT/CRDO:5M_ENTRY+STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796283648.7618272
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796283381.2047038,
-  "updated_at": "2026-12-03T07:36:21.204758+00:00"
+  "last_heartbeat_ts": 1796283418.803504,
+  "updated_at": "2026-12-03T07:40:48.761912+00:00"
 }
