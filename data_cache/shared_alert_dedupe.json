@@ -5867,9 +5867,13 @@
     "2026-12-03:XAUUSD/NKE/AXP:5M_ENTRY": {
       "device": "PC",
       "ts": 1796314292.58617
+    },
+    "2026-12-03:SR_ANCHOR:QQQ:R1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796314362.9655423
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796314243.513002,
-  "updated_at": "2026-12-03T16:11:32.586220+00:00"
+  "last_heartbeat_ts": 1796314305.1737943,
+  "updated_at": "2026-12-03T16:12:42.969282+00:00"
 }
