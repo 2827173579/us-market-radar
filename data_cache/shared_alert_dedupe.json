@@ -6663,9 +6663,13 @@
     "2026-12-03:TSM/VRT/WDC/SPY/BTC-USD:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
       "ts": 1796337314.92988
+    },
+    "2026-12-03:DEFENSIVE_FLIGHT:blue:-0.4": {
+      "device": "PC",
+      "ts": 1796337636.4612784
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796337326.77455,
-  "updated_at": "2026-12-03T22:35:26.774607+00:00"
+  "last_heartbeat_ts": 1796337585.3396833,
+  "updated_at": "2026-12-03T22:40:36.461332+00:00"
 }
