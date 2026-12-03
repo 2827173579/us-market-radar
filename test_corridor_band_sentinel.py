@@ -452,6 +452,66 @@ class TestCorridorBandSentinel(unittest.TestCase):
                 )
                 self.assertEqual(len(r_next["sr_sent"]), 0)
 
+    def test_kospi_krx_session_points_no_dollar_and_us_overnight_isolation(self):
+        """During Seoul KRX hours (US OVERNIGHT), KOSPI runs Blue Band + S/R in `pt` with KST footer while US stays silent."""
+        captured, fake_open = self._capture_posts()
+        # 2026-12-02 20:05 ET == 2026-12-03 10:05 KST (KRX open, US OVERNIGHT)
+        dt_krx = datetime(2026, 12, 2, 20, 5, tzinfo=ET_TZ)
+        forecasts = {
+            "forecast_date": "2026-12-02",  # US date is 12-02 while KOSPI item date is 12-03 KST
+            "time_slots": ["09:30", "09:35", "09:40", "09:45", "09:50"],
+            "by_ticker": {
+                "QQQ": {
+                    "ticker": "QQQ", "forecast_date": "2026-12-02", "status": "ok", "latest_slot": 4,
+                    "p25_prices": [660.0] * 5, "p50_prices": [664.0] * 5, "p75_prices": [668.0] * 5,
+                    "actual_prices": [664.0, 664.0, 664.0, 664.0, 670.0],
+                    "divergence": {"latest_slot": 4, "latest_time": "09:50", "actual_price": 670.0},
+                },
+                "KOSPI": {
+                    "ticker": "KOSPI", "forecast_date": "2026-12-03", "status": "ok", "latest_slot": 4,
+                    "time_slots": ["09:00", "09:05", "09:10", "09:15", "10:05"],
+                    "p25_prices": [5300.0] * 5, "p50_prices": [5355.0] * 5, "p75_prices": [5404.46] * 5,
+                    "actual_prices": [5355.0, 5355.0, 5355.0, 5395.0, 5412.50],
+                    "divergence": {"latest_slot": 4, "latest_time": "10:05", "actual_price": 5412.50},
+                },
+            },
+        }
+        sr = {
+            "date_et": "2026-12-03",
+            "anchors": {
+                "QQQ": {"anchor_s1": 641.70, "anchor_r1": 663.52},
+                "KOSPI": {"anchor_s1": 5166.06, "anchor_r1": 5327.99, "anchor_r2": 5425.00},
+            },
+        }
+        quotes = {
+            "QQQ": {"active_price": 670.0, "pct_change": 1.2, "vwap": 665.0},
+            "KOSPI": {"active_price": 5412.50, "pct_change": 2.42, "vwap": 5387.37},
+            "KORU": {"active_price": 7.93, "pct_change": 0.57},
+            "SOXX": {"active_price": 141.09, "pct_change": -2.61},
+        }
+
+        with patch("urllib.request.urlopen", side_effect=fake_open):
+            res = cbs.dispatch_qqq_soxx_band_alerts(
+                forecasts, macro_data=quotes, now_et=dt_krx, session_code="OVERNIGHT",
+                state_path=self.state_file, sr_anchors=sr,
+            )
+
+        # Only KOSPI fires (1 blue band break above P75 + 1 near R2 5425.00); QQQ is silent during OVERNIGHT
+        self.assertEqual([x["ticker"] for x in res["sent"]], ["KOSPI"])
+        self.assertEqual([x["ticker"] for x in res["sr_sent"]], ["KOSPI"])
+        self.assertEqual(res["sent"][0]["event"], "BREAK_ABOVE_UPPER")
+        self.assertEqual(res["sr_sent"][0]["event"], "NEAR_RESISTANCE")
+
+        for p in captured:
+            emb = p["embeds"][0]
+            self.assertIn("【KOSPI · 韩盘】", emb["title"])
+            self.assertNotIn("$", emb["title"])
+            self.assertIn("KST", emb["footer"]["text"])
+            first_line = emb["description"].splitlines()[0]
+            self.assertIn("pt", first_line)
+            self.assertNotIn("$", first_line)
+            self.assertIn("KORU", emb["description"])
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

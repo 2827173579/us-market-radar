@@ -29,8 +29,10 @@ from typing import Any, Dict, List, Optional, Tuple
 try:
     from zoneinfo import ZoneInfo
     ET_TZ = ZoneInfo("America/New_York")
+    KST_TZ = ZoneInfo("Asia/Seoul")
 except Exception:  # pragma: no cover
     ET_TZ = timezone(timedelta(hours=-5))
+    KST_TZ = timezone(timedelta(hours=9))
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -43,10 +45,12 @@ DEFAULT_SNAPSHOT_PATH = os.path.join(BASE_DIR, "data_cache", "latest_radar_snaps
 DEFAULT_SR_ANCHORS_PATH = os.path.join(BASE_DIR, "data_cache", "daily_sr_anchors.json")
 DEFAULT_STATE_PATH = os.path.join(BASE_DIR, "data_cache", "corridor_band_state.json")
 
-BAND_WATCH_TICKERS: Tuple[str, ...] = ("QQQ", "SOXX", "TQQQ", "SQQQ", "SOXL", "SOXS")
-SR_WATCH_TICKERS: Tuple[str, ...] = ("QQQ", "SOXX", "TQQQ", "SQQQ", "SOXL", "SOXS")
+BAND_WATCH_TICKERS: Tuple[str, ...] = ("QQQ", "SOXX", "TQQQ", "SQQQ", "SOXL", "SOXS", "KOSPI")
+SR_WATCH_TICKERS: Tuple[str, ...] = ("QQQ", "SOXX", "TQQQ", "SQQQ", "SOXL", "SOXS", "KOSPI")
 LEVERAGED_3X_TICKERS = frozenset({"TQQQ", "SQQQ", "SOXL", "SOXS"})
 INVERSE_3X_TICKERS = frozenset({"SQQQ", "SOXS"})
+KRX_INDEX_TICKERS = frozenset({"KOSPI"})
+POINTS_UNIT_TICKERS = frozenset({"KOSPI"})
 BAND_HYSTERESIS_PCT: float = 0.0005  # 1X 标的 0.05% 回归滞回防贴线抖动
 BAND_3X_HYSTERESIS_PCT: float = 0.0015  # 3X 杠杆 0.15% 回归滞回防贴线洗盘
 BAND_EVENT_COOLDOWN_SEC: float = 180.0  # 1X 同方向穿越冷却 3 分钟
@@ -56,6 +60,7 @@ BAND_3X_COOLDOWN_SEC: float = 300.0  # 3X 杠杆同方向穿越冷却 5 分钟�
 SR_NEAR_PCT_MAP: Dict[str, float] = {
     "QQQ": 0.0035,   # 0.35% 内视为接近支撑/阻力
     "SOXX": 0.0050,  # 0.50% 内视为接近支撑/阻力（半导体波动率更高）
+    "KOSPI": 0.0040, # 0.40% 内视为接近韩综支撑/阻力（约 21 pt）
     "TQQQ": 0.0080,  # 3X 杠杆 0.80% 内视为接近支撑/阻力
     "SQQQ": 0.0080,
     "SOXL": 0.0080,
@@ -64,6 +69,7 @@ SR_NEAR_PCT_MAP: Dict[str, float] = {
 SR_STRONG_BREAK_PCT_MAP: Dict[str, float] = {
     "QQQ": 0.0025,   # 1X 单次强突破/砸破确认阈值 0.25%
     "SOXX": 0.0035,  # 1X 半导体单次强突破/砸破确认阈值 0.35%
+    "KOSPI": 0.0030, # 1X 韩综单次强突破/砸破确认阈值 0.30%
     "TQQQ": 0.0060,  # 3X 杠杆单次强突破/砸破确认阈值 0.60%
     "SQQQ": 0.0060,
     "SOXL": 0.0060,
@@ -439,6 +445,13 @@ def _format_sr_level_name(level_key: str, role: str) -> str:
     return f"阻力 {k}"
 
 
+def _fmt_px(val: float, ticker: str = "") -> str:
+    """按标的类型格式化价格：KOSPI 等点数指数严格不带 `$`（如 `5,401.17 pt`），美股带 `$`。"""
+    if str(ticker or "").strip().upper() in POINTS_UNIT_TICKERS:
+        return f"{val:,.2f} pt"
+    return f"${val:.2f}"
+
+
 def _build_compact_linked_line(
     ticker: str,
     quote_lookup: Dict[str, Any],
@@ -450,6 +463,7 @@ def _build_compact_linked_line(
         "SQQQ": ("QQQ", "TQQQ"),
         "SOXL": ("SOXX", "SOXS"),
         "SOXS": ("SOXX", "SOXL"),
+        "KOSPI": ("KORU", "SOXX"),
     }
     sub_a, sub_b = pairs.get(ticker, ("", ""))
     parts: List[str] = []
@@ -460,7 +474,7 @@ def _build_compact_linked_line(
         if px is None:
             continue
         pct_s = f" (`{pct:+.2f}%`)" if pct is not None else ""
-        parts.append(f"**{sub}** `${px:.2f}`{pct_s}")
+        parts.append(f"**{sub}** `{_fmt_px(px, sub)}`{pct_s}")
     if not parts:
         return "关联：实时报价同步中"
     return "关联：" + " ｜ ".join(parts)
@@ -681,24 +695,49 @@ def dispatch_qqq_soxx_band_alerts(
     }
 
     cur_et = now_et or datetime.now(ET_TZ)
-    if cur_et.weekday() >= 5:
-        res["blocked_reason"] = "WEEKEND"
-        return res
-    if session_code is not None and str(session_code).upper() != "REGULAR":
-        res["blocked_reason"] = f"SESSION_{str(session_code).upper()}"
-        return res
+    cur_kst = cur_et.astimezone(KST_TZ)
+    day_et = cur_et.strftime("%Y-%m-%d")
+    day_kst = cur_kst.strftime("%Y-%m-%d")
 
-    hm_min = cur_et.hour * 60 + cur_et.minute
+    hm_et = cur_et.hour * 60 + cur_et.minute
     try:
         import us_market_calendar as _umc
-        end_min = _umc.get_us_market_close_minutes(cur_et.date()) - 10
+        end_min_et = _umc.get_us_market_close_minutes(cur_et.date()) - 10
     except Exception:
-        end_min = 15 * 60 + 50
-    if not (9 * 60 + 45 <= hm_min <= end_min):
-        res["blocked_reason"] = "OUTSIDE_0945_1550_ET"
+        end_min_et = 15 * 60 + 50
+    us_session_ok = (session_code is None) or (str(session_code).upper() == "REGULAR")
+    us_open = (cur_et.weekday() < 5) and us_session_ok and (9 * 60 + 45 <= hm_et <= end_min_et)
+
+    hm_kst = cur_kst.hour * 60 + cur_kst.minute
+    # 韩交所 KRX 正规盘 09:00~15:30 KST，避开首 15 分钟集合竞价与尾盘 10 分钟 -> 09:15~15:20 KST
+    krx_open = (cur_kst.weekday() < 5) and (9 * 60 + 15 <= hm_kst <= 15 * 60 + 20)
+
+    eff_sr_tickers: Tuple[str, ...] = (
+        tuple(sr_tickers)
+        if sr_tickers is not None
+        else tuple(t for t in SR_WATCH_TICKERS if t in tickers)
+    )
+
+    active_band_tickers = tuple(
+        tk for tk in tickers
+        if ((tk in KRX_INDEX_TICKERS and krx_open) or (tk not in KRX_INDEX_TICKERS and us_open))
+    )
+    active_sr_tickers = tuple(
+        tk for tk in eff_sr_tickers
+        if ((tk in KRX_INDEX_TICKERS and krx_open) or (tk not in KRX_INDEX_TICKERS and us_open))
+    )
+
+    if not active_band_tickers and not active_sr_tickers:
+        if cur_et.weekday() >= 5 and cur_kst.weekday() >= 5:
+            res["blocked_reason"] = "WEEKEND"
+        elif session_code is not None and str(session_code).upper() != "REGULAR":
+            res["blocked_reason"] = f"SESSION_{str(session_code).upper()}"
+        elif cur_et.weekday() >= 5:
+            res["blocked_reason"] = "WEEKEND"
+        else:
+            res["blocked_reason"] = "OUTSIDE_0945_1550_ET"
         return res
 
-    day_et = cur_et.strftime("%Y-%m-%d")
     forecasts_valid = True
     by_ticker: Dict[str, Any] = {}
     doc_date = ""
@@ -713,11 +752,22 @@ def dispatch_qqq_soxx_band_alerts(
         if not isinstance(by_ticker_raw, dict) or not by_ticker_raw:
             forecasts_valid = False
             res["blocked_reason"] = "EMPTY_FORECASTS"
-        elif doc_date and doc_date != day_et:
-            forecasts_valid = False
-            res["blocked_reason"] = "STALE_FORECAST_DATE"
         else:
             by_ticker = by_ticker_raw
+            # 仅当所有活跃标的都没有匹配当日日期时才标记 STALE_FORECAST_DATE
+            any_fresh = False
+            for tk in active_band_tickers:
+                it = by_ticker.get(tk)
+                if not isinstance(it, dict):
+                    continue
+                tk_day = day_kst if tk in KRX_INDEX_TICKERS else day_et
+                it_date = str(it.get("forecast_date") or doc_date or "")
+                if it_date == tk_day:
+                    any_fresh = True
+                    break
+            if not any_fresh and doc_date and doc_date != day_et and doc_date != day_kst:
+                forecasts_valid = False
+                res["blocked_reason"] = "STALE_FORECAST_DATE"
 
     quote_lookup: Dict[str, Any] = {}
     if isinstance(stocks_data, (list, tuple)):
@@ -731,14 +781,8 @@ def dispatch_qqq_soxx_band_alerts(
         for k, v in macro_data.items():
             quote_lookup[str(k).upper()] = v
 
-    eff_sr_tickers: Tuple[str, ...] = (
-        tuple(sr_tickers)
-        if sr_tickers is not None
-        else tuple(t for t in SR_WATCH_TICKERS if t in tickers)
-    )
-
     has_any_sr = False
-    for tk in eff_sr_tickers:
+    for tk in active_sr_tickers:
         lvs, _ = _extract_sr_levels(tk, sr_anchors, quote_lookup)
         if lvs:
             has_any_sr = True
@@ -751,8 +795,11 @@ def dispatch_qqq_soxx_band_alerts(
 
     st_file = state_path or DEFAULT_STATE_PATH
     state = _load_json(st_file)
-    if state.get("date_et") != day_et:
-        state = {"date_et": day_et, "tickers": {}, "sr_tickers": {}}
+    if not isinstance(state, dict):
+        state = {}
+    state.setdefault("date_et", day_et)
+    state["date_et"] = day_et
+    state["date_kst"] = day_kst
     tk_states = state.setdefault("tickers", {})
     sr_states = state.setdefault("sr_tickers", {})
 
@@ -768,19 +815,25 @@ def dispatch_qqq_soxx_band_alerts(
         shared_alert_state = None
         has_shared = False
 
-    # ── Part A: 蓝色波动带 (P25~P75) 四向穿越监测（1X 母指数 + 3X 杠杆 ETF） ──
-    for tk in (tickers if forecasts_valid else ()):
+    # ── Part A: 蓝色波动带 (P25~P75) 四向穿越监测（美股 1X/3X + 韩盘 KOSPI） ──
+    for tk in (active_band_tickers if forecasts_valid else ()):
+        is_krx = tk in KRX_INDEX_TICKERS
+        tk_day = day_kst if is_krx else day_et
+        tz_label = "KST" if is_krx else "ET"
+        cur_local = cur_kst if is_krx else cur_et
+
         item = by_ticker.get(tk)
         if not isinstance(item, dict) or str(item.get("status") or "").lower() != "ok":
             continue
         item_date = str(item.get("forecast_date") or doc_date or "")
-        if item_date != day_et:
+        if item_date != tk_day:
             continue
 
         p25_list = item.get("p25_prices") or []
         p50_list = item.get("p50_prices") or []
         p75_list = item.get("p75_prices") or []
         act_list = item.get("actual_prices") or []
+        tk_slots = item.get("time_slots") or slots
         div = item.get("divergence") or {}
 
         latest_slot = item.get("latest_slot")
@@ -809,7 +862,8 @@ def dispatch_qqq_soxx_band_alerts(
         if cur_px is None or cur_px <= 0:
             continue
 
-        rec = tk_states.get(tk) or {}
+        raw_rec = tk_states.get(tk) or {}
+        rec = raw_rec if (raw_rec.get("date") == tk_day or (raw_rec.get("date") is None and state.get("date_et") == tk_day)) else {}
         prev_zone = rec.get("zone")
         if prev_zone is None and idx - 1 >= 3 and idx - 1 < len(act_list):
             prev_act = _safe_float(act_list[idx - 1])
@@ -824,11 +878,12 @@ def dispatch_qqq_soxx_band_alerts(
         tk_cd = lev_cooldown_sec if is_3x else cooldown_sec
 
         new_zone, event_code = evaluate_band_transition(prev_zone, cur_px, p25, p75, hyst_pct=tk_hyst)
-        if prev_zone != new_zone:
+        if prev_zone != new_zone or raw_rec.get("date") != tk_day:
             state_dirty = True
 
         if event_code is None:
             tk_states[tk] = {
+                "date": tk_day,
                 "zone": new_zone,
                 "last_price": round(cur_px, 4),
                 "last_slot": idx,
@@ -840,31 +895,31 @@ def dispatch_qqq_soxx_band_alerts(
 
         last_events = dict(rec.get("last_events") or {})
         last_ev_ts = float(last_events.get(event_code, 0.0) or 0.0)
-        dedupe_key = f"{day_et}:BLUE_BAND:{tk}:{event_code}"
+        dedupe_key = f"{tk_day}:BLUE_BAND:{tk}:{event_code}"
 
         cooldown_hit = (now_ts - last_ev_ts) < tk_cd
         shared_hit = bool(has_shared and shared_alert_state.is_sent(dedupe_key, max_age=tk_cd))
 
         if not cooldown_hit and not shared_hit:
             meta = EVENT_META[event_code]
-            slot_time = (slots[idx] if idx < len(slots) else "") or str(div.get("latest_time") or cur_et.strftime("%H:%M"))
+            slot_time = (tk_slots[idx] if idx < len(tk_slots) else "") or str(div.get("latest_time") or cur_local.strftime("%H:%M"))
             pct_day_s = f" (`{live_pct:+.2f}%`)" if live_pct is not None else ""
             edge_short = "P75" if "UPPER" in event_code else "P25"
             edge_px = p75 if "UPPER" in event_code else p25
             edge_diff = ((cur_px - edge_px) / edge_px * 100.0) if edge_px > 0 else 0.0
 
-            tk_tag = f"{tk} · 3X" if is_3x else tk
+            tk_tag = f"{tk} · 3X" if is_3x else (f"{tk} · 韩盘" if is_krx else tk)
             inv_note = " ｜ 反向3X防损耗" if is_inv else ""
             title = f"{meta['emoji']} 【{tk_tag}】{meta['label']}"
             desc_lines = [
-                f"现价 **`${cur_px:.2f}`**{pct_day_s} ｜ {edge_short} `${edge_px:.2f}` (`{edge_diff:+.2f}%`) ｜ 蓝带 `${p25:.2f}~${p75:.2f}`",
+                f"现价 **`{_fmt_px(cur_px, tk)}`**{pct_day_s} ｜ {edge_short} `{_fmt_px(edge_px, tk)}` (`{edge_diff:+.2f}%`) ｜ 蓝带 `{_fmt_px(p25, tk)}~{_fmt_px(p75, tk)}`",
                 f"{_build_compact_linked_line(tk, quote_lookup)}{inv_note}",
             ]
             embed = {
                 "title": title,
                 "description": "\n".join(desc_lines),
                 "color": meta["color"],
-                "footer": {"text": f"蓝带哨兵 · {slot_time} ET"},
+                "footer": {"text": f"蓝带哨兵 · {slot_time} {tz_label}"},
             }
             if _post_discord_embed(wh_url, embed, bot_token=bot_tok, channel_id=bot_ch):
                 last_events[event_code] = now_ts
@@ -881,15 +936,20 @@ def dispatch_qqq_soxx_band_alerts(
                 })
 
         tk_states[tk] = {
+            "date": tk_day,
             "zone": new_zone,
             "last_price": round(cur_px, 4),
             "last_slot": idx,
             "last_events": last_events,
         }
 
-    # ── Part B: 支撑带 / 阻力位 (S2/S1/R1/R2) 接近 & 确认冲破/砸破监测（1X 母指数 + 3X 杠杆） ──
-    now_hm_et = cur_et.strftime("%H:%M")
-    for tk in eff_sr_tickers:
+    # ── Part B: 支撑带 / 阻力位 (S2/S1/R1/R2) 接近 & 确认冲破/砸破监测（美股 1X/3X + 韩盘 KOSPI） ──
+    for tk in active_sr_tickers:
+        is_krx = tk in KRX_INDEX_TICKERS
+        tk_day = day_kst if is_krx else day_et
+        tz_label = "KST" if is_krx else "ET"
+        now_hm = (cur_kst if is_krx else cur_et).strftime("%H:%M")
+
         levels, vwap = _extract_sr_levels(tk, sr_anchors, quote_lookup)
         if not levels:
             continue
@@ -911,13 +971,16 @@ def dispatch_qqq_soxx_band_alerts(
         confirm_margin = SR_3X_CONFIRM_MARGIN_PCT if is_3x else SR_CONFIRM_MARGIN_PCT
         tk_sr_cd = SR_3X_EVENT_COOLDOWN_SEC if (is_3x and sr_cooldown_sec == SR_EVENT_COOLDOWN_SEC) else sr_cooldown_sec
 
-        sr_rec = sr_states.get(tk) or {}
+        raw_sr_rec = sr_states.get(tk) or {}
+        sr_rec = raw_sr_rec if (raw_sr_rec.get("date") == tk_day or (raw_sr_rec.get("date") is None and state.get("date_et") == tk_day)) else {}
         lv_map = dict(sr_rec.get("levels") or {})
         sr_last_events = dict(sr_rec.get("last_events") or {})
+        if raw_sr_rec.get("date") != tk_day:
+            state_dirty = True
 
         pct_day_s = f" (`{live_pct:+.2f}%`)" if live_pct is not None else ""
         vwap_part = (
-            f" ｜ VWAP `${vwap:.2f}`({'上' if cur_px >= vwap else '下'})"
+            f" ｜ VWAP `{_fmt_px(vwap, tk)}`({'上' if cur_px >= vwap else '下'})"
             if (vwap and vwap > 0)
             else ""
         )
@@ -953,25 +1016,25 @@ def dispatch_qqq_soxx_band_alerts(
 
             ev_key = f"{lv_key}:{sr_ev}"
             last_sr_ts = float(sr_last_events.get(ev_key, 0.0) or 0.0)
-            dedupe_key = f"{day_et}:SR_ANCHOR:{tk}:{lv_key}:{sr_ev}"
+            dedupe_key = f"{tk_day}:SR_ANCHOR:{tk}:{lv_key}:{sr_ev}"
 
             cooldown_hit = (now_ts - last_sr_ts) < tk_sr_cd
             shared_hit = bool(has_shared and shared_alert_state.is_sent(dedupe_key, max_age=tk_sr_cd))
 
             if not cooldown_hit and not shared_hit:
                 diff_pct = ((cur_px - lv_px) / lv_px * 100.0) if lv_px > 0 else 0.0
-                tk_tag = f"{tk} · 3X" if is_3x else tk
+                tk_tag = f"{tk} · 3X" if is_3x else (f"{tk} · 韩盘" if is_krx else tk)
                 inv_note = " ｜ 反向3X防损耗" if is_inv else ""
-                title = f"{ev_meta['emoji']} 【{tk_tag}】{ev_meta['label']}（{lv_name} ${lv_px:.2f}）"
+                title = f"{ev_meta['emoji']} 【{tk_tag}】{ev_meta['label']}（{lv_name} {_fmt_px(lv_px, tk)}）"
                 desc_lines = [
-                    f"现价 **`${cur_px:.2f}`**{pct_day_s}{vwap_part} ｜ 距 {lv_key} `{diff_pct:+.2f}%`",
+                    f"现价 **`{_fmt_px(cur_px, tk)}`**{pct_day_s}{vwap_part} ｜ 距 {lv_key} `{diff_pct:+.2f}%`",
                     f"{_build_compact_linked_line(tk, quote_lookup)}{inv_note}",
                 ]
                 embed = {
                     "title": title,
                     "description": "\n".join(desc_lines),
                     "color": ev_meta["color"],
-                    "footer": {"text": f"支撑阻力哨兵 · {now_hm_et} ET"},
+                    "footer": {"text": f"支撑阻力哨兵 · {now_hm} {tz_label}"},
                 }
                 if _post_discord_embed(wh_url, embed, username="小豆泥·支撑阻力哨兵", bot_token=bot_tok, channel_id=bot_ch):
                     sr_last_events[ev_key] = now_ts
@@ -989,6 +1052,7 @@ def dispatch_qqq_soxx_band_alerts(
                     })
 
         sr_states[tk] = {
+            "date": tk_day,
             "levels": lv_map,
             "last_price": round(cur_px, 4),
             "last_events": sr_last_events,
