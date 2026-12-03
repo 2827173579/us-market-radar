@@ -4771,9 +4771,13 @@
     "2026-12-03:BLUE_BAND:KOSPI:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
       "ts": 1796260348.6624024
+    },
+    "2026-12-02:DEFENSIVE_FLIGHT:blue:+0.2": {
+      "device": "PC",
+      "ts": 1796260599.1516154
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796260439.680782,
-  "updated_at": "2026-12-03T01:13:59.680834+00:00"
+  "last_heartbeat_ts": 1796260518.467886,
+  "updated_at": "2026-12-03T01:16:39.151662+00:00"
 }
