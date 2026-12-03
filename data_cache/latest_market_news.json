@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796293543.185,
-  "updated_at_et": "12-03 05:25 ET",
-  "updated_at_kst": "19:25 KST",
+  "updated_at_ts": 1796293608.395,
+  "updated_at_et": "12-03 05:26 ET",
+  "updated_at_kst": "19:26 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -912,6 +912,13 @@
         "pub_ts": 1796289520.0
       },
       {
+        "title": "Market Chatter: Nvidia Agreed to Keep Key Technology Out of the US to Secure China's Mellanox Deal Approval",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-nvidia-agreed-keep-100420628.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 05:04 ET",
+        "pub_ts": 1796292260.0
+      },
+      {
         "title": "Why Nvidia's Employee Ratings Matter After the CEO's Return",
         "url": "https://www.fool.com/investing/2026/12/03/why-nvidia-s-employee-ratings-matter-after-the-ceo-s-return/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -931,13 +938,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 04:19 ET",
         "pub_ts": 1796289579.0
-      },
-      {
-        "title": "Nvidia Slide Puts Monolithic Power Systems Stock And AI Chip Alternatives In Focus",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-slide-puts-monolithic-power-091545855.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 04:15 ET",
-        "pub_ts": 1796289345.0
       }
     ],
     "TSM": [
@@ -1141,6 +1141,13 @@
         "pub_ts": 1796248811.0
       },
       {
+        "title": "Amazon, Microsoft Among Tech Companies Backing US Push for Post-Quantum Cybersecurity",
+        "url": "https://finance.yahoo.com/technology/ai/articles/amazon-microsoft-among-tech-companies-095754958.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 04:57 ET",
+        "pub_ts": 1796291874.0
+      },
+      {
         "title": "Microsoft AI CEO Pushes Back on Overbuild Fears: “Things Are Just Getting Started”",
         "url": "https://www.tikr.com/blog/microsoft-ai-overbuild-fears-suleyman-azure-growth?ref=yahoofinance&tlnk=yf-261203-m862w9m4&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1153,16 +1160,23 @@
         "source": "Yahoo Finance",
         "time": "12-02 23:31 ET",
         "pub_ts": 1796272300.0
-      },
-      {
-        "title": "Snowflake Stock Surges After Revenue Beat and Fresh Microsoft Bet",
-        "url": "https://finance.yahoo.com/m/eb0f7552-f421-3145-8ad4-cceb4adc4fa9/snowflake-stock-surges-after.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 17:54 ET",
-        "pub_ts": 1796252040.0
       }
     ],
     "GOOGL": [
+      {
+        "title": "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
+        "url": "https://finance.yahoo.com/markets/article/the-nsa-just-issued-a-chilling-security-warning-crowdstrike-cloudflare-and-palo-alto-networks-stocks-are-soaring-102536720.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 05:25 ET",
+        "pub_ts": 1796293536.0
+      },
+      {
+        "title": "Elon Musk just perfectly explained why bitcoin prices have plunged",
+        "url": "https://finance.yahoo.com/markets/crypto/article/elon-musk-just-perfectly-explained-why-bitcoin-prices-have-plunged-101006041.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 05:10 ET",
+        "pub_ts": 1796292606.0
+      },
       {
         "title": "Amazon, Microsoft Among Tech Companies Backing US Push for Post-Quantum Cybersecurity",
         "url": "https://finance.yahoo.com/technology/ai/articles/amazon-microsoft-among-tech-companies-095754958.html?.tsrc=rss",
@@ -1183,20 +1197,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 03:57 ET",
         "pub_ts": 1796288221.0
-      },
-      {
-        "title": "Why Is Wall Street Suddenly Watching Fermi (FRMI)?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/why-wall-street-suddenly-watching-083555727.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 03:35 ET",
-        "pub_ts": 1796286955.0
-      },
-      {
-        "title": "Tech Majors Commit To New Encryption Standard After Govt Push — Musk Calls It ‘Very Important’, Cloudflare CEO Says ‘Do Not Ignore’",
-        "url": "https://stocktwits.com/news-articles/markets/equity/tech-majors-commit-to-new-encryption-standard-after-govt-push-musk-calls-it-very-important-cloudflare-ceo-says-do-not-ignore/cN55j5PR9q8?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 03:32 ET",
-        "pub_ts": 1796286736.0
       }
     ],
     "ASML": [
@@ -1312,11 +1312,11 @@
     ],
     "AAPL": [
       {
-        "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
-        "url": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html?.tsrc=rss",
+        "title": "Amazon, Microsoft Among Tech Companies Backing US Push for Post-Quantum Cybersecurity",
+        "url": "https://finance.yahoo.com/technology/ai/articles/amazon-microsoft-among-tech-companies-095754958.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 14:29 ET",
-        "pub_ts": 1796239762.0
+        "time": "12-03 04:57 ET",
+        "pub_ts": 1796291874.0
       },
       {
         "title": "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
@@ -1349,18 +1349,25 @@
     ],
     "AMZN": [
       {
-        "title": "Jensen Huang returns to offense ahead of his Senate testimony",
-        "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html?.tsrc=rss",
+        "title": "Amazon targets recyclable packaging in $100m AI research programme",
+        "url": "https://www.packaging-gateway.com/news/amazon-targets-recyclable-packaging-in-100m-ai-research-programme/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 17:16 ET",
-        "pub_ts": 1796249787.0
+        "time": "12-03 05:10 ET",
+        "pub_ts": 1796292642.0
       },
       {
-        "title": "Do enterprises need to have the latest AI models?",
-        "url": "https://finance.yahoo.com/video/enterprises-latest-ai-models-215000461.html?.tsrc=rss",
+        "title": "AWS expands collaboration with Anthropic to deliver on-premises AI",
+        "url": "https://www.verdict.co.uk/aws-expands-collaboration-anthropic/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 16:50 ET",
-        "pub_ts": 1796248200.0
+        "time": "12-03 05:07 ET",
+        "pub_ts": 1796292458.0
+      },
+      {
+        "title": "Amazon, Microsoft Among Tech Companies Backing US Push for Post-Quantum Cybersecurity",
+        "url": "https://finance.yahoo.com/technology/ai/articles/amazon-microsoft-among-tech-companies-095754958.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 04:57 ET",
+        "pub_ts": 1796291874.0
       },
       {
         "title": "Amazon.com Unveils AI Migration Tools, Partner Training at AWS Keynote",
@@ -1375,13 +1382,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 19:56 ET",
         "pub_ts": 1796259384.0
-      },
-      {
-        "title": "Amazon, Meta and Alphabet Are Now “a Third” of the AA Bond Index. That’s a Problem for Their Borrowing Costs",
-        "url": "https://www.tikr.com/blog/amazon-meta-and-alphabet-are-now-a-third-of-the-aa-bond-index-thats-a-problem-for-their-borrowing-costs?ref=yahoofinance&tlnk=yf-261203-hqfjmcjh&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 19:47 ET",
-        "pub_ts": 1796258837.0
       }
     ],
     "PLTR": [
@@ -2940,6 +2940,13 @@
     ],
     "MRNA": [
       {
+        "title": "Moderna (MRNA) Could Be 10% Overvalued As Conference Spotlight Returns",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/moderna-mrna-could-10-overvalued-100809869.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 05:08 ET",
+        "pub_ts": 1796292489.0
+      },
+      {
         "title": "Moderna CEO Sees AI Cutting Drug Development Time—But Data Holds the Key",
         "url": "https://www.marketbeat.com/instant-alerts/event-moderna-ceo-sees-ai-cutting-drug-development-timebut-data-holds-the-key-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2966,13 +2973,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 07:27 ET",
         "pub_ts": 1796214468.0
-      },
-      {
-        "title": "Moderna Stock Rose Again. What's Going On?",
-        "url": "https://www.trefis.com/stock/mrna/articles/630191/moderna-stock-rose-again-what-s-going-on/2026-12-01?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 14:17 ET",
-        "pub_ts": 1796152646.0
       }
     ],
     "MCD": [
@@ -3406,7 +3406,7 @@
     "IWM": 1796292507.661697,
     "SOXX": 1796292507.661697,
     "SPY": 1796292507.661697,
-    "QQQ": 1796292098.971242,
+    "QQQ": 1796293608.3950832,
     "KORU": 1796292507.661697,
     "SOXL": 1796292507.661697,
     "SMH": 1796292507.661697,
@@ -3417,35 +3417,35 @@
     "IGV": 1796292811.0764518,
     "SOXS": 1796292811.0764518,
     "VIXY": 1796292811.0764518,
-    "NVDA": 1796292098.971242,
+    "NVDA": 1796293608.3950832,
     "TSM": 1796292811.0764518,
     "AMD": 1796292811.0764518,
     "AVGO": 1796292811.0764518,
     "AMAT": 1796292811.0764518,
     "QCOM": 1796292811.0764518,
-    "MSFT": 1796292098.971242,
-    "GOOGL": 1796292098.971242,
+    "MSFT": 1796293608.3950832,
+    "GOOGL": 1796293608.3950832,
     "ASML": 1796292811.0764518,
     "KOSPI": 1796292811.0764518,
-    "META": 1796292098.971242,
-    "AAPL": 1796292098.971242,
-    "AMZN": 1796292098.971242,
-    "PLTR": 1796292098.971242,
-    "CRWV": 1796292098.971242,
-    "NBIS": 1796292098.971242,
-    "NOW": 1796292098.971242,
-    "BE": 1796292098.971242,
-    "APLD": 1796292098.971242,
-    "VST": 1796292098.971242,
-    "COHR": 1796292098.971242,
-    "CRDO": 1796292098.971242,
-    "MRVL": 1796292098.971242,
-    "AXTI": 1796292098.971242,
-    "AAOI": 1796292098.971242,
-    "LITE": 1796292098.971242,
+    "META": 1796293608.3950832,
+    "AAPL": 1796293608.3950832,
+    "AMZN": 1796293608.3950832,
+    "PLTR": 1796293608.3950832,
+    "CRWV": 1796293608.3950832,
+    "NBIS": 1796293608.3950832,
+    "NOW": 1796293608.3950832,
+    "BE": 1796293608.3950832,
+    "APLD": 1796293608.3950832,
+    "VST": 1796293608.3950832,
+    "COHR": 1796293608.3950832,
+    "CRDO": 1796293608.3950832,
+    "MRVL": 1796293608.3950832,
+    "AXTI": 1796293608.3950832,
+    "AAOI": 1796293608.3950832,
+    "LITE": 1796293608.3950832,
     "GLW": 1796292219.0005057,
     "ASTS": 1796292507.661697,
-    "FN": 1796292098.971242,
+    "FN": 1796293608.3950832,
     "SPCX": 1796292507.661697,
     "RKLB": 1796292507.661697,
     "FLY": 1796292507.661697,
@@ -3469,10 +3469,10 @@
     "SNDK": 1796292811.0764518,
     "CRWD": 1796292811.0764518,
     "BTC-USD": 1796292811.0764518,
-    "COIN": 1796292098.971242,
-    "LLY": 1796292098.971242,
-    "ORCL": 1796292098.971242,
-    "MRNA": 1796292098.971242,
+    "COIN": 1796293608.3950832,
+    "LLY": 1796293608.3950832,
+    "ORCL": 1796293608.3950832,
+    "MRNA": 1796293608.3950832,
     "MCD": 1796292219.0005057,
     "NKE": 1796292219.0005057,
     "V": 1796292219.0005057,
