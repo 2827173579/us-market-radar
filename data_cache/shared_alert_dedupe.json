@@ -4767,9 +4767,13 @@
     "2026-12-02:FN/CRWD:5M_ENTRY": {
       "device": "PC",
       "ts": 1796260238.2272906
+    },
+    "2026-12-03:BLUE_BAND:KOSPI:BREAK_ABOVE_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796260348.6624024
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796260177.0058777,
-  "updated_at": "2026-12-03T01:10:38.227394+00:00"
+  "last_heartbeat_ts": 1796260260.61426,
+  "updated_at": "2026-12-03T01:12:28.662450+00:00"
 }
