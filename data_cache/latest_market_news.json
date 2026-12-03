@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796334750.159,
-  "updated_at_et": "12-03 16:52 ET",
-  "updated_at_kst": "06:52 KST",
+  "updated_at_ts": 1796334974.582,
+  "updated_at_et": "12-03 16:56 ET",
+  "updated_at_kst": "06:56 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1981,6 +1981,20 @@
         "pub_ts": 1796333030.0
       },
       {
+        "title": "SpaceX and Nvidia Are Co-Developing a Supercomputer -- Here's Why That Should Excite Investors",
+        "url": "https://www.fool.com/investing/2026/12/03/spacex-nvidia-develop-supercomputer-why-should-excite-investors/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 16:46 ET",
+        "pub_ts": 1796334376.0
+      },
+      {
+        "title": "No Deal Yet, But a Tesla-SpaceX Merger Looks Oh So Close",
+        "url": "https://finance.yahoo.com/m/94a8eb50-85eb-371c-9804-cd3d481357e2/no-deal-yet%2C-but-a.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 16:12 ET",
+        "pub_ts": 1796332320.0
+      },
+      {
         "title": "SpaceX and Tesla Are Both Betting Big on This $100 Billion Business",
         "url": "https://www.fool.com/investing/2026/12/03/spacex-and-tesla-are-both-betting-big-on-this-usd100-billion-business/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1993,20 +2007,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 15:14 ET",
         "pub_ts": 1796328843.0
-      },
-      {
-        "title": "Is SpaceX a Millionaire-Maker Stock After Its 38% Pullback?",
-        "url": "https://www.fool.com/investing/2026/12/03/is-spacex-a-millionaire-maker-stock-after-its-38-pullback/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 14:42 ET",
-        "pub_ts": 1796326922.0
-      },
-      {
-        "title": "Tesla and SpaceX Reportedly Aim to Announce Historic Merger Before Christmas. The Stocks Are Behaving Differently.",
-        "url": "https://www.ibtimes.com/tesla-spacex-historic-merger-negotiations-3810493?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 14:25 ET",
-        "pub_ts": 1796325915.0
       }
     ],
     "RKLB": [
@@ -2388,6 +2388,13 @@
         "pub_ts": 1796333030.0
       },
       {
+        "title": "No Deal Yet, But a Tesla-SpaceX Merger Looks Oh So Close",
+        "url": "https://finance.yahoo.com/m/94a8eb50-85eb-371c-9804-cd3d481357e2/no-deal-yet%2C-but-a.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 16:12 ET",
+        "pub_ts": 1796332320.0
+      },
+      {
         "title": "SpaceX and Tesla Are Both Betting Big on This $100 Billion Business",
         "url": "https://www.fool.com/investing/2026/12/03/spacex-and-tesla-are-both-betting-big-on-this-usd100-billion-business/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2407,13 +2414,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 15:42 ET",
         "pub_ts": 1796330529.0
-      },
-      {
-        "title": "RTX Stock And Other Defense Names With Backlog Strength After The Tesla SpaceX Merger Talk",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/rtx-stock-other-defense-names-201403315.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 15:14 ET",
-        "pub_ts": 1796328843.0
       }
     ],
     "HPE": [
@@ -3391,14 +3391,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796333325.3556633,
-    "IWM": 1796333325.3556633,
-    "SOXX": 1796333325.3556633,
-    "SPY": 1796333325.3556633,
+    "DIA": 1796334974.5823028,
+    "IWM": 1796334974.5823028,
+    "SOXX": 1796334974.5823028,
+    "SPY": 1796334974.5823028,
     "QQQ": 1796333954.6805909,
-    "KORU": 1796333325.3556633,
-    "SOXL": 1796333325.3556633,
-    "SMH": 1796333325.3556633,
+    "KORU": 1796334974.5823028,
+    "SOXL": 1796334974.5823028,
+    "SMH": 1796334974.5823028,
     "KSTR": 1796333954.6805909,
     "TLT": 1796333954.6805909,
     "SQQQ": 1796333954.6805909,
@@ -3433,23 +3433,23 @@
     "AAOI": 1796334016.0597067,
     "LITE": 1796334016.0597067,
     "GLW": 1796334351.6725757,
-    "ASTS": 1796333325.3556633,
+    "ASTS": 1796334974.5823028,
     "FN": 1796334016.0597067,
-    "SPCX": 1796333325.3556633,
-    "RKLB": 1796333325.3556633,
-    "FLY": 1796333325.3556633,
-    "LUNR": 1796333325.3556633,
-    "NASA": 1796333325.3556633,
-    "KO": 1796333325.3556633,
-    "INTC": 1796333325.3556633,
-    "AXP": 1796333325.3556633,
-    "VRT": 1796333325.3556633,
-    "DELL": 1796333325.3556633,
-    "CEG": 1796333325.3556633,
-    "TSLA": 1796333325.3556633,
-    "HPE": 1796333325.3556633,
-    "OKLO": 1796333325.3556633,
-    "FPS": 1796333325.3556633,
+    "SPCX": 1796334974.5823028,
+    "RKLB": 1796334974.5823028,
+    "FLY": 1796334974.5823028,
+    "LUNR": 1796334974.5823028,
+    "NASA": 1796334974.5823028,
+    "KO": 1796334974.5823028,
+    "INTC": 1796334974.5823028,
+    "AXP": 1796334974.5823028,
+    "VRT": 1796334974.5823028,
+    "DELL": 1796334974.5823028,
+    "CEG": 1796334974.5823028,
+    "TSLA": 1796334974.5823028,
+    "HPE": 1796334974.5823028,
+    "OKLO": 1796334974.5823028,
+    "FPS": 1796334974.5823028,
     "MU": 1796333954.6805909,
     "SKHY": 1796333954.6805909,
     "WDC": 1796333954.6805909,
@@ -3472,7 +3472,7 @@
     "CAT": 1796334351.6725757,
     "ANT": 1796333325.3556633,
     "XAUUSD": 1796334351.6725757,
-    "TQQQ": 1796333325.3556633,
+    "TQQQ": 1796334974.5823028,
     "SKHYNIX": 1796334351.6725757,
     "SAMSUNG": 1796333954.6805909
   },
