@@ -6011,9 +6011,13 @@
     "2026-12-03:SR_ANCHOR:SOXS:S2:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796318140.573936
+    },
+    "2026-12-03:GLW/FN/LUNR:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796318202.761608
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796318084.3411663,
-  "updated_at": "2026-12-03T17:15:40.573995+00:00"
+  "last_heartbeat_ts": 1796318151.6927757,
+  "updated_at": "2026-12-03T17:16:42.761662+00:00"
 }
