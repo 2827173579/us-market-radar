@@ -5479,9 +5479,65 @@
     "2026-12-03:DEFENSIVE_FLIGHT:green:-1.7": {
       "device": "PC",
       "ts": 1796309075.734715
+    },
+    "2026-12-03:BLUE_BAND:TQQQ:FALL_BELOW_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796309104.9614437
+    },
+    "2026-12-03:BLUE_BAND:SQQQ:RECLAIM_ABOVE_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796309106.9616299
+    },
+    "2026-12-03:SR_ANCHOR:QQQ:R1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796309108.8721035
+    },
+    "2026-12-03:SR_ANCHOR:SMH:R1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796309110.3617835
+    },
+    "2026-12-03:SR_ANCHOR:TSM:R1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796309112.0589473
+    },
+    "2026-12-03:SR_ANCHOR:TSLA:S1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796309113.7588236
+    },
+    "2026-12-03:BLUE_BAND:SMH:FALL_BELOW_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796309123.062449
+    },
+    "2026-12-03:SR_ANCHOR:SOXS:S1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796309124.4930027
+    },
+    "2026-12-03:SR_ANCHOR:TSM:R1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796309125.6733413
+    },
+    "KOL_OPEN:2026-12-03:KOL_KSTR_SHORT_2026-12-03_1": {
+      "device": "PC",
+      "ts": 1796309139.4468057
+    },
+    "2026-12-03:TLT/GLD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796309142.1548874
+    },
+    "2026-12-03:BLUE_BAND:SMH:BREAK_ABOVE_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796309146.8610156
+    },
+    "JIN10_FLASH:20261203224502139800": {
+      "device": "PC",
+      "ts": 1796309147.5905197
+    },
+    "2026-12-03:SR_ANCHOR:SOXL:R2:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796309148.9866526
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796309031.6592577,
-  "updated_at": "2026-12-03T14:44:35.734764+00:00"
+  "last_heartbeat_ts": 1796309085.9671252,
+  "updated_at": "2026-12-03T14:45:48.986693+00:00"
 }
