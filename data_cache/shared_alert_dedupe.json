@@ -4807,9 +4807,13 @@
     "2026-12-02:DEFENSIVE_FLIGHT:blue:-0.5": {
       "device": "PC",
       "ts": 1796262402.906042
+    },
+    "2026-12-02:VST/KSTR:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796262957.7827919
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796262683.719325,
-  "updated_at": "2026-12-03T01:51:23.719379+00:00"
+  "last_heartbeat_ts": 1796262892.153666,
+  "updated_at": "2026-12-03T01:55:57.782839+00:00"
 }
