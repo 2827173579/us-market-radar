@@ -6027,9 +6027,13 @@
     "2026-12-03:QCOM/TSM/GLW/AMD/FN/LUNR/VRT/WDC/KSTR:5M_ENTRY": {
       "device": "PC",
       "ts": 1796318615.324919
+    },
+    "2026-12-03:QQQ/GLD/LLY:5M_ENTRY+TAKE_PROFIT": {
+      "device": "PC",
+      "ts": 1796318675.0160966
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796318390.2518218,
-  "updated_at": "2026-12-03T17:23:35.324965+00:00"
+  "last_heartbeat_ts": 1796318628.2996418,
+  "updated_at": "2026-12-03T17:24:35.016143+00:00"
 }
