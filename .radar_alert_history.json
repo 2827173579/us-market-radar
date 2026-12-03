@@ -50,8 +50,8 @@
       "last_notified_at": 0.0
     },
     "META": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796283853.8963
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "QQQ": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -150,12 +150,12 @@
       "last_notified_at": 1796280566.7626946
     },
     "SAMSUNG": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796283692.7846744
-    },
-    "XAUUSD": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "XAUUSD": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796283896.75768
     }
   },
   "position_peaks": {}
