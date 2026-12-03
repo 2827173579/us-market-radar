@@ -5166,7 +5166,7 @@
     },
     "2026-12-03:LUNR:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796304406.9975777
+      "ts": 1796327788.8929894
     },
     "2026-12-03:DEFENSIVE_FLIGHT:red:+2.7": {
       "device": "PC",
@@ -5506,7 +5506,7 @@
     },
     "2026-12-03:BLUE_BAND:SMH:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796327239.2666721
+      "ts": 1796327749.1812122
     },
     "2026-12-03:SR_ANCHOR:SOXS:S1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -6326,6 +6326,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796327667.273214,
-  "updated_at": "2026-12-03T19:55:15.989868+00:00"
+  "last_heartbeat_ts": 1796327727.14186,
+  "updated_at": "2026-12-03T19:56:28.893050+00:00"
 }
