@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796275933.694,
-  "updated_at_et": "12-03 00:32 ET",
-  "updated_at_kst": "14:32 KST",
+  "updated_at_ts": 1796275988.671,
+  "updated_at_et": "12-03 00:33 ET",
+  "updated_at_kst": "14:33 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -605,39 +605,39 @@
     ],
     "SMH": [
       {
+        "title": "Chip Stocks Just Had Their Best Start to December Since 1997",
+        "url": "https://finnhub.io/api/news?id=93b13df5bbc76518530ced8825098ba45ebd87c4d0d6f4008c241bcfc89e5566",
+        "source": "Yahoo",
+        "time": "12-02 12:03 ET",
+        "pub_ts": 1796230995.0
+      },
+      {
         "title": "SMH vs. SOXX: Nvidia is the Tiebreaker Right Now",
-        "url": "https://www.fool.com/investing/2026/12/02/smh-vs-soxx-nvidia-is-tiebreaker-right-now/?.tsrc=rss",
-        "source": "Yahoo Finance",
+        "url": "https://finnhub.io/api/news?id=341a0488bab1ece3960657da87d885f50f214a7951bac11df8f408ed79d9d9c4",
+        "source": "Yahoo",
         "time": "12-02 09:35 ET",
         "pub_ts": 1796222102.0
       },
       {
+        "title": "Own AMD? Watch Chip Stocks, Not Nvidia",
+        "url": "https://finnhub.io/api/news?id=75f447a5f1148d7878095125cbaa28c39a21c5c07c48cc66fc291ea083fd9f6b",
+        "source": "Yahoo",
+        "time": "12-02 08:55 ET",
+        "pub_ts": 1796219701.0
+      },
+      {
+        "title": "Taiwan Semiconductor is Down 10% in 6 Months: This Wall Street Desk Says 165% Gains to Come",
+        "url": "https://finnhub.io/api/news?id=88ca21cbc606ed203ae8a2564b77eff7d5082f621c7a177eb3eec8020d03af68",
+        "source": "Yahoo",
+        "time": "12-02 08:45 ET",
+        "pub_ts": 1796219125.0
+      },
+      {
         "title": "Huang Capitol Hill Show Triggers Tech Slump Pre-Bell; Asia Mixed, Europe Up",
-        "url": "https://finance.yahoo.com/technology/articles/huang-capitol-hill-show-triggers-111937247.html?.tsrc=rss",
-        "source": "Yahoo Finance",
+        "url": "https://finnhub.io/api/news?id=da04353c5e26b31bbef6bed922537c41bedd5841f65b44b168e1cee29861935d",
+        "source": "Yahoo",
         "time": "12-02 06:19 ET",
         "pub_ts": 1796210377.0
-      },
-      {
-        "title": "Update: US Equity Indexes Rise as Communication Services, Technology Boost AI Trade; Treasury Yields Surge With Crude Oil",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-communication-221403740.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 17:14 ET",
-        "pub_ts": 1796163243.0
-      },
-      {
-        "title": "Update: US Equity Indexes Advance as Communication Services, Technology Boost AI Trade",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-communication-205246376.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 15:52 ET",
-        "pub_ts": 1796158366.0
-      },
-      {
-        "title": "Update: Communication Services, Technology Push US Equity Indexes Higher Amid Soaring Treasury Yields",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/communication-services-technology-push-us-174254492.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 12:42 ET",
-        "pub_ts": 1796146974.0
       }
     ],
     "KSTR": [
@@ -3398,23 +3398,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796274487.6902559,
-    "IWM": 1796274487.6902559,
-    "SOXX": 1796274487.6902559,
-    "SPY": 1796274487.6902559,
+    "DIA": 1796275988.6709151,
+    "IWM": 1796275988.6709151,
+    "SOXX": 1796275988.6709151,
+    "SPY": 1796275988.6709151,
     "QQQ": 1796275933.6937869,
-    "KORU": 1796274487.6902559,
-    "SOXL": 1796274487.6902559,
-    "SMH": 1796274487.6902559,
-    "KSTR": 1796274487.6902559,
-    "TLT": 1796274487.6902559,
-    "SQQQ": 1796274487.6902559,
-    "GLD": 1796274487.6902559,
-    "IGV": 1796274487.6902559,
-    "SOXS": 1796274487.6902559,
-    "VIXY": 1796274487.6902559,
+    "KORU": 1796275988.6709151,
+    "SOXL": 1796275988.6709151,
+    "SMH": 1796275988.6709151,
+    "KSTR": 1796275988.6709151,
+    "TLT": 1796275988.6709151,
+    "SQQQ": 1796275988.6709151,
+    "GLD": 1796275988.6709151,
+    "IGV": 1796275988.6709151,
+    "SOXS": 1796275988.6709151,
+    "VIXY": 1796275988.6709151,
     "NVDA": 1796275933.6937869,
-    "TSM": 1796274487.6902559,
+    "TSM": 1796275988.6709151,
     "AMD": 1796275058.596247,
     "AVGO": 1796275058.596247,
     "AMAT": 1796275058.596247,
@@ -3422,7 +3422,7 @@
     "MSFT": 1796275383.6735854,
     "GOOGL": 1796275058.596247,
     "ASML": 1796275058.596247,
-    "KOSPI": 1796274487.6902559,
+    "KOSPI": 1796275988.6709151,
     "META": 1796275058.596247,
     "AAPL": 1796275058.596247,
     "AMZN": 1796275058.596247,
@@ -3459,12 +3459,12 @@
     "FPS": 1796275933.6937869,
     "MU": 1796275933.6937869,
     "SKHY": 1796275933.6937869,
-    "WDC": 1796274487.6902559,
-    "STX": 1796274487.6902559,
-    "MSTR": 1796274487.6902559,
-    "SNDK": 1796274487.6902559,
-    "CRWD": 1796274487.6902559,
-    "BTC-USD": 1796274487.6902559,
+    "WDC": 1796275988.6709151,
+    "STX": 1796275988.6709151,
+    "MSTR": 1796275988.6709151,
+    "SNDK": 1796275988.6709151,
+    "CRWD": 1796275988.6709151,
+    "BTC-USD": 1796275988.6709151,
     "COIN": 1796275058.596247,
     "LLY": 1796275058.596247,
     "ORCL": 1796275058.596247,
@@ -3479,7 +3479,7 @@
     "CAT": 1796275058.596247,
     "ANT": 1796275383.6735854,
     "XAUUSD": 1796275058.596247,
-    "TQQQ": 1796274487.6902559,
+    "TQQQ": 1796275988.6709151,
     "SKHYNIX": 1796275383.6735854,
     "SAMSUNG": 1796275383.6735854
   },
