@@ -4903,9 +4903,13 @@
     "2026-12-03:SR_ANCHOR:KOSPI:R2:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796270277.6555715
+    },
+    "2026-12-02:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796271652.3148313
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796271579.4690268,
-  "updated_at": "2026-12-03T04:19:39.469078+00:00"
+  "last_heartbeat_ts": 1796271621.776299,
+  "updated_at": "2026-12-03T04:20:52.314881+00:00"
 }
