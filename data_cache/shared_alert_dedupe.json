@@ -5415,9 +5415,29 @@
     "2026-12-03:FN/AXP/KSTR:5M_ENTRY": {
       "device": "PC",
       "ts": 1796308498.659192
+    },
+    "copy_close:2026-12-03:GLD_LONG_2026-11-27:TP_HIT": {
+      "device": "PC",
+      "ts": 1796308561.5771859
+    },
+    "copy_open:2026-12-03:TLT_LONG_2026-12-03": {
+      "device": "PC",
+      "ts": 1796308562.7987883
+    },
+    "copy_open:2026-12-03:NVDA_SHORT_2026-12-03": {
+      "device": "PC",
+      "ts": 1796308563.916484
+    },
+    "copy_open:2026-12-03:ORCL_SHORT_2026-12-03": {
+      "device": "PC",
+      "ts": 1796308566.1489735
+    },
+    "2026-12-03:LUNR/TLT:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796308568.777464
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796308450.7642708,
-  "updated_at": "2026-12-03T14:34:58.659256+00:00"
+  "last_heartbeat_ts": 1796308513.0703702,
+  "updated_at": "2026-12-03T14:36:08.777514+00:00"
 }
