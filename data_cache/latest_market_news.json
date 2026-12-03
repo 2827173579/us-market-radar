@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796274237.269,
-  "updated_at_et": "12-03 00:03 ET",
-  "updated_at_kst": "14:03 KST",
+  "updated_at_ts": 1796274415.18,
+  "updated_at_et": "12-03 00:06 ET",
+  "updated_at_kst": "14:06 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -908,6 +908,13 @@
         "pub_ts": 1796267474.0
       },
       {
+        "title": "Asian stocks rise as Korea, Taiwan rally; Nvidia probe clouds AI trade",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-korea-taiwan-043244348.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 23:32 ET",
+        "pub_ts": 1796272364.0
+      },
+      {
         "title": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
         "url": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -915,25 +922,18 @@
         "pub_ts": 1796270031.0
       },
       {
+        "title": "AI Chip Loan Worth $3.1 Billion Stalls Despite Nvidia Backstop",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ai-chip-loan-worth-3-031435377.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 22:14 ET",
+        "pub_ts": 1796267675.0
+      },
+      {
         "title": "Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Amid Focus On Huang’s Congress Testimony And Fed Policy Decision: BB, CRM, SNOW, MDB Garner Attention",
         "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-futures-slip-nasdaq-futures-gain-amid-focus-on-huang-s-congress-testimony-and-fed-policy-decision-bb-crm-snow-mdb-garner-attention/cN55BDNR9qe?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-02 21:47 ET",
         "pub_ts": 1796266039.0
-      },
-      {
-        "title": "Asian tech firms lead markets higher as traders brush off Wall St swoon",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-tech-firms-lead-markets-024110827.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 21:41 ET",
-        "pub_ts": 1796265670.0
-      },
-      {
-        "title": "Nvidia Lawyer Says Suspected Spy Alice Huang Asked Jensen Huang for Job During Trump’s China Visit — ‘I Find That Incredible,’ Says Lawmaker",
-        "url": "https://finance.yahoo.com/technology/articles/nvidia-lawyer-says-suspected-spy-013713406.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 20:37 ET",
-        "pub_ts": 1796261833.0
       }
     ],
     "TSM": [
@@ -2210,6 +2210,13 @@
         "pub_ts": 1796226818.0
       },
       {
+        "title": "Is Intel Stock a Buy After It Said Its Data Center Chip Shortage Will Last Into 2027?",
+        "url": "https://www.fool.com/investing/2026/12/02/is-intel-stock-a-buy-after-it-said-its-data-center-chip-shortage-will-last-into-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 23:33 ET",
+        "pub_ts": 1796272382.0
+      },
+      {
         "title": "Tesla Reportedly Axes Car Chip Over Memory Snag And Eyes Intel Backup — BofA Sees 20% SpaceX Deal Premium",
         "url": "https://stocktwits.com/news-articles/markets/equity/tesla-reportedly-axes-car-chip-memory-snag-intel-backup-bofa-spacex-deal-premium/cN55anSR9qJ?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2222,13 +2229,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 17:13 ET",
         "pub_ts": 1796249631.0
-      },
-      {
-        "title": "ASML vs. Intel: Which Semiconductor Stock Is a Better Buy for 2027?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/02/asml-vs-intel-which-semiconductor-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 16:20 ET",
-        "pub_ts": 1796246402.0
       }
     ],
     "AXP": [
@@ -3402,7 +3402,7 @@
     "IWM": 1796272910.4857771,
     "SOXX": 1796272910.4857771,
     "SPY": 1796272910.4857771,
-    "QQQ": 1796272862.8926353,
+    "QQQ": 1796274415.180331,
     "KORU": 1796272910.4857771,
     "SOXL": 1796272910.4857771,
     "SMH": 1796272910.4857771,
@@ -3413,7 +3413,7 @@
     "IGV": 1796272910.4857771,
     "SOXS": 1796272910.4857771,
     "VIXY": 1796272910.4857771,
-    "NVDA": 1796272862.8926353,
+    "NVDA": 1796274415.180331,
     "TSM": 1796272910.4857771,
     "AMD": 1796273543.6730487,
     "AVGO": 1796273543.6730487,
@@ -3427,7 +3427,7 @@
     "AAPL": 1796273543.6730487,
     "AMZN": 1796273543.6730487,
     "PLTR": 1796273543.6730487,
-    "CRWV": 1796272862.8926353,
+    "CRWV": 1796274415.180331,
     "NBIS": 1796273543.6730487,
     "NOW": 1796273543.6730487,
     "BE": 1796273846.7799356,
@@ -3436,29 +3436,29 @@
     "COHR": 1796273846.7799356,
     "CRDO": 1796273846.7799356,
     "MRVL": 1796273846.7799356,
-    "AXTI": 1796272862.8926353,
-    "AAOI": 1796272862.8926353,
+    "AXTI": 1796274415.180331,
+    "AAOI": 1796274415.180331,
     "LITE": 1796273846.7799356,
-    "GLW": 1796272862.8926353,
-    "ASTS": 1796272862.8926353,
-    "FN": 1796272862.8926353,
-    "SPCX": 1796272862.8926353,
-    "RKLB": 1796272862.8926353,
-    "FLY": 1796272862.8926353,
-    "LUNR": 1796272862.8926353,
-    "NASA": 1796272862.8926353,
-    "KO": 1796272862.8926353,
-    "INTC": 1796272862.8926353,
-    "AXP": 1796272862.8926353,
-    "VRT": 1796272862.8926353,
-    "DELL": 1796272862.8926353,
-    "CEG": 1796272862.8926353,
-    "TSLA": 1796272862.8926353,
-    "HPE": 1796272862.8926353,
-    "OKLO": 1796272862.8926353,
-    "FPS": 1796272862.8926353,
-    "MU": 1796272862.8926353,
-    "SKHY": 1796272862.8926353,
+    "GLW": 1796274415.180331,
+    "ASTS": 1796274415.180331,
+    "FN": 1796274415.180331,
+    "SPCX": 1796274415.180331,
+    "RKLB": 1796274415.180331,
+    "FLY": 1796274415.180331,
+    "LUNR": 1796274415.180331,
+    "NASA": 1796274415.180331,
+    "KO": 1796274415.180331,
+    "INTC": 1796274415.180331,
+    "AXP": 1796274415.180331,
+    "VRT": 1796274415.180331,
+    "DELL": 1796274415.180331,
+    "CEG": 1796274415.180331,
+    "TSLA": 1796274415.180331,
+    "HPE": 1796274415.180331,
+    "OKLO": 1796274415.180331,
+    "FPS": 1796274415.180331,
+    "MU": 1796274415.180331,
+    "SKHY": 1796274415.180331,
     "WDC": 1796272910.4857771,
     "STX": 1796272910.4857771,
     "MSTR": 1796272910.4857771,
