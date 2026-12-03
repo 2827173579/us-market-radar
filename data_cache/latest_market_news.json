@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796319378.792,
-  "updated_at_et": "12-03 12:36 ET",
-  "updated_at_kst": "02:36 KST",
+  "updated_at_ts": 1796319439.403,
+  "updated_at_et": "12-03 12:37 ET",
+  "updated_at_kst": "02:37 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -3264,6 +3264,20 @@
     ],
     "ANT": [
       {
+        "title": "T. Rowe Price raises $880 million for debut private equity fund - Bloomberg",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/t-rowe-price-raises-880-171626264.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 12:16 ET",
+        "pub_ts": 1796318186.0
+      },
+      {
+        "title": "Jim Cramer has a blunt take on Bitcoin, stock selloff",
+        "url": "https://www.thestreet.com/crypto/markets/jim-cramer-has-a-blunt-take-on-bitcoin-stock-selloff?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 12:06 ET",
+        "pub_ts": 1796317591.0
+      },
+      {
         "title": "Why Anthropic Stock is Climbing Today",
         "url": "https://finance.yahoo.com/markets/stocks/articles/why-anthropic-stock-climbing-today-165459870.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3283,20 +3297,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 10:36 ET",
         "pub_ts": 1796312160.0
-      },
-      {
-        "title": "Anthropic Soars 6% on NSA Encryption Warning as Cloudflare CEO Says “Do Not Ignore This”",
-        "url": "https://www.tikr.com/blog/anthropic-soars-6-on-nsa-encryption-warning-as-cloudflare-ceo-says-do-not-ignore-this?ref=yahoofinance&tlnk=yf-261203-c9hmmcrc&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 10:24 ET",
-        "pub_ts": 1796311457.0
-      },
-      {
-        "title": "Nscale Pushes Planned IPO to 2027, Piling Pressure on Finances",
-        "url": "https://finance.yahoo.com/news/nscale-pushes-planned-ipo-2027-152103362.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 10:21 ET",
-        "pub_ts": 1796311263.0
       }
     ],
     "XAUUSD": [
@@ -3386,14 +3386,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796317916.0578058,
-    "IWM": 1796317916.0578058,
-    "SOXX": 1796317916.0578058,
-    "SPY": 1796317916.0578058,
+    "DIA": 1796319439.4029746,
+    "IWM": 1796319439.4029746,
+    "SOXX": 1796319439.4029746,
+    "SPY": 1796319439.4029746,
     "QQQ": 1796318573.9638922,
-    "KORU": 1796317916.0578058,
-    "SOXL": 1796317916.0578058,
-    "SMH": 1796317916.0578058,
+    "KORU": 1796319439.4029746,
+    "SOXL": 1796319439.4029746,
+    "SMH": 1796319439.4029746,
     "KSTR": 1796318189.1873615,
     "TLT": 1796318189.1873615,
     "SQQQ": 1796318189.1873615,
@@ -3428,23 +3428,23 @@
     "AAOI": 1796318573.9638922,
     "LITE": 1796318573.9638922,
     "GLW": 1796318782.1043015,
-    "ASTS": 1796317916.0578058,
+    "ASTS": 1796319439.4029746,
     "FN": 1796318573.9638922,
-    "SPCX": 1796317916.0578058,
-    "RKLB": 1796317916.0578058,
-    "FLY": 1796317916.0578058,
-    "LUNR": 1796317916.0578058,
-    "NASA": 1796317916.0578058,
-    "KO": 1796317916.0578058,
-    "INTC": 1796317916.0578058,
-    "AXP": 1796317916.0578058,
-    "VRT": 1796317916.0578058,
-    "DELL": 1796317916.0578058,
-    "CEG": 1796317916.0578058,
-    "TSLA": 1796317916.0578058,
-    "HPE": 1796317916.0578058,
-    "OKLO": 1796317916.0578058,
-    "FPS": 1796317916.0578058,
+    "SPCX": 1796319439.4029746,
+    "RKLB": 1796319439.4029746,
+    "FLY": 1796319439.4029746,
+    "LUNR": 1796319439.4029746,
+    "NASA": 1796319439.4029746,
+    "KO": 1796319439.4029746,
+    "INTC": 1796319439.4029746,
+    "AXP": 1796319439.4029746,
+    "VRT": 1796319439.4029746,
+    "DELL": 1796319439.4029746,
+    "CEG": 1796319439.4029746,
+    "TSLA": 1796319439.4029746,
+    "HPE": 1796319439.4029746,
+    "OKLO": 1796319439.4029746,
+    "FPS": 1796319439.4029746,
     "MU": 1796318189.1873615,
     "SKHY": 1796318189.1873615,
     "WDC": 1796318189.1873615,
@@ -3465,9 +3465,9 @@
     "XOM": 1796318782.1043015,
     "PEP": 1796318782.1043015,
     "CAT": 1796318782.1043015,
-    "ANT": 1796317916.0578058,
+    "ANT": 1796319439.4029746,
     "XAUUSD": 1796318782.1043015,
-    "TQQQ": 1796317916.0578058,
+    "TQQQ": 1796319439.4029746,
     "SKHYNIX": 1796318782.1043015,
     "SAMSUNG": 1796318189.1873615
   },
