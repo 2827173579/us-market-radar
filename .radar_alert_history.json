@@ -11,7 +11,7 @@
     },
     "QCOM": {
       "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796338222.4867094
+      "last_notified_at": 1796341843.4901226
     },
     "AMZN": {
       "state": "NORMAL",
@@ -122,8 +122,8 @@
       "last_notified_at": 1796341747.667595
     },
     "TSM": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796341155.5980015
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "LLY": {
       "state": "NORMAL",
@@ -154,8 +154,8 @@
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796341843.4901226
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
