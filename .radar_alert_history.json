@@ -18,8 +18,8 @@
       "last_notified_at": 0.0
     },
     "DIA": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796317075.9816554
     },
     "AXP": {
       "state": "NORMAL",
@@ -106,8 +106,8 @@
       "last_notified_at": 0.0
     },
     "FN": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796316991.560478
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "GOOGL": {
       "state": "NORMAL",
@@ -118,12 +118,12 @@
       "last_notified_at": 0.0
     },
     "TLT": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796316886.4851553
-    },
-    "TSM": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "TSM": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796317075.9816554
     },
     "LLY": {
       "state": "TAKE_PROFIT",
