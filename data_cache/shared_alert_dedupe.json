@@ -4911,9 +4911,13 @@
     "KOL_CLOSE:2026-12-02:KOL_AMAT_SHORT_2026-12-01_2:SL_HIT": {
       "device": "PC",
       "ts": 1796273271.4188983
+    },
+    "2026-12-03:DEFENSIVE_FLIGHT:blue:-0.8": {
+      "device": "PC",
+      "ts": 1796274031.9647982
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796273947.1343088,
-  "updated_at": "2026-12-03T04:59:07.134404+00:00"
+  "last_heartbeat_ts": 1796273986.475419,
+  "updated_at": "2026-12-03T05:00:31.964843+00:00"
 }
