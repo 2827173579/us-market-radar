@@ -5651,9 +5651,17 @@
     "2026-12-03:XAUUSD/LUNR/AXP:5M_ENTRY": {
       "device": "PC",
       "ts": 1796310248.5656939
+    },
+    "2026-12-03:BLUE_BAND:SQQQ:BREAK_BELOW_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796310348.0785024
+    },
+    "2026-12-03:FN/AXP/GLD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796310385.0602446
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796310262.1647842,
-  "updated_at": "2026-12-03T15:05:22.164225+00:00"
+  "last_heartbeat_ts": 1796310333.133652,
+  "updated_at": "2026-12-03T15:06:25.060299+00:00"
 }
