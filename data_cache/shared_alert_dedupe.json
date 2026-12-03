@@ -5046,7 +5046,7 @@
     },
     "2026-12-03:META:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796313546.306339
+      "ts": 1796314824.9614108
     },
     "JIN10_FLASH:20261203154327449800": {
       "device": "PC",
@@ -5895,9 +5895,13 @@
     "2026-12-03:VIX_REGIME:WASHOUT_BOTTOM_WINDOW": {
       "device": "PC",
       "ts": 1796314754.859549
+    },
+    "2026-12-03:DEFENSIVE_FLIGHT:green:-4.3": {
+      "device": "PC",
+      "ts": 1796314827.558396
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796314560.4607465,
-  "updated_at": "2026-12-03T16:19:14.859597+00:00"
+  "last_heartbeat_ts": 1796314770.0714662,
+  "updated_at": "2026-12-03T16:20:27.558440+00:00"
 }
