@@ -6399,9 +6399,13 @@
     "2026-12-03:MU/SKHY/RKLB/QQQ/SPY/DIA/SOXX:5M_ENTRY": {
       "device": "PC",
       "ts": 1796329948.286735
+    },
+    "2026-12-03:BTC-USD:STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796330069.8273487
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796329961.4116197,
-  "updated_at": "2026-12-03T20:33:30.672912+00:00"
+  "last_heartbeat_ts": 1796330022.5560684,
+  "updated_at": "2026-12-03T20:34:29.827407+00:00"
 }
