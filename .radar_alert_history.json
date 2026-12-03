@@ -22,8 +22,8 @@
       "last_notified_at": 1796308629.9618301
     },
     "AXP": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796309018.1964324
     },
     "FLY": {
       "state": "NORMAL",
@@ -50,8 +50,8 @@
       "last_notified_at": 0.0
     },
     "META": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796309018.1964324
     },
     "QQQ": {
       "state": "NORMAL",
@@ -154,8 +154,8 @@
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796309018.1964324
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
