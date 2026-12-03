@@ -62,8 +62,8 @@
       "last_notified_at": 0.0
     },
     "IGV": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796311773.7701602
     },
     "NKE": {
       "state": "NORMAL",
@@ -162,16 +162,16 @@
       "last_notified_at": 1796308435.8598115
     },
     "VRT": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796311711.5986702
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "GLD": {
       "state": "NORMAL",
       "last_notified_at": 0.0
     },
     "MU": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796311660.1592612
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     }
   },
   "position_peaks": {}

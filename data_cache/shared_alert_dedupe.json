@@ -5202,7 +5202,7 @@
     },
     "2026-12-03:IGV:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796302880.9642441
+      "ts": 1796311775.0636978
     },
     "2026-12-03:DEFENSIVE_FLIGHT:yellow:+1.7": {
       "device": "PC",
@@ -5578,7 +5578,7 @@
     },
     "2026-12-03:BLUE_BAND:SPY:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796311339.5732472
+      "ts": 1796311718.4591398
     },
     "2026-12-03:SR_ANCHOR:SMH:R1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -5718,6 +5718,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796311672.5576975,
-  "updated_at": "2026-12-03T15:28:32.714077+00:00"
+  "last_heartbeat_ts": 1796311725.9583466,
+  "updated_at": "2026-12-03T15:29:35.063754+00:00"
 }
