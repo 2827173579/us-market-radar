@@ -6695,9 +6695,13 @@
     "2026-12-03:SR_ANCHOR_POST:SOXS:S2:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796338798.7808468
+    },
+    "2026-12-03:TSM/AMD/SPY:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796338864.4685526
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796338587.087194,
-  "updated_at": "2026-12-03T22:59:58.780900+00:00"
+  "last_heartbeat_ts": 1796338810.6441247,
+  "updated_at": "2026-12-03T23:01:04.468610+00:00"
 }
