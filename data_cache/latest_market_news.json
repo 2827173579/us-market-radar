@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796276406.861,
-  "updated_at_et": "12-03 00:40 ET",
-  "updated_at_kst": "14:40 KST",
+  "updated_at_ts": 1796276651.283,
+  "updated_at_et": "12-03 00:44 ET",
+  "updated_at_kst": "14:44 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261203134000001800",
+      "title": "【今日重点关注的财经数据与事件：2026年12月3日 周四】 ① 16:50 法国11月…",
+      "summary": "【今日重点关注的财经数据与事件：2026年12月3日 周四】 ① 16:50 法国11月服务业PMI终值 ② 16:55 德国11月服务业PMI终值 ③ 17:00 欧元区11月服务业PMI终值 ④ 17:00 欧洲央行行长拉加德举行对话 ⑤ 17:30 英国11月服务业PMI终值 ⑥ 18:00 欧元区10月PPI月率 ⑦ 18:30 美国11月挑战者企业裁员人数 ⑧ 21:30 美国至11月28日当周初请失业金人数 ⑨ 22:45 美国11月标普全球服务业PMI终值 ⑩ 23:00 美国11月ISM非制造业PMI ⑪ 23:00 美国10月工厂订单月率 ⑫ 23:00 黄仁勋出席美国参议院听证会 ⑬ 23:30 美国至11月27日当周EIA天然气库存",
+      "keywords": [
+        "PPI",
+        "标普"
+      ],
+      "pub_ts": 1796276400.0,
+      "time_et": "12-03 00:40 ET",
+      "time_bj": "13:40 BJ",
+      "time_kst": "14:40 KST",
+      "time_display": "00:40 ET / 13:40 BJ"
+    },
     {
       "id": "20261203133910206800",
       "title": "【ETF两市成交额超4000亿元】 12月3日讯，截至目前，ETF两市成交额超4000亿…",
@@ -326,19 +340,6 @@
       "time_bj": "06:04 BJ",
       "time_kst": "07:04 KST",
       "time_display": "17:04 ET / 06:04 BJ"
-    },
-    {
-      "id": "20261203054214783800",
-      "title": "据华盛顿观察家报：美国总统特朗普考虑将资本利得按通胀指数化。",
-      "summary": "据华盛顿观察家报：美国总统特朗普考虑将资本利得按通胀指数化。",
-      "keywords": [
-        "特朗普"
-      ],
-      "pub_ts": 1796247734.0,
-      "time_et": "12-02 16:42 ET",
-      "time_bj": "05:42 BJ",
-      "time_kst": "06:42 KST",
-      "time_display": "16:42 ET / 05:42 BJ"
     }
   ],
   "ticker_news": {
@@ -1047,6 +1048,13 @@
     ],
     "AMAT": [
       {
+        "title": "Applied Materials Sees No AI Spending Slowdown, Expects Revenue to Rise Over 40%",
+        "url": "https://www.marketbeat.com/instant-alerts/event-applied-materials-sees-no-ai-spending-slowdown-expects-revenue-to-rise-over-40-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 00:12 ET",
+        "pub_ts": 1796274733.0
+      },
+      {
         "title": "Should Record Quarter Outlook Require Action From Applied Materials Stock Investors?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/record-quarter-outlook-require-action-031755982.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1073,13 +1081,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 20:35 ET",
         "pub_ts": 1796175325.0
-      },
-      {
-        "title": "Applied Materials, Inc. (AMAT) is Officially the #21 Stock Among Hedge Funds",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-inc-amat-officially-134905798.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 08:49 ET",
-        "pub_ts": 1796132945.0
       }
     ],
     "QCOM": [
@@ -1165,11 +1166,11 @@
         "pub_ts": 1796250152.0
       },
       {
-        "title": "Anthropic: Historic Growth & A Bullish IPO Setup",
-        "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-historic-growth-bullish-ipo-210700687.html?.tsrc=rss",
+        "title": "Jim Cramer Picks Micron Over SK Hynix — Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year",
+        "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-micron-over-sk-hynix-analyst-nvda-goog-ai-memory-demand-next-year/cN55gHAR9qg?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 16:07 ET",
-        "pub_ts": 1796245620.0
+        "time": "12-03 00:14 ET",
+        "pub_ts": 1796274890.0
       },
       {
         "title": "Alphabet (GOOGL) Stock Looks Reasonable Given Its Cash Flow Outlook",
@@ -1381,36 +1382,36 @@
     "PLTR": [
       {
         "title": "Datadog vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027?",
-        "url": "https://finnhub.io/api/news?id=a213a4da0f26609f88f437d1b96b64fcab229d9a61cf3a0202b93ff5cba5ea3f",
-        "source": "Yahoo",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/02/datadog-vs-palantir-technologies-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
         "time": "12-02 15:20 ET",
         "pub_ts": 1796242802.0
       },
       {
         "title": "Palantir Technologies (PLTR) Wins Fresh Analyst Backing, Is The Stock Fully Valued?",
-        "url": "https://finnhub.io/api/news?id=e93e69f3661f066632f417dd068442c4f446adeb6004a451c1047ef6d7560642",
-        "source": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-pltr-wins-fresh-200957690.html?.tsrc=rss",
+        "source": "Yahoo Finance",
         "time": "12-02 15:09 ET",
         "pub_ts": 1796242197.0
       },
       {
         "title": "AI Partnership Altering The Investment Case For Palantir Stock (PLTR)?",
-        "url": "https://finnhub.io/api/news?id=251fefe732dbabd65bafbc9eb3e59457447b26494a9c0957126975e1e11992ae",
-        "source": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/ai-partnership-altering-investment-case-191518013.html?.tsrc=rss",
+        "source": "Yahoo Finance",
         "time": "12-02 14:15 ET",
         "pub_ts": 1796238918.0
       },
       {
         "title": "Palantir Stock Nearly Flat Over a Year: Is PLTR Worth Buying Now?",
-        "url": "https://finnhub.io/api/news?id=93a880dc6b9b4ecb32df773b6a209c3876e58f6d02370796605818b864543367",
-        "source": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-nearly-flat-over-171300735.html?.tsrc=rss",
+        "source": "Yahoo Finance",
         "time": "12-02 12:13 ET",
         "pub_ts": 1796231580.0
       },
       {
         "title": "Why Did Palantir Stock Jump?",
-        "url": "https://finnhub.io/api/news?id=b1391b4d172aa32e5c66a21d3f05b01da9644e515001dc374afaf0eb6d9d5597",
-        "source": "Yahoo",
+        "url": "https://www.trefis.com/stock/pltr/articles/630662/why-did-palantir-stock-jump/2026-12-02?.tsrc=rss",
+        "source": "Yahoo Finance",
         "time": "12-02 11:52 ET",
         "pub_ts": 1796230369.0
       }
@@ -1454,6 +1455,13 @@
     ],
     "NBIS": [
       {
+        "title": "Nebius Needs a Rally to Avoid Nasdaq-100 Removal. Here’s What Forced Selling Would Miss",
+        "url": "https://www.tikr.com/blog/nebius-nasdaq-100-removal-rally-needed-close?ref=yahoofinance&tlnk=yf-261203-2395ghw8&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 00:15 ET",
+        "pub_ts": 1796274901.0
+      },
+      {
         "title": "Nebius Just Gained 18% in a Week. Can NBIS Stock Make a ‘Forever Floor’ Out of $100?",
         "url": "https://247wallst.com/investing/2026/12/02/nebius-just-gained-18-in-a-week-can-nbis-stock-make-a-forever-floor-out-of-100/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1480,13 +1488,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 14:41 ET",
         "pub_ts": 1796154117.0
-      },
-      {
-        "title": "Nvidia CFO’s Endorsement Sends CoreWeave and Nebius Stocks Soaring",
-        "url": "https://finance.yahoo.com/m/805e1ecc-af76-3685-b8cd-ec9d8123d771/nvidia-cfo%E2%80%99s-endorsement.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 14:24 ET",
-        "pub_ts": 1796153040.0
       }
     ],
     "NOW": [
@@ -3413,21 +3414,21 @@
     "VIXY": 1796275988.6709151,
     "NVDA": 1796275933.6937869,
     "TSM": 1796275988.6709151,
-    "AMD": 1796275058.596247,
-    "AVGO": 1796275058.596247,
-    "AMAT": 1796275058.596247,
-    "QCOM": 1796275058.596247,
+    "AMD": 1796276651.2830727,
+    "AVGO": 1796276651.2830727,
+    "AMAT": 1796276651.2830727,
+    "QCOM": 1796276651.2830727,
     "MSFT": 1796275383.6735854,
-    "GOOGL": 1796275058.596247,
-    "ASML": 1796275058.596247,
+    "GOOGL": 1796276651.2830727,
+    "ASML": 1796276651.2830727,
     "KOSPI": 1796275988.6709151,
-    "META": 1796275058.596247,
-    "AAPL": 1796275058.596247,
-    "AMZN": 1796275058.596247,
-    "PLTR": 1796275058.596247,
+    "META": 1796276651.2830727,
+    "AAPL": 1796276651.2830727,
+    "AMZN": 1796276651.2830727,
+    "PLTR": 1796276651.2830727,
     "CRWV": 1796275933.6937869,
-    "NBIS": 1796275058.596247,
-    "NOW": 1796275058.596247,
+    "NBIS": 1796276651.2830727,
+    "NOW": 1796276651.2830727,
     "BE": 1796275383.6735854,
     "APLD": 1796275383.6735854,
     "VST": 1796275383.6735854,
@@ -3463,20 +3464,20 @@
     "SNDK": 1796275988.6709151,
     "CRWD": 1796275988.6709151,
     "BTC-USD": 1796275988.6709151,
-    "COIN": 1796275058.596247,
-    "LLY": 1796275058.596247,
-    "ORCL": 1796275058.596247,
-    "MRNA": 1796275058.596247,
-    "MCD": 1796275058.596247,
-    "NKE": 1796275058.596247,
-    "V": 1796275058.596247,
-    "JPM": 1796275058.596247,
-    "WMT": 1796275058.596247,
-    "XOM": 1796275058.596247,
-    "PEP": 1796275058.596247,
-    "CAT": 1796275058.596247,
+    "COIN": 1796276651.2830727,
+    "LLY": 1796276651.2830727,
+    "ORCL": 1796276651.2830727,
+    "MRNA": 1796276651.2830727,
+    "MCD": 1796276651.2830727,
+    "NKE": 1796276651.2830727,
+    "V": 1796276651.2830727,
+    "JPM": 1796276651.2830727,
+    "WMT": 1796276651.2830727,
+    "XOM": 1796276651.2830727,
+    "PEP": 1796276651.2830727,
+    "CAT": 1796276651.2830727,
     "ANT": 1796275383.6735854,
-    "XAUUSD": 1796275058.596247,
+    "XAUUSD": 1796276651.2830727,
     "TQQQ": 1796275988.6709151,
     "SKHYNIX": 1796275383.6735854,
     "SAMSUNG": 1796275383.6735854
@@ -3498,7 +3499,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (00:39 ET / 13:39 BJ) [半导体]：【ETF两市成交额超4000亿元】 12月3日讯，截至目前，ETF两市成交额超4000亿元。其中，成交额最高的非货币型ETF分别是中韩半导体ETF(513310)、创业板ETF(159915",
+    "detail": "⚡ 最新核心快讯 (00:40 ET / 13:40 BJ) [PPI] [标普]：【今日重点关注的财经数据与事件：2026年12月3日 周四】 ① 16:50 法国11月服务业PMI终值 ② 16:55 德国11月服务业PMI终值 ③ 17:00 欧元区11月服务业PMI",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {

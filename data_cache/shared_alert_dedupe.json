@@ -4943,9 +4943,17 @@
     "2026-12-03:META/LUNR/CRDO:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
       "ts": 1796276373.583161
+    },
+    "JIN10_FLASH:20261203133910206800": {
+      "device": "PC",
+      "ts": 1796276424.0649521
+    },
+    "2026-12-03:QQQ/KOSPI:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796276722.1665835
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796276390.483973,
-  "updated_at": "2026-12-03T05:39:50.484019+00:00"
+  "last_heartbeat_ts": 1796276432.432487,
+  "updated_at": "2026-12-03T05:45:22.166629+00:00"
 }
