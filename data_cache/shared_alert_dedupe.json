@@ -5879,9 +5879,13 @@
     "2026-12-03:AXP/TLT:5M_ENTRY": {
       "device": "PC",
       "ts": 1796314426.7190015
+    },
+    "2026-12-03:SR_ANCHOR:SOXS:S2:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796314452.4024975
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796314376.63831,
-  "updated_at": "2026-12-03T16:13:46.719080+00:00"
+  "last_heartbeat_ts": 1796314438.2523203,
+  "updated_at": "2026-12-03T16:14:12.402806+00:00"
 }
