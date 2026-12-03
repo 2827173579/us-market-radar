@@ -5486,7 +5486,7 @@
     },
     "2026-12-03:BLUE_BAND:SQQQ:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796327240.3812544
+      "ts": 1796327792.9416468
     },
     "2026-12-03:SR_ANCHOR:QQQ:R1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -6138,7 +6138,7 @@
     },
     "2026-12-03:BLUE_BAND:SOXX:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796327226.3709662
+      "ts": 1796327855.3726184
     },
     "2026-12-03:XAUUSD/GLW/MU/AMD/FN/SKHY/WDC/NKE/QQQ/DIA/SOXX/KSTR:5M_ENTRY": {
       "device": "PC",
@@ -6150,7 +6150,7 @@
     },
     "2026-12-03:BLUE_BAND:SOXX:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796326724.7648127
+      "ts": 1796327853.2103016
     },
     "2026-12-03:RKLB/SPY:5M_ENTRY": {
       "device": "PC",
@@ -6326,6 +6326,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796327727.14186,
-  "updated_at": "2026-12-03T19:56:28.893050+00:00"
+  "last_heartbeat_ts": 1796327801.349828,
+  "updated_at": "2026-12-03T19:57:35.372678+00:00"
 }
