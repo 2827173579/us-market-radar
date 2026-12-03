@@ -5486,7 +5486,7 @@
     },
     "2026-12-03:BLUE_BAND:SQQQ:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796309106.9616299
+      "ts": 1796310322.1641762
     },
     "2026-12-03:SR_ANCHOR:QQQ:R1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -5654,6 +5654,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796310201.079692,
-  "updated_at": "2026-12-03T15:04:08.565740+00:00"
+  "last_heartbeat_ts": 1796310262.1647842,
+  "updated_at": "2026-12-03T15:05:22.164225+00:00"
 }
