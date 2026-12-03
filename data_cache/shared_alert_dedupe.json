@@ -5839,9 +5839,17 @@
     "2026-12-03:SR_ANCHOR:SMH:R2:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796313804.5748658
+    },
+    "2026-12-03:SR_ANCHOR:SOXX:R2:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796313819.353889
+    },
+    "2026-12-03:META/NKE:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796313882.7370884
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796313764.3714583,
-  "updated_at": "2026-12-03T16:03:24.574914+00:00"
+  "last_heartbeat_ts": 1796313823.3661811,
+  "updated_at": "2026-12-03T16:04:42.737136+00:00"
 }
