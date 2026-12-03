@@ -5931,9 +5931,13 @@
     "2026-12-03:META/VST/SPCX/LUNR/AXP/DIA:5M_ENTRY": {
       "device": "PC",
       "ts": 1796315516.3642805
+    },
+    "2026-12-03:KSTR/BTC-USD:5M_ENTRY+STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796315641.7900503
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796315528.790287,
-  "updated_at": "2026-12-03T16:32:53.526289+00:00"
+  "last_heartbeat_ts": 1796315585.2004952,
+  "updated_at": "2026-12-03T16:34:01.790099+00:00"
 }
