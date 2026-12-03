@@ -5139,9 +5139,13 @@
     "2026-12-03:SPCX/IGV:5M_ENTRY": {
       "device": "PC",
       "ts": 1796290613.3478978
+    },
+    "2026-12-03:RKLB/LUNR/CRDO:5M_ENTRY+STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796290911.5571394
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796290804.071813,
-  "updated_at": "2026-12-03T09:40:44.760827+00:00"
+  "last_heartbeat_ts": 1796290857.0185113,
+  "updated_at": "2026-12-03T09:41:51.557403+00:00"
 }
