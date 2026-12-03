@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796267986.399,
-  "updated_at_et": "12-02 22:19 ET",
-  "updated_at_kst": "12:19 KST",
+  "updated_at_ts": 1796268173.602,
+  "updated_at_et": "12-02 22:22 ET",
+  "updated_at_kst": "12:22 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261203112206533800",
+      "title": "美日连续上涨触发干预警报，欧元区正面临“滞胀”危机",
+      "summary": "美联储四日注资超过千亿美元，代价是美元信用被消耗；可美元没跌，与其说是因为它自身强，不如说是因为对手更弱......",
+      "keywords": [
+        "美联储"
+      ],
+      "pub_ts": 1796268126.0,
+      "time_et": "12-02 22:22 ET",
+      "time_bj": "11:22 BJ",
+      "time_kst": "12:22 KST",
+      "time_display": "22:22 ET / 11:22 BJ"
+    },
     {
       "id": "20261203111421670800",
       "title": "ADP撕开加息裂痕，但金价彻底翻身还要等...",
@@ -322,19 +335,6 @@
         "原油"
       ],
       "pub_ts": 1796225423.0,
-      "time_et": "12-02 10:30 ET",
-      "time_bj": "23:30 BJ",
-      "time_kst": "00:30 KST",
-      "time_display": "10:30 ET / 23:30 BJ"
-    },
-    {
-      "id": "20261202233003550800",
-      "title": "美国至11月27日当周EIA原油库存 328.8万桶，预期36.3万桶，前值110.9万…",
-      "summary": "美国至11月27日当周EIA原油库存 328.8万桶，预期36.3万桶，前值110.9万桶。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796225403.0,
       "time_et": "12-02 10:30 ET",
       "time_bj": "23:30 BJ",
       "time_kst": "00:30 KST",
@@ -899,11 +899,25 @@
     ],
     "NVDA": [
       {
+        "title": "Nvidia CEO Jensen Huang commits to stopping chip smuggling ahead of Senate testimony",
+        "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-commits-to-stopping-chip-smuggling-ahead-of-senate-testimony-031114430.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 22:11 ET",
+        "pub_ts": 1796267474.0
+      },
+      {
         "title": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
         "url": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 21:49 ET",
-        "pub_ts": 1796266178.0
+        "time": "12-02 22:05 ET",
+        "pub_ts": 1796267133.0
+      },
+      {
+        "title": "Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Amid Focus On Huang’s Congress Testimony And Fed Policy Decision: BB, CRM, SNOW, MDB Garner Attention",
+        "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-futures-slip-nasdaq-futures-gain-amid-focus-on-huang-s-congress-testimony-and-fed-policy-decision-bb-crm-snow-mdb-garner-attention/cN55BDNR9qe?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 21:47 ET",
+        "pub_ts": 1796266039.0
       },
       {
         "title": "Asian tech firms lead markets higher as traders brush off Wall St swoon",
@@ -918,20 +932,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 20:37 ET",
         "pub_ts": 1796261833.0
-      },
-      {
-        "title": "Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today’s Market",
-        "url": "https://finance.yahoo.com/m/c7f11444-dd8a-3953-90b5-4c69dd0eea2d/nvidia%2C-marvell%2C-astera-labs%2C.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 20:05 ET",
-        "pub_ts": 1796259900.0
-      },
-      {
-        "title": "U.S. stock futures fall as Nvidia faces more scrutiny, rate hike jitters grow",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-nvidia-005906420.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 19:59 ET",
-        "pub_ts": 1796259546.0
       }
     ],
     "TSM": [
@@ -1972,6 +1972,13 @@
     ],
     "SPCX": [
       {
+        "title": "Tesla Reportedly Axes Car Chip Over Memory Snag And Eyes Intel Backup — BofA Sees 20% SpaceX Deal Premium",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tesla-reportedly-axes-car-chip-memory-snag-intel-backup-bofa-spacex-deal-premium/cN55anSR9qJ?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 22:14 ET",
+        "pub_ts": 1796267649.0
+      },
+      {
         "title": "Elon Musk makes staggering prediction AI investors should hear",
         "url": "https://www.thestreet.com/investing/stocks/elon-musk-ai-superintelligence-prediction-tesla-spacex?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1998,13 +2005,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 18:06 ET",
         "pub_ts": 1796252761.0
-      },
-      {
-        "title": "Elon Musk Just Helped Nancy Pelosi Make 2.87x Her Congressional Salary With One SpaceX Announcement",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-just-helped-nancy-230006817.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 18:00 ET",
-        "pub_ts": 1796252406.0
       }
     ],
     "RKLB": [
@@ -2208,6 +2208,13 @@
         "pub_ts": 1796226818.0
       },
       {
+        "title": "Tesla Reportedly Axes Car Chip Over Memory Snag And Eyes Intel Backup — BofA Sees 20% SpaceX Deal Premium",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tesla-reportedly-axes-car-chip-memory-snag-intel-backup-bofa-spacex-deal-premium/cN55anSR9qJ?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 22:14 ET",
+        "pub_ts": 1796267649.0
+      },
+      {
         "title": "ASML vs. Intel: Which Semiconductor Stock Is a Better Buy for 2027?",
         "url": "https://www.fool.com/coverage/better-buy/2026/12/02/asml-vs-intel-which-semiconductor-stock-is-a-better-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2220,13 +2227,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 15:42 ET",
         "pub_ts": 1796244162.0
-      },
-      {
-        "title": "18A Yield Worries Drag Intel Shares Lower. How to Play INTC Stock Now.",
-        "url": "https://www.barchart.com/story/news/9107601/18a-yield-worries-drag-intel-shares-lower-how-to-play-intc-stock-now?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 15:40 ET",
-        "pub_ts": 1796244003.0
       }
     ],
     "AXP": [
@@ -2379,6 +2379,20 @@
     ],
     "TSLA": [
       {
+        "title": "Tesla Reportedly Axes Car Chip Over Memory Snag And Eyes Intel Backup — BofA Sees 20% SpaceX Deal Premium",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tesla-reportedly-axes-car-chip-memory-snag-intel-backup-bofa-spacex-deal-premium/cN55anSR9qJ?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 22:14 ET",
+        "pub_ts": 1796267649.0
+      },
+      {
+        "title": "Automakers are axing these popular cars and SUVs for 2027",
+        "url": "https://www.thestreet.com/automotive/2027-cars-and-suvs-discontinued?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 21:47 ET",
+        "pub_ts": 1796266020.0
+      },
+      {
         "title": "Elon Musk makes staggering prediction AI investors should hear",
         "url": "https://www.thestreet.com/investing/stocks/elon-musk-ai-superintelligence-prediction-tesla-spacex?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2398,20 +2412,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 16:02 ET",
         "pub_ts": 1796245321.0
-      },
-      {
-        "title": "Investors Watch For Tesla, SpaceX Merger",
-        "url": "https://finance.yahoo.com/video/investors-watch-tesla-spacex-merger-204934360.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 15:49 ET",
-        "pub_ts": 1796244574.0
-      },
-      {
-        "title": "Update: Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing",
-        "url": "https://finance.yahoo.com/technology/articles/market-chatter-tesla-spacex-joint-204242146.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 15:42 ET",
-        "pub_ts": 1796244162.0
       }
     ],
     "HPE": [
@@ -3400,7 +3400,7 @@
     "IWM": 1796266603.557172,
     "SOXX": 1796266603.557172,
     "SPY": 1796266603.557172,
-    "QQQ": 1796266487.0109925,
+    "QQQ": 1796268173.602471,
     "KORU": 1796266603.557172,
     "SOXL": 1796266603.557172,
     "SMH": 1796266603.557172,
@@ -3411,7 +3411,7 @@
     "IGV": 1796266603.557172,
     "SOXS": 1796266603.557172,
     "VIXY": 1796266603.557172,
-    "NVDA": 1796266487.0109925,
+    "NVDA": 1796268173.602471,
     "TSM": 1796266603.557172,
     "AMD": 1796267260.28531,
     "AVGO": 1796267260.28531,
@@ -3425,7 +3425,7 @@
     "AAPL": 1796267260.28531,
     "AMZN": 1796267260.28531,
     "PLTR": 1796267260.28531,
-    "CRWV": 1796266487.0109925,
+    "CRWV": 1796268173.602471,
     "NBIS": 1796267260.28531,
     "NOW": 1796267260.28531,
     "BE": 1796267597.5828674,
@@ -3434,29 +3434,29 @@
     "COHR": 1796267597.5828674,
     "CRDO": 1796267597.5828674,
     "MRVL": 1796267597.5828674,
-    "AXTI": 1796266487.0109925,
-    "AAOI": 1796266487.0109925,
+    "AXTI": 1796268173.602471,
+    "AAOI": 1796268173.602471,
     "LITE": 1796267597.5828674,
-    "GLW": 1796266487.0109925,
-    "ASTS": 1796266487.0109925,
-    "FN": 1796266487.0109925,
-    "SPCX": 1796266487.0109925,
-    "RKLB": 1796266487.0109925,
-    "FLY": 1796266487.0109925,
-    "LUNR": 1796266487.0109925,
-    "NASA": 1796266487.0109925,
-    "KO": 1796266487.0109925,
-    "INTC": 1796266487.0109925,
-    "AXP": 1796266487.0109925,
-    "VRT": 1796266487.0109925,
-    "DELL": 1796266487.0109925,
-    "CEG": 1796266487.0109925,
-    "TSLA": 1796266487.0109925,
-    "HPE": 1796266487.0109925,
-    "OKLO": 1796266487.0109925,
-    "FPS": 1796266487.0109925,
-    "MU": 1796266487.0109925,
-    "SKHY": 1796266487.0109925,
+    "GLW": 1796268173.602471,
+    "ASTS": 1796268173.602471,
+    "FN": 1796268173.602471,
+    "SPCX": 1796268173.602471,
+    "RKLB": 1796268173.602471,
+    "FLY": 1796268173.602471,
+    "LUNR": 1796268173.602471,
+    "NASA": 1796268173.602471,
+    "KO": 1796268173.602471,
+    "INTC": 1796268173.602471,
+    "AXP": 1796268173.602471,
+    "VRT": 1796268173.602471,
+    "DELL": 1796268173.602471,
+    "CEG": 1796268173.602471,
+    "TSLA": 1796268173.602471,
+    "HPE": 1796268173.602471,
+    "OKLO": 1796268173.602471,
+    "FPS": 1796268173.602471,
+    "MU": 1796268173.602471,
+    "SKHY": 1796268173.602471,
     "WDC": 1796266603.557172,
     "STX": 1796266603.557172,
     "MSTR": 1796266603.557172,
@@ -3498,7 +3498,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (22:14 ET / 11:14 BJ) [加息]：ADP略低于预期，12月加息50个基点的担忧缓了下来，但明年1月再加一次的概率仍约七成。少押几次加息，真能让行情换个方向？金价究竟如何才能翻身？",
+    "detail": "⚡ 最新核心快讯 (22:22 ET / 11:22 BJ) [美联储]：美联储四日注资超过千亿美元，代价是美元信用被消耗；可美元没跌，与其说是因为它自身强，不如说是因为对手更弱......",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
