@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796292275.357,
-  "updated_at_et": "12-03 05:04 ET",
-  "updated_at_kst": "19:04 KST",
+  "updated_at_ts": 1796292507.662,
+  "updated_at_et": "12-03 05:08 ET",
+  "updated_at_kst": "19:08 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -2414,11 +2414,11 @@
         "pub_ts": 1796266020.0
       },
       {
-        "title": "Elon Musk makes staggering prediction AI investors should hear",
-        "url": "https://www.thestreet.com/investing/stocks/elon-musk-ai-superintelligence-prediction-tesla-spacex?.tsrc=rss",
+        "title": "Tesla’s November Registrations Rose 66% in 7 European Countries, With France Up 479%. Good News for Q4",
+        "url": "https://www.tikr.com/blog/teslas-november-registrations-rose-66-in-7-european-countries-with-france-up-479-good-news-for-q4?ref=yahoofinance&tlnk=yf-261203-g66fqrv2&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 21:17 ET",
-        "pub_ts": 1796264220.0
+        "time": "12-02 21:21 ET",
+        "pub_ts": 1796264513.0
       }
     ],
     "HPE": [
@@ -3274,6 +3274,13 @@
     ],
     "ANT": [
       {
+        "title": "Anthropic stock eyes an all-time high",
+        "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-stock-eyes-an-all-time-high-100233168.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 05:02 ET",
+        "pub_ts": 1796292121.0
+      },
+      {
         "title": "Jensen Huang returns to offense ahead of his Senate testimony",
         "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3300,13 +3307,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 01:12 ET",
         "pub_ts": 1796278320.0
-      },
-      {
-        "title": "\"Dean of Valuation\" Aswath Damodaran Says Anthropic's Valuation Is Absurd. Is He Right?",
-        "url": "https://www.fool.com/investing/2026/12/03/dean-of-valuation-aswath-damodaran-says-anthropic-s-valuation-is-absurd-is-he-right/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 00:20 ET",
-        "pub_ts": 1796275201.0
       }
     ],
     "XAUUSD": [
@@ -3403,14 +3403,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796290896.7722478,
-    "IWM": 1796290896.7722478,
-    "SOXX": 1796290896.7722478,
-    "SPY": 1796290896.7722478,
+    "DIA": 1796292507.661697,
+    "IWM": 1796292507.661697,
+    "SOXX": 1796292507.661697,
+    "SPY": 1796292507.661697,
     "QQQ": 1796292098.971242,
-    "KORU": 1796290896.7722478,
-    "SOXL": 1796290896.7722478,
-    "SMH": 1796290896.7722478,
+    "KORU": 1796292507.661697,
+    "SOXL": 1796292507.661697,
+    "SMH": 1796292507.661697,
     "KSTR": 1796291296.4794211,
     "TLT": 1796291296.4794211,
     "SQQQ": 1796291296.4794211,
@@ -3445,22 +3445,22 @@
     "AAOI": 1796292098.971242,
     "LITE": 1796292098.971242,
     "GLW": 1796292219.0005057,
-    "ASTS": 1796290896.7722478,
+    "ASTS": 1796292507.661697,
     "FN": 1796292098.971242,
-    "SPCX": 1796290896.7722478,
-    "RKLB": 1796290896.7722478,
-    "FLY": 1796290896.7722478,
-    "LUNR": 1796290896.7722478,
-    "NASA": 1796290896.7722478,
-    "KO": 1796290896.7722478,
-    "INTC": 1796290896.7722478,
-    "AXP": 1796290896.7722478,
-    "VRT": 1796290896.7722478,
-    "DELL": 1796290896.7722478,
-    "CEG": 1796290896.7722478,
-    "TSLA": 1796290896.7722478,
-    "HPE": 1796290896.7722478,
-    "OKLO": 1796290896.7722478,
+    "SPCX": 1796292507.661697,
+    "RKLB": 1796292507.661697,
+    "FLY": 1796292507.661697,
+    "LUNR": 1796292507.661697,
+    "NASA": 1796292507.661697,
+    "KO": 1796292507.661697,
+    "INTC": 1796292507.661697,
+    "AXP": 1796292507.661697,
+    "VRT": 1796292507.661697,
+    "DELL": 1796292507.661697,
+    "CEG": 1796292507.661697,
+    "TSLA": 1796292507.661697,
+    "HPE": 1796292507.661697,
+    "OKLO": 1796292507.661697,
     "FPS": 1796290953.6884031,
     "MU": 1796290953.6884031,
     "SKHY": 1796290953.6884031,
@@ -3482,11 +3482,11 @@
     "XOM": 1796292219.0005057,
     "PEP": 1796292219.0005057,
     "CAT": 1796292219.0005057,
-    "ANT": 1796290896.7722478,
+    "ANT": 1796292507.661697,
     "XAUUSD": 1796292219.0005057,
-    "TQQQ": 1796290896.7722478,
+    "TQQQ": 1796292507.661697,
     "SKHYNIX": 1796292219.0005057,
-    "SAMSUNG": 1796290896.7722478
+    "SAMSUNG": 1796292507.661697
   },
   "opex_shield": {
     "date": "2026-12-03",
