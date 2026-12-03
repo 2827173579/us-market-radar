@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796257276.396,
-  "updated_at_et": "12-02 19:21 ET",
-  "updated_at_kst": "09:21 KST",
+  "updated_at_ts": 1796257346.378,
+  "updated_at_et": "12-02 19:22 ET",
+  "updated_at_kst": "09:22 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -2710,6 +2710,13 @@
     ],
     "SNDK": [
       {
+        "title": "‘Something to Fall Back On,’ Says Top Investor About Sandisk Stock",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/something-fall-back-says-top-000812117.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 19:08 ET",
+        "pub_ts": 1796256492.0
+      },
+      {
         "title": "Why Sandisk Stock Is Down Today",
         "url": "https://www.fool.com/investing/2026/12/02/why-sandisk-stock-is-down-today/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2736,13 +2743,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 10:29 ET",
         "pub_ts": 1796225367.0
-      },
-      {
-        "title": "Not Micron. Not Sandisk. This Artificial Intelligence (AI) Chip Stock Will Be the Biggest Winner of the Memory Boom in 2027",
-        "url": "https://www.fool.com/investing/2026/12/02/not-micron-not-sandisk-this-artificial-intelligence-ai-chip-stock-will-be-the-biggest-winner-of-the-memory-boom-in-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 09:59 ET",
-        "pub_ts": 1796223542.0
       }
     ],
     "CRWD": [
@@ -2784,6 +2784,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "Will Oil Prices Keep Rising in December 2026?",
+        "url": "https://beincrypto.com/oil-prices-december-2026-gold-bitcoin/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 19:02 ET",
+        "pub_ts": 1796256120.0
+      },
+      {
+        "title": "How High Could Bitcoin Go in Its Next Bull Market According to ChatGPT?",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/02/how-high-could-bitcoin-go-in-its-next-bull-market-according-to-chatgpt/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 18:58 ET",
+        "pub_ts": 1796255892.0
+      },
+      {
         "title": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming?",
         "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/crypto-market-today-dec-2-bitcoin-ethereum-and-solana-face-renewed-pressure-is-another-crypto-sell-off-coming/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2803,20 +2817,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 16:44 ET",
         "pub_ts": 1796247843.0
-      },
-      {
-        "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
-        "url": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 16:16 ET",
-        "pub_ts": 1796246164.0
-      },
-      {
-        "title": "Sector Update: Financial Stocks Advance Late Afternoon",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-afternoon-210801847.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 16:08 ET",
-        "pub_ts": 1796245681.0
       }
     ],
     "COIN": [
@@ -3348,23 +3348,23 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796255781.0877638,
-    "IWM": 1796255781.0877638,
-    "SOXX": 1796255781.0877638,
-    "SPY": 1796255781.0877638,
+    "DIA": 1796257346.3776162,
+    "IWM": 1796257346.3776162,
+    "SOXX": 1796257346.3776162,
+    "SPY": 1796257346.3776162,
     "QQQ": 1796257042.9951408,
-    "KORU": 1796255781.0877638,
-    "SOXL": 1796255781.0877638,
-    "SMH": 1796255781.0877638,
-    "KSTR": 1796255781.0877638,
-    "TLT": 1796255781.0877638,
-    "SQQQ": 1796255781.0877638,
-    "GLD": 1796255781.0877638,
-    "IGV": 1796255781.0877638,
-    "SOXS": 1796255781.0877638,
-    "VIXY": 1796255781.0877638,
+    "KORU": 1796257346.3776162,
+    "SOXL": 1796257346.3776162,
+    "SMH": 1796257346.3776162,
+    "KSTR": 1796257346.3776162,
+    "TLT": 1796257346.3776162,
+    "SQQQ": 1796257346.3776162,
+    "GLD": 1796257346.3776162,
+    "IGV": 1796257346.3776162,
+    "SOXS": 1796257346.3776162,
+    "VIXY": 1796257346.3776162,
     "NVDA": 1796257042.9951408,
-    "TSM": 1796255781.0877638,
+    "TSM": 1796257346.3776162,
     "AMD": 1796256361.8070014,
     "AVGO": 1796256361.8070014,
     "AMAT": 1796256361.8070014,
@@ -3372,7 +3372,7 @@
     "MSFT": 1796256537.280406,
     "GOOGL": 1796256361.8070014,
     "ASML": 1796256361.8070014,
-    "KOSPI": 1796255781.0877638,
+    "KOSPI": 1796257346.3776162,
     "META": 1796256361.8070014,
     "AAPL": 1796256361.8070014,
     "AMZN": 1796256361.8070014,
@@ -3409,12 +3409,12 @@
     "FPS": 1796257042.9951408,
     "MU": 1796257042.9951408,
     "SKHY": 1796257042.9951408,
-    "WDC": 1796255781.0877638,
-    "STX": 1796255781.0877638,
-    "MSTR": 1796255781.0877638,
-    "SNDK": 1796255781.0877638,
-    "CRWD": 1796255781.0877638,
-    "BTC-USD": 1796255781.0877638,
+    "WDC": 1796257346.3776162,
+    "STX": 1796257346.3776162,
+    "MSTR": 1796257346.3776162,
+    "SNDK": 1796257346.3776162,
+    "CRWD": 1796257346.3776162,
+    "BTC-USD": 1796257346.3776162,
     "COIN": 1796256361.8070014,
     "LLY": 1796256361.8070014,
     "ORCL": 1796256361.8070014,
