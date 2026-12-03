@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796341804.162,
-  "updated_at_et": "12-03 18:50 ET",
-  "updated_at_kst": "08:50 KST",
+  "updated_at_ts": 1796342062.403,
+  "updated_at_et": "12-03 18:54 ET",
+  "updated_at_kst": "08:54 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -16,6 +16,20 @@
       "time_bj": "07:40 BJ",
       "time_kst": "08:40 KST",
       "time_display": "18:40 ET / 07:40 BJ"
+    },
+    {
+      "id": "20261204073901478800",
+      "title": "【期货热点追踪】受美联储加息预期推动美元录得六连涨、拖累美农出口竞争力影响，以及农户销售…",
+      "summary": "【期货热点追踪】受美联储加息预期推动美元录得六连涨、拖累美农出口竞争力影响，以及农户销售意愿强烈，美豆价格自多周高位回落......点击阅读。",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796341141.0,
+      "time_et": "12-03 18:39 ET",
+      "time_bj": "07:39 BJ",
+      "time_kst": "08:39 KST",
+      "time_display": "18:39 ET / 07:39 BJ"
     },
     {
       "id": "20261204070702086800",
@@ -336,21 +350,6 @@
       "time_bj": "21:23 BJ",
       "time_kst": "22:23 KST",
       "time_display": "08:23 ET / 21:23 BJ"
-    },
-    {
-      "id": "20261203211227734800",
-      "title": "整理：每日美股市场要闻速递（2026-12-03）",
-      "summary": "重要新闻 1. 美国国家安全局敦促立即升级加密技术。 个股新闻 1. 辉瑞(PFE.N)创新抗菌药物思福诺®获批在华生产。 2. 雪佛龙(CVX.N)宣布2027年资本支出预算为185亿至195亿美元。 3. Snowflake(SNOW.N)扩大与微软(MSFT.O)合作，承诺投入数十亿美元加速智能体企业发展。 4. Anthropic(ANT.O)宣布，计划在印度设立一家应用型前沿人工智能实验室，重点聚焦公共利益。 5. 据NBC新闻：美国众议院情报委员会要求于12月9日就英伟达(NVDA.O)CEO黄仁勋举行听证会。 6. 欧盟称Meta Platforms(META.O)或因诈骗广告风险违反《数字服务法》，就诈骗广告的评估与缓解问题向Meta旗下平台发出警告。 7. 据The Information：特斯拉(TSLA.O)已取消原计划用于实现完全自动驾驶功能的下一代芯片项目，迫使该公司重新思考其车辆硬件战略。",
-      "keywords": [
-        "芯片",
-        "英伟达",
-        "微软"
-      ],
-      "pub_ts": 1796303547.0,
-      "time_et": "12-03 08:12 ET",
-      "time_bj": "21:12 BJ",
-      "time_kst": "22:12 KST",
-      "time_display": "08:12 ET / 21:12 BJ"
     }
   ],
   "ticker_news": {
@@ -918,11 +917,18 @@
         "pub_ts": 1796335982.0
       },
       {
+        "title": "Nvidia Reportedly Rolls Out Fast-Vesting Stock Grants To Prevent Talent Drain Amid Huang Scandal",
+        "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-reportedly-rolls-out-fast-vesting-stock-grants-to-prevent-talent-drain-amid-huang-scandal/cN5d31yR9Aq?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 18:46 ET",
+        "pub_ts": 1796341570.0
+      },
+      {
         "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 18:16 ET",
-        "pub_ts": 1796339784.0
+        "time": "12-03 18:38 ET",
+        "pub_ts": 1796341123.0
       },
       {
         "title": "S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony — NVDA, COIN, AI, TSLA In Focus",
@@ -937,13 +943,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 17:53 ET",
         "pub_ts": 1796338399.0
-      },
-      {
-        "title": "Nvidia or Bitcoin: Which Recent Laggard Will Have the Better 2027?",
-        "url": "https://www.fool.com/investing/2026/12/03/nvidia-or-bitcoin-which-recent-laggard-will-have-the-better-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 17:46 ET",
-        "pub_ts": 1796338010.0
       }
     ],
     "TSM": [
@@ -2539,6 +2538,13 @@
     ],
     "MU": [
       {
+        "title": "Elon Musk’s Tesla chip cut sends major signal on Micron stock",
+        "url": "https://www.thestreet.com/investing/stocks/elon-musk-tesla-chip-cut-micron-stock?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 18:17 ET",
+        "pub_ts": 1796339820.0
+      },
+      {
         "title": "Micron (MU): Is Wall Street Underestimating the AI Memory Supercycle?",
         "url": "https://finance.yahoo.com/technology/ai/articles/micron-mu-wall-street-underestimating-230822562.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2565,13 +2571,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 14:06 ET",
         "pub_ts": 1796324760.0
-      },
-      {
-        "title": "Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding “Despite a Reversal in Investor Sentiment”",
-        "url": "https://www.tikr.com/blog/micron-soars-5-on-goldman-upgrade-analyst-sees-demand-holding-despite-a-reversal-in-investor-sentiment?ref=yahoofinance&tlnk=yf-261203-vvxw263c&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 13:37 ET",
-        "pub_ts": 1796323062.0
       }
     ],
     "SKHY": [
@@ -2708,18 +2707,18 @@
         "pub_ts": 1796336022.0
       },
       {
+        "title": "Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/152bfac6-7cfb-3377-8d7c-dae287979aeb/nvidia%2C-palo-alto%2C-strategy%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 17:13 ET",
+        "pub_ts": 1796335980.0
+      },
+      {
         "title": "Elon Musk Calls the Encryption Push ‘Very Important’ as Strategy Plunges 17%, Rigetti Jumps 15%; D-Wave Rallies 13%",
         "url": "https://247wallst.com/investing/2026/12/03/elon-musk-calls-the-encryption-push-very-important-as-strategy-plunges-17-rigetti-jumps-15-d-wave-rallies-13/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-03 15:13 ET",
         "pub_ts": 1796328805.0
-      },
-      {
-        "title": "Bitcoin crash drags Strategy, Coinbase, Circle stocks down",
-        "url": "https://www.thestreet.com/crypto/markets/bitcoin-crash-drags-mining-stocks-down?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 12:57 ET",
-        "pub_ts": 1796320669.0
       }
     ],
     "SNDK": [
@@ -2764,8 +2763,8 @@
         "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 18:16 ET",
-        "pub_ts": 1796339784.0
+        "time": "12-03 18:38 ET",
+        "pub_ts": 1796341123.0
       },
       {
         "title": "CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle",
@@ -2801,8 +2800,8 @@
         "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 18:16 ET",
-        "pub_ts": 1796339784.0
+        "time": "12-03 18:38 ET",
+        "pub_ts": 1796341123.0
       },
       {
         "title": "Bitcoin Just Hit a 2-Year Low. Warren Buffett Warned Investors About Bitcoin for Years. Here's the Smartest Move Now",
@@ -3405,27 +3404,27 @@
     "IWM": 1796341376.6562378,
     "SOXX": 1796341376.6562378,
     "SPY": 1796341376.6562378,
-    "QQQ": 1796340323.0980763,
+    "QQQ": 1796342062.4026384,
     "KORU": 1796341376.6562378,
     "SOXL": 1796341376.6562378,
     "SMH": 1796341376.6562378,
-    "KSTR": 1796340323.0980763,
-    "TLT": 1796340323.0980763,
-    "SQQQ": 1796340323.0980763,
-    "GLD": 1796340323.0980763,
-    "IGV": 1796340323.0980763,
-    "SOXS": 1796340323.0980763,
-    "VIXY": 1796340323.0980763,
-    "NVDA": 1796340323.0980763,
-    "TSM": 1796340323.0980763,
-    "AMD": 1796340323.0980763,
-    "AVGO": 1796340323.0980763,
-    "AMAT": 1796340323.0980763,
-    "QCOM": 1796340323.0980763,
+    "KSTR": 1796342062.4026384,
+    "TLT": 1796342062.4026384,
+    "SQQQ": 1796342062.4026384,
+    "GLD": 1796342062.4026384,
+    "IGV": 1796342062.4026384,
+    "SOXS": 1796342062.4026384,
+    "VIXY": 1796342062.4026384,
+    "NVDA": 1796342062.4026384,
+    "TSM": 1796342062.4026384,
+    "AMD": 1796342062.4026384,
+    "AVGO": 1796342062.4026384,
+    "AMAT": 1796342062.4026384,
+    "QCOM": 1796342062.4026384,
     "MSFT": 1796340385.1974287,
     "GOOGL": 1796340385.1974287,
-    "ASML": 1796340323.0980763,
-    "KOSPI": 1796340323.0980763,
+    "ASML": 1796342062.4026384,
+    "KOSPI": 1796342062.4026384,
     "META": 1796340385.1974287,
     "AAPL": 1796340385.1974287,
     "AMZN": 1796340385.1974287,
@@ -3460,14 +3459,14 @@
     "HPE": 1796341376.6562378,
     "OKLO": 1796341376.6562378,
     "FPS": 1796341376.6562378,
-    "MU": 1796340323.0980763,
-    "SKHY": 1796340323.0980763,
-    "WDC": 1796340323.0980763,
-    "STX": 1796340323.0980763,
-    "MSTR": 1796340323.0980763,
-    "SNDK": 1796340323.0980763,
-    "CRWD": 1796340323.0980763,
-    "BTC-USD": 1796340323.0980763,
+    "MU": 1796342062.4026384,
+    "SKHY": 1796342062.4026384,
+    "WDC": 1796342062.4026384,
+    "STX": 1796342062.4026384,
+    "MSTR": 1796342062.4026384,
+    "SNDK": 1796342062.4026384,
+    "CRWD": 1796342062.4026384,
+    "BTC-USD": 1796342062.4026384,
     "COIN": 1796340385.1974287,
     "LLY": 1796340385.1974287,
     "ORCL": 1796340385.1974287,
@@ -3484,7 +3483,7 @@
     "XAUUSD": 1796340733.7930384,
     "TQQQ": 1796341376.6562378,
     "SKHYNIX": 1796340733.7930384,
-    "SAMSUNG": 1796340323.0980763
+    "SAMSUNG": 1796342062.4026384
   },
   "opex_shield": {
     "date": "2026-12-03",
