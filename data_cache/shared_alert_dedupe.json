@@ -5771,9 +5771,13 @@
     "2026-12-03:VST/DIA:5M_ENTRY": {
       "device": "PC",
       "ts": 1796312914.4443328
+    },
+    "2026-12-03:META/WDC/FN/SPCX/KSTR:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796312978.0624754
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796312864.5922532,
-  "updated_at": "2026-12-03T15:48:34.444379+00:00"
+  "last_heartbeat_ts": 1796312926.8119996,
+  "updated_at": "2026-12-03T15:49:38.062525+00:00"
 }
