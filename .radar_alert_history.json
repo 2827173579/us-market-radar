@@ -22,8 +22,8 @@
       "last_notified_at": 0.0
     },
     "AXP": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796340521.966065
     },
     "FLY": {
       "state": "NORMAL",
@@ -154,8 +154,8 @@
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796340521.966065
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
@@ -170,8 +170,8 @@
       "last_notified_at": 0.0
     },
     "MU": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796340215.573869
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "SKHY": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -182,16 +182,16 @@
       "last_notified_at": 0.0
     },
     "AMD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796340090.2967796
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "COIN": {
       "state": "STOP_LOSS",
       "last_notified_at": 1796333719.3889987
     },
     "SOXX": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796340090.2967796
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "NOW": {
       "state": "STOP_LOSS",
