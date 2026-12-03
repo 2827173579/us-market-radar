@@ -5887,9 +5887,17 @@
     "2026-12-03:META/NKE/FN/GLD:5M_ENTRY": {
       "device": "PC",
       "ts": 1796314548.1009123
+    },
+    "2026-12-03:VRT/KSTR:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796314752.0273824
+    },
+    "2026-12-03:VIX_REGIME:WASHOUT_BOTTOM_WINDOW": {
+      "device": "PC",
+      "ts": 1796314754.859549
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796314493.3409288,
-  "updated_at": "2026-12-03T16:15:48.100970+00:00"
+  "last_heartbeat_ts": 1796314560.4607465,
+  "updated_at": "2026-12-03T16:19:14.859597+00:00"
 }
