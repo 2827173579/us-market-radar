@@ -4839,9 +4839,13 @@
     "2026-12-03:BLUE_BAND:SAMSUNG:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
       "ts": 1796265456.339897
+    },
+    "2026-12-02:FN/QQQ:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796265702.8622034
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796265396.4293513,
-  "updated_at": "2026-12-03T02:37:36.339943+00:00"
+  "last_heartbeat_ts": 1796265476.9829705,
+  "updated_at": "2026-12-03T02:41:42.862251+00:00"
 }
