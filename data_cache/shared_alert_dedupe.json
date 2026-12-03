@@ -5963,9 +5963,17 @@
     "2026-12-03:SPCX/LUNR/CEG/LLY:5M_ENTRY+TAKE_PROFIT": {
       "device": "PC",
       "ts": 1796316645.0645702
+    },
+    "2026-12-03:AXP/GLD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796316710.927925
+    },
+    "2026-12-03:DEFENSIVE_FLIGHT:green:-5.9": {
+      "device": "PC",
+      "ts": 1796316713.6181266
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796316438.4050477,
-  "updated_at": "2026-12-03T16:50:45.064619+00:00"
+  "last_heartbeat_ts": 1796316659.15765,
+  "updated_at": "2026-12-03T16:51:53.618173+00:00"
 }
