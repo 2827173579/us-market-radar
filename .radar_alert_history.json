@@ -70,8 +70,8 @@
       "last_notified_at": 0.0
     },
     "MSFT": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796275095.5586588
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "LUNR": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -142,16 +142,16 @@
       "last_notified_at": 1796259683.1053941
     },
     "SKHYNIX": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796278237.298471
     },
     "KOSPI": {
       "state": "WATCHLIST_ENTRY_READY",
       "last_notified_at": 1796277994.4595902
     },
     "SAMSUNG": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796278237.298471
     }
   },
   "position_peaks": {}
