@@ -3610,7 +3610,7 @@
     },
     "2026-12-02:IWM:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796266996.4614587
+      "ts": 1796270299.5605707
     },
     "2026-12-02:DIA:5M_ENTRY": {
       "device": "PC",
@@ -4899,9 +4899,13 @@
     "JIN10_FLASH:20261203114858895800": {
       "device": "PC",
       "ts": 1796269800.0750277
+    },
+    "2026-12-03:SR_ANCHOR:KOSPI:R2:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796270277.6555715
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796270227.2565575,
-  "updated_at": "2026-12-03T03:57:37.796551+00:00"
+  "last_heartbeat_ts": 1796270269.1890676,
+  "updated_at": "2026-12-03T03:58:19.560633+00:00"
 }
