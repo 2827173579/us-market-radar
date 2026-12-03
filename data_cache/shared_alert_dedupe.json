@@ -6255,9 +6255,13 @@
     "2026-12-03:AMD/SPCX/RKLB/IGV:5M_ENTRY": {
       "device": "PC",
       "ts": 1796325605.180013
+    },
+    "2026-12-03:MU/SOXX:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796325674.374522
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796325374.2199614,
-  "updated_at": "2026-12-03T19:20:09.484979+00:00"
+  "last_heartbeat_ts": 1796325620.9551206,
+  "updated_at": "2026-12-03T19:21:14.374607+00:00"
 }
