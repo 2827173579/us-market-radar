@@ -6,12 +6,12 @@
       "last_notified_at": 0.0
     },
     "SPY": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796336911.976501
     },
     "QCOM": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796336233.4593015
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "AMZN": {
       "state": "NORMAL",
@@ -122,8 +122,8 @@
       "last_notified_at": 1796336678.870603
     },
     "TSM": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796336678.870603
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "LLY": {
       "state": "NORMAL",
