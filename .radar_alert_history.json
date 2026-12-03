@@ -46,8 +46,8 @@
       "last_notified_at": 0.0
     },
     "SPCX": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796311971.357452
     },
     "META": {
       "state": "NORMAL",
@@ -62,12 +62,12 @@
       "last_notified_at": 0.0
     },
     "IGV": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796311971.357452
     },
     "NKE": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796311889.0820105
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "MSFT": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -87,7 +87,7 @@
     },
     "MSTR": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796173263.878803
+      "last_notified_at": 1796311971.357452
     },
     "BE": {
       "state": "NORMAL",
@@ -114,8 +114,8 @@
       "last_notified_at": 0.0
     },
     "VST": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796311971.357452
     },
     "TLT": {
       "state": "WATCHLIST_ENTRY_READY",

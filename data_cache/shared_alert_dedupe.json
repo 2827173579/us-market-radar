@@ -5723,9 +5723,21 @@
     "2026-12-03:NKE/TLT:5M_ENTRY": {
       "device": "PC",
       "ts": 1796311890.7359815
+    },
+    "2026-12-03:SR_ANCHOR:TQQQ:R1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796311912.7949612
+    },
+    "2026-12-03:SR_ANCHOR:SQQQ:S1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796311943.2914276
+    },
+    "2026-12-03:VST/SPCX/IGV/MSTR:5M_ENTRY+STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796311973.2955973
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796311846.8478892,
-  "updated_at": "2026-12-03T15:31:30.736032+00:00"
+  "last_heartbeat_ts": 1796311902.4093528,
+  "updated_at": "2026-12-03T15:32:53.295643+00:00"
 }
