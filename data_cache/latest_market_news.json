@@ -1,9 +1,27 @@
 {
-  "updated_at_ts": 1796337079.894,
-  "updated_at_et": "12-03 17:31 ET",
-  "updated_at_kst": "07:31 KST",
+  "updated_at_ts": 1796337130.316,
+  "updated_at_et": "12-03 17:32 ET",
+  "updated_at_kst": "07:32 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261204063110331800",
+      "title": "整理：昨日今晨重要新闻汇总（2026-12-04）",
+      "summary": "国内新闻 1. 港交所：将讨论增设早间交易时段和晚间交易时段。 2. 央行将开展8000亿元买断式逆回购操作，期限为3个月。 3. 国务院国资委启动“十五五”中央企业创新联合体升级行动。 4. 固态锂电池和电池组安全技术规范国家标准启动会即将召开。 5. MiniMax发布旗舰模型M4：3T总参数、1M上下文，长程编码能力全面进阶。 6. 潘功胜：央行将进一步完善人工智能企业融资支持体系，提升融资对科技创新的支持强度和多元化水平。 国际新闻 1. 乌克兰将把汇率参考货币从美元改为欧元。 2. 波兰央行行长：黄金储备增至700吨。可能向委员会提议设定新的800吨黄金目标。 3. 美国初请失业金人数降至1969年以来最低水平。美国企业11月裁员计划激增，AI成重要推手。 4. 特朗普称若调查未发现重大问题，应让黄仁勋回归正常工作，但暗示对黄仁勋的支持并非没有限度。 5. 特朗普接到沃什来电，称沃什盛赞其经济成就，但暗示此举是在为加息做铺垫。特朗普继续呼吁降息。 6. 日本财务大臣片山皋月：将以高度紧迫感就外汇问题与美国合作。如有必要，将对过度外汇波动采取坚决措施。 7. 黄仁勋美国会公开听证会：相信英伟达没有把受限制的芯片出售给据信会转移至中国的客户。否认曾与婚外情对象分享敏感或机密信息。 8. 密码学热点—①外媒：美国家安全局近期要求OpenAI和Anthropic暂停密码学研究，并将后续相关工作严格限制与NSA密切协调的团队内。②英媒：AI巨头研究成果引发美安全局的加密警告，但未攻破RSA-2048加密算法。③Cloudflare首席执行官密码学言论惹争议，美证交会被要求置评。 9. 中东局势— ①伊媒：伊朗与俄罗斯将签署“被动防御”备忘录。 ②特朗普否认计划撤换防长赫格塞思，重申可以很快结束伊朗冲突。 ③外媒援引叙利亚官员的话称，胡塞武装发动的袭击导致多名叙利亚高级军官死亡。叙利亚防长称，叙海军司令在内的4名叙军官在沙特执行联合训练项目时身亡。",
+      "keywords": [
+        "降息",
+        "加息",
+        "芯片",
+        "英伟达",
+        "特朗普",
+        "中东"
+      ],
+      "pub_ts": 1796337070.0,
+      "time_et": "12-03 17:31 ET",
+      "time_bj": "06:31 BJ",
+      "time_kst": "07:31 KST",
+      "time_display": "17:31 ET / 06:31 BJ"
+    },
     {
       "id": "20261204060921296800",
       "title": "海峡情况： 1. 伊朗称一艘油轮在霍尔木兹海峡以东触雷起火。 2. 英国海上贸易行动办公…",
@@ -328,19 +346,6 @@
       "time_bj": "21:09 BJ",
       "time_kst": "22:09 KST",
       "time_display": "08:09 ET / 21:09 BJ"
-    },
-    {
-      "id": "20261203210006732800",
-      "title": "夜盘开盘，国内期货主力合约跌多涨少，燃料油跌超3%，低硫燃料油（LU）跌近3%，SC原油…",
-      "summary": "夜盘开盘，国内期货主力合约跌多涨少，燃料油跌超3%，低硫燃料油（LU）跌近3%，SC原油、沥青跌超2%，20号胶、苯乙烯（EB）、棕榈油、纸浆跌超1%。涨幅方面，沪银涨超4%，沪金涨超2%。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796302806.0,
-      "time_et": "12-03 08:00 ET",
-      "time_bj": "21:00 BJ",
-      "time_kst": "22:00 KST",
-      "time_display": "08:00 ET / 21:00 BJ"
     }
   ],
   "ticker_news": {
@@ -901,39 +906,39 @@
     ],
     "NVDA": [
       {
-        "title": "What to make of Jensen Huang's admission on Chinese smuggling",
-        "url": "https://finance.yahoo.com/video/what-to-make-of-jensen-huangs-admission-on-chinese-smuggling-212531744.html?.tsrc=rss",
+        "title": "Why Trump is backing away from being Jensen Huang's political shield",
+        "url": "https://finance.yahoo.com/video/why-trump-is-backing-away-from-being-jensen-huangs-political-shield-220024450.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 16:25 ET",
-        "pub_ts": 1796333131.0
+        "time": "12-03 17:00 ET",
+        "pub_ts": 1796335224.0
       },
       {
-        "title": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'",
-        "url": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html?.tsrc=rss",
+        "title": "Update: US Equity Indexes Close Mixed After Nvidia CEO's Senate Hearing; Bitcoin Plunges Amid Cryptography Warning",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-close-mixed-222246087.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 16:18 ET",
-        "pub_ts": 1796332688.0
+        "time": "12-03 17:22 ET",
+        "pub_ts": 1796336566.0
       },
       {
-        "title": "One Government Warning Sent Cybersecurity Stocks Surging and Bitcoin Plunging More Than 10%. Here's What Investors Should Do",
-        "url": "https://www.fool.com/investing/2026/12/03/one-government-warning-sent-cybersecurity-stocks-surging-and-bitcoin-plunging-more-than-10-here-s-what-investors-should-do/?.tsrc=rss",
+        "title": "Bitcoin slides after encryption alert, Nvidia dips as CEO grilled",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-tech-firms-lead-markets-024110827.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 16:59 ET",
-        "pub_ts": 1796335181.0
+        "time": "12-03 17:20 ET",
+        "pub_ts": 1796336447.0
       },
       {
-        "title": "Dollar General Corporation Q3 2026 Earnings Call Summary",
-        "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-dollar-general-corporation-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+        "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
+        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 16:55 ET",
-        "pub_ts": 1796334919.0
+        "time": "12-03 17:12 ET",
+        "pub_ts": 1796335959.0
       },
       {
-        "title": "PVH Corp. Q3 2026 Earnings Call Summary",
-        "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-pvh-corp-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+        "title": "Science Applications International Corporation Q3 2027 Earnings Call Summary",
+        "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-science-applications-international-corporation-q3-2027-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 16:55 ET",
-        "pub_ts": 1796334902.0
+        "time": "12-03 17:05 ET",
+        "pub_ts": 1796335559.0
       }
     ],
     "TSM": [
@@ -2684,11 +2689,18 @@
         "pub_ts": 1796315597.0
       },
       {
-        "title": "Strategy, Coinbase, and Robinhood stocks slide as bitcoin drops",
-        "url": "https://finance.yahoo.com/markets/crypto/article/strategy-coinbase-and-robinhood-stocks-slide-as-bitcoin-drops-151219280.html?.tsrc=rss",
+        "title": "Stock Market Today, Dec. 3: Strategy Stock Crashes 15% as Bitcoin Tumbles and New Risks Emerge",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-strategy-stock-crashes-15-as-bitcoin-tumbles-and-new-risks-emerge/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 10:12 ET",
-        "pub_ts": 1796310739.0
+        "time": "12-03 17:16 ET",
+        "pub_ts": 1796336201.0
+      },
+      {
+        "title": "Strategy (MSTR) Hit By Crypto And Index Pressure, Is It Now A Bargain?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-hit-crypto-index-221342499.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 17:13 ET",
+        "pub_ts": 1796336022.0
       },
       {
         "title": "Elon Musk Calls the Encryption Push ‘Very Important’ as Strategy Plunges 17%, Rigetti Jumps 15%; D-Wave Rallies 13%",
@@ -2703,16 +2715,16 @@
         "source": "Yahoo Finance",
         "time": "12-03 12:57 ET",
         "pub_ts": 1796320669.0
-      },
-      {
-        "title": "Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market",
-        "url": "https://finance.yahoo.com/m/152bfac6-7cfb-3377-8d7c-dae287979aeb/nvidia%2C-palo-alto%2C-strategy%2C.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 12:40 ET",
-        "pub_ts": 1796319600.0
       }
     ],
     "SNDK": [
+      {
+        "title": "Sandisk's CEO Says Investors Are Reading Too Much Into Falling Flash Memory Spot Prices. Here's My Take on the Stock.",
+        "url": "https://www.fool.com/investing/2026/12/03/sandisk-s-ceo-says-investors-are-reading-too-much-into-falling-flash-memory-spot-prices-here-s-my-take-on-the-stock/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 16:57 ET",
+        "pub_ts": 1796335022.0
+      },
       {
         "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
         "url": "https://247wallst.com/investing/2026/12/03/jim-cramer-picks-micron-over-sk-hynix-as-both-rise-5-sandisk-surges-11/?.tsrc=rss",
@@ -2740,29 +2752,15 @@
         "source": "Yahoo Finance",
         "time": "12-03 10:58 ET",
         "pub_ts": 1796313536.0
-      },
-      {
-        "title": "Sandisk Soars 9% as Goldman Sachs Favors It Over Newly Upgraded Micron",
-        "url": "https://www.tikr.com/blog/sandisk-soars-9-as-goldman-sachs-favors-it-over-newly-upgraded-micron?ref=yahoofinance&tlnk=yf-261203-7337853r&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 10:18 ET",
-        "pub_ts": 1796311097.0
       }
     ],
     "CRWD": [
       {
-        "title": "A new crypto winter: bitcoin plunges on AI encryption fears",
-        "url": "https://finance.yahoo.com/video/a-new-crypto-winter-bitcoin-plunges-on-ai-encryption-fears-171731597.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 12:17 ET",
-        "pub_ts": 1796318251.0
-      },
-      {
         "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 16:54 ET",
-        "pub_ts": 1796334882.0
+        "time": "12-03 17:12 ET",
+        "pub_ts": 1796335959.0
       },
       {
         "title": "CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle",
@@ -2784,43 +2782,50 @@
         "source": "Yahoo Finance",
         "time": "12-03 13:19 ET",
         "pub_ts": 1796321942.0
+      },
+      {
+        "title": "Bitcoin Dives, Cybersecurity Stocks Jump As AI Sparks Rush To Encryption Upgrades",
+        "url": "https://finance.yahoo.com/m/81456489-61b7-3ae6-ac05-bc3288a04514/bitcoin-dives%2C-cybersecurity.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 12:57 ET",
+        "pub_ts": 1796320662.0
       }
     ],
     "BTC-USD": [
       {
-        "title": "One Government Warning Sent Cybersecurity Stocks Surging and Bitcoin Plunging More Than 10%. Here's What Investors Should Do",
-        "url": "https://www.fool.com/investing/2026/12/03/one-government-warning-sent-cybersecurity-stocks-surging-and-bitcoin-plunging-more-than-10-here-s-what-investors-should-do/?.tsrc=rss",
+        "title": "Bitcoin slides after encryption alert, Nvidia dips as CEO grilled",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-tech-firms-lead-markets-024110827.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 16:59 ET",
-        "pub_ts": 1796335181.0
+        "time": "12-03 17:20 ET",
+        "pub_ts": 1796336447.0
       },
       {
-        "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
-        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures%3A-stocks.html?.tsrc=rss",
+        "title": "Why bitcoin investors shouldn't panic over NSA warnings",
+        "url": "https://finance.yahoo.com/video/why-bitcoin-investors-shouldnt-panic-222000785.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 16:54 ET",
-        "pub_ts": 1796334882.0
+        "time": "12-03 17:20 ET",
+        "pub_ts": 1796336400.0
       },
       {
-        "title": "Concern Over AI and Quantum Computers Cratered Bitcoin's Price by 12%. Is It Time to Sell BTC?",
-        "url": "https://www.fool.com/investing/2026/12/03/fears-over-ai-and-quantum-computers-cratered-bitcoin-s-price-by-12-is-it-time-to-sell-btc/?.tsrc=rss",
+        "title": "Trump Signs Data Center Energy Bill: Why It Matters",
+        "url": "https://finance.yahoo.com/m/64279bb8-1510-3f2e-a37a-2967a390ec4d/trump-signs-data-center.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 16:50 ET",
-        "pub_ts": 1796334602.0
+        "time": "12-03 17:18 ET",
+        "pub_ts": 1796336302.0
       },
       {
-        "title": "Are encryption concerns a real threat or premature fear-mongering?",
-        "url": "https://finance.yahoo.com/video/are-encryption-concerns-a-real-threat-or-premature-fear-mongering-214237015.html?.tsrc=rss",
+        "title": "Stock Market Today, Dec. 3: Strategy Stock Crashes 15% as Bitcoin Tumbles and New Risks Emerge",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-strategy-stock-crashes-15-as-bitcoin-tumbles-and-new-risks-emerge/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 16:42 ET",
-        "pub_ts": 1796334157.0
+        "time": "12-03 17:16 ET",
+        "pub_ts": 1796336201.0
       },
       {
-        "title": "Stock Market Today: Dow Slips, Nasdaq Holds Its Winnings; Encryption Fears Spread To Big Banks (Live Coverage)",
-        "url": "https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow.html?.tsrc=rss",
+        "title": "Strategy (MSTR) Hit By Crypto And Index Pressure, Is It Now A Bargain?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-hit-crypto-index-221342499.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 16:42 ET",
-        "pub_ts": 1796334144.0
+        "time": "12-03 17:13 ET",
+        "pub_ts": 1796336022.0
       }
     ],
     "COIN": [
@@ -3395,27 +3400,27 @@
     "IWM": 1796336500.2967186,
     "SOXX": 1796336500.2967186,
     "SPY": 1796336500.2967186,
-    "QQQ": 1796335588.7993846,
+    "QQQ": 1796337130.3159802,
     "KORU": 1796336500.2967186,
     "SOXL": 1796336500.2967186,
     "SMH": 1796336500.2967186,
-    "KSTR": 1796335588.7993846,
-    "TLT": 1796335588.7993846,
-    "SQQQ": 1796335588.7993846,
-    "GLD": 1796335588.7993846,
-    "IGV": 1796335588.7993846,
-    "SOXS": 1796335588.7993846,
-    "VIXY": 1796335588.7993846,
-    "NVDA": 1796335588.7993846,
-    "TSM": 1796335588.7993846,
-    "AMD": 1796335588.7993846,
-    "AVGO": 1796335588.7993846,
-    "AMAT": 1796335588.7993846,
-    "QCOM": 1796335588.7993846,
+    "KSTR": 1796337130.3159802,
+    "TLT": 1796337130.3159802,
+    "SQQQ": 1796337130.3159802,
+    "GLD": 1796337130.3159802,
+    "IGV": 1796337130.3159802,
+    "SOXS": 1796337130.3159802,
+    "VIXY": 1796337130.3159802,
+    "NVDA": 1796337130.3159802,
+    "TSM": 1796337130.3159802,
+    "AMD": 1796337130.3159802,
+    "AVGO": 1796337130.3159802,
+    "AMAT": 1796337130.3159802,
+    "QCOM": 1796337130.3159802,
     "MSFT": 1796335674.982543,
     "GOOGL": 1796335674.982543,
-    "ASML": 1796335588.7993846,
-    "KOSPI": 1796335588.7993846,
+    "ASML": 1796337130.3159802,
+    "KOSPI": 1796337130.3159802,
     "META": 1796335674.982543,
     "AAPL": 1796335674.982543,
     "AMZN": 1796335674.982543,
@@ -3450,14 +3455,14 @@
     "HPE": 1796336500.2967186,
     "OKLO": 1796336500.2967186,
     "FPS": 1796336500.2967186,
-    "MU": 1796335588.7993846,
-    "SKHY": 1796335588.7993846,
-    "WDC": 1796335588.7993846,
-    "STX": 1796335588.7993846,
-    "MSTR": 1796335588.7993846,
-    "SNDK": 1796335588.7993846,
-    "CRWD": 1796335588.7993846,
-    "BTC-USD": 1796335588.7993846,
+    "MU": 1796337130.3159802,
+    "SKHY": 1796337130.3159802,
+    "WDC": 1796337130.3159802,
+    "STX": 1796337130.3159802,
+    "MSTR": 1796337130.3159802,
+    "SNDK": 1796337130.3159802,
+    "CRWD": 1796337130.3159802,
+    "BTC-USD": 1796337130.3159802,
     "COIN": 1796335674.982543,
     "LLY": 1796335674.982543,
     "ORCL": 1796335674.982543,
@@ -3474,7 +3479,7 @@
     "XAUUSD": 1796335911.3943503,
     "TQQQ": 1796336500.2967186,
     "SKHYNIX": 1796335911.3943503,
-    "SAMSUNG": 1796335588.7993846
+    "SAMSUNG": 1796337130.3159802
   },
   "opex_shield": {
     "date": "2026-12-03",
@@ -3493,7 +3498,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (17:09 ET / 06:09 BJ) [特朗普] [中东]：海峡情况： 1. 伊朗称一艘油轮在霍尔木兹海峡以东触雷起火。 2. 英国海上贸易行动办公室通报多起船舶遇袭事件。 3. 美国中央司令部：截至12月3日，美军已迫使163艘商船掉头，以确保其遵",
+    "detail": "⚡ 最新核心快讯 (17:31 ET / 06:31 BJ) [降息] [加息] [芯片]：国内新闻 1. 港交所：将讨论增设早间交易时段和晚间交易时段。 2. 央行将开展8000亿元买断式逆回购操作，期限为3个月。 3. 国务院国资委启动“十五五”中央企业创新联合体升级行动。 4",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
