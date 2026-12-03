@@ -6091,9 +6091,13 @@
     "2026-12-03:DEFENSIVE_FLIGHT:green:-6.0": {
       "device": "PC",
       "ts": 1796320275.0296423
+    },
+    "2026-12-03:META/QCOM/TSM/XAUUSD/VST/FN/VRT/LLY:5M_ENTRY+TAKE_PROFIT": {
+      "device": "PC",
+      "ts": 1796320562.1916442
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796320285.9304316,
-  "updated_at": "2026-12-03T17:51:25.930491+00:00"
+  "last_heartbeat_ts": 1796320344.7787576,
+  "updated_at": "2026-12-03T17:56:02.191705+00:00"
 }
