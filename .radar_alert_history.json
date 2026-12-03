@@ -122,8 +122,8 @@
       "last_notified_at": 1796335804.4720027
     },
     "TSM": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796335858.1861129
     },
     "LLY": {
       "state": "NORMAL",
@@ -134,8 +134,8 @@
       "last_notified_at": 1796305402.255817
     },
     "WDC": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796335858.1861129
     },
     "MRVL": {
       "state": "STOP_LOSS",
@@ -182,8 +182,8 @@
       "last_notified_at": 1796335748.6637495
     },
     "AMD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796335804.4720027
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "COIN": {
       "state": "STOP_LOSS",
