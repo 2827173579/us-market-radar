@@ -6079,9 +6079,13 @@
     "2026-12-03:QCOM/TSM/TLT/GLD:5M_ENTRY": {
       "device": "PC",
       "ts": 1796319983.3685627
+    },
+    "2026-12-03:QCOM/CEG/VRT:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796320212.1577203
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796320059.2598321,
-  "updated_at": "2026-12-03T17:49:06.581454+00:00"
+  "last_heartbeat_ts": 1796320157.8657787,
+  "updated_at": "2026-12-03T17:50:12.157776+00:00"
 }
