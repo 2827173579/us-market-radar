@@ -6531,9 +6531,17 @@
     "2026-12-03:FN/AXP/SPY:5M_ENTRY": {
       "device": "PC",
       "ts": 1796332820.4501932
+    },
+    "2026-12-03:SR_ANCHOR_POST:SOXX:R2:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796332884.8188777
+    },
+    "2026-12-03:XAUUSD/WDC:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796332885.228744
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796332775.081287,
-  "updated_at": "2026-12-03T21:20:20.450249+00:00"
+  "last_heartbeat_ts": 1796332831.9368236,
+  "updated_at": "2026-12-03T21:21:25.228848+00:00"
 }
