@@ -6739,9 +6739,21 @@
     "2026-12-03:XAUUSD/AXP:5M_ENTRY": {
       "device": "PC",
       "ts": 1796340522.7048886
+    },
+    "2026-12-03:SR_ANCHOR_POST:TQQQ:R1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796340649.0280223
+    },
+    "2026-12-03:AMD/DIA:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796340754.4715917
+    },
+    "2026-12-03:DEFENSIVE_FLIGHT:blue:+0.2": {
+      "device": "PC",
+      "ts": 1796340757.8003879
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796340478.1084325,
-  "updated_at": "2026-12-03T23:28:42.704939+00:00"
+  "last_heartbeat_ts": 1796340533.9146943,
+  "updated_at": "2026-12-03T23:32:37.800439+00:00"
 }
