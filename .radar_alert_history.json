@@ -118,8 +118,8 @@
       "last_notified_at": 0.0
     },
     "TLT": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796259683.1053941
     },
     "TSM": {
       "state": "NORMAL",
@@ -139,7 +139,7 @@
     },
     "MRVL": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796215433.8834567
+      "last_notified_at": 1796259683.1053941
     }
   },
   "position_peaks": {}
