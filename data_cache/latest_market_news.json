@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796332416.275,
-  "updated_at_et": "12-03 16:13 ET",
-  "updated_at_kst": "06:13 KST",
+  "updated_at_ts": 1796332481.988,
+  "updated_at_et": "12-03 16:14 ET",
+  "updated_at_kst": "06:14 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1137,6 +1137,13 @@
         "pub_ts": 1796330140.0
       },
       {
+        "title": "Qualtrics appoints Microsoft, Amazon veteran chief customer officer",
+        "url": "https://www.customerexperiencedive.com/news/qualtrics-appoints-former-microsoft-amazon-executive-chief-customer-office/876322/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 15:26 ET",
+        "pub_ts": 1796329560.0
+      },
+      {
         "title": "Microsoft faces a critical December 9 deadline",
         "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-faces-critical-december-9-180219477.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1149,16 +1156,16 @@
         "source": "Yahoo Finance",
         "time": "12-03 12:00 ET",
         "pub_ts": 1796317200.0
-      },
-      {
-        "title": "Microsoft vs. Oracle: Which Technology Stock Is a Better Buy for 2027?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/03/microsoft-vs-oracle-which-technology-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 11:33 ET",
-        "pub_ts": 1796315604.0
       }
     ],
     "GOOGL": [
+      {
+        "title": "Alphabet: Stock to Avoid or Once-in-a-Decade Buying Opportunity?",
+        "url": "https://www.fool.com/investing/2026/12/03/alphabet-stock-to-avoid-or-once-in-a-decade-buying-opportunity/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 16:05 ET",
+        "pub_ts": 1796331901.0
+      },
       {
         "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?",
         "url": "https://www.fool.com/investing/2026/12/03/what-will-greg-abel-do-with-berkshire-hathaway-s-usd377-4-billion-cash-pile-after-warren-buffett/?.tsrc=rss",
@@ -1186,13 +1193,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 15:11 ET",
         "pub_ts": 1796328689.0
-      },
-      {
-        "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
-        "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 15:11 ET",
-        "pub_ts": 1796328683.0
       }
     ],
     "ASML": [
@@ -1352,6 +1352,13 @@
         "pub_ts": 1796328683.0
       },
       {
+        "title": "Citi says Amazon's AWS could hit $1 trillion by 2032",
+        "url": "https://www.thestreet.com/markets/citi-says-amazon-aws-could-hit-1-trillion-by-2032?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 15:47 ET",
+        "pub_ts": 1796330820.0
+      },
+      {
         "title": "Pentagon Official: “More Than 60% of Tokens” in America Run on Chinese Open Models. That’s Amazon’s Opening",
         "url": "https://www.tikr.com/blog/pentagon-official-more-than-60-of-tokens-in-america-run-on-chinese-open-models-thats-amazons-opening?ref=yahoofinance&tlnk=yf-261203-h48xmcxq&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1359,25 +1366,18 @@
         "pub_ts": 1796330062.0
       },
       {
+        "title": "Qualtrics appoints Microsoft, Amazon veteran chief customer officer",
+        "url": "https://www.customerexperiencedive.com/news/qualtrics-appoints-former-microsoft-amazon-executive-chief-customer-office/876322/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 15:26 ET",
+        "pub_ts": 1796329560.0
+      },
+      {
         "title": "Amazon orders 120 more Blue Origin launches for satellite network",
         "url": "https://finance.yahoo.com/technology/articles/amazon-orders-120-more-blue-193929625.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-03 14:39 ET",
         "pub_ts": 1796326769.0
-      },
-      {
-        "title": "Got $4,200? This Dividend Stock Could Pay for Your Amazon Prime Membership Each Year.",
-        "url": "https://www.fool.com/investing/2026/12/03/got-usd4-200-this-dividend-stock-could-pay-for-your-amazon-prime-membership-each-year/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 14:36 ET",
-        "pub_ts": 1796326562.0
-      },
-      {
-        "title": "'THEY WANT US TO BE SILENT:' TEAMSTERS PROTEST AMAZON IN CHICAGO",
-        "url": "https://finance.yahoo.com/small-business/articles/want-us-silent-teamsters-protest-182800272.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 13:28 ET",
-        "pub_ts": 1796322480.0
       }
     ],
     "PLTR": [
@@ -3412,29 +3412,29 @@
     "AVGO": 1796332416.2748144,
     "AMAT": 1796332416.2748144,
     "QCOM": 1796332416.2748144,
-    "MSFT": 1796330908.5716884,
-    "GOOGL": 1796330908.5716884,
+    "MSFT": 1796332481.987844,
+    "GOOGL": 1796332481.987844,
     "ASML": 1796332416.2748144,
     "KOSPI": 1796332416.2748144,
-    "META": 1796330908.5716884,
-    "AAPL": 1796330908.5716884,
-    "AMZN": 1796330908.5716884,
-    "PLTR": 1796330908.5716884,
-    "CRWV": 1796330908.5716884,
-    "NBIS": 1796330908.5716884,
-    "NOW": 1796330908.5716884,
-    "BE": 1796330908.5716884,
-    "APLD": 1796330908.5716884,
-    "VST": 1796330908.5716884,
-    "COHR": 1796330908.5716884,
-    "CRDO": 1796330908.5716884,
-    "MRVL": 1796330908.5716884,
-    "AXTI": 1796330908.5716884,
-    "AAOI": 1796330908.5716884,
-    "LITE": 1796330908.5716884,
+    "META": 1796332481.987844,
+    "AAPL": 1796332481.987844,
+    "AMZN": 1796332481.987844,
+    "PLTR": 1796332481.987844,
+    "CRWV": 1796332481.987844,
+    "NBIS": 1796332481.987844,
+    "NOW": 1796332481.987844,
+    "BE": 1796332481.987844,
+    "APLD": 1796332481.987844,
+    "VST": 1796332481.987844,
+    "COHR": 1796332481.987844,
+    "CRDO": 1796332481.987844,
+    "MRVL": 1796332481.987844,
+    "AXTI": 1796332481.987844,
+    "AAOI": 1796332481.987844,
+    "LITE": 1796332481.987844,
     "GLW": 1796331228.0995896,
     "ASTS": 1796331779.0635214,
-    "FN": 1796330908.5716884,
+    "FN": 1796332481.987844,
     "SPCX": 1796331779.0635214,
     "RKLB": 1796331779.0635214,
     "FLY": 1796331779.0635214,
@@ -3458,10 +3458,10 @@
     "SNDK": 1796332416.2748144,
     "CRWD": 1796332416.2748144,
     "BTC-USD": 1796332416.2748144,
-    "COIN": 1796330908.5716884,
-    "LLY": 1796330908.5716884,
-    "ORCL": 1796330908.5716884,
-    "MRNA": 1796330908.5716884,
+    "COIN": 1796332481.987844,
+    "LLY": 1796332481.987844,
+    "ORCL": 1796332481.987844,
+    "MRNA": 1796332481.987844,
     "MCD": 1796331228.0995896,
     "NKE": 1796331228.0995896,
     "V": 1796331228.0995896,
