@@ -5043,9 +5043,13 @@
     "2026-12-03:MSFT/CRDO:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
       "ts": 1796283648.7618272
+    },
+    "2026-12-03:META:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796283854.8783011
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796283748.6181786,
-  "updated_at": "2026-12-03T07:42:28.618226+00:00"
+  "last_heartbeat_ts": 1796283800.805629,
+  "updated_at": "2026-12-03T07:44:14.878349+00:00"
 }
