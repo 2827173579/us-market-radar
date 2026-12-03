@@ -6003,9 +6003,17 @@
     "2026-12-03:TLT/GLD/LLY:5M_ENTRY+TAKE_PROFIT": {
       "device": "PC",
       "ts": 1796317936.4810138
+    },
+    "2026-12-03:QCOM/WDC/DIA:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796318136.7587254
+    },
+    "2026-12-03:SR_ANCHOR:SOXS:S2:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796318140.573936
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796318020.0338566,
-  "updated_at": "2026-12-03T17:14:32.268859+00:00"
+  "last_heartbeat_ts": 1796318084.3411663,
+  "updated_at": "2026-12-03T17:15:40.573995+00:00"
 }
