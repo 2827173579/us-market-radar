@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796303357.777,
-  "updated_at_et": "12-03 08:09 ET",
-  "updated_at_kst": "22:09 KST",
+  "updated_at_ts": 1796303414.781,
+  "updated_at_et": "12-03 08:10 ET",
+  "updated_at_kst": "22:10 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261203210932567800",
+      "title": "美国总统特朗普否认计划撤换美国国防部长赫格塞思。",
+      "summary": "美国总统特朗普否认计划撤换美国国防部长赫格塞思。",
+      "keywords": [
+        "特朗普"
+      ],
+      "pub_ts": 1796303372.0,
+      "time_et": "12-03 08:09 ET",
+      "time_bj": "21:09 BJ",
+      "time_kst": "22:09 KST",
+      "time_display": "08:09 ET / 21:09 BJ"
+    },
     {
       "id": "20261203210006732800",
       "title": "夜盘开盘，国内期货主力合约跌多涨少，燃料油跌超3%，低硫燃料油（LU）跌近3%，SC原油…",
@@ -331,19 +344,6 @@
       "time_bj": "14:45 BJ",
       "time_kst": "15:45 KST",
       "time_display": "01:45 ET / 14:45 BJ"
-    },
-    {
-      "id": "20261203142436550800",
-      "title": "伊朗威胁摧毁整个中东能源基础设施！",
-      "summary": "伊朗武装部队总参谋长警告，若本国能源设施遭袭，整个地区的能源基础设施都将被摧毁，石油码头也不例外。美军与伊朗的交火强度已升至夏季以来最高水平。点击查看...",
-      "keywords": [
-        "中东"
-      ],
-      "pub_ts": 1796279076.0,
-      "time_et": "12-03 01:24 ET",
-      "time_bj": "14:24 BJ",
-      "time_kst": "15:24 KST",
-      "time_display": "01:24 ET / 14:24 BJ"
     }
   ],
   "ticker_news": {
@@ -444,18 +444,18 @@
         "pub_ts": 1795691051.0
       },
       {
-        "title": "ETF Activity: SPY Outflow Tops $4.80 Billion on Nov. 24",
-        "url": "https://finance.yahoo.com/markets/options/articles/etf-activity-spy-outflow-tops-110014034.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-26 06:00 ET",
-        "pub_ts": 1795690814.0
-      },
-      {
         "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
         "url": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-02 14:29 ET",
         "pub_ts": 1796239762.0
+      },
+      {
+        "title": "SMH vs. SOXX: Nvidia is the Tiebreaker Right Now",
+        "url": "https://www.fool.com/investing/2026/12/02/smh-vs-soxx-nvidia-is-tiebreaker-right-now/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 09:35 ET",
+        "pub_ts": 1796222102.0
       }
     ],
     "SPY": [
@@ -2384,11 +2384,25 @@
     ],
     "TSLA": [
       {
+        "title": "Tesla’s European Recovery Gains Momentum As German Sales More Than Triple In November – All Eyes On December 15 EU Meeting",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tesla-european-recovery-gains-momentum-as-german-sales-more-than-triple-in-november/cN55oq8R9q6?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 07:40 ET",
+        "pub_ts": 1796301647.0
+      },
+      {
         "title": "Tesla's Expensive Stock Means SpaceX Risks Overpaying in Merger",
         "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-expensive-stock-means-spacex-111535069.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-03 06:15 ET",
         "pub_ts": 1796296535.0
+      },
+      {
+        "title": "No News Is Bad News at Tesla’s Annual Meeting",
+        "url": "https://finance.yahoo.com/m/94a8eb50-85eb-371c-9804-cd3d481357e2/no-news-is-bad-news-at.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 07:10 ET",
+        "pub_ts": 1796299800.0
       },
       {
         "title": "Tesla Stocks Slip 1.15% as Terafab Chip Plant Faces Delays",
@@ -2403,20 +2417,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 06:20 ET",
         "pub_ts": 1796296828.0
-      },
-      {
-        "title": "A Decade of Mergers Offer a Troubling Preview for SpaceX and Tesla",
-        "url": "https://finance.yahoo.com/m/e3df6451-b247-31ff-bd1d-50d688f44eb4/a-decade-of-mergers-offer-a.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 05:15 ET",
-        "pub_ts": 1796292900.0
-      },
-      {
-        "title": "If SpaceX and Tesla Strike a Year-End Merger Deal, Here's What a $10,000 Investment in the $3.5 Trillion Combined Company Could Be Worth by 2030",
-        "url": "https://www.fool.com/investing/2026/12/03/if-spacex-tesla-year-end-merger-deal-what-usd10-000-investment-in-combined-company-worth-2030/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 05:05 ET",
-        "pub_ts": 1796292301.0
       }
     ],
     "HPE": [
@@ -3279,11 +3279,18 @@
         "pub_ts": 1796299200.0
       },
       {
-        "title": "Anthropic stock eyes an all-time high",
-        "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-stock-eyes-an-all-time-high-100233168.html?.tsrc=rss",
+        "title": "Crypto stocks slide as quantum and cybersecurity shares rally on encryption fears",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-slide-quantum-cybersecurity-130119769.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 05:02 ET",
-        "pub_ts": 1796292121.0
+        "time": "12-03 08:01 ET",
+        "pub_ts": 1796302879.0
+      },
+      {
+        "title": "Why Encryption Panic Is Lighting a Fire Under Quantum Stocks",
+        "url": "https://finance.yahoo.com/m/45804982-52f3-39db-abe4-72f9f25b495d/why-encryption-panic-is.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 07:28 ET",
+        "pub_ts": 1796300880.0
       },
       {
         "title": "I Hope You Like Volatility, Because Anthropic Stock Will Have Plenty of It",
@@ -3298,13 +3305,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 06:20 ET",
         "pub_ts": 1796296834.0
-      },
-      {
-        "title": "AWS expands collaboration with Anthropic to deliver on-premises AI",
-        "url": "https://www.verdict.co.uk/aws-expands-collaboration-anthropic/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 05:07 ET",
-        "pub_ts": 1796292458.0
       }
     ],
     "XAUUSD": [
@@ -3401,14 +3401,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796301869.5788193,
-    "IWM": 1796301869.5788193,
-    "SOXX": 1796301869.5788193,
-    "SPY": 1796301869.5788193,
+    "DIA": 1796303414.780548,
+    "IWM": 1796303414.780548,
+    "SOXX": 1796303414.780548,
+    "SPY": 1796303414.780548,
     "QQQ": 1796302804.3622591,
-    "KORU": 1796301869.5788193,
-    "SOXL": 1796301869.5788193,
-    "SMH": 1796301869.5788193,
+    "KORU": 1796303414.780548,
+    "SOXL": 1796303414.780548,
+    "SMH": 1796303414.780548,
     "KSTR": 1796302180.4575915,
     "TLT": 1796302180.4575915,
     "SQQQ": 1796302180.4575915,
@@ -3443,22 +3443,22 @@
     "AAOI": 1796302804.3622591,
     "LITE": 1796302804.3622591,
     "GLW": 1796303180.906685,
-    "ASTS": 1796301869.5788193,
+    "ASTS": 1796303414.780548,
     "FN": 1796302804.3622591,
-    "SPCX": 1796301869.5788193,
-    "RKLB": 1796301869.5788193,
-    "FLY": 1796301869.5788193,
-    "LUNR": 1796301869.5788193,
-    "NASA": 1796301869.5788193,
-    "KO": 1796301869.5788193,
-    "INTC": 1796301869.5788193,
-    "AXP": 1796301869.5788193,
-    "VRT": 1796301869.5788193,
-    "DELL": 1796301869.5788193,
-    "CEG": 1796301869.5788193,
-    "TSLA": 1796301869.5788193,
-    "HPE": 1796301869.5788193,
-    "OKLO": 1796301869.5788193,
+    "SPCX": 1796303414.780548,
+    "RKLB": 1796303414.780548,
+    "FLY": 1796303414.780548,
+    "LUNR": 1796303414.780548,
+    "NASA": 1796303414.780548,
+    "KO": 1796303414.780548,
+    "INTC": 1796303414.780548,
+    "AXP": 1796303414.780548,
+    "VRT": 1796303414.780548,
+    "DELL": 1796303414.780548,
+    "CEG": 1796303414.780548,
+    "TSLA": 1796303414.780548,
+    "HPE": 1796303414.780548,
+    "OKLO": 1796303414.780548,
     "FPS": 1796301934.2744458,
     "MU": 1796301934.2744458,
     "SKHY": 1796301934.2744458,
@@ -3480,11 +3480,11 @@
     "XOM": 1796303180.906685,
     "PEP": 1796303180.906685,
     "CAT": 1796303180.906685,
-    "ANT": 1796301869.5788193,
+    "ANT": 1796303414.780548,
     "XAUUSD": 1796303180.906685,
-    "TQQQ": 1796301869.5788193,
+    "TQQQ": 1796303414.780548,
     "SKHYNIX": 1796303180.906685,
-    "SAMSUNG": 1796301869.5788193
+    "SAMSUNG": 1796303414.780548
   },
   "opex_shield": {
     "date": "2026-12-03",
@@ -3503,7 +3503,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (08:00 ET / 21:00 BJ) [原油]：夜盘开盘，国内期货主力合约跌多涨少，燃料油跌超3%，低硫燃料油（LU）跌近3%，SC原油、沥青跌超2%，20号胶、苯乙烯（EB）、棕榈油、纸浆跌超1%。涨幅方面，沪银涨超4%，沪金涨超2%。",
+    "detail": "⚡ 最新核心快讯 (08:09 ET / 21:09 BJ) [特朗普]：美国总统特朗普否认计划撤换美国国防部长赫格塞思。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
