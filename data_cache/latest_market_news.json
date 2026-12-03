@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796259642.484,
-  "updated_at_et": "12-02 20:00 ET",
-  "updated_at_kst": "10:00 KST",
+  "updated_at_ts": 1796259752.864,
+  "updated_at_et": "12-02 20:02 ET",
+  "updated_at_kst": "10:02 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261203090002415800",
+      "title": "早盘开盘，国内期货主力合约涨多跌少，钯涨超6%，乙二醇（EG）涨超3%，沪锡涨近3%，沪…",
+      "summary": "早盘开盘，国内期货主力合约涨多跌少，钯涨超6%，乙二醇（EG）涨超3%，沪锡涨近3%，沪银、纯苯涨超2%，纯碱、苯乙烯（EB）、焦煤涨近2%。跌幅方面，沪镍、碳酸锂、氢氧化锂跌超1%，苹果跌近1%。",
+      "keywords": [
+        "苹果"
+      ],
+      "pub_ts": 1796259602.0,
+      "time_et": "12-02 20:00 ET",
+      "time_bj": "09:00 BJ",
+      "time_kst": "10:00 KST",
+      "time_display": "20:00 ET / 09:00 BJ"
+    },
     {
       "id": "20261203083204656800",
       "title": "据The Information：据两位知情人士透露，特斯拉(TSLA.O)已取消原计划…",
@@ -323,19 +336,6 @@
       "time_bj": "23:09 BJ",
       "time_kst": "00:09 KST",
       "time_display": "10:09 ET / 23:09 BJ"
-    },
-    {
-      "id": "20261202223510821800",
-      "title": "英伟达(NVDA.O)盘初跌幅扩大至3%。",
-      "summary": "英伟达(NVDA.O)盘初跌幅扩大至3%。",
-      "keywords": [
-        "英伟达"
-      ],
-      "pub_ts": 1796222110.0,
-      "time_et": "12-02 09:35 ET",
-      "time_bj": "22:35 BJ",
-      "time_kst": "23:35 KST",
-      "time_display": "09:35 ET / 22:35 BJ"
     }
   ],
   "ticker_news": {
@@ -3447,7 +3447,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (19:32 ET / 08:32 BJ) [芯片]：据The Information：据两位知情人士透露，特斯拉(TSLA.O)已取消原计划用于实现完全自动驾驶功能的下一代芯片项目，迫使该公司重新思考其车辆硬件战略。",
+    "detail": "⚡ 最新核心快讯 (20:00 ET / 09:00 BJ) [苹果]：早盘开盘，国内期货主力合约涨多跌少，钯涨超6%，乙二醇（EG）涨超3%，沪锡涨近3%，沪银、纯苯涨超2%，纯碱、苯乙烯（EB）、焦煤涨近2%。跌幅方面，沪镍、碳酸锂、氢氧化锂跌超1%，苹果跌",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
