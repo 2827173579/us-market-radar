@@ -6,8 +6,8 @@
       "last_notified_at": 0.0
     },
     "SPY": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796342102.1642342
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "QCOM": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -122,8 +122,8 @@
       "last_notified_at": 1796341747.667595
     },
     "TSM": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796342167.657999
     },
     "LLY": {
       "state": "NORMAL",
@@ -150,12 +150,12 @@
       "last_notified_at": 1796339226.4966657
     },
     "SAMSUNG": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796342167.657999
     },
     "XAUUSD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796342167.657999
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
