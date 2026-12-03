@@ -5935,9 +5935,17 @@
     "2026-12-03:KSTR/BTC-USD:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
       "ts": 1796315641.7900503
+    },
+    "2026-12-03:QCOM/XAUUSD/FN/LUNR/CEG/TLT/GLD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796315759.1065202
+    },
+    "2026-12-03:DEFENSIVE_FLIGHT:green:-4.9": {
+      "device": "PC",
+      "ts": 1796315762.3100162
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796315653.3490884,
-  "updated_at": "2026-12-03T16:34:13.349138+00:00"
+  "last_heartbeat_ts": 1796315701.7635722,
+  "updated_at": "2026-12-03T16:36:02.310070+00:00"
 }
