@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796280441.777,
-  "updated_at_et": "12-03 01:47 ET",
-  "updated_at_kst": "15:47 KST",
+  "updated_at_ts": 1796281220.172,
+  "updated_at_et": "12-03 02:00 ET",
+  "updated_at_kst": "16:00 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261203145636264800",
+      "title": "整理：每日电动车行业动态汇总（2026-12-03）",
+      "summary": "1. 固态锂电池和电池组安全技术规范国家标准启动会即将召开。 2. 特斯拉车载AI芯片遇阻，车机升级或出现断档。 3. 特斯拉上海工厂11月批发85,729辆，同比下降1.1%。 4. 12月国内锂电样本企业预排产环比降6.87%，电解液降幅居前。 5. 乘联分会：2026年11月全国乘用车厂商新能源批发预估185万辆，同比增长8%。 6. 北京：推动固态电池等新型电池技术研发 推进示范应用。 7. 理想汽车计划在泰国本地化生产，首批当地制造车辆拟明年底交付。 8. 蔚来秦力洪：全新ET5T将本月开启预定，明年4月正式交付。 9. 福特因排气泄漏问题召回70.4万辆SUV，此前已有两人死亡。 10. 英国11月纯电新车注册增42.2%，市场份额升至34.3%。 11. 欧盟纯电新车注册量首次在滚动12个月内超过汽油车。 12. 福特11月美国纯电销量降至1,166辆，同比下滑72.5%。 13. 现代汽车时隔30年在韩国启用新厂，斥资20亿美元布局电动车。",
+      "keywords": [
+        "芯片"
+      ],
+      "pub_ts": 1796280996.0,
+      "time_et": "12-03 01:56 ET",
+      "time_bj": "14:56 BJ",
+      "time_kst": "15:56 KST",
+      "time_display": "01:56 ET / 14:56 BJ"
+    },
     {
       "id": "20261203144525823800",
       "title": "整理：每日全球大宗商品市场要闻速递（2026-12-03）",
@@ -327,19 +340,6 @@
       "time_bj": "08:11 BJ",
       "time_kst": "09:11 KST",
       "time_display": "19:11 ET / 08:11 BJ"
-    },
-    {
-      "id": "20261203074355195800",
-      "title": "日元贬值逼急东京，日美财长今夜将紧急会谈！",
-      "summary": "日元跌破160后一度逼近162，片山皋月据报将与贝森特举行线上会谈，双方可能释放不愿容忍日元过度贬值的信号。交易员预计东京可能先等待下周美联储利率决议。点击查看",
-      "keywords": [
-        "美联储"
-      ],
-      "pub_ts": 1796255035.0,
-      "time_et": "12-02 18:43 ET",
-      "time_bj": "07:43 BJ",
-      "time_kst": "08:43 KST",
-      "time_display": "18:43 ET / 07:43 BJ"
     }
   ],
   "ticker_news": {
@@ -2535,6 +2535,13 @@
         "pub_ts": 1796226499.0
       },
       {
+        "title": "ASML Holding (NasdaqGS:ASML) After Micron Capex Buzz And The Valuation Debate",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-nasdaqgs-asml-micron-061154140.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 01:11 ET",
+        "pub_ts": 1796278314.0
+      },
+      {
         "title": "Jim Cramer Picks Micron Over SK Hynix — Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year",
         "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-micron-over-sk-hynix-analyst-nvda-goog-ai-memory-demand-next-year/cN55gHAR9qg?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2554,13 +2561,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 18:44 ET",
         "pub_ts": 1796255041.0
-      },
-      {
-        "title": "Micron (MU) Falls More Steeply Than Broader Market: What Investors Need to Know",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-falls-more-steeply-214501082.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 16:45 ET",
-        "pub_ts": 1796247901.0
       }
     ],
     "SKHY": [
@@ -3397,14 +3397,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796277526.05556,
-    "IWM": 1796277526.05556,
-    "SOXX": 1796277526.05556,
-    "SPY": 1796277526.05556,
+    "DIA": 1796281220.171547,
+    "IWM": 1796281220.171547,
+    "SOXX": 1796281220.171547,
+    "SPY": 1796281220.171547,
     "QQQ": 1796280441.777449,
-    "KORU": 1796277526.05556,
-    "SOXL": 1796277526.05556,
-    "SMH": 1796277526.05556,
+    "KORU": 1796281220.171547,
+    "SOXL": 1796281220.171547,
+    "SMH": 1796281220.171547,
     "KSTR": 1796277526.05556,
     "TLT": 1796277526.05556,
     "SQQQ": 1796277526.05556,
@@ -3449,15 +3449,15 @@
     "KO": 1796280441.777449,
     "INTC": 1796280441.777449,
     "AXP": 1796280441.777449,
-    "VRT": 1796277452.0562212,
-    "DELL": 1796277452.0562212,
+    "VRT": 1796281220.171547,
+    "DELL": 1796281220.171547,
     "CEG": 1796280441.777449,
     "TSLA": 1796280441.777449,
-    "HPE": 1796277452.0562212,
-    "OKLO": 1796277452.0562212,
-    "FPS": 1796277452.0562212,
-    "MU": 1796277452.0562212,
-    "SKHY": 1796277452.0562212,
+    "HPE": 1796281220.171547,
+    "OKLO": 1796281220.171547,
+    "FPS": 1796281220.171547,
+    "MU": 1796281220.171547,
+    "SKHY": 1796281220.171547,
     "WDC": 1796277526.05556,
     "STX": 1796277526.05556,
     "MSTR": 1796277526.05556,
@@ -3478,7 +3478,7 @@
     "CAT": 1796278183.1949928,
     "ANT": 1796278462.4828598,
     "XAUUSD": 1796278183.1949928,
-    "TQQQ": 1796277526.05556,
+    "TQQQ": 1796281220.171547,
     "SKHYNIX": 1796278462.4828598,
     "SAMSUNG": 1796278462.4828598
   },
@@ -3499,7 +3499,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (01:45 ET / 14:45 BJ) [原油]：能源： 1. 欧洲的天然气储备以十年来最快的速度下降。 2. 日本今年燃煤发电量料首次超过燃气，LNG进口减少逾5%。 3. 海湾石油巨头或在消费市场附近增储，应对供应中断风险。 4. 乌克",
+    "detail": "⚡ 最新核心快讯 (01:56 ET / 14:56 BJ) [芯片]：1. 固态锂电池和电池组安全技术规范国家标准启动会即将召开。 2. 特斯拉车载AI芯片遇阻，车机升级或出现断档。 3. 特斯拉上海工厂11月批发85,729辆，同比下降1.1%。 4. 12",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
