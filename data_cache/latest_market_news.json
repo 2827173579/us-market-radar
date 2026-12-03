@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796257948.296,
-  "updated_at_et": "12-02 19:32 ET",
-  "updated_at_kst": "09:32 KST",
+  "updated_at_ts": 1796258015.474,
+  "updated_at_et": "12-02 19:33 ET",
+  "updated_at_kst": "09:33 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261203083204656800",
+      "title": "据The Information：据两位知情人士透露，特斯拉(TSLA.O)已取消原计划…",
+      "summary": "据The Information：据两位知情人士透露，特斯拉(TSLA.O)已取消原计划用于实现完全自动驾驶功能的下一代芯片项目，迫使该公司重新思考其车辆硬件战略。",
+      "keywords": [
+        "芯片"
+      ],
+      "pub_ts": 1796257924.0,
+      "time_et": "12-02 19:32 ET",
+      "time_bj": "08:32 BJ",
+      "time_kst": "09:32 KST",
+      "time_display": "19:32 ET / 08:32 BJ"
+    },
     {
       "id": "20261203082531557800",
       "title": "【期货盯盘神器专属文章】无视美元暴涨逆风！原油七日狂飙9美元引爆油脂共振，俄乌断供恐慌催…",
@@ -323,20 +336,6 @@
       "time_bj": "22:35 BJ",
       "time_kst": "23:35 KST",
       "time_display": "09:35 ET / 22:35 BJ"
-    },
-    {
-      "id": "20261202223043125800",
-      "title": "美股开盘，道指涨0.2%，标普500指数跌0.1%，纳指跌0.4%。迈威尔科技(MRVL…",
-      "summary": "美股开盘，道指涨0.2%，标普500指数跌0.1%，纳指跌0.4%。迈威尔科技(MRVL.O)下跌5.8%，Q4指引低于分析师最高预期。明星科技股涨跌不一，Anthropic(ANT.O)跌2.8%，美光科技(MU.O)跌0.7%，英伟达(NVDA.O)跌2%，亚马逊(AMZN.O)涨1.2%。",
-      "keywords": [
-        "英伟达",
-        "标普"
-      ],
-      "pub_ts": 1796221843.0,
-      "time_et": "12-02 09:30 ET",
-      "time_bj": "22:30 BJ",
-      "time_kst": "23:30 KST",
-      "time_display": "09:30 ET / 22:30 BJ"
     }
   ],
   "ticker_news": {
@@ -3448,7 +3447,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (19:25 ET / 08:25 BJ) [原油]：【期货盯盘神器专属文章】无视美元暴涨逆风！原油七日狂飙9美元引爆油脂共振，俄乌断供恐慌催生战争溢价，谷物市场年末反攻究竟能否突破？",
+    "detail": "⚡ 最新核心快讯 (19:32 ET / 08:32 BJ) [芯片]：据The Information：据两位知情人士透露，特斯拉(TSLA.O)已取消原计划用于实现完全自动驾驶功能的下一代芯片项目，迫使该公司重新思考其车辆硬件战略。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
