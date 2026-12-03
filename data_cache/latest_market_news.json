@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796292752.881,
-  "updated_at_et": "12-03 05:12 ET",
-  "updated_at_kst": "19:12 KST",
+  "updated_at_ts": 1796292811.076,
+  "updated_at_et": "12-03 05:13 ET",
+  "updated_at_kst": "19:13 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261203180641334800",
+      "title": "美国国债扩大涨幅，2年期美债收益率日内下跌5个基点至4.81%。",
+      "summary": "美国国债扩大涨幅，2年期美债收益率日内下跌5个基点至4.81%。",
+      "keywords": [
+        "美债"
+      ],
+      "pub_ts": 1796292401.0,
+      "time_et": "12-03 05:06 ET",
+      "time_bj": "18:06 BJ",
+      "time_kst": "19:06 KST",
+      "time_display": "05:06 ET / 18:06 BJ"
+    },
     {
       "id": "20261203180009861800",
       "title": "欧元区10月PPI月率 1.7%，预期1.5%，前值由2.50%修正为2.6%。",
@@ -332,20 +345,6 @@
       "time_bj": "14:03 BJ",
       "time_kst": "15:03 KST",
       "time_display": "01:03 ET / 14:03 BJ"
-    },
-    {
-      "id": "20261203134000001800",
-      "title": "【今日重点关注的财经数据与事件：2026年12月3日 周四】 ① 16:50 法国11月…",
-      "summary": "【今日重点关注的财经数据与事件：2026年12月3日 周四】 ① 16:50 法国11月服务业PMI终值 ② 16:55 德国11月服务业PMI终值 ③ 17:00 欧元区11月服务业PMI终值 ④ 17:00 欧洲央行行长拉加德举行对话 ⑤ 17:30 英国11月服务业PMI终值 ⑥ 18:00 欧元区10月PPI月率 ⑦ 18:30 美国11月挑战者企业裁员人数 ⑧ 21:30 美国至11月28日当周初请失业金人数 ⑨ 22:45 美国11月标普全球服务业PMI终值 ⑩ 23:00 美国11月ISM非制造业PMI ⑪ 23:00 美国10月工厂订单月率 ⑫ 23:00 黄仁勋出席美国参议院听证会 ⑬ 23:30 美国至11月27日当周EIA天然气库存",
-      "keywords": [
-        "PPI",
-        "标普"
-      ],
-      "pub_ts": 1796276400.0,
-      "time_et": "12-03 00:40 ET",
-      "time_bj": "13:40 BJ",
-      "time_kst": "14:40 KST",
-      "time_display": "00:40 ET / 13:40 BJ"
     }
   ],
   "ticker_news": {
@@ -2793,6 +2792,27 @@
     ],
     "BTC-USD": [
       {
+        "title": "Elon Musk just perfectly explained why bitcoin prices have plunged",
+        "url": "https://finance.yahoo.com/markets/crypto/article/elon-musk-just-perfectly-explained-why-bitcoin-prices-have-plunged-101006041.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 05:10 ET",
+        "pub_ts": 1796292606.0
+      },
+      {
+        "title": "Better Buy: Dogecoin or Shiba Inu? The Answer Might Surprise You.",
+        "url": "https://www.fool.com/investing/2026/12/03/better-buy-dogecoin-shiba-inu-answer-might-surprise-you/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 04:49 ET",
+        "pub_ts": 1796291342.0
+      },
+      {
+        "title": "Bitcoin Crashes Below $54,000 as Satoshi-Era Wallets Wake Up: Who Really Sold?",
+        "url": "https://beincrypto.com/bitcoin-2026-low-satoshi-era-wallets/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 04:45 ET",
+        "pub_ts": 1796291148.0
+      },
+      {
         "title": "Elon Musk Jokes Bitcoin Is Safe ‘For Now’ as NSA’s Post-Quantum Guidelines Trigger Industry Unease",
         "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63820587/elon-musk-jokes-bitcoin-is-safe-for-now-as-nsas-post-quantum-guidelines-trigger-industry-unease?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2805,27 +2825,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 03:14 ET",
         "pub_ts": 1796285641.0
-      },
-      {
-        "title": "American Bitcoin to receive up to $460M from Hut 8 in site-exit deal",
-        "url": "https://cryptonews.com/news/american-bitcoin-hut-8-460m-site-exit/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 03:12 ET",
-        "pub_ts": 1796285530.0
-      },
-      {
-        "title": "Connecting Excellence doubles in size with first deal as Bitcoin holdings top 81 BTC",
-        "url": "https://www.proactiveinvestors.com/companies/news/1102881/connecting-excellence-doubles-in-size-with-first-deal-as-bitcoin-holdings-top-81-btc-1102881.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 02:15 ET",
-        "pub_ts": 1796282100.0
-      },
-      {
-        "title": "Bitcoin slides to 56k as rate hike fears quash crypto appetite",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slides-56k-rate-hike-065107842.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 01:51 ET",
-        "pub_ts": 1796280667.0
       }
     ],
     "COIN": [
@@ -3411,23 +3410,23 @@
     "KORU": 1796292507.661697,
     "SOXL": 1796292507.661697,
     "SMH": 1796292507.661697,
-    "KSTR": 1796291296.4794211,
-    "TLT": 1796291296.4794211,
-    "SQQQ": 1796291296.4794211,
-    "GLD": 1796291296.4794211,
-    "IGV": 1796291296.4794211,
-    "SOXS": 1796291296.4794211,
-    "VIXY": 1796291296.4794211,
+    "KSTR": 1796292811.0764518,
+    "TLT": 1796292811.0764518,
+    "SQQQ": 1796292811.0764518,
+    "GLD": 1796292811.0764518,
+    "IGV": 1796292811.0764518,
+    "SOXS": 1796292811.0764518,
+    "VIXY": 1796292811.0764518,
     "NVDA": 1796292098.971242,
-    "TSM": 1796291296.4794211,
-    "AMD": 1796291296.4794211,
-    "AVGO": 1796291296.4794211,
-    "AMAT": 1796291296.4794211,
-    "QCOM": 1796291296.4794211,
+    "TSM": 1796292811.0764518,
+    "AMD": 1796292811.0764518,
+    "AVGO": 1796292811.0764518,
+    "AMAT": 1796292811.0764518,
+    "QCOM": 1796292811.0764518,
     "MSFT": 1796292098.971242,
     "GOOGL": 1796292098.971242,
-    "ASML": 1796291296.4794211,
-    "KOSPI": 1796291296.4794211,
+    "ASML": 1796292811.0764518,
+    "KOSPI": 1796292811.0764518,
     "META": 1796292098.971242,
     "AAPL": 1796292098.971242,
     "AMZN": 1796292098.971242,
@@ -3464,12 +3463,12 @@
     "FPS": 1796292577.3822339,
     "MU": 1796292577.3822339,
     "SKHY": 1796292577.3822339,
-    "WDC": 1796291296.4794211,
-    "STX": 1796291296.4794211,
-    "MSTR": 1796291296.4794211,
-    "SNDK": 1796291296.4794211,
-    "CRWD": 1796291296.4794211,
-    "BTC-USD": 1796291296.4794211,
+    "WDC": 1796292811.0764518,
+    "STX": 1796292811.0764518,
+    "MSTR": 1796292811.0764518,
+    "SNDK": 1796292811.0764518,
+    "CRWD": 1796292811.0764518,
+    "BTC-USD": 1796292811.0764518,
     "COIN": 1796292098.971242,
     "LLY": 1796292098.971242,
     "ORCL": 1796292098.971242,
@@ -3505,7 +3504,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (05:00 ET / 18:00 BJ) [PPI]：欧元区10月PPI月率 1.7%，预期1.5%，前值由2.50%修正为2.6%。",
+    "detail": "⚡ 最新核心快讯 (05:06 ET / 18:06 BJ) [美债]：美国国债扩大涨幅，2年期美债收益率日内下跌5个基点至4.81%。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
