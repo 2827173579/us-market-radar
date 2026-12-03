@@ -2,7 +2,7 @@
   {
     "id": "TP_VIXY_2026-12-02",
     "date_et": "2026-12-02",
-    "time": "12-02 23:21",
+    "time": "12-02 23:22",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
@@ -17,37 +17,37 @@
   {
     "id": "TP_SQQQ_2026-12-02",
     "date_et": "2026-12-02",
-    "time": "12-02 23:21",
+    "time": "12-02 23:22",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
     "ticker": "SQQQ",
     "name": "3倍做空纳指",
     "cat": "反向对冲",
-    "price": 42.035,
+    "price": 41.96,
     "pct_change": 1.624075286655784,
     "title": "🟣 SQQQ (3倍做空纳指) 极度超买，触发高位减仓指令",
-    "desc": "偏离 MA50 +5.3%，RSI 47.9，进入极端冲顶兑现区，建议分批减半锁定利润！"
+    "desc": "偏离 MA50 +5.1%，RSI 47.9，进入极端冲顶兑现区，建议分批减半锁定利润！"
   },
   {
     "id": "TP_SOXS_2026-12-02",
     "date_et": "2026-12-02",
-    "time": "12-02 23:21",
+    "time": "12-02 23:22",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
     "ticker": "SOXS",
     "name": "3倍做空半导体",
     "cat": "反向对冲",
-    "price": 42.345,
+    "price": 42.27,
     "pct_change": 7.642242089262262,
     "title": "🟣 SOXS (3倍做空半导体) 极度超买，触发高位减仓指令",
-    "desc": "偏离 MA50 -10.1%，RSI 45.6，进入极端冲顶兑现区，建议分批减半锁定利润！"
+    "desc": "偏离 MA50 -10.3%，RSI 45.6，进入极端冲顶兑现区，建议分批减半锁定利润！"
   },
   {
     "id": "WEATHER_暴雨空仓_2026-12-02",
     "date_et": "2026-12-02",
-    "time": "12-02 23:21",
+    "time": "12-02 23:22",
     "category": "macro_weather",
     "cat_label": "⛅ 宏观气象",
     "level": "info",
