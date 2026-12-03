@@ -5735,9 +5735,17 @@
     "2026-12-03:VST/SPCX/IGV/MSTR:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
       "ts": 1796311973.2955973
+    },
+    "2026-12-03:META/NKE/GLD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796312241.5154374
+    },
+    "2026-12-03:SR_ANCHOR:TQQQ:R1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796312244.9373038
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796311902.4093528,
-  "updated_at": "2026-12-03T15:32:53.295643+00:00"
+  "last_heartbeat_ts": 1796311986.1581392,
+  "updated_at": "2026-12-03T15:37:24.937387+00:00"
 }

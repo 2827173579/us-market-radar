@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796311958.168,
-  "updated_at_et": "12-03 10:32 ET",
-  "updated_at_kst": "00:32 KST",
+  "updated_at_ts": 1796312191.577,
+  "updated_at_et": "12-03 10:36 ET",
+  "updated_at_kst": "00:36 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -898,6 +898,13 @@
     ],
     "NVDA": [
       {
+        "title": "Nvidia CEO Jensen Huang tells Senate: 'America's national security comes first'",
+        "url": "https://finance.yahoo.com/video/nvidia-ceo-jensen-huang-tells-senate-americas-national-security-comes-first-152850409.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 10:28 ET",
+        "pub_ts": 1796311730.0
+      },
+      {
         "title": "Smucker's stock in focus: Why an Uncrustables shortage is sweeping the nation",
         "url": "https://finance.yahoo.com/video/smuckers-stock-in-focus-why-an-uncrustables-shortage-is-sweeping-the-nation-145906024.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -912,25 +919,18 @@
         "pub_ts": 1796309788.0
       },
       {
-        "title": "4 new questions that have arisen since Huang faced lawmakers Tuesday",
-        "url": "https://finance.yahoo.com/markets/article/4-new-questions-that-have-arisen-since-huang-faced-lawmakers-tuesday-142908533.html?.tsrc=rss",
+        "title": "Alibaba Stocks Edge Lower as It Shifts Nvidia Budget to T-Head Chips",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-stocks-edge-lower-shifts-152210986.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 09:29 ET",
-        "pub_ts": 1796308148.0
+        "time": "12-03 10:22 ET",
+        "pub_ts": 1796311330.0
       },
       {
-        "title": "S&P 500 Today: What Investors Need to Know After the Stock Market Opened",
-        "url": "https://247wallst.com/investing/2026/12/03/sp-500-today-what-investors-need-to-know-after-the-stock-market-opened/?.tsrc=rss",
+        "title": "Sen. Scott Highlights Bipartisan Push Scrutinizing Nvidia",
+        "url": "https://finance.yahoo.com/video/sen-scott-highlights-bipartisan-push-151700438.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 10:01 ET",
-        "pub_ts": 1796310095.0
-      },
-      {
-        "title": "Meta’s Google Chip Deals Could Be Bad News for Nvidia Stock",
-        "url": "https://247wallst.com/investing/2026/12/03/metas-google-chip-deals-could-be-bad-news-for-nvidia-stock/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 09:52 ET",
-        "pub_ts": 1796309528.0
+        "time": "12-03 10:17 ET",
+        "pub_ts": 1796311020.0
       }
     ],
     "TSM": [
@@ -1120,6 +1120,20 @@
     ],
     "MSFT": [
       {
+        "title": "Apple, Google, Microsoft Urge Encryption Overhaul Over AI Threat",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63833337/big-tech-ai-encryption-threat?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 10:19 ET",
+        "pub_ts": 1796311168.0
+      },
+      {
+        "title": "Microsoft Stock Faces A Quantum Security Test Alongside Cloud And AI Infrastructure",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-faces-quantum-security-151243992.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 10:12 ET",
+        "pub_ts": 1796310763.0
+      },
+      {
         "title": "Business Applications Market Report 2026: Forecast to 2030 | Microsoft, Oracle, Salesforce, and SAP Driving the Market to Hit $304.14 Billion by 2030",
         "url": "https://finance.yahoo.com/technology/articles/business-applications-market-report-2026-144200141.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1139,29 +1153,36 @@
         "source": "Yahoo Finance",
         "time": "12-03 09:39 ET",
         "pub_ts": 1796308740.0
-      },
-      {
-        "title": "Cluster Management Application Market Report 2026 Forecasts Growth from $11.59 Billion (2025) to $16.28 Billion by 2030, Profiling Microsoft, Google, AWS, IBM, NVIDIA, HPE & Other Key Players",
-        "url": "https://finance.yahoo.com/technology/articles/cluster-management-application-market-report-143800374.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 09:38 ET",
-        "pub_ts": 1796308680.0
-      },
-      {
-        "title": "Portals Market Report 2026 Forecasts Growth from $3.25 Billion (2025) to $5.04 Billion by 2030, Profiling Microsoft, IBM, Oracle, Salesforce, SAP, Liferay & Other Key Players",
-        "url": "https://finance.yahoo.com/technology/articles/portals-market-report-2026-forecasts-143500679.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 09:35 ET",
-        "pub_ts": 1796308500.0
       }
     ],
     "GOOGL": [
       {
-        "title": "Can IBM Expand Enterprise Security With Its Post-Quantum Technologies?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/ibm-expand-enterprise-security-post-135600098.html?.tsrc=rss",
+        "title": "Apple, Google, Microsoft Urge Encryption Overhaul Over AI Threat",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63833337/big-tech-ai-encryption-threat?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 08:56 ET",
-        "pub_ts": 1796306160.0
+        "time": "12-03 10:19 ET",
+        "pub_ts": 1796311168.0
+      },
+      {
+        "title": "Your Cubicle Pays Rent to These Landlords: $90,000 Across These 3 Office REITs Pays More Than $4,300 a Year",
+        "url": "https://247wallst.com/investing/2026/12/03/your-cubicle-pays-rent-to-these-landlords-90000-across-these-3-office-reits-pays-more-than-4300-a-year/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 10:16 ET",
+        "pub_ts": 1796311013.0
+      },
+      {
+        "title": "Two Reasons To Stay Away From Broadcom Stock Now",
+        "url": "https://www.trefis.com/stock/avgo/articles/630893/two-reasons-to-stay-away-from-broadcom-stock-now/2026-12-03?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 10:08 ET",
+        "pub_ts": 1796310513.0
+      },
+      {
+        "title": "Altcoins Crash As Alarms Raised About Crypto Security",
+        "url": "https://www.cryptoprowl.com/releases/altcoins-crash-as-alarms-raised-about-crypto-security-8194?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 10:04 ET",
+        "pub_ts": 1796310240.0
       },
       {
         "title": "Qtonic Quantum Corp Adds Retired General Who Helped Run the Pentagon's Networks, One Day After NSA Says Accelerate",
@@ -1169,27 +1190,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 09:57 ET",
         "pub_ts": 1796309820.0
-      },
-      {
-        "title": "Quantinuum Soars 11% as Big Tech Backs Post-Quantum Push After NSA Warns of “A Significant Threat”",
-        "url": "https://www.tikr.com/blog/quantinuum-soars-11-as-big-tech-backs-post-quantum-push-after-nsa-warns-of-a-significant-threat?ref=yahoofinance&tlnk=yf-261203-rgcrfvwf&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 09:56 ET",
-        "pub_ts": 1796309772.0
-      },
-      {
-        "title": "Meta’s Google Chip Deals Could Be Bad News for Nvidia Stock",
-        "url": "https://247wallst.com/investing/2026/12/03/metas-google-chip-deals-could-be-bad-news-for-nvidia-stock/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 09:52 ET",
-        "pub_ts": 1796309528.0
-      },
-      {
-        "title": "Google resolves another European antitrust dispute",
-        "url": "https://finance.yahoo.com/technology/articles/google-resolves-another-european-antitrust-144841637.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 09:48 ET",
-        "pub_ts": 1796309321.0
       }
     ],
     "ASML": [
@@ -1268,6 +1268,20 @@
     ],
     "META": [
       {
+        "title": "Zocdoc Brings Seamless, Reliable Appointment Booking to Muse, from Meta",
+        "url": "https://finance.yahoo.com/healthcare/articles/zocdoc-brings-seamless-reliable-appointment-152700227.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 10:27 ET",
+        "pub_ts": 1796311620.0
+      },
+      {
+        "title": "Meta faces a potential $12 billion regulatory headache",
+        "url": "https://finance.yahoo.com/technology/articles/meta-faces-potential-12-billion-151905188.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 10:19 ET",
+        "pub_ts": 1796311145.0
+      },
+      {
         "title": "Meta Faces Potential EU Fine Over Alleged Failures to Address Scam Advertisements on Facebook and Instagram",
         "url": "https://investorshub.advfn.com/market-news/article/41211/meta-faces-potential-eu-fine-over-alleged-failures-to-address-scam-advertisements-on-facebook-and-instagram?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1287,23 +1301,23 @@
         "source": "Yahoo Finance",
         "time": "12-03 09:00 ET",
         "pub_ts": 1796306400.0
-      },
-      {
-        "title": "Update: Market Chatter: Meta Nearing Deal to Rent AI Chips from Google-Blackstone Venture",
-        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-meta-nearing-deal-134320555.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 08:43 ET",
-        "pub_ts": 1796305400.0
-      },
-      {
-        "title": "AWS CEO: Meta’s Muse Runs on “Tens of Millions of Graviton Cores.” Amazon Wins Either Way",
-        "url": "https://www.tikr.com/blog/aws-graviton-meta-muse-agent-amazon-cloud-revenue?ref=yahoofinance&tlnk=yf-261203-cmm3qh52&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 08:28 ET",
-        "pub_ts": 1796304492.0
       }
     ],
     "AAPL": [
+      {
+        "title": "Apple's new iPhone Duo is already showing cracking signs",
+        "url": "https://finance.yahoo.com/video/apples-new-iphone-duo-is-already-showing-cracking-signs-150705968.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 10:07 ET",
+        "pub_ts": 1796310425.0
+      },
+      {
+        "title": "Apple, Google, Microsoft Urge Encryption Overhaul Over AI Threat",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63833337/big-tech-ai-encryption-threat?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 10:19 ET",
+        "pub_ts": 1796311168.0
+      },
       {
         "title": "Apple’s iPhone Duo Narrows Early Sales Gap With Samsung’s Galaxy Z Fold8 Series",
         "url": "https://investorshub.advfn.com/market-news/article/41209/apples-iphone-duo-narrows-early-sales-gap-with-samsungs-galaxy-z-fold8-series?.tsrc=rss",
@@ -1324,20 +1338,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 08:55 ET",
         "pub_ts": 1796306130.0
-      },
-      {
-        "title": "What Is Apple No Longer Telling You?",
-        "url": "https://www.trefis.com/stock/aapl/articles/630986/what-is-apple-no-longer-telling-you/2026-12-03?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 08:27 ET",
-        "pub_ts": 1796304461.0
-      },
-      {
-        "title": "Apple’s iPhone Duo closes in on Samsung’s Fold8 in early sales",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-iphone-duo-closes-samsung-132417078.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 08:24 ET",
-        "pub_ts": 1796304257.0
       }
     ],
     "AMZN": [
@@ -1356,25 +1356,25 @@
         "pub_ts": 1796307785.0
       },
       {
+        "title": "Bitcoin Slides and Cybersecurity Stocks Jump on Encryption Warning",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slides-cybersecurity-stocks-jump-151754641.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 10:17 ET",
+        "pub_ts": 1796311074.0
+      },
+      {
+        "title": "Amazon makes a massive move to challenge Elon Musk",
+        "url": "https://finance.yahoo.com/technology/articles/amazon-makes-massive-move-challenge-150547859.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 10:05 ET",
+        "pub_ts": 1796310347.0
+      },
+      {
         "title": "Amazon Orders 120 Blue Origin Launches to Chase Starlink",
         "url": "https://finance.yahoo.com/technology/articles/amazon-orders-120-blue-origin-144704011.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-03 09:47 ET",
         "pub_ts": 1796309224.0
-      },
-      {
-        "title": "Billionaire Stanley Druckenmiller Sold Every Alphabet Share, Added 43% More Amazon, and Bought Another Trillion-Dollar AI Giant",
-        "url": "https://www.fool.com/investing/2026/12/03/billionaire-stanley-druckenmiller-sold-every-alphabet-share-added-43-more-amazon-and-bought-another-trillion-dollar-ai-giant/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 09:35 ET",
-        "pub_ts": 1796308502.0
-      },
-      {
-        "title": "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
-        "url": "https://finance.yahoo.com/m/ea109eda-3478-35c6-8ecb-faa3d818d9d2/crypto-leaders-call-for.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 09:30 ET",
-        "pub_ts": 1796308237.0
       }
     ],
     "PLTR": [
@@ -1474,21 +1474,28 @@
         "pub_ts": 1796274901.0
       },
       {
+        "title": "How Trump’s GPU ban could impact Nebius, IREN, other neoclouds",
+        "url": "https://blockspace.media/short/how-trumps-gpu-ban-could-impact-nebius-iren-other-neoclouds/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 16:25 ET",
+        "pub_ts": 1796246755.0
+      },
+      {
         "title": "Nebius Just Gained 18% in a Week. Can NBIS Stock Make a ‘Forever Floor’ Out of $100?",
         "url": "https://247wallst.com/investing/2026/12/02/nebius-just-gained-18-in-a-week-can-nbis-stock-make-a-forever-floor-out-of-100/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-02 15:10 ET",
         "pub_ts": 1796242225.0
-      },
-      {
-        "title": "Nebius Expands Partner Ecosystem: Can Enterprise Demand Fuel Growth?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nebius-expands-partner-ecosystem-enterprise-133500970.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 08:35 ET",
-        "pub_ts": 1796218500.0
       }
     ],
     "NOW": [
+      {
+        "title": "Figma vs. ServiceNow: Which Tech Stock Is a Better Buy for 2027?",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/03/figma-vs-servicenow-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 10:15 ET",
+        "pub_ts": 1796310901.0
+      },
       {
         "title": "ServiceNow CEO bought a deli at 16—and says he learned the ‘one rule’ about winning that still comes in handy running his $94 billion tech giant",
         "url": "https://finance.yahoo.com/small-business/articles/servicenow-ceo-bought-deli-16-155342769.html?.tsrc=rss",
@@ -1516,13 +1523,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 13:37 ET",
         "pub_ts": 1796150232.0
-      },
-      {
-        "title": "ServiceNow (NOW) Integrates Pay Transparency Compliance Into HR Workflows",
-        "url": "https://finance.yahoo.com/technology/articles/servicenow-now-integrates-pay-transparency-180724212.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 13:07 ET",
-        "pub_ts": 1796148444.0
       }
     ],
     "BE": [
@@ -2859,6 +2859,13 @@
     ],
     "LLY": [
       {
+        "title": "FDA Signs Off On Novo's New Pill, But Lilly's Lead May Be Ironclad",
+        "url": "https://finance.yahoo.com/m/6888743f-8d93-3a27-85b8-d434c0b20a40/fda-signs-off-on-novo%27s-new.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 10:10 ET",
+        "pub_ts": 1796310629.0
+      },
+      {
         "title": "Kylo Peptides Highlights Retatrutide and GLP-3 Research as Phase 3 Trials Advance",
         "url": "https://finance.yahoo.com/healthcare/articles/kylo-peptides-highlights-retatrutide-glp-125400395.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2885,16 +2892,16 @@
         "source": "Yahoo Finance",
         "time": "12-03 03:11 ET",
         "pub_ts": 1796285498.0
-      },
-      {
-        "title": "Sector Update: Healthcare Stocks Gain Late Afternoon",
-        "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-gain-afternoon-205150887.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 15:51 ET",
-        "pub_ts": 1796244710.0
       }
     ],
     "ORCL": [
+      {
+        "title": "Oracle Stocks Slide 2.5% as Ellison's Pledged Shares Climb to 413 Million",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-slide-2-5-152944187.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 10:29 ET",
+        "pub_ts": 1796311784.0
+      },
       {
         "title": "Global Health and Social Care Technology Market Report 2026-2030 | Capitalize on 9% CAGR in AI, Telemedicine and Remote Care with Oracle, Abbott, Medtronic and Philips",
         "url": "https://finance.yahoo.com/healthcare/articles/global-health-social-care-technology-144400064.html?.tsrc=rss",
@@ -2922,16 +2929,16 @@
         "source": "Yahoo Finance",
         "time": "12-03 09:40 ET",
         "pub_ts": 1796308800.0
-      },
-      {
-        "title": "Core Network Software Market Report 2026 Forecasts Growth from $20.77 Billion (2025) to $31.82 Billion by 2030, Profiling Ericsson, Huawei, Nokia, Cisco, Samsung, Oracle & Other Key Players",
-        "url": "https://finance.yahoo.com/technology/articles/core-network-software-market-report-143700260.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 09:37 ET",
-        "pub_ts": 1796308620.0
       }
     ],
     "MRNA": [
+      {
+        "title": "MRNA Stock In Spotlight: Deutsche Bank Downgrades Moderna To Sell, Sees Limited Upside At Current Valuation",
+        "url": "https://stocktwits.com/news-articles/markets/equity/mrna-stock-in-spotlight-deutsche-bank-downgrades-moderna-to-sell-sees-limited-upside-at-current-valuation/cN55Mb4R9A7?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 10:20 ET",
+        "pub_ts": 1796311241.0
+      },
       {
         "title": "RNA Therapy Clinical Trials - Global Strategic Business Report 2026: Capitalize on the $3.4 Billion Market Shift by 2032 with Alnylam, Moderna, BioNTech, Ionis, and Arrowhead",
         "url": "https://finance.yahoo.com/healthcare/articles/rna-therapy-clinical-trials-global-150100477.html?.tsrc=rss",
@@ -2959,13 +2966,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 22:12 ET",
         "pub_ts": 1796267533.0
-      },
-      {
-        "title": "Could You Have Seen Moderna Stock's Run Coming?",
-        "url": "https://www.trefis.com/stock/mrna/articles/630548/could-you-have-seen-moderna-stock-s-run-coming/2026-12-02?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 11:11 ET",
-        "pub_ts": 1796227903.0
       }
     ],
     "MCD": [
@@ -3399,7 +3399,7 @@
     "IWM": 1796311537.1926432,
     "SOXX": 1796311537.1926432,
     "SPY": 1796311537.1926432,
-    "QQQ": 1796310594.3817916,
+    "QQQ": 1796312191.5765448,
     "KORU": 1796311537.1926432,
     "SOXL": 1796311537.1926432,
     "SMH": 1796311537.1926432,
@@ -3410,35 +3410,35 @@
     "IGV": 1796311643.7607222,
     "SOXS": 1796311643.7607222,
     "VIXY": 1796311643.7607222,
-    "NVDA": 1796310594.3817916,
+    "NVDA": 1796312191.5765448,
     "TSM": 1796311643.7607222,
     "AMD": 1796311643.7607222,
     "AVGO": 1796311643.7607222,
     "AMAT": 1796311643.7607222,
     "QCOM": 1796311643.7607222,
-    "MSFT": 1796310594.3817916,
-    "GOOGL": 1796310594.3817916,
+    "MSFT": 1796312191.5765448,
+    "GOOGL": 1796312191.5765448,
     "ASML": 1796311643.7607222,
     "KOSPI": 1796311643.7607222,
-    "META": 1796310594.3817916,
-    "AAPL": 1796310594.3817916,
-    "AMZN": 1796310594.3817916,
-    "PLTR": 1796310594.3817916,
-    "CRWV": 1796310594.3817916,
-    "NBIS": 1796310594.3817916,
-    "NOW": 1796310594.3817916,
-    "BE": 1796310594.3817916,
-    "APLD": 1796310594.3817916,
-    "VST": 1796310594.3817916,
-    "COHR": 1796310594.3817916,
-    "CRDO": 1796310594.3817916,
-    "MRVL": 1796310594.3817916,
-    "AXTI": 1796310594.3817916,
-    "AAOI": 1796310594.3817916,
-    "LITE": 1796310594.3817916,
+    "META": 1796312191.5765448,
+    "AAPL": 1796312191.5765448,
+    "AMZN": 1796312191.5765448,
+    "PLTR": 1796312191.5765448,
+    "CRWV": 1796312191.5765448,
+    "NBIS": 1796312191.5765448,
+    "NOW": 1796312191.5765448,
+    "BE": 1796312191.5765448,
+    "APLD": 1796312191.5765448,
+    "VST": 1796312191.5765448,
+    "COHR": 1796312191.5765448,
+    "CRDO": 1796312191.5765448,
+    "MRVL": 1796312191.5765448,
+    "AXTI": 1796312191.5765448,
+    "AAOI": 1796312191.5765448,
+    "LITE": 1796312191.5765448,
     "GLW": 1796311010.272164,
     "ASTS": 1796311537.1926432,
-    "FN": 1796310594.3817916,
+    "FN": 1796312191.5765448,
     "SPCX": 1796311537.1926432,
     "RKLB": 1796311537.1926432,
     "FLY": 1796311537.1926432,
@@ -3462,10 +3462,10 @@
     "SNDK": 1796311643.7607222,
     "CRWD": 1796311643.7607222,
     "BTC-USD": 1796311643.7607222,
-    "COIN": 1796310594.3817916,
-    "LLY": 1796310594.3817916,
-    "ORCL": 1796310594.3817916,
-    "MRNA": 1796310594.3817916,
+    "COIN": 1796312191.5765448,
+    "LLY": 1796312191.5765448,
+    "ORCL": 1796312191.5765448,
+    "MRNA": 1796312191.5765448,
     "MCD": 1796311010.272164,
     "NKE": 1796311010.272164,
     "V": 1796311010.272164,
