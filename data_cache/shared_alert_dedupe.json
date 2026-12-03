@@ -4975,9 +4975,13 @@
     "JIN10_FLASH:20261203141020289800": {
       "device": "PC",
       "ts": 1796278243.8664575
+    },
+    "2026-12-03:SR_ANCHOR:KOSPI:R2:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796278487.3157852
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796278251.168199,
-  "updated_at": "2026-12-03T06:10:51.168258+00:00"
+  "last_heartbeat_ts": 1796278291.613665,
+  "updated_at": "2026-12-03T06:14:47.315834+00:00"
 }
