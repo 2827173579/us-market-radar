@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796321365.475,
-  "updated_at_et": "12-03 13:09 ET",
-  "updated_at_kst": "03:09 KST",
+  "updated_at_ts": 1796321422.694,
+  "updated_at_et": "12-03 13:10 ET",
+  "updated_at_kst": "03:10 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -2524,6 +2524,13 @@
     ],
     "MU": [
       {
+        "title": "Why Micron Stock Is Up Today",
+        "url": "https://www.fool.com/investing/2026/12/03/why-micron-stock-is-up-today/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 12:40 ET",
+        "pub_ts": 1796319602.0
+      },
+      {
         "title": "SK hynix Soars 8% as IDC Sees Memory Shortage Through 2027, Goldman Upgrades Micron",
         "url": "https://www.tikr.com/blog/sk-hynix-soars-8-as-idc-sees-memory-shortage-through-2027-goldman-upgrades-micron?ref=yahoofinance&tlnk=yf-261203-pv2prgg6&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2550,13 +2557,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 10:18 ET",
         "pub_ts": 1796311097.0
-      },
-      {
-        "title": "Sandisk Sells Only NAND. Micron Leans on HBM. So Why Do the Two Stocks Trade in Lockstep?",
-        "url": "https://www.tikr.com/blog/sandisk-sells-only-nand-micron-leans-on-hbm-so-why-do-the-two-stocks-trade-in-lockstep?ref=yahoofinance&tlnk=yf-261203-8fjggjx2&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 10:06 ET",
-        "pub_ts": 1796310373.0
       }
     ],
     "SKHY": [
@@ -2686,6 +2686,13 @@
         "pub_ts": 1796310739.0
       },
       {
+        "title": "Bitcoin crash drags Strategy, Coinbase, Circle stocks down",
+        "url": "https://www.thestreet.com/crypto/markets/bitcoin-crash-drags-mining-stocks-down?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 12:57 ET",
+        "pub_ts": 1796320669.0
+      },
+      {
         "title": "Olin Corporation (OLN) Positioned for Multi-Year Chlor-Alkali Rebound",
         "url": "https://finance.yahoo.com/markets/stocks/articles/olin-corporation-oln-positioned-multi-162945426.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2698,16 +2705,16 @@
         "source": "Yahoo Finance",
         "time": "12-03 11:04 ET",
         "pub_ts": 1796313840.0
-      },
-      {
-        "title": "Coinbase CEO Drops Crucial Update as Bitcoin Tumbles",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-ceo-drops-crucial-bitcoin-154819760.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 10:48 ET",
-        "pub_ts": 1796312899.0
       }
     ],
     "SNDK": [
+      {
+        "title": "SanDisk’s 2027 Setup: Why a $15.5B Buyback Could Send This $90 Stock Past $200",
+        "url": "https://247wallst.com/investing/2026/12/03/sandisks-2027-setup-why-a-15-5b-buyback-could-send-this-90-stock-past-200/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 12:45 ET",
+        "pub_ts": 1796319919.0
+      },
       {
         "title": "SanDisk Rallies 9% With $100 in Sight: Is SNDK the Best Value in Tech Today?",
         "url": "https://247wallst.com/investing/2026/12/03/sandisk-rallies-9-with-100-in-sight-is-sndk-the-best-value-in-tech-today/?.tsrc=rss",
@@ -2735,16 +2742,23 @@
         "source": "Yahoo Finance",
         "time": "12-03 09:11 ET",
         "pub_ts": 1796307062.0
-      },
-      {
-        "title": "The Zacks Analyst Blog Highlights Micron, Sandisk, Seagate and Western Digital",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-micron-134500459.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 08:45 ET",
-        "pub_ts": 1796305500.0
       }
     ],
     "CRWD": [
+      {
+        "title": "A new crypto winter: bitcoin plunges on AI encryption fears",
+        "url": "https://finance.yahoo.com/video/a-new-crypto-winter-bitcoin-plunges-on-ai-encryption-fears-171731597.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 12:17 ET",
+        "pub_ts": 1796318251.0
+      },
+      {
+        "title": "Bitcoin Dives, Cybersecurity Stocks Jump As AI Sparks Rush To Encryption Upgrades",
+        "url": "https://finance.yahoo.com/m/81456489-61b7-3ae6-ac05-bc3288a04514/bitcoin-dives%2C-cybersecurity.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 12:57 ET",
+        "pub_ts": 1796320662.0
+      },
       {
         "title": "CrowdStrike Stock What Changed After NSA Encryption Warnings And Earnings Beat",
         "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-stock-changed-nsa-encryption-171832367.html?.tsrc=rss",
@@ -2765,57 +2779,43 @@
         "source": "Yahoo Finance",
         "time": "12-03 10:24 ET",
         "pub_ts": 1796311457.0
-      },
-      {
-        "title": "Anthropic Climbs 5% as It Backs Post-Quantum Encryption Push; CrowdStrike and Cloudflare Surge 12%",
-        "url": "https://247wallst.com/investing/2026/12/03/anthropic-climbs-5-as-it-backs-post-quantum-encryption-push-crowdstrike-and-cloudflare-surge-12/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 09:58 ET",
-        "pub_ts": 1796309917.0
-      },
-      {
-        "title": "Netskope Stock Surges 29% as It Turns AI Security Risks Into Growth",
-        "url": "https://finance.yahoo.com/m/baadea2f-8b28-3b19-8d20-612418283909/netskope-stock-surges-29%25-as.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 11:13 ET",
-        "pub_ts": 1796314380.0
       }
     ],
     "BTC-USD": [
+      {
+        "title": "Bitcoin crash drags Strategy, Coinbase, Circle stocks down",
+        "url": "https://www.thestreet.com/crypto/markets/bitcoin-crash-drags-mining-stocks-down?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 12:57 ET",
+        "pub_ts": 1796320669.0
+      },
+      {
+        "title": "Bitcoin Dives, Cybersecurity Stocks Jump As AI Sparks Rush To Encryption Upgrades",
+        "url": "https://finance.yahoo.com/m/81456489-61b7-3ae6-ac05-bc3288a04514/bitcoin-dives%2C-cybersecurity.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 12:57 ET",
+        "pub_ts": 1796320662.0
+      },
+      {
+        "title": "Update: US Equity Indexes Trade Mixed as Technology Helps Offset Sectoral Retreat While Huang Testifies to Senate",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-trade-mixed-175559180.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 12:55 ET",
+        "pub_ts": 1796320559.0
+      },
+      {
+        "title": "Gold, silver rally as Bitcoin crash triggers $1.5B in liquidations",
+        "url": "https://www.thestreet.com/crypto/markets/gold-silver-rally-as-bitcoin-crash-triggers-1-5b-in-liquidations?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 12:44 ET",
+        "pub_ts": 1796319898.0
+      },
       {
         "title": "Bitcoin's biggest selling point is under threat — is it safe?",
         "url": "https://finance.yahoo.com/markets/crypto/article/bitcoins-biggest-selling-point-is-under-threat--is-it-safe-174357207.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-03 12:43 ET",
         "pub_ts": 1796319837.0
-      },
-      {
-        "title": "Why fears over quantum computing are tanking crypto token prices",
-        "url": "https://finance.yahoo.com/markets/article/why-fears-over-quantum-computing-are-tanking-crypto-token-prices-174059536.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 12:40 ET",
-        "pub_ts": 1796319659.0
-      },
-      {
-        "title": "Bitcoin ETFs finally get a deposit after 10 days of outflows",
-        "url": "https://finance.yahoo.com/video/bitcoin-etfs-finally-get-a-deposit-after-10-days-of-outflows-172620895.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 12:26 ET",
-        "pub_ts": 1796318780.0
-      },
-      {
-        "title": "Why Bitcoin Just Dropped Again",
-        "url": "https://www.fool.com/investing/2026/12/03/why-bitcoin-just-dropped-again/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 12:20 ET",
-        "pub_ts": 1796318402.0
-      },
-      {
-        "title": "A new crypto winter: bitcoin plunges on AI encryption fears",
-        "url": "https://finance.yahoo.com/video/a-new-crypto-winter-bitcoin-plunges-on-ai-encryption-fears-171731597.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 12:17 ET",
-        "pub_ts": 1796318251.0
       }
     ],
     "COIN": [
@@ -3394,23 +3394,23 @@
     "KORU": 1796320955.776025,
     "SOXL": 1796320955.776025,
     "SMH": 1796320955.776025,
-    "KSTR": 1796319901.993885,
-    "TLT": 1796319901.993885,
-    "SQQQ": 1796319901.993885,
-    "GLD": 1796319901.993885,
-    "IGV": 1796319901.993885,
-    "SOXS": 1796319901.993885,
-    "VIXY": 1796319901.993885,
+    "KSTR": 1796321422.694458,
+    "TLT": 1796321422.694458,
+    "SQQQ": 1796321422.694458,
+    "GLD": 1796321422.694458,
+    "IGV": 1796321422.694458,
+    "SOXS": 1796321422.694458,
+    "VIXY": 1796321422.694458,
     "NVDA": 1796320099.555339,
-    "TSM": 1796319901.993885,
-    "AMD": 1796319901.993885,
-    "AVGO": 1796319901.993885,
-    "AMAT": 1796319901.993885,
-    "QCOM": 1796319901.993885,
+    "TSM": 1796321422.694458,
+    "AMD": 1796321422.694458,
+    "AVGO": 1796321422.694458,
+    "AMAT": 1796321422.694458,
+    "QCOM": 1796321422.694458,
     "MSFT": 1796320099.555339,
     "GOOGL": 1796320099.555339,
-    "ASML": 1796319901.993885,
-    "KOSPI": 1796319901.993885,
+    "ASML": 1796321422.694458,
+    "KOSPI": 1796321422.694458,
     "META": 1796320099.555339,
     "AAPL": 1796320099.555339,
     "AMZN": 1796320099.555339,
@@ -3445,14 +3445,14 @@
     "HPE": 1796320955.776025,
     "OKLO": 1796320955.776025,
     "FPS": 1796320955.776025,
-    "MU": 1796319901.993885,
-    "SKHY": 1796319901.993885,
-    "WDC": 1796319901.993885,
-    "STX": 1796319901.993885,
-    "MSTR": 1796319901.993885,
-    "SNDK": 1796319901.993885,
-    "CRWD": 1796319901.993885,
-    "BTC-USD": 1796319901.993885,
+    "MU": 1796321422.694458,
+    "SKHY": 1796321422.694458,
+    "WDC": 1796321422.694458,
+    "STX": 1796321422.694458,
+    "MSTR": 1796321422.694458,
+    "SNDK": 1796321422.694458,
+    "CRWD": 1796321422.694458,
+    "BTC-USD": 1796321422.694458,
     "COIN": 1796320099.555339,
     "LLY": 1796320099.555339,
     "ORCL": 1796320099.555339,
@@ -3469,7 +3469,7 @@
     "XAUUSD": 1796320320.5817199,
     "TQQQ": 1796320955.776025,
     "SKHYNIX": 1796320320.5817199,
-    "SAMSUNG": 1796319901.993885
+    "SAMSUNG": 1796321422.694458
   },
   "opex_shield": {
     "date": "2026-12-03",

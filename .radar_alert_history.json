@@ -166,8 +166,8 @@
       "last_notified_at": 0.0
     },
     "GLD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796321439.9017282
     },
     "MU": {
       "state": "NORMAL",
@@ -178,20 +178,20 @@
       "last_notified_at": 0.0
     },
     "GLW": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796321439.9017282
     },
     "AMD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796321439.9017282
     },
     "COIN": {
       "state": "STOP_LOSS",
       "last_notified_at": 1796319279.4788268
     },
     "SOXX": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796321439.9017282
     }
   },
   "position_peaks": {}
