@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796260014.863,
-  "updated_at_et": "12-02 20:06 ET",
-  "updated_at_kst": "10:06 KST",
+  "updated_at_ts": 1796260109.958,
+  "updated_at_et": "12-02 20:08 ET",
+  "updated_at_kst": "10:08 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -896,18 +896,32 @@
     ],
     "NVDA": [
       {
-        "title": "Jensen Huang returns to offense ahead of his Senate testimony",
-        "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html?.tsrc=rss",
+        "title": "U.S. stock futures fall as Nvidia faces more scrutiny, rate hike jitters grow",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-nvidia-005906420.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 17:16 ET",
-        "pub_ts": 1796249787.0
+        "time": "12-02 19:59 ET",
+        "pub_ts": 1796259546.0
       },
       {
         "title": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
         "url": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 19:21 ET",
-        "pub_ts": 1796257292.0
+        "time": "12-02 19:51 ET",
+        "pub_ts": 1796259097.0
+      },
+      {
+        "title": "Nvidia Is Down 35% From Its High. History Suggests a $5,000 Investment Made Now Will Be Worth This Much by 2027.",
+        "url": "https://www.fool.com/investing/2026/12/02/nvidia-is-down-35-from-its-high-history-suggests-a-usd5-000-investment-now-will-be-worth-this-much-by-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 19:41 ET",
+        "pub_ts": 1796258461.0
+      },
+      {
+        "title": "Nvidia Could Learn A Few Things From Berkshire Hathaway’s Succession Planning",
+        "url": "https://finance.yahoo.com/m/2d2beb01-bc03-366c-96ff-8d2c8e075314/nvidia-could-learn-a-few.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 18:49 ET",
+        "pub_ts": 1796255340.0
       },
       {
         "title": "Jensen Huang made his first public remarks since the Nvidia scandal began. He did it in front of the friendliest crowd in DC",
@@ -915,20 +929,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 18:30 ET",
         "pub_ts": 1796254229.0
-      },
-      {
-        "title": "RBC Feels Good About AI Outlook, Lascelles Says",
-        "url": "https://finance.yahoo.com/video/rbc-feels-good-ai-outlook-232532147.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 18:25 ET",
-        "pub_ts": 1796253932.0
-      },
-      {
-        "title": "China's Tech Giants Rethink Billions in Nvidia Spending After New US Export Curbs",
-        "url": "https://www.ibtimes.com/china-tech-firms-rethink-nvidia-ai-chip-spending-3810439?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 18:13 ET",
-        "pub_ts": 1796253181.0
       }
     ],
     "TSM": [
@@ -1421,6 +1421,13 @@
         "pub_ts": 1796257009.0
       },
       {
+        "title": "NBIS, CRWV, or IREN: The Neocloud Winner May Not Be the One Wall Street Expects",
+        "url": "https://www.barchart.com/story/news/9106217/nbis-crwv-or-iren-the-neocloud-winner-may-not-be-the-one-wall-street-expects?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 13:37 ET",
+        "pub_ts": 1796236655.0
+      },
+      {
         "title": "CoreWeave speeds up $4.3 billion loan sale as orders top $8 billion - Bloomberg",
         "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-speeds-4-3-billion-182328590.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1440,13 +1447,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 10:35 ET",
         "pub_ts": 1796225739.0
-      },
-      {
-        "title": "Update: Market Chatter: CoreWeave to Raise $4.3 Billion Through Loan Backed by Meta Contract",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-coreweave-raise-4-152647684.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 10:26 ET",
-        "pub_ts": 1796225207.0
       }
     ],
     "NBIS": [
@@ -3351,7 +3351,7 @@
     "IWM": 1796258879.1994102,
     "SOXX": 1796258879.1994102,
     "SPY": 1796258879.1994102,
-    "QQQ": 1796258584.8718214,
+    "QQQ": 1796260109.958239,
     "KORU": 1796258879.1994102,
     "SOXL": 1796258879.1994102,
     "SMH": 1796258879.1994102,
@@ -3362,7 +3362,7 @@
     "IGV": 1796258879.1994102,
     "SOXS": 1796258879.1994102,
     "VIXY": 1796258879.1994102,
-    "NVDA": 1796258584.8718214,
+    "NVDA": 1796260109.958239,
     "TSM": 1796258879.1994102,
     "AMD": 1796259387.6914835,
     "AVGO": 1796259387.6914835,
@@ -3376,7 +3376,7 @@
     "AAPL": 1796259387.6914835,
     "AMZN": 1796259387.6914835,
     "PLTR": 1796259387.6914835,
-    "CRWV": 1796258584.8718214,
+    "CRWV": 1796260109.958239,
     "NBIS": 1796259387.6914835,
     "NOW": 1796259387.6914835,
     "BE": 1796259642.4844167,
@@ -3385,29 +3385,29 @@
     "COHR": 1796259642.4844167,
     "CRDO": 1796259642.4844167,
     "MRVL": 1796259642.4844167,
-    "AXTI": 1796258584.8718214,
-    "AAOI": 1796258584.8718214,
+    "AXTI": 1796260109.958239,
+    "AAOI": 1796260109.958239,
     "LITE": 1796259642.4844167,
-    "GLW": 1796258584.8718214,
-    "ASTS": 1796258584.8718214,
-    "FN": 1796258584.8718214,
-    "SPCX": 1796258584.8718214,
-    "RKLB": 1796258584.8718214,
-    "FLY": 1796258584.8718214,
-    "LUNR": 1796258584.8718214,
-    "NASA": 1796258584.8718214,
-    "KO": 1796258584.8718214,
-    "INTC": 1796258584.8718214,
-    "AXP": 1796258584.8718214,
-    "VRT": 1796258584.8718214,
-    "DELL": 1796258584.8718214,
-    "CEG": 1796258584.8718214,
-    "TSLA": 1796258584.8718214,
-    "HPE": 1796258584.8718214,
-    "OKLO": 1796258584.8718214,
-    "FPS": 1796258584.8718214,
-    "MU": 1796258584.8718214,
-    "SKHY": 1796258584.8718214,
+    "GLW": 1796260109.958239,
+    "ASTS": 1796260109.958239,
+    "FN": 1796260109.958239,
+    "SPCX": 1796260109.958239,
+    "RKLB": 1796260109.958239,
+    "FLY": 1796260109.958239,
+    "LUNR": 1796260109.958239,
+    "NASA": 1796260109.958239,
+    "KO": 1796260109.958239,
+    "INTC": 1796260109.958239,
+    "AXP": 1796260109.958239,
+    "VRT": 1796260109.958239,
+    "DELL": 1796260109.958239,
+    "CEG": 1796260109.958239,
+    "TSLA": 1796260109.958239,
+    "HPE": 1796260109.958239,
+    "OKLO": 1796260109.958239,
+    "FPS": 1796260109.958239,
+    "MU": 1796260109.958239,
+    "SKHY": 1796260109.958239,
     "WDC": 1796258879.1994102,
     "STX": 1796258879.1994102,
     "MSTR": 1796258879.1994102,
