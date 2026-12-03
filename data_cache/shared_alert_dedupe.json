@@ -6491,9 +6491,17 @@
     "JIN10_FLASH:20261204050318418800": {
       "device": "PC",
       "ts": 1796331865.236009
+    },
+    "2026-12-03:post_close": {
+      "device": "PC",
+      "ts": 1796332013.1154263
+    },
+    "2026-12-03:XAUUSD/QQQ/DIA/SOXX/KSTR/TLT/GLD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796332046.6200724
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796331873.4639199,
-  "updated_at": "2026-12-03T21:05:24.337793+00:00"
+  "last_heartbeat_ts": 1796331935.890332,
+  "updated_at": "2026-12-03T21:07:26.620119+00:00"
 }
