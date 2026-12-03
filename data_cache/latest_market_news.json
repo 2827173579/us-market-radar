@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796333900.684,
-  "updated_at_et": "12-03 16:38 ET",
-  "updated_at_kst": "06:38 KST",
+  "updated_at_ts": 1796333954.681,
+  "updated_at_et": "12-03 16:39 ET",
+  "updated_at_kst": "06:39 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -827,6 +827,13 @@
     ],
     "SOXS": [
       {
+        "title": "ETF diversification and hedging strategies to offset chip sector concentration",
+        "url": "https://finance.yahoo.com/markets/options/articles/etf-diversification-hedging-strategies-offset-210807461.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 16:08 ET",
+        "pub_ts": 1796332087.0
+      },
+      {
         "title": "Spotlight on 2 ETFs for Outsized Volume in Semiconductor Trading",
         "url": "https://finance.yahoo.com/markets/stocks/articles/spotlight-2-etfs-outsized-volume-115700722.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -853,13 +860,6 @@
         "source": "Yahoo Finance",
         "time": "10-20 08:45 ET",
         "pub_ts": 1792500300.0
-      },
-      {
-        "title": "Why the SOXS Semiconductor Bear ETF Is Surging as Chip Stocks Sell Off",
-        "url": "https://247wallst.com/investing/2026/07/19/why-the-soxs-semiconductor-bear-etf-is-surging-as-chip-stocks-sell-off/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "07-19 12:31 ET",
-        "pub_ts": 1784478665.0
       }
     ],
     "VIXY": [
@@ -901,6 +901,20 @@
     ],
     "NVDA": [
       {
+        "title": "What to make of Jensen Huang's admission on Chinese smuggling",
+        "url": "https://finance.yahoo.com/video/what-to-make-of-jensen-huangs-admission-on-chinese-smuggling-212531744.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 16:25 ET",
+        "pub_ts": 1796333131.0
+      },
+      {
+        "title": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'",
+        "url": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 16:18 ET",
+        "pub_ts": 1796332688.0
+      },
+      {
         "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today",
         "url": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-today-205344790.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -908,32 +922,18 @@
         "pub_ts": 1796331224.0
       },
       {
-        "title": "Nvidia's Huang Faced a Grilling in Congress. Stocks Were Mixed.",
-        "url": "https://www.ibtimes.com/stocks-mixed-nvidia-testimony-tesla-spacex-merger-3810499?.tsrc=rss",
+        "title": "How major US stock indexes fared Thursday 12/3/2026",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 16:04 ET",
-        "pub_ts": 1796331864.0
+        "time": "12-03 16:20 ET",
+        "pub_ts": 1796332814.0
       },
       {
-        "title": "Sector Update: Tech Stocks Rise Late Afternoon",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-rise-afternoon-205346436.html?.tsrc=rss",
+        "title": "US Equity Markets Mixed After Nvidia CEO's Testimony, Crypto Concerns",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-mixed-nvidia-211828019.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 15:53 ET",
-        "pub_ts": 1796331226.0
-      },
-      {
-        "title": "Update: US Equity Indexes Mixed Amid Huang's Senate Hearing; Bitcoin Sinks Amid Cryptography Warning",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-amid-205257406.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 15:52 ET",
-        "pub_ts": 1796331177.0
-      },
-      {
-        "title": "Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA",
-        "url": "https://finance.yahoo.com/technology/ai/articles/rockwell-automation-demonstrates-secure-fully-205100927.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 15:51 ET",
-        "pub_ts": 1796331060.0
+        "time": "12-03 16:18 ET",
+        "pub_ts": 1796332708.0
       }
     ],
     "TSM": [
@@ -2788,39 +2788,39 @@
     ],
     "BTC-USD": [
       {
+        "title": "How major US stock indexes fared Thursday 12/3/2026",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 16:20 ET",
+        "pub_ts": 1796332814.0
+      },
+      {
+        "title": "Bitcoin Crashes After U.S. Government and Tech Companies Issue Urgent Encryption Warning. Here's What Crypto Investors Need to Know.",
+        "url": "https://www.fool.com/investing/2026/12/03/bitcoin-crashes-after-u-s-government-and-tech-companies-issue-urgent-encryption-warning-here-s-what-crypto-investors-need-to-know/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 16:20 ET",
+        "pub_ts": 1796332802.0
+      },
+      {
+        "title": "StarkWare’s Ben-Sasson Says Bitcoin Goes ‘the Way of the Dinosaurs’ if Its Cryptography Breaks",
+        "url": "https://unchainedcrypto.com/starkwares-ben-sasson-says-bitcoin-goes-the-way-of-the-dinosaurs-if-its-cryptography-breaks/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 16:20 ET",
+        "pub_ts": 1796332800.0
+      },
+      {
+        "title": "US Equity Markets Mixed After Nvidia CEO's Testimony, Crypto Concerns",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-mixed-nvidia-211828019.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 16:18 ET",
+        "pub_ts": 1796332708.0
+      },
+      {
         "title": "Sector Update: Financial Stocks Retreat Late Afternoon",
         "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-retreat-afternoon-210022298.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-03 16:00 ET",
         "pub_ts": 1796331622.0
-      },
-      {
-        "title": "Owners of Satoshi-Era Bitcoin Rewards Move $69 Million Out of Old Public-Key Format",
-        "url": "https://unchainedcrypto.com/owners-of-satoshi-era-bitcoin-rewards-move-69-million-out-of-old-public-key-format/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 16:00 ET",
-        "pub_ts": 1796331600.0
-      },
-      {
-        "title": "Update: US Equity Indexes Mixed Amid Huang's Senate Hearing; Bitcoin Sinks Amid Cryptography Warning",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-amid-205257406.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 15:52 ET",
-        "pub_ts": 1796331177.0
-      },
-      {
-        "title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
-        "url": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 15:36 ET",
-        "pub_ts": 1796330188.0
-      },
-      {
-        "title": "Stock Market Today: Dow Slips As Nasdaq Rebounds; Encryption Fears Spread To Big Banks (Live Coverage)",
-        "url": "https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-slips.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 15:23 ET",
-        "pub_ts": 1796329422.0
       }
     ],
     "COIN": [
@@ -3395,27 +3395,27 @@
     "IWM": 1796333325.3556633,
     "SOXX": 1796333325.3556633,
     "SPY": 1796333325.3556633,
-    "QQQ": 1796332416.2748144,
+    "QQQ": 1796333954.6805909,
     "KORU": 1796333325.3556633,
     "SOXL": 1796333325.3556633,
     "SMH": 1796333325.3556633,
-    "KSTR": 1796332416.2748144,
-    "TLT": 1796332416.2748144,
-    "SQQQ": 1796332416.2748144,
-    "GLD": 1796332416.2748144,
-    "IGV": 1796332416.2748144,
-    "SOXS": 1796332416.2748144,
-    "VIXY": 1796332416.2748144,
-    "NVDA": 1796332416.2748144,
-    "TSM": 1796332416.2748144,
-    "AMD": 1796332416.2748144,
-    "AVGO": 1796332416.2748144,
-    "AMAT": 1796332416.2748144,
-    "QCOM": 1796332416.2748144,
+    "KSTR": 1796333954.6805909,
+    "TLT": 1796333954.6805909,
+    "SQQQ": 1796333954.6805909,
+    "GLD": 1796333954.6805909,
+    "IGV": 1796333954.6805909,
+    "SOXS": 1796333954.6805909,
+    "VIXY": 1796333954.6805909,
+    "NVDA": 1796333954.6805909,
+    "TSM": 1796333954.6805909,
+    "AMD": 1796333954.6805909,
+    "AVGO": 1796333954.6805909,
+    "AMAT": 1796333954.6805909,
+    "QCOM": 1796333954.6805909,
     "MSFT": 1796332481.987844,
     "GOOGL": 1796332481.987844,
-    "ASML": 1796332416.2748144,
-    "KOSPI": 1796332416.2748144,
+    "ASML": 1796333954.6805909,
+    "KOSPI": 1796333954.6805909,
     "META": 1796332481.987844,
     "AAPL": 1796332481.987844,
     "AMZN": 1796332481.987844,
@@ -3450,14 +3450,14 @@
     "HPE": 1796333325.3556633,
     "OKLO": 1796333325.3556633,
     "FPS": 1796333325.3556633,
-    "MU": 1796332416.2748144,
-    "SKHY": 1796332416.2748144,
-    "WDC": 1796332416.2748144,
-    "STX": 1796332416.2748144,
-    "MSTR": 1796332416.2748144,
-    "SNDK": 1796332416.2748144,
-    "CRWD": 1796332416.2748144,
-    "BTC-USD": 1796332416.2748144,
+    "MU": 1796333954.6805909,
+    "SKHY": 1796333954.6805909,
+    "WDC": 1796333954.6805909,
+    "STX": 1796333954.6805909,
+    "MSTR": 1796333954.6805909,
+    "SNDK": 1796333954.6805909,
+    "CRWD": 1796333954.6805909,
+    "BTC-USD": 1796333954.6805909,
     "COIN": 1796332481.987844,
     "LLY": 1796332481.987844,
     "ORCL": 1796332481.987844,
@@ -3474,7 +3474,7 @@
     "XAUUSD": 1796332751.2737334,
     "TQQQ": 1796333325.3556633,
     "SKHYNIX": 1796332751.2737334,
-    "SAMSUNG": 1796332416.2748144
+    "SAMSUNG": 1796333954.6805909
   },
   "opex_shield": {
     "date": "2026-12-03",
