@@ -5482,7 +5482,7 @@
     },
     "2026-12-03:BLUE_BAND:TQQQ:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796311030.2037036
+      "ts": 1796311413.9584389
     },
     "2026-12-03:BLUE_BAND:SQQQ:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
@@ -5578,7 +5578,7 @@
     },
     "2026-12-03:BLUE_BAND:SPY:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796311128.6474504
+      "ts": 1796311339.5732472
     },
     "2026-12-03:SR_ANCHOR:SMH:R1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -5598,7 +5598,7 @@
     },
     "2026-12-03:BLUE_BAND:QQQ:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796310904.559077
+      "ts": 1796311445.0583189
     },
     "2026-12-03:WDC/LUNR:5M_ENTRY": {
       "device": "PC",
@@ -5703,9 +5703,13 @@
     "2026-12-03:SR_ANCHOR:SOXL:R2:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796311280.7832108
+    },
+    "2026-12-03:SR_ANCHOR:SMH:R1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796311324.263661
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796311276.685737,
-  "updated_at": "2026-12-03T15:22:00.094332+00:00"
+  "last_heartbeat_ts": 1796311335.5838764,
+  "updated_at": "2026-12-03T15:24:05.058367+00:00"
 }
