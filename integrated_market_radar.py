@@ -869,6 +869,38 @@ def fetch_binance_perp_intraday_5m(ticker, limit=288, timeout=8):
 
         vwap_final = float(vwap_24h[-1]) if vwap_24h else float(c.iloc[-1])
         last_close = float(c.iloc[-1])
+
+        # 同步提取最新韩盘 KRX (09:00~15:30 KST) 5m 实盘序列，支撑 SKHYNIX / SAMSUNG 韩盘 KNN 未来路径走廊
+        try:
+            import zoneinfo as _zi
+            _kst_tz = _zi.ZoneInfo("Asia/Seoul")
+        except Exception:
+            _kst_tz = timezone(timedelta(hours=9))
+        kst_idx = df_5m.index.tz_convert(_kst_tz)
+        kst_mins = kst_idx.hour * 60 + kst_idx.minute
+        krx_mask = (kst_mins >= 9 * 60) & (kst_mins <= 15 * 60 + 35)
+        krx_df = df_5m[krx_mask].copy()
+        krx_kst_idx = kst_idx[krx_mask]
+        krx_date_str = last_date_utc.strftime("%Y-%m-%d")
+        krx_open_val = utc_open
+        krx_5m_series = []
+        if not krx_df.empty:
+            latest_krx_d = krx_kst_idx[-1].date()
+            day_mask = (krx_kst_idx.date == latest_krx_d)
+            day_krx = krx_df[day_mask]
+            day_kst = krx_kst_idx[day_mask]
+            krx_date_str = latest_krx_d.strftime("%Y-%m-%d")
+            if not day_krx.empty:
+                krx_open_val = float(day_krx["Open"].iloc[0])
+                for _ts_k, (_, _row_k) in zip(day_kst, day_krx.iterrows()):
+                    krx_5m_series.append([
+                        _ts_k.strftime("%H:%M"),
+                        round(float(_row_k["Open"]), 2),
+                        round(float(_row_k["High"]), 2),
+                        round(float(_row_k["Low"]), 2),
+                        round(float(_row_k["Close"]), 2),
+                    ])
+
         continuous_24h_payload = {
             "time_labels": [ts_b.strftime("%H:%M") for ts_b in bars.index],
             "time_labels_full": [ts_b.strftime("%m-%d %H:%M UTC") for ts_b in bars.index],
@@ -901,13 +933,14 @@ def fetch_binance_perp_intraday_5m(ticker, limit=288, timeout=8):
             "prev_close_5m": round(float(c.iloc[-2]), 4),
             "rth_low": round(low_24h, 2),
             "rth_high": round(high_24h, 2),
-            "rth_open": round(utc_open, 4),
+            "rth_open": round(krx_open_val, 4),
             "rth_close": round(last_close, 4),
-            "rth_date": last_date_utc.strftime("%Y-%m-%d"),
+            "rth_date": krx_date_str,
             "pmh": 0.0,
             "pml": 0.0,
             "pm_date": "",
             "rth_5m_series": [],
+            "krx_5m_series": krx_5m_series,
             "continuous_24h": continuous_24h_payload,
         }
     except Exception as e:

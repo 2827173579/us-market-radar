@@ -45,11 +45,11 @@ DEFAULT_SNAPSHOT_PATH = os.path.join(BASE_DIR, "data_cache", "latest_radar_snaps
 DEFAULT_SR_ANCHORS_PATH = os.path.join(BASE_DIR, "data_cache", "daily_sr_anchors.json")
 DEFAULT_STATE_PATH = os.path.join(BASE_DIR, "data_cache", "corridor_band_state.json")
 
-BAND_WATCH_TICKERS: Tuple[str, ...] = ("QQQ", "SOXX", "TQQQ", "SQQQ", "SOXL", "SOXS", "KOSPI")
-SR_WATCH_TICKERS: Tuple[str, ...] = ("QQQ", "SOXX", "TQQQ", "SQQQ", "SOXL", "SOXS", "KOSPI")
+BAND_WATCH_TICKERS: Tuple[str, ...] = ("QQQ", "SOXX", "TQQQ", "SQQQ", "SOXL", "SOXS", "KOSPI", "SKHYNIX", "SAMSUNG")
+SR_WATCH_TICKERS: Tuple[str, ...] = ("QQQ", "SOXX", "TQQQ", "SQQQ", "SOXL", "SOXS", "KOSPI", "SKHYNIX", "SAMSUNG")
 LEVERAGED_3X_TICKERS = frozenset({"TQQQ", "SQQQ", "SOXL", "SOXS"})
 INVERSE_3X_TICKERS = frozenset({"SQQQ", "SOXS"})
-KRX_INDEX_TICKERS = frozenset({"KOSPI"})
+KRX_INDEX_TICKERS = frozenset({"KOSPI", "SKHYNIX", "SAMSUNG"})
 POINTS_UNIT_TICKERS = frozenset({"KOSPI"})
 BAND_HYSTERESIS_PCT: float = 0.0005  # 1X 标的 0.05% 回归滞回防贴线抖动
 BAND_3X_HYSTERESIS_PCT: float = 0.0015  # 3X 杠杆 0.15% 回归滞回防贴线洗盘
@@ -58,19 +58,23 @@ BAND_3X_COOLDOWN_SEC: float = 300.0  # 3X 杠杆同方向穿越冷却 5 分钟�
 
 # 支撑带 / 阻力位监控参数（与 V2.0 筹码点位 daily_sr_anchors.json 对齐）
 SR_NEAR_PCT_MAP: Dict[str, float] = {
-    "QQQ": 0.0035,   # 0.35% 内视为接近支撑/阻力
-    "SOXX": 0.0050,  # 0.50% 内视为接近支撑/阻力（半导体波动率更高）
-    "KOSPI": 0.0040, # 0.40% 内视为接近韩综支撑/阻力（约 21 pt）
-    "TQQQ": 0.0080,  # 3X 杠杆 0.80% 内视为接近支撑/阻力
+    "QQQ": 0.0035,     # 0.35% 内视为接近支撑/阻力
+    "SOXX": 0.0050,    # 0.50% 内视为接近支撑/阻力（半导体波动率更高）
+    "KOSPI": 0.0040,   # 0.40% 内视为接近韩综支撑/阻力（约 21 pt）
+    "SKHYNIX": 0.0050, # 0.50% 内视为接近币安海力士支撑/阻力
+    "SAMSUNG": 0.0050, # 0.50% 内视为接近币安三星支撑/阻力
+    "TQQQ": 0.0080,    # 3X 杠杆 0.80% 内视为接近支撑/阻力
     "SQQQ": 0.0080,
     "SOXL": 0.0080,
     "SOXS": 0.0080,
 }
 SR_STRONG_BREAK_PCT_MAP: Dict[str, float] = {
-    "QQQ": 0.0025,   # 1X 单次强突破/砸破确认阈值 0.25%
-    "SOXX": 0.0035,  # 1X 半导体单次强突破/砸破确认阈值 0.35%
-    "KOSPI": 0.0030, # 1X 韩综单次强突破/砸破确认阈值 0.30%
-    "TQQQ": 0.0060,  # 3X 杠杆单次强突破/砸破确认阈值 0.60%
+    "QQQ": 0.0025,     # 1X 单次强突破/砸破确认阈值 0.25%
+    "SOXX": 0.0035,    # 1X 半导体单次强突破/砸破确认阈值 0.35%
+    "KOSPI": 0.0030,   # 1X 韩综单次强突破/砸破确认阈值 0.30%
+    "SKHYNIX": 0.0040, # 币安海力士单次强突破/砸破确认阈值 0.40%
+    "SAMSUNG": 0.0040, # 币安三星单次强突破/砸破确认阈值 0.40%
+    "TQQQ": 0.0060,    # 3X 杠杆单次强突破/砸破确认阈值 0.60%
     "SQQQ": 0.0060,
     "SOXL": 0.0060,
     "SOXS": 0.0060,
@@ -464,6 +468,8 @@ def _build_compact_linked_line(
         "SOXL": ("SOXX", "SOXS"),
         "SOXS": ("SOXX", "SOXL"),
         "KOSPI": ("KORU", "SOXX"),
+        "SKHYNIX": ("KOSPI", "SAMSUNG"),
+        "SAMSUNG": ("KOSPI", "SKHYNIX"),
     }
     sub_a, sub_b = pairs.get(ticker, ("", ""))
     parts: List[str] = []

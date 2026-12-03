@@ -33,9 +33,13 @@ PARQUET_CACHE_FILE = "data_cache/intraday_5m_60d.parquet"
 META_CACHE_FILE = "data_cache/.intraday_5m_60d_meta.json"
 FORECAST_JSON_FILE = "data_cache/intraday_path_forecasts.json"
 
-CONTINUOUS_24H_TICKERS = frozenset({"BTC-USD", "XAUUSD", "SKHYNIX", "SAMSUNG"})
-KRX_SESSION_TICKERS = frozenset({"KOSPI"})
+CONTINUOUS_24H_TICKERS = frozenset({"BTC-USD", "XAUUSD"})
+KRX_SESSION_TICKERS = frozenset({"KOSPI", "SKHYNIX", "SAMSUNG"})
 KRX_YF_SYMBOL_MAP = {"KOSPI": "^KS11"}
+KRX_BINANCE_PERP_MAP = {
+    "SKHYNIX": "SKHYNIXUSDT",
+    "SAMSUNG": "SAMSUNGUSDT",
+}
 NON_US_SESSION_TICKERS = frozenset()
 MIN_HISTORY_DAYS = 10
 MIN_RTH_BARS_PER_DAY = 50
@@ -316,9 +320,66 @@ def refresh_intraday_5m_60d_cache(
 
     requested_krx = [str(t) for t in dict.fromkeys(tickers or []) if str(t) in KRX_SESSION_TICKERS]
 
+    def _fetch_binance_perp_krx_5m(tk_k: str, days: int = 48, timeout: int = 10) -> pd.DataFrame:
+        """分页拉取币安 USDT 永续合约近 N 天 5m K 线，转换至 KST 并筛出韩盘 09:00~15:35 时段供 KNN 走廊匹配。"""
+        sym = KRX_BINANCE_PERP_MAP.get(tk_k)
+        if not sym:
+            return pd.DataFrame(columns=empty_cols)
+        import urllib.request as _ureq
+        now_ms = int(datetime.now(timezone.utc).timestamp() * 1000)
+        start_ms = now_ms - int(days) * 86400 * 1000
+        cursor = start_ms
+        all_rows: List[Dict[str, Any]] = []
+        for _ in range(12):  # 12 * 1500 * 5m = 62.5 天上限
+            if cursor >= now_ms:
+                break
+            url = f"https://fapi.binance.com/fapi/v1/klines?symbol={sym}&interval=5m&startTime={cursor}&limit=1500"
+            try:
+                req = _ureq.Request(url, headers={"User-Agent": "USMarketRadar-KRXCorridor/1.0"})
+                with _ureq.urlopen(req, timeout=timeout) as resp:
+                    batch = json.loads(resp.read().decode("utf-8"))
+            except Exception:
+                break
+            if not isinstance(batch, list) or not batch:
+                break
+            for r in batch:
+                try:
+                    ts_kst = pd.to_datetime(int(r[0]), unit="ms", utc=True).tz_convert(_KST_TZ).tz_localize(None)
+                    if ts_kst.weekday() >= 5:
+                        continue
+                    mm = ts_kst.hour * 60 + ts_kst.minute
+                    if 9 * 60 <= mm <= 15 * 60 + 35:
+                        all_rows.append({
+                            "Datetime": ts_kst,
+                            "Ticker": tk_k,
+                            "Open": float(r[1]),
+                            "High": float(r[2]),
+                            "Low": float(r[3]),
+                            "Close": float(r[4]),
+                            "Volume": float(r[5]),
+                        })
+                except Exception:
+                    continue
+            last_open_ms = int(batch[-1][0])
+            if last_open_ms <= cursor or len(batch) < 1500:
+                break
+            cursor = last_open_ms + 5 * 60 * 1000
+        if not all_rows:
+            return pd.DataFrame(columns=empty_cols)
+        out_df = pd.DataFrame(all_rows, columns=empty_cols)
+        return out_df.drop_duplicates(subset=["Ticker", "Datetime"], keep="last").sort_values("Datetime").reset_index(drop=True)
+
     def _fetch_krx_list(krx_list: List[str]) -> List[pd.DataFrame]:
         out_frames: List[pd.DataFrame] = []
         for tk_k in krx_list:
+            if tk_k in KRX_BINANCE_PERP_MAP:
+                try:
+                    parsed_bn = _fetch_binance_perp_krx_5m(tk_k)
+                    if parsed_bn is not None and not parsed_bn.empty:
+                        out_frames.append(parsed_bn)
+                except Exception:
+                    pass
+                continue
             yf_sym = KRX_YF_SYMBOL_MAP.get(tk_k, tk_k)
             try:
                 raw_k = dl_fn(
@@ -1251,6 +1312,11 @@ def compute_krx_intraday_corridor(
         ao_val = pc_val
     gap_pct = round(((ao_val - pc_val) / pc_val) * 100.0, 2) if (pc_val > 0 and ao_val > 0) else 0.0
 
+    is_idx = (tk == "KOSPI")
+    px_unit = "pts" if is_idx else "usd"
+    ao_disp = f"{ao_val:,.2f}" if is_idx else f"${ao_val:.2f}"
+    pc_disp = f"{pc_val:,.2f}" if is_idx else f"${pc_val:.2f}"
+
     base_item: Dict[str, Any] = {
         "ticker": tk,
         "forecast_date": f_date_str,
@@ -1261,12 +1327,12 @@ def compute_krx_intraday_corridor(
         "gap_pct": gap_pct,
         "session_tz": "KST",
         "time_slots": list(KRX_TIME_SLOTS),
-        "is_index": True,
-        "price_unit": "pts",
+        "is_index": is_idx,
+        "price_unit": px_unit,
         "early_window_slot": 3,
         "early_window_label": "09:15 KST",
         "anchor_label": "09:00 KST 开盘已锁定",
-        "meta_header": f"目标日 {f_date_str} · 🔒 09:00 KST 开盘已锁定 · 开盘锚 {ao_val:,.2f} · 昨收 {pc_val:,.2f}",
+        "meta_header": f"目标日 {f_date_str} · 🔒 09:00 KST 开盘已锁定 · 开盘锚 {ao_disp} · 昨收 {pc_disp}",
         "p25_prices": [],
         "p50_prices": [],
         "p75_prices": [],

@@ -512,6 +512,62 @@ class TestCorridorBandSentinel(unittest.TestCase):
             self.assertNotIn("$", first_line)
             self.assertIn("KORU", emb["description"])
 
+    def test_binance_skhynix_and_samsung_krx_blue_band_and_sr_in_usd(self):
+        """SKHYNIX & SAMSUNG trigger KRX-session Blue Band + S/R alerts with USD `$` formatting & KST footer."""
+        captured, fake_open = self._capture_posts()
+        dt_krx = datetime(2026, 12, 2, 20, 15, tzinfo=ET_TZ)  # 2026-12-03 10:15 KST
+        forecasts = {
+            "forecast_date": "2026-12-02",
+            "time_slots": ["09:30", "09:35", "09:40", "09:45", "09:50"],
+            "by_ticker": {
+                "SKHYNIX": {
+                    "ticker": "SKHYNIX", "forecast_date": "2026-12-03", "status": "ok", "latest_slot": 4,
+                    "time_slots": ["09:00", "09:05", "09:10", "09:15", "10:15"],
+                    "p25_prices": [960.0] * 5, "p50_prices": [975.0] * 5, "p75_prices": [990.0] * 5,
+                    "actual_prices": [975.0, 975.0, 975.0, 985.0, 995.0],
+                    "divergence": {"latest_slot": 4, "latest_time": "10:15", "actual_price": 995.0},
+                },
+                "SAMSUNG": {
+                    "ticker": "SAMSUNG", "forecast_date": "2026-12-03", "status": "ok", "latest_slot": 4,
+                    "time_slots": ["09:00", "09:05", "09:10", "09:15", "10:15"],
+                    "p25_prices": [146.0] * 5, "p50_prices": [148.5] * 5, "p75_prices": [151.0] * 5,
+                    "actual_prices": [148.5, 148.5, 148.5, 148.0, 145.2],
+                    "divergence": {"latest_slot": 4, "latest_time": "10:15", "actual_price": 145.2},
+                },
+            },
+        }
+        sr = {
+            "date_et": "2026-12-03",
+            "anchors": {
+                "SKHYNIX": {"anchor_s1": 950.0, "anchor_r1": 998.0},  # 995 is -0.30% <= 0.50% -> NEAR_RESISTANCE
+                "SAMSUNG": {"anchor_s1": 145.0, "anchor_r1": 155.0},  # 145.2 is +0.14% <= 0.50% -> NEAR_SUPPORT
+            },
+        }
+        quotes = {
+            "KOSPI": {"active_price": 5400.0, "pct_change": 2.1},
+            "SKHYNIX": {"active_price": 995.0, "pct_change": 1.2, "vwap": 980.0},
+            "SAMSUNG": {"active_price": 145.2, "pct_change": -1.5, "vwap": 148.0},
+        }
+
+        with patch("urllib.request.urlopen", side_effect=fake_open):
+            res = cbs.dispatch_qqq_soxx_band_alerts(
+                forecasts, macro_data=quotes, now_et=dt_krx, session_code="OVERNIGHT",
+                state_path=self.state_file, sr_anchors=sr,
+            )
+
+        self.assertEqual(sorted(x["ticker"] for x in res["sent"]), ["SAMSUNG", "SKHYNIX"])
+        self.assertEqual(sorted(x["ticker"] for x in res["sr_sent"]), ["SAMSUNG", "SKHYNIX"])
+        titles = [p["embeds"][0]["title"] for p in captured]
+        descs = [p["embeds"][0]["description"] for p in captured]
+        self.assertTrue(any("【SKHYNIX · 韩盘】突破蓝色波动带上沿" in t for t in titles))
+        self.assertTrue(any("【SAMSUNG · 韩盘】砸破蓝色波动带下沿" in t for t in titles))
+        self.assertTrue(any("【SKHYNIX · 韩盘】接近阻力位" in t and "$998.00" in t for t in titles))
+        self.assertTrue(any("【SAMSUNG · 韩盘】接近支撑带" in t and "$145.00" in t for t in titles))
+        for p in captured:
+            self.assertIn("KST", p["embeds"][0]["footer"]["text"])
+            self.assertIn("KOSPI", p["embeds"][0]["description"])
+            self.assertIn("5,400.00 pt", p["embeds"][0]["description"])
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
