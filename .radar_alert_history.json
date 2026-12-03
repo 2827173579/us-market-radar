@@ -6,12 +6,12 @@
       "last_notified_at": 0.0
     },
     "SPY": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796334993.774812
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "QCOM": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796334029.2612154
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "AMZN": {
       "state": "NORMAL",
@@ -38,8 +38,8 @@
       "last_notified_at": 0.0
     },
     "KSTR": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796334586.5995722
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "DELL": {
       "state": "NORMAL",
@@ -66,8 +66,8 @@
       "last_notified_at": 0.0
     },
     "NKE": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796335047.6601655
     },
     "MSFT": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -182,8 +182,8 @@
       "last_notified_at": 0.0
     },
     "AMD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796334650.7880666
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "COIN": {
       "state": "STOP_LOSS",
