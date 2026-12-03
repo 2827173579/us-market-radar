@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796306063.387,
-  "updated_at_et": "12-03 08:54 ET",
-  "updated_at_kst": "22:54 KST",
+  "updated_at_ts": 1796306417.272,
+  "updated_at_et": "12-03 09:00 ET",
+  "updated_at_kst": "23:00 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261203215755832800",
+      "title": "美国参议员伊丽莎白·沃伦：（谈英伟达）或许我们希望看到这些家伙被拆分。",
+      "summary": "美国参议员伊丽莎白·沃伦：（谈英伟达）或许我们希望看到这些家伙被拆分。",
+      "keywords": [
+        "英伟达"
+      ],
+      "pub_ts": 1796306275.0,
+      "time_et": "12-03 08:57 ET",
+      "time_bj": "21:57 BJ",
+      "time_kst": "22:57 KST",
+      "time_display": "08:57 ET / 21:57 BJ"
+    },
     {
       "id": "20261203214501302800",
       "title": "【美国初请失业金人数降至1969年以来最低水平】 12月3日讯，美国劳工部周四公布的数据…",
@@ -332,20 +345,6 @@
       "time_bj": "15:30 BJ",
       "time_kst": "16:30 KST",
       "time_display": "02:30 ET / 15:30 BJ"
-    },
-    {
-      "id": "20261203151912154800",
-      "title": "【外交部：中方对于美国对华出口芯片管制的立场是一贯的】 12月3日讯，12月3日，外交部…",
-      "summary": "【外交部：中方对于美国对华出口芯片管制的立场是一贯的】 12月3日讯，12月3日，外交部发言人毛宁主持例行记者会。有记者就英伟达公司首席执行官黄仁勋在美国国会山出席闭门听证会相关问题提问。对此，毛宁表示，具体情况我不了解，但是我们对于美国对华出口芯片管制的立场是一贯的。",
-      "keywords": [
-        "芯片",
-        "英伟达"
-      ],
-      "pub_ts": 1796282352.0,
-      "time_et": "12-03 02:19 ET",
-      "time_bj": "15:19 BJ",
-      "time_kst": "16:19 KST",
-      "time_display": "02:19 ET / 15:19 BJ"
     }
   ],
   "ticker_news": {
@@ -3096,6 +3095,13 @@
         "pub_ts": 1796304109.0
       },
       {
+        "title": "How JPMorgan Chase Would Fare in a Recession, Based on Its 2026 Fed Stress Test",
+        "url": "https://www.fool.com/investing/2026/12/03/how-jpmorgan-chase-would-fare-in-a-recession-based-on-its-2026-fed-stress-test/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 08:20 ET",
+        "pub_ts": 1796304002.0
+      },
+      {
         "title": "AstraZeneca tops JPMorgan's pharma picks as $20 billion drug pipeline offers growth potential",
         "url": "https://www.proactiveinvestors.com/companies/news/1102900/astrazeneca-tops-jpmorgan-s-pharma-picks-as-20-billion-drug-pipeline-offers-growth-potential-1102900.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3115,13 +3121,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 16:33 ET",
         "pub_ts": 1796247192.0
-      },
-      {
-        "title": "JPMorgan Sees 3 Rate Hikes Starting in December. 4 Dividend Stocks With the Pricing Power to Handle It",
-        "url": "https://247wallst.com/investing/2026/12/02/jpmorgan-sees-3-rate-hikes-starting-in-december-4-dividend-stocks-with-the-pricing-power-to-handle-it/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 11:16 ET",
-        "pub_ts": 1796228185.0
       }
     ],
     "WMT": [
@@ -3184,11 +3183,11 @@
         "pub_ts": 1796147980.0
       },
       {
-        "title": "Did Dividend Hike Just Shift ExxonMobil's (XOM) Investment Narrative?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/did-dividend-hike-just-shift-151109203.html?.tsrc=rss",
+        "title": "American Express Elects Kathryn A. Mikells to Board of Directors",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-elects-kathryn-mikells-133000173.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 10:11 ET",
-        "pub_ts": 1796137869.0
+        "time": "12-03 08:30 ET",
+        "pub_ts": 1796304600.0
       },
       {
         "title": "How Big Could ExxonMobil's Next Fall Be?",
@@ -3444,7 +3443,7 @@
     "AXTI": 1796305939.556826,
     "AAOI": 1796305939.556826,
     "LITE": 1796305939.556826,
-    "GLW": 1796304731.7977214,
+    "GLW": 1796306320.275948,
     "ASTS": 1796305021.474324,
     "FN": 1796305939.556826,
     "SPCX": 1796305021.474324,
@@ -3474,18 +3473,18 @@
     "LLY": 1796305939.556826,
     "ORCL": 1796305939.556826,
     "MRNA": 1796305939.556826,
-    "MCD": 1796304731.7977214,
-    "NKE": 1796304731.7977214,
-    "V": 1796304731.7977214,
-    "JPM": 1796304731.7977214,
-    "WMT": 1796304731.7977214,
-    "XOM": 1796304731.7977214,
-    "PEP": 1796304731.7977214,
-    "CAT": 1796304731.7977214,
+    "MCD": 1796306320.275948,
+    "NKE": 1796306320.275948,
+    "V": 1796306320.275948,
+    "JPM": 1796306320.275948,
+    "WMT": 1796306320.275948,
+    "XOM": 1796306320.275948,
+    "PEP": 1796306320.275948,
+    "CAT": 1796306320.275948,
     "ANT": 1796305021.474324,
-    "XAUUSD": 1796304731.7977214,
+    "XAUUSD": 1796306320.275948,
     "TQQQ": 1796305021.474324,
-    "SKHYNIX": 1796304731.7977214,
+    "SKHYNIX": 1796306320.275948,
     "SAMSUNG": 1796305021.474324
   },
   "opex_shield": {
@@ -3505,7 +3504,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (08:45 ET / 21:45 BJ) [非农]：【美国初请失业金人数降至1969年以来最低水平】 12月3日讯，美国劳工部周四公布的数据显示，截至11月28日当周，首次申请失业救济人数减少1万人，降至18.1万人，为1969年以来最低水平",
+    "detail": "⚡ 最新核心快讯 (08:57 ET / 21:57 BJ) [英伟达]：美国参议员伊丽莎白·沃伦：（谈英伟达）或许我们希望看到这些家伙被拆分。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {

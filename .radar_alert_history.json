@@ -74,8 +74,8 @@
       "last_notified_at": 1796286903.3046093
     },
     "LUNR": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796304404.9605095
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "CRWD": {
       "state": "NORMAL",
@@ -114,8 +114,8 @@
       "last_notified_at": 0.0
     },
     "VST": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796306438.2959585
     },
     "TLT": {
       "state": "NORMAL",
@@ -147,7 +147,7 @@
     },
     "KOSPI": {
       "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796302542.1876996
+      "last_notified_at": 1796306438.2959585
     },
     "SAMSUNG": {
       "state": "NORMAL",
@@ -166,8 +166,8 @@
       "last_notified_at": 0.0
     },
     "GLD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796306075.769831
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     }
   },
   "position_peaks": {}
