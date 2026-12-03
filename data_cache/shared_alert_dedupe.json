@@ -4846,10 +4846,14 @@
     },
     "2026-12-03:BLUE_BAND:SKHYNIX:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796265795.7098556
+      "ts": 1796266267.97808
+    },
+    "JIN10_FLASH:20261203104726894800": {
+      "device": "PC",
+      "ts": 1796266267.8486702
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796266002.0583835,
-  "updated_at": "2026-12-03T02:46:42.058435+00:00"
+  "last_heartbeat_ts": 1796266085.6542978,
+  "updated_at": "2026-12-03T02:51:07.978133+00:00"
 }
