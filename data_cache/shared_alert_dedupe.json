@@ -4882,7 +4882,7 @@
     },
     "2026-12-03:SR_ANCHOR:SKHYNIX:R2:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
-      "ts": 1796268489.9644666
+      "ts": 1796277492.4372165
     },
     "JIN10_FLASH:20261203113034173800": {
       "device": "PC",
@@ -4963,9 +4963,13 @@
     "2026-12-03:KOSPI:5M_ENTRY": {
       "device": "PC",
       "ts": 1796277335.586563
+    },
+    "2026-12-03:VST:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796277491.2536192
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796277386.172342,
-  "updated_at": "2026-12-03T05:56:26.172385+00:00"
+  "last_heartbeat_ts": 1796277433.3557663,
+  "updated_at": "2026-12-03T05:58:12.437286+00:00"
 }
