@@ -22,8 +22,8 @@
       "last_notified_at": 1796340753.6573234
     },
     "AXP": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796341454.101022
     },
     "FLY": {
       "state": "NORMAL",
@@ -118,8 +118,8 @@
       "last_notified_at": 0.0
     },
     "TLT": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796340464.6898565
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "TSM": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -190,8 +190,8 @@
       "last_notified_at": 1796340922.7807288
     },
     "SOXX": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796341395.2039814
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "NOW": {
       "state": "STOP_LOSS",
