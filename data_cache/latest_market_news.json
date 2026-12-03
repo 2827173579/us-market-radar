@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796296590.962,
-  "updated_at_et": "12-03 06:16 ET",
-  "updated_at_kst": "20:16 KST",
+  "updated_at_ts": 1796296651.003,
+  "updated_at_et": "12-03 06:17 ET",
+  "updated_at_kst": "20:17 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -905,11 +905,18 @@
     ],
     "NVDA": [
       {
-        "title": "Stock market today: Dow futures, S&P 500 and Nasdaq futures fall ahead of Nvidia CEO hearing",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html?.tsrc=rss",
+        "title": "Nvidia's circular financing unwind could do the work of two Fed rate hikes, Apollo's Sløk says: Chart of the Day",
+        "url": "https://finance.yahoo.com/markets/article/nvidias-circular-financing-unwind-could-do-the-work-of-two-fed-rate-hikes-apollos-sl%C3%B8k-says-chart-of-the-day-110000964.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 04:18 ET",
-        "pub_ts": 1796289520.0
+        "time": "12-03 06:00 ET",
+        "pub_ts": 1796295600.0
+      },
+      {
+        "title": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
+        "url": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 22:53 ET",
+        "pub_ts": 1796270031.0
       },
       {
         "title": "This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027",
@@ -931,13 +938,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 05:05 ET",
         "pub_ts": 1796292320.0
-      },
-      {
-        "title": "Market Chatter: Nvidia Agreed to Keep Key Technology Out of the US to Secure China's Mellanox Deal Approval",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-nvidia-agreed-keep-100420628.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 05:04 ET",
-        "pub_ts": 1796292260.0
       }
     ],
     "TSM": [
@@ -1134,6 +1134,13 @@
         "pub_ts": 1796291874.0
       },
       {
+        "title": "Microsoft’s Copilot Has “Less Than 50 Million” Users, per Karen Finerman. That’s a Problem for Its Capex",
+        "url": "https://www.tikr.com/blog/microsofts-copilot-has-less-than-50-million-users-per-karen-finerman-thats-a-problem-for-its-capex?ref=yahoofinance&tlnk=yf-261203-hvgwwm32&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 04:10 ET",
+        "pub_ts": 1796289017.0
+      },
+      {
         "title": "Microsoft AI CEO Pushes Back on Overbuild Fears: “Things Are Just Getting Started”",
         "url": "https://www.tikr.com/blog/microsoft-ai-overbuild-fears-suleyman-azure-growth?ref=yahoofinance&tlnk=yf-261203-m862w9m4&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1153,16 +1160,23 @@
         "source": "Yahoo Finance",
         "time": "12-02 17:54 ET",
         "pub_ts": 1796252040.0
-      },
-      {
-        "title": "neuRealities Appoints Derrick Connell Chairman of Its Strategic Advisory Board, Adds Omar Ishrak, Dr. Richard S. Isaacs, and Dr. Ainsley MacLean",
-        "url": "https://finance.yahoo.com/healthcare/articles/neurealities-appoints-derrick-connell-chairman-222600065.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 17:26 ET",
-        "pub_ts": 1796250360.0
       }
     ],
     "GOOGL": [
+      {
+        "title": "O2 Investment Partners Announces Appointment of Bridget Labe as Director, Portfolio Operations",
+        "url": "https://finance.yahoo.com/technology/ai/articles/o2-investment-partners-announces-appointment-110000955.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 06:00 ET",
+        "pub_ts": 1796295600.0
+      },
+      {
+        "title": "Five Iron Golf founders on when to take investors' money",
+        "url": "https://finance.yahoo.com/video/five-iron-golf-founders-investors-110000075.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 06:00 ET",
+        "pub_ts": 1796295600.0
+      },
       {
         "title": "Bitcoin Plunges 10% as NSA, Big Tech Urge Quantum-Proof Encryption",
         "url": "https://unchainedcrypto.com/bitcoin-plunges-10-as-nsa-big-tech-urge-quantum-proof-encryption/?.tsrc=rss",
@@ -1183,20 +1197,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 05:10 ET",
         "pub_ts": 1796292606.0
-      },
-      {
-        "title": "Zoom Communications And 2 More Cash Flow Stocks To Watch",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zoom-communications-2-more-cash-100913784.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 05:09 ET",
-        "pub_ts": 1796292553.0
-      },
-      {
-        "title": "Amazon, Microsoft Among Tech Companies Backing US Push for Post-Quantum Cybersecurity",
-        "url": "https://finance.yahoo.com/technology/ai/articles/amazon-microsoft-among-tech-companies-095754958.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 04:57 ET",
-        "pub_ts": 1796291874.0
       }
     ],
     "ASML": [
@@ -1349,6 +1349,20 @@
     ],
     "AMZN": [
       {
+        "title": "Cybersecurity Stocks Surge As Apple, Google And Other Tech Giants Back Encryption Upgrades Amid AI Threats",
+        "url": "https://stocktwits.com/news-articles/markets/equity/cybersecurity-stocks-surge-as-apple-google-and-other-tech-giants-back-encryption-upgrades-amid-ai-threats/cN55nfjR9qt?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 06:09 ET",
+        "pub_ts": 1796296196.0
+      },
+      {
+        "title": "TEAMSTERS TO PROTEST AMAZON IN CHICAGO",
+        "url": "https://finance.yahoo.com/small-business/articles/teamsters-protest-amazon-chicago-110000207.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 06:00 ET",
+        "pub_ts": 1796295600.0
+      },
+      {
         "title": "Amazon targets recyclable packaging in $100m AI research programme",
         "url": "https://www.packaging-gateway.com/news/amazon-targets-recyclable-packaging-in-100m-ai-research-programme/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1368,20 +1382,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 05:07 ET",
         "pub_ts": 1796292458.0
-      },
-      {
-        "title": "Amazon, Microsoft Among Tech Companies Backing US Push for Post-Quantum Cybersecurity",
-        "url": "https://finance.yahoo.com/technology/ai/articles/amazon-microsoft-among-tech-companies-095754958.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 04:57 ET",
-        "pub_ts": 1796291874.0
-      },
-      {
-        "title": "Amazon.com Unveils AI Migration Tools, Partner Training at AWS Keynote",
-        "url": "https://www.marketbeat.com/instant-alerts/event-amazoncom-unveils-ai-migration-tools-partner-training-at-aws-keynote-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 01:12 ET",
-        "pub_ts": 1796278341.0
       }
     ],
     "PLTR": [
@@ -3406,7 +3406,7 @@
     "IWM": 1796295720.3694932,
     "SOXX": 1796295720.3694932,
     "SPY": 1796295720.3694932,
-    "QQQ": 1796295122.7017126,
+    "QQQ": 1796296651.0027578,
     "KORU": 1796295720.3694932,
     "SOXL": 1796295720.3694932,
     "SMH": 1796295720.3694932,
@@ -3417,35 +3417,35 @@
     "IGV": 1796295950.591516,
     "SOXS": 1796295950.591516,
     "VIXY": 1796295950.591516,
-    "NVDA": 1796295122.7017126,
+    "NVDA": 1796296651.0027578,
     "TSM": 1796295950.591516,
     "AMD": 1796295950.591516,
     "AVGO": 1796295950.591516,
     "AMAT": 1796295950.591516,
     "QCOM": 1796295950.591516,
-    "MSFT": 1796295122.7017126,
-    "GOOGL": 1796295122.7017126,
+    "MSFT": 1796296651.0027578,
+    "GOOGL": 1796296651.0027578,
     "ASML": 1796295950.591516,
     "KOSPI": 1796295950.591516,
-    "META": 1796295122.7017126,
-    "AAPL": 1796295122.7017126,
-    "AMZN": 1796295122.7017126,
-    "PLTR": 1796295122.7017126,
-    "CRWV": 1796295122.7017126,
-    "NBIS": 1796295122.7017126,
-    "NOW": 1796295122.7017126,
-    "BE": 1796295122.7017126,
-    "APLD": 1796295122.7017126,
-    "VST": 1796295122.7017126,
-    "COHR": 1796295122.7017126,
-    "CRDO": 1796295122.7017126,
-    "MRVL": 1796295122.7017126,
-    "AXTI": 1796295122.7017126,
-    "AAOI": 1796295122.7017126,
-    "LITE": 1796295122.7017126,
+    "META": 1796296651.0027578,
+    "AAPL": 1796296651.0027578,
+    "AMZN": 1796296651.0027578,
+    "PLTR": 1796296651.0027578,
+    "CRWV": 1796296651.0027578,
+    "NBIS": 1796296651.0027578,
+    "NOW": 1796296651.0027578,
+    "BE": 1796296651.0027578,
+    "APLD": 1796296651.0027578,
+    "VST": 1796296651.0027578,
+    "COHR": 1796296651.0027578,
+    "CRDO": 1796296651.0027578,
+    "MRVL": 1796296651.0027578,
+    "AXTI": 1796296651.0027578,
+    "AAOI": 1796296651.0027578,
+    "LITE": 1796296651.0027578,
     "GLW": 1796295417.4720726,
     "ASTS": 1796295720.3694932,
-    "FN": 1796295122.7017126,
+    "FN": 1796296651.0027578,
     "SPCX": 1796295720.3694932,
     "RKLB": 1796295720.3694932,
     "FLY": 1796295720.3694932,
@@ -3469,10 +3469,10 @@
     "SNDK": 1796295950.591516,
     "CRWD": 1796295950.591516,
     "BTC-USD": 1796295950.591516,
-    "COIN": 1796295122.7017126,
-    "LLY": 1796295122.7017126,
-    "ORCL": 1796295122.7017126,
-    "MRNA": 1796295122.7017126,
+    "COIN": 1796296651.0027578,
+    "LLY": 1796296651.0027578,
+    "ORCL": 1796296651.0027578,
+    "MRNA": 1796296651.0027578,
     "MCD": 1796295417.4720726,
     "NKE": 1796295417.4720726,
     "V": 1796295417.4720726,
