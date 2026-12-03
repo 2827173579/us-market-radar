@@ -5859,9 +5859,13 @@
     "2026-12-03:SR_ANCHOR:SMH:R2:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796314079.6604955
+    },
+    "2026-12-03:META/NKE/DIA/TLT:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796314171.5035102
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796313895.4677472,
-  "updated_at": "2026-12-03T16:08:28.479712+00:00"
+  "last_heartbeat_ts": 1796314123.4025078,
+  "updated_at": "2026-12-03T16:09:31.503596+00:00"
 }
