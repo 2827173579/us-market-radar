@@ -6563,9 +6563,17 @@
     "2026-12-03:DIA/NOW:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
       "ts": 1796333853.8433857
+    },
+    "2026-12-03:SR_ANCHOR:XAUUSD:R2:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796333858.674224
+    },
+    "2026-12-03:TSM:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796333913.5103936
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796333796.24174,
-  "updated_at": "2026-12-03T21:37:33.843439+00:00"
+  "last_heartbeat_ts": 1796333868.8700063,
+  "updated_at": "2026-12-03T21:38:33.510445+00:00"
 }
