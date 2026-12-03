@@ -46,8 +46,8 @@
       "last_notified_at": 0.0
     },
     "SPCX": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796328263.4733045
     },
     "META": {
       "state": "NORMAL",
@@ -62,28 +62,28 @@
       "last_notified_at": 0.0
     },
     "IGV": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796328263.4733045
     },
     "NKE": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796328263.4733045
     },
     "MSFT": {
       "state": "WATCHLIST_ENTRY_READY",
       "last_notified_at": 1796286903.3046093
     },
     "LUNR": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796328143.4681547
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "CRWD": {
       "state": "NORMAL",
       "last_notified_at": 0.0
     },
     "RKLB": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796328263.4733045
     },
     "MSTR": {
       "state": "STOP_LOSS",
@@ -118,8 +118,8 @@
       "last_notified_at": 0.0
     },
     "TLT": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796328263.4733045
     },
     "TSM": {
       "state": "NORMAL",
@@ -166,8 +166,8 @@
       "last_notified_at": 0.0
     },
     "GLD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796328263.4733045
     },
     "MU": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -182,16 +182,16 @@
       "last_notified_at": 0.0
     },
     "AMD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796328263.4733045
     },
     "COIN": {
       "state": "STOP_LOSS",
       "last_notified_at": 1796326494.06215
     },
     "SOXX": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796328263.4733045
     }
   },
   "position_peaks": {}
