@@ -5486,7 +5486,7 @@
     },
     "2026-12-03:BLUE_BAND:SQQQ:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796321978.893079
+      "ts": 1796323002.6046536
     },
     "2026-12-03:SR_ANCHOR:QQQ:R1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -5506,7 +5506,7 @@
     },
     "2026-12-03:BLUE_BAND:SMH:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796321977.683826
+      "ts": 1796322986.946223
     },
     "2026-12-03:SR_ANCHOR:SOXS:S1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -5654,7 +5654,7 @@
     },
     "2026-12-03:BLUE_BAND:SQQQ:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796321995.8676717
+      "ts": 1796323047.0260956
     },
     "2026-12-03:FN/AXP/GLD:5M_ENTRY": {
       "device": "PC",
@@ -5818,7 +5818,7 @@
     },
     "2026-12-03:SR_ANCHOR:SQQQ:S1:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
-      "ts": 1796313729.9943445
+      "ts": 1796322988.1756148
     },
     "2026-12-03:META/SPCX/KOSPI/KSTR:5M_ENTRY": {
       "device": "PC",
@@ -6138,7 +6138,7 @@
     },
     "2026-12-03:BLUE_BAND:SOXX:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796321962.0190115
+      "ts": 1796322956.8845022
     },
     "2026-12-03:XAUUSD/GLW/MU/AMD/FN/SKHY/WDC/NKE/QQQ/DIA/SOXX/KSTR:5M_ENTRY": {
       "device": "PC",
@@ -6179,9 +6179,21 @@
     "2026-12-03:DIA/BTC-USD:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
       "ts": 1796322857.4702044
+    },
+    "2026-12-03:BLUE_BAND:SOXS:RECLAIM_ABOVE_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796323016.6626954
+    },
+    "2026-12-03:NKE/KSTR:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796323113.5676773
+    },
+    "2026-12-03:DEFENSIVE_FLIGHT:yellow:-3.2": {
+      "device": "PC",
+      "ts": 1796323116.472394
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796322803.882187,
-  "updated_at": "2026-12-03T18:34:17.470250+00:00"
+  "last_heartbeat_ts": 1796322871.8700006,
+  "updated_at": "2026-12-03T18:38:36.472455+00:00"
 }
