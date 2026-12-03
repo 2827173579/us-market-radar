@@ -6010,7 +6010,7 @@
     },
     "2026-12-03:SR_ANCHOR:SOXS:S2:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
-      "ts": 1796318140.573936
+      "ts": 1796321754.5733135
     },
     "2026-12-03:GLW/FN/LUNR:5M_ENTRY": {
       "device": "PC",
@@ -6131,9 +6131,13 @@
     "2026-12-03:CEG/NKE/IGV:5M_ENTRY": {
       "device": "PC",
       "ts": 1796321559.1152148
+    },
+    "2026-12-03:VST/MU/QQQ/DIA/KSTR/GLD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796321880.5830023
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796321570.8656552,
-  "updated_at": "2026-12-03T18:13:53.663822+00:00"
+  "last_heartbeat_ts": 1796321644.9617193,
+  "updated_at": "2026-12-03T18:18:00.583056+00:00"
 }
