@@ -5482,7 +5482,7 @@
     },
     "2026-12-03:BLUE_BAND:TQQQ:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796309104.9614437
+      "ts": 1796310230.0928867
     },
     "2026-12-03:BLUE_BAND:SQQQ:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
@@ -5647,9 +5647,13 @@
     "2026-12-03:MU/FN/IWM:5M_ENTRY": {
       "device": "PC",
       "ts": 1796310188.0165014
+    },
+    "2026-12-03:XAUUSD/LUNR/AXP:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796310248.5656939
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796310138.2289557,
-  "updated_at": "2026-12-03T15:03:08.016567+00:00"
+  "last_heartbeat_ts": 1796310201.079692,
+  "updated_at": "2026-12-03T15:04:08.565740+00:00"
 }
