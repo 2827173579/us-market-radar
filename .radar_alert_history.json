@@ -142,8 +142,8 @@
       "last_notified_at": 1796259683.1053941
     },
     "SKHYNIX": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796301224.957295
     },
     "KOSPI": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -159,7 +159,7 @@
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796293875.1623957
+      "last_notified_at": 1796301224.957295
     },
     "VRT": {
       "state": "NORMAL",
