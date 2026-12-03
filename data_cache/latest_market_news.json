@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796268605.964,
-  "updated_at_et": "12-02 22:30 ET",
-  "updated_at_kst": "12:30 KST",
+  "updated_at_ts": 1796268839.976,
+  "updated_at_et": "12-02 22:33 ET",
+  "updated_at_kst": "12:33 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261203113034173800",
+      "title": "早盘收盘，国内期货主力合约涨多跌少，钯涨超9%，沪银涨超6%，铂涨超5%，碳酸锂涨超4%…",
+      "summary": "早盘收盘，国内期货主力合约涨多跌少，钯涨超9%，沪银涨超6%，铂涨超5%，碳酸锂涨超4%，沪锡、纯苯、氢氧化锂、多晶硅涨超2%。跌幅方面，燃料油、纸浆、苹果跌超2%，沪镍跌近2%，纤维板、低硫燃料油（LU）、沥青、沪铝跌超1%。",
+      "keywords": [
+        "苹果"
+      ],
+      "pub_ts": 1796268634.0,
+      "time_et": "12-02 22:30 ET",
+      "time_bj": "11:30 BJ",
+      "time_kst": "12:30 KST",
+      "time_display": "22:30 ET / 11:30 BJ"
+    },
     {
       "id": "20261203112206533800",
       "title": "美日连续上涨触发干预警报，欧元区正面临“滞胀”危机",
@@ -326,19 +339,6 @@
       "time_bj": "23:31 BJ",
       "time_kst": "00:31 KST",
       "time_display": "10:31 ET / 23:31 BJ"
-    },
-    {
-      "id": "20261202233023231800",
-      "title": "1. EIA报告：11月27日当周美国原油出口增加45.3万桶/日至372.2万桶/日。…",
-      "summary": "1. EIA报告：11月27日当周美国原油出口增加45.3万桶/日至372.2万桶/日。 2. EIA报告：11月27日当周美国国内原油产量增加2.3万桶至1408.8万桶/日。 3. EIA报告：除却战略储备的商业原油库存增加328.8万桶至4.22亿桶，增幅0.78%。 4. EIA报告：美国原油产品四周平均供应量为2068.6万桶/日，较去年同期增加1.71%。 5. EIA报告：11月27日当周美国战略石油储备（SPR）库存减少300.7万桶至2.705亿桶，降幅1.1%。 6. EIA报告：11月27日当周美国除却战略储备的商业原油进口570.4万桶/日，较前一周减少54.6万桶/日。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796225423.0,
-      "time_et": "12-02 10:30 ET",
-      "time_bj": "23:30 BJ",
-      "time_kst": "00:30 KST",
-      "time_display": "10:30 ET / 23:30 BJ"
     }
   ],
   "ticker_news": {
@@ -1172,6 +1172,13 @@
         "pub_ts": 1796245620.0
       },
       {
+        "title": "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
+        "url": "https://www.fool.com/investing/2026/12/02/only-two-magnificent-seven-stocks-are-beating-the-s-and-p-500-this-year-are-the-losers-smart-buys-now/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 22:20 ET",
+        "pub_ts": 1796268002.0
+      },
+      {
         "title": "Jeff Bezos Stock Portfolio: 5 Best Stock Picks",
         "url": "https://finance.yahoo.com/markets/stocks/articles/jeff-bezos-stock-portfolio-5-005520644.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1184,13 +1191,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 19:21 ET",
         "pub_ts": 1796257317.0
-      },
-      {
-        "title": "WESCAN GOLDFIELDS ANNOUNCES EXTENSION OF SENERGY MARKETING AGREEMENT AND ENGAGEMENT OF INVESTING NEWS NETWORK",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/wescan-goldfields-announces-extension-senergy-234500548.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 18:45 ET",
-        "pub_ts": 1796255100.0
       }
     ],
     "ASML": [
@@ -1297,11 +1297,11 @@
         "pub_ts": 1796240905.0
       },
       {
-        "title": "Scotiabank Makes Surprising U-Turn on Meta Stock",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/scotiabank-makes-surprising-u-turn-164145977.html?.tsrc=rss",
+        "title": "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
+        "url": "https://www.fool.com/investing/2026/12/02/only-two-magnificent-seven-stocks-are-beating-the-s-and-p-500-this-year-are-the-losers-smart-buys-now/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 11:41 ET",
-        "pub_ts": 1796229705.0
+        "time": "12-02 22:20 ET",
+        "pub_ts": 1796268002.0
       }
     ],
     "AAPL": [
@@ -1311,6 +1311,13 @@
         "source": "Yahoo Finance",
         "time": "12-02 14:29 ET",
         "pub_ts": 1796239762.0
+      },
+      {
+        "title": "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
+        "url": "https://www.fool.com/investing/2026/12/02/only-two-magnificent-seven-stocks-are-beating-the-s-and-p-500-this-year-are-the-losers-smart-buys-now/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 22:20 ET",
+        "pub_ts": 1796268002.0
       },
       {
         "title": "What Is Apple (AAPL) Planning With AI Chatbots For Hardware Shopping?",
@@ -1332,13 +1339,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 15:22 ET",
         "pub_ts": 1796242953.0
-      },
-      {
-        "title": "Not Nvidia. Not Apple. This Is My Top \"Magnificent Seven\" Stock for 2027.",
-        "url": "https://www.fool.com/investing/2026/12/02/not-nvidia-not-apple-this-is-my-top-magnificent-seven-stock-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 13:20 ET",
-        "pub_ts": 1796235601.0
       }
     ],
     "AMZN": [
@@ -2925,14 +2925,21 @@
         "pub_ts": 1796236202.0
       },
       {
-        "title": "Tech Layoffs Are Huge And Getting Huger",
-        "url": "https://247wallst.com/videos/tech-layoffs-are-huge-and-getting-huger/?.tsrc=rss",
+        "title": "​​SNOW Stock Pops On Higher Product Revenue Forecast, Expanded Azure Deal — What’s The Nebius Connection?",
+        "url": "https://stocktwits.com/news-articles/markets/equity/snow-stock-pops-on-higher-product-revenue-forecast-expanded-azure-deal-what-s-the-nebius-connection/cN55aAlR9qB?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 14:33 ET",
-        "pub_ts": 1796240012.0
+        "time": "12-02 22:18 ET",
+        "pub_ts": 1796267926.0
       }
     ],
     "MRNA": [
+      {
+        "title": "Moderna CEO Sees AI Cutting Drug Development Time—But Data Holds the Key",
+        "url": "https://www.marketbeat.com/instant-alerts/event-moderna-ceo-sees-ai-cutting-drug-development-timebut-data-holds-the-key-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 22:12 ET",
+        "pub_ts": 1796267533.0
+      },
       {
         "title": "Could You Have Seen Moderna Stock's Run Coming?",
         "url": "https://www.trefis.com/stock/mrna/articles/630548/could-you-have-seen-moderna-stock-s-run-coming/2026-12-02?.tsrc=rss",
@@ -2960,13 +2967,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 14:17 ET",
         "pub_ts": 1796152646.0
-      },
-      {
-        "title": "What Would You Have Needed To See In Moderna?",
-        "url": "https://www.trefis.com/stock/mrna/articles/630164/what-would-you-have-needed-to-see-in-moderna/2026-12-01?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 13:22 ET",
-        "pub_ts": 1796149370.0
       }
     ],
     "MCD": [
@@ -3413,21 +3413,21 @@
     "VIXY": 1796268238.97105,
     "NVDA": 1796268173.602471,
     "TSM": 1796268238.97105,
-    "AMD": 1796267260.28531,
-    "AVGO": 1796267260.28531,
-    "AMAT": 1796267260.28531,
-    "QCOM": 1796267260.28531,
+    "AMD": 1796268839.9761956,
+    "AVGO": 1796268839.9761956,
+    "AMAT": 1796268839.9761956,
+    "QCOM": 1796268839.9761956,
     "MSFT": 1796267597.5828674,
-    "GOOGL": 1796267260.28531,
-    "ASML": 1796267260.28531,
+    "GOOGL": 1796268839.9761956,
+    "ASML": 1796268839.9761956,
     "KOSPI": 1796268238.97105,
-    "META": 1796267260.28531,
-    "AAPL": 1796267260.28531,
-    "AMZN": 1796267260.28531,
-    "PLTR": 1796267260.28531,
+    "META": 1796268839.9761956,
+    "AAPL": 1796268839.9761956,
+    "AMZN": 1796268839.9761956,
+    "PLTR": 1796268839.9761956,
     "CRWV": 1796268173.602471,
-    "NBIS": 1796267260.28531,
-    "NOW": 1796267260.28531,
+    "NBIS": 1796268839.9761956,
+    "NOW": 1796268839.9761956,
     "BE": 1796267597.5828674,
     "APLD": 1796267597.5828674,
     "VST": 1796267597.5828674,
@@ -3463,20 +3463,20 @@
     "SNDK": 1796268238.97105,
     "CRWD": 1796268238.97105,
     "BTC-USD": 1796268238.97105,
-    "COIN": 1796267260.28531,
-    "LLY": 1796267260.28531,
-    "ORCL": 1796267260.28531,
-    "MRNA": 1796267260.28531,
-    "MCD": 1796267260.28531,
-    "NKE": 1796267260.28531,
-    "V": 1796267260.28531,
-    "JPM": 1796267260.28531,
-    "WMT": 1796267260.28531,
-    "XOM": 1796267260.28531,
-    "PEP": 1796267260.28531,
-    "CAT": 1796267260.28531,
+    "COIN": 1796268839.9761956,
+    "LLY": 1796268839.9761956,
+    "ORCL": 1796268839.9761956,
+    "MRNA": 1796268839.9761956,
+    "MCD": 1796268839.9761956,
+    "NKE": 1796268839.9761956,
+    "V": 1796268839.9761956,
+    "JPM": 1796268839.9761956,
+    "WMT": 1796268839.9761956,
+    "XOM": 1796268839.9761956,
+    "PEP": 1796268839.9761956,
+    "CAT": 1796268839.9761956,
     "ANT": 1796267597.5828674,
-    "XAUUSD": 1796267260.28531,
+    "XAUUSD": 1796268839.9761956,
     "TQQQ": 1796268238.97105,
     "SKHYNIX": 1796267597.5828674,
     "SAMSUNG": 1796267597.5828674
@@ -3498,7 +3498,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (22:22 ET / 11:22 BJ) [美联储]：美联储四日注资超过千亿美元，代价是美元信用被消耗；可美元没跌，与其说是因为它自身强，不如说是因为对手更弱......",
+    "detail": "⚡ 最新核心快讯 (22:30 ET / 11:30 BJ) [苹果]：早盘收盘，国内期货主力合约涨多跌少，钯涨超9%，沪银涨超6%，铂涨超5%，碳酸锂涨超4%，沪锡、纯苯、氢氧化锂、多晶硅涨超2%。跌幅方面，燃料油、纸浆、苹果跌超2%，沪镍跌近2%，纤维板、低",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
