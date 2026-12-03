@@ -5674,7 +5674,7 @@
     },
     "2026-12-03:DIA:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796310821.8919332
+      "ts": 1796317651.7509086
     },
     "2026-12-03:BLUE_BAND:SPY:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
@@ -5995,9 +5995,13 @@
     "2026-12-03:TSM/TLT/GLD:5M_ENTRY": {
       "device": "PC",
       "ts": 1796317482.3756347
+    },
+    "2026-12-03:DEFENSIVE_FLIGHT:green:-5.2": {
+      "device": "PC",
+      "ts": 1796317657.4562416
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796317552.263252,
-  "updated_at": "2026-12-03T17:05:52.263306+00:00"
+  "last_heartbeat_ts": 1796317602.7730176,
+  "updated_at": "2026-12-03T17:07:37.456292+00:00"
 }
