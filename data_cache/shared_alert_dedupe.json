@@ -5199,9 +5199,13 @@
     "2026-12-03:VIX_REGIME:BACKWARDATION_BRAKE": {
       "device": "PC",
       "ts": 1796292970.1804295
+    },
+    "2026-12-03:IGV:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796293153.0131927
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796292895.756699,
-  "updated_at": "2026-12-03T10:16:10.180475+00:00"
+  "last_heartbeat_ts": 1796292980.8401005,
+  "updated_at": "2026-12-03T10:19:13.013242+00:00"
 }
