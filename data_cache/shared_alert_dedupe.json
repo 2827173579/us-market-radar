@@ -5882,7 +5882,7 @@
     },
     "2026-12-03:SR_ANCHOR:SOXS:S2:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
-      "ts": 1796314452.4024975
+      "ts": 1796320927.174857
     },
     "2026-12-03:META/NKE/FN/GLD:5M_ENTRY": {
       "device": "PC",
@@ -6103,9 +6103,13 @@
     "2026-12-03:TSM/FN/LUNR/MU/SKHY/QQQ/DIA/SOXX:5M_ENTRY": {
       "device": "PC",
       "ts": 1796320853.1292942
+    },
+    "2026-12-03:LUNR/SPY/KOSPI/TLT:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796320973.0632346
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796320865.9655051,
-  "updated_at": "2026-12-03T18:01:53.584865+00:00"
+  "last_heartbeat_ts": 1796320925.066621,
+  "updated_at": "2026-12-03T18:02:53.063282+00:00"
 }
