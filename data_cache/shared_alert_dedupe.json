@@ -5482,11 +5482,11 @@
     },
     "2026-12-03:BLUE_BAND:TQQQ:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796311413.9584389
+      "ts": 1796312273.4614515
     },
     "2026-12-03:BLUE_BAND:SQQQ:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796311145.6579454
+      "ts": 1796312257.4885714
     },
     "2026-12-03:SR_ANCHOR:QQQ:R1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -5578,7 +5578,7 @@
     },
     "2026-12-03:BLUE_BAND:SPY:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796311718.4591398
+      "ts": 1796312306.9049175
     },
     "2026-12-03:SR_ANCHOR:SMH:R1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -5594,11 +5594,11 @@
     },
     "2026-12-03:BLUE_BAND:QQQ:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796311658.1779861
+      "ts": 1796312311.1466362
     },
     "2026-12-03:BLUE_BAND:QQQ:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796311445.0583189
+      "ts": 1796312272.457647
     },
     "2026-12-03:WDC/LUNR:5M_ENTRY": {
       "device": "PC",
@@ -5622,7 +5622,7 @@
     },
     "2026-12-03:BLUE_BAND:TQQQ:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796311614.7456045
+      "ts": 1796312312.2111826
     },
     "2026-12-03:DEFENSIVE_FLIGHT:green:-2.2": {
       "device": "PC",
@@ -5654,7 +5654,7 @@
     },
     "2026-12-03:BLUE_BAND:SQQQ:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796311659.6796234
+      "ts": 1796312289.9628313
     },
     "2026-12-03:FN/AXP/GLD:5M_ENTRY": {
       "device": "PC",
@@ -5678,7 +5678,7 @@
     },
     "2026-12-03:BLUE_BAND:SPY:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796311310.0396326
+      "ts": 1796312288.7815998
     },
     "2026-12-03:MU:5M_ENTRY": {
       "device": "PC",
@@ -5743,9 +5743,13 @@
     "2026-12-03:SR_ANCHOR:TQQQ:R1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796312244.9373038
+    },
+    "2026-12-03:SR_ANCHOR:SQQQ:S1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796312274.4627824
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796311986.1581392,
-  "updated_at": "2026-12-03T15:37:24.937387+00:00"
+  "last_heartbeat_ts": 1796312256.5640864,
+  "updated_at": "2026-12-03T15:38:32.211229+00:00"
 }
