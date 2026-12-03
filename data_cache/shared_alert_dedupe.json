@@ -5482,11 +5482,11 @@
     },
     "2026-12-03:BLUE_BAND:TQQQ:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796325480.0530481
+      "ts": 1796327253.346971
     },
     "2026-12-03:BLUE_BAND:SQQQ:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796326560.470971
+      "ts": 1796327240.3812544
     },
     "2026-12-03:SR_ANCHOR:QQQ:R1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -5506,7 +5506,7 @@
     },
     "2026-12-03:BLUE_BAND:SMH:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796326594.2976632
+      "ts": 1796327239.2666721
     },
     "2026-12-03:SR_ANCHOR:SOXS:S1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -5598,7 +5598,7 @@
     },
     "2026-12-03:BLUE_BAND:QQQ:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796326186.2647254
+      "ts": 1796327223.9254925
     },
     "2026-12-03:WDC/LUNR:5M_ENTRY": {
       "device": "PC",
@@ -5654,7 +5654,7 @@
     },
     "2026-12-03:BLUE_BAND:SQQQ:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796326595.2330768
+      "ts": 1796327297.4242952
     },
     "2026-12-03:FN/AXP/GLD:5M_ENTRY": {
       "device": "PC",
@@ -6138,7 +6138,7 @@
     },
     "2026-12-03:BLUE_BAND:SOXX:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796326781.9135513
+      "ts": 1796327226.3709662
     },
     "2026-12-03:XAUUSD/GLW/MU/AMD/FN/SKHY/WDC/NKE/QQQ/DIA/SOXX/KSTR:5M_ENTRY": {
       "device": "PC",
@@ -6198,7 +6198,7 @@
     },
     "2026-12-03:BLUE_BAND:SOXL:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796326153.568185
+      "ts": 1796327228.3772247
     },
     "2026-12-03:GLW/AMD/LUNR/SKHY/QQQ/SPY/GLD:5M_ENTRY": {
       "device": "PC",
@@ -6303,9 +6303,17 @@
     "2026-12-03:afternoon": {
       "device": "PC",
       "ts": 1796327194.268592
+    },
+    "2026-12-03:AMD/RKLB:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796327473.7390344
+    },
+    "2026-12-03:DEFENSIVE_FLIGHT:yellow:-2.6": {
+      "device": "PC",
+      "ts": 1796327477.5899131
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796327148.3739722,
-  "updated_at": "2026-12-03T19:46:58.598202+00:00"
+  "last_heartbeat_ts": 1796327230.6609097,
+  "updated_at": "2026-12-03T19:51:17.589962+00:00"
 }
