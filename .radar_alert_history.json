@@ -18,8 +18,8 @@
       "last_notified_at": 0.0
     },
     "DIA": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796320270.2779768
     },
     "AXP": {
       "state": "NORMAL",
@@ -74,8 +74,8 @@
       "last_notified_at": 1796286903.3046093
     },
     "LUNR": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796319686.7617898
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "CRWD": {
       "state": "NORMAL",
@@ -114,16 +114,16 @@
       "last_notified_at": 0.0
     },
     "VST": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796320270.2779768
     },
     "TLT": {
       "state": "WATCHLIST_ENTRY_READY",
       "last_notified_at": 1796319981.8588753
     },
     "TSM": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796320270.2779768
     },
     "LLY": {
       "state": "NORMAL",
@@ -162,12 +162,12 @@
       "last_notified_at": 1796315640.6663377
     },
     "VRT": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796320210.6564538
-    },
-    "GLD": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "GLD": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796320270.2779768
     },
     "MU": {
       "state": "NORMAL",

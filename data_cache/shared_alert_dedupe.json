@@ -5842,7 +5842,7 @@
     },
     "2026-12-03:SR_ANCHOR:SOXX:R2:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
-      "ts": 1796313819.353889
+      "ts": 1796320236.98944
     },
     "2026-12-03:META/NKE:5M_ENTRY": {
       "device": "PC",
@@ -6083,9 +6083,17 @@
     "2026-12-03:QCOM/CEG/VRT:5M_ENTRY": {
       "device": "PC",
       "ts": 1796320212.1577203
+    },
+    "2026-12-03:TSM/VST/DIA/GLD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796320271.282621
+    },
+    "2026-12-03:DEFENSIVE_FLIGHT:green:-6.0": {
+      "device": "PC",
+      "ts": 1796320275.0296423
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796320157.8657787,
-  "updated_at": "2026-12-03T17:50:12.157776+00:00"
+  "last_heartbeat_ts": 1796320225.5517309,
+  "updated_at": "2026-12-03T17:51:15.029693+00:00"
 }
