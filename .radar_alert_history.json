@@ -54,8 +54,8 @@
       "last_notified_at": 0.0
     },
     "QQQ": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796323481.880036
     },
     "COHR": {
       "state": "NORMAL",
@@ -134,8 +134,8 @@
       "last_notified_at": 1796305402.255817
     },
     "WDC": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796323481.880036
     },
     "MRVL": {
       "state": "STOP_LOSS",
@@ -174,8 +174,8 @@
       "last_notified_at": 1796323423.2021186
     },
     "SKHY": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796323481.880036
     },
     "GLW": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -190,8 +190,8 @@
       "last_notified_at": 1796319279.4788268
     },
     "SOXX": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796323481.880036
     }
   },
   "position_peaks": {}
