@@ -5222,7 +5222,7 @@
     },
     "2026-12-03:KSTR:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796304519.688716
+      "ts": 1796308934.907864
     },
     "2026-12-03:DEFENSIVE_FLIGHT:red:+1.9": {
       "device": "PC",
@@ -5455,9 +5455,21 @@
     "2026-12-03:BLUE_BAND:XAUUSD:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
       "ts": 1796308877.3635054
+    },
+    "JIN10_FLASH:20261203223956783800": {
+      "device": "PC",
+      "ts": 1796308881.0637903
+    },
+    "2026-12-03:DEFENSIVE_FLIGHT:green:-1.8": {
+      "device": "PC",
+      "ts": 1796308938.070579
+    },
+    "JIN10_FLASH:20261203224101457800": {
+      "device": "PC",
+      "ts": 1796308938.36316
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796308645.7717707,
-  "updated_at": "2026-12-03T14:41:17.363568+00:00"
+  "last_heartbeat_ts": 1796308889.9798994,
+  "updated_at": "2026-12-03T14:42:18.363247+00:00"
 }
