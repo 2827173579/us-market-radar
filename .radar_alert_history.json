@@ -46,8 +46,8 @@
       "last_notified_at": 0.0
     },
     "SPCX": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796295071.8679316
     },
     "META": {
       "state": "NORMAL",
@@ -82,8 +82,8 @@
       "last_notified_at": 0.0
     },
     "RKLB": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796294861.490197
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "MSTR": {
       "state": "STOP_LOSS",
@@ -114,8 +114,8 @@
       "last_notified_at": 0.0
     },
     "VST": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796294568.5916991
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "TLT": {
       "state": "NORMAL",
@@ -150,8 +150,8 @@
       "last_notified_at": 1796291602.583431
     },
     "SAMSUNG": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796295071.8679316
     },
     "XAUUSD": {
       "state": "NORMAL",
@@ -160,6 +160,10 @@
     "BTC-USD": {
       "state": "STOP_LOSS",
       "last_notified_at": 1796293875.1623957
+    },
+    "VRT": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796295071.8679316
     }
   },
   "position_peaks": {}

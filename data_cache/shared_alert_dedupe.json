@@ -5231,9 +5231,13 @@
     "2026-12-03:DEFENSIVE_FLIGHT:yellow:+1.6": {
       "device": "PC",
       "ts": 1796294573.4707055
+    },
+    "2026-12-03:VRT/SPCX:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796295072.7024086
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796294809.890931,
-  "updated_at": "2026-12-03T10:47:42.504097+00:00"
+  "last_heartbeat_ts": 1796294874.6662765,
+  "updated_at": "2026-12-03T10:51:12.702469+00:00"
 }
