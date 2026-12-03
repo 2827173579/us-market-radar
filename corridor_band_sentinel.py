@@ -58,6 +58,7 @@ DEFAULT_STATE_PATH = os.path.join(BASE_DIR, "data_cache", "corridor_band_state.j
 BAND_WATCH_TICKERS: Tuple[str, ...] = (
     "SPY", "QQQ", "SOXX", "SMH", "SOXL", "SOXS", "TQQQ", "SQQQ",
     "KOSPI", "SKHYNIX", "SAMSUNG",
+    "XAUUSD", "BTC-USD",
 )
 SR_CORE_STOCK_TICKERS: Tuple[str, ...] = (
     "NVDA", "TSM", "AVGO", "MU", "AMD", "TSLA", "COHR", "LITE", "APLD",
@@ -66,11 +67,20 @@ SR_WATCH_TICKERS: Tuple[str, ...] = BAND_WATCH_TICKERS + SR_CORE_STOCK_TICKERS
 LEVERAGED_3X_TICKERS = frozenset({"TQQQ", "SQQQ", "SOXL", "SOXS", "UPRO", "SPXU"})
 INVERSE_3X_TICKERS = frozenset({"SQQQ", "SOXS", "SPXU"})
 KRX_INDEX_TICKERS = frozenset({"KOSPI", "SKHYNIX", "SAMSUNG"})
+CONTINUOUS_24H_TICKERS = frozenset({"XAUUSD", "BTC-USD"})
 POINTS_UNIT_TICKERS = frozenset({"KOSPI"})
 BAND_HYSTERESIS_PCT: float = 0.0005  # 1X 标的 0.05% 回归滞回防贴线抖动
 BAND_3X_HYSTERESIS_PCT: float = 0.0015  # 3X 杠杆 0.15% 回归滞回防贴线洗盘
+BAND_24H_HYSTERESIS_MAP: Dict[str, float] = {
+    "XAUUSD": 0.0010,   # 伦敦金 0.10% 滞回防贴线抖动
+    "BTC-USD": 0.0030,  # 比特币 0.30% 滞回防 24H 插针刷屏
+}
 BAND_EVENT_COOLDOWN_SEC: float = 180.0  # 1X 同方向穿越冷却 3 分钟
 BAND_3X_COOLDOWN_SEC: float = 300.0  # 3X 杠杆同方向穿越冷却 5 分钟防刷屏
+BAND_24H_COOLDOWN_MAP: Dict[str, float] = {
+    "XAUUSD": 900.0,    # 伦敦金同方向蓝带穿越冷却 15 分钟
+    "BTC-USD": 1200.0,  # 比特币同方向蓝带穿越冷却 20 分钟
+}
 
 # 支撑带 / 阻力位监控参数（与 V2.0 筹码点位 daily_sr_anchors.json 对齐）
 SR_NEAR_PCT_MAP: Dict[str, float] = {
@@ -81,6 +91,8 @@ SR_NEAR_PCT_MAP: Dict[str, float] = {
     "KOSPI": 0.0040,   # 0.40% 内视为接近韩综支撑/阻力（约 21 pt）
     "SKHYNIX": 0.0050, # 0.50% 内视为接近币安海力士支撑/阻力
     "SAMSUNG": 0.0050, # 0.50% 内视为接近币安三星支撑/阻力
+    "XAUUSD": 0.0035,  # 0.35% 内视为接近伦敦金支撑/阻力
+    "BTC-USD": 0.0080, # 0.80% 内视为接近比特币支撑/阻力
     "TQQQ": 0.0080,    # 3X 杠杆 0.80% 内视为接近支撑/阻力
     "SQQQ": 0.0080,
     "SOXL": 0.0080,
@@ -96,6 +108,8 @@ SR_STRONG_BREAK_PCT_MAP: Dict[str, float] = {
     "KOSPI": 0.0030,   # 1X 韩综单次强突破/砸破确认阈值 0.30%
     "SKHYNIX": 0.0040, # 币安海力士单次强突破/砸破确认阈值 0.40%
     "SAMSUNG": 0.0040, # 币安三星单次强突破/砸破确认阈值 0.40%
+    "XAUUSD": 0.0025,  # 伦敦金单次强突破/砸破确认阈值 0.25%
+    "BTC-USD": 0.0060, # 比特币单次强突破/砸破确认阈值 0.60%
     "TQQQ": 0.0060,    # 3X 杠杆单次强突破/砸破确认阈值 0.60%
     "SQQQ": 0.0060,
     "SOXL": 0.0060,
@@ -314,7 +328,7 @@ def _extract_quote_price_pct(symbol: str, quote_lookup: Dict[str, Any]) -> Tuple
         if v is not None and v > 0:
             px = v
             break
-    if tk_u in KRX_INDEX_TICKERS or tk_u == "BTC-USD":
+    if tk_u in KRX_INDEX_TICKERS or tk_u in CONTINUOUS_24H_TICKERS:
         pct_keys = ("pct_change", "change_pct", "effective_pct", "ext_pct")
     else:
         pct_keys = ("effective_pct", "pct_change", "change_pct", "ext_pct")
@@ -490,10 +504,37 @@ def _format_sr_level_name(level_key: str, role: str) -> str:
 
 
 def _fmt_px(val: float, ticker: str = "") -> str:
-    """按标的类型格式化价格：KOSPI 等点数指数严格不带 `$`（如 `5,401.17 pt`），美股带 `$`。"""
-    if str(ticker or "").strip().upper() in POINTS_UNIT_TICKERS:
+    """按标的类型格式化价格：KOSPI 等点数指数严格不带 `$`（如 `5,401.17 pt`），黄金/BTC 带千分位 `$`，美股带 `$`。"""
+    tk_u = str(ticker or "").strip().upper()
+    if tk_u in POINTS_UNIT_TICKERS:
         return f"{val:,.2f} pt"
+    if tk_u in CONTINUOUS_24H_TICKERS:
+        return f"${val:,.2f}"
     return f"${val:.2f}"
+
+
+def _is_24h_ticker_open(ticker: str, cur_et: datetime, forecast_item: Optional[Dict[str, Any]] = None) -> bool:
+    """
+    24H 连续品种交易时段门控：
+    - BTC-USD：7x24 全天候开市；
+    - XAUUSD：国际伦敦金现货周一~周五 24H（美东周五 17:00 ~ 周日 18:00 休市，或 forecast 显式标记 is_weekend_closed）。
+    """
+    tk_u = str(ticker or "").strip().upper()
+    if tk_u == "BTC-USD":
+        return True
+    if tk_u == "XAUUSD":
+        if isinstance(forecast_item, dict) and forecast_item.get("is_weekend_closed"):
+            return False
+        wd = cur_et.weekday()  # Mon=0 .. Sun=6
+        hm = cur_et.hour * 60 + cur_et.minute
+        if wd == 4 and hm >= 17 * 60:
+            return False
+        if wd == 5:
+            return False
+        if wd == 6 and hm < 18 * 60:
+            return False
+        return True
+    return False
 
 
 def _build_compact_linked_line(
@@ -512,6 +553,8 @@ def _build_compact_linked_line(
         "KOSPI": ("KORU", "SOXX"),
         "SKHYNIX": ("KOSPI", "SAMSUNG"),
         "SAMSUNG": ("KOSPI", "SKHYNIX"),
+        "XAUUSD": ("GLD", "BTC-USD"),
+        "BTC-USD": ("MSTR", "XAUUSD"),
         "NVDA": ("SOXX", "QQQ"),
         "TSM": ("SOXX", "QQQ"),
         "AVGO": ("SOXX", "QQQ"),
@@ -792,8 +835,10 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
 
     cur_et = now_et or datetime.now(ET_TZ)
     cur_kst = cur_et.astimezone(KST_TZ)
+    cur_utc = cur_et.astimezone(timezone.utc)
     day_et = cur_et.strftime("%Y-%m-%d")
     day_kst = cur_kst.strftime("%Y-%m-%d")
+    day_utc = cur_utc.strftime("%Y-%m-%d")
 
     hm_et = cur_et.hour * 60 + cur_et.minute
     try:
@@ -808,6 +853,32 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
     # 韩交所 KRX 正规盘 09:00~15:30 KST，避开首 15 分钟集合竞价与尾盘 10 分钟 -> 09:15~15:20 KST
     krx_open = (cur_kst.weekday() < 5) and (9 * 60 + 15 <= hm_kst <= 15 * 60 + 20)
 
+    # 预先构建输入标的集合，确保仅对实际携带数据的 24H 标的放行（兼容纯美股单测门控）
+    pre_by_tk = intraday_forecasts.get("by_ticker") if (isinstance(intraday_forecasts, dict) and isinstance(intraday_forecasts.get("by_ticker"), dict)) else {}
+    pre_quote_keys: set = set()
+    if isinstance(macro_data, dict):
+        pre_quote_keys.update(str(k).upper() for k in macro_data.keys())
+    if isinstance(stocks_data, dict):
+        pre_quote_keys.update(str(k).upper() for k in stocks_data.keys())
+    elif isinstance(stocks_data, (list, tuple)):
+        for _s in stocks_data:
+            if isinstance(_s, dict) and _s.get("ticker"):
+                pre_quote_keys.add(str(_s["ticker"]).upper())
+    pre_sr_inner = {}
+    if isinstance(sr_anchors, dict):
+        pre_sr_inner = sr_anchors.get("anchors") if isinstance(sr_anchors.get("anchors"), dict) else sr_anchors
+
+    def _is_ticker_active_now(tk: str, for_sr: bool = False) -> bool:
+        if tk in KRX_INDEX_TICKERS:
+            return krx_open
+        if tk in CONTINUOUS_24H_TICKERS:
+            f_item = pre_by_tk.get(tk) if isinstance(pre_by_tk, dict) else None
+            if not _is_24h_ticker_open(tk, cur_et, forecast_item=f_item):
+                return False
+            has_data = (tk in pre_by_tk) or (tk in pre_quote_keys) or (for_sr and isinstance(pre_sr_inner, dict) and tk in pre_sr_inner)
+            return bool(has_data)
+        return us_open
+
     if sr_tickers is not None:
         eff_sr_tickers: Tuple[str, ...] = tuple(sr_tickers)
     elif tuple(tickers) == BAND_WATCH_TICKERS:
@@ -815,14 +886,8 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
     else:
         eff_sr_tickers = tuple(t for t in SR_WATCH_TICKERS if t in tickers) or tuple(tickers)
 
-    active_band_tickers = tuple(
-        tk for tk in tickers
-        if ((tk in KRX_INDEX_TICKERS and krx_open) or (tk not in KRX_INDEX_TICKERS and us_open))
-    )
-    active_sr_tickers = tuple(
-        tk for tk in eff_sr_tickers
-        if ((tk in KRX_INDEX_TICKERS and krx_open) or (tk not in KRX_INDEX_TICKERS and us_open))
-    )
+    active_band_tickers = tuple(tk for tk in tickers if _is_ticker_active_now(tk, for_sr=False))
+    active_sr_tickers = tuple(tk for tk in eff_sr_tickers if _is_ticker_active_now(tk, for_sr=True))
 
     if not active_band_tickers and not active_sr_tickers:
         if cur_et.weekday() >= 5 and cur_kst.weekday() >= 5:
@@ -851,18 +916,21 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
             res["blocked_reason"] = "EMPTY_FORECASTS"
         else:
             by_ticker = by_ticker_raw
-            # 仅当所有活跃标的都没有匹配当日日期时才标记 STALE_FORECAST_DATE
+            # 仅当所有活跃标的都没有匹配当日日期时才标记 STALE_FORECAST_DATE（24H 滚动品种只要 status==continuous_24h 即视为有效）
             any_fresh = False
             for tk in active_band_tickers:
                 it = by_ticker.get(tk)
                 if not isinstance(it, dict):
                     continue
+                if tk in CONTINUOUS_24H_TICKERS and str(it.get("status") or "").lower() == "continuous_24h":
+                    any_fresh = True
+                    break
                 tk_day = day_kst if tk in KRX_INDEX_TICKERS else day_et
                 it_date = str(it.get("forecast_date") or doc_date or "")
                 if it_date == tk_day:
                     any_fresh = True
                     break
-            if not any_fresh and doc_date and doc_date != day_et and doc_date != day_kst:
+            if not any_fresh and doc_date and doc_date != day_et and doc_date != day_kst and doc_date != day_utc:
                 forecasts_valid = False
                 res["blocked_reason"] = "STALE_FORECAST_DATE"
 
@@ -912,19 +980,29 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
         shared_alert_state = None
         has_shared = False
 
-    # ── Part A: 蓝色波动带 (P25~P75) 四向穿越监测（美股 1X/3X + 韩盘 KOSPI） ──
+    # ── Part A: 蓝色波动带 (P25~P75) 四向穿越监测（美股 1X/3X + 韩盘 + 24H 黄金/BTC） ──
     for tk in (active_band_tickers if forecasts_valid else ()):
         is_krx = tk in KRX_INDEX_TICKERS
-        tk_day = day_kst if is_krx else day_et
-        tz_label = "KST" if is_krx else "ET"
-        cur_local = cur_kst if is_krx else cur_et
+        is_24h = tk in CONTINUOUS_24H_TICKERS
+        tk_day = day_utc if is_24h else (day_kst if is_krx else day_et)
+        tz_label = "UTC" if is_24h else ("KST" if is_krx else "ET")
+        cur_local = cur_utc if is_24h else (cur_kst if is_krx else cur_et)
 
         item = by_ticker.get(tk)
-        if not isinstance(item, dict) or str(item.get("status") or "").lower() != "ok":
+        if not isinstance(item, dict):
             continue
-        item_date = str(item.get("forecast_date") or doc_date or "")
-        if item_date != tk_day:
-            continue
+        item_status = str(item.get("status") or "").lower()
+        if is_24h:
+            if item_status != "continuous_24h":
+                continue
+            if tk == "XAUUSD" and item.get("is_weekend_closed"):
+                continue
+        else:
+            if item_status != "ok":
+                continue
+            item_date = str(item.get("forecast_date") or doc_date or "")
+            if item_date != tk_day:
+                continue
 
         p25_list = item.get("p25_prices") or []
         p50_list = item.get("p50_prices") or []
@@ -933,24 +1011,37 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
         tk_slots = item.get("time_slots") or slots
         div = item.get("divergence") or {}
 
-        latest_slot = item.get("latest_slot")
-        if latest_slot is None:
-            latest_slot = div.get("latest_slot")
-        if latest_slot is None:
-            for i in range(min(len(act_list), len(p75_list)) - 1, -1, -1):
-                v = _safe_float(act_list[i])
-                if v is not None and v > 0:
+        if is_24h:
+            # 24H 滚动波动带：直接取最新有效末尾槽位（不套用美股 09:30 / 韩盘 09:00 墙钟槽位）
+            latest_slot = None
+            for i in range(min(len(p25_list), len(p75_list)) - 1, -1, -1):
+                vp25 = _safe_float(p25_list[i])
+                vp75 = _safe_float(p75_list[i])
+                if vp25 and vp25 > 0 and vp75 and vp75 > 0:
                     latest_slot = i
                     break
-        if use_wallclock_slot and len(p75_list) > 3:
-            hm_loc = cur_local.hour * 60 + cur_local.minute
-            open_min_loc = 9 * 60 if is_krx else (9 * 60 + 30)
-            wc_slot = (hm_loc - open_min_loc) // 5
-            if wc_slot >= 3:
-                latest_slot = min(len(p75_list) - 1, wc_slot)
-        if latest_slot is None or int(latest_slot) < 3:
-            continue
-        idx = int(latest_slot)
+            if latest_slot is None:
+                continue
+            idx = int(latest_slot)
+        else:
+            latest_slot = item.get("latest_slot")
+            if latest_slot is None:
+                latest_slot = div.get("latest_slot")
+            if latest_slot is None:
+                for i in range(min(len(act_list), len(p75_list)) - 1, -1, -1):
+                    v = _safe_float(act_list[i])
+                    if v is not None and v > 0:
+                        latest_slot = i
+                        break
+            if use_wallclock_slot and len(p75_list) > 3:
+                hm_loc = cur_local.hour * 60 + cur_local.minute
+                open_min_loc = 9 * 60 if is_krx else (9 * 60 + 30)
+                wc_slot = (hm_loc - open_min_loc) // 5
+                if wc_slot >= 3:
+                    latest_slot = min(len(p75_list) - 1, wc_slot)
+            if latest_slot is None or int(latest_slot) < 3:
+                continue
+            idx = int(latest_slot)
         if idx >= len(p25_list) or idx >= len(p75_list):
             continue
 
@@ -968,7 +1059,7 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
         raw_rec = tk_states.get(tk) or {}
         rec = raw_rec if (raw_rec.get("date") == tk_day or (raw_rec.get("date") is None and state.get("date_et") == tk_day)) else {}
         prev_zone = rec.get("zone")
-        if prev_zone is None and idx - 1 >= 3 and idx - 1 < len(act_list):
+        if prev_zone is None and idx - 1 >= (0 if is_24h else 3) and idx - 1 < len(act_list):
             prev_act = _safe_float(act_list[idx - 1])
             prev_p25 = _safe_float(p25_list[idx - 1], 0.0) or 0.0
             prev_p75 = _safe_float(p75_list[idx - 1], 0.0) or 0.0
@@ -977,8 +1068,12 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
 
         is_3x = tk in LEVERAGED_3X_TICKERS
         is_inv = tk in INVERSE_3X_TICKERS
-        tk_hyst = BAND_3X_HYSTERESIS_PCT if is_3x else BAND_HYSTERESIS_PCT
-        tk_cd = lev_cooldown_sec if is_3x else cooldown_sec
+        if is_24h:
+            tk_hyst = BAND_24H_HYSTERESIS_MAP.get(tk, 0.0015)
+            tk_cd = BAND_24H_COOLDOWN_MAP.get(tk, 900.0) if cooldown_sec == BAND_EVENT_COOLDOWN_SEC else cooldown_sec
+        else:
+            tk_hyst = BAND_3X_HYSTERESIS_PCT if is_3x else BAND_HYSTERESIS_PCT
+            tk_cd = lev_cooldown_sec if is_3x else cooldown_sec
 
         new_zone, event_code = evaluate_band_transition(prev_zone, cur_px, p25, p75, hyst_pct=tk_hyst)
         if prev_zone != new_zone or raw_rec.get("date") != tk_day:
@@ -1007,7 +1102,7 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
             meta = EVENT_META[event_code]
             slot_time = (
                 cur_local.strftime("%H:%M")
-                if use_wallclock_slot
+                if (use_wallclock_slot or is_24h)
                 else ((tk_slots[idx] if idx < len(tk_slots) else "") or str(div.get("latest_time") or cur_local.strftime("%H:%M")))
             )
             pct_day_s = f" (`{live_pct:+.2f}%`)" if live_pct is not None else ""
@@ -1015,11 +1110,12 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
             edge_px = p75 if "UPPER" in event_code else p25
             edge_diff = ((cur_px - edge_px) / edge_px * 100.0) if edge_px > 0 else 0.0
 
-            tk_tag = f"{tk} · 3X" if is_3x else (f"{tk} · 韩盘" if is_krx else tk)
+            tk_tag = f"{tk} · 3X" if is_3x else (f"{tk} · 韩盘" if is_krx else (f"{tk} · 24H" if is_24h else tk))
             inv_note = " ｜ 反向3X防损耗" if is_inv else ""
+            band_lbl = "24H蓝带" if is_24h else "蓝带"
             title = f"{meta['emoji']} 【{tk_tag}】{meta['label']}"
             desc_lines = [
-                f"现价 **`{_fmt_px(cur_px, tk)}`**{pct_day_s} ｜ {edge_short} `{_fmt_px(edge_px, tk)}` (`{edge_diff:+.2f}%`) ｜ 蓝带 `{_fmt_px(p25, tk)}~{_fmt_px(p75, tk)}`",
+                f"现价 **`{_fmt_px(cur_px, tk)}`**{pct_day_s} ｜ {edge_short} `{_fmt_px(edge_px, tk)}` (`{edge_diff:+.2f}%`) ｜ {band_lbl} `{_fmt_px(p25, tk)}~{_fmt_px(p75, tk)}`",
                 f"{_build_compact_linked_line(tk, quote_lookup)}{inv_note}",
             ]
             embed = {
@@ -1050,12 +1146,13 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
             "last_events": last_events,
         }
 
-    # ── Part B: 支撑带 / 阻力位 (S2/S1/R1/R2) 接近 & 确认冲破/砸破监测（美股 1X/3X + 韩盘 KOSPI） ──
+    # ── Part B: 支撑带 / 阻力位 (S2/S1/R1/R2) 接近 & 确认冲破/砸破监测（美股 1X/3X + 韩盘 + 24H 黄金/BTC） ──
     for tk in active_sr_tickers:
         is_krx = tk in KRX_INDEX_TICKERS
-        tk_day = day_kst if is_krx else day_et
-        tz_label = "KST" if is_krx else "ET"
-        now_hm = (cur_kst if is_krx else cur_et).strftime("%H:%M")
+        is_24h = tk in CONTINUOUS_24H_TICKERS
+        tk_day = day_utc if is_24h else (day_kst if is_krx else day_et)
+        tz_label = "UTC" if is_24h else ("KST" if is_krx else "ET")
+        now_hm = (cur_utc if is_24h else (cur_kst if is_krx else cur_et)).strftime("%H:%M")
 
         levels, vwap = _extract_sr_levels(tk, sr_anchors, quote_lookup)
         if not levels:
@@ -1149,7 +1246,7 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
 
             if not cooldown_hit and not shared_hit:
                 diff_pct = ((cur_px - lv_px) / lv_px * 100.0) if lv_px > 0 else 0.0
-                tk_tag = f"{tk} · 3X" if is_3x else (f"{tk} · 韩盘" if is_krx else tk)
+                tk_tag = f"{tk} · 3X" if is_3x else (f"{tk} · 韩盘" if is_krx else (f"{tk} · 24H" if is_24h else tk))
                 inv_note = " ｜ 反向3X防损耗" if is_inv else ""
                 touch_short = ""
                 if td_obj and str(td_obj.get("touch_state") or "IDLE") != "IDLE":
@@ -1193,7 +1290,7 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
                 dedupe_key = f"{tk_day}:SR_ANCHOR:{tk}:{sw_key}:SWEEP_RECLAIM"
                 if (now_ts - last_sw_ts) >= tk_sr_cd and not (has_shared and shared_alert_state.is_sent(dedupe_key, max_age=tk_sr_cd)):
                     diff_pct = ((cur_px - sw_px) / sw_px * 100.0)
-                    tk_tag = f"{tk} · 3X" if is_3x else (f"{tk} · 韩盘" if is_krx else tk)
+                    tk_tag = f"{tk} · 3X" if is_3x else (f"{tk} · 韩盘" if is_krx else (f"{tk} · 24H" if is_24h else tk))
                     inv_note = " ｜ 反向3X防损耗" if is_inv else ""
                     lv_name = _format_sr_level_name(sw_key, "SUPPORT")
                     ev_meta = SR_EVENT_META["SWEEP_RECLAIM"]
@@ -1254,8 +1351,61 @@ def _fetch_binance_perp_fast(ticker: str, timeout: float = 3.0) -> Optional[Dict
         return None
 
 
+def _fetch_btc_fast(timeout: float = 3.0) -> Optional[Dict[str, Any]]:
+    """BTC-USD 7x24 极速现价（币安 Spot 优先 ~120ms，失败自动回退 Yahoo v8）。"""
+    try:
+        url = "https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT"
+        req = urllib.request.Request(url, headers={"User-Agent": "USMarketRadar-FastSentinel/1.0"})
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            d = json.loads(resp.read().decode("utf-8"))
+        px = _safe_float(d.get("lastPrice"))
+        if px is not None and px > 0:
+            pct = _safe_float(d.get("priceChangePercent"), 0.0)
+            return {
+                "active_price": round(px, 2),
+                "last": round(px, 2),
+                "pct_change": round(float(pct or 0.0), 2),
+                "effective_pct": round(float(pct or 0.0), 2),
+                "source": "binance_spot_fast",
+            }
+    except Exception:
+        pass
+    return None
+
+
+def _fetch_xauusd_fast(timeout: float = 3.0) -> Optional[Dict[str, Any]]:
+    """XAUUSD 伦敦金现货 24H 极速现价（复用免费现货瀑布流，失败回退 Yahoo GC=F）。"""
+    try:
+        import ml_predictor_5y as _mlp
+        q = _mlp.fetch_xauusd_spot_quote(timeout=timeout)
+        px = _safe_float((q or {}).get("last") or (q or {}).get("price"))
+        if px is not None and px > 0:
+            pct = _safe_float((q or {}).get("pct_change"))
+            out: Dict[str, Any] = {
+                "active_price": round(px, 2),
+                "last": round(px, 2),
+                "source": "xauusd_spot_fast",
+            }
+            if pct is not None:
+                out["pct_change"] = round(pct, 2)
+                out["effective_pct"] = round(pct, 2)
+            return out
+    except Exception:
+        pass
+    return None
+
+
 def _fetch_yahoo_v8_fast(ticker: str, timeout: float = 3.0) -> Optional[Dict[str, Any]]:
-    yf_sym = "%5EKS11" if ticker == "KOSPI" else ticker
+    tk_u = str(ticker or "").strip().upper()
+    if tk_u == "BTC-USD":
+        bn_btc = _fetch_btc_fast(timeout=timeout)
+        if bn_btc:
+            return bn_btc
+    elif tk_u == "XAUUSD":
+        spot_xau = _fetch_xauusd_fast(timeout=timeout)
+        if spot_xau:
+            return spot_xau
+    yf_sym = "%5EKS11" if tk_u == "KOSPI" else ("GC%3DF" if tk_u == "XAUUSD" else ticker)
     try:
         url = f"https://query1.finance.yahoo.com/v8/finance/chart/{yf_sym}?interval=1m&range=1d"
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
@@ -1281,8 +1431,10 @@ def _fetch_yahoo_v8_fast(ticker: str, timeout: float = 3.0) -> Optional[Dict[str
 
 def fetch_fast_live_quotes(tickers: Tuple[str, ...], timeout: float = 3.0) -> Dict[str, Dict[str, Any]]:
     """
-    极速轻量现价拉取（韩盘 3 只 ~0.4s，美股 17 只 ~1.0s）：
+    极速轻量现价拉取（韩盘 3 只 ~0.4s，24H 黄金/BTC ~0.3s，美股 17 只 ~1.0s）：
     - SKHYNIX / SAMSUNG -> 币安 fapi 直连
+    - BTC-USD -> 币安 Spot 直连（回退 Yahoo v8）
+    - XAUUSD -> 免费伦敦金现货瀑布流（回退 Yahoo GC=F）
     - KOSPI -> Yahoo v8 chart (免 yfinance 慢开销)
     - 美股/ETF -> 币安美股 L1 优先，未命中并发回退 Yahoo v8 chart
     """
@@ -1292,8 +1444,8 @@ def fetch_fast_live_quotes(tickers: Tuple[str, ...], timeout: float = 3.0) -> Di
         return out
 
     bn_perps = [t for t in tks if t in BINANCE_PERP_FAST_MAP]
-    krx_idx = [t for t in tks if t == "KOSPI"]
-    us_tks = [t for t in tks if t not in BINANCE_PERP_FAST_MAP and t != "KOSPI"]
+    special_direct = [t for t in tks if t == "KOSPI" or t in CONTINUOUS_24H_TICKERS]
+    us_tks = [t for t in tks if t not in BINANCE_PERP_FAST_MAP and t not in special_direct]
 
     # 1) 美股优先走 binance_equity_feed (5 线程 ~0.4s)
     us_missed = list(us_tks)
@@ -1309,11 +1461,11 @@ def fetch_fast_live_quotes(tickers: Tuple[str, ...], timeout: float = 3.0) -> Di
         except Exception:
             us_missed = list(us_tks)
 
-    # 2) 并发拉取币安永续 + KOSPI + 美股未命中项
+    # 2) 并发拉取币安永续 + 黄金/BTC/KOSPI + 美股未命中项
     tasks: List[Tuple[str, Any]] = []
     for t in bn_perps:
         tasks.append((t, _fetch_binance_perp_fast))
-    for t in krx_idx + us_missed:
+    for t in special_direct + us_missed:
         tasks.append((t, _fetch_yahoo_v8_fast))
 
     if tasks:
@@ -1333,8 +1485,8 @@ def fetch_fast_live_quotes(tickers: Tuple[str, ...], timeout: float = 3.0) -> Di
 def run_fast_poll_once(dry_run: bool = False, now_et: Optional[datetime] = None) -> Dict[str, Any]:
     """
     15 秒极速快轨单轮检测：
-    - 非美股正规盘且非韩盘时段 -> 0 HTTP 请求立刻跳过；
-    - 仅拉取当前活跃市场的轻量实时价，叠加本地已锁定的蓝带 / S/R 锚点与最新快照，15 秒内极速推送！
+    - 仅拉取当前活跃市场（美股 09:45-15:50 ET / 韩盘 09:15-15:20 KST / 24H 黄金与 BTC）的轻量实时价，
+      叠加本地已锁定的蓝带 / S/R 锚点与最新快照，15 秒内极速推送！
     """
     if dry_run:
         os.environ["RADAR_DISABLE_EXTERNAL_ALERTS"] = "1"
@@ -1352,14 +1504,13 @@ def run_fast_poll_once(dry_run: bool = False, now_et: Optional[datetime] = None)
     hm_kst = cur_kst.hour * 60 + cur_kst.minute
     krx_open = (cur_kst.weekday() < 5) and (9 * 60 + 15 <= hm_kst <= 15 * 60 + 20)
 
-    if not us_open and not krx_open:
-        return {"sent": [], "transitions": [], "sr_sent": [], "sr_events": [], "blocked_reason": "MARKETS_CLOSED_FAST_SKIP"}
-
-    active_all: List[str] = []
+    active_all: List[str] = ["BTC-USD"]
+    if _is_24h_ticker_open("XAUUSD", cur_et):
+        active_all.append("XAUUSD")
     if krx_open:
         active_all.extend(["KOSPI", "SKHYNIX", "SAMSUNG"])
     if us_open:
-        active_all.extend([t for t in SR_WATCH_TICKERS if t not in KRX_INDEX_TICKERS])
+        active_all.extend([t for t in SR_WATCH_TICKERS if t not in KRX_INDEX_TICKERS and t not in CONTINUOUS_24H_TICKERS])
 
     forecasts = _load_json(DEFAULT_FORECAST_PATH)
     snap = _load_json(DEFAULT_SNAPSHOT_PATH)

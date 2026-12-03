@@ -605,6 +605,74 @@ class TestCorridorBandSentinel(unittest.TestCase):
         self.assertIn("+1.85%", emb["description"])
         self.assertIn("11:42 KST", emb["footer"]["text"])
 
+    def test_xauusd_and_btc_24h_blue_band_sr_and_weekend_gate(self):
+        captured, fake_open = self._capture_posts()
+        # 美东夜盘 22:30 ET (美股闭市、韩盘 12:30 KST)，24H 黄金与 BTC 仍应正常触发蓝带与 S/R
+        dt_overnight = datetime(2026, 12, 2, 22, 30, tzinfo=ET_TZ)
+        forecasts = {
+            "forecast_date": "2026-12-02",
+            "by_ticker": {
+                "XAUUSD": {
+                    "ticker": "XAUUSD",
+                    "forecast_date": "2026-12-02",
+                    "status": "continuous_24h",
+                    "is_weekend_closed": False,
+                    "p25_prices": [3600.0, 3605.0, 3607.15],
+                    "p50_prices": [3635.0, 3640.0, 3641.20],
+                    "p75_prices": [3670.0, 3672.0, 3675.24],
+                    "actual_prices": [3640.0, 3650.0, 3660.0],
+                },
+                "BTC-USD": {
+                    "ticker": "BTC-USD",
+                    "forecast_date": "2026-12-02",
+                    "status": "continuous_24h",
+                    "is_weekend_closed": False,
+                    "p25_prices": [58300.0, 58350.0, 58382.57],
+                    "p50_prices": [58800.0, 58850.0, 58900.0],
+                    "p75_prices": [59300.0, 59350.0, 59400.55],
+                    "actual_prices": [58900.0, 58800.0, 58700.0],
+                },
+            },
+        }
+        sr_anchors = {
+            "XAUUSD": {"anchor_s1": 3602.43, "anchor_r1": 3660.20},
+            "BTC-USD": {"anchor_s1": 57735.23, "anchor_r1": 60892.55},
+        }
+        macro_q = {
+            "XAUUSD": {"active_price": 3753.07, "pct_change": 2.52, "vwap": 3674.46},
+            "BTC-USD": {"active_price": 52315.55, "pct_change": -11.13, "vwap": 54660.20},
+            "GLD": {"active_price": 335.41, "pct_change": 1.45},
+            "MSTR": {"active_price": 83.04, "pct_change": -1.70},
+        }
+        with patch("urllib.request.urlopen", side_effect=fake_open):
+            r_ov = cbs.dispatch_qqq_soxx_band_alerts(
+                forecasts,
+                macro_data=macro_q,
+                now_et=dt_overnight,
+                session_code="OVERNIGHT",
+                state_path=self.state_file,
+                sr_anchors=sr_anchors,
+                tickers=("XAUUSD", "BTC-USD"),
+                sr_tickers=("XAUUSD", "BTC-USD"),
+                use_wallclock_slot=True,
+            )
+        sent_tks = {x["ticker"]: x["event"] for x in r_ov["sent"]}
+        self.assertEqual(sent_tks.get("XAUUSD"), "BREAK_ABOVE_UPPER")
+        self.assertEqual(sent_tks.get("BTC-USD"), "BREAK_BELOW_LOWER")
+        titles = [c["embeds"][0]["title"] for c in captured]
+        descs = [c["embeds"][0]["description"] for c in captured]
+        footers = [c["embeds"][0]["footer"]["text"] for c in captured]
+        self.assertTrue(any("【XAUUSD · 24H】突破蓝色波动带上沿" in t for t in titles))
+        self.assertTrue(any("【BTC-USD · 24H】砸破蓝色波动带下沿" in t for t in titles))
+        self.assertTrue(any("$3,753.07" in d and "GLD" in d for d in descs))
+        self.assertTrue(any("$52,315.55" in d and "MSTR" in d for d in descs))
+        self.assertTrue(all("UTC" in f for f in footers))
+
+        # 周六休市门控：BTC-USD 7x24 继续运行，XAUUSD 周末自动静默
+        dt_sat = datetime(2026, 12, 5, 11, 0, tzinfo=ET_TZ)
+        self.assertTrue(cbs._is_24h_ticker_open("BTC-USD", dt_sat))
+        self.assertFalse(cbs._is_24h_ticker_open("XAUUSD", dt_sat))
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
