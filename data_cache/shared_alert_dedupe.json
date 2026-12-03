@@ -6507,9 +6507,17 @@
     "2026-12-03:GLW/AMD:5M_ENTRY": {
       "device": "PC",
       "ts": 1796332221.561543
+    },
+    "2026-12-03:SR_ANCHOR_POST:SOXS:S2:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796332240.9789405
+    },
+    "2026-12-03:QQQ/SPY/DIA:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796332433.7634852
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796332172.784977,
-  "updated_at": "2026-12-03T21:10:21.561597+00:00"
+  "last_heartbeat_ts": 1796332233.0751545,
+  "updated_at": "2026-12-03T21:13:53.763550+00:00"
 }
