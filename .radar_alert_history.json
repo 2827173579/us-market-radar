@@ -10,16 +10,16 @@
       "last_notified_at": 0.0
     },
     "QCOM": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796314880.893935
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "AMZN": {
       "state": "NORMAL",
       "last_notified_at": 0.0
     },
     "DIA": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796314880.893935
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "AXP": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -46,12 +46,12 @@
       "last_notified_at": 0.0
     },
     "SPCX": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796314880.893935
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "META": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796314821.6851907
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "QQQ": {
       "state": "NORMAL",
@@ -66,8 +66,8 @@
       "last_notified_at": 0.0
     },
     "NKE": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796314997.372578
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "MSFT": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -98,8 +98,8 @@
       "last_notified_at": 1796173263.878803
     },
     "CEG": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796315132.1598158
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "MCD": {
       "state": "NORMAL",
@@ -114,12 +114,12 @@
       "last_notified_at": 0.0
     },
     "VST": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796314880.893935
-    },
-    "TLT": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "TLT": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796315192.0768044
     },
     "TSM": {
       "state": "NORMAL",
@@ -154,8 +154,8 @@
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796315192.0768044
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
@@ -166,8 +166,8 @@
       "last_notified_at": 0.0
     },
     "GLD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796315192.0768044
     },
     "MU": {
       "state": "NORMAL",

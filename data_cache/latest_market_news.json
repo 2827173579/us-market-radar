@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796315111.779,
-  "updated_at_et": "12-03 11:25 ET",
-  "updated_at_kst": "01:25 KST",
+  "updated_at_ts": 1796315183.695,
+  "updated_at_et": "12-03 11:26 ET",
+  "updated_at_kst": "01:26 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261204002515742800",
+      "title": "美国总统特朗普：对英伟达(NVDA.O)及其领导层的调查应当强硬。如果什么都没发现，就应…",
+      "summary": "美国总统特朗普：对英伟达(NVDA.O)及其领导层的调查应当强硬。如果什么都没发现，就应该结束，应该让黄仁勋专注于发展英伟达。",
+      "keywords": [
+        "英伟达",
+        "特朗普"
+      ],
+      "pub_ts": 1796315115.0,
+      "time_et": "12-03 11:25 ET",
+      "time_bj": "00:25 BJ",
+      "time_kst": "01:25 KST",
+      "time_display": "11:25 ET / 00:25 BJ"
+    },
     {
       "id": "20261204000352053800",
       "title": "纳斯达克100指数上涨1%，创11月19日以来最高水平。",
@@ -324,19 +338,6 @@
       "time_bj": "17:57 BJ",
       "time_kst": "18:57 KST",
       "time_display": "04:57 ET / 17:57 BJ"
-    },
-    {
-      "id": "20261203175000002800",
-      "title": "欧元区10月PPI月率将于十分钟后公布。",
-      "summary": "欧元区10月PPI月率将于十分钟后公布。",
-      "keywords": [
-        "PPI"
-      ],
-      "pub_ts": 1796291400.0,
-      "time_et": "12-03 04:50 ET",
-      "time_bj": "17:50 BJ",
-      "time_kst": "18:50 KST",
-      "time_display": "04:50 ET / 17:50 BJ"
     }
   ],
   "ticker_news": {
@@ -3489,7 +3490,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (11:03 ET / 00:03 BJ) [纳斯达克]：纳斯达克100指数上涨1%，创11月19日以来最高水平。",
+    "detail": "⚡ 最新核心快讯 (11:25 ET / 00:25 BJ) [英伟达] [特朗普]：美国总统特朗普：对英伟达(NVDA.O)及其领导层的调查应当强硬。如果什么都没发现，就应该结束，应该让黄仁勋专注于发展英伟达。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
