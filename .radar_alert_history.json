@@ -46,8 +46,8 @@
       "last_notified_at": 0.0
     },
     "SPCX": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796325018.0797894
     },
     "META": {
       "state": "NORMAL",
@@ -170,8 +170,8 @@
       "last_notified_at": 0.0
     },
     "MU": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796324446.2833982
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "SKHY": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -190,8 +190,8 @@
       "last_notified_at": 1796319279.4788268
     },
     "SOXX": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796324959.366902
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     }
   },
   "position_peaks": {}
