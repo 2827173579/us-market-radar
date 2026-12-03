@@ -5259,9 +5259,13 @@
     "2026-12-03:CRDO:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
       "ts": 1796298160.9810963
+    },
+    "2026-12-03:DEFENSIVE_FLIGHT:red:+2.9": {
+      "device": "PC",
+      "ts": 1796299472.9668462
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796299164.973373,
-  "updated_at": "2026-12-03T11:59:24.973427+00:00"
+  "last_heartbeat_ts": 1796299228.1705575,
+  "updated_at": "2026-12-03T12:04:32.966884+00:00"
 }
