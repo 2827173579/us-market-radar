@@ -6275,9 +6275,13 @@
     "2026-12-03:NKE/KSTR/IGV:5M_ENTRY": {
       "device": "PC",
       "ts": 1796326309.0258245
+    },
+    "2026-12-03:DIA/MSTR/COIN:5M_ENTRY+STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796326495.5968106
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796326372.7726026,
-  "updated_at": "2026-12-03T19:32:52.772652+00:00"
+  "last_heartbeat_ts": 1796326436.7741914,
+  "updated_at": "2026-12-03T19:34:55.596857+00:00"
 }
