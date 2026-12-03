@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796313868.669,
-  "updated_at_et": "12-03 11:04 ET",
-  "updated_at_kst": "01:04 KST",
+  "updated_at_ts": 1796314088.267,
+  "updated_at_et": "12-03 11:08 ET",
+  "updated_at_kst": "01:08 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261204000352053800",
+      "title": "纳斯达克100指数上涨1%，创11月19日以来最高水平。",
+      "summary": "纳斯达克100指数上涨1%，创11月19日以来最高水平。",
+      "keywords": [
+        "纳斯达克"
+      ],
+      "pub_ts": 1796313832.0,
+      "time_et": "12-03 11:03 ET",
+      "time_bj": "00:03 BJ",
+      "time_kst": "01:03 KST",
+      "time_display": "11:03 ET / 00:03 BJ"
+    },
     {
       "id": "20261204000000000800",
       "title": "【今日重点关注的财经数据与事件：2026年12月4日 周五】 ① 05:00 特斯拉召开…",
@@ -324,19 +337,6 @@
       "time_bj": "17:50 BJ",
       "time_kst": "18:50 KST",
       "time_display": "04:50 ET / 17:50 BJ"
-    },
-    {
-      "id": "20261203170916404800",
-      "title": "美伊海峡交火升至夏季以来最高烈度，波斯湾原油“二次换船”比例攀升｜原油头条",
-      "summary": "美伊围绕霍尔木兹海峡的军事冲突显著升级，海湾11月最后一周原油出口跌至每日902万桶，迫使越来越多油轮在驶出海峡后至少换船两次。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796288956.0,
-      "time_et": "12-03 04:09 ET",
-      "time_bj": "17:09 BJ",
-      "time_kst": "18:09 KST",
-      "time_display": "04:09 ET / 17:09 BJ"
     }
   ],
   "ticker_news": {
@@ -3117,6 +3117,13 @@
     ],
     "WMT": [
       {
+        "title": "Walmart's Biggest India Investment Enters New Chapter",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/walmarts-biggest-india-investment-enters-154718451.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 10:47 ET",
+        "pub_ts": 1796312838.0
+      },
+      {
         "title": "Walmart makes a major leadership move ahead of potential IPO",
         "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-makes-major-leadership-move-150800017.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3143,13 +3150,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 18:19 ET",
         "pub_ts": 1796253572.0
-      },
-      {
-        "title": "Walmart Sees Marketplace as Biggest Growth Opportunity, With Stores Speeding Delivery",
-        "url": "https://www.marketbeat.com/instant-alerts/event-walmart-sees-marketplace-as-biggest-growth-opportunity-with-stores-speeding-delivery-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 16:12 ET",
-        "pub_ts": 1796245935.0
       }
     ],
     "XOM": [
@@ -3428,7 +3428,7 @@
     "AXTI": 1796313730.900337,
     "AAOI": 1796313730.900337,
     "LITE": 1796313730.900337,
-    "GLW": 1796312555.5656137,
+    "GLW": 1796314088.2671175,
     "ASTS": 1796313039.7918653,
     "FN": 1796313730.900337,
     "SPCX": 1796313039.7918653,
@@ -3458,18 +3458,18 @@
     "LLY": 1796313730.900337,
     "ORCL": 1796313730.900337,
     "MRNA": 1796313730.900337,
-    "MCD": 1796312555.5656137,
-    "NKE": 1796312555.5656137,
-    "V": 1796312555.5656137,
-    "JPM": 1796312555.5656137,
-    "WMT": 1796312555.5656137,
-    "XOM": 1796312555.5656137,
-    "PEP": 1796312555.5656137,
-    "CAT": 1796312555.5656137,
+    "MCD": 1796314088.2671175,
+    "NKE": 1796314088.2671175,
+    "V": 1796314088.2671175,
+    "JPM": 1796314088.2671175,
+    "WMT": 1796314088.2671175,
+    "XOM": 1796314088.2671175,
+    "PEP": 1796314088.2671175,
+    "CAT": 1796314088.2671175,
     "ANT": 1796313039.7918653,
-    "XAUUSD": 1796312555.5656137,
+    "XAUUSD": 1796314088.2671175,
     "TQQQ": 1796313039.7918653,
-    "SKHYNIX": 1796312555.5656137,
+    "SKHYNIX": 1796314088.2671175,
     "SAMSUNG": 1796313422.1770859
   },
   "opex_shield": {
@@ -3489,7 +3489,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (11:00 ET / 00:00 BJ) [非农]：【今日重点关注的财经数据与事件：2026年12月4日 周五】 ① 05:00 特斯拉召开年度股东大会 ② 15:45 法国10月工业产出月率 ③ 18:00 欧元区10月零售销售月率 ④ 2",
+    "detail": "⚡ 最新核心快讯 (11:03 ET / 00:03 BJ) [纳斯达克]：纳斯达克100指数上涨1%，创11月19日以来最高水平。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {

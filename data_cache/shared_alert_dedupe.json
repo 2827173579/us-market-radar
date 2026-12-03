@@ -5062,7 +5062,7 @@
     },
     "2026-12-03:AXP:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796285254.879595
+      "ts": 1796314108.4796534
     },
     "JIN10_FLASH:20261203161311276800": {
       "device": "PC",
@@ -5847,9 +5847,21 @@
     "2026-12-03:META/NKE:5M_ENTRY": {
       "device": "PC",
       "ts": 1796313882.7370884
+    },
+    "JIN10_FLASH:20261204000352053800": {
+      "device": "PC",
+      "ts": 1796313887.0389977
+    },
+    "2026-12-03:SR_ANCHOR:SMH:R2:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796313984.9744265
+    },
+    "2026-12-03:SR_ANCHOR:SMH:R2:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796314079.6604955
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796313823.3661811,
-  "updated_at": "2026-12-03T16:04:42.737136+00:00"
+  "last_heartbeat_ts": 1796313895.4677472,
+  "updated_at": "2026-12-03T16:08:28.479712+00:00"
 }
