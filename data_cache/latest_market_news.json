@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796287345.28,
-  "updated_at_et": "12-03 03:42 ET",
-  "updated_at_kst": "17:42 KST",
+  "updated_at_ts": 1796287385.172,
+  "updated_at_et": "12-03 03:43 ET",
+  "updated_at_kst": "17:43 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -904,6 +904,27 @@
     ],
     "NVDA": [
       {
+        "title": "Asian tech firms lead markets higher as traders brush off Wall St swoon",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-tech-firms-lead-markets-024110827.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 03:31 ET",
+        "pub_ts": 1796286689.0
+      },
+      {
+        "title": "Top Nvidia lawyer ‘absolutely contradicted’ Huang on China claims",
+        "url": "https://uk.finance.yahoo.com/news/top-nvidia-lawyer-absolutely-contradicted-083008917.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 03:30 ET",
+        "pub_ts": 1796286608.0
+      },
+      {
+        "title": "Nvidia CEO Jensen Huang to testify publicly as US chip inquiry widens",
+        "url": "https://www.euronews.com/2026/12/03/nvidia-ceo-jensen-huang-to-testify-publicly-as-us-chip-inquiry-widens?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 03:27 ET",
+        "pub_ts": 1796286449.0
+      },
+      {
         "title": "Cathie Wood’s ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes",
         "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-sells-fintech-stock-that-is-up-21-this-quarter-trims-nvda-crwd-pltr-stakes/cN55SOTR9qV?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -911,32 +932,11 @@
         "pub_ts": 1796284873.0
       },
       {
-        "title": "Nvidia CEO Jensen Huang to testify publicly as US chip inquiry widens",
-        "url": "https://www.euronews.com/2026/12/03/nvidia-ceo-jensen-huang-to-testify-publicly-as-us-chip-inquiry-widens?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 02:45 ET",
-        "pub_ts": 1796283948.0
-      },
-      {
         "title": "Jensen Huang, Nvidia General Counsel Testimonies Show ‘Alarming Cluelessness’ Over China Threats’; Cathie Wood Trims NVDA Stake",
         "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-nvidia-general-counsel-testimonies-show-alarming-cluelessness-over-china-threats-cathie-wood-trims-nvda-stake/cN55K4fR9qZ?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-03 02:19 ET",
         "pub_ts": 1796282386.0
-      },
-      {
-        "title": "Asian tech firms lead markets higher as traders brush off Wall St swoon",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-tech-firms-lead-markets-024110827.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 02:12 ET",
-        "pub_ts": 1796281938.0
-      },
-      {
-        "title": "Iran Could Be ‘Emboldened and Enabled’ By Chips Sent to China, Says Richard Blumenthal Amid Nvidia Probe: ‘May Put At Risk Our Own Troops’",
-        "url": "https://finance.yahoo.com/technology/ai/articles/iran-could-emboldened-enabled-chips-053513641.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 00:35 ET",
-        "pub_ts": 1796276113.0
       }
     ],
     "TSM": [
@@ -1163,18 +1163,18 @@
     ],
     "GOOGL": [
       {
-        "title": "Spy agencies demand massive security overhaul as AI cracks encryption",
-        "url": "https://uk.finance.yahoo.com/news/spy-agencies-demand-massive-security-072645626.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 02:26 ET",
-        "pub_ts": 1796282805.0
-      },
-      {
         "title": "News of the day: Telus sells health unit, TD’s new AI chief, Seaspan buys Ontario Shipyards, CEO succession planning, Scotiabank beats expectations and more",
         "url": "https://financialpost.com/news/news-of-the-day-telus-selling-health-unit-tds-new-ai-chief-seaspan-buys-ontario-shipyards-ceo-succession-planning-scotiabank-beats-expectations-and-more/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-02 17:22 ET",
         "pub_ts": 1796250152.0
+      },
+      {
+        "title": "Tech Majors Commit To New Encryption Standard After Govt Push — Musk Calls It ‘Very Important’, Cloudflare CEO Says ‘Do Not Ignore’",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tech-majors-commit-to-new-encryption-standard-after-govt-push-musk-calls-it-very-important-cloudflare-ceo-says-do-not-ignore/cN55j5PR9q8?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 03:32 ET",
+        "pub_ts": 1796286736.0
       },
       {
         "title": "Emergent and Google Bring AI-Run Ad Campaigns to the Businesses Built on Emergent",
@@ -3405,7 +3405,7 @@
     "IWM": 1796286117.059609,
     "SOXX": 1796286117.059609,
     "SPY": 1796286117.059609,
-    "QQQ": 1796285870.9649763,
+    "QQQ": 1796287385.1718245,
     "KORU": 1796286117.059609,
     "SOXL": 1796286117.059609,
     "SMH": 1796286117.059609,
@@ -3416,35 +3416,35 @@
     "IGV": 1796286703.473344,
     "SOXS": 1796286703.473344,
     "VIXY": 1796286703.473344,
-    "NVDA": 1796285870.9649763,
+    "NVDA": 1796287385.1718245,
     "TSM": 1796286703.473344,
     "AMD": 1796286703.473344,
     "AVGO": 1796286703.473344,
     "AMAT": 1796286703.473344,
     "QCOM": 1796286703.473344,
-    "MSFT": 1796285870.9649763,
-    "GOOGL": 1796285870.9649763,
+    "MSFT": 1796287385.1718245,
+    "GOOGL": 1796287385.1718245,
     "ASML": 1796286703.473344,
     "KOSPI": 1796286703.473344,
     "META": 1796287345.2796192,
-    "AAPL": 1796285870.9649763,
+    "AAPL": 1796287385.1718245,
     "AMZN": 1796287345.2796192,
     "PLTR": 1796287345.2796192,
-    "CRWV": 1796285870.9649763,
+    "CRWV": 1796287385.1718245,
     "NBIS": 1796287345.2796192,
     "NOW": 1796287345.2796192,
-    "BE": 1796285870.9649763,
-    "APLD": 1796285870.9649763,
-    "VST": 1796285870.9649763,
-    "COHR": 1796285870.9649763,
-    "CRDO": 1796285870.9649763,
-    "MRVL": 1796285870.9649763,
-    "AXTI": 1796285870.9649763,
-    "AAOI": 1796285870.9649763,
-    "LITE": 1796285870.9649763,
+    "BE": 1796287385.1718245,
+    "APLD": 1796287385.1718245,
+    "VST": 1796287385.1718245,
+    "COHR": 1796287385.1718245,
+    "CRDO": 1796287385.1718245,
+    "MRVL": 1796287385.1718245,
+    "AXTI": 1796287385.1718245,
+    "AAOI": 1796287385.1718245,
+    "LITE": 1796287385.1718245,
     "GLW": 1796285911.3867424,
     "ASTS": 1796286117.059609,
-    "FN": 1796285870.9649763,
+    "FN": 1796287385.1718245,
     "SPCX": 1796286117.059609,
     "RKLB": 1796286117.059609,
     "FLY": 1796286117.059609,
@@ -3468,17 +3468,17 @@
     "SNDK": 1796286703.473344,
     "CRWD": 1796286703.473344,
     "BTC-USD": 1796286703.473344,
-    "COIN": 1796285870.9649763,
+    "COIN": 1796287385.1718245,
     "LLY": 1796287345.2796192,
     "ORCL": 1796287345.2796192,
-    "MRNA": 1796285870.9649763,
-    "MCD": 1796285870.9649763,
-    "NKE": 1796285870.9649763,
-    "V": 1796285870.9649763,
-    "JPM": 1796285870.9649763,
-    "WMT": 1796285870.9649763,
-    "XOM": 1796285870.9649763,
-    "PEP": 1796285870.9649763,
+    "MRNA": 1796287385.1718245,
+    "MCD": 1796287385.1718245,
+    "NKE": 1796287385.1718245,
+    "V": 1796287385.1718245,
+    "JPM": 1796287385.1718245,
+    "WMT": 1796287385.1718245,
+    "XOM": 1796287385.1718245,
+    "PEP": 1796287385.1718245,
     "CAT": 1796285911.3867424,
     "ANT": 1796286117.059609,
     "XAUUSD": 1796285911.3867424,
