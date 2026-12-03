@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796339680.683,
-  "updated_at_et": "12-03 18:14 ET",
-  "updated_at_kst": "08:14 KST",
+  "updated_at_ts": 1796339732.976,
+  "updated_at_et": "12-03 18:15 ET",
+  "updated_at_kst": "08:15 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1984,6 +1984,13 @@
     ],
     "SPCX": [
       {
+        "title": "Tesla leaves shareholders in the dark on potential SpaceX merger",
+        "url": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 17:58 ET",
+        "pub_ts": 1796338728.0
+      },
+      {
         "title": "Tesla Chair on SpaceX merger talks: ‘We have not yet reached agreement’",
         "url": "https://finance.yahoo.com/video/tesla-chair-on-spacex-merger-talks-we-have-not-yet-reached-agreement-212350338.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2010,13 +2017,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 16:58 ET",
         "pub_ts": 1796335101.0
-      },
-      {
-        "title": "SpaceX and Nvidia Are Co-Developing a Supercomputer -- Here's Why That Should Excite Investors",
-        "url": "https://www.fool.com/investing/2026/12/03/spacex-nvidia-develop-supercomputer-why-should-excite-investors/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 16:46 ET",
-        "pub_ts": 1796334376.0
       }
     ],
     "RKLB": [
@@ -2391,6 +2391,20 @@
     ],
     "TSLA": [
       {
+        "title": "Elon Musk: Personal ‘C-3PO or R2-D2’ Optimus robots are coming in a year",
+        "url": "https://finance.yahoo.com/video/elon-musk-personal-c-3po-or-r2-d2-optimus-robots-are-coming-in-a-year-230221865.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 18:02 ET",
+        "pub_ts": 1796338941.0
+      },
+      {
+        "title": "Tesla leaves shareholders in the dark on potential SpaceX merger",
+        "url": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 17:58 ET",
+        "pub_ts": 1796338728.0
+      },
+      {
         "title": "Elon Musk: Tesla FSD will soon let you ‘fall asleep and wake up’ at your destination",
         "url": "https://finance.yahoo.com/video/elon-musk-tesla-fsd-will-soon-let-you-fall-asleep-and-wake-up-at-your-destination-221334623.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2410,20 +2424,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 17:25 ET",
         "pub_ts": 1796336713.0
-      },
-      {
-        "title": "TSLA-SPCX Merger Talks: No Agreement Yet, Says Tesla Board Chair",
-        "url": "https://stocktwits.com/news-articles/markets/equity/tsla-spcx-merger-talks-no-agreement-yet-says-tesla-board-chair/cN5d2twR9Ao?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 17:04 ET",
-        "pub_ts": 1796335448.0
-      },
-      {
-        "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
-        "url": "https://finance.yahoo.com/technology/articles/tesla-spacex-aren-t-merging-215821122.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 16:58 ET",
-        "pub_ts": 1796335101.0
       }
     ],
     "HPE": [
@@ -3296,8 +3296,8 @@
         "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 17:12 ET",
-        "pub_ts": 1796335959.0
+        "time": "12-03 18:06 ET",
+        "pub_ts": 1796339180.0
       },
       {
         "title": "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
@@ -3401,14 +3401,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796338191.0898974,
-    "IWM": 1796338191.0898974,
-    "SOXX": 1796338191.0898974,
-    "SPY": 1796338191.0898974,
+    "DIA": 1796339732.9762533,
+    "IWM": 1796339732.9762533,
+    "SOXX": 1796339732.9762533,
+    "SPY": 1796339732.9762533,
     "QQQ": 1796338777.662597,
-    "KORU": 1796338191.0898974,
-    "SOXL": 1796338191.0898974,
-    "SMH": 1796338191.0898974,
+    "KORU": 1796339732.9762533,
+    "SOXL": 1796339732.9762533,
+    "SMH": 1796339732.9762533,
     "KSTR": 1796338777.662597,
     "TLT": 1796338777.662597,
     "SQQQ": 1796338777.662597,
@@ -3443,23 +3443,23 @@
     "AAOI": 1796338845.5873144,
     "LITE": 1796338845.5873144,
     "GLW": 1796339104.2728062,
-    "ASTS": 1796338191.0898974,
+    "ASTS": 1796339732.9762533,
     "FN": 1796338845.5873144,
-    "SPCX": 1796338191.0898974,
-    "RKLB": 1796338191.0898974,
-    "FLY": 1796338191.0898974,
-    "LUNR": 1796338191.0898974,
-    "NASA": 1796338191.0898974,
-    "KO": 1796338191.0898974,
-    "INTC": 1796338191.0898974,
-    "AXP": 1796338191.0898974,
-    "VRT": 1796338191.0898974,
-    "DELL": 1796338191.0898974,
-    "CEG": 1796338191.0898974,
-    "TSLA": 1796338191.0898974,
-    "HPE": 1796338191.0898974,
-    "OKLO": 1796338191.0898974,
-    "FPS": 1796338191.0898974,
+    "SPCX": 1796339732.9762533,
+    "RKLB": 1796339732.9762533,
+    "FLY": 1796339732.9762533,
+    "LUNR": 1796339732.9762533,
+    "NASA": 1796339732.9762533,
+    "KO": 1796339732.9762533,
+    "INTC": 1796339732.9762533,
+    "AXP": 1796339732.9762533,
+    "VRT": 1796339732.9762533,
+    "DELL": 1796339732.9762533,
+    "CEG": 1796339732.9762533,
+    "TSLA": 1796339732.9762533,
+    "HPE": 1796339732.9762533,
+    "OKLO": 1796339732.9762533,
+    "FPS": 1796339732.9762533,
     "MU": 1796338777.662597,
     "SKHY": 1796338777.662597,
     "WDC": 1796338777.662597,
@@ -3480,9 +3480,9 @@
     "XOM": 1796339104.2728062,
     "PEP": 1796339104.2728062,
     "CAT": 1796339104.2728062,
-    "ANT": 1796338191.0898974,
+    "ANT": 1796339732.9762533,
     "XAUUSD": 1796339104.2728062,
-    "TQQQ": 1796338191.0898974,
+    "TQQQ": 1796339732.9762533,
     "SKHYNIX": 1796339104.2728062,
     "SAMSUNG": 1796338777.662597
   },
