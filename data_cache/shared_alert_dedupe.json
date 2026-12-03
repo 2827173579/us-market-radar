@@ -6107,9 +6107,17 @@
     "2026-12-03:LUNR/SPY/KOSPI/TLT:5M_ENTRY": {
       "device": "PC",
       "ts": 1796320973.0632346
+    },
+    "2026-12-03:TSM/MU/SKHY/SOXX:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796321201.511262
+    },
+    "2026-12-03:DEFENSIVE_FLIGHT:green:-5.1": {
+      "device": "PC",
+      "ts": 1796321205.2826893
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796320925.066621,
-  "updated_at": "2026-12-03T18:02:53.063282+00:00"
+  "last_heartbeat_ts": 1796320985.4708385,
+  "updated_at": "2026-12-03T18:06:45.282739+00:00"
 }
