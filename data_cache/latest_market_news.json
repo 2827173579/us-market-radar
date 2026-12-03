@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796287159.478,
-  "updated_at_et": "12-03 03:39 ET",
-  "updated_at_kst": "17:39 KST",
+  "updated_at_ts": 1796287345.28,
+  "updated_at_et": "12-03 03:42 ET",
+  "updated_at_kst": "17:42 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261203163838646800",
+      "title": "华尔街大佬警告美联储或犯重大政策错误，加息恐诱发衰退",
+      "summary": "诸多金融界知名人士发出警告，称当前金融条件已出现收紧迹象，美联储若继续加息可能加剧经济下行压力，甚至重演欧洲央行2011年的政策失误。点击查看...",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796287118.0,
+      "time_et": "12-03 03:38 ET",
+      "time_bj": "16:38 BJ",
+      "time_kst": "17:38 KST",
+      "time_display": "03:38 ET / 16:38 BJ"
+    },
     {
       "id": "20261203163532301800",
       "title": "整理：每日债券市场要闻速递（2026-12-03）",
@@ -330,20 +344,6 @@
       "time_bj": "11:14 BJ",
       "time_kst": "12:14 KST",
       "time_display": "22:14 ET / 11:14 BJ"
-    },
-    {
-      "id": "20261203111353884800",
-      "title": "整理：每日存储市场要闻速递（2026-12-03）",
-      "summary": "1. 韩国工程院称该国存储半导体领先幅度只剩两到三年，中国正快速追赶。 2. 马斯克推进SpaceX与特斯拉合并，与英特尔洽谈AI芯片代工。 3. 集邦发布三季度服务器DRAM排名，SK海力士营收增幅居首。 4. 三大DRAM厂商转向阵列下外围电路，集邦称短期增量仍靠新厂。 5. 全球前五大NAND厂商营收环比增25.2%，铠侠重返第三。 6. SK海力士拟明年1月发布新版HBF规范，谷歌与闪迪参与制定。 7. 国民技术发布超低功耗MCU N32L033。 8. CFM称渠道和OEM固态硬盘同步走弱，部分SATA型号领跌。 9. CFM称六种容量eMMC全线下调，128GB报价周跌7.69%。 10. AMD警告内存短缺或制约服务器业务增长，内存供应紧张可能持续至2030年。 11. 机构：第三季度全球前五大NAND Flash品牌商营收季增25.2，AI需求成核心引擎。",
-      "keywords": [
-        "芯片",
-        "半导体"
-      ],
-      "pub_ts": 1796267633.0,
-      "time_et": "12-02 22:13 ET",
-      "time_bj": "11:13 BJ",
-      "time_kst": "12:13 KST",
-      "time_display": "22:13 ET / 11:13 BJ"
     }
   ],
   "ticker_news": {
@@ -2865,39 +2865,39 @@
     ],
     "LLY": [
       {
-        "title": "Redwire vs. Rocket Lab: Which Space Infrastructure Is a Better Buy for 2027?",
-        "url": "https://finnhub.io/api/news?id=e5b1eea37fa7fc6d1e0d157ebee38441380330718164eb1d62bca8885d6cb9ac",
-        "source": "Yahoo",
-        "time": "12-02 17:50 ET",
-        "pub_ts": 1796251802.0
-      },
-      {
         "title": "Sector Update: Healthcare Stocks Gain Late Afternoon",
-        "url": "https://finnhub.io/api/news?id=9d635b849b993629a448061617c1d693d095be20d04796b026d92ba8e5f9cc45",
-        "source": "Yahoo",
+        "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-gain-afternoon-205150887.html?.tsrc=rss",
+        "source": "Yahoo Finance",
         "time": "12-02 15:51 ET",
         "pub_ts": 1796244710.0
       },
       {
         "title": "AI Means Big Pharma’s Assets “Will Be Obsolete,” Leopold Aschenbrenner Predicts. Eli Lilly’s Numbers Beg to Differ",
-        "url": "https://finnhub.io/api/news?id=3c1deac49201fd35695f236955fb943b66fafd824879fa9eeb53e3e0af853d51",
-        "source": "Yahoo",
+        "url": "https://www.tikr.com/blog/ai-means-big-pharmas-assets-will-be-obsolete-leopold-aschenbrenner-predicts-eli-lillys-numbers-beg-to-differ?ref=yahoofinance&tlnk=yf-261202-62qqf9vv&.tsrc=rss",
+        "source": "Yahoo Finance",
         "time": "12-02 15:29 ET",
         "pub_ts": 1796243391.0
       },
       {
         "title": "Sector Update: Healthcare Stocks Gain Wednesday Afternoon",
-        "url": "https://finnhub.io/api/news?id=e0979231501f319a4df6d9c644a3ee1e91c483547c1a6c889c2eca67b57d93bc",
-        "source": "Yahoo",
+        "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-gain-wednesday-184323695.html?.tsrc=rss",
+        "source": "Yahoo Finance",
         "time": "12-02 13:43 ET",
         "pub_ts": 1796237003.0
       },
       {
         "title": "Eli Lilly Stocks Rise 2.34% as UBS Lifts Target to $1,720",
-        "url": "https://finnhub.io/api/news?id=b0f80a45baabdcc3885235384a6cbebe5dece4eca120bdcce89558cae3b19172",
-        "source": "Yahoo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-stocks-rise-2-175144925.html?.tsrc=rss",
+        "source": "Yahoo Finance",
         "time": "12-02 12:51 ET",
         "pub_ts": 1796233904.0
+      },
+      {
+        "title": "Why ETFs Could Make Sense For Eli Lilly Investors Now",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-etfs-could-sense-eli-171229561.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 12:12 ET",
+        "pub_ts": 1796231549.0
       }
     ],
     "ORCL": [
@@ -3426,13 +3426,13 @@
     "GOOGL": 1796285870.9649763,
     "ASML": 1796286703.473344,
     "KOSPI": 1796286703.473344,
-    "META": 1796285739.762367,
+    "META": 1796287345.2796192,
     "AAPL": 1796285870.9649763,
-    "AMZN": 1796285739.762367,
-    "PLTR": 1796285739.762367,
+    "AMZN": 1796287345.2796192,
+    "PLTR": 1796287345.2796192,
     "CRWV": 1796285870.9649763,
-    "NBIS": 1796285739.762367,
-    "NOW": 1796285739.762367,
+    "NBIS": 1796287345.2796192,
+    "NOW": 1796287345.2796192,
     "BE": 1796285870.9649763,
     "APLD": 1796285870.9649763,
     "VST": 1796285870.9649763,
@@ -3469,8 +3469,8 @@
     "CRWD": 1796286703.473344,
     "BTC-USD": 1796286703.473344,
     "COIN": 1796285870.9649763,
-    "LLY": 1796285739.762367,
-    "ORCL": 1796285739.762367,
+    "LLY": 1796287345.2796192,
+    "ORCL": 1796287345.2796192,
     "MRNA": 1796285870.9649763,
     "MCD": 1796285870.9649763,
     "NKE": 1796285870.9649763,
@@ -3503,7 +3503,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (03:35 ET / 16:35 BJ) [半导体] [美债] [标普]：1. 美国财政部明年料发行万亿美元短期国库券，华尔街警告融资成本恐攀升。 2. 潘功胜：中国人民银行将进一步完善人工智能企业融资支持体系。 3. 央行11月公开市场国债买卖净投放1500亿元",
+    "detail": "⚡ 最新核心快讯 (03:38 ET / 16:38 BJ) [美联储] [加息]：诸多金融界知名人士发出警告，称当前金融条件已出现收紧迹象，美联储若继续加息可能加剧经济下行压力，甚至重演欧洲央行2011年的政策失误。点击查看...",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
