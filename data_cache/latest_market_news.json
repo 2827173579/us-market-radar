@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796282618.974,
-  "updated_at_et": "12-03 02:23 ET",
-  "updated_at_kst": "16:23 KST",
+  "updated_at_ts": 1796282742.876,
+  "updated_at_et": "12-03 02:25 ET",
+  "updated_at_kst": "16:25 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -899,6 +899,20 @@
     ],
     "NVDA": [
       {
+        "title": "Jensen Huang, Nvidia General Counsel Testimonies Show ‘Alarming Cluelessness’ Over China Threats’; Cathie Wood Trims NVDA Stake",
+        "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-nvidia-general-counsel-testimonies-show-alarming-cluelessness-over-china-threats-cathie-wood-trims-nvda-stake/cN55K4fR9qZ?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 02:19 ET",
+        "pub_ts": 1796282386.0
+      },
+      {
+        "title": "Asian tech firms lead markets higher as traders brush off Wall St swoon",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-tech-firms-lead-markets-024110827.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 02:12 ET",
+        "pub_ts": 1796281938.0
+      },
+      {
         "title": "Iran Could Be ‘Emboldened and Enabled’ By Chips Sent to China, Says Richard Blumenthal Amid Nvidia Probe: ‘May Put At Risk Our Own Troops’",
         "url": "https://finance.yahoo.com/technology/ai/articles/iran-could-emboldened-enabled-chips-053513641.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -906,32 +920,18 @@
         "pub_ts": 1796276113.0
       },
       {
+        "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-inquiry-052536701.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 00:25 ET",
+        "pub_ts": 1796275536.0
+      },
+      {
         "title": "DayOne Data Centers moves to cut ties with Megaspeed unit after U.S. blacklist",
         "url": "https://finance.yahoo.com/technology/ai/articles/dayone-data-centers-moves-cut-051621038.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-03 00:16 ET",
         "pub_ts": 1796274981.0
-      },
-      {
-        "title": "Jim Cramer Picks Micron Over SK Hynix — Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year",
-        "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-micron-over-sk-hynix-analyst-nvda-goog-ai-memory-demand-next-year/cN55gHAR9qg?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 00:14 ET",
-        "pub_ts": 1796274890.0
-      },
-      {
-        "title": "Jim Cramer flags a 'very tough call' for Nvidia stock investors",
-        "url": "https://www.thestreet.com/investing/stocks/jim-cramer-flags-a-very-tough-call-for-nvidia-stock-investors?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 00:03 ET",
-        "pub_ts": 1796274180.0
-      },
-      {
-        "title": "AP Top Extended Financial Headlines at 1:32 a.m. EST",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/ap-top-extended-financial-headlines-050000967.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 00:00 ET",
-        "pub_ts": 1796274000.0
       }
     ],
     "TSM": [
@@ -1824,13 +1824,6 @@
     ],
     "LITE": [
       {
-        "title": "Marvell stock sinks on Q4 sales outlook: Earnings takeaways",
-        "url": "https://finance.yahoo.com/video/marvell-stock-sinks-on-q4-sales-outlook-earnings-takeaways-150611699.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 10:06 ET",
-        "pub_ts": 1796223971.0
-      },
-      {
         "title": "Marvell Erases a 6% Premarket Drop as Its Record Quarter Outweighs Doubts About the Lumentum Deal’s Math",
         "url": "https://www.tikr.com/blog/marvell-erases-a-6-premarket-drop-as-its-record-quarter-outweighs-doubts-about-the-lumentum-deals-math?ref=yahoofinance&tlnk=yf-261202-2mr42rx4&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1857,6 +1850,13 @@
         "source": "Yahoo Finance",
         "time": "12-02 12:58 ET",
         "pub_ts": 1796234299.0
+      },
+      {
+        "title": "Applied Optoelectronics Falls 6% as Marvell’s Report Hits Optics and Networking Stocks; Coherent Drops 3%, Lumentum Slides 2%",
+        "url": "https://247wallst.com/investing/2026/12/02/applied-optoelectronics-falls-6-as-marvells-report-hits-optics-and-networking-stocks-coherent-drops-3-lumentum-slides-2/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 10:53 ET",
+        "pub_ts": 1796226818.0
       }
     ],
     "GLW": [
@@ -3400,7 +3400,7 @@
     "IWM": 1796281220.171547,
     "SOXX": 1796281220.171547,
     "SPY": 1796281220.171547,
-    "QQQ": 1796280441.777449,
+    "QQQ": 1796282742.8764906,
     "KORU": 1796281220.171547,
     "SOXL": 1796281220.171547,
     "SMH": 1796281220.171547,
@@ -3411,13 +3411,13 @@
     "IGV": 1796281979.9718428,
     "SOXS": 1796281979.9718428,
     "VIXY": 1796281979.9718428,
-    "NVDA": 1796280441.777449,
+    "NVDA": 1796282742.8764906,
     "TSM": 1796281979.9718428,
     "AMD": 1796281979.9718428,
     "AVGO": 1796281979.9718428,
     "AMAT": 1796281979.9718428,
     "QCOM": 1796281979.9718428,
-    "MSFT": 1796278462.4828598,
+    "MSFT": 1796282742.8764906,
     "GOOGL": 1796282618.9741244,
     "ASML": 1796281979.9718428,
     "KOSPI": 1796281979.9718428,
@@ -3425,21 +3425,21 @@
     "AAPL": 1796282618.9741244,
     "AMZN": 1796282618.9741244,
     "PLTR": 1796282618.9741244,
-    "CRWV": 1796280441.777449,
+    "CRWV": 1796282742.8764906,
     "NBIS": 1796282618.9741244,
     "NOW": 1796282618.9741244,
-    "BE": 1796278462.4828598,
-    "APLD": 1796278462.4828598,
-    "VST": 1796278462.4828598,
-    "COHR": 1796278462.4828598,
-    "CRDO": 1796278462.4828598,
-    "MRVL": 1796278462.4828598,
-    "AXTI": 1796280441.777449,
-    "AAOI": 1796280441.777449,
-    "LITE": 1796278462.4828598,
-    "GLW": 1796280441.777449,
+    "BE": 1796282742.8764906,
+    "APLD": 1796282742.8764906,
+    "VST": 1796282742.8764906,
+    "COHR": 1796282742.8764906,
+    "CRDO": 1796282742.8764906,
+    "MRVL": 1796282742.8764906,
+    "AXTI": 1796282742.8764906,
+    "AAOI": 1796282742.8764906,
+    "LITE": 1796282742.8764906,
+    "GLW": 1796282742.8764906,
     "ASTS": 1796280441.777449,
-    "FN": 1796280441.777449,
+    "FN": 1796282742.8764906,
     "SPCX": 1796280441.777449,
     "RKLB": 1796280441.777449,
     "FLY": 1796280441.777449,
@@ -3474,11 +3474,11 @@
     "WMT": 1796282618.9741244,
     "XOM": 1796282618.9741244,
     "PEP": 1796282618.9741244,
-    "CAT": 1796278183.1949928,
+    "CAT": 1796282742.8764906,
     "ANT": 1796278462.4828598,
-    "XAUUSD": 1796278183.1949928,
+    "XAUUSD": 1796282742.8764906,
     "TQQQ": 1796281220.171547,
-    "SKHYNIX": 1796278462.4828598,
+    "SKHYNIX": 1796282742.8764906,
     "SAMSUNG": 1796278462.4828598
   },
   "opex_shield": {
