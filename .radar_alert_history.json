@@ -6,8 +6,8 @@
       "last_notified_at": 0.0
     },
     "SPY": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796272044.6831982
     },
     "QCOM": {
       "state": "NORMAL",
@@ -119,7 +119,7 @@
     },
     "TLT": {
       "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796268394.7974045
+      "last_notified_at": 1796272044.6831982
     },
     "TSM": {
       "state": "NORMAL",
