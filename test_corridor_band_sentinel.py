@@ -684,27 +684,29 @@ class TestCorridorBandSentinel(unittest.TestCase):
         self.assertEqual(cbs._get_us_ext_sr_window(datetime(2026, 12, 3, 18, 31, tzinfo=ET_TZ), "POST_MARKET"), "")
         self.assertEqual(cbs._get_us_ext_sr_window(datetime(2026, 12, 3, 21, 0, tzinfo=ET_TZ), "OVERNIGHT"), "")
 
-        # 2) 严格 8 只白名单（排除 SMH/TSM/AVGO/MU/AMD/TSLA/COHR/LITE/APLD）
-        self.assertEqual(cbs.EXT_SR_WATCH_TICKERS, frozenset({"SPY", "QQQ", "SOXX", "SOXL", "SOXS", "TQQQ", "SQQQ", "NVDA"}))
-        for excluded in ("SMH", "TSM", "AVGO", "MU", "AMD", "TSLA", "COHR", "LITE", "APLD"):
+        # 2) 严格 7 只美股 ETF 白名单（彻底排除 SMH 与全部 9 只美股个股 NVDA/TSM/AVGO/MU/AMD/TSLA/COHR/LITE/APLD）
+        self.assertEqual(cbs.EXT_SR_WATCH_TICKERS, frozenset({"SPY", "QQQ", "SOXX", "SOXL", "SOXS", "TQQQ", "SQQQ"}))
+        for excluded in ("SMH", "NVDA", "TSM", "AVGO", "MU", "AMD", "TSLA", "COHR", "LITE", "APLD"):
             self.assertNotIn(excluded, cbs.EXT_SR_WATCH_TICKERS)
 
         # 3) 盘前 09:10 ET：
         #    - 严禁推蓝带 (sent == [])
-        #    - NVDA 点差 35bps (>25) 被过滤跳过
-        #    - TSLA 不在 8 只白名单内被跳过
+        #    - SPY 点差 35bps (>25) 被过滤跳过
+        #    - NVDA / TSLA 已移出白名单被跳过
         #    - QQQ 点差 6bps，轻微越过 R1 需连续 3 次轮询才确认突破（第 1/2 次不推，第 3 次推且带「盘前」「薄盘参考」）
         captured, fake_open = self._capture_posts()
         dt_pre = datetime(2026, 12, 3, 9, 10, tzinfo=ET_TZ)
         sr_anchors = {
             "QQQ": {"anchor_s1": 590.0, "anchor_r1": 600.0},
+            "SPY": {"anchor_s1": 680.0, "anchor_r1": 700.0},
             "NVDA": {"anchor_s1": 140.0, "anchor_r1": 150.0},
             "TSLA": {"anchor_s1": 300.0, "anchor_r1": 320.0},
         }
         q_init = {
             "QQQ": {"active_price": 595.0, "pct_change": 0.2, "spread_bps": 6.0},
-            "NVDA": {"active_price": 155.0, "pct_change": 3.5, "spread_bps": 35.0},  # 点差过大被过滤
-            "TSLA": {"active_price": 330.0, "pct_change": 4.0, "spread_bps": 5.0},   # 不在白名单被过滤
+            "SPY": {"active_price": 710.0, "pct_change": 2.1, "spread_bps": 35.0},   # 点差过大被过滤
+            "NVDA": {"active_price": 155.0, "pct_change": 3.5, "spread_bps": 5.0},   # 已从美股个股移出被过滤
+            "TSLA": {"active_price": 330.0, "pct_change": 4.0, "spread_bps": 5.0},   # 已从美股个股移出被过滤
             "TQQQ": {"active_price": 80.0, "pct_change": 0.6},
             "SQQQ": {"active_price": 20.0, "pct_change": -0.6},
         }

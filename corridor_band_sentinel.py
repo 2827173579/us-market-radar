@@ -60,15 +60,13 @@ BAND_WATCH_TICKERS: Tuple[str, ...] = (
     "KOSPI", "SKHYNIX", "SAMSUNG",
     "XAUUSD", "BTC-USD",
 )
-SR_CORE_STOCK_TICKERS: Tuple[str, ...] = (
-    "NVDA", "TSM", "AVGO", "MU", "AMD", "TSLA", "COHR", "LITE", "APLD",
-)
+SR_CORE_STOCK_TICKERS: Tuple[str, ...] = ()
 SR_WATCH_TICKERS: Tuple[str, ...] = BAND_WATCH_TICKERS + SR_CORE_STOCK_TICKERS
 LEVERAGED_3X_TICKERS = frozenset({"TQQQ", "SQQQ", "SOXL", "SOXS", "UPRO", "SPXU"})
 INVERSE_3X_TICKERS = frozenset({"SQQQ", "SOXS", "SPXU"})
 KRX_INDEX_TICKERS = frozenset({"KOSPI", "SKHYNIX", "SAMSUNG"})
 CONTINUOUS_24H_TICKERS = frozenset({"XAUUSD", "BTC-USD"})
-EXT_SR_WATCH_TICKERS = frozenset({"SPY", "QQQ", "SOXX", "SOXL", "SOXS", "TQQQ", "SQQQ", "NVDA"})
+EXT_SR_WATCH_TICKERS = frozenset({"SPY", "QQQ", "SOXX", "SOXL", "SOXS", "TQQQ", "SQQQ"})
 EXT_MAX_SPREAD_BPS: float = 25.0          # 盘前/盘后点差超过 25 bps 视为流动性枯竭，静默跳过
 EXT_CONFIRM_POLLS: int = 3                # 盘前/盘后连续 3 次轮询确认突破/砸破（防薄盘插针）
 EXT_STRONG_BREAK_MULT: float = 1.5        # 盘前/盘后单次强突破门槛放大 1.5 倍

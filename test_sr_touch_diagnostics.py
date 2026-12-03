@@ -142,8 +142,11 @@ class TestSrTouchDiagnostics(unittest.TestCase):
 
     def test_sentinel_core_stocks_touch_title_injection_and_60m_cooldown(self):
         self.assertEqual(cbs.SR_EVENT_COOLDOWN_SEC, 3600.0)
-        for core_tk in ("SPY", "SMH", "NVDA", "TSM", "AVGO", "MU", "AMD", "TSLA", "COHR", "LITE", "APLD"):
-            self.assertIn(core_tk, cbs.SR_WATCH_TICKERS)
+        for keep_tk in ("SPY", "QQQ", "SOXX", "SMH", "SOXL", "SOXS", "TQQQ", "SQQQ", "KOSPI", "SKHYNIX", "SAMSUNG", "XAUUSD", "BTC-USD"):
+            self.assertIn(keep_tk, cbs.SR_WATCH_TICKERS)
+        for removed_us_stock in ("NVDA", "TSM", "AVGO", "MU", "AMD", "TSLA", "COHR", "LITE", "APLD"):
+            self.assertNotIn(removed_us_stock, cbs.SR_WATCH_TICKERS)
+            self.assertNotIn(removed_us_stock, cbs.EXT_SR_WATCH_TICKERS)
 
         with tempfile.TemporaryDirectory() as tmpdir:
             orig_shared = shared_alert_state.SHARED_FILE
@@ -157,16 +160,17 @@ class TestSrTouchDiagnostics(unittest.TestCase):
 
             try:
                 dt = datetime(2026, 12, 2, 11, 15, tzinfo=ET_TZ)
-                sr = {"date_et": "2026-12-02", "anchors": {"NVDA": {"anchor_s1": 135.00, "anchor_r1": 145.00}}}
+                sr = {"date_et": "2026-12-02", "anchors": {"SOXX": {"anchor_s1": 135.00, "anchor_r1": 145.00}}}
                 diag = {
-                    "NVDA": srtd.diagnose_sr_touch(
-                        "NVDA", price=135.30, s1=135.00, r1=145.00, vwap=135.60, ema9_5m=135.50,
+                    "SOXX": srtd.diagnose_sr_touch(
+                        "SOXX", price=135.30, s1=135.00, r1=145.00, vwap=135.60, ema9_5m=135.50,
                         rvol_5m=0.80, is_5m_green=True, cmf_6=-8.0,
                     )
                 }
                 quotes = {
-                    "NVDA": {"active_price": 135.30, "pct_change": -1.20, "vwap": 135.60},
-                    "SOXX": {"active_price": 141.00, "pct_change": -1.50},
+                    "SOXX": {"active_price": 135.30, "pct_change": -1.20, "vwap": 135.60},
+                    "SOXL": {"active_price": 40.00, "pct_change": -3.60},
+                    "SOXS": {"active_price": 44.00, "pct_change": 3.60},
                     "QQQ": {"active_price": 665.00, "pct_change": -0.60},
                 }
 
@@ -175,18 +179,18 @@ class TestSrTouchDiagnostics(unittest.TestCase):
                     {"DISCORD_CORRIDOR_BAND_WEBHOOK_URL": "https://example.invalid/wh", "RADAR_DISABLE_EXTERNAL_ALERTS": ""},
                     clear=False,
                 ), patch("urllib.request.urlopen", side_effect=_fake_open):
-                    # 1st poll: NVDA approaches S1 with SHORT_COVERING -> title embeds · 疑似空头回补
+                    # 1st poll: SOXX approaches S1 with SHORT_COVERING -> title embeds · 疑似空头回补
                     r1 = cbs.dispatch_qqq_soxx_band_alerts(
                         None, macro_data=quotes, now_et=dt, session_code="REGULAR",
                         state_path=state_file, sr_anchors=sr, sr_touch_diag=diag,
                     )
                     self.assertEqual(len(r1["sr_sent"]), 1)
-                    self.assertEqual(r1["sr_sent"][0]["ticker"], "NVDA")
+                    self.assertEqual(r1["sr_sent"][0]["ticker"], "SOXX")
                     self.assertIn("疑似空头回补", captured[0]["embeds"][0]["title"])
                     self.assertLessEqual(len(captured[0]["embeds"][0]["description"].splitlines()), 2)
 
                     # Move far away to re-arm near_armed, then return within 60 min -> MUST be blocked by 60-min cooldown!
-                    quotes_far = dict(quotes, NVDA={"active_price": 138.00, "pct_change": 0.50, "vwap": 135.60})
+                    quotes_far = dict(quotes, SOXX={"active_price": 138.00, "pct_change": 0.50, "vwap": 135.60})
                     cbs.dispatch_qqq_soxx_band_alerts(
                         None, macro_data=quotes_far, now_et=dt, session_code="REGULAR",
                         state_path=state_file, sr_anchors=sr, sr_touch_diag={},
