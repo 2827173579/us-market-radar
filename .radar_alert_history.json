@@ -6,8 +6,8 @@
       "last_notified_at": 0.0
     },
     "SPY": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796332640.7801619
     },
     "QCOM": {
       "state": "NORMAL",
@@ -18,12 +18,12 @@
       "last_notified_at": 0.0
     },
     "DIA": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796332432.6862206
-    },
-    "AXP": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "AXP": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796332640.7801619
     },
     "FLY": {
       "state": "NORMAL",
@@ -154,8 +154,8 @@
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796332640.7801619
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
@@ -170,8 +170,8 @@
       "last_notified_at": 0.0
     },
     "MU": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796332640.7801619
     },
     "SKHY": {
       "state": "NORMAL",
