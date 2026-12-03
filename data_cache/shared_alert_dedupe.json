@@ -5827,9 +5827,21 @@
     "2026-12-03:DEFENSIVE_FLIGHT:green:-5.0": {
       "device": "PC",
       "ts": 1796313753.5506754
+    },
+    "2026-12-03:SR_ANCHOR:SOXS:S2:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796313789.296792
+    },
+    "2026-12-03:SR_ANCHOR:TQQQ:R1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796313791.2867126
+    },
+    "2026-12-03:SR_ANCHOR:SMH:R2:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796313804.5748658
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796313699.2791836,
-  "updated_at": "2026-12-03T16:02:33.550732+00:00"
+  "last_heartbeat_ts": 1796313764.3714583,
+  "updated_at": "2026-12-03T16:03:24.574914+00:00"
 }
