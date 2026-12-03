@@ -10852,6 +10852,8 @@ EXTENDED_RADAR_SECTOR_MAP: Dict[str, Tuple[str, str]] = {
     'KSTR': ('Semiconductors', '中国科技半导体ETF'),
     # 存储与闪存生态
     'SKHY': ('Memory', '存储芯片'),
+    'SKHYNIX': ('Memory', '存储芯片'),
+    'SAMSUNG': ('Memory', '存储芯片'),
     'SNDK': ('Memory', '存储芯片'),
     # 光通信
     'AXTI': ('Optical_Interconnect', '光通信与互联'),

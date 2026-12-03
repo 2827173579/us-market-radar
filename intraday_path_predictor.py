@@ -33,7 +33,7 @@ PARQUET_CACHE_FILE = "data_cache/intraday_5m_60d.parquet"
 META_CACHE_FILE = "data_cache/.intraday_5m_60d_meta.json"
 FORECAST_JSON_FILE = "data_cache/intraday_path_forecasts.json"
 
-CONTINUOUS_24H_TICKERS = frozenset({"BTC-USD", "XAUUSD"})
+CONTINUOUS_24H_TICKERS = frozenset({"BTC-USD", "XAUUSD", "SKHYNIX", "SAMSUNG"})
 KRX_SESSION_TICKERS = frozenset({"KOSPI"})
 KRX_YF_SYMBOL_MAP = {"KOSPI": "^KS11"}
 NON_US_SESSION_TICKERS = frozenset()
@@ -268,7 +268,7 @@ def sanitize_5m_split_jumps(df: pd.DataFrame) -> pd.DataFrame:
     healed_parts: List[pd.DataFrame] = []
     for tk, grp in df.groupby("Ticker", sort=False):
         g = grp.sort_values("Datetime").reset_index(drop=True).copy()
-        if str(tk) in ("ANT", "BTC-USD", "XAUUSD", "KOSPI") or len(g) < 2:
+        if str(tk) in ("ANT", "BTC-USD", "XAUUSD", "KOSPI", "SKHYNIX", "SAMSUNG") or len(g) < 2:
             healed_parts.append(g)
             continue
 

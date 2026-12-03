@@ -5399,6 +5399,8 @@ def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_
             "WDC": "NASDAQ:WDC",
             "SNDK": "NASDAQ:SNDK",
             "SKHY": "NASDAQ:SKHY",
+            "SKHYNIX": "BINANCE:SKHYNIXUSDT.P",
+            "SAMSUNG": "BINANCE:SAMSUNGUSDT.P",
             "STX": "NASDAQ:STX",
             "ORCL": "NYSE:ORCL",
             "LLY": "NYSE:LLY",
@@ -7184,7 +7186,7 @@ def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_
                         ? '<span class="stale-ref-tag">(韩盘 09:00–15:30 KST 实时)</span>'
                         : '<span class="stale-ref-tag">(最近韩盘参考 · KRX)</span>';
                 }
-                if (sym === "BTC-USD") {
+                if (sym === "BTC-USD" || sym === "SKHYNIX" || sym === "SAMSUNG") {
                     return '<span class="stale-ref-tag">(24H 实时滚动)</span>';
                 }
                 if (sym === "XAUUSD") {
@@ -7692,7 +7694,7 @@ def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_
                     lRawEl.innerText = `原始多: ${rawLNorm.toFixed(1)}%`;
                 }
                 if (pcrEl) {
-                    const noEquityOpts = ["XAUUSD", "BTC-USD", "KOSPI"].includes(ticker) || (aiItem.has_options === false) || (data && data.has_options === false);
+                    const noEquityOpts = ["XAUUSD", "BTC-USD", "KOSPI", "SKHYNIX", "SAMSUNG"].includes(ticker) || (aiItem.has_options === false) || (data && data.has_options === false);
                     if (noEquityOpts) {
                         pcrEl.innerText = "⚪ 无美股期权";
                     } else if (aiItem.dollar_pcr !== undefined) {

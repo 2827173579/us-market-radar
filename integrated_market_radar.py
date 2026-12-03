@@ -148,6 +148,8 @@ MONITORED_TARGETS = {
         # 11. HBM与存储/硬盘/NAND闪存生态
         "MU":    {"name": "美光科技", "sub": "HBM3e高带宽内存与存储周期龙头", "cat": "存储芯片", "cost": 0.0, "shares": 0.0, "base_val": 750.0},
         "SKHY":  {"name": "SK Hynix", "sub": "美股HBM第一龙头与先进制程", "cat": "存储芯片", "cost": 0.0, "shares": 0.0, "base_val": 115.0},
+        "SKHYNIX": {"name": "SK海力士(币安)", "sub": "币安SKHYNIXUSDT永续·韩股海力士美元锚(24H)", "cat": "存储芯片", "binance_perp": "SKHYNIXUSDT", "cost": 0.0, "shares": 0.0, "base_val": 0.0},
+        "SAMSUNG": {"name": "三星电子(币安)", "sub": "币安SAMSUNGUSDT永续·韩股三星美元锚(24H)", "cat": "存储芯片", "binance_perp": "SAMSUNGUSDT", "cost": 0.0, "shares": 0.0, "base_val": 0.0},
         "WDC":   {"name": "西部数据", "sub": "AI近线高密HDD与企业级存储巨头", "cat": "数据存储", "cost": 0.0, "shares": 0.0, "base_val": 290.0},
         "SNDK":  {"name": "闪迪", "sub": "独立上市NAND闪存与企业级SSD", "cat": "闪存存储", "cost": 0.0, "shares": 0.0, "base_val": 1050.0},
         "STX":   {"name": "希捷科技", "sub": "AI数据中心大容量机械存储霸主", "cat": "数据存储", "cost": 0.0, "shares": 0.0, "base_val": 540.0},
@@ -706,6 +708,213 @@ def fetch_xauusd_spot_quote(timeout=6):
         return {}
 
 
+BINANCE_PERP_SYMBOL_MAP = {
+    "SKHYNIX": "SKHYNIXUSDT",
+    "SAMSUNG": "SAMSUNGUSDT",
+}
+
+
+def fetch_binance_perp_quote(ticker, timeout=6):
+    """币安 USDT 永续合约实时 24h 报价 (如 SKHYNIXUSDT / SAMSUNGUSDT，免费公共 fapi 零密钥消耗)。"""
+    sym = BINANCE_PERP_SYMBOL_MAP.get(str(ticker or "").strip().upper())
+    if not sym:
+        return {}
+    try:
+        url = f"https://fapi.binance.com/fapi/v1/ticker/24hr?symbol={sym}"
+        req = urllib.request.Request(url, headers={"User-Agent": "USMarketRadar/1.0"})
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            d = json.loads(resp.read().decode("utf-8"))
+        last = float(d.get("lastPrice") or 0.0)
+        if last <= 0:
+            return {}
+        pct = float(d.get("priceChangePercent") or 0.0)
+        chg = float(d.get("priceChange") or 0.0)
+        prev = float(d.get("openPrice") or 0.0)
+        if prev <= 0:
+            prev = last - chg
+        return {
+            "last": round(last, 4),
+            "change": round(chg, 4),
+            "pct_change": round(pct, 2),
+            "high": float(d.get("highPrice") or last),
+            "low": float(d.get("lowPrice") or last),
+            "prev_close": round(prev, 4),
+            "source": "binance_fapi",
+        }
+    except Exception as e:
+        print(f"[!] {ticker} ({sym}) Binance Futures quote failed: {e}")
+        return {}
+
+
+def fetch_binance_perp_daily_history(ticker, limit=365, timeout=8):
+    """拉取币安 USDT 永续合约日 K 线历史，返回标准 tz-naive OHLCV DataFrame。"""
+    sym = BINANCE_PERP_SYMBOL_MAP.get(str(ticker or "").strip().upper())
+    if not sym:
+        return pd.DataFrame()
+    try:
+        url = f"https://fapi.binance.com/fapi/v1/klines?symbol={sym}&interval=1d&limit={int(limit)}"
+        req = urllib.request.Request(url, headers={"User-Agent": "USMarketRadar/1.0"})
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            rows = json.loads(resp.read().decode("utf-8"))
+        if not isinstance(rows, list) or not rows:
+            return pd.DataFrame()
+        recs = []
+        idx = []
+        for r in rows:
+            ts = pd.to_datetime(int(r[0]), unit="ms", utc=True).tz_localize(None)
+            idx.append(ts)
+            recs.append({
+                "Open": float(r[1]),
+                "High": float(r[2]),
+                "Low": float(r[3]),
+                "Close": float(r[4]),
+                "Volume": float(r[5]),
+            })
+        return pd.DataFrame(recs, index=pd.DatetimeIndex(idx)).sort_index()
+    except Exception as e:
+        print(f"[!] {ticker} ({sym}) Binance 1d klines failed: {e}")
+        return pd.DataFrame()
+
+
+def fetch_binance_perp_intraday_5m(ticker, limit=288, timeout=8):
+    """拉取币安 USDT 永续合约近 24H 5m K 线，构建 VWAP / 5m RSI / 量比 与 continuous_24h 连续曲线。"""
+    sym = BINANCE_PERP_SYMBOL_MAP.get(str(ticker or "").strip().upper())
+    if not sym:
+        return None
+    try:
+        url = f"https://fapi.binance.com/fapi/v1/klines?symbol={sym}&interval=5m&limit={int(limit)}"
+        req = urllib.request.Request(url, headers={"User-Agent": "USMarketRadar/1.0"})
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            rows = json.loads(resp.read().decode("utf-8"))
+        if not isinstance(rows, list) or len(rows) < 5:
+            return None
+
+        idx = pd.DatetimeIndex([pd.to_datetime(int(r[0]), unit="ms", utc=True) for r in rows])
+        df_5m = pd.DataFrame({
+            "Open": [float(r[1]) for r in rows],
+            "High": [float(r[2]) for r in rows],
+            "Low": [float(r[3]) for r in rows],
+            "Close": [float(r[4]) for r in rows],
+            "Volume": [float(r[5]) for r in rows],
+        }, index=idx).dropna(subset=["Close"]).sort_index()
+        df_5m = df_5m[df_5m["Close"] > 0]
+        if len(df_5m) < 5:
+            return None
+
+        c = df_5m["Close"]
+        o = df_5m["Open"]
+        h = df_5m["High"]
+        l = df_5m["Low"]
+        v = df_5m["Volume"]
+
+        # 5m RSI(14)
+        delta = c.diff()
+        gain = delta.clip(lower=0.0).ewm(alpha=1.0 / 14.0, adjust=False).mean()
+        loss = (-delta.clip(upper=0.0)).ewm(alpha=1.0 / 14.0, adjust=False).mean()
+        rs = gain / loss.replace(0, np.nan)
+        rsi_ser = (100.0 - (100.0 / (1.0 + rs))).fillna(50.0)
+        rsi_5m = float(rsi_ser.iloc[-1])
+        prev_rsi_5m = float(rsi_ser.iloc[-2]) if len(rsi_ser) >= 2 else rsi_5m
+        min_rsi_5m_30m = float(rsi_ser.tail(6).min())
+
+        # 5m RVOL (recent bar vs 20-bar mean)
+        avg_v = float(v.iloc[-21:-1].mean()) if len(v) >= 21 else float(v.mean())
+        rvol_5m = float(v.iloc[-1] / avg_v) if avg_v > 0 else 1.0
+        is_5m_green = bool(float(c.iloc[-1]) >= float(o.iloc[-1]))
+        is_5m_higher_low = bool(len(l) >= 2 and float(l.iloc[-1]) >= float(l.iloc[-2]))
+
+        # 24H 15m/5m continuous curve + VWAP
+        last_ts = df_5m.index[-1]
+        win = df_5m[df_5m.index >= (last_ts - pd.Timedelta(hours=24))]
+        if len(win) < 2:
+            win = df_5m
+        high_24h = float(win["High"].max())
+        low_24h = float(win["Low"].min())
+        if len(win) > 96:
+            bars = (
+                win.resample("15min")
+                .agg({"Open": "first", "High": "max", "Low": "min", "Close": "last", "Volume": "sum"})
+                .dropna(subset=["Close"])
+            )
+            interval_lbl = "15m"
+            if len(bars) < 2:
+                bars = win.copy()
+                interval_lbl = "5m"
+        else:
+            bars = win.copy()
+            interval_lbl = "5m"
+
+        last_date_utc = last_ts.date()
+        same_day_df = df_5m[df_5m.index.date == last_date_utc]
+        utc_open = float(same_day_df["Open"].iloc[0]) if not same_day_df.empty else float(bars["Open"].iloc[0])
+        same_utc_idxs = [i for i, ts_b in enumerate(bars.index) if ts_b.date() == last_date_utc]
+        utc00_idx = int(same_utc_idxs[0]) if same_utc_idxs else None
+
+        actual_24h, vwap_24h = [], []
+        cum_pv, cum_vol, tp_sum, tp_cnt = 0.0, 0.0, 0.0, 0
+        for _, row_b in bars.iterrows():
+            cl_b = float(row_b["Close"])
+            hi_b = float(row_b["High"]) if math.isfinite(float(row_b["High"])) else cl_b
+            lo_b = float(row_b["Low"]) if math.isfinite(float(row_b["Low"])) else cl_b
+            vo_b = max(0.0, float(row_b["Volume"])) if math.isfinite(float(row_b["Volume"])) else 0.0
+            tp_b = (hi_b + lo_b + cl_b) / 3.0
+            tp_sum += tp_b
+            tp_cnt += 1
+            if vo_b > 0:
+                cum_pv += tp_b * vo_b
+                cum_vol += vo_b
+            vw_b = (cum_pv / cum_vol) if cum_vol > 0 else (tp_sum / max(1, tp_cnt))
+            actual_24h.append(round(cl_b, 2))
+            vwap_24h.append(round(vw_b, 2))
+
+        vwap_final = float(vwap_24h[-1]) if vwap_24h else float(c.iloc[-1])
+        last_close = float(c.iloc[-1])
+        continuous_24h_payload = {
+            "time_labels": [ts_b.strftime("%H:%M") for ts_b in bars.index],
+            "time_labels_full": [ts_b.strftime("%m-%d %H:%M UTC") for ts_b in bars.index],
+            "actual_prices": actual_24h,
+            "vwap_prices": vwap_24h,
+            "utc_open": round(utc_open, 2),
+            "utc00_idx": utc00_idx,
+            "high_24h": round(high_24h, 2),
+            "low_24h": round(low_24h, 2),
+            "last_bar_utc": last_ts.strftime("%Y-%m-%d %H:%M UTC"),
+            "window_start_utc": bars.index[0].strftime("%Y-%m-%d %H:%M UTC"),
+            "interval_label": interval_lbl,
+            "is_weekend_closed": False,
+        }
+        return {
+            "has_5m_intraday": True,
+            "ext_price": round(last_close, 4),
+            "ext_time": last_ts.strftime("%H:%M UTC"),
+            "price_kind": "regular",
+            "vwap": round(vwap_final, 2),
+            "rsi_5m": round(rsi_5m, 1),
+            "prev_rsi_5m": round(prev_rsi_5m, 1),
+            "min_rsi_5m_30m": round(min_rsi_5m_30m, 1),
+            "rvol_5m": round(rvol_5m, 2),
+            "is_5m_green": is_5m_green,
+            "is_5m_higher_low": is_5m_higher_low,
+            "open_5m": round(float(o.iloc[-1]), 4),
+            "low_5m": round(float(l.iloc[-1]), 4),
+            "prev_low_5m": round(float(l.iloc[-2]), 4),
+            "prev_close_5m": round(float(c.iloc[-2]), 4),
+            "rth_low": round(low_24h, 2),
+            "rth_high": round(high_24h, 2),
+            "rth_open": round(utc_open, 4),
+            "rth_close": round(last_close, 4),
+            "rth_date": last_date_utc.strftime("%Y-%m-%d"),
+            "pmh": 0.0,
+            "pml": 0.0,
+            "pm_date": "",
+            "rth_5m_series": [],
+            "continuous_24h": continuous_24h_payload,
+        }
+    except Exception as e:
+        print(f"[!] {ticker} ({sym}) Binance 5m klines failed: {e}")
+        return None
+
+
 def fetch_kospi_index_quote(timeout=8):
     """韩国综合指数 KOSPI (^KS11) 免费实时报价瀑布流 (0 Finnhub 消耗，适配 09:00~15:30 KST 韩盘时段)。"""
     try:
@@ -931,13 +1140,21 @@ def fetch_intraday_5m_and_ext_data(tickers):
             ny_tz = _fb_tz(_fb_td(hours=-4))
 
         _proxy_map = {"XAUUSD": "GC=F", "KOSPI": "^KS11"}
-        _dl_tickers = list(dict.fromkeys([_proxy_map.get(t, t) for t in tickers]))
+        _bn_perp_tks = [t for t in tickers if t in BINANCE_PERP_SYMBOL_MAP]
+        for _bt in _bn_perp_tks:
+            _b_intra = fetch_binance_perp_intraday_5m(_bt)
+            if _b_intra:
+                results[_bt] = _b_intra
+        _yf_tickers = [t for t in tickers if t not in BINANCE_PERP_SYMBOL_MAP]
+        _dl_tickers = list(dict.fromkeys([_proxy_map.get(t, t) for t in _yf_tickers]))
+        if not _dl_tickers:
+            return results
         df = yf.download(_dl_tickers, period="2d", interval="5m", prepost=True, progress=False)
         if df is None or df.empty or "Close" not in df:
             return results
 
         _is_multi = isinstance(df.columns, pd.MultiIndex)
-        for t in tickers:
+        for t in _yf_tickers:
             try:
                 src_t = _proxy_map.get(t, t)
                 if _is_multi:
@@ -1268,7 +1485,7 @@ def fetch_intraday_5m_and_ext_data(tickers):
 
 def fetch_yahoo_overnight_quotes(tickers):
     """夜盘只认 Yahoo overnightMarketPrice (需显式携带 overnightPrice=true 参数)。没有这个字段就返回空，不许用盘后价顶上。"""
-    tickers = [t for t in (tickers or []) if t not in ("BTC-USD", "XAUUSD", "KOSPI")]
+    tickers = [t for t in (tickers or []) if t not in ("BTC-USD", "XAUUSD", "KOSPI") and t not in BINANCE_PERP_SYMBOL_MAP]
     if not tickers:
         return {}
     rows = []
@@ -1462,7 +1679,7 @@ def fetch_options_anomaly_map(focus_tickers, spot_map=None):
     except Exception:
         pass
 
-    needed = [t for t in focus_tickers if t not in ("BTC-USD", "XAUUSD", "KOSPI") and t not in cached_map]
+    needed = [t for t in focus_tickers if t not in ("BTC-USD", "XAUUSD", "KOSPI") and t not in BINANCE_PERP_SYMBOL_MAP and t not in cached_map]
     if needed:
         print(f"[*] ⚡ 正在同步 {len(needed)} 只标的【机构期权主力资金流、PCR & 预期波动区间】(免额度·6线程并发)...")
         try:
@@ -4989,10 +5206,16 @@ def fetch_all_market_data(tickers, period="1y", retries=2):
     print(f"[*] 启动多线程底模引擎，抓取 {len(tickers)} 只标的历史形态 ({period})...")
     data_dict = {}
     proxy_map = {"XAUUSD": "GC=F", "KOSPI": "^KS11"}
-    dl_tickers = list(dict.fromkeys([proxy_map.get(t, t) for t in tickers]))
+    bn_perp_tks = [t for t in tickers if t in BINANCE_PERP_SYMBOL_MAP]
+    for bt in bn_perp_tks:
+        bdf = fetch_binance_perp_daily_history(bt)
+        if bdf is not None and not bdf.empty:
+            data_dict[bt] = bdf
+    yf_tickers = [t for t in tickers if t not in BINANCE_PERP_SYMBOL_MAP]
+    dl_tickers = list(dict.fromkeys([proxy_map.get(t, t) for t in yf_tickers]))
     try:
-        raw_data = yf.download(dl_tickers, period=period, group_by="ticker", threads=True, progress=False)
-        for t in tickers:
+        raw_data = yf.download(dl_tickers, period=period, group_by="ticker", threads=True, progress=False) if dl_tickers else pd.DataFrame()
+        for t in yf_tickers:
             try:
                 dl_sym = proxy_map.get(t, t)
                 sub = raw_data[dl_sym].dropna().copy() if hasattr(raw_data.columns, "levels") else raw_data.dropna().copy()
@@ -5003,7 +5226,7 @@ def fetch_all_market_data(tickers, period="1y", retries=2):
     except Exception as e:
         print(f"[!] yfinance 批量下载异常: {e}，将启用单标的回退检索...")
 
-    missing = [t for t in tickers if t not in data_dict or data_dict[t].empty]
+    missing = [t for t in yf_tickers if t not in data_dict or data_dict[t].empty]
     if missing:
         for t in missing:
             dl_sym = proxy_map.get(t, t)
@@ -5389,7 +5612,7 @@ def evaluate_market_weather(macro_dict, history_dict=None, stocks_lookup=None, v
                     diffs = qqq_c.iloc[-6:].diff().dropna()
                     qqq_down_5d_val = float((diffs < 0).sum())
 
-        exempt_breadth = {"SQQQ", "SOXS", "VIXY", "TLT", "GLD", "XAUUSD", "KOSPI"}
+        exempt_breadth = {"SQQQ", "SOXS", "VIXY", "TLT", "GLD", "XAUUSD", "KOSPI", "SKHYNIX", "SAMSUNG"}
         above_ma20 = 0
         valid_ma20 = 0
         seen_breadth = set()
@@ -8158,6 +8381,7 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
     finnhub_tickers = [
         tk for tk in all_tickers
         if tk not in ("BTC-USD", "XAUUSD", "KOSPI")
+        and tk not in BINANCE_PERP_SYMBOL_MAP
         and tk not in binance_equity_quotes
         and (tk not in DEFENSIVE_11_TICKERS or (user_portfolio and tk in user_portfolio))
     ][:60]
@@ -8166,6 +8390,11 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
         for _fk, _fv in (_fh_fallback or {}).items():
             if _fk not in realtime_quotes:
                 realtime_quotes[_fk] = _fv
+    for _bp_tk in BINANCE_PERP_SYMBOL_MAP:
+        if _bp_tk in all_tickers:
+            _bp_q = fetch_binance_perp_quote(_bp_tk)
+            if _bp_q and _bp_q.get("last", 0) > 0:
+                realtime_quotes[_bp_tk] = _bp_q
     if "BTC-USD" in all_tickers:
         _btc_q = fetch_yahoo_crypto_quote("BTC-USD")
         if _btc_q:
