@@ -4787,9 +4787,17 @@
     "2026-12-02:META/VST/TLT:5M_ENTRY": {
       "device": "PC",
       "ts": 1796261126.3130589
+    },
+    "2026-12-02:overnight": {
+      "device": "PC",
+      "ts": 1796261690.2329133
+    },
+    "2026-12-02:MSFT/META/LUNR:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796261741.767547
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796261410.669262,
-  "updated_at": "2026-12-03T01:30:10.669325+00:00"
+  "last_heartbeat_ts": 1796261664.1815047,
+  "updated_at": "2026-12-03T01:35:41.767602+00:00"
 }
