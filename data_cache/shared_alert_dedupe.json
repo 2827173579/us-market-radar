@@ -5747,9 +5747,13 @@
     "2026-12-03:SR_ANCHOR:SQQQ:S1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796312274.4627824
+    },
+    "2026-12-03:SPY/GLD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796312369.2130477
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796312256.5640864,
-  "updated_at": "2026-12-03T15:38:32.211229+00:00"
+  "last_heartbeat_ts": 1796312322.3281777,
+  "updated_at": "2026-12-03T15:39:29.213113+00:00"
 }
