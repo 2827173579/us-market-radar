@@ -5795,9 +5795,17 @@
     "2026-12-03:SR_ANCHOR:QQQ:R1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796313519.2328093
+    },
+    "KOL_CLOSE:2026-12-03:KOL_AMAT_SHORT_2026-12-03_2:SL_HIT": {
+      "device": "PC",
+      "ts": 1796313600.2831266
+    },
+    "2026-12-03:QCOM:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796313603.665755
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796313501.701762,
-  "updated_at": "2026-12-03T15:59:06.306395+00:00"
+  "last_heartbeat_ts": 1796313559.6730273,
+  "updated_at": "2026-12-03T16:00:03.665816+00:00"
 }
