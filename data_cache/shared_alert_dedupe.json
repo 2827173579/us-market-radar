@@ -6455,9 +6455,17 @@
     "2026-12-03:DEFENSIVE_FLIGHT:yellow:-3.5": {
       "device": "PC",
       "ts": 1796331364.5134032
+    },
+    "2026-12-03:AMD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796331579.9176564
+    },
+    "2026-12-03:DEFENSIVE_FLIGHT:green:-4.2": {
+      "device": "PC",
+      "ts": 1796331583.3634124
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796331484.1330476,
-  "updated_at": "2026-12-03T20:58:04.133095+00:00"
+  "last_heartbeat_ts": 1796331528.989272,
+  "updated_at": "2026-12-03T20:59:43.365468+00:00"
 }
