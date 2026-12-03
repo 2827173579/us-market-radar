@@ -4979,9 +4979,17 @@
     "2026-12-03:SR_ANCHOR:KOSPI:R2:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796278487.3157852
+    },
+    "JIN10_FLASH:20261203141551238800": {
+      "device": "PC",
+      "ts": 1796278893.1789956
+    },
+    "2026-12-03:META/FN/LUNR/QQQ/KOSPI/TLT:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796280570.076636
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796278516.457148,
-  "updated_at": "2026-12-03T06:21:23.461363+00:00"
+  "last_heartbeat_ts": 1796280154.1728,
+  "updated_at": "2026-12-03T06:49:30.076697+00:00"
 }

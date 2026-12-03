@@ -1,9 +1,35 @@
 {
-  "updated_at_ts": 1796278706.779,
-  "updated_at_et": "12-03 01:18 ET",
-  "updated_at_kst": "15:18 KST",
+  "updated_at_ts": 1796280441.777,
+  "updated_at_et": "12-03 01:47 ET",
+  "updated_at_kst": "15:47 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261203144525823800",
+      "title": "整理：每日全球大宗商品市场要闻速递（2026-12-03）",
+      "summary": "能源： 1. 欧洲的天然气储备以十年来最快的速度下降。 2. 日本今年燃煤发电量料首次超过燃气，LNG进口减少逾5%。 3. 海湾石油巨头或在消费市场附近增储，应对供应中断风险。 4. 乌克兰无人机袭击炼油厂，俄罗斯11月汽油产量下降24%。 5. 意大利油企埃尼集团宣布在印尼库泰盆地发现大型天然气田。 6. 欧盟发布首份核聚变能源战略；将取消天然气储备强制目标，转向市场主导机制。 7. 美国财政部：自8月25日以来，伊朗没有再向任何船只装载石油。 8. 冬季风暴袭击俄罗斯主要港口，原油出口量下降。 9. 美国能源信息署（EIA）：美国原油产量连续第六周升至历史新高。 农业/矿业/贵金属： 1. 印尼总统：发现价值超过2000亿美元的新稀土储量。 2. 印度11月棕榈油进口量创15个月新高，价格下跌刺激采购。 3. 印度煤炭部：2026年11月煤炭产量同比增长4.2%，达到9659万吨。11月煤炭提货量增长9.3%，达到9410万吨。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796280325.0,
+      "time_et": "12-03 01:45 ET",
+      "time_bj": "14:45 BJ",
+      "time_kst": "15:45 KST",
+      "time_display": "01:45 ET / 14:45 BJ"
+    },
+    {
+      "id": "20261203142436550800",
+      "title": "伊朗威胁摧毁整个中东能源基础设施！",
+      "summary": "伊朗武装部队总参谋长警告，若本国能源设施遭袭，整个地区的能源基础设施都将被摧毁，石油码头也不例外。美军与伊朗的交火强度已升至夏季以来最高水平。点击查看...",
+      "keywords": [
+        "中东"
+      ],
+      "pub_ts": 1796279076.0,
+      "time_et": "12-03 01:24 ET",
+      "time_bj": "14:24 BJ",
+      "time_kst": "15:24 KST",
+      "time_display": "01:24 ET / 14:24 BJ"
+    },
     {
       "id": "20261203141551238800",
       "title": "一批原油要换手多次才能出海！伊朗袭击迫使霍尔木兹运输链条重构",
@@ -314,32 +340,6 @@
       "time_bj": "07:43 BJ",
       "time_kst": "08:43 KST",
       "time_display": "18:43 ET / 07:43 BJ"
-    },
-    {
-      "id": "20261203073950300800",
-      "title": "【期货热点追踪】霍尔木兹海峡航运遭袭推升12月初原油价格，能源市场溢出效应与空头回补共同…",
-      "summary": "【期货热点追踪】霍尔木兹海峡航运遭袭推升12月初原油价格，能源市场溢出效应与空头回补共同提振美豆走势，后市会否走出趋势性行情？点击阅读。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796254790.0,
-      "time_et": "12-02 18:39 ET",
-      "time_bj": "07:39 BJ",
-      "time_kst": "08:39 KST",
-      "time_display": "18:39 ET / 07:39 BJ"
-    },
-    {
-      "id": "20261203070543161800",
-      "title": "全球财经早餐 | 2026年12月3日",
-      "summary": "霍尔木兹海峡局势再度升温，伊朗威胁摧毁地区基础设施！美国11月小非农不及预期，日美财长将举行线上会谈讨论日元汇率……昨日今晨，全球都发生了哪些大事？",
-      "keywords": [
-        "非农"
-      ],
-      "pub_ts": 1796252743.0,
-      "time_et": "12-02 18:05 ET",
-      "time_bj": "07:05 BJ",
-      "time_kst": "08:05 KST",
-      "time_display": "18:05 ET / 07:05 BJ"
     }
   ],
   "ticker_news": {
@@ -900,11 +900,11 @@
     ],
     "NVDA": [
       {
-        "title": "Nvidia CEO Jensen Huang commits to stopping chip smuggling ahead of Senate testimony",
-        "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-commits-to-stopping-chip-smuggling-ahead-of-senate-testimony-031114430.html?.tsrc=rss",
+        "title": "Iran Could Be ‘Emboldened and Enabled’ By Chips Sent to China, Says Richard Blumenthal Amid Nvidia Probe: ‘May Put At Risk Our Own Troops’",
+        "url": "https://finance.yahoo.com/technology/ai/articles/iran-could-emboldened-enabled-chips-053513641.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 22:11 ET",
-        "pub_ts": 1796267474.0
+        "time": "12-03 00:35 ET",
+        "pub_ts": 1796276113.0
       },
       {
         "title": "DayOne Data Centers moves to cut ties with Megaspeed unit after U.S. blacklist",
@@ -928,11 +928,11 @@
         "pub_ts": 1796274180.0
       },
       {
-        "title": "Jensen Huang Wants China Hooked on Nvidia Chips, but Tom Cotton Says It's 'Not a Credible Argument'",
-        "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-wants-china-hooked-043427519.html?.tsrc=rss",
+        "title": "AP Top Extended Financial Headlines at 1:32 a.m. EST",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/ap-top-extended-financial-headlines-050000967.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 23:34 ET",
-        "pub_ts": 1796272467.0
+        "time": "12-03 00:00 ET",
+        "pub_ts": 1796274000.0
       }
     ],
     "TSM": [
@@ -1418,6 +1418,13 @@
     ],
     "CRWV": [
       {
+        "title": "CoreWeave And Nebius Have ‘Struck Gold’ While Other Neoclouds Have Already Failed, Says Dylan Patel",
+        "url": "https://stocktwits.com/news-articles/markets/equity/coreweave-nebius-struck-gold-other-neoclouds-already-failed-says-dylan-patel/cN55LkGR9qS?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 01:17 ET",
+        "pub_ts": 1796278678.0
+      },
+      {
         "title": "CoreWeave (CRWV) Stock Gets Fair Value Trim As Analysts Debate Funding Risks",
         "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-stock-gets-fair-001649542.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1444,13 +1451,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 13:08 ET",
         "pub_ts": 1796234906.0
-      },
-      {
-        "title": "Michael Burry on Nvidia Chip Rents Falling 30% to 40%: “Prices Have Some Catching Up to Do”",
-        "url": "https://www.tikr.com/blog/michael-burry-on-nvidia-chip-rents-falling-30-to-40-prices-have-some-catching-up-to-do?ref=yahoofinance&tlnk=yf-261202-h3mq9gvq&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 10:35 ET",
-        "pub_ts": 1796225739.0
       }
     ],
     "NBIS": [
@@ -3401,7 +3401,7 @@
     "IWM": 1796277526.05556,
     "SOXX": 1796277526.05556,
     "SPY": 1796277526.05556,
-    "QQQ": 1796277452.0562212,
+    "QQQ": 1796280441.777449,
     "KORU": 1796277526.05556,
     "SOXL": 1796277526.05556,
     "SMH": 1796277526.05556,
@@ -3412,7 +3412,7 @@
     "IGV": 1796277526.05556,
     "SOXS": 1796277526.05556,
     "VIXY": 1796277526.05556,
-    "NVDA": 1796277452.0562212,
+    "NVDA": 1796280441.777449,
     "TSM": 1796277526.05556,
     "AMD": 1796278183.1949928,
     "AVGO": 1796278183.1949928,
@@ -3426,7 +3426,7 @@
     "AAPL": 1796278183.1949928,
     "AMZN": 1796278183.1949928,
     "PLTR": 1796278183.1949928,
-    "CRWV": 1796277452.0562212,
+    "CRWV": 1796280441.777449,
     "NBIS": 1796278183.1949928,
     "NOW": 1796278183.1949928,
     "BE": 1796278462.4828598,
@@ -3435,24 +3435,24 @@
     "COHR": 1796278462.4828598,
     "CRDO": 1796278462.4828598,
     "MRVL": 1796278462.4828598,
-    "AXTI": 1796277452.0562212,
-    "AAOI": 1796277452.0562212,
+    "AXTI": 1796280441.777449,
+    "AAOI": 1796280441.777449,
     "LITE": 1796278462.4828598,
-    "GLW": 1796277452.0562212,
-    "ASTS": 1796277452.0562212,
-    "FN": 1796277452.0562212,
-    "SPCX": 1796277452.0562212,
-    "RKLB": 1796277452.0562212,
-    "FLY": 1796277452.0562212,
-    "LUNR": 1796277452.0562212,
-    "NASA": 1796277452.0562212,
-    "KO": 1796277452.0562212,
-    "INTC": 1796277452.0562212,
-    "AXP": 1796277452.0562212,
+    "GLW": 1796280441.777449,
+    "ASTS": 1796280441.777449,
+    "FN": 1796280441.777449,
+    "SPCX": 1796280441.777449,
+    "RKLB": 1796280441.777449,
+    "FLY": 1796280441.777449,
+    "LUNR": 1796280441.777449,
+    "NASA": 1796280441.777449,
+    "KO": 1796280441.777449,
+    "INTC": 1796280441.777449,
+    "AXP": 1796280441.777449,
     "VRT": 1796277452.0562212,
     "DELL": 1796277452.0562212,
-    "CEG": 1796277452.0562212,
-    "TSLA": 1796277452.0562212,
+    "CEG": 1796280441.777449,
+    "TSLA": 1796280441.777449,
     "HPE": 1796277452.0562212,
     "OKLO": 1796277452.0562212,
     "FPS": 1796277452.0562212,
@@ -3499,7 +3499,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (01:15 ET / 14:15 BJ) [原油]：随着伊朗扩大打击范围，原本由小型油轮将原油运出霍尔木兹海峡、再交给大型油轮的运输模式，正演变为多次船对船转运。点击查看...",
+    "detail": "⚡ 最新核心快讯 (01:45 ET / 14:45 BJ) [原油]：能源： 1. 欧洲的天然气储备以十年来最快的速度下降。 2. 日本今年燃煤发电量料首次超过燃气，LNG进口减少逾5%。 3. 海湾石油巨头或在消费市场附近增储，应对供应中断风险。 4. 乌克",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
