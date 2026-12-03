@@ -5122,7 +5122,7 @@
     },
     "2026-12-03:VST/TLT:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796289425.1787531
+      "ts": 1796307555.0004952
     },
     "2026-12-03:SPCX/CEG:5M_ENTRY": {
       "device": "PC",
@@ -5359,9 +5359,13 @@
     "2026-12-03:FN/XAUUSD:5M_ENTRY": {
       "device": "PC",
       "ts": 1796307486.1412337
+    },
+    "2026-12-03:SR_ANCHOR_PRE:TQQQ:S1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796307504.3583689
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796307392.0637505,
-  "updated_at": "2026-12-03T14:18:06.141280+00:00"
+  "last_heartbeat_ts": 1796307499.158564,
+  "updated_at": "2026-12-03T14:19:15.000578+00:00"
 }

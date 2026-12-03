@@ -114,12 +114,12 @@
       "last_notified_at": 0.0
     },
     "VST": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796307550.88868
     },
     "TLT": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796307550.88868
     },
     "TSM": {
       "state": "NORMAL",
@@ -150,8 +150,8 @@
       "last_notified_at": 1796306438.2959585
     },
     "SAMSUNG": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796307147.996829
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "XAUUSD": {
       "state": "WATCHLIST_ENTRY_READY",
