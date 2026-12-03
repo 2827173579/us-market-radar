@@ -6,8 +6,8 @@
       "last_notified_at": 0.0
     },
     "SPY": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796329309.6890838
     },
     "QCOM": {
       "state": "NORMAL",
@@ -18,8 +18,8 @@
       "last_notified_at": 0.0
     },
     "DIA": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796329309.6890838
     },
     "AXP": {
       "state": "NORMAL",
@@ -54,8 +54,8 @@
       "last_notified_at": 0.0
     },
     "QQQ": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796329309.6890838
     },
     "COHR": {
       "state": "NORMAL",
@@ -106,8 +106,8 @@
       "last_notified_at": 0.0
     },
     "FN": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796329102.9991355
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "GOOGL": {
       "state": "NORMAL",
@@ -118,8 +118,8 @@
       "last_notified_at": 0.0
     },
     "TLT": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796329309.6890838
     },
     "TSM": {
       "state": "NORMAL",
@@ -154,8 +154,8 @@
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796329309.6890838
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
@@ -166,8 +166,8 @@
       "last_notified_at": 0.0
     },
     "GLD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796328989.2061667
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "MU": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -190,8 +190,8 @@
       "last_notified_at": 1796326494.06215
     },
     "SOXX": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796329102.9991355
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     }
   },
   "position_peaks": {}
