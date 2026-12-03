@@ -4146,7 +4146,7 @@
     },
     "2026-12-02:LUNR:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796262515.78228
+      "ts": 1796263486.7671368
     },
     "KOL_PARTIAL:2026-12-02:KOL_NVDA_SHORT_2026-12-01_3": {
       "device": "PC",
@@ -4815,9 +4815,13 @@
     "JIN10_FLASH:20261203095752527800": {
       "device": "PC",
       "ts": 1796263141.6979036
+    },
+    "2026-12-03:SR_ANCHOR:SKHYNIX:R2:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796263489.0484672
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796263262.0063243,
-  "updated_at": "2026-12-03T02:03:11.785929+00:00"
+  "last_heartbeat_ts": 1796263417.2823381,
+  "updated_at": "2026-12-03T02:04:49.048513+00:00"
 }
