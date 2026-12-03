@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796308204.768,
-  "updated_at_et": "12-03 09:30 ET",
-  "updated_at_kst": "23:30 KST",
+  "updated_at_ts": 1796308293.873,
+  "updated_at_et": "12-03 09:31 ET",
+  "updated_at_kst": "23:31 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261203223038623800",
+      "title": "【美股三大股指开盘下跌 网安股全线走强】 12月3日讯，美股开盘，道指跌1%，标普500…",
+      "summary": "【美股三大股指开盘下跌 网安股全线走强】 12月3日讯，美股开盘，道指跌1%，标普500指数跌0.7%，纳指跌0.5%。量子计算、网安股全线走强，IonQ涨9.9%，Cloudflare(NET.N)涨11.4%，IBM(IBM.N)涨5.5%，CrowdStrike(CRWD.O)涨9%。Meta Platforms(META.O)跌1.6%，欧盟升级对Meta的调查，因其涉嫌未有效打击AI诈骗广告。英伟达(NVDA.O)跌2.9%，黄仁勋今日将出席参议院听证会。Anthropic(ANT.O)上涨6%，股价升至IPO上市后最高水平。",
+      "keywords": [
+        "英伟达",
+        "标普"
+      ],
+      "pub_ts": 1796308238.0,
+      "time_et": "12-03 09:30 ET",
+      "time_bj": "22:30 BJ",
+      "time_kst": "23:30 KST",
+      "time_display": "09:30 ET / 22:30 BJ"
+    },
     {
       "id": "20261203221826596800",
       "title": "美国初请失业金人数降至57年低位，美联储加息预期稳固",
@@ -332,19 +346,6 @@
       "time_bj": "15:53 BJ",
       "time_kst": "16:53 KST",
       "time_display": "02:53 ET / 15:53 BJ"
-    },
-    {
-      "id": "20261203154327449800",
-      "title": "特朗普被曝物色新任防长，赫格塞思去留引发关注",
-      "summary": "据外媒报道，特朗普近期已向助手及政治盟友询问美国国防部长赫格塞思的潜在继任人选，中央情报局局长拉特克利夫及佛罗里达州州长德桑蒂斯等人被提及。点击查看…",
-      "keywords": [
-        "特朗普"
-      ],
-      "pub_ts": 1796283807.0,
-      "time_et": "12-03 02:43 ET",
-      "time_bj": "15:43 BJ",
-      "time_kst": "16:43 KST",
-      "time_display": "02:43 ET / 15:43 BJ"
     }
   ],
   "ticker_news": {
@@ -2533,6 +2534,13 @@
     ],
     "MU": [
       {
+        "title": "Micron vs. Sandisk: The AI Memory Boom Is Big Enough for Both. Here's the Better Buy.",
+        "url": "https://www.fool.com/investing/2026/12/03/micron-vs-sandisk-the-ai-memory-boom-is-big-enough-for-both-heres-the-better-buy/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 09:11 ET",
+        "pub_ts": 1796307062.0
+      },
+      {
         "title": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
         "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-shuffles-chip-ratings-micron-135916467.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2559,13 +2567,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 08:13 ET",
         "pub_ts": 1796303598.0
-      },
-      {
-        "title": "Micron upgraded at Goldman Sachs on ’favorable’ risk-reward after pullback",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-upgraded-goldman-sachs-favorable-130854997.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 08:08 ET",
-        "pub_ts": 1796303334.0
       }
     ],
     "SKHY": [
@@ -3365,6 +3366,13 @@
     ],
     "SAMSUNG": [
       {
+        "title": "Apple’s Global Smartphone Revenue Share Rises To 50% In Q3 Even As iPhone Shipments Fall, Reports Counterpoint Research",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-global-smartphone-revenue-share-135530928.html",
+        "source": "Stocktwits",
+        "time": "12-03 08:55 ET",
+        "pub_ts": 1796306130.0
+      },
+      {
         "title": "Apple’s iPhone Duo closes in on Samsung’s Fold8 in early sales",
         "url": "https://finance.yahoo.com/markets/stocks/articles/apple-iphone-duo-closes-samsung-132417078.html",
         "source": "Investing.com",
@@ -3391,13 +3399,6 @@
         "source": "GuruFocus.com",
         "time": "12-03 06:21 ET",
         "pub_ts": 1796296910.0
-      },
-      {
-        "title": "Asia Stocks Get Tech Boost But Gains Look Fragile",
-        "url": "https://finance.yahoo.com/m/9231fc46-5d97-3796-8d1b-9c9ccb239ce5/asia-stocks-get-tech-boost.html",
-        "source": "The Wall Street Journal",
-        "time": "12-03 01:15 ET",
-        "pub_ts": 1796278500.0
       }
     ]
   },
@@ -3460,9 +3461,9 @@
     "TSLA": 1796308204.768262,
     "HPE": 1796308204.768262,
     "OKLO": 1796308204.768262,
-    "FPS": 1796306641.1561556,
-    "MU": 1796306641.1561556,
-    "SKHY": 1796306641.1561556,
+    "FPS": 1796308293.8727934,
+    "MU": 1796308293.8727934,
+    "SKHY": 1796308293.8727934,
     "WDC": 1796306951.0064313,
     "STX": 1796306951.0064313,
     "MSTR": 1796306951.0064313,
@@ -3485,7 +3486,7 @@
     "XAUUSD": 1796307837.9007986,
     "TQQQ": 1796308204.768262,
     "SKHYNIX": 1796307837.9007986,
-    "SAMSUNG": 1796306552.4924636
+    "SAMSUNG": 1796308293.8727934
   },
   "opex_shield": {
     "date": "2026-12-03",
@@ -3504,7 +3505,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (09:18 ET / 22:18 BJ) [美联储] [加息]：美国上周初请失业金人数意外降至18.1万人，创1969年以来最低水平，但续请人数有所回升。市场预计美联储下周加息25个基点的概率达到95%。点击查看…",
+    "detail": "⚡ 最新核心快讯 (09:30 ET / 22:30 BJ) [英伟达] [标普]：【美股三大股指开盘下跌 网安股全线走强】 12月3日讯，美股开盘，道指跌1%，标普500指数跌0.7%，纳指跌0.5%。量子计算、网安股全线走强，IonQ涨9.9%，Cloudflare(N",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
