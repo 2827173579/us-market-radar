@@ -134,8 +134,8 @@
       "last_notified_at": 1796305402.255817
     },
     "WDC": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796335858.1861129
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "MRVL": {
       "state": "STOP_LOSS",
@@ -182,16 +182,16 @@
       "last_notified_at": 1796335748.6637495
     },
     "AMD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796335922.4838462
     },
     "COIN": {
       "state": "STOP_LOSS",
       "last_notified_at": 1796333719.3889987
     },
     "SOXX": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796335922.4838462
     },
     "NOW": {
       "state": "STOP_LOSS",
