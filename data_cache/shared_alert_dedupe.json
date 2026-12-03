@@ -5447,9 +5447,17 @@
     "2026-12-03:DEFENSIVE_FLIGHT:blue:-0.6": {
       "device": "PC",
       "ts": 1796308634.077312
+    },
+    "2026-12-03:XAUUSD/TLT/GLD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796308875.0896866
+    },
+    "2026-12-03:BLUE_BAND:XAUUSD:BREAK_ABOVE_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796308877.3635054
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796308581.2359939,
-  "updated_at": "2026-12-03T14:37:14.077359+00:00"
+  "last_heartbeat_ts": 1796308645.7717707,
+  "updated_at": "2026-12-03T14:41:17.363568+00:00"
 }
