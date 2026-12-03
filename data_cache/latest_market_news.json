@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796294223.161,
-  "updated_at_et": "12-03 05:37 ET",
-  "updated_at_kst": "19:37 KST",
+  "updated_at_ts": 1796294427.857,
+  "updated_at_et": "12-03 05:40 ET",
+  "updated_at_kst": "19:40 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -2755,6 +2755,13 @@
     ],
     "CRWD": [
       {
+        "title": "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
+        "url": "https://finance.yahoo.com/markets/article/the-nsa-just-issued-a-chilling-security-warning-crowdstrike-cloudflare-and-palo-alto-networks-stocks-are-soaring-102536720.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 05:25 ET",
+        "pub_ts": 1796293536.0
+      },
+      {
         "title": "Cathie Wood’s ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes",
         "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-sells-fintech-stock-that-is-up-21-this-quarter-trims-nvda-crwd-pltr-stakes/cN55SOTR9qV?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2781,50 +2788,43 @@
         "source": "Yahoo Finance",
         "time": "12-02 10:48 ET",
         "pub_ts": 1796226499.0
-      },
-      {
-        "title": "Citizens JMP Just Downgraded Zscaler, and It’s Not About Its 20% Revenue Growth",
-        "url": "https://www.tikr.com/blog/zscaler-stock-downgrade-citizens-jmp-crowdstrike-deal?ref=yahoofinance&tlnk=yf-261202-9fm72m44&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 09:05 ET",
-        "pub_ts": 1796220335.0
       }
     ],
     "BTC-USD": [
+      {
+        "title": "Bitcoin Plunges 10% as NSA, Big Tech Urge Quantum-Proof Encryption",
+        "url": "https://unchainedcrypto.com/bitcoin-plunges-10-as-nsa-big-tech-urge-quantum-proof-encryption/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 05:30 ET",
+        "pub_ts": 1796293811.0
+      },
+      {
+        "title": "Elon Musk sends blunt message on Bitcoin's security",
+        "url": "https://www.thestreet.com/crypto/markets/elon-musk-sends-blunt-message-on-bitcoins-security?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 05:24 ET",
+        "pub_ts": 1796293454.0
+      },
+      {
+        "title": "Cathie Wood Predicts This Cryptocurrency Could Soar 1,900% From Here",
+        "url": "https://www.fool.com/investing/2026/12/03/cathie-wood-predicts-this-cryptocurrency-could-soar-x-from-here/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 05:20 ET",
+        "pub_ts": 1796293202.0
+      },
+      {
+        "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
+        "url": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 05:12 ET",
+        "pub_ts": 1796292742.0
+      },
       {
         "title": "Elon Musk just perfectly explained why bitcoin prices have plunged",
         "url": "https://finance.yahoo.com/markets/crypto/article/elon-musk-just-perfectly-explained-why-bitcoin-prices-have-plunged-101006041.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-03 05:10 ET",
         "pub_ts": 1796292606.0
-      },
-      {
-        "title": "Better Buy: Dogecoin or Shiba Inu? The Answer Might Surprise You.",
-        "url": "https://www.fool.com/investing/2026/12/03/better-buy-dogecoin-shiba-inu-answer-might-surprise-you/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 04:49 ET",
-        "pub_ts": 1796291342.0
-      },
-      {
-        "title": "Bitcoin Crashes Below $54,000 as Satoshi-Era Wallets Wake Up: Who Really Sold?",
-        "url": "https://beincrypto.com/bitcoin-2026-low-satoshi-era-wallets/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 04:45 ET",
-        "pub_ts": 1796291148.0
-      },
-      {
-        "title": "Elon Musk Jokes Bitcoin Is Safe ‘For Now’ as NSA’s Post-Quantum Guidelines Trigger Industry Unease",
-        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63820587/elon-musk-jokes-bitcoin-is-safe-for-now-as-nsas-post-quantum-guidelines-trigger-industry-unease?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 04:37 ET",
-        "pub_ts": 1796290642.0
-      },
-      {
-        "title": "Bitcoin Falls Below $56,000 as Crypto Remains Under Pressure",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-56-000-081401339.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 03:14 ET",
-        "pub_ts": 1796285641.0
       }
     ],
     "COIN": [
@@ -3410,23 +3410,23 @@
     "KORU": 1796294058.0694017,
     "SOXL": 1796294058.0694017,
     "SMH": 1796294058.0694017,
-    "KSTR": 1796292811.0764518,
-    "TLT": 1796292811.0764518,
-    "SQQQ": 1796292811.0764518,
-    "GLD": 1796292811.0764518,
-    "IGV": 1796292811.0764518,
-    "SOXS": 1796292811.0764518,
-    "VIXY": 1796292811.0764518,
+    "KSTR": 1796294427.8569312,
+    "TLT": 1796294427.8569312,
+    "SQQQ": 1796294427.8569312,
+    "GLD": 1796294427.8569312,
+    "IGV": 1796294427.8569312,
+    "SOXS": 1796294427.8569312,
+    "VIXY": 1796294427.8569312,
     "NVDA": 1796293608.3950832,
-    "TSM": 1796292811.0764518,
-    "AMD": 1796292811.0764518,
-    "AVGO": 1796292811.0764518,
-    "AMAT": 1796292811.0764518,
-    "QCOM": 1796292811.0764518,
+    "TSM": 1796294427.8569312,
+    "AMD": 1796294427.8569312,
+    "AVGO": 1796294427.8569312,
+    "AMAT": 1796294427.8569312,
+    "QCOM": 1796294427.8569312,
     "MSFT": 1796293608.3950832,
     "GOOGL": 1796293608.3950832,
-    "ASML": 1796292811.0764518,
-    "KOSPI": 1796292811.0764518,
+    "ASML": 1796294427.8569312,
+    "KOSPI": 1796294427.8569312,
     "META": 1796293608.3950832,
     "AAPL": 1796293608.3950832,
     "AMZN": 1796293608.3950832,
@@ -3463,12 +3463,12 @@
     "FPS": 1796294116.4989767,
     "MU": 1796294116.4989767,
     "SKHY": 1796294116.4989767,
-    "WDC": 1796292811.0764518,
-    "STX": 1796292811.0764518,
-    "MSTR": 1796292811.0764518,
-    "SNDK": 1796292811.0764518,
-    "CRWD": 1796292811.0764518,
-    "BTC-USD": 1796292811.0764518,
+    "WDC": 1796294427.8569312,
+    "STX": 1796294427.8569312,
+    "MSTR": 1796294427.8569312,
+    "SNDK": 1796294427.8569312,
+    "CRWD": 1796294427.8569312,
+    "BTC-USD": 1796294427.8569312,
     "COIN": 1796293608.3950832,
     "LLY": 1796293608.3950832,
     "ORCL": 1796293608.3950832,
