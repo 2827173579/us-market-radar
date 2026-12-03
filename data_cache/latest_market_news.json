@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796304166.894,
-  "updated_at_et": "12-03 08:22 ET",
-  "updated_at_kst": "22:22 KST",
+  "updated_at_ts": 1796304386.302,
+  "updated_at_et": "12-03 08:26 ET",
+  "updated_at_kst": "22:26 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261203212357885800",
+      "title": "WTI原油日内大跌3.00%，现报84.78美元/桶。",
+      "summary": "WTI原油日内大跌3.00%，现报84.78美元/桶。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796304237.0,
+      "time_et": "12-03 08:23 ET",
+      "time_bj": "21:23 BJ",
+      "time_kst": "22:23 KST",
+      "time_display": "08:23 ET / 21:23 BJ"
+    },
     {
       "id": "20261203211227734800",
       "title": "整理：每日美股市场要闻速递（2026-12-03）",
@@ -333,19 +346,6 @@
       "time_bj": "15:18 BJ",
       "time_kst": "16:18 KST",
       "time_display": "02:18 ET / 15:18 BJ"
-    },
-    {
-      "id": "20261203151036272800",
-      "title": "AI基建投入再升级！Meta五年租用谷歌芯片，谷歌170亿押注佐治亚州数据中心",
-      "summary": "AI基础设施市场再现大额交易：一笔数百亿美元的芯片租赁协议，一项170亿美元的数据中心投资。Meta寻求锁定谷歌TPU算力，谷歌则继续扩大美国本土数据中心布局。",
-      "keywords": [
-        "芯片"
-      ],
-      "pub_ts": 1796281836.0,
-      "time_et": "12-03 02:10 ET",
-      "time_bj": "15:10 BJ",
-      "time_kst": "16:10 KST",
-      "time_display": "02:10 ET / 15:10 BJ"
     }
   ],
   "ticker_news": {
@@ -906,39 +906,39 @@
     ],
     "NVDA": [
       {
-        "title": "Nvidia CEO testimony live: Jensen Huang appears before Senate Banking Committee",
-        "url": "https://finance.yahoo.com/technology/live/nvidia-ceo-testimony-live-jensen-huang-appears-before-senate-banking-committee-120000965.html?.tsrc=rss",
+        "title": "Nvidia stock leads chip sector lower ahead of Jensen Huang's testimony before Congress",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-lawmakers-continue-questioning-jensen-huang-questioning-130003922.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 07:00 ET",
-        "pub_ts": 1796299200.0
+        "time": "12-03 08:00 ET",
+        "pub_ts": 1796302803.0
       },
       {
         "title": "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing",
         "url": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 07:54 ET",
-        "pub_ts": 1796302498.0
+        "time": "12-03 08:19 ET",
+        "pub_ts": 1796303996.0
       },
       {
-        "title": "Prediction: Nvidia Will Be Worth $260 by the End of 2027",
-        "url": "https://www.fool.com/investing/2026/12/03/prediction-nvidia-will-be-worth-usd260-by-the-end-of-2027/?.tsrc=rss",
+        "title": "Bitcoin selloff spurs haven demand as Nvidia testimony adds pressure",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-selloff-spurs-haven-demand-130608376.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 07:50 ET",
-        "pub_ts": 1796302202.0
+        "time": "12-03 08:06 ET",
+        "pub_ts": 1796303168.0
       },
       {
-        "title": "Nvidia shares slip ahead of Huang appearance before Senate committee",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-slip-ahead-huang-124938188.html?.tsrc=rss",
+        "title": "US Equity Futures Fall Pre-Bell as Traders Await Nvidia CEO's Senate Hearing",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-fall-pre-130115756.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 07:49 ET",
-        "pub_ts": 1796302178.0
+        "time": "12-03 08:01 ET",
+        "pub_ts": 1796302875.0
       },
       {
-        "title": "Stocks Down Pre-Bell as Traders Await Nvidia CEO's Senate Testimony",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-down-pre-bell-traders-123446719.html?.tsrc=rss",
+        "title": "Nvidia Stock Slips with Senate Set to Tackle Chip Diversion",
+        "url": "https://finance.yahoo.com/m/70305602-8141-30ab-85df-f04f83902258/nvidia-stock-slips-with.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 07:34 ET",
-        "pub_ts": 1796301286.0
+        "time": "12-03 07:55 ET",
+        "pub_ts": 1796302547.0
       }
     ],
     "TSM": [
@@ -1128,6 +1128,13 @@
     ],
     "MSFT": [
       {
+        "title": "Snowflake Stock Jumps on Strong Q3 Revenue: ETFs in Focus",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-stock-jumps-strong-q3-120000828.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 07:00 ET",
+        "pub_ts": 1796299200.0
+      },
+      {
         "title": "Snowflake Stock Surges After Revenue Beat and Fresh Microsoft Bet",
         "url": "https://finance.yahoo.com/m/eb0f7552-f421-3145-8ad4-cceb4adc4fa9/snowflake-stock-surges-after.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1135,25 +1142,18 @@
         "pub_ts": 1796294820.0
       },
       {
-        "title": "Amazon, Microsoft Among Tech Companies Backing US Push for Post-Quantum Cybersecurity",
-        "url": "https://finance.yahoo.com/technology/ai/articles/amazon-microsoft-among-tech-companies-095754958.html?.tsrc=rss",
+        "title": "Butterfly Network Appoints Patty Carrolo to Board of Directors",
+        "url": "https://finance.yahoo.com/technology/ai/articles/butterfly-network-appoints-patty-carrolo-130000713.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 04:57 ET",
-        "pub_ts": 1796291874.0
+        "time": "12-03 08:00 ET",
+        "pub_ts": 1796302800.0
       },
       {
-        "title": "Forget Microsoft: AMD Has More to Lose If OpenAI Can’t Pay for 6 Gigawatts",
-        "url": "https://www.tikr.com/blog/forget-microsoft-amd-has-more-to-lose-if-openai-cant-pay-for-6-gigawatts?ref=yahoofinance&tlnk=yf-261203-6gqhrwh6&.tsrc=rss",
+        "title": "How Would You Fix Strategy's Money-Losing Software Business?",
+        "url": "https://www.trefis.com/stock/mstr/articles/631020/how-would-you-fix-strategy-s-money-losing-software-business/2026-12-03?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 04:21 ET",
-        "pub_ts": 1796289673.0
-      },
-      {
-        "title": "Microsoft’s Copilot Has “Less Than 50 Million” Users, per Karen Finerman. That’s a Problem for Its Capex",
-        "url": "https://www.tikr.com/blog/microsofts-copilot-has-less-than-50-million-users-per-karen-finerman-thats-a-problem-for-its-capex?ref=yahoofinance&tlnk=yf-261203-hvgwwm32&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 04:10 ET",
-        "pub_ts": 1796289017.0
+        "time": "12-03 07:44 ET",
+        "pub_ts": 1796301876.0
       },
       {
         "title": "Update: Market Chatter: Apple Alleges OpenAI Stole at Least 481 Trade Secrets",
@@ -1172,6 +1172,20 @@
         "pub_ts": 1796299200.0
       },
       {
+        "title": "Bitcoin Falls to 28-Month Low as Cryptography Fears Rattle Crypto Markets",
+        "url": "https://www.cryptoprowl.com/releases/bitcoin-falls-to-28-month-low-as-cryptography-fears-rattle-crypto-markets-8191?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 08:07 ET",
+        "pub_ts": 1796303220.0
+      },
+      {
+        "title": "Hadrian launches Hadrian Legion, putting its hackers and their research in the spotlight",
+        "url": "https://finance.yahoo.com/technology/ai/articles/hadrian-launches-hadrian-legion-putting-130000502.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 08:00 ET",
+        "pub_ts": 1796302800.0
+      },
+      {
         "title": "Oracle to Face Bondholders Who Say It Hid Its OpenAI Risk",
         "url": "https://247wallst.com/investing/2026/12/03/oracle-to-face-bondholders-who-say-it-hid-its-openai-risk/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1179,25 +1193,11 @@
         "pub_ts": 1796301512.0
       },
       {
-        "title": "What's The Biggest Threat To Alphabet Stock?",
-        "url": "https://www.trefis.com/stock/googl/articles/630914/what-s-the-biggest-threat-to-alphabet-stock/2026-12-03?.tsrc=rss",
+        "title": "Why Encryption Panic Is Lighting a Fire Under Quantum Stocks",
+        "url": "https://finance.yahoo.com/m/45804982-52f3-39db-abe4-72f9f25b495d/why-encryption-panic-is.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 07:07 ET",
-        "pub_ts": 1796299632.0
-      },
-      {
-        "title": "Take the cash or expand? How Five Iron's founders made the call",
-        "url": "https://finance.yahoo.com/video/cash-expand-five-irons-founders-120000815.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 07:00 ET",
-        "pub_ts": 1796299200.0
-      },
-      {
-        "title": "Why Is Palo Alto Networks Stock Surging Today?",
-        "url": "https://investorshub.advfn.com/market-news/article/41175/why-is-palo-alto-networks-stock-surging-today?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 06:51 ET",
-        "pub_ts": 1796298695.0
+        "time": "12-03 07:28 ET",
+        "pub_ts": 1796300880.0
       }
     ],
     "ASML": [
@@ -1371,21 +1371,28 @@
         "pub_ts": 1796301360.0
       },
       {
+        "title": "CoreWeave vs. Amazon: What a 5-Percentage-Point Borrowing Gap Means as AI Debt Comes Due in 2027–2029",
+        "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-vs-amazon-5-percentage-120009505.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 07:00 ET",
+        "pub_ts": 1796299209.0
+      },
+      {
         "title": "NIQ Launches Beauty Channel, Advancing The Full View™ of Beauty",
         "url": "https://finance.yahoo.com/media-advertising/articles/niq-launches-beauty-channel-advancing-114500005.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-03 06:45 ET",
         "pub_ts": 1796298300.0
-      },
-      {
-        "title": "Cybersecurity Stocks Surge As Apple, Google And Other Tech Giants Back Encryption Upgrades Amid AI Threats",
-        "url": "https://stocktwits.com/news-articles/markets/equity/cybersecurity-stocks-surge-as-apple-google-and-other-tech-giants-back-encryption-upgrades-amid-ai-threats/cN55nfjR9qt?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 06:09 ET",
-        "pub_ts": 1796296196.0
       }
     ],
     "PLTR": [
+      {
+        "title": "Palantir Stock Monitors Multiple Buy Points. Wall Street Watches.",
+        "url": "https://finance.yahoo.com/m/77e8ff80-8919-3845-a517-d443bc156f91/palantir-stock-monitors.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 08:00 ET",
+        "pub_ts": 1796302841.0
+      },
       {
         "title": "Cathie Wood’s ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes",
         "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-sells-fintech-stock-that-is-up-21-this-quarter-trims-nvda-crwd-pltr-stakes/cN55SOTR9qV?.tsrc=rss",
@@ -1413,13 +1420,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 14:15 ET",
         "pub_ts": 1796238918.0
-      },
-      {
-        "title": "Palantir Stock Nearly Flat Over a Year: Is PLTR Worth Buying Now?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-nearly-flat-over-171300735.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 12:13 ET",
-        "pub_ts": 1796231580.0
       }
     ],
     "CRWV": [
@@ -1438,6 +1438,13 @@
         "pub_ts": 1796299632.0
       },
       {
+        "title": "CoreWeave vs. Amazon: What a 5-Percentage-Point Borrowing Gap Means as AI Debt Comes Due in 2027–2029",
+        "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-vs-amazon-5-percentage-120009505.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 07:00 ET",
+        "pub_ts": 1796299209.0
+      },
+      {
         "title": "CoreWeave's $39B CapEx Ambitions: Can AI Demand Justify the Spend?",
         "url": "https://finance.yahoo.com/technology/ai/articles/coreweaves-39b-capex-ambitions-ai-112100255.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1450,13 +1457,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 06:13 ET",
         "pub_ts": 1796296393.0
-      },
-      {
-        "title": "CRWV Stock Crashes 42% in 3 Months: Should You Bet, Hold or Fold?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/crwv-stock-crashes-42-3-110400892.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 06:04 ET",
-        "pub_ts": 1796295840.0
       }
     ],
     "NBIS": [
@@ -1535,6 +1535,13 @@
     ],
     "BE": [
       {
+        "title": "While Everyone’s Talking About Bloom Energy, Smart Money Is Watching Vertiv",
+        "url": "https://247wallst.com/investing/2026/12/03/while-everyones-talking-about-bloom-energy-smart-money-is-watching-vertiv/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 08:06 ET",
+        "pub_ts": 1796303179.0
+      },
+      {
         "title": "Bloom Energy Is Up Over 120% This Year. Can It Keep Running?",
         "url": "https://247wallst.com/investing/2026/12/03/bloom-energy-is-up-over-120-this-year-can-it-keep-running/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1561,13 +1568,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 14:15 ET",
         "pub_ts": 1796238902.0
-      },
-      {
-        "title": "What Triggered Bloom Energy Stock's Move?",
-        "url": "https://www.trefis.com/stock/be/articles/630640/what-triggered-bloom-energy-stock-s-move/2026-12-02?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 12:47 ET",
-        "pub_ts": 1796233647.0
       }
     ],
     "APLD": [
@@ -1609,11 +1609,25 @@
     ],
     "VST": [
       {
+        "title": "ERock Announces 486 MW Agreement to Supply Onsite Power for West Texas AI Data Center Campus",
+        "url": "https://finance.yahoo.com/energy/articles/erock-announces-486-mw-agreement-130000564.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 08:00 ET",
+        "pub_ts": 1796302800.0
+      },
+      {
         "title": "Why Has Vistra Gone Quiet On This Business?",
         "url": "https://www.trefis.com/stock/vst/articles/630988/why-has-vistra-gone-quiet-on-this-business/2026-12-03?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-03 07:31 ET",
         "pub_ts": 1796301084.0
+      },
+      {
+        "title": "Vistra and Constellation Energy Soar 11% in a Week as AI Power Stocks Roar Back. Time to Buy?",
+        "url": "https://www.tikr.com/blog/vistra-and-constellation-energy-soar-11-in-a-week-as-ai-power-stocks-roar-back-time-to-buy?ref=yahoofinance&tlnk=yf-261203-v3c44fp3&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 05:48 ET",
+        "pub_ts": 1796294922.0
       },
       {
         "title": "Sector Update: Energy",
@@ -1628,20 +1642,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 11:32 ET",
         "pub_ts": 1796229155.0
-      },
-      {
-        "title": "IPPs see power supply hedging, load management as keys to affordability",
-        "url": "https://www.utilitydive.com/news/constellation-nrg-vistra-hedging-load-management-affordability/876131/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 10:13 ET",
-        "pub_ts": 1796224431.0
-      },
-      {
-        "title": "Can Vistra's Enphase Deal Strengthen Its Texas Home Battery Business?",
-        "url": "https://finance.yahoo.com/energy/articles/vistras-enphase-deal-strengthen-texas-140200577.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 09:02 ET",
-        "pub_ts": 1796220120.0
       }
     ],
     "COHR": [
@@ -2830,6 +2830,13 @@
     ],
     "COIN": [
       {
+        "title": "Strategy, Coinbase, Nvidia, Salesforce, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/152bfac6-7cfb-3377-8d7c-dae287979aeb/strategy%2C-coinbase%2C-nvidia%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 07:41 ET",
+        "pub_ts": 1796301660.0
+      },
+      {
         "title": "Why Is Coinbase Stock Tumbling Today?",
         "url": "https://investorshub.advfn.com/market-news/article/41171/why-is-coinbase-stock-tumbling-today?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2856,16 +2863,16 @@
         "source": "Yahoo Finance",
         "time": "12-02 12:34 ET",
         "pub_ts": 1796232892.0
-      },
-      {
-        "title": "Coinbase has some love advice for crypto investors",
-        "url": "https://www.thestreet.com/crypto/markets/coinbase-has-some-love-advice-for-crypto-investors?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 12:28 ET",
-        "pub_ts": 1796232491.0
       }
     ],
     "LLY": [
+      {
+        "title": "Kylo Peptides Highlights Retatrutide and GLP-3 Research as Phase 3 Trials Advance",
+        "url": "https://finance.yahoo.com/healthcare/articles/kylo-peptides-highlights-retatrutide-glp-125400395.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 07:54 ET",
+        "pub_ts": 1796302440.0
+      },
       {
         "title": "Podcast: What’s next for the obesity sector in 2027?",
         "url": "https://www.pharmaceutical-technology.com/features/podcast-whats-next-for-the-obesity-sector-in-2027/?.tsrc=rss",
@@ -2893,16 +2900,23 @@
         "source": "Yahoo Finance",
         "time": "12-02 15:29 ET",
         "pub_ts": 1796243391.0
-      },
-      {
-        "title": "Sector Update: Healthcare Stocks Gain Wednesday Afternoon",
-        "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-gain-wednesday-184323695.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 13:43 ET",
-        "pub_ts": 1796237003.0
       }
     ],
     "ORCL": [
+      {
+        "title": "Oracle (ORCL) Joins Push For Faster Post Quantum Encryption Adoption",
+        "url": "https://finance.yahoo.com/technology/ai/articles/oracle-orcl-joins-push-faster-130950900.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 08:09 ET",
+        "pub_ts": 1796303390.0
+      },
+      {
+        "title": "Kern Medical Expands Relationship with Oracle Health to Advance Connected Care and Reduce Administrative Burden",
+        "url": "https://finance.yahoo.com/healthcare/articles/kern-medical-expands-relationship-oracle-130300452.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 08:03 ET",
+        "pub_ts": 1796302980.0
+      },
       {
         "title": "Oracle to Face Bondholders Who Say It Hid Its OpenAI Risk",
         "url": "https://247wallst.com/investing/2026/12/03/oracle-to-face-bondholders-who-say-it-hid-its-openai-risk/?.tsrc=rss",
@@ -2923,20 +2937,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 05:30 ET",
         "pub_ts": 1796293811.0
-      },
-      {
-        "title": "Cybersecurity Stocks Surge As Apple, Google And Other Tech Giants Back Encryption Upgrades Amid AI Threats",
-        "url": "https://stocktwits.com/news-articles/markets/equity/cybersecurity-stocks-surge-as-apple-google-and-other-tech-giants-back-encryption-upgrades-amid-ai-threats/cN55nfjR9qt?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 06:09 ET",
-        "pub_ts": 1796296196.0
-      },
-      {
-        "title": "Google Just Said It Expects More Partners to Sell Its AI Chips. Here's What I Think of Alphabet Stock Now.",
-        "url": "https://www.fool.com/investing/2026/12/03/google-just-said-it-expects-more-partners-to-sell-its-ai-chips-here-s-what-i-think-of-alphabet-stock-now/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 03:57 ET",
-        "pub_ts": 1796288221.0
       }
     ],
     "MRNA": [
@@ -3407,7 +3407,7 @@
     "IWM": 1796303414.780548,
     "SOXX": 1796303414.780548,
     "SPY": 1796303414.780548,
-    "QQQ": 1796302804.3622591,
+    "QQQ": 1796304386.3015602,
     "KORU": 1796303414.780548,
     "SOXL": 1796303414.780548,
     "SMH": 1796303414.780548,
@@ -3418,35 +3418,35 @@
     "IGV": 1796303767.0902197,
     "SOXS": 1796303767.0902197,
     "VIXY": 1796303767.0902197,
-    "NVDA": 1796302804.3622591,
+    "NVDA": 1796304386.3015602,
     "TSM": 1796303767.0902197,
     "AMD": 1796303767.0902197,
     "AVGO": 1796303767.0902197,
     "AMAT": 1796303767.0902197,
     "QCOM": 1796303767.0902197,
-    "MSFT": 1796302804.3622591,
-    "GOOGL": 1796302804.3622591,
+    "MSFT": 1796304386.3015602,
+    "GOOGL": 1796304386.3015602,
     "ASML": 1796303767.0902197,
     "KOSPI": 1796303767.0902197,
-    "META": 1796302804.3622591,
-    "AAPL": 1796302804.3622591,
-    "AMZN": 1796302804.3622591,
-    "PLTR": 1796302804.3622591,
-    "CRWV": 1796302804.3622591,
-    "NBIS": 1796302804.3622591,
-    "NOW": 1796302804.3622591,
-    "BE": 1796302804.3622591,
-    "APLD": 1796302804.3622591,
-    "VST": 1796302804.3622591,
-    "COHR": 1796302804.3622591,
-    "CRDO": 1796302804.3622591,
-    "MRVL": 1796302804.3622591,
-    "AXTI": 1796302804.3622591,
-    "AAOI": 1796302804.3622591,
-    "LITE": 1796302804.3622591,
+    "META": 1796304386.3015602,
+    "AAPL": 1796304386.3015602,
+    "AMZN": 1796304386.3015602,
+    "PLTR": 1796304386.3015602,
+    "CRWV": 1796304386.3015602,
+    "NBIS": 1796304386.3015602,
+    "NOW": 1796304386.3015602,
+    "BE": 1796304386.3015602,
+    "APLD": 1796304386.3015602,
+    "VST": 1796304386.3015602,
+    "COHR": 1796304386.3015602,
+    "CRDO": 1796304386.3015602,
+    "MRVL": 1796304386.3015602,
+    "AXTI": 1796304386.3015602,
+    "AAOI": 1796304386.3015602,
+    "LITE": 1796304386.3015602,
     "GLW": 1796303180.906685,
     "ASTS": 1796303414.780548,
-    "FN": 1796302804.3622591,
+    "FN": 1796304386.3015602,
     "SPCX": 1796303414.780548,
     "RKLB": 1796303414.780548,
     "FLY": 1796303414.780548,
@@ -3470,10 +3470,10 @@
     "SNDK": 1796303767.0902197,
     "CRWD": 1796303767.0902197,
     "BTC-USD": 1796303767.0902197,
-    "COIN": 1796302804.3622591,
-    "LLY": 1796302804.3622591,
-    "ORCL": 1796302804.3622591,
-    "MRNA": 1796302804.3622591,
+    "COIN": 1796304386.3015602,
+    "LLY": 1796304386.3015602,
+    "ORCL": 1796304386.3015602,
+    "MRNA": 1796304386.3015602,
     "MCD": 1796303180.906685,
     "NKE": 1796303180.906685,
     "V": 1796303180.906685,
@@ -3505,7 +3505,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (08:12 ET / 21:12 BJ) [芯片] [英伟达] [微软]：重要新闻 1. 美国国家安全局敦促立即升级加密技术。 个股新闻 1. 辉瑞(PFE.N)创新抗菌药物思福诺®获批在华生产。 2. 雪佛龙(CVX.N)宣布2027年资本支出预算为185亿至1",
+    "detail": "⚡ 最新核心快讯 (08:23 ET / 21:23 BJ) [原油]：WTI原油日内大跌3.00%，现报84.78美元/桶。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
