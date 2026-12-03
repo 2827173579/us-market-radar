@@ -150,8 +150,8 @@
       "last_notified_at": 1796339226.4966657
     },
     "SAMSUNG": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796341045.4679897
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "XAUUSD": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -182,20 +182,20 @@
       "last_notified_at": 0.0
     },
     "AMD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796340753.6573234
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "COIN": {
       "state": "STOP_LOSS",
       "last_notified_at": 1796340922.7807288
     },
     "SOXX": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796340986.4901948
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "NOW": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796333852.5684407
+      "last_notified_at": 1796341094.6800003
     }
   },
   "position_peaks": {}
