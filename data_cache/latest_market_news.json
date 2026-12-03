@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796341145.194,
-  "updated_at_et": "12-03 18:39 ET",
-  "updated_at_kst": "08:39 KST",
+  "updated_at_ts": 1796341376.656,
+  "updated_at_et": "12-03 18:42 ET",
+  "updated_at_kst": "08:42 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261204074024151800",
+      "title": "黄仁勋参议院听证会遭两党猛烈围攻！诚信与领导能力受拷问，英伟达调查继续升级",
+      "summary": "3小时的公开质询火药味十足，两党对英伟达出口管制和国家安全管理措施表达不满，黄仁勋的诚信、判断力乃至领导能力受到公开质疑。更大的压力还在后面。点击查看...",
+      "keywords": [
+        "英伟达"
+      ],
+      "pub_ts": 1796341224.0,
+      "time_et": "12-03 18:40 ET",
+      "time_bj": "07:40 BJ",
+      "time_kst": "08:40 KST",
+      "time_display": "18:40 ET / 07:40 BJ"
+    },
     {
       "id": "20261204070702086800",
       "title": "全球财经早餐 | 2026年12月4日",
@@ -338,19 +351,6 @@
       "time_bj": "21:12 BJ",
       "time_kst": "22:12 KST",
       "time_display": "08:12 ET / 21:12 BJ"
-    },
-    {
-      "id": "20261203211213479800",
-      "title": "【特朗普否认计划撤换赫格塞思 重申可以很快结束伊朗冲突】 12月3日讯，美国总统特朗普发…",
-      "summary": "【特朗普否认计划撤换赫格塞思 重申可以很快结束伊朗冲突】 12月3日讯，美国总统特朗普发文称：《华盛顿邮报》发表的有关我正寻求替换美国国防部长皮特·赫格塞思的报道纯属虚假，完全毫无根据。他们甚至从未向我求证过！我同意皮特是个“狠角色”，但事实上，对于战争部长这一职位来说，这恰恰是我想要的人选。皮特很聪明、强硬，而且真正热爱美国。我们在委内瑞拉仅用一天就赢得了战争，目前正在狠狠打击伊朗，实施着海军历史上最出色的封锁行动，而且甚至没有动用大规模武力。我们可以非常迅速地结束这一切。我对皮特·赫格塞思的工作表现非常满意！",
-      "keywords": [
-        "特朗普"
-      ],
-      "pub_ts": 1796303533.0,
-      "time_et": "12-03 08:12 ET",
-      "time_bj": "21:12 BJ",
-      "time_kst": "22:12 KST",
-      "time_display": "08:12 ET / 21:12 BJ"
     }
   ],
   "ticker_news": {
@@ -361,6 +361,13 @@
         "source": "Yahoo Finance",
         "time": "12-01 06:11 ET",
         "pub_ts": 1796123477.0
+      },
+      {
+        "title": "S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony — NVDA, COIN, AI, TSLA In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-higher-as-investors-digest-jensen-huang-s-public-testimony-nvda-coin-ai-tsla-in-focus/cN5ddSUR9Ap?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 18:08 ET",
+        "pub_ts": 1796339307.0
       },
       {
         "title": "The Dow Is Up 6.5% in 7 Days While Nvidia Drags Tech Down",
@@ -382,13 +389,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 17:54 ET",
         "pub_ts": 1796165687.0
-      },
-      {
-        "title": "U.S. Stock Futures Build on Last Week’s Tech Recovery; All Eyes on Huang’s Congressional Hearings",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-build-last-214001540.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-30 16:40 ET",
-        "pub_ts": 1796074801.0
       }
     ],
     "IWM": [
@@ -495,11 +495,11 @@
         "pub_ts": 1796228654.0
       },
       {
-        "title": "Holding Nvidia At $152? Some Recoveries Took Years",
-        "url": "https://www.trefis.com/stock/nvda/articles/630828/holding-nvidia-at-152-some-recoveries-took-years/2026-12-03?.tsrc=rss",
+        "title": "S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony — NVDA, COIN, AI, TSLA In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-higher-as-investors-digest-jensen-huang-s-public-testimony-nvda-coin-ai-tsla-in-focus/cN5ddSUR9Ap?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 10:46 ET",
-        "pub_ts": 1796312819.0
+        "time": "12-03 18:08 ET",
+        "pub_ts": 1796339307.0
       }
     ],
     "QQQ": [
@@ -2419,11 +2419,11 @@
         "pub_ts": 1796333030.0
       },
       {
-        "title": "Elon Musk: No injuries so far in Tesla robotaxis",
-        "url": "https://www.axios.com/2026/12/03/elon-musk-tesla-annual-meeting#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
+        "title": "Elon Musk’s Tesla chip cut sends major signal on Micron stock",
+        "url": "https://www.thestreet.com/investing/stocks/elon-musk-tesla-chip-cut-micron-stock?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 17:25 ET",
-        "pub_ts": 1796336713.0
+        "time": "12-03 18:17 ET",
+        "pub_ts": 1796339820.0
       }
     ],
     "HPE": [
@@ -3293,25 +3293,25 @@
         "pub_ts": 1796334142.0
       },
       {
+        "title": "Crypto billionaires reveal their quantum playbook",
+        "url": "https://www.thestreet.com/crypto/markets/crypto-billionaires-reveal-their-quantum-playbook?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 18:30 ET",
+        "pub_ts": 1796340600.0
+      },
+      {
         "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 18:06 ET",
-        "pub_ts": 1796339180.0
+        "time": "12-03 18:16 ET",
+        "pub_ts": 1796339784.0
       },
       {
-        "title": "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
-        "url": "https://finance.yahoo.com/m/ea109eda-3478-35c6-8ecb-faa3d818d9d2/crypto-leaders-call-for.html?.tsrc=rss",
+        "title": "Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/152bfac6-7cfb-3377-8d7c-dae287979aeb/nvidia%2C-palo-alto%2C-strategy%2C.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 16:58 ET",
-        "pub_ts": 1796335136.0
-      },
-      {
-        "title": "A Stark Warning: The “AI Debt Crisis Is Getting Worse.” Here’s Who Falls First.",
-        "url": "https://www.tikr.com/blog/a-stark-warning-the-ai-debt-crisis-is-getting-worse-heres-who-falls-first?ref=yahoofinance&tlnk=yf-261203-mc8j3w32&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 16:29 ET",
-        "pub_ts": 1796333381.0
+        "time": "12-03 17:13 ET",
+        "pub_ts": 1796335980.0
       }
     ],
     "XAUUSD": [
@@ -3401,14 +3401,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796339732.9762533,
-    "IWM": 1796339732.9762533,
-    "SOXX": 1796339732.9762533,
-    "SPY": 1796339732.9762533,
+    "DIA": 1796341376.6562378,
+    "IWM": 1796341376.6562378,
+    "SOXX": 1796341376.6562378,
+    "SPY": 1796341376.6562378,
     "QQQ": 1796340323.0980763,
-    "KORU": 1796339732.9762533,
-    "SOXL": 1796339732.9762533,
-    "SMH": 1796339732.9762533,
+    "KORU": 1796341376.6562378,
+    "SOXL": 1796341376.6562378,
+    "SMH": 1796341376.6562378,
     "KSTR": 1796340323.0980763,
     "TLT": 1796340323.0980763,
     "SQQQ": 1796340323.0980763,
@@ -3443,23 +3443,23 @@
     "AAOI": 1796340385.1974287,
     "LITE": 1796340385.1974287,
     "GLW": 1796340733.7930384,
-    "ASTS": 1796339732.9762533,
+    "ASTS": 1796341376.6562378,
     "FN": 1796340385.1974287,
-    "SPCX": 1796339732.9762533,
-    "RKLB": 1796339732.9762533,
-    "FLY": 1796339732.9762533,
-    "LUNR": 1796339732.9762533,
-    "NASA": 1796339732.9762533,
-    "KO": 1796339732.9762533,
-    "INTC": 1796339732.9762533,
-    "AXP": 1796339732.9762533,
-    "VRT": 1796339732.9762533,
-    "DELL": 1796339732.9762533,
-    "CEG": 1796339732.9762533,
-    "TSLA": 1796339732.9762533,
-    "HPE": 1796339732.9762533,
-    "OKLO": 1796339732.9762533,
-    "FPS": 1796339732.9762533,
+    "SPCX": 1796341376.6562378,
+    "RKLB": 1796341376.6562378,
+    "FLY": 1796341376.6562378,
+    "LUNR": 1796341376.6562378,
+    "NASA": 1796341376.6562378,
+    "KO": 1796341376.6562378,
+    "INTC": 1796341376.6562378,
+    "AXP": 1796341376.6562378,
+    "VRT": 1796341376.6562378,
+    "DELL": 1796341376.6562378,
+    "CEG": 1796341376.6562378,
+    "TSLA": 1796341376.6562378,
+    "HPE": 1796341376.6562378,
+    "OKLO": 1796341376.6562378,
+    "FPS": 1796341376.6562378,
     "MU": 1796340323.0980763,
     "SKHY": 1796340323.0980763,
     "WDC": 1796340323.0980763,
@@ -3480,9 +3480,9 @@
     "XOM": 1796340733.7930384,
     "PEP": 1796340733.7930384,
     "CAT": 1796340733.7930384,
-    "ANT": 1796339732.9762533,
+    "ANT": 1796341376.6562378,
     "XAUUSD": 1796340733.7930384,
-    "TQQQ": 1796339732.9762533,
+    "TQQQ": 1796341376.6562378,
     "SKHYNIX": 1796340733.7930384,
     "SAMSUNG": 1796340323.0980763
   },
@@ -3503,7 +3503,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (18:07 ET / 07:07 BJ) [加息] [非农] [特朗普]：非农前特朗普称沃什来电谈经济强劲，或为加息提前打招呼；AI巨头密码学研究惊动美政府，波兰央行黄金储备达700吨并考虑上调目标……昨日今晨，全球都发生了哪些大事？",
+    "detail": "⚡ 最新核心快讯 (18:40 ET / 07:40 BJ) [英伟达]：3小时的公开质询火药味十足，两党对英伟达出口管制和国家安全管理措施表达不满，黄仁勋的诚信、判断力乃至领导能力受到公开质疑。更大的压力还在后面。点击查看...",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
