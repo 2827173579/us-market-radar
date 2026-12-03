@@ -38,8 +38,8 @@
       "last_notified_at": 0.0
     },
     "KSTR": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796319279.4788268
     },
     "DELL": {
       "state": "NORMAL",
@@ -87,7 +87,7 @@
     },
     "MSTR": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796311971.357452
+      "last_notified_at": 1796319279.4788268
     },
     "BE": {
       "state": "NORMAL",
@@ -122,8 +122,8 @@
       "last_notified_at": 1796318735.7796133
     },
     "TSM": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796318613.9569504
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "LLY": {
       "state": "NORMAL",
@@ -134,8 +134,8 @@
       "last_notified_at": 1796305402.255817
     },
     "WDC": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796319279.4788268
     },
     "MRVL": {
       "state": "STOP_LOSS",
@@ -154,20 +154,20 @@
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796319279.4788268
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
       "last_notified_at": 1796315640.6663377
     },
     "VRT": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796318970.1881173
-    },
-    "GLD": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "GLD": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796319279.4788268
     },
     "MU": {
       "state": "NORMAL",
@@ -178,12 +178,16 @@
       "last_notified_at": 0.0
     },
     "GLW": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796319023.7981586
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "AMD": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "COIN": {
+      "state": "STOP_LOSS",
+      "last_notified_at": 1796319279.4788268
     }
   },
   "position_peaks": {}
