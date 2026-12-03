@@ -5482,7 +5482,7 @@
     },
     "2026-12-03:BLUE_BAND:TQQQ:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796327253.346971
+      "ts": 1796328007.242326
     },
     "2026-12-03:BLUE_BAND:SQQQ:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
@@ -5594,11 +5594,11 @@
     },
     "2026-12-03:BLUE_BAND:QQQ:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796327644.5186322
+      "ts": 1796328108.3086119
     },
     "2026-12-03:BLUE_BAND:QQQ:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796327655.9746077
+      "ts": 1796328004.6607244
     },
     "2026-12-03:WDC/LUNR:5M_ENTRY": {
       "device": "PC",
@@ -5622,7 +5622,7 @@
     },
     "2026-12-03:BLUE_BAND:TQQQ:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796327628.4841337
+      "ts": 1796328109.77719
     },
     "2026-12-03:DEFENSIVE_FLIGHT:green:-2.2": {
       "device": "PC",
@@ -5654,7 +5654,7 @@
     },
     "2026-12-03:BLUE_BAND:SQQQ:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796327630.0290499
+      "ts": 1796328150.1992779
     },
     "2026-12-03:FN/AXP/GLD:5M_ENTRY": {
       "device": "PC",
@@ -6138,7 +6138,7 @@
     },
     "2026-12-03:BLUE_BAND:SOXX:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796327855.3726184
+      "ts": 1796328148.9717124
     },
     "2026-12-03:XAUUSD/GLW/MU/AMD/FN/SKHY/WDC/NKE/QQQ/DIA/SOXX/KSTR:5M_ENTRY": {
       "device": "PC",
@@ -6150,7 +6150,7 @@
     },
     "2026-12-03:BLUE_BAND:SOXX:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796327853.2103016
+      "ts": 1796328122.9227123
     },
     "2026-12-03:RKLB/SPY:5M_ENTRY": {
       "device": "PC",
@@ -6323,9 +6323,17 @@
     "2026-12-03:AMD/SPCX/QQQ/SPY/IGV:5M_ENTRY": {
       "device": "PC",
       "ts": 1796327712.832655
+    },
+    "2026-12-03:AMD/LUNR/SKHY/QQQ/SPY/DIA/TLT/GLD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796328145.1547458
+    },
+    "JIN10_FLASH:20261204035737518800": {
+      "device": "PC",
+      "ts": 1796328149.057256
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796327801.349828,
-  "updated_at": "2026-12-03T19:57:35.372678+00:00"
+  "last_heartbeat_ts": 1796327867.2776592,
+  "updated_at": "2026-12-03T20:02:30.199332+00:00"
 }
