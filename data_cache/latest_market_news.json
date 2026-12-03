@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796267352.671,
-  "updated_at_et": "12-02 22:09 ET",
-  "updated_at_kst": "12:09 KST",
+  "updated_at_ts": 1796267597.583,
+  "updated_at_et": "12-02 22:13 ET",
+  "updated_at_kst": "12:13 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261203111209737800",
+      "title": "iPhone Duo裂屏问题持续发酵！维修零件告急，换机也要排队",
+      "summary": "屏幕开裂、铰链凸起、外壳错位！苹果首款折叠屏手机遭遇多重质量投诉，但门店缺屏幕、缺配件，连替换机也不一定有。",
+      "keywords": [
+        "苹果"
+      ],
+      "pub_ts": 1796267529.0,
+      "time_et": "12-02 22:12 ET",
+      "time_bj": "11:12 BJ",
+      "time_kst": "12:12 KST",
+      "time_display": "22:12 ET / 11:12 BJ"
+    },
     {
       "id": "20261203110149207800",
       "title": "【期货盯盘神器专属文章】摩根大通警告2027年美国仍面临能源驱动型通胀冲击，柴油若破10…",
@@ -325,19 +338,6 @@
       "time_bj": "23:26 BJ",
       "time_kst": "00:26 KST",
       "time_display": "10:26 ET / 23:26 BJ"
-    },
-    {
-      "id": "20261202232534542800",
-      "title": "市场消息：英伟达CEO黄仁勋抵达华盛顿GTC大会现场，计划在活动上发言。",
-      "summary": "市场消息：英伟达CEO黄仁勋抵达华盛顿GTC大会现场，计划在活动上发言。",
-      "keywords": [
-        "英伟达"
-      ],
-      "pub_ts": 1796225134.0,
-      "time_et": "12-02 10:25 ET",
-      "time_bj": "23:25 BJ",
-      "time_kst": "00:25 KST",
-      "time_display": "10:25 ET / 23:25 BJ"
     }
   ],
   "ticker_news": {
@@ -1675,6 +1675,13 @@
     ],
     "CRDO": [
       {
+        "title": "Credo Technology Group: 3 Key Takeaways for Long-Term Investors",
+        "url": "https://www.fool.com/earnings/takeaways/2026/12/02/credo-technology-group-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 21:39 ET",
+        "pub_ts": 1796265561.0
+      },
+      {
         "title": "Why Credo Technology Group Stock Tumbled Today",
         "url": "https://www.fool.com/investing/2026/12/02/why-credo-technology-group-stock-tumbled-today/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1701,16 +1708,23 @@
         "source": "Yahoo Finance",
         "time": "12-02 11:27 ET",
         "pub_ts": 1796228838.0
-      },
-      {
-        "title": "Arista Networks Just Gained 16% in a Week: Take Profits, or Buy More?",
-        "url": "https://www.tikr.com/blog/arista-networks-just-gained-16-in-a-week-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261202-m7g2rq49&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 11:05 ET",
-        "pub_ts": 1796227543.0
       }
     ],
     "MRVL": [
+      {
+        "title": "Marvell Erases a 6% Premarket Drop as Its Record Quarter Outweighs Doubts About the Lumentum Deal’s Math",
+        "url": "https://www.tikr.com/blog/marvell-erases-a-6-premarket-drop-as-its-record-quarter-outweighs-doubts-about-the-lumentum-deals-math?ref=yahoofinance&tlnk=yf-261202-2mr42rx4&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 21:40 ET",
+        "pub_ts": 1796265657.0
+      },
+      {
+        "title": "Lumentum Ends Higher With Marvell After a Premarket Slide. Marvell’s CEO Is “Increasingly Optimistic” the Deal Closes by 2027",
+        "url": "https://www.tikr.com/blog/lumentum-ends-higher-with-marvell-after-a-premarket-slide-marvells-ceo-is-increasingly-optimistic-the-deal-closes-by-2027?ref=yahoofinance&tlnk=yf-261202-r29vx22p&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 21:40 ET",
+        "pub_ts": 1796265624.0
+      },
       {
         "title": "Marvell Technology Defends Lumentum Deal, Sees $60 Billion AI Connectivity Opportunity",
         "url": "https://www.marketbeat.com/instant-alerts/event-marvell-technology-defends-lumentum-deal-sees-60-billion-ai-connectivity-opportunity-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
@@ -1719,32 +1733,18 @@
         "pub_ts": 1796260377.0
       },
       {
+        "title": "Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/c7f11444-dd8a-3953-90b5-4c69dd0eea2d/nvidia%2C-marvell%2C-astera-labs%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 20:05 ET",
+        "pub_ts": 1796259900.0
+      },
+      {
         "title": "3 AI Chip Stocks Just Flashed the Same Warning. Here's What Investors Should Do",
         "url": "https://www.fool.com/investing/2026/12/02/3-ai-chip-stocks-just-flashed-the-same-warning-here-s-what-investors-should-do/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-02 17:56 ET",
         "pub_ts": 1796252172.0
-      },
-      {
-        "title": "Stock Market Today, Dec. 2: Marvell Rises on Record Revenue and Raised Outlook",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-marvell-rises-on-record-revenue-and-raised-outlook/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 17:30 ET",
-        "pub_ts": 1796250604.0
-      },
-      {
-        "title": "Wall Street Is Missing the Bigger Picture on Marvell Technology's AI Surge",
-        "url": "https://www.fool.com/investing/2026/12/02/wall-street-is-missing-the-bigger-picture-on-marvell-technologys-ai-surge/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 14:39 ET",
-        "pub_ts": 1796240342.0
-      },
-      {
-        "title": "Marvell: 3 Key Takeaways for Long-Term Investors",
-        "url": "https://www.fool.com/earnings/takeaways/2026/12/02/marvell-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 13:43 ET",
-        "pub_ts": 1796237007.0
       }
     ],
     "AXTI": [
@@ -1830,6 +1830,20 @@
         "pub_ts": 1796223971.0
       },
       {
+        "title": "Marvell Erases a 6% Premarket Drop as Its Record Quarter Outweighs Doubts About the Lumentum Deal’s Math",
+        "url": "https://www.tikr.com/blog/marvell-erases-a-6-premarket-drop-as-its-record-quarter-outweighs-doubts-about-the-lumentum-deals-math?ref=yahoofinance&tlnk=yf-261202-2mr42rx4&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 21:40 ET",
+        "pub_ts": 1796265657.0
+      },
+      {
+        "title": "Lumentum Ends Higher With Marvell After a Premarket Slide. Marvell’s CEO Is “Increasingly Optimistic” the Deal Closes by 2027",
+        "url": "https://www.tikr.com/blog/lumentum-ends-higher-with-marvell-after-a-premarket-slide-marvells-ceo-is-increasingly-optimistic-the-deal-closes-by-2027?ref=yahoofinance&tlnk=yf-261202-r29vx22p&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 21:40 ET",
+        "pub_ts": 1796265624.0
+      },
+      {
         "title": "Marvell Technology Defends Lumentum Deal, Sees $60 Billion AI Connectivity Opportunity",
         "url": "https://www.marketbeat.com/instant-alerts/event-marvell-technology-defends-lumentum-deal-sees-60-billion-ai-connectivity-opportunity-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1842,20 +1856,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 12:58 ET",
         "pub_ts": 1796234299.0
-      },
-      {
-        "title": "Applied Optoelectronics Falls 6% as Marvell’s Report Hits Optics and Networking Stocks; Coherent Drops 3%, Lumentum Slides 2%",
-        "url": "https://247wallst.com/investing/2026/12/02/applied-optoelectronics-falls-6-as-marvells-report-hits-optics-and-networking-stocks-coherent-drops-3-lumentum-slides-2/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 10:53 ET",
-        "pub_ts": 1796226818.0
-      },
-      {
-        "title": "Lumentum (LITE) Down 14.7% Since Last Earnings Report: Can It Rebound?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-down-14-7-153014721.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 10:30 ET",
-        "pub_ts": 1796225414.0
       }
     ],
     "GLW": [
@@ -3266,39 +3266,39 @@
     ],
     "ANT": [
       {
+        "title": "Salesforce Isn’t Worried About AI Disruption. The Market Still Is.",
+        "url": "https://finnhub.io/api/news?id=8fbc1f8adbc4b5a4577d90c62d9fee7246c749e0b695b2da11c1e8915a536d77",
+        "source": "Yahoo",
+        "time": "12-02 17:24 ET",
+        "pub_ts": 1796250240.0
+      },
+      {
         "title": "Jensen Huang returns to offense ahead of his Senate testimony",
-        "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html?.tsrc=rss",
-        "source": "Yahoo Finance",
+        "url": "https://finnhub.io/api/news?id=15dc9f5c13d5172ba8e09742715d37abe6adf06cd47303ad2bd110071c7c23e7",
+        "source": "Yahoo",
         "time": "12-02 17:16 ET",
         "pub_ts": 1796249787.0
       },
       {
-        "title": "The AI Encryption Rumor Faded Fast. The Long-Term Bitcoin Risk Didn't.",
-        "url": "https://www.fool.com/investing/2026/12/02/ai-encryption-rumor-and-long-term-bitcoin-risk/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 19:58 ET",
-        "pub_ts": 1796259482.0
+        "title": "Why AI startups can’t get the GPUs they need",
+        "url": "https://finnhub.io/api/news?id=3bfbdfe667705d6fe563dfe074be70fd133779ac322309f4c00633a41af44d67",
+        "source": "Yahoo",
+        "time": "12-02 17:03 ET",
+        "pub_ts": 1796248986.0
       },
       {
-        "title": "Anthropic: Historic Growth & A Bullish IPO Setup",
-        "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-historic-growth-bullish-ipo-210700687.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 16:07 ET",
-        "pub_ts": 1796245620.0
+        "title": "Salesforce announces OpenAI partnership, stock sinks on guidance",
+        "url": "https://finnhub.io/api/news?id=8cd5a4fb53f390a06c4e4c21db33927f3450f5c1e63074997b478a7d57b5fe56",
+        "source": "Yahoo",
+        "time": "12-02 16:51 ET",
+        "pub_ts": 1796248319.0
       },
       {
-        "title": "Anthropic CFO sells $75M in stock after IPO",
-        "url": "https://www.cfodive.com/news/anthropic-cfo-sells-75m-stock-ipo-compensation-ai-ipo/876201/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 15:18 ET",
-        "pub_ts": 1796242688.0
-      },
-      {
-        "title": "Google Overtook Anthropic in AI Model Spending on OpenRouter “for the First Time in 2026.” That’s Great News for Alphabet",
-        "url": "https://www.tikr.com/blog/google-overtook-anthropic-in-ai-model-spending-on-openrouter-for-the-first-time-in-2026-thats-great-news-for-alphabet?ref=yahoofinance&tlnk=yf-261202-fvp9qgch&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 15:16 ET",
-        "pub_ts": 1796242577.0
+        "title": "Salesforce Earnings Beat. Guidance Light Amid Worries Over Organic Growth.",
+        "url": "https://finnhub.io/api/news?id=68eded2d7220dc7863ac4af98ed33bdf1fc0034af413ad455405d3ec1685eb99",
+        "source": "Yahoo",
+        "time": "12-02 16:51 ET",
+        "pub_ts": 1796248260.0
       }
     ],
     "XAUUSD": [
@@ -3416,7 +3416,7 @@
     "AVGO": 1796267260.28531,
     "AMAT": 1796267260.28531,
     "QCOM": 1796267260.28531,
-    "MSFT": 1796265869.1876357,
+    "MSFT": 1796267597.5828674,
     "GOOGL": 1796267260.28531,
     "ASML": 1796267260.28531,
     "KOSPI": 1796266603.557172,
@@ -3427,15 +3427,15 @@
     "CRWV": 1796266487.0109925,
     "NBIS": 1796267260.28531,
     "NOW": 1796267260.28531,
-    "BE": 1796265869.1876357,
-    "APLD": 1796265869.1876357,
-    "VST": 1796265869.1876357,
-    "COHR": 1796265869.1876357,
-    "CRDO": 1796265869.1876357,
-    "MRVL": 1796265869.1876357,
+    "BE": 1796267597.5828674,
+    "APLD": 1796267597.5828674,
+    "VST": 1796267597.5828674,
+    "COHR": 1796267597.5828674,
+    "CRDO": 1796267597.5828674,
+    "MRVL": 1796267597.5828674,
     "AXTI": 1796266487.0109925,
     "AAOI": 1796266487.0109925,
-    "LITE": 1796265869.1876357,
+    "LITE": 1796267597.5828674,
     "GLW": 1796266487.0109925,
     "ASTS": 1796266487.0109925,
     "FN": 1796266487.0109925,
@@ -3474,11 +3474,11 @@
     "XOM": 1796267260.28531,
     "PEP": 1796267260.28531,
     "CAT": 1796267260.28531,
-    "ANT": 1796265869.1876357,
+    "ANT": 1796267597.5828674,
     "XAUUSD": 1796267260.28531,
     "TQQQ": 1796266603.557172,
-    "SKHYNIX": 1796265869.1876357,
-    "SAMSUNG": 1796265869.1876357
+    "SKHYNIX": 1796267597.5828674,
+    "SAMSUNG": 1796267597.5828674
   },
   "opex_shield": {
     "date": "2026-12-02",
@@ -3497,7 +3497,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (22:01 ET / 11:01 BJ) [美联储]：【期货盯盘神器专属文章】摩根大通警告2027年美国仍面临能源驱动型通胀冲击，柴油若破10美元/加仑或重创经济并令美联储陷入滞胀两难。",
+    "detail": "⚡ 最新核心快讯 (22:12 ET / 11:12 BJ) [苹果]：屏幕开裂、铰链凸起、外壳错位！苹果首款折叠屏手机遭遇多重质量投诉，但门店缺屏幕、缺配件，连替换机也不一定有。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
