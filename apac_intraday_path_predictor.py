@@ -289,6 +289,40 @@ def _aggregate_tencent_1m_to_5m(
     return rows
 
 
+def _reject_stale_yesterday_rows(
+    rows: Optional[List[List[Any]]],
+    loc_min: int,
+    tolerance_min: int = 10,
+) -> List[List[Any]]:
+    """
+    物理时间防串日守门员：
+    当日盘中 (`loc_min`) 绝不可能出现时间戳晚于 `loc_min + tolerance_min` 的未来 K 线
+    （例如北京/香港时间 10:03 绝不可能出现 14:55 / 15:55 柱）。
+    一旦检测到包含未来时间槽，说明该批 5m 切片实为昨日完整收盘残留数据，整批丢弃严禁贴到今日橙线！
+    """
+    if not rows:
+        return []
+    max_bar_min = -1
+    for r in rows:
+        if not isinstance(r, (list, tuple)) or not r:
+            continue
+        t_str = str(r[0]).strip()
+        if ":" not in t_str:
+            continue
+        try:
+            hh, mm = map(int, t_str.split(":")[:2])
+            b_min = hh * 60 + mm
+            if b_min > max_bar_min:
+                max_bar_min = b_min
+        except Exception:
+            continue
+    if max_bar_min < 0:
+        return []
+    if max_bar_min > int(loc_min) + int(tolerance_min):
+        return []
+    return list(rows)
+
+
 def _fetch_tencent_live_minute_5m(
     qt_sym: str,
     expected_date: Optional[str] = None,
@@ -1123,16 +1157,21 @@ def get_or_update_apac_intraday_forecasts(
         loc_min = loc_now.hour * 60 + loc_now.minute
         market_opened_today = (loc_now.weekday() < 5) and (loc_min >= int(spec.get("open_min", 9 * 60 + 30)))
 
+        # 防串日清洗：若缓存的 live_rows 含有晚于当前本地时间的未来柱（说明是昨日收盘残留），立即丢弃
+        if market_opened_today and live_rows:
+            live_rows = _reject_stale_yesterday_rows(live_rows, loc_min=loc_min) or None
+
         # 盘中实时补齐：若 apac_doc 缺少该标的当日 5m（典型如 HSTECH）或尚无今日实盘柱，走免费实时分时/5m 回退链
         if mode in ("INTRADAY_LIVE_UPDATE", "FORCE_FULL", "COLD_START_FULL") and market_opened_today:
             has_today_in_parquet = bool(dmaps.get(loc_today))
             if (not live_rows) and (not has_today_in_parquet or tk == "HSTECH"):
                 fb_rows, fb_calls, _fb_src = fetch_live_intraday_5m_for_ticker(meta, expected_date=loc_today)
                 http_calls += fb_calls
+                fb_rows = _reject_stale_yesterday_rows(fb_rows, loc_min=loc_min)
                 if fb_rows:
                     live_rows = fb_rows
 
-        # 目标日：若处于亚盘盘中/已开盘且拿到今日 live_rows 用今日，否则锚定底模最新已完成交易日
+        # 目标日：若处于亚盘盘中/已开盘且拿到今日有效 live_rows 用今日，否则锚定底模最新已完成交易日
         if market_opened_today and live_rows:
             tgt_date = loc_today
         else:
