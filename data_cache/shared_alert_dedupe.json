@@ -4830,7 +4830,7 @@
     },
     "2026-12-03:BLUE_BAND:SAMSUNG:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796274277.85901
+      "ts": 1796274864.9897473
     },
     "2026-12-03:BLUE_BAND:SKHYNIX:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
@@ -4838,7 +4838,7 @@
     },
     "2026-12-03:BLUE_BAND:SAMSUNG:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796272155.5825686
+      "ts": 1796274822.2997394
     },
     "2026-12-02:FN/QQQ:5M_ENTRY": {
       "device": "PC",
@@ -4930,6 +4930,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796274767.9566367,
-  "updated_at": "2026-12-03T05:12:47.956696+00:00"
+  "last_heartbeat_ts": 1796274815.4948206,
+  "updated_at": "2026-12-03T05:14:24.989800+00:00"
 }
