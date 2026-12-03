@@ -21,10 +21,20 @@ import json
 import math
 import os
 import sys
+import threading
 import time
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from typing import Any, Dict, List, Optional, Tuple
+
+_DISPATCH_LOCK = threading.Lock()
+_FAST_THREAD_LOCK = threading.Lock()
+_FAST_THREAD_STARTED = False
+BINANCE_PERP_FAST_MAP: Dict[str, str] = {
+    "SKHYNIX": "SKHYNIXUSDT",
+    "SAMSUNG": "SAMSUNGUSDT",
+}
 
 try:
     from zoneinfo import ZoneInfo
@@ -293,7 +303,8 @@ def evaluate_band_transition(
 
 
 def _extract_quote_price_pct(symbol: str, quote_lookup: Dict[str, Any]) -> Tuple[Optional[float], Optional[float]]:
-    q = quote_lookup.get(symbol)
+    tk_u = str(symbol or "").strip().upper()
+    q = quote_lookup.get(tk_u) or quote_lookup.get(symbol)
     if not isinstance(q, dict):
         return None, None
     px = None
@@ -303,10 +314,19 @@ def _extract_quote_price_pct(symbol: str, quote_lookup: Dict[str, Any]) -> Tuple
         if v is not None and v > 0:
             px = v
             break
-    for k in ("effective_pct", "pct_change", "change_pct", "ext_pct"):
+    if tk_u in KRX_INDEX_TICKERS or tk_u == "BTC-USD":
+        pct_keys = ("pct_change", "change_pct", "effective_pct", "ext_pct")
+    else:
+        pct_keys = ("effective_pct", "pct_change", "change_pct", "ext_pct")
+    for k in pct_keys:
         v = _safe_float(q.get(k))
         if v is not None:
             pct = v
+            # 防止美股夜盘把 24H 标的的 effective_pct 置 0.0 掩盖真实 pct_change
+            if k == "effective_pct" and abs(v) < 1e-9:
+                alt = _safe_float(q.get("pct_change"))
+                if alt is not None and abs(alt) > 1e-9:
+                    pct = alt
             break
     return px, pct
 
@@ -718,6 +738,44 @@ def dispatch_qqq_soxx_band_alerts(
     sr_tickers: Optional[Tuple[str, ...]] = None,
     lev_cooldown_sec: float = BAND_3X_COOLDOWN_SEC,
     sr_touch_diag: Optional[Dict[str, Any]] = None,
+    use_wallclock_slot: bool = False,
+) -> Dict[str, Any]:
+    with _DISPATCH_LOCK:
+        return _dispatch_qqq_soxx_band_alerts_unlocked(
+            intraday_forecasts=intraday_forecasts,
+            macro_data=macro_data,
+            stocks_data=stocks_data,
+            now_et=now_et,
+            session_code=session_code,
+            webhook_url=webhook_url,
+            state_path=state_path,
+            tickers=tickers,
+            cooldown_sec=cooldown_sec,
+            sr_anchors=sr_anchors,
+            sr_cooldown_sec=sr_cooldown_sec,
+            sr_tickers=sr_tickers,
+            lev_cooldown_sec=lev_cooldown_sec,
+            sr_touch_diag=sr_touch_diag,
+            use_wallclock_slot=use_wallclock_slot,
+        )
+
+
+def _dispatch_qqq_soxx_band_alerts_unlocked(
+    intraday_forecasts: Optional[Dict[str, Any]],
+    macro_data: Optional[Dict[str, Any]] = None,
+    stocks_data: Any = None,
+    now_et: Optional[datetime] = None,
+    session_code: Optional[str] = None,
+    webhook_url: Optional[str] = None,
+    state_path: Optional[str] = None,
+    tickers: Tuple[str, ...] = BAND_WATCH_TICKERS,
+    cooldown_sec: float = BAND_EVENT_COOLDOWN_SEC,
+    sr_anchors: Optional[Dict[str, Any]] = None,
+    sr_cooldown_sec: float = SR_EVENT_COOLDOWN_SEC,
+    sr_tickers: Optional[Tuple[str, ...]] = None,
+    lev_cooldown_sec: float = BAND_3X_COOLDOWN_SEC,
+    sr_touch_diag: Optional[Dict[str, Any]] = None,
+    use_wallclock_slot: bool = False,
 ) -> Dict[str, Any]:
     """
     监测 QQQ / SOXX / TQQQ / SQQQ / SOXL / SOXS 蓝色波动带 (P25~P75) 上下沿穿越，
@@ -884,6 +942,12 @@ def dispatch_qqq_soxx_band_alerts(
                 if v is not None and v > 0:
                     latest_slot = i
                     break
+        if use_wallclock_slot and len(p75_list) > 3:
+            hm_loc = cur_local.hour * 60 + cur_local.minute
+            open_min_loc = 9 * 60 if is_krx else (9 * 60 + 30)
+            wc_slot = (hm_loc - open_min_loc) // 5
+            if wc_slot >= 3:
+                latest_slot = min(len(p75_list) - 1, wc_slot)
         if latest_slot is None or int(latest_slot) < 3:
             continue
         idx = int(latest_slot)
@@ -941,7 +1005,11 @@ def dispatch_qqq_soxx_band_alerts(
 
         if not cooldown_hit and not shared_hit:
             meta = EVENT_META[event_code]
-            slot_time = (tk_slots[idx] if idx < len(tk_slots) else "") or str(div.get("latest_time") or cur_local.strftime("%H:%M"))
+            slot_time = (
+                cur_local.strftime("%H:%M")
+                if use_wallclock_slot
+                else ((tk_slots[idx] if idx < len(tk_slots) else "") or str(div.get("latest_time") or cur_local.strftime("%H:%M")))
+            )
             pct_day_s = f" (`{live_pct:+.2f}%`)" if live_pct is not None else ""
             edge_short = "P75" if "UPPER" in event_code else "P25"
             edge_px = p75 if "UPPER" in event_code else p25
@@ -1168,6 +1236,197 @@ def dispatch_qqq_soxx_band_alerts(
     return res
 
 
+def _fetch_binance_perp_fast(ticker: str, timeout: float = 3.0) -> Optional[Dict[str, Any]]:
+    sym = BINANCE_PERP_FAST_MAP.get(ticker)
+    if not sym:
+        return None
+    try:
+        url = f"https://fapi.binance.com/fapi/v1/ticker/24hr?symbol={sym}"
+        req = urllib.request.Request(url, headers={"User-Agent": "USMarketRadar-FastSentinel/1.0"})
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            d = json.loads(resp.read().decode("utf-8"))
+        px = _safe_float(d.get("lastPrice"))
+        if px is None or px <= 0:
+            return None
+        pct = _safe_float(d.get("priceChangePercent"), 0.0)
+        return {"active_price": round(px, 4), "last": round(px, 4), "pct_change": round(float(pct or 0.0), 2), "source": "binance_fapi_fast"}
+    except Exception:
+        return None
+
+
+def _fetch_yahoo_v8_fast(ticker: str, timeout: float = 3.0) -> Optional[Dict[str, Any]]:
+    yf_sym = "%5EKS11" if ticker == "KOSPI" else ticker
+    try:
+        url = f"https://query1.finance.yahoo.com/v8/finance/chart/{yf_sym}?interval=1m&range=1d"
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            d = json.loads(resp.read().decode("utf-8"))
+        res0 = ((d.get("chart") or {}).get("result") or [None])[0]
+        if not isinstance(res0, dict):
+            return None
+        meta = res0.get("meta") or {}
+        px = _safe_float(meta.get("regularMarketPrice"))
+        if px is None or px <= 0:
+            return None
+        prev_c = _safe_float(meta.get("chartPreviousClose") or meta.get("previousClose"))
+        pct = ((px - prev_c) / prev_c * 100.0) if (prev_c and prev_c > 0) else None
+        out: Dict[str, Any] = {"active_price": round(px, 4), "last": round(px, 4), "source": "yahoo_v8_fast"}
+        if pct is not None:
+            out["pct_change"] = round(pct, 2)
+            out["effective_pct"] = round(pct, 2)
+        return out
+    except Exception:
+        return None
+
+
+def fetch_fast_live_quotes(tickers: Tuple[str, ...], timeout: float = 3.0) -> Dict[str, Dict[str, Any]]:
+    """
+    极速轻量现价拉取（韩盘 3 只 ~0.4s，美股 17 只 ~1.0s）：
+    - SKHYNIX / SAMSUNG -> 币安 fapi 直连
+    - KOSPI -> Yahoo v8 chart (免 yfinance 慢开销)
+    - 美股/ETF -> 币安美股 L1 优先，未命中并发回退 Yahoo v8 chart
+    """
+    out: Dict[str, Dict[str, Any]] = {}
+    tks = [str(t).strip().upper() for t in tickers if t]
+    if not tks:
+        return out
+
+    bn_perps = [t for t in tks if t in BINANCE_PERP_FAST_MAP]
+    krx_idx = [t for t in tks if t == "KOSPI"]
+    us_tks = [t for t in tks if t not in BINANCE_PERP_FAST_MAP and t != "KOSPI"]
+
+    # 1) 美股优先走 binance_equity_feed (5 线程 ~0.4s)
+    us_missed = list(us_tks)
+    if us_tks:
+        try:
+            import binance_equity_feed as _bn_ef
+            bn_q, _ = _bn_ef.fetch_binance_equity_quotes(us_tks, max_workers=5, timeout=min(2.5, timeout))
+            for k, v in (bn_q or {}).items():
+                px = _safe_float(v.get("price"))
+                if px and px > 0:
+                    out[k] = {"active_price": round(px, 4), "last": round(px, 4), "source": "binance_eq_fast"}
+            us_missed = [t for t in us_tks if t not in out]
+        except Exception:
+            us_missed = list(us_tks)
+
+    # 2) 并发拉取币安永续 + KOSPI + 美股未命中项
+    tasks: List[Tuple[str, Any]] = []
+    for t in bn_perps:
+        tasks.append((t, _fetch_binance_perp_fast))
+    for t in krx_idx + us_missed:
+        tasks.append((t, _fetch_yahoo_v8_fast))
+
+    if tasks:
+        with ThreadPoolExecutor(max_workers=min(6, len(tasks))) as ex:
+            futs = {ex.submit(fn, t, timeout): t for t, fn in tasks}
+            for fut in as_completed(futs):
+                tk = futs[fut]
+                try:
+                    q = fut.result()
+                    if q and q.get("active_price"):
+                        out[tk] = q
+                except Exception:
+                    pass
+    return out
+
+
+def run_fast_poll_once(dry_run: bool = False, now_et: Optional[datetime] = None) -> Dict[str, Any]:
+    """
+    15 秒极速快轨单轮检测：
+    - 非美股正规盘且非韩盘时段 -> 0 HTTP 请求立刻跳过；
+    - 仅拉取当前活跃市场的轻量实时价，叠加本地已锁定的蓝带 / S/R 锚点与最新快照，15 秒内极速推送！
+    """
+    if dry_run:
+        os.environ["RADAR_DISABLE_EXTERNAL_ALERTS"] = "1"
+
+    cur_et = now_et or datetime.now(ET_TZ)
+    cur_kst = cur_et.astimezone(KST_TZ)
+    hm_et = cur_et.hour * 60 + cur_et.minute
+    try:
+        import us_market_calendar as _umc
+        end_min_et = _umc.get_us_market_close_minutes(cur_et.date()) - 10
+    except Exception:
+        end_min_et = 15 * 60 + 50
+    us_open = (cur_et.weekday() < 5) and (9 * 60 + 45 <= hm_et <= end_min_et)
+
+    hm_kst = cur_kst.hour * 60 + cur_kst.minute
+    krx_open = (cur_kst.weekday() < 5) and (9 * 60 + 15 <= hm_kst <= 15 * 60 + 20)
+
+    if not us_open and not krx_open:
+        return {"sent": [], "transitions": [], "sr_sent": [], "sr_events": [], "blocked_reason": "MARKETS_CLOSED_FAST_SKIP"}
+
+    active_all: List[str] = []
+    if krx_open:
+        active_all.extend(["KOSPI", "SKHYNIX", "SAMSUNG"])
+    if us_open:
+        active_all.extend([t for t in SR_WATCH_TICKERS if t not in KRX_INDEX_TICKERS])
+
+    forecasts = _load_json(DEFAULT_FORECAST_PATH)
+    snap = _load_json(DEFAULT_SNAPSHOT_PATH)
+    sr_doc = _load_json(DEFAULT_SR_ANCHORS_PATH)
+    base_map = snap.get("tickers") if isinstance(snap.get("tickers"), dict) else {}
+    merged_quotes: Dict[str, Dict[str, Any]] = {
+        str(k).upper(): dict(v) for k, v in base_map.items() if isinstance(v, dict)
+    }
+
+    # 拉取当前活跃市场极速实时价并覆盖快照中的旧价格（保留 VWAP / sr_touch_diag / 关联报价）
+    live_fast = fetch_fast_live_quotes(tuple(dict.fromkeys(active_all)), timeout=3.0)
+    for tk, fq in live_fast.items():
+        cur_entry = merged_quotes.setdefault(tk, {})
+        cur_entry["active_price"] = fq["active_price"]
+        cur_entry["last"] = fq["last"]
+        if fq.get("pct_change") is not None:
+            cur_entry["pct_change"] = fq["pct_change"]
+            cur_entry["effective_pct"] = fq["pct_change"]
+        elif cur_entry.get("prev_close") and float(cur_entry["prev_close"]) > 0:
+            pc = float(cur_entry["prev_close"])
+            pct_calc = round((fq["active_price"] - pc) / pc * 100.0, 2)
+            cur_entry["pct_change"] = pct_calc
+            cur_entry["effective_pct"] = pct_calc
+
+    eff_sess = "REGULAR" if us_open else str(snap.get("session_code") or "OVERNIGHT")
+    res = dispatch_qqq_soxx_band_alerts(
+        intraday_forecasts=forecasts,
+        macro_data=merged_quotes,
+        now_et=cur_et,
+        session_code=eff_sess,
+        sr_anchors=sr_doc,
+        use_wallclock_slot=True,
+    )
+    return res
+
+
+def start_fast_sentinel_thread(interval_sec: int = 15) -> bool:
+    """在主雷达守护进程内启动 15 秒轻量快轨后台线程（幂等，仅启动一次，零新 systemd 进程）。"""
+    global _FAST_THREAD_STARTED
+    with _FAST_THREAD_LOCK:
+        if _FAST_THREAD_STARTED:
+            return False
+        _FAST_THREAD_STARTED = True
+
+    step = max(10, int(interval_sec))
+
+    def _loop() -> None:
+        print(f"⚡ 启动 #观察大盘 15 秒极速哨兵快轨 (每 {step}s 拉取活跃市场实时价 · 闭市零请求)...")
+        time.sleep(5)
+        while True:
+            t0 = time.perf_counter()
+            try:
+                res = run_fast_poll_once(dry_run=False)
+                if res.get("sent"):
+                    print(f"  [⚡15s快轨] 蓝带推送 ({(time.perf_counter()-t0)*1000:.0f}ms): {[x['ticker'] + ':' + x['label'] for x in res['sent']]}")
+                if res.get("sr_sent"):
+                    print(f"  [⚡15s快轨] 支撑阻力推送 ({(time.perf_counter()-t0)*1000:.0f}ms): {[x['ticker'] + ':' + x['label'] + '(' + x['level_key'] + ')' for x in res['sr_sent']]}")
+            except Exception as e:
+                print(f"  [!] ⚡15s快轨异常: {e}")
+            elapsed = time.perf_counter() - t0
+            time.sleep(max(3.0, step - elapsed))
+
+    th = threading.Thread(target=_loop, name="CorridorBandFastSentinel", daemon=True)
+    th.start()
+    return True
+
+
 def run_once_from_local_cache(dry_run: bool = False) -> Dict[str, Any]:
     """从本地缓存快照读取数据并运行一次蓝色波动带 + 支撑阻力检测（支持 --dry-run）。"""
     if dry_run:
@@ -1187,18 +1446,21 @@ def run_once_from_local_cache(dry_run: bool = False) -> Dict[str, Any]:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="QQQ & SOXX 蓝色波动带 (P25~P75) Discord 哨兵")
+    parser = argparse.ArgumentParser(description="#观察大盘 蓝色波动带 + 支撑阻力 Discord 极速哨兵")
     parser.add_argument("--once", action="store_true", help="读取本地缓存执行一次检查")
-    parser.add_argument("--daemon", action="store_true", help="常驻轮询模式（每 30 秒检查一次）")
-    parser.add_argument("--interval", type=int, default=30, help="常驻模式轮询间隔秒数")
+    parser.add_argument("--fast-once", action="store_true", help="拉取活跃市场实时现价执行一次极速检查")
+    parser.add_argument("--daemon", action="store_true", help="常驻轮询模式（默认每 15 秒检查一次）")
+    parser.add_argument("--interval", type=int, default=15, help="常驻模式轮询间隔秒数")
     parser.add_argument("--dry-run", action="store_true", help="干跑测试，不发送真实 Discord 请求")
     args = parser.parse_args()
 
     if args.daemon:
-        print("🚀 启动 QQQ & SOXX 蓝色波动带 Discord 哨兵常驻巡检...")
+        print(f"🚀 启动 #观察大盘 极速哨兵常驻巡检 (每 {max(10, int(args.interval))}s)...")
         while True:
             try:
-                run_once_from_local_cache(dry_run=args.dry_run)
+                res = run_fast_poll_once(dry_run=args.dry_run)
+                if res.get("sent") or res.get("sr_sent"):
+                    print(f"[FastSentinel] pushed: {json.dumps(res, ensure_ascii=False)}")
                 time.sleep(max(10, int(args.interval)))
             except KeyboardInterrupt:
                 print("\n[BandSentinel] 已手动停止。")
@@ -1206,6 +1468,10 @@ def main() -> None:
             except Exception as e:
                 print(f"[!] 轮询异常: {e}")
                 time.sleep(10)
+    elif args.fast_once:
+        t0 = time.perf_counter()
+        res = run_fast_poll_once(dry_run=args.dry_run)
+        print(f"[FastSentinel] elapsed={(time.perf_counter()-t0)*1000:.0f}ms result={json.dumps(res, ensure_ascii=False)}")
     else:
         run_once_from_local_cache(dry_run=args.dry_run)
 

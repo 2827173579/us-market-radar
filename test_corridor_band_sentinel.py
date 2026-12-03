@@ -568,6 +568,43 @@ class TestCorridorBandSentinel(unittest.TestCase):
             self.assertIn("KOSPI", p["embeds"][0]["description"])
             self.assertIn("5,400.00 pt", p["embeds"][0]["description"])
 
+    def test_pct_change_not_masked_by_zero_effective_pct_and_wallclock_slot(self):
+        # Regression: SKHYNIX during US OVERNIGHT had effective_pct=0.0 masking real pct_change=+1.85
+        q = {"SKHYNIX": {"active_price": 997.5, "effective_pct": 0.0, "pct_change": 1.85}}
+        px, pct = cbs._extract_quote_price_pct("SKHYNIX", q)
+        self.assertEqual(px, 997.5)
+        self.assertEqual(pct, 1.85)
+
+        # Wall-clock slot check: at 11:42 KST (slot 32), even if forecast latest_slot lagged at 30,
+        # use_wallclock_slot=True uses slot 32's P75 and shows exact 11:42 KST in footer.
+        captured, fake_open = self._capture_posts()
+        dt_1142_kst = datetime(2026, 12, 2, 21, 42, tzinfo=ET_TZ)  # 2026-12-03 11:42 KST
+        p25s = [960.0] * 40
+        p50s = [980.0] * 40
+        p75s = [999.0] * 40
+        p75s[32] = 995.0  # slot 32 P75 is 995.0 -> 997.5 breaks ABOVE upper!
+        acts = [980.0] * 40
+        forecasts = {
+            "forecast_date": "2026-12-02",
+            "by_ticker": {
+                "SKHYNIX": {
+                    "ticker": "SKHYNIX", "forecast_date": "2026-12-03", "status": "ok",
+                    "latest_slot": 30, "p25_prices": p25s, "p50_prices": p50s, "p75_prices": p75s,
+                    "actual_prices": acts, "divergence": {"latest_slot": 30, "latest_time": "11:30"},
+                }
+            },
+        }
+        with patch("urllib.request.urlopen", side_effect=fake_open):
+            res = cbs.dispatch_qqq_soxx_band_alerts(
+                forecasts, macro_data=q, now_et=dt_1142_kst, session_code="OVERNIGHT",
+                state_path=self.state_file, tickers=("SKHYNIX",), use_wallclock_slot=True,
+            )
+        self.assertEqual(len(res["sent"]), 1)
+        self.assertEqual(res["sent"][0]["p75"], 995.0)
+        emb = captured[0]["embeds"][0]
+        self.assertIn("+1.85%", emb["description"])
+        self.assertIn("11:42 KST", emb["footer"]["text"])
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

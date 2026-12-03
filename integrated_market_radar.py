@@ -6771,6 +6771,7 @@ def build_latest_radar_snapshot(
             "r2_source": str(sr_eval_out.get("r2_source") or ai_item.get("r2_source") or "ATR_ESTIMATE"),
             "sr_breach_state": str(sr_eval_out.get("sr_breach_state") or "INTACT"),
             "sr_status_badge": str(sr_eval_out.get("sr_status_badge") or "今日原始支撑/阻力完好"),
+            "sr_touch_diag": src.get("sr_touch_diag") if isinstance(src.get("sr_touch_diag"), dict) else None,
             "scenario_script": str(sr_eval_out.get("scenario_script") or ai_item.get("scenario_script") or ""),
             "resonance_badge_text": str(sup_fh_out.get("resonance_badge_text") or base_4h_div),
             "resonance_badge_tag": str(sup_fh_out.get("resonance_badge_tag") or "div-neutral"),
@@ -9992,6 +9993,12 @@ def main():
             print(f"\n🚀 启动云端 {interval_sec} 秒极速长轮询守护引擎 (计划持续运行 {duration_min} 分钟)")
         start_time = time.time()
         end_time = start_time + duration_min * 60
+        if os.environ.get("GITHUB_ACTIONS") != "true" and not _external_alerts_disabled():
+            try:
+                import corridor_band_sentinel as _cbs_fast
+                _cbs_fast.start_fast_sentinel_thread(interval_sec=15)
+            except Exception as _cbs_th_err:
+                print(f"  [!] ⚡15s哨兵快轨线程启动降级: {_cbs_th_err}")
         round_idx = 1
         while (duration_min <= 0) or (time.time() < end_time):
             c_start = time.time()
