@@ -6,8 +6,8 @@
       "last_notified_at": 0.0
     },
     "SPY": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796327133.1630554
     },
     "QCOM": {
       "state": "NORMAL",
@@ -46,16 +46,16 @@
       "last_notified_at": 0.0
     },
     "SPCX": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796327133.1630554
     },
     "META": {
       "state": "NORMAL",
       "last_notified_at": 0.0
     },
     "QQQ": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796327133.1630554
     },
     "COHR": {
       "state": "NORMAL",
@@ -66,8 +66,8 @@
       "last_notified_at": 0.0
     },
     "NKE": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796327133.1630554
     },
     "MSFT": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -82,8 +82,8 @@
       "last_notified_at": 0.0
     },
     "RKLB": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796326896.163813
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "MSTR": {
       "state": "STOP_LOSS",
@@ -166,24 +166,24 @@
       "last_notified_at": 0.0
     },
     "GLD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796326954.968004
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "MU": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796327075.3866537
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "SKHY": {
       "state": "WATCHLIST_ENTRY_READY",
       "last_notified_at": 1796327075.3866537
     },
     "GLW": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796327075.3866537
-    },
-    "AMD": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "AMD": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796327133.1630554
     },
     "COIN": {
       "state": "STOP_LOSS",
