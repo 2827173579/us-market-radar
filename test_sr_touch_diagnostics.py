@@ -215,6 +215,39 @@ class TestSrTouchDiagnostics(unittest.TestCase):
             finally:
                 shared_alert_state.SHARED_FILE = orig_shared
 
+    def test_inverse_etf_buy_tile_shows_support_entry_on_dip_and_take_profit_on_climax(self):
+        import create_futu_terminal as cft
+        html = cft.build_futu_terminal_html(
+            stocks_data=[{
+                "ticker": "NVDA", "name": "英伟达", "last": 150.0, "pct_change": 1.0,
+                "ma50": 145.0, "bias": 3.4, "atr": 4.0, "rsi": 55.0, "vol_ratio": 1.0,
+                "signal": "观望", "category": "芯片与半导体",
+            }],
+            macro_data={
+                "SOXS": {
+                    "ticker": "SOXS", "name": "3倍做空半导体", "last": 41.16, "pct_change": -7.81,
+                    "ma50": 47.25, "bias": -12.9, "atr": 2.1, "rsi": 38.0, "vol_ratio": 1.2,
+                    "signal": "⚪ 跌破EMA5(清仓对冲盘)", "is_inverse_hedge": True, "is_take_profit": True,
+                    "optimal_limit": 41.00, "entry_stop_loss": 38.55, "s1": 42.31, "s2": 38.93,
+                },
+                "SQQQ": {
+                    "ticker": "SQQQ", "name": "3倍做空纳指", "last": 42.08, "pct_change": -1.13,
+                    "ma50": 40.10, "bias": 4.9, "atr": 1.4, "rsi": 49.0, "vol_ratio": 1.0,
+                    "signal": "⚪ 跌破EMA5(清仓对冲盘)", "is_inverse_hedge": True, "is_take_profit": True,
+                    "optimal_limit": 42.01, "entry_stop_loss": 39.50, "s1": 42.00, "s2": 39.94,
+                },
+            },
+            weather_info={"weather": "阴天", "tactics": "防守为主"},
+            update_time_str="2026-12-03 10:47:00",
+            sync_side_effects=False,
+        )
+        # 确保不再在大跌/回踩时笼统显示“逢高减仓”，而是明确分出 S2/S1 对冲低吸参考价 vs 冲高极值止盈
+        self.assertNotIn('buyShown = isTakeProfit ? "逢高减仓"', html)
+        self.assertIn("S2对冲低吸", html)
+        self.assertIn("S1对冲低吸", html)
+        self.assertIn('buyShown = "逢高止盈"', html)
+        self.assertIn("isClimaxUp", html)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

@@ -7508,9 +7508,57 @@ def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_
                 stopSub = s1Spot !== null ? `距现价 ${s1Spot >= 0 ? '+' : ''}${s1Spot.toFixed(1)}% · 观察支撑` : "破坑后极限支撑";
                 stopClr = pal.warn;
             } else if (isInverseHedge) {
-                buyShown = isTakeProfit ? "逢高减仓" : "短线对冲";
-                buySub = isTakeProfit ? "反向工具宜分批落袋" : "仅作大盘下跌避险";
-                buyClr = isTakeProfit ? pal.purple : pal.accent;
+                const invS1 = Number((aiItem && (aiItem.anchor_s1 !== undefined ? aiItem.anchor_s1 : aiItem.s1)) || data.s1 || 0);
+                const invS2 = Number((aiItem && (aiItem.anchor_s2 !== undefined ? aiItem.anchor_s2 : aiItem.s2)) || data.s2 || 0);
+                const invOpt = Number(optimalLimit || 0);
+                const invPct = Number(data.pct_change || 0);
+                const isBreakEma5 = Boolean(sig.includes("跌破EMA5") || sig.includes("清仓对冲"));
+                const isClimaxUp = Boolean(
+                    sig.includes("恐慌极值")
+                    || sig.includes("分批收割")
+                    || invPct >= 5.0
+                    || (isTakeProfit && !isBreakEma5 && invPct >= 2.0)
+                );
+                if (isClimaxUp) {
+                    if (priceLabelEl) priceLabelEl.innerText = "🟣 冲高落袋提示";
+                    buyShown = "逢高止盈";
+                    buySub = "冲高极值宜分批落袋";
+                    buyClr = pal.purple;
+                } else if (invS1 > 0 && curActive > 0 && curActive < invS1 * 0.994) {
+                    const candPx = (invS2 > 0 && invS2 < curActive)
+                        ? invS2
+                        : ((invOpt > 0 && invOpt <= curActive) ? invOpt : 0);
+                    if (candPx > 0) {
+                        const dPct = ((candPx - curActive) / curActive * 100);
+                        buyShown = fpCur(candPx);
+                        buySub = (invS2 > 0 && candPx === invS2)
+                            ? `S2对冲低吸 · 较现价 ${dPct.toFixed(1)}%`
+                            : `回踩对冲买点 · 较现价 ${dPct.toFixed(1)}%`;
+                        buyClr = (Math.abs(dPct) <= 1.2) ? pal.up : pal.warn;
+                    } else {
+                        buyShown = "看 S2 低吸";
+                        buySub = "已破S1 · 等止跌回踩再看";
+                        buyClr = pal.warn;
+                    }
+                } else {
+                    const candPx = (invS1 > 0 && (curActive <= 0 || invS1 <= curActive * 1.005))
+                        ? invS1
+                        : (invOpt > 0 ? invOpt : 0);
+                    if (candPx > 0 && curActive > 0) {
+                        const dPct = ((candPx - curActive) / curActive * 100);
+                        buyShown = fpCur(candPx);
+                        if (invS1 > 0 && candPx === invS1) {
+                            buySub = Math.abs(dPct) <= 0.6 ? "已近S1低吸对冲区" : `S1对冲低吸 · 较现价 ${dPct >= 0 ? "+" : ""}${dPct.toFixed(1)}%`;
+                        } else {
+                            buySub = `对冲参考买点 · 较现价 ${dPct >= 0 ? "+" : ""}${dPct.toFixed(1)}%`;
+                        }
+                        buyClr = Math.abs(dPct) <= 0.6 ? pal.up : pal.accent;
+                    } else {
+                        buyShown = "短线对冲";
+                        buySub = "仅作大盘下跌避险";
+                        buyClr = pal.accent;
+                    }
+                }
                 stopShown = stopLoss > 0 ? fpCur(stopLoss) : "破EMA5走";
                 const slSpot = (curActive > 0 && stopLoss > 0) ? ((stopLoss - curActive) / curActive * 100) : null;
                 stopSub = slSpot !== null ? `距现价 ${slSpot >= 0 ? '+' : ''}${slSpot.toFixed(1)}%` : "EMA5 防线";
