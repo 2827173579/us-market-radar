@@ -6607,9 +6607,13 @@
     "2026-12-03:DEFENSIVE_FLIGHT:blue:+0.3": {
       "device": "PC",
       "ts": 1796335273.1769688
+    },
+    "2026-12-03:AXP/WDC/KOSPI:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796335610.2769363
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796335334.3790162,
-  "updated_at": "2026-12-03T22:02:56.750602+00:00"
+  "last_heartbeat_ts": 1796335388.798587,
+  "updated_at": "2026-12-03T22:06:50.276983+00:00"
 }

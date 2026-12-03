@@ -18,12 +18,12 @@
       "last_notified_at": 0.0
     },
     "DIA": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796334706.7664328
-    },
-    "AXP": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "AXP": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796335608.3726952
     },
     "FLY": {
       "state": "NORMAL",
@@ -122,8 +122,8 @@
       "last_notified_at": 1796335214.0000598
     },
     "TSM": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796335102.1921592
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "LLY": {
       "state": "NORMAL",
@@ -134,8 +134,8 @@
       "last_notified_at": 1796305402.255817
     },
     "WDC": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796335608.3726952
     },
     "MRVL": {
       "state": "STOP_LOSS",
@@ -147,7 +147,7 @@
     },
     "KOSPI": {
       "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796331860.3013706
+      "last_notified_at": 1796335608.3726952
     },
     "SAMSUNG": {
       "state": "NORMAL",
@@ -190,8 +190,8 @@
       "last_notified_at": 1796333719.3889987
     },
     "SOXX": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796335268.873
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "NOW": {
       "state": "STOP_LOSS",
