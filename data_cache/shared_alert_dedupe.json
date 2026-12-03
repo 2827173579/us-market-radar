@@ -6555,9 +6555,13 @@
     "2026-12-03:MSTR/COIN:STOP_LOSS": {
       "device": "PC",
       "ts": 1796333720.4097226
+    },
+    "2026-12-03:AMD/AXP/SPY:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796333785.012443
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796333515.3684165,
-  "updated_at": "2026-12-03T21:35:20.409777+00:00"
+  "last_heartbeat_ts": 1796333733.1680896,
+  "updated_at": "2026-12-03T21:36:25.012500+00:00"
 }
