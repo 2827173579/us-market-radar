@@ -5635,9 +5635,17 @@
     "2026-12-03:INTRADAY_CORRIDOR:SOXL:ABOVE_P75": {
       "device": "PC",
       "ts": 1796310037.964683
+    },
+    "2026-12-03:RKLB/LUNR/AXP/KOSPI/GLD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796310124.2974546
+    },
+    "2026-12-03:INTRADAY_CORRIDOR:SPY:ABOVE_P75": {
+      "device": "PC",
+      "ts": 1796310127.6075518
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796309784.6770709,
-  "updated_at": "2026-12-03T15:00:37.964759+00:00"
+  "last_heartbeat_ts": 1796310051.8074322,
+  "updated_at": "2026-12-03T15:02:07.607607+00:00"
 }
