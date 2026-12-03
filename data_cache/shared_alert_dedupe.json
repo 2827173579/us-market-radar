@@ -5211,9 +5211,13 @@
     "KOL_CLOSE:2026-12-03:KOL_MU_SHORT_2026-12-02_1:SL_HIT": {
       "device": "PC",
       "ts": 1796293492.2491353
+    },
+    "2026-12-03:KSTR/IGV/BTC-USD:5M_ENTRY+STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796293876.9502718
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796293570.6755238,
-  "updated_at": "2026-12-03T10:26:10.675594+00:00"
+  "last_heartbeat_ts": 1796293631.6461616,
+  "updated_at": "2026-12-03T10:31:16.950317+00:00"
 }
