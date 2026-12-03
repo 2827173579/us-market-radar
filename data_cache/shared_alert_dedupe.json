@@ -6599,9 +6599,17 @@
     "2026-12-03:TSM/QQQ:5M_ENTRY": {
       "device": "PC",
       "ts": 1796335103.8841352
+    },
+    "2026-12-03:AMD/MU/SPY/SOXX/GLD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796335270.3238304
+    },
+    "2026-12-03:DEFENSIVE_FLIGHT:blue:+0.3": {
+      "device": "PC",
+      "ts": 1796335273.1769688
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796335163.7475824,
-  "updated_at": "2026-12-03T22:00:16.728090+00:00"
+  "last_heartbeat_ts": 1796335228.5823262,
+  "updated_at": "2026-12-03T22:01:13.177015+00:00"
 }

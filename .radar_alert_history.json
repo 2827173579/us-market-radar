@@ -6,8 +6,8 @@
       "last_notified_at": 0.0
     },
     "SPY": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796335268.873
     },
     "QCOM": {
       "state": "NORMAL",
@@ -154,8 +154,8 @@
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796334993.774812
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
@@ -166,32 +166,32 @@
       "last_notified_at": 0.0
     },
     "GLD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796335268.873
     },
     "MU": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796335268.873
     },
     "SKHY": {
       "state": "NORMAL",
       "last_notified_at": 0.0
     },
     "GLW": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796335214.0000598
-    },
-    "AMD": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "AMD": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796335268.873
     },
     "COIN": {
       "state": "STOP_LOSS",
       "last_notified_at": 1796333719.3889987
     },
     "SOXX": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796335268.873
     },
     "NOW": {
       "state": "STOP_LOSS",
