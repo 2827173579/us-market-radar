@@ -5363,9 +5363,21 @@
     "2026-12-03:SR_ANCHOR_PRE:TQQQ:S1:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796307504.3583689
+    },
+    "JIN10_FLASH:20261203221826596800": {
+      "device": "PC",
+      "ts": 1796307629.2768679
+    },
+    "2026-12-03:pre_market": {
+      "device": "PC",
+      "ts": 1796307709.685268
+    },
+    "2026-12-03:XAUUSD/VST/RKLB:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796307728.2354517
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796307567.6638,
-  "updated_at": "2026-12-03T14:20:23.282841+00:00"
+  "last_heartbeat_ts": 1796307637.665506,
+  "updated_at": "2026-12-03T14:22:08.235542+00:00"
 }
