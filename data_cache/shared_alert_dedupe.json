@@ -4799,9 +4799,13 @@
     "2026-12-02:VST/QQQ/CRDO:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
       "ts": 1796261851.0602875
+    },
+    "2026-12-02:MSFT/LUNR/KSTR:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796262330.1981668
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796262063.9363017,
-  "updated_at": "2026-12-03T01:41:03.936360+00:00"
+  "last_heartbeat_ts": 1796262277.2985785,
+  "updated_at": "2026-12-03T01:45:30.198214+00:00"
 }
