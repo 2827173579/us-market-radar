@@ -106,8 +106,8 @@
       "last_notified_at": 0.0
     },
     "FN": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796305952.9028218
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "GOOGL": {
       "state": "NORMAL",
@@ -142,8 +142,8 @@
       "last_notified_at": 1796259683.1053941
     },
     "SKHYNIX": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796305952.9028218
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "KOSPI": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -164,6 +164,10 @@
     "VRT": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "GLD": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796306075.769831
     }
   },
   "position_peaks": {}
