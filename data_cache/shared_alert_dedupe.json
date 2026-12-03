@@ -6191,9 +6191,13 @@
     "2026-12-03:DEFENSIVE_FLIGHT:yellow:-3.2": {
       "device": "PC",
       "ts": 1796323116.472394
+    },
+    "2026-12-03:BLUE_BAND:SOXS:BREAK_BELOW_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796323136.926581
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796322871.8700006,
-  "updated_at": "2026-12-03T18:38:36.472455+00:00"
+  "last_heartbeat_ts": 1796323127.9480758,
+  "updated_at": "2026-12-03T18:38:56.926636+00:00"
 }
