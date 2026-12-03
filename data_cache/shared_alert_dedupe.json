@@ -5046,7 +5046,7 @@
     },
     "2026-12-03:META:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796286350.2253013
+      "ts": 1796313546.306339
     },
     "JIN10_FLASH:20261203154327449800": {
       "device": "PC",
@@ -5791,9 +5791,13 @@
     "2026-12-03:DEFENSIVE_FLIGHT:green:-3.9": {
       "device": "PC",
       "ts": 1796313489.353514
+    },
+    "2026-12-03:SR_ANCHOR:QQQ:R1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796313519.2328093
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796313234.3749087,
-  "updated_at": "2026-12-03T15:58:09.353576+00:00"
+  "last_heartbeat_ts": 1796313501.701762,
+  "updated_at": "2026-12-03T15:59:06.306395+00:00"
 }
