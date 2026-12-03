@@ -98,8 +98,8 @@
       "last_notified_at": 1796173263.878803
     },
     "CEG": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796295738.676519
     },
     "MCD": {
       "state": "NORMAL",
@@ -162,8 +162,8 @@
       "last_notified_at": 1796293875.1623957
     },
     "VRT": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796295071.8679316
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     }
   },
   "position_peaks": {}
