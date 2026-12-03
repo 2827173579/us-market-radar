@@ -4334,7 +4334,7 @@
     },
     "2026-12-02:SPCX:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796257140.6684346
+      "ts": 1796258183.685252
     },
     "2026-12-02:BLUE_BAND:SQQQ:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
@@ -4750,6 +4750,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796258066.1012301,
-  "updated_at": "2026-12-03T00:35:18.755055+00:00"
+  "last_heartbeat_ts": 1796258140.3796165,
+  "updated_at": "2026-12-03T00:36:23.685299+00:00"
 }
