@@ -1,9 +1,25 @@
 {
-  "updated_at_ts": 1796285693.161,
-  "updated_at_et": "12-03 03:14 ET",
-  "updated_at_kst": "17:14 KST",
+  "updated_at_ts": 1796285739.762,
+  "updated_at_et": "12-03 03:15 ET",
+  "updated_at_kst": "17:15 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261203161504706800",
+      "title": "整理：每日投行/机构观点梳理（2026-12-03）",
+      "summary": "国外 1. 花旗预计美联储将于12月和明年1月连续加息。 2. 瑞银：欧洲股指表面表现稳健，市场内部却暗藏抛售潮。 3. 东方汇理：美联储被认为有意落后于通胀曲线。 4. 瑞士百达：10年期美债收益率明年或短暂触及5.5%。 5. 荷兰国际：欧元区劳动力市场走弱，欧洲央行不宜过度紧缩。 6. 道明证券预计美元2027年第一季度见顶，下半年有所走弱。 7. 高盛预计瑞士央行维持利率不变，通胀压力仍可控。 8. 凯投宏观：瑞士央行利率或将维持不变至2027年之后。 国内 1. 中金：贵金属修复机会或仍待利率拐点 明年金价中枢或为4300美元。 2. 华泰证券：DeepSeek昇腾推理进入规模化应用 关注国产推理算力及配套软件生态。 3. 中信建投：12月物理AI及机器人有望迎来新催化。 4. 华泰证券：全球科技股市场盈利预期或仍有下修空间。 5. 中信证券：下调2027年锂价预测区间为7—10万元/吨。 6. 中信建投：演出经济需求旺盛，商业模式不断丰富。 7. 中信建投：半导体设备景气度持续，关注出海进程。 8. 银河证券：扫地机行业投资拐点来临。 9. 银河证券：看好2027年化工行业景气上行空间。",
+      "keywords": [
+        "美联储",
+        "加息",
+        "半导体",
+        "美债"
+      ],
+      "pub_ts": 1796285704.0,
+      "time_et": "12-03 03:15 ET",
+      "time_bj": "16:15 BJ",
+      "time_kst": "17:15 KST",
+      "time_display": "03:15 ET / 16:15 BJ"
+    },
     {
       "id": "20261203161311276800",
       "title": "两位移民政策专家警告：民主党不能只会谴责特朗普，必须拿出自己的方案",
@@ -326,19 +342,6 @@
       "time_bj": "11:12 BJ",
       "time_kst": "12:12 KST",
       "time_display": "22:12 ET / 11:12 BJ"
-    },
-    {
-      "id": "20261203110149207800",
-      "title": "【期货盯盘神器专属文章】摩根大通警告2027年美国仍面临能源驱动型通胀冲击，柴油若破10…",
-      "summary": "【期货盯盘神器专属文章】摩根大通警告2027年美国仍面临能源驱动型通胀冲击，柴油若破10美元/加仑或重创经济并令美联储陷入滞胀两难。",
-      "keywords": [
-        "美联储"
-      ],
-      "pub_ts": 1796266909.0,
-      "time_et": "12-02 22:01 ET",
-      "time_bj": "11:01 BJ",
-      "time_kst": "12:01 KST",
-      "time_display": "22:01 ET / 11:01 BJ"
     }
   ],
   "ticker_news": {
@@ -1380,6 +1383,13 @@
     ],
     "PLTR": [
       {
+        "title": "Cathie Wood’s ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes",
+        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-sells-fintech-stock-that-is-up-21-this-quarter-trims-nvda-crwd-pltr-stakes/cN55SOTR9qV?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 03:01 ET",
+        "pub_ts": 1796284873.0
+      },
+      {
         "title": "Datadog vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027?",
         "url": "https://www.fool.com/coverage/better-buy/2026/12/02/datadog-vs-palantir-technologies-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1406,13 +1416,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 12:13 ET",
         "pub_ts": 1796231580.0
-      },
-      {
-        "title": "Why Did Palantir Stock Jump?",
-        "url": "https://www.trefis.com/stock/pltr/articles/630662/why-did-palantir-stock-jump/2026-12-02?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 11:52 ET",
-        "pub_ts": 1796230369.0
       }
     ],
     "CRWV": [
@@ -2860,39 +2863,39 @@
     ],
     "LLY": [
       {
+        "title": "Redwire vs. Rocket Lab: Which Space Infrastructure Is a Better Buy for 2027?",
+        "url": "https://finnhub.io/api/news?id=e5b1eea37fa7fc6d1e0d157ebee38441380330718164eb1d62bca8885d6cb9ac",
+        "source": "Yahoo",
+        "time": "12-02 17:50 ET",
+        "pub_ts": 1796251802.0
+      },
+      {
         "title": "Sector Update: Healthcare Stocks Gain Late Afternoon",
-        "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-gain-afternoon-205150887.html?.tsrc=rss",
-        "source": "Yahoo Finance",
+        "url": "https://finnhub.io/api/news?id=9d635b849b993629a448061617c1d693d095be20d04796b026d92ba8e5f9cc45",
+        "source": "Yahoo",
         "time": "12-02 15:51 ET",
         "pub_ts": 1796244710.0
       },
       {
         "title": "AI Means Big Pharma’s Assets “Will Be Obsolete,” Leopold Aschenbrenner Predicts. Eli Lilly’s Numbers Beg to Differ",
-        "url": "https://www.tikr.com/blog/ai-means-big-pharmas-assets-will-be-obsolete-leopold-aschenbrenner-predicts-eli-lillys-numbers-beg-to-differ?ref=yahoofinance&tlnk=yf-261202-62qqf9vv&.tsrc=rss",
-        "source": "Yahoo Finance",
+        "url": "https://finnhub.io/api/news?id=3c1deac49201fd35695f236955fb943b66fafd824879fa9eeb53e3e0af853d51",
+        "source": "Yahoo",
         "time": "12-02 15:29 ET",
         "pub_ts": 1796243391.0
       },
       {
         "title": "Sector Update: Healthcare Stocks Gain Wednesday Afternoon",
-        "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-gain-wednesday-184323695.html?.tsrc=rss",
-        "source": "Yahoo Finance",
+        "url": "https://finnhub.io/api/news?id=e0979231501f319a4df6d9c644a3ee1e91c483547c1a6c889c2eca67b57d93bc",
+        "source": "Yahoo",
         "time": "12-02 13:43 ET",
         "pub_ts": 1796237003.0
       },
       {
         "title": "Eli Lilly Stocks Rise 2.34% as UBS Lifts Target to $1,720",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-stocks-rise-2-175144925.html?.tsrc=rss",
-        "source": "Yahoo Finance",
+        "url": "https://finnhub.io/api/news?id=b0f80a45baabdcc3885235384a6cbebe5dece4eca120bdcce89558cae3b19172",
+        "source": "Yahoo",
         "time": "12-02 12:51 ET",
         "pub_ts": 1796233904.0
-      },
-      {
-        "title": "Why ETFs Could Make Sense For Eli Lilly Investors Now",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/why-etfs-could-sense-eli-171229561.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 12:12 ET",
-        "pub_ts": 1796231549.0
       }
     ],
     "ORCL": [
@@ -3421,13 +3424,13 @@
     "GOOGL": 1796284196.3645582,
     "ASML": 1796285151.8635883,
     "KOSPI": 1796285151.8635883,
-    "META": 1796284196.3645582,
+    "META": 1796285739.762367,
     "AAPL": 1796284196.3645582,
-    "AMZN": 1796284196.3645582,
-    "PLTR": 1796284196.3645582,
+    "AMZN": 1796285739.762367,
+    "PLTR": 1796285739.762367,
     "CRWV": 1796284272.8799794,
-    "NBIS": 1796284196.3645582,
-    "NOW": 1796284196.3645582,
+    "NBIS": 1796285739.762367,
+    "NOW": 1796285739.762367,
     "BE": 1796284272.8799794,
     "APLD": 1796284272.8799794,
     "VST": 1796284272.8799794,
@@ -3464,8 +3467,8 @@
     "CRWD": 1796285151.8635883,
     "BTC-USD": 1796285151.8635883,
     "COIN": 1796284196.3645582,
-    "LLY": 1796284196.3645582,
-    "ORCL": 1796284196.3645582,
+    "LLY": 1796285739.762367,
+    "ORCL": 1796285739.762367,
     "MRNA": 1796284196.3645582,
     "MCD": 1796284196.3645582,
     "NKE": 1796284196.3645582,
@@ -3498,7 +3501,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (03:13 ET / 16:13 BJ) [特朗普]：美国民主党在移民问题上面临新的考验。两位美国移民政策专家提出，民主党应该放弃一次性解决所有问题的思路，转而与共和党逐项谈判。",
+    "detail": "⚡ 最新核心快讯 (03:15 ET / 16:15 BJ) [美联储] [加息] [半导体]：国外 1. 花旗预计美联储将于12月和明年1月连续加息。 2. 瑞银：欧洲股指表面表现稳健，市场内部却暗藏抛售潮。 3. 东方汇理：美联储被认为有意落后于通胀曲线。 4. 瑞士百达：10年期",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
