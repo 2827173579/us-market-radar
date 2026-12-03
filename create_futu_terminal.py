@@ -4306,13 +4306,17 @@ def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_
                         <div id="pAiV2ScenarioBox" class="pro-scenario-box">
                             <div style="display: flex; justify-content: space-between; align-items: center; gap: 6px; flex-wrap: wrap;">
                                 <span style="color: var(--text-secondary); font-size: 10.5px;">🧭 V2.0 筹码点位 &amp; 4H 共振</span>
-                                <span id="pAiFourHDiv" style="font-size: 10.5px; font-weight: 700; color: var(--color-purple);">--</span>
+                                <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;">
+                                    <span id="pSrTouchPill" style="display: none; font-size: 10px; font-weight: 700; padding: 1px 6px; border-radius: 999px; white-space: nowrap;"></span>
+                                    <span id="pAiFourHDiv" style="font-size: 10.5px; font-weight: 700; color: var(--color-purple);">--</span>
+                                </div>
                             </div>
                             <div id="pAiMultiLevels" class="tabular" style="font-size: 11px; color: var(--text-primary); display: flex; justify-content: space-between; gap: 6px; flex-wrap: wrap;">
                                 <span>支撑 S1/S2: --</span>
                                 <span>阻力 R1/R2: --</span>
                             </div>
                             <div id="pAiScenarioScript" style="font-size: 11px; color: var(--text-secondary); line-height: 1.45; border-left: 2px solid var(--color-accent); padding-left: 8px;">--</div>
+                            <div id="pSrTouchMicroLine" class="tabular" style="display: none; font-size: 10.5px; color: var(--text-secondary); line-height: 1.4; padding-top: 2px; border-top: 1px dashed rgba(148,163,184,0.22); flex-wrap: wrap; gap: 6px;"></div>
                         </div>
                     </div>
                 </div>
@@ -7835,6 +7839,48 @@ def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_
                         }
                     }
                     mlEl.innerHTML = `${leftHtml}${rightHtml}`;
+                }
+                const srTouchPillEl = document.getElementById("pSrTouchPill");
+                const srTouchLineEl = document.getElementById("pSrTouchMicroLine");
+                const tdObj = (data && data.sr_touch_diag) || (aiItem && aiItem.sr_touch_diag) || null;
+                if (srTouchPillEl) {
+                    if (tdObj && tdObj.touch_state && tdObj.touch_state !== "IDLE" && tdObj.touch_label) {
+                        const tone = String(tdObj.touch_tone || "");
+                        const pClr = tone === "bull" ? pal.up : (tone === "bear" ? pal.down : pal.warn);
+                        const pBg = tone === "bull" ? "rgba(16,185,129,0.16)" : (tone === "bear" ? "rgba(239,68,68,0.16)" : "rgba(245,158,11,0.16)");
+                        srTouchPillEl.innerText = String(tdObj.touch_label);
+                        srTouchPillEl.style.color = pClr;
+                        srTouchPillEl.style.background = pBg;
+                        srTouchPillEl.style.display = "inline-block";
+                    } else {
+                        srTouchPillEl.style.display = "none";
+                    }
+                }
+                if (srTouchLineEl) {
+                    const microParts = [];
+                    if (tdObj && tdObj.sweep_zone_low && tdObj.sweep_zone_high) {
+                        microParts.push(`猎杀区 ${fpCur(Number(tdObj.sweep_zone_low))}~${fpCur(Number(tdObj.sweep_zone_high))}`);
+                    }
+                    if (tdObj && tdObj.cmf_6 !== null && tdObj.cmf_6 !== undefined && !tdObj.is_zero_vol_index) {
+                        const cv = Number(tdObj.cmf_6);
+                        if (Number.isFinite(cv)) {
+                            const cClr = cv >= 15 ? pal.up : (cv <= -15 ? pal.down : pal.sub);
+                            microParts.push(`<span style="color:${cClr}; font-weight:600;">近30m承接 ${cv >= 0 ? "+" : ""}${cv.toFixed(0)}%</span>`);
+                        }
+                    }
+                    if (tdObj && tdObj.parent_sync_text) {
+                        const psClr = tdObj.parent_sync_ok ? pal.up : pal.warn;
+                        microParts.push(`<span style="color:${psClr}; font-weight:600;">${String(tdObj.parent_sync_text)}</span>`);
+                    }
+                    if (tdObj && tdObj.after_hours_note) {
+                        microParts.push(`<span style="color:${pal.sub};">${String(tdObj.after_hours_note)}</span>`);
+                    }
+                    if (microParts.length > 0) {
+                        srTouchLineEl.innerHTML = microParts.join(' <span style="opacity:0.45;">｜</span> ');
+                        srTouchLineEl.style.display = "flex";
+                    } else {
+                        srTouchLineEl.style.display = "none";
+                    }
                 }
                 const scScriptEl = document.getElementById("pAiScenarioScript");
                 if (scScriptEl) {

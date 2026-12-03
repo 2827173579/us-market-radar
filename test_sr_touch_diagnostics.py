@@ -1,0 +1,211 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Unit & Contract Tests for sr_touch_diagnostics.py & #观察大盘 Touch Quality Integration."""
+
+import json
+import os
+import sys
+import tempfile
+import unittest
+from datetime import datetime
+from unittest.mock import patch
+
+try:
+    from zoneinfo import ZoneInfo
+    ET_TZ = ZoneInfo("America/New_York")
+except Exception:  # pragma: no cover
+    from datetime import timezone, timedelta
+    ET_TZ = timezone(timedelta(hours=-5))
+
+PROJECT_DIR = os.path.abspath(os.path.dirname(__file__))
+if PROJECT_DIR not in sys.path:
+    sys.path.insert(0, PROJECT_DIR)
+
+import corridor_band_sentinel as cbs
+import shared_alert_state
+import sr_touch_diagnostics as srtd
+
+
+class _DummyResp:
+    def __init__(self, status=204):
+        self.status = status
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, exc_type, exc_val, exc_tb):
+        return False
+
+
+class TestSrTouchDiagnostics(unittest.TestCase):
+    def test_cmf_6_zero_division_and_zero_vol_index_hiding(self):
+        # 1) High == Low (flat doji / halted bar) -> CLV = 0.0, no ZeroDivisionError
+        flat_bars = [{"High": 100.0, "Low": 100.0, "Close": 100.0, "Volume": 5000.0}] * 6
+        self.assertEqual(srtd.compute_cmf_6(flat_bars, ticker="NVDA"), 0.0)
+
+        # 2) sum(Vol) == 0 -> returns None (never fake 0%)
+        zero_vol_bars = [{"High": 102.0, "Low": 98.0, "Close": 101.0, "Volume": 0.0}] * 6
+        self.assertIsNone(srtd.compute_cmf_6(zero_vol_bars, ticker="NVDA"))
+
+        # 3) Zero-volume indices (KOSPI, ^HSI, HSTECH) -> always None & is_zero_vol_index=True
+        buy_bars = [{"High": 5410.0, "Low": 5390.0, "Close": 5408.0, "Volume": 1000.0}] * 6
+        self.assertIsNone(srtd.compute_cmf_6(buy_bars, ticker="KOSPI"))
+        self.assertIsNone(srtd.compute_cmf_6(buy_bars, ticker="^HSI"))
+        d_k = srtd.diagnose_sr_touch("KOSPI", price=5400.0, s1=5166.0, cmf_6=50.0, price_unit="pts")
+        self.assertIsNone(d_k["cmf_6"])
+        self.assertTrue(d_k["is_zero_vol_index"])
+
+        # 4) Normal strong buying bars -> positive CMF_6 (+80%)
+        strong_buy = [{"High": 100.0, "Low": 90.0, "Close": 99.0, "Volume": 1000.0}] * 6
+        self.assertEqual(srtd.compute_cmf_6(strong_buy, ticker="NVDA"), 80.0)
+
+    def test_touch_states_sweep_reclaim_short_covering_absorption_breakdown_and_idle(self):
+        # IDLE when far from S1/R1
+        d_idle = srtd.diagnose_sr_touch("NVDA", price=140.0, s1=130.0, r1=150.0, vwap=139.0, rvol_5m=1.0, cmf_6=10.0)
+        self.assertEqual(d_idle["touch_state"], "IDLE")
+        self.assertEqual(d_idle["touch_label"], "")
+
+        # ⚡ SWEEP_RECLAIM: 3-bar low pierced below S1=$42.00 into sweep zone ($41.64~$42.00), closed back at $42.10 with volume
+        d_swp = srtd.diagnose_sr_touch(
+            "SOXL", price=42.10, s1=42.00, r1=46.00, vwap=42.05,
+            rvol_5m=1.45, is_5m_green=True, min_low_3bars_5m=41.78, cmf_6=35.0,
+        )
+        self.assertEqual(d_swp["touch_state"], "SWEEP_RECLAIM")
+        self.assertIn("扫损放量收回", d_swp["touch_label"])
+        self.assertEqual(d_swp["sweep_zone_high"], 42.00)
+        self.assertAlmostEqual(d_swp["sweep_zone_low"], round(42.00 * (1 - 0.0085), 2))
+
+        # 🟡 SHORT_COVERING: hovering near S1=$42.00 on weak volume (<1.1) below EMA9/VWAP
+        d_sc = srtd.diagnose_sr_touch(
+            "SOXL", price=42.15, s1=42.00, r1=46.00, vwap=42.50, ema9_5m=42.30,
+            rvol_5m=0.85, is_5m_green=True, min_low_3bars_5m=42.02, cmf_6=-5.0,
+        )
+        self.assertEqual(d_sc["touch_state"], "SHORT_COVERING")
+        self.assertIn("疑似空头回补", d_sc["touch_label"])
+
+        # 🔥 TRUE_ABSORPTION: strong volume + green candle in upper half + positive CMF above S1 & VWAP
+        d_abs = srtd.diagnose_sr_touch(
+            "NVDA", price=135.30, s1=135.00, r1=145.00, vwap=135.10,
+            rvol_5m=1.55, is_5m_green=True, close_pos_5m=0.80, min_low_3bars_5m=135.05, cmf_6=42.0,
+        )
+        self.assertEqual(d_abs["touch_state"], "TRUE_ABSORPTION")
+        self.assertIn("真买盘承接", d_abs["touch_label"])
+
+        # 🔴 BREAKDOWN_ACCEL: breaks below S1 on heavy volume & negative CMF
+        d_brk = srtd.diagnose_sr_touch(
+            "NVDA", price=134.50, s1=135.00, r1=145.00, vwap=136.00,
+            rvol_5m=1.60, is_5m_green=False, close_pos_5m=0.15, cmf_6=-45.0,
+        )
+        self.assertEqual(d_brk["touch_state"], "BREAKDOWN_ACCEL")
+        self.assertIn("放量破位加速", d_brk["touch_label"])
+
+    def test_bull_and_inverse_3x_parent_index_mirror_sync(self):
+        # SOXX is WEAK (CMF_6 = -35%):
+        # - SOXL (bullish +1) claiming absorption -> MUST warn ⚠️ 母指数 SOXX 未同步
+        # - SOXS (inverse -1) claiming sweep reclaim -> MUST confirm ✅ 母指数 SOXX 同步走弱
+        diag_map = {
+            "SOXX": srtd.diagnose_sr_touch("SOXX", price=140.0, s1=130.0, r1=140.2, rvol_5m=1.3, is_5m_green=False, cmf_6=-35.0),
+            "SOXL": srtd.diagnose_sr_touch("SOXL", price=42.10, s1=42.00, vwap=42.0, rvol_5m=1.4, is_5m_green=True, close_pos_5m=0.8, cmf_6=30.0),
+            "SOXS": srtd.diagnose_sr_touch("SOXS", price=44.10, s1=44.00, vwap=44.0, rvol_5m=1.4, is_5m_green=True, min_low_3bars_5m=43.80, cmf_6=32.0),
+            "QQQ": srtd.diagnose_sr_touch("QQQ", price=665.0, s1=641.0, r1=676.0, cmf_6=28.0),
+            "TQQQ": srtd.diagnose_sr_touch("TQQQ", price=52.10, s1=52.00, vwap=52.0, rvol_5m=1.4, is_5m_green=True, close_pos_5m=0.75, cmf_6=25.0),
+            "SQQQ": srtd.diagnose_sr_touch("SQQQ", price=40.10, s1=40.00, vwap=40.0, rvol_5m=1.4, is_5m_green=True, close_pos_5m=0.75, cmf_6=25.0),
+        }
+        srtd.enrich_parent_index_sync(diag_map)
+
+        self.assertFalse(diag_map["SOXL"]["parent_sync_ok"])
+        self.assertIn("母指数 SOXX 未同步", diag_map["SOXL"]["parent_sync_text"])
+        self.assertTrue(diag_map["SOXS"]["parent_sync_ok"])
+        self.assertIn("母指数 SOXX 同步走弱 ✅", diag_map["SOXS"]["parent_sync_text"])
+
+        self.assertTrue(diag_map["TQQQ"]["parent_sync_ok"])
+        self.assertIn("母指数 QQQ 同步承接 ✅", diag_map["TQQQ"]["parent_sync_text"])
+        self.assertFalse(diag_map["SQQQ"]["parent_sync_ok"])
+        self.assertIn("母指数 QQQ 未同步走弱", diag_map["SQQQ"]["parent_sync_text"])
+
+    def test_after_hours_thin_session_label(self):
+        d_pm = srtd.diagnose_sr_touch(
+            "SOXL", price=42.10, s1=42.00, session_code="POST_MARKET",
+            ext_price=42.18, spread_bps=4.2,
+        )
+        self.assertIn("盘后参考(薄盘)", d_pm["after_hours_note"])
+        self.assertIn("站稳S1", d_pm["after_hours_note"])
+        self.assertIn("4bps", d_pm["after_hours_note"])
+
+        d_on = srtd.diagnose_sr_touch(
+            "NVDA", price=134.80, s1=135.00, session_code="OVERNIGHT",
+            ext_price=134.60, spread_bps=35.0,
+        )
+        self.assertIn("夜盘参考(薄盘)", d_on["after_hours_note"])
+        self.assertIn("暂破S1", d_on["after_hours_note"])
+        self.assertIn("偏宽", d_on["after_hours_note"])
+
+    def test_sentinel_core_stocks_touch_title_injection_and_60m_cooldown(self):
+        self.assertEqual(cbs.SR_EVENT_COOLDOWN_SEC, 3600.0)
+        for core_tk in ("SPY", "SMH", "NVDA", "TSM", "AVGO", "MU", "AMD", "TSLA", "COHR", "LITE", "APLD"):
+            self.assertIn(core_tk, cbs.SR_WATCH_TICKERS)
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            orig_shared = shared_alert_state.SHARED_FILE
+            shared_alert_state.SHARED_FILE = os.path.join(tmpdir, "shared.json")
+            state_file = os.path.join(tmpdir, "state.json")
+            captured = []
+
+            def _fake_open(req, timeout=10):
+                captured.append(json.loads(req.data.decode("utf-8")))
+                return _DummyResp(204)
+
+            try:
+                dt = datetime(2026, 12, 2, 11, 15, tzinfo=ET_TZ)
+                sr = {"date_et": "2026-12-02", "anchors": {"NVDA": {"anchor_s1": 135.00, "anchor_r1": 145.00}}}
+                diag = {
+                    "NVDA": srtd.diagnose_sr_touch(
+                        "NVDA", price=135.30, s1=135.00, r1=145.00, vwap=135.60, ema9_5m=135.50,
+                        rvol_5m=0.80, is_5m_green=True, cmf_6=-8.0,
+                    )
+                }
+                quotes = {
+                    "NVDA": {"active_price": 135.30, "pct_change": -1.20, "vwap": 135.60},
+                    "SOXX": {"active_price": 141.00, "pct_change": -1.50},
+                    "QQQ": {"active_price": 665.00, "pct_change": -0.60},
+                }
+
+                with patch.dict(
+                    os.environ,
+                    {"DISCORD_CORRIDOR_BAND_WEBHOOK_URL": "https://example.invalid/wh", "RADAR_DISABLE_EXTERNAL_ALERTS": ""},
+                    clear=False,
+                ), patch("urllib.request.urlopen", side_effect=_fake_open):
+                    # 1st poll: NVDA approaches S1 with SHORT_COVERING -> title embeds · 疑似空头回补
+                    r1 = cbs.dispatch_qqq_soxx_band_alerts(
+                        None, macro_data=quotes, now_et=dt, session_code="REGULAR",
+                        state_path=state_file, sr_anchors=sr, sr_touch_diag=diag,
+                    )
+                    self.assertEqual(len(r1["sr_sent"]), 1)
+                    self.assertEqual(r1["sr_sent"][0]["ticker"], "NVDA")
+                    self.assertIn("疑似空头回补", captured[0]["embeds"][0]["title"])
+                    self.assertLessEqual(len(captured[0]["embeds"][0]["description"].splitlines()), 2)
+
+                    # Move far away to re-arm near_armed, then return within 60 min -> MUST be blocked by 60-min cooldown!
+                    quotes_far = dict(quotes, NVDA={"active_price": 138.00, "pct_change": 0.50, "vwap": 135.60})
+                    cbs.dispatch_qqq_soxx_band_alerts(
+                        None, macro_data=quotes_far, now_et=dt, session_code="REGULAR",
+                        state_path=state_file, sr_anchors=sr, sr_touch_diag={},
+                    )
+                    r2 = cbs.dispatch_qqq_soxx_band_alerts(
+                        None, macro_data=quotes, now_et=dt, session_code="REGULAR",
+                        state_path=state_file, sr_anchors=sr, sr_touch_diag=diag,
+                    )
+                    self.assertEqual(len(r2["sr_sent"]), 0)
+
+                    # After-hours (POST_MARKET) -> MUST NOT fire any US popup!
+                    r_ah = cbs.dispatch_qqq_soxx_band_alerts(
+                        None, macro_data=quotes, now_et=datetime(2026, 12, 2, 16, 30, tzinfo=ET_TZ),
+                        session_code="POST_MARKET", state_path=state_file, sr_anchors=sr, sr_touch_diag=diag,
+                    )
+                    self.assertEqual(len(r_ah["sr_sent"]), 0)
+            finally:
+                shared_alert_state.SHARED_FILE = orig_shared
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

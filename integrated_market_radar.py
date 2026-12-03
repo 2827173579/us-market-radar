@@ -869,6 +869,19 @@ def fetch_binance_perp_intraday_5m(ticker, limit=288, timeout=8):
 
         vwap_final = float(vwap_24h[-1]) if vwap_24h else float(c.iloc[-1])
         last_close = float(c.iloc[-1])
+        try:
+            import sr_touch_diagnostics as _srtd_bn
+            _bn_bars6 = [
+                {"High": float(h.iloc[i]), "Low": float(l.iloc[i]), "Close": float(c.iloc[i]), "Volume": float(v.iloc[i])}
+                for i in range(max(0, len(c) - 6), len(c))
+            ]
+            _bn_cmf6 = _srtd_bn.compute_cmf_6(_bn_bars6, lookback=6, ticker=ticker)
+        except Exception:
+            _bn_cmf6 = None
+        _bn_ema9_5m = round(float(c.ewm(span=9, adjust=False).mean().iloc[-1]), 4)
+        _bn_min_low3 = round(float(l.tail(3).min()), 4)
+        _bn_span = float(h.iloc[-1]) - float(l.iloc[-1])
+        _bn_cpos = round((last_close - float(l.iloc[-1])) / _bn_span, 3) if _bn_span > 1e-12 else 0.5
 
         # 同步提取最新韩盘 KRX (09:00~15:30 KST) 5m 实盘序列，支撑 SKHYNIX / SAMSUNG 韩盘 KNN 未来路径走廊
         try:
@@ -942,6 +955,10 @@ def fetch_binance_perp_intraday_5m(ticker, limit=288, timeout=8):
             "rth_5m_series": [],
             "krx_5m_series": krx_5m_series,
             "continuous_24h": continuous_24h_payload,
+            "cmf_6": _bn_cmf6,
+            "ema9_5m": _bn_ema9_5m,
+            "min_low_3bars_5m": _bn_min_low3,
+            "close_pos_5m": _bn_cpos,
         }
     except Exception as e:
         print(f"[!] {ticker} ({sym}) Binance 5m klines failed: {e}")
@@ -1477,6 +1494,20 @@ def fetch_intraday_5m_and_ext_data(tickers):
                     except Exception:
                         continuous_24h_payload = None
 
+                try:
+                    import sr_touch_diagnostics as _srtd_yf
+                    _yf_bars6 = [
+                        {"High": float(h.iloc[i]), "Low": float(l.iloc[i]), "Close": float(c.iloc[i]), "Volume": float(v.iloc[i])}
+                        for i in range(max(0, len(c) - 6), len(c))
+                    ]
+                    _yf_cmf6 = _srtd_yf.compute_cmf_6(_yf_bars6, lookback=6, ticker=t)
+                except Exception:
+                    _yf_cmf6 = None
+                _yf_ema9_5m = round(float(c.ewm(span=9, adjust=False).mean().iloc[-1]), 4) if len(c) >= 2 else None
+                _yf_min_low3 = round(float(l.tail(3).min()), 4) if len(l) >= 1 else None
+                _yf_span = (float(h.iloc[-1]) - float(l.iloc[-1])) if (len(h) >= 1 and len(l) >= 1) else 0.0
+                _yf_cpos = round((float(c.iloc[-1]) - float(l.iloc[-1])) / _yf_span, 3) if _yf_span > 1e-12 else 0.5
+
                 results[t] = {
                     "has_5m_intraday": bool(len(c) >= 2),
                     "ext_price": ext_price,
@@ -1503,6 +1534,10 @@ def fetch_intraday_5m_and_ext_data(tickers):
                     "pm_date": pm_date_str,
                     "price_kind": _price_kind,
                     "rth_5m_series": rth_5m_series,
+                    "cmf_6": _yf_cmf6,
+                    "ema9_5m": _yf_ema9_5m,
+                    "min_low_3bars_5m": _yf_min_low3,
+                    "close_pos_5m": _yf_cpos,
                 }
                 if continuous_24h_payload is not None:
                     results[t]["continuous_24h"] = continuous_24h_payload
@@ -9383,6 +9418,46 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
     except Exception as _sr_err:
         print(f"  [!] ⚓ 当日静态 S/R 锚点锁定降级跳过: {_sr_err}")
 
+    # 6.942 纯只读支撑/阻力触碰意图诊断 + 猎杀缓冲区 + CMF_6 净吸筹 (零改动策略与账本)
+    _sr_touch_diag_map = {}
+    try:
+        import sr_touch_diagnostics as _srtd
+        _all_diag_items = (
+            [(str(k).upper(), v) for k, v in (macro_data or {}).items() if isinstance(v, dict)]
+            + [(str(s.get("ticker")).upper(), s) for s in (stocks_sorted or []) if isinstance(s, dict) and s.get("ticker")]
+        )
+        for _dtk, _dit in _all_diag_items:
+            if not _dtk or _dtk in _sr_touch_diag_map:
+                continue
+            _anc = _sr_anchors_map.get(_dtk) if isinstance(_sr_anchors_map, dict) else {}
+            _id5 = intraday_map.get(_dtk) if isinstance(intraday_map, dict) else {}
+            _px_d = _dit.get("active_price") or _dit.get("last") or _dit.get("price")
+            _sr_touch_diag_map[_dtk] = _srtd.diagnose_sr_touch(
+                ticker=_dtk,
+                price=_px_d,
+                s1=(_anc or {}).get("anchor_s1") or _dit.get("s1"),
+                s2=(_anc or {}).get("anchor_s2") or _dit.get("s2"),
+                r1=(_anc or {}).get("anchor_r1") or _dit.get("r1"),
+                r2=(_anc or {}).get("anchor_r2") or _dit.get("r2"),
+                vwap=(_id5 or {}).get("vwap") or _dit.get("vwap"),
+                rvol_5m=(_id5 or {}).get("rvol_5m") or _dit.get("rvol_5m"),
+                is_5m_green=(_id5 or {}).get("is_5m_green"),
+                close_pos_5m=(_id5 or {}).get("close_pos_5m"),
+                ema9_5m=(_id5 or {}).get("ema9_5m"),
+                min_low_3bars_5m=(_id5 or {}).get("min_low_3bars_5m"),
+                cmf_6=(_id5 or {}).get("cmf_6"),
+                session_code=session_code,
+                ext_price=(_id5 or {}).get("ext_price") or _dit.get("ext_price"),
+                spread_bps=(_id5 or {}).get("spread_bps"),
+                price_unit=str(_dit.get("price_unit") or "usd"),
+            )
+        _srtd.enrich_parent_index_sync(_sr_touch_diag_map)
+        for _dtk, _dit in _all_diag_items:
+            if _dtk in _sr_touch_diag_map:
+                _dit["sr_touch_diag"] = _sr_touch_diag_map[_dtk]
+    except Exception as _srtd_err:
+        print(f"  [!] 🧭 S/R 触碰质量诊断降级跳过: {_srtd_err}")
+
     # 6.945 V5.4 独立 $1,000 多空双轨 KOL 模拟跟单状态机 (物理隔离于 signal_ledger.json；干跑模式绝不写盘/外发)
     try:
         import copy_trade_engine as _ct_eng
@@ -9613,7 +9688,7 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
         except Exception as _ip_al_err:
             print(f"  [!] 💬 盘中走廊背离 Discord 推送异常: {_ip_al_err}")
 
-        # 7.85 QQQ / SOXX 蓝色波动带 (P25~P75) + 支撑阻力锚点哨兵 (直发 #聊天室)
+        # 7.85 #观察大盘 蓝色波动带 (P25~P75) + 支撑阻力触碰质量哨兵
         try:
             import corridor_band_sentinel
             _band_res = corridor_band_sentinel.dispatch_qqq_soxx_band_alerts(
@@ -9622,6 +9697,7 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
                 stocks_data=stocks_sorted,
                 session_code=session_code,
                 sr_anchors=_sr_anchors_map if isinstance(locals().get("_sr_anchors_map"), dict) else None,
+                sr_touch_diag=_sr_touch_diag_map if isinstance(locals().get("_sr_touch_diag_map"), dict) else None,
             )
             if _band_res.get("sent"):
                 print(f"  [+] 📡 蓝色波动带哨兵已推送: {[x['ticker'] + ':' + x['label'] for x in _band_res['sent']]}")

@@ -45,10 +45,16 @@ DEFAULT_SNAPSHOT_PATH = os.path.join(BASE_DIR, "data_cache", "latest_radar_snaps
 DEFAULT_SR_ANCHORS_PATH = os.path.join(BASE_DIR, "data_cache", "daily_sr_anchors.json")
 DEFAULT_STATE_PATH = os.path.join(BASE_DIR, "data_cache", "corridor_band_state.json")
 
-BAND_WATCH_TICKERS: Tuple[str, ...] = ("QQQ", "SOXX", "TQQQ", "SQQQ", "SOXL", "SOXS", "KOSPI", "SKHYNIX", "SAMSUNG")
-SR_WATCH_TICKERS: Tuple[str, ...] = ("QQQ", "SOXX", "TQQQ", "SQQQ", "SOXL", "SOXS", "KOSPI", "SKHYNIX", "SAMSUNG")
-LEVERAGED_3X_TICKERS = frozenset({"TQQQ", "SQQQ", "SOXL", "SOXS"})
-INVERSE_3X_TICKERS = frozenset({"SQQQ", "SOXS"})
+BAND_WATCH_TICKERS: Tuple[str, ...] = (
+    "SPY", "QQQ", "SOXX", "SMH", "SOXL", "SOXS", "TQQQ", "SQQQ",
+    "KOSPI", "SKHYNIX", "SAMSUNG",
+)
+SR_CORE_STOCK_TICKERS: Tuple[str, ...] = (
+    "NVDA", "TSM", "AVGO", "MU", "AMD", "TSLA", "COHR", "LITE", "APLD",
+)
+SR_WATCH_TICKERS: Tuple[str, ...] = BAND_WATCH_TICKERS + SR_CORE_STOCK_TICKERS
+LEVERAGED_3X_TICKERS = frozenset({"TQQQ", "SQQQ", "SOXL", "SOXS", "UPRO", "SPXU"})
+INVERSE_3X_TICKERS = frozenset({"SQQQ", "SOXS", "SPXU"})
 KRX_INDEX_TICKERS = frozenset({"KOSPI", "SKHYNIX", "SAMSUNG"})
 POINTS_UNIT_TICKERS = frozenset({"KOSPI"})
 BAND_HYSTERESIS_PCT: float = 0.0005  # 1X 标的 0.05% 回归滞回防贴线抖动
@@ -58,8 +64,10 @@ BAND_3X_COOLDOWN_SEC: float = 300.0  # 3X 杠杆同方向穿越冷却 5 分钟�
 
 # 支撑带 / 阻力位监控参数（与 V2.0 筹码点位 daily_sr_anchors.json 对齐）
 SR_NEAR_PCT_MAP: Dict[str, float] = {
+    "SPY": 0.0030,     # 宽基 0.30% 内视为接近支撑/阻力
     "QQQ": 0.0035,     # 0.35% 内视为接近支撑/阻力
     "SOXX": 0.0050,    # 0.50% 内视为接近支撑/阻力（半导体波动率更高）
+    "SMH": 0.0050,
     "KOSPI": 0.0040,   # 0.40% 内视为接近韩综支撑/阻力（约 21 pt）
     "SKHYNIX": 0.0050, # 0.50% 内视为接近币安海力士支撑/阻力
     "SAMSUNG": 0.0050, # 0.50% 内视为接近币安三星支撑/阻力
@@ -67,10 +75,14 @@ SR_NEAR_PCT_MAP: Dict[str, float] = {
     "SQQQ": 0.0080,
     "SOXL": 0.0080,
     "SOXS": 0.0080,
+    "UPRO": 0.0080,
+    "SPXU": 0.0080,
 }
 SR_STRONG_BREAK_PCT_MAP: Dict[str, float] = {
+    "SPY": 0.0020,
     "QQQ": 0.0025,     # 1X 单次强突破/砸破确认阈值 0.25%
     "SOXX": 0.0035,    # 1X 半导体单次强突破/砸破确认阈值 0.35%
+    "SMH": 0.0035,
     "KOSPI": 0.0030,   # 1X 韩综单次强突破/砸破确认阈值 0.30%
     "SKHYNIX": 0.0040, # 币安海力士单次强突破/砸破确认阈值 0.40%
     "SAMSUNG": 0.0040, # 币安三星单次强突破/砸破确认阈值 0.40%
@@ -78,15 +90,23 @@ SR_STRONG_BREAK_PCT_MAP: Dict[str, float] = {
     "SQQQ": 0.0060,
     "SOXL": 0.0060,
     "SOXS": 0.0060,
+    "UPRO": 0.0060,
+    "SPXU": 0.0060,
 }
-SR_CONFIRM_MARGIN_PCT: float = 0.0005     # 1X 连续 2 次轮询站稳/跌破最小有效幅度 0.05%
-SR_3X_CONFIRM_MARGIN_PCT: float = 0.0015  # 3X 连续 2 次轮询站稳/跌破最小有效幅度 0.15%
-SR_CONFIRM_POLLS: int = 2                 # 连续 2 次轮询确认突破/砸破（防 1 根毛刺假动作）
-SR_NEAR_REARM_MULT: float = 1.6           # 离开 1.6 倍接近阈值后才重新武装「接近」提醒
-SR_EVENT_COOLDOWN_SEC: float = 600.0      # 1X 同一档位同类 S/R 提醒冷却 10 分钟
-SR_3X_EVENT_COOLDOWN_SEC: float = 900.0   # 3X 同一档位同类 S/R 提醒冷却 15 分钟防刷屏
+SR_CONFIRM_MARGIN_PCT: float = 0.0005      # 1X 连续 2 次轮询站稳/跌破最小有效幅度 0.05%
+SR_3X_CONFIRM_MARGIN_PCT: float = 0.0015   # 3X 连续 2 次轮询站稳/跌破最小有效幅度 0.15%
+SR_CONFIRM_POLLS: int = 2                  # 连续 2 次轮询确认突破/砸破（防 1 根毛刺假动作）
+SR_NEAR_REARM_MULT: float = 1.6            # 离开 1.6 倍接近阈值后才重新武装「接近」提醒
+SR_EVENT_COOLDOWN_SEC: float = 3600.0      # 60 分钟同标的同点位同状态防刷屏冷却锁
+SR_3X_EVENT_COOLDOWN_SEC: float = 3600.0   # 3X 同样锁定 60 分钟防刷屏冷却
 
 SR_EVENT_META: Dict[str, Dict[str, Any]] = {
+    "SWEEP_RECLAIM": {
+        "emoji": "⚡",
+        "label": "扫损放量收回",
+        "color": 0x10B981,
+        "advice": "盘中下影线刺穿猎杀缓冲区后放量收回支撑上方，关注右侧流动性扫损承接。",
+    },
     "NEAR_SUPPORT": {
         "emoji": "🟡",
         "label": "接近支撑带",
@@ -461,8 +481,10 @@ def _build_compact_linked_line(
     quote_lookup: Dict[str, Any],
 ) -> str:
     pairs = {
+        "SPY": ("QQQ", "VIXY"),
         "QQQ": ("TQQQ", "SQQQ"),
         "SOXX": ("SOXL", "SOXS"),
+        "SMH": ("SOXL", "SOXS"),
         "TQQQ": ("QQQ", "SQQQ"),
         "SQQQ": ("QQQ", "TQQQ"),
         "SOXL": ("SOXX", "SOXS"),
@@ -470,6 +492,15 @@ def _build_compact_linked_line(
         "KOSPI": ("KORU", "SOXX"),
         "SKHYNIX": ("KOSPI", "SAMSUNG"),
         "SAMSUNG": ("KOSPI", "SKHYNIX"),
+        "NVDA": ("SOXX", "QQQ"),
+        "TSM": ("SOXX", "QQQ"),
+        "AVGO": ("SOXX", "QQQ"),
+        "MU": ("SOXX", "QQQ"),
+        "AMD": ("SOXX", "QQQ"),
+        "TSLA": ("QQQ", "SPY"),
+        "COHR": ("SOXX", "QQQ"),
+        "LITE": ("SOXX", "QQQ"),
+        "APLD": ("QQQ", "SOXX"),
     }
     sub_a, sub_b = pairs.get(ticker, ("", ""))
     parts: List[str] = []
@@ -686,6 +717,7 @@ def dispatch_qqq_soxx_band_alerts(
     sr_cooldown_sec: float = SR_EVENT_COOLDOWN_SEC,
     sr_tickers: Optional[Tuple[str, ...]] = None,
     lev_cooldown_sec: float = BAND_3X_COOLDOWN_SEC,
+    sr_touch_diag: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
     """
     监测 QQQ / SOXX / TQQQ / SQQQ / SOXL / SOXS 蓝色波动带 (P25~P75) 上下沿穿越，
@@ -718,11 +750,12 @@ def dispatch_qqq_soxx_band_alerts(
     # 韩交所 KRX 正规盘 09:00~15:30 KST，避开首 15 分钟集合竞价与尾盘 10 分钟 -> 09:15~15:20 KST
     krx_open = (cur_kst.weekday() < 5) and (9 * 60 + 15 <= hm_kst <= 15 * 60 + 20)
 
-    eff_sr_tickers: Tuple[str, ...] = (
-        tuple(sr_tickers)
-        if sr_tickers is not None
-        else tuple(t for t in SR_WATCH_TICKERS if t in tickers)
-    )
+    if sr_tickers is not None:
+        eff_sr_tickers: Tuple[str, ...] = tuple(sr_tickers)
+    elif tuple(tickers) == BAND_WATCH_TICKERS:
+        eff_sr_tickers = SR_WATCH_TICKERS
+    else:
+        eff_sr_tickers = tuple(t for t in SR_WATCH_TICKERS if t in tickers) or tuple(tickers)
 
     active_band_tickers = tuple(
         tk for tk in tickers
@@ -972,10 +1005,16 @@ def dispatch_qqq_soxx_band_alerts(
 
         is_3x = tk in LEVERAGED_3X_TICKERS
         is_inv = tk in INVERSE_3X_TICKERS
-        near_pct = SR_NEAR_PCT_MAP.get(tk, 0.0080 if is_3x else 0.0040)
-        strong_break_pct = SR_STRONG_BREAK_PCT_MAP.get(tk, 0.0060 if is_3x else 0.0030)
+        near_pct = SR_NEAR_PCT_MAP.get(tk, 0.0080 if is_3x else 0.0060)
+        strong_break_pct = SR_STRONG_BREAK_PCT_MAP.get(tk, 0.0060 if is_3x else 0.0045)
         confirm_margin = SR_3X_CONFIRM_MARGIN_PCT if is_3x else SR_CONFIRM_MARGIN_PCT
         tk_sr_cd = SR_3X_EVENT_COOLDOWN_SEC if (is_3x and sr_cooldown_sec == SR_EVENT_COOLDOWN_SEC) else sr_cooldown_sec
+
+        td_obj: Optional[Dict[str, Any]] = None
+        if isinstance(sr_touch_diag, dict) and isinstance(sr_touch_diag.get(tk), dict):
+            td_obj = sr_touch_diag.get(tk)
+        elif isinstance(quote_lookup.get(tk), dict) and isinstance(quote_lookup[tk].get("sr_touch_diag"), dict):
+            td_obj = quote_lookup[tk].get("sr_touch_diag")
 
         raw_sr_rec = sr_states.get(tk) or {}
         sr_rec = raw_sr_rec if (raw_sr_rec.get("date") == tk_day or (raw_sr_rec.get("date") is None and state.get("date_et") == tk_day)) else {}
@@ -990,6 +1029,18 @@ def dispatch_qqq_soxx_band_alerts(
             if (vwap and vwap > 0)
             else ""
         )
+
+        # 构建零增行附加诊断尾巴（仅在有效时附加到第 2 行）
+        diag_tail_bits: List[str] = []
+        if td_obj:
+            cmf_v = _safe_float(td_obj.get("cmf_6"))
+            if cmf_v is not None and not td_obj.get("is_zero_vol_index"):
+                diag_tail_bits.append(f"30m承接 `{cmf_v:+.0f}%`")
+            ps_txt = str(td_obj.get("parent_sync_text") or "").strip()
+            if ps_txt:
+                diag_tail_bits.append(ps_txt)
+        diag_tail = (" ｜ " + " ｜ ".join(diag_tail_bits)) if diag_tail_bits else ""
+        fired_levels_this_poll: set = set()
 
         for lv_key, lv_px, lv_src in levels:
             prev_lv_st = lv_map.get(lv_key)
@@ -1009,6 +1060,7 @@ def dispatch_qqq_soxx_band_alerts(
             if sr_ev is None:
                 continue
 
+            fired_levels_this_poll.add(lv_key)
             lv_name = _format_sr_level_name(lv_key, role)
             ev_meta = SR_EVENT_META[sr_ev]
             res["sr_events"].append({
@@ -1031,10 +1083,15 @@ def dispatch_qqq_soxx_band_alerts(
                 diff_pct = ((cur_px - lv_px) / lv_px * 100.0) if lv_px > 0 else 0.0
                 tk_tag = f"{tk} · 3X" if is_3x else (f"{tk} · 韩盘" if is_krx else tk)
                 inv_note = " ｜ 反向3X防损耗" if is_inv else ""
-                title = f"{ev_meta['emoji']} 【{tk_tag}】{ev_meta['label']}（{lv_name} {_fmt_px(lv_px, tk)}）"
+                touch_short = ""
+                if td_obj and str(td_obj.get("touch_state") or "IDLE") != "IDLE":
+                    if not td_obj.get("near_level_key") or str(td_obj.get("near_level_key")) == lv_key:
+                        touch_short = str(td_obj.get("touch_short") or "").strip()
+                touch_suffix = f" · {touch_short}" if touch_short else ""
+                title = f"{ev_meta['emoji']} 【{tk_tag}】{ev_meta['label']}（{lv_name} {_fmt_px(lv_px, tk)}{touch_suffix}）"
                 desc_lines = [
                     f"现价 **`{_fmt_px(cur_px, tk)}`**{pct_day_s}{vwap_part} ｜ 距 {lv_key} `{diff_pct:+.2f}%`",
-                    f"{_build_compact_linked_line(tk, quote_lookup)}{inv_note}",
+                    f"{_build_compact_linked_line(tk, quote_lookup)}{diag_tail}{inv_note}",
                 ]
                 embed = {
                     "title": title,
@@ -1055,7 +1112,48 @@ def dispatch_qqq_soxx_band_alerts(
                         "event": sr_ev,
                         "label": ev_meta["label"],
                         "price": cur_px,
+                        "touch_short": touch_short,
                     })
+
+        # 独立高价值动作补发：⚡ 扫损放量收回 (SWEEP_RECLAIM)，同样受 60 分钟冷却锁保护
+        if td_obj and str(td_obj.get("touch_state") or "") == "SWEEP_RECLAIM":
+            sw_key = str(td_obj.get("near_level_key") or "S1").upper()
+            sw_px = _safe_float(td_obj.get("near_level_px"))
+            if sw_px and sw_px > 0 and sw_key not in fired_levels_this_poll:
+                ev_key = f"{sw_key}:SWEEP_RECLAIM"
+                last_sw_ts = float(sr_last_events.get(ev_key, 0.0) or 0.0)
+                dedupe_key = f"{tk_day}:SR_ANCHOR:{tk}:{sw_key}:SWEEP_RECLAIM"
+                if (now_ts - last_sw_ts) >= tk_sr_cd and not (has_shared and shared_alert_state.is_sent(dedupe_key, max_age=tk_sr_cd)):
+                    diff_pct = ((cur_px - sw_px) / sw_px * 100.0)
+                    tk_tag = f"{tk} · 3X" if is_3x else (f"{tk} · 韩盘" if is_krx else tk)
+                    inv_note = " ｜ 反向3X防损耗" if is_inv else ""
+                    lv_name = _format_sr_level_name(sw_key, "SUPPORT")
+                    ev_meta = SR_EVENT_META["SWEEP_RECLAIM"]
+                    title = f"{ev_meta['emoji']} 【{tk_tag}】{ev_meta['label']}（{lv_name} {_fmt_px(sw_px, tk)}）"
+                    desc_lines = [
+                        f"现价 **`{_fmt_px(cur_px, tk)}`**{pct_day_s}{vwap_part} ｜ 距 {sw_key} `{diff_pct:+.2f}%`",
+                        f"{_build_compact_linked_line(tk, quote_lookup)}{diag_tail}{inv_note}",
+                    ]
+                    embed = {
+                        "title": title,
+                        "description": "\n".join(desc_lines),
+                        "color": ev_meta["color"],
+                        "footer": {"text": f"支撑阻力哨兵 · {now_hm} {tz_label}"},
+                    }
+                    if _post_discord_embed(wh_url, embed, username="小豆泥·支撑阻力哨兵", bot_token=bot_tok, channel_id=bot_ch):
+                        sr_last_events[ev_key] = now_ts
+                        state_dirty = True
+                        if has_shared:
+                            shared_alert_state.mark(dedupe_key, "SR_SENTINEL")
+                        res["sr_sent"].append({
+                            "ticker": tk,
+                            "level_key": sw_key,
+                            "level_name": lv_name,
+                            "level_price": sw_px,
+                            "event": "SWEEP_RECLAIM",
+                            "label": ev_meta["label"],
+                            "price": cur_px,
+                        })
 
         sr_states[tk] = {
             "date": tk_day,
