@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-02 21:08:52",
+  "updated_at": "2026-12-03 00:05:13",
   "win_rate_7d_pct": 66.7,
-  "win_rate_30d_pct": 72.5,
+  "win_rate_30d_pct": 72.1,
   "long_win_rate_7d_pct": 83.9,
   "short_win_rate_7d_pct": 0.0,
-  "long_win_rate_30d_pct": 30.5,
-  "short_win_rate_30d_pct": 72.5,
+  "long_win_rate_30d_pct": 30.7,
+  "short_win_rate_30d_pct": 72.1,
   "sample_count_7d": 3,
-  "sample_count_30d": 69,
+  "sample_count_30d": 68,
   "avg_return_7d_pct": 4.37,
-  "avg_return_30d_pct": 3.72,
-  "window_7d_range": "2026-11-21~2026-11-27",
-  "window_30d_range": "2026-10-29~2026-11-27",
+  "avg_return_30d_pct": 3.68,
+  "window_7d_range": "2026-11-22~2026-11-28",
+  "window_30d_range": "2026-10-30~2026-11-28",
   "is_degraded": false,
   "warning_text": "✅ 模型近期实盘命中稳健",
-  "reconciled_live_count": 6,
+  "reconciled_live_count": 7,
   "reconciled_live_records": [
     {
       "ticker": "BTC-USD",
@@ -75,436 +75,19 @@
       "settle_price": 59643.77,
       "realized_return_pct": 1.32,
       "is_win": true
-    }
-  ],
-  "pending_predictions": [
-    {
-      "ticker": "MSFT",
-      "pred_date": "2026-11-27",
-      "direction": "SHORT",
-      "pred_prob_pct": 58.6,
-      "entry_price": 489.93
-    },
-    {
-      "ticker": "VST",
-      "pred_date": "2026-11-27",
-      "direction": "SHORT",
-      "pred_prob_pct": 57.5,
-      "entry_price": 121.32
-    },
-    {
-      "ticker": "AXTI",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 57.2,
-      "entry_price": 36.37
-    },
-    {
-      "ticker": "MRVL",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 57.4,
-      "entry_price": 140.54
-    },
-    {
-      "ticker": "LITE",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 57.1,
-      "entry_price": 514.63
-    },
-    {
-      "ticker": "INTC",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 58.5,
-      "entry_price": 57.4
-    },
-    {
-      "ticker": "APLD",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 57.6,
-      "entry_price": 12.99
-    },
-    {
-      "ticker": "ASTS",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 57.3,
-      "entry_price": 26.85
-    },
-    {
-      "ticker": "COIN",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 58.3,
-      "entry_price": 107.04
-    },
-    {
-      "ticker": "AAOI",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 58.0,
-      "entry_price": 40.9
-    },
-    {
-      "ticker": "MSTR",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 60.6,
-      "entry_price": 81.62
-    },
-    {
-      "ticker": "STX",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 58.3,
-      "entry_price": 509.66
-    },
-    {
-      "ticker": "BE",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 60.0,
-      "entry_price": 163.03
-    },
-    {
-      "ticker": "CRDO",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 60.1,
-      "entry_price": 115.57
-    },
-    {
-      "ticker": "MU",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 59.4,
-      "entry_price": 646.95
-    },
-    {
-      "ticker": "OKLO",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 58.6,
-      "entry_price": 20.85
-    },
-    {
-      "ticker": "NBIS",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 55.5,
-      "entry_price": 89.46
-    },
-    {
-      "ticker": "AMAT",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 59.0,
-      "entry_price": 322.04
-    },
-    {
-      "ticker": "DELL",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 58.9,
-      "entry_price": 316.96
-    },
-    {
-      "ticker": "CRWV",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 55.0,
-      "entry_price": 44.15
-    },
-    {
-      "ticker": "NVDA",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 59.5,
-      "entry_price": 150.49
-    },
-    {
-      "ticker": "NOW",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 57.2,
-      "entry_price": 92.9
-    },
-    {
-      "ticker": "AMD",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 58.9,
-      "entry_price": 424.54
-    },
-    {
-      "ticker": "HPE",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 58.7,
-      "entry_price": 42.87
-    },
-    {
-      "ticker": "FPS",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 55.0,
-      "entry_price": 19.63
-    },
-    {
-      "ticker": "FLY",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 55.0,
-      "entry_price": 19.44
-    },
-    {
-      "ticker": "COHR",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 59.7,
-      "entry_price": 224.0
-    },
-    {
-      "ticker": "XAUUSD",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 62.1,
-      "entry_price": 3646.17
-    },
-    {
-      "ticker": "CEG",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 67.1,
-      "entry_price": 238.1
-    },
-    {
-      "ticker": "WDC",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 64.2,
-      "entry_price": 292.11
-    },
-    {
-      "ticker": "FN",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 67.5,
-      "entry_price": 308.37
-    },
-    {
-      "ticker": "VST",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 66.0,
-      "entry_price": 122.66
-    },
-    {
-      "ticker": "V",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 59.5,
-      "entry_price": 430.0
-    },
-    {
-      "ticker": "TSLA",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 64.0,
-      "entry_price": 400.0
-    },
-    {
-      "ticker": "LUNR",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 63.8,
-      "entry_price": 10.0
-    },
-    {
-      "ticker": "CRWD",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 59.7,
-      "entry_price": 217.2
-    },
-    {
-      "ticker": "META",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 58.6,
-      "entry_price": 628.96
-    },
-    {
-      "ticker": "ORCL",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 63.5,
-      "entry_price": 107.41
-    },
-    {
-      "ticker": "RKLB",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 60.9,
-      "entry_price": 50.88
-    },
-    {
-      "ticker": "CAT",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 57.3,
-      "entry_price": 562.21
-    },
-    {
-      "ticker": "LLY",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 63.0,
-      "entry_price": 1395.14
-    },
-    {
-      "ticker": "AVGO",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 60.9,
-      "entry_price": 312.34
-    },
-    {
-      "ticker": "AAPL",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 60.1,
-      "entry_price": 358.54
-    },
-    {
-      "ticker": "MSFT",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 55.2,
-      "entry_price": 492.85
-    },
-    {
-      "ticker": "GLW",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 64.3,
-      "entry_price": 105.21
-    },
-    {
-      "ticker": "PLTR",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 55.5,
-      "entry_price": 172.17
-    },
-    {
-      "ticker": "VRT",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 63.5,
-      "entry_price": 178.93
-    },
-    {
-      "ticker": "GOOGL",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 57.9,
-      "entry_price": 274.96
     },
     {
       "ticker": "BTC-USD",
       "pred_date": "2026-11-28",
+      "settle_date": "2026-12-03",
       "direction": "SHORT",
-      "pred_prob_pct": 73.3,
-      "entry_price": 59844.41
-    },
-    {
-      "ticker": "ASML",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 57.5,
-      "entry_price": 1325.82
-    },
-    {
-      "ticker": "TSM",
-      "pred_date": "2026-11-28",
-      "direction": "SHORT",
-      "pred_prob_pct": 63.9,
-      "entry_price": 353.67
-    },
-    {
-      "ticker": "AXTI",
-      "pred_date": "2026-11-27",
-      "direction": "SHORT",
-      "pred_prob_pct": 57.2,
-      "entry_price": 36.37
-    },
-    {
-      "ticker": "MRVL",
-      "pred_date": "2026-11-27",
-      "direction": "SHORT",
-      "pred_prob_pct": 57.4,
-      "entry_price": 140.54
-    },
-    {
-      "ticker": "LITE",
-      "pred_date": "2026-11-27",
-      "direction": "SHORT",
-      "pred_prob_pct": 57.1,
-      "entry_price": 514.63
-    },
-    {
-      "ticker": "INTC",
-      "pred_date": "2026-11-27",
-      "direction": "SHORT",
-      "pred_prob_pct": 56.6,
-      "entry_price": 57.4
-    },
-    {
-      "ticker": "APLD",
-      "pred_date": "2026-11-27",
-      "direction": "SHORT",
-      "pred_prob_pct": 57.6,
-      "entry_price": 12.99
-    },
-    {
-      "ticker": "ASTS",
-      "pred_date": "2026-11-27",
-      "direction": "SHORT",
-      "pred_prob_pct": 57.3,
-      "entry_price": 26.85
-    },
-    {
-      "ticker": "COIN",
-      "pred_date": "2026-11-27",
-      "direction": "SHORT",
-      "pred_prob_pct": 57.9,
-      "entry_price": 107.04
-    },
-    {
-      "ticker": "AAOI",
-      "pred_date": "2026-11-27",
-      "direction": "SHORT",
-      "pred_prob_pct": 59.0,
-      "entry_price": 40.9
-    },
-    {
-      "ticker": "MSTR",
-      "pred_date": "2026-11-27",
-      "direction": "SHORT",
-      "pred_prob_pct": 60.1,
-      "entry_price": 81.62
-    },
-    {
-      "ticker": "STX",
-      "pred_date": "2026-11-27",
-      "direction": "SHORT",
-      "pred_prob_pct": 57.4,
-      "entry_price": 509.66
-    },
+      "entry_price": 59844.41,
+      "settle_price": 58928.95,
+      "realized_return_pct": 1.53,
+      "is_win": true
+    }
+  ],
+  "pending_predictions": [
     {
       "ticker": "BE",
       "pred_date": "2026-11-27",
@@ -2177,17 +1760,436 @@
       "direction": "SHORT",
       "pred_prob_pct": 60.3,
       "entry_price": 278.72
+    },
+    {
+      "ticker": "AXTI",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 62.7,
+      "entry_price": 38.48
+    },
+    {
+      "ticker": "AAOI",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 66.3,
+      "entry_price": 43.0
+    },
+    {
+      "ticker": "ASTS",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 61.9,
+      "entry_price": 30.13
+    },
+    {
+      "ticker": "MRVL",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 62.4,
+      "entry_price": 153.92
+    },
+    {
+      "ticker": "LITE",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 63.7,
+      "entry_price": 587.32
+    },
+    {
+      "ticker": "NBIS",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 58.8,
+      "entry_price": 102.32
+    },
+    {
+      "ticker": "SNDK",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 55.0,
+      "entry_price": 90.07
+    },
+    {
+      "ticker": "NASA",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 55.0,
+      "entry_price": 20.47
+    },
+    {
+      "ticker": "LUNR",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 64.2,
+      "entry_price": 11.27
+    },
+    {
+      "ticker": "FPS",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 55.0,
+      "entry_price": 22.83
+    },
+    {
+      "ticker": "FLY",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 55.0,
+      "entry_price": 22.17
+    },
+    {
+      "ticker": "CRWV",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 55.0,
+      "entry_price": 52.11
+    },
+    {
+      "ticker": "FN",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 67.4,
+      "entry_price": 351.54
+    },
+    {
+      "ticker": "RKLB",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 65.4,
+      "entry_price": 58.56
+    },
+    {
+      "ticker": "WDC",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 67.9,
+      "entry_price": 323.2
+    },
+    {
+      "ticker": "KO",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 63.5,
+      "entry_price": 94.58
+    },
+    {
+      "ticker": "GLW",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 73.1,
+      "entry_price": 115.73
+    },
+    {
+      "ticker": "PEP",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 69.3,
+      "entry_price": 141.37
+    },
+    {
+      "ticker": "VRT",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 69.1,
+      "entry_price": 202.97
+    },
+    {
+      "ticker": "AAPL",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 58.2,
+      "entry_price": 350.95
+    },
+    {
+      "ticker": "BE",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 69.0,
+      "entry_price": 225.79
+    },
+    {
+      "ticker": "NKE",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 72.8,
+      "entry_price": 35.46
+    },
+    {
+      "ticker": "XOM",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 64.3,
+      "entry_price": 163.06
+    },
+    {
+      "ticker": "COHR",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 74.6,
+      "entry_price": 260.64
+    },
+    {
+      "ticker": "LLY",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 72.6,
+      "entry_price": 1410.55
+    },
+    {
+      "ticker": "JPM",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 66.1,
+      "entry_price": 325.1
+    },
+    {
+      "ticker": "WMT",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 63.5,
+      "entry_price": 126.64
+    },
+    {
+      "ticker": "XAUUSD",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 65.2,
+      "entry_price": 3644.84
+    },
+    {
+      "ticker": "AXP",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 59.7,
+      "entry_price": 320.43
+    },
+    {
+      "ticker": "CRWD",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 61.8,
+      "entry_price": 239.25
+    },
+    {
+      "ticker": "VST",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 63.2,
+      "entry_price": 134.14
+    },
+    {
+      "ticker": "CEG",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 63.0,
+      "entry_price": 261.14
+    },
+    {
+      "ticker": "AMZN",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 61.1,
+      "entry_price": 262.47
+    },
+    {
+      "ticker": "OKLO",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 68.7,
+      "entry_price": 22.68
+    },
+    {
+      "ticker": "MCD",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 60.6,
+      "entry_price": 278.6
+    },
+    {
+      "ticker": "TSLA",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 58.1,
+      "entry_price": 424.59
+    },
+    {
+      "ticker": "PLTR",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 61.1,
+      "entry_price": 183.84
+    },
+    {
+      "ticker": "META",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 61.5,
+      "entry_price": 646.3
+    },
+    {
+      "ticker": "ORCL",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 68.8,
+      "entry_price": 107.19
+    },
+    {
+      "ticker": "MSFT",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 63.8,
+      "entry_price": 476.54
+    },
+    {
+      "ticker": "AVGO",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 63.3,
+      "entry_price": 340.36
+    },
+    {
+      "ticker": "APLD",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 72.0,
+      "entry_price": 15.69
+    },
+    {
+      "ticker": "GOOGL",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 63.4,
+      "entry_price": 291.63
+    },
+    {
+      "ticker": "KSTR",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 75.9,
+      "entry_price": 19.97
+    },
+    {
+      "ticker": "STX",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 69.4,
+      "entry_price": 577.38
+    },
+    {
+      "ticker": "QCOM",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 63.0,
+      "entry_price": 166.6
+    },
+    {
+      "ticker": "AMAT",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 80.0,
+      "entry_price": 331.23
+    },
+    {
+      "ticker": "ASML",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 76.6,
+      "entry_price": 1311.45
+    },
+    {
+      "ticker": "CAT",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 67.6,
+      "entry_price": 586.16
+    },
+    {
+      "ticker": "NVDA",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 78.0,
+      "entry_price": 151.72
+    },
+    {
+      "ticker": "TSM",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 68.2,
+      "entry_price": 370.61
+    },
+    {
+      "ticker": "INTC",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 72.3,
+      "entry_price": 60.5
+    },
+    {
+      "ticker": "HPE",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 71.3,
+      "entry_price": 46.13
+    },
+    {
+      "ticker": "BTC-USD",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 81.6,
+      "entry_price": 58928.95
+    },
+    {
+      "ticker": "NOW",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 65.2,
+      "entry_price": 90.04
+    },
+    {
+      "ticker": "DELL",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 73.0,
+      "entry_price": 357.15
+    },
+    {
+      "ticker": "COIN",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 83.1,
+      "entry_price": 108.1
+    },
+    {
+      "ticker": "MU",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 77.2,
+      "entry_price": 719.51
+    },
+    {
+      "ticker": "CRDO",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 72.6,
+      "entry_price": 113.02
+    },
+    {
+      "ticker": "AMD",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 78.9,
+      "entry_price": 457.75
+    },
+    {
+      "ticker": "MSTR",
+      "pred_date": "2026-12-03",
+      "direction": "SHORT",
+      "pred_prob_pct": 85.3,
+      "entry_price": 83.97
     }
   ],
   "daily_breakdown_30d": [
-    {
-      "date": "2026-10-29",
-      "win_rate_pct": 100.0,
-      "long_win_rate_pct": 0.0,
-      "short_win_rate_pct": 100.0,
-      "sample_count": 1,
-      "avg_return_pct": 6.4
-    },
     {
       "date": "2026-10-30",
       "win_rate_pct": 80.0,
@@ -2215,7 +2217,7 @@
     {
       "date": "2026-11-02",
       "win_rate_pct": 100.0,
-      "long_win_rate_pct": 18.8,
+      "long_win_rate_pct": 17.6,
       "short_win_rate_pct": 100.0,
       "sample_count": 2,
       "avg_return_pct": 5.26
@@ -2231,7 +2233,7 @@
     {
       "date": "2026-11-04",
       "win_rate_pct": 7.1,
-      "long_win_rate_pct": 5.0,
+      "long_win_rate_pct": 4.8,
       "short_win_rate_pct": 0.0,
       "sample_count": 28,
       "avg_return_pct": -4.66
@@ -2239,7 +2241,7 @@
     {
       "date": "2026-11-05",
       "win_rate_pct": 50.0,
-      "long_win_rate_pct": 58.8,
+      "long_win_rate_pct": 62.5,
       "short_win_rate_pct": 0.0,
       "sample_count": 2,
       "avg_return_pct": 1.3
@@ -2247,7 +2249,7 @@
     {
       "date": "2026-11-06",
       "win_rate_pct": 75.0,
-      "long_win_rate_pct": 80.0,
+      "long_win_rate_pct": 83.3,
       "short_win_rate_pct": 0.0,
       "sample_count": 28,
       "avg_return_pct": 4.65
@@ -2271,7 +2273,7 @@
     {
       "date": "2026-11-09",
       "win_rate_pct": 67.9,
-      "long_win_rate_pct": 78.9,
+      "long_win_rate_pct": 82.4,
       "short_win_rate_pct": 0.0,
       "sample_count": 28,
       "avg_return_pct": 4.44
@@ -2303,7 +2305,7 @@
     {
       "date": "2026-11-13",
       "win_rate_pct": 14.3,
-      "long_win_rate_pct": 13.0,
+      "long_win_rate_pct": 14.3,
       "short_win_rate_pct": 0.0,
       "sample_count": 28,
       "avg_return_pct": -3.74
@@ -2335,7 +2337,7 @@
     {
       "date": "2026-11-17",
       "win_rate_pct": 100.0,
-      "long_win_rate_pct": 5.0,
+      "long_win_rate_pct": 0.0,
       "short_win_rate_pct": 100.0,
       "sample_count": 1,
       "avg_return_pct": 9.45
@@ -2343,7 +2345,7 @@
     {
       "date": "2026-11-18",
       "win_rate_pct": 100.0,
-      "long_win_rate_pct": 0.0,
+      "long_win_rate_pct": 4.8,
       "short_win_rate_pct": 100.0,
       "sample_count": 2,
       "avg_return_pct": 8.55
@@ -2351,7 +2353,7 @@
     {
       "date": "2026-11-19",
       "win_rate_pct": 100.0,
-      "long_win_rate_pct": 0.0,
+      "long_win_rate_pct": 9.5,
       "short_win_rate_pct": 100.0,
       "sample_count": 1,
       "avg_return_pct": 6.51
@@ -2391,7 +2393,7 @@
     {
       "date": "2026-11-24",
       "win_rate_pct": 92.9,
-      "long_win_rate_pct": 96.2,
+      "long_win_rate_pct": 96.3,
       "short_win_rate_pct": 0.0,
       "sample_count": 28,
       "avg_return_pct": 7.03
@@ -2418,7 +2420,15 @@
       "long_win_rate_pct": 0.0,
       "short_win_rate_pct": 0.0,
       "sample_count": 1,
-      "avg_return_pct": -0.76
+      "avg_return_pct": -0.69
+    },
+    {
+      "date": "2026-11-28",
+      "win_rate_pct": 0.0,
+      "long_win_rate_pct": 0.0,
+      "short_win_rate_pct": 0.0,
+      "sample_count": 1,
+      "avg_return_pct": -0.66
     }
   ]
 }
