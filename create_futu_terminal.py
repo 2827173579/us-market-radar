@@ -392,7 +392,7 @@ def resolve_long_tp_sl_ordering_guard(
     }
 
 
-def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_str="", has_realtime=False, target_watchlist=None, terminal_notifications=None, session_code="REGULAR", session_name="常规盘中", sync_side_effects=False, sync_dir=None, daily_sr_anchors=None, apac_doc=None, apac_ml_doc=None, apac_intraday_doc=None):
+def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_str="", has_realtime=False, target_watchlist=None, terminal_notifications=None, session_code="REGULAR", session_name="常规盘中", sync_side_effects=False, sync_dir=None, daily_sr_anchors=None, apac_doc=None, apac_ml_doc=None, apac_intraday_doc=None, rebuild_predict_html=True, live_quotes_url=None):
     is_overnight = (session_code == "OVERNIGHT")
     if session_code == "OVERNIGHT":
         session_badge_html = '<span class="tool-link" style="color: #c084fc; border: 1px solid rgba(192, 132, 252, 0.45); background: rgba(192, 132, 252, 0.12); padding: 4px 7px; font-weight: 700;">🌌 美股夜盘</span>'
@@ -1200,7 +1200,7 @@ def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_
                         "all_live_predictions": all_preds,
                         "time_cycle_projections": _tc_proj
                     }
-                    if _tables_for_html["table1"] and _tables_for_html["table2"]:
+                    if rebuild_predict_html and _tables_for_html["table1"] and _tables_for_html["table2"]:
                         _pred_html_path = os.path.join(_sync_dir, "predict_radar_5y.html")
                         ml_predictor_5y.render_html_dashboard(_tables_for_html, output_path=_pred_html_path)
                         import subprocess
@@ -3877,6 +3877,46 @@ def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_
                 font-size: 11px;
             }
         }
+        /* 方案 B1：10 秒无刷新实时跳价顶栏轻指示胶囊 */
+        .live-quotes-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 2px 8px;
+            border-radius: 999px;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.2px;
+            white-space: nowrap;
+            border: 1px solid rgba(148, 163, 184, 0.28);
+            background: rgba(148, 163, 184, 0.12);
+            color: var(--text-secondary);
+            transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+        }
+        .live-quotes-pill .lq-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: #94a3b8;
+            flex-shrink: 0;
+        }
+        .live-quotes-pill.is-live {
+            border-color: rgba(16, 185, 129, 0.42);
+            background: rgba(16, 185, 129, 0.14);
+            color: var(--color-up);
+        }
+        .live-quotes-pill.is-live .lq-dot {
+            background: #10b981;
+            box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.25);
+        }
+        .live-quotes-pill.is-paused {
+            border-color: rgba(245, 158, 11, 0.35);
+            background: rgba(245, 158, 11, 0.12);
+            color: var(--color-warn);
+        }
+        .live-quotes-pill.is-paused .lq-dot {
+            background: #f59e0b;
+        }
     </style>
 </head>
 <body>
@@ -3888,6 +3928,7 @@ def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_
                 <span class="brand-mark">⚡</span>
                 <span class="brand-text">量化雷达</span>
                 <span class="brand-count">__PY_TPL_TOTAL_COUNT__标的</span>
+                <span id="liveQuotesPill" class="live-quotes-pill is-static" title="10秒级实时跳价连接状态（未连接时自动静默使用静态页数据）"><span class="lq-dot"></span><span id="liveQuotesLabel">静态兜底</span></span>
             </div>
             <!-- 大盘红绿灯一句话胶囊 + 全局真VIX恐慌胶囊 + 实盘成绩单胶囊 -->
             <span id="pAiRegimePill" class="regime-pill" title="大盘体制状态">--</span>
@@ -4497,6 +4538,9 @@ def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_
         const APAC_ASHARE_DATA = __PY_TPL_APAC_JSON__;
         const APAC_ML_PREDICTIONS = __PY_TPL_APAC_ML_JSON__;
         const APAC_INTRADAY_PATH_FORECASTS = __PY_TPL_APAC_INTRADAY_PATH_JSON__;
+        const LIVE_QUOTES_BASE_URL = __PY_TPL_LIVE_QUOTES_URL_JSON__;
+        const LIVE_QUOTES_INTERVAL_MS = 10000;
+        const LIVE_QUOTES_TIMEOUT_MS = 4500;
 
         let currentFilter = "all";
         let currentCenterView = "kline";
@@ -9146,10 +9190,299 @@ def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_
             setLastActivityAt: function(ts) { _refreshState.lastUserActivityAt = ts; },
         };
 
+        // =========================================================================
+        // ⚡ 方案 B1：10 秒级无刷新原地跳价引擎 (visibilityState 省流 + 异常静默兜底)
+        // =========================================================================
+        const _liveQuotesState = {
+            baseUrl: (typeof LIVE_QUOTES_BASE_URL === "string" ? LIVE_QUOTES_BASE_URL.trim().replace(/\/+$/, "") : ""),
+            mode: "static", // "live" | "static" | "paused"
+            timer: null,
+            inFlight: false,
+            lastOkTs: 0,
+            lastLatencyMs: 0,
+            consecutiveFails: 0,
+            lastPayloadTs: 0,
+        };
+
+        function setLiveQuotesPillState(mode, detailText) {
+            _liveQuotesState.mode = mode;
+            const pill = document.getElementById("liveQuotesPill");
+            const lbl = document.getElementById("liveQuotesLabel");
+            if (!pill || !lbl) return;
+            pill.classList.remove("is-live", "is-static", "is-paused");
+            if (mode === "live") {
+                pill.classList.add("is-live");
+                lbl.innerText = "LIVE 10s";
+                pill.title = detailText || "已连接 10 秒实时跳价通道（无刷新原地更新）";
+            } else if (mode === "paused") {
+                pill.classList.add("is-paused");
+                lbl.innerText = "LIVE 暂停";
+                pill.title = "标签页后台休眠，切回前台自动恢复 10 秒实时跳价";
+            } else {
+                pill.classList.add("is-static");
+                lbl.innerText = "静态兜底";
+                pill.title = detailText || "当前使用静态快照兜底（零报错静默降级）";
+            }
+        }
+
+        function applyLiveQuotesPayload(payload) {
+            if (!payload || typeof payload !== "object" || !payload.q || typeof payload.q !== "object") {
+                return 0;
+            }
+            const qMap = payload.q;
+            const pal = getThemePalette();
+            const stockByTicker = {};
+            if (Array.isArray(STOCKS_DATA)) {
+                for (let i = 0; i < STOCKS_DATA.length; i++) {
+                    const s = STOCKS_DATA[i];
+                    if (s && s.ticker) stockByTicker[String(s.ticker).toUpperCase()] = s;
+                }
+            }
+
+            let updatedCount = 0;
+            const keys = Object.keys(qMap);
+            for (let i = 0; i < keys.length; i++) {
+                const tk = String(keys[i]).toUpperCase();
+                const row = qMap[keys[i]];
+                if (!row || typeof row !== "object") continue;
+                const px = Number(row.p);
+                const pct = Number(row.c);
+                const hasExt = (row.ep !== undefined && row.ep !== null && Number(row.ep) > 0);
+                const extPx = hasExt ? Number(row.ep) : 0;
+                const extPct = (row.ec !== undefined && row.ec !== null && Number.isFinite(Number(row.ec))) ? Number(row.ec) : null;
+
+                const targets = [];
+                if (stockByTicker[tk]) targets.push(stockByTicker[tk]);
+                if (MACRO_DATA && MACRO_DATA[tk]) targets.push(MACRO_DATA[tk]);
+                if (targets.length === 0) continue;
+
+                for (let j = 0; j < targets.length; j++) {
+                    const item = targets[j];
+                    if (Number.isFinite(px) && px > 0) {
+                        item.last = px;
+                        item.price = px;
+                        item.active_price = hasExt ? extPx : px;
+                    }
+                    if (Number.isFinite(pct)) {
+                        item.pct_change = pct;
+                    }
+                    if (hasExt) {
+                        item.ext_price = extPx;
+                        if (extPct !== null) item.ext_pct = extPct;
+                    }
+                    if (row.ts && row.tl) {
+                        item.sr_touch_diag = Object.assign({}, item.sr_touch_diag || {}, {
+                            touch_state: String(row.ts),
+                            touch_label: String(row.tl),
+                            touch_tone: String(row.tt || "warn"),
+                        });
+                    }
+                }
+                updatedCount++;
+            }
+
+            // 1. 原地精准更新左侧自选列表 DOM（严禁重建 innerHTML，零滚动条跳动、零打断搜索）
+            const wlContainer = document.getElementById("watchlistContainer");
+            if (wlContainer) {
+                const nodes = wlContainer.querySelectorAll(".stock-item[data-ticker]");
+                for (let i = 0; i < nodes.length; i++) {
+                    const node = nodes[i];
+                    const tk = String(node.dataset.ticker || "").toUpperCase();
+                    const row = qMap[tk];
+                    if (!row) continue;
+                    const item = stockByTicker[tk] || (MACRO_DATA && MACRO_DATA[tk]) || null;
+                    if (!item) continue;
+
+                    const px = Number(item.last || 0);
+                    const pct = Number(item.pct_change || 0);
+                    const isUp = pct >= 0;
+                    const pctColor = isUp ? pal.up : pal.down;
+                    const pctBg = isUp ? pal.upBg : pal.downBg;
+
+                    const pEl = node.querySelector(".s-price");
+                    if (pEl && px > 0) {
+                        const txt = fmtAssetPx(px, tk);
+                        if (pEl.innerText !== txt) pEl.innerText = txt;
+                    }
+                    const cEl = node.querySelector(".s-pct");
+                    if (cEl) {
+                        const cTxt = `${isUp ? "+" : ""}${pct.toFixed(2)}%`;
+                        if (cEl.innerText !== cTxt) cEl.innerText = cTxt;
+                        cEl.style.color = pctColor;
+                        cEl.style.background = pctBg;
+                    }
+                    if (item.session_tag && item.ext_price && item.ext_price > 0) {
+                        const eEl = node.querySelector(".s-ext-note");
+                        if (eEl) {
+                            const ePct = Number(item.ext_pct || 0);
+                            const eClr = ePct >= 0 ? pal.up : pal.down;
+                            eEl.innerHTML = `${escapeNewsHtml(item.session_tag)} ${fmtAssetPx(item.ext_price, tk)} <span style="color:${eClr};">(${ePct >= 0 ? "+" : ""}${ePct.toFixed(2)}%)</span>`;
+                        }
+                    }
+                }
+            }
+
+            // 2. 原地更新当前选中标的的顶部大报价、S/R 触碰胶囊、买卖点距现价与盘中推演橙线最新点
+            const curTk = String(currentTicker || "").toUpperCase();
+            const curRow = qMap[curTk];
+            const curData = stockByTicker[curTk] || (MACRO_DATA && MACRO_DATA[curTk]) || null;
+            if (curRow && curData) {
+                const fpCur = (v) => fmtAssetPx(v, curTk);
+                const curPx = Number(curData.last || 0);
+                const curPct = Number(curData.pct_change || 0);
+                const curPriceEl = document.getElementById("curPrice");
+                if (curPriceEl && curPx > 0) curPriceEl.innerText = fpCur(curPx);
+                const curChangeEl = document.getElementById("curChange");
+                if (curChangeEl) {
+                    curChangeEl.innerText = `${curPct >= 0 ? "+" : ""}${curPct.toFixed(2)}%`;
+                    curChangeEl.style.color = curPct >= 0 ? pal.up : pal.down;
+                    curChangeEl.style.background = curPct >= 0 ? pal.upBg : pal.downBg;
+                }
+                const extBadgeEl = document.getElementById("curExtBadge");
+                if (extBadgeEl && curData.session_tag && curData.ext_price && curData.ext_price > 0 && !isPointsTicker(curTk) && !isCnyTicker(curTk)) {
+                    const ePct = Number(curData.ext_pct || 0);
+                    const eClr = ePct >= 0 ? pal.up : pal.down;
+                    const sIcon = curData.session_tag.includes("夜盘") ? "🌌" : (curData.session_tag.includes("盘前") ? "🌅" : "🌙");
+                    extBadgeEl.style.display = "inline-block";
+                    extBadgeEl.innerHTML = `${sIcon} ${escapeNewsHtml(curData.session_tag)}: <b>${fpCur(curData.ext_price)}</b> <span style="color:${eClr};">(${ePct >= 0 ? "+" : ""}${ePct.toFixed(2)}%)</span>`;
+                }
+
+                // S/R 触碰质量胶囊即时同步
+                const srTouchPillEl = document.getElementById("pSrTouchPill");
+                if (srTouchPillEl && curRow.ts && curRow.tl) {
+                    const tone = String(curRow.tt || "warn");
+                    const pClr = tone === "bull" ? pal.up : (tone === "bear" ? pal.down : pal.warn);
+                    const pBg = tone === "bull" ? "rgba(16,185,129,0.16)" : (tone === "bear" ? "rgba(239,68,68,0.16)" : "rgba(245,158,11,0.16)");
+                    srTouchPillEl.innerText = String(curRow.tl);
+                    srTouchPillEl.style.color = pClr;
+                    srTouchPillEl.style.background = pBg;
+                    srTouchPillEl.style.display = "inline-block";
+                }
+
+                // 若当前停留在「今日盘中推演」标签且处于活跃交易时段，平滑推进橙线最新点
+                if (currentCenterView === "intraday" && curRow.slot !== undefined && curRow.slot !== null) {
+                    const slotIdx = Number(curRow.slot);
+                    const liveTipPx = Number((curRow.ep && curRow.ep > 0) ? curRow.ep : curRow.p);
+                    const ipByTk = (typeof INTRADAY_PATH_FORECASTS !== "undefined" && INTRADAY_PATH_FORECASTS && INTRADAY_PATH_FORECASTS.by_ticker) ? INTRADAY_PATH_FORECASTS.by_ticker : null;
+                    const ipItem = ipByTk ? ipByTk[curTk] : null;
+                    if (ipItem && Array.isArray(ipItem.actual_prices) && Number.isInteger(slotIdx) && slotIdx >= 0 && slotIdx < ipItem.actual_prices.length && Number.isFinite(liveTipPx) && liveTipPx > 0) {
+                        if (Number(ipItem.actual_prices[slotIdx] || 0) !== liveTipPx) {
+                            ipItem.actual_prices[slotIdx] = liveTipPx;
+                            ipItem.latest_slot = Math.max(Number(ipItem.latest_slot || 0), slotIdx);
+                            try { renderIntradayPathChart(curTk); } catch (e) {}
+                        }
+                    }
+                }
+            }
+
+            _liveQuotesState.lastPayloadTs = Number(payload.ts || 0);
+            return updatedCount;
+        }
+
+        async function pollLiveQuotesOnce() {
+            if (!_liveQuotesState.baseUrl) {
+                setLiveQuotesPillState("static", "未配置实时隧道，当前使用静态快照");
+                return { ok: false, reason: "no_url" };
+            }
+            if (document.visibilityState && document.visibilityState !== "visible") {
+                setLiveQuotesPillState("paused");
+                return { ok: false, reason: "hidden" };
+            }
+            if (_liveQuotesState.inFlight) {
+                return { ok: false, reason: "in_flight" };
+            }
+            _liveQuotesState.inFlight = true;
+            const t0 = performance.now ? performance.now() : Date.now();
+            let timerAbort = null;
+            try {
+                const ctrl = (typeof AbortController !== "undefined") ? new AbortController() : null;
+                if (ctrl) {
+                    timerAbort = setTimeout(function() { try { ctrl.abort(); } catch (e) {} }, LIVE_QUOTES_TIMEOUT_MS);
+                }
+                const url = `${_liveQuotesState.baseUrl}/live_quotes.json?_t=${Date.now()}`;
+                const resp = await fetch(url, {
+                    method: "GET",
+                    mode: "cors",
+                    cache: "no-store",
+                    signal: ctrl ? ctrl.signal : undefined,
+                });
+                if (!resp || !resp.ok) {
+                    throw new Error(`http_${resp ? resp.status : 0}`);
+                }
+                const data = await resp.json();
+                const applied = applyLiveQuotesPayload(data);
+                const latencyMs = Math.round((performance.now ? performance.now() : Date.now()) - t0);
+                _liveQuotesState.lastOkTs = Date.now();
+                _liveQuotesState.lastLatencyMs = latencyMs;
+                _liveQuotesState.consecutiveFails = 0;
+                const uStr = data && data.updated_et ? String(data.updated_et) : "";
+                setLiveQuotesPillState("live", `10秒实时跳价已连通 · 更新 ${uStr} ET (${latencyMs}ms · ${applied}只)`);
+                return { ok: true, applied: applied, latencyMs: latencyMs };
+            } catch (e) {
+                _liveQuotesState.consecutiveFails += 1;
+                setLiveQuotesPillState("static", "实时隧道暂不可达，已静默降级为静态页数据");
+                return { ok: false, reason: "fallback_static" };
+            } finally {
+                if (timerAbort) clearTimeout(timerAbort);
+                _liveQuotesState.inFlight = false;
+            }
+        }
+
+        function stopLiveQuotesTimer() {
+            if (_liveQuotesState.timer) {
+                clearInterval(_liveQuotesState.timer);
+                _liveQuotesState.timer = null;
+            }
+        }
+
+        function startLiveQuotesTimer() {
+            stopLiveQuotesTimer();
+            if (!_liveQuotesState.baseUrl) return;
+            _liveQuotesState.timer = setInterval(function() {
+                if (document.visibilityState && document.visibilityState !== "visible") {
+                    stopLiveQuotesTimer();
+                    setLiveQuotesPillState("paused");
+                    return;
+                }
+                pollLiveQuotesOnce();
+            }, LIVE_QUOTES_INTERVAL_MS);
+        }
+
+        function initLiveQuotesPoller() {
+            if (!_liveQuotesState.baseUrl) {
+                setLiveQuotesPillState("static", "未配置实时隧道，当前使用静态快照");
+                return;
+            }
+            document.addEventListener("visibilitychange", function() {
+                if (document.visibilityState === "visible") {
+                    pollLiveQuotesOnce();
+                    startLiveQuotesTimer();
+                } else {
+                    stopLiveQuotesTimer();
+                    setLiveQuotesPillState("paused");
+                }
+            });
+            if (!document.visibilityState || document.visibilityState === "visible") {
+                pollLiveQuotesOnce();
+                startLiveQuotesTimer();
+            } else {
+                setLiveQuotesPillState("paused");
+            }
+        }
+
+        window.__RADAR_LIVE_QUOTES__ = {
+            getState: function() { return Object.assign({}, _liveQuotesState); },
+            pollLiveQuotesOnce: pollLiveQuotesOnce,
+            applyLiveQuotesPayload: applyLiveQuotesPayload,
+            startLiveQuotesTimer: startLiveQuotesTimer,
+            stopLiveQuotesTimer: stopLiveQuotesTimer,
+        };
+
         window.addEventListener("DOMContentLoaded", function() {
             initAllHorizontalScrollBars();
             initQuickSearch();
             initSmartVersionMonitor();
+            initLiveQuotesPoller();
 
             // 0. 读取刷新前会话暂存状态 (sessionStorage 优先，localStorage 兜底)
             let restoredSession = null;
@@ -9319,6 +9652,15 @@ def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_
         "__PY_TPL_APAC_INTRADAY_PATH_JSON__": apac_intraday_path_json,
         "__PY_TPL_APAC_COUNT__": apac_count_str,
     }
+    try:
+        if live_quotes_url is not None:
+            _resolved_lq_url = str(live_quotes_url or "").strip().rstrip("/")
+        else:
+            import live_quotes_server as _lqs_mod
+            _resolved_lq_url = _lqs_mod.read_active_tunnel_url()
+    except Exception:
+        _resolved_lq_url = ""
+    replacements["__PY_TPL_LIVE_QUOTES_URL_JSON__"] = json.dumps(_resolved_lq_url, ensure_ascii=False)
     try:
         import copy_trade_kol_engine as _ct_dual_term_mod
         replacements["__PY_TPL_COPY_DRAWER_CSS__"] = _ct_dual_term_mod.DUAL_COPY_DRAWER_CSS

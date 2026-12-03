@@ -9898,7 +9898,12 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
         _build_fn = create_futu_terminal.build_futu_terminal_html
     except Exception:
         _build_fn = build_futu_terminal_html
-    futu_html = _build_fn(stocks_sorted, macro_data, weather_info, update_time_str=now_str, has_realtime=has_realtime, target_watchlist=target_watchlist, terminal_notifications=terminal_notifications, session_code=session_code, session_name=session_name, sync_side_effects=True, daily_sr_anchors=_sr_anchors_map, apac_doc=_apac_doc, apac_ml_doc=_apac_ml_doc, apac_intraday_doc=_apac_ip_doc)
+    _should_rebuild_predict = should_rebuild_predict_html(
+        round_idx=round_idx,
+        is_first_run=is_first_run,
+        is_once=("--once" in sys.argv),
+    )
+    futu_html = _build_fn(stocks_sorted, macro_data, weather_info, update_time_str=now_str, has_realtime=has_realtime, target_watchlist=target_watchlist, terminal_notifications=terminal_notifications, session_code=session_code, session_name=session_name, sync_side_effects=True, daily_sr_anchors=_sr_anchors_map, apac_doc=_apac_doc, apac_ml_doc=_apac_ml_doc, apac_intraday_doc=_apac_ip_doc, rebuild_predict_html=_should_rebuild_predict)
     with open(FUTU_HTML_FILE, "w", encoding="utf-8") as f:
         f.write(futu_html)
     index_html_path = os.path.join(SCRATCH_DIR, "index.html")
@@ -9908,7 +9913,7 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
     except Exception:
         pass
     print(f"✅ 富途牛牛专业全周期看盘终端已生成: {FUTU_HTML_FILE}")
-    if should_rebuild_predict_html(round_idx=round_idx, is_first_run=is_first_run, is_once=("--once" in sys.argv)):
+    if _should_rebuild_predict:
         sync_live_prices_to_predict_html(macro_data, stocks_sorted, session_code)
     else:
         print(f"⚡ [第 {round_idx} 轮节流] predict_radar_5y.html 每 5 轮全量重绘一次，本轮跳过")
@@ -9933,6 +9938,16 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
         )
         _snap_written = write_latest_radar_snapshot(_snap_obj)
         print(f"[+] 📦 轻量只读快照已更新: {_snap_written} ({_snap_obj.get('ticker_count', 0)} 只标的)")
+        try:
+            import live_quotes_server as _lqs_sync
+            _, _lq_sz = _lqs_sync.sync_baseline_from_radar_cycle(
+                snapshot_doc=_snap_obj,
+                sr_anchors=_sr_anchors_map,
+                session_code=session_code,
+            )
+            print(f"[+] ⚡ 10s 实时跳价基线已刷新: live_quotes.json ({_lq_sz / 1024.0:.1f} KB)")
+        except Exception as _lqs_err:
+            print(f"  [!] ⚡ live_quotes.json 基线同步降级: {_lqs_err}")
     except Exception as _snap_err:
         print(f"  [!] 📦 轻量只读快照落盘降级跳过: {_snap_err}")
 
@@ -10301,6 +10316,11 @@ def main():
                 _cbs_fast.start_fast_sentinel_thread(interval_sec=15)
             except Exception as _cbs_th_err:
                 print(f"  [!] ⚡15s哨兵快轨线程启动降级: {_cbs_th_err}")
+            try:
+                import live_quotes_server as _lqs_srv
+                _lqs_srv.start_live_quotes_daemon_threads(interval_sec=10)
+            except Exception as _lqs_th_err:
+                print(f"  [!] ⚡10s实时跳价服务启动降级: {_lqs_th_err}")
         round_idx = 1
         while (duration_min <= 0) or (time.time() < end_time):
             c_start = time.time()
