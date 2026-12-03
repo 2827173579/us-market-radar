@@ -10,8 +10,8 @@
       "last_notified_at": 0.0
     },
     "QCOM": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796318613.9569504
     },
     "AMZN": {
       "state": "NORMAL",
@@ -38,8 +38,8 @@
       "last_notified_at": 0.0
     },
     "KSTR": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796318613.9569504
     },
     "DELL": {
       "state": "NORMAL",
@@ -74,8 +74,8 @@
       "last_notified_at": 1796286903.3046093
     },
     "LUNR": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796318613.9569504
     },
     "CRWD": {
       "state": "NORMAL",
@@ -106,8 +106,8 @@
       "last_notified_at": 0.0
     },
     "FN": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796318613.9569504
     },
     "GOOGL": {
       "state": "NORMAL",
@@ -122,8 +122,8 @@
       "last_notified_at": 0.0
     },
     "TSM": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796318613.9569504
     },
     "LLY": {
       "state": "NORMAL",
@@ -134,8 +134,8 @@
       "last_notified_at": 1796305402.255817
     },
     "WDC": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796318613.9569504
     },
     "MRVL": {
       "state": "STOP_LOSS",
@@ -162,8 +162,8 @@
       "last_notified_at": 1796315640.6663377
     },
     "VRT": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796318613.9569504
     },
     "GLD": {
       "state": "NORMAL",
@@ -174,12 +174,16 @@
       "last_notified_at": 0.0
     },
     "SKHY": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796318377.3606074
-    },
-    "GLW": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "GLW": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796318613.9569504
+    },
+    "AMD": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796318613.9569504
     }
   },
   "position_peaks": {}
