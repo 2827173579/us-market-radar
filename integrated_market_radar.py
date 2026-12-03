@@ -5391,6 +5391,281 @@ def fetch_all_market_data(tickers, period="1y", retries=2):
     print(f"[+] 历史形态抓取完成，成功获取 {len(data_dict)}/{len(tickers)} 只标的数据。\n")
     return data_dict
 
+
+# ==============================================================================
+# 三-B、 方案 A 极速瘦身缓存层 (1年日K 30m 内存缓存 + 跨日/开盘强制失效 + 夜盘冻结5m复用)
+# ==============================================================================
+DAILY_HISTORY_CACHE_TTL_SEC = 1800.0
+OVERNIGHT_5M_CACHE_TTL_SEC = 600.0
+_DAILY_HISTORY_CACHE = {
+    "data": {},
+    "fetched_ts": 0.0,
+    "period": "",
+    "boundary_key": "",
+}
+_OVERNIGHT_5M_CACHE = {
+    "data": {},
+    "fetched_ts": 0.0,
+    "session_code": "",
+    "date_et": "",
+}
+
+
+def clear_daily_history_cache():
+    """清空 1 年日 K 与夜盘冻结 5m 内存缓存（供测试或强制刷新调用）。"""
+    _DAILY_HISTORY_CACHE["data"] = {}
+    _DAILY_HISTORY_CACHE["fetched_ts"] = 0.0
+    _DAILY_HISTORY_CACHE["period"] = ""
+    _DAILY_HISTORY_CACHE["boundary_key"] = ""
+    _OVERNIGHT_5M_CACHE["data"] = {}
+    _OVERNIGHT_5M_CACHE["fetched_ts"] = 0.0
+    _OVERNIGHT_5M_CACHE["session_code"] = ""
+    _OVERNIGHT_5M_CACHE["date_et"] = ""
+
+
+def _compute_daily_history_boundary_key(now_utc=None):
+    """
+    生成 1 年日 K 缓存边界键：
+    在美东 09:30 ET 开盘 / 16:05 ET 收盘、韩盘 09:00 KST 开盘、A股/港股 09:30 CST 开盘
+    及任意跨日切换点自动变更键值，强制失效重拉，杜绝隔日日期滞后。
+    """
+    if now_utc is None:
+        dt_utc = datetime.now(timezone.utc)
+    elif now_utc.tzinfo is None:
+        dt_utc = now_utc.replace(tzinfo=timezone.utc)
+    else:
+        dt_utc = now_utc.astimezone(timezone.utc)
+
+    try:
+        import zoneinfo
+        ny_tz = zoneinfo.ZoneInfo("America/New_York")
+        seoul_tz = zoneinfo.ZoneInfo("Asia/Seoul")
+        sh_tz = zoneinfo.ZoneInfo("Asia/Shanghai")
+    except Exception:
+        ny_tz = timezone(timedelta(hours=-5))
+        seoul_tz = timezone(timedelta(hours=9))
+        sh_tz = timezone(timedelta(hours=8))
+
+    dt_et = dt_utc.astimezone(ny_tz)
+    et_min = dt_et.hour * 60 + dt_et.minute
+    if et_min < 9 * 60 + 30:
+        et_phase = "pre_0930"
+    elif et_min < 16 * 60 + 5:
+        et_phase = "rth_0930"
+    else:
+        et_phase = "post_1605"
+
+    dt_kst = dt_utc.astimezone(seoul_tz)
+    kst_min = dt_kst.hour * 60 + dt_kst.minute
+    kst_phase = "pre_0900" if kst_min < 9 * 60 else "post_0900"
+
+    dt_cst = dt_utc.astimezone(sh_tz)
+    cst_min = dt_cst.hour * 60 + dt_cst.minute
+    cst_phase = "pre_0930" if cst_min < 9 * 60 + 30 else "post_0930"
+
+    return (
+        f"et:{dt_et.date().isoformat()}:{et_phase}|"
+        f"kst:{dt_kst.date().isoformat()}:{kst_phase}|"
+        f"cst:{dt_cst.date().isoformat()}:{cst_phase}|"
+        f"utc:{dt_utc.date().isoformat()}"
+    )
+
+
+def fetch_all_market_data_cached(
+    tickers,
+    period="1y",
+    retries=2,
+    ttl_sec=DAILY_HISTORY_CACHE_TTL_SEC,
+    force_refresh=False,
+    now_utc=None,
+    now_monotonic=None,
+):
+    """
+    1 年日 K 30 分钟内存缓存包装层：
+    - 命中时返回深拷贝 DataFrame 字典，避免下游原地修改污染缓存；
+    - 跨越美东 09:30 ET / 亚太开盘 / 跨日切换点或超 30m TTL 时强制全量重拉。
+    """
+    t_now = time.monotonic() if now_monotonic is None else float(now_monotonic)
+    b_key = _compute_daily_history_boundary_key(now_utc=now_utc)
+    req_set = set(tickers or [])
+
+    cached_data = _DAILY_HISTORY_CACHE.get("data") or {}
+    age = t_now - float(_DAILY_HISTORY_CACHE.get("fetched_ts") or 0.0)
+    cache_ok = (
+        not force_refresh
+        and bool(cached_data)
+        and _DAILY_HISTORY_CACHE.get("period") == period
+        and _DAILY_HISTORY_CACHE.get("boundary_key") == b_key
+        and 0.0 <= age < float(ttl_sec)
+        and req_set.issubset(cached_data.keys())
+    )
+    if cache_ok:
+        print(
+            f"[+] ⚡ 命中 1 年日 K 内存缓存 ({len(req_set)} 只标的 | 已缓存 {age:.0f}s/{int(ttl_sec)}s | 省 ~15s)"
+        )
+        return {t: cached_data[t].copy() for t in tickers if t in cached_data}, True
+
+    fresh = fetch_all_market_data(tickers, period=period, retries=retries)
+    if fresh:
+        _DAILY_HISTORY_CACHE["data"] = {t: df.copy() for t, df in fresh.items()}
+        _DAILY_HISTORY_CACHE["fetched_ts"] = t_now
+        _DAILY_HISTORY_CACHE["period"] = period
+        _DAILY_HISTORY_CACHE["boundary_key"] = b_key
+    return fresh, False
+
+
+def patch_daily_history_latest_bar(
+    history_dict,
+    realtime_quotes=None,
+    binance_equity_quotes=None,
+    intraday_map=None,
+    session_code="",
+    now_utc=None,
+):
+    """
+    盘中仅用最新实时报价刷新末根活跃日 K 线的 Close/High/Low（绝不篡改前序历史日 K，
+    亦不在美股夜盘/盘前覆盖上一正规交易日收盘 K 线）。
+    """
+    if not isinstance(history_dict, dict) or not history_dict:
+        return 0
+    if now_utc is None:
+        dt_utc = datetime.now(timezone.utc)
+    elif now_utc.tzinfo is None:
+        dt_utc = now_utc.replace(tzinfo=timezone.utc)
+    else:
+        dt_utc = now_utc.astimezone(timezone.utc)
+    try:
+        import zoneinfo
+        ny_tz = zoneinfo.ZoneInfo("America/New_York")
+        seoul_tz = zoneinfo.ZoneInfo("Asia/Seoul")
+    except Exception:
+        ny_tz = timezone(timedelta(hours=-5))
+        seoul_tz = timezone(timedelta(hours=9))
+
+    today_et = dt_utc.astimezone(ny_tz).date()
+    today_kst = dt_utc.astimezone(seoul_tz).date()
+    today_utc = dt_utc.date()
+    patched = 0
+
+    for tk, df in history_dict.items():
+        if df is None or getattr(df, "empty", True) or "Close" not in df.columns:
+            continue
+        try:
+            last_ts = pd.Timestamp(df.index[-1])
+            last_dt = last_ts.date()
+        except Exception:
+            continue
+
+        # 确定该标的允许原地刷新末根日 K 的活跃日期
+        if tk == "KOSPI":
+            allow_patch = (last_dt == today_kst)
+        elif tk in ("BTC-USD", "XAUUSD") or tk in BINANCE_PERP_SYMBOL_MAP:
+            allow_patch = (last_dt == today_utc)
+        else:
+            allow_patch = (session_code == "REGULAR" and last_dt == today_et)
+        if not allow_patch:
+            continue
+
+        px = 0.0
+        rq = (realtime_quotes or {}).get(tk) if isinstance(realtime_quotes, dict) else None
+        if isinstance(rq, dict):
+            px = float(rq.get("last") or rq.get("price") or 0.0)
+        if px <= 0 and isinstance(binance_equity_quotes, dict) and tk in binance_equity_quotes:
+            px = float((binance_equity_quotes.get(tk) or {}).get("price") or 0.0)
+        if px <= 0 and isinstance(intraday_map, dict) and tk in intraday_map:
+            px = float((intraday_map.get(tk) or {}).get("ext_price") or 0.0)
+        if px <= 0:
+            continue
+
+        try:
+            idx_last = df.index[-1]
+            df.at[idx_last, "Close"] = px
+            if "High" in df.columns:
+                cur_h = float(df.at[idx_last, "High"])
+                if not np.isfinite(cur_h) or px > cur_h:
+                    df.at[idx_last, "High"] = px
+            if "Low" in df.columns:
+                cur_l = float(df.at[idx_last, "Low"])
+                if not np.isfinite(cur_l) or px < cur_l:
+                    df.at[idx_last, "Low"] = px
+            patched += 1
+        except Exception:
+            continue
+    return patched
+
+
+def fetch_intraday_5m_cached_for_session(
+    all_tickers,
+    session_code="",
+    binance_equity_quotes=None,
+    ttl_sec=OVERNIGHT_5M_CACHE_TTL_SEC,
+    force_refresh=False,
+    now_monotonic=None,
+):
+    """
+    方案 A 5m OHLCV 安全拉取护栏：
+    - 常规盘 (REGULAR 09:30-16:00 ET)、盘前 (PRE_MARKET)、盘后 (POST_MARKET)：
+      严禁跳过或缓存，100% 全量实时拉取 5m OHLCV（确保 VWAP / CMF_6 / 触碰诊断 / 走廊完整）；
+    - 夜盘 (OVERNIGHT) 与周末 (WEEKEND)：美股 RTH 5m K 线已冻结不变，仅对币安已命中的美股复用 10 分钟缓存，
+      同时每轮仍全量新鲜拉取 KOSPI / SKHYNIX / SAMSUNG / BTC-USD / XAUUSD 及币安未命中标的。
+    """
+    if force_refresh or session_code not in ("OVERNIGHT", "WEEKEND") or not binance_equity_quotes:
+        return fetch_intraday_5m_and_ext_data(all_tickers)
+
+    t_now = time.monotonic() if now_monotonic is None else float(now_monotonic)
+    cur_date_et = now_et_str("%Y-%m-%d")
+    bn_hit_set = set((binance_equity_quotes or {}).keys())
+    always_fresh_set = {"KOSPI", "BTC-USD", "XAUUSD"} | set(BINANCE_PERP_SYMBOL_MAP.keys())
+
+    frozen_us_tks = [t for t in all_tickers if t in bn_hit_set and t not in always_fresh_set]
+    fresh_tks = [t for t in all_tickers if t not in set(frozen_us_tks)]
+
+    cached_data = _OVERNIGHT_5M_CACHE.get("data") or {}
+    age = t_now - float(_OVERNIGHT_5M_CACHE.get("fetched_ts") or 0.0)
+    us_cache_ok = (
+        bool(cached_data)
+        and _OVERNIGHT_5M_CACHE.get("session_code") == session_code
+        and _OVERNIGHT_5M_CACHE.get("date_et") == cur_date_et
+        and 0.0 <= age < float(ttl_sec)
+        and set(frozen_us_tks).issubset(cached_data.keys())
+    )
+
+    if not us_cache_ok:
+        full_res = fetch_intraday_5m_and_ext_data(all_tickers)
+        if full_res:
+            _OVERNIGHT_5M_CACHE["data"] = {
+                k: dict(v) for k, v in full_res.items() if k in set(frozen_us_tks) and isinstance(v, dict)
+            }
+            _OVERNIGHT_5M_CACHE["fetched_ts"] = t_now
+            _OVERNIGHT_5M_CACHE["session_code"] = session_code
+            _OVERNIGHT_5M_CACHE["date_et"] = cur_date_et
+        return full_res
+
+    merged = {t: dict(cached_data[t]) for t in frozen_us_tks if t in cached_data}
+    if fresh_tks:
+        fresh_res = fetch_intraday_5m_and_ext_data(fresh_tks)
+        if isinstance(fresh_res, dict):
+            merged.update(fresh_res)
+    print(
+        f"[+] ⚡ 夜盘 5m 冻结缓存命中 ({len(frozen_us_tks)} 只美股复用 {age:.0f}s/{int(ttl_sec)}s | "
+        f"新鲜拉取 {len(fresh_tks)} 只活跃/亚太/24H标的)"
+    )
+    return merged
+
+
+def should_rebuild_predict_html(round_idx, is_first_run=False, is_once=False, interval_rounds=5):
+    """predict_radar_5y.html 每 5 轮全量同步一次（首轮或 --once 强制执行）。"""
+    if is_first_run or is_once:
+        return True
+    try:
+        r = int(round_idx)
+    except Exception:
+        return True
+    if r <= 1:
+        return True
+    step = max(1, int(interval_rounds))
+    return ((r - 1) % step) == 0
+
 def compute_indicators(df):
     """向量化纯 Pandas 计算 MA200/SMA200、MA50、EMA20/10/5、14日 ATR/ATR%、14日 RSI/近3日最低RSI、20日均量及 60日滚动斐波那契黄金坑与右侧反转指标 (V2.4 对齐)"""
     df = df.copy()
@@ -8410,8 +8685,12 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
     all_stocks = list(MONITORED_TARGETS["STOCKS"].keys())
     all_tickers = all_etfs + all_stocks
 
-    # 1. 抓取 1 年(约252交易日)历史日 K 线底模
-    history_dict = fetch_all_market_data(all_tickers, period="1y")
+    # 1. 抓取 1 年(约252交易日)历史日 K 线底模 (方案 A：30 分钟内存缓存，跨日/开盘强制失效)
+    history_dict, _hist_from_cache = fetch_all_market_data_cached(
+        all_tickers,
+        period="1y",
+        force_refresh=("--once" in sys.argv),
+    )
 
     # 1.5 判断当前美东交易时段 (常规盘中 / 盘前 / 盘后 / 夜盘)
     session_code, session_name = get_us_market_session()
@@ -8482,12 +8761,21 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
             realtime_quotes["ANT"] = _ant_q
 
     # 2.5 批量拉取 5 分钟级日内指标 (VWAP / 5m RSI / 5m RVOL) 与盘前盘后最新成交价
+    # 方案 A 护栏：常规盘 09:30-16:00 ET / 盘前 / 盘后 100% 全量拉取 5m OHLCV；仅夜盘跳过币安已命中标的的冗余 Yahoo 夜盘报价
     print(f"[*] 📊 正在同步 {len(all_tickers)} 只标的【5分钟级 VWAP/RSI/量比 日内择时指标 & 盘前盘后最新报价】...")
-    intraday_map = fetch_intraday_5m_and_ext_data(all_tickers)
+    intraday_map = fetch_intraday_5m_cached_for_session(
+        all_tickers,
+        session_code=session_code,
+        binance_equity_quotes=binance_equity_quotes,
+        force_refresh=("--once" in sys.argv),
+    )
     if session_code == "OVERNIGHT":
-        overnight_quotes = fetch_yahoo_overnight_quotes(all_tickers)
+        _missing_overnight_tks = [t for t in all_tickers if t not in (binance_equity_quotes or {})]
+        overnight_quotes = fetch_yahoo_overnight_quotes(_missing_overnight_tks) if _missing_overnight_tks else {}
         if overnight_quotes:
-            print(f"[+] 夜盘真实成交 {len(overnight_quotes)} 只，其余保持正规盘收盘")
+            print(f"[+] 夜盘真实成交 {len(overnight_quotes)} 只 (Yahoo 补缺)，其余保持正规盘收盘")
+        elif binance_equity_quotes:
+            print(f"[+] ⚡ 夜盘报价已由币安 24H 覆盖 {len(binance_equity_quotes)} 只，跳过冗余 Yahoo 夜盘拉取")
         else:
             print("[*] 夜盘没有 overnightMarketPrice，主价格保持正规盘收盘，盘后价只作定格标注")
         for tk, info in overnight_quotes.items():
@@ -8507,6 +8795,17 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
             _slot["spread_bps"] = _bq.get("spread_bps")
             _slot["quote_source"] = "BINANCE_EQUITY"
             _slot["price_kind"] = _bn_ext_kind
+    # 若本轮命中 1 年日 K 内存缓存，用实时报价原地更新活跃交易日的末根日 K (不改历史 K 线)
+    if _hist_from_cache:
+        _patched_n = patch_daily_history_latest_bar(
+            history_dict,
+            realtime_quotes=realtime_quotes,
+            binance_equity_quotes=binance_equity_quotes,
+            intraday_map=intraday_map,
+            session_code=session_code,
+        )
+        if _patched_n > 0:
+            print(f"[+] ⚡ 已用实时报价校准 {_patched_n} 只活跃标的末根日 K")
     _apply_xauusd_spot_basis(history_dict, intraday_map, realtime_quotes)
     if intraday_map:
         print(f"[+] ✅ 成功计算 {len(intraday_map)}/{len(all_tickers)} 只标的 5 分钟分时指标与盘前盘后行情！")
@@ -9609,7 +9908,10 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
     except Exception:
         pass
     print(f"✅ 富途牛牛专业全周期看盘终端已生成: {FUTU_HTML_FILE}")
-    sync_live_prices_to_predict_html(macro_data, stocks_sorted, session_code)
+    if should_rebuild_predict_html(round_idx=round_idx, is_first_run=is_first_run, is_once=("--once" in sys.argv)):
+        sync_live_prices_to_predict_html(macro_data, stocks_sorted, session_code)
+    else:
+        print(f"⚡ [第 {round_idx} 轮节流] predict_radar_5y.html 每 5 轮全量重绘一次，本轮跳过")
 
     # 6.95 原子写入轻量只读快照 data_cache/latest_radar_snapshot.json 供独立 Discord Bot 秒查 (零额外 API)
     try:
@@ -10130,11 +10432,8 @@ def main():
                 print(f"[!] Git 同步异常: {e}")
             round_idx += 1
             cost = time.time() - c_start
-            # 🚀 流水线并行 (Pipeline Parallelism)：
-            # 严禁在 push 后长休眠！仅休眠 15 秒短呼吸，立即开始下一轮本地扫描 (耗时约 70s)。
-            # 本地计算 (15s + 70s = 85s) 与云端部署 (75~90s) 完美重叠并行，
-            # 结合推送前精准守门员机制，实现 90 秒一轮极限高频稳定更新！
-            sleep_time = 15.0
+            # 🚀 方案 A 极速流水线并行：休眠压至 5.0 秒立即启动下一轮扫描
+            sleep_time = 5.0
             print(f"[*] 本轮扫描与同步耗时 {cost:.1f}s，流水线休眠 {sleep_time:.1f}s 立即启动下一轮计算...")
             time.sleep(sleep_time)
         print("\n✅ 云端守护计划周期已圆满完成。")

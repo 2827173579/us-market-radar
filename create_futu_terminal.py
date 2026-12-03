@@ -4417,7 +4417,7 @@ def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_
                     <span id="autoReloadLabel">自动刷新: 关</span>
                 </button>
                 <span style="color: var(--color-accent); cursor: pointer;" onclick="toggleFullscreen()" title="点击全屏或按F11">🖥️ 全屏模式(F11)</span>
-                <span id="footerSyncStatus" class="tabular">⏱️ 60秒静默检测 | 标的池: __PY_TPL_TOTAL_COUNT__只 | 更新: __PY_TPL_UPDATE_TIME__</span>
+                <span id="footerSyncStatus" class="tabular">⏱️ 20秒静默检测 | 标的池: __PY_TPL_TOTAL_COUNT__只 | 更新: __PY_TPL_UPDATE_TIME__</span>
             </div>
         </div>
         <div class="site-disclaimer-banner" id="siteDisclaimerBanner">
@@ -8794,7 +8794,7 @@ def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_
         // =========================================================================
         const AUTO_RELOAD_STORAGE_KEY = "radar_auto_reload_enabled";
         const REFRESH_STATE_SESSION_KEY = "radar_refresh_state_v1";
-        const VERSION_CHECK_INTERVAL_MS = 60000;
+        const VERSION_CHECK_INTERVAL_MS = 20000;
         const IDLE_GUARD_MS = 20000;
         const PAGE_BUILD_TS = (function() {
             const metaEl = document.querySelector('meta[name="radar-build-ts"]');
