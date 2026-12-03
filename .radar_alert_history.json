@@ -6,8 +6,8 @@
       "last_notified_at": 0.0
     },
     "SPY": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796324308.6686075
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "QCOM": {
       "state": "NORMAL",
@@ -38,8 +38,8 @@
       "last_notified_at": 0.0
     },
     "KSTR": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796324308.6686075
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "DELL": {
       "state": "NORMAL",
@@ -54,20 +54,20 @@
       "last_notified_at": 0.0
     },
     "QQQ": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796324308.6686075
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "COHR": {
       "state": "NORMAL",
       "last_notified_at": 0.0
     },
     "IGV": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796324094.4036415
-    },
-    "NKE": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "NKE": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796324378.4717553
     },
     "MSFT": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -178,8 +178,8 @@
       "last_notified_at": 0.0
     },
     "GLW": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796324308.6686075
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "AMD": {
       "state": "NORMAL",
