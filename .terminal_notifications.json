@@ -1,8 +1,8 @@
 [
   {
-    "id": "TP_VIXY_2026-12-02",
-    "date_et": "2026-12-02",
-    "time": "12-02 23:59",
+    "id": "TP_VIXY_2026-12-03",
+    "date_et": "2026-12-03",
+    "time": "12-03 00:00",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
@@ -15,39 +15,39 @@
     "desc": "偏离 MA50 -0.5%，RSI 45.2，进入极端冲顶兑现区，建议分批减半锁定利润！"
   },
   {
-    "id": "TP_SQQQ_2026-12-02",
-    "date_et": "2026-12-02",
-    "time": "12-02 23:59",
+    "id": "TP_SQQQ_2026-12-03",
+    "date_et": "2026-12-03",
+    "time": "12-03 00:00",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
     "ticker": "SQQQ",
     "name": "3倍做空纳指",
     "cat": "反向对冲",
-    "price": 41.77,
+    "price": 41.725,
     "pct_change": 1.624075286655784,
     "title": "🟣 SQQQ (3倍做空纳指) 极度超买，触发高位减仓指令",
-    "desc": "偏离 MA50 +4.6%，RSI 47.9，进入极端冲顶兑现区，建议分批减半锁定利润！"
+    "desc": "偏离 MA50 +4.5%，RSI 47.9，进入极端冲顶兑现区，建议分批减半锁定利润！"
   },
   {
-    "id": "TP_SOXS_2026-12-02",
-    "date_et": "2026-12-02",
-    "time": "12-02 23:59",
+    "id": "TP_SOXS_2026-12-03",
+    "date_et": "2026-12-03",
+    "time": "12-03 00:00",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
     "ticker": "SOXS",
     "name": "3倍做空半导体",
     "cat": "反向对冲",
-    "price": 42.01,
+    "price": 41.795,
     "pct_change": 7.642242089262262,
     "title": "🟣 SOXS (3倍做空半导体) 极度超买，触发高位减仓指令",
-    "desc": "偏离 MA50 -10.8%，RSI 45.6，进入极端冲顶兑现区，建议分批减半锁定利润！"
+    "desc": "偏离 MA50 -11.3%，RSI 45.6，进入极端冲顶兑现区，建议分批减半锁定利润！"
   },
   {
-    "id": "WEATHER_暴雨空仓_2026-12-02",
-    "date_et": "2026-12-02",
-    "time": "12-02 23:59",
+    "id": "WEATHER_暴雨空仓_2026-12-03",
+    "date_et": "2026-12-03",
+    "time": "12-03 00:00",
     "category": "macro_weather",
     "cat_label": "⛅ 宏观气象",
     "level": "info",
@@ -58,38 +58,5 @@
     "pct_change": -0.02570901083073635,
     "title": "⛅ 宏观大盘司令塔：【暴雨空仓】",
     "desc": "科技基准与半导体共振破位下行，系统性流动性挤压，严禁盲目抄底。 ｜ 操盘军规：严格执行个股硬止损，碎股进攻全面暂停，保留充沛现金与防守底仓。 ｜ 🔄 风格主线：硬件休整、软件应用占优（严禁追高芯片，关注软件与高低切）"
-  },
-  {
-    "id": "PIT_IGV_2026-12-02",
-    "date_et": "2026-12-02",
-    "time": "12-02 21:33",
-    "category": "golden_pit",
-    "cat_label": "🟢 黄金坑",
-    "level": "success",
-    "ticker": "IGV",
-    "name": "软件科技ETF",
-    "cat": "云与软件",
-    "price": 100.08,
-    "pct_change": 1.0734152492088609,
-    "title": "🟢 IGV (软件科技ETF) 落入 60日斐波那契黄金坑",
-    "desc": "支撑带 $99.62~$102.31，距坑底 +0.0%，14日RSI 49.3",
-    "optimal_limit": 102.48,
-    "stop_loss": 99.59,
-    "batch1_shares": 7.49
-  },
-  {
-    "id": "DEF_FLIGHT_2026-12-02",
-    "date_et": "2026-12-02",
-    "time": "12-02 15:58",
-    "category": "defensive_flight",
-    "cat_label": "🚨 防御起飞",
-    "level": "danger",
-    "ticker": "DEFENSE",
-    "name": "去杠杆风控",
-    "cat": "系统警报",
-    "price": 4.86,
-    "pct_change": 4.86,
-    "title": "🚨 防御因子起飞 · 警惕机构盘中去杠杆踩踏 (+4.9%)",
-    "desc": "防御避险资产(KO/PEP/MCD/LLY/TLT/GLD/VIXY)超额走强 +4.9%，科技成长显著弱势，机构正在盘中去杠杆避险，警惕踩踏风险！"
   }
 ]
