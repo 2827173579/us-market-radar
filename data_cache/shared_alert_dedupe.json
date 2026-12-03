@@ -5130,7 +5130,7 @@
     },
     "2026-12-03:SPCX:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796326361.1889064
+      "ts": 1796328434.8124428
     },
     "2026-12-03:RKLB:5M_ENTRY": {
       "device": "PC",
@@ -6138,7 +6138,7 @@
     },
     "2026-12-03:BLUE_BAND:SOXX:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796328148.9717124
+      "ts": 1796328395.661859
     },
     "2026-12-03:XAUUSD/GLW/MU/AMD/FN/SKHY/WDC/NKE/QQQ/DIA/SOXX/KSTR:5M_ENTRY": {
       "device": "PC",
@@ -6343,9 +6343,13 @@
     "2026-12-03:AMD/SPCX/NKE/RKLB/SOXX/IGV/TLT/GLD:5M_ENTRY": {
       "device": "PC",
       "ts": 1796328264.424796
+    },
+    "2026-12-03:DEFENSIVE_FLIGHT:yellow:-3.1": {
+      "device": "PC",
+      "ts": 1796328437.236834
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796328327.5010607,
-  "updated_at": "2026-12-03T20:05:33.142995+00:00"
+  "last_heartbeat_ts": 1796328394.5418906,
+  "updated_at": "2026-12-03T20:07:17.236884+00:00"
 }
