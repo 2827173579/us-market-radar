@@ -197,12 +197,17 @@ class TestSrTouchDiagnostics(unittest.TestCase):
                     )
                     self.assertEqual(len(r2["sr_sent"]), 0)
 
-                    # After-hours (POST_MARKET) -> MUST NOT fire any US popup!
-                    r_ah = cbs.dispatch_qqq_soxx_band_alerts(
-                        None, macro_data=quotes, now_et=datetime(2026, 12, 2, 16, 30, tzinfo=ET_TZ),
+                    # Late after-hours (>18:30 ET) & OVERNIGHT -> MUST NOT fire any US popup!
+                    r_ah_late = cbs.dispatch_qqq_soxx_band_alerts(
+                        None, macro_data=quotes, now_et=datetime(2026, 12, 2, 19, 0, tzinfo=ET_TZ),
                         session_code="POST_MARKET", state_path=state_file, sr_anchors=sr, sr_touch_diag=diag,
                     )
-                    self.assertEqual(len(r_ah["sr_sent"]), 0)
+                    self.assertEqual(len(r_ah_late["sr_sent"]), 0)
+                    r_ov = cbs.dispatch_qqq_soxx_band_alerts(
+                        None, macro_data=quotes, now_et=datetime(2026, 12, 2, 21, 0, tzinfo=ET_TZ),
+                        session_code="OVERNIGHT", state_path=state_file, sr_anchors=sr, sr_touch_diag=diag,
+                    )
+                    self.assertEqual(len(r_ov["sr_sent"]), 0)
             finally:
                 shared_alert_state.SHARED_FILE = orig_shared
 

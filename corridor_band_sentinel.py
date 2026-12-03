@@ -68,6 +68,10 @@ LEVERAGED_3X_TICKERS = frozenset({"TQQQ", "SQQQ", "SOXL", "SOXS", "UPRO", "SPXU"
 INVERSE_3X_TICKERS = frozenset({"SQQQ", "SOXS", "SPXU"})
 KRX_INDEX_TICKERS = frozenset({"KOSPI", "SKHYNIX", "SAMSUNG"})
 CONTINUOUS_24H_TICKERS = frozenset({"XAUUSD", "BTC-USD"})
+EXT_SR_WATCH_TICKERS = frozenset({"SPY", "QQQ", "SOXX", "SOXL", "SOXS", "TQQQ", "SQQQ", "NVDA"})
+EXT_MAX_SPREAD_BPS: float = 25.0          # 盘前/盘后点差超过 25 bps 视为流动性枯竭，静默跳过
+EXT_CONFIRM_POLLS: int = 3                # 盘前/盘后连续 3 次轮询确认突破/砸破（防薄盘插针）
+EXT_STRONG_BREAK_MULT: float = 1.5        # 盘前/盘后单次强突破门槛放大 1.5 倍
 POINTS_UNIT_TICKERS = frozenset({"KOSPI"})
 BAND_HYSTERESIS_PCT: float = 0.0005  # 1X 标的 0.05% 回归滞回防贴线抖动
 BAND_3X_HYSTERESIS_PCT: float = 0.0015  # 3X 杠杆 0.15% 回归滞回防贴线洗盘
@@ -537,6 +541,34 @@ def _is_24h_ticker_open(ticker: str, cur_et: datetime, forecast_item: Optional[D
     return False
 
 
+def _get_us_ext_sr_window(cur_et: datetime, session_code: Optional[str] = None) -> str:
+    """
+    美股延展黄金活跃窗判断（仅支持 S/R 关键位提醒，严禁在盘前/盘后推蓝带）：
+    - 盘前黄金窗：美东交易日 07:00 ~ 09:29 ET -> 返回 "PRE"
+    - 盘后黄金窗：美东交易日 收盘(16:00 / 半日市13:00) ~ 收盘+150m(18:30 / 15:30 ET) -> 返回 "POST"
+    - 其余时段（含周末、09:30~09:44 开盘杂波窗、深夜极薄夜盘）-> 返回 ""
+    """
+    if cur_et.weekday() >= 5:
+        return ""
+    if session_code is not None and str(session_code).upper() in ("WEEKEND", "OVERNIGHT"):
+        return ""
+    try:
+        import us_market_calendar as _umc
+        if hasattr(_umc, "is_us_market_holiday") and _umc.is_us_market_holiday(cur_et.date()):
+            return ""
+        close_min = _umc.get_us_market_close_minutes(cur_et.date())
+    except Exception:
+        close_min = 16 * 60
+    hm = cur_et.hour * 60 + cur_et.minute
+    if 7 * 60 <= hm < 9 * 60 + 30:
+        if session_code is None or str(session_code).upper() == "PRE_MARKET":
+            return "PRE"
+    if close_min <= hm <= close_min + 150:
+        if session_code is None or str(session_code).upper() == "POST_MARKET":
+            return "POST"
+    return ""
+
+
 def _build_compact_linked_line(
     ticker: str,
     quote_lookup: Dict[str, Any],
@@ -853,7 +885,10 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
     # 韩交所 KRX 正规盘 09:00~15:30 KST，避开首 15 分钟集合竞价与尾盘 10 分钟 -> 09:15~15:20 KST
     krx_open = (cur_kst.weekday() < 5) and (9 * 60 + 15 <= hm_kst <= 15 * 60 + 20)
 
-    # 预先构建输入标的集合，确保仅对实际携带数据的 24H 标的放行（兼容纯美股单测门控）
+    # 美股盘前 (07:00-09:30 ET) / 盘后 (16:00-18:30 ET) 黄金活跃窗（仅开放精选 8 标的 S/R 提醒，严禁推蓝带）
+    ext_sr_window = "" if us_open else _get_us_ext_sr_window(cur_et, session_code=session_code)
+
+    # 预先构建输入标的集合，确保仅对实际携带数据的 24H / 延展标的放行（兼容纯美股单测门控）
     pre_by_tk = intraday_forecasts.get("by_ticker") if (isinstance(intraday_forecasts, dict) and isinstance(intraday_forecasts.get("by_ticker"), dict)) else {}
     pre_quote_keys: set = set()
     if isinstance(macro_data, dict):
@@ -877,7 +912,12 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
                 return False
             has_data = (tk in pre_by_tk) or (tk in pre_quote_keys) or (for_sr and isinstance(pre_sr_inner, dict) and tk in pre_sr_inner)
             return bool(has_data)
-        return us_open
+        if us_open:
+            return True
+        if for_sr and ext_sr_window and tk in EXT_SR_WATCH_TICKERS:
+            has_sr_or_q = (tk in pre_quote_keys) or (isinstance(pre_sr_inner, dict) and tk in pre_sr_inner)
+            return bool(has_sr_or_q)
+        return False
 
     if sr_tickers is not None:
         eff_sr_tickers: Tuple[str, ...] = tuple(sr_tickers)
@@ -1146,13 +1186,22 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
             "last_events": last_events,
         }
 
-    # ── Part B: 支撑带 / 阻力位 (S2/S1/R1/R2) 接近 & 确认冲破/砸破监测（美股 1X/3X + 韩盘 + 24H 黄金/BTC） ──
+    # ── Part B: 支撑带 / 阻力位 (S2/S1/R1/R2) 接近 & 确认冲破/砸破监测（美股正规/延展 + 韩盘 + 24H 黄金/BTC） ──
     for tk in active_sr_tickers:
         is_krx = tk in KRX_INDEX_TICKERS
         is_24h = tk in CONTINUOUS_24H_TICKERS
+        is_us_ext = (not is_krx) and (not is_24h) and (not us_open) and bool(ext_sr_window)
+        ext_cn = "盘前" if ext_sr_window == "PRE" else ("盘后" if ext_sr_window == "POST" else "")
         tk_day = day_utc if is_24h else (day_kst if is_krx else day_et)
         tz_label = "UTC" if is_24h else ("KST" if is_krx else "ET")
         now_hm = (cur_utc if is_24h else (cur_kst if is_krx else cur_et)).strftime("%H:%M")
+
+        # 盘前/盘后薄盘点差过滤：点差 > 25 bps 视为流动性枯竭，静默跳过
+        if is_us_ext:
+            _q_ext = quote_lookup.get(tk) if isinstance(quote_lookup.get(tk), dict) else {}
+            _sp_bps = _safe_float(_q_ext.get("spread_bps"))
+            if _sp_bps is not None and _sp_bps > EXT_MAX_SPREAD_BPS:
+                continue
 
         levels, vwap = _extract_sr_levels(tk, sr_anchors, quote_lookup)
         if not levels:
@@ -1172,7 +1221,10 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
         is_inv = tk in INVERSE_3X_TICKERS
         near_pct = SR_NEAR_PCT_MAP.get(tk, 0.0080 if is_3x else 0.0060)
         strong_break_pct = SR_STRONG_BREAK_PCT_MAP.get(tk, 0.0060 if is_3x else 0.0045)
+        if is_us_ext:
+            strong_break_pct = strong_break_pct * EXT_STRONG_BREAK_MULT
         confirm_margin = SR_3X_CONFIRM_MARGIN_PCT if is_3x else SR_CONFIRM_MARGIN_PCT
+        eff_confirm_polls = EXT_CONFIRM_POLLS if is_us_ext else SR_CONFIRM_POLLS
         tk_sr_cd = SR_3X_EVENT_COOLDOWN_SEC if (is_3x and sr_cooldown_sec == SR_EVENT_COOLDOWN_SEC) else sr_cooldown_sec
 
         td_obj: Optional[Dict[str, Any]] = None
@@ -1181,7 +1233,8 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
         elif isinstance(quote_lookup.get(tk), dict) and isinstance(quote_lookup[tk].get("sr_touch_diag"), dict):
             td_obj = quote_lookup[tk].get("sr_touch_diag")
 
-        raw_sr_rec = sr_states.get(tk) or {}
+        sr_state_key = f"{tk}:{ext_sr_window}" if is_us_ext else tk
+        raw_sr_rec = sr_states.get(sr_state_key) or {}
         sr_rec = raw_sr_rec if (raw_sr_rec.get("date") == tk_day or (raw_sr_rec.get("date") is None and state.get("date_et") == tk_day)) else {}
         lv_map = dict(sr_rec.get("levels") or {})
         sr_last_events = dict(sr_rec.get("last_events") or {})
@@ -1191,13 +1244,19 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
         pct_day_s = f" (`{live_pct:+.2f}%`)" if live_pct is not None else ""
         vwap_part = (
             f" ｜ VWAP `{_fmt_px(vwap, tk)}`({'上' if cur_px >= vwap else '下'})"
-            if (vwap and vwap > 0)
+            if (vwap and vwap > 0 and not is_us_ext)
             else ""
         )
 
         # 构建零增行附加诊断尾巴（仅在有效时附加到第 2 行）
         diag_tail_bits: List[str] = []
-        if td_obj:
+        if is_us_ext:
+            _q_ext_t = quote_lookup.get(tk) if isinstance(quote_lookup.get(tk), dict) else {}
+            _sp_t = _safe_float(_q_ext_t.get("spread_bps"))
+            if _sp_t is not None and _sp_t > 0:
+                diag_tail_bits.append(f"点差 `{_sp_t:.0f}bps`")
+            diag_tail_bits.append("薄盘参考")
+        elif td_obj:
             cmf_v = _safe_float(td_obj.get("cmf_6"))
             if cmf_v is not None and not td_obj.get("is_zero_vol_index"):
                 diag_tail_bits.append(f"30m承接 `{cmf_v:+.0f}%`")
@@ -1216,6 +1275,7 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
                 near_pct=near_pct,
                 strong_break_pct=strong_break_pct,
                 confirm_margin_pct=confirm_margin,
+                confirm_polls=eff_confirm_polls,
                 level_key=lv_key,
             )
             if prev_lv_st != new_lv_st:
@@ -1239,20 +1299,24 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
 
             ev_key = f"{lv_key}:{sr_ev}"
             last_sr_ts = float(sr_last_events.get(ev_key, 0.0) or 0.0)
-            dedupe_key = f"{tk_day}:SR_ANCHOR:{tk}:{lv_key}:{sr_ev}"
+            dedupe_prefix = f"SR_ANCHOR_{ext_sr_window}" if is_us_ext else "SR_ANCHOR"
+            dedupe_key = f"{tk_day}:{dedupe_prefix}:{tk}:{lv_key}:{sr_ev}"
 
             cooldown_hit = (now_ts - last_sr_ts) < tk_sr_cd
             shared_hit = bool(has_shared and shared_alert_state.is_sent(dedupe_key, max_age=tk_sr_cd))
 
             if not cooldown_hit and not shared_hit:
                 diff_pct = ((cur_px - lv_px) / lv_px * 100.0) if lv_px > 0 else 0.0
-                tk_tag = f"{tk} · 3X" if is_3x else (f"{tk} · 韩盘" if is_krx else (f"{tk} · 24H" if is_24h else tk))
+                if is_us_ext:
+                    tk_tag = f"{tk} · 3X · {ext_cn}" if is_3x else f"{tk} · {ext_cn}"
+                else:
+                    tk_tag = f"{tk} · 3X" if is_3x else (f"{tk} · 韩盘" if is_krx else (f"{tk} · 24H" if is_24h else tk))
                 inv_note = " ｜ 反向3X防损耗" if is_inv else ""
                 touch_short = ""
-                if td_obj and str(td_obj.get("touch_state") or "IDLE") != "IDLE":
+                if not is_us_ext and td_obj and str(td_obj.get("touch_state") or "IDLE") != "IDLE":
                     if not td_obj.get("near_level_key") or str(td_obj.get("near_level_key")) == lv_key:
                         touch_short = str(td_obj.get("touch_short") or "").strip()
-                touch_suffix = f" · {touch_short}" if touch_short else ""
+                touch_suffix = " · 薄盘参考" if is_us_ext else (f" · {touch_short}" if touch_short else "")
                 title = f"{ev_meta['emoji']} 【{tk_tag}】{ev_meta['label']}（{lv_name} {_fmt_px(lv_px, tk)}{touch_suffix}）"
                 desc_lines = [
                     f"现价 **`{_fmt_px(cur_px, tk)}`**{pct_day_s}{vwap_part} ｜ 距 {lv_key} `{diff_pct:+.2f}%`",
@@ -1278,10 +1342,11 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
                         "label": ev_meta["label"],
                         "price": cur_px,
                         "touch_short": touch_short,
+                        "ext_window": ext_sr_window if is_us_ext else "",
                     })
 
-        # 独立高价值动作补发：⚡ 扫损放量收回 (SWEEP_RECLAIM)，同样受 60 分钟冷却锁保护
-        if td_obj and str(td_obj.get("touch_state") or "") == "SWEEP_RECLAIM":
+        # 独立高价值动作补发：⚡ 扫损放量收回 (SWEEP_RECLAIM)，仅正规/活跃时段触发，受 60 分钟冷却锁保护
+        if not is_us_ext and td_obj and str(td_obj.get("touch_state") or "") == "SWEEP_RECLAIM":
             sw_key = str(td_obj.get("near_level_key") or "S1").upper()
             sw_px = _safe_float(td_obj.get("near_level_px"))
             if sw_px and sw_px > 0 and sw_key not in fired_levels_this_poll:
@@ -1320,7 +1385,7 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
                             "price": cur_px,
                         })
 
-        sr_states[tk] = {
+        sr_states[sr_state_key] = {
             "date": tk_day,
             "levels": lv_map,
             "last_price": round(cur_px, 4),
@@ -1456,7 +1521,11 @@ def fetch_fast_live_quotes(tickers: Tuple[str, ...], timeout: float = 3.0) -> Di
             for k, v in (bn_q or {}).items():
                 px = _safe_float(v.get("price"))
                 if px and px > 0:
-                    out[k] = {"active_price": round(px, 4), "last": round(px, 4), "source": "binance_eq_fast"}
+                    rec_bn: Dict[str, Any] = {"active_price": round(px, 4), "last": round(px, 4), "source": "binance_eq_fast"}
+                    sp_b = _safe_float(v.get("spread_bps"))
+                    if sp_b is not None:
+                        rec_bn["spread_bps"] = round(sp_b, 2)
+                    out[k] = rec_bn
             us_missed = [t for t in us_tks if t not in out]
         except Exception:
             us_missed = list(us_tks)
@@ -1504,6 +1573,7 @@ def run_fast_poll_once(dry_run: bool = False, now_et: Optional[datetime] = None)
     hm_kst = cur_kst.hour * 60 + cur_kst.minute
     krx_open = (cur_kst.weekday() < 5) and (9 * 60 + 15 <= hm_kst <= 15 * 60 + 20)
 
+    ext_sr_window = "" if us_open else _get_us_ext_sr_window(cur_et)
     active_all: List[str] = ["BTC-USD"]
     if _is_24h_ticker_open("XAUUSD", cur_et):
         active_all.append("XAUUSD")
@@ -1511,6 +1581,8 @@ def run_fast_poll_once(dry_run: bool = False, now_et: Optional[datetime] = None)
         active_all.extend(["KOSPI", "SKHYNIX", "SAMSUNG"])
     if us_open:
         active_all.extend([t for t in SR_WATCH_TICKERS if t not in KRX_INDEX_TICKERS and t not in CONTINUOUS_24H_TICKERS])
+    elif ext_sr_window:
+        active_all.extend(sorted(EXT_SR_WATCH_TICKERS))
 
     forecasts = _load_json(DEFAULT_FORECAST_PATH)
     snap = _load_json(DEFAULT_SNAPSHOT_PATH)
@@ -1526,6 +1598,8 @@ def run_fast_poll_once(dry_run: bool = False, now_et: Optional[datetime] = None)
         cur_entry = merged_quotes.setdefault(tk, {})
         cur_entry["active_price"] = fq["active_price"]
         cur_entry["last"] = fq["last"]
+        if fq.get("spread_bps") is not None:
+            cur_entry["spread_bps"] = fq["spread_bps"]
         if fq.get("pct_change") is not None:
             cur_entry["pct_change"] = fq["pct_change"]
             cur_entry["effective_pct"] = fq["pct_change"]
@@ -1535,7 +1609,14 @@ def run_fast_poll_once(dry_run: bool = False, now_et: Optional[datetime] = None)
             cur_entry["pct_change"] = pct_calc
             cur_entry["effective_pct"] = pct_calc
 
-    eff_sess = "REGULAR" if us_open else str(snap.get("session_code") or "OVERNIGHT")
+    if us_open:
+        eff_sess = "REGULAR"
+    elif ext_sr_window == "PRE":
+        eff_sess = "PRE_MARKET"
+    elif ext_sr_window == "POST":
+        eff_sess = "POST_MARKET"
+    else:
+        eff_sess = str(snap.get("session_code") or "OVERNIGHT")
     res = dispatch_qqq_soxx_band_alerts(
         intraday_forecasts=forecasts,
         macro_data=merged_quotes,

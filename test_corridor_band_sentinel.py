@@ -673,6 +673,79 @@ class TestCorridorBandSentinel(unittest.TestCase):
         self.assertTrue(cbs._is_24h_ticker_open("BTC-USD", dt_sat))
         self.assertFalse(cbs._is_24h_ticker_open("XAUUSD", dt_sat))
 
+    def test_pre_post_market_sr_only_whitelist_spread_and_3poll_guardrails(self):
+        # 1) 窗口边界校验：盘前 07:00-09:29 / 盘后 16:00-18:30 ET，其余静默
+        self.assertEqual(cbs._get_us_ext_sr_window(datetime(2026, 12, 3, 6, 59, tzinfo=ET_TZ), "PRE_MARKET"), "")
+        self.assertEqual(cbs._get_us_ext_sr_window(datetime(2026, 12, 3, 7, 0, tzinfo=ET_TZ), "PRE_MARKET"), "PRE")
+        self.assertEqual(cbs._get_us_ext_sr_window(datetime(2026, 12, 3, 9, 29, tzinfo=ET_TZ), "PRE_MARKET"), "PRE")
+        self.assertEqual(cbs._get_us_ext_sr_window(datetime(2026, 12, 3, 9, 35, tzinfo=ET_TZ), "REGULAR"), "")
+        self.assertEqual(cbs._get_us_ext_sr_window(datetime(2026, 12, 3, 16, 10, tzinfo=ET_TZ), "POST_MARKET"), "POST")
+        self.assertEqual(cbs._get_us_ext_sr_window(datetime(2026, 12, 3, 18, 30, tzinfo=ET_TZ), "POST_MARKET"), "POST")
+        self.assertEqual(cbs._get_us_ext_sr_window(datetime(2026, 12, 3, 18, 31, tzinfo=ET_TZ), "POST_MARKET"), "")
+        self.assertEqual(cbs._get_us_ext_sr_window(datetime(2026, 12, 3, 21, 0, tzinfo=ET_TZ), "OVERNIGHT"), "")
+
+        # 2) 严格 8 只白名单（排除 SMH/TSM/AVGO/MU/AMD/TSLA/COHR/LITE/APLD）
+        self.assertEqual(cbs.EXT_SR_WATCH_TICKERS, frozenset({"SPY", "QQQ", "SOXX", "SOXL", "SOXS", "TQQQ", "SQQQ", "NVDA"}))
+        for excluded in ("SMH", "TSM", "AVGO", "MU", "AMD", "TSLA", "COHR", "LITE", "APLD"):
+            self.assertNotIn(excluded, cbs.EXT_SR_WATCH_TICKERS)
+
+        # 3) 盘前 09:10 ET：
+        #    - 严禁推蓝带 (sent == [])
+        #    - NVDA 点差 35bps (>25) 被过滤跳过
+        #    - TSLA 不在 8 只白名单内被跳过
+        #    - QQQ 点差 6bps，轻微越过 R1 需连续 3 次轮询才确认突破（第 1/2 次不推，第 3 次推且带「盘前」「薄盘参考」）
+        captured, fake_open = self._capture_posts()
+        dt_pre = datetime(2026, 12, 3, 9, 10, tzinfo=ET_TZ)
+        sr_anchors = {
+            "QQQ": {"anchor_s1": 590.0, "anchor_r1": 600.0},
+            "NVDA": {"anchor_s1": 140.0, "anchor_r1": 150.0},
+            "TSLA": {"anchor_s1": 300.0, "anchor_r1": 320.0},
+        }
+        q_init = {
+            "QQQ": {"active_price": 595.0, "pct_change": 0.2, "spread_bps": 6.0},
+            "NVDA": {"active_price": 155.0, "pct_change": 3.5, "spread_bps": 35.0},  # 点差过大被过滤
+            "TSLA": {"active_price": 330.0, "pct_change": 4.0, "spread_bps": 5.0},   # 不在白名单被过滤
+            "TQQQ": {"active_price": 80.0, "pct_change": 0.6},
+            "SQQQ": {"active_price": 20.0, "pct_change": -0.6},
+        }
+        # 先初始化 QQQ 在 R1 下方 (595.0)
+        with patch("urllib.request.urlopen", side_effect=fake_open):
+            r0 = cbs.dispatch_qqq_soxx_band_alerts(
+                {}, macro_data=q_init, now_et=dt_pre, session_code="PRE_MARKET",
+                state_path=self.state_file, sr_anchors=sr_anchors,
+            )
+            self.assertEqual(len(r0["sent"]), 0)
+            self.assertEqual(len(r0["sr_sent"]), 0)
+
+            # 第 1 次、第 2 次轻破 R1 (+0.15%，小于 1.5x strong_break 0.375%)：不得提前确认
+            q_mild = dict(q_init)
+            q_mild["QQQ"] = {"active_price": 600.90, "pct_change": 1.1, "spread_bps": 6.0}
+            r1 = cbs.dispatch_qqq_soxx_band_alerts(
+                {}, macro_data=q_mild, now_et=dt_pre, session_code="PRE_MARKET",
+                state_path=self.state_file, sr_anchors=sr_anchors,
+            )
+            r2 = cbs.dispatch_qqq_soxx_band_alerts(
+                {}, macro_data=q_mild, now_et=dt_pre, session_code="PRE_MARKET",
+                state_path=self.state_file, sr_anchors=sr_anchors,
+            )
+            self.assertEqual(len(r1["sr_sent"]), 0)
+            self.assertEqual(len(r2["sr_sent"]), 0)
+
+            # 第 3 次连续站上 R1：正式推送【QQQ · 盘前】+ 薄盘参考
+            r3 = cbs.dispatch_qqq_soxx_band_alerts(
+                {}, macro_data=q_mild, now_et=dt_pre, session_code="PRE_MARKET",
+                state_path=self.state_file, sr_anchors=sr_anchors,
+            )
+            self.assertEqual(len(r3["sent"]), 0)
+            self.assertEqual(len(r3["sr_sent"]), 1)
+            self.assertEqual(r3["sr_sent"][0]["ticker"], "QQQ")
+            self.assertEqual(r3["sr_sent"][0]["event"], "CONFIRMED_BREAK_RESISTANCE")
+            self.assertEqual(r3["sr_sent"][0]["ext_window"], "PRE")
+            emb = captured[-1]["embeds"][0]
+            self.assertIn("【QQQ · 盘前】", emb["title"])
+            self.assertIn("薄盘参考", emb["title"])
+            self.assertIn("点差 `6bps`", emb["description"])
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
