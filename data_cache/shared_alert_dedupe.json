@@ -6095,9 +6095,13 @@
     "2026-12-03:META/QCOM/TSM/XAUUSD/VST/FN/VRT/LLY:5M_ENTRY+TAKE_PROFIT": {
       "device": "PC",
       "ts": 1796320562.1916442
+    },
+    "2026-12-03:VST/CEG:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796320730.2568274
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796320628.570989,
-  "updated_at": "2026-12-03T17:57:51.897830+00:00"
+  "last_heartbeat_ts": 1796320683.423417,
+  "updated_at": "2026-12-03T17:58:50.256885+00:00"
 }
