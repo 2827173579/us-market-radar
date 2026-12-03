@@ -46,8 +46,8 @@
       "last_notified_at": 0.0
     },
     "SPCX": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796289706.3669193
     },
     "META": {
       "state": "NORMAL",
@@ -98,8 +98,8 @@
       "last_notified_at": 1796173263.878803
     },
     "CEG": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796289706.3669193
     },
     "MCD": {
       "state": "NORMAL",
@@ -142,16 +142,16 @@
       "last_notified_at": 1796259683.1053941
     },
     "SKHYNIX": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796289648.3615508
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "KOSPI": {
       "state": "WATCHLIST_ENTRY_READY",
       "last_notified_at": 1796287974.8703885
     },
     "SAMSUNG": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796289648.3615508
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "XAUUSD": {
       "state": "NORMAL",
