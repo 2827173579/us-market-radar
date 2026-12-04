@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796389550.589,
-  "updated_at_et": "12-04 08:05 ET",
-  "updated_at_kst": "22:05 KST",
+  "updated_at_ts": 1796389628.168,
+  "updated_at_et": "12-04 08:07 ET",
+  "updated_at_kst": "22:07 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,13 +17,28 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 25,
+      "minutes_left": 23,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204210545889800",
+      "title": "【据悉SK海力士放弃在纽约州投资450亿美元建厂计划】 12月4日讯，据路透社报道，两名…",
+      "summary": "【据悉SK海力士放弃在纽约州投资450亿美元建厂计划】 12月4日讯，据路透社报道，两名知情人士周五表示，芯片制造商SK海力士的美国子公司Solidigm已放弃在美国纽约州北部建设NAND闪存芯片工厂的计划。纽约州州长凯茜·霍楚尔的发言人证实了这一决定，并表示：“Solidigm决定不再考虑在纽约州扩大业务，我们对此感到失望，但尊重公司的选择。”这名发言人在一份声明中表示：“令人遗憾的是，特朗普政府未能为这项投资扫清障碍，也未能促成随之而来的数千个高薪就业岗位。”",
+      "keywords": [
+        "芯片",
+        "特朗普",
+        "海力士"
+      ],
+      "pub_ts": 1796389545.0,
+      "time_et": "12-04 08:05 ET",
+      "time_bj": "21:05 BJ",
+      "time_kst": "22:05 KST",
+      "time_display": "08:05 ET / 21:05 BJ"
+    },
     {
       "id": "20261204210325346800",
       "title": "七天六板牛股澄清：昇腾服务器采购占比仅2.3% | 盘后公告精选",
@@ -360,20 +375,6 @@
       "time_bj": "17:01 BJ",
       "time_kst": "18:01 KST",
       "time_display": "04:01 ET / 17:01 BJ"
-    },
-    {
-      "id": "20261204170030333800",
-      "title": "英伟达(NVDA.O)美股盘前下跌4%。",
-      "summary": "英伟达(NVDA.O)美股盘前下跌4%。",
-      "keywords": [
-        "英伟达",
-        "美股"
-      ],
-      "pub_ts": 1796374830.0,
-      "time_et": "12-04 04:00 ET",
-      "time_bj": "17:00 BJ",
-      "time_kst": "18:00 KST",
-      "time_display": "04:00 ET / 17:00 BJ"
     }
   ],
   "ticker_news": {
@@ -2192,6 +2193,13 @@
     ],
     "KO": [
       {
+        "title": "Prediction: This High-Yield Stock Will Pay Investors More Dividends in 2027 Than Ever Before",
+        "url": "https://www.fool.com/investing/2026/12/04/prediction-this-high-yield-stock-will-pay-investors-more-dividends-in-2027-than-ever-before/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 07:32 ET",
+        "pub_ts": 1796387522.0
+      },
+      {
         "title": "Coca-Cola Just Won Regal’s Movie Theaters Back From Pepsi. For Retirees Living on Dividends, PepsiCo Still Pays Nearly Twice as Much. Here’s the Math on $10,000",
         "url": "https://247wallst.com/investing/2026/12/04/coca-cola-just-won-regals-movie-theaters-back-from-pepsi-for-retirees-living-on-dividends-pepsico-still-pays-nearly-twice-as-much-heres-the-math-on-10000/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2218,13 +2226,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 15:02 ET",
         "pub_ts": 1796328151.0
-      },
-      {
-        "title": "Mark Cuban Once Picked Up Warren Buffett’s Dairy Queen Tab: ‘Nothing Was Better Than Eating Ice Cream and Talking About Everything’",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/mark-cuban-once-picked-warren-193005843.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 14:30 ET",
-        "pub_ts": 1796326205.0
       }
     ],
     "INTC": [
@@ -2266,6 +2267,13 @@
     ],
     "AXP": [
       {
+        "title": "American Express Has a $48 Billion Berkshire Problem After Warren Buffett’s Death",
+        "url": "https://www.tikr.com/blog/american-express-has-a-48-billion-berkshire-problem-after-warren-buffetts-death?ref=yahoofinance&tlnk=yf-261204-m48h27ph&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 07:08 ET",
+        "pub_ts": 1796386128.0
+      },
+      {
         "title": "Last chance: InvestorsHub’s Black Friday sale ends tonight",
         "url": "https://investorshub.advfn.com/market-news/article/40518/last-chance-investorshubs-black-friday-sale-ends-tonight?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2292,13 +2300,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 08:30 ET",
         "pub_ts": 1796304600.0
-      },
-      {
-        "title": "Posthaste: Snowbirds and sun lovers beware. Higher airfares are coming to Canada in 2027 and fellow travellers are partly to blame",
-        "url": "https://financialpost.com/news/canadian-snowbirds-beware-higer-airfares-2027-amex/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 08:00 ET",
-        "pub_ts": 1796302800.0
       }
     ],
     "VRT": [
@@ -2414,6 +2415,13 @@
     ],
     "TSLA": [
       {
+        "title": "Tesla's Chair Just Said No SpaceX Deal Has Been Reached. History Says It's Pretty Clear Which Stock Wins If One Is.",
+        "url": "https://www.fool.com/investing/2026/12/04/spacex-and-tesla-could-soon-merge-and-history-says-it-s-obvious-what-comes-next/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:00 ET",
+        "pub_ts": 1796389202.0
+      },
+      {
         "title": "Tesla’s Model 3 Was The Highest-Registered Car In The UK In November – But Chinese Automakers Keep Pressure On",
         "url": "https://stocktwits.com/news-articles/markets/equity/tesla-model-3-was-the-highest-registered-car-in-the-uk-in-november-but-chinese-automakers-keep-pressure-on/cN54wEwR9rH?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2440,13 +2448,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 07:10 ET",
         "pub_ts": 1796386236.0
-      },
-      {
-        "title": "Bank of America weighs in on Tesla and SpaceX merger talks",
-        "url": "https://www.thestreet.com/investing/stocks/bank-of-america-weighs-in-on-tesla-and-spacex-merger-talks?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:03 ET",
-        "pub_ts": 1796385780.0
       }
     ],
     "HPE": [
@@ -3472,15 +3473,15 @@
     "RKLB": 1796389550.5887158,
     "FLY": 1796389550.5887158,
     "LUNR": 1796389550.5887158,
-    "NASA": 1796388126.998481,
-    "KO": 1796388126.998481,
-    "INTC": 1796388126.998481,
-    "AXP": 1796388126.998481,
+    "NASA": 1796389628.1683006,
+    "KO": 1796389628.1683006,
+    "INTC": 1796389628.1683006,
+    "AXP": 1796389628.1683006,
     "VRT": 1796388688.919041,
-    "DELL": 1796388126.998481,
-    "CEG": 1796388126.998481,
-    "TSLA": 1796388126.998481,
-    "HPE": 1796388126.998481,
+    "DELL": 1796389628.1683006,
+    "CEG": 1796389628.1683006,
+    "TSLA": 1796389628.1683006,
+    "HPE": 1796389628.1683006,
     "OKLO": 1796388688.919041,
     "FPS": 1796388688.919041,
     "MU": 1796388688.919041,
@@ -3525,10 +3526,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 25 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 23 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 25,
+    "minutes_left": 23,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
