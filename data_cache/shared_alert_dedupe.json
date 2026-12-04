@@ -8166,7 +8166,7 @@
     },
     "2026-12-04:AMZN:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796403963.369707
+      "ts": 1796410946.0666726
     },
     "2026-12-04:SR_ANCHOR:SOXX:S2:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -8234,7 +8234,7 @@
     },
     "2026-12-04:BLUE_BAND:XAUUSD:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796407690.1013982
+      "ts": 1796410948.7258782
     },
     "2026-12-04:SR_ANCHOR:SOXS:ORL:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
@@ -8306,6 +8306,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796410636.057718,
-  "updated_at": "2026-12-04T18:58:17.624494+00:00"
+  "last_heartbeat_ts": 1796410709.2602923,
+  "updated_at": "2026-12-04T19:02:28.725927+00:00"
 }
