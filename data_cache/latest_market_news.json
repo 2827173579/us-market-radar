@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796387694.001,
-  "updated_at_et": "12-04 07:34 ET",
-  "updated_at_kst": "21:34 KST",
+  "updated_at_ts": 1796387772.791,
+  "updated_at_et": "12-04 07:36 ET",
+  "updated_at_kst": "21:36 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 56,
+      "minutes_left": 54,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -26,7 +26,7 @@
   "macro_flashes": [
     {
       "id": "20261204203159747800",
-      "title": "决战非农！“低招低裁”的脆弱局面能延长多久？报告将定下27年政策基调",
+      "title": "决战非农！“低招低裁”的脆弱局面能延长多久？报告将定下2027年政策基调",
       "summary": "12月加息已充分计价，这份非农难改本月决议，却要检验“劳动力极具韧性”的叙事。油价回落已给通胀一层缓冲，就业一旦转弱，市场对“更高更久”的押注就会松动。",
       "keywords": [
         "加息",
@@ -3530,10 +3530,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 56 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 54 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 56,
+    "minutes_left": 54,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
