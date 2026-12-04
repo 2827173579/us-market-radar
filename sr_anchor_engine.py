@@ -40,7 +40,7 @@ STATE_ALL_SUPPORT_BREACHED = "ALL_SUPPORT_BREACHED"
 STATE_R1_BROKEN = "R1_BROKEN"
 STATE_ALL_RESISTANCE_BROKEN = "ALL_RESISTANCE_BROKEN"
 
-SR_ANCHOR_ALGO_VERSION = 4
+SR_ANCHOR_ALGO_VERSION = 5
 
 _TIER1_LOW_VOL_TICKERS = frozenset({"XAUUSD", "GLD", "TLT"})
 _BROAD_INDEX_1X_ETFS = frozenset({"QQQ", "SPY", "DIA", "IWM", "VOO", "VTI", "TLT", "GLD"})
@@ -186,6 +186,49 @@ def extract_near_20d_resistance_candidates(
                     cands.append(round(op, 2))
 
         return sorted({c for c in cands if base_px * 1.004 < c <= base_px * 1.45})
+    except Exception:
+        return []
+
+
+def extract_near_5d_support_candidates(
+    df_history: Optional[pd.DataFrame],
+    base_px: float,
+) -> List[float]:
+    """
+    急涨行情近端真实支撑补位（对称于 extract_near_20d_resistance_candidates）：
+    当标的连续急涨导致 20/60 日中线筹码 (EMA20/POC/MA50) 落后昨收超过 4% 时，
+    提取近 1~5 个交易日真实近端结构支撑：
+    1. 昨日低点 (PDL) 与近 3/5 日低点；
+    2. 短期均线 EMA5 / EMA10；
+    仅保留位于 [base_px * 0.945, base_px * 0.992] 合理近端波段区间内的候选，
+    既填补急涨真空区，又把原 EMA20 顺延为真实二撑 S2。
+    """
+    if df_history is None or not isinstance(df_history, pd.DataFrame) or len(df_history) < 3 or "Close" not in df_history.columns:
+        return []
+    try:
+        closes = pd.to_numeric(df_history["Close"], errors="coerce").dropna()
+        lows = pd.to_numeric(df_history["Low"], errors="coerce").dropna() if "Low" in df_history.columns else closes
+        if closes.empty or lows.empty:
+            return []
+        cands: List[float] = []
+        # 1) 昨日低点 (PDL) 及近 3 日 / 5 日低点
+        for w in (1, 3, 5):
+            if len(lows) >= w:
+                lw = float(np.nanmin(lows.tail(w).values))
+                if math.isfinite(lw) and lw > 0:
+                    cands.append(round(lw, 2))
+        # 2) 短期趋势均线 EMA5 / EMA10
+        if len(closes) >= 5:
+            e5 = float(closes.ewm(span=5, adjust=False).mean().iloc[-1])
+            if math.isfinite(e5) and e5 > 0:
+                cands.append(round(e5, 2))
+        if len(closes) >= 10:
+            e10 = float(closes.ewm(span=10, adjust=False).mean().iloc[-1])
+            if math.isfinite(e10) and e10 > 0:
+                cands.append(round(e10, 2))
+        lo_bound = base_px * 0.945
+        hi_bound = base_px * 0.992
+        return sorted({c for c in cands if lo_bound <= c <= hi_bound}, reverse=True)
     except Exception:
         return []
 
@@ -554,6 +597,15 @@ def compute_static_sr_levels_with_sources(
     )
     if gap_pullback_cands:
         support_real_cands.extend(gap_pullback_cands)
+
+    # 规则 B2：连续急涨近端支撑补位——仅当现有 20/60 日支撑全部落后基准价 >4.0%（出现明显真空区）时，
+    # 自动纳入近 1~5 日真实低点 (PDL/3d Low) 与 EMA5/EMA10 作为近端 S1 候选，原 EMA20 顺延为真实 S2
+    if has_real_hist and not is_tier1:
+        has_near_4pct_sup = any((base_px * 0.960) <= x <= (base_px * 0.995) for x in support_real_cands)
+        if not has_near_4pct_sup:
+            near_5d_sup = extract_near_5d_support_candidates(df_history, base_px=base_px)
+            if near_5d_sup:
+                support_real_cands.extend(near_5d_sup)
 
     def _is_gap_cand(val: float) -> bool:
         return bool(gap_pullback_cands and any(abs(val - g) <= 0.02 for g in gap_pullback_cands))

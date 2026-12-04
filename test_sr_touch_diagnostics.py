@@ -295,6 +295,42 @@ class TestSrTouchDiagnostics(unittest.TestCase):
             self.assertEqual(res2["NVDA"]["date_et"], "2026-12-03")
             self.assertEqual(res2["NVDA"]["anchor_r1"], old_nvda_r1)
 
+    def test_rapid_rally_near_5d_support_prevents_overly_low_s1(self):
+        import pandas as pd
+        import sr_anchor_engine as sre
+        # 复现 KOSPI 实盘急涨场景：5 日内从 4711 垂直拉升至 5518.27，EMA20 滞后在 ~5183 (-6.1%)
+        bars = [
+            ("2026-11-16", 5305.40, 5327.99, 5069.83, 5100.50),
+            ("2026-11-17", 5008.09, 5084.06, 4957.00, 4968.48),
+            ("2026-11-18", 5098.82, 5133.14, 4943.17, 5067.44),
+            ("2026-11-19", 5090.04, 5137.89, 4963.61, 5137.89),
+            ("2026-11-20", 4928.51, 4971.31, 4831.69, 4869.96),
+            ("2026-11-23", 4734.90, 4759.88, 4586.80, 4708.54),
+            ("2026-11-24", 4880.16, 5065.74, 4880.16, 5006.03),
+            ("2026-11-25", 4809.00, 4823.36, 4672.55, 4697.51),
+            ("2026-11-26", 4745.10, 4817.77, 4704.65, 4711.21),
+            ("2026-11-27", 4728.80, 4922.94, 4682.43, 4915.68),
+            ("2026-11-30", 5012.87, 5221.17, 5012.87, 5221.17),
+            ("2026-12-01", 5275.40, 5393.06, 5220.55, 5284.58),
+            ("2026-12-02", 5383.17, 5461.10, 5307.91, 5348.86),
+            ("2026-12-03", 5355.54, 5548.02, 5351.82, 5518.27),
+        ]
+        df = pd.DataFrame(
+            [{"Open": o, "High": h, "Low": l, "Close": c, "Volume": 1e6} for _, o, h, l, c in bars],
+            index=pd.to_datetime([d for d, *_ in bars]),
+        )
+        calc = sre.compute_static_sr_levels_with_sources(
+            ticker="KOSPI",
+            ref_price=5518.27,
+            atr_pct=2.5,
+            df_history=df,
+        )
+        # S1 必须补位至近端真实支撑（如昨日低点 5351.82 / EMA5 ~5350），不再落后 >5% 掉在 5183
+        self.assertGreaterEqual(calc["anchor_s1"], 5300.0)
+        self.assertLess(calc["anchor_s1"], 5518.27)
+        self.assertEqual(calc["s1_source"], sre.SOURCE_REAL_CHIPS)
+        self.assertLess(calc["anchor_s2"], calc["anchor_s1"])
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
