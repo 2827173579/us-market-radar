@@ -7963,9 +7963,17 @@
     "2026-12-04:SR_ANCHOR:TQQQ:ORL:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796396286.1279879
+    },
+    "2026-12-04:NKE/KSTR:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796396346.5135705
+    },
+    "2026-12-04:DEFENSIVE_FLIGHT:red:+8.3": {
+      "device": "PC",
+      "ts": 1796396348.7037833
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796396070.3976274,
-  "updated_at": "2026-12-04T14:58:06.128836+00:00"
+  "last_heartbeat_ts": 1796396297.1930666,
+  "updated_at": "2026-12-04T14:59:08.703835+00:00"
 }
