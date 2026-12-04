@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796384610.464,
-  "updated_at_et": "12-04 06:43 ET",
-  "updated_at_kst": "20:43 KST",
+  "updated_at_ts": 1796384854.157,
+  "updated_at_et": "12-04 06:47 ET",
+  "updated_at_kst": "20:47 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 107,
+      "minutes_left": 103,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -499,13 +499,6 @@
     ],
     "SPY": [
       {
-        "title": "Why Selling SPY For VOO Rarely Pays Off",
-        "url": "https://www.trefis.com/stock/spy/articles/630623/own-spy-with-a-big-gain-don-t-switch-to-voo/2026-12-02?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 12:22 ET",
-        "pub_ts": 1796232131.0
-      },
-      {
         "title": "The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers",
         "url": "https://www.fool.com/investing/2026/12/03/the-average-s-and-p-500-stock-is-up-6-this-quarter-the-index-is-down-these-are-the-best-and-worst-performers/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -520,18 +513,25 @@
         "pub_ts": 1796306693.0
       },
       {
+        "title": "Buy Gold Now? What $1 Million In GLD Became",
+        "url": "https://www.trefis.com/stock/gld/articles/631283/buy-gold-now-what-1-million-in-gld-became/2026-12-04?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:04 ET",
+        "pub_ts": 1796382297.0
+      },
+      {
+        "title": "Is The Stock Market Fall Over?",
+        "url": "https://www.trefis.com/stock/spy/articles/629553/is-the-stock-market-fall-over/2026-12-04?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:00 ET",
+        "pub_ts": 1796382040.0
+      },
+      {
         "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
         "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63861647/stock-market-will-sp-500-open-up-or-down-today-88?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-04 00:58 ET",
         "pub_ts": 1796363919.0
-      },
-      {
-        "title": "Trump Says Economy Roaring at ‘Red-Hot’ Pace: ‘Too Bad the Numbers Weren’t Announced Before the Election’",
-        "url": "https://finance.yahoo.com/economy/articles/trump-says-economy-roaring-red-013005409.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 20:30 ET",
-        "pub_ts": 1796347805.0
       }
     ],
     "QQQ": [
@@ -2941,6 +2941,13 @@
     ],
     "ORCL": [
       {
+        "title": "Is Oracle Stock About To Rebound?",
+        "url": "https://www.trefis.com/stock/orcl/articles/631288/is-oracle-stock-about-to-rebound/2026-12-04?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:21 ET",
+        "pub_ts": 1796383301.0
+      },
+      {
         "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
         "url": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2967,13 +2974,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 22:47 ET",
         "pub_ts": 1796356028.0
-      },
-      {
-        "title": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
-        "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-cant-find-price-buy-oracle-potential-worldcom-msft-tops-cloud-picks-amzn-meta-goog/cN540uNR9Az?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 21:39 ET",
-        "pub_ts": 1796351951.0
       }
     ],
     "MRNA": [
@@ -3433,14 +3433,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796383282.7778714,
-    "IWM": 1796383282.7778714,
-    "SOXX": 1796383282.7778714,
-    "SPY": 1796383282.7778714,
+    "DIA": 1796384854.1572785,
+    "IWM": 1796384854.1572785,
+    "SOXX": 1796384854.1572785,
+    "SPY": 1796384854.1572785,
     "QQQ": 1796383902.2052572,
-    "KORU": 1796383282.7778714,
-    "SOXL": 1796383282.7778714,
-    "SMH": 1796383282.7778714,
+    "KORU": 1796384854.1572785,
+    "SOXL": 1796384854.1572785,
+    "SMH": 1796384854.1572785,
     "KSTR": 1796383902.2052572,
     "TLT": 1796383902.2052572,
     "SQQQ": 1796383902.2052572,
@@ -3475,12 +3475,12 @@
     "AAOI": 1796384240.2789626,
     "LITE": 1796384240.2789626,
     "GLW": 1796384240.2789626,
-    "ASTS": 1796383282.7778714,
+    "ASTS": 1796384854.1572785,
     "FN": 1796384240.2789626,
-    "SPCX": 1796383282.7778714,
-    "RKLB": 1796383282.7778714,
-    "FLY": 1796383282.7778714,
-    "LUNR": 1796383282.7778714,
+    "SPCX": 1796384854.1572785,
+    "RKLB": 1796384854.1572785,
+    "FLY": 1796384854.1572785,
+    "LUNR": 1796384854.1572785,
     "NASA": 1796383362.2964625,
     "KO": 1796383362.2964625,
     "INTC": 1796383362.2964625,
@@ -3502,21 +3502,21 @@
     "BTC-USD": 1796384533.6704676,
     "COIN": 1796384533.6704676,
     "LLY": 1796384533.6704676,
-    "ORCL": 1796383282.7778714,
+    "ORCL": 1796384854.1572785,
     "MRNA": 1796384533.6704676,
-    "MCD": 1796383282.7778714,
-    "NKE": 1796383282.7778714,
-    "V": 1796383282.7778714,
-    "JPM": 1796383282.7778714,
-    "WMT": 1796383282.7778714,
-    "XOM": 1796383282.7778714,
-    "PEP": 1796383282.7778714,
-    "CAT": 1796383282.7778714,
+    "MCD": 1796384854.1572785,
+    "NKE": 1796384854.1572785,
+    "V": 1796384854.1572785,
+    "JPM": 1796384854.1572785,
+    "WMT": 1796384854.1572785,
+    "XOM": 1796384854.1572785,
+    "PEP": 1796384854.1572785,
+    "CAT": 1796384854.1572785,
     "ANT": 1796383902.2052572,
-    "XAUUSD": 1796383282.7778714,
-    "TQQQ": 1796383282.7778714,
-    "SKHYNIX": 1796383282.7778714,
-    "SAMSUNG": 1796383282.7778714
+    "XAUUSD": 1796384854.1572785,
+    "TQQQ": 1796384854.1572785,
+    "SKHYNIX": 1796384854.1572785,
+    "SAMSUNG": 1796384854.1572785
   },
   "opex_shield": {
     "date": "2026-12-04",
@@ -3534,10 +3534,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 107 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 103 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 107,
+    "minutes_left": 103,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
