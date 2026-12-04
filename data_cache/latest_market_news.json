@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796406564.282,
-  "updated_at_et": "12-04 12:49 ET",
-  "updated_at_kst": "02:49 KST",
+  "updated_at_ts": 1796406635.384,
+  "updated_at_et": "12-04 12:50 ET",
+  "updated_at_kst": "02:50 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -2793,6 +2793,13 @@
     ],
     "CRWD": [
       {
+        "title": "Earnings Estimates Rising for CrowdStrike (CRWD): Will It Gain?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/earnings-estimates-rising-crowdstrike-crwd-162003476.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 11:20 ET",
+        "pub_ts": 1796401203.0
+      },
+      {
         "title": "Cybersecurity Stocks Surge: What's Driving the Positivity?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-stocks-surge-whats-driving-151500004.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2819,16 +2826,30 @@
         "source": "Yahoo Finance",
         "time": "12-04 07:12 ET",
         "pub_ts": 1796386336.0
-      },
-      {
-        "title": "Michael Burry Plans to Short CrowdStrike and Palo Alto. Are They “Priced for the Moment”?",
-        "url": "https://www.tikr.com/blog/michael-burry-plans-to-short-crowdstrike-and-palo-alto-are-they-priced-for-the-moment?ref=yahoofinance&tlnk=yf-261204-p467q735&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:10 ET",
-        "pub_ts": 1796386239.0
       }
     ],
     "BTC-USD": [
+      {
+        "title": "Bitcoin developers set a January deadline to go quantum-proof",
+        "url": "https://finance.yahoo.com/video/bitcoin-developers-set-a-january-deadline-to-go-quantum-proof-173241781.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 12:32 ET",
+        "pub_ts": 1796405561.0
+      },
+      {
+        "title": "Standard Chartered warns of Bitcoin vulnerabilities, cuts forecasts through 2030",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/standard-chartered-warns-bitcoin-vulnerabilities-173104704.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 12:31 ET",
+        "pub_ts": 1796405464.0
+      },
+      {
+        "title": "Already Halved, Why Is Bitcoin Down Again Today? Is This the Worst of It?",
+        "url": "https://www.fool.com/investing/2026/12/04/already-halved-why-is-bitcoin-down-again-today-is-this-the-worst-of-it/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 12:25 ET",
+        "pub_ts": 1796405119.0
+      },
       {
         "title": "Charlie Munger Called Bitcoin “Rat Poison” and Warned of “Idiot Booms.” After a 59% Bitcoin Crash and Up to 96% Altcoin Losses, Holders Locked In a Record $4 Billion Loss in One Day.",
         "url": "https://247wallst.com/investing/2026/12/04/charlie-munger-called-bitcoin-rat-poison-and-warned-of-idiot-booms-after-a-59-bitcoin-crash-and-up-to-96-altcoin-losses-holders-locked-in-a-record-4-billion-loss-in-one-day/?.tsrc=rss",
@@ -2842,30 +2863,16 @@
         "source": "Yahoo Finance",
         "time": "12-04 12:03 ET",
         "pub_ts": 1796403797.0
-      },
-      {
-        "title": "Bitcoin slides closer to $50,000 as tech doubts deepen",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 11:56 ET",
-        "pub_ts": 1796403377.0
-      },
-      {
-        "title": "Bitcoin is testing $50,000: Will it rebound or crash out?",
-        "url": "https://nypost.com/2026/12/04/business/bitcoin-is-testing-50000-will-it-rebound-or-crash-out/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 11:54 ET",
-        "pub_ts": 1796403266.0
-      },
-      {
-        "title": "Bitcoin devs move to address quantum computing threat",
-        "url": "https://finance.yahoo.com/video/bitcoin-devs-move-to-address-quantum-computing-threat-165222018.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 11:52 ET",
-        "pub_ts": 1796403142.0
       }
     ],
     "COIN": [
+      {
+        "title": "Bitcoin developers set a January deadline to go quantum-proof",
+        "url": "https://finance.yahoo.com/video/bitcoin-developers-set-a-january-deadline-to-go-quantum-proof-173241781.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 12:32 ET",
+        "pub_ts": 1796405561.0
+      },
       {
         "title": "Why Goldman's tone on Nvidia just shifted after Jensen's hearing",
         "url": "https://finance.yahoo.com/video/why-goldmans-tone-on-nvidia-just-shifted-after-jensens-hearing-155300468.html?.tsrc=rss",
@@ -2893,13 +2900,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 10:11 ET",
         "pub_ts": 1796397061.0
-      },
-      {
-        "title": "Cathie Wood Buys Crypto Stocks As Prices Collapse",
-        "url": "https://www.cryptoprowl.com/releases/cathie-wood-buys-crypto-stocks-as-prices-collapse-8218?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 09:32 ET",
-        "pub_ts": 1796394720.0
       }
     ],
     "LLY": [
@@ -3498,12 +3498,12 @@
     "STX": 1796406433.1622689,
     "MSTR": 1796406433.1622689,
     "SNDK": 1796406433.1622689,
-    "CRWD": 1796405107.2584848,
-    "BTC-USD": 1796405107.2584848,
-    "COIN": 1796405107.2584848,
-    "LLY": 1796405107.2584848,
+    "CRWD": 1796406635.3844385,
+    "BTC-USD": 1796406635.3844385,
+    "COIN": 1796406635.3844385,
+    "LLY": 1796406635.3844385,
     "ORCL": 1796405501.8575983,
-    "MRNA": 1796405107.2584848,
+    "MRNA": 1796406635.3844385,
     "MCD": 1796405501.8575983,
     "NKE": 1796405501.8575983,
     "V": 1796405501.8575983,
