@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796354446.914,
-  "updated_at_et": "12-03 22:20 ET",
-  "updated_at_kst": "12:20 KST",
+  "updated_at_ts": 1796354508.384,
+  "updated_at_et": "12-03 22:21 ET",
+  "updated_at_kst": "12:21 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261204112036597800",
+      "title": "韩国KOSPI指数回落至5400点下方，日内跌2.15%，此前一度涨超3%。",
+      "summary": "韩国KOSPI指数回落至5400点下方，日内跌2.15%，此前一度涨超3%。",
+      "keywords": [
+        "KOSPI"
+      ],
+      "pub_ts": 1796354436.0,
+      "time_et": "12-03 22:20 ET",
+      "time_bj": "11:20 BJ",
+      "time_kst": "12:20 KST",
+      "time_display": "22:20 ET / 11:20 BJ"
+    },
     {
       "id": "20261204111057019800",
       "title": "决战非农！初请人数下降意味着劳动力市场强劲？就业分项或许更为真实...",
@@ -340,20 +353,6 @@
       "time_bj": "06:09 BJ",
       "time_kst": "07:09 KST",
       "time_display": "17:09 ET / 06:09 BJ"
-    },
-    {
-      "id": "20261204050318418800",
-      "title": "【美股收盘：三大股指涨跌不一 Quantum X大涨108%】 12月4日讯，美股周四收…",
-      "summary": "【美股收盘：三大股指涨跌不一 Quantum X大涨108%】 12月4日讯，美股周四收盘，道指收跌0.2%，标普500指数涨0.06%，纳指涨0.34%。SK海力士(SKHY.O)涨6.8%，Anthropic(ANT.O)涨8%。量子计算概念股继续走强，Cloudflare(NET.N)涨13%，Palo Alto Networks(PANW.O)涨14%，Quantum X Labs暴涨108%。纳斯达克中国金龙指数收跌1.2%，腾讯音乐(TME.N)跌5%。",
-      "keywords": [
-        "纳斯达克",
-        "标普"
-      ],
-      "pub_ts": 1796331798.0,
-      "time_et": "12-03 16:03 ET",
-      "time_bj": "05:03 BJ",
-      "time_kst": "06:03 KST",
-      "time_display": "16:03 ET / 05:03 BJ"
     }
   ],
   "ticker_news": {
@@ -3506,7 +3505,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (22:10 ET / 11:10 BJ) [非农] [特朗普]：特朗普暗示今晚非农将意外强劲，但裁员人数和服务业PMI就业分项正在描绘不同的情景，11月报告关键看数据质量和失业率...",
+    "detail": "⚡ 最新核心快讯 (22:20 ET / 11:20 BJ) [KOSPI]：韩国KOSPI指数回落至5400点下方，日内跌2.15%，此前一度涨超3%。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
