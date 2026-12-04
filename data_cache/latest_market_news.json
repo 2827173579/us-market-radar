@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796388929.659,
-  "updated_at_et": "12-04 07:55 ET",
-  "updated_at_kst": "21:55 KST",
+  "updated_at_ts": 1796389012.856,
+  "updated_at_et": "12-04 07:56 ET",
+  "updated_at_kst": "21:56 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,13 +17,26 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 35,
+      "minutes_left": 34,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204205546238800",
+      "title": "据路透社：消息人士称，SK海力士旗下Solidigm已放弃在美国纽约州北部建设价值450…",
+      "summary": "据路透社：消息人士称，SK海力士旗下Solidigm已放弃在美国纽约州北部建设价值450亿美元的NAND工厂计划。",
+      "keywords": [
+        "海力士"
+      ],
+      "pub_ts": 1796388946.0,
+      "time_et": "12-04 07:55 ET",
+      "time_bj": "20:55 BJ",
+      "time_kst": "21:55 KST",
+      "time_display": "07:55 ET / 20:55 BJ"
+    },
     {
       "id": "20261204204550270800",
       "title": "经济学家预计美联储未来四个月再加息两次，通胀成首要风险",
@@ -363,21 +376,6 @@
       "time_bj": "16:19 BJ",
       "time_kst": "17:19 KST",
       "time_display": "03:19 ET / 16:19 BJ"
-    },
-    {
-      "id": "20261204161311585800",
-      "title": "21:30 “火热”非农会给加息押注添一把火吗？",
-      "summary": "北京时间今晚21:30，美国将公布11月非农就业报告。特朗普周四曾发表极具指向性表态，或暗示就业数据强劲。若就业持续“火热”，2027年加息押注将得到强化，并引发行情巨震，敬请投资者留意！",
-      "keywords": [
-        "加息",
-        "非农",
-        "特朗普"
-      ],
-      "pub_ts": 1796371991.0,
-      "time_et": "12-04 03:13 ET",
-      "time_bj": "16:13 BJ",
-      "time_kst": "17:13 KST",
-      "time_display": "03:13 ET / 16:13 BJ"
     }
   ],
   "ticker_news": {
@@ -3529,10 +3527,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 35 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 34 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 35,
+    "minutes_left": 34,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
