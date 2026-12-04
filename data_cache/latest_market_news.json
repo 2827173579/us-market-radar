@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796378279.185,
-  "updated_at_et": "12-04 04:57 ET",
-  "updated_at_kst": "18:57 KST",
+  "updated_at_ts": 1796378532.789,
+  "updated_at_et": "12-04 05:02 ET",
+  "updated_at_kst": "19:02 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,13 +17,28 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 213,
+      "minutes_left": 208,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204180037313800",
+      "title": "经合组织：预计美联储还将加息两次，随后将于2028年降息。",
+      "summary": "经合组织：预计美联储还将加息两次，随后将于2028年降息。",
+      "keywords": [
+        "美联储",
+        "降息",
+        "加息"
+      ],
+      "pub_ts": 1796378437.0,
+      "time_et": "12-04 05:00 ET",
+      "time_bj": "18:00 BJ",
+      "time_kst": "19:00 KST",
+      "time_display": "05:00 ET / 18:00 BJ"
+    },
     {
       "id": "20261204175554209800",
       "title": "Anthropic将于12月纳入纳指100，或吸引127亿美元资金",
@@ -370,19 +385,6 @@
       "time_bj": "15:00 BJ",
       "time_kst": "16:00 KST",
       "time_display": "02:00 ET / 15:00 BJ"
-    },
-    {
-      "id": "20261204145207664800",
-      "title": "整理：每日电动车行业动态汇总（2026-12-04）",
-      "summary": "1. 特斯拉董事长：与SpaceX合并谈判尚未达成协议。 2. 新能源汽车用户满意度80分持平，智能化体验需完善。 3. 深圳明确将智能网联新能源汽车列为重点发力产业。 4. 比亚迪将加码匈牙利投资，塞格德乘用车工厂计划明年投产。 5. 蔚来拟改由乐道主攻海外，计划2028年下半年推新产品。 6. 曹操出行将在杭州、苏州推进第二代Robotaxi。 7. 乘联分会：11月1-30日全国乘用车市场零售169.3万辆 同比下降24%。 8. 四川：加快发展端到端智驾等新业态，支持构建“车路云一体化”赋能平台。 9. Apollo开放平台新版本发布会即将召开 最新开放式自动驾驶架构将全球首发。 10. 小马智行联手Bolt进军西班牙，首批Robotaxi明年一季度抵达。 11. 前10月中国以外车用电池装车增28.4%，韩系三家合计下滑。",
-      "keywords": [
-        "特斯拉"
-      ],
-      "pub_ts": 1796367127.0,
-      "time_et": "12-04 01:52 ET",
-      "time_bj": "14:52 BJ",
-      "time_kst": "15:52 KST",
-      "time_display": "01:52 ET / 14:52 BJ"
     }
   ],
   "ticker_news": {
@@ -2016,6 +2018,20 @@
     ],
     "SPCX": [
       {
+        "title": "Number of billionaires surges past 3,000 as their wealth hits nearly $20 trillion",
+        "url": "https://nypost.com/2026/12/04/business/the-number-of-billionaires-surges-past-3000-as-their-wealth-hits-nearly-20-trillion/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 04:34 ET",
+        "pub_ts": 1796376846.0
+      },
+      {
+        "title": "How to Size Up SpaceX's Lockup Expiry Before Dec. 8",
+        "url": "https://www.fool.com/investing/2026/12/04/how-to-size-up-spacex-s-lockup-expiry-before-dec-8/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 04:31 ET",
+        "pub_ts": 1796376662.0
+      },
+      {
         "title": "Could Buying SpaceX Stock for Your Kids Today Set Them Up for Life?",
         "url": "https://www.fool.com/investing/2026/12/04/could-buying-spacex-stock-for-your-kids-today-set-them-up-for-life/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2035,20 +2051,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 01:20 ET",
         "pub_ts": 1796365202.0
-      },
-      {
-        "title": "SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
-        "url": "https://stocktwits.com/news-articles/markets/equity/spacex-week-nvidia-orbital-computer-tesla-merger-talks-rklb-fly-asts-leave-it-in-dust/cN54ZeMR9re?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 00:23 ET",
-        "pub_ts": 1796361800.0
-      },
-      {
-        "title": "SpaceX is at the center of Wall Street's wildest deal talk",
-        "url": "https://www.thestreet.com/investing/stocks/spacex-is-at-the-center-of-wall-streets-wildest-deal-talk?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 23:33 ET",
-        "pub_ts": 1796358780.0
       }
     ],
     "RKLB": [
@@ -3163,6 +3165,13 @@
     ],
     "WMT": [
       {
+        "title": "Walmart Offers to Buy Back Flipkart Employee Shares as IPO Plans Delayed",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-offers-buy-back-flipkart-094748703.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 04:47 ET",
+        "pub_ts": 1796377668.0
+      },
+      {
         "title": "The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club",
         "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-costco-065100647.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3189,13 +3198,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 10:08 ET",
         "pub_ts": 1796310480.0
-      },
-      {
-        "title": "Walmart stock flashes bullish signal for first time in four years",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-stock-flashes-bullish-signal-141852820.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 09:18 ET",
-        "pub_ts": 1796307532.0
       }
     ],
     "XOM": [
@@ -3433,14 +3435,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796376810.7801104,
-    "IWM": 1796376810.7801104,
-    "SOXX": 1796376810.7801104,
-    "SPY": 1796376810.7801104,
+    "DIA": 1796378532.7893376,
+    "IWM": 1796378532.7893376,
+    "SOXX": 1796378532.7893376,
+    "SPY": 1796378532.7893376,
     "QQQ": 1796377496.5756416,
-    "KORU": 1796376810.7801104,
-    "SOXL": 1796376810.7801104,
-    "SMH": 1796376810.7801104,
+    "KORU": 1796378532.7893376,
+    "SOXL": 1796378532.7893376,
+    "SMH": 1796378532.7893376,
     "KSTR": 1796377496.5756416,
     "TLT": 1796377496.5756416,
     "SQQQ": 1796377496.5756416,
@@ -3475,12 +3477,12 @@
     "AAOI": 1796377883.082894,
     "LITE": 1796377883.082894,
     "GLW": 1796377883.082894,
-    "ASTS": 1796376810.7801104,
+    "ASTS": 1796378532.7893376,
     "FN": 1796377883.082894,
-    "SPCX": 1796376810.7801104,
-    "RKLB": 1796376810.7801104,
-    "FLY": 1796376810.7801104,
-    "LUNR": 1796376810.7801104,
+    "SPCX": 1796378532.7893376,
+    "RKLB": 1796378532.7893376,
+    "FLY": 1796378532.7893376,
+    "LUNR": 1796378532.7893376,
     "NASA": 1796376899.0883763,
     "KO": 1796376899.0883763,
     "INTC": 1796376899.0883763,
@@ -3502,21 +3504,21 @@
     "BTC-USD": 1796378122.985843,
     "COIN": 1796378122.985843,
     "LLY": 1796378122.985843,
-    "ORCL": 1796376810.7801104,
+    "ORCL": 1796378532.7893376,
     "MRNA": 1796378122.985843,
-    "MCD": 1796376810.7801104,
-    "NKE": 1796376810.7801104,
-    "V": 1796376810.7801104,
-    "JPM": 1796376810.7801104,
-    "WMT": 1796376810.7801104,
-    "XOM": 1796376810.7801104,
-    "PEP": 1796376810.7801104,
-    "CAT": 1796376810.7801104,
+    "MCD": 1796378532.7893376,
+    "NKE": 1796378532.7893376,
+    "V": 1796378532.7893376,
+    "JPM": 1796378532.7893376,
+    "WMT": 1796378532.7893376,
+    "XOM": 1796378532.7893376,
+    "PEP": 1796378532.7893376,
+    "CAT": 1796378532.7893376,
     "ANT": 1796377496.5756416,
-    "XAUUSD": 1796376810.7801104,
-    "TQQQ": 1796376810.7801104,
-    "SKHYNIX": 1796376810.7801104,
-    "SAMSUNG": 1796376810.7801104
+    "XAUUSD": 1796378532.7893376,
+    "TQQQ": 1796378532.7893376,
+    "SKHYNIX": 1796378532.7893376,
+    "SAMSUNG": 1796378532.7893376
   },
   "opex_shield": {
     "date": "2026-12-04",
@@ -3534,10 +3536,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 213 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 208 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 213,
+    "minutes_left": 208,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
