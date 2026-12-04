@@ -8142,11 +8142,11 @@
     },
     "2026-12-04:BLUE_BAND:TQQQ:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796405419.2030203
+      "ts": 1796406784.492411
     },
     "2026-12-04:BLUE_BAND:TQQQ:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796405426.3044028
+      "ts": 1796406799.4822736
     },
     "2026-12-04:AMZN/QQQ:5M_ENTRY": {
       "device": "PC",
@@ -8278,6 +8278,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796406726.6836727,
-  "updated_at": "2026-12-04T17:53:00.607208+00:00"
+  "last_heartbeat_ts": 1796406791.6559608,
+  "updated_at": "2026-12-04T17:53:19.482459+00:00"
 }
