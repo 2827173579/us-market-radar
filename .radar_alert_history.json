@@ -66,8 +66,8 @@
       "last_notified_at": 0.0
     },
     "NKE": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796366122.9620423
     },
     "MSFT": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -118,8 +118,8 @@
       "last_notified_at": 0.0
     },
     "TLT": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796366122.9620423
     },
     "TSM": {
       "state": "NORMAL",
@@ -154,12 +154,12 @@
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796366031.9021997
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796358922.2882445
+      "last_notified_at": 1796366122.9620423
     },
     "VRT": {
       "state": "NORMAL",
