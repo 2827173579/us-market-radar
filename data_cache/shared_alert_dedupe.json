@@ -6787,9 +6787,13 @@
     "2026-12-04:SR_ANCHOR:XAUUSD:R2:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796342408.971945
+    },
+    "2026-12-04:BLUE_BAND:BTC-USD:RECLAIM_ABOVE_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796342704.0940607
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796342387.6646836,
-  "updated_at": "2026-12-04T00:00:46.365865+00:00"
+  "last_heartbeat_ts": 1796342457.6468387,
+  "updated_at": "2026-12-04T00:05:04.094131+00:00"
 }
