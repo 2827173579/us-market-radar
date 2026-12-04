@@ -7807,9 +7807,17 @@
     "2026-12-04:LUNR/CEG:5M_ENTRY": {
       "device": "PC",
       "ts": 1796395364.3518214
+    },
+    "2026-12-04:BE/NKE/QQQ:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796395432.955957
+    },
+    "2026-12-04:DEFENSIVE_FLIGHT:red:+8.5": {
+      "device": "PC",
+      "ts": 1796395436.3333724
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796395322.163281,
-  "updated_at": "2026-12-04T14:42:44.351876+00:00"
+  "last_heartbeat_ts": 1796395375.931902,
+  "updated_at": "2026-12-04T14:43:56.333634+00:00"
 }
