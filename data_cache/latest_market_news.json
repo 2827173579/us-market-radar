@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796374589.89,
-  "updated_at_et": "12-04 03:56 ET",
-  "updated_at_kst": "17:56 KST",
+  "updated_at_ts": 1796374639.405,
+  "updated_at_et": "12-04 03:57 ET",
+  "updated_at_kst": "17:57 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 274,
+      "minutes_left": 273,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -1325,6 +1325,13 @@
         "pub_ts": 1796328683.0
       },
       {
+        "title": "Zelestra secures $754m financing for three Texas solar projects",
+        "url": "https://www.power-technology.com/news/zelestra-754m-financing-texas-solar-projects/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 03:15 ET",
+        "pub_ts": 1796372122.0
+      },
+      {
         "title": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
         "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-cant-find-price-buy-oracle-potential-worldcom-msft-tops-cloud-picks-amzn-meta-goog/cN540uNR9Az?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1337,13 +1344,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 21:13 ET",
         "pub_ts": 1796350382.0
-      },
-      {
-        "title": "Meta Announces Quarterly Cash Dividend",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/meta-announces-quarterly-cash-dividend-230000923.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 18:00 ET",
-        "pub_ts": 1796338800.0
       }
     ],
     "AAPL": [
@@ -1466,6 +1466,13 @@
         "pub_ts": 1796328683.0
       },
       {
+        "title": "Neocloud Stocks Emerge From Bloodbath In December — Have AI Cloud Fears Eased?",
+        "url": "https://stocktwits.com/news-articles/markets/equity/neocloud-stocks-emerge-from-bloodbath-in-december-have-ai-cloud-fears-eased/cN54ponR9rl?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 03:48 ET",
+        "pub_ts": 1796374139.0
+      },
+      {
         "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
         "url": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1485,13 +1492,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 17:54 ET",
         "pub_ts": 1796338484.0
-      },
-      {
-        "title": "CoreWeave vs. Nebius: Analyst Sees 207% Upside in One Neocloud as Funding Outlook Strengthens",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-vs-nebius-analyst-sees-220500837.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 17:05 ET",
-        "pub_ts": 1796335500.0
       }
     ],
     "NBIS": [
@@ -2717,13 +2717,6 @@
     ],
     "MSTR": [
       {
-        "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-        "url": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 11:33 ET",
-        "pub_ts": 1796315597.0
-      },
-      {
         "title": "Metaplanet May Sell 6,600 Bitcoin: Is It Following Strategy's Playbook or Panicking?",
         "url": "https://beincrypto.com/metaplanet-may-sell-bitcoin-strategy/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2750,6 +2743,13 @@
         "source": "Yahoo Finance",
         "time": "12-03 17:16 ET",
         "pub_ts": 1796336201.0
+      },
+      {
+        "title": "Strategy (MSTR) Hit By Crypto And Index Pressure, Is It Now A Bargain?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-hit-crypto-index-221342499.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 17:13 ET",
+        "pub_ts": 1796336022.0
       }
     ],
     "SNDK": [
@@ -3452,29 +3452,29 @@
     "AVGO": 1796374287.6704044,
     "AMAT": 1796374287.6704044,
     "QCOM": 1796374287.6704044,
-    "MSFT": 1796373091.7701173,
-    "GOOGL": 1796373091.7701173,
+    "MSFT": 1796374639.405172,
+    "GOOGL": 1796374639.405172,
     "ASML": 1796374287.6704044,
     "KOSPI": 1796374287.6704044,
-    "META": 1796373091.7701173,
-    "AAPL": 1796373091.7701173,
-    "AMZN": 1796373091.7701173,
-    "PLTR": 1796373091.7701173,
-    "CRWV": 1796373091.7701173,
-    "NBIS": 1796373091.7701173,
-    "NOW": 1796373091.7701173,
-    "BE": 1796373091.7701173,
-    "APLD": 1796373091.7701173,
-    "VST": 1796373091.7701173,
-    "COHR": 1796373091.7701173,
-    "CRDO": 1796373091.7701173,
-    "MRVL": 1796373091.7701173,
-    "AXTI": 1796373091.7701173,
-    "AAOI": 1796373091.7701173,
-    "LITE": 1796373091.7701173,
-    "GLW": 1796373091.7701173,
+    "META": 1796374639.405172,
+    "AAPL": 1796374639.405172,
+    "AMZN": 1796374639.405172,
+    "PLTR": 1796374639.405172,
+    "CRWV": 1796374639.405172,
+    "NBIS": 1796374639.405172,
+    "NOW": 1796374639.405172,
+    "BE": 1796374639.405172,
+    "APLD": 1796374639.405172,
+    "VST": 1796374639.405172,
+    "COHR": 1796374639.405172,
+    "CRDO": 1796374639.405172,
+    "MRVL": 1796374639.405172,
+    "AXTI": 1796374639.405172,
+    "AAOI": 1796374639.405172,
+    "LITE": 1796374639.405172,
+    "GLW": 1796374639.405172,
     "ASTS": 1796373625.0743992,
-    "FN": 1796373091.7701173,
+    "FN": 1796374639.405172,
     "SPCX": 1796373625.0743992,
     "RKLB": 1796373625.0743992,
     "FLY": 1796373625.0743992,
@@ -3492,10 +3492,10 @@
     "FPS": 1796374287.6704044,
     "MU": 1796374287.6704044,
     "SKHY": 1796374287.6704044,
-    "WDC": 1796373091.7701173,
-    "STX": 1796373091.7701173,
-    "MSTR": 1796373091.7701173,
-    "SNDK": 1796373091.7701173,
+    "WDC": 1796374639.405172,
+    "STX": 1796374639.405172,
+    "MSTR": 1796374639.405172,
+    "SNDK": 1796374639.405172,
     "CRWD": 1796373328.3834548,
     "BTC-USD": 1796373328.3834548,
     "COIN": 1796373328.3834548,
@@ -3532,10 +3532,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 274 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 273 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 274,
+    "minutes_left": 273,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
