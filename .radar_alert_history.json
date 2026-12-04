@@ -38,8 +38,8 @@
       "last_notified_at": 0.0
     },
     "KSTR": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796380487.4599173
     },
     "DELL": {
       "state": "NORMAL",
@@ -134,8 +134,8 @@
       "last_notified_at": 1796347914.0568295
     },
     "WDC": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796380487.4599173
     },
     "MRVL": {
       "state": "STOP_LOSS",
