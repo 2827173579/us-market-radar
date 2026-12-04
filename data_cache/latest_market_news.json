@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796380844.67,
-  "updated_at_et": "12-04 05:40 ET",
-  "updated_at_kst": "19:40 KST",
+  "updated_at_ts": 1796381070.583,
+  "updated_at_et": "12-04 05:44 ET",
+  "updated_at_kst": "19:44 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,13 +17,29 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 170,
+      "minutes_left": 166,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204184259180800",
+      "title": "非农携加息预期考验风险资产，东京示警为金银注入反弹悬念 | 每日市场观察12.04",
+      "summary": "非农数据即将揭晓，强势前瞻指标已令美债收益率重返高位，牵制美股回升步伐。日本当局释放果断干预信号，若汇市掀起波澜，叠加大宗商品周末前调仓，贵金属波动空间或打开。",
+      "keywords": [
+        "加息",
+        "非农",
+        "美债",
+        "美股"
+      ],
+      "pub_ts": 1796380979.0,
+      "time_et": "12-04 05:42 ET",
+      "time_bj": "18:42 BJ",
+      "time_kst": "19:42 KST",
+      "time_display": "05:42 ET / 18:42 BJ"
+    },
     {
       "id": "20261204182454102800",
       "title": "【6.4万元特斯拉TAD辅助驾驶面向中国大陆车主分批推送】 12月4日讯，根据特斯拉中国…",
@@ -371,20 +387,6 @@
       "time_bj": "15:07 BJ",
       "time_kst": "16:07 KST",
       "time_display": "02:07 ET / 15:07 BJ"
-    },
-    {
-      "id": "20261204150439662800",
-      "title": "【现货黄金跌势不止 日内跌超100美元】 12月4日讯，现货黄金持续走低，日内跌超100…",
-      "summary": "【现货黄金跌势不止 日内跌超100美元】 12月4日讯，现货黄金持续走低，日内跌超100美元，现报3633.32美元/盎司，跌幅2.68%。现货白银日内重挫6.00%，现报43.16美元/盎司。",
-      "keywords": [
-        "现货黄金",
-        "黄金"
-      ],
-      "pub_ts": 1796367879.0,
-      "time_et": "12-04 02:04 ET",
-      "time_bj": "15:04 BJ",
-      "time_kst": "16:04 KST",
-      "time_display": "02:04 ET / 15:04 BJ"
     }
   ],
   "ticker_news": {
@@ -1204,6 +1206,13 @@
     ],
     "GOOGL": [
       {
+        "title": "3 Canadian AI Stocks To Own In December 2026",
+        "url": "https://finance.yahoo.com/technology/ai/articles/3-canadian-ai-stocks-own-101305911.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 05:13 ET",
+        "pub_ts": 1796379185.0
+      },
+      {
         "title": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens",
         "url": "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1230,13 +1239,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 02:50 ET",
         "pub_ts": 1796370602.0
-      },
-      {
-        "title": "WULF Stock Slumps 4% Overnight: Anthropic Partner TeraWulf Reportedly Looks To Raise $5B In Bonds",
-        "url": "https://stocktwits.com/news-articles/markets/equity/wulf-stock-slumps-4-overnight-anthropic-partner-tera-wulf-reportedly-looks-to-raise-5-b-in-bonds/cN54V0CR9rg?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 01:09 ET",
-        "pub_ts": 1796364588.0
       }
     ],
     "ASML": [
@@ -1329,6 +1331,13 @@
         "pub_ts": 1796328683.0
       },
       {
+        "title": "Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning",
+        "url": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-goldman-scotiabank-see-bargains-in-mu-and-meta-stocks-while-tmus-faces-a-starlink-reckoning/cN54sU0R9rF?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 05:11 ET",
+        "pub_ts": 1796379114.0
+      },
+      {
         "title": "Zelestra secures $754m financing for three Texas solar projects",
         "url": "https://www.power-technology.com/news/zelestra-754m-financing-texas-solar-projects/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1341,13 +1350,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 21:39 ET",
         "pub_ts": 1796351951.0
-      },
-      {
-        "title": "Meta Stock Could Post Only Its 3rd Full-Year Loss as a Public Company. History Says What Came Next.",
-        "url": "https://www.fool.com/investing/2026/12/03/meta-stock-could-post-only-its-3rd-full-year-loss-as-a-public-company-history-says-what-came-next/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 21:13 ET",
-        "pub_ts": 1796350382.0
       }
     ],
     "AAPL": [
@@ -1403,6 +1405,13 @@
         "pub_ts": 1796364613.0
       },
       {
+        "title": "Amazon’s 120 Blue Origin Launches Aim at SpaceX’s Profit Engine. Leo Trails Starlink 400-Plus to 11,000-Plus",
+        "url": "https://www.tikr.com/blog/amazons-120-blue-origin-launches-aim-at-spacexs-profit-engine-leo-trails-starlink-400-plus-to-11000-plus?ref=yahoofinance&tlnk=yf-261204-4jv33wqq&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 23:21 ET",
+        "pub_ts": 1796358068.0
+      },
+      {
         "title": "Jeff Bezos Says People Are ‘Sleeping’ On Amazon’s Chip Business as New Open-Weight AI Model Takes Aim At Nvidia, Chinese Rivals",
         "url": "https://finance.yahoo.com/technology/ai/articles/jeff-bezos-says-people-sleeping-033006490.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1415,13 +1424,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 22:30 ET",
         "pub_ts": 1796355000.0
-      },
-      {
-        "title": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
-        "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-cant-find-price-buy-oracle-potential-worldcom-msft-tops-cloud-picks-amzn-meta-goog/cN540uNR9Az?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 21:39 ET",
-        "pub_ts": 1796351951.0
       }
     ],
     "PLTR": [
@@ -2675,14 +2677,21 @@
         "pub_ts": 1796194080.0
       },
       {
-        "title": "Jay Woods Eyes 25% Bounce in SanDisk Stock After Nearly 70% Drop",
-        "url": "https://beincrypto.com/jay-woods-sandisk-stock-bounce-call/?.tsrc=rss",
+        "title": "Goldman Sachs Just Downgraded Seagate With a $700 Target, and It’s Not About Demand",
+        "url": "https://www.tikr.com/blog/goldman-sachs-just-downgraded-seagate-with-a-700-target-and-its-not-about-demand?ref=yahoofinance&tlnk=yf-261204-hgfq3x5c&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-02 21:00 ET",
-        "pub_ts": 1796263200.0
+        "time": "12-03 23:22 ET",
+        "pub_ts": 1796358129.0
       }
     ],
     "STX": [
+      {
+        "title": "Goldman Sachs Just Downgraded Seagate With a $700 Target, and It’s Not About Demand",
+        "url": "https://www.tikr.com/blog/goldman-sachs-just-downgraded-seagate-with-a-700-target-and-its-not-about-demand?ref=yahoofinance&tlnk=yf-261204-hgfq3x5c&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 23:22 ET",
+        "pub_ts": 1796358129.0
+      },
       {
         "title": "Seagate Soars 23% in a Week on Morgan Stanley’s Buy List. It’s Still Nearly Half Off Its High",
         "url": "https://www.tikr.com/blog/seagate-soars-23-in-a-week-on-morgan-stanleys-buy-list-its-still-nearly-half-off-its-high?ref=yahoofinance&tlnk=yf-261203-p6g6frwp&.tsrc=rss",
@@ -2710,13 +2719,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 07:33 ET",
         "pub_ts": 1796301225.0
-      },
-      {
-        "title": "Will Record Gross Margin Change Seagate Stock Narrative",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/record-gross-margin-change-seagate-121224232.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 07:12 ET",
-        "pub_ts": 1796299944.0
       }
     ],
     "MSTR": [
@@ -3456,29 +3458,29 @@
     "AVGO": 1796380616.7716393,
     "AMAT": 1796380616.7716393,
     "QCOM": 1796380616.7716393,
-    "MSFT": 1796379412.9689908,
-    "GOOGL": 1796379412.9689908,
+    "MSFT": 1796381070.5826576,
+    "GOOGL": 1796381070.5826576,
     "ASML": 1796380616.7716393,
     "KOSPI": 1796380616.7716393,
-    "META": 1796379412.9689908,
-    "AAPL": 1796379412.9689908,
-    "AMZN": 1796379412.9689908,
-    "PLTR": 1796379412.9689908,
-    "CRWV": 1796379412.9689908,
-    "NBIS": 1796379412.9689908,
-    "NOW": 1796379412.9689908,
-    "BE": 1796379412.9689908,
-    "APLD": 1796379412.9689908,
-    "VST": 1796379412.9689908,
-    "COHR": 1796379412.9689908,
-    "CRDO": 1796379412.9689908,
-    "MRVL": 1796379412.9689908,
-    "AXTI": 1796379412.9689908,
-    "AAOI": 1796379412.9689908,
-    "LITE": 1796379412.9689908,
-    "GLW": 1796379412.9689908,
+    "META": 1796381070.5826576,
+    "AAPL": 1796381070.5826576,
+    "AMZN": 1796381070.5826576,
+    "PLTR": 1796381070.5826576,
+    "CRWV": 1796381070.5826576,
+    "NBIS": 1796381070.5826576,
+    "NOW": 1796381070.5826576,
+    "BE": 1796381070.5826576,
+    "APLD": 1796381070.5826576,
+    "VST": 1796381070.5826576,
+    "COHR": 1796381070.5826576,
+    "CRDO": 1796381070.5826576,
+    "MRVL": 1796381070.5826576,
+    "AXTI": 1796381070.5826576,
+    "AAOI": 1796381070.5826576,
+    "LITE": 1796381070.5826576,
+    "GLW": 1796381070.5826576,
     "ASTS": 1796380093.2964213,
-    "FN": 1796379412.9689908,
+    "FN": 1796381070.5826576,
     "SPCX": 1796380093.2964213,
     "RKLB": 1796380093.2964213,
     "FLY": 1796380093.2964213,
@@ -3496,10 +3498,10 @@
     "FPS": 1796380616.7716393,
     "MU": 1796380616.7716393,
     "SKHY": 1796380616.7716393,
-    "WDC": 1796379412.9689908,
-    "STX": 1796379412.9689908,
-    "MSTR": 1796379412.9689908,
-    "SNDK": 1796379412.9689908,
+    "WDC": 1796381070.5826576,
+    "STX": 1796381070.5826576,
+    "MSTR": 1796381070.5826576,
+    "SNDK": 1796381070.5826576,
     "CRWD": 1796379782.5554416,
     "BTC-USD": 1796379782.5554416,
     "COIN": 1796379782.5554416,
@@ -3536,10 +3538,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 170 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 166 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 170,
+    "minutes_left": 166,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
