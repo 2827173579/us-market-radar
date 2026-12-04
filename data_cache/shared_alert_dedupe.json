@@ -7426,7 +7426,7 @@
     },
     "2026-12-04:SR_ANCHOR:XAUUSD:S1:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
-      "ts": 1796373191.6603901
+      "ts": 1796382405.967054
     },
     "2026-12-04:DIA/BTC-USD:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
@@ -7519,9 +7519,13 @@
     "2026-12-04:DEFENSIVE_FLIGHT:red:+6.8": {
       "device": "PC",
       "ts": 1796381814.357721
+    },
+    "JIN10_FLASH:20261204190536794800": {
+      "device": "PC",
+      "ts": 1796382406.5759277
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796382130.1412659,
-  "updated_at": "2026-12-04T11:02:10.141324+00:00"
+  "last_heartbeat_ts": 1796382415.6800034,
+  "updated_at": "2026-12-04T11:06:55.680058+00:00"
 }
