@@ -106,8 +106,8 @@
       "last_notified_at": 0.0
     },
     "FN": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796349981.1624997
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "GOOGL": {
       "state": "NORMAL",
@@ -146,24 +146,24 @@
       "last_notified_at": 0.0
     },
     "KOSPI": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796349376.2774904
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "SAMSUNG": {
       "state": "NORMAL",
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796349981.1624997
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
       "last_notified_at": 1796344517.5929027
     },
     "VRT": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796350041.6858644
     },
     "GLD": {
       "state": "NORMAL",
