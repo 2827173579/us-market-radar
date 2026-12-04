@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796394795.456,
-  "updated_at_et": "12-04 09:33 ET",
-  "updated_at_kst": "23:33 KST",
+  "updated_at_ts": 1796394991.896,
+  "updated_at_et": "12-04 09:36 ET",
+  "updated_at_kst": "23:36 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -24,6 +24,38 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204223505784800",
+      "title": "美股芯片股下跌，博通(AVGO.O)下跌5.6%，AMD(AMD.O)下跌6.3%，美光…",
+      "summary": "美股芯片股下跌，博通(AVGO.O)下跌5.6%，AMD(AMD.O)下跌6.3%，美光科技(MU.O)下跌5.1%，英特尔(INTC.O)下跌6%，Arm(ARM.O)下跌8.9%，高通(QCOM.O)下跌3.9%。",
+      "keywords": [
+        "芯片",
+        "博通",
+        "AMD",
+        "美光",
+        "美股"
+      ],
+      "pub_ts": 1796394905.0,
+      "time_et": "12-04 09:35 ET",
+      "time_bj": "22:35 BJ",
+      "time_kst": "23:35 KST",
+      "time_display": "09:35 ET / 22:35 BJ"
+    },
+    {
+      "id": "20261204223421840800",
+      "title": "OpenAI收入疑虑加剧AI市场不安，云计算服务商承压走低，Nebius(NBIS.O)…",
+      "summary": "OpenAI收入疑虑加剧AI市场不安，云计算服务商承压走低，Nebius(NBIS.O)下跌9.8%，Cerebras(CBRS.O)下跌9.7%，Coreweave(CRWV.O)下跌9.1%，甲骨文(ORCL.N)下跌5.8%。",
+      "keywords": [
+        "OpenAI",
+        "AI",
+        "甲骨文"
+      ],
+      "pub_ts": 1796394861.0,
+      "time_et": "12-04 09:34 ET",
+      "time_bj": "22:34 BJ",
+      "time_kst": "23:34 KST",
+      "time_display": "09:34 ET / 22:34 BJ"
+    },
     {
       "id": "20261204223047663800",
       "title": "【非农“急刹车” ，美股三大股指开盘涨跌不一】 12月4日讯，11月非农意外负增长，美股…",
@@ -354,32 +386,6 @@
       "time_bj": "21:21 BJ",
       "time_kst": "22:21 KST",
       "time_display": "08:21 ET / 21:21 BJ"
-    },
-    {
-      "id": "20261204212030495800",
-      "title": "AI每年能为美国医疗节省3600亿美元？这位CEO断言不可能",
-      "summary": "AI能减少44%的放射科工作量，将住院时间缩短11%，每年有望为美国医疗体系节省3600亿美元。但这位医疗行业CEO认为，这场备受期待的降本革命不可能实现。",
-      "keywords": [
-        "AI"
-      ],
-      "pub_ts": 1796390430.0,
-      "time_et": "12-04 08:20 ET",
-      "time_bj": "21:20 BJ",
-      "time_kst": "22:20 KST",
-      "time_display": "08:20 ET / 21:20 BJ"
-    },
-    {
-      "id": "20261204212000002800",
-      "title": "美国11月季调后非农就业人口及失业率、平均时薪月率及年率、加拿大11月就业人数将于十分钟…",
-      "summary": "美国11月季调后非农就业人口及失业率、平均时薪月率及年率、加拿大11月就业人数将于十分钟后公布。",
-      "keywords": [
-        "非农"
-      ],
-      "pub_ts": 1796390400.0,
-      "time_et": "12-04 08:20 ET",
-      "time_bj": "21:20 BJ",
-      "time_kst": "22:20 KST",
-      "time_display": "08:20 ET / 21:20 BJ"
     }
   ],
   "ticker_news": {
@@ -540,6 +546,13 @@
         "pub_ts": 1796392453.0
       },
       {
+        "title": "Exchange-Traded Funds Lower, Equity Futures Mixed Pre-Bell Friday as OpenAI Revenue Concerns Pressure Tech",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-equity-140931016.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:09 ET",
+        "pub_ts": 1796393371.0
+      },
+      {
         "title": "QQQ's Quick Recoveries Hide One 16-Year Wait",
         "url": "https://www.trefis.com/stock/qqq/articles/631284/qqq-s-quick-recoveries-hide-one-16-year-wait/2026-12-04?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -559,13 +572,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 14:51 ET",
         "pub_ts": 1796327500.0
-      },
-      {
-        "title": "Exchange-Traded Funds, US Equities Mixed After Midday",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181419206.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 13:14 ET",
-        "pub_ts": 1796321659.0
       }
     ],
     "KORU": [
@@ -940,42 +946,56 @@
     ],
     "NVDA": [
       {
-        "title": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
-        "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html?.tsrc=rss",
+        "title": "Did you buy SpaceX and Anthropic as Broken IPOs? Congrats.",
+        "url": "https://www.fool.com/investing/2026/12/04/did-you-buy-spacex-and-anthropic-as-broken-ipos-congrats/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 08:28 ET",
-        "pub_ts": 1796390889.0
+        "time": "12-04 09:27 ET",
+        "pub_ts": 1796394422.0
       },
       {
-        "title": "Stock Market Today: Dow Rises, Nasdaq Tumbles Amid Jobs Report Stunner; OpenAI News Hits Anthropic, Nvidia (Live Coverage)",
+        "title": "Nvidia Reportedly Delays 10-Q Filing After Huang's Congressional Grilling",
+        "url": "https://finance.yahoo.com/m/d78de4df-5009-3ae1-98b5-ea1adfa47fbd/nvidia-reportedly-delays-10-q.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:23 ET",
+        "pub_ts": 1796394207.0
+      },
+      {
+        "title": "S&P 500 Today: NVIDIA Getting Hit By OpenAI Miss, Washington Scrutiny",
+        "url": "https://247wallst.com/investing/2026/12/04/sp-500-today-nvidia-getting-hit-by-openai-miss-washington-scrutiny/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:20 ET",
+        "pub_ts": 1796394017.0
+      },
+      {
+        "title": "How much regulatory risk does Nvidia face after Huang’s Senate testimony?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/much-regulatory-risk-does-nvidia-141905190.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:19 ET",
+        "pub_ts": 1796393945.0
+      },
+      {
+        "title": "Stock Market Today: Dow Rises, Nasdaq Tumbles Amid Jobs Report Stunner; AI Stocks Get A Jolt (Live Coverage)",
         "url": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-dow.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 08:59 ET",
-        "pub_ts": 1796392750.0
-      },
-      {
-        "title": "After Jensen Huang’s Testimony Before Congress, Is Nvidia a Bargain Buy or a Stock to Avoid?",
-        "url": "https://www.fool.com/investing/2026/12/04/after-jensen-huang-s-testimony-before-congress-is-nvidia-a-bargain-buy-or-a-stock-to-avoid/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 08:50 ET",
-        "pub_ts": 1796392202.0
-      },
-      {
-        "title": "Salesforce vs. Nvidia—Why Traders Keep Whiplash-Rotating Between Software and AI Silicon",
-        "url": "https://247wallst.com/investing/2026/12/04/salesforce-vs-nvidia-why-traders-keep-whiplash-rotating-between-software-and-ai-silicon/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 08:45 ET",
-        "pub_ts": 1796391947.0
-      },
-      {
-        "title": "These Are the Market's Top 5 Stocks. Don't Expect an Encore.",
-        "url": "https://www.fool.com/investing/2026/12/04/these-are-the-market-s-top-5-stocks-don-t-expect-an-encore/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 08:44 ET",
-        "pub_ts": 1796391856.0
+        "time": "12-04 09:18 ET",
+        "pub_ts": 1796393906.0
       }
     ],
     "TSM": [
+      {
+        "title": "2 AI Infrastructure Stocks That Could Help Make You a Fortune",
+        "url": "https://www.fool.com/investing/2026/12/04/2-ai-infrastructure-stocks-that-could-help-make-you-a-fortune/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:15 ET",
+        "pub_ts": 1796393702.0
+      },
+      {
+        "title": "Trump Heads to TSMC’s Arizona Plant Today. Taiwan Semiconductor Slides 3% as a Report on OpenAI’s Revenue Rattles Chip Stocks",
+        "url": "https://247wallst.com/investing/2026/12/04/trump-heads-to-tsmcs-arizona-plant-today-taiwan-semiconductor-slides-3-as-a-report-on-openais-revenue-rattles-chip-stocks/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:13 ET",
+        "pub_ts": 1796393638.0
+      },
       {
         "title": "Here is What to Know Beyond Why Taiwan Semiconductor Manufacturing Company Ltd. (TSM) is a Trending Stock",
         "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-taiwan-semiconductor-130005002.html?.tsrc=rss",
@@ -996,23 +1016,16 @@
         "source": "Yahoo Finance",
         "time": "12-04 04:35 ET",
         "pub_ts": 1796376907.0
-      },
-      {
-        "title": "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-salesforce-074600231.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 02:46 ET",
-        "pub_ts": 1796370360.0
-      },
-      {
-        "title": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn",
-        "url": "https://stocktwits.com/news-articles/markets/equity/amazon-reportedly-eyes-samsung-and-skhy-for-trainium4-analyst-sees-tsmc-moment-in-memory-s-next-downturn/cN548nFR9rS?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 02:31 ET",
-        "pub_ts": 1796369502.0
       }
     ],
     "AMD": [
+      {
+        "title": "Prediction: AMD Stock Will Trade at This Price by the End of 2027",
+        "url": "https://www.fool.com/investing/2026/12/04/prediction-amd-stock-will-trade-at-this-price-by-the-end-of-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:26 ET",
+        "pub_ts": 1796394362.0
+      },
       {
         "title": "What Is Core Scientific Getting For All That Spending?",
         "url": "https://www.trefis.com/stock/corz/articles/631448/core-scientific-spends-far-more-than-it-brings-in/2026-12-04?.tsrc=rss",
@@ -1040,16 +1053,23 @@
         "source": "Yahoo Finance",
         "time": "12-04 05:42 ET",
         "pub_ts": 1796380930.0
-      },
-      {
-        "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
-        "url": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 01:10 ET",
-        "pub_ts": 1796364613.0
       }
     ],
     "AVGO": [
+      {
+        "title": "Michael Wilson Added Broadcom to Morgan Stanley’s Buy List Monday. Today It’s Down 5% as OpenAI’s Revenue Report Hits AI Chips",
+        "url": "https://247wallst.com/investing/2026/12/04/michael-wilson-added-broadcom-to-morgan-stanleys-buy-list-monday-today-its-down-5-as-openais-revenue-report-hits-ai-chips/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:18 ET",
+        "pub_ts": 1796393891.0
+      },
+      {
+        "title": "Nvidia Isn’t the Only AI Chip Stock That Could Make Investors Rich",
+        "url": "https://247wallst.com/investing/2026/12/04/nvidia-isnt-the-only-ai-chip-stock-that-could-make-investors-rich/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:03 ET",
+        "pub_ts": 1796393016.0
+      },
       {
         "title": "Is Broadcom's Cash Keeping Up With Record Sales?",
         "url": "https://www.trefis.com/stock/avgo/articles/631375/is-broadcom-s-cash-keeping-up-with-record-sales/2026-12-04?.tsrc=rss",
@@ -1070,23 +1090,16 @@
         "source": "Yahoo Finance",
         "time": "12-03 17:10 ET",
         "pub_ts": 1796335833.0
-      },
-      {
-        "title": "Broadcom’s (AVGO) AI Growth Looks Underpriced Ahead of Earnings",
-        "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-ai-growth-looks-214200610.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 16:42 ET",
-        "pub_ts": 1796334120.0
-      },
-      {
-        "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
-        "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 15:11 ET",
-        "pub_ts": 1796328683.0
       }
     ],
     "AMAT": [
+      {
+        "title": "Semiconductor Metrology & Inspection Equipment Market Forecast to Grow from $10.79 Billion (2026) to $22.48 Billion by 2032, Profiling KLA, Applied Materials, ASML, Onto Innovation & Other Key Players",
+        "url": "https://finance.yahoo.com/technology/articles/semiconductor-metrology-inspection-equipment-market-142400971.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:24 ET",
+        "pub_ts": 1796394240.0
+      },
       {
         "title": "Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials",
         "url": "https://247wallst.com/investing/2026/12/03/chip-equipment-stocks-just-got-a-big-2027-forecast-from-applied-materials/?.tsrc=rss",
@@ -1114,13 +1127,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 09:15 ET",
         "pub_ts": 1796307300.0
-      },
-      {
-        "title": "Semiconductor Morphology Measurement Equipment Market - Global Forecast 2026-2032: Growth from $829.44 Million (2026) to $1.42 Billion by 2032, Profiling KLA, Applied Materials, Bruker & Other Key Players",
-        "url": "https://finance.yahoo.com/technology/articles/semiconductor-morphology-measurement-equipment-market-141400958.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 09:14 ET",
-        "pub_ts": 1796307240.0
       }
     ],
     "QCOM": [
@@ -1236,6 +1242,13 @@
     ],
     "ASML": [
       {
+        "title": "Semiconductor Metrology & Inspection Equipment Market Forecast to Grow from $10.79 Billion (2026) to $22.48 Billion by 2032, Profiling KLA, Applied Materials, ASML, Onto Innovation & Other Key Players",
+        "url": "https://finance.yahoo.com/technology/articles/semiconductor-metrology-inspection-equipment-market-142400971.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:24 ET",
+        "pub_ts": 1796394240.0
+      },
+      {
         "title": "Bank of America Names Eli Lilly, ASML and Shell Among the World's Most Important Stocks",
         "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-names-eli-lilly-121550293.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1262,13 +1275,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 09:35 ET",
         "pub_ts": 1796308551.0
-      },
-      {
-        "title": "Semiconductor Lithography Systems Refurbishment Market - Global Forecast 2026-2032: Growth from $3.95 Billion (2026) to $6.84 Billion by 2032, Profiling ASML, Canon, Nikon, Carl Zeiss SMT & Other Key Players",
-        "url": "https://finance.yahoo.com/technology/articles/semiconductor-lithography-systems-refurbishment-market-141300398.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 09:13 ET",
-        "pub_ts": 1796307180.0
       }
     ],
     "KOSPI": [
@@ -2494,6 +2500,13 @@
     ],
     "OKLO": [
       {
+        "title": "OKLO Tops Shorted Utility Stocks: Is Cash Burn a Concern?",
+        "url": "https://finance.yahoo.com/energy/articles/oklo-tops-shorted-utility-stocks-131500108.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:15 ET",
+        "pub_ts": 1796390100.0
+      },
+      {
         "title": "Ranking 3 Nuclear Stocks By How Soon They Make Money: Oklo, X-Energy, and BWX Technologies",
         "url": "https://www.fool.com/investing/2026/12/02/ranking-3-nuclear-stocks-by-how-soon-they-make-money-oklo-x-energy-and-bwx-technologies/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2520,13 +2533,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 23:44 ET",
         "pub_ts": 1796186692.0
-      },
-      {
-        "title": "Oklo (OKLO) Reaches Criticality At First DOE Authorized Private Greenfield Reactor",
-        "url": "https://finance.yahoo.com/energy/articles/oklo-oklo-reaches-criticality-first-001518087.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 19:15 ET",
-        "pub_ts": 1796170518.0
       }
     ],
     "FPS": [
@@ -2568,6 +2574,13 @@
     ],
     "MU": [
       {
+        "title": "Should You Buy Micron Stock Before It Reports Earnings on Dec. 17?",
+        "url": "https://www.fool.com/investing/2026/12/04/should-you-buy-micron-stock-before-it-reports-earnings-on-dec-17/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:20 ET",
+        "pub_ts": 1796394002.0
+      },
+      {
         "title": "Micron Stock Falls. A New Memory Rival Is Listing on the U.S. Market.",
         "url": "https://finance.yahoo.com/m/57c57e56-b045-3926-8b35-e2b385ca0db0/micron-stock-falls.-a-new.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2594,13 +2607,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 07:02 ET",
         "pub_ts": 1796385736.0
-      },
-      {
-        "title": "NXP Vs Micron: Which Stock Is The Better Buy?",
-        "url": "https://www.trefis.com/stock/nxpi/articles/631311/nxp-vs-micron-which-stock-is-the-better-buy-2/2026-12-04?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 06:49 ET",
-        "pub_ts": 1796384969.0
       }
     ],
     "SKHY": [
@@ -3315,6 +3321,20 @@
         "pub_ts": 1796392453.0
       },
       {
+        "title": "Did you buy SpaceX and Anthropic as Broken IPOs? Congrats.",
+        "url": "https://www.fool.com/investing/2026/12/04/did-you-buy-spacex-and-anthropic-as-broken-ipos-congrats/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:27 ET",
+        "pub_ts": 1796394422.0
+      },
+      {
+        "title": "Anthropic Is Riding High On Wall Street After its IPO. OpenAI, in Turn, Is Reportedly Struggling To Hit Revenue Targets.",
+        "url": "https://www.ibtimes.com/anthropic-stock-openai-revenue-target-3810514?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:16 ET",
+        "pub_ts": 1796393812.0
+      },
+      {
         "title": "Horizon3’s Mythos Discovery Becomes First Publicly Known Project Glasswing Vulnerability Added to CISA’s KEV Catalog",
         "url": "https://finance.yahoo.com/technology/ai/articles/horizon3-mythos-discovery-becomes-first-140000456.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3322,25 +3342,11 @@
         "pub_ts": 1796392800.0
       },
       {
-        "title": "Stock Market Today: Dow Rises, Nasdaq Tumbles Amid Jobs Report Stunner; OpenAI News Hits Anthropic, Nvidia (Live Coverage)",
-        "url": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-dow.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 08:59 ET",
-        "pub_ts": 1796392750.0
-      },
-      {
         "title": "ObservePoint Helps Enterprises Inventory Post-Quantum-Encryption Across Websites and Third-Party Vendors",
         "url": "https://finance.yahoo.com/technology/ai/articles/observepoint-helps-enterprises-inventory-post-135700572.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-04 08:57 ET",
         "pub_ts": 1796392620.0
-      },
-      {
-        "title": "Wall Street Analyst Says It's Time to \"Own the Leader\" in AI. He's Not Talking About NVIDIA, OpenAI, or SpaceX.",
-        "url": "https://www.fool.com/investing/2026/12/04/wall-street-analyst-says-it-s-time-to-own-the-leader-in-ai-he-s-not-talking-about-nvidia-openai-or-spacex/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 08:31 ET",
-        "pub_ts": 1796391061.0
       }
     ],
     "XAUUSD": [
@@ -3434,27 +3440,27 @@
     "IWM": 1796394422.5598972,
     "SOXX": 1796394422.5598972,
     "SPY": 1796394422.5598972,
-    "QQQ": 1796393360.9027696,
+    "QQQ": 1796394991.895679,
     "KORU": 1796394422.5598972,
     "SOXL": 1796394422.5598972,
     "SMH": 1796394422.5598972,
-    "KSTR": 1796393360.9027696,
-    "TLT": 1796393360.9027696,
-    "SQQQ": 1796393360.9027696,
-    "GLD": 1796393360.9027696,
-    "IGV": 1796393360.9027696,
-    "SOXS": 1796393360.9027696,
-    "VIXY": 1796393360.9027696,
-    "NVDA": 1796393360.9027696,
-    "TSM": 1796393360.9027696,
-    "AMD": 1796393360.9027696,
-    "AVGO": 1796393360.9027696,
-    "AMAT": 1796393360.9027696,
-    "QCOM": 1796393360.9027696,
+    "KSTR": 1796394991.895679,
+    "TLT": 1796394991.895679,
+    "SQQQ": 1796394991.895679,
+    "GLD": 1796394991.895679,
+    "IGV": 1796394991.895679,
+    "SOXS": 1796394991.895679,
+    "VIXY": 1796394991.895679,
+    "NVDA": 1796394991.895679,
+    "TSM": 1796394991.895679,
+    "AMD": 1796394991.895679,
+    "AVGO": 1796394991.895679,
+    "AMAT": 1796394991.895679,
+    "QCOM": 1796394991.895679,
     "MSFT": 1796393743.8030255,
     "GOOGL": 1796393743.8030255,
-    "ASML": 1796393360.9027696,
-    "KOSPI": 1796393360.9027696,
+    "ASML": 1796394991.895679,
+    "KOSPI": 1796394991.895679,
     "META": 1796393743.8030255,
     "AAPL": 1796393743.8030255,
     "AMZN": 1796393743.8030255,
@@ -3482,15 +3488,15 @@
     "KO": 1796394533.2925222,
     "INTC": 1796394533.2925222,
     "AXP": 1796394533.2925222,
-    "VRT": 1796393360.9027696,
+    "VRT": 1796394991.895679,
     "DELL": 1796394533.2925222,
     "CEG": 1796394533.2925222,
     "TSLA": 1796394533.2925222,
     "HPE": 1796394533.2925222,
-    "OKLO": 1796393360.9027696,
-    "FPS": 1796393360.9027696,
-    "MU": 1796393360.9027696,
-    "SKHY": 1796393360.9027696,
+    "OKLO": 1796394991.895679,
+    "FPS": 1796394991.895679,
+    "MU": 1796394991.895679,
+    "SKHY": 1796394991.895679,
     "WDC": 1796393743.8030255,
     "STX": 1796393743.8030255,
     "MSTR": 1796393743.8030255,
@@ -3509,7 +3515,7 @@
     "XOM": 1796394422.5598972,
     "PEP": 1796394422.5598972,
     "CAT": 1796394422.5598972,
-    "ANT": 1796393360.9027696,
+    "ANT": 1796394991.895679,
     "XAUUSD": 1796394422.5598972,
     "TQQQ": 1796394422.5598972,
     "SKHYNIX": 1796394422.5598972,
