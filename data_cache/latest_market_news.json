@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796417369.177,
-  "updated_at_et": "12-04 15:49 ET",
-  "updated_at_kst": "05:49 KST",
+  "updated_at_ts": 1796417437.176,
+  "updated_at_et": "12-04 15:50 ET",
+  "updated_at_kst": "05:50 KST",
   "macro_calendar": [
     {
-      "event_id": "1599869",
-      "name": "美国11月非农就业人口变动(万人)",
-      "country": "美国",
+      "event_id": "ff_Non-Farm Employment Change_2026-12-04T08:30:00-05:00",
+      "name": "美国Non-Farm Employment Change",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796391000.0,
       "pub_time_et": "12-04 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "16.5万人",
-      "forecast": "9万人",
-      "actual": "-0.6万人",
-      "unit": "万人",
-      "status": "released",
+      "previous": "165K",
+      "forecast": "92K",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "就业放缓低于预期（强化降息预期 · 关注衰退风险）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -1170,6 +1170,20 @@
         "pub_ts": 1796410325.0
       },
       {
+        "title": "Sector Update: Tech Stocks Fall Late Afternoon",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-203842267.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 15:38 ET",
+        "pub_ts": 1796416722.0
+      },
+      {
+        "title": "Bill Gates Drops Sobering Prediction About American Jobs",
+        "url": "https://finance.yahoo.com/technology/ai/articles/bill-gates-drops-sobering-prediction-201520027.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 15:15 ET",
+        "pub_ts": 1796415320.0
+      },
+      {
         "title": "Microsoft Stocks Fall 2.9% as OpenAI Revenue Report Clouds Its 27% Stake",
         "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-fall-2-9-192519013.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1182,57 +1196,43 @@
         "source": "Yahoo Finance",
         "time": "12-04 13:37 ET",
         "pub_ts": 1796409421.0
-      },
-      {
-        "title": "This Fidelity Value ETF Counts Nvidia, Apple and Microsoft as Its Top Three Holdings and Trades at About 17 Times Earnings",
-        "url": "https://247wallst.com/investing/etf/2026/12/04/this-fidelity-value-etf-counts-nvidia-apple-and-microsoft-as-its-top-three-holdings-and-trades-at-about-17-times-earnings/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 12:33 ET",
-        "pub_ts": 1796405597.0
-      },
-      {
-        "title": "Streamline your workflow with Microsoft Office 2021’s productivity apps",
-        "url": "https://financialpost.com/business-essentials/microsoft-office-2021-productivity-apps/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 11:49 ET",
-        "pub_ts": 1796402984.0
       }
     ],
     "GOOGL": [
       {
-        "title": "Why Is Zillow (ZG) Down 5.8% Since Last Earnings Report?",
-        "url": "https://finance.yahoo.com/real-estate/articles/why-zillow-zg-down-5-153017204.html?.tsrc=rss",
+        "title": "Huntress Chosen for Federal Initiative to Defend America's Critical Infrastructure Against AI-Powered Adversaries",
+        "url": "https://finance.yahoo.com/technology/ai/articles/huntress-chosen-federal-initiative-defend-202900978.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 10:30 ET",
-        "pub_ts": 1796398217.0
+        "time": "12-04 15:29 ET",
+        "pub_ts": 1796416140.0
       },
       {
-        "title": "Alphabet Stocks Edge Lower as Google Pushes TPUs Through More Partners",
-        "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stocks-edge-lower-google-190546691.html?.tsrc=rss",
+        "title": "Google's Waymo eyes a staggering $140 billion milestone",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/googles-waymo-eyes-staggering-140-201621410.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 14:05 ET",
-        "pub_ts": 1796411146.0
+        "time": "12-04 15:16 ET",
+        "pub_ts": 1796415381.0
       },
       {
-        "title": "Google Drops the Biggest Clue Yet That It Is Bringing Ads to Gemini",
-        "url": "https://finance.yahoo.com/m/ba16b9a0-fc84-3473-b214-73b94c013aa1/google-drops-the-biggest-clue.html?.tsrc=rss",
+        "title": "Bill Gates Drops Sobering Prediction About American Jobs",
+        "url": "https://finance.yahoo.com/technology/ai/articles/bill-gates-drops-sobering-prediction-201520027.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 14:03 ET",
-        "pub_ts": 1796410980.0
+        "time": "12-04 15:15 ET",
+        "pub_ts": 1796415320.0
       },
       {
-        "title": "Could Satoshi’s Bitcoin Become the Market’s Biggest Supply Shock? What Happens to BTC if the Estimated 1.1 Million Coins Are Stolen?",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/04/could-satoshis-bitcoin-become-the-markets-biggest-supply-shock-what-happens-to-btc-if-the-estimated-1-1-million-coins-are-stolen/?.tsrc=rss",
+        "title": "Morgan Stanley Just Added This Stock to Its Fresh Money Buy List",
+        "url": "https://www.fool.com/investing/2026/12/04/morgan-stanley-just-added-this-stock-to-its-fresh-money-buy-list/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 12:59 ET",
-        "pub_ts": 1796407196.0
+        "time": "12-04 15:15 ET",
+        "pub_ts": 1796415302.0
       },
       {
-        "title": "1 Reason Quantinuum Could Be the Best Quantum Computing Stock to Buy Before 2027",
-        "url": "https://www.fool.com/investing/2026/12/04/reason-quantinuum-best-quantum-computing-stock-buy-before-2027/?.tsrc=rss",
+        "title": "Google's Anthropic Bet Takes Another Surprising Turn",
+        "url": "https://finance.yahoo.com/technology/ai/articles/googles-anthropic-bet-takes-another-201242538.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 12:48 ET",
-        "pub_ts": 1796406530.0
+        "time": "12-04 15:12 ET",
+        "pub_ts": 1796415162.0
       }
     ],
     "ASML": [
@@ -1318,6 +1318,13 @@
         "pub_ts": 1796397448.0
       },
       {
+        "title": "Apple's Biggest Cash Cow Faces Bold New Threat From Meta",
+        "url": "https://finance.yahoo.com/technology/articles/apples-biggest-cash-cow-faces-201619883.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 15:16 ET",
+        "pub_ts": 1796415379.0
+      },
+      {
         "title": "Could Meta Take On the iPhone? Its CTO Says He’d Consider a Phone-Like Device",
         "url": "https://247wallst.com/investing/2026/12/04/could-meta-take-on-the-iphone-its-cto-says-hed-consider-a-phone-like-device/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1337,13 +1344,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 14:09 ET",
         "pub_ts": 1796411365.0
-      },
-      {
-        "title": "Billionaire who sued Zuckerberg considers Amazon over Cloudflare",
-        "url": "https://www.thestreet.com/crypto/markets/billionaire-who-sued-zuckerberg-considers-amazon-over-cloudflare?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 13:03 ET",
-        "pub_ts": 1796407438.0
       }
     ],
     "AAPL": [
@@ -1353,6 +1353,13 @@
         "source": "Yahoo Finance",
         "time": "12-04 13:52 ET",
         "pub_ts": 1796410325.0
+      },
+      {
+        "title": "Apple's Biggest Cash Cow Faces Bold New Threat From Meta",
+        "url": "https://finance.yahoo.com/technology/articles/apples-biggest-cash-cow-faces-201619883.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 15:16 ET",
+        "pub_ts": 1796415379.0
       },
       {
         "title": "This Fidelity Value ETF Counts Nvidia, Apple and Microsoft as Its Top Three Holdings and Trades at About 17 Times Earnings",
@@ -1369,18 +1376,11 @@
         "pub_ts": 1796403422.0
       },
       {
-        "title": "Sleep Fragmentation Analytics Market Outlook Report 2026-2030: Capitalize on AI and Wearables with Apple, Google, Samsung, Garmin and ResMed",
-        "url": "https://finance.yahoo.com/healthcare/articles/sleep-fragmentation-analytics-market-outlook-143800801.html?.tsrc=rss",
+        "title": "Warren Buffett's Greatest Lesson to Investors Powered His Biggest-Ever Win -- and Still Rings True Today",
+        "url": "https://www.fool.com/investing/2026/12/04/warren-buffett-s-greatest-lesson-to-investors-powered-his-biggest-ever-win-and-still-rings-true-today/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 09:38 ET",
-        "pub_ts": 1796395080.0
-      },
-      {
-        "title": "Global Wearable and IoMT Medical Devices Market Report 2026-2030 | Capitalize on AI Remote Monitoring with Key Players Apple, Samsung, Abbott, and Medtronic",
-        "url": "https://finance.yahoo.com/healthcare/articles/global-wearable-iomt-medical-devices-143700722.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 09:37 ET",
-        "pub_ts": 1796395020.0
+        "time": "12-04 15:30 ET",
+        "pub_ts": 1796416201.0
       }
     ],
     "AMZN": [
@@ -1390,6 +1390,13 @@
         "source": "Yahoo Finance",
         "time": "12-04 13:52 ET",
         "pub_ts": 1796410325.0
+      },
+      {
+        "title": "Allegiant Travel (ALGT) Pushes Free Wi Fi Plans, Is The Stock Cheap?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/allegiant-travel-algt-pushes-free-201438326.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 15:14 ET",
+        "pub_ts": 1796415278.0
       },
       {
         "title": "$1,000 Invested in Amazon at Its IPO Is Worth This Much Today",
@@ -1411,13 +1418,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 14:06 ET",
         "pub_ts": 1796411206.0
-      },
-      {
-        "title": "Billionaire who sued Zuckerberg considers Amazon over Cloudflare",
-        "url": "https://www.thestreet.com/crypto/markets/billionaire-who-sued-zuckerberg-considers-amazon-over-cloudflare?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 13:03 ET",
-        "pub_ts": 1796407438.0
       }
     ],
     "PLTR": [
@@ -2717,6 +2717,13 @@
     ],
     "MSTR": [
       {
+        "title": "Strategy Stock Flashes Signal That Preceded a 68% Crash",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-stock-flashes-signal-preceded-201301192.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 15:13 ET",
+        "pub_ts": 1796415181.0
+      },
+      {
         "title": "MSTR, COIN Stocks Get Upgrades On ‘Potential’ Bitcoin Bottom But Monness Crespi Says Macro Cycle 'Likely Subsumes Any Recovery'",
         "url": "https://stocktwits.com/news-articles/markets/equity/bitcoin-crash-below-50-k-mstr-coin-stocks-upgrades-analyst-calls-bottom/cN5IdoUR9s1?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2743,16 +2750,16 @@
         "source": "Yahoo Finance",
         "time": "12-04 11:16 ET",
         "pub_ts": 1796400960.0
-      },
-      {
-        "title": "‘There Isn’t a Credible Threat,’ Michael Saylor Says of the Quantum Scare. Strategy Still Is Still Down 6% as Bitcoin Stocks Stay Under Pressure",
-        "url": "https://247wallst.com/investing/2026/12/04/there-isnt-a-credible-threat-michael-saylor-says-of-the-quantum-scare-strategy-still-is-still-down-6-as-bitcoin-stocks-stay-under-pressure/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 10:55 ET",
-        "pub_ts": 1796399702.0
       }
     ],
     "SNDK": [
+      {
+        "title": "Does SanDisk Stock's Big Year Change Anything?",
+        "url": "https://www.trefis.com/stock/sndk/articles/631364/does-sandisk-stock-s-big-year-change-anything/2026-12-04?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 15:07 ET",
+        "pub_ts": 1796414854.0
+      },
       {
         "title": "Why Sandisk Stock Dropped -- Then Popped -- on Friday",
         "url": "https://www.fool.com/investing/2026/12/04/why-sandisk-stock-dropped-then-popped-on-friday/?.tsrc=rss",
@@ -2780,13 +2787,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 09:33 ET",
         "pub_ts": 1796394782.0
-      },
-      {
-        "title": "Sandisk’s CEO Calls Entering NAND “Relatively Impossible.” That’s His Answer to Cracking Spot Prices",
-        "url": "https://www.tikr.com/blog/sandisks-ceo-calls-entering-nand-relatively-impossible-thats-his-answer-to-cracking-spot-prices?ref=yahoofinance&tlnk=yf-261204-6p95g2gr&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:16 ET",
-        "pub_ts": 1796386583.0
       }
     ],
     "CRWD": [
@@ -3452,29 +3452,29 @@
     "AVGO": 1796417185.17568,
     "AMAT": 1796417185.17568,
     "QCOM": 1796417185.17568,
-    "MSFT": 1796415896.187566,
-    "GOOGL": 1796415896.187566,
+    "MSFT": 1796417437.175842,
+    "GOOGL": 1796417437.175842,
     "ASML": 1796417185.17568,
     "KOSPI": 1796417185.17568,
-    "META": 1796415896.187566,
-    "AAPL": 1796415896.187566,
-    "AMZN": 1796415896.187566,
-    "PLTR": 1796415896.187566,
-    "CRWV": 1796415896.187566,
-    "NBIS": 1796415896.187566,
-    "NOW": 1796415896.187566,
-    "BE": 1796415896.187566,
-    "APLD": 1796415896.187566,
-    "VST": 1796415896.187566,
-    "COHR": 1796415896.187566,
-    "CRDO": 1796415896.187566,
-    "MRVL": 1796415896.187566,
-    "AXTI": 1796415896.187566,
-    "AAOI": 1796415896.187566,
-    "LITE": 1796415896.187566,
-    "GLW": 1796415896.187566,
+    "META": 1796417437.175842,
+    "AAPL": 1796417437.175842,
+    "AMZN": 1796417437.175842,
+    "PLTR": 1796417437.175842,
+    "CRWV": 1796417437.175842,
+    "NBIS": 1796417437.175842,
+    "NOW": 1796417437.175842,
+    "BE": 1796417437.175842,
+    "APLD": 1796417437.175842,
+    "VST": 1796417437.175842,
+    "COHR": 1796417437.175842,
+    "CRDO": 1796417437.175842,
+    "MRVL": 1796417437.175842,
+    "AXTI": 1796417437.175842,
+    "AAOI": 1796417437.175842,
+    "LITE": 1796417437.175842,
+    "GLW": 1796417437.175842,
     "ASTS": 1796416589.2605748,
-    "FN": 1796415896.187566,
+    "FN": 1796417437.175842,
     "SPCX": 1796416589.2605748,
     "RKLB": 1796416589.2605748,
     "FLY": 1796416589.2605748,
@@ -3492,10 +3492,10 @@
     "FPS": 1796417185.17568,
     "MU": 1796417185.17568,
     "SKHY": 1796417185.17568,
-    "WDC": 1796415896.187566,
-    "STX": 1796415896.187566,
-    "MSTR": 1796415896.187566,
-    "SNDK": 1796415896.187566,
+    "WDC": 1796417437.175842,
+    "STX": 1796417437.175842,
+    "MSTR": 1796417437.175842,
+    "SNDK": 1796417437.175842,
     "CRWD": 1796416193.0033042,
     "BTC-USD": 1796416193.0033042,
     "COIN": 1796416193.0033042,
@@ -3531,10 +3531,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国11月非农就业人口变动(万人)】· 公布值 -0.6万人（前值 16.5万人 / 预期 9万人）",
-    "detail": "就业放缓低于预期（强化降息预期 · 关注衰退风险） · 12-04 08:30 ET / 22:30 KST",
-    "event_name": "美国11月非农就业人口变动(万人)",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Non-Farm Employment Change】· 距公布约 0 分钟（12-04 08:30 ET / 22:30 KST）",
+    "detail": "前值 165K ｜ 预期 92K ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Non-Farm Employment Change",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-04",
