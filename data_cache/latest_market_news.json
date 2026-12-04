@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796381708.757,
-  "updated_at_et": "12-04 05:55 ET",
-  "updated_at_kst": "19:55 KST",
+  "updated_at_ts": 1796381785.7,
+  "updated_at_et": "12-04 05:56 ET",
+  "updated_at_kst": "19:56 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 155,
+      "minutes_left": 154,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2441,6 +2441,13 @@
         "pub_ts": 1796364840.0
       },
       {
+        "title": "Musk Promises Robotaxi “Highway Operations Coming Soon” as Tesla Passes 10 Million Autonomous Miles",
+        "url": "https://www.tikr.com/blog/musk-promises-robotaxi-highway-operations-coming-soon-as-tesla-passes-10-million-autonomous-miles?ref=yahoofinance&tlnk=yf-261204-xxjqw3h9&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 01:06 ET",
+        "pub_ts": 1796364417.0
+      },
+      {
         "title": "SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
         "url": "https://stocktwits.com/news-articles/markets/equity/spacex-week-nvidia-orbital-computer-tesla-merger-talks-rklb-fly-asts-leave-it-in-dust/cN54ZeMR9re?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2453,13 +2460,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 23:33 ET",
         "pub_ts": 1796358780.0
-      },
-      {
-        "title": "Elon Musk Needles MKBHD on Head-Shaving Bet, Says Tesla Will Sell ‘a Few’ Cybercabs in December: Crypto Punters Aren’t Convinced",
-        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63861194/elon-musk-cybercab-marques-brownlee-deliveries-head-shaving-bet?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 22:30 ET",
-        "pub_ts": 1796355055.0
       }
     ],
     "HPE": [
@@ -3485,15 +3485,15 @@
     "RKLB": 1796381708.7569342,
     "FLY": 1796381708.7569342,
     "LUNR": 1796381708.7569342,
-    "NASA": 1796380180.1714714,
-    "KO": 1796380180.1714714,
-    "INTC": 1796380180.1714714,
-    "AXP": 1796380180.1714714,
+    "NASA": 1796381785.7003417,
+    "KO": 1796381785.7003417,
+    "INTC": 1796381785.7003417,
+    "AXP": 1796381785.7003417,
     "VRT": 1796380616.7716393,
-    "DELL": 1796380180.1714714,
-    "CEG": 1796380180.1714714,
-    "TSLA": 1796380180.1714714,
-    "HPE": 1796380180.1714714,
+    "DELL": 1796381785.7003417,
+    "CEG": 1796381785.7003417,
+    "TSLA": 1796381785.7003417,
+    "HPE": 1796381785.7003417,
     "OKLO": 1796380616.7716393,
     "FPS": 1796380616.7716393,
     "MU": 1796380616.7716393,
@@ -3538,10 +3538,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 155 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 154 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 155,
+    "minutes_left": 154,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
