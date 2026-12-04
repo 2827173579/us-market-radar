@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796368902.791,
-  "updated_at_et": "12-04 02:21 ET",
-  "updated_at_kst": "16:21 KST",
+  "updated_at_ts": 1796369081.003,
+  "updated_at_et": "12-04 02:24 ET",
+  "updated_at_kst": "16:24 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,13 +17,26 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 369,
+      "minutes_left": 366,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204152233620800",
+      "title": "COMEX黄金多家金库再现实物净流出，摩根大通逆势注册近万盎司仓单｜黄金库存日报上新",
+      "summary": "COMEX黄金单日净流出17974盎司，汇丰、Loomis与布林克斯同步提货；摩根大通逆势注册9645盎司仓单，与MTB等额注销形成分化。",
+      "keywords": [
+        "黄金"
+      ],
+      "pub_ts": 1796368953.0,
+      "time_et": "12-04 02:22 ET",
+      "time_bj": "15:22 BJ",
+      "time_kst": "16:22 KST",
+      "time_display": "02:22 ET / 15:22 BJ"
+    },
     {
       "id": "20261204152018309800",
       "title": "特朗普超级政治行动委员会中期选举豪掷4.71亿美元，仍难阻惨败",
@@ -360,20 +373,6 @@
       "time_bj": "12:11 BJ",
       "time_kst": "13:11 KST",
       "time_display": "23:11 ET / 12:11 BJ"
-    },
-    {
-      "id": "20261204120825646800",
-      "title": "OpenAI营收突踩刹车！AI交易再受冲击，金银同步遭抛售",
-      "summary": "OpenAI第四季度收入未达内部目标，两个月来几乎停滞，不仅令其潜在上市计划面临更多压力，也让投资者重新审视整个AI产业链的增长预期。点击查看...",
-      "keywords": [
-        "OpenAI",
-        "AI"
-      ],
-      "pub_ts": 1796357305.0,
-      "time_et": "12-03 23:08 ET",
-      "time_bj": "12:08 BJ",
-      "time_kst": "13:08 KST",
-      "time_display": "23:08 ET / 12:08 BJ"
     }
   ],
   "ticker_news": {
@@ -1563,6 +1562,13 @@
     ],
     "BE": [
       {
+        "title": "Zacks Investment Ideas feature highlights: Bloom Energy, Tesla and SpaceX",
+        "url": "https://finance.yahoo.com/energy/articles/zacks-investment-ideas-feature-highlights-061400694.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 01:14 ET",
+        "pub_ts": 1796364840.0
+      },
+      {
         "title": "Elon Musk's Starbase power plan takes a twist as one stock soars",
         "url": "https://www.thestreet.com/investing/bloom-energy-spacex-starbase-fuel-cells?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1589,13 +1595,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 21:17 ET",
         "pub_ts": 1796264221.0
-      },
-      {
-        "title": "Bloom Energy (BE) Stock Sees Modest Fair Value Cut As Analysts Split On Data Centers",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stock-sees-modest-011440974.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 20:14 ET",
-        "pub_ts": 1796260480.0
       }
     ],
     "APLD": [
@@ -2821,11 +2820,25 @@
     ],
     "BTC-USD": [
       {
+        "title": "Asian tech sinks as ChatGPT report sparks fresh AI panic",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 02:19 ET",
+        "pub_ts": 1796368743.0
+      },
+      {
         "title": "Metaplanet May Sell 6,600 Bitcoin: Is It Following Strategy's Playbook or Panicking?",
         "url": "https://beincrypto.com/metaplanet-may-sell-bitcoin-strategy/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-04 01:42 ET",
         "pub_ts": 1796366566.0
+      },
+      {
+        "title": "Trump Hails ‘Monumental’ Law Making AI Giants, Bitcoin Miners Pay More for Grid Upgrades",
+        "url": "https://finance.yahoo.com/economy/policy/articles/trump-hails-monumental-law-making-061030170.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 01:10 ET",
+        "pub_ts": 1796364630.0
       },
       {
         "title": "Bitcoin price outlook: How will quantum cryptography concerns play out?",
@@ -2840,20 +2853,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 00:58 ET",
         "pub_ts": 1796363921.0
-      },
-      {
-        "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
-        "url": "https://finance.yahoo.com/markets/articles/asian-shares-fall-us-stocks-053600516.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 00:36 ET",
-        "pub_ts": 1796362560.0
-      },
-      {
-        "title": "JPMorgan Sees Near-Term Bitcoin and Gold Recovery as Momentum Traders Cover Shorts",
-        "url": "https://www.cryptoprowl.com/releases/jpmorgan-sees-near-term-bitcoin-and-gold-recovery-as-momentum-traders-cover-shorts-8216?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 00:26 ET",
-        "pub_ts": 1796361960.0
       }
     ],
     "COIN": [
@@ -3445,29 +3444,29 @@
     "AVGO": 1796368757.186917,
     "AMAT": 1796368757.186917,
     "QCOM": 1796368757.186917,
-    "MSFT": 1796367525.0866864,
-    "GOOGL": 1796367525.0866864,
+    "MSFT": 1796369081.002622,
+    "GOOGL": 1796369081.002622,
     "ASML": 1796368757.186917,
     "KOSPI": 1796368757.186917,
-    "META": 1796367525.0866864,
-    "AAPL": 1796367525.0866864,
-    "AMZN": 1796367525.0866864,
-    "PLTR": 1796367525.0866864,
-    "CRWV": 1796367525.0866864,
-    "NBIS": 1796367525.0866864,
-    "NOW": 1796367525.0866864,
-    "BE": 1796367525.0866864,
-    "APLD": 1796367525.0866864,
-    "VST": 1796367525.0866864,
-    "COHR": 1796367525.0866864,
-    "CRDO": 1796367525.0866864,
-    "MRVL": 1796367525.0866864,
-    "AXTI": 1796367525.0866864,
-    "AAOI": 1796367525.0866864,
-    "LITE": 1796367525.0866864,
-    "GLW": 1796367525.0866864,
+    "META": 1796369081.002622,
+    "AAPL": 1796369081.002622,
+    "AMZN": 1796369081.002622,
+    "PLTR": 1796369081.002622,
+    "CRWV": 1796369081.002622,
+    "NBIS": 1796369081.002622,
+    "NOW": 1796369081.002622,
+    "BE": 1796369081.002622,
+    "APLD": 1796369081.002622,
+    "VST": 1796369081.002622,
+    "COHR": 1796369081.002622,
+    "CRDO": 1796369081.002622,
+    "MRVL": 1796369081.002622,
+    "AXTI": 1796369081.002622,
+    "AAOI": 1796369081.002622,
+    "LITE": 1796369081.002622,
+    "GLW": 1796369081.002622,
     "ASTS": 1796368120.2916899,
-    "FN": 1796367525.0866864,
+    "FN": 1796369081.002622,
     "SPCX": 1796368120.2916899,
     "RKLB": 1796368120.2916899,
     "FLY": 1796368120.2916899,
@@ -3489,9 +3488,9 @@
     "STX": 1796368757.186917,
     "MSTR": 1796368757.186917,
     "SNDK": 1796368757.186917,
-    "CRWD": 1796367525.0866864,
-    "BTC-USD": 1796367525.0866864,
-    "COIN": 1796367525.0866864,
+    "CRWD": 1796369081.002622,
+    "BTC-USD": 1796369081.002622,
+    "COIN": 1796369081.002622,
     "LLY": 1796367831.3021657,
     "ORCL": 1796367831.3021657,
     "MRNA": 1796367831.3021657,
@@ -3506,8 +3505,8 @@
     "ANT": 1796368120.2916899,
     "XAUUSD": 1796367831.3021657,
     "TQQQ": 1796368120.2916899,
-    "SKHYNIX": 1796367525.0866864,
-    "SAMSUNG": 1796367525.0866864
+    "SKHYNIX": 1796369081.002622,
+    "SAMSUNG": 1796369081.002622
   },
   "opex_shield": {
     "date": "2026-12-04",
@@ -3525,10 +3524,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 369 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 366 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 369,
+    "minutes_left": 366,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
