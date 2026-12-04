@@ -7543,9 +7543,13 @@
     "2026-12-04:SR_ANCHOR_PRE:SOXX:S1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796385669.310754
+    },
+    "2026-12-04:SR_ANCHOR_PRE:SOXX:S1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796385670.2656658
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796385598.662673,
-  "updated_at": "2026-12-04T12:01:09.310801+00:00"
+  "last_heartbeat_ts": 1796385679.4014187,
+  "updated_at": "2026-12-04T12:01:19.401474+00:00"
 }
