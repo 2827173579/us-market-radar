@@ -7151,9 +7151,13 @@
     "2026-12-04:BLUE_BAND:XAUUSD:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
       "ts": 1796355760.899435
+    },
+    "JIN10_FLASH:20261204115119160800": {
+      "device": "PC",
+      "ts": 1796356376.4333904
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796356339.091518,
-  "updated_at": "2026-12-04T03:52:19.091590+00:00"
+  "last_heartbeat_ts": 1796356383.8710349,
+  "updated_at": "2026-12-04T03:53:03.871088+00:00"
 }
