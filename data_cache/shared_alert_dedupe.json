@@ -8163,9 +8163,17 @@
     "2026-12-04:DEFENSIVE_FLIGHT:red:+10.9": {
       "device": "PC",
       "ts": 1796401122.2768593
+    },
+    "2026-12-04:AMZN:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796401187.2788494
+    },
+    "2026-12-04:SR_ANCHOR:SOXX:S2:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796401190.9553866
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796401068.138185,
-  "updated_at": "2026-12-04T16:18:42.276912+00:00"
+  "last_heartbeat_ts": 1796401132.3652627,
+  "updated_at": "2026-12-04T16:19:50.955439+00:00"
 }
