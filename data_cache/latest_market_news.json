@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796369394.599,
-  "updated_at_et": "12-04 02:29 ET",
-  "updated_at_kst": "16:29 KST",
+  "updated_at_ts": 1796369488.455,
+  "updated_at_et": "12-04 02:31 ET",
+  "updated_at_kst": "16:31 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,13 +17,31 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 361,
+      "minutes_left": 359,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204153013750800",
+      "title": "国际现货黄金行情仍暗流涌动，美股暴跌前美联储难见转向？ | Live分析更新中",
+      "summary": "若非农数据超过这一水平，下周美联储将被迫加息50个基点！美日财长会谈后暂时止跌，日元下一步将如何走？",
+      "keywords": [
+        "美联储",
+        "加息",
+        "非农",
+        "美股",
+        "现货黄金",
+        "黄金"
+      ],
+      "pub_ts": 1796369413.0,
+      "time_et": "12-04 02:30 ET",
+      "time_bj": "15:30 BJ",
+      "time_kst": "16:30 KST",
+      "time_display": "02:30 ET / 15:30 BJ"
+    },
     {
       "id": "20261204152233620800",
       "title": "COMEX黄金多家金库再现实物净流出，摩根大通逆势注册近万盎司仓单｜黄金库存日报上新",
@@ -360,19 +378,6 @@
       "time_bj": "12:13 BJ",
       "time_kst": "13:13 KST",
       "time_display": "23:13 ET / 12:13 BJ"
-    },
-    {
-      "id": "20261204121153089800",
-      "title": "韩国KOSPI指数日内跌幅扩大至3.00%，此前一度涨超3%。",
-      "summary": "韩国KOSPI指数日内跌幅扩大至3.00%，此前一度涨超3%。",
-      "keywords": [
-        "KOSPI"
-      ],
-      "pub_ts": 1796357513.0,
-      "time_et": "12-03 23:11 ET",
-      "time_bj": "12:11 BJ",
-      "time_kst": "13:11 KST",
-      "time_display": "23:11 ET / 12:11 BJ"
     }
   ],
   "ticker_news": {
@@ -3524,10 +3529,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 361 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 359 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 361,
+    "minutes_left": 359,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
