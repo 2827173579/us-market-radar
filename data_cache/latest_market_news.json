@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796379339.166,
-  "updated_at_et": "12-04 05:15 ET",
-  "updated_at_kst": "19:15 KST",
+  "updated_at_ts": 1796379412.969,
+  "updated_at_et": "12-04 05:16 ET",
+  "updated_at_kst": "19:16 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 195,
+      "minutes_left": 194,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -1174,6 +1174,13 @@
         "pub_ts": 1796371320.0
       },
       {
+        "title": "Market Chatter: Disclosures From Anthropic, OpenAI Led to US NSA's Encryption Warnings",
+        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-disclosures-anthropic-openai-100342139.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 05:03 ET",
+        "pub_ts": 1796378622.0
+      },
+      {
         "title": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
         "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-cant-find-price-buy-oracle-potential-worldcom-msft-tops-cloud-picks-amzn-meta-goog/cN540uNR9Az?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1193,16 +1200,30 @@
         "source": "Yahoo Finance",
         "time": "12-03 17:57 ET",
         "pub_ts": 1796338670.0
-      },
-      {
-        "title": "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
-        "url": "https://finance.yahoo.com/m/ea109eda-3478-35c6-8ecb-faa3d818d9d2/crypto-leaders-call-for.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 16:58 ET",
-        "pub_ts": 1796335136.0
       }
     ],
     "GOOGL": [
+      {
+        "title": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens",
+        "url": "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 05:08 ET",
+        "pub_ts": 1796378904.0
+      },
+      {
+        "title": "1 Stat That Makes Apple Hard to Ignore This December",
+        "url": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 05:05 ET",
+        "pub_ts": 1796378702.0
+      },
+      {
+        "title": "Market Chatter: Alphabet's Saudi Data Centers Secure Political Violence Insurance Ahead of Refinancing",
+        "url": "https://finance.yahoo.com/technology/articles/market-chatter-alphabet-apos-saudi-095520518.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 04:55 ET",
+        "pub_ts": 1796378120.0
+      },
       {
         "title": "Elon Musk Just Delivered Some Very Good News for SpaceX Stock. But There's a Catch.",
         "url": "https://www.fool.com/investing/2026/12/04/elon-musk-just-delivered-some-very-good-news-for-spacex-stock-but-there-s-a-catch/?.tsrc=rss",
@@ -1216,27 +1237,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 01:09 ET",
         "pub_ts": 1796364588.0
-      },
-      {
-        "title": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
-        "url": "https://www.cryptoprowl.com/releases/01-quantum-says-its-quantum-safe-products-are-ready-as-nsa-urges-faster-encryption-upgrades-8214?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 23:58 ET",
-        "pub_ts": 1796360280.0
-      },
-      {
-        "title": "With the World's Biggest Tech Stocks Down as Much as 57%, Here's What the Most Popular Market Indicators Are Signaling",
-        "url": "https://www.fool.com/investing/2026/12/03/with-the-world-s-biggest-tech-stocks-down-as-much-as-57-here-s-what-the-most-popular-market-indicators-are-signaling/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 23:31 ET",
-        "pub_ts": 1796358680.0
-      },
-      {
-        "title": "IBM Shares Rip As Tech Giants Back Post-Quantum Security Acceleration: Analyst Calls It A ‘Real Moment For IBM’",
-        "url": "https://stocktwits.com/news-articles/markets/equity/ibm-shares-rip-as-tech-giants-back-post-quantum-security-acceleration-analyst-calls-it-a-real-moment-for-ibm/cN541CbR9AC?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 22:21 ET",
-        "pub_ts": 1796354481.0
       }
     ],
     "ASML": [
@@ -1352,6 +1352,13 @@
     ],
     "AAPL": [
       {
+        "title": "1 Stat That Makes Apple Hard to Ignore This December",
+        "url": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 05:05 ET",
+        "pub_ts": 1796378702.0
+      },
+      {
         "title": "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
         "url": "https://finance.yahoo.com/m/ea109eda-3478-35c6-8ecb-faa3d818d9d2/crypto-leaders-call-for.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1378,13 +1385,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 16:20 ET",
         "pub_ts": 1796332825.0
-      },
-      {
-        "title": "Apple (AAPL) Stock Could Be 31% Overvalued Following Encryption Push",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-31-061518354.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 01:15 ET",
-        "pub_ts": 1796364918.0
       }
     ],
     "AMZN": [
@@ -3456,29 +3456,29 @@
     "AVGO": 1796379115.1895707,
     "AMAT": 1796379115.1895707,
     "QCOM": 1796379115.1895707,
-    "MSFT": 1796377883.082894,
-    "GOOGL": 1796377883.082894,
+    "MSFT": 1796379412.9689908,
+    "GOOGL": 1796379412.9689908,
     "ASML": 1796379115.1895707,
     "KOSPI": 1796379115.1895707,
-    "META": 1796377883.082894,
-    "AAPL": 1796377883.082894,
-    "AMZN": 1796377883.082894,
-    "PLTR": 1796377883.082894,
-    "CRWV": 1796377883.082894,
-    "NBIS": 1796377883.082894,
-    "NOW": 1796377883.082894,
-    "BE": 1796377883.082894,
-    "APLD": 1796377883.082894,
-    "VST": 1796377883.082894,
-    "COHR": 1796377883.082894,
-    "CRDO": 1796377883.082894,
-    "MRVL": 1796377883.082894,
-    "AXTI": 1796377883.082894,
-    "AAOI": 1796377883.082894,
-    "LITE": 1796377883.082894,
-    "GLW": 1796377883.082894,
+    "META": 1796379412.9689908,
+    "AAPL": 1796379412.9689908,
+    "AMZN": 1796379412.9689908,
+    "PLTR": 1796379412.9689908,
+    "CRWV": 1796379412.9689908,
+    "NBIS": 1796379412.9689908,
+    "NOW": 1796379412.9689908,
+    "BE": 1796379412.9689908,
+    "APLD": 1796379412.9689908,
+    "VST": 1796379412.9689908,
+    "COHR": 1796379412.9689908,
+    "CRDO": 1796379412.9689908,
+    "MRVL": 1796379412.9689908,
+    "AXTI": 1796379412.9689908,
+    "AAOI": 1796379412.9689908,
+    "LITE": 1796379412.9689908,
+    "GLW": 1796379412.9689908,
     "ASTS": 1796378532.7893376,
-    "FN": 1796377883.082894,
+    "FN": 1796379412.9689908,
     "SPCX": 1796378532.7893376,
     "RKLB": 1796378532.7893376,
     "FLY": 1796378532.7893376,
@@ -3496,10 +3496,10 @@
     "FPS": 1796379115.1895707,
     "MU": 1796379115.1895707,
     "SKHY": 1796379115.1895707,
-    "WDC": 1796377883.082894,
-    "STX": 1796377883.082894,
-    "MSTR": 1796377883.082894,
-    "SNDK": 1796377883.082894,
+    "WDC": 1796379412.9689908,
+    "STX": 1796379412.9689908,
+    "MSTR": 1796379412.9689908,
+    "SNDK": 1796379412.9689908,
     "CRWD": 1796378122.985843,
     "BTC-USD": 1796378122.985843,
     "COIN": 1796378122.985843,
@@ -3536,10 +3536,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 195 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 194 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 195,
+    "minutes_left": 194,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
