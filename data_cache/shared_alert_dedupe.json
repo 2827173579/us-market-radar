@@ -6570,7 +6570,7 @@
     },
     "2026-12-03:TSM:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796342446.3658025
+      "ts": 1796343349.3857617
     },
     "2026-12-03:QCOM/AMD:5M_ENTRY": {
       "device": "PC",
@@ -6811,9 +6811,21 @@
     "2026-12-04:BLUE_BAND:XAUUSD:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
       "ts": 1796343105.6310375
+    },
+    "2026-12-04:SR_ANCHOR:XAUUSD:R2:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796343189.0425541
+    },
+    "2026-12-04:SR_ANCHOR:KOSPI:R2:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796343309.5966618
+    },
+    "2026-12-04:SR_ANCHOR:KOSPI:R2:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796343324.1703677
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796343036.508688,
-  "updated_at": "2026-12-04T00:11:45.633166+00:00"
+  "last_heartbeat_ts": 1796343114.9653187,
+  "updated_at": "2026-12-04T00:15:49.385811+00:00"
 }
