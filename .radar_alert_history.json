@@ -38,8 +38,8 @@
       "last_notified_at": 0.0
     },
     "KSTR": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796395309.463598
     },
     "DELL": {
       "state": "NORMAL",
@@ -66,16 +66,16 @@
       "last_notified_at": 0.0
     },
     "NKE": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796395252.3584704
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "MSFT": {
       "state": "WATCHLIST_ENTRY_READY",
       "last_notified_at": 1796286903.3046093
     },
     "LUNR": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796395252.3584704
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "CRWD": {
       "state": "NORMAL",
@@ -98,8 +98,8 @@
       "last_notified_at": 1796173263.878803
     },
     "CEG": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796395252.3584704
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "MCD": {
       "state": "NORMAL",
@@ -159,7 +159,7 @@
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796388071.382129
+      "last_notified_at": 1796395309.463598
     },
     "VRT": {
       "state": "NORMAL",
