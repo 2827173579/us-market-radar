@@ -1458,9 +1458,50 @@ def _fetch_xauusd_fast(timeout: float = 3.0) -> Optional[Dict[str, Any]]:
     return None
 
 
+def _fetch_kospi_naver_fast(timeout: float = 3.0) -> Optional[Dict[str, Any]]:
+    """KOSPI 零延迟 Naver Finance 官方实时报价（~150ms，避免 Yahoo ^KS11 15分钟滞后与错昨收）。"""
+    try:
+        url = "https://polling.finance.naver.com/api/realtime/domestic/index/KOSPI"
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            payload = json.loads(resp.read().decode("utf-8", errors="ignore"))
+        datas = payload.get("datas") if isinstance(payload, dict) else None
+        if not isinstance(datas, list) or not datas or not isinstance(datas[0], dict):
+            return None
+        d0 = datas[0]
+        cur_p = _safe_float(str(d0.get("closePriceRaw") or d0.get("closePrice") or "").replace(",", ""))
+        if cur_p is None or cur_p <= 0:
+            return None
+        chg = _safe_float(str(d0.get("compareToPreviousClosePriceRaw") or d0.get("compareToPreviousClosePrice") or "0").replace(",", ""), 0.0) or 0.0
+        pct = _safe_float(str(d0.get("fluctuationsRatioRaw") or d0.get("fluctuationsRatio") or "0").replace(",", ""), 0.0) or 0.0
+        cmp_obj = d0.get("compareToPreviousPrice") if isinstance(d0.get("compareToPreviousPrice"), dict) else {}
+        is_down = str(cmp_obj.get("code") or "") in ("4", "5") or str(cmp_obj.get("name") or "").upper() in ("FALLING", "LOWER_LIMIT")
+        if is_down and chg > 0:
+            chg = -chg
+        if is_down and pct > 0:
+            pct = -pct
+        prev_c = cur_p - chg
+        if prev_c > 0:
+            pct = ((cur_p - prev_c) / prev_c) * 100.0
+        return {
+            "active_price": round(cur_p, 2),
+            "last": round(cur_p, 2),
+            "prev_close": round(prev_c, 2) if prev_c > 0 else round(cur_p, 2),
+            "pct_change": round(pct, 2),
+            "effective_pct": round(pct, 2),
+            "source": "naver_kospi_fast",
+        }
+    except Exception:
+        return None
+
+
 def _fetch_yahoo_v8_fast(ticker: str, timeout: float = 3.0) -> Optional[Dict[str, Any]]:
     tk_u = str(ticker or "").strip().upper()
-    if tk_u == "BTC-USD":
+    if tk_u == "KOSPI":
+        nv_ks = _fetch_kospi_naver_fast(timeout=timeout)
+        if nv_ks:
+            return nv_ks
+    elif tk_u == "BTC-USD":
         bn_btc = _fetch_btc_fast(timeout=timeout)
         if bn_btc:
             return bn_btc

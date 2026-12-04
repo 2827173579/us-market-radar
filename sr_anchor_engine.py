@@ -46,7 +46,39 @@ _TIER1_LOW_VOL_TICKERS = frozenset({"XAUUSD", "GLD", "TLT"})
 _BROAD_INDEX_1X_ETFS = frozenset({"QQQ", "SPY", "DIA", "IWM", "VOO", "VTI", "TLT", "GLD"})
 _LEVERAGED_3X_ETFS = frozenset({"TQQQ", "SQQQ", "SOXL", "SOXS", "KORU", "VIXY"})
 _INVERSE_HEDGE_TICKERS = frozenset({"SOXS", "SQQQ", "VIXY"})
+_KRX_ANCHOR_TICKERS = frozenset({"KOSPI", "SKHYNIX", "SAMSUNG"})
+_UTC_24H_ANCHOR_TICKERS = frozenset({"BTC-USD", "XAUUSD"})
 _NON_US_TICKERS = frozenset({"KOSPI", "BTC-USD", "XAUUSD", "SKHYNIX", "SAMSUNG"})
+
+try:
+    _KST_TZ = ZoneInfo("Asia/Seoul")
+except Exception:
+    _KST_TZ = timezone(timedelta(hours=9))
+
+
+def resolve_ticker_trading_date(
+    ticker: str,
+    default_date_et: str = "",
+    now_utc: Optional[datetime] = None,
+) -> str:
+    """
+    按标的所属交易所本地时区解析当日锚定日期（彻底修复亚太/24H跨日滞后问题）：
+    - 韩盘标的 (KOSPI / SKHYNIX / SAMSUNG)：按韩国时间 Asia/Seoul 交易日（周末回退至周五）
+    - 24H 品种 (BTC-USD / XAUUSD)：按 UTC 自然日
+    - 美股/美股 ETF：沿用美东交易日 default_date_et
+    """
+    tk_u = str(ticker or "").strip().upper()
+    dt_utc = now_utc if now_utc is not None else datetime.now(timezone.utc)
+    if dt_utc.tzinfo is None:
+        dt_utc = dt_utc.replace(tzinfo=timezone.utc)
+    if tk_u in _KRX_ANCHOR_TICKERS:
+        d_kst = dt_utc.astimezone(_KST_TZ).date()
+        while d_kst.weekday() >= 5:
+            d_kst -= timedelta(days=1)
+        return d_kst.isoformat()
+    if tk_u in _UTC_24H_ANCHOR_TICKERS:
+        return dt_utc.date().isoformat()
+    return str(default_date_et or resolve_trading_date_et())
 _THIN_EXTENDED_SESSIONS = frozenset({"OVERNIGHT", "PRE_MARKET", "POST_MARKET", "AFTER_HOURS"})
 _ALL_BREACH_STATES = (
     STATE_INTACT,
@@ -727,8 +759,11 @@ def _anchor_valid_for_reuse(
     existing: Optional[Dict[str, Any]],
     prev_close: Optional[float],
     split_detected: bool = False,
+    expected_date: Optional[str] = None,
 ) -> bool:
     if split_detected or not isinstance(existing, dict):
+        return False
+    if expected_date and str(existing.get("date_et") or "") != str(expected_date):
         return False
     needed = ("anchor_s1", "anchor_s2", "anchor_r1", "anchor_r2", "anchor_sl", "prev_close")
     if not all(_opt_float(existing.get(k)) for k in needed):
@@ -817,16 +852,24 @@ def update_daily_sr_anchors_batch(
     items: Iterable[Dict[str, Any]],
     date_et: Optional[str] = None,
     anchors_path: Optional[str] = None,
+    use_market_local_date: bool = False,
+    now_utc: Optional[datetime] = None,
 ) -> Dict[str, Dict[str, Any]]:
     """
     批量锁定/复用全市场标的当日静态锚点（单次读写原子持久化）。
-    每条 item 支持键: ticker, prev_close, atr_pct, df_history, put_wall, call_wall, split_detected, gap_prev_close, swing_high_or_pmh, pml, active_price。
+    当 use_market_local_date=True 时，韩盘标的 (KOSPI/SKHYNIX/SAMSUNG) 按 KST 跨日重算、
+    24H 品种 (BTC-USD/XAUUSD) 按 UTC 跨日重算、美股仍按 ET 交易日锁定。
     """
     d_key = str(date_et or resolve_trading_date_et())
     doc = load_daily_sr_anchors(anchors_path)
     changed = False
     if str(doc.get("date_et") or "") != d_key:
-        doc = {"version": SR_ANCHOR_ALGO_VERSION, "date_et": d_key, "updated_at_utc": "", "anchors": {}}
+        if use_market_local_date and isinstance(doc.get("anchors"), dict):
+            # 跨美东日时仅清理非当日有效锚点，保留已提前跨到今日的韩盘/24H锚点避免反复重建
+            doc["version"] = SR_ANCHOR_ALGO_VERSION
+            doc["date_et"] = d_key
+        else:
+            doc = {"version": SR_ANCHOR_ALGO_VERSION, "date_et": d_key, "updated_at_utc": "", "anchors": {}}
         changed = True
     anchors = doc.setdefault("anchors", {})
 
@@ -836,14 +879,15 @@ def update_daily_sr_anchors_batch(
         tk_u = str(it.get("ticker") or "").strip().upper()
         if not tk_u:
             continue
+        tk_date = resolve_ticker_trading_date(tk_u, default_date_et=d_key, now_utc=now_utc) if use_market_local_date else d_key
         prev_close = _opt_float(it.get("prev_close"))
         split_detected = bool(it.get("split_detected", False))
         existing = anchors.get(tk_u)
-        if _anchor_valid_for_reuse(existing, prev_close=prev_close, split_detected=split_detected):
+        if _anchor_valid_for_reuse(existing, prev_close=prev_close, split_detected=split_detected, expected_date=tk_date):
             continue
 
         df_h = it.get("df_history")
-        prior_df = _prior_history_slice(df_h, d_key)
+        prior_df = _prior_history_slice(df_h, tk_date)
         ref_use = prev_close
         if (ref_use is None or ref_use <= 0) and prior_df is not None and not prior_df.empty:
             ref_use = _opt_float(prior_df["Close"].iloc[-1])
@@ -860,7 +904,7 @@ def update_daily_sr_anchors_batch(
             active_price=_opt_float(it.get("active_price")),
         )
         calc["ticker"] = tk_u
-        calc["date_et"] = d_key
+        calc["date_et"] = tk_date
         calc["locked_at_utc"] = datetime.now(timezone.utc).isoformat()
         anchors[tk_u] = calc
         changed = True

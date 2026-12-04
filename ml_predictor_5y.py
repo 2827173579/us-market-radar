@@ -983,13 +983,83 @@ def _get_latest_expected_krx_day(now_dt: Optional[datetime] = None):
     return d
 
 
+def fetch_kospi_naver_quote(timeout: int = 5) -> Dict[str, Any]:
+    """
+    韩国 Naver Finance 零延迟 KOSPI 实时官方行情（delayTime=0，规避 Yahoo ^KS11 延迟与缺失昨日日K问题）。
+    """
+    is_open_krx, krx_lbl = is_krx_market_open()
+    try:
+        url = "https://polling.finance.naver.com/api/realtime/domestic/index/KOSPI"
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=min(5, int(timeout or 5))) as resp:
+            payload = json.loads(resp.read().decode("utf-8", errors="ignore"))
+        datas = payload.get("datas") if isinstance(payload, dict) else None
+        if not isinstance(datas, list) or not datas or not isinstance(datas[0], dict):
+            return {}
+        d0 = datas[0]
+
+        def _num(key_raw: str, key_str: str = "") -> Optional[float]:
+            v = d0.get(key_raw)
+            if v is None and key_str:
+                v = d0.get(key_str)
+            if v is None:
+                return None
+            try:
+                f = float(str(v).replace(",", "").strip())
+                return f if np.isfinite(f) else None
+            except Exception:
+                return None
+
+        cur_p = _num("closePriceRaw", "closePrice")
+        if cur_p is None or cur_p <= 0:
+            return {}
+        chg_raw = _num("compareToPreviousClosePriceRaw", "compareToPreviousClosePrice") or 0.0
+        pct_raw = _num("fluctuationsRatioRaw", "fluctuationsRatio") or 0.0
+        cmp_obj = d0.get("compareToPreviousPrice") if isinstance(d0.get("compareToPreviousPrice"), dict) else {}
+        cmp_code = str(cmp_obj.get("code") or "")
+        cmp_name = str(cmp_obj.get("name") or "").upper()
+        is_down = cmp_code in ("4", "5") or cmp_name in ("FALLING", "LOWER_LIMIT")
+        if is_down and chg_raw > 0:
+            chg_raw = -chg_raw
+        if is_down and pct_raw > 0:
+            pct_raw = -pct_raw
+        prev_c = cur_p - chg_raw
+        if prev_c <= 0:
+            prev_c = cur_p
+        pct_val = ((cur_p - prev_c) / prev_c * 100.0) if prev_c > 0 else pct_raw
+        op_p = _num("openPriceRaw", "openPrice") or cur_p
+        hi_p = _num("highPriceRaw", "highPrice") or cur_p
+        lo_p = _num("lowPriceRaw", "lowPrice") or cur_p
+        return {
+            "last": round(float(cur_p), 2),
+            "change": round(float(cur_p - prev_c), 2),
+            "pct_change": round(float(pct_val), 2),
+            "high": round(float(hi_p), 2),
+            "low": round(float(lo_p), 2),
+            "open": round(float(op_p), 2),
+            "prev_close": round(float(prev_c), 2),
+            "source": "naver:KOSPI",
+            "is_index": True,
+            "price_unit": "pts",
+            "krx_session_open": is_open_krx,
+            "krx_session_label": krx_lbl,
+        }
+    except Exception:
+        return {}
+
+
 def fetch_kospi_live_quote(timeout: int = 8) -> Dict[str, Any]:
     """
     免费多源韩国综合指数 KOSPI (^KS11) 实时点数瀑布流（0 Finnhub 额度消耗）：
+    0. Naver Finance KRX 零延迟官方实时接口（优先，规避 Yahoo ^KS11 延迟与缺失昨日日K）
     1. Yahoo Finance yfinance (^KS11 5m + 1d)
     2. Yahoo Chart v8 HTTP JSON (%5EKS11)
     3. TradingView Korea Scanner (KRX:KOSPI)
     """
+    naver_q = fetch_kospi_naver_quote(timeout=min(5, int(timeout or 5)))
+    if naver_q and float(naver_q.get("last") or 0.0) > 0:
+        return naver_q
+
     is_open_krx, krx_lbl = is_krx_market_open()
     kst_tz = _get_krx_timezone()
 

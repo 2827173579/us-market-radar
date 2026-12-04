@@ -9701,9 +9701,15 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
             _id_sr = intraday_map.get(_tk_u) if isinstance(intraday_map, dict) else {}
             _pmh_sr = float((_id_sr or {}).get("pmh") or 0.0) or None
             _pml_sr = float((_id_sr or {}).get("pml") or 0.0) or None
+            _rt_prev_c = float(((realtime_quotes or {}).get(_tk_u) or {}).get("prev_close") or 0.0) if isinstance(realtime_quotes, dict) else 0.0
+            _explicit_prev_c = (
+                (_rt_prev_c if _rt_prev_c > 0 else _prev_c_fb)
+                if _tk_u == "KOSPI"
+                else (None if (_df_h is not None and not _df_h.empty and len(_df_h) >= 10) else _prev_c_fb)
+            )
             _sr_batch_items.append({
                 "ticker": _tk_u,
-                "prev_close": None if (_df_h is not None and not _df_h.empty and len(_df_h) >= 10) else _prev_c_fb,
+                "prev_close": _explicit_prev_c,
                 "active_price": float(_it_sr.get("active_price") or _last_sr or 0.0) or None,
                 "atr_pct": _atr_pct_sr,
                 "df_history": _df_h,
@@ -9713,7 +9719,11 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
                 "swing_high_or_pmh": _pmh_sr,
                 "pml": _pml_sr,
             })
-        _sr_anchors_map = _sr_eng.update_daily_sr_anchors_batch(_sr_batch_items, date_et=_sr_date_et)
+        _sr_anchors_map = _sr_eng.update_daily_sr_anchors_batch(
+            _sr_batch_items,
+            date_et=_sr_date_et,
+            use_market_local_date=True,
+        )
         print(f"[+] ⚓ 当日静态支撑/阻力锚点已锁定 ({_sr_date_et}): {len(_sr_anchors_map)} 只标的")
     except Exception as _sr_err:
         print(f"  [!] ⚓ 当日静态 S/R 锚点锁定降级跳过: {_sr_err}")

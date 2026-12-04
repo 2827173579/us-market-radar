@@ -248,6 +248,53 @@ class TestSrTouchDiagnostics(unittest.TestCase):
         self.assertIn('buyShown = "逢高止盈"', html)
         self.assertIn("isClimaxUp", html)
 
+    def test_krx_and_24h_sr_anchors_roll_by_local_trading_date_not_et(self):
+        import sr_anchor_engine as sre
+        from datetime import timezone
+        # 2026-12-04 09:15 KST == 2026-12-04 00:15 UTC == 2026-12-03 19:15 ET
+        now_utc = datetime(2026, 12, 4, 0, 15, tzinfo=timezone.utc)
+        self.assertEqual(sre.resolve_ticker_trading_date("KOSPI", "2026-12-03", now_utc=now_utc), "2026-12-04")
+        self.assertEqual(sre.resolve_ticker_trading_date("SKHYNIX", "2026-12-03", now_utc=now_utc), "2026-12-04")
+        self.assertEqual(sre.resolve_ticker_trading_date("SAMSUNG", "2026-12-03", now_utc=now_utc), "2026-12-04")
+        self.assertEqual(sre.resolve_ticker_trading_date("BTC-USD", "2026-12-03", now_utc=now_utc), "2026-12-04")
+        self.assertEqual(sre.resolve_ticker_trading_date("NVDA", "2026-12-03", now_utc=now_utc), "2026-12-03")
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            ap = os.path.join(tmpdir, "daily_sr_anchors.json")
+            # 1) 先写入 2026-12-03 旧锚点（2026-12-03 10:00 UTC == 19:00 KST，美东/韩国同属 12-03）
+            day1_utc = datetime(2026, 12, 3, 10, 0, tzinfo=timezone.utc)
+            res1 = sre.update_daily_sr_anchors_batch(
+                [
+                    {"ticker": "KOSPI", "prev_close": 5284.58, "atr_pct": 2.2},
+                    {"ticker": "NVDA", "prev_close": 150.0, "atr_pct": 3.0},
+                ],
+                date_et="2026-12-03",
+                anchors_path=ap,
+                use_market_local_date=True,
+                now_utc=day1_utc,
+            )
+            old_kospi_r2 = res1["KOSPI"]["anchor_r2"]
+            old_nvda_r1 = res1["NVDA"]["anchor_r1"]
+
+            # 2) 次日韩国开盘 2026-12-04 09:15 KST（美东仍是 2026-12-03）：
+            #    KOSPI 必须自动跨日重算（锚定新昨收 5518.27），而 NVDA 仍锁定 2026-12-03 原锚点不漂移！
+            res2 = sre.update_daily_sr_anchors_batch(
+                [
+                    {"ticker": "KOSPI", "prev_close": 5518.27, "atr_pct": 2.2},
+                    {"ticker": "NVDA", "prev_close": 155.0, "atr_pct": 3.0},
+                ],
+                date_et="2026-12-03",
+                anchors_path=ap,
+                use_market_local_date=True,
+                now_utc=now_utc,
+            )
+            self.assertEqual(res2["KOSPI"]["date_et"], "2026-12-04")
+            self.assertAlmostEqual(res2["KOSPI"]["prev_close"], 5518.27, places=2)
+            self.assertGreater(res2["KOSPI"]["anchor_r1"], 5518.27)
+            self.assertGreater(res2["KOSPI"]["anchor_r2"], old_kospi_r2)
+            self.assertEqual(res2["NVDA"]["date_et"], "2026-12-03")
+            self.assertEqual(res2["NVDA"]["anchor_r1"], old_nvda_r1)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
