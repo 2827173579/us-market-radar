@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796394422.56,
-  "updated_at_et": "12-04 09:27 ET",
-  "updated_at_kst": "23:27 KST",
+  "updated_at_ts": 1796394533.293,
+  "updated_at_et": "12-04 09:28 ET",
+  "updated_at_kst": "23:28 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -2233,6 +2233,13 @@
     ],
     "INTC": [
       {
+        "title": "Intel shares tumble despite a surprise lifeline from Tesla chip talks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/intel-shares-tumble-despite-surprise-135801770.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:58 ET",
+        "pub_ts": 1796392681.0
+      },
+      {
         "title": "Does Intel's Server Boom Outweigh Its PC Slump?",
         "url": "https://www.trefis.com/stock/intc/articles/631348/does-intel-s-server-boom-outweigh-its-pc-slump/2026-12-04?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2259,13 +2266,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 15:14 ET",
         "pub_ts": 1796328845.0
-      },
-      {
-        "title": "AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing",
-        "url": "https://247wallst.com/investing/2026/12/03/amd-rises-6-intel-advances-4-as-chip-traders-pick-winners-nvidia-dips-as-jensen-huang-faces-senate-hearing/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 11:05 ET",
-        "pub_ts": 1796313959.0
       }
     ],
     "AXP": [
@@ -2425,11 +2425,25 @@
         "pub_ts": 1796391582.0
       },
       {
+        "title": "Tesla Receives Boost Ahead Of EU Vote After French Transport Minister Backs FSD – ‘These Technologies Can Help Make Our Roads Safer’",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tesla-receives-boost-ahead-of-eu-vote-after-french-transport-minister-backs-fsd/cN54zBzR9sc?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:09 ET",
+        "pub_ts": 1796393367.0
+      },
+      {
         "title": "Tesla Readies China FSD Launch While Elon Musk Addresses Hardware 3 Gap",
         "url": "https://finance.yahoo.com/m/26f08cf3-9f7c-3b9d-a23c-6f87cbd6d3e0/tesla-readies-china-fsd.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 08:48 ET",
-        "pub_ts": 1796392132.0
+        "time": "12-04 09:04 ET",
+        "pub_ts": 1796393072.0
+      },
+      {
+        "title": "Intel shares tumble despite a surprise lifeline from Tesla chip talks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/intel-shares-tumble-despite-surprise-135801770.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:58 ET",
+        "pub_ts": 1796392681.0
       },
       {
         "title": "Tesla's Chair Just Said No SpaceX Deal Has Been Reached. History Says It's Pretty Clear Which Stock Wins If One Is.",
@@ -2437,23 +2451,16 @@
         "source": "Yahoo Finance",
         "time": "12-04 08:00 ET",
         "pub_ts": 1796389202.0
-      },
-      {
-        "title": "Tesla’s Model 3 Was The Highest-Registered Car In The UK In November – But Chinese Automakers Keep Pressure On",
-        "url": "https://stocktwits.com/news-articles/markets/equity/tesla-model-3-was-the-highest-registered-car-in-the-uk-in-november-but-chinese-automakers-keep-pressure-on/cN54wEwR9rH?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:13 ET",
-        "pub_ts": 1796386410.0
-      },
-      {
-        "title": "SpaceX Stocks Move Lower as ARK Adds Shares Ahead of Tesla Meeting",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-stocks-move-lower-ark-121258283.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:12 ET",
-        "pub_ts": 1796386378.0
       }
     ],
     "HPE": [
+      {
+        "title": "Hewlett Packard Enterprise Orders Surge, but Supply Constraints Threaten Revenue Growth",
+        "url": "https://www.marketbeat.com/instant-alerts/event-hewlett-packard-enterprise-orders-surge-but-supply-constraints-threaten-revenue-growth-2026-12-04/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:12 ET",
+        "pub_ts": 1796393542.0
+      },
       {
         "title": "HPE Expands Networking Portfolio With Agentic AI Tools, New Access Switch and Enhanced Security Features",
         "url": "https://investorshub.advfn.com/market-news/article/41213/hpe-expands-networking-portfolio-with-agentic-ai-tools-new-access-switch-and-enhanced-security-features?.tsrc=rss",
@@ -2481,13 +2488,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 04:30 ET",
         "pub_ts": 1796290200.0
-      },
-      {
-        "title": "SAS accelerates secure, simplified enterprise AI capabilities with HPE",
-        "url": "https://finance.yahoo.com/technology/ai/articles/sas-accelerates-secure-simplified-enterprise-070000547.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 02:00 ET",
-        "pub_ts": 1796281200.0
       }
     ],
     "OKLO": [
@@ -3476,15 +3476,15 @@
     "RKLB": 1796394422.5598972,
     "FLY": 1796394422.5598972,
     "LUNR": 1796394422.5598972,
-    "NASA": 1796392883.2648473,
-    "KO": 1796392883.2648473,
-    "INTC": 1796392883.2648473,
-    "AXP": 1796392883.2648473,
+    "NASA": 1796394533.2925222,
+    "KO": 1796394533.2925222,
+    "INTC": 1796394533.2925222,
+    "AXP": 1796394533.2925222,
     "VRT": 1796393360.9027696,
-    "DELL": 1796392883.2648473,
-    "CEG": 1796392883.2648473,
-    "TSLA": 1796392883.2648473,
-    "HPE": 1796392883.2648473,
+    "DELL": 1796394533.2925222,
+    "CEG": 1796394533.2925222,
+    "TSLA": 1796394533.2925222,
+    "HPE": 1796394533.2925222,
     "OKLO": 1796393360.9027696,
     "FPS": 1796393360.9027696,
     "MU": 1796393360.9027696,
