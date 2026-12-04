@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796393517.973,
-  "updated_at_et": "12-04 09:11 ET",
-  "updated_at_kst": "23:11 KST",
+  "updated_at_ts": 1796393743.803,
+  "updated_at_et": "12-04 09:15 ET",
+  "updated_at_kst": "23:15 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -24,6 +24,22 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204221309503800",
+      "title": "【“美联储传声筒”：非农数据令人困惑 美联储明年继续加息与否取决于下周CPI】 12月4…",
+      "summary": "【“美联储传声筒”：非农数据令人困惑 美联储明年继续加息与否取决于下周CPI】 12月4日讯，“美联储传声筒”Nick Timiraos就非农数据表示：11月的非农就业报告使美联储仍有望在下周加息，而是否进一步加息则取决于即将公布的通胀数据。非农报告令人困惑。就业增长弱于预期，但失业率却降至2025年1月以来最低水平。对美联储而言，关键在于哪种趋势更重要。这些因素都不会改变下周的决策，尤其是在美联储9月加息以来，通胀一直强于预期。美联储主席沃什曾提醒不应过度解读任何单一报告。下周将公布的11月CPI报告将对官员们如何看待明年初的进一步加息产生更大影响。",
+      "keywords": [
+        "美联储",
+        "加息",
+        "非农",
+        "CPI"
+      ],
+      "pub_ts": 1796393589.0,
+      "time_et": "12-04 09:13 ET",
+      "time_bj": "22:13 BJ",
+      "time_kst": "23:13 KST",
+      "time_display": "09:13 ET / 22:13 BJ"
+    },
     {
       "id": "20261204220807663800",
       "title": "一周热榜精选：负非农为美联储上难度！AI密码学危机引发资金转向",
@@ -367,19 +383,6 @@
       "time_bj": "21:13 BJ",
       "time_kst": "22:13 KST",
       "time_display": "08:13 ET / 21:13 BJ"
-    },
-    {
-      "id": "20261204211120535800",
-      "title": "SC原油主力合约跌超3%，现报587.8元/桶。",
-      "summary": "SC原油主力合约跌超3%，现报587.8元/桶。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796389880.0,
-      "time_et": "12-04 08:11 ET",
-      "time_bj": "21:11 BJ",
-      "time_kst": "22:11 KST",
-      "time_display": "08:11 ET / 21:11 BJ"
     }
   ],
   "ticker_news": {
@@ -1199,39 +1202,39 @@
     ],
     "GOOGL": [
       {
+        "title": "ObservePoint Helps Enterprises Inventory Post-Quantum-Encryption Across Websites and Third-Party Vendors",
+        "url": "https://finance.yahoo.com/technology/ai/articles/observepoint-helps-enterprises-inventory-post-135700572.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:57 ET",
+        "pub_ts": 1796392620.0
+      },
+      {
+        "title": "Trade Desk jumps 8% as YouTube considers opening ad inventory to third parties",
+        "url": "https://finance.yahoo.com/media-advertising/articles/trade-desk-jumps-8-youtube-134227334.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:42 ET",
+        "pub_ts": 1796391747.0
+      },
+      {
+        "title": "Alphabet Stock Is 29% Off Its High as Waymo Eyes a $140 Billion Valuation",
+        "url": "https://247wallst.com/investing/2026/12/04/alphabet-stock-is-29-off-its-high-as-waymo-eyes-a-140-billion-valuation/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:37 ET",
+        "pub_ts": 1796391424.0
+      },
+      {
+        "title": "Prediction: DTE Energy Stock Could Deliver a Surprise Over the Next Year",
+        "url": "https://247wallst.com/investing/2026/12/04/prediction-dte-energy-stock-could-deliver-a-surprise-over-the-next-year/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:34 ET",
+        "pub_ts": 1796391252.0
+      },
+      {
         "title": "These 3 Cybersecurity Stocks Could Be the Biggest Winners of the Encryption Scare",
         "url": "https://www.fool.com/investing/2026/12/04/these-3-cybersecurity-stocks-could-be-the-biggest-winners-of-the-encryption-scare/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-04 08:31 ET",
         "pub_ts": 1796391062.0
-      },
-      {
-        "title": "What Changed In Alphabet's Story?",
-        "url": "https://www.trefis.com/stock/googl/articles/631409/alphabet-no-longer-talks-about-reengineering-its-costs/2026-12-04?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 08:12 ET",
-        "pub_ts": 1796389936.0
-      },
-      {
-        "title": "Anthropic Stock Joins Nasdaq 100 As Encryption Warning Draws Attention",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-joins-nasdaq-100-131021413.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 08:10 ET",
-        "pub_ts": 1796389821.0
-      },
-      {
-        "title": "Post-Quantum Calls for Immediate Deployment of Quantum-Safe Security as AI Advances Accelerate Cryptographic Threats",
-        "url": "https://finance.yahoo.com/technology/ai/articles/post-quantum-calls-immediate-deployment-122400881.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:24 ET",
-        "pub_ts": 1796387040.0
-      },
-      {
-        "title": "A Third of All Claude Usage Is Anthropic’s “Own Internal Usage,” per Dwarkesh Patel. But There’s a Price",
-        "url": "https://www.tikr.com/blog/a-third-of-all-claude-usage-is-anthropics-own-internal-usage-per-dwarkesh-patel-but-theres-a-price?ref=yahoofinance&tlnk=yf-261204-w53cfxqv&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:20 ET",
-        "pub_ts": 1796386838.0
       }
     ],
     "ASML": [
@@ -1310,13 +1313,6 @@
     ],
     "META": [
       {
-        "title": "Nvidia admits its chips reach China: What that costs shareholders",
-        "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 17:13 ET",
-        "pub_ts": 1796335982.0
-      },
-      {
         "title": "Meta Wants AI Beyond Your Phone. Smart Glasses May Be Just the Beginning",
         "url": "https://finance.yahoo.com/technology/articles/meta-wants-ai-beyond-phone-121657278.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1343,6 +1339,13 @@
         "source": "Yahoo Finance",
         "time": "12-04 03:15 ET",
         "pub_ts": 1796372122.0
+      },
+      {
+        "title": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
+        "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-cant-find-price-buy-oracle-potential-worldcom-msft-tops-cloud-picks-amzn-meta-goog/cN540uNR9Az?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 21:39 ET",
+        "pub_ts": 1796351951.0
       }
     ],
     "AAPL": [
@@ -1458,6 +1461,13 @@
     ],
     "CRWV": [
       {
+        "title": "What Is Core Scientific Getting For All That Spending?",
+        "url": "https://www.trefis.com/stock/corz/articles/631448/core-scientific-spends-far-more-than-it-brings-in/2026-12-04?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:49 ET",
+        "pub_ts": 1796392159.0
+      },
+      {
         "title": "Microsoft, Oracle, Nvidia, Anthropic, and More Stocks That Explain Today’s Market",
         "url": "https://finance.yahoo.com/m/ab741ddd-753f-3629-a770-be733b57a690/microsoft%2C-oracle%2C-nvidia%2C.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1484,13 +1494,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 04:13 ET",
         "pub_ts": 1796375622.0
-      },
-      {
-        "title": "Neocloud Stocks Emerge From Bloodbath In December — Have AI Cloud Fears Eased?",
-        "url": "https://stocktwits.com/news-articles/markets/equity/neocloud-stocks-emerge-from-bloodbath-in-december-have-ai-cloud-fears-eased/cN54ponR9rl?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 03:48 ET",
-        "pub_ts": 1796374139.0
       }
     ],
     "NBIS": [
@@ -1606,6 +1609,13 @@
     ],
     "APLD": [
       {
+        "title": "Applied Digital Cratered by 34% in 2026: The Top Active Analyst Prediction Says 335% Gains Await Today’s Buyers",
+        "url": "https://247wallst.com/investing/2026/12/04/applied-digital-cratered-by-34-in-2026-the-top-active-analyst-prediction-says-335-gains-await-todays-buyers/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:45 ET",
+        "pub_ts": 1796391915.0
+      },
+      {
         "title": "Applied Digital (APLD) Sees North Dakota Data Center Demand Rise After State Restrictions",
         "url": "https://finance.yahoo.com/technology/ai/articles/applied-digital-apld-sees-north-052118298.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1632,13 +1642,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 11:44 ET",
         "pub_ts": 1796229841.0
-      },
-      {
-        "title": "Applied Digital Soars 10% as Lake Street Calls Its ChronoScale Spin-Off a “Rapidly Scaling Neocloud”",
-        "url": "https://www.tikr.com/blog/applied-digital-soars-10-as-lake-street-calls-its-chronoscale-spin-off-a-rapidly-scaling-neocloud?ref=yahoofinance&tlnk=yf-261201-q2vwhvw4&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 16:28 ET",
-        "pub_ts": 1796160512.0
       }
     ],
     "VST": [
@@ -1754,6 +1757,20 @@
     ],
     "MRVL": [
       {
+        "title": "Intel shares tumble despite a surprise lifeline from Tesla chip talks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/intel-shares-tumble-despite-surprise-135801770.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:58 ET",
+        "pub_ts": 1796392681.0
+      },
+      {
+        "title": "Is Marvell Stock a Buy Right Now?",
+        "url": "https://www.fool.com/investing/2026/12/04/is-marvell-stock-a-buy-right-now/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:57 ET",
+        "pub_ts": 1796392622.0
+      },
+      {
         "title": "The Zacks Analyst Blog Highlights Eli Lilly, Mastercard, Marvell and Spruce Power",
         "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-eli-070500739.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1773,20 +1790,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 16:26 ET",
         "pub_ts": 1796333160.0
-      },
-      {
-        "title": "Marvell Rises 5% as Chip Stocks Rebound, but Investors Still Doubt the Lumentum Math",
-        "url": "https://www.tikr.com/blog/marvell-rises-5-as-chip-stocks-rebound-but-investors-still-doubt-the-lumentum-math?ref=yahoofinance&tlnk=yf-261203-wjxwvw33&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 16:12 ET",
-        "pub_ts": 1796332327.0
-      },
-      {
-        "title": "The Biggest AI Opportunity of 2027 Might Not Be Where You Think",
-        "url": "https://247wallst.com/investing/2026/12/03/the-biggest-ai-opportunity-of-2027-might-not-be-where-you-think/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 13:33 ET",
-        "pub_ts": 1796322791.0
       }
     ],
     "AXTI": [
@@ -2642,6 +2645,13 @@
     ],
     "WDC": [
       {
+        "title": "Western Digital Corporation (WDC) is Attracting Investor Attention: Here is What You Should Know",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-corporation-wdc-attracting-130003644.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:00 ET",
+        "pub_ts": 1796389203.0
+      },
+      {
         "title": "Western Digital Sees No Demand Slowdown, Discusses Supply Deals Through 2031",
         "url": "https://www.marketbeat.com/instant-alerts/event-western-digital-sees-no-demand-slowdown-discusses-supply-deals-through-2031-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2661,13 +2671,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 11:00 ET",
         "pub_ts": 1796227204.0
-      },
-      {
-        "title": "Zacks Investment Ideas feature highlights: Western Digital and Sandisk",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-064800578.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 01:48 ET",
-        "pub_ts": 1796194080.0
       },
       {
         "title": "Goldman Sachs Just Downgraded Seagate With a $700 Target, and It’s Not About Demand",
@@ -3451,29 +3454,29 @@
     "AVGO": 1796393360.9027696,
     "AMAT": 1796393360.9027696,
     "QCOM": 1796393360.9027696,
-    "MSFT": 1796392167.2797015,
-    "GOOGL": 1796392167.2797015,
+    "MSFT": 1796393743.8030255,
+    "GOOGL": 1796393743.8030255,
     "ASML": 1796393360.9027696,
     "KOSPI": 1796393360.9027696,
-    "META": 1796392167.2797015,
-    "AAPL": 1796392167.2797015,
-    "AMZN": 1796392167.2797015,
-    "PLTR": 1796392167.2797015,
-    "CRWV": 1796392167.2797015,
-    "NBIS": 1796392167.2797015,
-    "NOW": 1796392167.2797015,
-    "BE": 1796392167.2797015,
-    "APLD": 1796392167.2797015,
-    "VST": 1796392167.2797015,
-    "COHR": 1796392167.2797015,
-    "CRDO": 1796392167.2797015,
-    "MRVL": 1796392167.2797015,
-    "AXTI": 1796392167.2797015,
-    "AAOI": 1796392167.2797015,
-    "LITE": 1796392167.2797015,
-    "GLW": 1796392167.2797015,
+    "META": 1796393743.8030255,
+    "AAPL": 1796393743.8030255,
+    "AMZN": 1796393743.8030255,
+    "PLTR": 1796393743.8030255,
+    "CRWV": 1796393743.8030255,
+    "NBIS": 1796393743.8030255,
+    "NOW": 1796393743.8030255,
+    "BE": 1796393743.8030255,
+    "APLD": 1796393743.8030255,
+    "VST": 1796393743.8030255,
+    "COHR": 1796393743.8030255,
+    "CRDO": 1796393743.8030255,
+    "MRVL": 1796393743.8030255,
+    "AXTI": 1796393743.8030255,
+    "AAOI": 1796393743.8030255,
+    "LITE": 1796393743.8030255,
+    "GLW": 1796393743.8030255,
     "ASTS": 1796392731.3949375,
-    "FN": 1796392167.2797015,
+    "FN": 1796393743.8030255,
     "SPCX": 1796392731.3949375,
     "RKLB": 1796392731.3949375,
     "FLY": 1796392731.3949375,
@@ -3491,10 +3494,10 @@
     "FPS": 1796393360.9027696,
     "MU": 1796393360.9027696,
     "SKHY": 1796393360.9027696,
-    "WDC": 1796392167.2797015,
-    "STX": 1796392167.2797015,
-    "MSTR": 1796392167.2797015,
-    "SNDK": 1796392167.2797015,
+    "WDC": 1796393743.8030255,
+    "STX": 1796393743.8030255,
+    "MSTR": 1796393743.8030255,
+    "SNDK": 1796393743.8030255,
     "CRWD": 1796392497.9877257,
     "BTC-USD": 1796392497.9877257,
     "COIN": 1796392497.9877257,
