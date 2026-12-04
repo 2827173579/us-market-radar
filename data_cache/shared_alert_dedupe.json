@@ -8231,9 +8231,13 @@
     "2026-12-04:SR_ANCHOR:SOXS:R2:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796403576.2937458
+    },
+    "2026-12-04:BLUE_BAND:XAUUSD:BREAK_ABOVE_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796403682.7697382
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796403559.102677,
-  "updated_at": "2026-12-04T16:59:36.294295+00:00"
+  "last_heartbeat_ts": 1796403625.887842,
+  "updated_at": "2026-12-04T17:01:22.769961+00:00"
 }
