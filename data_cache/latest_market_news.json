@@ -1,8 +1,28 @@
 {
-  "updated_at_ts": 1796360354.767,
-  "updated_at_et": "12-03 23:59 ET",
-  "updated_at_kst": "13:59 KST",
-  "macro_calendar": [],
+  "updated_at_ts": 1796360603.299,
+  "updated_at_et": "12-04 00:03 ET",
+  "updated_at_kst": "14:03 KST",
+  "macro_calendar": [
+    {
+      "event_id": "1599869",
+      "name": "美国11月非农就业人口变动(万人)",
+      "country": "美国",
+      "star": 5,
+      "pub_time_ts": 1796391000.0,
+      "pub_time_et": "12-04 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "16.5万人",
+      "forecast": "9万人",
+      "actual": "待公布",
+      "unit": "万人",
+      "status": "upcoming",
+      "minutes_left": 507,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "wscn"
+    }
+  ],
   "macro_flashes": [
     {
       "id": "20261204125325740800",
@@ -3487,7 +3507,7 @@
     "SAMSUNG": 1796359567.6790936
   },
   "opex_shield": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "active": false,
     "timing": "NONE",
     "kind": "NONE",
@@ -3495,19 +3515,19 @@
     "opex_date": "2026-12-18",
     "next_opex_date": "2026-12-18",
     "next_is_quad_witching": true,
-    "days_to_opex": 15,
+    "days_to_opex": 14,
     "badge": "",
     "headline": "",
     "detail": ""
   },
   "calendar_banner": {
-    "level": "idle_with_flash",
-    "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (23:53 ET / 12:53 BJ) [美联储] [黄金]：美银认为，美联储紧缩周期尚未结束，预计金价重返5000美元要等到2027年底甚至2028。白银受到光伏行业需求减弱拖累，未来上涨可能更依赖黄金走势。点击查看",
-    "event_name": "",
-    "minutes_left": 0,
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 507 分钟（12-04 08:30 ET / 22:30 KST）",
+    "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国11月非农就业人口变动(万人)",
+    "minutes_left": 507,
     "opex_shield": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "active": false,
       "timing": "NONE",
       "kind": "NONE",
@@ -3515,7 +3535,7 @@
       "opex_date": "2026-12-18",
       "next_opex_date": "2026-12-18",
       "next_is_quad_witching": true,
-      "days_to_opex": 15,
+      "days_to_opex": 14,
       "badge": "",
       "headline": "",
       "detail": ""
