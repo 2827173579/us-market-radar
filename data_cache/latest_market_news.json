@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796368689.407,
-  "updated_at_et": "12-04 02:18 ET",
-  "updated_at_kst": "16:18 KST",
+  "updated_at_ts": 1796368757.187,
+  "updated_at_et": "12-04 02:19 ET",
+  "updated_at_kst": "16:19 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 372,
+      "minutes_left": 371,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -938,6 +938,13 @@
     ],
     "NVDA": [
       {
+        "title": "Passport Portfolio: Wall Street Weathers Nvidia Fallout This Week As Korean Stocks Lead Asian Peers Amid AI Frenzy",
+        "url": "https://stocktwits.com/news-articles/markets/equity/spy-qqq-dia-asian-markets-south-korea-leads-ai-frenzy/cN54nVtR9r0?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 01:54 ET",
+        "pub_ts": 1796367241.0
+      },
+      {
         "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
         "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63861647/stock-market-will-sp-500-open-up-or-down-today-88?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -964,13 +971,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 00:14 ET",
         "pub_ts": 1796361262.0
-      },
-      {
-        "title": "AP Top Financial News at 12:36 a.m. EST",
-        "url": "https://finance.yahoo.com/economy/articles/ap-top-financial-news-12-050000189.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 00:00 ET",
-        "pub_ts": 1796360400.0
       }
     ],
     "TSM": [
@@ -2721,6 +2721,13 @@
         "pub_ts": 1796315597.0
       },
       {
+        "title": "Metaplanet May Sell 6,600 Bitcoin: Is It Following Strategy's Playbook or Panicking?",
+        "url": "https://beincrypto.com/metaplanet-may-sell-bitcoin-strategy/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 01:42 ET",
+        "pub_ts": 1796366566.0
+      },
+      {
         "title": "Strategy Inc. (MSTR) is Losing Wall Street Confidence",
         "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-inc-mstr-losing-wall-023950178.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2740,13 +2747,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 17:16 ET",
         "pub_ts": 1796336201.0
-      },
-      {
-        "title": "Strategy (MSTR) Hit By Crypto And Index Pressure, Is It Now A Bargain?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-hit-crypto-index-221342499.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 17:13 ET",
-        "pub_ts": 1796336022.0
       }
     ],
     "SNDK": [
@@ -3432,27 +3432,27 @@
     "IWM": 1796368120.2916899,
     "SOXX": 1796368120.2916899,
     "SPY": 1796368120.2916899,
-    "QQQ": 1796367220.6776416,
+    "QQQ": 1796368757.186917,
     "KORU": 1796368120.2916899,
     "SOXL": 1796368120.2916899,
     "SMH": 1796368120.2916899,
-    "KSTR": 1796367220.6776416,
-    "TLT": 1796367220.6776416,
-    "SQQQ": 1796367220.6776416,
-    "GLD": 1796367220.6776416,
-    "IGV": 1796367220.6776416,
-    "SOXS": 1796367220.6776416,
-    "VIXY": 1796367220.6776416,
-    "NVDA": 1796367220.6776416,
-    "TSM": 1796367220.6776416,
-    "AMD": 1796367220.6776416,
-    "AVGO": 1796367220.6776416,
-    "AMAT": 1796367220.6776416,
-    "QCOM": 1796367220.6776416,
+    "KSTR": 1796368757.186917,
+    "TLT": 1796368757.186917,
+    "SQQQ": 1796368757.186917,
+    "GLD": 1796368757.186917,
+    "IGV": 1796368757.186917,
+    "SOXS": 1796368757.186917,
+    "VIXY": 1796368757.186917,
+    "NVDA": 1796368757.186917,
+    "TSM": 1796368757.186917,
+    "AMD": 1796368757.186917,
+    "AVGO": 1796368757.186917,
+    "AMAT": 1796368757.186917,
+    "QCOM": 1796368757.186917,
     "MSFT": 1796367525.0866864,
     "GOOGL": 1796367525.0866864,
-    "ASML": 1796367220.6776416,
-    "KOSPI": 1796367220.6776416,
+    "ASML": 1796368757.186917,
+    "KOSPI": 1796368757.186917,
     "META": 1796367525.0866864,
     "AAPL": 1796367525.0866864,
     "AMZN": 1796367525.0866864,
@@ -3487,12 +3487,12 @@
     "HPE": 1796368120.2916899,
     "OKLO": 1796368120.2916899,
     "FPS": 1796368120.2916899,
-    "MU": 1796367220.6776416,
-    "SKHY": 1796367220.6776416,
-    "WDC": 1796367220.6776416,
-    "STX": 1796367220.6776416,
-    "MSTR": 1796367220.6776416,
-    "SNDK": 1796367220.6776416,
+    "MU": 1796368757.186917,
+    "SKHY": 1796368757.186917,
+    "WDC": 1796368757.186917,
+    "STX": 1796368757.186917,
+    "MSTR": 1796368757.186917,
+    "SNDK": 1796368757.186917,
     "CRWD": 1796367525.0866864,
     "BTC-USD": 1796367525.0866864,
     "COIN": 1796367525.0866864,
@@ -3529,10 +3529,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 372 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 371 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 372,
+    "minutes_left": 371,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
