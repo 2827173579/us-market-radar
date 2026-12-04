@@ -6894,7 +6894,7 @@
     },
     "2026-12-04:BLUE_BAND:SAMSUNG:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796344143.7592616
+      "ts": 1796350700.0646238
     },
     "2026-12-03:RKLB/SOXX:5M_ENTRY": {
       "device": "PC",
@@ -7055,9 +7055,13 @@
     "2026-12-03:TSM/VRT/AXP:5M_ENTRY": {
       "device": "PC",
       "ts": 1796349837.2144084
+    },
+    "2026-12-04:SR_ANCHOR:KOSPI:R1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796350701.5653746
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796350641.5834577,
-  "updated_at": "2026-12-04T02:17:21.583509+00:00"
+  "last_heartbeat_ts": 1796350684.282865,
+  "updated_at": "2026-12-04T02:18:21.566199+00:00"
 }
