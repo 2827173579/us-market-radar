@@ -161,8 +161,12 @@ class TestMarkTSentinel(unittest.TestCase):
 
     def test_partial_merge_cross_day_replace_and_channel_commands(self):
         self.assertEqual(mts.parse_channel_command("列表"), {"cmd": "list"})
+        self.assertEqual(mts.parse_channel_command("<@1234567890> 复盘"), {"cmd": "distill_stats"})
         self.assertEqual(mts.parse_channel_command("清空"), {"cmd": "clear"})
         self.assertEqual(mts.parse_channel_command("删 aehr mu"), {"cmd": "remove", "tickers": ["AEHR", "MU"]})
+        m_at = mts.parse_mark_message("<@1234567890> mu 止损改 690.5")
+        self.assertEqual(len(m_at), 1)
+        self.assertEqual((m_at[0]["ticker"], m_at[0]["stop"]), ("MU", 690.5))
 
         lq = {"session": "REGULAR", "q": {"MU": {"p": 730.0}, "COHR": {"p": 255.0}, "AMD": {"p": 470.0}, "NVDA": {"p": 140.0}}}
         snap = {"session_code": "REGULAR", "tickers": {}}

@@ -122,6 +122,10 @@ def _save_json_atomic(path: str, payload: Dict[str, Any]) -> None:
     os.replace(tmp, path)
 
 
+def _strip_leading_mentions(text: str) -> str:
+    return re.sub(r"^(?:\s*<@!?\d+>\s*)+", "", str(text or "")).strip()
+
+
 def parse_channel_command(text: str) -> Optional[Dict[str, Any]]:
     """
     识别频道快捷管理指令：
@@ -130,7 +134,7 @@ def parse_channel_command(text: str) -> Optional[Dict[str, Any]]:
       - 删 AEHR / 删除 AEHR COHR / 移除 AEHR -> {"cmd": "remove", "tickers": ["AEHR", ...]}
       - 复盘 / 蒸馏统计 / distill / review -> {"cmd": "distill_stats"}
     """
-    s = str(text or "").strip()
+    s = _strip_leading_mentions(text)
     if not s:
         return None
     low = s.lower()
@@ -164,7 +168,7 @@ def parse_mark_message(text: str) -> List[Dict[str, Any]]:
     order: List[str] = []
 
     for raw_line in str(text).splitlines():
-        line = raw_line.strip()
+        line = _strip_leading_mentions(raw_line)
         if not line:
             continue
         # 去掉常见项目符号前缀
