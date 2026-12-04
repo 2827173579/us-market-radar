@@ -1,29 +1,42 @@
 {
-  "updated_at_ts": 1796392016.77,
-  "updated_at_et": "12-04 08:46 ET",
-  "updated_at_kst": "22:46 KST",
+  "updated_at_ts": 1796392093.16,
+  "updated_at_et": "12-04 08:48 ET",
+  "updated_at_kst": "22:48 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Non-Farm Employment Change_2026-12-04T08:30:00-05:00",
-      "name": "美国Non-Farm Employment Change",
-      "country": "USD",
+      "event_id": "1599869",
+      "name": "美国11月非农就业人口变动(万人)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796391000.0,
       "pub_time_et": "12-04 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "165K",
-      "forecast": "92K",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "previous": "16.5万人",
+      "forecast": "9万人",
+      "actual": "-0.6万人",
+      "unit": "万人",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "就业放缓低于预期（强化降息预期 · 关注衰退风险）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204214659764800",
+      "title": "美国非农就业“急刹车”！11月报告还有何看点？",
+      "summary": "美国就业市场变天？新增岗位突然转负，历史数据大幅下修！此次数据还有何看点？",
+      "keywords": [
+        "非农"
+      ],
+      "pub_ts": 1796392019.0,
+      "time_et": "12-04 08:46 ET",
+      "time_bj": "21:46 BJ",
+      "time_kst": "22:46 KST",
+      "time_display": "08:46 ET / 21:46 BJ"
+    },
     {
       "id": "20261204214125352800",
       "title": "美国总统特朗普：英伟达(NVDA.O)的下一代芯片远胜Blackwell。",
@@ -362,20 +375,6 @@
       "time_bj": "20:42 BJ",
       "time_kst": "21:42 KST",
       "time_display": "07:42 ET / 20:42 BJ"
-    },
-    {
-      "id": "20261204203159747800",
-      "title": "决战非农！“低招低裁”的脆弱局面能延长多久？报告将定下2027年政策基调",
-      "summary": "12月加息已充分计价，这份非农难改本月决议，却要检验“劳动力极具韧性”的叙事。油价回落已给通胀一层缓冲，就业一旦转弱，市场对“更高更久”的押注就会松动。",
-      "keywords": [
-        "加息",
-        "非农"
-      ],
-      "pub_ts": 1796387519.0,
-      "time_et": "12-04 07:31 ET",
-      "time_bj": "20:31 BJ",
-      "time_kst": "21:31 KST",
-      "time_display": "07:31 ET / 20:31 BJ"
     }
   ],
   "ticker_news": {
@@ -3526,10 +3525,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Non-Farm Employment Change】· 距公布约 0 分钟（12-04 08:30 ET / 22:30 KST）",
-    "detail": "前值 165K ｜ 预期 92K ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Non-Farm Employment Change",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国11月非农就业人口变动(万人)】· 公布值 -0.6万人（前值 16.5万人 / 预期 9万人）",
+    "detail": "就业放缓低于预期（强化降息预期 · 关注衰退风险） · 12-04 08:30 ET / 22:30 KST",
+    "event_name": "美国11月非农就业人口变动(万人)",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-04",
