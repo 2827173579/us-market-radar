@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796373052.677,
-  "updated_at_et": "12-04 03:30 ET",
-  "updated_at_kst": "17:30 KST",
+  "updated_at_ts": 1796373091.77,
+  "updated_at_et": "12-04 03:31 ET",
+  "updated_at_kst": "17:31 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 300,
+      "minutes_left": 299,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -1718,6 +1718,13 @@
     ],
     "CRDO": [
       {
+        "title": "Credo Technology Group Holding And 2 Other Undervalued Tech Stocks",
+        "url": "https://finance.yahoo.com/technology/articles/credo-technology-group-holding-2-081347166.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 03:13 ET",
+        "pub_ts": 1796372027.0
+      },
+      {
         "title": "Credo Technology Group Holding (CRDO) Stock Sees Modest Fair Value Cut As Analysts Trim Targets",
         "url": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-group-holding-crdo-011143270.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1744,16 +1751,16 @@
         "source": "Yahoo Finance",
         "time": "12-03 12:03 ET",
         "pub_ts": 1796317418.0
-      },
-      {
-        "title": "CRDO Optical Ramp Adds Revenue Engines but Tests Near-Term Margins",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/crdo-optical-ramp-adds-revenue-151700056.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 10:17 ET",
-        "pub_ts": 1796311020.0
       }
     ],
     "MRVL": [
+      {
+        "title": "The Zacks Analyst Blog Highlights Eli Lilly, Mastercard, Marvell and Spruce Power",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-eli-070500739.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 02:05 ET",
+        "pub_ts": 1796367900.0
+      },
       {
         "title": "Marvell (MRVL) Makes a Buy Case Even for the Reluctant AI Bull",
         "url": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-makes-buy-case-222802549.html?.tsrc=rss",
@@ -1781,13 +1788,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 13:33 ET",
         "pub_ts": 1796322791.0
-      },
-      {
-        "title": "Marvell (MRVL) Stock Fair Value Falls As Analysts Weigh AI Outlook And Lumentum Deal",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-mrvl-stock-fair-value-181101016.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 13:11 ET",
-        "pub_ts": 1796321461.0
       }
     ],
     "AXTI": [
@@ -3452,29 +3452,29 @@
     "AVGO": 1796372757.6914806,
     "AMAT": 1796372757.6914806,
     "QCOM": 1796372757.6914806,
-    "MSFT": 1796371586.4668543,
-    "GOOGL": 1796371586.4668543,
+    "MSFT": 1796373091.7701173,
+    "GOOGL": 1796373091.7701173,
     "ASML": 1796372757.6914806,
     "KOSPI": 1796372757.6914806,
-    "META": 1796371586.4668543,
-    "AAPL": 1796371586.4668543,
-    "AMZN": 1796371586.4668543,
-    "PLTR": 1796371586.4668543,
-    "CRWV": 1796371586.4668543,
-    "NBIS": 1796371586.4668543,
-    "NOW": 1796371586.4668543,
-    "BE": 1796371586.4668543,
-    "APLD": 1796371586.4668543,
-    "VST": 1796371586.4668543,
-    "COHR": 1796371586.4668543,
-    "CRDO": 1796371586.4668543,
-    "MRVL": 1796371586.4668543,
-    "AXTI": 1796371586.4668543,
-    "AAOI": 1796371586.4668543,
-    "LITE": 1796371586.4668543,
-    "GLW": 1796371586.4668543,
+    "META": 1796373091.7701173,
+    "AAPL": 1796373091.7701173,
+    "AMZN": 1796373091.7701173,
+    "PLTR": 1796373091.7701173,
+    "CRWV": 1796373091.7701173,
+    "NBIS": 1796373091.7701173,
+    "NOW": 1796373091.7701173,
+    "BE": 1796373091.7701173,
+    "APLD": 1796373091.7701173,
+    "VST": 1796373091.7701173,
+    "COHR": 1796373091.7701173,
+    "CRDO": 1796373091.7701173,
+    "MRVL": 1796373091.7701173,
+    "AXTI": 1796373091.7701173,
+    "AAOI": 1796373091.7701173,
+    "LITE": 1796373091.7701173,
+    "GLW": 1796373091.7701173,
     "ASTS": 1796372124.1579628,
-    "FN": 1796371586.4668543,
+    "FN": 1796373091.7701173,
     "SPCX": 1796372124.1579628,
     "RKLB": 1796372124.1579628,
     "FLY": 1796372124.1579628,
@@ -3492,10 +3492,10 @@
     "FPS": 1796372757.6914806,
     "MU": 1796372757.6914806,
     "SKHY": 1796372757.6914806,
-    "WDC": 1796371586.4668543,
-    "STX": 1796371586.4668543,
-    "MSTR": 1796371586.4668543,
-    "SNDK": 1796371586.4668543,
+    "WDC": 1796373091.7701173,
+    "STX": 1796373091.7701173,
+    "MSTR": 1796373091.7701173,
+    "SNDK": 1796373091.7701173,
     "CRWD": 1796371768.6673791,
     "BTC-USD": 1796371768.6673791,
     "COIN": 1796371768.6673791,
@@ -3532,10 +3532,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 300 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 299 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 300,
+    "minutes_left": 299,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
