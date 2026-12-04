@@ -1,29 +1,42 @@
 {
-  "updated_at_ts": 1796382096.968,
-  "updated_at_et": "12-04 06:01 ET",
-  "updated_at_kst": "20:01 KST",
+  "updated_at_ts": 1796382371.668,
+  "updated_at_et": "12-04 06:06 ET",
+  "updated_at_kst": "20:06 KST",
   "macro_calendar": [
     {
-      "event_id": "1599869",
-      "name": "美国11月非农就业人口变动(万人)",
-      "country": "美国",
+      "event_id": "ff_Non-Farm Employment Change_2026-12-04T08:30:00-05:00",
+      "name": "美国Non-Farm Employment Change",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796391000.0,
       "pub_time_et": "12-04 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "16.5万人",
-      "forecast": "9万人",
+      "previous": "165K",
+      "forecast": "92K",
       "actual": "待公布",
-      "unit": "万人",
+      "unit": "",
       "status": "upcoming",
-      "minutes_left": 149,
+      "minutes_left": 144,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204190536794800",
+      "title": "【大唐电信：抗量子密码芯片相关研发处于预研阶段尚未产品化】 12月4日讯，大唐电信公告，…",
+      "summary": "【大唐电信：抗量子密码芯片相关研发处于预研阶段尚未产品化】 12月4日讯，大唐电信公告，公司股票交易在2026年12月2日和3日连续2个交易日收盘价格涨幅偏离值累计达到20%，属于股票交易价格异常波动的情形，公司已于2026年12月4日披露了股票交易异常波动公告。2026年12月4日，公司股票价格以涨停价收盘，自2026年12月1日收盘以来，公司A股股票收盘价格累计涨幅约33.06%。公司注意到近期市场对抗量子密码概念的关注，目前公司抗量子密码芯片相关研发处于预研阶段，尚未实现产品化。公司2026年前三季度营业收入较去年同期下滑13.68%，归属于上市公司股东的净利润亏损1.47亿元。",
+      "keywords": [
+        "芯片"
+      ],
+      "pub_ts": 1796382336.0,
+      "time_et": "12-04 06:05 ET",
+      "time_bj": "19:05 BJ",
+      "time_kst": "20:05 KST",
+      "time_display": "06:05 ET / 19:05 BJ"
+    },
     {
       "id": "20261204184259180800",
       "title": "非农携加息预期考验风险资产，东京示警为金银注入反弹悬念 | 每日市场观察12.04",
@@ -373,20 +386,6 @@
       "time_bj": "15:11 BJ",
       "time_kst": "16:11 KST",
       "time_display": "02:11 ET / 15:11 BJ"
-    },
-    {
-      "id": "20261204150706359800",
-      "title": "挂单报告：国际现货黄金现价附近挂单稀疏 美日警惕两大空单密集区",
-      "summary": "根据最新经纪商挂单数据，国际现货黄金持续下行，现价附近挂单稀疏；美日下方警惕两大空单挂单密集区……点击查看最新报告",
-      "keywords": [
-        "现货黄金",
-        "黄金"
-      ],
-      "pub_ts": 1796368026.0,
-      "time_et": "12-04 02:07 ET",
-      "time_bj": "15:07 BJ",
-      "time_kst": "16:07 KST",
-      "time_display": "02:07 ET / 15:07 BJ"
     }
   ],
   "ticker_news": {
@@ -950,8 +949,15 @@
         "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 05:25 ET",
-        "pub_ts": 1796379934.0
+        "time": "12-04 05:51 ET",
+        "pub_ts": 1796381468.0
+      },
+      {
+        "title": "Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms",
+        "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-slide-as-ai-fears-rattle-tech-stocks-nvda-s-amzn-in-focus-while-jobs-data-looms/cN54txXR9rp?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 05:49 ET",
+        "pub_ts": 1796381370.0
       },
       {
         "title": "President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks",
@@ -973,13 +979,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 04:52 ET",
         "pub_ts": 1796377929.0
-      },
-      {
-        "title": "Nvidia Stock Drops. It’s More Than Just Huang’s Bruising Trip to Congress.",
-        "url": "https://finance.yahoo.com/m/f0363f37-a907-3488-80bd-cb1c375d4eb1/nvidia-stock-drops.-it%E2%80%99s-more.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 04:50 ET",
-        "pub_ts": 1796377800.0
       }
     ],
     "TSM": [
@@ -1028,6 +1027,13 @@
         "pub_ts": 1796328683.0
       },
       {
+        "title": "Global AI chip stocks fall on report OpenAI revenue missed internal target",
+        "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 05:42 ET",
+        "pub_ts": 1796380930.0
+      },
+      {
         "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
         "url": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1047,13 +1053,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 11:05 ET",
         "pub_ts": 1796313959.0
-      },
-      {
-        "title": "AMD Jumps 8% on Waymo Deal. Its Robotaxi Chips Live in a $1.1 Billion Segment",
-        "url": "https://www.tikr.com/blog/amd-jumps-8-on-waymo-deal-its-robotaxi-chips-live-in-a-1-1-billion-segment?ref=yahoofinance&tlnk=yf-261203-vhmxpww9&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 10:35 ET",
-        "pub_ts": 1796312137.0
       }
     ],
     "AVGO": [
@@ -3318,15 +3317,15 @@
         "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 05:25 ET",
-        "pub_ts": 1796379934.0
+        "time": "12-04 05:51 ET",
+        "pub_ts": 1796381468.0
       },
       {
         "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
         "url": "https://finance.yahoo.com/m/efed5da5-0a61-3c28-b0f3-42ca1bd67437/openai-revenue-report-revives.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 05:13 ET",
-        "pub_ts": 1796379225.0
+        "time": "12-04 05:47 ET",
+        "pub_ts": 1796381264.0
       },
       {
         "title": "Market Chatter: Disclosures From Anthropic, OpenAI Led to US NSA's Encryption Warnings",
@@ -3441,27 +3440,27 @@
     "IWM": 1796381708.7569342,
     "SOXX": 1796381708.7569342,
     "SPY": 1796381708.7569342,
-    "QQQ": 1796380616.7716393,
+    "QQQ": 1796382371.6680617,
     "KORU": 1796381708.7569342,
     "SOXL": 1796381708.7569342,
     "SMH": 1796381708.7569342,
-    "KSTR": 1796380616.7716393,
-    "TLT": 1796380616.7716393,
-    "SQQQ": 1796380616.7716393,
-    "GLD": 1796380616.7716393,
-    "IGV": 1796380616.7716393,
-    "SOXS": 1796380616.7716393,
-    "VIXY": 1796380616.7716393,
-    "NVDA": 1796380616.7716393,
-    "TSM": 1796380616.7716393,
-    "AMD": 1796380616.7716393,
-    "AVGO": 1796380616.7716393,
-    "AMAT": 1796380616.7716393,
-    "QCOM": 1796380616.7716393,
+    "KSTR": 1796382371.6680617,
+    "TLT": 1796382371.6680617,
+    "SQQQ": 1796382371.6680617,
+    "GLD": 1796382371.6680617,
+    "IGV": 1796382371.6680617,
+    "SOXS": 1796382371.6680617,
+    "VIXY": 1796382371.6680617,
+    "NVDA": 1796382371.6680617,
+    "TSM": 1796382371.6680617,
+    "AMD": 1796382371.6680617,
+    "AVGO": 1796382371.6680617,
+    "AMAT": 1796382371.6680617,
+    "QCOM": 1796382371.6680617,
     "MSFT": 1796381070.5826576,
     "GOOGL": 1796381070.5826576,
-    "ASML": 1796380616.7716393,
-    "KOSPI": 1796380616.7716393,
+    "ASML": 1796382371.6680617,
+    "KOSPI": 1796382371.6680617,
     "META": 1796381070.5826576,
     "AAPL": 1796381070.5826576,
     "AMZN": 1796381070.5826576,
@@ -3489,15 +3488,15 @@
     "KO": 1796381785.7003417,
     "INTC": 1796381785.7003417,
     "AXP": 1796381785.7003417,
-    "VRT": 1796380616.7716393,
+    "VRT": 1796382371.6680617,
     "DELL": 1796381785.7003417,
     "CEG": 1796381785.7003417,
     "TSLA": 1796381785.7003417,
     "HPE": 1796381785.7003417,
-    "OKLO": 1796380616.7716393,
-    "FPS": 1796380616.7716393,
-    "MU": 1796380616.7716393,
-    "SKHY": 1796380616.7716393,
+    "OKLO": 1796382371.6680617,
+    "FPS": 1796382371.6680617,
+    "MU": 1796382371.6680617,
+    "SKHY": 1796382371.6680617,
     "WDC": 1796381070.5826576,
     "STX": 1796381070.5826576,
     "MSTR": 1796381070.5826576,
@@ -3516,7 +3515,7 @@
     "XOM": 1796381708.7569342,
     "PEP": 1796381708.7569342,
     "CAT": 1796381708.7569342,
-    "ANT": 1796380616.7716393,
+    "ANT": 1796382371.6680617,
     "XAUUSD": 1796381708.7569342,
     "TQQQ": 1796381708.7569342,
     "SKHYNIX": 1796381708.7569342,
@@ -3538,10 +3537,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 149 分钟（12-04 08:30 ET / 22:30 KST）",
-    "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 149,
+    "headline": "📅 今日美股重磅预告【美国Non-Farm Employment Change】· 距公布约 144 分钟（12-04 08:30 ET / 22:30 KST）",
+    "detail": "前值 165K ｜ 预期 92K ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Non-Farm Employment Change",
+    "minutes_left": 144,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
