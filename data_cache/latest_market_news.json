@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796375253.88,
-  "updated_at_et": "12-04 04:07 ET",
-  "updated_at_kst": "18:07 KST",
+  "updated_at_ts": 1796375344.562,
+  "updated_at_et": "12-04 04:09 ET",
+  "updated_at_kst": "18:09 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 263,
+      "minutes_left": 261,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2387,6 +2387,13 @@
     ],
     "CEG": [
       {
+        "title": "The Zacks Analyst Blog Highlights Constellation Energy, Cummins and Eaton",
+        "url": "https://finance.yahoo.com/energy/articles/zacks-analyst-blog-highlights-constellation-073800340.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 02:38 ET",
+        "pub_ts": 1796369880.0
+      },
+      {
         "title": "Why Is Constellation Energy (CEG) Back In Focus For AI Power Demand?",
         "url": "https://finance.yahoo.com/energy/articles/why-constellation-energy-ceg-back-150943481.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2413,13 +2420,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 13:25 ET",
         "pub_ts": 1796235924.0
-      },
-      {
-        "title": "Is Constellation Energy Stock Now An Nvidia Bet?",
-        "url": "https://www.trefis.com/stock/ceg/articles/630411/is-constellation-energy-stock-now-an-nvidia-bet/2026-12-02?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 08:21 ET",
-        "pub_ts": 1796217672.0
       }
     ],
     "TSLA": [
@@ -3482,15 +3482,15 @@
     "RKLB": 1796375253.8796074,
     "FLY": 1796375253.8796074,
     "LUNR": 1796375253.8796074,
-    "NASA": 1796373755.2792134,
-    "KO": 1796373755.2792134,
-    "INTC": 1796373755.2792134,
-    "AXP": 1796373755.2792134,
+    "NASA": 1796375344.5616088,
+    "KO": 1796375344.5616088,
+    "INTC": 1796375344.5616088,
+    "AXP": 1796375344.5616088,
     "VRT": 1796374287.6704044,
-    "DELL": 1796373755.2792134,
-    "CEG": 1796373755.2792134,
-    "TSLA": 1796373755.2792134,
-    "HPE": 1796373755.2792134,
+    "DELL": 1796375344.5616088,
+    "CEG": 1796375344.5616088,
+    "TSLA": 1796375344.5616088,
+    "HPE": 1796375344.5616088,
     "OKLO": 1796374287.6704044,
     "FPS": 1796374287.6704044,
     "MU": 1796374287.6704044,
@@ -3535,10 +3535,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 263 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 261 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 263,
+    "minutes_left": 261,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
