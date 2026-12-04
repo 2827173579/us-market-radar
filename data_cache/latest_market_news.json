@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796365485.858,
-  "updated_at_et": "12-04 01:24 ET",
-  "updated_at_kst": "15:24 KST",
+  "updated_at_ts": 1796365550.588,
+  "updated_at_et": "12-04 01:25 ET",
+  "updated_at_kst": "15:25 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 426,
+      "minutes_left": 425,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -940,6 +940,13 @@
     ],
     "NVDA": [
       {
+        "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63861647/stock-market-will-sp-500-open-up-or-down-today-88?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 00:58 ET",
+        "pub_ts": 1796363919.0
+      },
+      {
         "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
         "url": "https://finance.yahoo.com/markets/articles/asian-shares-fall-us-stocks-053600516.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -959,13 +966,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 00:14 ET",
         "pub_ts": 1796361262.0
-      },
-      {
-        "title": "AP Top Extended Financial Headlines at 12:36 a.m. EST",
-        "url": "https://finance.yahoo.com/economy/articles/ap-top-extended-financial-headlines-050000928.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 00:00 ET",
-        "pub_ts": 1796360400.0
       },
       {
         "title": "AP Top Financial News at 12:36 a.m. EST",
@@ -1021,6 +1021,13 @@
         "pub_ts": 1796328683.0
       },
       {
+        "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+        "url": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 01:10 ET",
+        "pub_ts": 1796364613.0
+      },
+      {
         "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues",
         "url": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1040,13 +1047,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 10:35 ET",
         "pub_ts": 1796312137.0
-      },
-      {
-        "title": "Advanced Micro (AMD) Down 6.4% Since Last Earnings Report: Can It Rebound?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-amd-down-6-153007249.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 10:30 ET",
-        "pub_ts": 1796311807.0
       }
     ],
     "AVGO": [
@@ -1056,6 +1056,13 @@
         "source": "Yahoo Finance",
         "time": "12-03 15:11 ET",
         "pub_ts": 1796328683.0
+      },
+      {
+        "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+        "url": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 01:10 ET",
+        "pub_ts": 1796364613.0
       },
       {
         "title": "Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus",
@@ -1077,13 +1084,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 15:05 ET",
         "pub_ts": 1796328300.0
-      },
-      {
-        "title": "Broadcom vs. NVIDIA: One AI Giant May Offer Investors a Better Opportunity Heading Into 2027",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/03/broadcom-vs-nvidia-one-ai-giant-may-offer-investors-a-better-opportunity-heading-into-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 13:12 ET",
-        "pub_ts": 1796321537.0
       }
     ],
     "AMAT": [
@@ -3434,27 +3434,27 @@
     "IWM": 1796364931.4830184,
     "SOXX": 1796364931.4830184,
     "SPY": 1796364931.4830184,
-    "QQQ": 1796364032.4659007,
+    "QQQ": 1796365550.588334,
     "KORU": 1796364931.4830184,
     "SOXL": 1796364931.4830184,
     "SMH": 1796364931.4830184,
-    "KSTR": 1796364032.4659007,
-    "TLT": 1796364032.4659007,
-    "SQQQ": 1796364032.4659007,
-    "GLD": 1796364032.4659007,
-    "IGV": 1796364032.4659007,
-    "SOXS": 1796364032.4659007,
-    "VIXY": 1796364032.4659007,
-    "NVDA": 1796364032.4659007,
-    "TSM": 1796364032.4659007,
-    "AMD": 1796364032.4659007,
-    "AVGO": 1796364032.4659007,
-    "AMAT": 1796364032.4659007,
-    "QCOM": 1796364032.4659007,
+    "KSTR": 1796365550.588334,
+    "TLT": 1796365550.588334,
+    "SQQQ": 1796365550.588334,
+    "GLD": 1796365550.588334,
+    "IGV": 1796365550.588334,
+    "SOXS": 1796365550.588334,
+    "VIXY": 1796365550.588334,
+    "NVDA": 1796365550.588334,
+    "TSM": 1796365550.588334,
+    "AMD": 1796365550.588334,
+    "AVGO": 1796365550.588334,
+    "AMAT": 1796365550.588334,
+    "QCOM": 1796365550.588334,
     "MSFT": 1796364446.7772083,
     "GOOGL": 1796364446.7772083,
-    "ASML": 1796364032.4659007,
-    "KOSPI": 1796364032.4659007,
+    "ASML": 1796365550.588334,
+    "KOSPI": 1796365550.588334,
     "META": 1796364446.7772083,
     "AAPL": 1796364446.7772083,
     "AMZN": 1796364446.7772083,
@@ -3489,12 +3489,12 @@
     "HPE": 1796364931.4830184,
     "OKLO": 1796364931.4830184,
     "FPS": 1796364931.4830184,
-    "MU": 1796364032.4659007,
-    "SKHY": 1796364032.4659007,
-    "WDC": 1796364032.4659007,
-    "STX": 1796364032.4659007,
-    "MSTR": 1796364032.4659007,
-    "SNDK": 1796364032.4659007,
+    "MU": 1796365550.588334,
+    "SKHY": 1796365550.588334,
+    "WDC": 1796365550.588334,
+    "STX": 1796365550.588334,
+    "MSTR": 1796365550.588334,
+    "SNDK": 1796365550.588334,
     "CRWD": 1796364446.7772083,
     "BTC-USD": 1796364446.7772083,
     "COIN": 1796364446.7772083,
@@ -3531,10 +3531,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 426 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 425 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 426,
+    "minutes_left": 425,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
