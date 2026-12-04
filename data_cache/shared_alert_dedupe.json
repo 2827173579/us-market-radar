@@ -5674,7 +5674,7 @@
     },
     "2026-12-03:DIA:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796344438.49589
+      "ts": 1796348025.1792443
     },
     "2026-12-03:BLUE_BAND:SPY:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
@@ -7003,9 +7003,21 @@
     "2026-12-03:XAUUSD/TSM/IWM/CRDO:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
       "ts": 1796347915.1676788
+    },
+    "JIN10_FLASH:20261204093022278800": {
+      "device": "PC",
+      "ts": 1796347919.3659403
+    },
+    "2026-12-03:overnight": {
+      "device": "PC",
+      "ts": 1796347996.05721
+    },
+    "2026-12-04:SR_ANCHOR:BTC-USD:S2:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796348025.6414957
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796347674.6635673,
-  "updated_at": "2026-12-04T01:31:55.167726+00:00"
+  "last_heartbeat_ts": 1796347930.4595966,
+  "updated_at": "2026-12-04T01:33:45.641568+00:00"
 }
