@@ -7150,7 +7150,7 @@
     },
     "2026-12-04:BLUE_BAND:XAUUSD:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796360637.259879
+      "ts": 1796374996.6417048
     },
     "JIN10_FLASH:20261204115119160800": {
       "device": "PC",
@@ -7439,9 +7439,21 @@
     "2026-12-04:MSTR/COIN/NOW:STOP_LOSS": {
       "device": "PC",
       "ts": 1796374605.6214914
+    },
+    "JIN10_FLASH:20261204170030333800": {
+      "device": "PC",
+      "ts": 1796374917.004706
+    },
+    "JIN10_FLASH:20261204170134662800": {
+      "device": "PC",
+      "ts": 1796374917.9693904
+    },
+    "2026-12-04:DEFENSIVE_FLIGHT:red:+6.6": {
+      "device": "PC",
+      "ts": 1796374991.9546626
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796374769.6712937,
-  "updated_at": "2026-12-04T08:59:29.671353+00:00"
+  "last_heartbeat_ts": 1796374926.777059,
+  "updated_at": "2026-12-04T09:03:16.641756+00:00"
 }

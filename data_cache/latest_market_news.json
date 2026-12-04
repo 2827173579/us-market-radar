@@ -1,29 +1,58 @@
 {
-  "updated_at_ts": 1796374795.579,
-  "updated_at_et": "12-04 03:59 ET",
-  "updated_at_kst": "17:59 KST",
+  "updated_at_ts": 1796374967.671,
+  "updated_at_et": "12-04 04:02 ET",
+  "updated_at_kst": "18:02 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Non-Farm Employment Change_2026-12-04T08:30:00-05:00",
-      "name": "美国Non-Farm Employment Change",
-      "country": "USD",
+      "event_id": "1599869",
+      "name": "美国11月非农就业人口变动(万人)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796391000.0,
       "pub_time_et": "12-04 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "165K",
-      "forecast": "92K",
+      "previous": "16.5万人",
+      "forecast": "9万人",
       "actual": "待公布",
-      "unit": "",
+      "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 271,
+      "minutes_left": 268,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204170134662800",
+      "title": "高盛超六成客户押注原油下跌，交易台却逆势布局布油上行敞口｜原油头条",
+      "summary": "在布油曲线呈近月升水、美联储降息预期面临重估及霍尔木兹海峡风险未消的背景下，高盛策略师警告若明年海湾供应锐减，2027年春季布油均价或触及这一峰值。",
+      "keywords": [
+        "美联储",
+        "降息",
+        "原油"
+      ],
+      "pub_ts": 1796374894.0,
+      "time_et": "12-04 04:01 ET",
+      "time_bj": "17:01 BJ",
+      "time_kst": "18:01 KST",
+      "time_display": "04:01 ET / 17:01 BJ"
+    },
+    {
+      "id": "20261204170030333800",
+      "title": "英伟达(NVDA.O)美股盘前下跌4%。",
+      "summary": "英伟达(NVDA.O)美股盘前下跌4%。",
+      "keywords": [
+        "英伟达",
+        "美股"
+      ],
+      "pub_ts": 1796374830.0,
+      "time_et": "12-04 04:00 ET",
+      "time_bj": "17:00 BJ",
+      "time_kst": "18:00 KST",
+      "time_display": "04:00 ET / 17:00 BJ"
+    },
     {
       "id": "20261204162650218800",
       "title": "【阿里开源Qwen4-35B-A3B 平头哥真武芯片提供大规模推理服务】 12月4日讯，…",
@@ -355,32 +384,6 @@
       "time_bj": "13:56 BJ",
       "time_kst": "14:56 KST",
       "time_display": "00:56 ET / 13:56 BJ"
-    },
-    {
-      "id": "20261204135418800800",
-      "title": "【日本央行警惕明年通胀压力进一步加剧，市场或低估加息风险】 12月4日讯，据路透援引知情…",
-      "summary": "【日本央行警惕明年通胀压力进一步加剧，市场或低估加息风险】 12月4日讯，据路透援引知情人士透露，日本央行预计，受生产者成本居高不下、食品通胀再度抬头、日元疲软以及政府大规模支出等因素影响，明年物价压力将进一步加剧。这些风险可能促使日本央行加息幅度超过市场目前的预期。三名了解日本央行内部想法的人士表示，央行内部部分官员担心，明年通胀可能大幅攀升，而市场或许低估了这一风险。不过，日本央行认为，出现可能冲击经济的工资与物价螺旋式上涨的可能性不大。其中一名知情人士表示：“总体而言，考虑到多项因素都可能推动通胀上升，日本央行目前的关注重点已明确转向物价上行风险。”另外两名知情人士也表达了相同看法。",
-      "keywords": [
-        "加息"
-      ],
-      "pub_ts": 1796363658.0,
-      "time_et": "12-04 00:54 ET",
-      "time_bj": "13:54 BJ",
-      "time_kst": "14:54 KST",
-      "time_display": "00:54 ET / 13:54 BJ"
-    },
-    {
-      "id": "20261204134446545800",
-      "title": "韩国交易所对KOSPI指数启动“侧车”机制，暂停KOSPI程序卖盘。此前已对韩国创业板指…",
-      "summary": "韩国交易所对KOSPI指数启动“侧车”机制，暂停KOSPI程序卖盘。此前已对韩国创业板指（KOSDAQ） 启动侧车机制。",
-      "keywords": [
-        "KOSPI"
-      ],
-      "pub_ts": 1796363086.0,
-      "time_et": "12-04 00:44 ET",
-      "time_bj": "13:44 BJ",
-      "time_kst": "14:44 KST",
-      "time_display": "00:44 ET / 13:44 BJ"
     }
   ],
   "ticker_news": {
@@ -2791,6 +2794,13 @@
     ],
     "CRWD": [
       {
+        "title": "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-salesforce-074600231.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 02:46 ET",
+        "pub_ts": 1796370360.0
+      },
+      {
         "title": "Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day",
         "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-buys-stake-in-crcl-coin-stocks-amid-crypto-selloff-offloads-technology-stocks-for-a-second-day/cN54ZKnR9rQ?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2817,16 +2827,30 @@
         "source": "Yahoo Finance",
         "time": "12-03 15:59 ET",
         "pub_ts": 1796331576.0
-      },
-      {
-        "title": "3 Reasons to Hold Zscaler Through the CrowdStrike Deal",
-        "url": "https://www.fool.com/investing/2026/12/03/3-reasons-to-hold-zscaler-through-the-crowdstrike-deal/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 13:19 ET",
-        "pub_ts": 1796321942.0
       }
     ],
     "BTC-USD": [
+      {
+        "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
+        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 03:55 ET",
+        "pub_ts": 1796374538.0
+      },
+      {
+        "title": "Benjamin Cowen Warns of $30,000 Bitcoin Crash as ETFs Shed $716M Ahead of US Jobs Report",
+        "url": "https://www.ccn.com/news/crypto/bitcoin-30k-benjamin-cowen-etfs-shed-us-jobs-report/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 03:35 ET",
+        "pub_ts": 1796373338.0
+      },
+      {
+        "title": "Asian tech sinks as ChatGPT report sparks fresh AI panic",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 03:33 ET",
+        "pub_ts": 1796373203.0
+      },
       {
         "title": "Bitcoin Slide Puts Yubico Stock and Encryption Shares Back on Investor Screens",
         "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slide-puts-yubico-stock-081220236.html?.tsrc=rss",
@@ -2835,32 +2859,11 @@
         "pub_ts": 1796371940.0
       },
       {
-        "title": "Asian tech sinks as ChatGPT report sparks fresh AI panic",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html?.tsrc=rss",
+        "title": "Congress sends Trump bill making bitcoin miners and data centers pay their own grid costs",
+        "url": "https://cryptonews.com/news/congress-bill-bitcoin-miners-grid-costs/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 02:19 ET",
-        "pub_ts": 1796368743.0
-      },
-      {
-        "title": "Metaplanet May Sell 6,600 Bitcoin: Is It Following Strategy's Playbook or Panicking?",
-        "url": "https://beincrypto.com/metaplanet-may-sell-bitcoin-strategy/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 01:42 ET",
-        "pub_ts": 1796366566.0
-      },
-      {
-        "title": "Trump Hails ‘Monumental’ Law Making AI Giants, Bitcoin Miners Pay More for Grid Upgrades",
-        "url": "https://finance.yahoo.com/economy/policy/articles/trump-hails-monumental-law-making-061030170.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 01:10 ET",
-        "pub_ts": 1796364630.0
-      },
-      {
-        "title": "Bitcoin price outlook: How will quantum cryptography concerns play out?",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-outlook-quantum-cryptography-061020920.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 01:10 ET",
-        "pub_ts": 1796364620.0
+        "time": "12-04 03:10 ET",
+        "pub_ts": 1796371829.0
       }
     ],
     "COIN": [
@@ -3496,12 +3499,12 @@
     "STX": 1796374639.405172,
     "MSTR": 1796374639.405172,
     "SNDK": 1796374639.405172,
-    "CRWD": 1796373328.3834548,
-    "BTC-USD": 1796373328.3834548,
-    "COIN": 1796373328.3834548,
-    "LLY": 1796373328.3834548,
+    "CRWD": 1796374967.6705017,
+    "BTC-USD": 1796374967.6705017,
+    "COIN": 1796374967.6705017,
+    "LLY": 1796374967.6705017,
     "ORCL": 1796373625.0743992,
-    "MRNA": 1796373328.3834548,
+    "MRNA": 1796374967.6705017,
     "MCD": 1796373625.0743992,
     "NKE": 1796373625.0743992,
     "V": 1796373625.0743992,
@@ -3532,10 +3535,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Non-Farm Employment Change】· 距公布约 271 分钟（12-04 08:30 ET / 22:30 KST）",
-    "detail": "前值 165K ｜ 预期 92K ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Non-Farm Employment Change",
-    "minutes_left": 271,
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 268 分钟（12-04 08:30 ET / 22:30 KST）",
+    "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国11月非农就业人口变动(万人)",
+    "minutes_left": 268,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
