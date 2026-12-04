@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796378202.893,
-  "updated_at_et": "12-04 04:56 ET",
-  "updated_at_kst": "18:56 KST",
+  "updated_at_ts": 1796378279.185,
+  "updated_at_et": "12-04 04:57 ET",
+  "updated_at_kst": "18:57 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,13 +17,28 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 214,
+      "minutes_left": 213,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204175554209800",
+      "title": "Anthropic将于12月纳入纳指100，或吸引127亿美元资金",
+      "summary": "Anthropic将于12月21日正式纳入纳斯达克100指数。此次调整将带来约127亿美元的被动买入需求，但其指数权重可能受到流通股规模限制。点击查看…",
+      "keywords": [
+        "纳斯达克",
+        "Anthropic",
+        "纳指"
+      ],
+      "pub_ts": 1796378154.0,
+      "time_et": "12-04 04:55 ET",
+      "time_bj": "17:55 BJ",
+      "time_kst": "18:55 KST",
+      "time_display": "04:55 ET / 17:55 BJ"
+    },
     {
       "id": "20261204175159167800",
       "title": "财料",
@@ -368,19 +383,6 @@
       "time_bj": "14:52 BJ",
       "time_kst": "15:52 KST",
       "time_display": "01:52 ET / 14:52 BJ"
-    },
-    {
-      "id": "20261204143325501800",
-      "title": "英伟达股价基本无视黄仁勋听证会！期权市场更现诡异一幕",
-      "summary": "黄仁勋在美国参议院听证会上遭遇两党议员严厉质询，但英伟达股价反应相对平淡，期权市场更是出现罕见一幕。部分分析师开始高呼买入……点击查看...",
-      "keywords": [
-        "英伟达"
-      ],
-      "pub_ts": 1796366005.0,
-      "time_et": "12-04 01:33 ET",
-      "time_bj": "14:33 BJ",
-      "time_kst": "15:33 KST",
-      "time_display": "01:33 ET / 14:33 BJ"
     }
   ],
   "ticker_news": {
@@ -3532,10 +3534,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 214 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 213 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 214,
+    "minutes_left": 213,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
