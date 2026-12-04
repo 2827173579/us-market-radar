@@ -7139,9 +7139,13 @@
     "2026-12-04:BLUE_BAND:XAUUSD:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
       "ts": 1796355000.4261723
+    },
+    "JIN10_FLASH:20261204113029401800": {
+      "device": "PC",
+      "ts": 1796355113.3656394
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796355058.0243177,
-  "updated_at": "2026-12-04T03:30:58.024369+00:00"
+  "last_heartbeat_ts": 1796355120.7008424,
+  "updated_at": "2026-12-04T03:32:00.700891+00:00"
 }
