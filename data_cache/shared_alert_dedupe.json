@@ -7079,9 +7079,13 @@
     "2026-12-03:DEFENSIVE_FLIGHT:blue:+0.5": {
       "device": "PC",
       "ts": 1796351822.9301918
+    },
+    "2026-12-04:SR_ANCHOR:SAMSUNG:S1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796351885.4978352
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796351832.7810867,
-  "updated_at": "2026-12-04T02:37:12.781135+00:00"
+  "last_heartbeat_ts": 1796351875.9766133,
+  "updated_at": "2026-12-04T02:38:05.499164+00:00"
 }
