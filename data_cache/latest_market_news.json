@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796342871.296,
-  "updated_at_et": "12-03 19:07 ET",
-  "updated_at_kst": "09:07 KST",
+  "updated_at_ts": 1796342949.768,
+  "updated_at_et": "12-03 19:09 ET",
+  "updated_at_kst": "09:09 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1997,6 +1997,13 @@
         "pub_ts": 1796333030.0
       },
       {
+        "title": "Jim Cramer backs $210 SpaceX stock target, issues strict warning",
+        "url": "https://www.thestreet.com/investing/stocks/jim-cramer-spacex-stock-target-options?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 19:00 ET",
+        "pub_ts": 1796342400.0
+      },
+      {
         "title": "TSLA-SPCX Merger Talks: No Agreement Yet, Says Tesla Board Chair",
         "url": "https://stocktwits.com/news-articles/markets/equity/tsla-spcx-merger-talks-no-agreement-yet-says-tesla-board-chair/cN5d2twR9Ao?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2009,13 +2016,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 16:58 ET",
         "pub_ts": 1796335136.0
-      },
-      {
-        "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
-        "url": "https://finance.yahoo.com/technology/articles/tesla-spacex-aren-t-merging-215821122.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 16:58 ET",
-        "pub_ts": 1796335101.0
       }
     ],
     "RKLB": [
@@ -2418,11 +2418,11 @@
         "pub_ts": 1796333030.0
       },
       {
-        "title": "Elon Musk’s Tesla chip cut sends major signal on Micron stock",
-        "url": "https://www.thestreet.com/investing/stocks/elon-musk-tesla-chip-cut-micron-stock?.tsrc=rss",
+        "title": "No Rush On Tesla Cybercab Sales Until Remote Tools Are Ready To Get It Out Of Jams, Says Elon Musk",
+        "url": "https://stocktwits.com/news-articles/markets/equity/no-rush-on-tesla-cybercab-sales-until-remote-tools-are-ready-to-get-it-out-of-jams-says-elon-musk/cN5d38aR9AA?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 18:17 ET",
-        "pub_ts": 1796339820.0
+        "time": "12-03 18:52 ET",
+        "pub_ts": 1796341972.0
       }
     ],
     "HPE": [
@@ -3292,18 +3292,18 @@
         "pub_ts": 1796334142.0
       },
       {
+        "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
+        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures%3A-stocks.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 18:46 ET",
+        "pub_ts": 1796341618.0
+      },
+      {
         "title": "Crypto billionaires reveal their quantum playbook",
         "url": "https://www.thestreet.com/crypto/markets/crypto-billionaires-reveal-their-quantum-playbook?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-03 18:30 ET",
         "pub_ts": 1796340600.0
-      },
-      {
-        "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
-        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures%3A-stocks.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 18:16 ET",
-        "pub_ts": 1796339784.0
       },
       {
         "title": "Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market",
@@ -3400,14 +3400,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796341376.6562378,
-    "IWM": 1796341376.6562378,
-    "SOXX": 1796341376.6562378,
-    "SPY": 1796341376.6562378,
+    "DIA": 1796342949.7683864,
+    "IWM": 1796342949.7683864,
+    "SOXX": 1796342949.7683864,
+    "SPY": 1796342949.7683864,
     "QQQ": 1796342062.4026384,
-    "KORU": 1796341376.6562378,
-    "SOXL": 1796341376.6562378,
-    "SMH": 1796341376.6562378,
+    "KORU": 1796342949.7683864,
+    "SOXL": 1796342949.7683864,
+    "SMH": 1796342949.7683864,
     "KSTR": 1796342062.4026384,
     "TLT": 1796342062.4026384,
     "SQQQ": 1796342062.4026384,
@@ -3442,23 +3442,23 @@
     "AAOI": 1796342151.8727195,
     "LITE": 1796342151.8727195,
     "GLW": 1796342284.7658944,
-    "ASTS": 1796341376.6562378,
+    "ASTS": 1796342949.7683864,
     "FN": 1796342151.8727195,
-    "SPCX": 1796341376.6562378,
-    "RKLB": 1796341376.6562378,
-    "FLY": 1796341376.6562378,
-    "LUNR": 1796341376.6562378,
-    "NASA": 1796341376.6562378,
-    "KO": 1796341376.6562378,
-    "INTC": 1796341376.6562378,
-    "AXP": 1796341376.6562378,
-    "VRT": 1796341376.6562378,
-    "DELL": 1796341376.6562378,
-    "CEG": 1796341376.6562378,
-    "TSLA": 1796341376.6562378,
-    "HPE": 1796341376.6562378,
-    "OKLO": 1796341376.6562378,
-    "FPS": 1796341376.6562378,
+    "SPCX": 1796342949.7683864,
+    "RKLB": 1796342949.7683864,
+    "FLY": 1796342949.7683864,
+    "LUNR": 1796342949.7683864,
+    "NASA": 1796342949.7683864,
+    "KO": 1796342949.7683864,
+    "INTC": 1796342949.7683864,
+    "AXP": 1796342949.7683864,
+    "VRT": 1796342949.7683864,
+    "DELL": 1796342949.7683864,
+    "CEG": 1796342949.7683864,
+    "TSLA": 1796342949.7683864,
+    "HPE": 1796342949.7683864,
+    "OKLO": 1796342949.7683864,
+    "FPS": 1796342949.7683864,
     "MU": 1796342062.4026384,
     "SKHY": 1796342062.4026384,
     "WDC": 1796342062.4026384,
@@ -3479,9 +3479,9 @@
     "XOM": 1796342284.7658944,
     "PEP": 1796342284.7658944,
     "CAT": 1796342284.7658944,
-    "ANT": 1796341376.6562378,
+    "ANT": 1796342949.7683864,
     "XAUUSD": 1796342284.7658944,
-    "TQQQ": 1796341376.6562378,
+    "TQQQ": 1796342949.7683864,
     "SKHYNIX": 1796342284.7658944,
     "SAMSUNG": 1796342062.4026384
   },
