@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796375648.963,
-  "updated_at_et": "12-04 04:14 ET",
-  "updated_at_kst": "18:14 KST",
+  "updated_at_ts": 1796375726.66,
+  "updated_at_et": "12-04 04:15 ET",
+  "updated_at_kst": "18:15 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,13 +17,26 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 256,
+      "minutes_left": 255,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204171351244800",
+      "title": "布伦特原油回落至91美元/桶下方，日内跌2.00%。WTI原油日内下跌1.8%，现报82…",
+      "summary": "布伦特原油回落至91美元/桶下方，日内跌2.00%。WTI原油日内下跌1.8%，现报82.81美元/桶。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796375631.0,
+      "time_et": "12-04 04:13 ET",
+      "time_bj": "17:13 BJ",
+      "time_kst": "18:13 KST",
+      "time_display": "04:13 ET / 17:13 BJ"
+    },
     {
       "id": "20261204170902672800",
       "title": "美股芯片股盘前下跌，此前有报道称OpenAI第四季度营收未达内部目标。英伟达(NVDA.…",
@@ -371,19 +384,6 @@
       "time_bj": "14:13 BJ",
       "time_kst": "15:13 KST",
       "time_display": "01:13 ET / 14:13 BJ"
-    },
-    {
-      "id": "20261204135904902800",
-      "title": "美日财长磋商未见实质行动，强劲非农恐再引爆日元抛售",
-      "summary": "美日财长就日元疲软沟通，但双方仅承诺加强协调，未释放具体干预信号，美日逼近161.50和162关键关口。若非农强劲，美元或进一步走高，日元将再度承压。点击查看",
-      "keywords": [
-        "非农"
-      ],
-      "pub_ts": 1796363944.0,
-      "time_et": "12-04 00:59 ET",
-      "time_bj": "13:59 BJ",
-      "time_kst": "14:59 KST",
-      "time_display": "00:59 ET / 13:59 BJ"
     }
   ],
   "ticker_news": {
@@ -3535,10 +3535,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 256 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 255 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 256,
+    "minutes_left": 255,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
