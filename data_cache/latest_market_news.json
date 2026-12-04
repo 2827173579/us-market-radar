@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796425365.367,
-  "updated_at_et": "12-04 18:02 ET",
-  "updated_at_kst": "08:02 KST",
+  "updated_at_ts": 1796425583.397,
+  "updated_at_et": "12-04 18:06 ET",
+  "updated_at_kst": "08:06 KST",
   "macro_calendar": [
     {
-      "event_id": "1599869",
-      "name": "美国11月非农就业人口变动(万人)",
-      "country": "美国",
+      "event_id": "ff_Non-Farm Employment Change_2026-12-04T08:30:00-05:00",
+      "name": "美国Non-Farm Employment Change",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796391000.0,
       "pub_time_et": "12-04 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "16.5万人",
-      "forecast": "9万人",
-      "actual": "-0.6万人",
-      "unit": "万人",
-      "status": "released",
+      "previous": "165K",
+      "forecast": "92K",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "就业放缓低于预期（强化降息预期 · 关注衰退风险）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -1160,11 +1160,25 @@
     ],
     "MSFT": [
       {
+        "title": "OpenAI's miss exposes the AI trade's concentration problem",
+        "url": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 17:11 ET",
+        "pub_ts": 1796422308.0
+      },
+      {
         "title": "Three money managers who won't touch crypto, and one who will",
         "url": "https://finance.yahoo.com/video/three-money-managers-who-wont-touch-crypto-and-one-who-will-185205292.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-04 13:52 ET",
         "pub_ts": 1796410325.0
+      },
+      {
+        "title": "Post-AI Encryption: What the Federal Warning Means for Your Organization, and What to Do First",
+        "url": "https://finance.yahoo.com/technology/ai/articles/post-ai-encryption-federal-warning-223500857.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 17:35 ET",
+        "pub_ts": 1796423700.0
       },
       {
         "title": "Microsoft’s (MSFT) Cloud Momentum Appears Priced In for 2027",
@@ -1179,23 +1193,23 @@
         "source": "Yahoo Finance",
         "time": "12-04 15:38 ET",
         "pub_ts": 1796416722.0
-      },
-      {
-        "title": "Bill Gates Drops Sobering Prediction About American Jobs",
-        "url": "https://finance.yahoo.com/technology/ai/articles/bill-gates-drops-sobering-prediction-201520027.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 15:15 ET",
-        "pub_ts": 1796415320.0
-      },
-      {
-        "title": "Microsoft Stocks Fall 2.9% as OpenAI Revenue Report Clouds Its 27% Stake",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-fall-2-9-192519013.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 14:25 ET",
-        "pub_ts": 1796412319.0
       }
     ],
     "GOOGL": [
+      {
+        "title": "Fortanix Provides Organizations with a Clear Path to Post-Quantum Cryptography Migration Following NSA's Call for Immediate Action",
+        "url": "https://finance.yahoo.com/technology/ai/articles/fortanix-provides-organizations-clear-path-224200910.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 17:42 ET",
+        "pub_ts": 1796424120.0
+      },
+      {
+        "title": "Post-AI Encryption: What the Federal Warning Means for Your Organization, and What to Do First",
+        "url": "https://finance.yahoo.com/technology/ai/articles/post-ai-encryption-federal-warning-223500857.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 17:35 ET",
+        "pub_ts": 1796423700.0
+      },
       {
         "title": "OpenAI's miss exposes the AI trade's concentration problem",
         "url": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html?.tsrc=rss",
@@ -1216,20 +1230,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 16:57 ET",
         "pub_ts": 1796421432.0
-      },
-      {
-        "title": "Alphabet's SpaceX Stake Is Down About $6 Billion Since Sept. 30. Here's What It's Worth Now.",
-        "url": "https://www.fool.com/investing/2026/12/04/alphabet-s-spacex-stake-is-down-about-usd6-billion-since-sept-30-here-s-what-it-s-worth-now/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 16:52 ET",
-        "pub_ts": 1796421121.0
-      },
-      {
-        "title": "Microsoft’s (MSFT) Cloud Momentum Appears Priced In for 2027",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-cloud-momentum-appears-211600384.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 16:16 ET",
-        "pub_ts": 1796418960.0
       }
     ],
     "ASML": [
@@ -1352,6 +1352,13 @@
         "pub_ts": 1796410325.0
       },
       {
+        "title": "Post-AI Encryption: What the Federal Warning Means for Your Organization, and What to Do First",
+        "url": "https://finance.yahoo.com/technology/ai/articles/post-ai-encryption-federal-warning-223500857.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 17:35 ET",
+        "pub_ts": 1796423700.0
+      },
+      {
         "title": "Apple's Biggest Cash Cow Faces Bold New Threat From Meta",
         "url": "https://finance.yahoo.com/technology/articles/apples-biggest-cash-cow-faces-201619883.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1371,22 +1378,29 @@
         "source": "Yahoo Finance",
         "time": "12-04 11:57 ET",
         "pub_ts": 1796403422.0
-      },
-      {
-        "title": "Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX",
-        "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-overtakes-tesla-hitting-1-7-trillion-market-cap-but-still-trails-space-x/cN5IBqER9sm?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 16:57 ET",
-        "pub_ts": 1796421432.0
       }
     ],
     "AMZN": [
+      {
+        "title": "OpenAI's miss exposes the AI trade's concentration problem",
+        "url": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 17:11 ET",
+        "pub_ts": 1796422308.0
+      },
       {
         "title": "Three money managers who won't touch crypto, and one who will",
         "url": "https://finance.yahoo.com/video/three-money-managers-who-wont-touch-crypto-and-one-who-will-185205292.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-04 13:52 ET",
         "pub_ts": 1796410325.0
+      },
+      {
+        "title": "Post-AI Encryption: What the Federal Warning Means for Your Organization, and What to Do First",
+        "url": "https://finance.yahoo.com/technology/ai/articles/post-ai-encryption-federal-warning-223500857.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 17:35 ET",
+        "pub_ts": 1796423700.0
       },
       {
         "title": "Amazon Maps Out NYC Delivery Shakeup In Case City Delivery Bill Passes",
@@ -1401,20 +1415,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 15:54 ET",
         "pub_ts": 1796417677.0
-      },
-      {
-        "title": "Allegiant Travel (ALGT) Pushes Free Wi Fi Plans, Is The Stock Cheap?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/allegiant-travel-algt-pushes-free-201438326.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 15:14 ET",
-        "pub_ts": 1796415278.0
-      },
-      {
-        "title": "$1,000 Invested in Amazon at Its IPO Is Worth This Much Today",
-        "url": "https://www.fool.com/investing/2026/12/04/1000-invested-in-amazon-at-its-ipo-is-worth-this-much-today/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 14:50 ET",
-        "pub_ts": 1796413802.0
       }
     ],
     "PLTR": [
@@ -1567,6 +1567,13 @@
     ],
     "BE": [
       {
+        "title": "This stock rose 35% on SpaceX anointment, with 62% potential upside, one analyst says",
+        "url": "https://financialpost.com/investing/stock-rose-35-spacex-anointment-potential-upside/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 17:45 ET",
+        "pub_ts": 1796424352.0
+      },
+      {
         "title": "Bloom Energy Has the Demand. Can It Build Fast Enough to Take Advantage?",
         "url": "https://www.fool.com/investing/2026/12/04/bloom-energy-has-the-demand-can-it-build-fast-enough-spacex/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1593,13 +1600,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 09:43 ET",
         "pub_ts": 1796395430.0
-      },
-      {
-        "title": "Is Bloom Energy (BE) A Bargain Following Its $24b SpaceX Partnership?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-bargain-following-24b-131341546.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 08:13 ET",
-        "pub_ts": 1796390021.0
       }
     ],
     "APLD": [
@@ -2751,6 +2751,13 @@
     ],
     "SNDK": [
       {
+        "title": "Stock Market Today, Dec. 4: Sandisk Rises Despite Goldman Sachs Target Cut and Competition Headlines",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-sandisk-rises-despite-goldman-sachs-target-cut-and-competition-headlines/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 17:26 ET",
+        "pub_ts": 1796423183.0
+      },
+      {
         "title": "This Is the Year's Top Stock -- and It's Not Even Close",
         "url": "https://www.fool.com/investing/2026/12/04/this-is-the-year-s-top-stock-and-it-s-not-even-close/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2777,13 +2784,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 10:17 ET",
         "pub_ts": 1796397428.0
-      },
-      {
-        "title": "SanDisk (SNDK) Pulled Back Despite Strong Results",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-pulled-back-despite-150833908.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 10:08 ET",
-        "pub_ts": 1796396913.0
       }
     ],
     "CRWD": [
@@ -3449,29 +3449,29 @@
     "AVGO": 1796424942.3793004,
     "AMAT": 1796424942.3793004,
     "QCOM": 1796424942.3793004,
-    "MSFT": 1796423930.2765849,
-    "GOOGL": 1796423930.2765849,
+    "MSFT": 1796425583.39688,
+    "GOOGL": 1796425583.39688,
     "ASML": 1796424942.3793004,
     "KOSPI": 1796424942.3793004,
-    "META": 1796423930.2765849,
-    "AAPL": 1796423930.2765849,
-    "AMZN": 1796423930.2765849,
-    "PLTR": 1796423930.2765849,
-    "CRWV": 1796423930.2765849,
-    "NBIS": 1796423930.2765849,
-    "NOW": 1796423930.2765849,
-    "BE": 1796423930.2765849,
-    "APLD": 1796423930.2765849,
-    "VST": 1796423930.2765849,
-    "COHR": 1796423930.2765849,
-    "CRDO": 1796423930.2765849,
-    "MRVL": 1796423930.2765849,
-    "AXTI": 1796423930.2765849,
-    "AAOI": 1796423930.2765849,
-    "LITE": 1796423930.2765849,
-    "GLW": 1796423930.2765849,
+    "META": 1796425583.39688,
+    "AAPL": 1796425583.39688,
+    "AMZN": 1796425583.39688,
+    "PLTR": 1796425583.39688,
+    "CRWV": 1796425583.39688,
+    "NBIS": 1796425583.39688,
+    "NOW": 1796425583.39688,
+    "BE": 1796425583.39688,
+    "APLD": 1796425583.39688,
+    "VST": 1796425583.39688,
+    "COHR": 1796425583.39688,
+    "CRDO": 1796425583.39688,
+    "MRVL": 1796425583.39688,
+    "AXTI": 1796425583.39688,
+    "AAOI": 1796425583.39688,
+    "LITE": 1796425583.39688,
+    "GLW": 1796425583.39688,
     "ASTS": 1796424535.6647992,
-    "FN": 1796423930.2765849,
+    "FN": 1796425583.39688,
     "SPCX": 1796424535.6647992,
     "RKLB": 1796424535.6647992,
     "FLY": 1796424535.6647992,
@@ -3489,10 +3489,10 @@
     "FPS": 1796424942.3793004,
     "MU": 1796424942.3793004,
     "SKHY": 1796424942.3793004,
-    "WDC": 1796423930.2765849,
-    "STX": 1796423930.2765849,
-    "MSTR": 1796423930.2765849,
-    "SNDK": 1796423930.2765849,
+    "WDC": 1796425583.39688,
+    "STX": 1796425583.39688,
+    "MSTR": 1796425583.39688,
+    "SNDK": 1796425583.39688,
     "CRWD": 1796424347.0743012,
     "BTC-USD": 1796424347.0743012,
     "COIN": 1796424347.0743012,
@@ -3528,10 +3528,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国11月非农就业人口变动(万人)】· 公布值 -0.6万人（前值 16.5万人 / 预期 9万人）",
-    "detail": "就业放缓低于预期（强化降息预期 · 关注衰退风险） · 12-04 08:30 ET / 22:30 KST",
-    "event_name": "美国11月非农就业人口变动(万人)",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Non-Farm Employment Change】· 距公布约 0 分钟（12-04 08:30 ET / 22:30 KST）",
+    "detail": "前值 165K ｜ 预期 92K ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Non-Farm Employment Change",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-04",
