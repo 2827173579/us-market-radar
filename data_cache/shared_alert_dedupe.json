@@ -6922,7 +6922,7 @@
     },
     "2026-12-04:BLUE_BAND:SAMSUNG:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796347425.4096823
+      "ts": 1796347755.3137848
     },
     "2026-12-03:GLW/BTC-USD:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
@@ -6930,7 +6930,7 @@
     },
     "2026-12-04:BLUE_BAND:SAMSUNG:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796347509.7084525
+      "ts": 1796347830.489334
     },
     "2026-12-04:BLUE_BAND:SKHYNIX:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
@@ -6999,9 +6999,13 @@
     "2026-12-03:TSM/GLW/DIA:5M_ENTRY": {
       "device": "PC",
       "ts": 1796347600.3988938
+    },
+    "2026-12-03:XAUUSD/TSM/IWM/CRDO:5M_ENTRY+STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796347915.1676788
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796347611.6513155,
-  "updated_at": "2026-12-04T01:26:51.651357+00:00"
+  "last_heartbeat_ts": 1796347674.6635673,
+  "updated_at": "2026-12-04T01:31:55.167726+00:00"
 }
