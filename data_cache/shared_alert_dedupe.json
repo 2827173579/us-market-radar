@@ -6803,9 +6803,17 @@
     "2026-12-03:XAUUSD/MU:5M_ENTRY": {
       "device": "PC",
       "ts": 1796342902.4223213
+    },
+    "2026-12-03:XAUUSD/QQQ:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796343102.7588286
+    },
+    "2026-12-04:BLUE_BAND:XAUUSD:FALL_BELOW_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796343105.6310375
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796342977.9230318,
-  "updated_at": "2026-12-04T00:09:37.923096+00:00"
+  "last_heartbeat_ts": 1796343036.508688,
+  "updated_at": "2026-12-04T00:11:45.633166+00:00"
 }
