@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796368585.175,
-  "updated_at_et": "12-04 02:16 ET",
-  "updated_at_kst": "16:16 KST",
+  "updated_at_ts": 1796368639.403,
+  "updated_at_et": "12-04 02:17 ET",
+  "updated_at_kst": "16:17 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 374,
+      "minutes_left": 373,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -3529,10 +3529,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 374 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 373 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 374,
+    "minutes_left": 373,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
