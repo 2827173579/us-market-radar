@@ -7850,11 +7850,11 @@
     },
     "2026-12-04:BLUE_BAND:QQQ:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796396387.5847945
+      "ts": 1796397600.7151854
     },
     "2026-12-04:BLUE_BAND:QQQ:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796395916.3619878
+      "ts": 1796397465.85934
     },
     "2026-12-04:SR_ANCHOR:SPY:S1:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -7870,7 +7870,7 @@
     },
     "2026-12-04:BLUE_BAND:SOXS:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796396640.496844
+      "ts": 1796397616.1367466
     },
     "2026-12-04:DEFENSIVE_FLIGHT:red:+9.6": {
       "device": "PC",
@@ -7886,11 +7886,11 @@
     },
     "2026-12-04:BLUE_BAND:SOXX:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796396358.6002533
+      "ts": 1796397377.8639235
     },
     "2026-12-04:BLUE_BAND:SOXL:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796396369.9979568
+      "ts": 1796397345.7032785
     },
     "2026-12-04:SR_ANCHOR:SQQQ:R2:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -7914,7 +7914,7 @@
     },
     "2026-12-04:BLUE_BAND:SOXX:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796396415.5668206
+      "ts": 1796397362.2808263
     },
     "2026-12-04:BLUE_BAND:SOXL:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
@@ -8031,9 +8031,25 @@
     "JIN10_FLASH:20261204231252831800": {
       "device": "PC",
       "ts": 1796397279.585891
+    },
+    "2026-12-04:SR_ANCHOR:SQQQ:R2:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796397408.2736802
+    },
+    "2026-12-04:morning_settle": {
+      "device": "PC",
+      "ts": 1796397420.2812126
+    },
+    "2026-12-04:SR_ANCHOR:SOXX:S2:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796397450.8605666
+    },
+    "2026-12-04:BLUE_BAND:SPY:RECLAIM_ABOVE_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796397629.917207
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796397288.106174,
-  "updated_at": "2026-12-04T15:15:30.505014+00:00"
+  "last_heartbeat_ts": 1796397350.4619884,
+  "updated_at": "2026-12-04T15:20:29.917265+00:00"
 }

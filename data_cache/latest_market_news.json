@@ -1,29 +1,58 @@
 {
-  "updated_at_ts": 1796397325.485,
-  "updated_at_et": "12-04 10:15 ET",
-  "updated_at_kst": "00:15 KST",
+  "updated_at_ts": 1796397579.505,
+  "updated_at_et": "12-04 10:19 ET",
+  "updated_at_kst": "00:19 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Non-Farm Employment Change_2026-12-04T08:30:00-05:00",
-      "name": "美国Non-Farm Employment Change",
-      "country": "USD",
+      "event_id": "1599869",
+      "name": "美国11月非农就业人口变动(万人)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796391000.0,
       "pub_time_et": "12-04 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "165K",
-      "forecast": "92K",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "previous": "16.5万人",
+      "forecast": "9万人",
+      "actual": "-0.6万人",
+      "unit": "万人",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "就业放缓低于预期（强化降息预期 · 关注衰退风险）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204231707031800",
+      "title": "整理：欧盘美盘重要新闻汇总（2026-12-04）",
+      "summary": "国内新闻 1. 证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见。 2. 证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见。 国际新闻 1. 英伟达据悉推迟提交10-Q文件。 2. 据悉SK海力士放弃在纽约州投资450亿美元建厂计划。 3. 美国11月非农就业意外减少6000个，失业率意外回落。 4. 铠侠拟在美上市，将回购2.2万亿日元股票抵消新股发行稀释效应。 5. 知情人士：日本央行警惕明年通胀压力进一步加剧，市场或低估加息风险。",
+      "keywords": [
+        "加息",
+        "非农",
+        "英伟达",
+        "海力士"
+      ],
+      "pub_ts": 1796397427.0,
+      "time_et": "12-04 10:17 ET",
+      "time_bj": "23:17 BJ",
+      "time_kst": "00:17 KST",
+      "time_display": "10:17 ET / 23:17 BJ"
+    },
+    {
+      "id": "20261204231651829800",
+      "title": "Markit数据显示，甲骨文(ORCL.N)5年期信贷违约掉期（CDS）扩大至新高，上涨…",
+      "summary": "Markit数据显示，甲骨文(ORCL.N)5年期信贷违约掉期（CDS）扩大至新高，上涨21.27个基点至384.87。",
+      "keywords": [
+        "甲骨文"
+      ],
+      "pub_ts": 1796397411.0,
+      "time_et": "12-04 10:16 ET",
+      "time_bj": "23:16 BJ",
+      "time_kst": "00:16 KST",
+      "time_display": "10:16 ET / 23:16 BJ"
+    },
     {
       "id": "20261204231252831800",
       "title": "美、布两油短线下跌近1美元，WTI原油日内大跌3.00%，现报81.78美元/桶。此前巴…",
@@ -360,35 +389,6 @@
       "time_bj": "21:34 BJ",
       "time_kst": "22:34 KST",
       "time_display": "08:34 ET / 21:34 BJ"
-    },
-    {
-      "id": "20261204213221936800",
-      "title": "非农数据公布后，现货黄金大涨70美元",
-      "summary": "美国非农数据公布后，现货黄金短线走高近70美元，报3704美元/盎司。现货白银短线走高1.5美元，报44.78美元/盎司。",
-      "keywords": [
-        "非农",
-        "现货黄金",
-        "黄金"
-      ],
-      "pub_ts": 1796391141.0,
-      "time_et": "12-04 08:32 ET",
-      "time_bj": "21:32 BJ",
-      "time_kst": "22:32 KST",
-      "time_display": "08:32 ET / 21:32 BJ"
-    },
-    {
-      "id": "20261204213215776800",
-      "title": "美国就业数据公布后，美国短期利率期货大幅上涨，市场削减对美联储加息的押注。",
-      "summary": "美国就业数据公布后，美国短期利率期货大幅上涨，市场削减对美联储加息的押注。",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796391135.0,
-      "time_et": "12-04 08:32 ET",
-      "time_bj": "21:32 BJ",
-      "time_kst": "22:32 KST",
-      "time_display": "08:32 ET / 21:32 BJ"
     }
   ],
   "ticker_news": {
@@ -533,11 +533,11 @@
         "pub_ts": 1796306693.0
       },
       {
-        "title": "Buy Gold Now? What $1 Million In GLD Became",
-        "url": "https://www.trefis.com/stock/gld/articles/631283/buy-gold-now-what-1-million-in-gld-became/2026-12-04?.tsrc=rss",
+        "title": "Factories Fell To 8% Of US Jobs. Offices Next?",
+        "url": "https://www.trefis.com/stock/spy/articles/631218/factories-fell-to-8-of-us-jobs-offices-next/2026-12-04?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 06:04 ET",
-        "pub_ts": 1796382297.0
+        "time": "12-04 10:03 ET",
+        "pub_ts": 1796396591.0
       }
     ],
     "QQQ": [
@@ -2022,6 +2022,13 @@
     ],
     "SPCX": [
       {
+        "title": "Tesla shareholders are still waiting for answers about a SpaceX merger",
+        "url": "https://finance.yahoo.com/video/tesla-shareholders-are-still-waiting-for-answers-about-a-spacex-merger-145030591.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:50 ET",
+        "pub_ts": 1796395830.0
+      },
+      {
         "title": "Musk Says “Data Starvation Will Be the Training Challenge Next Year.” That’s Good News for Reddit",
         "url": "https://www.tikr.com/blog/musk-says-data-starvation-will-be-the-training-challenge-next-year-thats-good-news-for-reddit?ref=yahoofinance&tlnk=yf-261204-jwmg9x4v&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2048,13 +2055,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 08:13 ET",
         "pub_ts": 1796390021.0
-      },
-      {
-        "title": "SpaceX Stock Is Taking a Hit From OpenAI’s Sales Slowdown",
-        "url": "https://finance.yahoo.com/m/f026fcde-d8a0-31fe-90b5-eacb4bb98c29/spacex-stock-is-taking-a-hit.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 08:08 ET",
-        "pub_ts": 1796389680.0
       }
     ],
     "RKLB": [
@@ -2947,6 +2947,13 @@
     ],
     "ORCL": [
       {
+        "title": "Oracle Sinks 7% as OpenAI’s Revenue Stalls at $50 Billion, Nearly 20% Below Target",
+        "url": "https://www.tikr.com/blog/oracle-sinks-7-as-openais-revenue-stalls-at-50-billion-nearly-20-below-target?ref=yahoofinance&tlnk=yf-261204-g33mr52v&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:55 ET",
+        "pub_ts": 1796396111.0
+      },
+      {
         "title": "Bloom Energy Falls 5% as OpenAI Revenue Report Revives AI Fears",
         "url": "https://www.tikr.com/blog/bloom-energy-falls-5-as-openai-revenue-report-revives-ai-fears?ref=yahoofinance&tlnk=yf-261204-52gp5r56&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2968,18 +2975,11 @@
         "pub_ts": 1796394900.0
       },
       {
-        "title": "OpenAI Revenue Hasn't Grown in 2 Months: Why US Chip Stocks Are Falling Again",
-        "url": "https://beincrypto.com/openai-revenue-stalls-chip-stocks-fall/?.tsrc=rss",
+        "title": "Why CoreWeave and Oracle Are Most Exposed From OpenAI Worries",
+        "url": "https://finance.yahoo.com/m/c900ba5f-4537-3ad5-bce7-ca280e59df2f/why-coreweave-and-oracle-are.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 09:00 ET",
-        "pub_ts": 1796392855.0
-      },
-      {
-        "title": "Asure Software and Cerdivo Announce Enterprise Payroll Tax Management Alliance",
-        "url": "https://finance.yahoo.com/small-business/articles/asure-software-cerdivo-announce-enterprise-140000910.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 09:00 ET",
-        "pub_ts": 1796392800.0
+        "time": "12-04 09:29 ET",
+        "pub_ts": 1796394540.0
       }
     ],
     "MRNA": [
@@ -3439,14 +3439,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796395933.9868731,
-    "IWM": 1796395933.9868731,
-    "SOXX": 1796395933.9868731,
-    "SPY": 1796395933.9868731,
+    "DIA": 1796397579.5049465,
+    "IWM": 1796397579.5049465,
+    "SOXX": 1796397579.5049465,
+    "SPY": 1796397579.5049465,
     "QQQ": 1796396552.9935453,
-    "KORU": 1796395933.9868731,
-    "SOXL": 1796395933.9868731,
-    "SMH": 1796395933.9868731,
+    "KORU": 1796397579.5049465,
+    "SOXL": 1796397579.5049465,
+    "SMH": 1796397579.5049465,
     "KSTR": 1796396552.9935453,
     "TLT": 1796396552.9935453,
     "SQQQ": 1796396552.9935453,
@@ -3481,12 +3481,12 @@
     "AAOI": 1796396917.0007603,
     "LITE": 1796396917.0007603,
     "GLW": 1796396917.0007603,
-    "ASTS": 1796395933.9868731,
+    "ASTS": 1796397579.5049465,
     "FN": 1796396917.0007603,
-    "SPCX": 1796395933.9868731,
-    "RKLB": 1796395933.9868731,
-    "FLY": 1796395933.9868731,
-    "LUNR": 1796395933.9868731,
+    "SPCX": 1796397579.5049465,
+    "RKLB": 1796397579.5049465,
+    "FLY": 1796397579.5049465,
+    "LUNR": 1796397579.5049465,
     "NASA": 1796396043.1837246,
     "KO": 1796396043.1837246,
     "INTC": 1796396043.1837246,
@@ -3508,21 +3508,21 @@
     "BTC-USD": 1796397202.6667972,
     "COIN": 1796397202.6667972,
     "LLY": 1796397202.6667972,
-    "ORCL": 1796395933.9868731,
+    "ORCL": 1796397579.5049465,
     "MRNA": 1796397202.6667972,
-    "MCD": 1796395933.9868731,
-    "NKE": 1796395933.9868731,
-    "V": 1796395933.9868731,
-    "JPM": 1796395933.9868731,
-    "WMT": 1796395933.9868731,
-    "XOM": 1796395933.9868731,
-    "PEP": 1796395933.9868731,
-    "CAT": 1796395933.9868731,
+    "MCD": 1796397579.5049465,
+    "NKE": 1796397579.5049465,
+    "V": 1796397579.5049465,
+    "JPM": 1796397579.5049465,
+    "WMT": 1796397579.5049465,
+    "XOM": 1796397579.5049465,
+    "PEP": 1796397579.5049465,
+    "CAT": 1796397579.5049465,
     "ANT": 1796396552.9935453,
-    "XAUUSD": 1796395933.9868731,
-    "TQQQ": 1796395933.9868731,
-    "SKHYNIX": 1796395933.9868731,
-    "SAMSUNG": 1796395933.9868731
+    "XAUUSD": 1796397579.5049465,
+    "TQQQ": 1796397579.5049465,
+    "SKHYNIX": 1796397579.5049465,
+    "SAMSUNG": 1796397579.5049465
   },
   "opex_shield": {
     "date": "2026-12-04",
@@ -3539,10 +3539,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Non-Farm Employment Change】· 距公布约 0 分钟（12-04 08:30 ET / 22:30 KST）",
-    "detail": "前值 165K ｜ 预期 92K ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Non-Farm Employment Change",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国11月非农就业人口变动(万人)】· 公布值 -0.6万人（前值 16.5万人 / 预期 9万人）",
+    "detail": "就业放缓低于预期（强化降息预期 · 关注衰退风险） · 12-04 08:30 ET / 22:30 KST",
+    "event_name": "美国11月非农就业人口变动(万人)",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-04",
