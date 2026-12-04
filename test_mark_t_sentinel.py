@@ -248,6 +248,48 @@ class TestMarkTSentinel(unittest.TestCase):
             self.assertIn("盯盘已启动", sent_embeds[0]["title"])
             self.assertIn("触发 Mark 买入点位", sent_embeds[1]["title"])
 
+    def test_slash_mark_embed_readonly_sorting_and_out_of_pool_fallback(self):
+        import discord_radar_bot as drb
+        with tempfile.TemporaryDirectory() as tmpdir:
+            wp = os.path.join(tmpdir, "mark_watch.json")
+            lq = os.path.join(tmpdir, "live_quotes.json")
+            sn = os.path.join(tmpdir, "snap.json")
+            # 空清单状态
+            emb_empty = drb.build_mark_embed_dict(watch_path=wp, live_quotes_path=lq, snapshot_path=sn)
+            self.assertIn("尚未录入", emb_empty["description"])
+
+            with open(wp, "w", encoding="utf-8") as f:
+                json.dump({
+                    "items": {
+                        "COHR": {"buy": 246.3, "sell": 259.1, "stop": 242.2, "buy_triggered": True},
+                        "SNDK": {"buy": 94.8, "sell": 99.5, "stop": 92.1, "buy_triggered": False},
+                        "NBIS": {"buy": 97.9, "sell": 104.6, "stop": 95.3, "buy_triggered": False},
+                        "AEHR": {"buy": 52.22, "sell": 56.14, "stop": 50.1, "buy_triggered": False, "last_price": 57.78},
+                    }
+                }, f)
+            with open(lq, "w", encoding="utf-8") as f:
+                json.dump({
+                    "session": "OVERNIGHT",
+                    "q": {
+                        "COHR": {"p": 270.0, "ep": 246.0},
+                        "SNDK": {"p": 101.1, "ep": 95.94},
+                        "NBIS": {"p": 114.8, "ep": 106.92},
+                    },
+                }, f)
+            with open(sn, "w", encoding="utf-8") as f:
+                json.dump({"session_code": "OVERNIGHT", "tickers": {"SNDK": {"s2": 92.0}, "COHR": {"s2": 245.9}}}, f)
+
+            emb = drb.build_mark_embed_dict(watch_path=wp, live_quotes_path=lq, snapshot_path=sn)
+            desc = emb["description"]
+            self.assertIn("共 `4` 只", desc)
+            self.assertIn("已触买 `1` 只", desc)
+            self.assertIn("逼近买点(≤1.5%) `1` 只", desc)
+            # 排序检验：已触买点 COHR 排最前 -> 逼近买点 SNDK -> 较远 NBIS -> 池外 AEHR
+            self.assertLess(desc.index("**COHR**"), desc.index("**SNDK**"))
+            self.assertLess(desc.index("**SNDK**"), desc.index("**NBIS**"))
+            self.assertIn("$57.78", desc)
+            self.assertIn("池外标的", desc)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

@@ -55,6 +55,8 @@ DEFAULT_SNAPSHOT_PATH = os.path.join(BASE_DIR, "data_cache", "latest_radar_snaps
 DEFAULT_LEDGER_PATH = os.path.join(BASE_DIR, "data_cache", "signal_ledger.json")
 DEFAULT_COPY_LEDGER_PATH = os.path.join(BASE_DIR, "data_cache", "copy_trade_ledger.json")
 DEFAULT_KOL_COPY_LEDGER_PATH = os.path.join(BASE_DIR, "data_cache", "copy_trade_ledger_kol.json")
+DEFAULT_MARK_WATCH_PATH = os.path.join(BASE_DIR, "data_cache", "mark_t_watch_state.json")
+DEFAULT_LIVE_QUOTES_PATH = os.path.join(BASE_DIR, "data_cache", "live_quotes.json")
 BOT_COOLDOWN_SECONDS = 3.0
 
 # 终端编码与实时行缓冲适配 (Windows PowerShell / CMD)
@@ -1705,6 +1707,162 @@ def build_copy_embed_dict(
     return copy_trade_engine.build_copy_trade_embed_dict(ledger_path=copy_ledger_path)
 
 
+def build_mark_embed_dict(
+    watch_path: str = DEFAULT_MARK_WATCH_PATH,
+    live_quotes_path: str = DEFAULT_LIVE_QUOTES_PATH,
+    snapshot: Optional[Dict[str, Any]] = None,
+    snapshot_path: Optional[str] = DEFAULT_SNAPSHOT_PATH,
+) -> Dict[str, Any]:
+    """
+    `/mark` 命令与 `🔄 一键刷新` 按钮纯只读视图：
+    严格只读本地 `mark_t_watch_state.json` + `live_quotes.json` (10s 实时跳价) + `latest_radar_snapshot.json`，
+    绝不发起任何外部行情 HTTP 请求，按距买点由近到远排序展示实时价与触发状态。
+    """
+    def _rd_json(p: Optional[str]) -> Dict[str, Any]:
+        if not p or not os.path.exists(p):
+            return {}
+        try:
+            with open(p, "r", encoding="utf-8") as f:
+                d = json.load(f)
+            return d if isinstance(d, dict) else {}
+        except Exception:
+            return {}
+
+    def _flt(v: Any) -> Optional[float]:
+        try:
+            if v is None or v == "" or isinstance(v, bool):
+                return None
+            fv = float(v)
+            return fv if math.isfinite(fv) else None
+        except Exception:
+            return None
+
+    def _fpx(v: Optional[float]) -> str:
+        return f"${v:,.2f}" if v is not None else "--"
+
+    try:
+        from zoneinfo import ZoneInfo
+        kst_tz = ZoneInfo("Asia/Seoul")
+    except Exception:
+        from datetime import timedelta
+        kst_tz = timezone(timedelta(hours=9))
+    now_kst = datetime.now(kst_tz).strftime("%m-%d %H:%M:%S KST")
+
+    st = _rd_json(watch_path)
+    items = st.get("items") if isinstance(st.get("items"), dict) else {}
+    if not items:
+        return {
+            "title": "📋 Mark 今日正T 实时点位看板",
+            "description": "当前尚未录入今日 Mark 点位。管理员在 `#mark提示` 粘贴点位后即可在此一键刷新实时价。",
+            "color": 0x64748B,
+            "footer": {"text": f"纯只读实时看板 · 刷新于 {now_kst}"},
+        }
+
+    lq = _rd_json(live_quotes_path)
+    lq_map = lq.get("q") or lq.get("quotes") or {}
+    snap_doc = snapshot if isinstance(snapshot, dict) else _rd_json(snapshot_path)
+    snap_tickers = snap_doc.get("tickers") if isinstance(snap_doc.get("tickers"), dict) else {}
+    session_code = str(lq.get("session") or snap_doc.get("session_code") or "REGULAR").upper()
+
+    sess_cn_map = {
+        "REGULAR": "盘中现价",
+        "PRE_MARKET": "盘前薄盘",
+        "POST_MARKET": "盘后薄盘",
+        "OVERNIGHT": "夜盘薄盘",
+        "WEEKEND": "休市参考",
+        "HOLIDAY": "休市参考",
+    }
+    sess_lbl = sess_cn_map.get(session_code, "实时价")
+
+    rows: List[Tuple[int, float, str]] = []
+    triggered_buy_cnt = 0
+    near_buy_cnt = 0
+
+    for tk_raw, w in items.items():
+        if not isinstance(w, dict):
+            continue
+        tk = str(tk_raw).upper()
+        buy_p = _flt(w.get("buy"))
+        sell_p = _flt(w.get("sell"))
+        stop_p = _flt(w.get("stop"))
+
+        lq_it = lq_map.get(tk) if isinstance(lq_map, dict) else None
+        s_it = snap_tickers.get(tk) if isinstance(snap_tickers, dict) else None
+
+        px = None
+        if isinstance(lq_it, dict) or isinstance(s_it, dict):
+            reg_p = _flt((lq_it or {}).get("p")) or _flt((s_it or {}).get("last"))
+            ext_p = _flt((lq_it or {}).get("ep")) or _flt((s_it or {}).get("ext_price"))
+            if session_code == "REGULAR":
+                px = reg_p if (reg_p and reg_p > 0) else ext_p
+            else:
+                px = ext_p if (ext_p and ext_p > 0) else reg_p
+        if px is None:
+            px = _flt(w.get("last_price")) or _flt(w.get("init_price"))
+
+        buy_tr = bool(w.get("buy_triggered"))
+        sell_tr = bool(w.get("sell_triggered"))
+        stop_tr = bool(w.get("stop_triggered"))
+
+        dist_buy = ((px - buy_p) / buy_p * 100.0) if (px and buy_p and buy_p > 0) else None
+        dist_sell = ((sell_p - px) / px * 100.0) if (px and sell_p and px > 0) else None
+
+        if stop_tr:
+            prio, sort_k = 4, 999.0
+            icon, status_txt = "🔴", "已触止损"
+        elif sell_tr:
+            prio, sort_k = 3, 998.0
+            icon, status_txt = "🟣", "已止盈落袋"
+        elif buy_tr:
+            prio, sort_k = 0, (dist_sell if dist_sell is not None else 0.0)
+            triggered_buy_cnt += 1
+            extra_s = f"距卖 `{dist_sell:+.2f}%`" if dist_sell is not None else ""
+            icon, status_txt = "🟢", f"已触买点 {extra_s}".strip()
+        elif dist_buy is not None and dist_buy <= 1.5:
+            prio, sort_k = 1, dist_buy
+            near_buy_cnt += 1
+            icon, status_txt = "🔥", f"距买 `{dist_buy:+.2f}%`"
+        elif dist_buy is not None:
+            prio, sort_k = 2, dist_buy
+            icon, status_txt = "⏳", f"距买 `{dist_buy:+.2f}%`"
+        else:
+            prio, sort_k = 2, 999.0
+            icon, status_txt = "⏳", "待触发"
+
+        q_tag = ""
+        if isinstance(s_it, dict):
+            s2_v = _flt(s_it.get("s2"))
+            if s2_v:
+                q_tag = f"｜量化 S2 `{_fpx(s2_v)}`"
+        else:
+            q_tag = "｜池外标的"
+
+        line = (
+            f"{icon} **{tk}**｜{sess_lbl} `{_fpx(px)}` · {status_txt}\n"
+            f"└ 买 `{_fpx(buy_p)}` · 卖 `{_fpx(sell_p)}` · 损 `{_fpx(stop_p)}`{q_tag}"
+        )
+        rows.append((prio, sort_k, line))
+
+    rows.sort(key=lambda x: (x[0], x[1]))
+    summary_bits = [f"共 `{len(rows)}` 只", f"当前时段：`{sess_lbl}`"]
+    if triggered_buy_cnt:
+        summary_bits.append(f"🟢 已触买 `{triggered_buy_cnt}` 只")
+    if near_buy_cnt:
+        summary_bits.append(f"🔥 逼近买点(≤1.5%) `{near_buy_cnt}` 只")
+
+    desc = " ｜ ".join(summary_bits) + "\n\n" + "\n".join(r[2] for r in rows)
+    if len(desc) > 3950:
+        desc = desc[:3940] + "\n..."
+
+    color = 0x10B981 if triggered_buy_cnt else (0xF59E0B if near_buy_cnt else 0x3B82F6)
+    return {
+        "title": "🎯 Mark 今日正T 实时点位看板",
+        "description": desc,
+        "color": color,
+        "footer": {"text": f"10s 实时跳价 · 刷新于 {now_kst} · 点下方按钮原地刷新"},
+    }
+
+
 def _embed_from_dict(embed_dict: Dict[str, Any]):
     if discord is None:
         return embed_dict
@@ -1712,6 +1870,43 @@ def _embed_from_dict(embed_dict: Dict[str, Any]):
 
 
 if _DISCORD_PY_AVAILABLE:
+
+    class MarkRefreshView(discord.ui.View):
+        """持久化一键刷新按钮视图：点击原地更新 Mark 实时价格卡片，不刷屏聊天室。"""
+
+        def __init__(self, bot_ref: "RadarBotClient"):
+            super().__init__(timeout=None)
+            self.bot_ref = bot_ref
+            self._last_click_by_user: Dict[int, float] = {}
+
+        @discord.ui.button(
+            label="一键刷新最新价",
+            emoji="🔄",
+            style=discord.ButtonStyle.primary,
+            custom_id="mark_live_refresh_v1",
+        )
+        async def refresh_btn(self, interaction: discord.Interaction, button: discord.ui.Button):
+            import time as _t
+            uid = getattr(interaction.user, "id", 0)
+            now_t = _t.monotonic()
+            prev_t = self._last_click_by_user.get(uid, 0.0)
+            if (now_t - prev_t) < BOT_COOLDOWN_SECONDS:
+                wait_s = BOT_COOLDOWN_SECONDS - (now_t - prev_t)
+                await interaction.response.send_message(
+                    f"⏳ 刷新太快啦，请 **{wait_s:.1f} 秒** 后再点。", ephemeral=True
+                )
+                return
+            self._last_click_by_user[uid] = now_t
+            snap = load_radar_snapshot(self.bot_ref.snapshot_path)
+            emb = _embed_from_dict(
+                build_mark_embed_dict(
+                    watch_path=self.bot_ref.mark_watch_path,
+                    live_quotes_path=self.bot_ref.live_quotes_path,
+                    snapshot=snap,
+                    snapshot_path=self.bot_ref.snapshot_path,
+                )
+            )
+            await interaction.response.edit_message(embed=emb, view=self)
 
     class RadarBotClient(discord.Client):
         """独立 Discord 双向斜杠交互客户端（物理隔离于主雷达守护进程）。"""
@@ -1723,6 +1918,8 @@ if _DISCORD_PY_AVAILABLE:
             ledger_path: str = DEFAULT_LEDGER_PATH,
             copy_ledger_path: str = DEFAULT_COPY_LEDGER_PATH,
             kol_ledger_path: str = DEFAULT_KOL_COPY_LEDGER_PATH,
+            mark_watch_path: str = DEFAULT_MARK_WATCH_PATH,
+            live_quotes_path: str = DEFAULT_LIVE_QUOTES_PATH,
         ):
             intents = discord.Intents.default()
             super().__init__(intents=intents)
@@ -1731,6 +1928,8 @@ if _DISCORD_PY_AVAILABLE:
             self.ledger_path = ledger_path
             self.copy_ledger_path = copy_ledger_path
             self.kol_ledger_path = kol_ledger_path
+            self.mark_watch_path = mark_watch_path
+            self.live_quotes_path = live_quotes_path
             self.tree = app_commands.CommandTree(self)
             self.synced_mode = "NONE"
             self.synced_count = 0
@@ -1793,6 +1992,20 @@ if _DISCORD_PY_AVAILABLE:
                     )
                 )
                 await interaction.response.send_message(embed=emb)
+
+            @self.tree.command(name="mark", description="一键查看并实时刷新 Mark 今日正T 点位最新价格与距买点距离")
+            @app_commands.checks.cooldown(1, BOT_COOLDOWN_SECONDS, key=lambda i: i.user.id)
+            async def mark_cmd(interaction: discord.Interaction):
+                snap = load_radar_snapshot(bot_ref.snapshot_path)
+                emb = _embed_from_dict(
+                    build_mark_embed_dict(
+                        watch_path=bot_ref.mark_watch_path,
+                        live_quotes_path=bot_ref.live_quotes_path,
+                        snapshot=snap,
+                        snapshot_path=bot_ref.snapshot_path,
+                    )
+                )
+                await interaction.response.send_message(embed=emb, view=MarkRefreshView(bot_ref))
 
             @self.tree.command(name="ai", description="管理员私有：AI 首席策略师大白话盘中剧本（大盘/QQQ/SPY·VOO/SOXX）")
             @app_commands.describe(
@@ -1865,6 +2078,8 @@ if _DISCORD_PY_AVAILABLE:
                     pass
 
         async def setup_hook(self) -> None:
+            # 注册持久化刷新按钮视图，机器人重启后历史 /mark 卡片上的“一键刷新”按钮仍可直接使用
+            self.add_view(MarkRefreshView(self))
             if self.guild_id.isdigit():
                 try:
                     guild_obj = discord.Object(id=int(self.guild_id))

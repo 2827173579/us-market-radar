@@ -594,6 +594,11 @@ def evaluate_watch_triggers(
         if not pinfo:
             continue
         px = pinfo["price"]
+        if not pinfo.get("in_pool"):
+            if _sf(w.get("last_price")) != px:
+                w["last_price"] = px
+                w["last_price_label"] = pinfo.get("price_label") or "现价"
+                w["last_price_ts"] = now_t
         buy_p = _sf(w.get("buy"))
         sell_p = _sf(w.get("sell"))
         stop_p = _sf(w.get("stop"))
