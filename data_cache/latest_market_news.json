@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796397908.2,
-  "updated_at_et": "12-04 10:25 ET",
-  "updated_at_kst": "00:25 KST",
+  "updated_at_ts": 1796397967.279,
+  "updated_at_et": "12-04 10:26 ET",
+  "updated_at_kst": "00:26 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -24,6 +24,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204232508579800",
+      "title": "英伟达(NVDA.O)股价延续跌势，下跌9%，创下日内新低。",
+      "summary": "英伟达(NVDA.O)股价延续跌势，下跌9%，创下日内新低。",
+      "keywords": [
+        "英伟达"
+      ],
+      "pub_ts": 1796397908.0,
+      "time_et": "12-04 10:25 ET",
+      "time_bj": "23:25 BJ",
+      "time_kst": "00:25 KST",
+      "time_display": "10:25 ET / 23:25 BJ"
+    },
     {
       "id": "20261204232424384800",
       "title": "Tradeweb数据显示，甲骨文(ORCL.N)2031年到期美元债券收益率升至8.47…",
@@ -370,19 +383,6 @@
       "time_bj": "21:41 BJ",
       "time_kst": "22:41 KST",
       "time_display": "08:41 ET / 21:41 BJ"
-    },
-    {
-      "id": "20261204213844139800",
-      "title": "速递：美国11月非农报告全文",
-      "summary": "美国就业市场突然失速并释放复杂信号！11月非农就业减少6000人，前两个月数据合计下修7.8万人。失业率却意外微降至4%。点击查看非农报告全文",
-      "keywords": [
-        "非农"
-      ],
-      "pub_ts": 1796391524.0,
-      "time_et": "12-04 08:38 ET",
-      "time_bj": "21:38 BJ",
-      "time_kst": "22:38 KST",
-      "time_display": "08:38 ET / 21:38 BJ"
     }
   ],
   "ticker_news": {
