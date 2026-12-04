@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796381231.781,
-  "updated_at_et": "12-04 05:47 ET",
-  "updated_at_kst": "19:47 KST",
+  "updated_at_ts": 1796381303.756,
+  "updated_at_et": "12-04 05:48 ET",
+  "updated_at_kst": "19:48 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 163,
+      "minutes_left": 162,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2837,8 +2837,22 @@
         "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 05:12 ET",
-        "pub_ts": 1796379162.0
+        "time": "12-04 05:38 ET",
+        "pub_ts": 1796380703.0
+      },
+      {
+        "title": "Elon Musk just predicted the end of money. You may have 10 years to prepare",
+        "url": "https://finance.yahoo.com/markets/article/elon-musk-just-predicted-the-end-of-money-you-may-have-10-years-to-prepare-102650383.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 05:26 ET",
+        "pub_ts": 1796380010.0
+      },
+      {
+        "title": "1 Top Cryptocurrency to Buy Before January 2027",
+        "url": "https://www.fool.com/investing/2026/12/04/1-top-cryptocurrency-to-buy-before-january-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 05:20 ET",
+        "pub_ts": 1796379602.0
       },
       {
         "title": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens",
@@ -2853,20 +2867,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 05:00 ET",
         "pub_ts": 1796378450.0
-      },
-      {
-        "title": "Robert Kiyosaki Says ‘Nvidia Is the First AI Major to Fall’ as He Warns a Crash Worse Than 1929 Has Begun",
-        "url": "https://247wallst.com/investing/2026/12/04/robert-kiyosaki-says-nvidia-is-the-first-ai-major-to-fall-as-he-warns-a-crash-worse-than-1929-has-begun/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 04:52 ET",
-        "pub_ts": 1796377929.0
-      },
-      {
-        "title": "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&P, Nasdaq, Wall Street",
-        "url": "https://investorshub.advfn.com/market-news/article/41253/us-stock-futures-fall-as-openai-revenue-concerns-and-bitcoin-sell-off-weigh-on-markets-ahead-of-jobs-report-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 04:42 ET",
-        "pub_ts": 1796377355.0
       }
     ],
     "COIN": [
@@ -3502,12 +3502,12 @@
     "STX": 1796381070.5826576,
     "MSTR": 1796381070.5826576,
     "SNDK": 1796381070.5826576,
-    "CRWD": 1796379782.5554416,
-    "BTC-USD": 1796379782.5554416,
-    "COIN": 1796379782.5554416,
-    "LLY": 1796379782.5554416,
+    "CRWD": 1796381303.7557034,
+    "BTC-USD": 1796381303.7557034,
+    "COIN": 1796381303.7557034,
+    "LLY": 1796381303.7557034,
     "ORCL": 1796380093.2964213,
-    "MRNA": 1796379782.5554416,
+    "MRNA": 1796381303.7557034,
     "MCD": 1796380093.2964213,
     "NKE": 1796380093.2964213,
     "V": 1796380093.2964213,
@@ -3538,10 +3538,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 163 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 162 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 163,
+    "minutes_left": 162,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
