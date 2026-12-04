@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796366394.767,
-  "updated_at_et": "12-04 01:39 ET",
-  "updated_at_kst": "15:39 KST",
+  "updated_at_ts": 1796366611.699,
+  "updated_at_et": "12-04 01:43 ET",
+  "updated_at_kst": "15:43 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 411,
+      "minutes_left": 407,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2019,6 +2019,13 @@
         "pub_ts": 1796338728.0
       },
       {
+        "title": "Anthropic vs. SpaceX: Which Stock Will Rise 100% First?",
+        "url": "https://www.fool.com/investing/2026/12/04/anthropic-vs-spacex-which-stock-will-rise-100-first/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 01:20 ET",
+        "pub_ts": 1796365202.0
+      },
+      {
         "title": "SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
         "url": "https://stocktwits.com/news-articles/markets/equity/spacex-week-nvidia-orbital-computer-tesla-merger-talks-rklb-fly-asts-leave-it-in-dust/cN54ZeMR9re?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2038,13 +2045,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 22:12 ET",
         "pub_ts": 1796353935.0
-      },
-      {
-        "title": "Should You Buy Tesla Stock Before a Possible SpaceX Merger?",
-        "url": "https://www.fool.com/investing/2026/12/03/should-you-buy-tesla-stock-before-a-possible-spacex-merger/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 22:09 ET",
-        "pub_ts": 1796353742.0
       }
     ],
     "RKLB": [
@@ -3307,6 +3307,20 @@
     ],
     "ANT": [
       {
+        "title": "Anthropic vs. SpaceX: Which Stock Will Rise 100% First?",
+        "url": "https://www.fool.com/investing/2026/12/04/anthropic-vs-spacex-which-stock-will-rise-100-first/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 01:20 ET",
+        "pub_ts": 1796365202.0
+      },
+      {
+        "title": "WULF Stock Slumps 4% Overnight: Anthropic Partner TeraWulf Reportedly Looks To Raise $5B In Bonds",
+        "url": "https://stocktwits.com/news-articles/markets/equity/wulf-stock-slumps-4-overnight-anthropic-partner-tera-wulf-reportedly-looks-to-raise-5-b-in-bonds/cN54V0CR9rg?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 01:09 ET",
+        "pub_ts": 1796364588.0
+      },
+      {
         "title": "Anthropic Wins Nasdaq-100 Spot: So Why Is ANT Stock Falling on Overnight Markets?",
         "url": "https://beincrypto.com/anthropic-nasdaq-100-ant-stock-falling/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3326,20 +3340,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 00:01 ET",
         "pub_ts": 1796360490.0
-      },
-      {
-        "title": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
-        "url": "https://www.cryptoprowl.com/releases/01-quantum-says-its-quantum-safe-products-are-ready-as-nsa-urges-faster-encryption-upgrades-8214?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 23:58 ET",
-        "pub_ts": 1796360280.0
-      },
-      {
-        "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
-        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 23:08 ET",
-        "pub_ts": 1796357315.0
       }
     ],
     "XAUUSD": [
@@ -3429,14 +3429,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796364931.4830184,
-    "IWM": 1796364931.4830184,
-    "SOXX": 1796364931.4830184,
-    "SPY": 1796364931.4830184,
+    "DIA": 1796366611.6994305,
+    "IWM": 1796366611.6994305,
+    "SOXX": 1796366611.6994305,
+    "SPY": 1796366611.6994305,
     "QQQ": 1796365550.588334,
-    "KORU": 1796364931.4830184,
-    "SOXL": 1796364931.4830184,
-    "SMH": 1796364931.4830184,
+    "KORU": 1796366611.6994305,
+    "SOXL": 1796366611.6994305,
+    "SMH": 1796366611.6994305,
     "KSTR": 1796365550.588334,
     "TLT": 1796365550.588334,
     "SQQQ": 1796365550.588334,
@@ -3471,23 +3471,23 @@
     "AAOI": 1796365991.662885,
     "LITE": 1796365991.662885,
     "GLW": 1796365991.662885,
-    "ASTS": 1796364931.4830184,
+    "ASTS": 1796366611.6994305,
     "FN": 1796365991.662885,
-    "SPCX": 1796364931.4830184,
-    "RKLB": 1796364931.4830184,
-    "FLY": 1796364931.4830184,
-    "LUNR": 1796364931.4830184,
-    "NASA": 1796364931.4830184,
-    "KO": 1796364931.4830184,
-    "INTC": 1796364931.4830184,
-    "AXP": 1796364931.4830184,
-    "VRT": 1796364931.4830184,
-    "DELL": 1796364931.4830184,
-    "CEG": 1796364931.4830184,
-    "TSLA": 1796364931.4830184,
-    "HPE": 1796364931.4830184,
-    "OKLO": 1796364931.4830184,
-    "FPS": 1796364931.4830184,
+    "SPCX": 1796366611.6994305,
+    "RKLB": 1796366611.6994305,
+    "FLY": 1796366611.6994305,
+    "LUNR": 1796366611.6994305,
+    "NASA": 1796366611.6994305,
+    "KO": 1796366611.6994305,
+    "INTC": 1796366611.6994305,
+    "AXP": 1796366611.6994305,
+    "VRT": 1796366611.6994305,
+    "DELL": 1796366611.6994305,
+    "CEG": 1796366611.6994305,
+    "TSLA": 1796366611.6994305,
+    "HPE": 1796366611.6994305,
+    "OKLO": 1796366611.6994305,
+    "FPS": 1796366611.6994305,
     "MU": 1796365550.588334,
     "SKHY": 1796365550.588334,
     "WDC": 1796365550.588334,
@@ -3508,9 +3508,9 @@
     "XOM": 1796366288.0703044,
     "PEP": 1796366288.0703044,
     "CAT": 1796366288.0703044,
-    "ANT": 1796364931.4830184,
+    "ANT": 1796366611.6994305,
     "XAUUSD": 1796366288.0703044,
-    "TQQQ": 1796364931.4830184,
+    "TQQQ": 1796366611.6994305,
     "SKHYNIX": 1796365991.662885,
     "SAMSUNG": 1796365991.662885
   },
@@ -3530,10 +3530,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 411 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 407 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 411,
+    "minutes_left": 407,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
