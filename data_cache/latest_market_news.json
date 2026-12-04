@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796351365.968,
-  "updated_at_et": "12-03 21:29 ET",
-  "updated_at_kst": "11:29 KST",
+  "updated_at_ts": 1796351540.074,
+  "updated_at_et": "12-03 21:32 ET",
+  "updated_at_kst": "11:32 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -914,11 +914,11 @@
     ],
     "NVDA": [
       {
-        "title": "Dow Jones Futures Fall After Palo Alto, Anthropic Lead New Buys; Jobs Report Due",
-        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall-after.html?.tsrc=rss",
+        "title": "Dow Jones Futures Fall With Jobs Data Due; Anthropic, Palo Alto Lead New Buys",
+        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall-with.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 20:47 ET",
-        "pub_ts": 1796348874.0
+        "time": "12-03 21:19 ET",
+        "pub_ts": 1796350776.0
       },
       {
         "title": "Everything Investors Need to Know About Compass Pathways Before the FDA Decides on COMP360 in early 2027.",
@@ -2764,13 +2764,6 @@
     ],
     "CRWD": [
       {
-        "title": "Dow Jones Futures Fall After Palo Alto, Anthropic Lead New Buys; Jobs Report Due",
-        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall-after.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 20:47 ET",
-        "pub_ts": 1796348874.0
-      },
-      {
         "title": "CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle",
         "url": "https://finance.yahoo.com/m/af2ffd7f-6e23-33d2-8f23-f6133759fae0/crowdstrike%2C-ibd-stock-of-the.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2797,22 +2790,36 @@
         "source": "Yahoo Finance",
         "time": "12-03 12:57 ET",
         "pub_ts": 1796320662.0
+      },
+      {
+        "title": "Why bitcoin investors shouldn't panic over NSA warnings",
+        "url": "https://finance.yahoo.com/video/why-bitcoin-investors-shouldnt-panic-222000785.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 17:20 ET",
+        "pub_ts": 1796336400.0
       }
     ],
     "BTC-USD": [
+      {
+        "title": "Dow Jones Futures Fall With Jobs Data Due; Anthropic, Palo Alto Lead New Buys",
+        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall-with.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 21:19 ET",
+        "pub_ts": 1796350776.0
+      },
+      {
+        "title": "Gold, Silver Prices Rebound Amid Bitcoin Crash: Peter Schiff Says 'Markets Are Finally Acting Rationally Again'",
+        "url": "https://stocktwits.com/news-articles/markets/equity/gold-silver-prices-rebound-amid-bitcoin-crash-peter-schiff-says-markets-are-finally-acting-rationally-again/cN5407lR9AH?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 21:16 ET",
+        "pub_ts": 1796350574.0
+      },
       {
         "title": "Bitcoin Core developers disclose major deadline amid quantum scare",
         "url": "https://www.thestreet.com/crypto/markets/bitcoin-core-developers-disclose-major-deadline-amid-quantum-scare?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-03 20:49 ET",
         "pub_ts": 1796348983.0
-      },
-      {
-        "title": "Dow Jones Futures Fall After Palo Alto, Anthropic Lead New Buys; Jobs Report Due",
-        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall-after.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 20:47 ET",
-        "pub_ts": 1796348874.0
       },
       {
         "title": "Bitcoin Selloff Sparks Quantum Fears, But MSTR, ASST, COIN Stocks Recover Overnight – Crypto Bulls Say ‘No Need To Panic’",
@@ -2827,13 +2834,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 20:30 ET",
         "pub_ts": 1796347800.0
-      },
-      {
-        "title": "Morgan Stanley Sees Robinhood Buying Opportunity in Crypto Selloff",
-        "url": "https://www.cryptoprowl.com/releases/morgan-stanley-sees-robinhood-buying-opportunity-in-crypto-selloff-8212?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 20:22 ET",
-        "pub_ts": 1796347320.0
       }
     ],
     "COIN": [
@@ -3408,27 +3408,27 @@
     "IWM": 1796350608.5583456,
     "SOXX": 1796350608.5583456,
     "SPY": 1796350608.5583456,
-    "QQQ": 1796350012.774579,
+    "QQQ": 1796351540.0741735,
     "KORU": 1796350608.5583456,
     "SOXL": 1796350608.5583456,
     "SMH": 1796350608.5583456,
-    "KSTR": 1796350012.774579,
-    "TLT": 1796350012.774579,
-    "SQQQ": 1796350012.774579,
-    "GLD": 1796350012.774579,
-    "IGV": 1796350012.774579,
-    "SOXS": 1796350012.774579,
-    "VIXY": 1796350012.774579,
-    "NVDA": 1796350012.774579,
-    "TSM": 1796350012.774579,
-    "AMD": 1796350012.774579,
-    "AVGO": 1796350012.774579,
-    "AMAT": 1796350012.774579,
-    "QCOM": 1796350012.774579,
+    "KSTR": 1796351540.0741735,
+    "TLT": 1796351540.0741735,
+    "SQQQ": 1796351540.0741735,
+    "GLD": 1796351540.0741735,
+    "IGV": 1796351540.0741735,
+    "SOXS": 1796351540.0741735,
+    "VIXY": 1796351540.0741735,
+    "NVDA": 1796351540.0741735,
+    "TSM": 1796351540.0741735,
+    "AMD": 1796351540.0741735,
+    "AVGO": 1796351540.0741735,
+    "AMAT": 1796351540.0741735,
+    "QCOM": 1796351540.0741735,
     "MSFT": 1796350073.4652324,
     "GOOGL": 1796350073.4652324,
-    "ASML": 1796350012.774579,
-    "KOSPI": 1796350012.774579,
+    "ASML": 1796351540.0741735,
+    "KOSPI": 1796351540.0741735,
     "META": 1796350073.4652324,
     "AAPL": 1796350073.4652324,
     "AMZN": 1796350073.4652324,
@@ -3463,14 +3463,14 @@
     "HPE": 1796350608.5583456,
     "OKLO": 1796350608.5583456,
     "FPS": 1796350608.5583456,
-    "MU": 1796350012.774579,
-    "SKHY": 1796350012.774579,
-    "WDC": 1796350012.774579,
-    "STX": 1796350012.774579,
-    "MSTR": 1796350012.774579,
-    "SNDK": 1796350012.774579,
-    "CRWD": 1796350012.774579,
-    "BTC-USD": 1796350012.774579,
+    "MU": 1796351540.0741735,
+    "SKHY": 1796351540.0741735,
+    "WDC": 1796351540.0741735,
+    "STX": 1796351540.0741735,
+    "MSTR": 1796351540.0741735,
+    "SNDK": 1796351540.0741735,
+    "CRWD": 1796351540.0741735,
+    "BTC-USD": 1796351540.0741735,
     "COIN": 1796350073.4652324,
     "LLY": 1796350073.4652324,
     "ORCL": 1796350073.4652324,
@@ -3487,7 +3487,7 @@
     "XAUUSD": 1796350331.286354,
     "TQQQ": 1796350608.5583456,
     "SKHYNIX": 1796350331.286354,
-    "SAMSUNG": 1796350012.774579
+    "SAMSUNG": 1796351540.0741735
   },
   "opex_shield": {
     "date": "2026-12-03",
