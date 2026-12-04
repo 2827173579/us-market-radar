@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796420887.689,
-  "updated_at_et": "12-04 16:48 ET",
-  "updated_at_kst": "06:48 KST",
+  "updated_at_ts": 1796421131.074,
+  "updated_at_et": "12-04 16:52 ET",
+  "updated_at_kst": "06:52 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -24,6 +24,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261205054803920800",
+      "title": "英伟达(NVDA.O)确认推迟提交10-Q文件。",
+      "summary": "英伟达(NVDA.O)确认推迟提交10-Q文件。",
+      "keywords": [
+        "英伟达"
+      ],
+      "pub_ts": 1796420883.0,
+      "time_et": "12-04 16:48 ET",
+      "time_bj": "05:48 BJ",
+      "time_kst": "06:48 KST",
+      "time_display": "16:48 ET / 05:48 BJ"
+    },
     {
       "id": "20261205050210893800",
       "title": "【美股收盘：三大股指低收 英伟达跌超7%】 12月5日讯，美股周五收盘，道指初步收跌0.…",
@@ -370,19 +383,6 @@
       "time_bj": "22:30 BJ",
       "time_kst": "23:30 KST",
       "time_display": "09:30 ET / 22:30 BJ"
-    },
-    {
-      "id": "20261204222139573800",
-      "title": "【英伟达据悉推迟提交10-Q文件】 12月4日讯，据Semafor报道，英伟达(NVDA…",
-      "summary": "【英伟达据悉推迟提交10-Q文件】 12月4日讯，据Semafor报道，英伟达(NVDA.O)据悉将推迟原定于今天收盘后公布的10-Q季度报告，盘前股价因此大幅下跌，几乎抹去了黄仁勋重新获聘消息带来的全部涨幅。值得注意的是，10-Q文件包含终端市场的详细信息。目前没有公开信息证实，此次延期是由终端市场收入分类或客户集中度数据的修订、重述或重大变更所致。不过，英伟达在监管文件中通常会披露较高的客户集中度。10-Q报告属于更为正式且经过认证的文件，其中包含完整的财务附注、法律诉讼情况、更新后的风险因素、内部控制评估结论以及相关认证声明。据公开说法，此次推迟主要是为了在监管调查期间完成对“风险因素”部分的审阅，而非为了调整收入分类，不过，亦不排除“风险因素”部分的具体内容会进行重新表述。",
-      "keywords": [
-        "英伟达"
-      ],
-      "pub_ts": 1796394099.0,
-      "time_et": "12-04 09:21 ET",
-      "time_bj": "22:21 BJ",
-      "time_kst": "23:21 KST",
-      "time_display": "09:21 ET / 22:21 BJ"
     }
   ],
   "ticker_news": {
@@ -2830,6 +2830,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "Bitcoin slumps 10% to fall below $50,000 as tech doubts deepen",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 16:37 ET",
+        "pub_ts": 1796420220.0
+      },
+      {
+        "title": "Bitcoin crashes below $50K for first time in 34 months",
+        "url": "https://www.thestreet.com/crypto/markets/bitcoin-crashes-below-50k-for-first-time-in-34-months?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 16:32 ET",
+        "pub_ts": 1796419925.0
+      },
+      {
         "title": "Bitcoin Fell Below $50,000. I Still Think It Tops $100,000 by 2031",
         "url": "https://www.fool.com/investing/2026/12/04/bitcoin-fell-below-usd50-000-i-still-think-it-tops-usd100-000-by-2031/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2837,32 +2851,18 @@
         "pub_ts": 1796418458.0
       },
       {
+        "title": "Bitcoin dives below $50K for first time in two years on fears AI could hack cryptographic safeguards",
+        "url": "https://nypost.com/2026/12/04/business/bitcoin-dives-below-50k-for-first-time-in-two-years-on-fears-ai-could-hack-safeguards/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 16:06 ET",
+        "pub_ts": 1796418381.0
+      },
+      {
         "title": "Sector Update: Financial Stocks Decline Friday",
         "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-decline-friday-210256402.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-04 16:02 ET",
         "pub_ts": 1796418176.0
-      },
-      {
-        "title": "Bitcoin Just Hit $50,000. Don't Let Fear Determine Your Next Investing Move.",
-        "url": "https://www.fool.com/investing/2026/12/04/bitcoin-just-hit-usd50-000-don-t-let-fear-determine-your-next-investing-move/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 16:01 ET",
-        "pub_ts": 1796418079.0
-      },
-      {
-        "title": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/why-cybersecurity-scare-sent-bitcoin-205856529.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 15:58 ET",
-        "pub_ts": 1796417936.0
-      },
-      {
-        "title": "Could ETF Demand Help XRP Recover? Here’s How Much ETF Buying Could Make a Difference to XRP’s Price",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/04/could-etf-demand-help-xrp-recover-heres-how-much-etf-buying-could-make-a-difference-to-xrps-price/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 15:57 ET",
-        "pub_ts": 1796417854.0
       }
     ],
     "COIN": [
@@ -2904,6 +2904,13 @@
     ],
     "LLY": [
       {
+        "title": "Eli Lilly (LLY) Could Be 6% Below Fair Value On New Cancer Data",
+        "url": "https://finance.yahoo.com/healthcare/articles/eli-lilly-lly-could-6-211101543.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 16:11 ET",
+        "pub_ts": 1796418661.0
+      },
+      {
         "title": "If You Invest $10,000 in Eli Lilly Today, Here’s What It Could Be Worth by 2030",
         "url": "https://247wallst.com/investing/2026/12/04/if-you-invest-10000-in-eli-lilly-today-heres-what-it-could-be-worth-by-2030/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2930,13 +2937,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 07:11 ET",
         "pub_ts": 1796386316.0
-      },
-      {
-        "title": "Eli Lilly Stock Trades Above 50- and 200-Day SMAs: Buy, Sell or Hold?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-stock-trades-above-110600421.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 06:06 ET",
-        "pub_ts": 1796382360.0
       }
     ],
     "ORCL": [
@@ -2978,6 +2978,20 @@
     ],
     "MRNA": [
       {
+        "title": "4 Surprising Things Moderna's CEO Told Us in an Exclusive Interview",
+        "url": "https://www.fool.com/investing/2026/12/04/4-surprising-things-moderna-s-ceo-told-us-in-an-exclusive-interview/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 16:30 ET",
+        "pub_ts": 1796419856.0
+      },
+      {
+        "title": "This Is the Year's Top Stock -- and It's Not Even Close",
+        "url": "https://www.fool.com/investing/2026/12/04/this-is-the-year-s-top-stock-and-it-s-not-even-close/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 16:17 ET",
+        "pub_ts": 1796419037.0
+      },
+      {
         "title": "Was Moderna Stock's Run Hiding In Plain Sight?",
         "url": "https://www.trefis.com/stock/mrna/articles/631480/was-moderna-stock-s-run-hiding-in-plain-sight/2026-12-04?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2997,20 +3011,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 00:41 ET",
         "pub_ts": 1796362911.0
-      },
-      {
-        "title": "Moderna Has Ripped 734% in 2026. Is It Too Late to Buy Before Its Kidney Cancer Data?",
-        "url": "https://www.tikr.com/blog/moderna-has-ripped-734-in-2026-is-it-too-late-to-buy-before-its-kidney-cancer-data?ref=yahoofinance&tlnk=yf-261203-fvpj594v&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 17:35 ET",
-        "pub_ts": 1796337337.0
-      },
-      {
-        "title": "Moderna Stock Went From $29 to $252 in 11 Months. Should You Sell?",
-        "url": "https://247wallst.com/investing/2026/12/03/moderna-stock-went-from-29-to-252-in-11-months-should-you-sell/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 16:02 ET",
-        "pub_ts": 1796331767.0
       }
     ],
     "MCD": [
@@ -3498,12 +3498,12 @@
     "STX": 1796420756.3646748,
     "MSTR": 1796420756.3646748,
     "SNDK": 1796420756.3646748,
-    "CRWD": 1796419388.0683165,
-    "BTC-USD": 1796419388.0683165,
-    "COIN": 1796419388.0683165,
-    "LLY": 1796419388.0683165,
+    "CRWD": 1796421131.074386,
+    "BTC-USD": 1796421131.074386,
+    "COIN": 1796421131.074386,
+    "LLY": 1796421131.074386,
     "ORCL": 1796419848.9572337,
-    "MRNA": 1796419388.0683165,
+    "MRNA": 1796421131.074386,
     "MCD": 1796419848.9572337,
     "NKE": 1796419848.9572337,
     "V": 1796419848.9572337,
