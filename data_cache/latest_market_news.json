@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796363086.979,
-  "updated_at_et": "12-04 00:44 ET",
-  "updated_at_kst": "14:44 KST",
+  "updated_at_ts": 1796363380.498,
+  "updated_at_et": "12-04 00:49 ET",
+  "updated_at_kst": "14:49 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,13 +17,26 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 466,
+      "minutes_left": 461,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204134446545800",
+      "title": "韩国交易所对KOSPI指数启动“侧车”机制，暂停KOSPI程序卖盘。此前已对韩国创业板指…",
+      "summary": "韩国交易所对KOSPI指数启动“侧车”机制，暂停KOSPI程序卖盘。此前已对韩国创业板指（KOSDAQ） 启动侧车机制。",
+      "keywords": [
+        "KOSPI"
+      ],
+      "pub_ts": 1796363086.0,
+      "time_et": "12-04 00:44 ET",
+      "time_bj": "13:44 BJ",
+      "time_kst": "14:44 KST",
+      "time_display": "00:44 ET / 13:44 BJ"
+    },
     {
       "id": "20261204134000001800",
       "title": "【今日重点关注的财经数据与事件：2026年12月4日 周五】 ① 15:45 法国10月…",
@@ -360,19 +373,6 @@
       "time_bj": "10:34 BJ",
       "time_kst": "11:34 KST",
       "time_display": "21:34 ET / 10:34 BJ"
-    },
-    {
-      "id": "20261204101853341800",
-      "title": "黄金两周内反弹超300美元，非农报告能否锁定涨幅？",
-      "summary": "黄金在非农报告公布前已从低位反弹超300美元，近期美元和黄金的传统关系失效。全球数字安全危机的爆发或再次把黄金推向“王座”？",
-      "keywords": [
-        "非农"
-      ],
-      "pub_ts": 1796350733.0,
-      "time_et": "12-03 21:18 ET",
-      "time_bj": "10:18 BJ",
-      "time_kst": "11:18 KST",
-      "time_display": "21:18 ET / 10:18 BJ"
     }
   ],
   "ticker_news": {
@@ -1932,6 +1932,13 @@
     ],
     "ASTS": [
       {
+        "title": "SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
+        "url": "https://stocktwits.com/news-articles/markets/equity/spacex-week-nvidia-orbital-computer-tesla-merger-talks-rklb-fly-asts-leave-it-in-dust/cN54ZeMR9re?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 00:23 ET",
+        "pub_ts": 1796361800.0
+      },
+      {
         "title": "Rocket Lab Rises 5%, AST SpaceMobile Advances 4% as Space Stocks Extend a Weeklong Rally; SpaceX Dips",
         "url": "https://247wallst.com/investing/2026/12/03/rocket-lab-and-ast-spacemobile-advance-4-as-space-stocks-extend-a-weeklong-rally-spacex-dips/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1958,13 +1965,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 09:20 ET",
         "pub_ts": 1796221245.0
-      },
-      {
-        "title": "AST SpaceMobile Soars 25% in a Week, but Two Analysts Just Cut Their Targets to $30",
-        "url": "https://www.tikr.com/blog/ast-spacemobile-soars-25-in-a-week-but-two-analysts-just-cut-their-targets-to-30?ref=yahoofinance&tlnk=yf-261202-8rc37qmg&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 02:01 ET",
-        "pub_ts": 1796194900.0
       }
     ],
     "FN": [
@@ -2013,6 +2013,13 @@
         "pub_ts": 1796338728.0
       },
       {
+        "title": "SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
+        "url": "https://stocktwits.com/news-articles/markets/equity/spacex-week-nvidia-orbital-computer-tesla-merger-talks-rklb-fly-asts-leave-it-in-dust/cN54ZeMR9re?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 00:23 ET",
+        "pub_ts": 1796361800.0
+      },
+      {
         "title": "SpaceX is at the center of Wall Street's wildest deal talk",
         "url": "https://www.thestreet.com/investing/stocks/spacex-is-at-the-center-of-wall-streets-wildest-deal-talk?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2032,16 +2039,16 @@
         "source": "Yahoo Finance",
         "time": "12-03 22:09 ET",
         "pub_ts": 1796353742.0
-      },
-      {
-        "title": "Tesla-SpaceX Merger: Ross Gerber Says Price Matters, Then Adds ‘It’s All Paper Anyways’",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-merger-ross-gerber-030813812.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 22:08 ET",
-        "pub_ts": 1796353693.0
       }
     ],
     "RKLB": [
+      {
+        "title": "SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
+        "url": "https://stocktwits.com/news-articles/markets/equity/spacex-week-nvidia-orbital-computer-tesla-merger-talks-rklb-fly-asts-leave-it-in-dust/cN54ZeMR9re?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 00:23 ET",
+        "pub_ts": 1796361800.0
+      },
       {
         "title": "Rocket Lab Stock Is Down Over 60% From Its Peak, but Customers Are Paying More to Wait in Line",
         "url": "https://www.fool.com/investing/2026/12/03/rocket-lab-stock-is-down-over-60-from-its-peak-but-customers-are-paying-more-to-wait-in-line/?.tsrc=rss",
@@ -2069,16 +2076,16 @@
         "source": "Yahoo Finance",
         "time": "12-03 10:45 ET",
         "pub_ts": 1796312732.0
-      },
-      {
-        "title": "Rocket Lab Just Gained 24% in a Week: Take Profits, or Buy More?",
-        "url": "https://www.tikr.com/blog/rocket-lab-just-gained-24-in-a-week-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261203-7wmcp6h7&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 04:50 ET",
-        "pub_ts": 1796291435.0
       }
     ],
     "FLY": [
+      {
+        "title": "SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
+        "url": "https://stocktwits.com/news-articles/markets/equity/spacex-week-nvidia-orbital-computer-tesla-merger-talks-rklb-fly-asts-leave-it-in-dust/cN54ZeMR9re?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 00:23 ET",
+        "pub_ts": 1796361800.0
+      },
       {
         "title": "Why Did Firefly Aerospace (FLY) Shares Climb Today?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/why-did-firefly-aerospace-fly-020957751.html?.tsrc=rss",
@@ -2106,13 +2113,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 08:00 ET",
         "pub_ts": 1796130000.0
-      },
-      {
-        "title": "Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/11/28/firefly-aerospace-vs-rocket-lab-which-space-infrastructure-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-28 11:02 ET",
-        "pub_ts": 1795881721.0
       }
     ],
     "LUNR": [
@@ -2228,6 +2228,13 @@
     ],
     "INTC": [
       {
+        "title": "3 AI Stocks With Revenue Growth Over 14%",
+        "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-051840083.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 00:18 ET",
+        "pub_ts": 1796361520.0
+      },
+      {
         "title": "Intel (INTC) Stock May Trade At A Discount After Foundry Backup Talks",
         "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-may-trade-201405793.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2254,13 +2261,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 09:45 ET",
         "pub_ts": 1796309144.0
-      },
-      {
-        "title": "Tesla Stocks Slip 1.15% as Terafab Chip Plant Faces Delays",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-slip-1-15-113009911.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 06:30 ET",
-        "pub_ts": 1796297409.0
       }
     ],
     "AXP": [
@@ -2427,11 +2427,11 @@
         "pub_ts": 1796338728.0
       },
       {
-        "title": "Elon Musk: Tesla FSD will soon let you ‘fall asleep and wake up’ at your destination",
-        "url": "https://finance.yahoo.com/video/elon-musk-tesla-fsd-will-soon-let-you-fall-asleep-and-wake-up-at-your-destination-221334623.html?.tsrc=rss",
+        "title": "SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
+        "url": "https://stocktwits.com/news-articles/markets/equity/spacex-week-nvidia-orbital-computer-tesla-merger-talks-rklb-fly-asts-leave-it-in-dust/cN54ZeMR9re?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 17:11 ET",
-        "pub_ts": 1796335877.0
+        "time": "12-04 00:23 ET",
+        "pub_ts": 1796361800.0
       },
       {
         "title": "SpaceX is at the center of Wall Street's wildest deal talk",
@@ -3423,14 +3423,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796361872.2642763,
-    "IWM": 1796361872.2642763,
-    "SOXX": 1796361872.2642763,
-    "SPY": 1796361872.2642763,
+    "DIA": 1796363380.4978733,
+    "IWM": 1796363380.4978733,
+    "SOXX": 1796363380.4978733,
+    "SPY": 1796363380.4978733,
     "QQQ": 1796362500.4917257,
-    "KORU": 1796361872.2642763,
-    "SOXL": 1796361872.2642763,
-    "SMH": 1796361872.2642763,
+    "KORU": 1796363380.4978733,
+    "SOXL": 1796363380.4978733,
+    "SMH": 1796363380.4978733,
     "KSTR": 1796362500.4917257,
     "TLT": 1796362500.4917257,
     "SQQQ": 1796362500.4917257,
@@ -3465,23 +3465,23 @@
     "AAOI": 1796362800.277099,
     "LITE": 1796362800.277099,
     "GLW": 1796362800.277099,
-    "ASTS": 1796361872.2642763,
+    "ASTS": 1796363380.4978733,
     "FN": 1796362800.277099,
-    "SPCX": 1796361872.2642763,
-    "RKLB": 1796361872.2642763,
-    "FLY": 1796361872.2642763,
-    "LUNR": 1796361872.2642763,
-    "NASA": 1796361872.2642763,
-    "KO": 1796361872.2642763,
-    "INTC": 1796361872.2642763,
-    "AXP": 1796361872.2642763,
-    "VRT": 1796361872.2642763,
-    "DELL": 1796361872.2642763,
-    "CEG": 1796361872.2642763,
-    "TSLA": 1796361872.2642763,
-    "HPE": 1796361872.2642763,
-    "OKLO": 1796361872.2642763,
-    "FPS": 1796361872.2642763,
+    "SPCX": 1796363380.4978733,
+    "RKLB": 1796363380.4978733,
+    "FLY": 1796363380.4978733,
+    "LUNR": 1796363380.4978733,
+    "NASA": 1796363380.4978733,
+    "KO": 1796363380.4978733,
+    "INTC": 1796363380.4978733,
+    "AXP": 1796363380.4978733,
+    "VRT": 1796363380.4978733,
+    "DELL": 1796363380.4978733,
+    "CEG": 1796363380.4978733,
+    "TSLA": 1796363380.4978733,
+    "HPE": 1796363380.4978733,
+    "OKLO": 1796363380.4978733,
+    "FPS": 1796363380.4978733,
     "MU": 1796362500.4917257,
     "SKHY": 1796362500.4917257,
     "WDC": 1796362500.4917257,
@@ -3502,9 +3502,9 @@
     "XOM": 1796362849.7884266,
     "PEP": 1796362849.7884266,
     "CAT": 1796362849.7884266,
-    "ANT": 1796361872.2642763,
+    "ANT": 1796363380.4978733,
     "XAUUSD": 1796362849.7884266,
-    "TQQQ": 1796361872.2642763,
+    "TQQQ": 1796363380.4978733,
     "SKHYNIX": 1796362800.277099,
     "SAMSUNG": 1796362800.277099
   },
@@ -3524,10 +3524,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 466 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 461 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 466,
+    "minutes_left": 461,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
