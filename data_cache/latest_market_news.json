@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796364786.898,
-  "updated_at_et": "12-04 01:13 ET",
-  "updated_at_kst": "15:13 KST",
+  "updated_at_ts": 1796364931.483,
+  "updated_at_et": "12-04 01:15 ET",
+  "updated_at_kst": "15:15 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,13 +17,43 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 437,
+      "minutes_left": 435,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204141432755800",
+      "title": "整理：每日全球外汇市场要闻速递（2026-12-04）",
+      "summary": "美元： 1. 美国企业11月裁员计划激增，人工智能成重要推手。 2. 美国初请失业金人数降至1969年以来最低水平。 3. 道明银行：预计美联储将在明年Q1前把利率上调至4.25%-4.5%。 4. 美国11月ISM服务业PMI升至55.8，新订单指数创近五年高位。 欧元： 1. 欧洲央行管委雷恩暗示12月可能加息。 2. 欧洲央行管委斯图纳拉斯：12月加息可能性较大，2027年路径尚不明朗。 3. 德国服务业增速升至三年多来最高水平，综合PMI创逾五年新高。 4. 高成本与政治不确定性制约欧元区服务业增长，法国服务业11个月来第10次陷入萎缩。 日元： 1. 日本央行警惕明年通胀压力进一步加剧，市场或低估加息风险。 2. 日本财务大臣片山皋月：与美国财长贝森特举行了线上会议。将以高度紧迫感就外汇问题与美国合作。如有必要，将对过度外汇波动采取坚决措施。 其他： 1. 乌克兰央行：已开始实施从美元转向欧元作为主要参考货币的计划。 2. 印度央行意外加息50个基点，加大通胀抑制力度。",
+      "keywords": [
+        "美联储",
+        "加息",
+        "人工智能"
+      ],
+      "pub_ts": 1796364872.0,
+      "time_et": "12-04 01:14 ET",
+      "time_bj": "14:14 BJ",
+      "time_kst": "15:14 KST",
+      "time_display": "01:14 ET / 14:14 BJ"
+    },
+    {
+      "id": "20261204141306013800",
+      "title": "非农或难撼动美联储鹰派立场，加息50个基点的选项尚未排除？",
+      "summary": "市场共识已定，周五非农即便偏弱也不会改变近期加息方向。但它可能改变市场对紧缩周期后半程的评估：数据越强，加息路径加码、拉长的风险就越高。点击查看...",
+      "keywords": [
+        "美联储",
+        "加息",
+        "非农"
+      ],
+      "pub_ts": 1796364786.0,
+      "time_et": "12-04 01:13 ET",
+      "time_bj": "14:13 BJ",
+      "time_kst": "15:13 KST",
+      "time_display": "01:13 ET / 14:13 BJ"
+    },
     {
       "id": "20261204135904902800",
       "title": "美日财长磋商未见实质行动，强劲非农恐再引爆日元抛售",
@@ -350,34 +380,6 @@
       "time_bj": "11:09 BJ",
       "time_kst": "12:09 KST",
       "time_display": "22:09 ET / 11:09 BJ"
-    },
-    {
-      "id": "20261204110207884800",
-      "title": "标普500指数期货跌幅扩大至1%，纳指期货跌幅扩大至1.6%。",
-      "summary": "标普500指数期货跌幅扩大至1%，纳指期货跌幅扩大至1.6%。",
-      "keywords": [
-        "标普",
-        "纳指"
-      ],
-      "pub_ts": 1796353327.0,
-      "time_et": "12-03 22:02 ET",
-      "time_bj": "11:02 BJ",
-      "time_kst": "12:02 KST",
-      "time_display": "22:02 ET / 11:02 BJ"
-    },
-    {
-      "id": "20261204110057342800",
-      "title": "现货黄金持续走低，向下触及3700美元/盎司，日内跌超1%。",
-      "summary": "现货黄金持续走低，向下触及3700美元/盎司，日内跌超1%。",
-      "keywords": [
-        "现货黄金",
-        "黄金"
-      ],
-      "pub_ts": 1796353257.0,
-      "time_et": "12-03 22:00 ET",
-      "time_bj": "11:00 BJ",
-      "time_kst": "12:00 KST",
-      "time_display": "22:00 ET / 11:00 BJ"
     }
   ],
   "ticker_news": {
@@ -515,18 +517,18 @@
         "pub_ts": 1796306693.0
       },
       {
+        "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63861647/stock-market-will-sp-500-open-up-or-down-today-88?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 00:58 ET",
+        "pub_ts": 1796363919.0
+      },
+      {
         "title": "Trump Says Economy Roaring at ‘Red-Hot’ Pace: ‘Too Bad the Numbers Weren’t Announced Before the Election’",
         "url": "https://finance.yahoo.com/economy/articles/trump-says-economy-roaring-red-013005409.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-03 20:30 ET",
         "pub_ts": 1796347805.0
-      },
-      {
-        "title": "S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony — NVDA, COIN, AI, TSLA In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-higher-as-investors-digest-jensen-huang-s-public-testimony-nvda-coin-ai-tsla-in-focus/cN5ddSUR9Ap?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 18:08 ET",
-        "pub_ts": 1796339307.0
       }
     ],
     "QQQ": [
@@ -3306,6 +3308,13 @@
     ],
     "ANT": [
       {
+        "title": "Anthropic Wins Nasdaq-100 Spot: So Why Is ANT Stock Falling on Overnight Markets?",
+        "url": "https://beincrypto.com/anthropic-nasdaq-100-ant-stock-falling/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 01:04 ET",
+        "pub_ts": 1796364242.0
+      },
+      {
         "title": "OpenAI CFO Dismisses Concerns Post Anthropic IPO, Backs Investors Amid $45 Billion Cash Burn",
         "url": "https://www.benzinga.com/markets/tech/26/12/63861457/openai-cfo-dismisses-concerns-post-anthropic-ipo-backs-investors-amid-45-billion-cash-burn?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3332,13 +3341,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 23:08 ET",
         "pub_ts": 1796357315.0
-      },
-      {
-        "title": "OpenAI Revenue Stalling? WSJ Report Revives AI Fears",
-        "url": "https://finance.yahoo.com/m/efed5da5-0a61-3c28-b0f3-42ca1bd67437/openai-revenue-stalling%3F-wsj.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 23:04 ET",
-        "pub_ts": 1796357069.0
       }
     ],
     "XAUUSD": [
@@ -3428,14 +3430,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796363380.4978733,
-    "IWM": 1796363380.4978733,
-    "SOXX": 1796363380.4978733,
-    "SPY": 1796363380.4978733,
+    "DIA": 1796364931.4830184,
+    "IWM": 1796364931.4830184,
+    "SOXX": 1796364931.4830184,
+    "SPY": 1796364931.4830184,
     "QQQ": 1796364032.4659007,
-    "KORU": 1796363380.4978733,
-    "SOXL": 1796363380.4978733,
-    "SMH": 1796363380.4978733,
+    "KORU": 1796364931.4830184,
+    "SOXL": 1796364931.4830184,
+    "SMH": 1796364931.4830184,
     "KSTR": 1796364032.4659007,
     "TLT": 1796364032.4659007,
     "SQQQ": 1796364032.4659007,
@@ -3470,23 +3472,23 @@
     "AAOI": 1796364446.7772083,
     "LITE": 1796364446.7772083,
     "GLW": 1796364446.7772083,
-    "ASTS": 1796363380.4978733,
+    "ASTS": 1796364931.4830184,
     "FN": 1796364446.7772083,
-    "SPCX": 1796363380.4978733,
-    "RKLB": 1796363380.4978733,
-    "FLY": 1796363380.4978733,
-    "LUNR": 1796363380.4978733,
-    "NASA": 1796363380.4978733,
-    "KO": 1796363380.4978733,
-    "INTC": 1796363380.4978733,
-    "AXP": 1796363380.4978733,
-    "VRT": 1796363380.4978733,
-    "DELL": 1796363380.4978733,
-    "CEG": 1796363380.4978733,
-    "TSLA": 1796363380.4978733,
-    "HPE": 1796363380.4978733,
-    "OKLO": 1796363380.4978733,
-    "FPS": 1796363380.4978733,
+    "SPCX": 1796364931.4830184,
+    "RKLB": 1796364931.4830184,
+    "FLY": 1796364931.4830184,
+    "LUNR": 1796364931.4830184,
+    "NASA": 1796364931.4830184,
+    "KO": 1796364931.4830184,
+    "INTC": 1796364931.4830184,
+    "AXP": 1796364931.4830184,
+    "VRT": 1796364931.4830184,
+    "DELL": 1796364931.4830184,
+    "CEG": 1796364931.4830184,
+    "TSLA": 1796364931.4830184,
+    "HPE": 1796364931.4830184,
+    "OKLO": 1796364931.4830184,
+    "FPS": 1796364931.4830184,
     "MU": 1796364032.4659007,
     "SKHY": 1796364032.4659007,
     "WDC": 1796364032.4659007,
@@ -3507,9 +3509,9 @@
     "XOM": 1796364786.8982632,
     "PEP": 1796364786.8982632,
     "CAT": 1796364786.8982632,
-    "ANT": 1796363380.4978733,
+    "ANT": 1796364931.4830184,
     "XAUUSD": 1796364786.8982632,
-    "TQQQ": 1796363380.4978733,
+    "TQQQ": 1796364931.4830184,
     "SKHYNIX": 1796364446.7772083,
     "SAMSUNG": 1796364446.7772083
   },
@@ -3529,10 +3531,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 437 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 435 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 437,
+    "minutes_left": 435,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
