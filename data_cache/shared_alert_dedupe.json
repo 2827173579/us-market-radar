@@ -8227,9 +8227,13 @@
     "2026-12-04:IGV:5M_ENTRY": {
       "device": "PC",
       "ts": 1796403429.5279012
+    },
+    "2026-12-04:SR_ANCHOR:SOXS:R2:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796403576.2937458
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796403501.3631485,
-  "updated_at": "2026-12-04T16:58:21.363199+00:00"
+  "last_heartbeat_ts": 1796403559.102677,
+  "updated_at": "2026-12-04T16:59:36.294295+00:00"
 }
