@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796364155.158,
-  "updated_at_et": "12-04 01:02 ET",
-  "updated_at_kst": "15:02 KST",
+  "updated_at_ts": 1796364446.777,
+  "updated_at_et": "12-04 01:07 ET",
+  "updated_at_kst": "15:07 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 448,
+      "minutes_left": 443,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -1604,6 +1604,13 @@
     ],
     "APLD": [
       {
+        "title": "Applied Digital (APLD) Sees North Dakota Data Center Demand Rise After State Restrictions",
+        "url": "https://finance.yahoo.com/technology/ai/articles/applied-digital-apld-sees-north-052118298.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 00:21 ET",
+        "pub_ts": 1796361678.0
+      },
+      {
         "title": "What Put Applied Digital Ahead Of Its Industry?",
         "url": "https://www.trefis.com/stock/apld/articles/631013/what-put-applied-digital-ahead-of-its-industry/2026-12-03?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1630,13 +1637,6 @@
         "source": "Yahoo Finance",
         "time": "12-01 16:28 ET",
         "pub_ts": 1796160512.0
-      },
-      {
-        "title": "Why Applied Digital Stock Skyrocketed Today",
-        "url": "https://www.fool.com/investing/2026/12/01/why-applied-digital-stock-skyrocketed-today/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 15:07 ET",
-        "pub_ts": 1796155671.0
       }
     ],
     "VST": [
@@ -2825,11 +2825,25 @@
     ],
     "BTC-USD": [
       {
+        "title": "Bitcoin slumps to 28-mth low as AI security risks, rate fears weigh",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slumps-28-mth-low-055841608.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 00:58 ET",
+        "pub_ts": 1796363921.0
+      },
+      {
         "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
         "url": "https://finance.yahoo.com/markets/articles/asian-shares-fall-us-stocks-053600516.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-04 00:36 ET",
         "pub_ts": 1796362560.0
+      },
+      {
+        "title": "JPMorgan Sees Near-Term Bitcoin and Gold Recovery as Momentum Traders Cover Shorts",
+        "url": "https://www.cryptoprowl.com/releases/jpmorgan-sees-near-term-bitcoin-and-gold-recovery-as-momentum-traders-cover-shorts-8216?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 00:26 ET",
+        "pub_ts": 1796361960.0
       },
       {
         "title": "Metaplanet Opens Door to $400 Million Bitcoin Sale, Drops 100,000 BTC Target",
@@ -2839,25 +2853,11 @@
         "pub_ts": 1796361540.0
       },
       {
-        "title": "Cramer Picks Gold for Newborns and Leaves Bitcoin Out",
-        "url": "https://beincrypto.com/cramer-gold-newborns-leaves-bitcoin-out/?.tsrc=rss",
+        "title": "3 AI Stocks With Revenue Growth Over 14%",
+        "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-051840083.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 00:02 ET",
-        "pub_ts": 1796360520.0
-      },
-      {
-        "title": "Bitcoin's Plunge on Quantum Fears Is a Warning, Not a Reason to Sell",
-        "url": "https://www.fool.com/investing/2026/12/03/bitcoin-plunge-on-quantum-fears-is-warning-not-reason-to-sell/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 23:17 ET",
-        "pub_ts": 1796357822.0
-      },
-      {
-        "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
-        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 23:08 ET",
-        "pub_ts": 1796357315.0
+        "time": "12-04 00:18 ET",
+        "pub_ts": 1796361520.0
       }
     ],
     "COIN": [
@@ -3449,29 +3449,29 @@
     "AVGO": 1796364032.4659007,
     "AMAT": 1796364032.4659007,
     "QCOM": 1796364032.4659007,
-    "MSFT": 1796362800.277099,
-    "GOOGL": 1796362800.277099,
+    "MSFT": 1796364446.7772083,
+    "GOOGL": 1796364446.7772083,
     "ASML": 1796364032.4659007,
     "KOSPI": 1796364032.4659007,
-    "META": 1796362800.277099,
-    "AAPL": 1796362800.277099,
-    "AMZN": 1796362800.277099,
-    "PLTR": 1796362800.277099,
-    "CRWV": 1796362800.277099,
-    "NBIS": 1796362800.277099,
-    "NOW": 1796362800.277099,
-    "BE": 1796362800.277099,
-    "APLD": 1796362800.277099,
-    "VST": 1796362800.277099,
-    "COHR": 1796362800.277099,
-    "CRDO": 1796362800.277099,
-    "MRVL": 1796362800.277099,
-    "AXTI": 1796362800.277099,
-    "AAOI": 1796362800.277099,
-    "LITE": 1796362800.277099,
-    "GLW": 1796362800.277099,
+    "META": 1796364446.7772083,
+    "AAPL": 1796364446.7772083,
+    "AMZN": 1796364446.7772083,
+    "PLTR": 1796364446.7772083,
+    "CRWV": 1796364446.7772083,
+    "NBIS": 1796364446.7772083,
+    "NOW": 1796364446.7772083,
+    "BE": 1796364446.7772083,
+    "APLD": 1796364446.7772083,
+    "VST": 1796364446.7772083,
+    "COHR": 1796364446.7772083,
+    "CRDO": 1796364446.7772083,
+    "MRVL": 1796364446.7772083,
+    "AXTI": 1796364446.7772083,
+    "AAOI": 1796364446.7772083,
+    "LITE": 1796364446.7772083,
+    "GLW": 1796364446.7772083,
     "ASTS": 1796363380.4978733,
-    "FN": 1796362800.277099,
+    "FN": 1796364446.7772083,
     "SPCX": 1796363380.4978733,
     "RKLB": 1796363380.4978733,
     "FLY": 1796363380.4978733,
@@ -3493,9 +3493,9 @@
     "STX": 1796364032.4659007,
     "MSTR": 1796364032.4659007,
     "SNDK": 1796364032.4659007,
-    "CRWD": 1796362800.277099,
-    "BTC-USD": 1796362800.277099,
-    "COIN": 1796362800.277099,
+    "CRWD": 1796364446.7772083,
+    "BTC-USD": 1796364446.7772083,
+    "COIN": 1796364446.7772083,
     "LLY": 1796362849.7884266,
     "ORCL": 1796362849.7884266,
     "MRNA": 1796362849.7884266,
@@ -3510,8 +3510,8 @@
     "ANT": 1796363380.4978733,
     "XAUUSD": 1796362849.7884266,
     "TQQQ": 1796363380.4978733,
-    "SKHYNIX": 1796362800.277099,
-    "SAMSUNG": 1796362800.277099
+    "SKHYNIX": 1796364446.7772083,
+    "SAMSUNG": 1796364446.7772083
   },
   "opex_shield": {
     "date": "2026-12-04",
@@ -3529,10 +3529,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 448 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 443 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 448,
+    "minutes_left": 443,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
