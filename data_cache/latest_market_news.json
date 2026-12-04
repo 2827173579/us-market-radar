@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796367479.498,
-  "updated_at_et": "12-04 01:57 ET",
-  "updated_at_kst": "15:57 KST",
+  "updated_at_ts": 1796367525.087,
+  "updated_at_et": "12-04 01:58 ET",
+  "updated_at_kst": "15:58 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 393,
+      "minutes_left": 392,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -1372,11 +1372,11 @@
         "pub_ts": 1796332825.0
       },
       {
-        "title": "MP Materials Sees Robotics Demand Grow as China Export Curbs Drive Magnet Supply Concerns",
-        "url": "https://www.marketbeat.com/instant-alerts/event-mp-materials-sees-robotics-demand-grow-as-china-export-curbs-drive-magnet-supply-concerns-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "title": "Apple (AAPL) Stock Could Be 31% Overvalued Following Encryption Push",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-31-061518354.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 00:12 ET",
-        "pub_ts": 1796361149.0
+        "time": "12-04 01:15 ET",
+        "pub_ts": 1796364918.0
       }
     ],
     "AMZN": [
@@ -2824,6 +2824,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Metaplanet May Sell 6,600 Bitcoin: Is It Following Strategy's Playbook or Panicking?",
+        "url": "https://beincrypto.com/metaplanet-may-sell-bitcoin-strategy/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 01:42 ET",
+        "pub_ts": 1796366566.0
+      },
+      {
         "title": "Bitcoin price outlook: How will quantum cryptography concerns play out?",
         "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-outlook-quantum-cryptography-061020920.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2850,13 +2857,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 00:26 ET",
         "pub_ts": 1796361960.0
-      },
-      {
-        "title": "Metaplanet Opens Door to $400 Million Bitcoin Sale, Drops 100,000 BTC Target",
-        "url": "https://www.cryptoprowl.com/releases/metaplanet-opens-door-to-400-million-bitcoin-sale-drops-100000-btc-target-8215?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 00:19 ET",
-        "pub_ts": 1796361540.0
       }
     ],
     "COIN": [
@@ -3448,29 +3448,29 @@
     "AVGO": 1796367220.6776416,
     "AMAT": 1796367220.6776416,
     "QCOM": 1796367220.6776416,
-    "MSFT": 1796365991.662885,
-    "GOOGL": 1796365991.662885,
+    "MSFT": 1796367525.0866864,
+    "GOOGL": 1796367525.0866864,
     "ASML": 1796367220.6776416,
     "KOSPI": 1796367220.6776416,
-    "META": 1796365991.662885,
-    "AAPL": 1796365991.662885,
-    "AMZN": 1796365991.662885,
-    "PLTR": 1796365991.662885,
-    "CRWV": 1796365991.662885,
-    "NBIS": 1796365991.662885,
-    "NOW": 1796365991.662885,
-    "BE": 1796365991.662885,
-    "APLD": 1796365991.662885,
-    "VST": 1796365991.662885,
-    "COHR": 1796365991.662885,
-    "CRDO": 1796365991.662885,
-    "MRVL": 1796365991.662885,
-    "AXTI": 1796365991.662885,
-    "AAOI": 1796365991.662885,
-    "LITE": 1796365991.662885,
-    "GLW": 1796365991.662885,
+    "META": 1796367525.0866864,
+    "AAPL": 1796367525.0866864,
+    "AMZN": 1796367525.0866864,
+    "PLTR": 1796367525.0866864,
+    "CRWV": 1796367525.0866864,
+    "NBIS": 1796367525.0866864,
+    "NOW": 1796367525.0866864,
+    "BE": 1796367525.0866864,
+    "APLD": 1796367525.0866864,
+    "VST": 1796367525.0866864,
+    "COHR": 1796367525.0866864,
+    "CRDO": 1796367525.0866864,
+    "MRVL": 1796367525.0866864,
+    "AXTI": 1796367525.0866864,
+    "AAOI": 1796367525.0866864,
+    "LITE": 1796367525.0866864,
+    "GLW": 1796367525.0866864,
     "ASTS": 1796366611.6994305,
-    "FN": 1796365991.662885,
+    "FN": 1796367525.0866864,
     "SPCX": 1796366611.6994305,
     "RKLB": 1796366611.6994305,
     "FLY": 1796366611.6994305,
@@ -3492,9 +3492,9 @@
     "STX": 1796367220.6776416,
     "MSTR": 1796367220.6776416,
     "SNDK": 1796367220.6776416,
-    "CRWD": 1796365991.662885,
-    "BTC-USD": 1796365991.662885,
-    "COIN": 1796365991.662885,
+    "CRWD": 1796367525.0866864,
+    "BTC-USD": 1796367525.0866864,
+    "COIN": 1796367525.0866864,
     "LLY": 1796366288.0703044,
     "ORCL": 1796366288.0703044,
     "MRNA": 1796366288.0703044,
@@ -3509,8 +3509,8 @@
     "ANT": 1796366611.6994305,
     "XAUUSD": 1796366288.0703044,
     "TQQQ": 1796366611.6994305,
-    "SKHYNIX": 1796365991.662885,
-    "SAMSUNG": 1796365991.662885
+    "SKHYNIX": 1796367525.0866864,
+    "SAMSUNG": 1796367525.0866864
   },
   "opex_shield": {
     "date": "2026-12-04",
@@ -3528,10 +3528,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 393 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 392 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 393,
+    "minutes_left": 392,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
