@@ -6570,7 +6570,7 @@
     },
     "2026-12-03:TSM:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796341157.6433563
+      "ts": 1796342446.3658025
     },
     "2026-12-03:QCOM/AMD:5M_ENTRY": {
       "device": "PC",
@@ -6783,9 +6783,13 @@
     "2026-12-03:SKHY/QQQ/SPY:5M_ENTRY": {
       "device": "PC",
       "ts": 1796342376.3614612
+    },
+    "2026-12-04:SR_ANCHOR:XAUUSD:R2:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796342408.971945
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796342328.5195696,
-  "updated_at": "2026-12-03T23:59:36.361524+00:00"
+  "last_heartbeat_ts": 1796342387.6646836,
+  "updated_at": "2026-12-04T00:00:46.365865+00:00"
 }
