@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796370290.358,
-  "updated_at_et": "12-04 02:44 ET",
-  "updated_at_kst": "16:44 KST",
+  "updated_at_ts": 1796371154.167,
+  "updated_at_et": "12-04 02:59 ET",
+  "updated_at_kst": "16:59 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,13 +17,26 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 346,
+      "minutes_left": 331,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204155032163800",
+      "title": "整理：机构前瞻美国11月非农新增人数——多数预计温和增长，但上下跨度较大",
+      "summary": "1. 星展银行：+5.0万；穆迪分析：+5.0万；牛津经济：+6.0万；道明证券：+6.0万；加皇银行：+6.7万； 2. 裕信银行：+7.0万；大和资本：+7.5万；德意志银行：+7.5万；帝商银行：+8.0万；高盛集团：+8.0万； 3. 荷兰国际：+8.0万；渣打银行：+8.0万；富国银行：+8.0万；蒙特利尔：+8.5万；丹斯克银行：+8.5万； 4. 野村证券：+8.5万；PNC金融：+8.5万；瑞银集团：+8.5万；汇丰控股：+9.0万；斯蒂费尔：+9.0万； 5. 全美银行：+9.8万；澳新银行：+10.0万；贝伦贝格：+10.0万；凯投宏观：+10.0万；巴克莱：+10.0万； 6. 德商银行：+10.0万；德卡银行：+10.0万；摩根大通：+10.0万；花旗：+10.0万；摩根士丹利：+10.0万； 7. 西太银行：+10.0万；瑞穗银行：+11.0万；杰富瑞：+11.5万；法巴银行：+12.0万；劳埃德：+12.0万； 8. 潘森宏观：+12.5万；加鼎集团：+20.0万；丰业银行：+21.0万。[路透预期：+9.0万，前值：+16.5万]",
+      "keywords": [
+        "非农"
+      ],
+      "pub_ts": 1796370632.0,
+      "time_et": "12-04 02:50 ET",
+      "time_bj": "15:50 BJ",
+      "time_kst": "16:50 KST",
+      "time_display": "02:50 ET / 15:50 BJ"
+    },
     {
       "id": "20261204153645794800",
       "title": "整理：每日全球大宗商品市场要闻速递（2026-12-04）",
@@ -364,19 +377,6 @@
       "time_bj": "12:53 BJ",
       "time_kst": "13:53 KST",
       "time_display": "23:53 ET / 12:53 BJ"
-    },
-    {
-      "id": "20261204123350884800",
-      "title": "【印度央行意外加息50个基点】 12月4日讯，印度央行加息50个基点，将利率上调至6%，…",
-      "summary": "【印度央行意外加息50个基点】 12月4日讯，印度央行加息50个基点，将利率上调至6%，市场预期为加息25个基点。",
-      "keywords": [
-        "加息"
-      ],
-      "pub_ts": 1796358830.0,
-      "time_et": "12-03 23:33 ET",
-      "time_bj": "12:33 BJ",
-      "time_kst": "13:33 KST",
-      "time_display": "23:33 ET / 12:33 BJ"
     }
   ],
   "ticker_news": {
@@ -937,6 +937,27 @@
     ],
     "NVDA": [
       {
+        "title": "What’s next for Nvidia after Jensen Huang’s Senate grilling?",
+        "url": "https://www.euronews.com/2026/12/04/whats-next-for-nvidia-after-jensen-huangs-senate-grilling?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 02:41 ET",
+        "pub_ts": 1796370075.0
+      },
+      {
+        "title": "NVDA Stock Tumbles Overnight: Morningstar Says Nvidia’s November Selloff Sent Shockwaves Through ETFs",
+        "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-tumbles-overnight-morningstar-says-nvidia-november-selloff-sent-shockwaves-through-et-fs/cN548Q9R9rK?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 02:20 ET",
+        "pub_ts": 1796368803.0
+      },
+      {
+        "title": "Asian tech sinks as ChatGPT report sparks fresh AI panic",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 02:19 ET",
+        "pub_ts": 1796368743.0
+      },
+      {
         "title": "Passport Portfolio: Wall Street Weathers Nvidia Fallout This Week As Korean Stocks Lead Asian Peers Amid AI Frenzy",
         "url": "https://stocktwits.com/news-articles/markets/equity/spy-qqq-dia-asian-markets-south-korea-leads-ai-frenzy/cN54nVtR9r0?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -949,30 +970,16 @@
         "source": "Yahoo Finance",
         "time": "12-04 00:58 ET",
         "pub_ts": 1796363919.0
-      },
-      {
-        "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
-        "url": "https://finance.yahoo.com/markets/articles/asian-shares-fall-us-stocks-053600516.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 00:36 ET",
-        "pub_ts": 1796362560.0
-      },
-      {
-        "title": "SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
-        "url": "https://stocktwits.com/news-articles/markets/equity/spacex-week-nvidia-orbital-computer-tesla-merger-talks-rklb-fly-asts-leave-it-in-dust/cN54ZeMR9re?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 00:23 ET",
-        "pub_ts": 1796361800.0
-      },
-      {
-        "title": "NVIDIA Partnership Could Be A Game Changer For Corsair Stock (CRSR)",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-partnership-could-game-changer-051422129.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 00:14 ET",
-        "pub_ts": 1796361262.0
       }
     ],
     "TSM": [
+      {
+        "title": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn",
+        "url": "https://stocktwits.com/news-articles/markets/equity/amazon-reportedly-eyes-samsung-and-skhy-for-trainium4-analyst-sees-tsmc-moment-in-memory-s-next-downturn/cN548nFR9rS?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 02:31 ET",
+        "pub_ts": 1796369502.0
+      },
       {
         "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 Target by 2028?",
         "url": "https://247wallst.com/investing/2026/12/03/taiwan-semiconductor-is-up-24-this-year-can-tsm-stock-hit-wall-streets-590-target-by-2028/?.tsrc=rss",
@@ -1000,13 +1007,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 06:21 ET",
         "pub_ts": 1796296910.0
-      },
-      {
-        "title": "Update: Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing",
-        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-tesla-spacex-joint-090446796.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 04:04 ET",
-        "pub_ts": 1796288686.0
       }
     ],
     "AMD": [
@@ -2602,6 +2602,13 @@
     ],
     "SKHY": [
       {
+        "title": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn",
+        "url": "https://stocktwits.com/news-articles/markets/equity/amazon-reportedly-eyes-samsung-and-skhy-for-trainium4-analyst-sees-tsmc-moment-in-memory-s-next-downturn/cN548nFR9rS?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 02:31 ET",
+        "pub_ts": 1796369502.0
+      },
+      {
         "title": "SK hynix (SKHY): Is This AI Memory Giant Still Trading at a Bargain?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-skhy-ai-memory-230550773.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2628,13 +2635,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 11:13 ET",
         "pub_ts": 1796314392.0
-      },
-      {
-        "title": "Micron Soars 20% in a Week, SK hynix Up 18%, as Its CEO Calls Memory “a Strategic Asset”",
-        "url": "https://www.tikr.com/blog/micron-soars-20-in-a-week-sk-hynix-up-18-as-its-ceo-calls-memory-a-strategic-asset?ref=yahoofinance&tlnk=yf-261203-599v9fgc&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 08:35 ET",
-        "pub_ts": 1796304947.0
       }
     ],
     "WDC": [
@@ -3431,27 +3431,27 @@
     "IWM": 1796370290.3579323,
     "SOXX": 1796370290.3579323,
     "SPY": 1796370290.3579323,
-    "QQQ": 1796368757.186917,
+    "QQQ": 1796371154.16692,
     "KORU": 1796370290.3579323,
     "SOXL": 1796370290.3579323,
     "SMH": 1796370290.3579323,
-    "KSTR": 1796368757.186917,
-    "TLT": 1796368757.186917,
-    "SQQQ": 1796368757.186917,
-    "GLD": 1796368757.186917,
-    "IGV": 1796368757.186917,
-    "SOXS": 1796368757.186917,
-    "VIXY": 1796368757.186917,
-    "NVDA": 1796368757.186917,
-    "TSM": 1796368757.186917,
-    "AMD": 1796368757.186917,
-    "AVGO": 1796368757.186917,
-    "AMAT": 1796368757.186917,
-    "QCOM": 1796368757.186917,
+    "KSTR": 1796371154.16692,
+    "TLT": 1796371154.16692,
+    "SQQQ": 1796371154.16692,
+    "GLD": 1796371154.16692,
+    "IGV": 1796371154.16692,
+    "SOXS": 1796371154.16692,
+    "VIXY": 1796371154.16692,
+    "NVDA": 1796371154.16692,
+    "TSM": 1796371154.16692,
+    "AMD": 1796371154.16692,
+    "AVGO": 1796371154.16692,
+    "AMAT": 1796371154.16692,
+    "QCOM": 1796371154.16692,
     "MSFT": 1796369081.002622,
     "GOOGL": 1796369081.002622,
-    "ASML": 1796368757.186917,
-    "KOSPI": 1796368757.186917,
+    "ASML": 1796371154.16692,
+    "KOSPI": 1796371154.16692,
     "META": 1796369081.002622,
     "AAPL": 1796369081.002622,
     "AMZN": 1796369081.002622,
@@ -3479,15 +3479,15 @@
     "KO": 1796370290.3579323,
     "INTC": 1796370290.3579323,
     "AXP": 1796370290.3579323,
-    "VRT": 1796368120.2916899,
+    "VRT": 1796371154.16692,
     "DELL": 1796370290.3579323,
     "CEG": 1796370290.3579323,
     "TSLA": 1796370290.3579323,
     "HPE": 1796370290.3579323,
-    "OKLO": 1796368120.2916899,
-    "FPS": 1796368120.2916899,
-    "MU": 1796368757.186917,
-    "SKHY": 1796368757.186917,
+    "OKLO": 1796371154.16692,
+    "FPS": 1796371154.16692,
+    "MU": 1796371154.16692,
+    "SKHY": 1796371154.16692,
     "WDC": 1796368757.186917,
     "STX": 1796368757.186917,
     "MSTR": 1796368757.186917,
@@ -3506,7 +3506,7 @@
     "XOM": 1796369346.1671004,
     "PEP": 1796369346.1671004,
     "CAT": 1796369346.1671004,
-    "ANT": 1796368120.2916899,
+    "ANT": 1796371154.16692,
     "XAUUSD": 1796369346.1671004,
     "TQQQ": 1796370290.3579323,
     "SKHYNIX": 1796369081.002622,
@@ -3528,10 +3528,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 346 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 331 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 346,
+    "minutes_left": 331,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
