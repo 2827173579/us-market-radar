@@ -6835,9 +6835,13 @@
     "2026-12-04:BLUE_BAND:SKHYNIX:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
       "ts": 1796343519.5589223
+    },
+    "2026-12-03:AMD/MU:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796343649.396076
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796343493.959399,
-  "updated_at": "2026-12-04T00:18:39.679671+00:00"
+  "last_heartbeat_ts": 1796343589.4576168,
+  "updated_at": "2026-12-04T00:20:49.396143+00:00"
 }
