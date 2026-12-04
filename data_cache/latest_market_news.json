@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796378046.687,
-  "updated_at_et": "12-04 04:54 ET",
-  "updated_at_kst": "18:54 KST",
+  "updated_at_ts": 1796378122.986,
+  "updated_at_et": "12-04 04:55 ET",
+  "updated_at_kst": "18:55 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 216,
+      "minutes_left": 215,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2828,6 +2828,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
+        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 04:39 ET",
+        "pub_ts": 1796377161.0
+      },
+      {
+        "title": "Metaplanet Writes Possible Bitcoin Sales Into Its Capital Policy, Withdraws 2026 Holdings Goal",
+        "url": "https://unchainedcrypto.com/metaplanet-writes-possible-bitcoin-sales-into-its-capital-policy-withdraws-2026-holdings-goal/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 04:30 ET",
+        "pub_ts": 1796376650.0
+      },
+      {
         "title": "OpenAI reportedly trails internal targets; Bitcoin slumps - what’s moving markets",
         "url": "https://finance.yahoo.com/markets/articles/openai-reportedly-trails-internal-targets-092014650.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2842,25 +2856,11 @@
         "pub_ts": 1796368346.0
       },
       {
-        "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
-        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 04:03 ET",
-        "pub_ts": 1796375029.0
-      },
-      {
         "title": "Benjamin Cowen Warns of $30,000 Bitcoin Crash as ETFs Shed $716M Ahead of US Jobs Report",
         "url": "https://www.ccn.com/news/crypto/bitcoin-30k-benjamin-cowen-etfs-shed-us-jobs-report/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-04 03:35 ET",
         "pub_ts": 1796373338.0
-      },
-      {
-        "title": "Asian tech sinks as ChatGPT report sparks fresh AI panic",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 03:33 ET",
-        "pub_ts": 1796373203.0
       }
     ],
     "COIN": [
@@ -2976,6 +2976,13 @@
     ],
     "MRNA": [
       {
+        "title": "Why Is Everyone Talking About Moderna Stock?",
+        "url": "https://www.fool.com/investing/2026/12/04/why-is-everyone-talking-about-moderna-stock/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 04:22 ET",
+        "pub_ts": 1796376122.0
+      },
+      {
         "title": "Moderna Has Ripped 734% in 2026. Is It Too Late to Buy Before Its Kidney Cancer Data?",
         "url": "https://www.tikr.com/blog/moderna-has-ripped-734-in-2026-is-it-too-late-to-buy-before-its-kidney-cancer-data?ref=yahoofinance&tlnk=yf-261203-fvpj594v&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3002,13 +3009,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 14:01 ET",
         "pub_ts": 1796324501.0
-      },
-      {
-        "title": "Moderna Sinks 6% as Deutsche Bank Cuts to Sell, Sees No “Realistic Scenario” for Upside",
-        "url": "https://www.tikr.com/blog/moderna-sinks-6-as-deutsche-bank-cuts-to-sell-sees-no-realistic-scenario-for-upside?ref=yahoofinance&tlnk=yf-261203-h935c4hj&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 13:11 ET",
-        "pub_ts": 1796321486.0
       }
     ],
     "MCD": [
@@ -3496,12 +3496,12 @@
     "STX": 1796377883.082894,
     "MSTR": 1796377883.082894,
     "SNDK": 1796377883.082894,
-    "CRWD": 1796376579.3736804,
-    "BTC-USD": 1796376579.3736804,
-    "COIN": 1796376579.3736804,
-    "LLY": 1796376579.3736804,
+    "CRWD": 1796378122.985843,
+    "BTC-USD": 1796378122.985843,
+    "COIN": 1796378122.985843,
+    "LLY": 1796378122.985843,
     "ORCL": 1796376810.7801104,
-    "MRNA": 1796376579.3736804,
+    "MRNA": 1796378122.985843,
     "MCD": 1796376810.7801104,
     "NKE": 1796376810.7801104,
     "V": 1796376810.7801104,
@@ -3532,10 +3532,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 216 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 215 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 216,
+    "minutes_left": 215,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
