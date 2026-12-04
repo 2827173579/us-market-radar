@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796373139.287,
-  "updated_at_et": "12-04 03:32 ET",
-  "updated_at_kst": "17:32 KST",
+  "updated_at_ts": 1796373328.383,
+  "updated_at_et": "12-04 03:35 ET",
+  "updated_at_kst": "17:35 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 298,
+      "minutes_left": 295,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2828,6 +2828,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Bitcoin Slide Puts Yubico Stock and Encryption Shares Back on Investor Screens",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slide-puts-yubico-stock-081220236.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 03:12 ET",
+        "pub_ts": 1796371940.0
+      },
+      {
         "title": "Asian tech sinks as ChatGPT report sparks fresh AI panic",
         "url": "https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2854,13 +2861,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 01:10 ET",
         "pub_ts": 1796364620.0
-      },
-      {
-        "title": "Bitcoin slumps to 28-mth low as AI security risks, rate fears weigh",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slumps-28-mth-low-055841608.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 00:58 ET",
-        "pub_ts": 1796363921.0
       }
     ],
     "COIN": [
@@ -2902,6 +2902,13 @@
     ],
     "LLY": [
       {
+        "title": "The Zacks Analyst Blog Highlights Eli Lilly, Mastercard, Marvell and Spruce Power",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-eli-070500739.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 02:05 ET",
+        "pub_ts": 1796367900.0
+      },
+      {
         "title": "Top Analyst Reports for Eli Lilly, Mastercard & Marvell",
         "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-eli-lilly-212600169.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2928,13 +2935,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 06:36 ET",
         "pub_ts": 1796297816.0
-      },
-      {
-        "title": "Eli Lilly's Neuroscience Portfolio Provides Growing Top-Line Support",
-        "url": "https://finance.yahoo.com/healthcare/articles/eli-lillys-neuroscience-portfolio-provides-101100802.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 05:11 ET",
-        "pub_ts": 1796292660.0
       }
     ],
     "ORCL": [
@@ -3496,12 +3496,12 @@
     "STX": 1796373091.7701173,
     "MSTR": 1796373091.7701173,
     "SNDK": 1796373091.7701173,
-    "CRWD": 1796371768.6673791,
-    "BTC-USD": 1796371768.6673791,
-    "COIN": 1796371768.6673791,
-    "LLY": 1796371768.6673791,
+    "CRWD": 1796373328.3834548,
+    "BTC-USD": 1796373328.3834548,
+    "COIN": 1796373328.3834548,
+    "LLY": 1796373328.3834548,
     "ORCL": 1796372124.1579628,
-    "MRNA": 1796371768.6673791,
+    "MRNA": 1796373328.3834548,
     "MCD": 1796372124.1579628,
     "NKE": 1796372124.1579628,
     "V": 1796372124.1579628,
@@ -3532,10 +3532,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 298 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 295 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 298,
+    "minutes_left": 295,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,

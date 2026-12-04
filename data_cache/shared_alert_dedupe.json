@@ -7423,9 +7423,21 @@
     "JIN10_FLASH:20261204162650218800": {
       "device": "PC",
       "ts": 1796372825.0440464
+    },
+    "2026-12-04:SR_ANCHOR:XAUUSD:S1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796373191.6603901
+    },
+    "2026-12-04:DIA/BTC-USD:5M_ENTRY+STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796373370.1593423
+    },
+    "2026-12-04:VIX_REGIME:BACKWARDATION_BRAKE": {
+      "device": "PC",
+      "ts": 1796373373.0514376
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796373117.7221503,
-  "updated_at": "2026-12-04T08:32:31.065068+00:00"
+  "last_heartbeat_ts": 1796373162.4649713,
+  "updated_at": "2026-12-04T08:36:13.051484+00:00"
 }
