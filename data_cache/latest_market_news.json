@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796392731.395,
-  "updated_at_et": "12-04 08:58 ET",
-  "updated_at_kst": "22:58 KST",
+  "updated_at_ts": 1796392883.265,
+  "updated_at_et": "12-04 09:01 ET",
+  "updated_at_kst": "23:01 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -24,6 +24,48 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204215933565800",
+      "title": "据美国财经媒体Semafor：英伟达(NVDA.O)预计将推迟提交10-Q表格，推迟的原…",
+      "summary": "据美国财经媒体Semafor：英伟达(NVDA.O)预计将推迟提交10-Q表格，推迟的原因尚不清楚。",
+      "keywords": [
+        "英伟达"
+      ],
+      "pub_ts": 1796392773.0,
+      "time_et": "12-04 08:59 ET",
+      "time_bj": "21:59 BJ",
+      "time_kst": "22:59 KST",
+      "time_display": "08:59 ET / 21:59 BJ"
+    },
+    {
+      "id": "20261204215909343800",
+      "title": "英伟达(NVDA.O)盘前跌幅达5%。",
+      "summary": "英伟达(NVDA.O)盘前跌幅达5%。",
+      "keywords": [
+        "英伟达"
+      ],
+      "pub_ts": 1796392749.0,
+      "time_et": "12-04 08:59 ET",
+      "time_bj": "21:59 BJ",
+      "time_kst": "22:59 KST",
+      "time_display": "08:59 ET / 21:59 BJ"
+    },
+    {
+      "id": "20261204215856621800",
+      "title": "非农爆冷转负！黄金上触3700大关，美联储还敢猛加息吗？",
+      "summary": "11月非农意外净减6千、前两月下修7.8万，就业转冷虽难阻高通胀下的12月加息，却减少了50基点激进押注，也将华尔街分歧引向明年利率终点。点击查看…",
+      "keywords": [
+        "美联储",
+        "加息",
+        "非农",
+        "黄金"
+      ],
+      "pub_ts": 1796392736.0,
+      "time_et": "12-04 08:58 ET",
+      "time_bj": "21:58 BJ",
+      "time_kst": "22:58 KST",
+      "time_display": "08:58 ET / 21:58 BJ"
+    },
     {
       "id": "20261204214659764800",
       "title": "美国非农就业“急刹车”！11月报告还有何看点？",
@@ -333,48 +375,6 @@
       "time_bj": "20:59 BJ",
       "time_kst": "21:59 KST",
       "time_display": "07:59 ET / 20:59 BJ"
-    },
-    {
-      "id": "20261204205546238800",
-      "title": "据路透社：消息人士称，SK海力士旗下Solidigm已放弃在美国纽约州北部建设价值450…",
-      "summary": "据路透社：消息人士称，SK海力士旗下Solidigm已放弃在美国纽约州北部建设价值450亿美元的NAND工厂计划。",
-      "keywords": [
-        "海力士"
-      ],
-      "pub_ts": 1796388946.0,
-      "time_et": "12-04 07:55 ET",
-      "time_bj": "20:55 BJ",
-      "time_kst": "21:55 KST",
-      "time_display": "07:55 ET / 20:55 BJ"
-    },
-    {
-      "id": "20261204204550270800",
-      "title": "经济学家预计美联储未来四个月再加息两次，通胀成首要风险",
-      "summary": "彭博社最新调查显示，几乎所有受访经济学家均预计美联储将在12月加息25个基点，并于明年3月再次加息。近80%的受访者认为通胀风险偏向上行。点击查看...",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796388350.0,
-      "time_et": "12-04 07:45 ET",
-      "time_bj": "20:45 BJ",
-      "time_kst": "21:45 KST",
-      "time_display": "07:45 ET / 20:45 BJ"
-    },
-    {
-      "id": "20261204204247823800",
-      "title": "非农后黄金美元美股怎么走？八种情景拆解！",
-      "summary": "若非农数据偏离市场预期，黄金、美元与美股会如何反应？八种情景，拆解对应的市场逻辑，一图看懂！",
-      "keywords": [
-        "非农",
-        "美股",
-        "黄金"
-      ],
-      "pub_ts": 1796388167.0,
-      "time_et": "12-04 07:42 ET",
-      "time_bj": "20:42 BJ",
-      "time_kst": "21:42 KST",
-      "time_display": "07:42 ET / 20:42 BJ"
     }
   ],
   "ticker_news": {
@@ -2193,6 +2193,13 @@
     ],
     "KO": [
       {
+        "title": "What Will Decide Coca-Cola Stock Over The Next Six Months?",
+        "url": "https://www.trefis.com/stock/ko/articles/631421/what-will-decide-coca-cola-stock-over-the-next-six-months-2/2026-12-04?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:25 ET",
+        "pub_ts": 1796390757.0
+      },
+      {
         "title": "Prediction: This High-Yield Stock Will Pay Investors More Dividends in 2027 Than Ever Before",
         "url": "https://www.fool.com/investing/2026/12/04/prediction-this-high-yield-stock-will-pay-investors-more-dividends-in-2027-than-ever-before/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2219,13 +2226,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 16:00 ET",
         "pub_ts": 1796331600.0
-      },
-      {
-        "title": "Jim Cramer: Coca-Cola Is “the Only Safety Stock That’s Still Safe”",
-        "url": "https://247wallst.com/investing/2026/12/03/jim-cramer-coca-cola-is-the-only-safety-stock-thats-still-safe/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 15:02 ET",
-        "pub_ts": 1796328151.0
       }
     ],
     "INTC": [
@@ -2348,6 +2348,13 @@
         "pub_ts": 1796389395.0
       },
       {
+        "title": "If You Invested $1000 in Dell Technologies a Decade Ago, This is How Much It'd Be Worth Now",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/invested-1000-dell-technologies-decade-123003873.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 07:30 ET",
+        "pub_ts": 1796387403.0
+      },
+      {
         "title": "Why Dell Could Be the Best AI Infrastructure Stock for 2027",
         "url": "https://www.fool.com/investing/2026/12/04/why-dell-could-be-the-best-ai-infrastructure-stock-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2367,13 +2374,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 03:43 ET",
         "pub_ts": 1796373780.0
-      },
-      {
-        "title": "Dell Technologies Sees $60 Billion in AI Orders as Supply Crunch Looms in 2027",
-        "url": "https://www.marketbeat.com/instant-alerts/event-dell-technologies-sees-60-billion-in-ai-orders-as-supply-crunch-looms-in-2027-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 19:14 ET",
-        "pub_ts": 1796343268.0
       }
     ],
     "CEG": [
@@ -2415,6 +2415,20 @@
     ],
     "TSLA": [
       {
+        "title": "Tesla's Elon Musk on grimy robotaxis, naps behind the wheel, and what kids should study",
+        "url": "https://finance.yahoo.com/technology/article/teslas-elon-musk-on-grimy-robotaxis-naps-behind-the-wheel-and-what-kids-should-study-133942636.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:39 ET",
+        "pub_ts": 1796391582.0
+      },
+      {
+        "title": "Tesla Readies China FSD Launch While Elon Musk Addresses Hardware 3 Gap",
+        "url": "https://finance.yahoo.com/m/26f08cf3-9f7c-3b9d-a23c-6f87cbd6d3e0/tesla-readies-china-fsd.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:48 ET",
+        "pub_ts": 1796392132.0
+      },
+      {
         "title": "Tesla's Chair Just Said No SpaceX Deal Has Been Reached. History Says It's Pretty Clear Which Stock Wins If One Is.",
         "url": "https://www.fool.com/investing/2026/12/04/spacex-and-tesla-could-soon-merge-and-history-says-it-s-obvious-what-comes-next/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2434,20 +2448,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 07:12 ET",
         "pub_ts": 1796386378.0
-      },
-      {
-        "title": "3 ETFs That Hold Tesla In Very Different Ways",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-hold-tesla-very-121241820.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:12 ET",
-        "pub_ts": 1796386361.0
-      },
-      {
-        "title": "Tesla’s Annual Meeting Proved It Needs a SpaceX Bailout",
-        "url": "https://finance.yahoo.com/m/62c43eb0-4b14-34a7-9dd3-4ea16d351151/tesla%E2%80%99s-annual-meeting-proved.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:12 ET",
-        "pub_ts": 1796386320.0
       }
     ],
     "HPE": [
@@ -3473,15 +3473,15 @@
     "RKLB": 1796392731.3949375,
     "FLY": 1796392731.3949375,
     "LUNR": 1796392731.3949375,
-    "NASA": 1796391359.7947328,
-    "KO": 1796391359.7947328,
-    "INTC": 1796391359.7947328,
-    "AXP": 1796391359.7947328,
+    "NASA": 1796392883.2648473,
+    "KO": 1796392883.2648473,
+    "INTC": 1796392883.2648473,
+    "AXP": 1796392883.2648473,
     "VRT": 1796391854.9798703,
-    "DELL": 1796391359.7947328,
-    "CEG": 1796391359.7947328,
-    "TSLA": 1796391359.7947328,
-    "HPE": 1796391359.7947328,
+    "DELL": 1796392883.2648473,
+    "CEG": 1796392883.2648473,
+    "TSLA": 1796392883.2648473,
+    "HPE": 1796392883.2648473,
     "OKLO": 1796391854.9798703,
     "FPS": 1796391854.9798703,
     "MU": 1796391854.9798703,
