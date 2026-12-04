@@ -1,21 +1,53 @@
 {
-  "updated_at_ts": 1796353533.771,
-  "updated_at_et": "12-03 22:05 ET",
-  "updated_at_kst": "12:05 KST",
+  "updated_at_ts": 1796353887.057,
+  "updated_at_et": "12-03 22:11 ET",
+  "updated_at_kst": "12:11 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261204110930903800",
+      "title": "整理：每日存储市场要闻速递（2026-12-04）",
+      "summary": "1. 机构：2026年第三季度全球NAND闪存营收环比增长约23%，创季度新高。 2. 消息称马斯克Terafab晶圆厂拟向阿斯麦订购400亿美元设备。 3. SK海力士公布2027年组织调整，为美国科技大客户设专属团队。 4. 闪迪CEO回应NAND现货跌价，预计数据中心需求占比升至六成。 5. 高盛上调美光至买入，预计DRAM供应偏紧延续至2027年。 6. 伯恩斯坦预计四季度传统DRAM涨9.2%，NAND或率先见顶。 7. 野村下调三星电子和SK海力士目标价，维持买入评级。 8. DRAM大厂南亚科技11月营收473.28亿新台币，连续13个月创新高。 9. 集邦上调服务器出货预测，预计2027年出货增长进一步加快。 10. 集邦称三星仍居移动DRAM首位，SK海力士营收增长最快。",
+      "keywords": [
+        "数据中心",
+        "美光",
+        "海力士",
+        "三星",
+        "存储"
+      ],
+      "pub_ts": 1796353770.0,
+      "time_et": "12-03 22:09 ET",
+      "time_bj": "11:09 BJ",
+      "time_kst": "12:09 KST",
+      "time_display": "22:09 ET / 11:09 BJ"
+    },
     {
       "id": "20261204110207884800",
       "title": "标普500指数期货跌幅扩大至1%，纳指期货跌幅扩大至1.6%。",
       "summary": "标普500指数期货跌幅扩大至1%，纳指期货跌幅扩大至1.6%。",
       "keywords": [
-        "标普"
+        "标普",
+        "纳指"
       ],
       "pub_ts": 1796353327.0,
       "time_et": "12-03 22:02 ET",
       "time_bj": "11:02 BJ",
       "time_kst": "12:02 KST",
       "time_display": "22:02 ET / 11:02 BJ"
+    },
+    {
+      "id": "20261204110057342800",
+      "title": "现货黄金持续走低，向下触及3700美元/盎司，日内跌超1%。",
+      "summary": "现货黄金持续走低，向下触及3700美元/盎司，日内跌超1%。",
+      "keywords": [
+        "现货黄金",
+        "黄金"
+      ],
+      "pub_ts": 1796353257.0,
+      "time_et": "12-03 22:00 ET",
+      "time_bj": "11:00 BJ",
+      "time_kst": "12:00 KST",
+      "time_display": "22:00 ET / 11:00 BJ"
     },
     {
       "id": "20261204105624881800",
@@ -325,33 +357,6 @@
       "time_bj": "04:41 BJ",
       "time_kst": "05:41 KST",
       "time_display": "15:41 ET / 04:41 BJ"
-    },
-    {
-      "id": "20261204035817486800",
-      "title": "美国总统特朗普：我们应该降低利率。",
-      "summary": "美国总统特朗普：我们应该降低利率。",
-      "keywords": [
-        "特朗普"
-      ],
-      "pub_ts": 1796327897.0,
-      "time_et": "12-03 14:58 ET",
-      "time_bj": "03:58 BJ",
-      "time_kst": "04:58 KST",
-      "time_display": "14:58 ET / 03:58 BJ"
-    },
-    {
-      "id": "20261204035737518800",
-      "title": "美国总统特朗普：今早接到美联储主席沃什的电话。",
-      "summary": "美国总统特朗普：今早接到美联储主席沃什的电话。",
-      "keywords": [
-        "美联储",
-        "特朗普"
-      ],
-      "pub_ts": 1796327857.0,
-      "time_et": "12-03 14:57 ET",
-      "time_bj": "03:57 BJ",
-      "time_kst": "04:57 KST",
-      "time_display": "14:57 ET / 03:57 BJ"
     }
   ],
   "ticker_news": {
@@ -3287,14 +3292,21 @@
         "pub_ts": 1796335982.0
       },
       {
-        "title": "Dow Jones Futures Fall With Jobs Data Due; Anthropic, Palo Alto Lead New Buys",
-        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall-with.html?.tsrc=rss",
+        "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
+        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 21:22 ET",
-        "pub_ts": 1796350957.0
+        "time": "12-03 22:03 ET",
+        "pub_ts": 1796353424.0
       },
       {
-        "title": "Anthropic to join Nasdaq-100under Fast Entry rule, a month after record IPO",
+        "title": "OpenAI Revenue Stalling? WSJ Report Revives AI Fears",
+        "url": "https://finance.yahoo.com/m/efed5da5-0a61-3c28-b0f3-42ca1bd67437/openai-revenue-stalling%3F-wsj.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 22:01 ET",
+        "pub_ts": 1796353306.0
+      },
+      {
+        "title": "Anthropic to join Nasdaq-100 under Fast Entry rule, a month after record IPO",
         "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100under-fast-021801711.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-03 21:18 ET",
@@ -3306,13 +3318,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 20:22 ET",
         "pub_ts": 1796347368.0
-      },
-      {
-        "title": "Anthropic, PBC to Join the Nasdaq-100 Index®; Inclusion to Coincide with Annual December Reconstitution",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-pbc-join-nasdaq-100-010000958.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 20:00 ET",
-        "pub_ts": 1796346000.0
       }
     ],
     "XAUUSD": [
@@ -3402,14 +3407,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796352156.70699,
-    "IWM": 1796352156.70699,
-    "SOXX": 1796352156.70699,
-    "SPY": 1796352156.70699,
+    "DIA": 1796353887.05742,
+    "IWM": 1796353887.05742,
+    "SOXX": 1796353887.05742,
+    "SPY": 1796353887.05742,
     "QQQ": 1796353106.1641195,
-    "KORU": 1796352156.70699,
-    "SOXL": 1796352156.70699,
-    "SMH": 1796352156.70699,
+    "KORU": 1796353887.05742,
+    "SOXL": 1796353887.05742,
+    "SMH": 1796353887.05742,
     "KSTR": 1796353106.1641195,
     "TLT": 1796353106.1641195,
     "SQQQ": 1796353106.1641195,
@@ -3444,23 +3449,23 @@
     "AAOI": 1796353195.2923565,
     "LITE": 1796353195.2923565,
     "GLW": 1796353393.6797469,
-    "ASTS": 1796352156.70699,
+    "ASTS": 1796353887.05742,
     "FN": 1796353195.2923565,
-    "SPCX": 1796352156.70699,
-    "RKLB": 1796352156.70699,
-    "FLY": 1796352156.70699,
-    "LUNR": 1796352156.70699,
-    "NASA": 1796352156.70699,
-    "KO": 1796352156.70699,
-    "INTC": 1796352156.70699,
-    "AXP": 1796352156.70699,
-    "VRT": 1796352156.70699,
-    "DELL": 1796352156.70699,
-    "CEG": 1796352156.70699,
-    "TSLA": 1796352156.70699,
-    "HPE": 1796352156.70699,
-    "OKLO": 1796352156.70699,
-    "FPS": 1796352156.70699,
+    "SPCX": 1796353887.05742,
+    "RKLB": 1796353887.05742,
+    "FLY": 1796353887.05742,
+    "LUNR": 1796353887.05742,
+    "NASA": 1796353887.05742,
+    "KO": 1796353887.05742,
+    "INTC": 1796353887.05742,
+    "AXP": 1796353887.05742,
+    "VRT": 1796353887.05742,
+    "DELL": 1796353887.05742,
+    "CEG": 1796353887.05742,
+    "TSLA": 1796353887.05742,
+    "HPE": 1796353887.05742,
+    "OKLO": 1796353887.05742,
+    "FPS": 1796353887.05742,
     "MU": 1796353106.1641195,
     "SKHY": 1796353106.1641195,
     "WDC": 1796353106.1641195,
@@ -3481,9 +3486,9 @@
     "XOM": 1796353393.6797469,
     "PEP": 1796353393.6797469,
     "CAT": 1796353393.6797469,
-    "ANT": 1796352156.70699,
+    "ANT": 1796353887.05742,
     "XAUUSD": 1796353393.6797469,
-    "TQQQ": 1796352156.70699,
+    "TQQQ": 1796353887.05742,
     "SKHYNIX": 1796353393.6797469,
     "SAMSUNG": 1796353106.1641195
   },
@@ -3504,7 +3509,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (22:02 ET / 11:02 BJ) [标普]：标普500指数期货跌幅扩大至1%，纳指期货跌幅扩大至1.6%。",
+    "detail": "⚡ 最新核心快讯 (22:09 ET / 11:09 BJ) [数据中心] [美光] [海力士]：1. 机构：2026年第三季度全球NAND闪存营收环比增长约23%，创季度新高。 2. 消息称马斯克Terafab晶圆厂拟向阿斯麦订购400亿美元设备。 3. SK海力士公布2027年组织调",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
