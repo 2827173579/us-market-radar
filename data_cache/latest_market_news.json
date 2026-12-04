@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796380093.296,
-  "updated_at_et": "12-04 05:28 ET",
-  "updated_at_kst": "19:28 KST",
+  "updated_at_ts": 1796380180.171,
+  "updated_at_et": "12-04 05:29 ET",
+  "updated_at_kst": "19:29 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 182,
+      "minutes_left": 181,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2425,18 +2425,11 @@
     ],
     "TSLA": [
       {
-        "title": "Tesla leaves shareholders in the dark on potential SpaceX merger",
-        "url": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html?.tsrc=rss",
+        "title": "Asked to Buy the Bitcoin Dip, Elon Musk Calls BTC ‘Extremely Good Engineered Scarcity’",
+        "url": "https://unchainedcrypto.com/asked-to-buy-the-bitcoin-dip-elon-musk-calls-btc-extremely-good-engineered-scarcity/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 17:58 ET",
-        "pub_ts": 1796338728.0
-      },
-      {
-        "title": "Elon Musk: Personal ‘C-3PO or R2-D2’ Optimus robots are coming in a year",
-        "url": "https://finance.yahoo.com/video/elon-musk-personal-c-3po-or-r2-d2-optimus-robots-are-coming-in-a-year-230221865.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 18:02 ET",
-        "pub_ts": 1796338941.0
+        "time": "12-04 05:00 ET",
+        "pub_ts": 1796378450.0
       },
       {
         "title": "Zacks Investment Ideas feature highlights: Bloom Energy, Tesla and SpaceX",
@@ -2458,6 +2451,13 @@
         "source": "Yahoo Finance",
         "time": "12-03 23:33 ET",
         "pub_ts": 1796358780.0
+      },
+      {
+        "title": "Elon Musk Needles MKBHD on Head-Shaving Bet, Says Tesla Will Sell ‘a Few’ Cybercabs in December: Crypto Punters Aren’t Convinced",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63861194/elon-musk-cybercab-marques-brownlee-deliveries-head-shaving-bet?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 22:30 ET",
+        "pub_ts": 1796355055.0
       }
     ],
     "HPE": [
@@ -3483,15 +3483,15 @@
     "RKLB": 1796380093.2964213,
     "FLY": 1796380093.2964213,
     "LUNR": 1796380093.2964213,
-    "NASA": 1796378613.374586,
-    "KO": 1796378613.374586,
-    "INTC": 1796378613.374586,
-    "AXP": 1796378613.374586,
+    "NASA": 1796380180.1714714,
+    "KO": 1796380180.1714714,
+    "INTC": 1796380180.1714714,
+    "AXP": 1796380180.1714714,
     "VRT": 1796379115.1895707,
-    "DELL": 1796378613.374586,
-    "CEG": 1796378613.374586,
-    "TSLA": 1796378613.374586,
-    "HPE": 1796378613.374586,
+    "DELL": 1796380180.1714714,
+    "CEG": 1796380180.1714714,
+    "TSLA": 1796380180.1714714,
+    "HPE": 1796380180.1714714,
     "OKLO": 1796379115.1895707,
     "FPS": 1796379115.1895707,
     "MU": 1796379115.1895707,
@@ -3536,10 +3536,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 182 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 181 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 182,
+    "minutes_left": 181,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
