@@ -18,12 +18,12 @@
       "last_notified_at": 0.0
     },
     "DIA": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796373368.9614651
-    },
-    "AXP": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "AXP": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796373551.999966
     },
     "FLY": {
       "state": "NORMAL",
@@ -118,8 +118,8 @@
       "last_notified_at": 0.0
     },
     "TLT": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796373454.771008
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "TSM": {
       "state": "NORMAL",
