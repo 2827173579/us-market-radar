@@ -8079,9 +8079,13 @@
     "2026-12-04:SR_ANCHOR:SPY:S1:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796398383.7843518
+    },
+    "2026-12-04:SR_ANCHOR:BTC-USD:PDL:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796398575.8219461
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796398462.8570669,
-  "updated_at": "2026-12-04T15:35:08.572133+00:00"
+  "last_heartbeat_ts": 1796398522.0218318,
+  "updated_at": "2026-12-04T15:36:15.821999+00:00"
 }
