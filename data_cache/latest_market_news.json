@@ -1,29 +1,42 @@
 {
-  "updated_at_ts": 1796385102.794,
-  "updated_at_et": "12-04 06:51 ET",
-  "updated_at_kst": "20:51 KST",
+  "updated_at_ts": 1796385179.271,
+  "updated_at_et": "12-04 06:52 ET",
+  "updated_at_kst": "20:52 KST",
   "macro_calendar": [
     {
-      "event_id": "1599869",
-      "name": "美国11月非农就业人口变动(万人)",
-      "country": "美国",
+      "event_id": "ff_Non-Farm Employment Change_2026-12-04T08:30:00-05:00",
+      "name": "美国Non-Farm Employment Change",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796391000.0,
       "pub_time_et": "12-04 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "16.5万人",
-      "forecast": "9万人",
+      "previous": "165K",
+      "forecast": "92K",
       "actual": "待公布",
-      "unit": "万人",
+      "unit": "",
       "status": "upcoming",
-      "minutes_left": 99,
+      "minutes_left": 98,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204195127781800",
+      "title": "OECD上调全球经济增长预期，警告AI繁荣背后的金融风险",
+      "summary": "经合组织将2027年全球经济增长预期上调至3.3%，但警告AI循环融资、能源价格高企及财政压力正削弱经济抵御冲击的能力。点击查看…",
+      "keywords": [
+        "AI"
+      ],
+      "pub_ts": 1796385087.0,
+      "time_et": "12-04 06:51 ET",
+      "time_bj": "19:51 BJ",
+      "time_kst": "20:51 KST",
+      "time_display": "06:51 ET / 19:51 BJ"
+    },
     {
       "id": "20261204194054070800",
       "title": "多家机构紧急调整预期！英国央行12月加息预期升温",
@@ -370,19 +383,6 @@
       "time_bj": "15:22 BJ",
       "time_kst": "16:22 KST",
       "time_display": "02:22 ET / 15:22 BJ"
-    },
-    {
-      "id": "20261204152018309800",
-      "title": "特朗普超级政治行动委员会中期选举豪掷4.71亿美元，仍难阻惨败",
-      "summary": "最新文件显示，特朗普旗下超级政治行动委员会在中期选举中累计支出超4亿美元，余额已不足350万美元，其未来两年的政治运作或受限……",
-      "keywords": [
-        "特朗普"
-      ],
-      "pub_ts": 1796368818.0,
-      "time_et": "12-04 02:20 ET",
-      "time_bj": "15:20 BJ",
-      "time_kst": "16:20 KST",
-      "time_display": "02:20 ET / 15:20 BJ"
     }
   ],
   "ticker_news": {
@@ -3534,10 +3534,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 99 分钟（12-04 08:30 ET / 22:30 KST）",
-    "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 99,
+    "headline": "📅 今日美股重磅预告【美国Non-Farm Employment Change】· 距公布约 98 分钟（12-04 08:30 ET / 22:30 KST）",
+    "detail": "前值 165K ｜ 预期 92K ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Non-Farm Employment Change",
+    "minutes_left": 98,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
