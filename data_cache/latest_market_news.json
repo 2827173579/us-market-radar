@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796356403.957,
-  "updated_at_et": "12-03 22:53 ET",
-  "updated_at_kst": "12:53 KST",
+  "updated_at_ts": 1796356473.775,
+  "updated_at_et": "12-03 22:54 ET",
+  "updated_at_kst": "12:54 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -2798,8 +2798,15 @@
         "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 22:15 ET",
-        "pub_ts": 1796354158.0
+        "time": "12-03 22:49 ET",
+        "pub_ts": 1796356187.0
+      },
+      {
+        "title": "Are We Heading Toward the AI Singularity? Musk Doubles Down on Its Arrival",
+        "url": "https://beincrypto.com/are-we-heading-toward-ai-singularity/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 22:04 ET",
+        "pub_ts": 1796353440.0
       },
       {
         "title": "Gold holds weekly advance as crypto selloff revives safe-haven demand",
@@ -2821,13 +2828,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 21:46 ET",
         "pub_ts": 1796352412.0
-      },
-      {
-        "title": "Coinbase Global (COIN) Is Giving Investors Reasons to Worry",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-giving-investors-023320995.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 21:33 ET",
-        "pub_ts": 1796351600.0
       }
     ],
     "COIN": [
@@ -3463,8 +3463,8 @@
     "STX": 1796356403.9566321,
     "MSTR": 1796356403.9566321,
     "SNDK": 1796356403.9566321,
-    "CRWD": 1796354881.1964028,
-    "BTC-USD": 1796354881.1964028,
+    "CRWD": 1796356473.7754393,
+    "BTC-USD": 1796356473.7754393,
     "COIN": 1796354982.6970649,
     "LLY": 1796354982.6970649,
     "ORCL": 1796354982.6970649,
@@ -3481,7 +3481,7 @@
     "XAUUSD": 1796355027.9013314,
     "TQQQ": 1796355512.7963693,
     "SKHYNIX": 1796354982.6970649,
-    "SAMSUNG": 1796354881.1964028
+    "SAMSUNG": 1796356473.7754393
   },
   "opex_shield": {
     "date": "2026-12-03",
