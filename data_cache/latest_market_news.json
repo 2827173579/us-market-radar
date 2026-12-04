@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796377417.659,
-  "updated_at_et": "12-04 04:43 ET",
-  "updated_at_kst": "18:43 KST",
+  "updated_at_ts": 1796377496.576,
+  "updated_at_et": "12-04 04:44 ET",
+  "updated_at_kst": "18:44 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 227,
+      "minutes_left": 226,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -943,8 +943,29 @@
         "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 04:03 ET",
-        "pub_ts": 1796375029.0
+        "time": "12-04 04:39 ET",
+        "pub_ts": 1796377161.0
+      },
+      {
+        "title": "Warren Buffett's $377 Billion Warning to Wall Street Looms Larger Than Ever After His Passing",
+        "url": "https://www.fool.com/investing/2026/12/04/warren-buffett-377-billion-warning-to-wall-street-looms-larger-than-ever-after-his-passing/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 04:26 ET",
+        "pub_ts": 1796376362.0
+      },
+      {
+        "title": "Is Nvidia Still a Millionaire-Maker Stock?",
+        "url": "https://www.fool.com/investing/2026/12/04/is-nvidia-still-a-millionaire-maker-stock/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 04:25 ET",
+        "pub_ts": 1796376302.0
+      },
+      {
+        "title": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-could-lift-091342724.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 04:13 ET",
+        "pub_ts": 1796375622.0
       },
       {
         "title": "Asian tech sinks as ChatGPT report sparks fresh AI panic",
@@ -952,27 +973,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 03:33 ET",
         "pub_ts": 1796373203.0
-      },
-      {
-        "title": "Rockwell Automation (ROK) Unveils Fully Offline AI For Factories With A New Partnership",
-        "url": "https://finance.yahoo.com/technology/ai/articles/rockwell-automation-rok-unveils-fully-081535112.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 03:15 ET",
-        "pub_ts": 1796372135.0
-      },
-      {
-        "title": "‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/least-50-below-where-futurum-074124716.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 02:41 ET",
-        "pub_ts": 1796370084.0
-      },
-      {
-        "title": "What’s next for Nvidia after Jensen Huang’s Senate grilling?",
-        "url": "https://www.euronews.com/2026/12/04/whats-next-for-nvidia-after-jensen-huangs-senate-grilling?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 02:41 ET",
-        "pub_ts": 1796370075.0
       }
     ],
     "TSM": [
@@ -1088,6 +1088,13 @@
     ],
     "AMAT": [
       {
+        "title": "Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials",
+        "url": "https://247wallst.com/investing/2026/12/03/chip-equipment-stocks-just-got-a-big-2027-forecast-from-applied-materials/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 14:42 ET",
+        "pub_ts": 1796326961.0
+      },
+      {
         "title": "Lam Research Soars 6% on Bullish Goldman Outlook: Analyst Calls Chip Equipment “the Key Segment”",
         "url": "https://www.tikr.com/blog/lam-research-soars-6-on-bullish-goldman-outlook-analyst-calls-chip-equipment-the-key-segment?ref=yahoofinance&tlnk=yf-261203-pjgv9834&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1114,13 +1121,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 09:14 ET",
         "pub_ts": 1796307240.0
-      },
-      {
-        "title": "Your Applied Materials Stock Halved While Sales Hit Records",
-        "url": "https://www.trefis.com/stock/amat/articles/630888/your-applied-materials-stock-halved-while-sales-hit-records/2026-12-03?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 07:05 ET",
-        "pub_ts": 1796299504.0
       }
     ],
     "QCOM": [
@@ -3311,15 +3311,22 @@
         "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 04:03 ET",
-        "pub_ts": 1796375029.0
+        "time": "12-04 04:39 ET",
+        "pub_ts": 1796377161.0
       },
       {
-        "title": "OpenAI Revenue Stalling? WSJ Report Revives AI Fears",
-        "url": "https://finance.yahoo.com/m/efed5da5-0a61-3c28-b0f3-42ca1bd67437/openai-revenue-stalling%3F-wsj.html?.tsrc=rss",
+        "title": "Market Chatter: Anthropic Data Center Partner TeraWulf Plans $5 Billion Bond Sale",
+        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-anthropic-data-center-093519609.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 04:02 ET",
-        "pub_ts": 1796374935.0
+        "time": "12-04 04:35 ET",
+        "pub_ts": 1796376919.0
+      },
+      {
+        "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
+        "url": "https://finance.yahoo.com/m/efed5da5-0a61-3c28-b0f3-42ca1bd67437/openai-revenue-report-revives.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 04:29 ET",
+        "pub_ts": 1796376564.0
       },
       {
         "title": "Anthropic Just Got More Good News. Is the AI Stock a Buy?",
@@ -3334,13 +3341,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 01:20 ET",
         "pub_ts": 1796365202.0
-      },
-      {
-        "title": "WULF Stock Slumps 4% Overnight: Anthropic Partner TeraWulf Reportedly Looks To Raise $5B In Bonds",
-        "url": "https://stocktwits.com/news-articles/markets/equity/wulf-stock-slumps-4-overnight-anthropic-partner-tera-wulf-reportedly-looks-to-raise-5-b-in-bonds/cN54V0CR9rg?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 01:09 ET",
-        "pub_ts": 1796364588.0
       }
     ],
     "XAUUSD": [
@@ -3434,27 +3434,27 @@
     "IWM": 1796376810.7801104,
     "SOXX": 1796376810.7801104,
     "SPY": 1796376810.7801104,
-    "QQQ": 1796375961.6695793,
+    "QQQ": 1796377496.5756416,
     "KORU": 1796376810.7801104,
     "SOXL": 1796376810.7801104,
     "SMH": 1796376810.7801104,
-    "KSTR": 1796375961.6695793,
-    "TLT": 1796375961.6695793,
-    "SQQQ": 1796375961.6695793,
-    "GLD": 1796375961.6695793,
-    "IGV": 1796375961.6695793,
-    "SOXS": 1796375961.6695793,
-    "VIXY": 1796375961.6695793,
-    "NVDA": 1796375961.6695793,
-    "TSM": 1796375961.6695793,
-    "AMD": 1796375961.6695793,
-    "AVGO": 1796375961.6695793,
-    "AMAT": 1796375961.6695793,
-    "QCOM": 1796375961.6695793,
+    "KSTR": 1796377496.5756416,
+    "TLT": 1796377496.5756416,
+    "SQQQ": 1796377496.5756416,
+    "GLD": 1796377496.5756416,
+    "IGV": 1796377496.5756416,
+    "SOXS": 1796377496.5756416,
+    "VIXY": 1796377496.5756416,
+    "NVDA": 1796377496.5756416,
+    "TSM": 1796377496.5756416,
+    "AMD": 1796377496.5756416,
+    "AVGO": 1796377496.5756416,
+    "AMAT": 1796377496.5756416,
+    "QCOM": 1796377496.5756416,
     "MSFT": 1796376192.8922448,
     "GOOGL": 1796376192.8922448,
-    "ASML": 1796375961.6695793,
-    "KOSPI": 1796375961.6695793,
+    "ASML": 1796377496.5756416,
+    "KOSPI": 1796377496.5756416,
     "META": 1796376192.8922448,
     "AAPL": 1796376192.8922448,
     "AMZN": 1796376192.8922448,
@@ -3482,15 +3482,15 @@
     "KO": 1796376899.0883763,
     "INTC": 1796376899.0883763,
     "AXP": 1796376899.0883763,
-    "VRT": 1796375961.6695793,
+    "VRT": 1796377496.5756416,
     "DELL": 1796376899.0883763,
     "CEG": 1796376899.0883763,
     "TSLA": 1796376899.0883763,
     "HPE": 1796376899.0883763,
-    "OKLO": 1796375961.6695793,
-    "FPS": 1796375961.6695793,
-    "MU": 1796375961.6695793,
-    "SKHY": 1796375961.6695793,
+    "OKLO": 1796377496.5756416,
+    "FPS": 1796377496.5756416,
+    "MU": 1796377496.5756416,
+    "SKHY": 1796377496.5756416,
     "WDC": 1796376192.8922448,
     "STX": 1796376192.8922448,
     "MSTR": 1796376192.8922448,
@@ -3509,7 +3509,7 @@
     "XOM": 1796376810.7801104,
     "PEP": 1796376810.7801104,
     "CAT": 1796376810.7801104,
-    "ANT": 1796375961.6695793,
+    "ANT": 1796377496.5756416,
     "XAUUSD": 1796376810.7801104,
     "TQQQ": 1796376810.7801104,
     "SKHYNIX": 1796376810.7801104,
@@ -3531,10 +3531,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 227 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 226 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 227,
+    "minutes_left": 226,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
