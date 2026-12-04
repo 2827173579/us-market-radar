@@ -8135,9 +8135,13 @@
     "2026-12-04:DEFENSIVE_FLIGHT:red:+11.8": {
       "device": "PC",
       "ts": 1796400165.492377
+    },
+    "2026-12-04:SR_ANCHOR:XAUUSD:R1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796400205.4892704
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796399938.9924493,
-  "updated_at": "2026-12-04T16:02:45.492438+00:00"
+  "last_heartbeat_ts": 1796400179.8027098,
+  "updated_at": "2026-12-04T16:03:25.489444+00:00"
 }
