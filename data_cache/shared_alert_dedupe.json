@@ -7862,7 +7862,7 @@
     },
     "2026-12-04:BLUE_BAND:SOXS:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796395690.4086466
+      "ts": 1796396112.7198002
     },
     "2026-12-04:SR_ANCHOR:QQQ:S1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -7870,7 +7870,7 @@
     },
     "2026-12-04:BLUE_BAND:SOXS:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796395705.3174748
+      "ts": 1796396126.2453344
     },
     "2026-12-04:DEFENSIVE_FLIGHT:red:+9.6": {
       "device": "PC",
@@ -7886,7 +7886,7 @@
     },
     "2026-12-04:BLUE_BAND:SOXX:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796395812.069821
+      "ts": 1796396111.9626598
     },
     "2026-12-04:BLUE_BAND:SOXL:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
@@ -7914,7 +7914,7 @@
     },
     "2026-12-04:BLUE_BAND:SOXX:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796395900.3352466
+      "ts": 1796396158.6626296
     },
     "2026-12-04:BLUE_BAND:SOXL:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
@@ -7943,9 +7943,29 @@
     "2026-12-04:SR_ANCHOR:BTC-USD:ORL:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796396059.797072
+    },
+    "2026-12-04:SR_ANCHOR:SOXS:R2:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796396185.7616096
+    },
+    "2026-12-04:CEG/BE:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796396280.7718935
+    },
+    "2026-12-04:SR_ANCHOR:SPY:ORL:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796396283.8235152
+    },
+    "2026-12-04:SR_ANCHOR:QQQ:ORL:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796396285.1695936
+    },
+    "2026-12-04:SR_ANCHOR:TQQQ:ORL:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796396286.1279879
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796396000.651056,
-  "updated_at": "2026-12-04T14:54:19.797122+00:00"
+  "last_heartbeat_ts": 1796396070.3976274,
+  "updated_at": "2026-12-04T14:58:06.128836+00:00"
 }
