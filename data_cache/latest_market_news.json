@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796357078.083,
-  "updated_at_et": "12-03 23:04 ET",
-  "updated_at_kst": "13:04 KST",
+  "updated_at_ts": 1796357373.586,
+  "updated_at_et": "12-03 23:09 ET",
+  "updated_at_kst": "13:09 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261204120825646800",
+      "title": "OpenAI营收突踩刹车！AI交易再受冲击，金银同步遭抛售",
+      "summary": "OpenAI第四季度收入未达内部目标，两个月来几乎停滞，不仅令其潜在上市计划面临更多压力，也让投资者重新审视整个AI产业链的增长预期。点击查看...",
+      "keywords": [
+        "OpenAI",
+        "AI"
+      ],
+      "pub_ts": 1796357305.0,
+      "time_et": "12-03 23:08 ET",
+      "time_bj": "12:08 BJ",
+      "time_kst": "13:08 KST",
+      "time_display": "23:08 ET / 12:08 BJ"
+    },
     {
       "id": "20261204115748581800",
       "title": "整理：每日人工智能动态汇总（2026-12-04）",
@@ -339,19 +353,6 @@
       "time_bj": "08:29 BJ",
       "time_kst": "09:29 KST",
       "time_display": "19:29 ET / 08:29 BJ"
-    },
-    {
-      "id": "20261204075617417800",
-      "title": "新闻交易员：非农数字未必惊人，市场可能又把利率想简单了",
-      "summary": "今夜非农就业数字未必惊人，但工资与失业率可能重写整条利率曲线。人工智能省下的成本，可能先被银行加密系统升级全部吃掉。点击查看...",
-      "keywords": [
-        "非农"
-      ],
-      "pub_ts": 1796342177.0,
-      "time_et": "12-03 18:56 ET",
-      "time_bj": "07:56 BJ",
-      "time_kst": "08:56 KST",
-      "time_display": "18:56 ET / 07:56 BJ"
     }
   ],
   "ticker_news": {
@@ -3504,7 +3505,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (22:57 ET / 11:57 BJ) [芯片] [Anthropic] [人工智能]：1. 英媒：AI巨头研究成果引发美安全局的加密警告，但未攻破RSA-2048。 2. 美国国家安全局要求AI公司限制密码学研究。 3. Cloudflare将全面部署后量子加密的目标提前至2",
+    "detail": "⚡ 最新核心快讯 (23:08 ET / 12:08 BJ) [OpenAI] [AI]：OpenAI第四季度收入未达内部目标，两个月来几乎停滞，不仅令其潜在上市计划面临更多压力，也让投资者重新审视整个AI产业链的增长预期。点击查看...",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
