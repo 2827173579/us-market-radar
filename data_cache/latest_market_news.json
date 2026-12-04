@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796345993.462,
-  "updated_at_et": "12-03 19:59 ET",
-  "updated_at_kst": "09:59 KST",
+  "updated_at_ts": 1796346061.797,
+  "updated_at_et": "12-03 20:01 ET",
+  "updated_at_kst": "10:01 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261204090003000800",
+      "title": "早盘开盘，国内期货主力合约跌多涨少，燃料油、SC原油跌近3%，低硫燃料油（LU）、氢氧化…",
+      "summary": "早盘开盘，国内期货主力合约跌多涨少，燃料油、SC原油跌近3%，低硫燃料油（LU）、氢氧化锂、棕榈油、纯苯跌近2%，沥青、苯乙烯（EB）、BR橡胶、苹果、纸浆跌超1%。涨幅方面，沪银涨超3%，沪金涨超2%，焦炭涨近2%，铂涨超1%，集运欧线、铁矿石涨近1%。",
+      "keywords": [
+        "苹果",
+        "原油"
+      ],
+      "pub_ts": 1796346003.0,
+      "time_et": "12-03 20:00 ET",
+      "time_bj": "09:00 BJ",
+      "time_kst": "10:00 KST",
+      "time_display": "20:00 ET / 09:00 BJ"
+    },
     {
       "id": "20261204082948206800",
       "title": "鲁比奥私下质疑俄罗斯和谈诚意，与特朗普特使“唱反调”",
@@ -337,19 +351,6 @@
       "time_bj": "22:18 BJ",
       "time_kst": "23:18 KST",
       "time_display": "09:18 ET / 22:18 BJ"
-    },
-    {
-      "id": "20261203215755832800",
-      "title": "美国参议员伊丽莎白·沃伦：（谈英伟达）或许我们希望看到这些家伙被拆分。",
-      "summary": "美国参议员伊丽莎白·沃伦：（谈英伟达）或许我们希望看到这些家伙被拆分。",
-      "keywords": [
-        "英伟达"
-      ],
-      "pub_ts": 1796306275.0,
-      "time_et": "12-03 08:57 ET",
-      "time_bj": "21:57 BJ",
-      "time_kst": "22:57 KST",
-      "time_display": "08:57 ET / 21:57 BJ"
     }
   ],
   "ticker_news": {
@@ -2189,18 +2190,18 @@
         "pub_ts": 1796326205.0
       },
       {
+        "title": "Michael Burry Just Announced He Is Betting Against Blue-Chip Coca-Cola Stock. Here’s Why.",
+        "url": "https://www.barchart.com/story/news/9126321/michael-burry-just-announced-he-is-betting-against-blue-chip-coca-cola-stock-heres-why?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 13:18 ET",
+        "pub_ts": 1796321911.0
+      },
+      {
         "title": "Will Greg Abel Keep Berkshire Hathaway’s Stakes in Apple, American Express, Coca-Cola, and Alphabet After Warren Buffett?",
         "url": "https://www.fool.com/investing/2026/12/03/will-greg-abel-keep-berkshire-hathaway-s-stakes-in-apple-american-express-coca-cola-and-alphabet-after-warren-buffett/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-03 12:35 ET",
         "pub_ts": 1796319302.0
-      },
-      {
-        "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?",
-        "url": "https://www.fool.com/investing/2026/12/03/what-will-greg-abel-do-with-berkshire-hathaway-s-usd377-4-billion-cash-pile-after-warren-buffett/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 15:35 ET",
-        "pub_ts": 1796330101.0
       }
     ],
     "INTC": [
@@ -3295,8 +3296,8 @@
         "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 19:21 ET",
-        "pub_ts": 1796343676.0
+        "time": "12-03 19:49 ET",
+        "pub_ts": 1796345343.0
       },
       {
         "title": "Crypto billionaires reveal their quantum playbook",
@@ -3400,14 +3401,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796344499.081592,
-    "IWM": 1796344499.081592,
-    "SOXX": 1796344499.081592,
-    "SPY": 1796344499.081592,
+    "DIA": 1796346061.7970982,
+    "IWM": 1796346061.7970982,
+    "SOXX": 1796346061.7970982,
+    "SPY": 1796346061.7970982,
     "QQQ": 1796345290.6572843,
-    "KORU": 1796344499.081592,
-    "SOXL": 1796344499.081592,
-    "SMH": 1796344499.081592,
+    "KORU": 1796346061.7970982,
+    "SOXL": 1796346061.7970982,
+    "SMH": 1796346061.7970982,
     "KSTR": 1796345290.6572843,
     "TLT": 1796345290.6572843,
     "SQQQ": 1796345290.6572843,
@@ -3442,23 +3443,23 @@
     "AAOI": 1796345377.7960901,
     "LITE": 1796345377.7960901,
     "GLW": 1796345512.4625478,
-    "ASTS": 1796344499.081592,
+    "ASTS": 1796346061.7970982,
     "FN": 1796345377.7960901,
-    "SPCX": 1796344499.081592,
-    "RKLB": 1796344499.081592,
-    "FLY": 1796344499.081592,
-    "LUNR": 1796344499.081592,
-    "NASA": 1796344499.081592,
-    "KO": 1796344499.081592,
-    "INTC": 1796344499.081592,
-    "AXP": 1796344499.081592,
-    "VRT": 1796344499.081592,
-    "DELL": 1796344499.081592,
-    "CEG": 1796344499.081592,
-    "TSLA": 1796344499.081592,
-    "HPE": 1796344499.081592,
-    "OKLO": 1796344499.081592,
-    "FPS": 1796344499.081592,
+    "SPCX": 1796346061.7970982,
+    "RKLB": 1796346061.7970982,
+    "FLY": 1796346061.7970982,
+    "LUNR": 1796346061.7970982,
+    "NASA": 1796346061.7970982,
+    "KO": 1796346061.7970982,
+    "INTC": 1796346061.7970982,
+    "AXP": 1796346061.7970982,
+    "VRT": 1796346061.7970982,
+    "DELL": 1796346061.7970982,
+    "CEG": 1796346061.7970982,
+    "TSLA": 1796346061.7970982,
+    "HPE": 1796346061.7970982,
+    "OKLO": 1796346061.7970982,
+    "FPS": 1796346061.7970982,
     "MU": 1796345290.6572843,
     "SKHY": 1796345290.6572843,
     "WDC": 1796345290.6572843,
@@ -3479,9 +3480,9 @@
     "XOM": 1796345512.4625478,
     "PEP": 1796345512.4625478,
     "CAT": 1796345512.4625478,
-    "ANT": 1796344499.081592,
+    "ANT": 1796346061.7970982,
     "XAUUSD": 1796345512.4625478,
-    "TQQQ": 1796344499.081592,
+    "TQQQ": 1796346061.7970982,
     "SKHYNIX": 1796345512.4625478,
     "SAMSUNG": 1796345290.6572843
   },
@@ -3502,7 +3503,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (19:29 ET / 08:29 BJ) [特朗普]：鲁比奥在北约闭门会议上表示，俄罗斯并未认真寻求和平协议。欧洲官员对美国政府信息传递缺乏协调表示担忧，与此同时北约内部防空缺口浮出水面。",
+    "detail": "⚡ 最新核心快讯 (20:00 ET / 09:00 BJ) [苹果] [原油]：早盘开盘，国内期货主力合约跌多涨少，燃料油、SC原油跌近3%，低硫燃料油（LU）、氢氧化锂、棕榈油、纯苯跌近2%，沥青、苯乙烯（EB）、BR橡胶、苹果、纸浆跌超1%。涨幅方面，沪银涨超3%，",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
