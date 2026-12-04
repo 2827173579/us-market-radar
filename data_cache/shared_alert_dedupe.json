@@ -7243,9 +7243,13 @@
     "2026-12-04:SR_ANCHOR:SAMSUNG:S2:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796361932.7014637
+    },
+    "2026-12-04:NKE:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796362038.795383
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796361964.3716676,
-  "updated_at": "2026-12-04T05:26:04.371725+00:00"
+  "last_heartbeat_ts": 1796362006.2882268,
+  "updated_at": "2026-12-04T05:27:18.795441+00:00"
 }
