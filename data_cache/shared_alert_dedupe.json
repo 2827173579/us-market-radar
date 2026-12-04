@@ -8098,7 +8098,7 @@
     },
     "2026-12-04:KSTR:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796414949.2607574
+      "ts": 1796418081.6055734
     },
     "2026-12-04:DEFENSIVE_FLIGHT:red:+10.8": {
       "device": "PC",
@@ -8383,9 +8383,29 @@
     "2026-12-04:SR_ANCHOR_POST:SQQQ:R2:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796418010.0885737
+    },
+    "2026-12-04:SR_ANCHOR_POST:SPY:S1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796418034.7705863
+    },
+    "2026-12-04:SR_ANCHOR_POST:SOXX:S2:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796418036.414821
+    },
+    "2026-12-04:SR_ANCHOR_POST:SQQQ:R2:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796418037.8781092
+    },
+    "2026-12-04:SR_ANCHOR_POST:TQQQ:S2:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796418079.9931612
+    },
+    "2026-12-04:DEFENSIVE_FLIGHT:blue:-0.3": {
+      "device": "PC",
+      "ts": 1796418084.5877414
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796417965.1940126,
-  "updated_at": "2026-12-04T21:00:10.088637+00:00"
+  "last_heartbeat_ts": 1796418024.0674398,
+  "updated_at": "2026-12-04T21:01:24.587796+00:00"
 }
