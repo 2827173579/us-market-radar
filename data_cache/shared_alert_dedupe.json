@@ -6962,7 +6962,7 @@
     },
     "2026-12-04:BLUE_BAND:KOSPI:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796345820.04659
+      "ts": 1796350444.7636902
     },
     "2026-12-03:RKLB/QQQ:5M_ENTRY": {
       "device": "PC",
@@ -7058,6 +7058,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796350383.0760262,
-  "updated_at": "2026-12-04T02:13:38.677228+00:00"
+  "last_heartbeat_ts": 1796350428.1721323,
+  "updated_at": "2026-12-04T02:14:04.763746+00:00"
 }
