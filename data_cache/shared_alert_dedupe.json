@@ -6934,7 +6934,7 @@
     },
     "2026-12-04:BLUE_BAND:SKHYNIX:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796345986.0645654
+      "ts": 1796346210.4618626
     },
     "2026-12-04:BLUE_BAND:SKHYNIX:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
@@ -6982,6 +6982,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796346174.0683413,
-  "updated_at": "2026-12-04T01:03:26.159986+00:00"
+  "last_heartbeat_ts": 1796346218.5558531,
+  "updated_at": "2026-12-04T01:03:38.555898+00:00"
 }
