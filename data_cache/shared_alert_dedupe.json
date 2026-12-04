@@ -7743,9 +7743,25 @@
     "JIN10_FLASH:20261204222139573800": {
       "device": "PC",
       "ts": 1796394129.2131307
+    },
+    "KOL_FASTBE:2026-12-04:KOL_MRVL_SHORT_2026-12-03_3": {
+      "device": "PC",
+      "ts": 1796394680.9531243
+    },
+    "KOL_ADDON:2026-12-04:KOL_MRVL_SHORT_2026-12-03_3": {
+      "device": "PC",
+      "ts": 1796394681.8082018
+    },
+    "2026-12-04:VST/SPCX/AXP/QQQ/KSTR:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796394686.8510005
+    },
+    "2026-12-04:DEFENSIVE_FLIGHT:red:+8.4": {
+      "device": "PC",
+      "ts": 1796394689.4288476
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796394556.3738668,
-  "updated_at": "2026-12-04T14:29:16.373915+00:00"
+  "last_heartbeat_ts": 1796394615.3689444,
+  "updated_at": "2026-12-04T14:31:29.428897+00:00"
 }
