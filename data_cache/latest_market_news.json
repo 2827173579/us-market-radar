@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796366220.965,
-  "updated_at_et": "12-04 01:37 ET",
-  "updated_at_kst": "15:37 KST",
+  "updated_at_ts": 1796366288.07,
+  "updated_at_et": "12-04 01:38 ET",
+  "updated_at_kst": "15:38 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 413,
+      "minutes_left": 412,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2937,6 +2937,13 @@
     ],
     "ORCL": [
       {
+        "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+        "url": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 01:10 ET",
+        "pub_ts": 1796364613.0
+      },
+      {
         "title": "With the World's Biggest Tech Stocks Down as Much as 57%, Here's What the Most Popular Market Indicators Are Signaling",
         "url": "https://www.fool.com/investing/2026/12/03/with-the-world-s-biggest-tech-stocks-down-as-much-as-57-here-s-what-the-most-popular-market-indicators-are-signaling/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2963,13 +2970,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 20:09 ET",
         "pub_ts": 1796346551.0
-      },
-      {
-        "title": "You Could Pocket $1,000 in January to Pay Some of Your Holiday Bills With These 3 Unusually Active Options",
-        "url": "https://www.barchart.com/story/news/9126791/you-could-pocket-1-000-in-january-to-pay-some-of-your-holiday-bills-with-these-3-unusually-active-options?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 13:45 ET",
-        "pub_ts": 1796323512.0
       }
     ],
     "MRNA": [
@@ -3497,19 +3497,19 @@
     "CRWD": 1796365991.662885,
     "BTC-USD": 1796365991.662885,
     "COIN": 1796365991.662885,
-    "LLY": 1796364786.8982632,
-    "ORCL": 1796364786.8982632,
-    "MRNA": 1796364786.8982632,
-    "MCD": 1796364786.8982632,
-    "NKE": 1796364786.8982632,
-    "V": 1796364786.8982632,
-    "JPM": 1796364786.8982632,
-    "WMT": 1796364786.8982632,
-    "XOM": 1796364786.8982632,
-    "PEP": 1796364786.8982632,
-    "CAT": 1796364786.8982632,
+    "LLY": 1796366288.0703044,
+    "ORCL": 1796366288.0703044,
+    "MRNA": 1796366288.0703044,
+    "MCD": 1796366288.0703044,
+    "NKE": 1796366288.0703044,
+    "V": 1796366288.0703044,
+    "JPM": 1796366288.0703044,
+    "WMT": 1796366288.0703044,
+    "XOM": 1796366288.0703044,
+    "PEP": 1796366288.0703044,
+    "CAT": 1796366288.0703044,
     "ANT": 1796364931.4830184,
-    "XAUUSD": 1796364786.8982632,
+    "XAUUSD": 1796366288.0703044,
     "TQQQ": 1796364931.4830184,
     "SKHYNIX": 1796365991.662885,
     "SAMSUNG": 1796365991.662885
@@ -3530,10 +3530,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 413 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 412 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 413,
+    "minutes_left": 412,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
