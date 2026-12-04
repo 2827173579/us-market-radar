@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796395418.063,
-  "updated_at_et": "12-04 09:43 ET",
-  "updated_at_kst": "23:43 KST",
+  "updated_at_ts": 1796395659.58,
+  "updated_at_et": "12-04 09:47 ET",
+  "updated_at_kst": "23:47 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -2801,6 +2801,13 @@
         "pub_ts": 1796391365.0
       },
       {
+        "title": "CrowdStrike Holdings (CRWD) Crossed Above the 50-Day Moving Average: What That Means for Investors",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-holdings-crwd-crossed-above-133002840.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:30 ET",
+        "pub_ts": 1796391002.0
+      },
+      {
         "title": "Zscaler Stocks Jump 11.56% as Security Rally Lifts Its CrowdStrike Deal Value",
         "url": "https://finance.yahoo.com/markets/stocks/articles/zscaler-stocks-jump-11-56-121216012.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2820,16 +2827,23 @@
         "source": "Yahoo Finance",
         "time": "12-04 06:55 ET",
         "pub_ts": 1796385300.0
-      },
-      {
-        "title": "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-salesforce-074600231.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 02:46 ET",
-        "pub_ts": 1796370360.0
       }
     ],
     "BTC-USD": [
+      {
+        "title": "Bitcoin ETF Outflows Top $700 Million As Crypto Prices Plunge",
+        "url": "https://www.cryptoprowl.com/releases/bitcoin-etf-outflows-top-700-million-as-crypto-prices-plunge-8219?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:36 ET",
+        "pub_ts": 1796394960.0
+      },
+      {
+        "title": "Cathie Wood Buys Crypto Stocks As Prices Collapse",
+        "url": "https://www.cryptoprowl.com/releases/cathie-wood-buys-crypto-stocks-as-prices-collapse-8218?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:32 ET",
+        "pub_ts": 1796394720.0
+      },
       {
         "title": "Exchange-Traded Funds Lower, Equity Futures Mixed Pre-Bell Friday as OpenAI Revenue Concerns Pressure Tech",
         "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-equity-140931016.html?.tsrc=rss",
@@ -2850,20 +2864,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 09:07 ET",
         "pub_ts": 1796393221.0
-      },
-      {
-        "title": "If AI Stocks Surge in 2027, Will Bitcoin Follow? History Says This Will Happen Next.",
-        "url": "https://www.fool.com/investing/2026/12/04/if-ai-stocks-surge-in-2027-will-bitcoin-follow-history-says-this-will-happen-next/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 08:50 ET",
-        "pub_ts": 1796392202.0
-      },
-      {
-        "title": "Cryptocurrencies tumble as Bitcoin falls below $52,000",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/cryptocurrencies-tumble-bitcoin-falls-below-134508383.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 08:45 ET",
-        "pub_ts": 1796391908.0
       }
     ],
     "COIN": [
@@ -2873,6 +2873,13 @@
         "source": "Yahoo Finance",
         "time": "12-04 05:08 ET",
         "pub_ts": 1796378904.0
+      },
+      {
+        "title": "Cathie Wood Buys Crypto Stocks As Prices Collapse",
+        "url": "https://www.cryptoprowl.com/releases/cathie-wood-buys-crypto-stocks-as-prices-collapse-8218?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:32 ET",
+        "pub_ts": 1796394720.0
       },
       {
         "title": "Robinhood Falls 3%, Coinbase Sinks 10% as Bitcoin’s Slide Hits Crypto Trading",
@@ -2894,13 +2901,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 08:05 ET",
         "pub_ts": 1796389544.0
-      },
-      {
-        "title": "Elon Musk Says There’s 'No Immediate Risk’ From Quantum Threat: Michael Saylor Calls It 'Guerrilla Marketing' For Anthropic, Cloudflare",
-        "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-says-ai-encryption-threat-poses-no-immediate-risk-michael-saylor-samson-mow-also-push-back-on-bitcoin-quantum-panic/cN54wxBR9rU?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:41 ET",
-        "pub_ts": 1796388104.0
       }
     ],
     "LLY": [
@@ -3499,12 +3499,12 @@
     "STX": 1796395296.3779922,
     "MSTR": 1796395296.3779922,
     "SNDK": 1796395296.3779922,
-    "CRWD": 1796394099.2973473,
-    "BTC-USD": 1796394099.2973473,
-    "COIN": 1796394099.2973473,
-    "LLY": 1796394099.2973473,
+    "CRWD": 1796395659.5801868,
+    "BTC-USD": 1796395659.5801868,
+    "COIN": 1796395659.5801868,
+    "LLY": 1796395659.5801868,
     "ORCL": 1796394422.5598972,
-    "MRNA": 1796394099.2973473,
+    "MRNA": 1796395659.5801868,
     "MCD": 1796394422.5598972,
     "NKE": 1796394422.5598972,
     "V": 1796394422.5598972,

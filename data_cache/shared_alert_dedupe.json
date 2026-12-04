@@ -7815,9 +7815,49 @@
     "2026-12-04:DEFENSIVE_FLIGHT:red:+8.5": {
       "device": "PC",
       "ts": 1796395436.3333724
+    },
+    "2026-12-04:SR_ANCHOR:QQQ:S1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796395509.379407
+    },
+    "2026-12-04:SR_ANCHOR:SMH:PML:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796395510.5344515
+    },
+    "2026-12-04:BLUE_BAND:SMH:FALL_BELOW_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796395522.5837796
+    },
+    "2026-12-04:SR_ANCHOR:SMH:S2:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796395523.539806
+    },
+    "2026-12-04:BLUE_BAND:SPY:BREAK_BELOW_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796395538.6204195
+    },
+    "2026-12-04:BLUE_BAND:SQQQ:BREAK_ABOVE_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796395539.5230718
+    },
+    "2026-12-04:SR_ANCHOR:SOXX:S2:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796395552.956133
+    },
+    "2026-12-04:BLUE_BAND:SQQQ:FALL_BELOW_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796395630.8764858
+    },
+    "2026-12-04:BLUE_BAND:QQQ:BREAK_BELOW_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796395645.1621134
+    },
+    "2026-12-04:BLUE_BAND:QQQ:RECLAIM_ABOVE_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796395674.559512
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796395375.931902,
-  "updated_at": "2026-12-04T14:43:56.333634+00:00"
+  "last_heartbeat_ts": 1796395446.1013587,
+  "updated_at": "2026-12-04T14:47:54.559583+00:00"
 }
