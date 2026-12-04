@@ -8023,9 +8023,13 @@
     "2026-12-04:SR_ANCHOR:TQQQ:S2:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796397064.2572086
+    },
+    "2026-12-04:SR_ANCHOR:QQQ:S1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796397077.7947774
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796397001.9626715,
-  "updated_at": "2026-12-04T15:11:04.257270+00:00"
+  "last_heartbeat_ts": 1796397087.932506,
+  "updated_at": "2026-12-04T15:11:27.932580+00:00"
 }
