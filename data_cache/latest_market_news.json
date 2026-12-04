@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796360748.666,
-  "updated_at_et": "12-04 00:05 ET",
-  "updated_at_kst": "14:05 KST",
+  "updated_at_ts": 1796360795.868,
+  "updated_at_et": "12-04 00:06 ET",
+  "updated_at_kst": "14:06 KST",
   "macro_calendar": [
     {
-      "event_id": "1599869",
-      "name": "美国11月非农就业人口变动(万人)",
-      "country": "美国",
+      "event_id": "ff_Non-Farm Employment Change_2026-12-04T08:30:00-05:00",
+      "name": "美国Non-Farm Employment Change",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796391000.0,
       "pub_time_et": "12-04 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "16.5万人",
-      "forecast": "9万人",
+      "previous": "165K",
+      "forecast": "92K",
       "actual": "待公布",
-      "unit": "万人",
+      "unit": "",
       "status": "upcoming",
-      "minutes_left": 505,
+      "minutes_left": 504,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -3522,10 +3522,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 505 分钟（12-04 08:30 ET / 22:30 KST）",
-    "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 505,
+    "headline": "📅 今日美股重磅预告【美国Non-Farm Employment Change】· 距公布约 504 分钟（12-04 08:30 ET / 22:30 KST）",
+    "detail": "前值 165K ｜ 预期 92K ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Non-Farm Employment Change",
+    "minutes_left": 504,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
