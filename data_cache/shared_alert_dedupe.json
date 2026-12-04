@@ -7083,9 +7083,13 @@
     "2026-12-04:SR_ANCHOR:SAMSUNG:S1:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796351885.4978352
+    },
+    "2026-12-04:SR_ANCHOR:SAMSUNG:S1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796352245.99432
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796352019.9655752,
-  "updated_at": "2026-12-04T02:40:19.965625+00:00"
+  "last_heartbeat_ts": 1796352214.0606194,
+  "updated_at": "2026-12-04T02:44:05.994625+00:00"
 }
