@@ -8239,9 +8239,13 @@
     "2026-12-04:SR_ANCHOR:SOXS:ORL:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796403966.9607525
+    },
+    "2026-12-04:SR_ANCHOR:SOXS:R2:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796404101.3460538
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796404047.4793115,
-  "updated_at": "2026-12-04T17:07:27.479525+00:00"
+  "last_heartbeat_ts": 1796404099.468261,
+  "updated_at": "2026-12-04T17:08:21.346116+00:00"
 }
