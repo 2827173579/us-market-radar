@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796382527.564,
-  "updated_at_et": "12-04 06:08 ET",
-  "updated_at_kst": "20:08 KST",
+  "updated_at_ts": 1796382608.981,
+  "updated_at_et": "12-04 06:10 ET",
+  "updated_at_kst": "20:10 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 142,
+      "minutes_left": 140,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -1360,6 +1360,13 @@
         "pub_ts": 1796378702.0
       },
       {
+        "title": "George Soros, Berkshire Hathaway and Another Famous Investor Own Apple. Here’s Who Sold Recently",
+        "url": "https://www.tikr.com/blog/george-soros-berkshire-hathaway-and-another-famous-investor-own-apple-heres-who-sold-recently?ref=yahoofinance&tlnk=yf-261204-v66v5f22&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 03:57 ET",
+        "pub_ts": 1796374649.0
+      },
+      {
         "title": "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
         "url": "https://finance.yahoo.com/m/ea109eda-3478-35c6-8ecb-faa3d818d9d2/crypto-leaders-call-for.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1374,21 +1381,28 @@
         "pub_ts": 1796333509.0
       },
       {
-        "title": "One Invesco ETF Reads the Economy First and Picks Stocks Second. OMFL Switches Playbooks Across Four Phases of the Cycle",
-        "url": "https://247wallst.com/investing/etf/2026/12/03/one-invesco-etf-reads-the-economy-first-and-picks-stocks-second-omfl-switches-playbooks-across-four-phases-of-the-cycle/?.tsrc=rss",
+        "title": "Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls",
+        "url": "https://finance.yahoo.com/markets/crypto/article/mark-cuban-still-owns-millions-in-crypto-his-brutal-warning-should-worry-bitcoin-bulls-105228158.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 20:03 ET",
-        "pub_ts": 1796346234.0
-      },
-      {
-        "title": "The Best Dividend Stocks To Buy Now",
-        "url": "https://247wallst.com/videos/the-best-dividend-stocks-to-buy-now/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 16:20 ET",
-        "pub_ts": 1796332825.0
+        "time": "12-04 05:52 ET",
+        "pub_ts": 1796381548.0
       }
     ],
     "AMZN": [
+      {
+        "title": "From Amazon's Early Days to Building Brands in America",
+        "url": "https://finance.yahoo.com/small-business/articles/amazons-early-days-building-brands-110000577.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:00 ET",
+        "pub_ts": 1796382000.0
+      },
+      {
+        "title": "Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms",
+        "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-slide-as-ai-fears-rattle-tech-stocks-nvda-s-amzn-in-focus-while-jobs-data-looms/cN54txXR9rp?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 05:49 ET",
+        "pub_ts": 1796381370.0
+      },
       {
         "title": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn",
         "url": "https://stocktwits.com/news-articles/markets/equity/amazon-reportedly-eyes-samsung-and-skhy-for-trainium4-analyst-sees-tsmc-moment-in-memory-s-next-downturn/cN548nFR9rS?.tsrc=rss",
@@ -1409,29 +1423,29 @@
         "source": "Yahoo Finance",
         "time": "12-03 23:21 ET",
         "pub_ts": 1796358068.0
-      },
-      {
-        "title": "Jeff Bezos Says People Are ‘Sleeping’ On Amazon’s Chip Business as New Open-Weight AI Model Takes Aim At Nvidia, Chinese Rivals",
-        "url": "https://finance.yahoo.com/technology/ai/articles/jeff-bezos-says-people-sleeping-033006490.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 22:30 ET",
-        "pub_ts": 1796355006.0
-      },
-      {
-        "title": "LUMIQ Launches ClaimsCone 360, Built on AWS, to Bring Agentic AI to the Full Insurance Claims Lifecycle across P&C, Motor, Life and General Insurance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/lumiq-launches-claimscone-360-built-033000007.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 22:30 ET",
-        "pub_ts": 1796355000.0
       }
     ],
     "PLTR": [
+      {
+        "title": "Is Palantir Still a Millionaire-Maker Stock?",
+        "url": "https://www.fool.com/investing/2026/12/04/is-palantir-still-a-millionaire-maker-stock/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 05:53 ET",
+        "pub_ts": 1796381582.0
+      },
       {
         "title": "Cathie Wood Just Sold $7 Million of Palantir Across 2 ARK Funds",
         "url": "https://www.tikr.com/blog/cathie-wood-just-sold-7-million-of-palantir-across-2-ark-funds?ref=yahoofinance&tlnk=yf-261204-jgh5pxr7&.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-04 03:48 ET",
         "pub_ts": 1796374081.0
+      },
+      {
+        "title": "Palantir’s Louis Mosley reveals his AI fear: ‘What if we no longer live in a world where the West can be sovereign over its own fate?’",
+        "url": "https://finance.yahoo.com/technology/ai/articles/palantir-louis-mosley-reveals-ai-080000591.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 03:00 ET",
+        "pub_ts": 1796371200.0
       },
       {
         "title": "Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day",
@@ -1446,20 +1460,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 16:13 ET",
         "pub_ts": 1796332384.0
-      },
-      {
-        "title": "Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%",
-        "url": "https://247wallst.com/investing/2026/12/03/ondas-gains-5-as-it-unveils-palantir-backed-ai-battle-planning-platform-red-cat-climbs-7-unusual-machines-rises-6/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 12:51 ET",
-        "pub_ts": 1796320262.0
-      },
-      {
-        "title": "Palantir Stock Advance Sets Up Profit Opportunity With A Bull Put Spread",
-        "url": "https://finance.yahoo.com/m/071513cc-e6ed-39f3-8a5b-e4ddf7a97c60/palantir-stock-advance-sets.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 12:26 ET",
-        "pub_ts": 1796318767.0
       }
     ],
     "CRWV": [
@@ -3457,29 +3457,29 @@
     "AVGO": 1796382371.6680617,
     "AMAT": 1796382371.6680617,
     "QCOM": 1796382371.6680617,
-    "MSFT": 1796381070.5826576,
-    "GOOGL": 1796381070.5826576,
+    "MSFT": 1796382608.9811034,
+    "GOOGL": 1796382608.9811034,
     "ASML": 1796382371.6680617,
     "KOSPI": 1796382371.6680617,
-    "META": 1796381070.5826576,
-    "AAPL": 1796381070.5826576,
-    "AMZN": 1796381070.5826576,
-    "PLTR": 1796381070.5826576,
-    "CRWV": 1796381070.5826576,
-    "NBIS": 1796381070.5826576,
-    "NOW": 1796381070.5826576,
-    "BE": 1796381070.5826576,
-    "APLD": 1796381070.5826576,
-    "VST": 1796381070.5826576,
-    "COHR": 1796381070.5826576,
-    "CRDO": 1796381070.5826576,
-    "MRVL": 1796381070.5826576,
-    "AXTI": 1796381070.5826576,
-    "AAOI": 1796381070.5826576,
-    "LITE": 1796381070.5826576,
-    "GLW": 1796381070.5826576,
+    "META": 1796382608.9811034,
+    "AAPL": 1796382608.9811034,
+    "AMZN": 1796382608.9811034,
+    "PLTR": 1796382608.9811034,
+    "CRWV": 1796382608.9811034,
+    "NBIS": 1796382608.9811034,
+    "NOW": 1796382608.9811034,
+    "BE": 1796382608.9811034,
+    "APLD": 1796382608.9811034,
+    "VST": 1796382608.9811034,
+    "COHR": 1796382608.9811034,
+    "CRDO": 1796382608.9811034,
+    "MRVL": 1796382608.9811034,
+    "AXTI": 1796382608.9811034,
+    "AAOI": 1796382608.9811034,
+    "LITE": 1796382608.9811034,
+    "GLW": 1796382608.9811034,
     "ASTS": 1796381708.7569342,
-    "FN": 1796381070.5826576,
+    "FN": 1796382608.9811034,
     "SPCX": 1796381708.7569342,
     "RKLB": 1796381708.7569342,
     "FLY": 1796381708.7569342,
@@ -3497,10 +3497,10 @@
     "FPS": 1796382371.6680617,
     "MU": 1796382371.6680617,
     "SKHY": 1796382371.6680617,
-    "WDC": 1796381070.5826576,
-    "STX": 1796381070.5826576,
-    "MSTR": 1796381070.5826576,
-    "SNDK": 1796381070.5826576,
+    "WDC": 1796382608.9811034,
+    "STX": 1796382608.9811034,
+    "MSTR": 1796382608.9811034,
+    "SNDK": 1796382608.9811034,
     "CRWD": 1796381303.7557034,
     "BTC-USD": 1796381303.7557034,
     "COIN": 1796381303.7557034,
@@ -3537,10 +3537,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 142 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 140 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 142,
+    "minutes_left": 140,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
