@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796386514.185,
-  "updated_at_et": "12-04 07:15 ET",
-  "updated_at_kst": "21:15 KST",
+  "updated_at_ts": 1796386727.686,
+  "updated_at_et": "12-04 07:18 ET",
+  "updated_at_kst": "21:18 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,13 +17,26 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 75,
+      "minutes_left": 72,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204201751568800",
+      "title": "技术刘Pro：黄金在两片密集区之间急跌，反弹先看低位峰上沿",
+      "summary": "金价跌离上方密集区后，快速穿过筹码稀疏地带，随后在低位回升至主峰上方。白银的主峰仍在高处，眼下离银价更近的是反弹刚刚越过的低位次峰。",
+      "keywords": [
+        "黄金"
+      ],
+      "pub_ts": 1796386671.0,
+      "time_et": "12-04 07:17 ET",
+      "time_bj": "20:17 BJ",
+      "time_kst": "21:17 KST",
+      "time_display": "07:17 ET / 20:17 BJ"
+    },
     {
       "id": "20261204201138987800",
       "title": "挂单报告：国际金上方挂单稀疏 国际银留意下行押注",
@@ -366,24 +379,6 @@
       "time_bj": "15:36 BJ",
       "time_kst": "16:36 KST",
       "time_display": "02:36 ET / 15:36 BJ"
-    },
-    {
-      "id": "20261204153013750800",
-      "title": "国际现货黄金行情仍暗流涌动，美股暴跌前美联储难见转向？ | Live分析更新中",
-      "summary": "若非农数据超过这一水平，下周美联储将被迫加息50个基点！美日财长会谈后暂时止跌，日元下一步将如何走？",
-      "keywords": [
-        "美联储",
-        "加息",
-        "非农",
-        "美股",
-        "现货黄金",
-        "黄金"
-      ],
-      "pub_ts": 1796369413.0,
-      "time_et": "12-04 02:30 ET",
-      "time_bj": "15:30 BJ",
-      "time_kst": "16:30 KST",
-      "time_display": "02:30 ET / 15:30 BJ"
     }
   ],
   "ticker_news": {
@@ -3535,10 +3530,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 75 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 72 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 75,
+    "minutes_left": 72,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
