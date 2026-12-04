@@ -217,7 +217,9 @@ def parse_mark_message(text: str) -> List[Dict[str, Any]]:
 
 def fetch_yahoo_out_of_pool_quote(ticker: str, timeout: float = 6.0) -> Optional[Dict[str, Any]]:
     """
-    为不在 84 标的池内的临时美股（如 AEHR）抓取轻量实时/盘外报价（Yahoo v8 chart API）。
+    为不在 84 标的池内的临时美股（如 AEHR）抓取 24H 实时/夜盘报价：
+      - 优先级 1：binance_equity_feed 24H 美股 L1 实时价（支持真夜盘/盘前/常规/盘后，~260ms）；
+      - 优先级 2：Yahoo v8 chart 1m 报价兜底。
     """
     tk = str(ticker or "").strip().upper()
     if not tk:
@@ -226,6 +228,27 @@ def fetch_yahoo_out_of_pool_quote(ticker: str, timeout: float = 6.0) -> Optional
     cached = _EXT_QUOTE_CACHE.get(tk)
     if cached and (now_ts - cached[0]) < _EXT_QUOTE_TTL_SEC:
         return dict(cached[1])
+
+    # Priority 1: Binance Equity 24H L1 feed (supports real overnight BlueOcean/24H pricing)
+    try:
+        import binance_equity_feed as _bn_ef
+        bn_q, _ = _bn_ef.fetch_binance_equity_quotes([tk], max_workers=1, timeout=min(4.0, float(timeout)))
+        bn_it = (bn_q or {}).get(tk) if isinstance(bn_q, dict) else None
+        bn_px = _sf((bn_it or {}).get("price"))
+        if bn_px is not None and bn_px > 0:
+            out = {
+                "ticker": tk,
+                "regular_price": round(bn_px, 4),
+                "ext_price": round(bn_px, 4),
+                "pre_price": round(bn_px, 4),
+                "post_price": round(bn_px, 4),
+                "prev_close": None,
+                "source": "binance_equity_24h",
+            }
+            _EXT_QUOTE_CACHE[tk] = (now_ts, out)
+            return dict(out)
+    except Exception:
+        pass
 
     url = (
         f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(tk)}"
@@ -599,6 +622,7 @@ def evaluate_watch_triggers(
                 w["last_price"] = px
                 w["last_price_label"] = pinfo.get("price_label") or "现价"
                 w["last_price_ts"] = now_t
+                state["_ext_price_dirty"] = True
         buy_p = _sf(w.get("buy"))
         sell_p = _sf(w.get("sell"))
         stop_p = _sf(w.get("stop"))
@@ -1012,6 +1036,8 @@ def run_mark_sentinel_once(
     alerts = evaluate_watch_triggers(
         state, live_quotes, snapshot, now_ts=now_ts, ext_fetcher=ext_fetcher
     )
+    if state.pop("_ext_price_dirty", False):
+        state_dirty = True
     sent_alerts: List[Dict[str, Any]] = []
     if alerts:
         state_dirty = True
