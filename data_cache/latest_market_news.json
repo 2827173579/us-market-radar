@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796385248.057,
-  "updated_at_et": "12-04 06:54 ET",
-  "updated_at_kst": "20:54 KST",
+  "updated_at_ts": 1796385481.582,
+  "updated_at_et": "12-04 06:58 ET",
+  "updated_at_kst": "20:58 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 96,
+      "minutes_left": 92,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -536,6 +536,13 @@
     ],
     "QQQ": [
       {
+        "title": "QQQ's Quick Recoveries Hide One 16-Year Wait",
+        "url": "https://www.trefis.com/stock/qqq/articles/631284/qqq-s-quick-recoveries-hide-one-16-year-wait/2026-12-04?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:17 ET",
+        "pub_ts": 1796383049.0
+      },
+      {
         "title": "Vanguard's Growth ETF Charges a Fraction of Invesco QQQ's Fee. Here's the One I Think Is the Better 20-Year Holding.",
         "url": "https://www.fool.com/investing/2026/12/03/vanguard-s-growth-etf-charges-a-fraction-of-invesco-qqq-s-fee-here-s-the-one-i-think-is-the-better-20-year-holding/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -562,13 +569,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 12:51 ET",
         "pub_ts": 1796320290.0
-      },
-      {
-        "title": "QQQ Isn’t ‘the Nasdaq.’ Here’s What You Actually Own and Where It Fits in a Portfolio",
-        "url": "https://247wallst.com/investing/etf/2026/12/03/qqq-isnt-the-nasdaq-heres-what-you-actually-own-and-where-it-fits-in-a-portfolio/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 09:31 ET",
-        "pub_ts": 1796308267.0
       }
     ],
     "KORU": [
@@ -943,11 +943,32 @@
     ],
     "NVDA": [
       {
+        "title": "Goldman loves Nvidia. But don't expect the stock to beat its peers anytime soon",
+        "url": "https://finance.yahoo.com/markets/article/goldman-loves-nvidia-but-dont-expect-the-stock-to-beat-its-peers-anytime-soon-114949292.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:49 ET",
+        "pub_ts": 1796384989.0
+      },
+      {
         "title": "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 06:24 ET",
-        "pub_ts": 1796383450.0
+        "time": "12-04 06:42 ET",
+        "pub_ts": 1796384534.0
+      },
+      {
+        "title": "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-micron-stocks-tumble-112516509.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:25 ET",
+        "pub_ts": 1796383516.0
+      },
+      {
+        "title": "Nvidia makes a surprising move after brutal 30% stock sell-off",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-makes-surprising-move-brutal-112045024.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:20 ET",
+        "pub_ts": 1796383245.0
       },
       {
         "title": "The Fed Could Hike Interest Rates Yet Again in December. Here's What That Means for Bitcoin.",
@@ -955,27 +976,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 06:20 ET",
         "pub_ts": 1796383202.0
-      },
-      {
-        "title": "Nvidia slips 3% amid renewed AI jitters, Huang testimony fallout",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-slips-3-amid-renewed-111445605.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 06:14 ET",
-        "pub_ts": 1796382885.0
-      },
-      {
-        "title": "Rockwell Automation (ROK) Expands AI Partnership, Is It Still Above Fair Value?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/rockwell-automation-rok-expands-ai-111343534.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 06:13 ET",
-        "pub_ts": 1796382823.0
-      },
-      {
-        "title": "With Jensen Huang Back, Should You Buy Nvidia Before 2027?",
-        "url": "https://www.fool.com/investing/2026/12/04/with-jensen-huang-back-should-you-buy-nvidia-before-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 06:00 ET",
-        "pub_ts": 1796382001.0
       }
     ],
     "TSM": [
@@ -1024,6 +1024,13 @@
         "pub_ts": 1796328683.0
       },
       {
+        "title": "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-micron-stocks-tumble-112516509.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:25 ET",
+        "pub_ts": 1796383516.0
+      },
+      {
         "title": "Global AI chip stocks fall on report OpenAI revenue missed internal target",
         "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1043,13 +1050,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 14:08 ET",
         "pub_ts": 1796324905.0
-      },
-      {
-        "title": "Opinion: Oracle’s Abilene AI Data Center Will Earn “Nothing”, Just 10-11 Billion a Year on a $70 Billion Build, per Ed Zitron",
-        "url": "https://www.tikr.com/blog/opinion-oracles-abilene-ai-data-center-will-earn-nothing-just-10-11-billion-a-year-on-a-70-billion-build-per-ed-zitron?ref=yahoofinance&tlnk=yf-261204-p43vfg2x&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 23:29 ET",
-        "pub_ts": 1796358575.0
       }
     ],
     "AVGO": [
@@ -2571,6 +2571,13 @@
     ],
     "MU": [
       {
+        "title": "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-micron-stocks-tumble-112516509.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:25 ET",
+        "pub_ts": 1796383516.0
+      },
+      {
         "title": "President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks",
         "url": "https://www.fool.com/investing/2026/12/04/president-trump-team-buys-2-popular-ai-stocks/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2597,13 +2604,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 00:20 ET",
         "pub_ts": 1796361602.0
-      },
-      {
-        "title": "Elon Musk’s Tesla chip cut sends major signal on Micron stock",
-        "url": "https://www.thestreet.com/investing/stocks/elon-musk-tesla-chip-cut-micron-stock?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 18:17 ET",
-        "pub_ts": 1796339820.0
       }
     ],
     "SKHY": [
@@ -3314,15 +3314,22 @@
         "title": "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 06:24 ET",
-        "pub_ts": 1796383450.0
+        "time": "12-04 06:42 ET",
+        "pub_ts": 1796384534.0
       },
       {
         "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
         "url": "https://finance.yahoo.com/m/efed5da5-0a61-3c28-b0f3-42ca1bd67437/openai-revenue-report-revives.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 06:12 ET",
-        "pub_ts": 1796382734.0
+        "time": "12-04 06:35 ET",
+        "pub_ts": 1796384159.0
+      },
+      {
+        "title": "Anthropic Stock Will Join the Nasdaq 100 Early. There’s More Good News.",
+        "url": "https://finance.yahoo.com/m/61368f56-8916-3e60-b060-beb7c4056e0d/anthropic-stock-will-join-the.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:28 ET",
+        "pub_ts": 1796383680.0
       },
       {
         "title": "Anthropic Shares Rise as Nasdaq-100 Inclusion Is Scheduled for December 21 Under Fast Entry Rule",
@@ -3337,13 +3344,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 05:58 ET",
         "pub_ts": 1796381923.0
-      },
-      {
-        "title": "Market Chatter: Disclosures From Anthropic, OpenAI Led to US NSA's Encryption Warnings",
-        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-disclosures-anthropic-openai-100342139.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 05:03 ET",
-        "pub_ts": 1796378622.0
       }
     ],
     "XAUUSD": [
@@ -3437,27 +3437,27 @@
     "IWM": 1796384854.1572785,
     "SOXX": 1796384854.1572785,
     "SPY": 1796384854.1572785,
-    "QQQ": 1796383902.2052572,
+    "QQQ": 1796385481.581517,
     "KORU": 1796384854.1572785,
     "SOXL": 1796384854.1572785,
     "SMH": 1796384854.1572785,
-    "KSTR": 1796383902.2052572,
-    "TLT": 1796383902.2052572,
-    "SQQQ": 1796383902.2052572,
-    "GLD": 1796383902.2052572,
-    "IGV": 1796383902.2052572,
-    "SOXS": 1796383902.2052572,
-    "VIXY": 1796383902.2052572,
-    "NVDA": 1796383902.2052572,
-    "TSM": 1796383902.2052572,
-    "AMD": 1796383902.2052572,
-    "AVGO": 1796383902.2052572,
-    "AMAT": 1796383902.2052572,
-    "QCOM": 1796383902.2052572,
+    "KSTR": 1796385481.581517,
+    "TLT": 1796385481.581517,
+    "SQQQ": 1796385481.581517,
+    "GLD": 1796385481.581517,
+    "IGV": 1796385481.581517,
+    "SOXS": 1796385481.581517,
+    "VIXY": 1796385481.581517,
+    "NVDA": 1796385481.581517,
+    "TSM": 1796385481.581517,
+    "AMD": 1796385481.581517,
+    "AVGO": 1796385481.581517,
+    "AMAT": 1796385481.581517,
+    "QCOM": 1796385481.581517,
     "MSFT": 1796384240.2789626,
     "GOOGL": 1796384240.2789626,
-    "ASML": 1796383902.2052572,
-    "KOSPI": 1796383902.2052572,
+    "ASML": 1796385481.581517,
+    "KOSPI": 1796385481.581517,
     "META": 1796384240.2789626,
     "AAPL": 1796384240.2789626,
     "AMZN": 1796384240.2789626,
@@ -3485,15 +3485,15 @@
     "KO": 1796384934.8557472,
     "INTC": 1796384934.8557472,
     "AXP": 1796384934.8557472,
-    "VRT": 1796383902.2052572,
+    "VRT": 1796385481.581517,
     "DELL": 1796384934.8557472,
     "CEG": 1796384934.8557472,
     "TSLA": 1796384934.8557472,
     "HPE": 1796384934.8557472,
-    "OKLO": 1796383902.2052572,
-    "FPS": 1796383902.2052572,
-    "MU": 1796383902.2052572,
-    "SKHY": 1796383902.2052572,
+    "OKLO": 1796385481.581517,
+    "FPS": 1796385481.581517,
+    "MU": 1796385481.581517,
+    "SKHY": 1796385481.581517,
     "WDC": 1796384240.2789626,
     "STX": 1796384240.2789626,
     "MSTR": 1796384240.2789626,
@@ -3512,7 +3512,7 @@
     "XOM": 1796384854.1572785,
     "PEP": 1796384854.1572785,
     "CAT": 1796384854.1572785,
-    "ANT": 1796383902.2052572,
+    "ANT": 1796385481.581517,
     "XAUUSD": 1796384854.1572785,
     "TQQQ": 1796384854.1572785,
     "SKHYNIX": 1796384854.1572785,
@@ -3534,10 +3534,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 96 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 92 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 96,
+    "minutes_left": 92,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
