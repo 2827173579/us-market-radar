@@ -331,6 +331,129 @@ class TestSrTouchDiagnostics(unittest.TestCase):
         self.assertEqual(calc["s1_source"], sre.SOURCE_REAL_CHIPS)
         self.assertLess(calc["anchor_s2"], calc["anchor_s1"])
 
+    def test_sweep_zone_auto_switch_s1_to_s2_and_never_floats_with_price(self):
+        # 复现 COHR 夜盘场景：夜盘跌穿 S1=$265.00 到 $257.70，必须自动切档到 S2=$245.90，绝不滞留失效旧 S1
+        d1 = srtd.diagnose_sr_touch(
+            "COHR", price=257.70, s1=265.00, s2=245.90, r1=272.42,
+            session_code="OVERNIGHT", ext_price=257.70,
+        )
+        self.assertEqual(d1["sweep_anchor_key"], "S2")
+        self.assertEqual(d1["sweep_anchor_px"], 245.90)
+        self.assertEqual(d1["sweep_zone_high"], 245.90)
+        self.assertEqual(d1["sweep_zone_low"], round(245.90 * (1.0 - 0.0055), 2))
+        self.assertEqual(d1["sweep_width_mode"], "FIXED")
+        self.assertFalse(d1["in_sweep_zone"])
+
+        # 红线检验：现价从 $257.70 波动到 $251.00 时，猎杀区绝对不能跟着现价浮动
+        d2 = srtd.diagnose_sr_touch(
+            "COHR", price=251.00, s1=265.00, s2=245.90, r1=272.42,
+            session_code="OVERNIGHT", ext_price=251.00,
+        )
+        self.assertEqual(d2["sweep_anchor_key"], "S2")
+        self.assertEqual(d2["sweep_zone_low"], d1["sweep_zone_low"])
+        self.assertEqual(d2["sweep_zone_high"], d1["sweep_zone_high"])
+
+        # 现价扎进 S2 猎杀区 [$244.55, $245.90] 时，标记 in_sweep_zone=True
+        d3 = srtd.diagnose_sr_touch(
+            "COHR", price=245.10, s1=265.00, s2=245.90, r1=272.42,
+            session_code="OVERNIGHT", ext_price=245.10,
+        )
+        self.assertEqual(d3["sweep_anchor_key"], "S2")
+        self.assertTrue(d3["in_sweep_zone"])
+
+    def test_sweep_zone_v58_microstructure_levels_orl_pml_pdl(self):
+        # 常规盘中：现价 $264.00，下方依次有 ORL=$262.00, PML=$260.00, S1=$258.00, PDL=$255.00, S2=$245.90
+        d_orl = srtd.diagnose_sr_touch(
+            "COHR", price=264.00, s1=258.00, s2=245.90,
+            orl=262.00, pml=260.00, pdl=255.00, session_code="REGULAR",
+        )
+        self.assertEqual(d_orl["sweep_anchor_key"], "ORL")
+        self.assertEqual(d_orl["sweep_zone_high"], 262.00)
+        self.assertFalse(d_orl["in_sweep_zone"])
+
+        # 跌进 ORL 猎杀区 ($260.56~$262.00) -> 保持 ORL 且 in_sweep_zone=True
+        d_orl_in = srtd.diagnose_sr_touch(
+            "COHR", price=261.20, s1=258.00, s2=245.90,
+            orl=262.00, pml=260.00, pdl=255.00, session_code="REGULAR",
+        )
+        self.assertEqual(d_orl_in["sweep_anchor_key"], "ORL")
+        self.assertTrue(d_orl_in["in_sweep_zone"])
+
+        # 彻底跌穿 ORL 猎杀区并进入 PML 猎杀区 ($258.57~$260.00) -> 自动切档到 PML
+        d_pml_in = srtd.diagnose_sr_touch(
+            "COHR", price=259.20, s1=258.00, s2=245.90,
+            orl=262.00, pml=260.00, pdl=255.00, session_code="REGULAR",
+        )
+        self.assertEqual(d_pml_in["sweep_anchor_key"], "PML")
+        self.assertTrue(d_pml_in["in_sweep_zone"])
+
+        # 盘前阶段不纳入 ORL，但自动纳入 PML
+        d_pre = srtd.diagnose_sr_touch(
+            "COHR", price=264.00, s1=258.00, s2=245.90,
+            orl=262.00, pml=260.00, pdl=255.00, session_code="PRE_MARKET",
+        )
+        self.assertEqual(d_pre["sweep_anchor_key"], "PML")
+        self.assertEqual(d_pre["sweep_width_mode"], "FIXED")
+
+    def test_sweep_zone_adaptive_5m_atr_width_and_guardrails(self):
+        # 1) compute_atr_5m_pct 计算及零量指数护栏（返回小数比例，如 0.02 表示 2.0%）
+        bars = [{"High": 101.0, "Low": 99.0, "Close": 100.0}] * 15
+        atr_pct = srtd.compute_atr_5m_pct(bars, lookback=14, ticker="NVDA")
+        self.assertAlmostEqual(atr_pct, 0.02, places=4)
+        self.assertIsNone(srtd.compute_atr_5m_pct(bars, lookback=14, ticker="KOSPI"))
+
+        # 2) REGULAR 盘中按 0.8 * atr_5m_pct 动态缩放（NVDA: 0.8 * 0.010 = 0.0080）
+        d_atr = srtd.diagnose_sr_touch(
+            "NVDA", price=102.0, s1=100.0, session_code="REGULAR", atr_5m_pct=0.010,
+        )
+        self.assertEqual(d_atr["sweep_width_mode"], "ATR5M")
+        self.assertAlmostEqual(d_atr["sweep_zone_low"], 99.20, places=2)
+
+        # 3) 上下限钳位：高波动上限 (SPY 0.65% / NVDA 1.10% / SOXL 1.60%)，低波动下限 (0.25% / 0.35% / 0.60%)
+        self.assertAlmostEqual(srtd.compute_sweep_zone(100.0, "SPY", atr_5m_pct=0.05, session_code="REGULAR")[0], 99.35, places=2)
+        self.assertAlmostEqual(srtd.compute_sweep_zone(100.0, "NVDA", atr_5m_pct=0.05, session_code="REGULAR")[0], 98.90, places=2)
+        self.assertAlmostEqual(srtd.compute_sweep_zone(100.0, "SOXL", atr_5m_pct=0.05, session_code="REGULAR")[0], 98.40, places=2)
+        self.assertAlmostEqual(srtd.compute_sweep_zone(100.0, "SPY", atr_5m_pct=0.0005, session_code="REGULAR")[0], 99.75, places=2)
+        self.assertAlmostEqual(srtd.compute_sweep_zone(100.0, "NVDA", atr_5m_pct=0.0005, session_code="REGULAR")[0], 99.65, places=2)
+        self.assertAlmostEqual(srtd.compute_sweep_zone(100.0, "SOXL", atr_5m_pct=0.0005, session_code="REGULAR")[0], 99.40, places=2)
+
+        # 4) 护栏一：盘前/盘后/夜盘薄盘强制退回 FIXED 静态档
+        for thin_sess in ("PRE_MARKET", "POST_MARKET", "OVERNIGHT"):
+            d_thin = srtd.diagnose_sr_touch(
+                "NVDA", price=102.0, s1=100.0, session_code=thin_sess, atr_5m_pct=0.010,
+            )
+            self.assertEqual(d_thin["sweep_width_mode"], "FIXED")
+            self.assertAlmostEqual(d_thin["sweep_zone_low"], 99.45, places=2)
+
+        # 5) 护栏二：零量指数（KOSPI）即便 REGULAR 传入 atr_5m_pct 也强制退回 FIXED 固定档（0.55%）
+        d_kospi = srtd.diagnose_sr_touch(
+            "KOSPI", price=5500.0, s1=5371.80, session_code="REGULAR", atr_5m_pct=0.012, price_unit="pts",
+        )
+        self.assertEqual(d_kospi["sweep_width_mode"], "FIXED")
+        self.assertAlmostEqual(d_kospi["sweep_zone_low"], round(5371.80 * (1.0 - 0.0055), 2), places=2)
+
+    def test_frontend_html_contains_live_10s_sweep_zone_highlight(self):
+        import create_futu_terminal as cft
+        cohr_diag = srtd.diagnose_sr_touch(
+            "COHR", price=257.70, s1=265.00, s2=245.90, session_code="OVERNIGHT", ext_price=257.70
+        )
+        html = cft.build_futu_terminal_html(
+            stocks_data=[{
+                "ticker": "COHR", "name": "Coherent", "last": 270.04, "ext_price": 257.70,
+                "ext_label": "夜盘", "pct_change": 3.61, "ma50": 235.0, "bias": 14.9,
+                "atr": 12.0, "rsi": 60.0, "vol_ratio": 0.9, "signal": "观望", "category": "光通信",
+                "sr_touch_diag": cohr_diag,
+            }],
+            macro_data={},
+            weather_info={"weather": "暴雨空仓", "tactics": "防守"},
+            update_time_str="2026-12-04 12:15:00",
+            sync_side_effects=False,
+        )
+        self.assertIn("function renderSrTouchMicroLine(", html)
+        self.assertIn("正在猎杀区内", html)
+        self.assertIn('"sweep_anchor_key": "S2"', html)
+        self.assertIn('"sweep_width_mode": "FIXED"', html)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

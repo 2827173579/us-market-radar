@@ -1496,13 +1496,26 @@ def fetch_intraday_5m_and_ext_data(tickers):
 
                 try:
                     import sr_touch_diagnostics as _srtd_yf
-                    _yf_bars6 = [
+                    _yf_bars15 = [
                         {"High": float(h.iloc[i]), "Low": float(l.iloc[i]), "Close": float(c.iloc[i]), "Volume": float(v.iloc[i])}
-                        for i in range(max(0, len(c) - 6), len(c))
+                        for i in range(max(0, len(c) - 15), len(c))
                     ]
-                    _yf_cmf6 = _srtd_yf.compute_cmf_6(_yf_bars6, lookback=6, ticker=t)
+                    _yf_cmf6 = _srtd_yf.compute_cmf_6(_yf_bars15[-6:], lookback=6, ticker=t)
+                    _yf_atr5m_pct = _srtd_yf.compute_atr_5m_pct(_yf_bars15, lookback=14, ticker=t)
                 except Exception:
                     _yf_cmf6 = None
+                    _yf_atr5m_pct = None
+                # V58 盘中微结构位：开盘 15 分钟箱体低点 ORL（09:30~09:44 ET 前 3 根 5m 低点）
+                _yf_orl_15m = None
+                try:
+                    if rth_mask.any():
+                        _l_rth = l[rth_mask]
+                        if len(_l_rth) >= 3:
+                            _orl_v = float(_l_rth.iloc[:3].min())
+                            if np.isfinite(_orl_v) and _orl_v > 0:
+                                _yf_orl_15m = round(_orl_v, 4)
+                except Exception:
+                    _yf_orl_15m = None
                 _yf_ema9_5m = round(float(c.ewm(span=9, adjust=False).mean().iloc[-1]), 4) if len(c) >= 2 else None
                 _yf_min_low3 = round(float(l.tail(3).min()), 4) if len(l) >= 1 else None
                 _yf_span = (float(h.iloc[-1]) - float(l.iloc[-1])) if (len(h) >= 1 and len(l) >= 1) else 0.0
@@ -1535,6 +1548,8 @@ def fetch_intraday_5m_and_ext_data(tickers):
                     "price_kind": _price_kind,
                     "rth_5m_series": rth_5m_series,
                     "cmf_6": _yf_cmf6,
+                    "atr_5m_pct": _yf_atr5m_pct,
+                    "orl_15m": _yf_orl_15m,
                     "ema9_5m": _yf_ema9_5m,
                     "min_low_3bars_5m": _yf_min_low3,
                     "close_pos_5m": _yf_cpos,
@@ -9741,7 +9756,22 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
                 continue
             _anc = _sr_anchors_map.get(_dtk) if isinstance(_sr_anchors_map, dict) else {}
             _id5 = intraday_map.get(_dtk) if isinstance(intraday_map, dict) else {}
-            _px_d = _dit.get("active_price") or _dit.get("last") or _dit.get("price")
+            _px_d = (
+                (_id5 or {}).get("ext_price")
+                if (session_code in ("PRE_MARKET", "POST_MARKET", "OVERNIGHT") and (_id5 or {}).get("ext_price"))
+                else (_dit.get("active_price") or _dit.get("last") or _dit.get("price"))
+            )
+            _pdl_val = None
+            try:
+                _df_pdl = history_dict.get(_dtk) if isinstance(history_dict, dict) else None
+                if _df_pdl is not None and not _df_pdl.empty and "Low" in _df_pdl.columns:
+                    # 常规盘期间取倒数第 2 根（前日低点）；盘外时段取最后一根已收盘日线低点
+                    _pdl_idx = -2 if (session_code == "REGULAR" and len(_df_pdl) >= 2) else -1
+                    _pdl_c = float(_df_pdl["Low"].iloc[_pdl_idx])
+                    if np.isfinite(_pdl_c) and _pdl_c > 0:
+                        _pdl_val = round(_pdl_c, 4)
+            except Exception:
+                _pdl_val = None
             _sr_touch_diag_map[_dtk] = _srtd.diagnose_sr_touch(
                 ticker=_dtk,
                 price=_px_d,
@@ -9760,6 +9790,10 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
                 ext_price=(_id5 or {}).get("ext_price") or _dit.get("ext_price"),
                 spread_bps=(_id5 or {}).get("spread_bps"),
                 price_unit=str(_dit.get("price_unit") or "usd"),
+                pml=(_id5 or {}).get("pml"),
+                orl=(_id5 or {}).get("orl_15m") if session_code == "REGULAR" else None,
+                pdl=_pdl_val,
+                atr_5m_pct=(_id5 or {}).get("atr_5m_pct"),
             )
         _srtd.enrich_parent_index_sync(_sr_touch_diag_map)
         for _dtk, _dit in _all_diag_items:

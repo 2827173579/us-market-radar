@@ -7949,30 +7949,7 @@ def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_
                     }
                 }
                 if (srTouchLineEl) {
-                    const microParts = [];
-                    if (tdObj && tdObj.sweep_zone_low && tdObj.sweep_zone_high) {
-                        microParts.push(`猎杀区 ${fpCur(Number(tdObj.sweep_zone_low))}~${fpCur(Number(tdObj.sweep_zone_high))}`);
-                    }
-                    if (tdObj && tdObj.cmf_6 !== null && tdObj.cmf_6 !== undefined && !tdObj.is_zero_vol_index) {
-                        const cv = Number(tdObj.cmf_6);
-                        if (Number.isFinite(cv)) {
-                            const cClr = cv >= 15 ? pal.up : (cv <= -15 ? pal.down : pal.sub);
-                            microParts.push(`<span style="color:${cClr}; font-weight:600;">近30m承接 ${cv >= 0 ? "+" : ""}${cv.toFixed(0)}%</span>`);
-                        }
-                    }
-                    if (tdObj && tdObj.parent_sync_text) {
-                        const psClr = tdObj.parent_sync_ok ? pal.up : pal.warn;
-                        microParts.push(`<span style="color:${psClr}; font-weight:600;">${String(tdObj.parent_sync_text)}</span>`);
-                    }
-                    if (tdObj && tdObj.after_hours_note) {
-                        microParts.push(`<span style="color:${pal.sub};">${String(tdObj.after_hours_note)}</span>`);
-                    }
-                    if (microParts.length > 0) {
-                        srTouchLineEl.innerHTML = microParts.join(' <span style="opacity:0.45;">｜</span> ');
-                        srTouchLineEl.style.display = "flex";
-                    } else {
-                        srTouchLineEl.style.display = "none";
-                    }
+                    renderSrTouchMicroLine(tdObj, ticker, curActive, pal);
                 }
                 const scScriptEl = document.getElementById("pAiScenarioScript");
                 if (scScriptEl) {
@@ -9252,6 +9229,45 @@ def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_
             lastPayloadTs: 0,
         };
 
+        function renderSrTouchMicroLine(tdObj, ticker, livePx, pal) {
+            const srTouchLineEl = document.getElementById("pSrTouchMicroLine");
+            if (!srTouchLineEl) return;
+            const fpCur = (v) => fmtAssetPx(v, ticker);
+            const microParts = [];
+            if (tdObj && tdObj.sweep_zone_low && tdObj.sweep_zone_high) {
+                const swLo = Number(tdObj.sweep_zone_low);
+                const swHi = Number(tdObj.sweep_zone_high);
+                const ancKey = String(tdObj.sweep_anchor_key || "S1");
+                const isInSweep = (Number.isFinite(livePx) && livePx > 0 && Number.isFinite(swLo) && Number.isFinite(swHi) && livePx >= swLo && livePx <= swHi);
+                const modeTag = (tdObj.sweep_width_mode === "ATR5M") ? "·ATR" : "";
+                if (isInSweep) {
+                    microParts.push(`<span style="color:${pal.warn}; background:rgba(245,158,11,0.18); border:1px solid rgba(245,158,11,0.45); padding:0 5px; border-radius:4px; font-weight:700;">⚡ 正在猎杀区内 (${escapeNewsHtml(ancKey)}${modeTag} ${fpCur(swLo)}~${fpCur(swHi)})</span>`);
+                } else {
+                    microParts.push(`猎杀区(${escapeNewsHtml(ancKey)}${modeTag}) ${fpCur(swLo)}~${fpCur(swHi)}`);
+                }
+            }
+            if (tdObj && tdObj.cmf_6 !== null && tdObj.cmf_6 !== undefined && !tdObj.is_zero_vol_index) {
+                const cv = Number(tdObj.cmf_6);
+                if (Number.isFinite(cv)) {
+                    const cClr = cv >= 15 ? pal.up : (cv <= -15 ? pal.down : pal.sub);
+                    microParts.push(`<span style="color:${cClr}; font-weight:600;">近30m承接 ${cv >= 0 ? "+" : ""}${cv.toFixed(0)}%</span>`);
+                }
+            }
+            if (tdObj && tdObj.parent_sync_text) {
+                const psClr = tdObj.parent_sync_ok ? pal.up : pal.warn;
+                microParts.push(`<span style="color:${psClr}; font-weight:600;">${String(tdObj.parent_sync_text)}</span>`);
+            }
+            if (tdObj && tdObj.after_hours_note) {
+                microParts.push(`<span style="color:${pal.sub};">${String(tdObj.after_hours_note)}</span>`);
+            }
+            if (microParts.length > 0) {
+                srTouchLineEl.innerHTML = microParts.join(' <span style="opacity:0.45;">｜</span> ');
+                srTouchLineEl.style.display = "flex";
+            } else {
+                srTouchLineEl.style.display = "none";
+            }
+        }
+
         function setLiveQuotesPillState(mode, detailText) {
             _liveQuotesState.mode = mode;
             const pill = document.getElementById("liveQuotesPill");
@@ -9395,7 +9411,7 @@ def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_
                     extBadgeEl.innerHTML = `${sIcon} ${escapeNewsHtml(curData.session_tag)}: <b>${fpCur(curData.ext_price)}</b> <span style="color:${eClr};">(${ePct >= 0 ? "+" : ""}${ePct.toFixed(2)}%)</span>`;
                 }
 
-                // S/R 触碰质量胶囊即时同步
+                // S/R 触碰质量胶囊与 10 秒实时猎杀区命中高亮即时同步
                 const srTouchPillEl = document.getElementById("pSrTouchPill");
                 if (srTouchPillEl && curRow.ts && curRow.tl) {
                     const tone = String(curRow.tt || "warn");
@@ -9405,6 +9421,12 @@ def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_
                     srTouchPillEl.style.color = pClr;
                     srTouchPillEl.style.background = pBg;
                     srTouchPillEl.style.display = "inline-block";
+                }
+                const liveActivePxNow = Number((curRow.ep && curRow.ep > 0) ? curRow.ep : (curData.active_price || curData.last || 0));
+                const aiByTkLq = (typeof AI_PREDICTIONS !== "undefined" && AI_PREDICTIONS && AI_PREDICTIONS.by_ticker) ? AI_PREDICTIONS.by_ticker : {};
+                const tdLiveObj = (curData && curData.sr_touch_diag) || (aiByTkLq[curTk] && aiByTkLq[curTk].sr_touch_diag) || null;
+                if (tdLiveObj) {
+                    renderSrTouchMicroLine(tdLiveObj, curTk, liveActivePxNow, pal);
                 }
 
                 // 若当前停留在「今日盘中推演」标签且处于活跃交易时段，平滑推进橙线最新点

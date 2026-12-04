@@ -141,25 +141,173 @@ def compute_cmf_6(
     return round((num / den) * 100.0, 1)
 
 
-def compute_sweep_zone(s1: Optional[float], ticker: str = "") -> Optional[Tuple[float, float]]:
+def compute_atr_5m_pct(
+    bars_5m: Iterable[Any],
+    lookback: int = 14,
+    ticker: str = "",
+) -> Optional[float]:
     """
-    计算 S1 下方的流动性猎杀缓冲区 (Sweep Zone):
-      - 1X 宽基 ETF (SPY/QQQ/DIA/IWM): 向下延伸 0.35%
-      - 3X 杠杆 ETF (SOXL/SOXS/TQQQ/SQQQ/UPRO/SPXU/KORU): 向下延伸 0.85%
-      - 常规 1X 个股 / 行业 ETF: 向下延伸 0.55%
-    返回 (sweep_low, s1) 或 None。
+    计算近 `lookback` 根 (默认 14 根) 5m K 线归一化 ATR_5m (小数比例，如 0.0065 表示 0.65%)：
+    - 无量纯指数 (KOSPI / ^HSI 等) 或样本不足 (<3根) 直接返回 None（回退固定档宽）。
+    """
+    tk_u = str(ticker or "").strip().upper()
+    if tk_u in ZERO_VOLUME_INDEX_TICKERS:
+        return None
+    rows = list(bars_5m or [])
+    if len(rows) < 3:
+        return None
+    tail = rows[-(max(3, int(lookback)) + 1):]
+    parsed: List[Tuple[float, float, float]] = []
+    for b in tail:
+        h = l = c = None
+        if isinstance(b, dict):
+            h = _sf(b.get("High") if "High" in b else b.get("high"))
+            l = _sf(b.get("Low") if "Low" in b else b.get("low"))
+            c = _sf(b.get("Close") if "Close" in b else b.get("close"))
+        elif isinstance(b, (list, tuple)):
+            if len(b) >= 5:
+                h, l, c = _sf(b[2]), _sf(b[3]), _sf(b[4])
+            elif len(b) >= 3:
+                h, l, c = _sf(b[0]), _sf(b[1]), _sf(b[2])
+        if h is not None and l is not None and c is not None and h >= l and c > 0:
+            parsed.append((h, l, c))
+    if len(parsed) < 3:
+        return None
+    trs: List[float] = []
+    for i in range(1, len(parsed)):
+        h, l, _ = parsed[i]
+        prev_c = parsed[i - 1][2]
+        tr = max(h - l, abs(h - prev_c), abs(l - prev_c))
+        if math.isfinite(tr) and tr >= 0:
+            trs.append(tr)
+    if not trs:
+        return None
+    last_c = parsed[-1][2]
+    if last_c <= 0:
+        return None
+    atr_val = sum(trs[-int(lookback):]) / len(trs[-int(lookback):])
+    if atr_val <= 0:
+        return None
+    return round(atr_val / last_c, 6)
+
+
+def _resolve_sweep_ext_pct(
+    ticker: str = "",
+    atr_5m_pct: Optional[float] = None,
+    session_code: str = "REGULAR",
+) -> Tuple[float, str]:
+    """
+    计算猎杀缓冲区向下延伸比例 (ext_pct, width_mode):
+    - 常规盘 (REGULAR) 且有有效 5m ATR 且非无量纯指数：按 0.8 * ATR_5m 自适应伸缩并严格上下限钳位；
+    - 盘前/盘后/夜盘薄盘或无量纯指数或缺失 5m ATR：安全回退固定档宽 (0.35% / 0.55% / 0.85%)。
+    """
+    tk_u = str(ticker or "").strip().upper()
+    is_3x = tk_u in LEVERAGED_3X_ETFS
+    is_broad = tk_u in BROAD_1X_ETFS
+    is_zero_vol = tk_u in ZERO_VOLUME_INDEX_TICKERS
+
+    if is_3x:
+        fixed_pct, lo_cap, hi_cap = 0.0085, 0.0060, 0.0160
+    elif is_broad:
+        fixed_pct, lo_cap, hi_cap = 0.0035, 0.0025, 0.0065
+    else:
+        fixed_pct, lo_cap, hi_cap = 0.0055, 0.0035, 0.0110
+
+    sess_u = str(session_code or "REGULAR").strip().upper()
+    atr_f = _sf(atr_5m_pct)
+    if sess_u == "REGULAR" and not is_zero_vol and atr_f is not None and atr_f > 0:
+        # 兼容百分比传入 (如 0.85 -> 0.0085) 或小数传入 (0.0085)
+        atr_dec = (atr_f / 100.0) if atr_f > 0.15 else atr_f
+        clamped = max(lo_cap, min(hi_cap, 0.8 * atr_dec))
+        return round(clamped, 6), "ATR5M"
+    return fixed_pct, "FIXED"
+
+
+def compute_sweep_zone(
+    s1: Optional[float],
+    ticker: str = "",
+    atr_5m_pct: Optional[float] = None,
+    session_code: str = "REGULAR",
+) -> Optional[Tuple[float, float]]:
+    """
+    计算客观支撑锚点下方的流动性猎杀缓冲区 (Sweep Zone):
+      - 常规盘支持 0.8 * ATR_5m 钳位自适应宽度；
+      - 薄盘/无量指数回退固定档宽 (1X宽基 0.35% / 常规个股 0.55% / 3X杠杆 0.85%)。
+    返回 (sweep_low, anchor_px) 或 None。
     """
     s1_f = _sf(s1)
     if s1_f is None or s1_f <= 0.0:
         return None
-    tk_u = str(ticker or "").strip().upper()
-    if tk_u in LEVERAGED_3X_ETFS:
-        ext_pct = 0.0085
-    elif tk_u in BROAD_1X_ETFS:
-        ext_pct = 0.0035
-    else:
-        ext_pct = 0.0055
+    ext_pct, _ = _resolve_sweep_ext_pct(ticker=ticker, atr_5m_pct=atr_5m_pct, session_code=session_code)
     return (round(s1_f * (1.0 - ext_pct), 2), round(s1_f, 2))
+
+
+def select_active_sweep_anchor(
+    price: Optional[float],
+    s1: Optional[float] = None,
+    s2: Optional[float] = None,
+    pml: Optional[float] = None,
+    orl: Optional[float] = None,
+    pdl: Optional[float] = None,
+    ticker: str = "",
+    atr_5m_pct: Optional[float] = None,
+    session_code: str = "REGULAR",
+) -> Tuple[str, Optional[float], Optional[Tuple[float, float]], str]:
+    """
+    从客观关键支撑锚点池 {S1, S2, ORL, PML, PDL} 中实时自动切档（严禁随现价浮动！）：
+    1. 若现价正刺入某个锚点的猎杀区内 (sw_lo <= price <= sw_hi) -> 优先锁定该活跃猎杀区；
+    2. 否则挑选位于现价下方最近的一道未破支撑 (anchor <= price)，如跌破 S1 猎杀区后自动切档至 S2/PDL/PML/ORL；
+    3. 若现价已跌破全部已知支撑 -> 显示最低一道防线（优先 S2），绝不把头顶失效的旧 S1 挂在界面上。
+    返回 (anchor_key, anchor_px, (sw_lo, sw_hi), width_mode)。
+    """
+    px = _sf(price, 0.0) or 0.0
+    sess_u = str(session_code or "REGULAR").strip().upper()
+    ext_pct, width_mode = _resolve_sweep_ext_pct(ticker=ticker, atr_5m_pct=atr_5m_pct, session_code=sess_u)
+
+    raw_cands: List[Tuple[str, Optional[float]]] = [("S1", s1), ("S2", s2), ("PDL", pdl)]
+    if sess_u in ("PRE_MARKET", "REGULAR"):
+        raw_cands.append(("PML", pml))
+    if sess_u == "REGULAR":
+        raw_cands.append(("ORL", orl))
+
+    # 过滤有效正价锚点，并用优先级去重几乎重合的价位（0.1%内优先 S1/S2/ORL/PML/PDL）
+    prio_rank = {"S1": 0, "ORL": 1, "PML": 2, "PDL": 3, "S2": 4}
+    valid: List[Tuple[str, float, float, float]] = []
+    for k, v in sorted(raw_cands, key=lambda kv: prio_rank.get(kv[0], 9)):
+        vf = _sf(v)
+        if vf is None or vf <= 0.0:
+            continue
+        if any(abs(vf - ex_v) / max(ex_v, 0.01) <= 0.0010 for _, ex_v, _, _ in valid):
+            continue
+        sw_lo = round(vf * (1.0 - ext_pct), 2)
+        sw_hi = round(vf, 2)
+        valid.append((k, round(vf, 2), sw_lo, sw_hi))
+
+    if not valid:
+        return "", None, None, width_mode
+
+    if px <= 0.0:
+        k0, v0, lo0, hi0 = valid[0]
+        return k0, v0, (lo0, hi0), width_mode
+
+    # 1) 现价正处于某客观锚点猎杀带内 -> 优先高亮该锚点（多重合取最高/最近）
+    inside = [row for row in valid if row[2] <= px <= row[3]]
+    if inside:
+        inside.sort(key=lambda r: (-r[1], prio_rank.get(r[0], 9)))
+        k, v, lo, hi = inside[0]
+        return k, v, (lo, hi), width_mode
+
+    # 2) 挑下方最近未破支撑（最大 anchor <= px）
+    below = [row for row in valid if row[1] <= px]
+    if below:
+        below.sort(key=lambda r: (-r[1], prio_rank.get(r[0], 9)))
+        k, v, lo, hi = below[0]
+        return k, v, (lo, hi), width_mode
+
+    # 3) 若现价已跌破全部已知支撑（例如极深破 S2），锁定最低一道防线而非头顶失效的 S1
+    valid.sort(key=lambda r: (r[1], prio_rank.get(r[0], 9)))
+    k, v, lo, hi = valid[0]
+    return k, v, (lo, hi), width_mode
 
 
 def diagnose_sr_touch(
@@ -180,12 +328,16 @@ def diagnose_sr_touch(
     ext_price: Optional[float] = None,
     spread_bps: Optional[float] = None,
     price_unit: str = "usd",
+    pml: Optional[float] = None,
+    orl: Optional[float] = None,
+    pdl: Optional[float] = None,
+    atr_5m_pct: Optional[float] = None,
 ) -> Dict[str, Any]:
     """
     纯只读支撑/阻力触碰质量诊断：
     - 远离关键位时 touch_state = "IDLE"（前端隐藏胶囊保持界面极简清爽）；
-    - 进入 S1/S2 或 R1/R2 触碰带时输出明确意图诊断：
-      SWEEP_RECLAIM / TRUE_ABSORPTION / SHORT_COVERING / BREAKDOWN_ACCEL / RESISTANCE_REJECT / RESISTANCE_BREAK。
+    - 进入 S1/S2/ORL/PML/PDL 或 R1/R2 触碰带时输出明确意图诊断；
+    - 猎杀区按客观锚点自动切档 (S1->S2/ORL/PML/PDL) 与常规盘 5m ATR 自适应宽度，绝不随现价浮动。
     """
     tk_u = str(ticker or "").strip().upper()
     is_3x = tk_u in LEVERAGED_3X_ETFS
@@ -197,6 +349,9 @@ def diagnose_sr_touch(
     s2_f = _sf(s2, 0.0) or 0.0
     r1_f = _sf(r1, 0.0) or 0.0
     r2_f = _sf(r2, 0.0) or 0.0
+    pml_f = _sf(pml, 0.0) or 0.0
+    orl_f = _sf(orl, 0.0) or 0.0
+    pdl_f = _sf(pdl, 0.0) or 0.0
     vwap_f = _sf(vwap)
     rvol_f = _sf(rvol_5m)
     ema9_f = _sf(ema9_5m)
@@ -204,24 +359,42 @@ def diagnose_sr_touch(
     cpos = _sf(close_pos_5m)
     cmf_val = None if is_zero_vol_idx else _sf(cmf_6)
 
-    sweep_pair = compute_sweep_zone(s1_f if s1_f > 0 else None, ticker=tk_u)
+    sweep_anchor_key, sweep_anchor_px, sweep_pair, sweep_width_mode = select_active_sweep_anchor(
+        price=px,
+        s1=s1_f if s1_f > 0 else None,
+        s2=s2_f if s2_f > 0 else None,
+        pml=pml_f if pml_f > 0 else None,
+        orl=orl_f if orl_f > 0 else None,
+        pdl=pdl_f if pdl_f > 0 else None,
+        ticker=tk_u,
+        atr_5m_pct=atr_5m_pct,
+        session_code=session_code,
+    )
     sweep_lo = sweep_pair[0] if sweep_pair else None
     sweep_hi = sweep_pair[1] if sweep_pair else None
+    in_sweep_zone = bool(sweep_lo is not None and sweep_hi is not None and px > 0 and sweep_lo <= px <= sweep_hi)
 
     near_band_pct = 0.012 if is_3x else 0.0065
     touch_state = "IDLE"
     near_level_key = ""
     near_level_px = 0.0
 
-    # 选择当前最活跃的支撑位 (S1 优先，若已深破 S1 则看 S2) 与阻力位 (R1 优先，若已远离 R1 则看 R2)
-    sup_candidates = [(k, v) for k, v in (("S1", s1_f), ("S2", s2_f)) if v > 0]
+    # 选择当前最活跃的支撑位 (S1/S2 + 常规盘 V58 微结构位 ORL/PML/PDL) 与阻力位 (R1/R2)
+    sess_u_chk = str(session_code or "REGULAR").strip().upper()
+    sup_raw_pairs: List[Tuple[str, float]] = [("S1", s1_f), ("S2", s2_f)]
+    if sess_u_chk == "REGULAR":
+        sup_raw_pairs.extend([("ORL", orl_f), ("PML", pml_f), ("PDL", pdl_f)])
+    sup_candidates = [(k, v) for k, v in sup_raw_pairs if v > 0]
     res_candidates = [(k, v) for k, v in (("R1", r1_f), ("R2", r2_f)) if v > 0]
 
     active_sup: Optional[Tuple[str, float]] = None
+    best_sup_dist = 1e9
     for k, v in sup_candidates:
-        if px > 0 and abs(px - v) / v <= (near_band_pct * 1.4):
-            active_sup = (k, v)
-            break
+        if px > 0:
+            d = abs(px - v) / v
+            if d <= (near_band_pct * 1.4) and d < best_sup_dist:
+                best_sup_dist = d
+                active_sup = (k, v)
 
     active_res: Optional[Tuple[str, float]] = None
     for k, v in res_candidates:
@@ -233,7 +406,7 @@ def diagnose_sr_touch(
     if active_sup and px > 0:
         sk, sv = active_sup
         rel_s = (px - sv) / sv
-        sweep_ext = 0.0085 if is_3x else (0.0035 if tk_u in BROAD_1X_ETFS else 0.0055)
+        sweep_ext, _ = _resolve_sweep_ext_pct(ticker=tk_u, atr_5m_pct=atr_5m_pct, session_code=session_code)
         sv_sweep_lo = sv * (1.0 - sweep_ext)
 
         # (a) ⚡ 扫损放量收回：近3根5m低点刺穿支撑进入猎杀区，现价重新收回支撑上方且带量或正向吸筹
@@ -317,8 +490,12 @@ def diagnose_sr_touch(
         "touch_tone": meta.get("tone", ""),
         "near_level_key": near_level_key,
         "near_level_px": round(near_level_px, 2) if near_level_px > 0 else None,
+        "sweep_anchor_key": sweep_anchor_key,
+        "sweep_anchor_px": sweep_anchor_px,
         "sweep_zone_low": sweep_lo,
         "sweep_zone_high": sweep_hi,
+        "sweep_width_mode": sweep_width_mode,
+        "in_sweep_zone": in_sweep_zone,
         "cmf_6": cmf_val,
         "parent_sync_ok": None,
         "parent_sync_text": "",
