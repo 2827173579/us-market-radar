@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796395867.08,
-  "updated_at_et": "12-04 09:51 ET",
-  "updated_at_kst": "23:51 KST",
+  "updated_at_ts": 1796395933.987,
+  "updated_at_et": "12-04 09:52 ET",
+  "updated_at_kst": "23:52 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Non-Farm Employment Change_2026-12-04T08:30:00-05:00",
-      "name": "美国Non-Farm Employment Change",
-      "country": "USD",
+      "event_id": "1599869",
+      "name": "美国11月非农就业人口变动(万人)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796391000.0,
       "pub_time_et": "12-04 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "165K",
-      "forecast": "92K",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "previous": "16.5万人",
+      "forecast": "9万人",
+      "actual": "-0.6万人",
+      "unit": "万人",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "就业放缓低于预期（强化降息预期 · 关注衰退风险）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -505,6 +505,13 @@
     ],
     "SPY": [
       {
+        "title": "S&P 500 Today: NVIDIA Getting Hit By OpenAI Miss, Washington Scrutiny",
+        "url": "https://247wallst.com/investing/2026/12/04/sp-500-today-nvidia-getting-hit-by-openai-miss-washington-scrutiny/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:20 ET",
+        "pub_ts": 1796394017.0
+      },
+      {
         "title": "Exchange-Traded Funds Lower, Equity Futures Mixed Pre-Bell Friday as OpenAI Revenue Concerns Pressure Tech",
         "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-equity-140931016.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -531,13 +538,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 06:04 ET",
         "pub_ts": 1796382297.0
-      },
-      {
-        "title": "Is The Stock Market Fall Over?",
-        "url": "https://www.trefis.com/stock/spy/articles/629553/is-the-stock-market-fall-over/2026-12-04?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 06:00 ET",
-        "pub_ts": 1796382040.0
       }
     ],
     "QQQ": [
@@ -2022,6 +2022,27 @@
     ],
     "SPCX": [
       {
+        "title": "Musk Says “Data Starvation Will Be the Training Challenge Next Year.” That’s Good News for Reddit",
+        "url": "https://www.tikr.com/blog/musk-says-data-starvation-will-be-the-training-challenge-next-year-thats-good-news-for-reddit?ref=yahoofinance&tlnk=yf-261204-jwmg9x4v&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:37 ET",
+        "pub_ts": 1796395021.0
+      },
+      {
+        "title": "Did you buy SpaceX and Anthropic as Broken IPOs? Congrats.",
+        "url": "https://www.fool.com/investing/2026/12/04/did-you-buy-spacex-and-anthropic-as-broken-ipos-congrats/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:27 ET",
+        "pub_ts": 1796394422.0
+      },
+      {
+        "title": "Musk Is Putting SpaceX Shares Into Kids’ Trump Accounts, and Parents Are Rushing to Claim Them. Here’s What a Trump Account Could Be Worth When Today’s Newborn Turns 65",
+        "url": "https://247wallst.com/investing/2026/12/04/musk-is-putting-spacex-shares-into-kids-trump-accounts-and-parents-are-rushing-to-claim-them-heres-what-a-trump-account-could-be-worth-when-todays-newborn-turns-65-2/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:26 ET",
+        "pub_ts": 1796394363.0
+      },
+      {
         "title": "Is Bloom Energy (BE) A Bargain Following Its $24b SpaceX Partnership?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-bargain-following-24b-131341546.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2034,27 +2055,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 08:08 ET",
         "pub_ts": 1796389680.0
-      },
-      {
-        "title": "Tesla's Chair Just Said No SpaceX Deal Has Been Reached. History Says It's Pretty Clear Which Stock Wins If One Is.",
-        "url": "https://www.fool.com/investing/2026/12/04/spacex-and-tesla-could-soon-merge-and-history-says-it-s-obvious-what-comes-next/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 08:00 ET",
-        "pub_ts": 1796389202.0
-      },
-      {
-        "title": "If You'd Invested $10,000 in SpaceX at Its IPO, Here's What You'd Have Today",
-        "url": "https://www.fool.com/investing/2026/12/04/if-invest-usd10000-spacex-stock-ipo-what-have-today/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 08:00 ET",
-        "pub_ts": 1796389202.0
-      },
-      {
-        "title": "OpenAI Reverses Its Cursor Cutoff After a New Deal With SpaceX. That’s Good News for Grok Build",
-        "url": "https://www.tikr.com/blog/openai-reverses-its-cursor-cutoff-after-a-new-deal-with-spacex-thats-good-news-for-grok-build?ref=yahoofinance&tlnk=yf-261204-664vm5f4&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:21 ET",
-        "pub_ts": 1796386909.0
       }
     ],
     "RKLB": [
@@ -2947,39 +2947,39 @@
     ],
     "ORCL": [
       {
+        "title": "Bloom Energy Falls 5% as OpenAI Revenue Report Revives AI Fears",
+        "url": "https://www.tikr.com/blog/bloom-energy-falls-5-as-openai-revenue-report-revives-ai-fears?ref=yahoofinance&tlnk=yf-261204-52gp5r56&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:43 ET",
+        "pub_ts": 1796395430.0
+      },
+      {
+        "title": "Global AI DevOps Market Analysis Report 2026-2030 | Capitalize on 22% Growth with AWS, Microsoft, Google, IBM, and Oracle",
+        "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-devops-market-analysis-144200080.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:42 ET",
+        "pub_ts": 1796395320.0
+      },
+      {
+        "title": "Electronic Patient Diaries & ePRO Solutions Market Forecast to Grow from $4.23 Billion (2026) to $6.68 Billion by 2032, Profiling Medidata, Oracle, Veeva & 18 Other Key Players",
+        "url": "https://finance.yahoo.com/healthcare/articles/electronic-patient-diaries-epro-solutions-143500313.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:35 ET",
+        "pub_ts": 1796394900.0
+      },
+      {
+        "title": "OpenAI Revenue Hasn't Grown in 2 Months: Why US Chip Stocks Are Falling Again",
+        "url": "https://beincrypto.com/openai-revenue-stalls-chip-stocks-fall/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:00 ET",
+        "pub_ts": 1796392855.0
+      },
+      {
         "title": "Asure Software and Cerdivo Announce Enterprise Payroll Tax Management Alliance",
         "url": "https://finance.yahoo.com/small-business/articles/asure-software-cerdivo-announce-enterprise-140000910.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-04 09:00 ET",
         "pub_ts": 1796392800.0
-      },
-      {
-        "title": "Microsoft, Oracle, Nvidia, Anthropic, and More Stocks That Explain Today’s Market",
-        "url": "https://finance.yahoo.com/m/ab741ddd-753f-3629-a770-be733b57a690/microsoft%2C-oracle%2C-nvidia%2C.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:36 ET",
-        "pub_ts": 1796387760.0
-      },
-      {
-        "title": "Post-Quantum Calls for Immediate Deployment of Quantum-Safe Security as AI Advances Accelerate Cryptographic Threats",
-        "url": "https://finance.yahoo.com/technology/ai/articles/post-quantum-calls-immediate-deployment-122400881.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:24 ET",
-        "pub_ts": 1796387040.0
-      },
-      {
-        "title": "Cloudflare Stocks Jump 11.54% After Joining Big Tech's Post-Quantum Call",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-stocks-jump-11-54-121124434.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:11 ET",
-        "pub_ts": 1796386284.0
-      },
-      {
-        "title": "Oracle Stocks Fall 1.69% After Court Lets $18 Billion Bondholder Suit Proceed",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-fall-1-69-121040951.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:10 ET",
-        "pub_ts": 1796386240.0
       }
     ],
     "MRNA": [
@@ -3058,6 +3058,13 @@
     ],
     "NKE": [
       {
+        "title": "Is Nike Stock a Bargain or a Trap Heading Into 2027?",
+        "url": "https://www.fool.com/investing/2026/12/04/is-nike-stock-a-bargain-or-a-trap-heading-into-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:35 ET",
+        "pub_ts": 1796394902.0
+      },
+      {
         "title": "The 2 Consumer Stocks I'd Sell Before 2027, and the 1 I'd Buy With the Proceeds",
         "url": "https://www.fool.com/investing/2026/12/03/the-2-consumer-stocks-id-sell-before-2027-and-the-1-id-buy-with-the-proceeds/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3084,16 +3091,16 @@
         "source": "Yahoo Finance",
         "time": "12-03 13:20 ET",
         "pub_ts": 1796322002.0
-      },
-      {
-        "title": "What Could Nike (NKE) Face In Belgium's €1.5 Billion Customs Trial?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/could-nike-nke-face-belgiums-181122353.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 13:11 ET",
-        "pub_ts": 1796321482.0
       }
     ],
     "V": [
+      {
+        "title": "Visa (V), What Is Behind The Fresh Attention?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/visa-v-behind-fresh-attention-141852046.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:18 ET",
+        "pub_ts": 1796393932.0
+      },
       {
         "title": "New Visa Data Tool Measures Financial Connectivity Across 42 Economies",
         "url": "https://finance.yahoo.com/economy/policy/articles/visa-data-tool-measures-financial-130000944.html?.tsrc=rss",
@@ -3121,13 +3128,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 16:40 ET",
         "pub_ts": 1796334002.0
-      },
-      {
-        "title": "Can Visa Turn AI-Powered Fraud Protection Into Revenue Growth?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/visa-turn-ai-powered-fraud-171100433.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 12:11 ET",
-        "pub_ts": 1796317860.0
       }
     ],
     "JPM": [
@@ -3220,6 +3220,13 @@
         "pub_ts": 1796246019.0
       },
       {
+        "title": "EOG Resources Looks Undervalued: Should Investors Buy or Wait?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/eog-resources-looks-undervalued-investors-134200836.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:42 ET",
+        "pub_ts": 1796391720.0
+      },
+      {
         "title": "Oil Prices Stay Elevated: Will ExxonMobil's Upstream Benefit?",
         "url": "https://finance.yahoo.com/energy/articles/oil-prices-stay-elevated-exxonmobils-140900177.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3232,16 +3239,16 @@
         "source": "Yahoo Finance",
         "time": "12-03 08:56 ET",
         "pub_ts": 1796306160.0
-      },
-      {
-        "title": "American Express Elects Kathryn A. Mikells to Board of Directors",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-elects-kathryn-mikells-133000173.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 08:30 ET",
-        "pub_ts": 1796304600.0
       }
     ],
     "PEP": [
+      {
+        "title": "Three defensive stocks to hedge against market volatility: AMGN, PEP, and NEE",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/three-defensive-stocks-hedge-against-143637706.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:36 ET",
+        "pub_ts": 1796394997.0
+      },
       {
         "title": "PepsiCo (PEP): Elliott’s Turnaround Push Faces a Profitability Test",
         "url": "https://finance.yahoo.com/markets/stocks/articles/pepsico-pep-elliott-turnaround-push-040502684.html?.tsrc=rss",
@@ -3269,16 +3276,16 @@
         "source": "Yahoo Finance",
         "time": "12-04 08:03 ET",
         "pub_ts": 1796389406.0
-      },
-      {
-        "title": "Warren Buffett Backed Kraft Heinz and Kroger. Here’s How Much You’d Need to Earn $20,000 a Year",
-        "url": "https://247wallst.com/investing/2026/12/04/warren-buffett-backed-kraft-heinz-and-kroger-heres-how-much-youd-need-to-earn-20000-a-year/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 06:47 ET",
-        "pub_ts": 1796384862.0
       }
     ],
     "CAT": [
+      {
+        "title": "Can AI Demand Strengthen Caterpillar's Power & Energy Growth?",
+        "url": "https://finance.yahoo.com/energy/articles/ai-demand-strengthen-caterpillars-power-131800562.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:18 ET",
+        "pub_ts": 1796390280.0
+      },
       {
         "title": "Wabtec Or Caterpillar: Which Order Book Do You Want?",
         "url": "https://www.trefis.com/stock/wab/articles/631332/wabtec-or-caterpillar-which-order-book-do-you-want/2026-12-04?.tsrc=rss",
@@ -3306,13 +3313,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 08:50 ET",
         "pub_ts": 1796219450.0
-      },
-      {
-        "title": "Could Caterpillar Actually Climb 69%? Or Is J.P. Morgan Totally Wrong?",
-        "url": "https://www.tikr.com/blog/could-caterpillar-actually-climb-69-or-is-j-p-morgan-totally-wrong?ref=yahoofinance&tlnk=yf-261202-qwq75h37&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 02:47 ET",
-        "pub_ts": 1796197639.0
       }
     ],
     "ANT": [
@@ -3439,14 +3439,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796394422.5598972,
-    "IWM": 1796394422.5598972,
-    "SOXX": 1796394422.5598972,
-    "SPY": 1796394422.5598972,
+    "DIA": 1796395933.9868731,
+    "IWM": 1796395933.9868731,
+    "SOXX": 1796395933.9868731,
+    "SPY": 1796395933.9868731,
     "QQQ": 1796394991.895679,
-    "KORU": 1796394422.5598972,
-    "SOXL": 1796394422.5598972,
-    "SMH": 1796394422.5598972,
+    "KORU": 1796395933.9868731,
+    "SOXL": 1796395933.9868731,
+    "SMH": 1796395933.9868731,
     "KSTR": 1796394991.895679,
     "TLT": 1796394991.895679,
     "SQQQ": 1796394991.895679,
@@ -3481,12 +3481,12 @@
     "AAOI": 1796395296.3779922,
     "LITE": 1796395296.3779922,
     "GLW": 1796395296.3779922,
-    "ASTS": 1796394422.5598972,
+    "ASTS": 1796395933.9868731,
     "FN": 1796395296.3779922,
-    "SPCX": 1796394422.5598972,
-    "RKLB": 1796394422.5598972,
-    "FLY": 1796394422.5598972,
-    "LUNR": 1796394422.5598972,
+    "SPCX": 1796395933.9868731,
+    "RKLB": 1796395933.9868731,
+    "FLY": 1796395933.9868731,
+    "LUNR": 1796395933.9868731,
     "NASA": 1796394533.2925222,
     "KO": 1796394533.2925222,
     "INTC": 1796394533.2925222,
@@ -3508,21 +3508,21 @@
     "BTC-USD": 1796395659.5801868,
     "COIN": 1796395659.5801868,
     "LLY": 1796395659.5801868,
-    "ORCL": 1796394422.5598972,
+    "ORCL": 1796395933.9868731,
     "MRNA": 1796395659.5801868,
-    "MCD": 1796394422.5598972,
-    "NKE": 1796394422.5598972,
-    "V": 1796394422.5598972,
-    "JPM": 1796394422.5598972,
-    "WMT": 1796394422.5598972,
-    "XOM": 1796394422.5598972,
-    "PEP": 1796394422.5598972,
-    "CAT": 1796394422.5598972,
+    "MCD": 1796395933.9868731,
+    "NKE": 1796395933.9868731,
+    "V": 1796395933.9868731,
+    "JPM": 1796395933.9868731,
+    "WMT": 1796395933.9868731,
+    "XOM": 1796395933.9868731,
+    "PEP": 1796395933.9868731,
+    "CAT": 1796395933.9868731,
     "ANT": 1796394991.895679,
-    "XAUUSD": 1796394422.5598972,
-    "TQQQ": 1796394422.5598972,
-    "SKHYNIX": 1796394422.5598972,
-    "SAMSUNG": 1796394422.5598972
+    "XAUUSD": 1796395933.9868731,
+    "TQQQ": 1796395933.9868731,
+    "SKHYNIX": 1796395933.9868731,
+    "SAMSUNG": 1796395933.9868731
   },
   "opex_shield": {
     "date": "2026-12-04",
@@ -3539,10 +3539,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Non-Farm Employment Change】· 距公布约 0 分钟（12-04 08:30 ET / 22:30 KST）",
-    "detail": "前值 165K ｜ 预期 92K ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Non-Farm Employment Change",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国11月非农就业人口变动(万人)】· 公布值 -0.6万人（前值 16.5万人 / 预期 9万人）",
+    "detail": "就业放缓低于预期（强化降息预期 · 关注衰退风险） · 12-04 08:30 ET / 22:30 KST",
+    "event_name": "美国11月非农就业人口变动(万人)",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-04",
