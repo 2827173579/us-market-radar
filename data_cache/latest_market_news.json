@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796395659.58,
-  "updated_at_et": "12-04 09:47 ET",
-  "updated_at_kst": "23:47 KST",
+  "updated_at_ts": 1796395727.385,
+  "updated_at_et": "12-04 09:48 ET",
+  "updated_at_kst": "23:48 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -24,6 +24,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204224739793800",
+      "title": "Anthropic(ANT.O)跌至盘中低点，跌幅5.7%。",
+      "summary": "Anthropic(ANT.O)跌至盘中低点，跌幅5.7%。",
+      "keywords": [
+        "Anthropic"
+      ],
+      "pub_ts": 1796395659.0,
+      "time_et": "12-04 09:47 ET",
+      "time_bj": "22:47 BJ",
+      "time_kst": "23:47 KST",
+      "time_display": "09:47 ET / 22:47 BJ"
+    },
     {
       "id": "20261204223748150800",
       "title": "空头回补推动美股反弹，华尔街却质疑涨势能否持续",
@@ -367,19 +380,6 @@
         "非农"
       ],
       "pub_ts": 1796391024.0,
-      "time_et": "12-04 08:30 ET",
-      "time_bj": "21:30 BJ",
-      "time_kst": "22:30 KST",
-      "time_display": "08:30 ET / 21:30 BJ"
-    },
-    {
-      "id": "20261204213005937800",
-      "title": "美国11月季调后非农就业人口 -0.6万人，预期9万人，前值由16.5万人修正为14.4…",
-      "summary": "美国11月季调后非农就业人口 -0.6万人，预期9万人，前值由16.5万人修正为14.4万人。",
-      "keywords": [
-        "非农"
-      ],
-      "pub_ts": 1796391005.0,
       "time_et": "12-04 08:30 ET",
       "time_bj": "21:30 BJ",
       "time_kst": "22:30 KST",
