@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796362264.162,
-  "updated_at_et": "12-04 00:31 ET",
-  "updated_at_kst": "14:31 KST",
+  "updated_at_ts": 1796362500.492,
+  "updated_at_et": "12-04 00:35 ET",
+  "updated_at_kst": "14:35 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,13 +17,27 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 479,
+      "minutes_left": 475,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204133215828800",
+      "title": "现货黄金日内跌2.00%，失守3660美元/盎司，现报3658.26美元/盎司。",
+      "summary": "现货黄金日内跌2.00%，失守3660美元/盎司，现报3658.26美元/盎司。",
+      "keywords": [
+        "现货黄金",
+        "黄金"
+      ],
+      "pub_ts": 1796362335.0,
+      "time_et": "12-04 00:32 ET",
+      "time_bj": "13:32 BJ",
+      "time_kst": "14:32 KST",
+      "time_display": "00:32 ET / 13:32 BJ"
+    },
     {
       "id": "20261204131851092800",
       "title": "现货白银日内大跌4%，现报44.08美元/盎司。现货黄金跌超1.5%，日内跌超60美元。",
@@ -359,19 +373,6 @@
       "time_bj": "09:32 BJ",
       "time_kst": "10:32 KST",
       "time_display": "20:32 ET / 09:32 BJ"
-    },
-    {
-      "id": "20261204093022278800",
-      "title": "A股半导体板块盘初拉升，大唐电信3连板，国芯科技、复旦微电、大普微、安路科技、普冉股份跟…",
-      "summary": "A股半导体板块盘初拉升，大唐电信3连板，国芯科技、复旦微电、大普微、安路科技、普冉股份跟涨。",
-      "keywords": [
-        "半导体"
-      ],
-      "pub_ts": 1796347822.0,
-      "time_et": "12-03 20:30 ET",
-      "time_bj": "09:30 BJ",
-      "time_kst": "10:30 KST",
-      "time_display": "20:30 ET / 09:30 BJ"
     }
   ],
   "ticker_news": {
@@ -932,6 +933,27 @@
     ],
     "NVDA": [
       {
+        "title": "NVIDIA Partnership Could Be A Game Changer For Corsair Stock (CRSR)",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-partnership-could-game-changer-051422129.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 00:14 ET",
+        "pub_ts": 1796361262.0
+      },
+      {
+        "title": "AP Top Financial News at 12:22 a.m. EST",
+        "url": "https://finance.yahoo.com/economy/articles/ap-top-financial-news-12-050000189.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 00:00 ET",
+        "pub_ts": 1796360400.0
+      },
+      {
+        "title": "AP Top Extended Financial Headlines at 12:22 a.m. EST",
+        "url": "https://finance.yahoo.com/economy/articles/ap-top-extended-financial-headlines-050000928.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 00:00 ET",
+        "pub_ts": 1796360400.0
+      },
+      {
         "title": "‘Maybe We’d Like to See These Guys Broken Up’: Elizabeth Warren Targets Nvidia as Polymarket Bettors Have Eyes on Jensen Huang",
         "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63861388/elizabeth-warren-jensen-huang-nvidia-polymarket-prediction-market?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -944,27 +966,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 23:08 ET",
         "pub_ts": 1796357315.0
-      },
-      {
-        "title": "Jeff Bezos Says People Are ‘Sleeping’ On Amazon’s Chip Business as New Open-Weight AI Model Takes Aim At Nvidia, Chinese Rivals",
-        "url": "https://finance.yahoo.com/technology/ai/articles/jeff-bezos-says-people-sleeping-033006490.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 22:30 ET",
-        "pub_ts": 1796355006.0
-      },
-      {
-        "title": "Most Asian stocks build on gains, bitcoin extends losses after rout",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 21:48 ET",
-        "pub_ts": 1796352489.0
-      },
-      {
-        "title": "Elizabeth Warren won't tell Bitcoin investors not to worry",
-        "url": "https://www.thestreet.com/crypto/policy/elizabeth-warren-wont-tell-bitcoin-investors-not-to-worry?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 21:30 ET",
-        "pub_ts": 1796351400.0
       }
     ],
     "TSM": [
@@ -2560,6 +2561,13 @@
     ],
     "MU": [
       {
+        "title": "This 1 Projection Could Be Why Micron Is the Best-Performing S&P 500 Stock of 2027",
+        "url": "https://www.fool.com/investing/2026/12/04/this-1-projection-could-be-why-micron-is-the-best-performing-s-and-p-500-stock-of-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 00:20 ET",
+        "pub_ts": 1796361602.0
+      },
+      {
         "title": "Elon Musk’s Tesla chip cut sends major signal on Micron stock",
         "url": "https://www.thestreet.com/investing/stocks/elon-musk-tesla-chip-cut-micron-stock?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2586,13 +2594,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 15:11 ET",
         "pub_ts": 1796328689.0
-      },
-      {
-        "title": "Micron Stock Gets an Upgrade From Goldman. Why the Memory Boom Will Roll On.",
-        "url": "https://finance.yahoo.com/m/44de706f-5b1c-32da-9039-e514180d75b8/micron-stock-gets-an-upgrade.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 14:06 ET",
-        "pub_ts": 1796324760.0
       }
     ],
     "SKHY": [
@@ -3426,27 +3427,27 @@
     "IWM": 1796361872.2642763,
     "SOXX": 1796361872.2642763,
     "SPY": 1796361872.2642763,
-    "QQQ": 1796360939.5968275,
+    "QQQ": 1796362500.4917257,
     "KORU": 1796361872.2642763,
     "SOXL": 1796361872.2642763,
     "SMH": 1796361872.2642763,
-    "KSTR": 1796360939.5968275,
-    "TLT": 1796360939.5968275,
-    "SQQQ": 1796360939.5968275,
-    "GLD": 1796360939.5968275,
-    "IGV": 1796360939.5968275,
-    "SOXS": 1796360939.5968275,
-    "VIXY": 1796360939.5968275,
-    "NVDA": 1796360939.5968275,
-    "TSM": 1796360939.5968275,
-    "AMD": 1796360939.5968275,
-    "AVGO": 1796360939.5968275,
-    "AMAT": 1796360939.5968275,
-    "QCOM": 1796360939.5968275,
+    "KSTR": 1796362500.4917257,
+    "TLT": 1796362500.4917257,
+    "SQQQ": 1796362500.4917257,
+    "GLD": 1796362500.4917257,
+    "IGV": 1796362500.4917257,
+    "SOXS": 1796362500.4917257,
+    "VIXY": 1796362500.4917257,
+    "NVDA": 1796362500.4917257,
+    "TSM": 1796362500.4917257,
+    "AMD": 1796362500.4917257,
+    "AVGO": 1796362500.4917257,
+    "AMAT": 1796362500.4917257,
+    "QCOM": 1796362500.4917257,
     "MSFT": 1796361241.2026327,
     "GOOGL": 1796361241.2026327,
-    "ASML": 1796360939.5968275,
-    "KOSPI": 1796360939.5968275,
+    "ASML": 1796362500.4917257,
+    "KOSPI": 1796362500.4917257,
     "META": 1796361241.2026327,
     "AAPL": 1796361241.2026327,
     "AMZN": 1796361241.2026327,
@@ -3481,12 +3482,12 @@
     "HPE": 1796361872.2642763,
     "OKLO": 1796361872.2642763,
     "FPS": 1796361872.2642763,
-    "MU": 1796360939.5968275,
-    "SKHY": 1796360939.5968275,
-    "WDC": 1796360939.5968275,
-    "STX": 1796360939.5968275,
-    "MSTR": 1796360939.5968275,
-    "SNDK": 1796360939.5968275,
+    "MU": 1796362500.4917257,
+    "SKHY": 1796362500.4917257,
+    "WDC": 1796362500.4917257,
+    "STX": 1796362500.4917257,
+    "MSTR": 1796362500.4917257,
+    "SNDK": 1796362500.4917257,
     "CRWD": 1796361241.2026327,
     "BTC-USD": 1796361241.2026327,
     "COIN": 1796361241.2026327,
@@ -3523,10 +3524,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 479 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 475 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 479,
+    "minutes_left": 475,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
