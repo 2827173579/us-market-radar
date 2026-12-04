@@ -54,9 +54,15 @@ JIN10_HEADERS = {
 }
 
 WHITELIST_KEYWORDS: Tuple[str, ...] = (
+    # 原有核心宏观 / 美股白名单
     "美联储", "鲍威尔", "降息", "加息", "非农", "CPI", "PPI", "PCE",
     "关税", "芯片", "半导体", "英伟达", "台积电", "微软", "苹果",
     "特朗普", "中东", "原油", "美债", "纳斯达克", "标普",
+    # 扩充 AI / 科技巨头 / 存储韩盘 / 大盘与避险风向（仅对 important==1 标红快讯放行）
+    "OpenAI", "Anthropic", "人工智能", "AI", "算力", "数据中心",
+    "谷歌", "亚马逊", "Meta", "特斯拉", "博通", "AMD", "美光", "甲骨文",
+    "海力士", "三星", "KOSPI", "存储",
+    "纳指", "美股", "道指", "比特币", "现货黄金", "伦敦金", "黄金",
 )
 
 # 识别当日美国重磅经济数据（顺序按细分优先级排列）
@@ -192,14 +198,17 @@ def _is_red_important(val: Any) -> bool:
 
 
 def matches_macro_whitelist(text: str) -> List[str]:
-    """返回命中的美股/宏观白名单关键词列表（保留原词顺序，英文不区分大小写）。"""
+    """返回命中的美股/宏观白名单关键词列表（中文子串匹配；英文词强制字母边界防 'ai'/'meta' 误命中普通英文词）。"""
     if not text:
         return []
-    low = text.lower()
     hits = []
     for kw in WHITELIST_KEYWORDS:
-        if kw.lower() in low:
-            hits.append(kw)
+        if kw.isascii():
+            if re.search(rf"(?<![A-Za-z]){re.escape(kw)}(?![A-Za-z])", text, flags=re.IGNORECASE):
+                hits.append(kw)
+        else:
+            if kw in text:
+                hits.append(kw)
     return hits
 
 

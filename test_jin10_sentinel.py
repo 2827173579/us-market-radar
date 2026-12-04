@@ -559,6 +559,38 @@ class TestJin10NewsSentinel(unittest.TestCase):
         self.assertIn('id="macroCalendarBanner"', predict_banner)
         self.assertIn("宏观防插针预警", predict_banner)
 
+    def test_expanded_ai_megacap_whitelist_and_ascii_word_boundary(self):
+        # 1) OpenAI / Anthropic / AI算力 / 海力士 / 比特币 等标红快讯必须命中放行
+        p_openai = jn.extract_flash_payload({
+            "id": "openai_wsj_001",
+            "type": 0,
+            "important": 1,
+            "time": "2026-12-04 10:06:00",
+            "data": {"content": "《华尔街日报》称OpenAI 11月营收比内部目标低近20%。"},
+        })
+        self.assertIsNotNone(p_openai)
+        self.assertIn("OpenAI", p_openai["keywords"])
+
+        self.assertIn("AI", jn.matches_macro_whitelist("AI算力需求超预期"))
+        self.assertIn("Anthropic", jn.matches_macro_whitelist("Anthropic发布新模型"))
+        self.assertIn("海力士", jn.matches_macro_whitelist("SK海力士HBM产能告急"))
+        self.assertIn("比特币", jn.matches_macro_whitelist("比特币短线跌破53000美元"))
+        self.assertIn("Meta", jn.matches_macro_whitelist("Meta上调资本开支"))
+
+        # 2) ASCII 词边界护栏：普通英文词里的 'ai'/'meta' 绝不误命中
+        self.assertEqual(jn.matches_macro_whitelist("Daily retail metal sales report"), [])
+        self.assertEqual(jn.matches_macro_whitelist("Taiwan weather remains calm"), [])
+
+        # 3) 非标红 (important==0) 仍严格拦截防刷屏
+        p_non_red = jn.extract_flash_payload({
+            "id": "openai_noise_002",
+            "type": 0,
+            "important": 0,
+            "time": "2026-12-04 10:08:00",
+            "data": {"content": "OpenAI 常规产品小更新。"},
+        })
+        self.assertIsNone(p_non_red)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
