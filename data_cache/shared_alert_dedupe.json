@@ -5086,7 +5086,7 @@
     },
     "2026-12-03:TLT:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796355602.9523368
+      "ts": 1796356855.9298127
     },
     "2026-12-03:FN/LUNR/KOSPI/TLT:5M_ENTRY": {
       "device": "PC",
@@ -7163,9 +7163,13 @@
     "2026-12-04:SR_ANCHOR:KOSPI:S1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796356706.5586588
+    },
+    "JIN10_FLASH:20261204115748581800": {
+      "device": "PC",
+      "ts": 1796356788.5904548
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796356591.9525561,
-  "updated_at": "2026-12-04T03:58:26.558718+00:00"
+  "last_heartbeat_ts": 1796356798.7521155,
+  "updated_at": "2026-12-04T04:00:55.929990+00:00"
 }
