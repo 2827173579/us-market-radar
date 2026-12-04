@@ -8467,9 +8467,13 @@
     "2026-12-04:DEFENSIVE_FLIGHT:red:+2.2": {
       "device": "PC",
       "ts": 1796426265.0419822
+    },
+    "2026-12-04:GLD/FLY:5M_ENTRY+TAKE_PROFIT": {
+      "device": "PC",
+      "ts": 1796426490.645033
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796426385.7851305,
-  "updated_at": "2026-12-04T23:19:45.785192+00:00"
+  "last_heartbeat_ts": 1796426439.2634695,
+  "updated_at": "2026-12-04T23:21:30.645095+00:00"
 }
