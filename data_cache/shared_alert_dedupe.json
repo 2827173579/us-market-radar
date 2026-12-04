@@ -8151,9 +8151,21 @@
     "2026-12-04:AMZN/QQQ:5M_ENTRY": {
       "device": "PC",
       "ts": 1796400940.0476124
+    },
+    "KOL_CLOSE:2026-12-04:KOL_MRVL_SHORT_2026-12-03_3:TRAIL_TP": {
+      "device": "PC",
+      "ts": 1796401117.1382167
+    },
+    "KOL_OPEN:2026-12-04:KOL_COIN_SHORT_2026-12-04_1": {
+      "device": "PC",
+      "ts": 1796401118.3828146
+    },
+    "2026-12-04:DEFENSIVE_FLIGHT:red:+10.9": {
+      "device": "PC",
+      "ts": 1796401122.2768593
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796401006.4587896,
-  "updated_at": "2026-12-04T16:16:46.458850+00:00"
+  "last_heartbeat_ts": 1796401068.138185,
+  "updated_at": "2026-12-04T16:18:42.276912+00:00"
 }
