@@ -1,9 +1,25 @@
 {
-  "updated_at_ts": 1796346773.471,
-  "updated_at_et": "12-03 20:12 ET",
-  "updated_at_kst": "10:12 KST",
+  "updated_at_ts": 1796346837.995,
+  "updated_at_et": "12-03 20:13 ET",
+  "updated_at_kst": "10:13 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261204091225155800",
+      "title": "整理：每日热门ETF要闻汇总（2026-12-04）",
+      "summary": "1. 隔夜美股网络安全股集体大涨，F5涨约18%。 2. 全球加快抗量子密码研究和应用，22只概念股获机构一致看好。 3. 美国国家安全局要求AI公司限制密码学研究。 4. 消费级小型机器人走热，6月以来线上销量同比增超五成。 5. 港交所：就应否进一步考虑推行早间交易时段、晚间交易时段或两者都推行征询意见。 6. 世界气象组织：超强厄尔尼诺现象预计将持续至2027年。 7. 纳指科技ETF景顺溢价38.28%，12月4日早盘临停至10:30。 8. 全球芯片LOF溢价约25.08%，12月4日早盘临停至10:30。 9. 纳指ETF嘉实溢价19.32%，12月4日早盘临停至10:30。 10. 国投白银LOF溢价约17.72%，基金提示可能临停。 11. 纳斯达克100ETF招商溢价17.72%，12月4日早盘临停至10:30。 12. 标普500ETF博时因高溢价临停，12月4日10:30复牌。 13. 豆粕ETF华夏溢价约5.60%，基金提示可能采取临停措施。 14. 中韩半导体ETF发布溢价警示，后续或申请盘中临停。",
+      "keywords": [
+        "芯片",
+        "半导体",
+        "纳斯达克",
+        "标普"
+      ],
+      "pub_ts": 1796346745.0,
+      "time_et": "12-03 20:12 ET",
+      "time_bj": "09:12 BJ",
+      "time_kst": "10:12 KST",
+      "time_display": "20:12 ET / 09:12 BJ"
+    },
     {
       "id": "20261204090917407800",
       "title": "决战非农！“低招低裁”的脆弱局面能延长多久？报告将定下27年政策基调",
@@ -337,20 +353,6 @@
       "time_bj": "22:35 BJ",
       "time_kst": "23:35 KST",
       "time_display": "09:35 ET / 22:35 BJ"
-    },
-    {
-      "id": "20261203223038623800",
-      "title": "【美股三大股指开盘下跌 网安股全线走强】 12月3日讯，美股开盘，道指跌1%，标普500…",
-      "summary": "【美股三大股指开盘下跌 网安股全线走强】 12月3日讯，美股开盘，道指跌1%，标普500指数跌0.7%，纳指跌0.5%。量子计算、网安股全线走强，IonQ涨9.9%，Cloudflare(NET.N)涨11.4%，IBM(IBM.N)涨5.5%，CrowdStrike(CRWD.O)涨9%。Meta Platforms(META.O)跌1.6%，欧盟升级对Meta的调查，因其涉嫌未有效打击AI诈骗广告。英伟达(NVDA.O)跌2.9%，黄仁勋今日将出席参议院听证会。Anthropic(ANT.O)上涨6%，股价升至IPO上市后最高水平。",
-      "keywords": [
-        "英伟达",
-        "标普"
-      ],
-      "pub_ts": 1796308238.0,
-      "time_et": "12-03 09:30 ET",
-      "time_bj": "22:30 BJ",
-      "time_kst": "23:30 KST",
-      "time_display": "09:30 ET / 22:30 BJ"
     }
   ],
   "ticker_news": {
@@ -918,32 +920,32 @@
         "pub_ts": 1796335982.0
       },
       {
+        "title": "One Invesco ETF Reads the Economy First and Picks Stocks Second. OMFL Switches Playbooks Across Four Phases of the Cycle",
+        "url": "https://247wallst.com/investing/etf/2026/12/03/one-invesco-etf-reads-the-economy-first-and-picks-stocks-second-omfl-switches-playbooks-across-four-phases-of-the-cycle/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 20:03 ET",
+        "pub_ts": 1796346234.0
+      },
+      {
         "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 19:21 ET",
-        "pub_ts": 1796343676.0
+        "time": "12-03 19:49 ET",
+        "pub_ts": 1796345343.0
       },
       {
-        "title": "Nvidia Reportedly Rolls Out Fast-Vesting Stock Grants To Prevent Talent Drain Amid Huang Scandal",
-        "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-reportedly-rolls-out-fast-vesting-stock-grants-to-prevent-talent-drain-amid-huang-scandal/cN5d31yR9Aq?.tsrc=rss",
+        "title": "4 Monthly Dividend Stocks to Buy That Yield 5% to 10%",
+        "url": "https://www.fool.com/investing/2026/12/03/4-monthly-dividend-stocks-to-buy-that-yield-5-to-10/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 18:46 ET",
-        "pub_ts": 1796341570.0
+        "time": "12-03 19:35 ET",
+        "pub_ts": 1796344502.0
       },
       {
-        "title": "S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony — NVDA, COIN, AI, TSLA In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-higher-as-investors-digest-jensen-huang-s-public-testimony-nvda-coin-ai-tsla-in-focus/cN5ddSUR9Ap?.tsrc=rss",
+        "title": "Nvidia Trading is Over 70% Cheaper On-Chain Than at Major CFD Brokers",
+        "url": "https://beincrypto.com/nvidia-trading-crypto-exchanges-vs-cfd-brokers/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 18:08 ET",
-        "pub_ts": 1796339307.0
-      },
-      {
-        "title": "NVIDIA’s Jensen Huang crisis may trigger a boardroom shake-up",
-        "url": "https://www.digitaltrends.com/computing/nvidia-board-shake-up-jensen-huang-crisis/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 17:53 ET",
-        "pub_ts": 1796338399.0
+        "time": "12-03 19:14 ET",
+        "pub_ts": 1796343278.0
       }
     ],
     "TSM": [
@@ -2764,8 +2766,8 @@
         "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 19:21 ET",
-        "pub_ts": 1796343676.0
+        "time": "12-03 19:49 ET",
+        "pub_ts": 1796345343.0
       },
       {
         "title": "CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle",
@@ -2801,8 +2803,15 @@
         "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 19:21 ET",
-        "pub_ts": 1796343676.0
+        "time": "12-03 19:49 ET",
+        "pub_ts": 1796345343.0
+      },
+      {
+        "title": "Bitcoin crashes to its lowest since August 2024",
+        "url": "https://www.thestreet.com/crypto/markets/bitcoin-sees-worst-crash-since-ftx-collapse-in-2022?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 19:45 ET",
+        "pub_ts": 1796345100.0
       },
       {
         "title": "Top 3 Australian Healthcare Stocks To Watch In December 2026",
@@ -2824,13 +2833,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 18:50 ET",
         "pub_ts": 1796341801.0
-      },
-      {
-        "title": "Legendary Trader GCR Breaks Silence on Bitcoin After 2 Years",
-        "url": "https://beincrypto.com/gcr-bitcoin-crash-ai-quantum-fears/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 18:47 ET",
-        "pub_ts": 1796341667.0
       }
     ],
     "COIN": [
@@ -3405,27 +3407,27 @@
     "IWM": 1796346061.7970982,
     "SOXX": 1796346061.7970982,
     "SPY": 1796346061.7970982,
-    "QQQ": 1796345290.6572843,
+    "QQQ": 1796346837.9947524,
     "KORU": 1796346061.7970982,
     "SOXL": 1796346061.7970982,
     "SMH": 1796346061.7970982,
-    "KSTR": 1796345290.6572843,
-    "TLT": 1796345290.6572843,
-    "SQQQ": 1796345290.6572843,
-    "GLD": 1796345290.6572843,
-    "IGV": 1796345290.6572843,
-    "SOXS": 1796345290.6572843,
-    "VIXY": 1796345290.6572843,
-    "NVDA": 1796345290.6572843,
-    "TSM": 1796345290.6572843,
-    "AMD": 1796345290.6572843,
-    "AVGO": 1796345290.6572843,
-    "AMAT": 1796345290.6572843,
-    "QCOM": 1796345290.6572843,
+    "KSTR": 1796346837.9947524,
+    "TLT": 1796346837.9947524,
+    "SQQQ": 1796346837.9947524,
+    "GLD": 1796346837.9947524,
+    "IGV": 1796346837.9947524,
+    "SOXS": 1796346837.9947524,
+    "VIXY": 1796346837.9947524,
+    "NVDA": 1796346837.9947524,
+    "TSM": 1796346837.9947524,
+    "AMD": 1796346837.9947524,
+    "AVGO": 1796346837.9947524,
+    "AMAT": 1796346837.9947524,
+    "QCOM": 1796346837.9947524,
     "MSFT": 1796345377.7960901,
     "GOOGL": 1796345377.7960901,
-    "ASML": 1796345290.6572843,
-    "KOSPI": 1796345290.6572843,
+    "ASML": 1796346837.9947524,
+    "KOSPI": 1796346837.9947524,
     "META": 1796345377.7960901,
     "AAPL": 1796345377.7960901,
     "AMZN": 1796345377.7960901,
@@ -3460,14 +3462,14 @@
     "HPE": 1796346061.7970982,
     "OKLO": 1796346061.7970982,
     "FPS": 1796346061.7970982,
-    "MU": 1796345290.6572843,
-    "SKHY": 1796345290.6572843,
-    "WDC": 1796345290.6572843,
-    "STX": 1796345290.6572843,
-    "MSTR": 1796345290.6572843,
-    "SNDK": 1796345290.6572843,
-    "CRWD": 1796345290.6572843,
-    "BTC-USD": 1796345290.6572843,
+    "MU": 1796346837.9947524,
+    "SKHY": 1796346837.9947524,
+    "WDC": 1796346837.9947524,
+    "STX": 1796346837.9947524,
+    "MSTR": 1796346837.9947524,
+    "SNDK": 1796346837.9947524,
+    "CRWD": 1796346837.9947524,
+    "BTC-USD": 1796346837.9947524,
     "COIN": 1796345377.7960901,
     "LLY": 1796345377.7960901,
     "ORCL": 1796345377.7960901,
@@ -3484,7 +3486,7 @@
     "XAUUSD": 1796345512.4625478,
     "TQQQ": 1796346061.7970982,
     "SKHYNIX": 1796345512.4625478,
-    "SAMSUNG": 1796345290.6572843
+    "SAMSUNG": 1796346837.9947524
   },
   "opex_shield": {
     "date": "2026-12-03",
@@ -3503,7 +3505,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (20:09 ET / 09:09 BJ) [加息] [非农]：12月加息已充分计价，这份非农难改本月决议，却要检验“劳动力极具韧性”的叙事。油价回落已给通胀一层缓冲，就业一旦转弱，市场对“更高更久”的押注就会松动...",
+    "detail": "⚡ 最新核心快讯 (20:12 ET / 09:12 BJ) [芯片] [半导体] [纳斯达克]：1. 隔夜美股网络安全股集体大涨，F5涨约18%。 2. 全球加快抗量子密码研究和应用，22只概念股获机构一致看好。 3. 美国国家安全局要求AI公司限制密码学研究。 4. 消费级小型机器人",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
