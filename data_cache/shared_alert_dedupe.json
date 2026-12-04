@@ -7846,7 +7846,7 @@
     },
     "2026-12-04:BLUE_BAND:SQQQ:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796399040.8724453
+      "ts": 1796400906.3576741
     },
     "2026-12-04:BLUE_BAND:QQQ:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
@@ -8139,9 +8139,21 @@
     "2026-12-04:SR_ANCHOR:XAUUSD:R1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796400205.4892704
+    },
+    "2026-12-04:BLUE_BAND:TQQQ:RECLAIM_ABOVE_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796400888.3767724
+    },
+    "2026-12-04:BLUE_BAND:TQQQ:BREAK_BELOW_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796400902.9213958
+    },
+    "2026-12-04:AMZN/QQQ:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796400940.0476124
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796400836.8390155,
-  "updated_at": "2026-12-04T16:13:56.839072+00:00"
+  "last_heartbeat_ts": 1796400893.0960853,
+  "updated_at": "2026-12-04T16:15:40.047670+00:00"
 }
