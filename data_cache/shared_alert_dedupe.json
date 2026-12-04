@@ -8171,9 +8171,13 @@
     "2026-12-04:SR_ANCHOR:SOXX:S2:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796401190.9553866
+    },
+    "2026-12-04:SR_ANCHOR:SMH:S2:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796401489.918814
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796401201.5741959,
-  "updated_at": "2026-12-04T16:23:49.709488+00:00"
+  "last_heartbeat_ts": 1796401443.9945872,
+  "updated_at": "2026-12-04T16:24:49.918865+00:00"
 }
