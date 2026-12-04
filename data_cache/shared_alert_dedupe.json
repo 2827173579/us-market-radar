@@ -6790,7 +6790,7 @@
     },
     "2026-12-04:BLUE_BAND:BTC-USD:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796353552.8232567
+      "ts": 1796354965.2881517
     },
     "2026-12-03:MU/SKHY/SPY/SOXX:5M_ENTRY": {
       "device": "PC",
@@ -7131,9 +7131,17 @@
     "JIN10_FLASH:20261204112343232800": {
       "device": "PC",
       "ts": 1796354955.9704347
+    },
+    "JIN10_FLASH:20261204112547062800": {
+      "device": "PC",
+      "ts": 1796354958.4981153
+    },
+    "2026-12-04:BLUE_BAND:XAUUSD:BREAK_BELOW_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796355000.4261723
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796354688.169234,
-  "updated_at": "2026-12-04T03:29:16.544356+00:00"
+  "last_heartbeat_ts": 1796354967.2068903,
+  "updated_at": "2026-12-04T03:30:00.426223+00:00"
 }
