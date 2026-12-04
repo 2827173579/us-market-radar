@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796377637.668,
-  "updated_at_et": "12-04 04:47 ET",
-  "updated_at_kst": "18:47 KST",
+  "updated_at_ts": 1796377883.083,
+  "updated_at_et": "12-04 04:51 ET",
+  "updated_at_kst": "18:51 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 223,
+      "minutes_left": 219,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -1425,6 +1425,13 @@
     ],
     "PLTR": [
       {
+        "title": "Cathie Wood Just Sold $7 Million of Palantir Across 2 ARK Funds",
+        "url": "https://www.tikr.com/blog/cathie-wood-just-sold-7-million-of-palantir-across-2-ark-funds?ref=yahoofinance&tlnk=yf-261204-jgh5pxr7&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 03:48 ET",
+        "pub_ts": 1796374081.0
+      },
+      {
         "title": "Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day",
         "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-buys-stake-in-crcl-coin-stocks-amid-crypto-selloff-offloads-technology-stocks-for-a-second-day/cN54ZKnR9rQ?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1451,13 +1458,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 12:26 ET",
         "pub_ts": 1796318767.0
-      },
-      {
-        "title": "Palantir Is Down 13% From Its High. Here's the Price at Which I'd Buy",
-        "url": "https://www.fool.com/investing/2026/12/03/palantir-is-down-13-from-its-high-here-s-the-price-at-which-i-d-buy/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 11:45 ET",
-        "pub_ts": 1796316301.0
       }
     ],
     "CRWV": [
@@ -1467,6 +1467,13 @@
         "source": "Yahoo Finance",
         "time": "12-03 15:11 ET",
         "pub_ts": 1796328683.0
+      },
+      {
+        "title": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-could-lift-091342724.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 04:13 ET",
+        "pub_ts": 1796375622.0
       },
       {
         "title": "Neocloud Stocks Emerge From Bloodbath In December — Have AI Cloud Fears Eased?",
@@ -1483,18 +1490,11 @@
         "pub_ts": 1796364613.0
       },
       {
-        "title": "S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony — NVDA, COIN, AI, TSLA In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-higher-as-investors-digest-jensen-huang-s-public-testimony-nvda-coin-ai-tsla-in-focus/cN5ddSUR9Ap?.tsrc=rss",
+        "title": "Rosenblatt’s $160 Target Says CoreWeave’s Selloff Went Too Far",
+        "url": "https://www.tikr.com/blog/rosenblatts-160-target-says-coreweaves-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261204-w82j72wv&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 18:08 ET",
-        "pub_ts": 1796339307.0
-      },
-      {
-        "title": "Nebius Soars 35% in a Week on Snowflake Expansion and Nasdaq-100 Hopes: SemiAnalysis’ Dylan Patel Says It “Struck Gold”",
-        "url": "https://www.tikr.com/blog/nebius-soars-35-in-a-week-on-snowflake-expansion-and-nasdaq-100-hopes-semianalysis-dylan-patel-says-it-struck-gold?ref=yahoofinance&tlnk=yf-261203-8h7qgr24&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 17:54 ET",
-        "pub_ts": 1796338484.0
+        "time": "12-03 23:53 ET",
+        "pub_ts": 1796360026.0
       }
     ],
     "NBIS": [
@@ -3455,29 +3455,29 @@
     "AVGO": 1796377496.5756416,
     "AMAT": 1796377496.5756416,
     "QCOM": 1796377496.5756416,
-    "MSFT": 1796376192.8922448,
-    "GOOGL": 1796376192.8922448,
+    "MSFT": 1796377883.082894,
+    "GOOGL": 1796377883.082894,
     "ASML": 1796377496.5756416,
     "KOSPI": 1796377496.5756416,
-    "META": 1796376192.8922448,
-    "AAPL": 1796376192.8922448,
-    "AMZN": 1796376192.8922448,
-    "PLTR": 1796376192.8922448,
-    "CRWV": 1796376192.8922448,
-    "NBIS": 1796376192.8922448,
-    "NOW": 1796376192.8922448,
-    "BE": 1796376192.8922448,
-    "APLD": 1796376192.8922448,
-    "VST": 1796376192.8922448,
-    "COHR": 1796376192.8922448,
-    "CRDO": 1796376192.8922448,
-    "MRVL": 1796376192.8922448,
-    "AXTI": 1796376192.8922448,
-    "AAOI": 1796376192.8922448,
-    "LITE": 1796376192.8922448,
-    "GLW": 1796376192.8922448,
+    "META": 1796377883.082894,
+    "AAPL": 1796377883.082894,
+    "AMZN": 1796377883.082894,
+    "PLTR": 1796377883.082894,
+    "CRWV": 1796377883.082894,
+    "NBIS": 1796377883.082894,
+    "NOW": 1796377883.082894,
+    "BE": 1796377883.082894,
+    "APLD": 1796377883.082894,
+    "VST": 1796377883.082894,
+    "COHR": 1796377883.082894,
+    "CRDO": 1796377883.082894,
+    "MRVL": 1796377883.082894,
+    "AXTI": 1796377883.082894,
+    "AAOI": 1796377883.082894,
+    "LITE": 1796377883.082894,
+    "GLW": 1796377883.082894,
     "ASTS": 1796376810.7801104,
-    "FN": 1796376192.8922448,
+    "FN": 1796377883.082894,
     "SPCX": 1796376810.7801104,
     "RKLB": 1796376810.7801104,
     "FLY": 1796376810.7801104,
@@ -3495,10 +3495,10 @@
     "FPS": 1796377496.5756416,
     "MU": 1796377496.5756416,
     "SKHY": 1796377496.5756416,
-    "WDC": 1796376192.8922448,
-    "STX": 1796376192.8922448,
-    "MSTR": 1796376192.8922448,
-    "SNDK": 1796376192.8922448,
+    "WDC": 1796377883.082894,
+    "STX": 1796377883.082894,
+    "MSTR": 1796377883.082894,
+    "SNDK": 1796377883.082894,
     "CRWD": 1796376579.3736804,
     "BTC-USD": 1796376579.3736804,
     "COIN": 1796376579.3736804,
@@ -3535,10 +3535,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 223 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 219 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 223,
+    "minutes_left": 219,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
