@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796428596.992,
-  "updated_at_et": "12-04 18:56 ET",
-  "updated_at_kst": "08:56 KST",
+  "updated_at_ts": 1796428770.881,
+  "updated_at_et": "12-04 18:59 ET",
+  "updated_at_kst": "08:59 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -24,6 +24,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261205075821373800",
+      "title": "【特朗普称美军F-16战机在霍尔木兹海峡附近坠毁，飞行员状况良好】 12月5日讯，美国总…",
+      "summary": "【特朗普称美军F-16战机在霍尔木兹海峡附近坠毁，飞行员状况良好】 12月5日讯，美国总统特朗普表示，一架美军F-16战斗机在霍尔木兹海峡附近坠毁，飞行员目前状况良好。特朗普表示，目前尚不清楚这架美军战机坠毁的具体原因。《华尔街日报》报道称，该战机在执行任务时坠毁，飞行员随后被一艘美军无人艇救起 。《华盛顿邮报》援引一名未具名官员的话称，五角大楼正将此次事件视为伊朗军队使用地对空导弹将战机击落的可能性极高的事件。 如果最终认定是伊朗军队实施了此次击落行动，特朗普可能会面临新的压力，要求其发起新一轮的攻击。",
+      "keywords": [
+        "特朗普"
+      ],
+      "pub_ts": 1796428701.0,
+      "time_et": "12-04 18:58 ET",
+      "time_bj": "07:58 BJ",
+      "time_kst": "08:58 KST",
+      "time_display": "18:58 ET / 07:58 BJ"
+    },
     {
       "id": "20261205061439089800",
       "title": "【英伟达确认因黄仁勋风波推迟提交季度报告】 12月5日讯，英伟达(NVDA.O)周五向美…",
@@ -363,21 +376,6 @@
       "time_bj": "22:35 BJ",
       "time_kst": "23:35 KST",
       "time_display": "09:35 ET / 22:35 BJ"
-    },
-    {
-      "id": "20261204223421840800",
-      "title": "OpenAI收入疑虑加剧AI市场不安，云计算服务商承压走低，Nebius(NBIS.O)…",
-      "summary": "OpenAI收入疑虑加剧AI市场不安，云计算服务商承压走低，Nebius(NBIS.O)下跌9.8%，Cerebras(CBRS.O)下跌9.7%，Coreweave(CRWV.O)下跌9.1%，甲骨文(ORCL.N)下跌5.8%。",
-      "keywords": [
-        "OpenAI",
-        "AI",
-        "甲骨文"
-      ],
-      "pub_ts": 1796394861.0,
-      "time_et": "12-04 09:34 ET",
-      "time_bj": "22:34 BJ",
-      "time_kst": "23:34 KST",
-      "time_display": "09:34 ET / 22:34 BJ"
     }
   ],
   "ticker_news": {
@@ -1167,13 +1165,6 @@
         "pub_ts": 1796422308.0
       },
       {
-        "title": "Three money managers who won't touch crypto, and one who will",
-        "url": "https://finance.yahoo.com/video/three-money-managers-who-wont-touch-crypto-and-one-who-will-185205292.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 13:52 ET",
-        "pub_ts": 1796410325.0
-      },
-      {
         "title": "Post-AI Encryption: What the Federal Warning Means for Your Organization, and What to Do First",
         "url": "https://finance.yahoo.com/technology/ai/articles/post-ai-encryption-federal-warning-223500857.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1193,9 +1184,30 @@
         "source": "Yahoo Finance",
         "time": "12-04 15:38 ET",
         "pub_ts": 1796416722.0
+      },
+      {
+        "title": "Bill Gates Drops Sobering Prediction About American Jobs",
+        "url": "https://finance.yahoo.com/technology/ai/articles/bill-gates-drops-sobering-prediction-201520027.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 15:15 ET",
+        "pub_ts": 1796415320.0
       }
     ],
     "GOOGL": [
+      {
+        "title": "Warren Buffett: How He Did It",
+        "url": "https://finance.yahoo.com/m/77cb51a3-c2dc-3788-b534-0006350f94b0/warren-buffett%3A-how-he-did-it.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 17:54 ET",
+        "pub_ts": 1796424840.0
+      },
+      {
+        "title": "We Found a Use for AI: SEC Filings",
+        "url": "https://finance.yahoo.com/m/765dedca-3249-3335-81c4-66dc2101f9b6/we-found-a-use-for-ai%3A-sec.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 17:50 ET",
+        "pub_ts": 1796424600.0
+      },
       {
         "title": "Fortanix Provides Organizations with a Clear Path to Post-Quantum Cryptography Migration Following NSA's Call for Immediate Action",
         "url": "https://finance.yahoo.com/technology/ai/articles/fortanix-provides-organizations-clear-path-224200910.html?.tsrc=rss",
@@ -1216,20 +1228,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 17:11 ET",
         "pub_ts": 1796422308.0
-      },
-      {
-        "title": "Hugging Face CEO: AI's power concentration is 'quite scary'",
-        "url": "https://finance.yahoo.com/video/hugging-face-ceo-ais-power-concentration-is-quite-scary-215718594.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 16:57 ET",
-        "pub_ts": 1796421438.0
-      },
-      {
-        "title": "Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX",
-        "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-overtakes-tesla-hitting-1-7-trillion-market-cap-but-still-trails-space-x/cN5IBqER9sm?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 16:57 ET",
-        "pub_ts": 1796421432.0
       }
     ],
     "ASML": [
@@ -3449,29 +3447,29 @@
     "AVGO": 1796428222.6622806,
     "AMAT": 1796428222.6622806,
     "QCOM": 1796428222.6622806,
-    "MSFT": 1796427134.261994,
-    "GOOGL": 1796427134.261994,
+    "MSFT": 1796428770.880706,
+    "GOOGL": 1796428770.880706,
     "ASML": 1796428222.6622806,
     "KOSPI": 1796428222.6622806,
-    "META": 1796427134.261994,
-    "AAPL": 1796427134.261994,
-    "AMZN": 1796427134.261994,
-    "PLTR": 1796427134.261994,
-    "CRWV": 1796427134.261994,
-    "NBIS": 1796427134.261994,
-    "NOW": 1796427134.261994,
-    "BE": 1796427134.261994,
-    "APLD": 1796427134.261994,
-    "VST": 1796427134.261994,
-    "COHR": 1796427134.261994,
-    "CRDO": 1796427134.261994,
-    "MRVL": 1796427134.261994,
-    "AXTI": 1796427134.261994,
-    "AAOI": 1796427134.261994,
-    "LITE": 1796427134.261994,
-    "GLW": 1796427134.261994,
+    "META": 1796428770.880706,
+    "AAPL": 1796428770.880706,
+    "AMZN": 1796428770.880706,
+    "PLTR": 1796428770.880706,
+    "CRWV": 1796428770.880706,
+    "NBIS": 1796428770.880706,
+    "NOW": 1796428770.880706,
+    "BE": 1796428770.880706,
+    "APLD": 1796428770.880706,
+    "VST": 1796428770.880706,
+    "COHR": 1796428770.880706,
+    "CRDO": 1796428770.880706,
+    "MRVL": 1796428770.880706,
+    "AXTI": 1796428770.880706,
+    "AAOI": 1796428770.880706,
+    "LITE": 1796428770.880706,
+    "GLW": 1796428770.880706,
     "ASTS": 1796427754.9924552,
-    "FN": 1796427134.261994,
+    "FN": 1796428770.880706,
     "SPCX": 1796427754.9924552,
     "RKLB": 1796427754.9924552,
     "FLY": 1796427754.9924552,
@@ -3489,10 +3487,10 @@
     "FPS": 1796428222.6622806,
     "MU": 1796428222.6622806,
     "SKHY": 1796428222.6622806,
-    "WDC": 1796427134.261994,
-    "STX": 1796427134.261994,
-    "MSTR": 1796427134.261994,
-    "SNDK": 1796427134.261994,
+    "WDC": 1796428770.880706,
+    "STX": 1796428770.880706,
+    "MSTR": 1796428770.880706,
+    "SNDK": 1796428770.880706,
     "CRWD": 1796427526.1631746,
     "BTC-USD": 1796427526.1631746,
     "COIN": 1796427526.1631746,
