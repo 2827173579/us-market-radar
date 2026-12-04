@@ -1,9 +1,35 @@
 {
-  "updated_at_ts": 1796352928.965,
-  "updated_at_et": "12-03 21:55 ET",
-  "updated_at_kst": "11:55 KST",
+  "updated_at_ts": 1796353106.164,
+  "updated_at_et": "12-03 21:58 ET",
+  "updated_at_kst": "11:58 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261204105624881800",
+      "title": "SC原油主力合约日内大跌4.00%，现报597.90元/桶。",
+      "summary": "SC原油主力合约日内大跌4.00%，现报597.90元/桶。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796352984.0,
+      "time_et": "12-03 21:56 ET",
+      "time_bj": "10:56 BJ",
+      "time_kst": "11:56 KST",
+      "time_display": "21:56 ET / 10:56 BJ"
+    },
+    {
+      "id": "20261204105431941800",
+      "title": "原油和成品油走势开始分化，裂解价差的定价权已经变了？",
+      "summary": "浮仓转成陆上库存，过剩从预期变成现实；可柴油暴跌、原油抗跌，裂解价差收敛却传不到原油端。柴油持仓已跌到冲突以来最低，空头仍不愿意入场......",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796352871.0,
+      "time_et": "12-03 21:54 ET",
+      "time_bj": "10:54 BJ",
+      "time_kst": "11:54 KST",
+      "time_display": "21:54 ET / 10:54 BJ"
+    },
     {
       "id": "20261204103425964800",
       "title": "纳指期货跌1%，标普500指数期货跌0.5%。消息面上，报道称OpenAI营收未达目标。",
@@ -327,33 +353,6 @@
       "time_bj": "00:26 BJ",
       "time_kst": "01:26 KST",
       "time_display": "11:26 ET / 00:26 BJ"
-    },
-    {
-      "id": "20261204002515742800",
-      "title": "美国总统特朗普：对英伟达(NVDA.O)及其领导层的调查应当强硬。如果什么都没发现，就应…",
-      "summary": "美国总统特朗普：对英伟达(NVDA.O)及其领导层的调查应当强硬。如果什么都没发现，就应该结束，应该让黄仁勋专注于发展英伟达。",
-      "keywords": [
-        "英伟达",
-        "特朗普"
-      ],
-      "pub_ts": 1796315115.0,
-      "time_et": "12-03 11:25 ET",
-      "time_bj": "00:25 BJ",
-      "time_kst": "01:25 KST",
-      "time_display": "11:25 ET / 00:25 BJ"
-    },
-    {
-      "id": "20261204000352053800",
-      "title": "纳斯达克100指数上涨1%，创11月19日以来最高水平。",
-      "summary": "纳斯达克100指数上涨1%，创11月19日以来最高水平。",
-      "keywords": [
-        "纳斯达克"
-      ],
-      "pub_ts": 1796313832.0,
-      "time_et": "12-03 11:03 ET",
-      "time_bj": "00:03 BJ",
-      "time_kst": "01:03 KST",
-      "time_display": "11:03 ET / 00:03 BJ"
     }
   ],
   "ticker_news": {
@@ -914,11 +913,25 @@
     ],
     "NVDA": [
       {
-        "title": "Dow Jones Futures Fall With Jobs Data Due; Anthropic, Palo Alto Lead New Buys",
-        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall-with.html?.tsrc=rss",
+        "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
+        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 21:19 ET",
-        "pub_ts": 1796350776.0
+        "time": "12-03 21:46 ET",
+        "pub_ts": 1796352399.0
+      },
+      {
+        "title": "Elizabeth Warren won't tell Bitcoin investors not to worry",
+        "url": "https://www.thestreet.com/crypto/policy/elizabeth-warren-wont-tell-bitcoin-investors-not-to-worry?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 21:30 ET",
+        "pub_ts": 1796351400.0
+      },
+      {
+        "title": "‘I Want the Total Truth to Come Out’: Trump Reportedly Says He Could ‘Very Easily Change My Mind’ on Nvidia CEO Jensen Huang",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/want-total-truth-come-trump-013606928.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 20:36 ET",
+        "pub_ts": 1796348166.0
       },
       {
         "title": "Everything Investors Need to Know About Compass Pathways Before the FDA Decides on COMP360 in early 2027.",
@@ -933,20 +946,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 20:22 ET",
         "pub_ts": 1796347325.0
-      },
-      {
-        "title": "One Invesco ETF Reads the Economy First and Picks Stocks Second. OMFL Switches Playbooks Across Four Phases of the Cycle",
-        "url": "https://247wallst.com/investing/etf/2026/12/03/one-invesco-etf-reads-the-economy-first-and-picks-stocks-second-omfl-switches-playbooks-across-four-phases-of-the-cycle/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 20:03 ET",
-        "pub_ts": 1796346234.0
-      },
-      {
-        "title": "What prediction markets can teach us about Jensen Huang’s future as Nvidia CEO",
-        "url": "https://nypost.com/2026/12/03/business/what-prediction-markets-can-teach-us-about-jensen-huangs-future-as-nvidia-ceo/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 19:57 ET",
-        "pub_ts": 1796345829.0
       }
     ],
     "TSM": [
@@ -2697,6 +2696,13 @@
         "pub_ts": 1796315597.0
       },
       {
+        "title": "Strategy Inc. (MSTR) is Losing Wall Street Confidence",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-inc-mstr-losing-wall-023950178.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 21:39 ET",
+        "pub_ts": 1796351990.0
+      },
+      {
         "title": "Bitcoin Selloff Sparks Quantum Fears, But MSTR, ASST, COIN Stocks Recover Overnight – Crypto Bulls Say ‘No Need To Panic’",
         "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-selloff-sparks-quantum-fears-but-mstr-asst-coin-stocks-recover-overnight/cN54L7YR9As?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2716,13 +2722,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 17:13 ET",
         "pub_ts": 1796336022.0
-      },
-      {
-        "title": "Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market",
-        "url": "https://finance.yahoo.com/m/152bfac6-7cfb-3377-8d7c-dae287979aeb/nvidia%2C-palo-alto%2C-strategy%2C.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 17:13 ET",
-        "pub_ts": 1796335980.0
       }
     ],
     "SNDK": [
@@ -2801,11 +2800,32 @@
     ],
     "BTC-USD": [
       {
-        "title": "Dow Jones Futures Fall With Jobs Data Due; Anthropic, Palo Alto Lead New Buys",
-        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall-with.html?.tsrc=rss",
+        "title": "Strive (ASST) Investors Are Heading for the Exit",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/strive-asst-investors-heading-exit-024652244.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 21:19 ET",
-        "pub_ts": 1796350776.0
+        "time": "12-03 21:46 ET",
+        "pub_ts": 1796352412.0
+      },
+      {
+        "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
+        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 21:46 ET",
+        "pub_ts": 1796352399.0
+      },
+      {
+        "title": "Coinbase Global (COIN) Is Giving Investors Reasons to Worry",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-giving-investors-023320995.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 21:33 ET",
+        "pub_ts": 1796351600.0
+      },
+      {
+        "title": "Elizabeth Warren won't tell Bitcoin investors not to worry",
+        "url": "https://www.thestreet.com/crypto/policy/elizabeth-warren-wont-tell-bitcoin-investors-not-to-worry?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 21:30 ET",
+        "pub_ts": 1796351400.0
       },
       {
         "title": "Gold, Silver Prices Rebound Amid Bitcoin Crash: Peter Schiff Says 'Markets Are Finally Acting Rationally Again'",
@@ -2813,27 +2833,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 21:16 ET",
         "pub_ts": 1796350574.0
-      },
-      {
-        "title": "Bitcoin Core developers disclose major deadline amid quantum scare",
-        "url": "https://www.thestreet.com/crypto/markets/bitcoin-core-developers-disclose-major-deadline-amid-quantum-scare?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 20:49 ET",
-        "pub_ts": 1796348983.0
-      },
-      {
-        "title": "Bitcoin Selloff Sparks Quantum Fears, But MSTR, ASST, COIN Stocks Recover Overnight – Crypto Bulls Say ‘No Need To Panic’",
-        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-selloff-sparks-quantum-fears-but-mstr-asst-coin-stocks-recover-overnight/cN54L7YR9As?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 20:39 ET",
-        "pub_ts": 1796348375.0
-      },
-      {
-        "title": "Mark Cuban crashes Elon Musk's Bitcoin joke with a reality check",
-        "url": "https://www.thestreet.com/crypto/markets/mark-cuban-crashes-elon-musks-bitcoin-joke-with-a-reality-check?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 20:30 ET",
-        "pub_ts": 1796347800.0
       }
     ],
     "COIN": [
@@ -3408,27 +3407,27 @@
     "IWM": 1796352156.70699,
     "SOXX": 1796352156.70699,
     "SPY": 1796352156.70699,
-    "QQQ": 1796351540.0741735,
+    "QQQ": 1796353106.1641195,
     "KORU": 1796352156.70699,
     "SOXL": 1796352156.70699,
     "SMH": 1796352156.70699,
-    "KSTR": 1796351540.0741735,
-    "TLT": 1796351540.0741735,
-    "SQQQ": 1796351540.0741735,
-    "GLD": 1796351540.0741735,
-    "IGV": 1796351540.0741735,
-    "SOXS": 1796351540.0741735,
-    "VIXY": 1796351540.0741735,
-    "NVDA": 1796351540.0741735,
-    "TSM": 1796351540.0741735,
-    "AMD": 1796351540.0741735,
-    "AVGO": 1796351540.0741735,
-    "AMAT": 1796351540.0741735,
-    "QCOM": 1796351540.0741735,
+    "KSTR": 1796353106.1641195,
+    "TLT": 1796353106.1641195,
+    "SQQQ": 1796353106.1641195,
+    "GLD": 1796353106.1641195,
+    "IGV": 1796353106.1641195,
+    "SOXS": 1796353106.1641195,
+    "VIXY": 1796353106.1641195,
+    "NVDA": 1796353106.1641195,
+    "TSM": 1796353106.1641195,
+    "AMD": 1796353106.1641195,
+    "AVGO": 1796353106.1641195,
+    "AMAT": 1796353106.1641195,
+    "QCOM": 1796353106.1641195,
     "MSFT": 1796351586.8998253,
     "GOOGL": 1796351586.8998253,
-    "ASML": 1796351540.0741735,
-    "KOSPI": 1796351540.0741735,
+    "ASML": 1796353106.1641195,
+    "KOSPI": 1796353106.1641195,
     "META": 1796351586.8998253,
     "AAPL": 1796351586.8998253,
     "AMZN": 1796351586.8998253,
@@ -3463,14 +3462,14 @@
     "HPE": 1796352156.70699,
     "OKLO": 1796352156.70699,
     "FPS": 1796352156.70699,
-    "MU": 1796351540.0741735,
-    "SKHY": 1796351540.0741735,
-    "WDC": 1796351540.0741735,
-    "STX": 1796351540.0741735,
-    "MSTR": 1796351540.0741735,
-    "SNDK": 1796351540.0741735,
-    "CRWD": 1796351540.0741735,
-    "BTC-USD": 1796351540.0741735,
+    "MU": 1796353106.1641195,
+    "SKHY": 1796353106.1641195,
+    "WDC": 1796353106.1641195,
+    "STX": 1796353106.1641195,
+    "MSTR": 1796353106.1641195,
+    "SNDK": 1796353106.1641195,
+    "CRWD": 1796353106.1641195,
+    "BTC-USD": 1796353106.1641195,
     "COIN": 1796351586.8998253,
     "LLY": 1796351586.8998253,
     "ORCL": 1796351586.8998253,
@@ -3487,7 +3486,7 @@
     "XAUUSD": 1796351849.3671284,
     "TQQQ": 1796352156.70699,
     "SKHYNIX": 1796351849.3671284,
-    "SAMSUNG": 1796351540.0741735
+    "SAMSUNG": 1796353106.1641195
   },
   "opex_shield": {
     "date": "2026-12-03",
@@ -3506,7 +3505,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (21:34 ET / 10:34 BJ) [标普]：纳指期货跌1%，标普500指数期货跌0.5%。消息面上，报道称OpenAI营收未达目标。",
+    "detail": "⚡ 最新核心快讯 (21:56 ET / 10:56 BJ) [原油]：SC原油主力合约日内大跌4.00%，现报597.90元/桶。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
