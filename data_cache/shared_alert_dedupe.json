@@ -6834,7 +6834,7 @@
     },
     "2026-12-04:BLUE_BAND:SKHYNIX:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796343519.5589223
+      "ts": 1796343855.4591727
     },
     "2026-12-03:AMD/MU:5M_ENTRY": {
       "device": "PC",
@@ -6843,9 +6843,45 @@
     "2026-12-03:SKHY/SOXX:5M_ENTRY": {
       "device": "PC",
       "ts": 1796343710.497417
+    },
+    "2026-12-04:BLUE_BAND:KOSPI:RECLAIM_ABOVE_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796343944.4590106
+    },
+    "2026-12-04:SR_ANCHOR:XAUUSD:R2:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796344048.8592002
+    },
+    "2026-12-03:XAUUSD/AMD/QQQ:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796344073.9024591
+    },
+    "2026-12-04:SR_ANCHOR:KOSPI:R2:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796344076.8388047
+    },
+    "2026-12-04:SR_ANCHOR:SKHYNIX:R1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796344078.737357
+    },
+    "2026-12-04:SR_ANCHOR:SKHYNIX:R2:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796344079.8366547
+    },
+    "2026-12-04:SR_ANCHOR:SAMSUNG:R1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796344080.8386462
+    },
+    "2026-12-04:SR_ANCHOR:SAMSUNG:R2:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796344082.8819358
+    },
+    "2026-12-04:SR_ANCHOR:XAUUSD:R1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796344084.565301
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796343662.0791333,
-  "updated_at": "2026-12-04T00:21:50.497464+00:00"
+  "last_heartbeat_ts": 1796343847.077839,
+  "updated_at": "2026-12-04T00:28:04.565355+00:00"
 }
