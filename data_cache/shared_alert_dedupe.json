@@ -5038,7 +5038,7 @@
     },
     "2026-12-03:XAUUSD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796330695.9841247
+      "ts": 1796344844.1638997
     },
     "2026-12-03:MSFT/CRDO:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
@@ -6934,11 +6934,11 @@
     },
     "2026-12-04:BLUE_BAND:SKHYNIX:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796344622.1170921
+      "ts": 1796344844.8734393
     },
     "2026-12-04:BLUE_BAND:SKHYNIX:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796344649.2091665
+      "ts": 1796344846.1287124
     },
     "2026-12-03:QQQ/SPY:5M_ENTRY": {
       "device": "PC",
@@ -6950,6 +6950,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796344747.8016891,
-  "updated_at": "2026-12-04T00:39:07.801741+00:00"
+  "last_heartbeat_ts": 1796344801.3061438,
+  "updated_at": "2026-12-04T00:40:46.128774+00:00"
 }
