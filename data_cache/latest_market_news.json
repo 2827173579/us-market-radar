@@ -1,29 +1,42 @@
 {
-  "updated_at_ts": 1796376899.088,
-  "updated_at_et": "12-04 04:34 ET",
-  "updated_at_kst": "18:34 KST",
+  "updated_at_ts": 1796376975.656,
+  "updated_at_et": "12-04 04:36 ET",
+  "updated_at_kst": "18:36 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Non-Farm Employment Change_2026-12-04T08:30:00-05:00",
-      "name": "美国Non-Farm Employment Change",
-      "country": "USD",
+      "event_id": "1599869",
+      "name": "美国11月非农就业人口变动(万人)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796391000.0,
       "pub_time_et": "12-04 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "165K",
-      "forecast": "92K",
+      "previous": "16.5万人",
+      "forecast": "9万人",
       "actual": "待公布",
-      "unit": "",
+      "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 236,
+      "minutes_left": 234,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204173520716800",
+      "title": "【美、布两油日内跌超2%】 12月4日讯，WTI原油日内跌幅达2.00%，现报82.66…",
+      "summary": "【美、布两油日内跌超2%】 12月4日讯，WTI原油日内跌幅达2.00%，现报82.66美元/桶。布伦特原油日内下跌2.1%，现报90.82美元/桶。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796376920.0,
+      "time_et": "12-04 04:35 ET",
+      "time_bj": "17:35 BJ",
+      "time_kst": "18:35 KST",
+      "time_display": "04:35 ET / 17:35 BJ"
+    },
     {
       "id": "20261204171351244800",
       "title": "布伦特原油回落至91美元/桶下方，日内跌2.00%。WTI原油日内下跌1.8%，现报82…",
@@ -369,21 +382,6 @@
       "time_bj": "14:14 BJ",
       "time_kst": "15:14 KST",
       "time_display": "01:14 ET / 14:14 BJ"
-    },
-    {
-      "id": "20261204141306013800",
-      "title": "非农或难撼动美联储鹰派立场，加息50个基点的选项尚未排除？",
-      "summary": "市场共识已定，周五非农即便偏弱也不会改变近期加息方向。但它可能改变市场对紧缩周期后半程的评估：数据越强，加息路径加码、拉长的风险就越高。点击查看...",
-      "keywords": [
-        "美联储",
-        "加息",
-        "非农"
-      ],
-      "pub_ts": 1796364786.0,
-      "time_et": "12-04 01:13 ET",
-      "time_bj": "14:13 BJ",
-      "time_kst": "15:13 KST",
-      "time_display": "01:13 ET / 14:13 BJ"
     }
   ],
   "ticker_news": {
@@ -3535,10 +3533,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Non-Farm Employment Change】· 距公布约 236 分钟（12-04 08:30 ET / 22:30 KST）",
-    "detail": "前值 165K ｜ 预期 92K ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Non-Farm Employment Change",
-    "minutes_left": 236,
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 234 分钟（12-04 08:30 ET / 22:30 KST）",
+    "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国11月非农就业人口变动(万人)",
+    "minutes_left": 234,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
