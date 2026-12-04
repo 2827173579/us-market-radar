@@ -7230,7 +7230,7 @@
     },
     "2026-12-04:XAUUSD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796409244.8417888
+      "ts": 1796409865.9759164
     },
     "2026-12-04:SR_ANCHOR:SAMSUNG:S2:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -8295,9 +8295,13 @@
     "2026-12-04:DEFENSIVE_FLIGHT:red:+9.7": {
       "device": "PC",
       "ts": 1796408650.0808978
+    },
+    "2026-12-04:DEFENSIVE_FLIGHT:red:+9.1": {
+      "device": "PC",
+      "ts": 1796409868.465847
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796409755.213799,
-  "updated_at": "2026-12-04T18:42:35.213852+00:00"
+  "last_heartbeat_ts": 1796409813.3614786,
+  "updated_at": "2026-12-04T18:44:28.465895+00:00"
 }
