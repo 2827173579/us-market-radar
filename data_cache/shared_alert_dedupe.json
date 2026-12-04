@@ -7231,9 +7231,13 @@
     "2026-12-04:XAUUSD:5M_ENTRY": {
       "device": "PC",
       "ts": 1796361366.9788594
+    },
+    "2026-12-04:SR_ANCHOR:SAMSUNG:S2:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796361410.268405
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796361336.1921613,
-  "updated_at": "2026-12-04T05:16:06.978915+00:00"
+  "last_heartbeat_ts": 1796361378.9701657,
+  "updated_at": "2026-12-04T05:16:50.268451+00:00"
 }
