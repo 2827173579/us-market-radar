@@ -8451,9 +8451,13 @@
     "2026-12-04:DEFENSIVE_FLIGHT:yellow:+1.4": {
       "device": "PC",
       "ts": 1796425146.657444
+    },
+    "2026-12-04:SR_ANCHOR_POST:SPY:S1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796425254.6977794
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796425156.8904622,
-  "updated_at": "2026-12-04T22:59:16.890512+00:00"
+  "last_heartbeat_ts": 1796425207.3728924,
+  "updated_at": "2026-12-04T23:00:54.697837+00:00"
 }
