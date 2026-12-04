@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796379570.666,
-  "updated_at_et": "12-04 05:19 ET",
-  "updated_at_kst": "19:19 KST",
+  "updated_at_ts": 1796379782.555,
+  "updated_at_et": "12-04 05:23 ET",
+  "updated_at_kst": "19:23 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 191,
+      "minutes_left": 187,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2835,39 +2835,46 @@
         "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 04:39 ET",
-        "pub_ts": 1796377161.0
+        "time": "12-04 05:12 ET",
+        "pub_ts": 1796379162.0
       },
       {
-        "title": "Metaplanet Writes Possible Bitcoin Sales Into Its Capital Policy, Withdraws 2026 Holdings Goal",
-        "url": "https://unchainedcrypto.com/metaplanet-writes-possible-bitcoin-sales-into-its-capital-policy-withdraws-2026-holdings-goal/?.tsrc=rss",
+        "title": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens",
+        "url": "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 04:30 ET",
-        "pub_ts": 1796376650.0
+        "time": "12-04 05:08 ET",
+        "pub_ts": 1796378904.0
       },
       {
-        "title": "OpenAI reportedly trails internal targets; Bitcoin slumps - what’s moving markets",
-        "url": "https://finance.yahoo.com/markets/articles/openai-reportedly-trails-internal-targets-092014650.html?.tsrc=rss",
+        "title": "Asked to Buy the Bitcoin Dip, Elon Musk Calls BTC ‘Extremely Good Engineered Scarcity’",
+        "url": "https://unchainedcrypto.com/asked-to-buy-the-bitcoin-dip-elon-musk-calls-btc-extremely-good-engineered-scarcity/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 04:20 ET",
-        "pub_ts": 1796376014.0
+        "time": "12-04 05:00 ET",
+        "pub_ts": 1796378450.0
       },
       {
-        "title": "Crypto Market Value Sinks Below $2 Trillion on AI, Quantum Panic",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-value-sinks-below-071226216.html?.tsrc=rss",
+        "title": "Robert Kiyosaki Says ‘Nvidia Is the First AI Major to Fall’ as He Warns a Crash Worse Than 1929 Has Begun",
+        "url": "https://247wallst.com/investing/2026/12/04/robert-kiyosaki-says-nvidia-is-the-first-ai-major-to-fall-as-he-warns-a-crash-worse-than-1929-has-begun/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 02:12 ET",
-        "pub_ts": 1796368346.0
+        "time": "12-04 04:52 ET",
+        "pub_ts": 1796377929.0
       },
       {
-        "title": "Benjamin Cowen Warns of $30,000 Bitcoin Crash as ETFs Shed $716M Ahead of US Jobs Report",
-        "url": "https://www.ccn.com/news/crypto/bitcoin-30k-benjamin-cowen-etfs-shed-us-jobs-report/?.tsrc=rss",
+        "title": "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&P, Nasdaq, Wall Street",
+        "url": "https://investorshub.advfn.com/market-news/article/41253/us-stock-futures-fall-as-openai-revenue-concerns-and-bitcoin-sell-off-weigh-on-markets-ahead-of-jobs-report-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 03:35 ET",
-        "pub_ts": 1796373338.0
+        "time": "12-04 04:42 ET",
+        "pub_ts": 1796377355.0
       }
     ],
     "COIN": [
+      {
+        "title": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens",
+        "url": "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 05:08 ET",
+        "pub_ts": 1796378904.0
+      },
       {
         "title": "Coinbase Global (COIN) Is Giving Investors Reasons to Worry",
         "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-giving-investors-023320995.html?.tsrc=rss",
@@ -2895,13 +2902,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 16:58 ET",
         "pub_ts": 1796335136.0
-      },
-      {
-        "title": "Jefferies Sees Value in Coinbase’s ‘Everything Exchange’ Play, But COIN Stock Is Still Largely a Bet on Crypto",
-        "url": "https://www.barchart.com/story/news/9129298/jefferies-sees-value-in-coinbases-everything-exchange-play-but-coin-stock-is-still-largely-a-bet-on-crypto?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 16:40 ET",
-        "pub_ts": 1796334002.0
       }
     ],
     "LLY": [
@@ -3500,12 +3500,12 @@
     "STX": 1796379412.9689908,
     "MSTR": 1796379412.9689908,
     "SNDK": 1796379412.9689908,
-    "CRWD": 1796378122.985843,
-    "BTC-USD": 1796378122.985843,
-    "COIN": 1796378122.985843,
-    "LLY": 1796378122.985843,
+    "CRWD": 1796379782.5554416,
+    "BTC-USD": 1796379782.5554416,
+    "COIN": 1796379782.5554416,
+    "LLY": 1796379782.5554416,
     "ORCL": 1796378532.7893376,
-    "MRNA": 1796378122.985843,
+    "MRNA": 1796379782.5554416,
     "MCD": 1796378532.7893376,
     "NKE": 1796378532.7893376,
     "V": 1796378532.7893376,
@@ -3536,10 +3536,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 191 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 187 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 191,
+    "minutes_left": 187,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
