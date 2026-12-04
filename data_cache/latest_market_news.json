@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796345290.657,
-  "updated_at_et": "12-03 19:48 ET",
-  "updated_at_kst": "09:48 KST",
+  "updated_at_ts": 1796345377.796,
+  "updated_at_et": "12-03 19:49 ET",
+  "updated_at_kst": "09:49 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1169,6 +1169,13 @@
     ],
     "GOOGL": [
       {
+        "title": "Twitch names former Google exec, Discord Chair Gilltett as CEO",
+        "url": "https://finance.yahoo.com/technology/articles/twitch-names-former-google-exec-002730352.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 19:27 ET",
+        "pub_ts": 1796344050.0
+      },
+      {
         "title": "SendTech Launches Three Free Email Deliverability Tools to Test Inbox Placement Across Google and Microsoft",
         "url": "https://finance.yahoo.com/technology/articles/sendtech-launches-three-free-email-231200769.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1195,13 +1202,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 17:22 ET",
         "pub_ts": 1796336558.0
-      },
-      {
-        "title": "Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus",
-        "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-heads-december-9-221033944.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 17:10 ET",
-        "pub_ts": 1796335833.0
       }
     ],
     "ASML": [
@@ -2908,6 +2908,13 @@
     ],
     "ORCL": [
       {
+        "title": "You Could Pocket $1,000 in January to Pay Some of Your Holiday Bills With These 3 Unusually Active Options",
+        "url": "https://www.barchart.com/story/news/9126791/you-could-pocket-1-000-in-january-to-pay-some-of-your-holiday-bills-with-these-3-unusually-active-options?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 13:45 ET",
+        "pub_ts": 1796323512.0
+      },
+      {
         "title": "Thrive Security Advisory: Emerging Threats to Cryptographic Security",
         "url": "https://finance.yahoo.com/technology/ai/articles/thrive-security-advisory-emerging-threats-175900127.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2927,13 +2934,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 11:33 ET",
         "pub_ts": 1796315604.0
-      },
-      {
-        "title": "Oracle’s Credit Default Swap Spreads Hit Record Highs. What It Means for ORCL Stock.",
-        "url": "https://www.barchart.com/story/news/9123389/oracles-credit-default-swap-spreads-hit-record-highs-what-it-means-for-orcl-stock?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 11:00 ET",
-        "pub_ts": 1796313613.0
       },
       {
         "title": "Nebius Soars 35% in a Week on Snowflake Expansion and Nasdaq-100 Hopes: SemiAnalysis’ Dylan Patel Says It “Struck Gold”",
@@ -3421,29 +3421,29 @@
     "AVGO": 1796345290.6572843,
     "AMAT": 1796345290.6572843,
     "QCOM": 1796345290.6572843,
-    "MSFT": 1796343691.2641,
-    "GOOGL": 1796343691.2641,
+    "MSFT": 1796345377.7960901,
+    "GOOGL": 1796345377.7960901,
     "ASML": 1796345290.6572843,
     "KOSPI": 1796345290.6572843,
-    "META": 1796343691.2641,
-    "AAPL": 1796343691.2641,
-    "AMZN": 1796343691.2641,
-    "PLTR": 1796343691.2641,
-    "CRWV": 1796343691.2641,
-    "NBIS": 1796343691.2641,
-    "NOW": 1796343691.2641,
-    "BE": 1796343691.2641,
-    "APLD": 1796343691.2641,
-    "VST": 1796343691.2641,
-    "COHR": 1796343691.2641,
-    "CRDO": 1796343691.2641,
-    "MRVL": 1796343691.2641,
-    "AXTI": 1796343691.2641,
-    "AAOI": 1796343691.2641,
-    "LITE": 1796343691.2641,
+    "META": 1796345377.7960901,
+    "AAPL": 1796345377.7960901,
+    "AMZN": 1796345377.7960901,
+    "PLTR": 1796345377.7960901,
+    "CRWV": 1796345377.7960901,
+    "NBIS": 1796345377.7960901,
+    "NOW": 1796345377.7960901,
+    "BE": 1796345377.7960901,
+    "APLD": 1796345377.7960901,
+    "VST": 1796345377.7960901,
+    "COHR": 1796345377.7960901,
+    "CRDO": 1796345377.7960901,
+    "MRVL": 1796345377.7960901,
+    "AXTI": 1796345377.7960901,
+    "AAOI": 1796345377.7960901,
+    "LITE": 1796345377.7960901,
     "GLW": 1796343999.8635015,
     "ASTS": 1796344499.081592,
-    "FN": 1796343691.2641,
+    "FN": 1796345377.7960901,
     "SPCX": 1796344499.081592,
     "RKLB": 1796344499.081592,
     "FLY": 1796344499.081592,
@@ -3467,10 +3467,10 @@
     "SNDK": 1796345290.6572843,
     "CRWD": 1796345290.6572843,
     "BTC-USD": 1796345290.6572843,
-    "COIN": 1796343691.2641,
-    "LLY": 1796343691.2641,
-    "ORCL": 1796343691.2641,
-    "MRNA": 1796343691.2641,
+    "COIN": 1796345377.7960901,
+    "LLY": 1796345377.7960901,
+    "ORCL": 1796345377.7960901,
+    "MRNA": 1796345377.7960901,
     "MCD": 1796343999.8635015,
     "NKE": 1796343999.8635015,
     "V": 1796343999.8635015,
