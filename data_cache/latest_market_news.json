@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796383828.101,
-  "updated_at_et": "12-04 06:30 ET",
-  "updated_at_kst": "20:30 KST",
+  "updated_at_ts": 1796383902.205,
+  "updated_at_et": "12-04 06:31 ET",
+  "updated_at_kst": "20:31 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Non-Farm Employment Change_2026-12-04T08:30:00-05:00",
-      "name": "美国Non-Farm Employment Change",
-      "country": "USD",
+      "event_id": "1599869",
+      "name": "美国11月非农就业人口变动(万人)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796391000.0,
       "pub_time_et": "12-04 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "165K",
-      "forecast": "92K",
+      "previous": "16.5万人",
+      "forecast": "9万人",
       "actual": "待公布",
-      "unit": "",
+      "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 120,
+      "minutes_left": 119,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -798,6 +798,13 @@
     ],
     "GLD": [
       {
+        "title": "Buy Gold Now? What $1 Million In GLD Became",
+        "url": "https://www.trefis.com/stock/gld/articles/631283/buy-gold-now-what-1-million-in-gld-became/2026-12-04?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:04 ET",
+        "pub_ts": 1796382297.0
+      },
+      {
         "title": "Bank of America picks two metals to beat gold in 2027",
         "url": "https://www.thestreet.com/investing/bank-of-america-copper-aluminum-beat-gold-2027?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -824,13 +831,6 @@
         "source": "Yahoo Finance",
         "time": "11-30 09:09 ET",
         "pub_ts": 1796047754.0
-      },
-      {
-        "title": "Holding GLD For Stock Falls? Gold Missed This One",
-        "url": "https://www.trefis.com/stock/gld/articles/629222/holding-gld-for-stock-falls-gold-missed-this-one/2026-11-26?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-26 06:02 ET",
-        "pub_ts": 1795690959.0
       }
     ],
     "IGV": [
@@ -946,39 +946,39 @@
     ],
     "NVDA": [
       {
-        "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
-        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
+        "title": "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
+        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 05:51 ET",
-        "pub_ts": 1796381468.0
+        "time": "12-04 06:24 ET",
+        "pub_ts": 1796383450.0
       },
       {
-        "title": "Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms",
-        "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-slide-as-ai-fears-rattle-tech-stocks-nvda-s-amzn-in-focus-while-jobs-data-looms/cN54txXR9rp?.tsrc=rss",
+        "title": "The Fed Could Hike Interest Rates Yet Again in December. Here's What That Means for Bitcoin.",
+        "url": "https://www.fool.com/investing/2026/12/04/the-fed-could-hike-interest-rates-yet-again-in-december-heres-what-that-means-for-bitcoin/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 05:49 ET",
-        "pub_ts": 1796381370.0
+        "time": "12-04 06:20 ET",
+        "pub_ts": 1796383202.0
       },
       {
-        "title": "President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks",
-        "url": "https://www.fool.com/investing/2026/12/04/president-trump-team-buys-2-popular-ai-stocks/?.tsrc=rss",
+        "title": "Nvidia slips 3% amid renewed AI jitters, Huang testimony fallout",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-slips-3-amid-renewed-111445605.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 05:17 ET",
-        "pub_ts": 1796379421.0
+        "time": "12-04 06:14 ET",
+        "pub_ts": 1796382885.0
       },
       {
-        "title": "If I Were in My 30s, I'd Buy This 1 ETF Warren Buffett Recommended and Hold It for 30 Years",
-        "url": "https://www.fool.com/investing/2026/12/04/if-i-were-in-my-30s-id-buy-this-1-etf-warren-buffett-recommended-and-hold-it-for-30-years/?.tsrc=rss",
+        "title": "Rockwell Automation (ROK) Expands AI Partnership, Is It Still Above Fair Value?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/rockwell-automation-rok-expands-ai-111343534.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 05:10 ET",
-        "pub_ts": 1796379002.0
+        "time": "12-04 06:13 ET",
+        "pub_ts": 1796382823.0
       },
       {
-        "title": "Robert Kiyosaki Says ‘Nvidia Is the First AI Major to Fall’ as He Warns a Crash Worse Than 1929 Has Begun",
-        "url": "https://247wallst.com/investing/2026/12/04/robert-kiyosaki-says-nvidia-is-the-first-ai-major-to-fall-as-he-warns-a-crash-worse-than-1929-has-begun/?.tsrc=rss",
+        "title": "With Jensen Huang Back, Should You Buy Nvidia Before 2027?",
+        "url": "https://www.fool.com/investing/2026/12/04/with-jensen-huang-back-should-you-buy-nvidia-before-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 04:52 ET",
-        "pub_ts": 1796377929.0
+        "time": "12-04 06:00 ET",
+        "pub_ts": 1796382001.0
       }
     ],
     "TSM": [
@@ -1048,11 +1048,11 @@
         "pub_ts": 1796324905.0
       },
       {
-        "title": "AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing",
-        "url": "https://247wallst.com/investing/2026/12/03/amd-rises-6-intel-advances-4-as-chip-traders-pick-winners-nvidia-dips-as-jensen-huang-faces-senate-hearing/?.tsrc=rss",
+        "title": "Opinion: Oracle’s Abilene AI Data Center Will Earn “Nothing”, Just 10-11 Billion a Year on a $70 Billion Build, per Ed Zitron",
+        "url": "https://www.tikr.com/blog/opinion-oracles-abilene-ai-data-center-will-earn-nothing-just-10-11-billion-a-year-on-a-70-billion-build-per-ed-zitron?ref=yahoofinance&tlnk=yf-261204-p43vfg2x&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 11:05 ET",
-        "pub_ts": 1796313959.0
+        "time": "12-03 23:29 ET",
+        "pub_ts": 1796358575.0
       }
     ],
     "AVGO": [
@@ -3314,18 +3314,32 @@
     ],
     "ANT": [
       {
-        "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
-        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
+        "title": "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
+        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 05:51 ET",
-        "pub_ts": 1796381468.0
+        "time": "12-04 06:24 ET",
+        "pub_ts": 1796383450.0
       },
       {
         "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
         "url": "https://finance.yahoo.com/m/efed5da5-0a61-3c28-b0f3-42ca1bd67437/openai-revenue-report-revives.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 05:47 ET",
-        "pub_ts": 1796381264.0
+        "time": "12-04 06:12 ET",
+        "pub_ts": 1796382734.0
+      },
+      {
+        "title": "Anthropic Shares Rise as Nasdaq-100 Inclusion Is Scheduled for December 21 Under Fast Entry Rule",
+        "url": "https://investorshub.advfn.com/market-news/article/41267/anthropic-shares-rise-as-nasdaq-100-inclusion-is-scheduled-for-december-21-under-fast-entry-rule?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:00 ET",
+        "pub_ts": 1796382022.0
+      },
+      {
+        "title": "OpenAI Reportedly Falls Nearly 20% Short of Internal Revenue Expectations as GPT-6.2 Demand Disappoints",
+        "url": "https://investorshub.advfn.com/market-news/article/41265/openai-reportedly-falls-nearly-20-short-of-internal-revenue-expectations-as-gpt-6-2-demand-disappoints?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 05:58 ET",
+        "pub_ts": 1796381923.0
       },
       {
         "title": "Market Chatter: Disclosures From Anthropic, OpenAI Led to US NSA's Encryption Warnings",
@@ -3333,20 +3347,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 05:03 ET",
         "pub_ts": 1796378622.0
-      },
-      {
-        "title": "Market Chatter: Anthropic Data Center Partner TeraWulf Plans $5 Billion Bond Sale",
-        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-anthropic-data-center-093519609.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 04:35 ET",
-        "pub_ts": 1796376919.0
-      },
-      {
-        "title": "Anthropic Just Got More Good News. Is the AI Stock a Buy?",
-        "url": "https://www.fool.com/investing/2026/12/04/anthropic-just-got-more-good-news-is-the-ai-stock-a-buy/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 02:50 ET",
-        "pub_ts": 1796370602.0
       }
     ],
     "XAUUSD": [
@@ -3440,27 +3440,27 @@
     "IWM": 1796383282.7778714,
     "SOXX": 1796383282.7778714,
     "SPY": 1796383282.7778714,
-    "QQQ": 1796382371.6680617,
+    "QQQ": 1796383902.2052572,
     "KORU": 1796383282.7778714,
     "SOXL": 1796383282.7778714,
     "SMH": 1796383282.7778714,
-    "KSTR": 1796382371.6680617,
-    "TLT": 1796382371.6680617,
-    "SQQQ": 1796382371.6680617,
-    "GLD": 1796382371.6680617,
-    "IGV": 1796382371.6680617,
-    "SOXS": 1796382371.6680617,
-    "VIXY": 1796382371.6680617,
-    "NVDA": 1796382371.6680617,
-    "TSM": 1796382371.6680617,
-    "AMD": 1796382371.6680617,
-    "AVGO": 1796382371.6680617,
-    "AMAT": 1796382371.6680617,
-    "QCOM": 1796382371.6680617,
+    "KSTR": 1796383902.2052572,
+    "TLT": 1796383902.2052572,
+    "SQQQ": 1796383902.2052572,
+    "GLD": 1796383902.2052572,
+    "IGV": 1796383902.2052572,
+    "SOXS": 1796383902.2052572,
+    "VIXY": 1796383902.2052572,
+    "NVDA": 1796383902.2052572,
+    "TSM": 1796383902.2052572,
+    "AMD": 1796383902.2052572,
+    "AVGO": 1796383902.2052572,
+    "AMAT": 1796383902.2052572,
+    "QCOM": 1796383902.2052572,
     "MSFT": 1796382608.9811034,
     "GOOGL": 1796382608.9811034,
-    "ASML": 1796382371.6680617,
-    "KOSPI": 1796382371.6680617,
+    "ASML": 1796383902.2052572,
+    "KOSPI": 1796383902.2052572,
     "META": 1796382608.9811034,
     "AAPL": 1796382608.9811034,
     "AMZN": 1796382608.9811034,
@@ -3488,15 +3488,15 @@
     "KO": 1796383362.2964625,
     "INTC": 1796383362.2964625,
     "AXP": 1796383362.2964625,
-    "VRT": 1796382371.6680617,
+    "VRT": 1796383902.2052572,
     "DELL": 1796383362.2964625,
     "CEG": 1796383362.2964625,
     "TSLA": 1796383362.2964625,
     "HPE": 1796383362.2964625,
-    "OKLO": 1796382371.6680617,
-    "FPS": 1796382371.6680617,
-    "MU": 1796382371.6680617,
-    "SKHY": 1796382371.6680617,
+    "OKLO": 1796383902.2052572,
+    "FPS": 1796383902.2052572,
+    "MU": 1796383902.2052572,
+    "SKHY": 1796383902.2052572,
     "WDC": 1796382608.9811034,
     "STX": 1796382608.9811034,
     "MSTR": 1796382608.9811034,
@@ -3515,7 +3515,7 @@
     "XOM": 1796383282.7778714,
     "PEP": 1796383282.7778714,
     "CAT": 1796383282.7778714,
-    "ANT": 1796382371.6680617,
+    "ANT": 1796383902.2052572,
     "XAUUSD": 1796383282.7778714,
     "TQQQ": 1796383282.7778714,
     "SKHYNIX": 1796383282.7778714,
@@ -3537,10 +3537,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Non-Farm Employment Change】· 距公布约 120 分钟（12-04 08:30 ET / 22:30 KST）",
-    "detail": "前值 165K ｜ 预期 92K ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Non-Farm Employment Change",
-    "minutes_left": 120,
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 119 分钟（12-04 08:30 ET / 22:30 KST）",
+    "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国11月非农就业人口变动(万人)",
+    "minutes_left": 119,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
