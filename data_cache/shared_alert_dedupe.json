@@ -7946,7 +7946,7 @@
     },
     "2026-12-04:SR_ANCHOR:SOXS:R2:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
-      "ts": 1796402360.3908358
+      "ts": 1796408596.0093658
     },
     "2026-12-04:CEG/BE:5M_ENTRY": {
       "device": "PC",
@@ -8026,7 +8026,7 @@
     },
     "2026-12-04:SR_ANCHOR:QQQ:S1:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
-      "ts": 1796397077.7947774
+      "ts": 1796408613.5758595
     },
     "JIN10_FLASH:20261204231252831800": {
       "device": "PC",
@@ -8291,9 +8291,13 @@
     "KOL_ADDON:2026-12-04:KOL_COIN_SHORT_2026-12-04_1": {
       "device": "PC",
       "ts": 1796407825.7799761
+    },
+    "2026-12-04:DEFENSIVE_FLIGHT:red:+9.7": {
+      "device": "PC",
+      "ts": 1796408650.0808978
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796408520.474314,
-  "updated_at": "2026-12-04T18:22:45.444563+00:00"
+  "last_heartbeat_ts": 1796408582.3607702,
+  "updated_at": "2026-12-04T18:24:10.080954+00:00"
 }
