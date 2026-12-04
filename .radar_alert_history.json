@@ -18,8 +18,8 @@
       "last_notified_at": 0.0
     },
     "DIA": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796359735.4906716
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "AXP": {
       "state": "NORMAL",
@@ -66,8 +66,8 @@
       "last_notified_at": 0.0
     },
     "NKE": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796359667.569394
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "MSFT": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -87,7 +87,7 @@
     },
     "MSTR": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796352646.9562104
+      "last_notified_at": 1796359984.3590271
     },
     "BE": {
       "state": "NORMAL",
@@ -187,7 +187,7 @@
     },
     "COIN": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796352646.9562104
+      "last_notified_at": 1796359984.3590271
     },
     "SOXX": {
       "state": "NORMAL",
@@ -195,7 +195,7 @@
     },
     "NOW": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796352646.9562104
+      "last_notified_at": 1796359984.3590271
     }
   },
   "position_peaks": {}
