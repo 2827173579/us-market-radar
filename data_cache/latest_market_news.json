@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796389480.102,
-  "updated_at_et": "12-04 08:04 ET",
-  "updated_at_kst": "22:04 KST",
+  "updated_at_ts": 1796389550.589,
+  "updated_at_et": "12-04 08:05 ET",
+  "updated_at_kst": "22:05 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 26,
+      "minutes_left": 25,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2044,6 +2044,13 @@
     ],
     "RKLB": [
       {
+        "title": "Could a $5,000 Investment in This Stock Become $25,000 by 2030?",
+        "url": "https://247wallst.com/investing/2026/12/04/could-a-5000-investment-in-this-stock-become-25000-by-2030/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 07:47 ET",
+        "pub_ts": 1796388426.0
+      },
+      {
         "title": "SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
         "url": "https://stocktwits.com/news-articles/markets/equity/spacex-week-nvidia-orbital-computer-tesla-merger-talks-rklb-fly-asts-leave-it-in-dust/cN54ZeMR9re?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2070,13 +2077,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 12:47 ET",
         "pub_ts": 1796320040.0
-      },
-      {
-        "title": "SpaceX Prints $4.4B in Q3 Profit While Rocket Lab Pushes Neutron to 2027—Choose Proven Scale or Challenger Upside",
-        "url": "https://247wallst.com/investing/2026/12/03/spacex-prints-4-4b-in-q3-profit-while-rocket-lab-pushes-neutron-to-2027-choose-proven-scale-or-challenger-upside/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 10:45 ET",
-        "pub_ts": 1796312732.0
       }
     ],
     "FLY": [
@@ -3161,6 +3161,13 @@
         "pub_ts": 1796377668.0
       },
       {
+        "title": "Walmart cut prices, TJX funded bonuses: How 19 companies are spending their Trump tariff refunds",
+        "url": "https://finance.yahoo.com/economy/policy/articles/walmart-cut-prices-tjx-funded-093500723.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 04:35 ET",
+        "pub_ts": 1796376900.0
+      },
+      {
         "title": "Walmart-owned Flipkart names Rohit Bhagat as CEO",
         "url": "https://www.retail-insight-network.com/news/flipkart-names-rohit-bhagat-ceo/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3180,13 +3187,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 12:12 ET",
         "pub_ts": 1796317969.0
-      },
-      {
-        "title": "Walmart's Biggest India Investment Enters New Chapter",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/walmarts-biggest-india-investment-enters-154718451.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 10:47 ET",
-        "pub_ts": 1796312838.0
       }
     ],
     "XOM": [
@@ -3424,14 +3424,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796388036.18646,
-    "IWM": 1796388036.18646,
-    "SOXX": 1796388036.18646,
-    "SPY": 1796388036.18646,
+    "DIA": 1796389550.5887158,
+    "IWM": 1796389550.5887158,
+    "SOXX": 1796389550.5887158,
+    "SPY": 1796389550.5887158,
     "QQQ": 1796388688.919041,
-    "KORU": 1796388036.18646,
-    "SOXL": 1796388036.18646,
-    "SMH": 1796388036.18646,
+    "KORU": 1796389550.5887158,
+    "SOXL": 1796389550.5887158,
+    "SMH": 1796389550.5887158,
     "KSTR": 1796388688.919041,
     "TLT": 1796388688.919041,
     "SQQQ": 1796388688.919041,
@@ -3466,12 +3466,12 @@
     "AAOI": 1796388929.658737,
     "LITE": 1796388929.658737,
     "GLW": 1796388929.658737,
-    "ASTS": 1796388036.18646,
+    "ASTS": 1796389550.5887158,
     "FN": 1796388929.658737,
-    "SPCX": 1796388036.18646,
-    "RKLB": 1796388036.18646,
-    "FLY": 1796388036.18646,
-    "LUNR": 1796388036.18646,
+    "SPCX": 1796389550.5887158,
+    "RKLB": 1796389550.5887158,
+    "FLY": 1796389550.5887158,
+    "LUNR": 1796389550.5887158,
     "NASA": 1796388126.998481,
     "KO": 1796388126.998481,
     "INTC": 1796388126.998481,
@@ -3493,21 +3493,21 @@
     "BTC-USD": 1796389329.7669442,
     "COIN": 1796389329.7669442,
     "LLY": 1796389329.7669442,
-    "ORCL": 1796388036.18646,
+    "ORCL": 1796389550.5887158,
     "MRNA": 1796389329.7669442,
-    "MCD": 1796388036.18646,
-    "NKE": 1796388036.18646,
-    "V": 1796388036.18646,
-    "JPM": 1796388036.18646,
-    "WMT": 1796388036.18646,
-    "XOM": 1796388036.18646,
-    "PEP": 1796388036.18646,
-    "CAT": 1796388036.18646,
+    "MCD": 1796389550.5887158,
+    "NKE": 1796389550.5887158,
+    "V": 1796389550.5887158,
+    "JPM": 1796389550.5887158,
+    "WMT": 1796389550.5887158,
+    "XOM": 1796389550.5887158,
+    "PEP": 1796389550.5887158,
+    "CAT": 1796389550.5887158,
     "ANT": 1796388688.919041,
-    "XAUUSD": 1796388036.18646,
-    "TQQQ": 1796388036.18646,
-    "SKHYNIX": 1796388036.18646,
-    "SAMSUNG": 1796388036.18646
+    "XAUUSD": 1796389550.5887158,
+    "TQQQ": 1796389550.5887158,
+    "SKHYNIX": 1796389550.5887158,
+    "SAMSUNG": 1796389550.5887158
   },
   "opex_shield": {
     "date": "2026-12-04",
@@ -3525,10 +3525,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 26 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 25 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 26,
+    "minutes_left": 25,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
