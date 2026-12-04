@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796392883.265,
-  "updated_at_et": "12-04 09:01 ET",
-  "updated_at_kst": "23:01 KST",
+  "updated_at_ts": 1796393138.084,
+  "updated_at_et": "12-04 09:05 ET",
+  "updated_at_kst": "23:05 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -24,6 +24,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204220058259800",
+      "title": "英伟达(NVDA.O)盘前迅速下挫，跌幅达7.4%。",
+      "summary": "英伟达(NVDA.O)盘前迅速下挫，跌幅达7.4%。",
+      "keywords": [
+        "英伟达"
+      ],
+      "pub_ts": 1796392858.0,
+      "time_et": "12-04 09:00 ET",
+      "time_bj": "22:00 BJ",
+      "time_kst": "23:00 KST",
+      "time_display": "09:00 ET / 22:00 BJ"
+    },
     {
       "id": "20261204215933565800",
       "title": "据美国财经媒体Semafor：英伟达(NVDA.O)预计将推迟提交10-Q表格，推迟的原…",
@@ -362,19 +375,6 @@
       "time_bj": "21:00 BJ",
       "time_kst": "22:00 KST",
       "time_display": "08:00 ET / 21:00 BJ"
-    },
-    {
-      "id": "20261204205926000800",
-      "title": "今晚非农，最低看5万、最高看21万！38家机构预期汇总",
-      "summary": "38家机构对美国11月非农新增人口的预测中，25家落在7.5万至10万人之间，光是10万这一档就有10家，摩根大通、花旗和摩根士丹利都在其中。",
-      "keywords": [
-        "非农"
-      ],
-      "pub_ts": 1796389166.0,
-      "time_et": "12-04 07:59 ET",
-      "time_bj": "20:59 BJ",
-      "time_kst": "21:59 KST",
-      "time_display": "07:59 ET / 20:59 BJ"
     }
   ],
   "ticker_news": {
