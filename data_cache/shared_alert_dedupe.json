@@ -7931,9 +7931,21 @@
     "2026-12-04:BLUE_BAND:SMH:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
       "ts": 1796395960.2838469
+    },
+    "2026-12-04:NKE/IGV:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796396055.784366
+    },
+    "2026-12-04:SR_ANCHOR:QQQ:S1:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796396058.3637192
+    },
+    "2026-12-04:SR_ANCHOR:BTC-USD:ORL:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796396059.797072
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796395894.2000186,
-  "updated_at": "2026-12-04T14:53:07.966441+00:00"
+  "last_heartbeat_ts": 1796396000.651056,
+  "updated_at": "2026-12-04T14:54:19.797122+00:00"
 }
