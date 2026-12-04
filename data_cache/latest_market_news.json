@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796385881.002,
-  "updated_at_et": "12-04 07:04 ET",
-  "updated_at_kst": "21:04 KST",
+  "updated_at_ts": 1796386116.362,
+  "updated_at_et": "12-04 07:08 ET",
+  "updated_at_kst": "21:08 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Non-Farm Employment Change_2026-12-04T08:30:00-05:00",
-      "name": "美国Non-Farm Employment Change",
-      "country": "USD",
+      "event_id": "1599869",
+      "name": "美国11月非农就业人口变动(万人)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796391000.0,
       "pub_time_et": "12-04 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "165K",
-      "forecast": "92K",
+      "previous": "16.5万人",
+      "forecast": "9万人",
       "actual": "待公布",
-      "unit": "",
+      "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 86,
+      "minutes_left": 82,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -2800,6 +2800,13 @@
         "pub_ts": 1796370360.0
       },
       {
+        "title": "Jim Cramer: “We’ve Got One Real Cybersecurity Company. It’s Called Anthropic.” That’s a Warning for CrowdStrike",
+        "url": "https://www.tikr.com/blog/jim-cramer-weve-got-one-real-cybersecurity-company-its-called-anthropic-thats-a-warning-for-crowdstrike?ref=yahoofinance&tlnk=yf-261204-9p2cpq64&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 01:39 ET",
+        "pub_ts": 1796366357.0
+      },
+      {
         "title": "Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day",
         "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-buys-stake-in-crcl-coin-stocks-amid-crypto-selloff-offloads-technology-stocks-for-a-second-day/cN54ZKnR9rQ?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2819,50 +2826,43 @@
         "source": "Yahoo Finance",
         "time": "12-03 16:30 ET",
         "pub_ts": 1796333400.0
-      },
-      {
-        "title": "CrowdStrike Upgrades Falcon Cloud Security as ARR Surpasses $1 Billion. The Next Leg Higher for CRWD Stock Will Likely Be Slower.",
-        "url": "https://www.barchart.com/story/news/9128424/crowdstrike-upgrades-falcon-cloud-security-as-arr-surpasses-1-billion-the-next-leg-higher-for-crwd-stock-will-likely-be-slower?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 15:59 ET",
-        "pub_ts": 1796331576.0
       }
     ],
     "BTC-USD": [
+      {
+        "title": "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
+        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:50 ET",
+        "pub_ts": 1796385045.0
+      },
+      {
+        "title": "‘I was going to tell you when it doubled’: I’m 63 and just found out my husband put $250,000 of our retirement into Bitcoin. It’s worth $106,000 and he won’t sell. Who’s right?",
+        "url": "https://247wallst.com/investing/2026/12/04/i-was-going-to-tell-you-when-it-doubled-im-63-and-just-found-out-my-husband-put-250000-of-our-retirement-into-bitcoin-its-worth-106000-and-he-wont-se/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:41 ET",
+        "pub_ts": 1796384460.0
+      },
+      {
+        "title": "Treasuries Rally as US Equity Futures, Bitcoin and Oil Prices Fall, Commerzbank Says",
+        "url": "https://finance.yahoo.com/economy/policy/articles/treasuries-rally-us-equity-futures-113849831.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:38 ET",
+        "pub_ts": 1796384329.0
+      },
+      {
+        "title": "Cathie Wood buys $36.7 million worth of crypto dip",
+        "url": "https://www.thestreet.com/crypto/investing/cathie-wood-buys-36-7-million-worth-of-crypto-dip?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:38 ET",
+        "pub_ts": 1796384317.0
+      },
       {
         "title": "Bitcoin Nears $50K, Hits Over 2-Year Low As Quantum Fears, Metaplanet Sale Plan Trigger $3B In Liquidations",
         "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-price-50k-quantum-fears-metaplanet-btc-sale-liquidations/cN54H2xR9rM?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-04 06:33 ET",
         "pub_ts": 1796384014.0
-      },
-      {
-        "title": "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
-        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 06:33 ET",
-        "pub_ts": 1796383985.0
-      },
-      {
-        "title": "The Fed Could Hike Interest Rates Yet Again in December. Here's What That Means for Bitcoin.",
-        "url": "https://www.fool.com/investing/2026/12/04/the-fed-could-hike-interest-rates-yet-again-in-december-heres-what-that-means-for-bitcoin/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 06:20 ET",
-        "pub_ts": 1796383202.0
-      },
-      {
-        "title": "Bitcoin Is Falling Again. Is It Time To Buy?",
-        "url": "https://www.trefis.com/stock/ibit/articles/631293/bitcoin-is-falling-again-is-it-time-to-buy/2026-12-04?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 06:02 ET",
-        "pub_ts": 1796382166.0
-      },
-      {
-        "title": "Bitcoin is safe for now, but the ominous 'Q-day' timeline keeps moving up",
-        "url": "https://finance.yahoo.com/markets/crypto/article/bitcoin-is-safe-for-now-but-the-ominous-q-day-timeline-keeps-moving-up-110000219.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 06:00 ET",
-        "pub_ts": 1796382000.0
       }
     ],
     "COIN": [
@@ -2872,6 +2872,13 @@
         "source": "Yahoo Finance",
         "time": "12-04 05:08 ET",
         "pub_ts": 1796378904.0
+      },
+      {
+        "title": "Cathie Wood buys $36.7 million worth of crypto dip",
+        "url": "https://www.thestreet.com/crypto/investing/cathie-wood-buys-36-7-million-worth-of-crypto-dip?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:38 ET",
+        "pub_ts": 1796384317.0
       },
       {
         "title": "Coinbase Global (COIN) Is Giving Investors Reasons to Worry",
@@ -2893,13 +2900,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 17:13 ET",
         "pub_ts": 1796336026.0
-      },
-      {
-        "title": "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
-        "url": "https://finance.yahoo.com/m/ea109eda-3478-35c6-8ecb-faa3d818d9d2/crypto-leaders-call-for.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 16:58 ET",
-        "pub_ts": 1796335136.0
       }
     ],
     "LLY": [
@@ -3498,12 +3498,12 @@
     "STX": 1796385799.0943072,
     "MSTR": 1796385799.0943072,
     "SNDK": 1796385799.0943072,
-    "CRWD": 1796384533.6704676,
-    "BTC-USD": 1796384533.6704676,
-    "COIN": 1796384533.6704676,
-    "LLY": 1796384533.6704676,
+    "CRWD": 1796386116.3624554,
+    "BTC-USD": 1796386116.3624554,
+    "COIN": 1796386116.3624554,
+    "LLY": 1796386116.3624554,
     "ORCL": 1796384854.1572785,
-    "MRNA": 1796384533.6704676,
+    "MRNA": 1796386116.3624554,
     "MCD": 1796384854.1572785,
     "NKE": 1796384854.1572785,
     "V": 1796384854.1572785,
@@ -3534,10 +3534,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Non-Farm Employment Change】· 距公布约 86 分钟（12-04 08:30 ET / 22:30 KST）",
-    "detail": "前值 165K ｜ 预期 92K ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Non-Farm Employment Change",
-    "minutes_left": 86,
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 82 分钟（12-04 08:30 ET / 22:30 KST）",
+    "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国11月非农就业人口变动(万人)",
+    "minutes_left": 82,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
