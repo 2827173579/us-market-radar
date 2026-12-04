@@ -7990,7 +7990,7 @@
     },
     "2026-12-04:SR_ANCHOR:SQQQ:R2:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
-      "ts": 1796396760.6496305
+      "ts": 1796406005.0012069
     },
     "2026-12-04:BLUE_BAND:SMH:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
@@ -8270,6 +8270,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796405912.327785,
-  "updated_at": "2026-12-04T17:39:03.801388+00:00"
+  "last_heartbeat_ts": 1796405977.959014,
+  "updated_at": "2026-12-04T17:40:05.058118+00:00"
 }
