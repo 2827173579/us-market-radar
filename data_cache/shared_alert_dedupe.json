@@ -6827,9 +6827,17 @@
     "2026-12-03:AMD/FN/MU/SKHY/SOXX:5M_ENTRY": {
       "device": "PC",
       "ts": 1796343421.7976775
+    },
+    "2026-12-04:BLUE_BAND:SKHYNIX:BREAK_BELOW_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796343504.321927
+    },
+    "2026-12-04:BLUE_BAND:SKHYNIX:RECLAIM_ABOVE_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796343519.5589223
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796343433.9649396,
-  "updated_at": "2026-12-04T00:17:13.964994+00:00"
+  "last_heartbeat_ts": 1796343493.959399,
+  "updated_at": "2026-12-04T00:18:39.679671+00:00"
 }
