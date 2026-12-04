@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796391586.076,
-  "updated_at_et": "12-04 08:39 ET",
-  "updated_at_kst": "22:39 KST",
+  "updated_at_ts": 1796391854.98,
+  "updated_at_et": "12-04 08:44 ET",
+  "updated_at_kst": "22:44 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -24,6 +24,35 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204214125352800",
+      "title": "美国总统特朗普：英伟达(NVDA.O)的下一代芯片远胜Blackwell。",
+      "summary": "美国总统特朗普：英伟达(NVDA.O)的下一代芯片远胜Blackwell。",
+      "keywords": [
+        "芯片",
+        "英伟达",
+        "特朗普"
+      ],
+      "pub_ts": 1796391685.0,
+      "time_et": "12-04 08:41 ET",
+      "time_bj": "21:41 BJ",
+      "time_kst": "22:41 KST",
+      "time_display": "08:41 ET / 21:41 BJ"
+    },
+    {
+      "id": "20261204214113097800",
+      "title": "“美联储传声筒”Nick Timiraos”评非农数据：截至11月的六个月内，美国私营部…",
+      "summary": "“美联储传声筒”Nick Timiraos”评非农数据：截至11月的六个月内，美国私营部门雇主平均新增了6.1万个就业岗位。虽然这一数字低于近几个月，但仍高于一年前同期每月平均2.6万个就业岗位的水平。",
+      "keywords": [
+        "美联储",
+        "非农"
+      ],
+      "pub_ts": 1796391673.0,
+      "time_et": "12-04 08:41 ET",
+      "time_bj": "21:41 BJ",
+      "time_kst": "22:41 KST",
+      "time_display": "08:41 ET / 21:41 BJ"
+    },
     {
       "id": "20261204213844139800",
       "title": "速递：美国11月非农报告全文",
@@ -347,33 +376,6 @@
       "time_bj": "20:31 BJ",
       "time_kst": "21:31 KST",
       "time_display": "07:31 ET / 20:31 BJ"
-    },
-    {
-      "id": "20261204201751568800",
-      "title": "技术刘Pro：黄金在两片密集区之间急跌，反弹先看低位峰上沿",
-      "summary": "金价跌离上方密集区后，快速穿过筹码稀疏地带，随后在低位回升至主峰上方。白银的主峰仍在高处，眼下离银价更近的是反弹刚刚越过的低位次峰。",
-      "keywords": [
-        "黄金"
-      ],
-      "pub_ts": 1796386671.0,
-      "time_et": "12-04 07:17 ET",
-      "time_bj": "20:17 BJ",
-      "time_kst": "21:17 KST",
-      "time_display": "07:17 ET / 20:17 BJ"
-    },
-    {
-      "id": "20261204201138987800",
-      "title": "挂单报告：国际金上方挂单稀疏 国际银留意下行押注",
-      "summary": "根据最新经纪商挂单数据，国际现货黄金逼近3660大关，现价上方挂单稀疏；国际现货白银留意两处空单押注……点击查看最新报告",
-      "keywords": [
-        "现货黄金",
-        "黄金"
-      ],
-      "pub_ts": 1796386298.0,
-      "time_et": "12-04 07:11 ET",
-      "time_bj": "20:11 BJ",
-      "time_kst": "21:11 KST",
-      "time_display": "07:11 ET / 20:11 BJ"
     }
   ],
   "ticker_news": {
@@ -934,39 +936,39 @@
     ],
     "NVDA": [
       {
-        "title": "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
-        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
+        "title": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
+        "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 08:06 ET",
-        "pub_ts": 1796389568.0
+        "time": "12-04 08:28 ET",
+        "pub_ts": 1796390889.0
       },
       {
-        "title": "How Elon Musk Built His First AI Supercomputer in Just 122 Days: Michael Dell Shares the Inside Story",
-        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63866076/michael-dell-musk-colossus-supercomputer?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+        "title": "Stock Market Today: Dow Rises, Nasdaq Tumbles Amid Jobs Report Stunner; OpenAI News Hits Anthropic, Nvidia; Jobs Report Due (Live Coverage)",
+        "url": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-dow.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 08:03 ET",
-        "pub_ts": 1796389395.0
+        "time": "12-04 08:36 ET",
+        "pub_ts": 1796391418.0
       },
       {
-        "title": "Apple and Nvidia Can't Make Their Chips Without This Foundry Company. Here's Why Its Stock Could Soar.",
-        "url": "https://www.fool.com/investing/2026/12/04/apple-and-nvidia-can-t-make-their-chips-without-this-foundry-company-here-s-why-its-stock-could-soar/?.tsrc=rss",
+        "title": "Elon Musk Says Nvidia Fixed Its Mistake. Is Nvidia Stock a Buy Now?",
+        "url": "https://www.fool.com/investing/2026/12/04/elon-musk-says-nvidia-fixed-its-mistake-is-nvidia-stock-a-buy-now/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 07:55 ET",
-        "pub_ts": 1796388902.0
+        "time": "12-04 08:35 ET",
+        "pub_ts": 1796391301.0
       },
       {
-        "title": "Nvidia Fought Hard to Sell AI Chips to China to Diversify, Chip War Author Says",
-        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63865487/nvidia-china-ai-chips-chris-miller?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+        "title": "Wall Street Analyst Says It's Time to \"Own the Leader\" in AI. He's Not Talking About NVIDIA, OpenAI, or SpaceX.",
+        "url": "https://www.fool.com/investing/2026/12/04/wall-street-analyst-says-it-s-time-to-own-the-leader-in-ai-he-s-not-talking-about-nvidia-openai-or-spacex/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 07:41 ET",
-        "pub_ts": 1796388093.0
+        "time": "12-04 08:31 ET",
+        "pub_ts": 1796391061.0
       },
       {
-        "title": "King Charles Gathers Nvidia, Anthropic in Push for AI Guardrails",
-        "url": "https://finance.yahoo.com/technology/ai/articles/king-charles-gathers-nvidia-anthropic-123140776.html?.tsrc=rss",
+        "title": "Billionaire Bill Ackman Has 38% of His New $5 Billion Portfolio Invested in Just 3 Stocks",
+        "url": "https://www.fool.com/investing/2026/12/04/bill-ackman-has-38-of-his-new-5-billion-portfolio-in-3-stocks/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 07:31 ET",
-        "pub_ts": 1796387500.0
+        "time": "12-04 08:20 ET",
+        "pub_ts": 1796390402.0
       }
     ],
     "TSM": [
@@ -1036,11 +1038,11 @@
         "pub_ts": 1796328683.0
       },
       {
-        "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html?.tsrc=rss",
+        "title": "Trump Calls Jensen Huang the “Babe Ruth” of Chips as Senators Grill Him. That’s a Shield for Nvidia",
+        "url": "https://www.tikr.com/blog/trump-calls-jensen-huang-the-babe-ruth-of-chips-as-senators-grill-him-thats-a-shield-for-nvidia?ref=yahoofinance&tlnk=yf-261204-8qr5c5ch&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 14:08 ET",
-        "pub_ts": 1796324905.0
+        "time": "12-04 07:05 ET",
+        "pub_ts": 1796385922.0
       }
     ],
     "AVGO": [
@@ -2562,6 +2564,13 @@
     ],
     "MU": [
       {
+        "title": "Micron Stock Falls. A New Memory Rival Is Listing on the U.S. Market.",
+        "url": "https://finance.yahoo.com/m/57c57e56-b045-3926-8b35-e2b385ca0db0/micron-stock-falls.-a-new.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:16 ET",
+        "pub_ts": 1796390160.0
+      },
+      {
         "title": "Should You Buy Micron Stock Before Dec. 17?",
         "url": "https://www.fool.com/investing/2026/12/04/should-you-buy-micron-stock-before-dec-17/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2588,13 +2597,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 06:25 ET",
         "pub_ts": 1796383516.0
-      },
-      {
-        "title": "President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks",
-        "url": "https://www.fool.com/investing/2026/12/04/president-trump-team-buys-2-popular-ai-stocks/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 05:17 ET",
-        "pub_ts": 1796379421.0
       }
     ],
     "SKHY": [
@@ -3302,39 +3304,39 @@
     ],
     "ANT": [
       {
-        "title": "Should You Buy Anthropic Stock Before Dec. 14?",
-        "url": "https://www.fool.com/investing/2026/12/04/should-you-buy-anthropic-stock-before-dec-14/?.tsrc=rss",
+        "title": "Stock Market Today: Dow Rises, Nasdaq Tumbles Amid Jobs Report Stunner; OpenAI News Hits Anthropic, Nvidia; Jobs Report Due (Live Coverage)",
+        "url": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-dow.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 08:10 ET",
-        "pub_ts": 1796389802.0
+        "time": "12-04 08:36 ET",
+        "pub_ts": 1796391418.0
       },
       {
-        "title": "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
-        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
+        "title": "Wall Street Analyst Says It's Time to \"Own the Leader\" in AI. He's Not Talking About NVIDIA, OpenAI, or SpaceX.",
+        "url": "https://www.fool.com/investing/2026/12/04/wall-street-analyst-says-it-s-time-to-own-the-leader-in-ai-he-s-not-talking-about-nvidia-openai-or-spacex/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 08:06 ET",
-        "pub_ts": 1796389568.0
+        "time": "12-04 08:31 ET",
+        "pub_ts": 1796391061.0
       },
       {
-        "title": "Anthropic Stock Hits a Record as It Gets Fast-Tracked Into the Nasdaq-100",
-        "url": "https://247wallst.com/investing/2026/12/04/anthropic-stock-hits-a-record-as-it-gets-fast-tracked-into-the-nasdaq-100/?.tsrc=rss",
+        "title": "OpenAI Trails Revenue Target by Nearly 20% as Anthropic Pulls Ahead: Report",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63866505/openai-revenue-target-anthropic-growth?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 07:57 ET",
-        "pub_ts": 1796389058.0
+        "time": "12-04 08:27 ET",
+        "pub_ts": 1796390854.0
       },
       {
         "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
         "url": "https://finance.yahoo.com/m/efed5da5-0a61-3c28-b0f3-42ca1bd67437/openai-revenue-report-revives.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 07:53 ET",
-        "pub_ts": 1796388830.0
+        "time": "12-04 08:23 ET",
+        "pub_ts": 1796390624.0
       },
       {
-        "title": "King Charles Gathers Nvidia, Anthropic in Push for AI Guardrails",
-        "url": "https://finance.yahoo.com/technology/ai/articles/king-charles-gathers-nvidia-anthropic-123140776.html?.tsrc=rss",
+        "title": "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
+        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 07:31 ET",
-        "pub_ts": 1796387500.0
+        "time": "12-04 08:13 ET",
+        "pub_ts": 1796390025.0
       }
     ],
     "XAUUSD": [
@@ -3428,27 +3430,27 @@
     "IWM": 1796391224.087904,
     "SOXX": 1796391224.087904,
     "SPY": 1796391224.087904,
-    "QQQ": 1796390194.7958457,
+    "QQQ": 1796391854.9798703,
     "KORU": 1796391224.087904,
     "SOXL": 1796391224.087904,
     "SMH": 1796391224.087904,
-    "KSTR": 1796390194.7958457,
-    "TLT": 1796390194.7958457,
-    "SQQQ": 1796390194.7958457,
-    "GLD": 1796390194.7958457,
-    "IGV": 1796390194.7958457,
-    "SOXS": 1796390194.7958457,
-    "VIXY": 1796390194.7958457,
-    "NVDA": 1796390194.7958457,
-    "TSM": 1796390194.7958457,
-    "AMD": 1796390194.7958457,
-    "AVGO": 1796390194.7958457,
-    "AMAT": 1796390194.7958457,
-    "QCOM": 1796390194.7958457,
+    "KSTR": 1796391854.9798703,
+    "TLT": 1796391854.9798703,
+    "SQQQ": 1796391854.9798703,
+    "GLD": 1796391854.9798703,
+    "IGV": 1796391854.9798703,
+    "SOXS": 1796391854.9798703,
+    "VIXY": 1796391854.9798703,
+    "NVDA": 1796391854.9798703,
+    "TSM": 1796391854.9798703,
+    "AMD": 1796391854.9798703,
+    "AVGO": 1796391854.9798703,
+    "AMAT": 1796391854.9798703,
+    "QCOM": 1796391854.9798703,
     "MSFT": 1796390600.0086613,
     "GOOGL": 1796390600.0086613,
-    "ASML": 1796390194.7958457,
-    "KOSPI": 1796390194.7958457,
+    "ASML": 1796391854.9798703,
+    "KOSPI": 1796391854.9798703,
     "META": 1796390600.0086613,
     "AAPL": 1796390600.0086613,
     "AMZN": 1796390600.0086613,
@@ -3476,15 +3478,15 @@
     "KO": 1796391359.7947328,
     "INTC": 1796391359.7947328,
     "AXP": 1796391359.7947328,
-    "VRT": 1796390194.7958457,
+    "VRT": 1796391854.9798703,
     "DELL": 1796391359.7947328,
     "CEG": 1796391359.7947328,
     "TSLA": 1796391359.7947328,
     "HPE": 1796391359.7947328,
-    "OKLO": 1796390194.7958457,
-    "FPS": 1796390194.7958457,
-    "MU": 1796390194.7958457,
-    "SKHY": 1796390194.7958457,
+    "OKLO": 1796391854.9798703,
+    "FPS": 1796391854.9798703,
+    "MU": 1796391854.9798703,
+    "SKHY": 1796391854.9798703,
     "WDC": 1796390600.0086613,
     "STX": 1796390600.0086613,
     "MSTR": 1796390600.0086613,
@@ -3503,7 +3505,7 @@
     "XOM": 1796391224.087904,
     "PEP": 1796391224.087904,
     "CAT": 1796391224.087904,
-    "ANT": 1796390194.7958457,
+    "ANT": 1796391854.9798703,
     "XAUUSD": 1796391224.087904,
     "TQQQ": 1796391224.087904,
     "SKHYNIX": 1796391224.087904,
