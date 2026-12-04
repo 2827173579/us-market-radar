@@ -8319,9 +8319,13 @@
     "2026-12-04:SR_ANCHOR:SPY:PML:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796412929.5204053
+    },
+    "2026-12-04:MSTR:STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796413452.1036665
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796413170.2211545,
-  "updated_at": "2026-12-04T19:39:30.221206+00:00"
+  "last_heartbeat_ts": 1796413219.270839,
+  "updated_at": "2026-12-04T19:44:12.103716+00:00"
 }
