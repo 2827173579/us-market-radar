@@ -1,29 +1,44 @@
 {
-  "updated_at_ts": 1796393222.458,
-  "updated_at_et": "12-04 09:07 ET",
-  "updated_at_kst": "23:07 KST",
+  "updated_at_ts": 1796393294.293,
+  "updated_at_et": "12-04 09:08 ET",
+  "updated_at_kst": "23:08 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Non-Farm Employment Change_2026-12-04T08:30:00-05:00",
-      "name": "美国Non-Farm Employment Change",
-      "country": "USD",
+      "event_id": "1599869",
+      "name": "美国11月非农就业人口变动(万人)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796391000.0,
       "pub_time_et": "12-04 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "165K",
-      "forecast": "92K",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "previous": "16.5万人",
+      "forecast": "9万人",
+      "actual": "-0.6万人",
+      "unit": "万人",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "就业放缓低于预期（强化降息预期 · 关注衰退风险）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204220646690800",
+      "title": "受英伟达(NVDA.O)股价盘前下跌影响，标普500指数期货和纳斯达克100指数期货扩大…",
+      "summary": "受英伟达(NVDA.O)股价盘前下跌影响，标普500指数期货和纳斯达克100指数期货扩大跌势，现分别跌0.5%和1.7%。此前有报道称英伟达将推迟提交10-Q报告。",
+      "keywords": [
+        "英伟达",
+        "纳斯达克",
+        "标普"
+      ],
+      "pub_ts": 1796393206.0,
+      "time_et": "12-04 09:06 ET",
+      "time_bj": "22:06 BJ",
+      "time_kst": "23:06 KST",
+      "time_display": "09:06 ET / 22:06 BJ"
+    },
     {
       "id": "20261204220539590800",
       "title": "【CME“美联储观察”：美联储12月加息概率仍维持在92.6%】 12月4日讯，美国11…",
@@ -364,19 +379,6 @@
       "time_bj": "21:05 BJ",
       "time_kst": "22:05 KST",
       "time_display": "08:05 ET / 21:05 BJ"
-    },
-    {
-      "id": "20261204210325346800",
-      "title": "七天六板牛股澄清：昇腾服务器采购占比仅2.3% | 盘后公告精选",
-      "summary": "半导体巨头豪掷超84亿元拟收购一光电企业；老牌整车龙头以近22亿元出让子公司；华为概念人气股澄清昇腾服务器采购占比仅2.3%……今日盘后有哪些值得关注的公告？",
-      "keywords": [
-        "半导体"
-      ],
-      "pub_ts": 1796389405.0,
-      "time_et": "12-04 08:03 ET",
-      "time_bj": "21:03 BJ",
-      "time_kst": "22:03 KST",
-      "time_display": "08:03 ET / 21:03 BJ"
     }
   ],
   "ticker_news": {
@@ -3527,10 +3529,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Non-Farm Employment Change】· 距公布约 0 分钟（12-04 08:30 ET / 22:30 KST）",
-    "detail": "前值 165K ｜ 预期 92K ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Non-Farm Employment Change",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国11月非农就业人口变动(万人)】· 公布值 -0.6万人（前值 16.5万人 / 预期 9万人）",
+    "detail": "就业放缓低于预期（强化降息预期 · 关注衰退风险） · 12-04 08:30 ET / 22:30 KST",
+    "event_name": "美国11月非农就业人口变动(万人)",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-04",
