@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796414305.085,
-  "updated_at_et": "12-04 14:58 ET",
-  "updated_at_kst": "04:58 KST",
+  "updated_at_ts": 1796414364.585,
+  "updated_at_et": "12-04 14:59 ET",
+  "updated_at_kst": "04:59 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -1173,6 +1173,13 @@
         "pub_ts": 1796410325.0
       },
       {
+        "title": "Microsoft Stocks Fall 2.9% as OpenAI Revenue Report Clouds Its 27% Stake",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-fall-2-9-192519013.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 14:25 ET",
+        "pub_ts": 1796412319.0
+      },
+      {
         "title": "Billionaire Paul Tudor Jones’ Firm Cut Its Microsoft Shares 93.9% and Opened New SK hynix and Iridium Positions",
         "url": "https://247wallst.com/investing/2026/12/04/billionaire-paul-tudor-jones-firm-cut-its-microsoft-shares-93-9-and-opened-new-sk-hynix-and-iridium-positions/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1192,13 +1199,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 11:49 ET",
         "pub_ts": 1796402984.0
-      },
-      {
-        "title": "Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today’s Market",
-        "url": "https://finance.yahoo.com/m/ab741ddd-753f-3629-a770-be733b57a690/nvidia%2C-microsoft%2C-oracle%2C.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 11:46 ET",
-        "pub_ts": 1796402760.0
       }
     ],
     "GOOGL": [
@@ -1395,6 +1395,13 @@
         "pub_ts": 1796410325.0
       },
       {
+        "title": "Amazon prepares to launch drone delivery in Australia",
+        "url": "https://finance.yahoo.com/technology/articles/amazon-prepares-launch-drone-delivery-191914380.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 14:19 ET",
+        "pub_ts": 1796411954.0
+      },
+      {
         "title": "Amazon Stocks Move Lower as AWS Courts Korean Memory for Trainium4",
         "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stocks-move-lower-aws-190646301.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1414,13 +1421,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 12:45 ET",
         "pub_ts": 1796406326.0
-      },
-      {
-        "title": "Amazon cuts hundreds more jobs, hits popular reading platform",
-        "url": "https://www.thestreet.com/retail/amazon-cuts-hundreds-more-jobs-hits-popular-reading-platform-goodreads?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 12:17 ET",
-        "pub_ts": 1796404620.0
       }
     ],
     "PLTR": [
@@ -3455,29 +3455,29 @@
     "AVGO": 1796414058.6560972,
     "AMAT": 1796414058.6560972,
     "QCOM": 1796414058.6560972,
-    "MSFT": 1796412848.9010553,
-    "GOOGL": 1796412848.9010553,
+    "MSFT": 1796414364.5852928,
+    "GOOGL": 1796414364.5852928,
     "ASML": 1796414058.6560972,
     "KOSPI": 1796414058.6560972,
-    "META": 1796412848.9010553,
-    "AAPL": 1796412848.9010553,
-    "AMZN": 1796412848.9010553,
-    "PLTR": 1796412848.9010553,
-    "CRWV": 1796412848.9010553,
-    "NBIS": 1796412848.9010553,
-    "NOW": 1796412848.9010553,
-    "BE": 1796412848.9010553,
-    "APLD": 1796412848.9010553,
-    "VST": 1796412848.9010553,
-    "COHR": 1796412848.9010553,
-    "CRDO": 1796412848.9010553,
-    "MRVL": 1796412848.9010553,
-    "AXTI": 1796412848.9010553,
-    "AAOI": 1796412848.9010553,
-    "LITE": 1796412848.9010553,
-    "GLW": 1796412848.9010553,
+    "META": 1796414364.5852928,
+    "AAPL": 1796414364.5852928,
+    "AMZN": 1796414364.5852928,
+    "PLTR": 1796414364.5852928,
+    "CRWV": 1796414364.5852928,
+    "NBIS": 1796414364.5852928,
+    "NOW": 1796414364.5852928,
+    "BE": 1796414364.5852928,
+    "APLD": 1796414364.5852928,
+    "VST": 1796414364.5852928,
+    "COHR": 1796414364.5852928,
+    "CRDO": 1796414364.5852928,
+    "MRVL": 1796414364.5852928,
+    "AXTI": 1796414364.5852928,
+    "AAOI": 1796414364.5852928,
+    "LITE": 1796414364.5852928,
+    "GLW": 1796414364.5852928,
     "ASTS": 1796413411.8733208,
-    "FN": 1796412848.9010553,
+    "FN": 1796414364.5852928,
     "SPCX": 1796413411.8733208,
     "RKLB": 1796413411.8733208,
     "FLY": 1796413411.8733208,
@@ -3495,10 +3495,10 @@
     "FPS": 1796414058.6560972,
     "MU": 1796414058.6560972,
     "SKHY": 1796414058.6560972,
-    "WDC": 1796412848.9010553,
-    "STX": 1796412848.9010553,
-    "MSTR": 1796412848.9010553,
-    "SNDK": 1796412848.9010553,
+    "WDC": 1796414364.5852928,
+    "STX": 1796414364.5852928,
+    "MSTR": 1796414364.5852928,
+    "SNDK": 1796414364.5852928,
     "CRWD": 1796413040.2911558,
     "BTC-USD": 1796413040.2911558,
     "COIN": 1796413040.2911558,
