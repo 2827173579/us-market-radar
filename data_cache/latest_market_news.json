@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796390343.468,
-  "updated_at_et": "12-04 08:19 ET",
-  "updated_at_kst": "22:19 KST",
+  "updated_at_ts": 1796390600.009,
+  "updated_at_et": "12-04 08:23 ET",
+  "updated_at_kst": "22:23 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,13 +17,70 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "countdown_15m",
-      "minutes_left": 11,
+      "minutes_left": 7,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204212136141800",
+      "title": "【非农公布前 美联储12月加息的概率为87.5%】 12月4日讯，美国11月非农公布前，…",
+      "summary": "【非农公布前 美联储12月加息的概率为87.5%】 12月4日讯，美国11月非农公布前，据CME“美联储观察”：美联储12月维持利率不变的概率为0%，加息25个基点的概率为87.5%，累计加息50个基点的概率为12.5%。美联储到明年1月累计加息25个基点的概率23.2%，累计加息50个基点的概率为67.6%。",
+      "keywords": [
+        "美联储",
+        "加息",
+        "非农"
+      ],
+      "pub_ts": 1796390496.0,
+      "time_et": "12-04 08:21 ET",
+      "time_bj": "21:21 BJ",
+      "time_kst": "22:21 KST",
+      "time_display": "08:21 ET / 21:21 BJ"
+    },
+    {
+      "id": "20261204212030495800",
+      "title": "AI每年能为美国医疗节省3600亿美元？这位CEO断言不可能",
+      "summary": "AI能减少44%的放射科工作量，将住院时间缩短11%，每年有望为美国医疗体系节省3600亿美元。但这位医疗行业CEO认为，这场备受期待的降本革命不可能实现。",
+      "keywords": [
+        "AI"
+      ],
+      "pub_ts": 1796390430.0,
+      "time_et": "12-04 08:20 ET",
+      "time_bj": "21:20 BJ",
+      "time_kst": "22:20 KST",
+      "time_display": "08:20 ET / 21:20 BJ"
+    },
+    {
+      "id": "20261204212000002800",
+      "title": "美国11月季调后非农就业人口及失业率、平均时薪月率及年率、加拿大11月就业人数将于十分钟…",
+      "summary": "美国11月季调后非农就业人口及失业率、平均时薪月率及年率、加拿大11月就业人数将于十分钟后公布。",
+      "keywords": [
+        "非农"
+      ],
+      "pub_ts": 1796390400.0,
+      "time_et": "12-04 08:20 ET",
+      "time_bj": "21:20 BJ",
+      "time_kst": "22:20 KST",
+      "time_display": "08:20 ET / 21:20 BJ"
+    },
+    {
+      "id": "20261204211906550800",
+      "title": "美银警告：美股仍低估经济硬着陆风险",
+      "summary": "美银策略师认为，股票市场尚未充分计入经济硬着陆风险，资金流向也未显示全面出清迹象。在美联储停止加息及AI信用风险缓解前，他将保持防御姿态。点击查看…",
+      "keywords": [
+        "美联储",
+        "加息",
+        "AI",
+        "美股"
+      ],
+      "pub_ts": 1796390346.0,
+      "time_et": "12-04 08:19 ET",
+      "time_bj": "21:19 BJ",
+      "time_kst": "22:19 KST",
+      "time_display": "08:19 ET / 21:19 BJ"
+    },
     {
       "id": "20261204211336725800",
       "title": "整理：每日美股市场要闻速递（2026-12-04）",
@@ -316,63 +373,6 @@
       "time_bj": "17:51 BJ",
       "time_kst": "18:51 KST",
       "time_display": "04:51 ET / 17:51 BJ"
-    },
-    {
-      "id": "20261204174511748800",
-      "title": "整理：特朗普过去24小时都忙了什么？（2026-12-04）",
-      "summary": "1. 否认计划撤换赫格塞思，重申可以很快结束伊朗冲突 ——美国总统特朗普发文称：《华盛顿邮报》发表的有关我正寻求替换美国国防部长皮特·赫格塞思的报道纯属虚假，完全毫无根据。我们在委内瑞拉仅用一天就赢得了战争，目前正在狠狠打击伊朗，实施着海军历史上最出色的封锁行动，而且甚至没有动用大规模武力。我们可以非常迅速地结束这一切。 2. 批评挪威政治势力干预诺贝尔和平奖评选 ——美国总统特朗普发帖称：诺贝尔奖“负责人”刚刚被挪威立法者和政界人士罢免，这有力地证明，尽管诺贝尔委员会长期以来一直发表相反言论，但该委员会实际上具有很强的政治色彩，并受到政治势力的控制。 3. 签署能源及基础设施项目审批改革法案 ——当地时间12月3日，美国总统特朗普在内政部签署《2026年两党美国可负担性与就业法案》，旨在加快能源和相关基础设施项目建设。 4. 称沃什为其经济成就点赞，但暗示这是在为加息做铺垫 ——美国总统特朗普表示，他于当地时间周四上午接到美联储主席沃什的电话，沃什谈及该国经济的强劲表现和就业数据。“他说：‘先生，我必须告诉您，您在这个国家所创造的一切，是100年来前所未有的。’”特朗普打趣道：“不过，不妙的是，他会说：‘好吧，现在我们必须加息了。’”特朗普还表示，美国应该降息。 5. 发“80星上将”联名信，督促拨付国防资金 ——美国总统特朗普在社媒发布其宣称的美国历史上第一封“80星上将”联名信（二十位四星上将/海军上将）。特朗普还表示，美国军方所有领导人都一致认为，我们需要立即获得国防拨款，且金额应达到最高限额。 6. 暗示其对黄仁勋的支持并非没有限度 ——据纽约时报报道，当地时间周四，在美国国会山举行的一场持续数小时的听证会上，两党参议员均对黄仁勋提出严厉质询。特朗普随后释放信号，表明自己对黄仁勋的支持并非没有限度。 7. 其AI工作组敲定前沿模型企业首批安全管控期限 ——据美国财经媒体Semafor报道，特朗普政府人工智能工作组负责人周四同意，为其与前沿AI模型企业达成的非约束性协议中的两项核心目标设定正式期限。此次会议邀请了白宫AI承诺书的签署方代表参加，包括SpaceX、谷歌、Meta、英伟达、OpenAI和Anthropic。 8. 警告英国勿对流媒体征收16亿英镑费用 ——据英国《每日电讯报》报道，特朗普政府已警告英国首相安迪·伯纳姆，反对其计划向流媒体服务征收16亿英镑费用，以资助英国广播公司（BBC）。 9. 再次敦促让黄仁勋回归正常工作 ——美国总统特朗普发文，批评民主党参议员伊丽莎白·沃伦和理查德·布卢门撒尔对英伟达CEO黄仁勋的质询，并表示：“对英伟达及其领导层的调查应该严肃、严格且简明扼要。但如果没有发现任何重大问题，就应该结束调查，让黄先生回去做他最擅长的事情。”",
-      "keywords": [
-        "美联储",
-        "降息",
-        "加息",
-        "英伟达",
-        "特朗普",
-        "OpenAI"
-      ],
-      "pub_ts": 1796377511.0,
-      "time_et": "12-04 04:45 ET",
-      "time_bj": "17:45 BJ",
-      "time_kst": "18:45 KST",
-      "time_display": "04:45 ET / 17:45 BJ"
-    },
-    {
-      "id": "20261204173953809800",
-      "title": "麦格理看空2027年油市：美伊即便“不战不和”，布油均价也将跌向78美元",
-      "summary": "尽管美伊依然寸步不让，霍尔木兹海峡的袭击阴云也未散去，但大宗商品巨头已经开始为“原油过剩”定价……点击查看...",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796377193.0,
-      "time_et": "12-04 04:39 ET",
-      "time_bj": "17:39 BJ",
-      "time_kst": "18:39 KST",
-      "time_display": "04:39 ET / 17:39 BJ"
-    },
-    {
-      "id": "20261204173520716800",
-      "title": "【美、布两油日内跌超2%】 12月4日讯，WTI原油日内跌幅达2.00%，现报82.66…",
-      "summary": "【美、布两油日内跌超2%】 12月4日讯，WTI原油日内跌幅达2.00%，现报82.66美元/桶。布伦特原油日内下跌2.1%，现报90.82美元/桶。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796376920.0,
-      "time_et": "12-04 04:35 ET",
-      "time_bj": "17:35 BJ",
-      "time_kst": "18:35 KST",
-      "time_display": "04:35 ET / 17:35 BJ"
-    },
-    {
-      "id": "20261204171351244800",
-      "title": "布伦特原油回落至91美元/桶下方，日内跌2.00%。WTI原油日内下跌1.8%，现报82…",
-      "summary": "布伦特原油回落至91美元/桶下方，日内跌2.00%。WTI原油日内下跌1.8%，现报82.81美元/桶。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796375631.0,
-      "time_et": "12-04 04:13 ET",
-      "time_bj": "17:13 BJ",
-      "time_kst": "18:13 KST",
-      "time_display": "04:13 ET / 17:13 BJ"
     }
   ],
   "ticker_news": {
@@ -1155,11 +1155,18 @@
     ],
     "MSFT": [
       {
-        "title": "Bill Gates warns Congress AI will soon beat people at most tasks and erase many jobs for good",
-        "url": "https://finance.yahoo.com/technology/article/bill-gates-warns-congress-ai-will-soon-beat-people-at-most-tasks-and-erase-many-jobs-for-good-080200172.html?.tsrc=rss",
+        "title": "martinwolf Advises Work 365 in Sale to Aries Global",
+        "url": "https://finance.yahoo.com/technology/ai/articles/martinwolf-advises-365-sale-aries-130000673.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 03:02 ET",
-        "pub_ts": 1796371320.0
+        "time": "12-04 08:00 ET",
+        "pub_ts": 1796389200.0
+      },
+      {
+        "title": "Amazon Just Challenged Microsoft's Suite of Office Products With a New AI-Powered Solution. Can It Displace Microsoft's Seemingly Unbreakable Grip in the Space?",
+        "url": "https://www.fool.com/investing/2026/12/04/amazon-challenge-microsoft-suite-office-new-ai-solution-displace-microsoft-unbreakable-grip/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 07:50 ET",
+        "pub_ts": 1796388602.0
       },
       {
         "title": "King Charles Gathers Nvidia, Anthropic in Push for AI Guardrails",
@@ -1181,13 +1188,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 07:12 ET",
         "pub_ts": 1796386349.0
-      },
-      {
-        "title": "Cloudflare Stocks Jump 11.54% After Joining Big Tech's Post-Quantum Call",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-stocks-jump-11-54-121124434.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:11 ET",
-        "pub_ts": 1796386284.0
       }
     ],
     "GOOGL": [
@@ -1340,6 +1340,13 @@
     ],
     "AAPL": [
       {
+        "title": "Apple and Nvidia Can't Make Their Chips Without This Foundry Company. Here's Why Its Stock Could Soar.",
+        "url": "https://www.fool.com/investing/2026/12/04/apple-and-nvidia-can-t-make-their-chips-without-this-foundry-company-here-s-why-its-stock-could-soar/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 07:55 ET",
+        "pub_ts": 1796388902.0
+      },
+      {
         "title": "Own Apple Stock? What Should You Be Watching Now?",
         "url": "https://www.trefis.com/stock/aapl/articles/631374/own-apple-stock-what-should-you-be-watching-now/2026-12-04?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1366,16 +1373,16 @@
         "source": "Yahoo Finance",
         "time": "12-04 07:13 ET",
         "pub_ts": 1796386400.0
-      },
-      {
-        "title": "US Department of State Reportedly Concerned Over UK Government Proposal to Extend BBC Licensing Fee to Streaming Platforms",
-        "url": "https://finance.yahoo.com/media-advertising/articles/us-department-state-reportedly-concerned-115637722.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 06:56 ET",
-        "pub_ts": 1796385397.0
       }
     ],
     "AMZN": [
+      {
+        "title": "Amazon Just Challenged Microsoft's Suite of Office Products With a New AI-Powered Solution. Can It Displace Microsoft's Seemingly Unbreakable Grip in the Space?",
+        "url": "https://www.fool.com/investing/2026/12/04/amazon-challenge-microsoft-suite-office-new-ai-solution-displace-microsoft-unbreakable-grip/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 07:50 ET",
+        "pub_ts": 1796388602.0
+      },
       {
         "title": "King Charles Gathers Nvidia, Anthropic in Push for AI Guardrails",
         "url": "https://finance.yahoo.com/technology/ai/articles/king-charles-gathers-nvidia-anthropic-123140776.html?.tsrc=rss",
@@ -1403,13 +1410,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 07:11 ET",
         "pub_ts": 1796386284.0
-      },
-      {
-        "title": "US Department of State Reportedly Concerned Over UK Government Proposal to Extend BBC Licensing Fee to Streaming Platforms",
-        "url": "https://finance.yahoo.com/media-advertising/articles/us-department-state-reportedly-concerned-115637722.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 06:56 ET",
-        "pub_ts": 1796385397.0
       }
     ],
     "PLTR": [
@@ -1636,6 +1636,13 @@
     ],
     "VST": [
       {
+        "title": "What Would A Texas Data Center Slowdown Do To Vistra Stock?",
+        "url": "https://www.trefis.com/stock/vst/articles/631386/what-would-a-texas-data-center-slowdown-do-to-vistra-stock/2026-12-04?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 07:44 ET",
+        "pub_ts": 1796388268.0
+      },
+      {
         "title": "George Soros, David Tepper and 2 Other Famous Investors Own Vistra. Here’s Who Sold Recently",
         "url": "https://www.tikr.com/blog/george-soros-david-tepper-and-2-other-famous-investors-own-vistra-heres-who-sold-recently?ref=yahoofinance&tlnk=yf-261204-3fwg789c&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1662,13 +1669,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 08:00 ET",
         "pub_ts": 1796302800.0
-      },
-      {
-        "title": "Why Has Vistra Gone Quiet On This Business?",
-        "url": "https://www.trefis.com/stock/vst/articles/630988/why-has-vistra-gone-quiet-on-this-business/2026-12-03?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 07:31 ET",
-        "pub_ts": 1796301084.0
       }
     ],
     "COHR": [
@@ -1710,6 +1710,13 @@
     ],
     "CRDO": [
       {
+        "title": "Can OmniConnect Become Credo's Third Billion-Dollar Franchise?",
+        "url": "https://finance.yahoo.com/technology/articles/omniconnect-become-credos-third-billion-121300705.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 07:13 ET",
+        "pub_ts": 1796386380.0
+      },
+      {
         "title": "Credo Technology Group Holding And 2 Other Undervalued Tech Stocks",
         "url": "https://finance.yahoo.com/technology/articles/credo-technology-group-holding-2-081347166.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1736,13 +1743,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 17:50 ET",
         "pub_ts": 1796338227.0
-      },
-      {
-        "title": "One Under-the-Radar AI Stock Could Surprise Investors Over the Next 5 Years",
-        "url": "https://247wallst.com/investing/2026/12/03/one-under-the-radar-ai-stock-could-surprise-investors-over-the-next-5-years/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 12:03 ET",
-        "pub_ts": 1796317418.0
       }
     ],
     "MRVL": [
@@ -2716,6 +2716,13 @@
         "pub_ts": 1796386359.0
       },
       {
+        "title": "Musk Says “Ur Btc Is Safe (for Now).” Bitcoin Fell 11% Anyway, and Strategy Carries the Risk",
+        "url": "https://www.tikr.com/blog/musk-says-ur-btc-is-safe-for-now-bitcoin-fell-11-anyway-and-strategy-carries-the-risk?ref=yahoofinance&tlnk=yf-261204-5mpc822g&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 07:06 ET",
+        "pub_ts": 1796385998.0
+      },
+      {
         "title": "Metaplanet May Sell 6,600 Bitcoin: Is It Following Strategy's Playbook or Panicking?",
         "url": "https://beincrypto.com/metaplanet-may-sell-bitcoin-strategy/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2735,16 +2742,16 @@
         "source": "Yahoo Finance",
         "time": "12-03 20:39 ET",
         "pub_ts": 1796348375.0
-      },
-      {
-        "title": "Stock Market Today, Dec. 3: Strategy Stock Crashes 15% as Bitcoin Tumbles and New Risks Emerge",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-strategy-stock-crashes-15-as-bitcoin-tumbles-and-new-risks-emerge/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 17:16 ET",
-        "pub_ts": 1796336201.0
       }
     ],
     "SNDK": [
+      {
+        "title": "Sandisk’s CEO Calls Entering NAND “Relatively Impossible.” That’s His Answer to Cracking Spot Prices",
+        "url": "https://www.tikr.com/blog/sandisks-ceo-calls-entering-nand-relatively-impossible-thats-his-answer-to-cracking-spot-prices?ref=yahoofinance&tlnk=yf-261204-6p95g2gr&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 07:16 ET",
+        "pub_ts": 1796386583.0
+      },
       {
         "title": "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street",
         "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-micron-stocks-tumble-112516509.html?.tsrc=rss",
@@ -2772,13 +2779,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 14:33 ET",
         "pub_ts": 1796326405.0
-      },
-      {
-        "title": "SanDisk’s 2027 Setup: Why a $15.5B Buyback Could Send This $90 Stock Past $200",
-        "url": "https://247wallst.com/investing/2026/12/03/sandisks-2027-setup-why-a-15-5b-buyback-could-send-this-90-stock-past-200/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 12:45 ET",
-        "pub_ts": 1796319919.0
       }
     ],
     "CRWD": [
@@ -3444,29 +3444,29 @@
     "AVGO": 1796390194.7958457,
     "AMAT": 1796390194.7958457,
     "QCOM": 1796390194.7958457,
-    "MSFT": 1796388929.658737,
-    "GOOGL": 1796388929.658737,
+    "MSFT": 1796390600.0086613,
+    "GOOGL": 1796390600.0086613,
     "ASML": 1796390194.7958457,
     "KOSPI": 1796390194.7958457,
-    "META": 1796388929.658737,
-    "AAPL": 1796388929.658737,
-    "AMZN": 1796388929.658737,
-    "PLTR": 1796388929.658737,
-    "CRWV": 1796388929.658737,
-    "NBIS": 1796388929.658737,
-    "NOW": 1796388929.658737,
-    "BE": 1796388929.658737,
-    "APLD": 1796388929.658737,
-    "VST": 1796388929.658737,
-    "COHR": 1796388929.658737,
-    "CRDO": 1796388929.658737,
-    "MRVL": 1796388929.658737,
-    "AXTI": 1796388929.658737,
-    "AAOI": 1796388929.658737,
-    "LITE": 1796388929.658737,
-    "GLW": 1796388929.658737,
+    "META": 1796390600.0086613,
+    "AAPL": 1796390600.0086613,
+    "AMZN": 1796390600.0086613,
+    "PLTR": 1796390600.0086613,
+    "CRWV": 1796390600.0086613,
+    "NBIS": 1796390600.0086613,
+    "NOW": 1796390600.0086613,
+    "BE": 1796390600.0086613,
+    "APLD": 1796390600.0086613,
+    "VST": 1796390600.0086613,
+    "COHR": 1796390600.0086613,
+    "CRDO": 1796390600.0086613,
+    "MRVL": 1796390600.0086613,
+    "AXTI": 1796390600.0086613,
+    "AAOI": 1796390600.0086613,
+    "LITE": 1796390600.0086613,
+    "GLW": 1796390600.0086613,
     "ASTS": 1796389550.5887158,
-    "FN": 1796388929.658737,
+    "FN": 1796390600.0086613,
     "SPCX": 1796389550.5887158,
     "RKLB": 1796389550.5887158,
     "FLY": 1796389550.5887158,
@@ -3484,10 +3484,10 @@
     "FPS": 1796390194.7958457,
     "MU": 1796390194.7958457,
     "SKHY": 1796390194.7958457,
-    "WDC": 1796388929.658737,
-    "STX": 1796388929.658737,
-    "MSTR": 1796388929.658737,
-    "SNDK": 1796388929.658737,
+    "WDC": 1796390600.0086613,
+    "STX": 1796390600.0086613,
+    "MSTR": 1796390600.0086613,
+    "SNDK": 1796390600.0086613,
     "CRWD": 1796389329.7669442,
     "BTC-USD": 1796389329.7669442,
     "COIN": 1796389329.7669442,
@@ -3524,10 +3524,10 @@
   },
   "calendar_banner": {
     "level": "countdown_15m",
-    "headline": "⚠️ 宏观防插针预警：距离【美国11月非农就业人口变动(万人)】公布还有 11 分钟，盘口极易上下剧烈插针，暂停左侧盲目挂单！",
+    "headline": "⚠️ 宏观防插针预警：距离【美国11月非农就业人口变动(万人)】公布还有 7 分钟，盘口极易上下剧烈插针，暂停左侧盲目挂单！",
     "detail": "公布时间 12-04 08:30 ET / 22:30 KST ｜ 前值 16.5万人 · 预期 9万人",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 11,
+    "minutes_left": 7,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
