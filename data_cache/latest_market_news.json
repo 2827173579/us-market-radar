@@ -1,29 +1,43 @@
 {
-  "updated_at_ts": 1796361548.979,
+  "updated_at_ts": 1796361590.3,
   "updated_at_et": "12-04 00:19 ET",
   "updated_at_kst": "14:19 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Non-Farm Employment Change_2026-12-04T08:30:00-05:00",
-      "name": "美国Non-Farm Employment Change",
-      "country": "USD",
+      "event_id": "1599869",
+      "name": "美国11月非农就业人口变动(万人)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796391000.0,
       "pub_time_et": "12-04 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "165K",
-      "forecast": "92K",
+      "previous": "16.5万人",
+      "forecast": "9万人",
       "actual": "待公布",
-      "unit": "",
+      "unit": "万人",
       "status": "upcoming",
       "minutes_left": 491,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204131851092800",
+      "title": "现货白银日内大跌4%，现报44.08美元/盎司。现货黄金跌超1.5%，日内跌超60美元。",
+      "summary": "现货白银日内大跌4%，现报44.08美元/盎司。现货黄金跌超1.5%，日内跌超60美元。",
+      "keywords": [
+        "现货黄金",
+        "黄金"
+      ],
+      "pub_ts": 1796361531.0,
+      "time_et": "12-04 00:18 ET",
+      "time_bj": "13:18 BJ",
+      "time_kst": "14:18 KST",
+      "time_display": "00:18 ET / 13:18 BJ"
+    },
     {
       "id": "20261204125325740800",
       "title": "黄金重返5000美元没那么快？美银下调2027年金价预测，白银前景更谨慎",
@@ -358,19 +372,6 @@
       "time_bj": "09:30 BJ",
       "time_kst": "10:30 KST",
       "time_display": "20:30 ET / 09:30 BJ"
-    },
-    {
-      "id": "20261204091440285800",
-      "title": "黄仁勋丑闻持续冲击员工士气，英伟达加码特别股票奖励，急于留住核心人才",
-      "summary": "黄仁勋个人丑闻和国会调查持续发酵，英伟达内部气氛逐渐降温。公司正向部分员工发放归属期仅两年的特别股票奖励，并提前兑现另一项股权奖励，以降低人才流失风险。点击查看",
-      "keywords": [
-        "英伟达"
-      ],
-      "pub_ts": 1796346880.0,
-      "time_et": "12-03 20:14 ET",
-      "time_bj": "09:14 BJ",
-      "time_kst": "10:14 KST",
-      "time_display": "20:14 ET / 09:14 BJ"
     }
   ],
   "ticker_news": {
@@ -3522,9 +3523,9 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Non-Farm Employment Change】· 距公布约 491 分钟（12-04 08:30 ET / 22:30 KST）",
-    "detail": "前值 165K ｜ 预期 92K ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Non-Farm Employment Change",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 491 分钟（12-04 08:30 ET / 22:30 KST）",
+    "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国11月非农就业人口变动(万人)",
     "minutes_left": 491,
     "opex_shield": {
       "date": "2026-12-04",
