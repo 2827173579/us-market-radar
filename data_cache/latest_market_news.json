@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796415686.277,
-  "updated_at_et": "12-04 15:21 ET",
-  "updated_at_kst": "05:21 KST",
+  "updated_at_ts": 1796415896.188,
+  "updated_at_et": "12-04 15:24 ET",
+  "updated_at_kst": "05:24 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -24,6 +24,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261205042226248800",
+      "title": "美国总统特朗普：我们必须降低利率。",
+      "summary": "美国总统特朗普：我们必须降低利率。",
+      "keywords": [
+        "特朗普"
+      ],
+      "pub_ts": 1796415746.0,
+      "time_et": "12-04 15:22 ET",
+      "time_bj": "04:22 BJ",
+      "time_kst": "05:22 KST",
+      "time_display": "15:22 ET / 04:22 BJ"
+    },
     {
       "id": "20261205030947061800",
       "title": "市场消息：OpenAI要求员工上市前要将营收作为核心目标。",
@@ -369,21 +382,6 @@
       "time_bj": "22:08 BJ",
       "time_kst": "23:08 KST",
       "time_display": "09:08 ET / 22:08 BJ"
-    },
-    {
-      "id": "20261204220646690800",
-      "title": "受英伟达(NVDA.O)股价盘前下跌影响，标普500指数期货和纳斯达克100指数期货扩大…",
-      "summary": "受英伟达(NVDA.O)股价盘前下跌影响，标普500指数期货和纳斯达克100指数期货扩大跌势，现分别跌0.5%和1.7%。此前有报道称英伟达将推迟提交10-Q报告。",
-      "keywords": [
-        "英伟达",
-        "纳斯达克",
-        "标普"
-      ],
-      "pub_ts": 1796393206.0,
-      "time_et": "12-04 09:06 ET",
-      "time_bj": "22:06 BJ",
-      "time_kst": "23:06 KST",
-      "time_display": "09:06 ET / 22:06 BJ"
     }
   ],
   "ticker_news": {
@@ -1217,6 +1215,13 @@
         "pub_ts": 1796411146.0
       },
       {
+        "title": "Google Drops the Biggest Clue Yet That It Is Bringing Ads to Gemini",
+        "url": "https://finance.yahoo.com/m/ba16b9a0-fc84-3473-b214-73b94c013aa1/google-drops-the-biggest-clue.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 14:03 ET",
+        "pub_ts": 1796410980.0
+      },
+      {
         "title": "Could Satoshi’s Bitcoin Become the Market’s Biggest Supply Shock? What Happens to BTC if the Estimated 1.1 Million Coins Are Stolen?",
         "url": "https://247wallst.com/investing/cryptocurrency/2026/12/04/could-satoshis-bitcoin-become-the-markets-biggest-supply-shock-what-happens-to-btc-if-the-estimated-1-1-million-coins-are-stolen/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1229,13 +1234,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 12:48 ET",
         "pub_ts": 1796406530.0
-      },
-      {
-        "title": "Billionaires Sold Alphabet and Piled Into Amazon and Oracle—Why Search Is Losing the Institutional Crowd",
-        "url": "https://247wallst.com/investing/2026/12/04/billionaires-sold-alphabet-and-piled-into-amazon-and-oracle-why-search-is-losing-the-institutional-crowd/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 12:45 ET",
-        "pub_ts": 1796406326.0
       }
     ],
     "ASML": [
@@ -1395,6 +1393,13 @@
         "pub_ts": 1796410325.0
       },
       {
+        "title": "$1,000 Invested in Amazon at Its IPO Is Worth This Much Today",
+        "url": "https://www.fool.com/investing/2026/12/04/1000-invested-in-amazon-at-its-ipo-is-worth-this-much-today/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 14:50 ET",
+        "pub_ts": 1796413802.0
+      },
+      {
         "title": "Amazon prepares to launch drone delivery in Australia",
         "url": "https://finance.yahoo.com/technology/articles/amazon-prepares-launch-drone-delivery-191914380.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1414,13 +1419,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 13:03 ET",
         "pub_ts": 1796407438.0
-      },
-      {
-        "title": "Billionaires Sold Alphabet and Piled Into Amazon and Oracle—Why Search Is Losing the Institutional Crowd",
-        "url": "https://247wallst.com/investing/2026/12/04/billionaires-sold-alphabet-and-piled-into-amazon-and-oracle-why-search-is-losing-the-institutional-crowd/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 12:45 ET",
-        "pub_ts": 1796406326.0
       }
     ],
     "PLTR": [
@@ -3455,29 +3453,29 @@
     "AVGO": 1796415567.20084,
     "AMAT": 1796415567.20084,
     "QCOM": 1796415567.20084,
-    "MSFT": 1796414364.5852928,
-    "GOOGL": 1796414364.5852928,
+    "MSFT": 1796415896.187566,
+    "GOOGL": 1796415896.187566,
     "ASML": 1796415567.20084,
     "KOSPI": 1796415567.20084,
-    "META": 1796414364.5852928,
-    "AAPL": 1796414364.5852928,
-    "AMZN": 1796414364.5852928,
-    "PLTR": 1796414364.5852928,
-    "CRWV": 1796414364.5852928,
-    "NBIS": 1796414364.5852928,
-    "NOW": 1796414364.5852928,
-    "BE": 1796414364.5852928,
-    "APLD": 1796414364.5852928,
-    "VST": 1796414364.5852928,
-    "COHR": 1796414364.5852928,
-    "CRDO": 1796414364.5852928,
-    "MRVL": 1796414364.5852928,
-    "AXTI": 1796414364.5852928,
-    "AAOI": 1796414364.5852928,
-    "LITE": 1796414364.5852928,
-    "GLW": 1796414364.5852928,
+    "META": 1796415896.187566,
+    "AAPL": 1796415896.187566,
+    "AMZN": 1796415896.187566,
+    "PLTR": 1796415896.187566,
+    "CRWV": 1796415896.187566,
+    "NBIS": 1796415896.187566,
+    "NOW": 1796415896.187566,
+    "BE": 1796415896.187566,
+    "APLD": 1796415896.187566,
+    "VST": 1796415896.187566,
+    "COHR": 1796415896.187566,
+    "CRDO": 1796415896.187566,
+    "MRVL": 1796415896.187566,
+    "AXTI": 1796415896.187566,
+    "AAOI": 1796415896.187566,
+    "LITE": 1796415896.187566,
+    "GLW": 1796415896.187566,
     "ASTS": 1796414920.061552,
-    "FN": 1796414364.5852928,
+    "FN": 1796415896.187566,
     "SPCX": 1796414920.061552,
     "RKLB": 1796414920.061552,
     "FLY": 1796414920.061552,
@@ -3495,10 +3493,10 @@
     "FPS": 1796415567.20084,
     "MU": 1796415567.20084,
     "SKHY": 1796415567.20084,
-    "WDC": 1796414364.5852928,
-    "STX": 1796414364.5852928,
-    "MSTR": 1796414364.5852928,
-    "SNDK": 1796414364.5852928,
+    "WDC": 1796415896.187566,
+    "STX": 1796415896.187566,
+    "MSTR": 1796415896.187566,
+    "SNDK": 1796415896.187566,
     "CRWD": 1796414667.774196,
     "BTC-USD": 1796414667.774196,
     "COIN": 1796414667.774196,

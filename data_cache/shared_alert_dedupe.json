@@ -7834,11 +7834,11 @@
     },
     "2026-12-04:BLUE_BAND:SPY:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796414780.220351
+      "ts": 1796415915.471756
     },
     "2026-12-04:BLUE_BAND:SQQQ:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796414748.9572377
+      "ts": 1796415799.7881477
     },
     "2026-12-04:SR_ANCHOR:SOXX:S2:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -7846,7 +7846,7 @@
     },
     "2026-12-04:BLUE_BAND:SQQQ:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796415018.5947957
+      "ts": 1796415878.3806586
     },
     "2026-12-04:BLUE_BAND:QQQ:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
@@ -7982,7 +7982,7 @@
     },
     "2026-12-04:SR_ANCHOR:SOXX:S2:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
-      "ts": 1796396610.9837952
+      "ts": 1796415858.61602
     },
     "2026-12-04:BLUE_BAND:SMH:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
@@ -8142,11 +8142,11 @@
     },
     "2026-12-04:BLUE_BAND:TQQQ:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796414814.6542225
+      "ts": 1796415814.8745062
     },
     "2026-12-04:BLUE_BAND:TQQQ:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796414780.9720693
+      "ts": 1796415798.759898
     },
     "2026-12-04:AMZN/QQQ:5M_ENTRY": {
       "device": "PC",
@@ -8335,9 +8335,21 @@
     "2026-12-04:DEFENSIVE_FLIGHT:red:+10.4": {
       "device": "PC",
       "ts": 1796414684.4464524
+    },
+    "2026-12-04:SR_ANCHOR:SQQQ:R2:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796415880.1666625
+    },
+    "JIN10_FLASH:20261205042226248800": {
+      "device": "PC",
+      "ts": 1796415913.8921149
+    },
+    "2026-12-04:DEFENSIVE_FLIGHT:red:+11.3": {
+      "device": "PC",
+      "ts": 1796415914.5628579
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796415653.0203295,
-  "updated_at": "2026-12-04T20:20:53.020389+00:00"
+  "last_heartbeat_ts": 1796415705.3639,
+  "updated_at": "2026-12-04T20:25:15.471808+00:00"
 }
