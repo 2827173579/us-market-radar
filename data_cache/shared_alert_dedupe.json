@@ -7235,9 +7235,13 @@
     "2026-12-04:SR_ANCHOR:SAMSUNG:S2:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796361410.268405
+    },
+    "JIN10_FLASH:20261204131851092800": {
+      "device": "PC",
+      "ts": 1796361607.194472
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796361574.8728678,
-  "updated_at": "2026-12-04T05:19:34.872917+00:00"
+  "last_heartbeat_ts": 1796361614.8778186,
+  "updated_at": "2026-12-04T05:20:14.877865+00:00"
 }
