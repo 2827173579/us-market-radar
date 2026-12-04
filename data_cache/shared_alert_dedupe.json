@@ -7830,7 +7830,7 @@
     },
     "2026-12-04:SR_ANCHOR:SMH:S2:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
-      "ts": 1796395523.539806
+      "ts": 1796404147.4653256
     },
     "2026-12-04:BLUE_BAND:SPY:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
@@ -8246,6 +8246,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796404099.468261,
-  "updated_at": "2026-12-04T17:08:21.346116+00:00"
+  "last_heartbeat_ts": 1796404156.275302,
+  "updated_at": "2026-12-04T17:09:16.275359+00:00"
 }
