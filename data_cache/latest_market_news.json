@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796373582.905,
-  "updated_at_et": "12-04 03:39 ET",
-  "updated_at_kst": "17:39 KST",
+  "updated_at_ts": 1796373625.074,
+  "updated_at_et": "12-04 03:40 ET",
+  "updated_at_kst": "17:40 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 291,
+      "minutes_left": 290,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -3124,13 +3124,6 @@
     ],
     "JPM": [
       {
-        "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-        "url": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 11:33 ET",
-        "pub_ts": 1796315597.0
-      },
-      {
         "title": "JPMorgan Sees Near-Term Bitcoin and Gold Recovery as Momentum Traders Cover Shorts",
         "url": "https://www.cryptoprowl.com/releases/jpmorgan-sees-near-term-bitcoin-and-gold-recovery-as-momentum-traders-cover-shorts-8216?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3157,6 +3150,13 @@
         "source": "Yahoo Finance",
         "time": "12-03 16:45 ET",
         "pub_ts": 1796334302.0
+      },
+      {
+        "title": "JPMorgan (JPM) Has Been Hard to Ignore as Hedge Funds Remained Keen on Dow Jones Stocks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-jpm-hard-ignore-hedge-213029090.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 16:30 ET",
+        "pub_ts": 1796333429.0
       }
     ],
     "WMT": [
@@ -3235,13 +3235,6 @@
     ],
     "PEP": [
       {
-        "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-        "url": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 11:33 ET",
-        "pub_ts": 1796315597.0
-      },
-      {
         "title": "PepsiCo (PEP): Elliott’s Turnaround Push Faces a Profitability Test",
         "url": "https://finance.yahoo.com/markets/stocks/articles/pepsico-pep-elliott-turnaround-push-040502684.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3254,6 +3247,13 @@
         "source": "Yahoo Finance",
         "time": "12-03 12:28 ET",
         "pub_ts": 1796318921.0
+      },
+      {
+        "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+        "url": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 11:33 ET",
+        "pub_ts": 1796315597.0
       },
       {
         "title": "Why Is Everyone Ignoring PepsiCo's High Cash Yield?",
@@ -3431,14 +3431,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796372124.1579628,
-    "IWM": 1796372124.1579628,
-    "SOXX": 1796372124.1579628,
-    "SPY": 1796372124.1579628,
+    "DIA": 1796373625.0743992,
+    "IWM": 1796373625.0743992,
+    "SOXX": 1796373625.0743992,
+    "SPY": 1796373625.0743992,
     "QQQ": 1796372757.6914806,
-    "KORU": 1796372124.1579628,
-    "SOXL": 1796372124.1579628,
-    "SMH": 1796372124.1579628,
+    "KORU": 1796373625.0743992,
+    "SOXL": 1796373625.0743992,
+    "SMH": 1796373625.0743992,
     "KSTR": 1796372757.6914806,
     "TLT": 1796372757.6914806,
     "SQQQ": 1796372757.6914806,
@@ -3473,12 +3473,12 @@
     "AAOI": 1796373091.7701173,
     "LITE": 1796373091.7701173,
     "GLW": 1796373091.7701173,
-    "ASTS": 1796372124.1579628,
+    "ASTS": 1796373625.0743992,
     "FN": 1796373091.7701173,
-    "SPCX": 1796372124.1579628,
-    "RKLB": 1796372124.1579628,
-    "FLY": 1796372124.1579628,
-    "LUNR": 1796372124.1579628,
+    "SPCX": 1796373625.0743992,
+    "RKLB": 1796373625.0743992,
+    "FLY": 1796373625.0743992,
+    "LUNR": 1796373625.0743992,
     "NASA": 1796372244.8901248,
     "KO": 1796372244.8901248,
     "INTC": 1796372244.8901248,
@@ -3500,21 +3500,21 @@
     "BTC-USD": 1796373328.3834548,
     "COIN": 1796373328.3834548,
     "LLY": 1796373328.3834548,
-    "ORCL": 1796372124.1579628,
+    "ORCL": 1796373625.0743992,
     "MRNA": 1796373328.3834548,
-    "MCD": 1796372124.1579628,
-    "NKE": 1796372124.1579628,
-    "V": 1796372124.1579628,
-    "JPM": 1796372124.1579628,
-    "WMT": 1796372124.1579628,
-    "XOM": 1796372124.1579628,
-    "PEP": 1796372124.1579628,
-    "CAT": 1796372124.1579628,
+    "MCD": 1796373625.0743992,
+    "NKE": 1796373625.0743992,
+    "V": 1796373625.0743992,
+    "JPM": 1796373625.0743992,
+    "WMT": 1796373625.0743992,
+    "XOM": 1796373625.0743992,
+    "PEP": 1796373625.0743992,
+    "CAT": 1796373625.0743992,
     "ANT": 1796372757.6914806,
-    "XAUUSD": 1796372124.1579628,
-    "TQQQ": 1796372124.1579628,
-    "SKHYNIX": 1796372124.1579628,
-    "SAMSUNG": 1796372124.1579628
+    "XAUUSD": 1796373625.0743992,
+    "TQQQ": 1796373625.0743992,
+    "SKHYNIX": 1796373625.0743992,
+    "SAMSUNG": 1796373625.0743992
   },
   "opex_shield": {
     "date": "2026-12-04",
@@ -3532,10 +3532,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 291 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 290 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 291,
+    "minutes_left": 290,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
