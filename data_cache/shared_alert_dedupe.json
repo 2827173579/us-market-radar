@@ -6919,9 +6919,21 @@
     "2026-12-04:SR_ANCHOR:BTC-USD:S2:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796344356.4138072
+    },
+    "2026-12-04:BLUE_BAND:SAMSUNG:BREAK_ABOVE_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796344514.9648955
+    },
+    "2026-12-03:GLW/BTC-USD:5M_ENTRY+STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796344518.6819756
+    },
+    "2026-12-04:BLUE_BAND:SAMSUNG:FALL_BELOW_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796344521.4429715
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796344365.7752376,
-  "updated_at": "2026-12-04T00:33:58.495951+00:00"
+  "last_heartbeat_ts": 1796344450.1650321,
+  "updated_at": "2026-12-04T00:35:21.443020+00:00"
 }
