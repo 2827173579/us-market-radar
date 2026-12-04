@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796388036.186,
-  "updated_at_et": "12-04 07:40 ET",
-  "updated_at_kst": "21:40 KST",
+  "updated_at_ts": 1796388126.998,
+  "updated_at_et": "12-04 07:42 ET",
+  "updated_at_kst": "21:42 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Non-Farm Employment Change_2026-12-04T08:30:00-05:00",
-      "name": "美国Non-Farm Employment Change",
-      "country": "USD",
+      "event_id": "1599869",
+      "name": "美国11月非农就业人口变动(万人)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796391000.0,
       "pub_time_et": "12-04 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "165K",
-      "forecast": "92K",
+      "previous": "16.5万人",
+      "forecast": "9万人",
       "actual": "待公布",
-      "unit": "",
+      "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 50,
+      "minutes_left": 48,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -2345,6 +2345,13 @@
     ],
     "DELL": [
       {
+        "title": "Why Dell Could Be the Best AI Infrastructure Stock for 2027",
+        "url": "https://www.fool.com/investing/2026/12/04/why-dell-could-be-the-best-ai-infrastructure-stock-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 07:10 ET",
+        "pub_ts": 1796386202.0
+      },
+      {
         "title": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks",
         "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-could-lift-091342724.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2371,13 +2378,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 13:11 ET",
         "pub_ts": 1796321474.0
-      },
-      {
-        "title": "Dell Stock Rises as Nvidia Partnership Gets a New AI Upgrade",
-        "url": "https://finance.yahoo.com/news/dell-stock-rises-nvidia-partnership-160727218.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 11:07 ET",
-        "pub_ts": 1796314047.0
       }
     ],
     "CEG": [
@@ -2419,39 +2419,39 @@
     ],
     "TSLA": [
       {
+        "title": "Tesla’s Model 3 Was The Highest-Registered Car In The UK In November – But Chinese Automakers Keep Pressure On",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tesla-model-3-was-the-highest-registered-car-in-the-uk-in-november-but-chinese-automakers-keep-pressure-on/cN54wEwR9rH?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 07:13 ET",
+        "pub_ts": 1796386410.0
+      },
+      {
+        "title": "SpaceX Stocks Move Lower as ARK Adds Shares Ahead of Tesla Meeting",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-stocks-move-lower-ark-121258283.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 07:12 ET",
+        "pub_ts": 1796386378.0
+      },
+      {
+        "title": "3 ETFs That Hold Tesla In Very Different Ways",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-hold-tesla-very-121241820.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 07:12 ET",
+        "pub_ts": 1796386361.0
+      },
+      {
+        "title": "Tesla Stocks Move Lower Before Shareholder Vote With No SpaceX Deal on Ballot",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-move-lower-shareholder-121036053.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 07:10 ET",
+        "pub_ts": 1796386236.0
+      },
+      {
         "title": "Bank of America weighs in on Tesla and SpaceX merger talks",
         "url": "https://www.thestreet.com/investing/stocks/bank-of-america-weighs-in-on-tesla-and-spacex-merger-talks?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-04 07:03 ET",
         "pub_ts": 1796385780.0
-      },
-      {
-        "title": "Tesla Shareholders Re-Elect Three Directors and Approve Executive Compensation at Annual Meeting",
-        "url": "https://investorshub.advfn.com/market-news/article/41284/tesla-shareholders-re-elect-three-directors-and-approve-executive-compensation-at-annual-meeting?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 06:44 ET",
-        "pub_ts": 1796384656.0
-      },
-      {
-        "title": "Tesla At $425 Prices In Four Centuries Of Profit",
-        "url": "https://www.trefis.com/stock/tsla/articles/631307/tesla-at-425-prices-in-four-centuries-of-profit/2026-12-04?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 06:43 ET",
-        "pub_ts": 1796384582.0
-      },
-      {
-        "title": "Tesla Stock Flashes Signal That Preceded a 12% Rally(edit1)",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-flashes-signal-preceded-112925351.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 06:29 ET",
-        "pub_ts": 1796383765.0
-      },
-      {
-        "title": "Tesla's UK Car Registrations Surge 37.5% While Ford Declines 33.6% in November",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-apos-uk-car-registrations-111913583.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 06:19 ET",
-        "pub_ts": 1796383153.0
       }
     ],
     "HPE": [
@@ -3477,15 +3477,15 @@
     "RKLB": 1796388036.18646,
     "FLY": 1796388036.18646,
     "LUNR": 1796388036.18646,
-    "NASA": 1796386435.0736382,
-    "KO": 1796386435.0736382,
-    "INTC": 1796386435.0736382,
-    "AXP": 1796386435.0736382,
+    "NASA": 1796388126.998481,
+    "KO": 1796388126.998481,
+    "INTC": 1796388126.998481,
+    "AXP": 1796388126.998481,
     "VRT": 1796387047.0964422,
-    "DELL": 1796386435.0736382,
-    "CEG": 1796386435.0736382,
-    "TSLA": 1796386435.0736382,
-    "HPE": 1796386435.0736382,
+    "DELL": 1796388126.998481,
+    "CEG": 1796388126.998481,
+    "TSLA": 1796388126.998481,
+    "HPE": 1796388126.998481,
     "OKLO": 1796387047.0964422,
     "FPS": 1796387047.0964422,
     "MU": 1796387047.0964422,
@@ -3530,10 +3530,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Non-Farm Employment Change】· 距公布约 50 分钟（12-04 08:30 ET / 22:30 KST）",
-    "detail": "前值 165K ｜ 预期 92K ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Non-Farm Employment Change",
-    "minutes_left": 50,
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 48 分钟（12-04 08:30 ET / 22:30 KST）",
+    "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国11月非农就业人口变动(万人)",
+    "minutes_left": 48,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
