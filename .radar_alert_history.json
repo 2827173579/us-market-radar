@@ -18,12 +18,12 @@
       "last_notified_at": 0.0
     },
     "DIA": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796375991.8869278
     },
     "AXP": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796375076.1797762
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "FLY": {
       "state": "NORMAL",
@@ -134,8 +134,8 @@
       "last_notified_at": 1796347914.0568295
     },
     "WDC": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796375669.7921634
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "MRVL": {
       "state": "STOP_LOSS",

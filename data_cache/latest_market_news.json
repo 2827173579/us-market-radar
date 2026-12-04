@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796375726.66,
-  "updated_at_et": "12-04 04:15 ET",
-  "updated_at_kst": "18:15 KST",
+  "updated_at_ts": 1796375961.67,
+  "updated_at_et": "12-04 04:19 ET",
+  "updated_at_kst": "18:19 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 255,
+      "minutes_left": 251,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -944,6 +944,13 @@
     ],
     "NVDA": [
       {
+        "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
+        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 04:03 ET",
+        "pub_ts": 1796375029.0
+      },
+      {
         "title": "Asian tech sinks as ChatGPT report sparks fresh AI panic",
         "url": "https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -970,16 +977,16 @@
         "source": "Yahoo Finance",
         "time": "12-04 02:41 ET",
         "pub_ts": 1796370075.0
-      },
-      {
-        "title": "NVDA Stock Tumbles Overnight: Morningstar Says Nvidia’s November Selloff Sent Shockwaves Through ETFs",
-        "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-tumbles-overnight-morningstar-says-nvidia-november-selloff-sent-shockwaves-through-et-fs/cN548Q9R9rK?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 02:20 ET",
-        "pub_ts": 1796368803.0
       }
     ],
     "TSM": [
+      {
+        "title": "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-salesforce-074600231.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 02:46 ET",
+        "pub_ts": 1796370360.0
+      },
       {
         "title": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn",
         "url": "https://stocktwits.com/news-articles/markets/equity/amazon-reportedly-eyes-samsung-and-skhy-for-trainium4-analyst-sees-tsmc-moment-in-memory-s-next-downturn/cN548nFR9rS?.tsrc=rss",
@@ -1007,13 +1014,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 06:35 ET",
         "pub_ts": 1796297702.0
-      },
-      {
-        "title": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-slide-2-62-112150655.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 06:21 ET",
-        "pub_ts": 1796296910.0
       }
     ],
     "AMD": [
@@ -1092,13 +1092,6 @@
     ],
     "AMAT": [
       {
-        "title": "Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials",
-        "url": "https://247wallst.com/investing/2026/12/03/chip-equipment-stocks-just-got-a-big-2027-forecast-from-applied-materials/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 14:42 ET",
-        "pub_ts": 1796326961.0
-      },
-      {
         "title": "Lam Research Soars 6% on Bullish Goldman Outlook: Analyst Calls Chip Equipment “the Key Segment”",
         "url": "https://www.tikr.com/blog/lam-research-soars-6-on-bullish-goldman-outlook-analyst-calls-chip-equipment-the-key-segment?ref=yahoofinance&tlnk=yf-261203-pjgv9834&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1125,6 +1118,13 @@
         "source": "Yahoo Finance",
         "time": "12-03 09:14 ET",
         "pub_ts": 1796307240.0
+      },
+      {
+        "title": "Your Applied Materials Stock Halved While Sales Hit Records",
+        "url": "https://www.trefis.com/stock/amat/articles/630888/your-applied-materials-stock-halved-while-sales-hit-records/2026-12-03?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 07:05 ET",
+        "pub_ts": 1796299504.0
       }
     ],
     "QCOM": [
@@ -3312,6 +3312,20 @@
     ],
     "ANT": [
       {
+        "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
+        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 04:03 ET",
+        "pub_ts": 1796375029.0
+      },
+      {
+        "title": "OpenAI Revenue Stalling? WSJ Report Revives AI Fears",
+        "url": "https://finance.yahoo.com/m/efed5da5-0a61-3c28-b0f3-42ca1bd67437/openai-revenue-stalling%3F-wsj.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 04:02 ET",
+        "pub_ts": 1796374935.0
+      },
+      {
         "title": "Anthropic Just Got More Good News. Is the AI Stock a Buy?",
         "url": "https://www.fool.com/investing/2026/12/04/anthropic-just-got-more-good-news-is-the-ai-stock-a-buy/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3331,20 +3345,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 01:09 ET",
         "pub_ts": 1796364588.0
-      },
-      {
-        "title": "Anthropic Wins Nasdaq-100 Spot: So Why Is ANT Stock Falling on Overnight Markets?",
-        "url": "https://beincrypto.com/anthropic-nasdaq-100-ant-stock-falling/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 01:04 ET",
-        "pub_ts": 1796364242.0
-      },
-      {
-        "title": "OpenAI CFO Dismisses Concerns Post Anthropic IPO, Backs Investors Amid $45 Billion Cash Burn",
-        "url": "https://www.benzinga.com/markets/tech/26/12/63861457/openai-cfo-dismisses-concerns-post-anthropic-ipo-backs-investors-amid-45-billion-cash-burn?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 00:04 ET",
-        "pub_ts": 1796360690.0
       }
     ],
     "XAUUSD": [
@@ -3438,27 +3438,27 @@
     "IWM": 1796375253.8796074,
     "SOXX": 1796375253.8796074,
     "SPY": 1796375253.8796074,
-    "QQQ": 1796374287.6704044,
+    "QQQ": 1796375961.6695793,
     "KORU": 1796375253.8796074,
     "SOXL": 1796375253.8796074,
     "SMH": 1796375253.8796074,
-    "KSTR": 1796374287.6704044,
-    "TLT": 1796374287.6704044,
-    "SQQQ": 1796374287.6704044,
-    "GLD": 1796374287.6704044,
-    "IGV": 1796374287.6704044,
-    "SOXS": 1796374287.6704044,
-    "VIXY": 1796374287.6704044,
-    "NVDA": 1796374287.6704044,
-    "TSM": 1796374287.6704044,
-    "AMD": 1796374287.6704044,
-    "AVGO": 1796374287.6704044,
-    "AMAT": 1796374287.6704044,
-    "QCOM": 1796374287.6704044,
+    "KSTR": 1796375961.6695793,
+    "TLT": 1796375961.6695793,
+    "SQQQ": 1796375961.6695793,
+    "GLD": 1796375961.6695793,
+    "IGV": 1796375961.6695793,
+    "SOXS": 1796375961.6695793,
+    "VIXY": 1796375961.6695793,
+    "NVDA": 1796375961.6695793,
+    "TSM": 1796375961.6695793,
+    "AMD": 1796375961.6695793,
+    "AVGO": 1796375961.6695793,
+    "AMAT": 1796375961.6695793,
+    "QCOM": 1796375961.6695793,
     "MSFT": 1796374639.405172,
     "GOOGL": 1796374639.405172,
-    "ASML": 1796374287.6704044,
-    "KOSPI": 1796374287.6704044,
+    "ASML": 1796375961.6695793,
+    "KOSPI": 1796375961.6695793,
     "META": 1796374639.405172,
     "AAPL": 1796374639.405172,
     "AMZN": 1796374639.405172,
@@ -3486,15 +3486,15 @@
     "KO": 1796375344.5616088,
     "INTC": 1796375344.5616088,
     "AXP": 1796375344.5616088,
-    "VRT": 1796374287.6704044,
+    "VRT": 1796375961.6695793,
     "DELL": 1796375344.5616088,
     "CEG": 1796375344.5616088,
     "TSLA": 1796375344.5616088,
     "HPE": 1796375344.5616088,
-    "OKLO": 1796374287.6704044,
-    "FPS": 1796374287.6704044,
-    "MU": 1796374287.6704044,
-    "SKHY": 1796374287.6704044,
+    "OKLO": 1796375961.6695793,
+    "FPS": 1796375961.6695793,
+    "MU": 1796375961.6695793,
+    "SKHY": 1796375961.6695793,
     "WDC": 1796374639.405172,
     "STX": 1796374639.405172,
     "MSTR": 1796374639.405172,
@@ -3513,7 +3513,7 @@
     "XOM": 1796375253.8796074,
     "PEP": 1796375253.8796074,
     "CAT": 1796375253.8796074,
-    "ANT": 1796374287.6704044,
+    "ANT": 1796375961.6695793,
     "XAUUSD": 1796375253.8796074,
     "TQQQ": 1796375253.8796074,
     "SKHYNIX": 1796375253.8796074,
@@ -3535,10 +3535,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 255 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 251 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 255,
+    "minutes_left": 251,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
