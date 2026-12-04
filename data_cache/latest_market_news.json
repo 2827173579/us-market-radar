@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796386281.461,
-  "updated_at_et": "12-04 07:11 ET",
-  "updated_at_kst": "21:11 KST",
+  "updated_at_ts": 1796386356.901,
+  "updated_at_et": "12-04 07:12 ET",
+  "updated_at_kst": "21:12 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,13 +17,27 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 79,
+      "minutes_left": 78,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204201138987800",
+      "title": "挂单报告：国际金上方挂单稀疏 国际银留意下行押注",
+      "summary": "根据最新经纪商挂单数据，国际现货黄金逼近3660大关，现价上方挂单稀疏；国际现货白银留意两处空单押注……点击查看最新报告",
+      "keywords": [
+        "现货黄金",
+        "黄金"
+      ],
+      "pub_ts": 1796386298.0,
+      "time_et": "12-04 07:11 ET",
+      "time_bj": "20:11 BJ",
+      "time_kst": "21:11 KST",
+      "time_display": "07:11 ET / 20:11 BJ"
+    },
     {
       "id": "20261204195127781800",
       "title": "OECD上调全球经济增长预期，警告AI繁荣背后的金融风险",
@@ -370,19 +384,6 @@
       "time_bj": "15:30 BJ",
       "time_kst": "16:30 KST",
       "time_display": "02:30 ET / 15:30 BJ"
-    },
-    {
-      "id": "20261204152233620800",
-      "title": "COMEX黄金多家金库再现实物净流出，摩根大通逆势注册近万盎司仓单｜黄金库存日报上新",
-      "summary": "COMEX黄金单日净流出17974盎司，汇丰、Loomis与布林克斯同步提货；摩根大通逆势注册9645盎司仓单，与MTB等额注销形成分化。",
-      "keywords": [
-        "黄金"
-      ],
-      "pub_ts": 1796368953.0,
-      "time_et": "12-04 02:22 ET",
-      "time_bj": "15:22 BJ",
-      "time_kst": "16:22 KST",
-      "time_display": "02:22 ET / 15:22 BJ"
     }
   ],
   "ticker_news": {
@@ -2016,6 +2017,20 @@
     ],
     "SPCX": [
       {
+        "title": "Bank of America weighs in on Tesla and SpaceX merger talks",
+        "url": "https://www.thestreet.com/investing/stocks/bank-of-america-weighs-in-on-tesla-and-spacex-merger-talks?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 07:03 ET",
+        "pub_ts": 1796385780.0
+      },
+      {
+        "title": "Tesla At $425 Prices In Four Centuries Of Profit",
+        "url": "https://www.trefis.com/stock/tsla/articles/631307/tesla-at-425-prices-in-four-centuries-of-profit/2026-12-04?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:43 ET",
+        "pub_ts": 1796384582.0
+      },
+      {
         "title": "Number of billionaires surges past 3,000 as their wealth hits nearly $20 trillion",
         "url": "https://nypost.com/2026/12/04/business/the-number-of-billionaires-surges-past-3000-as-their-wealth-hits-nearly-20-trillion/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2035,20 +2050,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 03:50 ET",
         "pub_ts": 1796374202.0
-      },
-      {
-        "title": "Elon Musk Just Delivered Some Very Good News for SpaceX Stock. But There's a Catch.",
-        "url": "https://www.fool.com/investing/2026/12/04/elon-musk-just-delivered-some-very-good-news-for-spacex-stock-but-there-s-a-catch/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 02:50 ET",
-        "pub_ts": 1796370602.0
-      },
-      {
-        "title": "Anthropic vs. SpaceX: Which Stock Will Rise 100% First?",
-        "url": "https://www.fool.com/investing/2026/12/04/anthropic-vs-spacex-which-stock-will-rise-100-first/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 01:20 ET",
-        "pub_ts": 1796365202.0
       }
     ],
     "RKLB": [
@@ -3170,6 +3171,13 @@
         "pub_ts": 1796377668.0
       },
       {
+        "title": "Walmart-owned Flipkart names Rohit Bhagat as CEO",
+        "url": "https://www.retail-insight-network.com/news/flipkart-names-rohit-bhagat-ceo/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 04:24 ET",
+        "pub_ts": 1796376277.0
+      },
+      {
         "title": "The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club",
         "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-costco-065100647.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3189,13 +3197,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 10:47 ET",
         "pub_ts": 1796312838.0
-      },
-      {
-        "title": "Walmart makes a major leadership move ahead of potential IPO",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-makes-major-leadership-move-150800017.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 10:08 ET",
-        "pub_ts": 1796310480.0
       }
     ],
     "XOM": [
@@ -3265,11 +3266,11 @@
         "pub_ts": 1796298563.0
       },
       {
-        "title": "Coca-Cola takes over from PepsiCo as Regal cinema drinks supplier",
-        "url": "https://www.just-drinks.com/news/coca-cola-takes-over-from-pepsico-as-regal-cinema-drinks-supplier/?.tsrc=rss",
+        "title": "Warren Buffett Backed Kraft Heinz and Kroger. Here’s How Much You’d Need to Earn $20,000 a Year",
+        "url": "https://247wallst.com/investing/2026/12/04/warren-buffett-backed-kraft-heinz-and-kroger-heres-how-much-youd-need-to-earn-20000-a-year/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 05:53 ET",
-        "pub_ts": 1796295222.0
+        "time": "12-04 06:47 ET",
+        "pub_ts": 1796384862.0
       }
     ],
     "CAT": [
@@ -3433,14 +3434,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796384854.1572785,
-    "IWM": 1796384854.1572785,
-    "SOXX": 1796384854.1572785,
-    "SPY": 1796384854.1572785,
+    "DIA": 1796386356.9007745,
+    "IWM": 1796386356.9007745,
+    "SOXX": 1796386356.9007745,
+    "SPY": 1796386356.9007745,
     "QQQ": 1796385481.581517,
-    "KORU": 1796384854.1572785,
-    "SOXL": 1796384854.1572785,
-    "SMH": 1796384854.1572785,
+    "KORU": 1796386356.9007745,
+    "SOXL": 1796386356.9007745,
+    "SMH": 1796386356.9007745,
     "KSTR": 1796385481.581517,
     "TLT": 1796385481.581517,
     "SQQQ": 1796385481.581517,
@@ -3475,12 +3476,12 @@
     "AAOI": 1796385799.0943072,
     "LITE": 1796385799.0943072,
     "GLW": 1796385799.0943072,
-    "ASTS": 1796384854.1572785,
+    "ASTS": 1796386356.9007745,
     "FN": 1796385799.0943072,
-    "SPCX": 1796384854.1572785,
-    "RKLB": 1796384854.1572785,
-    "FLY": 1796384854.1572785,
-    "LUNR": 1796384854.1572785,
+    "SPCX": 1796386356.9007745,
+    "RKLB": 1796386356.9007745,
+    "FLY": 1796386356.9007745,
+    "LUNR": 1796386356.9007745,
     "NASA": 1796384934.8557472,
     "KO": 1796384934.8557472,
     "INTC": 1796384934.8557472,
@@ -3502,21 +3503,21 @@
     "BTC-USD": 1796386116.3624554,
     "COIN": 1796386116.3624554,
     "LLY": 1796386116.3624554,
-    "ORCL": 1796384854.1572785,
+    "ORCL": 1796386356.9007745,
     "MRNA": 1796386116.3624554,
-    "MCD": 1796384854.1572785,
-    "NKE": 1796384854.1572785,
-    "V": 1796384854.1572785,
-    "JPM": 1796384854.1572785,
-    "WMT": 1796384854.1572785,
-    "XOM": 1796384854.1572785,
-    "PEP": 1796384854.1572785,
-    "CAT": 1796384854.1572785,
+    "MCD": 1796386356.9007745,
+    "NKE": 1796386356.9007745,
+    "V": 1796386356.9007745,
+    "JPM": 1796386356.9007745,
+    "WMT": 1796386356.9007745,
+    "XOM": 1796386356.9007745,
+    "PEP": 1796386356.9007745,
+    "CAT": 1796386356.9007745,
     "ANT": 1796385481.581517,
-    "XAUUSD": 1796384854.1572785,
-    "TQQQ": 1796384854.1572785,
-    "SKHYNIX": 1796384854.1572785,
-    "SAMSUNG": 1796384854.1572785
+    "XAUUSD": 1796386356.9007745,
+    "TQQQ": 1796386356.9007745,
+    "SKHYNIX": 1796386356.9007745,
+    "SAMSUNG": 1796386356.9007745
   },
   "opex_shield": {
     "date": "2026-12-04",
@@ -3534,10 +3535,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 79 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 78 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 79,
+    "minutes_left": 78,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
