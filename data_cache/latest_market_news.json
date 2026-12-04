@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796359507.471,
-  "updated_at_et": "12-03 23:45 ET",
-  "updated_at_kst": "13:45 KST",
+  "updated_at_ts": 1796359567.679,
+  "updated_at_et": "12-03 23:46 ET",
+  "updated_at_kst": "13:46 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1172,6 +1172,13 @@
     ],
     "GOOGL": [
       {
+        "title": "With the World's Biggest Tech Stocks Down as Much as 57%, Here's What the Most Popular Market Indicators Are Signaling",
+        "url": "https://www.fool.com/investing/2026/12/03/with-the-world-s-biggest-tech-stocks-down-as-much-as-57-here-s-what-the-most-popular-market-indicators-are-signaling/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 23:31 ET",
+        "pub_ts": 1796358680.0
+      },
+      {
         "title": "IBM Shares Rip As Tech Giants Back Post-Quantum Security Acceleration: Analyst Calls It A ‘Real Moment For IBM’",
         "url": "https://stocktwits.com/news-articles/markets/equity/ibm-shares-rip-as-tech-giants-back-post-quantum-security-acceleration-analyst-calls-it-a-real-moment-for-ibm/cN541CbR9AC?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1198,13 +1205,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 21:16 ET",
         "pub_ts": 1796350574.0
-      },
-      {
-        "title": "The NSA Just Issued the Most Dire Warning of This Year. 2 Cybersecurity Stocks Poised to Profit From the Panic.",
-        "url": "https://www.fool.com/investing/2026/12/03/the-nsa-just-issued-the-most-dire-warning-of-this-year-2-cybersecurity-stocks-poised-to-profit-from-the-panic/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 21:06 ET",
-        "pub_ts": 1796349972.0
       }
     ],
     "ASML": [
@@ -1357,6 +1357,13 @@
     ],
     "AMZN": [
       {
+        "title": "Jeff Bezos Says People Are ‘Sleeping’ On Amazon’s Chip Business as New Open-Weight AI Model Takes Aim At Nvidia, Chinese Rivals",
+        "url": "https://finance.yahoo.com/technology/ai/articles/jeff-bezos-says-people-sleeping-033006490.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 22:30 ET",
+        "pub_ts": 1796355006.0
+      },
+      {
         "title": "LUMIQ Launches ClaimsCone 360, Built on AWS, to Bring Agentic AI to the Full Insurance Claims Lifecycle across P&C, Motor, Life and General Insurance",
         "url": "https://finance.yahoo.com/technology/ai/articles/lumiq-launches-claimscone-360-built-033000007.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1383,13 +1390,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 19:50 ET",
         "pub_ts": 1796345402.0
-      },
-      {
-        "title": "Amazon plans to scrap NYC warehouse expansion over Mamdani’s delivery bill: sources",
-        "url": "https://nypost.com/2026/12/03/business/amazon-plans-to-scrap-nyc-warehouse-expansion-over-mamdanis-delivery-bill-sources/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 17:32 ET",
-        "pub_ts": 1796337123.0
       }
     ],
     "PLTR": [
@@ -2800,11 +2800,25 @@
     ],
     "BTC-USD": [
       {
+        "title": "Bitcoin's Plunge on Quantum Fears Is a Warning, Not a Reason to Sell",
+        "url": "https://www.fool.com/investing/2026/12/03/bitcoin-plunge-on-quantum-fears-is-warning-not-reason-to-sell/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 23:17 ET",
+        "pub_ts": 1796357822.0
+      },
+      {
         "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-03 23:08 ET",
         "pub_ts": 1796357315.0
+      },
+      {
+        "title": "Mark Cuban and Dan Held Clash Over Bitcoin Miners' Breaking Point",
+        "url": "https://beincrypto.com/cuban-held-bitcoin-miners-difficulty/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 23:03 ET",
+        "pub_ts": 1796356980.0
       },
       {
         "title": "Are We Heading Toward the AI Singularity? Musk Doubles Down on Its Arrival",
@@ -2819,20 +2833,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 22:02 ET",
         "pub_ts": 1796353369.0
-      },
-      {
-        "title": "Most Asian stocks build on gains, bitcoin extends losses after rout",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 21:48 ET",
-        "pub_ts": 1796352489.0
-      },
-      {
-        "title": "Strive (ASST) Investors Are Heading for the Exit",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/strive-asst-investors-heading-exit-024652244.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 21:46 ET",
-        "pub_ts": 1796352412.0
       }
     ],
     "COIN": [
@@ -3424,29 +3424,29 @@
     "AVGO": 1796359420.6684637,
     "AMAT": 1796359420.6684637,
     "QCOM": 1796359420.6684637,
-    "MSFT": 1796358065.199109,
-    "GOOGL": 1796358065.199109,
+    "MSFT": 1796359567.6790936,
+    "GOOGL": 1796359567.6790936,
     "ASML": 1796359420.6684637,
     "KOSPI": 1796359420.6684637,
-    "META": 1796358065.199109,
-    "AAPL": 1796358065.199109,
-    "AMZN": 1796358065.199109,
-    "PLTR": 1796358065.199109,
-    "CRWV": 1796358065.199109,
-    "NBIS": 1796358065.199109,
-    "NOW": 1796358065.199109,
-    "BE": 1796358065.199109,
-    "APLD": 1796358065.199109,
-    "VST": 1796358065.199109,
-    "COHR": 1796358065.199109,
-    "CRDO": 1796358065.199109,
-    "MRVL": 1796358065.199109,
-    "AXTI": 1796358065.199109,
-    "AAOI": 1796358065.199109,
-    "LITE": 1796358065.199109,
-    "GLW": 1796358065.199109,
+    "META": 1796359567.6790936,
+    "AAPL": 1796359567.6790936,
+    "AMZN": 1796359567.6790936,
+    "PLTR": 1796359567.6790936,
+    "CRWV": 1796359567.6790936,
+    "NBIS": 1796359567.6790936,
+    "NOW": 1796359567.6790936,
+    "BE": 1796359567.6790936,
+    "APLD": 1796359567.6790936,
+    "VST": 1796359567.6790936,
+    "COHR": 1796359567.6790936,
+    "CRDO": 1796359567.6790936,
+    "MRVL": 1796359567.6790936,
+    "AXTI": 1796359567.6790936,
+    "AAOI": 1796359567.6790936,
+    "LITE": 1796359567.6790936,
+    "GLW": 1796359567.6790936,
     "ASTS": 1796358704.0857837,
-    "FN": 1796358065.199109,
+    "FN": 1796359567.6790936,
     "SPCX": 1796358704.0857837,
     "RKLB": 1796358704.0857837,
     "FLY": 1796358704.0857837,
@@ -3468,9 +3468,9 @@
     "STX": 1796359420.6684637,
     "MSTR": 1796359420.6684637,
     "SNDK": 1796359420.6684637,
-    "CRWD": 1796358014.3968184,
-    "BTC-USD": 1796358014.3968184,
-    "COIN": 1796358065.199109,
+    "CRWD": 1796359567.6790936,
+    "BTC-USD": 1796359567.6790936,
+    "COIN": 1796359567.6790936,
     "LLY": 1796358065.199109,
     "ORCL": 1796358065.199109,
     "MRNA": 1796358065.199109,
@@ -3485,8 +3485,8 @@
     "ANT": 1796358704.0857837,
     "XAUUSD": 1796358116.6060796,
     "TQQQ": 1796358704.0857837,
-    "SKHYNIX": 1796358065.199109,
-    "SAMSUNG": 1796358014.3968184
+    "SKHYNIX": 1796359567.6790936,
+    "SAMSUNG": 1796359567.6790936
   },
   "opex_shield": {
     "date": "2026-12-03",
