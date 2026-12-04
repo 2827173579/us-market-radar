@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796420207.474,
-  "updated_at_et": "12-04 16:36 ET",
-  "updated_at_kst": "06:36 KST",
+  "updated_at_ts": 1796420272.0,
+  "updated_at_et": "12-04 16:37 ET",
+  "updated_at_kst": "06:37 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -943,6 +943,27 @@
     ],
     "NVDA": [
       {
+        "title": "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Level; Nvidia, Taiwan Semi Tumble (Live Coverage)",
+        "url": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 16:28 ET",
+        "pub_ts": 1796419699.0
+      },
+      {
+        "title": "US Equity Indexes Edge Up Following Huang's Testimony, Mixed Macroeconomic Data This Week",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-edge-following-212302906.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 16:23 ET",
+        "pub_ts": 1796419382.0
+      },
+      {
+        "title": "Nvidia board’s conduct exposes hierarchy of privileges",
+        "url": "https://financialpost.com/work/nvidia-boards-conduct-exposes-hierarchy-of-privileges/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 16:03 ET",
+        "pub_ts": 1796418222.0
+      },
+      {
         "title": "Stocks Plummet as OpenAI and Nvidia Drag the Market and Bring Renewed Jitters to the AI Trade",
         "url": "https://www.ibtimes.com/stocks-slide-nvidia-openai-ai-trade-jitters-3810540?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -955,27 +976,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 16:00 ET",
         "pub_ts": 1796418002.0
-      },
-      {
-        "title": "5 Top AI Semiconductor Stocks to Buy for 2027",
-        "url": "https://www.fool.com/investing/2026/12/04/5-top-ai-semiconductor-stocks-to-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 15:26 ET",
-        "pub_ts": 1796415962.0
-      },
-      {
-        "title": "Nvidia stock tumbles as a fresh filing concern rattles Wall Street",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-tumbles-fresh-filing-201539990.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 15:15 ET",
-        "pub_ts": 1796415339.0
-      },
-      {
-        "title": "Beijing-Linked Tech Distributor Reportedly Emerges As Key Nvidia Partner",
-        "url": "https://stocktwits.com/news-articles/markets/equity/beijing-linked-tech-distributor-reportedly-emerges-as-key-nvidia-partner/cN5IIHAR9sj?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 15:08 ET",
-        "pub_ts": 1796414886.0
       }
     ],
     "TSM": [
@@ -2497,6 +2497,13 @@
     ],
     "OKLO": [
       {
+        "title": "Oklo Built a Reactor in 229 Days. Here's Why Its Real One Is Taking Years.",
+        "url": "https://www.fool.com/investing/2026/12/04/oklo-built-a-reactor-in-229-days-here-s-why-its-real-one-is-taking-years/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 16:21 ET",
+        "pub_ts": 1796419302.0
+      },
+      {
         "title": "Oklo, Deep Isolation, Occlusion and Zeeco Showcase Novel Spent Fuel Disposal Approach in Oklahoma Cold Pilot",
         "url": "https://finance.yahoo.com/energy/articles/oklo-deep-isolation-occlusion-zeeco-210000753.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2523,13 +2530,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 11:00 ET",
         "pub_ts": 1796400017.0
-      },
-      {
-        "title": "OKLO Tops Shorted Utility Stocks: Is Cash Burn a Concern?",
-        "url": "https://finance.yahoo.com/energy/articles/oklo-tops-shorted-utility-stocks-131500108.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 08:15 ET",
-        "pub_ts": 1796390100.0
       }
     ],
     "FPS": [
@@ -2578,6 +2578,13 @@
         "pub_ts": 1796405336.0
       },
       {
+        "title": "Goldman Sachs Just Called Micron Stock a Buy. Here's Why I'm Not Buying Yet.",
+        "url": "https://www.fool.com/investing/2026/12/04/goldman-sachs-just-called-micron-stock-a-buy-here-s-why-i-m-not-buying-yet/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 16:17 ET",
+        "pub_ts": 1796419022.0
+      },
+      {
         "title": "Micron Stocks Drop 5.61% as AI Chip Rout Erases Thursday's Rally",
         "url": "https://finance.yahoo.com/technology/ai/articles/micron-stocks-drop-5-61-190431476.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2597,13 +2604,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 13:28 ET",
         "pub_ts": 1796408907.0
-      },
-      {
-        "title": "Micron Stock Falls as New Memory Rival Is Listing on the U.S. Market",
-        "url": "https://finance.yahoo.com/m/57c57e56-b045-3926-8b35-e2b385ca0db0/micron-stock-falls-as-new.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 12:21 ET",
-        "pub_ts": 1796404860.0
       }
     ],
     "SKHY": [
@@ -3318,13 +3318,6 @@
         "pub_ts": 1796410654.0
       },
       {
-        "title": "Balancing AI job market fears and Bill Gates' warning of existential threats",
-        "url": "https://finance.yahoo.com/video/balancing-ai-job-market-fears-and-bill-gates-warning-of-existential-threats-182813905.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 13:28 ET",
-        "pub_ts": 1796408893.0
-      },
-      {
         "title": "5 Questions Every Investor Should Ask Before Buying Anthropic Stock",
         "url": "https://www.fool.com/investing/2026/12/04/5-questions-every-investor-should-ask-before-buying-anthropic-stock/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3344,6 +3337,13 @@
         "source": "Yahoo Finance",
         "time": "12-04 15:12 ET",
         "pub_ts": 1796415162.0
+      },
+      {
+        "title": "Prediction: A $10,000 Investment Split Evenly Between SpaceX and Anthropic Stocks Will Be Worth This Much by Year-End 2029",
+        "url": "https://www.fool.com/investing/2026/12/04/predict-usd10000-investment-split-spacex-anthropic-stock-worth-by-year-end-2029/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 14:35 ET",
+        "pub_ts": 1796412902.0
       }
     ],
     "XAUUSD": [
@@ -3437,27 +3437,27 @@
     "IWM": 1796419848.9572337,
     "SOXX": 1796419848.9572337,
     "SPY": 1796419848.9572337,
-    "QQQ": 1796418729.7622561,
+    "QQQ": 1796420272.0000334,
     "KORU": 1796419848.9572337,
     "SOXL": 1796419848.9572337,
     "SMH": 1796419848.9572337,
-    "KSTR": 1796418729.7622561,
-    "TLT": 1796418729.7622561,
-    "SQQQ": 1796418729.7622561,
-    "GLD": 1796418729.7622561,
-    "IGV": 1796418729.7622561,
-    "SOXS": 1796418729.7622561,
-    "VIXY": 1796418729.7622561,
-    "NVDA": 1796418729.7622561,
-    "TSM": 1796418729.7622561,
-    "AMD": 1796418729.7622561,
-    "AVGO": 1796418729.7622561,
-    "AMAT": 1796418729.7622561,
-    "QCOM": 1796418729.7622561,
+    "KSTR": 1796420272.0000334,
+    "TLT": 1796420272.0000334,
+    "SQQQ": 1796420272.0000334,
+    "GLD": 1796420272.0000334,
+    "IGV": 1796420272.0000334,
+    "SOXS": 1796420272.0000334,
+    "VIXY": 1796420272.0000334,
+    "NVDA": 1796420272.0000334,
+    "TSM": 1796420272.0000334,
+    "AMD": 1796420272.0000334,
+    "AVGO": 1796420272.0000334,
+    "AMAT": 1796420272.0000334,
+    "QCOM": 1796420272.0000334,
     "MSFT": 1796419208.5592053,
     "GOOGL": 1796419208.5592053,
-    "ASML": 1796418729.7622561,
-    "KOSPI": 1796418729.7622561,
+    "ASML": 1796420272.0000334,
+    "KOSPI": 1796420272.0000334,
     "META": 1796419208.5592053,
     "AAPL": 1796419208.5592053,
     "AMZN": 1796419208.5592053,
@@ -3485,15 +3485,15 @@
     "KO": 1796420051.6690695,
     "INTC": 1796420051.6690695,
     "AXP": 1796420051.6690695,
-    "VRT": 1796418729.7622561,
+    "VRT": 1796420272.0000334,
     "DELL": 1796420051.6690695,
     "CEG": 1796420051.6690695,
     "TSLA": 1796420051.6690695,
     "HPE": 1796420051.6690695,
-    "OKLO": 1796418729.7622561,
-    "FPS": 1796418729.7622561,
-    "MU": 1796418729.7622561,
-    "SKHY": 1796418729.7622561,
+    "OKLO": 1796420272.0000334,
+    "FPS": 1796420272.0000334,
+    "MU": 1796420272.0000334,
+    "SKHY": 1796420272.0000334,
     "WDC": 1796419208.5592053,
     "STX": 1796419208.5592053,
     "MSTR": 1796419208.5592053,
@@ -3512,7 +3512,7 @@
     "XOM": 1796419848.9572337,
     "PEP": 1796419848.9572337,
     "CAT": 1796419848.9572337,
-    "ANT": 1796418729.7622561,
+    "ANT": 1796420272.0000334,
     "XAUUSD": 1796419848.9572337,
     "TQQQ": 1796419848.9572337,
     "SKHYNIX": 1796419848.9572337,
