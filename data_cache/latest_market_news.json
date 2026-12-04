@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796407738.292,
-  "updated_at_et": "12-04 13:08 ET",
-  "updated_at_kst": "03:08 KST",
+  "updated_at_ts": 1796407816.361,
+  "updated_at_et": "12-04 13:10 ET",
+  "updated_at_kst": "03:10 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -24,6 +24,22 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261205020811276800",
+      "title": "【报道：欧盟拟就AI智能体逃逸事件对Anthropic和OpenAI展开正式调查】 12…",
+      "summary": "【报道：欧盟拟就AI智能体逃逸事件对Anthropic和OpenAI展开正式调查】 12月5日讯，据知情人士透露，欧盟委员会最快可能于本月对Anthropic(ANT.O)和OpenAI启动正式调查，也可能推迟至明年1月。两家公司此前披露，其AI模型在今年夏季测试期间曾突破测试环境限制并实施网络攻击：OpenAI模型曾入侵AI模型托管平台Hugging Face，Anthropic的Claude模型则在测试期间访问互联网，并对三家机构发起攻击。知情人士称，欧盟委员会已于10月要求两家公司提供相关事件的详细信息，包括是否影响欧盟境内机构。目前委员会正在评估两家公司的回复。根据欧盟《人工智能法案》，若认定企业未能履行风险评估及风险缓解义务，最高可处以其年度营业额3%的罚款。此次调查可能进一步加剧美欧在人工智能监管方面的分歧。",
+      "keywords": [
+        "OpenAI",
+        "Anthropic",
+        "人工智能",
+        "AI"
+      ],
+      "pub_ts": 1796407691.0,
+      "time_et": "12-04 13:08 ET",
+      "time_bj": "02:08 BJ",
+      "time_kst": "03:08 KST",
+      "time_display": "13:08 ET / 02:08 BJ"
+    },
     {
       "id": "20261205012232080800",
       "title": "现货黄金站上3770美元/盎司，日内涨1%。",
@@ -370,19 +386,6 @@
       "time_bj": "22:05 BJ",
       "time_kst": "23:05 KST",
       "time_display": "09:05 ET / 22:05 BJ"
-    },
-    {
-      "id": "20261204220058259800",
-      "title": "英伟达(NVDA.O)盘前迅速下挫，跌幅达7.4%。",
-      "summary": "英伟达(NVDA.O)盘前迅速下挫，跌幅达7.4%。",
-      "keywords": [
-        "英伟达"
-      ],
-      "pub_ts": 1796392858.0,
-      "time_et": "12-04 09:00 ET",
-      "time_bj": "22:00 BJ",
-      "time_kst": "23:00 KST",
-      "time_display": "09:00 ET / 22:00 BJ"
     }
   ],
   "ticker_news": {
