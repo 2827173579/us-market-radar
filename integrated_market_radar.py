@@ -10365,6 +10365,11 @@ def main():
                 _lqs_srv.start_live_quotes_daemon_threads(interval_sec=10)
             except Exception as _lqs_th_err:
                 print(f"  [!] ⚡10s实时跳价服务启动降级: {_lqs_th_err}")
+            try:
+                import mark_t_sentinel as _mts_srv
+                _mts_srv.start_mark_sentinel_thread(interval_sec=15)
+            except Exception as _mts_th_err:
+                print(f"  [!] 🎯Mark正T 24H哨兵线程启动降级: {_mts_th_err}")
         round_idx = 1
         while (duration_min <= 0) or (time.time() < end_time):
             c_start = time.time()
