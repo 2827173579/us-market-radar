@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796362733.581,
-  "updated_at_et": "12-04 00:38 ET",
-  "updated_at_kst": "14:38 KST",
+  "updated_at_ts": 1796362800.277,
+  "updated_at_et": "12-04 00:40 ET",
+  "updated_at_kst": "14:40 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Non-Farm Employment Change_2026-12-04T08:30:00-05:00",
-      "name": "美国Non-Farm Employment Change",
-      "country": "USD",
+      "event_id": "1599869",
+      "name": "美国11月非农就业人口变动(万人)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796391000.0,
       "pub_time_et": "12-04 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "165K",
-      "forecast": "92K",
+      "previous": "16.5万人",
+      "forecast": "9万人",
       "actual": "待公布",
-      "unit": "",
+      "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 472,
+      "minutes_left": 470,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -1369,11 +1369,11 @@
         "pub_ts": 1796332825.0
       },
       {
-        "title": "Mark Cuban Once Picked Up Warren Buffett’s Dairy Queen Tab: ‘Nothing Was Better Than Eating Ice Cream and Talking About Everything’",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/mark-cuban-once-picked-warren-193005843.html?.tsrc=rss",
+        "title": "MP Materials Sees Robotics Demand Grow as China Export Curbs Drive Magnet Supply Concerns",
+        "url": "https://www.marketbeat.com/instant-alerts/event-mp-materials-sees-robotics-demand-grow-as-china-export-curbs-drive-magnet-supply-concerns-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 14:30 ET",
-        "pub_ts": 1796326205.0
+        "time": "12-04 00:12 ET",
+        "pub_ts": 1796361149.0
       }
     ],
     "AMZN": [
@@ -1415,6 +1415,13 @@
     ],
     "PLTR": [
       {
+        "title": "Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day",
+        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-buys-stake-in-crcl-coin-stocks-amid-crypto-selloff-offloads-technology-stocks-for-a-second-day/cN54ZKnR9rQ?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 00:33 ET",
+        "pub_ts": 1796362381.0
+      },
+      {
         "title": "Palantir Stock Monitors Multiple Buy Points. Wall Street Watches.",
         "url": "https://finance.yahoo.com/m/77e8ff80-8919-3845-a517-d443bc156f91/palantir-stock-monitors.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1441,13 +1448,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 11:45 ET",
         "pub_ts": 1796316301.0
-      },
-      {
-        "title": "Ondas Deepens Defense AI Push With Palantir-Powered Regna AI – This Strategist Sees Bigger Opportunity In High-Margin Software Revenue",
-        "url": "https://stocktwits.com/news-articles/markets/equity/ondas-deepens-defense-ai-push-with-palantir-powered-regna-ai-this-strategist-sees-bigger-opportunity-in-high-margin-software-revenue/cN55vGIR9AX?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 11:35 ET",
-        "pub_ts": 1796315712.0
       }
     ],
     "CRWV": [
@@ -2784,6 +2784,13 @@
     ],
     "CRWD": [
       {
+        "title": "Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day",
+        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-buys-stake-in-crcl-coin-stocks-amid-crypto-selloff-offloads-technology-stocks-for-a-second-day/cN54ZKnR9rQ?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 00:33 ET",
+        "pub_ts": 1796362381.0
+      },
+      {
         "title": "CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle",
         "url": "https://finance.yahoo.com/m/af2ffd7f-6e23-33d2-8f23-f6133759fae0/crowdstrike%2C-ibd-stock-of-the.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2810,16 +2817,30 @@
         "source": "Yahoo Finance",
         "time": "12-03 13:19 ET",
         "pub_ts": 1796321942.0
-      },
-      {
-        "title": "Bitcoin Dives, Cybersecurity Stocks Jump As AI Sparks Rush To Encryption Upgrades",
-        "url": "https://finance.yahoo.com/m/81456489-61b7-3ae6-ac05-bc3288a04514/bitcoin-dives%2C-cybersecurity.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 12:57 ET",
-        "pub_ts": 1796320662.0
       }
     ],
     "BTC-USD": [
+      {
+        "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
+        "url": "https://finance.yahoo.com/markets/articles/asian-shares-fall-us-stocks-053600516.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 00:36 ET",
+        "pub_ts": 1796362560.0
+      },
+      {
+        "title": "Metaplanet Opens Door to $400 Million Bitcoin Sale, Drops 100,000 BTC Target",
+        "url": "https://www.cryptoprowl.com/releases/metaplanet-opens-door-to-400-million-bitcoin-sale-drops-100000-btc-target-8215?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 00:19 ET",
+        "pub_ts": 1796361540.0
+      },
+      {
+        "title": "Cramer Picks Gold for Newborns and Leaves Bitcoin Out",
+        "url": "https://beincrypto.com/cramer-gold-newborns-leaves-bitcoin-out/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 00:02 ET",
+        "pub_ts": 1796360520.0
+      },
       {
         "title": "Bitcoin's Plunge on Quantum Fears Is a Warning, Not a Reason to Sell",
         "url": "https://www.fool.com/investing/2026/12/03/bitcoin-plunge-on-quantum-fears-is-warning-not-reason-to-sell/?.tsrc=rss",
@@ -2833,27 +2854,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 23:08 ET",
         "pub_ts": 1796357315.0
-      },
-      {
-        "title": "Mark Cuban and Dan Held Clash Over Bitcoin Miners' Breaking Point",
-        "url": "https://beincrypto.com/cuban-held-bitcoin-miners-difficulty/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 23:03 ET",
-        "pub_ts": 1796356980.0
-      },
-      {
-        "title": "Are We Heading Toward the AI Singularity? Musk Doubles Down on Its Arrival",
-        "url": "https://beincrypto.com/are-we-heading-toward-ai-singularity/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 22:04 ET",
-        "pub_ts": 1796353440.0
-      },
-      {
-        "title": "Gold holds weekly advance as crypto selloff revives safe-haven demand",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-holds-weekly-advance-crypto-030249539.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 22:02 ET",
-        "pub_ts": 1796353369.0
       }
     ],
     "COIN": [
@@ -3445,29 +3445,29 @@
     "AVGO": 1796362500.4917257,
     "AMAT": 1796362500.4917257,
     "QCOM": 1796362500.4917257,
-    "MSFT": 1796361241.2026327,
-    "GOOGL": 1796361241.2026327,
+    "MSFT": 1796362800.277099,
+    "GOOGL": 1796362800.277099,
     "ASML": 1796362500.4917257,
     "KOSPI": 1796362500.4917257,
-    "META": 1796361241.2026327,
-    "AAPL": 1796361241.2026327,
-    "AMZN": 1796361241.2026327,
-    "PLTR": 1796361241.2026327,
-    "CRWV": 1796361241.2026327,
-    "NBIS": 1796361241.2026327,
-    "NOW": 1796361241.2026327,
-    "BE": 1796361241.2026327,
-    "APLD": 1796361241.2026327,
-    "VST": 1796361241.2026327,
-    "COHR": 1796361241.2026327,
-    "CRDO": 1796361241.2026327,
-    "MRVL": 1796361241.2026327,
-    "AXTI": 1796361241.2026327,
-    "AAOI": 1796361241.2026327,
-    "LITE": 1796361241.2026327,
-    "GLW": 1796361241.2026327,
+    "META": 1796362800.277099,
+    "AAPL": 1796362800.277099,
+    "AMZN": 1796362800.277099,
+    "PLTR": 1796362800.277099,
+    "CRWV": 1796362800.277099,
+    "NBIS": 1796362800.277099,
+    "NOW": 1796362800.277099,
+    "BE": 1796362800.277099,
+    "APLD": 1796362800.277099,
+    "VST": 1796362800.277099,
+    "COHR": 1796362800.277099,
+    "CRDO": 1796362800.277099,
+    "MRVL": 1796362800.277099,
+    "AXTI": 1796362800.277099,
+    "AAOI": 1796362800.277099,
+    "LITE": 1796362800.277099,
+    "GLW": 1796362800.277099,
     "ASTS": 1796361872.2642763,
-    "FN": 1796361241.2026327,
+    "FN": 1796362800.277099,
     "SPCX": 1796361872.2642763,
     "RKLB": 1796361872.2642763,
     "FLY": 1796361872.2642763,
@@ -3489,9 +3489,9 @@
     "STX": 1796362500.4917257,
     "MSTR": 1796362500.4917257,
     "SNDK": 1796362500.4917257,
-    "CRWD": 1796361241.2026327,
-    "BTC-USD": 1796361241.2026327,
-    "COIN": 1796361241.2026327,
+    "CRWD": 1796362800.277099,
+    "BTC-USD": 1796362800.277099,
+    "COIN": 1796362800.277099,
     "LLY": 1796361308.6722474,
     "ORCL": 1796361308.6722474,
     "MRNA": 1796361308.6722474,
@@ -3506,8 +3506,8 @@
     "ANT": 1796361872.2642763,
     "XAUUSD": 1796361308.6722474,
     "TQQQ": 1796361872.2642763,
-    "SKHYNIX": 1796361241.2026327,
-    "SAMSUNG": 1796361241.2026327
+    "SKHYNIX": 1796362800.277099,
+    "SAMSUNG": 1796362800.277099
   },
   "opex_shield": {
     "date": "2026-12-04",
@@ -3525,10 +3525,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Non-Farm Employment Change】· 距公布约 472 分钟（12-04 08:30 ET / 22:30 KST）",
-    "detail": "前值 165K ｜ 预期 92K ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Non-Farm Employment Change",
-    "minutes_left": 472,
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 470 分钟（12-04 08:30 ET / 22:30 KST）",
+    "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国11月非农就业人口变动(万人)",
+    "minutes_left": 470,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
