@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796384854.157,
-  "updated_at_et": "12-04 06:47 ET",
-  "updated_at_kst": "20:47 KST",
+  "updated_at_ts": 1796384934.856,
+  "updated_at_et": "12-04 06:48 ET",
+  "updated_at_kst": "20:48 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 103,
+      "minutes_left": 102,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2238,6 +2238,13 @@
     ],
     "INTC": [
       {
+        "title": "Intel CFO reveals a surprising development in its chipmaking business",
+        "url": "https://finance.yahoo.com/technology/articles/intel-cfo-reveals-surprising-development-111832693.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:18 ET",
+        "pub_ts": 1796383112.0
+      },
+      {
         "title": "3 AI Stocks With Revenue Growth Over 14%",
         "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-051840083.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2264,13 +2271,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 10:36 ET",
         "pub_ts": 1796312171.0
-      },
-      {
-        "title": "Where Did Intel Fall Behind Texas Instruments?",
-        "url": "https://www.trefis.com/stock/intc/articles/631012/where-did-intel-fall-behind-texas-instruments/2026-12-03?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 09:45 ET",
-        "pub_ts": 1796309144.0
       }
     ],
     "AXP": [
@@ -2423,6 +2423,27 @@
     ],
     "TSLA": [
       {
+        "title": "Tesla Stock Flashes Signal That Preceded a 12% Rally(edit1)",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-flashes-signal-preceded-112925351.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:29 ET",
+        "pub_ts": 1796383765.0
+      },
+      {
+        "title": "Tesla's UK Car Registrations Surge 37.5% While Ford Declines 33.6% in November",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-apos-uk-car-registrations-111913583.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:19 ET",
+        "pub_ts": 1796383153.0
+      },
+      {
+        "title": "Tesla stock flashes a bullish signal investors haven't seen in over a year",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-flashes-bullish-signal-111601129.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:16 ET",
+        "pub_ts": 1796382961.0
+      },
+      {
         "title": "Asked to Buy the Bitcoin Dip, Elon Musk Calls BTC ‘Extremely Good Engineered Scarcity’",
         "url": "https://unchainedcrypto.com/asked-to-buy-the-bitcoin-dip-elon-musk-calls-btc-extremely-good-engineered-scarcity/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2435,27 +2456,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 01:14 ET",
         "pub_ts": 1796364840.0
-      },
-      {
-        "title": "Musk Promises Robotaxi “Highway Operations Coming Soon” as Tesla Passes 10 Million Autonomous Miles",
-        "url": "https://www.tikr.com/blog/musk-promises-robotaxi-highway-operations-coming-soon-as-tesla-passes-10-million-autonomous-miles?ref=yahoofinance&tlnk=yf-261204-xxjqw3h9&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 01:06 ET",
-        "pub_ts": 1796364417.0
-      },
-      {
-        "title": "SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
-        "url": "https://stocktwits.com/news-articles/markets/equity/spacex-week-nvidia-orbital-computer-tesla-merger-talks-rklb-fly-asts-leave-it-in-dust/cN54ZeMR9re?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 00:23 ET",
-        "pub_ts": 1796361800.0
-      },
-      {
-        "title": "SpaceX is at the center of Wall Street's wildest deal talk",
-        "url": "https://www.thestreet.com/investing/stocks/spacex-is-at-the-center-of-wall-streets-wildest-deal-talk?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 23:33 ET",
-        "pub_ts": 1796358780.0
       }
     ],
     "HPE": [
@@ -3481,15 +3481,15 @@
     "RKLB": 1796384854.1572785,
     "FLY": 1796384854.1572785,
     "LUNR": 1796384854.1572785,
-    "NASA": 1796383362.2964625,
-    "KO": 1796383362.2964625,
-    "INTC": 1796383362.2964625,
-    "AXP": 1796383362.2964625,
+    "NASA": 1796384934.8557472,
+    "KO": 1796384934.8557472,
+    "INTC": 1796384934.8557472,
+    "AXP": 1796384934.8557472,
     "VRT": 1796383902.2052572,
-    "DELL": 1796383362.2964625,
-    "CEG": 1796383362.2964625,
-    "TSLA": 1796383362.2964625,
-    "HPE": 1796383362.2964625,
+    "DELL": 1796384934.8557472,
+    "CEG": 1796384934.8557472,
+    "TSLA": 1796384934.8557472,
+    "HPE": 1796384934.8557472,
     "OKLO": 1796383902.2052572,
     "FPS": 1796383902.2052572,
     "MU": 1796383902.2052572,
@@ -3534,10 +3534,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 103 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 102 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 103,
+    "minutes_left": 102,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
