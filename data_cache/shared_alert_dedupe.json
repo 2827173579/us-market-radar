@@ -8234,7 +8234,7 @@
     },
     "2026-12-04:BLUE_BAND:XAUUSD:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796406778.161748
+      "ts": 1796407690.1013982
     },
     "2026-12-04:SR_ANCHOR:SOXS:ORL:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
@@ -8279,9 +8279,13 @@
     "2026-12-04:GLD:5M_ENTRY": {
       "device": "PC",
       "ts": 1796407176.359502
+    },
+    "copy_close:2026-12-04:ORCL_SHORT_2026-12-03:TP_HIT": {
+      "device": "PC",
+      "ts": 1796407756.167406
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796407449.541062,
-  "updated_at": "2026-12-04T18:04:09.541119+00:00"
+  "last_heartbeat_ts": 1796407515.6487415,
+  "updated_at": "2026-12-04T18:09:16.167465+00:00"
 }
