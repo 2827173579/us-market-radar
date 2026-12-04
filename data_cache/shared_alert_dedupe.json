@@ -6738,7 +6738,7 @@
     },
     "2026-12-03:XAUUSD/AXP:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796340522.7048886
+      "ts": 1796346599.956519
     },
     "2026-12-03:SR_ANCHOR_POST:TQQQ:R1:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -6882,7 +6882,7 @@
     },
     "2026-12-04:BLUE_BAND:BTC-USD:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796344085.906741
+      "ts": 1796346420.162255
     },
     "2026-12-04:SR_ANCHOR:BTC-USD:S2:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -6982,6 +6982,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796346300.077472,
-  "updated_at": "2026-12-04T01:05:00.077545+00:00"
+  "last_heartbeat_ts": 1796346378.4779632,
+  "updated_at": "2026-12-04T01:09:59.956599+00:00"
 }
