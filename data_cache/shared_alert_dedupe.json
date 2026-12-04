@@ -8142,7 +8142,7 @@
     },
     "2026-12-04:BLUE_BAND:TQQQ:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796405001.6499755
+      "ts": 1796405419.2030203
     },
     "2026-12-04:BLUE_BAND:TQQQ:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
@@ -8262,6 +8262,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796405320.3991437,
-  "updated_at": "2026-12-04T17:28:40.399198+00:00"
+  "last_heartbeat_ts": 1796405372.4146373,
+  "updated_at": "2026-12-04T17:30:19.203077+00:00"
 }
