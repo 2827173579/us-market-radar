@@ -8234,7 +8234,7 @@
     },
     "2026-12-04:BLUE_BAND:XAUUSD:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796403682.7697382
+      "ts": 1796405308.9822693
     },
     "2026-12-04:SR_ANCHOR:SOXS:ORL:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
@@ -8262,6 +8262,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796405202.7400937,
-  "updated_at": "2026-12-04T17:26:42.740223+00:00"
+  "last_heartbeat_ts": 1796405261.6814535,
+  "updated_at": "2026-12-04T17:28:28.982328+00:00"
 }
