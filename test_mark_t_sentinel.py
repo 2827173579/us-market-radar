@@ -52,12 +52,13 @@ class TestMarkTSentinel(unittest.TestCase):
         )
         # 绝不误解析闲聊里的 BE
         self.assertNotIn("BE", by_tk)
-        self.assertEqual(by_tk["COHR"], {"ticker": "COHR", "buy": 246.3, "sell": 259.1, "stop": 242.2})
-        self.assertEqual(by_tk["NBIS"], {"ticker": "NBIS", "buy": 97.9, "sell": 104.6, "stop": 95.3})
-        self.assertEqual(by_tk["AXTI"], {"ticker": "AXTI", "buy": 37.05, "sell": 40.38, "stop": 35.2})
-        self.assertEqual(by_tk["AEHR"], {"ticker": "AEHR", "buy": 52.22, "sell": 56.14, "stop": 50.1})
-        self.assertEqual(by_tk["MRVL"], {"ticker": "MRVL", "buy": 146.2, "sell": 155.0, "stop": 142.2})
-        self.assertEqual(by_tk["SKHY"], {"ticker": "SKHY", "buy": 129.7, "sell": 135.8, "stop": 126.2})
+        self.assertEqual({k: by_tk["COHR"][k] for k in ("ticker", "buy", "sell", "stop")}, {"ticker": "COHR", "buy": 246.3, "sell": 259.1, "stop": 242.2})
+        self.assertIn("242.2", by_tk["COHR"]["raw_line"])
+        self.assertEqual({k: by_tk["NBIS"][k] for k in ("ticker", "buy", "sell", "stop")}, {"ticker": "NBIS", "buy": 97.9, "sell": 104.6, "stop": 95.3})
+        self.assertEqual({k: by_tk["AXTI"][k] for k in ("ticker", "buy", "sell", "stop")}, {"ticker": "AXTI", "buy": 37.05, "sell": 40.38, "stop": 35.2})
+        self.assertEqual({k: by_tk["AEHR"][k] for k in ("ticker", "buy", "sell", "stop")}, {"ticker": "AEHR", "buy": 52.22, "sell": 56.14, "stop": 50.1})
+        self.assertEqual({k: by_tk["MRVL"][k] for k in ("ticker", "buy", "sell", "stop")}, {"ticker": "MRVL", "buy": 146.2, "sell": 155.0, "stop": 142.2})
+        self.assertEqual({k: by_tk["SKHY"][k] for k in ("ticker", "buy", "sell", "stop")}, {"ticker": "SKHY", "buy": 129.7, "sell": 135.8, "stop": 126.2})
 
         # 逗号隔断保护：止损不设，买入246.3 绝不能把 246.3 错当止损价
         edge = mts.parse_mark_message("cohr 止损不设，买入246.3，卖出259.1")
@@ -68,7 +69,7 @@ class TestMarkTSentinel(unittest.TestCase):
 
         # 盘中只改单个止损价
         partial = mts.parse_mark_message("mu 止损改 690.5")
-        self.assertEqual(partial, [{"ticker": "MU", "buy": None, "sell": None, "stop": 690.5}])
+        self.assertEqual([{k: partial[0][k] for k in ("ticker", "buy", "sell", "stop")}], [{"ticker": "MU", "buy": None, "sell": None, "stop": 690.5}])
 
     def test_24h_triggers_sell_arming_dedupe_and_quant_resonance(self):
         parsed = mts.parse_mark_message(SAMPLE_MARK_POST)
@@ -214,6 +215,10 @@ class TestMarkTSentinel(unittest.TestCase):
                 res = mts.run_mark_sentinel_once(
                     state_path=st_p, live_quotes_path=lq_p, snapshot_path=sn_p,
                     channel_id="1578249500366213303", bot_token="fake-token",
+                    samples_path=os.path.join(tmpdir, "samples.jsonl"),
+                    outcomes_path=os.path.join(tmpdir, "outcomes.jsonl"),
+                    daily_bars_fetcher=lambda tk: [],
+                    bars_5m_fetcher=lambda tk, td: [],
                 )
 
             self.assertTrue(res["ok"])

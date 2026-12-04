@@ -66,6 +66,8 @@ _THREAD_LOCK = threading.Lock()
 _THREAD_STARTED = False
 _EXT_QUOTE_CACHE: Dict[str, Tuple[float, Dict[str, Any]]] = {}
 _EXT_QUOTE_TTL_SEC = 12.0
+_LAST_EOD_GRADE_CHECK_TS = 0.0
+_EOD_GRADE_CHECK_INTERVAL_SEC = 300.0
 
 
 def _sf(val: Any) -> Optional[float]:
@@ -126,6 +128,7 @@ def parse_channel_command(text: str) -> Optional[Dict[str, Any]]:
       - 列表 / 清单 / 查看 / status -> {"cmd": "list"}
       - 清空 / 清除 / clear / reset -> {"cmd": "clear"}
       - 删 AEHR / 删除 AEHR COHR / 移除 AEHR -> {"cmd": "remove", "tickers": ["AEHR", ...]}
+      - 复盘 / 蒸馏统计 / distill / review -> {"cmd": "distill_stats"}
     """
     s = str(text or "").strip()
     if not s:
@@ -135,6 +138,8 @@ def parse_channel_command(text: str) -> Optional[Dict[str, Any]]:
         return {"cmd": "list"}
     if low in ("清空", "清除", "全部清空", "clear", "reset", "/clear"):
         return {"cmd": "clear"}
+    if low in ("复盘", "蒸馏统计", "蒸馏", "统计", "distill", "review", "/review", "/distill"):
+        return {"cmd": "distill_stats"}
     m_rm = re.match(r"^(?:删除|移除|取消|删|del|delete|rm|remove)\s+(.+)$", s, re.IGNORECASE)
     if m_rm:
         raw_tks = re.findall(r"[A-Za-z][A-Za-z0-9.-]{0,7}", m_rm.group(1))
@@ -200,6 +205,7 @@ def parse_mark_message(text: str) -> List[Dict[str, Any]]:
             "buy": round(buy_v, 4) if buy_v is not None else None,
             "sell": round(sell_v, 4) if sell_v is not None else None,
             "stop": round(stop_v, 4) if stop_v is not None else None,
+            "raw_line": raw_line.strip(),
         }
 
     return [parsed_by_tk[tk] for tk in order]
@@ -695,7 +701,7 @@ def build_confirmation_embed(
         "title": title_override or f"📋 Mark 正T 盯盘已启动（共 {len(items)} 只 · 24H 轮询）",
         "description": desc,
         "color": 0x3B82F6,
-        "footer": {"text": f"指令：列表 / 清空 / 删 代码 ｜ 量化雷达联动 · {now_kst}"},
+        "footer": {"text": f"指令：列表 / 复盘 / 蒸馏统计 / 清空 / 删 代码 ｜ 量化雷达联动 · {now_kst}"},
     }
 
 
@@ -799,18 +805,33 @@ def run_mark_sentinel_once(
     bot_token: Optional[str] = None,
     ext_fetcher=fetch_yahoo_out_of_pool_quote,
     now_ts: Optional[float] = None,
+    samples_path: Optional[str] = None,
+    outcomes_path: Optional[str] = None,
+    daily_bars_fetcher=None,
+    bars_5m_fetcher=None,
+    force_eod_check: bool = False,
 ) -> Dict[str, Any]:
     """
     执行单轮 Mark 哨兵：
-      1. 拉取 `#mark提示` 新消息（忽略机器人自身消息）-> 执行快捷指令或解析新点位并回复确认表；
+      1. 拉取 `#mark提示` 新消息（忽略机器人自身消息）-> 执行快捷指令或解析新点位、冻结 T0 蒸馏样本并回复确认表；
       2. 对全部监控标的做 24H 价格比对 -> 触发买/卖/止损即刻发联动研判卡片；
-      3. 原子落盘 `data_cache/mark_t_watch_state.json`。
+      3. 美东收盘 16:15 ET 后自动执行当日 5m K 线保守判卷；
+      4. 原子落盘 `data_cache/mark_t_watch_state.json`。
     """
+    global _LAST_EOD_GRADE_CHECK_TS
     _load_dotenv_if_needed()
     cid = str(channel_id or os.environ.get("DISCORD_MARK_CHANNEL_ID") or DEFAULT_MARK_CHANNEL_ID).strip()
     tok = str(bot_token if bot_token is not None else os.environ.get("DISCORD_BOT_TOKEN") or "").strip()
     if not tok or not cid:
         return {"ok": False, "reason": "missing_token_or_channel", "ingested": 0, "alerts": []}
+
+    try:
+        import mark_distill_logger as _mdl
+    except Exception:
+        _mdl = None
+
+    s_path = samples_path or (_mdl.DEFAULT_SAMPLES_PATH if _mdl else "")
+    o_path = outcomes_path or (_mdl.DEFAULT_OUTCOMES_PATH if _mdl else "")
 
     state = _load_json_safe(state_path)
     if not isinstance(state.get("items"), dict):
@@ -821,6 +842,8 @@ def run_mark_sentinel_once(
 
     last_msg_id = state.get("last_message_id")
     ingested_count = 0
+    distill_logged_count = 0
+    eod_graded_count = 0
     state_dirty = False
 
     # 1) 同步频道最新用户消息
@@ -895,15 +918,61 @@ def run_mark_sentinel_once(
                     send_channel_embed(cid, tok, embed)
                 except Exception:
                     pass
+            elif cmd["cmd"] == "distill_stats" and _mdl is not None:
+                try:
+                    _g_kwargs = {"samples_path": s_path, "outcomes_path": o_path, "now_ts": now_ts}
+                    if bars_5m_fetcher is not None:
+                        _g_kwargs["bars_5m_fetcher"] = bars_5m_fetcher
+                    _mdl.grade_due_samples(**_g_kwargs)
+                except Exception as e:
+                    print(f"  [!] Mark蒸馏按需判卷异常: {e}")
+                try:
+                    stats = _mdl.compute_distill_statistics(samples_path=s_path, outcomes_path=o_path)
+                    embed = _mdl.build_distill_stats_embed(stats)
+                    send_channel_embed(cid, tok, embed)
+                except Exception as e:
+                    print(f"  [!] Mark蒸馏统计回复失败: {e}")
             continue
 
         parsed = parse_mark_message(content)
         if parsed:
+            prev_watch_tks = set((state.get("items") or {}).keys())
             state, merge_meta = merge_watchlist_entries(
                 state, parsed, live_quotes, snapshot, now_ts=now_ts, ext_fetcher=ext_fetcher
             )
             ingested_count += len(parsed)
             state_dirty = True
+
+            # 冻结 T0 完整案发现场（纯追加 JSONL，盘中局部改价自动补全合并后点位并记录版本号）
+            if _mdl is not None and s_path:
+                try:
+                    merged_for_log: List[Dict[str, Any]] = []
+                    for p_it in parsed:
+                        tk = p_it["ticker"]
+                        cur_w = (state.get("items") or {}).get(tk) or {}
+                        merged_for_log.append({
+                            "ticker": tk,
+                            "buy": cur_w.get("buy") if cur_w.get("buy") is not None else p_it.get("buy"),
+                            "sell": cur_w.get("sell") if cur_w.get("sell") is not None else p_it.get("sell"),
+                            "stop": cur_w.get("stop") if cur_w.get("stop") is not None else p_it.get("stop"),
+                            "raw_line": p_it.get("raw_line") or "",
+                        })
+                    _log_kwargs = {
+                        "parsed_items": merged_for_log,
+                        "live_quotes": live_quotes,
+                        "snapshot": snapshot,
+                        "price_snapshots": merge_meta.get("price_snapshots"),
+                        "samples_path": s_path,
+                        "now_ts": now_ts,
+                        "existing_watch_tickers": set() if merge_meta.get("replaced_old") else prev_watch_tks,
+                    }
+                    if daily_bars_fetcher is not None:
+                        _log_kwargs["daily_bars_fetcher"] = daily_bars_fetcher
+                    logged = _mdl.log_t0_samples(**_log_kwargs)
+                    distill_logged_count += len(logged)
+                except Exception as e:
+                    print(f"  [!] Mark蒸馏 T0 冻结异常（不影响实盘盯盘）: {e}")
+
             embed = build_confirmation_embed(state, merge_meta, snapshot)
             try:
                 send_channel_embed(cid, tok, embed)
@@ -926,6 +995,28 @@ def run_mark_sentinel_once(
             except Exception as e:
                 print(f"  [!] Mark哨兵发送触发提醒失败 ({al.get('ticker')}): {e}")
 
+    # 3) 美东收盘 16:15 ET 自动判卷（节流每 5 分钟检查一次，幂等去重）
+    if _mdl is not None and s_path and o_path:
+        now_t_chk = float(now_ts if now_ts is not None else time.time())
+        if force_eod_check or (now_t_chk - _LAST_EOD_GRADE_CHECK_TS) >= _EOD_GRADE_CHECK_INTERVAL_SEC:
+            _LAST_EOD_GRADE_CHECK_TS = now_t_chk
+            try:
+                _g_kwargs = {"samples_path": s_path, "outcomes_path": o_path, "now_ts": now_ts}
+                if bars_5m_fetcher is not None:
+                    _g_kwargs["bars_5m_fetcher"] = bars_5m_fetcher
+                newly_graded = _mdl.grade_due_samples(**_g_kwargs)
+                eod_graded_count = len(newly_graded)
+                if newly_graded:
+                    stats = _mdl.compute_distill_statistics(samples_path=s_path, outcomes_path=o_path)
+                    eod_emb = _mdl.build_distill_stats_embed(stats)
+                    eod_emb["title"] = f"📊 Mark 收盘自动判卷完成（新增 {eod_graded_count} 条）"
+                    try:
+                        send_channel_embed(cid, tok, eod_emb)
+                    except Exception as e:
+                        print(f"  [!] Mark收盘判卷汇总发送失败: {e}")
+            except Exception as e:
+                print(f"  [!] Mark收盘自动判卷异常: {e}")
+
     if state_dirty:
         try:
             _save_json_atomic(state_path, state)
@@ -935,6 +1026,8 @@ def run_mark_sentinel_once(
     return {
         "ok": True,
         "ingested": ingested_count,
+        "distill_logged": distill_logged_count,
+        "eod_graded": eod_graded_count,
         "watched_count": len(state.get("items") or {}),
         "alerts": alerts,
         "sent_count": len(sent_alerts),
