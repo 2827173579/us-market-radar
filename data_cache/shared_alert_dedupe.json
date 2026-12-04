@@ -8455,9 +8455,13 @@
     "2026-12-04:SR_ANCHOR_POST:SPY:S1:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796425254.6977794
+    },
+    "2026-12-04:DEFENSIVE_FLIGHT:red:+1.8": {
+      "device": "PC",
+      "ts": 1796425670.6319008
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796425389.871824,
-  "updated_at": "2026-12-04T23:03:09.871883+00:00"
+  "last_heartbeat_ts": 1796425617.073935,
+  "updated_at": "2026-12-04T23:07:50.631954+00:00"
 }
