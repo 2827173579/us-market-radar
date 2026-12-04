@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796374244.462,
-  "updated_at_et": "12-04 03:50 ET",
-  "updated_at_kst": "17:50 KST",
+  "updated_at_ts": 1796374287.67,
+  "updated_at_et": "12-04 03:51 ET",
+  "updated_at_kst": "17:51 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 280,
+      "minutes_left": 279,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -941,6 +941,27 @@
     ],
     "NVDA": [
       {
+        "title": "Asian tech sinks as ChatGPT report sparks fresh AI panic",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 03:33 ET",
+        "pub_ts": 1796373203.0
+      },
+      {
+        "title": "Rockwell Automation (ROK) Unveils Fully Offline AI For Factories With A New Partnership",
+        "url": "https://finance.yahoo.com/technology/ai/articles/rockwell-automation-rok-unveils-fully-081535112.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 03:15 ET",
+        "pub_ts": 1796372135.0
+      },
+      {
+        "title": "‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/least-50-below-where-futurum-074124716.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 02:41 ET",
+        "pub_ts": 1796370084.0
+      },
+      {
         "title": "What’s next for Nvidia after Jensen Huang’s Senate grilling?",
         "url": "https://www.euronews.com/2026/12/04/whats-next-for-nvidia-after-jensen-huangs-senate-grilling?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -953,27 +974,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 02:20 ET",
         "pub_ts": 1796368803.0
-      },
-      {
-        "title": "Asian tech sinks as ChatGPT report sparks fresh AI panic",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 02:19 ET",
-        "pub_ts": 1796368743.0
-      },
-      {
-        "title": "Passport Portfolio: Wall Street Weathers Nvidia Fallout This Week As Korean Stocks Lead Asian Peers Amid AI Frenzy",
-        "url": "https://stocktwits.com/news-articles/markets/equity/spy-qqq-dia-asian-markets-south-korea-leads-ai-frenzy/cN54nVtR9r0?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 01:54 ET",
-        "pub_ts": 1796367241.0
-      },
-      {
-        "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63861647/stock-market-will-sp-500-open-up-or-down-today-88?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 00:58 ET",
-        "pub_ts": 1796363919.0
       }
     ],
     "TSM": [
@@ -1237,6 +1237,13 @@
     ],
     "ASML": [
       {
+        "title": "ASML Holding (NasdaqGS:ASML) Is Investing €1.3 Billion To Expand Into AI",
+        "url": "https://finance.yahoo.com/technology/ai/articles/asml-holding-nasdaqgs-asml-investing-081208665.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 03:12 ET",
+        "pub_ts": 1796371928.0
+      },
+      {
         "title": "Update: Market Chatter: ASML's China Exports at Risk as Dutch Lawmakers Oppose US Bill",
         "url": "https://finance.yahoo.com/economy/policy/articles/market-chatter-asml-apos-china-143551756.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1263,13 +1270,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 06:27 ET",
         "pub_ts": 1796297246.0
-      },
-      {
-        "title": "Update: Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing",
-        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-tesla-spacex-joint-090446796.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 04:04 ET",
-        "pub_ts": 1796288686.0
       }
     ],
     "KOSPI": [
@@ -3435,27 +3435,27 @@
     "IWM": 1796373625.0743992,
     "SOXX": 1796373625.0743992,
     "SPY": 1796373625.0743992,
-    "QQQ": 1796372757.6914806,
+    "QQQ": 1796374287.6704044,
     "KORU": 1796373625.0743992,
     "SOXL": 1796373625.0743992,
     "SMH": 1796373625.0743992,
-    "KSTR": 1796372757.6914806,
-    "TLT": 1796372757.6914806,
-    "SQQQ": 1796372757.6914806,
-    "GLD": 1796372757.6914806,
-    "IGV": 1796372757.6914806,
-    "SOXS": 1796372757.6914806,
-    "VIXY": 1796372757.6914806,
-    "NVDA": 1796372757.6914806,
-    "TSM": 1796372757.6914806,
-    "AMD": 1796372757.6914806,
-    "AVGO": 1796372757.6914806,
-    "AMAT": 1796372757.6914806,
-    "QCOM": 1796372757.6914806,
+    "KSTR": 1796374287.6704044,
+    "TLT": 1796374287.6704044,
+    "SQQQ": 1796374287.6704044,
+    "GLD": 1796374287.6704044,
+    "IGV": 1796374287.6704044,
+    "SOXS": 1796374287.6704044,
+    "VIXY": 1796374287.6704044,
+    "NVDA": 1796374287.6704044,
+    "TSM": 1796374287.6704044,
+    "AMD": 1796374287.6704044,
+    "AVGO": 1796374287.6704044,
+    "AMAT": 1796374287.6704044,
+    "QCOM": 1796374287.6704044,
     "MSFT": 1796373091.7701173,
     "GOOGL": 1796373091.7701173,
-    "ASML": 1796372757.6914806,
-    "KOSPI": 1796372757.6914806,
+    "ASML": 1796374287.6704044,
+    "KOSPI": 1796374287.6704044,
     "META": 1796373091.7701173,
     "AAPL": 1796373091.7701173,
     "AMZN": 1796373091.7701173,
@@ -3483,15 +3483,15 @@
     "KO": 1796373755.2792134,
     "INTC": 1796373755.2792134,
     "AXP": 1796373755.2792134,
-    "VRT": 1796372757.6914806,
+    "VRT": 1796374287.6704044,
     "DELL": 1796373755.2792134,
     "CEG": 1796373755.2792134,
     "TSLA": 1796373755.2792134,
     "HPE": 1796373755.2792134,
-    "OKLO": 1796372757.6914806,
-    "FPS": 1796372757.6914806,
-    "MU": 1796372757.6914806,
-    "SKHY": 1796372757.6914806,
+    "OKLO": 1796374287.6704044,
+    "FPS": 1796374287.6704044,
+    "MU": 1796374287.6704044,
+    "SKHY": 1796374287.6704044,
     "WDC": 1796373091.7701173,
     "STX": 1796373091.7701173,
     "MSTR": 1796373091.7701173,
@@ -3510,7 +3510,7 @@
     "XOM": 1796373625.0743992,
     "PEP": 1796373625.0743992,
     "CAT": 1796373625.0743992,
-    "ANT": 1796372757.6914806,
+    "ANT": 1796374287.6704044,
     "XAUUSD": 1796373625.0743992,
     "TQQQ": 1796373625.0743992,
     "SKHYNIX": 1796373625.0743992,
@@ -3532,10 +3532,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 280 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 279 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 280,
+    "minutes_left": 279,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
