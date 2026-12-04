@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796378909.201,
-  "updated_at_et": "12-04 05:08 ET",
-  "updated_at_kst": "19:08 KST",
+  "updated_at_ts": 1796379115.19,
+  "updated_at_et": "12-04 05:11 ET",
+  "updated_at_kst": "19:11 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 202,
+      "minutes_left": 199,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -948,8 +948,29 @@
         "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 04:39 ET",
-        "pub_ts": 1796377161.0
+        "time": "12-04 05:02 ET",
+        "pub_ts": 1796378569.0
+      },
+      {
+        "title": "Robert Kiyosaki Says ‘Nvidia Is the First AI Major to Fall’ as He Warns a Crash Worse Than 1929 Has Begun",
+        "url": "https://247wallst.com/investing/2026/12/04/robert-kiyosaki-says-nvidia-is-the-first-ai-major-to-fall-as-he-warns-a-crash-worse-than-1929-has-begun/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 04:52 ET",
+        "pub_ts": 1796377929.0
+      },
+      {
+        "title": "Nvidia Stock Drops. It’s More Than Just Huang’s Bruising Trip to Congress.",
+        "url": "https://finance.yahoo.com/m/f0363f37-a907-3488-80bd-cb1c375d4eb1/nvidia-stock-drops.-it%E2%80%99s-more.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 04:50 ET",
+        "pub_ts": 1796377800.0
+      },
+      {
+        "title": "Jensen Huang’s Grilling By Congress, AI Encryption Warning And Salesforce Results Kept Investors Busy",
+        "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-s-grilling-by-congress-ai-encryption-warning-and-salesforce-results-kept-investors-busy/cN54r5LR9rn?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 04:42 ET",
+        "pub_ts": 1796377328.0
       },
       {
         "title": "Warren Buffett's $377 Billion Warning to Wall Street Looms Larger Than Ever After His Passing",
@@ -957,30 +978,16 @@
         "source": "Yahoo Finance",
         "time": "12-04 04:26 ET",
         "pub_ts": 1796376362.0
-      },
-      {
-        "title": "Is Nvidia Still a Millionaire-Maker Stock?",
-        "url": "https://www.fool.com/investing/2026/12/04/is-nvidia-still-a-millionaire-maker-stock/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 04:25 ET",
-        "pub_ts": 1796376302.0
-      },
-      {
-        "title": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-could-lift-091342724.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 04:13 ET",
-        "pub_ts": 1796375622.0
-      },
-      {
-        "title": "Asian tech sinks as ChatGPT report sparks fresh AI panic",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 03:33 ET",
-        "pub_ts": 1796373203.0
       }
     ],
     "TSM": [
+      {
+        "title": "Market Chatter: Taiwan Semiconductor Manufacturing to Reassess Taiwan Expansion Sites Following Longtan Park Approval",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-taiwan-semiconductor-manufacturing-093507597.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 04:35 ET",
+        "pub_ts": 1796376907.0
+      },
       {
         "title": "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler",
         "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-salesforce-074600231.html?.tsrc=rss",
@@ -1008,13 +1015,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 07:15 ET",
         "pub_ts": 1796300145.0
-      },
-      {
-        "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price by the End of 2027",
-        "url": "https://www.fool.com/investing/2026/12/03/prediction-this-will-be-taiwan-semiconductor-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 06:35 ET",
-        "pub_ts": 1796297702.0
       }
     ],
     "AMD": [
@@ -1241,6 +1241,13 @@
     ],
     "ASML": [
       {
+        "title": "Update: Market Chatter: ASML Reduces Planned Job Cuts at Dutch Tech Unit",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-asml-reduces-planned-094016380.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 04:40 ET",
+        "pub_ts": 1796377216.0
+      },
+      {
         "title": "ASML Holding (NasdaqGS:ASML) Is Investing €1.3 Billion To Expand Into AI",
         "url": "https://finance.yahoo.com/technology/ai/articles/asml-holding-nasdaqgs-asml-investing-081208665.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1267,13 +1274,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 08:21 ET",
         "pub_ts": 1796304109.0
-      },
-      {
-        "title": "Market Chatter: ASML's China Exports at Risk as Dutch Lawmakers Oppose US Bill",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-asml-apos-china-112726181.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 06:27 ET",
-        "pub_ts": 1796297246.0
       }
     ],
     "KOSPI": [
@@ -3313,11 +3313,18 @@
     ],
     "ANT": [
       {
+        "title": "Market Chatter: Disclosures From Anthropic, OpenAI Led to US NSA's Encryption Warnings",
+        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-disclosures-anthropic-openai-100342139.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 05:03 ET",
+        "pub_ts": 1796378622.0
+      },
+      {
         "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 04:39 ET",
-        "pub_ts": 1796377161.0
+        "time": "12-04 05:02 ET",
+        "pub_ts": 1796378569.0
       },
       {
         "title": "Market Chatter: Anthropic Data Center Partner TeraWulf Plans $5 Billion Bond Sale",
@@ -3339,13 +3346,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 02:50 ET",
         "pub_ts": 1796370602.0
-      },
-      {
-        "title": "Anthropic vs. SpaceX: Which Stock Will Rise 100% First?",
-        "url": "https://www.fool.com/investing/2026/12/04/anthropic-vs-spacex-which-stock-will-rise-100-first/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 01:20 ET",
-        "pub_ts": 1796365202.0
       }
     ],
     "XAUUSD": [
@@ -3439,27 +3439,27 @@
     "IWM": 1796378532.7893376,
     "SOXX": 1796378532.7893376,
     "SPY": 1796378532.7893376,
-    "QQQ": 1796377496.5756416,
+    "QQQ": 1796379115.1895707,
     "KORU": 1796378532.7893376,
     "SOXL": 1796378532.7893376,
     "SMH": 1796378532.7893376,
-    "KSTR": 1796377496.5756416,
-    "TLT": 1796377496.5756416,
-    "SQQQ": 1796377496.5756416,
-    "GLD": 1796377496.5756416,
-    "IGV": 1796377496.5756416,
-    "SOXS": 1796377496.5756416,
-    "VIXY": 1796377496.5756416,
-    "NVDA": 1796377496.5756416,
-    "TSM": 1796377496.5756416,
-    "AMD": 1796377496.5756416,
-    "AVGO": 1796377496.5756416,
-    "AMAT": 1796377496.5756416,
-    "QCOM": 1796377496.5756416,
+    "KSTR": 1796379115.1895707,
+    "TLT": 1796379115.1895707,
+    "SQQQ": 1796379115.1895707,
+    "GLD": 1796379115.1895707,
+    "IGV": 1796379115.1895707,
+    "SOXS": 1796379115.1895707,
+    "VIXY": 1796379115.1895707,
+    "NVDA": 1796379115.1895707,
+    "TSM": 1796379115.1895707,
+    "AMD": 1796379115.1895707,
+    "AVGO": 1796379115.1895707,
+    "AMAT": 1796379115.1895707,
+    "QCOM": 1796379115.1895707,
     "MSFT": 1796377883.082894,
     "GOOGL": 1796377883.082894,
-    "ASML": 1796377496.5756416,
-    "KOSPI": 1796377496.5756416,
+    "ASML": 1796379115.1895707,
+    "KOSPI": 1796379115.1895707,
     "META": 1796377883.082894,
     "AAPL": 1796377883.082894,
     "AMZN": 1796377883.082894,
@@ -3487,15 +3487,15 @@
     "KO": 1796378613.374586,
     "INTC": 1796378613.374586,
     "AXP": 1796378613.374586,
-    "VRT": 1796377496.5756416,
+    "VRT": 1796379115.1895707,
     "DELL": 1796378613.374586,
     "CEG": 1796378613.374586,
     "TSLA": 1796378613.374586,
     "HPE": 1796378613.374586,
-    "OKLO": 1796377496.5756416,
-    "FPS": 1796377496.5756416,
-    "MU": 1796377496.5756416,
-    "SKHY": 1796377496.5756416,
+    "OKLO": 1796379115.1895707,
+    "FPS": 1796379115.1895707,
+    "MU": 1796379115.1895707,
+    "SKHY": 1796379115.1895707,
     "WDC": 1796377883.082894,
     "STX": 1796377883.082894,
     "MSTR": 1796377883.082894,
@@ -3514,7 +3514,7 @@
     "XOM": 1796378532.7893376,
     "PEP": 1796378532.7893376,
     "CAT": 1796378532.7893376,
-    "ANT": 1796377496.5756416,
+    "ANT": 1796379115.1895707,
     "XAUUSD": 1796378532.7893376,
     "TQQQ": 1796378532.7893376,
     "SKHYNIX": 1796378532.7893376,
@@ -3536,10 +3536,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 202 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 199 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 202,
+    "minutes_left": 199,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
