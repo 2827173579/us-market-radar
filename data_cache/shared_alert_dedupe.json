@@ -7834,7 +7834,7 @@
     },
     "2026-12-04:BLUE_BAND:SPY:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796407040.3649597
+      "ts": 1796414780.220351
     },
     "2026-12-04:BLUE_BAND:SQQQ:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
@@ -8142,11 +8142,11 @@
     },
     "2026-12-04:BLUE_BAND:TQQQ:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796408717.2696555
+      "ts": 1796414814.6542225
     },
     "2026-12-04:BLUE_BAND:TQQQ:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796408734.0459368
+      "ts": 1796414780.9720693
     },
     "2026-12-04:AMZN/QQQ:5M_ENTRY": {
       "device": "PC",
@@ -8338,6 +8338,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796414697.8668215,
-  "updated_at": "2026-12-04T20:05:48.990843+00:00"
+  "last_heartbeat_ts": 1796414766.2630012,
+  "updated_at": "2026-12-04T20:06:54.654348+00:00"
 }
