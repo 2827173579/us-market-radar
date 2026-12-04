@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796427315.587,
-  "updated_at_et": "12-04 18:35 ET",
-  "updated_at_kst": "08:35 KST",
+  "updated_at_ts": 1796427526.163,
+  "updated_at_et": "12-04 18:38 ET",
+  "updated_at_kst": "08:38 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Non-Farm Employment Change_2026-12-04T08:30:00-05:00",
-      "name": "美国Non-Farm Employment Change",
-      "country": "USD",
+      "event_id": "1599869",
+      "name": "美国11月非农就业人口变动(万人)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796391000.0,
       "pub_time_et": "12-04 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "165K",
-      "forecast": "92K",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "previous": "16.5万人",
+      "forecast": "9万人",
+      "actual": "-0.6万人",
+      "unit": "万人",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "就业放缓低于预期（强化降息预期 · 关注衰退风险）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -2825,6 +2825,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Why Bitcoin Keeps Falling",
+        "url": "https://www.fool.com/investing/2026/12/04/why-bitcoin-keeps-falling/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 18:05 ET",
+        "pub_ts": 1796425502.0
+      },
+      {
         "title": "Quantum stocks' big week runs into an OpenAI rumor — which is still bad for bitcoin",
         "url": "https://finance.yahoo.com/technology/article/quantum-stocks-big-week-runs-into-an-openai-rumor--which-is-still-bad-for-bitcoin-224206123.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2851,13 +2858,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 17:45 ET",
         "pub_ts": 1796424300.0
-      },
-      {
-        "title": "Bitcoin Has Lost 62% of Its Value. Warren Buffett's $25 Offer Looks Smarter Than Ever.",
-        "url": "https://www.fool.com/investing/2026/12/04/bitcoin-has-lost-58-of-its-value-warren-buffett-s-usd25-offer-looks-smarter-than-ever/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 17:42 ET",
-        "pub_ts": 1796424141.0
       }
     ],
     "COIN": [
@@ -3493,12 +3493,12 @@
     "STX": 1796427134.261994,
     "MSTR": 1796427134.261994,
     "SNDK": 1796427134.261994,
-    "CRWD": 1796425889.8551426,
-    "BTC-USD": 1796425889.8551426,
-    "COIN": 1796425889.8551426,
-    "LLY": 1796425889.8551426,
+    "CRWD": 1796427526.1631746,
+    "BTC-USD": 1796427526.1631746,
+    "COIN": 1796427526.1631746,
+    "LLY": 1796427526.1631746,
     "ORCL": 1796426245.575083,
-    "MRNA": 1796425889.8551426,
+    "MRNA": 1796427526.1631746,
     "MCD": 1796426245.575083,
     "NKE": 1796426245.575083,
     "V": 1796426245.575083,
@@ -3528,10 +3528,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Non-Farm Employment Change】· 距公布约 0 分钟（12-04 08:30 ET / 22:30 KST）",
-    "detail": "前值 165K ｜ 预期 92K ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Non-Farm Employment Change",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国11月非农就业人口变动(万人)】· 公布值 -0.6万人（前值 16.5万人 / 预期 9万人）",
+    "detail": "就业放缓低于预期（强化降息预期 · 关注衰退风险） · 12-04 08:30 ET / 22:30 KST",
+    "event_name": "美国11月非农就业人口变动(万人)",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-04",
