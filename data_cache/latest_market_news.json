@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796371154.167,
-  "updated_at_et": "12-04 02:59 ET",
-  "updated_at_kst": "16:59 KST",
+  "updated_at_ts": 1796371586.467,
+  "updated_at_et": "12-04 03:06 ET",
+  "updated_at_kst": "17:06 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 331,
+      "minutes_left": 324,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -1159,6 +1159,13 @@
     ],
     "MSFT": [
       {
+        "title": "Bill Gates warns Congress AI will soon beat people at most tasks and erase many jobs for good",
+        "url": "https://finance.yahoo.com/technology/article/bill-gates-warns-congress-ai-will-soon-beat-people-at-most-tasks-and-erase-many-jobs-for-good-080200172.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 03:02 ET",
+        "pub_ts": 1796371320.0
+      },
+      {
         "title": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
         "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-cant-find-price-buy-oracle-potential-worldcom-msft-tops-cloud-picks-amzn-meta-goog/cN540uNR9Az?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1185,16 +1192,16 @@
         "source": "Yahoo Finance",
         "time": "12-03 16:58 ET",
         "pub_ts": 1796335136.0
-      },
-      {
-        "title": "Microsoft (MSFT) Stock Sinks As Market Gains: What You Should Know",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-stock-sinks-market-214503735.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 16:45 ET",
-        "pub_ts": 1796334303.0
       }
     ],
     "GOOGL": [
+      {
+        "title": "Elon Musk Just Delivered Some Very Good News for SpaceX Stock. But There's a Catch.",
+        "url": "https://www.fool.com/investing/2026/12/04/elon-musk-just-delivered-some-very-good-news-for-spacex-stock-but-there-s-a-catch/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 02:50 ET",
+        "pub_ts": 1796370602.0
+      },
       {
         "title": "WULF Stock Slumps 4% Overnight: Anthropic Partner TeraWulf Reportedly Looks To Raise $5B In Bonds",
         "url": "https://stocktwits.com/news-articles/markets/equity/wulf-stock-slumps-4-overnight-anthropic-partner-tera-wulf-reportedly-looks-to-raise-5-b-in-bonds/cN54V0CR9rg?.tsrc=rss",
@@ -1222,13 +1229,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 22:21 ET",
         "pub_ts": 1796354481.0
-      },
-      {
-        "title": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
-        "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-cant-find-price-buy-oracle-potential-worldcom-msft-tops-cloud-picks-amzn-meta-goog/cN540uNR9Az?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 21:39 ET",
-        "pub_ts": 1796351951.0
       }
     ],
     "ASML": [
@@ -1381,6 +1381,13 @@
     ],
     "AMZN": [
       {
+        "title": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn",
+        "url": "https://stocktwits.com/news-articles/markets/equity/amazon-reportedly-eyes-samsung-and-skhy-for-trainium4-analyst-sees-tsmc-moment-in-memory-s-next-downturn/cN548nFR9rS?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 02:31 ET",
+        "pub_ts": 1796369502.0
+      },
+      {
         "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
         "url": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1407,13 +1414,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 21:39 ET",
         "pub_ts": 1796351951.0
-      },
-      {
-        "title": "Commvault Stock And Its New Cloud Recovery Features Explained",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/commvault-stock-cloud-recovery-features-011152608.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 20:11 ET",
-        "pub_ts": 1796346712.0
       }
     ],
     "PLTR": [
@@ -3448,29 +3448,29 @@
     "AVGO": 1796371154.16692,
     "AMAT": 1796371154.16692,
     "QCOM": 1796371154.16692,
-    "MSFT": 1796369081.002622,
-    "GOOGL": 1796369081.002622,
+    "MSFT": 1796371586.4668543,
+    "GOOGL": 1796371586.4668543,
     "ASML": 1796371154.16692,
     "KOSPI": 1796371154.16692,
-    "META": 1796369081.002622,
-    "AAPL": 1796369081.002622,
-    "AMZN": 1796369081.002622,
-    "PLTR": 1796369081.002622,
-    "CRWV": 1796369081.002622,
-    "NBIS": 1796369081.002622,
-    "NOW": 1796369081.002622,
-    "BE": 1796369081.002622,
-    "APLD": 1796369081.002622,
-    "VST": 1796369081.002622,
-    "COHR": 1796369081.002622,
-    "CRDO": 1796369081.002622,
-    "MRVL": 1796369081.002622,
-    "AXTI": 1796369081.002622,
-    "AAOI": 1796369081.002622,
-    "LITE": 1796369081.002622,
-    "GLW": 1796369081.002622,
+    "META": 1796371586.4668543,
+    "AAPL": 1796371586.4668543,
+    "AMZN": 1796371586.4668543,
+    "PLTR": 1796371586.4668543,
+    "CRWV": 1796371586.4668543,
+    "NBIS": 1796371586.4668543,
+    "NOW": 1796371586.4668543,
+    "BE": 1796371586.4668543,
+    "APLD": 1796371586.4668543,
+    "VST": 1796371586.4668543,
+    "COHR": 1796371586.4668543,
+    "CRDO": 1796371586.4668543,
+    "MRVL": 1796371586.4668543,
+    "AXTI": 1796371586.4668543,
+    "AAOI": 1796371586.4668543,
+    "LITE": 1796371586.4668543,
+    "GLW": 1796371586.4668543,
     "ASTS": 1796370290.3579323,
-    "FN": 1796369081.002622,
+    "FN": 1796371586.4668543,
     "SPCX": 1796370290.3579323,
     "RKLB": 1796370290.3579323,
     "FLY": 1796370290.3579323,
@@ -3488,10 +3488,10 @@
     "FPS": 1796371154.16692,
     "MU": 1796371154.16692,
     "SKHY": 1796371154.16692,
-    "WDC": 1796368757.186917,
-    "STX": 1796368757.186917,
-    "MSTR": 1796368757.186917,
-    "SNDK": 1796368757.186917,
+    "WDC": 1796371586.4668543,
+    "STX": 1796371586.4668543,
+    "MSTR": 1796371586.4668543,
+    "SNDK": 1796371586.4668543,
     "CRWD": 1796369081.002622,
     "BTC-USD": 1796369081.002622,
     "COIN": 1796369081.002622,
@@ -3528,10 +3528,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 331 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 324 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 331,
+    "minutes_left": 324,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
