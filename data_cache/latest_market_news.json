@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796423878.682,
-  "updated_at_et": "12-04 17:37 ET",
-  "updated_at_kst": "07:37 KST",
+  "updated_at_ts": 1796423930.277,
+  "updated_at_et": "12-04 17:38 ET",
+  "updated_at_kst": "07:38 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -1389,6 +1389,13 @@
         "pub_ts": 1796410325.0
       },
       {
+        "title": "Amazon Maps Out NYC Delivery Shakeup In Case City Delivery Bill Passes",
+        "url": "https://wwd.com/sourcing-journal/logistics/amazon-nyc-new-york-city-delivery-protection-act-project-onyx-mamdani-1239481749/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 16:40 ET",
+        "pub_ts": 1796420451.0
+      },
+      {
         "title": "Amazon bets on trust to get businesses using AI agents",
         "url": "https://finance.yahoo.com/technology/ai/articles/amazon-bets-trust-businesses-using-205437059.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1408,13 +1415,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 14:50 ET",
         "pub_ts": 1796413802.0
-      },
-      {
-        "title": "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets",
-        "url": "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 14:48 ET",
-        "pub_ts": 1796413736.0
       }
     ],
     "PLTR": [
@@ -1456,6 +1456,13 @@
     ],
     "CRWV": [
       {
+        "title": "OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.",
+        "url": "https://www.fool.com/investing/2026/12/04/openai-is-reportedly-20-behind-its-revenue-target-here-s-the-stock-with-the-most-to-lose/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 17:17 ET",
+        "pub_ts": 1796422666.0
+      },
+      {
         "title": "CoreWeave Stocks Tumble 10.78% as OpenAI Report Tests a $132.5 Billion Backlog",
         "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-stocks-tumble-10-78-183131189.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1482,13 +1489,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 11:46 ET",
         "pub_ts": 1796402760.0
-      },
-      {
-        "title": "CoreWeave Sinks 11% as OpenAI Trails Internal Revenue Target",
-        "url": "https://www.tikr.com/blog/coreweave-sinks-11-as-openai-trails-internal-revenue-target?ref=yahoofinance&tlnk=yf-261204-9rcpcq8m&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 11:40 ET",
-        "pub_ts": 1796402419.0
       }
     ],
     "NBIS": [
@@ -3449,29 +3449,29 @@
     "AVGO": 1796423323.1577418,
     "AMAT": 1796423323.1577418,
     "QCOM": 1796423323.1577418,
-    "MSFT": 1796422429.661826,
-    "GOOGL": 1796422429.661826,
+    "MSFT": 1796423930.2765849,
+    "GOOGL": 1796423930.2765849,
     "ASML": 1796423323.1577418,
     "KOSPI": 1796423323.1577418,
-    "META": 1796422429.661826,
-    "AAPL": 1796422429.661826,
-    "AMZN": 1796422429.661826,
-    "PLTR": 1796422429.661826,
-    "CRWV": 1796422429.661826,
-    "NBIS": 1796422429.661826,
-    "NOW": 1796422429.661826,
-    "BE": 1796422429.661826,
-    "APLD": 1796422429.661826,
-    "VST": 1796422429.661826,
-    "COHR": 1796422429.661826,
-    "CRDO": 1796422429.661826,
-    "MRVL": 1796422429.661826,
-    "AXTI": 1796422429.661826,
-    "AAOI": 1796422429.661826,
-    "LITE": 1796422429.661826,
-    "GLW": 1796422429.661826,
+    "META": 1796423930.2765849,
+    "AAPL": 1796423930.2765849,
+    "AMZN": 1796423930.2765849,
+    "PLTR": 1796423930.2765849,
+    "CRWV": 1796423930.2765849,
+    "NBIS": 1796423930.2765849,
+    "NOW": 1796423930.2765849,
+    "BE": 1796423930.2765849,
+    "APLD": 1796423930.2765849,
+    "VST": 1796423930.2765849,
+    "COHR": 1796423930.2765849,
+    "CRDO": 1796423930.2765849,
+    "MRVL": 1796423930.2765849,
+    "AXTI": 1796423930.2765849,
+    "AAOI": 1796423930.2765849,
+    "LITE": 1796423930.2765849,
+    "GLW": 1796423930.2765849,
     "ASTS": 1796423013.4793432,
-    "FN": 1796422429.661826,
+    "FN": 1796423930.2765849,
     "SPCX": 1796423013.4793432,
     "RKLB": 1796423013.4793432,
     "FLY": 1796423013.4793432,
@@ -3489,10 +3489,10 @@
     "FPS": 1796423323.1577418,
     "MU": 1796423323.1577418,
     "SKHY": 1796423323.1577418,
-    "WDC": 1796422429.661826,
-    "STX": 1796422429.661826,
-    "MSTR": 1796422429.661826,
-    "SNDK": 1796422429.661826,
+    "WDC": 1796423930.2765849,
+    "STX": 1796423930.2765849,
+    "MSTR": 1796423930.2765849,
+    "SNDK": 1796423930.2765849,
     "CRWD": 1796422684.7880743,
     "BTC-USD": 1796422684.7880743,
     "COIN": 1796422684.7880743,
