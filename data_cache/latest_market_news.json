@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796371768.667,
-  "updated_at_et": "12-04 03:09 ET",
-  "updated_at_kst": "17:09 KST",
+  "updated_at_ts": 1796372124.158,
+  "updated_at_et": "12-04 03:15 ET",
+  "updated_at_kst": "17:15 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,13 +17,45 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 321,
+      "minutes_left": 315,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204161311585800",
+      "title": "21:30 “火热”非农会给加息押注添一把火吗？",
+      "summary": "北京时间今晚21:30，美国将公布11月非农就业报告。特朗普周四曾发表极具指向性表态，或暗示就业数据强劲。若就业持续“火热”，2027年加息押注将得到强化，并引发行情巨震，敬请投资者留意！",
+      "keywords": [
+        "加息",
+        "非农",
+        "特朗普"
+      ],
+      "pub_ts": 1796371991.0,
+      "time_et": "12-04 03:13 ET",
+      "time_bj": "16:13 BJ",
+      "time_kst": "17:13 KST",
+      "time_display": "03:13 ET / 16:13 BJ"
+    },
+    {
+      "id": "20261204160934561800",
+      "title": "整理：每日投行/机构观点梳理（2026-12-04）",
+      "summary": "国外 1. 花旗：预计标普500指数明年震荡上行至8300点，周期股有望接棒领涨。 2. 美国银行：黄金市场2027年仍充满挑战，需等利率拐点确认。 3. 荷兰国际：美国加息预期主导欧元走势，法国财政风险缓和影响有限。 4. 荷兰国际：美元或接近阶段性峰值，但仍有进一步上涨空间。 5. 三菱日联：美联储决议前市场押注加息过度，日元或迎反弹机会。 6. 法巴银行：预计美元强势延续至2027年一季度，随后走弱。 7. 法巴银行：债券市场预计转入盘整阶段，大幅反弹可能性较低。 8. 牛津经济研究院：德国成欧元区增长主要引擎，服务业扩张表现分化。 9. SMBC日兴证券警告：日美央行议息会议期间日元干预风险犹存。 国内 1. 中金：AI重塑内容范式或成为传媒行业未来三到五年核心投资机会主线。 2. 中信证券：美联储加息周期仍在上半场 配置方向仍可适度向避险资产倾斜。 3. 中信证券：未来十年国内乘用车年销量中枢有望稳定在1800万辆—2000万辆。 4. 华泰证券：2027年国内普钢价格中枢或承压，吨钢利润有望小幅修复。 5. 国金证券：2027年光伏头部企业高效产品有望获得盈利溢价。 6. 光大证券国际：明年上半年恒指最高目标26000点，AI股热度或有所下降。",
+      "keywords": [
+        "美联储",
+        "加息",
+        "标普",
+        "AI",
+        "黄金"
+      ],
+      "pub_ts": 1796371774.0,
+      "time_et": "12-04 03:09 ET",
+      "time_bj": "16:09 BJ",
+      "time_kst": "17:09 KST",
+      "time_display": "03:09 ET / 16:09 BJ"
+    },
     {
       "id": "20261204155032163800",
       "title": "整理：机构前瞻美国11月非农新增人数——多数预计温和增长，但上下跨度较大",
@@ -349,34 +381,6 @@
       "time_bj": "13:32 BJ",
       "time_kst": "14:32 KST",
       "time_display": "00:32 ET / 13:32 BJ"
-    },
-    {
-      "id": "20261204131851092800",
-      "title": "现货白银日内大跌4%，现报44.08美元/盎司。现货黄金跌超1.5%，日内跌超60美元。",
-      "summary": "现货白银日内大跌4%，现报44.08美元/盎司。现货黄金跌超1.5%，日内跌超60美元。",
-      "keywords": [
-        "现货黄金",
-        "黄金"
-      ],
-      "pub_ts": 1796361531.0,
-      "time_et": "12-04 00:18 ET",
-      "time_bj": "13:18 BJ",
-      "time_kst": "14:18 KST",
-      "time_display": "00:18 ET / 13:18 BJ"
-    },
-    {
-      "id": "20261204125325740800",
-      "title": "黄金重返5000美元没那么快？美银下调2027年金价预测，白银前景更谨慎",
-      "summary": "美银认为，美联储紧缩周期尚未结束，预计金价重返5000美元要等到2027年底甚至2028。白银受到光伏行业需求减弱拖累，未来上涨可能更依赖黄金走势。点击查看",
-      "keywords": [
-        "美联储",
-        "黄金"
-      ],
-      "pub_ts": 1796360005.0,
-      "time_et": "12-03 23:53 ET",
-      "time_bj": "12:53 BJ",
-      "time_kst": "13:53 KST",
-      "time_display": "23:53 ET / 12:53 BJ"
     }
   ],
   "ticker_news": {
@@ -2010,11 +2014,11 @@
     ],
     "SPCX": [
       {
-        "title": "Tesla leaves shareholders in the dark on potential SpaceX merger",
-        "url": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html?.tsrc=rss",
+        "title": "Elon Musk Just Delivered Some Very Good News for SpaceX Stock. But There's a Catch.",
+        "url": "https://www.fool.com/investing/2026/12/04/elon-musk-just-delivered-some-very-good-news-for-spacex-stock-but-there-s-a-catch/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 17:58 ET",
-        "pub_ts": 1796338728.0
+        "time": "12-04 02:50 ET",
+        "pub_ts": 1796370602.0
       },
       {
         "title": "Anthropic vs. SpaceX: Which Stock Will Rise 100% First?",
@@ -3157,6 +3161,13 @@
     ],
     "WMT": [
       {
+        "title": "The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-costco-065100647.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 01:51 ET",
+        "pub_ts": 1796367060.0
+      },
+      {
         "title": "Walmart (WMT) Adds Four Texas Clubs As Mexico AI Store Rollout Expands",
         "url": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-adds-four-texas-171249418.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3183,13 +3194,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 09:18 ET",
         "pub_ts": 1796307532.0
-      },
-      {
-        "title": "Walmart obtains permit to open Massachusetts e-commerce fulfillment site",
-        "url": "https://www.supplychaindive.com/news/walmart-obtains-permit-to-open-massachusetts-e-commerce-fulfillment-site/876170/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 07:29 ET",
-        "pub_ts": 1796300940.0
       }
     ],
     "XOM": [
@@ -3427,14 +3431,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796370290.3579323,
-    "IWM": 1796370290.3579323,
-    "SOXX": 1796370290.3579323,
-    "SPY": 1796370290.3579323,
+    "DIA": 1796372124.1579628,
+    "IWM": 1796372124.1579628,
+    "SOXX": 1796372124.1579628,
+    "SPY": 1796372124.1579628,
     "QQQ": 1796371154.16692,
-    "KORU": 1796370290.3579323,
-    "SOXL": 1796370290.3579323,
-    "SMH": 1796370290.3579323,
+    "KORU": 1796372124.1579628,
+    "SOXL": 1796372124.1579628,
+    "SMH": 1796372124.1579628,
     "KSTR": 1796371154.16692,
     "TLT": 1796371154.16692,
     "SQQQ": 1796371154.16692,
@@ -3469,12 +3473,12 @@
     "AAOI": 1796371586.4668543,
     "LITE": 1796371586.4668543,
     "GLW": 1796371586.4668543,
-    "ASTS": 1796370290.3579323,
+    "ASTS": 1796372124.1579628,
     "FN": 1796371586.4668543,
-    "SPCX": 1796370290.3579323,
-    "RKLB": 1796370290.3579323,
-    "FLY": 1796370290.3579323,
-    "LUNR": 1796370290.3579323,
+    "SPCX": 1796372124.1579628,
+    "RKLB": 1796372124.1579628,
+    "FLY": 1796372124.1579628,
+    "LUNR": 1796372124.1579628,
     "NASA": 1796370290.3579323,
     "KO": 1796370290.3579323,
     "INTC": 1796370290.3579323,
@@ -3496,21 +3500,21 @@
     "BTC-USD": 1796371768.6673791,
     "COIN": 1796371768.6673791,
     "LLY": 1796371768.6673791,
-    "ORCL": 1796369346.1671004,
+    "ORCL": 1796372124.1579628,
     "MRNA": 1796371768.6673791,
-    "MCD": 1796369346.1671004,
-    "NKE": 1796369346.1671004,
-    "V": 1796369346.1671004,
-    "JPM": 1796369346.1671004,
-    "WMT": 1796369346.1671004,
-    "XOM": 1796369346.1671004,
-    "PEP": 1796369346.1671004,
-    "CAT": 1796369346.1671004,
+    "MCD": 1796372124.1579628,
+    "NKE": 1796372124.1579628,
+    "V": 1796372124.1579628,
+    "JPM": 1796372124.1579628,
+    "WMT": 1796372124.1579628,
+    "XOM": 1796372124.1579628,
+    "PEP": 1796372124.1579628,
+    "CAT": 1796372124.1579628,
     "ANT": 1796371154.16692,
-    "XAUUSD": 1796369346.1671004,
-    "TQQQ": 1796370290.3579323,
-    "SKHYNIX": 1796369081.002622,
-    "SAMSUNG": 1796369081.002622
+    "XAUUSD": 1796372124.1579628,
+    "TQQQ": 1796372124.1579628,
+    "SKHYNIX": 1796372124.1579628,
+    "SAMSUNG": 1796372124.1579628
   },
   "opex_shield": {
     "date": "2026-12-04",
@@ -3528,10 +3532,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 321 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 315 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 321,
+    "minutes_left": 315,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
