@@ -1,29 +1,47 @@
 {
-  "updated_at_ts": 1796390050.558,
-  "updated_at_et": "12-04 08:14 ET",
-  "updated_at_kst": "22:14 KST",
+  "updated_at_ts": 1796390119.998,
+  "updated_at_et": "12-04 08:15 ET",
+  "updated_at_kst": "22:15 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Non-Farm Employment Change_2026-12-04T08:30:00-05:00",
-      "name": "美国Non-Farm Employment Change",
-      "country": "USD",
+      "event_id": "1599869",
+      "name": "美国11月非农就业人口变动(万人)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796391000.0,
       "pub_time_et": "12-04 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "165K",
-      "forecast": "92K",
+      "previous": "16.5万人",
+      "forecast": "9万人",
       "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 16,
+      "unit": "万人",
+      "status": "countdown_15m",
+      "minutes_left": 15,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204211336725800",
+      "title": "整理：每日美股市场要闻速递（2026-12-04）",
+      "summary": "个股新闻 1. 荷兰首相：将就阿斯麦(ASML.O)新出口限制致信美国国会。 2. 特斯拉董事长登霍尔姆：特斯拉(TSLA.O)委员会尚未就与SpaceX(SPCX.O)合并作出决定。 3. 法国交通部长：法国将在12月15日的欧盟会议上支持批准特斯拉(TSLA.O)的自动驾驶技术。 4. Meta Platforms(META.O)：宣布季度现金股息为每股0.525美元，将于2026年12月22日支付。 5. 据报道，台积电(TSM.N)正在扩大其在日本的半导体产业布局，将熊本投资项目从成熟制程晶圆代工生产扩展至3纳米先进制程。 6. 多名消息人士透露，英伟达(NVDA.O)首席执行官黄仁勋于2019年获得美国能源部授予的高度受限安全许可，因此能够接触美国核机密。 7. 业内人士透露，台积电(TSM.N)将在本月于旧金山举行的IEEE国际电子器件会议(IEDM) 2026上首次亮相其A14 CMOS NanoFlex Pro平台；1.4nm工艺的量产计划于2028年进行。",
+      "keywords": [
+        "半导体",
+        "英伟达",
+        "台积电",
+        "Meta",
+        "特斯拉",
+        "美股"
+      ],
+      "pub_ts": 1796390016.0,
+      "time_et": "12-04 08:13 ET",
+      "time_bj": "21:13 BJ",
+      "time_kst": "22:13 KST",
+      "time_display": "08:13 ET / 21:13 BJ"
+    },
     {
       "id": "20261204211120535800",
       "title": "SC原油主力合约跌超3%，现报587.8元/桶。",
@@ -355,24 +373,6 @@
       "time_bj": "17:13 BJ",
       "time_kst": "18:13 KST",
       "time_display": "04:13 ET / 17:13 BJ"
-    },
-    {
-      "id": "20261204170902672800",
-      "title": "美股芯片股盘前下跌，此前有报道称OpenAI第四季度营收未达内部目标。英伟达(NVDA.…",
-      "summary": "美股芯片股盘前下跌，此前有报道称OpenAI第四季度营收未达内部目标。英伟达(NVDA.O)下跌4.2%，博通(AVGO.O)下跌3.8%，AMD(AMD.O)下跌5.6%，美光科技(MU.O)下跌4.5%，英特尔(INTC.O)下跌5.3%，Arm(ARM.O)下跌6.7%，高通(QCOM.O)下跌3.6%。",
-      "keywords": [
-        "芯片",
-        "英伟达",
-        "OpenAI",
-        "博通",
-        "AMD",
-        "美光"
-      ],
-      "pub_ts": 1796375342.0,
-      "time_et": "12-04 04:09 ET",
-      "time_bj": "17:09 BJ",
-      "time_kst": "18:09 KST",
-      "time_display": "04:09 ET / 17:09 BJ"
     }
   ],
   "ticker_news": {
@@ -3523,11 +3523,11 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Non-Farm Employment Change】· 距公布约 16 分钟（12-04 08:30 ET / 22:30 KST）",
-    "detail": "前值 165K ｜ 预期 92K ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Non-Farm Employment Change",
-    "minutes_left": 16,
+    "level": "countdown_15m",
+    "headline": "⚠️ 宏观防插针预警：距离【美国11月非农就业人口变动(万人)】公布还有 15 分钟，盘口极易上下剧烈插针，暂停左侧盲目挂单！",
+    "detail": "公布时间 12-04 08:30 ET / 22:30 KST ｜ 前值 16.5万人 · 预期 9万人",
+    "event_name": "美国11月非农就业人口变动(万人)",
+    "minutes_left": 15,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
