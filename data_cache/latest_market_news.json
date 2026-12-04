@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796381472.588,
-  "updated_at_et": "12-04 05:51 ET",
-  "updated_at_kst": "19:51 KST",
+  "updated_at_ts": 1796381708.757,
+  "updated_at_et": "12-04 05:55 ET",
+  "updated_at_kst": "19:55 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 159,
+      "minutes_left": 155,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2959,6 +2959,13 @@
         "pub_ts": 1796358680.0
       },
       {
+        "title": "Opinion: Oracle’s Abilene AI Data Center Will Earn “Nothing”, Just 10-11 Billion a Year on a $70 Billion Build, per Ed Zitron",
+        "url": "https://www.tikr.com/blog/opinion-oracles-abilene-ai-data-center-will-earn-nothing-just-10-11-billion-a-year-on-a-70-billion-build-per-ed-zitron?ref=yahoofinance&tlnk=yf-261204-p43vfg2x&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 23:29 ET",
+        "pub_ts": 1796358575.0
+      },
+      {
         "title": "Asure: 3 Key Takeaways for Long-Term Investors",
         "url": "https://www.fool.com/earnings/takeaways/2026/12/03/asure-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2971,13 +2978,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 21:39 ET",
         "pub_ts": 1796351951.0
-      },
-      {
-        "title": "Oracle (ORCL) Stock Looks Below Fair Value on Future Cash Flow",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-stock-looks-below-010911318.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 20:09 ET",
-        "pub_ts": 1796346551.0
       }
     ],
     "MRNA": [
@@ -3437,14 +3437,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796380093.2964213,
-    "IWM": 1796380093.2964213,
-    "SOXX": 1796380093.2964213,
-    "SPY": 1796380093.2964213,
+    "DIA": 1796381708.7569342,
+    "IWM": 1796381708.7569342,
+    "SOXX": 1796381708.7569342,
+    "SPY": 1796381708.7569342,
     "QQQ": 1796380616.7716393,
-    "KORU": 1796380093.2964213,
-    "SOXL": 1796380093.2964213,
-    "SMH": 1796380093.2964213,
+    "KORU": 1796381708.7569342,
+    "SOXL": 1796381708.7569342,
+    "SMH": 1796381708.7569342,
     "KSTR": 1796380616.7716393,
     "TLT": 1796380616.7716393,
     "SQQQ": 1796380616.7716393,
@@ -3479,12 +3479,12 @@
     "AAOI": 1796381070.5826576,
     "LITE": 1796381070.5826576,
     "GLW": 1796381070.5826576,
-    "ASTS": 1796380093.2964213,
+    "ASTS": 1796381708.7569342,
     "FN": 1796381070.5826576,
-    "SPCX": 1796380093.2964213,
-    "RKLB": 1796380093.2964213,
-    "FLY": 1796380093.2964213,
-    "LUNR": 1796380093.2964213,
+    "SPCX": 1796381708.7569342,
+    "RKLB": 1796381708.7569342,
+    "FLY": 1796381708.7569342,
+    "LUNR": 1796381708.7569342,
     "NASA": 1796380180.1714714,
     "KO": 1796380180.1714714,
     "INTC": 1796380180.1714714,
@@ -3506,21 +3506,21 @@
     "BTC-USD": 1796381303.7557034,
     "COIN": 1796381303.7557034,
     "LLY": 1796381303.7557034,
-    "ORCL": 1796380093.2964213,
+    "ORCL": 1796381708.7569342,
     "MRNA": 1796381303.7557034,
-    "MCD": 1796380093.2964213,
-    "NKE": 1796380093.2964213,
-    "V": 1796380093.2964213,
-    "JPM": 1796380093.2964213,
-    "WMT": 1796380093.2964213,
-    "XOM": 1796380093.2964213,
-    "PEP": 1796380093.2964213,
-    "CAT": 1796380093.2964213,
+    "MCD": 1796381708.7569342,
+    "NKE": 1796381708.7569342,
+    "V": 1796381708.7569342,
+    "JPM": 1796381708.7569342,
+    "WMT": 1796381708.7569342,
+    "XOM": 1796381708.7569342,
+    "PEP": 1796381708.7569342,
+    "CAT": 1796381708.7569342,
     "ANT": 1796380616.7716393,
-    "XAUUSD": 1796380093.2964213,
-    "TQQQ": 1796380093.2964213,
-    "SKHYNIX": 1796380093.2964213,
-    "SAMSUNG": 1796380093.2964213
+    "XAUUSD": 1796381708.7569342,
+    "TQQQ": 1796381708.7569342,
+    "SKHYNIX": 1796381708.7569342,
+    "SAMSUNG": 1796381708.7569342
   },
   "opex_shield": {
     "date": "2026-12-04",
@@ -3538,10 +3538,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 159 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 155 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 159,
+    "minutes_left": 155,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
