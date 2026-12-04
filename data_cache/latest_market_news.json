@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796389089.862,
-  "updated_at_et": "12-04 07:58 ET",
-  "updated_at_kst": "21:58 KST",
+  "updated_at_ts": 1796389329.767,
+  "updated_at_et": "12-04 08:02 ET",
+  "updated_at_kst": "22:02 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,13 +17,39 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 32,
+      "minutes_left": 28,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204210003703800",
+      "title": "夜盘开盘，国内期货主力合约跌多涨少，沪银跌近5%，液化石油气（LPG）、沪锡、燃料油跌超…",
+      "summary": "夜盘开盘，国内期货主力合约跌多涨少，沪银跌近5%，液化石油气（LPG）、沪锡、燃料油跌超3%，SC原油、纯苯跌近3%，聚丙烯、苯乙烯（EB）、沪金跌超2%。涨幅方面，豆一、沪铝、铝合金小幅上涨。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796389203.0,
+      "time_et": "12-04 08:00 ET",
+      "time_bj": "21:00 BJ",
+      "time_kst": "22:00 KST",
+      "time_display": "08:00 ET / 21:00 BJ"
+    },
+    {
+      "id": "20261204205926000800",
+      "title": "今晚非农，最低看5万、最高看21万！38家机构预期汇总",
+      "summary": "38家机构对美国11月非农新增人口的预测中，25家落在7.5万至10万人之间，光是10万这一档就有10家，摩根大通、花旗和摩根士丹利都在其中。",
+      "keywords": [
+        "非农"
+      ],
+      "pub_ts": 1796389166.0,
+      "time_et": "12-04 07:59 ET",
+      "time_bj": "20:59 BJ",
+      "time_kst": "21:59 KST",
+      "time_display": "07:59 ET / 20:59 BJ"
+    },
     {
       "id": "20261204205546238800",
       "title": "据路透社：消息人士称，SK海力士旗下Solidigm已放弃在美国纽约州北部建设价值450…",
@@ -350,32 +376,6 @@
       "time_bj": "16:26 BJ",
       "time_kst": "17:26 KST",
       "time_display": "03:26 ET / 16:26 BJ"
-    },
-    {
-      "id": "20261204162351402800",
-      "title": "整理：每日债券市场要闻速递（2026-12-04）",
-      "summary": "1. 央行：12月4日开展8000亿元买断式逆回购操作，期限为3个月。 2. 万科：拟将“22万科MTN004”部分本金展期三年并提供增信。 3. 重庆安排招标275.47亿元地方债，20年期专项债规模居首。 4. 高盛：预计主权风险将在2027年主导欧元区政府债券利差的定价。 5. 日本央行警惕明年通胀压力进一步加剧，市场或低估加息风险。 6. 日本拟放宽贷款监管，吸引外资银行和债权基金进入企业信贷市场。 7. 日本企业外币债券发行规模达1300亿美元创历史新高。 8. 印度央行意外加息50个基点，为四年来首次大幅加息。 9. 印度央行放宽企业债外资准入：设统一路径并取消非居民个人投资额度限制。 10. 穆迪将耐克高级无担保债务评级从A2下调至A3，维持负面展望。 11. 国泰海通资管发布偏债ETF-FOF配置逻辑，权益仓位5%—30%。",
-      "keywords": [
-        "加息"
-      ],
-      "pub_ts": 1796372631.0,
-      "time_et": "12-04 03:23 ET",
-      "time_bj": "16:23 BJ",
-      "time_kst": "17:23 KST",
-      "time_display": "03:23 ET / 16:23 BJ"
-    },
-    {
-      "id": "20261204161925674800",
-      "title": "花旗看好2027年欧洲股市，预计仍有11%上涨空间",
-      "summary": "花旗预计欧洲斯托克600指数将在2027年底升至730点，企业盈利增长约10%。经济韧性、油价回落及AI带来的盈利改善将成为主要推动因素。",
-      "keywords": [
-        "AI"
-      ],
-      "pub_ts": 1796372365.0,
-      "time_et": "12-04 03:19 ET",
-      "time_bj": "16:19 BJ",
-      "time_kst": "17:19 KST",
-      "time_display": "03:19 ET / 16:19 BJ"
     }
   ],
   "ticker_news": {
@@ -2793,6 +2793,13 @@
         "pub_ts": 1796386336.0
       },
       {
+        "title": "Michael Burry Plans to Short CrowdStrike and Palo Alto. Are They “Priced for the Moment”?",
+        "url": "https://www.tikr.com/blog/michael-burry-plans-to-short-crowdstrike-and-palo-alto-are-they-priced-for-the-moment?ref=yahoofinance&tlnk=yf-261204-p467q735&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 07:10 ET",
+        "pub_ts": 1796386239.0
+      },
+      {
         "title": "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler",
         "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-salesforce-074600231.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2812,13 +2819,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 00:33 ET",
         "pub_ts": 1796362381.0
-      },
-      {
-        "title": "CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle",
-        "url": "https://finance.yahoo.com/m/af2ffd7f-6e23-33d2-8f23-f6133759fae0/crowdstrike%2C-ibd-stock-of-the.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 16:33 ET",
-        "pub_ts": 1796333622.0
       }
     ],
     "BTC-USD": [
@@ -2826,8 +2826,22 @@
         "title": "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 07:29 ET",
-        "pub_ts": 1796387384.0
+        "time": "12-04 07:55 ET",
+        "pub_ts": 1796388922.0
+      },
+      {
+        "title": "AI Encryption Threats Spark Crypto Rout",
+        "url": "https://finance.yahoo.com/video/ai-encryption-threats-spark-crypto-124329509.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 07:43 ET",
+        "pub_ts": 1796388209.0
+      },
+      {
+        "title": "Elon Musk Says There’s 'No Immediate Risk’ From Quantum Threat: Michael Saylor Calls It 'Guerrilla Marketing' For Anthropic, Cloudflare",
+        "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-says-ai-encryption-threat-poses-no-immediate-risk-michael-saylor-samson-mow-also-push-back-on-bitcoin-quantum-panic/cN54wxBR9rU?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 07:41 ET",
+        "pub_ts": 1796388104.0
       },
       {
         "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
@@ -2837,25 +2851,11 @@
         "pub_ts": 1796387255.0
       },
       {
-        "title": "Strategy Stocks Plunge 14.92% as Bitcoin Sinks to a Two-Year Low on Encryption Fears",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-stocks-plunge-14-92-121239898.html?.tsrc=rss",
+        "title": "3 Cloud And AI Stocks Retail Investors May Revisit After Bitcoin’s Quantum Security Scare",
+        "url": "https://finance.yahoo.com/technology/ai/articles/3-cloud-ai-stocks-retail-121431603.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 07:12 ET",
-        "pub_ts": 1796386359.0
-      },
-      {
-        "title": "Coinbase Stocks Fall 9.98% as Bitcoin Drops to a Two-Year Low",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-stocks-fall-9-98-121112520.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:11 ET",
-        "pub_ts": 1796386272.0
-      },
-      {
-        "title": "Elon Musk addresses a growing fear among Bitcoin investors",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-addresses-growing-fear-121008206.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:10 ET",
-        "pub_ts": 1796386208.0
+        "time": "12-04 07:14 ET",
+        "pub_ts": 1796386471.0
       }
     ],
     "COIN": [
@@ -2865,6 +2865,13 @@
         "source": "Yahoo Finance",
         "time": "12-04 05:08 ET",
         "pub_ts": 1796378904.0
+      },
+      {
+        "title": "Elon Musk Says There’s 'No Immediate Risk’ From Quantum Threat: Michael Saylor Calls It 'Guerrilla Marketing' For Anthropic, Cloudflare",
+        "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-says-ai-encryption-threat-poses-no-immediate-risk-michael-saylor-samson-mow-also-push-back-on-bitcoin-quantum-panic/cN54wxBR9rU?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 07:41 ET",
+        "pub_ts": 1796388104.0
       },
       {
         "title": "Coinbase Stocks Fall 9.98% as Bitcoin Drops to a Two-Year Low",
@@ -2886,13 +2893,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 06:38 ET",
         "pub_ts": 1796384317.0
-      },
-      {
-        "title": "Coinbase Global (COIN) Is Giving Investors Reasons to Worry",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-giving-investors-023320995.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 21:33 ET",
-        "pub_ts": 1796351600.0
       }
     ],
     "LLY": [
@@ -3491,12 +3491,12 @@
     "STX": 1796388929.658737,
     "MSTR": 1796388929.658737,
     "SNDK": 1796388929.658737,
-    "CRWD": 1796387694.00064,
-    "BTC-USD": 1796387694.00064,
-    "COIN": 1796387694.00064,
-    "LLY": 1796387694.00064,
+    "CRWD": 1796389329.7669442,
+    "BTC-USD": 1796389329.7669442,
+    "COIN": 1796389329.7669442,
+    "LLY": 1796389329.7669442,
     "ORCL": 1796388036.18646,
-    "MRNA": 1796387694.00064,
+    "MRNA": 1796389329.7669442,
     "MCD": 1796388036.18646,
     "NKE": 1796388036.18646,
     "V": 1796388036.18646,
@@ -3527,10 +3527,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 32 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 28 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 32,
+    "minutes_left": 28,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
