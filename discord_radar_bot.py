@@ -1897,16 +1897,15 @@ if _DISCORD_PY_AVAILABLE:
                 )
                 return
             self._last_click_by_user[uid] = now_t
-            snap = load_radar_snapshot(self.bot_ref.snapshot_path)
-            emb = _embed_from_dict(
-                build_mark_embed_dict(
-                    watch_path=self.bot_ref.mark_watch_path,
-                    live_quotes_path=self.bot_ref.live_quotes_path,
-                    snapshot=snap,
-                    snapshot_path=self.bot_ref.snapshot_path,
-                )
+            await interaction.response.defer()
+            emb_dict = await asyncio.to_thread(
+                build_mark_embed_dict,
+                self.bot_ref.mark_watch_path,
+                self.bot_ref.live_quotes_path,
+                None,
+                self.bot_ref.snapshot_path,
             )
-            await interaction.response.edit_message(embed=emb, view=self)
+            await interaction.edit_original_response(embed=_embed_from_dict(emb_dict), view=self)
 
     class RadarBotClient(discord.Client):
         """独立 Discord 双向斜杠交互客户端（物理隔离于主雷达守护进程）。"""
@@ -1996,16 +1995,15 @@ if _DISCORD_PY_AVAILABLE:
             @self.tree.command(name="mark", description="一键查看并实时刷新 Mark 今日正T 点位最新价格与距买点距离")
             @app_commands.checks.cooldown(1, BOT_COOLDOWN_SECONDS, key=lambda i: i.user.id)
             async def mark_cmd(interaction: discord.Interaction):
-                snap = load_radar_snapshot(bot_ref.snapshot_path)
-                emb = _embed_from_dict(
-                    build_mark_embed_dict(
-                        watch_path=bot_ref.mark_watch_path,
-                        live_quotes_path=bot_ref.live_quotes_path,
-                        snapshot=snap,
-                        snapshot_path=bot_ref.snapshot_path,
-                    )
+                await interaction.response.defer()
+                emb_dict = await asyncio.to_thread(
+                    build_mark_embed_dict,
+                    bot_ref.mark_watch_path,
+                    bot_ref.live_quotes_path,
+                    None,
+                    bot_ref.snapshot_path,
                 )
-                await interaction.response.send_message(embed=emb, view=MarkRefreshView(bot_ref))
+                await interaction.followup.send(embed=_embed_from_dict(emb_dict), view=MarkRefreshView(bot_ref))
 
             @self.tree.command(name="ai", description="管理员私有：AI 首席策略师大白话盘中剧本（大盘/QQQ/SPY·VOO/SOXX）")
             @app_commands.describe(
