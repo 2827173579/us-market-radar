@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796383207.491,
-  "updated_at_et": "12-04 06:20 ET",
-  "updated_at_kst": "20:20 KST",
+  "updated_at_ts": 1796383282.778,
+  "updated_at_et": "12-04 06:21 ET",
+  "updated_at_kst": "20:21 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 130,
+      "minutes_left": 129,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -3129,6 +3129,13 @@
     ],
     "JPM": [
       {
+        "title": "JP Morgan expects sharp divergence across European internet stocks in 2027",
+        "url": "https://www.proactiveinvestors.com/companies/news/1102977/jp-morgan-expects-sharp-divergence-across-european-internet-stocks-in-2027-1102977.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:00 ET",
+        "pub_ts": 1796382000.0
+      },
+      {
         "title": "JPMorgan Sees Near-Term Bitcoin and Gold Recovery as Momentum Traders Cover Shorts",
         "url": "https://www.cryptoprowl.com/releases/jpmorgan-sees-near-term-bitcoin-and-gold-recovery-as-momentum-traders-cover-shorts-8216?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3155,13 +3162,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 16:45 ET",
         "pub_ts": 1796334302.0
-      },
-      {
-        "title": "JPMorgan (JPM) Has Been Hard to Ignore as Hedge Funds Remained Keen on Dow Jones Stocks",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-jpm-hard-ignore-hedge-213029090.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 16:30 ET",
-        "pub_ts": 1796333429.0
       }
     ],
     "WMT": [
@@ -3436,14 +3436,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796381708.7569342,
-    "IWM": 1796381708.7569342,
-    "SOXX": 1796381708.7569342,
-    "SPY": 1796381708.7569342,
+    "DIA": 1796383282.7778714,
+    "IWM": 1796383282.7778714,
+    "SOXX": 1796383282.7778714,
+    "SPY": 1796383282.7778714,
     "QQQ": 1796382371.6680617,
-    "KORU": 1796381708.7569342,
-    "SOXL": 1796381708.7569342,
-    "SMH": 1796381708.7569342,
+    "KORU": 1796383282.7778714,
+    "SOXL": 1796383282.7778714,
+    "SMH": 1796383282.7778714,
     "KSTR": 1796382371.6680617,
     "TLT": 1796382371.6680617,
     "SQQQ": 1796382371.6680617,
@@ -3478,12 +3478,12 @@
     "AAOI": 1796382608.9811034,
     "LITE": 1796382608.9811034,
     "GLW": 1796382608.9811034,
-    "ASTS": 1796381708.7569342,
+    "ASTS": 1796383282.7778714,
     "FN": 1796382608.9811034,
-    "SPCX": 1796381708.7569342,
-    "RKLB": 1796381708.7569342,
-    "FLY": 1796381708.7569342,
-    "LUNR": 1796381708.7569342,
+    "SPCX": 1796383282.7778714,
+    "RKLB": 1796383282.7778714,
+    "FLY": 1796383282.7778714,
+    "LUNR": 1796383282.7778714,
     "NASA": 1796381785.7003417,
     "KO": 1796381785.7003417,
     "INTC": 1796381785.7003417,
@@ -3505,21 +3505,21 @@
     "BTC-USD": 1796382973.8858035,
     "COIN": 1796382973.8858035,
     "LLY": 1796382973.8858035,
-    "ORCL": 1796381708.7569342,
+    "ORCL": 1796383282.7778714,
     "MRNA": 1796382973.8858035,
-    "MCD": 1796381708.7569342,
-    "NKE": 1796381708.7569342,
-    "V": 1796381708.7569342,
-    "JPM": 1796381708.7569342,
-    "WMT": 1796381708.7569342,
-    "XOM": 1796381708.7569342,
-    "PEP": 1796381708.7569342,
-    "CAT": 1796381708.7569342,
+    "MCD": 1796383282.7778714,
+    "NKE": 1796383282.7778714,
+    "V": 1796383282.7778714,
+    "JPM": 1796383282.7778714,
+    "WMT": 1796383282.7778714,
+    "XOM": 1796383282.7778714,
+    "PEP": 1796383282.7778714,
+    "CAT": 1796383282.7778714,
     "ANT": 1796382371.6680617,
-    "XAUUSD": 1796381708.7569342,
-    "TQQQ": 1796381708.7569342,
-    "SKHYNIX": 1796381708.7569342,
-    "SAMSUNG": 1796381708.7569342
+    "XAUUSD": 1796383282.7778714,
+    "TQQQ": 1796383282.7778714,
+    "SKHYNIX": 1796383282.7778714,
+    "SAMSUNG": 1796383282.7778714
   },
   "opex_shield": {
     "date": "2026-12-04",
@@ -3537,10 +3537,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 130 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 129 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 130,
+    "minutes_left": 129,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
