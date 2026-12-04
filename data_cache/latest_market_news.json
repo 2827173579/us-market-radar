@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796378532.789,
-  "updated_at_et": "12-04 05:02 ET",
-  "updated_at_kst": "19:02 KST",
+  "updated_at_ts": 1796378613.375,
+  "updated_at_et": "12-04 05:03 ET",
+  "updated_at_kst": "19:03 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 208,
+      "minutes_left": 207,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2351,6 +2351,20 @@
     ],
     "DELL": [
       {
+        "title": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-could-lift-091342724.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 04:13 ET",
+        "pub_ts": 1796375622.0
+      },
+      {
+        "title": "New Strong Buy Stocks for December 4th",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/strong-buy-stocks-december-4th-084300331.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 03:43 ET",
+        "pub_ts": 1796373780.0
+      },
+      {
         "title": "Dell Technologies Sees $60 Billion in AI Orders as Supply Crunch Looms in 2027",
         "url": "https://www.marketbeat.com/instant-alerts/event-dell-technologies-sees-60-billion-in-ai-orders-as-supply-crunch-looms-in-2027-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2370,20 +2384,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 11:07 ET",
         "pub_ts": 1796314047.0
-      },
-      {
-        "title": "Desktop Virtualization in Manufacturing Market Forecast to Grow from $1.55 Billion (2025) to $5.26 Billion by 2035, Profiling Microsoft, AWS, Citrix, VMware, Nutanix, Dell & Other Key Players",
-        "url": "https://finance.yahoo.com/technology/articles/desktop-virtualization-manufacturing-market-forecast-160200051.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 11:02 ET",
-        "pub_ts": 1796313720.0
-      },
-      {
-        "title": "Dell Is Up 20% in a Week but Still 40% Off Its High. Time to Buy?",
-        "url": "https://www.tikr.com/blog/dell-is-up-20-in-a-week-but-still-40-off-its-high-time-to-buy?ref=yahoofinance&tlnk=yf-261203-jq5vgpcf&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 05:14 ET",
-        "pub_ts": 1796292891.0
       }
     ],
     "CEG": [
@@ -2425,18 +2425,18 @@
     ],
     "TSLA": [
       {
-        "title": "Elon Musk: Personal ‘C-3PO or R2-D2’ Optimus robots are coming in a year",
-        "url": "https://finance.yahoo.com/video/elon-musk-personal-c-3po-or-r2-d2-optimus-robots-are-coming-in-a-year-230221865.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 18:02 ET",
-        "pub_ts": 1796338941.0
-      },
-      {
         "title": "Tesla leaves shareholders in the dark on potential SpaceX merger",
         "url": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-03 17:58 ET",
         "pub_ts": 1796338728.0
+      },
+      {
+        "title": "Elon Musk: Personal ‘C-3PO or R2-D2’ Optimus robots are coming in a year",
+        "url": "https://finance.yahoo.com/video/elon-musk-personal-c-3po-or-r2-d2-optimus-robots-are-coming-in-a-year-230221865.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 18:02 ET",
+        "pub_ts": 1796338941.0
       },
       {
         "title": "Zacks Investment Ideas feature highlights: Bloom Energy, Tesla and SpaceX",
@@ -3483,15 +3483,15 @@
     "RKLB": 1796378532.7893376,
     "FLY": 1796378532.7893376,
     "LUNR": 1796378532.7893376,
-    "NASA": 1796376899.0883763,
-    "KO": 1796376899.0883763,
-    "INTC": 1796376899.0883763,
-    "AXP": 1796376899.0883763,
+    "NASA": 1796378613.374586,
+    "KO": 1796378613.374586,
+    "INTC": 1796378613.374586,
+    "AXP": 1796378613.374586,
     "VRT": 1796377496.5756416,
-    "DELL": 1796376899.0883763,
-    "CEG": 1796376899.0883763,
-    "TSLA": 1796376899.0883763,
-    "HPE": 1796376899.0883763,
+    "DELL": 1796378613.374586,
+    "CEG": 1796378613.374586,
+    "TSLA": 1796378613.374586,
+    "HPE": 1796378613.374586,
     "OKLO": 1796377496.5756416,
     "FPS": 1796377496.5756416,
     "MU": 1796377496.5756416,
@@ -3536,10 +3536,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 208 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 207 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 208,
+    "minutes_left": 207,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
