@@ -18,8 +18,8 @@
       "last_notified_at": 0.0
     },
     "DIA": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796351253.4565873
     },
     "AXP": {
       "state": "NORMAL",
@@ -150,12 +150,12 @@
       "last_notified_at": 0.0
     },
     "SAMSUNG": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796351202.0570557
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796351135.8606663
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
