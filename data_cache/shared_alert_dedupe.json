@@ -7971,9 +7971,17 @@
     "2026-12-04:DEFENSIVE_FLIGHT:red:+8.3": {
       "device": "PC",
       "ts": 1796396348.7037833
+    },
+    "2026-12-04:DEFENSIVE_FLIGHT:red:+9.3": {
+      "device": "PC",
+      "ts": 1796396507.9138873
+    },
+    "2026-12-04:INTRADAY_CORRIDOR:QQQ:BELOW_P25": {
+      "device": "PC",
+      "ts": 1796396508.72493
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796396297.1930666,
-  "updated_at": "2026-12-04T15:00:16.531946+00:00"
+  "last_heartbeat_ts": 1796396426.813447,
+  "updated_at": "2026-12-04T15:01:48.724992+00:00"
 }
