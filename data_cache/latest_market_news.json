@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796375050.491,
-  "updated_at_et": "12-04 04:04 ET",
-  "updated_at_kst": "18:04 KST",
+  "updated_at_ts": 1796375253.88,
+  "updated_at_et": "12-04 04:07 ET",
+  "updated_at_kst": "18:07 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 266,
+      "minutes_left": 263,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2017,6 +2017,13 @@
     ],
     "SPCX": [
       {
+        "title": "Could Buying SpaceX Stock for Your Kids Today Set Them Up for Life?",
+        "url": "https://www.fool.com/investing/2026/12/04/could-buying-spacex-stock-for-your-kids-today-set-them-up-for-life/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 03:50 ET",
+        "pub_ts": 1796374202.0
+      },
+      {
         "title": "Elon Musk Just Delivered Some Very Good News for SpaceX Stock. But There's a Catch.",
         "url": "https://www.fool.com/investing/2026/12/04/elon-musk-just-delivered-some-very-good-news-for-spacex-stock-but-there-s-a-catch/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2043,13 +2050,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 23:33 ET",
         "pub_ts": 1796358780.0
-      },
-      {
-        "title": "Tesla Explores Possible SpaceX Combination as Cybercab Takes Center Stage",
-        "url": "https://www.marketbeat.com/instant-alerts/event-tesla-explores-possible-spacex-combination-as-cybercab-takes-center-stage-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 22:12 ET",
-        "pub_ts": 1796353935.0
       }
     ],
     "RKLB": [
@@ -3434,14 +3434,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796373625.0743992,
-    "IWM": 1796373625.0743992,
-    "SOXX": 1796373625.0743992,
-    "SPY": 1796373625.0743992,
+    "DIA": 1796375253.8796074,
+    "IWM": 1796375253.8796074,
+    "SOXX": 1796375253.8796074,
+    "SPY": 1796375253.8796074,
     "QQQ": 1796374287.6704044,
-    "KORU": 1796373625.0743992,
-    "SOXL": 1796373625.0743992,
-    "SMH": 1796373625.0743992,
+    "KORU": 1796375253.8796074,
+    "SOXL": 1796375253.8796074,
+    "SMH": 1796375253.8796074,
     "KSTR": 1796374287.6704044,
     "TLT": 1796374287.6704044,
     "SQQQ": 1796374287.6704044,
@@ -3476,12 +3476,12 @@
     "AAOI": 1796374639.405172,
     "LITE": 1796374639.405172,
     "GLW": 1796374639.405172,
-    "ASTS": 1796373625.0743992,
+    "ASTS": 1796375253.8796074,
     "FN": 1796374639.405172,
-    "SPCX": 1796373625.0743992,
-    "RKLB": 1796373625.0743992,
-    "FLY": 1796373625.0743992,
-    "LUNR": 1796373625.0743992,
+    "SPCX": 1796375253.8796074,
+    "RKLB": 1796375253.8796074,
+    "FLY": 1796375253.8796074,
+    "LUNR": 1796375253.8796074,
     "NASA": 1796373755.2792134,
     "KO": 1796373755.2792134,
     "INTC": 1796373755.2792134,
@@ -3503,21 +3503,21 @@
     "BTC-USD": 1796374967.6705017,
     "COIN": 1796374967.6705017,
     "LLY": 1796374967.6705017,
-    "ORCL": 1796373625.0743992,
+    "ORCL": 1796375253.8796074,
     "MRNA": 1796374967.6705017,
-    "MCD": 1796373625.0743992,
-    "NKE": 1796373625.0743992,
-    "V": 1796373625.0743992,
-    "JPM": 1796373625.0743992,
-    "WMT": 1796373625.0743992,
-    "XOM": 1796373625.0743992,
-    "PEP": 1796373625.0743992,
-    "CAT": 1796373625.0743992,
+    "MCD": 1796375253.8796074,
+    "NKE": 1796375253.8796074,
+    "V": 1796375253.8796074,
+    "JPM": 1796375253.8796074,
+    "WMT": 1796375253.8796074,
+    "XOM": 1796375253.8796074,
+    "PEP": 1796375253.8796074,
+    "CAT": 1796375253.8796074,
     "ANT": 1796374287.6704044,
-    "XAUUSD": 1796373625.0743992,
-    "TQQQ": 1796373625.0743992,
-    "SKHYNIX": 1796373625.0743992,
-    "SAMSUNG": 1796373625.0743992
+    "XAUUSD": 1796375253.8796074,
+    "TQQQ": 1796375253.8796074,
+    "SKHYNIX": 1796375253.8796074,
+    "SAMSUNG": 1796375253.8796074
   },
   "opex_shield": {
     "date": "2026-12-04",
@@ -3535,10 +3535,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 266 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 263 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 266,
+    "minutes_left": 263,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
