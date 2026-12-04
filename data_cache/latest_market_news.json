@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796390757.569,
-  "updated_at_et": "12-04 08:25 ET",
-  "updated_at_kst": "22:25 KST",
+  "updated_at_ts": 1796390833.068,
+  "updated_at_et": "12-04 08:27 ET",
+  "updated_at_kst": "22:27 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Non-Farm Employment Change_2026-12-04T08:30:00-05:00",
-      "name": "美国Non-Farm Employment Change",
-      "country": "USD",
+      "event_id": "1599869",
+      "name": "美国11月非农就业人口变动(万人)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796391000.0,
       "pub_time_et": "12-04 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "165K",
-      "forecast": "92K",
+      "previous": "16.5万人",
+      "forecast": "9万人",
       "actual": "待公布",
-      "unit": "",
+      "unit": "万人",
       "status": "countdown_15m",
-      "minutes_left": 5,
+      "minutes_left": 3,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -2797,6 +2797,13 @@
         "pub_ts": 1796386239.0
       },
       {
+        "title": "Buy 5 AI-Driven Growth Stocks for December Despite Volatile AI Trade",
+        "url": "https://finance.yahoo.com/technology/ai/articles/buy-5-ai-driven-growth-115500605.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:55 ET",
+        "pub_ts": 1796385300.0
+      },
+      {
         "title": "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler",
         "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-salesforce-074600231.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2809,13 +2816,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 01:39 ET",
         "pub_ts": 1796366357.0
-      },
-      {
-        "title": "Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day",
-        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-buys-stake-in-crcl-coin-stocks-amid-crypto-selloff-offloads-technology-stocks-for-a-second-day/cN54ZKnR9rQ?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 00:33 ET",
-        "pub_ts": 1796362381.0
       }
     ],
     "BTC-USD": [
@@ -2823,8 +2823,15 @@
         "title": "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 07:55 ET",
-        "pub_ts": 1796388922.0
+        "time": "12-04 08:13 ET",
+        "pub_ts": 1796390025.0
+      },
+      {
+        "title": "Premarket movers: AI stocks fall on OpenAI revenue concerns; SentinelOne jumps",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-ai-stocks-fall-130258798.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:02 ET",
+        "pub_ts": 1796389378.0
       },
       {
         "title": "AI Encryption Threats Spark Crypto Rout",
@@ -2841,18 +2848,11 @@
         "pub_ts": 1796388104.0
       },
       {
-        "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
-        "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target?.tsrc=rss",
+        "title": "Bitcoin falls to $50,000 as quantum fears and AI selloff hit crypto",
+        "url": "https://www.proactiveinvestors.com/companies/news/1102986/bitcoin-falls-to-50-000-as-quantum-fears-and-ai-selloff-hit-crypto-1102986.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 07:27 ET",
-        "pub_ts": 1796387255.0
-      },
-      {
-        "title": "3 Cloud And AI Stocks Retail Investors May Revisit After Bitcoin’s Quantum Security Scare",
-        "url": "https://finance.yahoo.com/technology/ai/articles/3-cloud-ai-stocks-retail-121431603.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:14 ET",
-        "pub_ts": 1796386471.0
+        "time": "12-04 07:36 ET",
+        "pub_ts": 1796387760.0
       }
     ],
     "COIN": [
@@ -2901,6 +2901,13 @@
         "pub_ts": 1796386550.0
       },
       {
+        "title": "Only “Around 1%” of People With Obesity Have Been Treated. That’s Eli Lilly’s Runway",
+        "url": "https://www.tikr.com/blog/only-around-1-of-people-with-obesity-have-been-treated-thats-eli-lillys-runway?ref=yahoofinance&tlnk=yf-261204-8xwwm33c&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 07:11 ET",
+        "pub_ts": 1796386316.0
+      },
+      {
         "title": "Eli Lilly Stock Trades Above 50- and 200-Day SMAs: Buy, Sell or Hold?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-stock-trades-above-110600421.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2920,13 +2927,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 16:26 ET",
         "pub_ts": 1796333160.0
-      },
-      {
-        "title": "FDA Signs Off On Novo's New Pill, But Lilly's Lead May Be Ironclad",
-        "url": "https://finance.yahoo.com/m/6888743f-8d93-3a27-85b8-d434c0b20a40/fda-signs-off-on-novo%27s-new.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 16:12 ET",
-        "pub_ts": 1796332364.0
       }
     ],
     "ORCL": [
@@ -3488,12 +3488,12 @@
     "STX": 1796390600.0086613,
     "MSTR": 1796390600.0086613,
     "SNDK": 1796390600.0086613,
-    "CRWD": 1796389329.7669442,
-    "BTC-USD": 1796389329.7669442,
-    "COIN": 1796389329.7669442,
-    "LLY": 1796389329.7669442,
+    "CRWD": 1796390833.0679278,
+    "BTC-USD": 1796390833.0679278,
+    "COIN": 1796390833.0679278,
+    "LLY": 1796390833.0679278,
     "ORCL": 1796389550.5887158,
-    "MRNA": 1796389329.7669442,
+    "MRNA": 1796390833.0679278,
     "MCD": 1796389550.5887158,
     "NKE": 1796389550.5887158,
     "V": 1796389550.5887158,
@@ -3524,10 +3524,10 @@
   },
   "calendar_banner": {
     "level": "countdown_15m",
-    "headline": "⚠️ 宏观防插针预警：距离【美国Non-Farm Employment Change】公布还有 5 分钟，盘口极易上下剧烈插针，暂停左侧盲目挂单！",
-    "detail": "公布时间 12-04 08:30 ET / 22:30 KST ｜ 前值 165K · 预期 92K",
-    "event_name": "美国Non-Farm Employment Change",
-    "minutes_left": 5,
+    "headline": "⚠️ 宏观防插针预警：距离【美国11月非农就业人口变动(万人)】公布还有 3 分钟，盘口极易上下剧烈插针，暂停左侧盲目挂单！",
+    "detail": "公布时间 12-04 08:30 ET / 22:30 KST ｜ 前值 16.5万人 · 预期 9万人",
+    "event_name": "美国11月非农就业人口变动(万人)",
+    "minutes_left": 3,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
