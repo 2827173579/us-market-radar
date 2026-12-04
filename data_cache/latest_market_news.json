@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796383977.394,
-  "updated_at_et": "12-04 06:32 ET",
-  "updated_at_kst": "20:32 KST",
+  "updated_at_ts": 1796384240.279,
+  "updated_at_et": "12-04 06:37 ET",
+  "updated_at_kst": "20:37 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,13 +17,27 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 118,
+      "minutes_left": 113,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204193509810800",
+      "title": "AI盯上加密这把锁，谁遭殃谁受益？",
+      "summary": "科技巨头们催着升级防护，资金却忙着买入网安股，连纳指也没被吓退，华尔街是不担心，还是已经算出了另一笔账？当大家盯着巨头们股价，最先承受代价的会是谁？",
+      "keywords": [
+        "AI",
+        "纳指"
+      ],
+      "pub_ts": 1796384109.0,
+      "time_et": "12-04 06:35 ET",
+      "time_bj": "19:35 BJ",
+      "time_kst": "20:35 KST",
+      "time_display": "06:35 ET / 19:35 BJ"
+    },
     {
       "id": "20261204190536794800",
       "title": "【大唐电信：抗量子密码芯片相关研发处于预研阶段尚未产品化】 12月4日讯，大唐电信公告，…",
@@ -371,21 +385,6 @@
       "time_bj": "15:15 BJ",
       "time_kst": "16:15 KST",
       "time_display": "02:15 ET / 15:15 BJ"
-    },
-    {
-      "id": "20261204151128847800",
-      "title": "决战非农！金银受AI拖累快速下杀，资金是否具有“捞一手”的能力？",
-      "summary": "全球资产因OpenAI营收不及预期的消息快速下跌，金银再度沦为流动性“提款机”。11月非农公布在即，在数据公布前资金布局还能否“捞”多头一手？",
-      "keywords": [
-        "非农",
-        "OpenAI",
-        "AI"
-      ],
-      "pub_ts": 1796368288.0,
-      "time_et": "12-04 02:11 ET",
-      "time_bj": "15:11 BJ",
-      "time_kst": "16:11 KST",
-      "time_display": "02:11 ET / 15:11 BJ"
     }
   ],
   "ticker_news": {
@@ -1175,6 +1174,20 @@
         "pub_ts": 1796371320.0
       },
       {
+        "title": "‘Water or power might be next’: Doomsday preppers finalize plans as outages worsen — Generac CEO warns ‘plan ahead’",
+        "url": "https://finance.yahoo.com/markets/articles/water-power-might-next-doomsday-111500701.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:15 ET",
+        "pub_ts": 1796382900.0
+      },
+      {
+        "title": "Own Microsoft? Falls This Deep Usually End Within Months",
+        "url": "https://www.trefis.com/stock/msft/articles/631304/own-microsoft-falls-this-deep-usually-end-within-months/2026-12-04?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:02 ET",
+        "pub_ts": 1796382166.0
+      },
+      {
         "title": "Market Chatter: Disclosures From Anthropic, OpenAI Led to US NSA's Encryption Warnings",
         "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-disclosures-anthropic-openai-100342139.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1187,23 +1200,16 @@
         "source": "Yahoo Finance",
         "time": "12-03 21:39 ET",
         "pub_ts": 1796351951.0
-      },
-      {
-        "title": "SendTech Launches Three Free Email Deliverability Tools to Test Inbox Placement Across Google and Microsoft",
-        "url": "https://finance.yahoo.com/technology/articles/sendtech-launches-three-free-email-231200769.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 18:12 ET",
-        "pub_ts": 1796339520.0
-      },
-      {
-        "title": "Microsoft Just Dropped 10% in a Month. Is It Time to Sell, or Load Up?",
-        "url": "https://www.tikr.com/blog/microsoft-just-dropped-10-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261203-9r3cv8p9&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 17:57 ET",
-        "pub_ts": 1796338670.0
       }
     ],
     "GOOGL": [
+      {
+        "title": "Palo Alto Up 31% In 6 Days. Too Late?",
+        "url": "https://www.trefis.com/stock/panw/articles/631188/palo-alto-up-31-in-6-days-too-late/2026-12-04?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:15 ET",
+        "pub_ts": 1796382924.0
+      },
       {
         "title": "3 Canadian AI Stocks To Own In December 2026",
         "url": "https://finance.yahoo.com/technology/ai/articles/3-canadian-ai-stocks-own-101305911.html?.tsrc=rss",
@@ -1231,13 +1237,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 04:55 ET",
         "pub_ts": 1796378120.0
-      },
-      {
-        "title": "Elon Musk Just Delivered Some Very Good News for SpaceX Stock. But There's a Catch.",
-        "url": "https://www.fool.com/investing/2026/12/04/elon-musk-just-delivered-some-very-good-news-for-spacex-stock-but-there-s-a-catch/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 02:50 ET",
-        "pub_ts": 1796370602.0
       }
     ],
     "ASML": [
@@ -1353,6 +1352,13 @@
     ],
     "AAPL": [
       {
+        "title": "Can Apple Turn $10,000 Into $11 Million Again?",
+        "url": "https://www.trefis.com/stock/aapl/articles/631200/can-apple-turn-10-000-into-11-million-again/2026-12-04?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:07 ET",
+        "pub_ts": 1796382422.0
+      },
+      {
         "title": "1 Stat That Makes Apple Hard to Ignore This December",
         "url": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1379,13 +1385,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 16:31 ET",
         "pub_ts": 1796333509.0
-      },
-      {
-        "title": "Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls",
-        "url": "https://finance.yahoo.com/markets/crypto/article/mark-cuban-still-owns-millions-in-crypto-his-brutal-warning-should-worry-bitcoin-bulls-105228158.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 05:52 ET",
-        "pub_ts": 1796381548.0
       }
     ],
     "AMZN": [
@@ -1575,6 +1574,13 @@
     ],
     "BE": [
       {
+        "title": "Bloom Energy Rose 38-Fold. Next Nvidia Or Super Micro?",
+        "url": "https://www.trefis.com/stock/be/articles/631258/bloom-energy-rose-38-fold-next-nvidia-or-super-micro/2026-12-04?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:13 ET",
+        "pub_ts": 1796382797.0
+      },
+      {
         "title": "Zacks Investment Ideas feature highlights: Bloom Energy, Tesla and SpaceX",
         "url": "https://finance.yahoo.com/energy/articles/zacks-investment-ideas-feature-highlights-061400694.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1601,13 +1607,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 07:17 ET",
         "pub_ts": 1796300237.0
-      },
-      {
-        "title": "Bloom Energy Stock Has Soared More Than 30% in 2 Days. Here's What I Think of It Now.",
-        "url": "https://www.fool.com/investing/2026/12/02/bloom-energy-stock-has-soared-more-than-30-in-2-days-here-s-what-i-think-of-it-now/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 21:17 ET",
-        "pub_ts": 1796264221.0
       }
     ],
     "APLD": [
@@ -2759,6 +2758,13 @@
     ],
     "SNDK": [
       {
+        "title": "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-micron-stocks-tumble-112516509.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:25 ET",
+        "pub_ts": 1796383516.0
+      },
+      {
         "title": "Sandisk's CEO Says Investors Are Reading Too Much Into Falling Flash Memory Spot Prices. Here's My Take on the Stock.",
         "url": "https://www.fool.com/investing/2026/12/03/sandisk-s-ceo-says-investors-are-reading-too-much-into-falling-flash-memory-spot-prices-here-s-my-take-on-the-stock/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2785,13 +2791,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 12:45 ET",
         "pub_ts": 1796319919.0
-      },
-      {
-        "title": "SanDisk Rallies 9% With $100 in Sight: Is SNDK the Best Value in Tech Today?",
-        "url": "https://247wallst.com/investing/2026/12/03/sandisk-rallies-9-with-100-in-sight-is-sndk-the-best-value-in-tech-today/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 10:58 ET",
-        "pub_ts": 1796313536.0
       }
     ],
     "CRWD": [
@@ -3457,29 +3456,29 @@
     "AVGO": 1796383902.2052572,
     "AMAT": 1796383902.2052572,
     "QCOM": 1796383902.2052572,
-    "MSFT": 1796382608.9811034,
-    "GOOGL": 1796382608.9811034,
+    "MSFT": 1796384240.2789626,
+    "GOOGL": 1796384240.2789626,
     "ASML": 1796383902.2052572,
     "KOSPI": 1796383902.2052572,
-    "META": 1796382608.9811034,
-    "AAPL": 1796382608.9811034,
-    "AMZN": 1796382608.9811034,
-    "PLTR": 1796382608.9811034,
-    "CRWV": 1796382608.9811034,
-    "NBIS": 1796382608.9811034,
-    "NOW": 1796382608.9811034,
-    "BE": 1796382608.9811034,
-    "APLD": 1796382608.9811034,
-    "VST": 1796382608.9811034,
-    "COHR": 1796382608.9811034,
-    "CRDO": 1796382608.9811034,
-    "MRVL": 1796382608.9811034,
-    "AXTI": 1796382608.9811034,
-    "AAOI": 1796382608.9811034,
-    "LITE": 1796382608.9811034,
-    "GLW": 1796382608.9811034,
+    "META": 1796384240.2789626,
+    "AAPL": 1796384240.2789626,
+    "AMZN": 1796384240.2789626,
+    "PLTR": 1796384240.2789626,
+    "CRWV": 1796384240.2789626,
+    "NBIS": 1796384240.2789626,
+    "NOW": 1796384240.2789626,
+    "BE": 1796384240.2789626,
+    "APLD": 1796384240.2789626,
+    "VST": 1796384240.2789626,
+    "COHR": 1796384240.2789626,
+    "CRDO": 1796384240.2789626,
+    "MRVL": 1796384240.2789626,
+    "AXTI": 1796384240.2789626,
+    "AAOI": 1796384240.2789626,
+    "LITE": 1796384240.2789626,
+    "GLW": 1796384240.2789626,
     "ASTS": 1796383282.7778714,
-    "FN": 1796382608.9811034,
+    "FN": 1796384240.2789626,
     "SPCX": 1796383282.7778714,
     "RKLB": 1796383282.7778714,
     "FLY": 1796383282.7778714,
@@ -3497,10 +3496,10 @@
     "FPS": 1796383902.2052572,
     "MU": 1796383902.2052572,
     "SKHY": 1796383902.2052572,
-    "WDC": 1796382608.9811034,
-    "STX": 1796382608.9811034,
-    "MSTR": 1796382608.9811034,
-    "SNDK": 1796382608.9811034,
+    "WDC": 1796384240.2789626,
+    "STX": 1796384240.2789626,
+    "MSTR": 1796384240.2789626,
+    "SNDK": 1796384240.2789626,
     "CRWD": 1796382973.8858035,
     "BTC-USD": 1796382973.8858035,
     "COIN": 1796382973.8858035,
@@ -3537,10 +3536,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 118 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 113 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 118,
+    "minutes_left": 113,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
