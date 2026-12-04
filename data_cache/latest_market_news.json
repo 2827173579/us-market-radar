@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796369488.455,
-  "updated_at_et": "12-04 02:31 ET",
-  "updated_at_kst": "16:31 KST",
+  "updated_at_ts": 1796370290.358,
+  "updated_at_et": "12-04 02:44 ET",
+  "updated_at_kst": "16:44 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,13 +17,27 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 359,
+      "minutes_left": 346,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204153645794800",
+      "title": "整理：每日全球大宗商品市场要闻速递（2026-12-04）",
+      "summary": "能源： 1. 里海管道联盟（CPC）：今年年初至11月30日，CPC累计输送近6250万吨石油。 2. 11月俄罗斯油气收入同比增长45%，达到7686亿卢布（约合93.6亿美元）。 3. 欧洲电价飙升至每兆瓦时800欧元以上，风力不足加速消耗天然气库存。 4. 哈萨克斯坦国家石油运输公司（KazTransOil）1月至11月运输原油4,200万吨，同比增长3%。1月至11月通过阿特劳—萨马拉输油管线出口原油900万吨。 农业/矿业/贵金属： 1. 加拿大丰业银行：将黄金评级从超配下调至减配。 2. 花旗：将未来0至3个月的黄金目标价从此前的每盎司4500美元下调至3700美元。 3. 土耳其央行截至11月27日的国际实物黄金储备为731.25吨，一周前为794.94吨。 4. 波兰央行行长：波兰央行黄金储备增至700吨。可能向委员会提议设定新的800吨黄金（储备）目标。 其他： 1. 世界气象组织：超强厄尔尼诺现象预计将持续至2027年。 2. 联合国秘书长古特雷斯：有记录以来最强的厄尔尼诺现象，正使世界进一步陷入全球性高温危机。",
+      "keywords": [
+        "原油",
+        "黄金"
+      ],
+      "pub_ts": 1796369805.0,
+      "time_et": "12-04 02:36 ET",
+      "time_bj": "15:36 BJ",
+      "time_kst": "16:36 KST",
+      "time_display": "02:36 ET / 15:36 BJ"
+    },
     {
       "id": "20261204153013750800",
       "title": "国际现货黄金行情仍暗流涌动，美股暴跌前美联储难见转向？ | Live分析更新中",
@@ -363,21 +377,6 @@
       "time_bj": "12:33 BJ",
       "time_kst": "13:33 KST",
       "time_display": "23:33 ET / 12:33 BJ"
-    },
-    {
-      "id": "20261204121354636800",
-      "title": "今夜非农报告或引爆利率市场新一轮波动！交易员紧盯薪资增速",
-      "summary": "非农可能引发新一轮波动。尽管市场已基本消化美联储下周加息25基点的预期，交易员却开始布局未来政策转向。若数据进一步显示劳动力市场疲软，这种预期可能强化。点击查看",
-      "keywords": [
-        "美联储",
-        "加息",
-        "非农"
-      ],
-      "pub_ts": 1796357634.0,
-      "time_et": "12-03 23:13 ET",
-      "time_bj": "12:13 BJ",
-      "time_kst": "13:13 KST",
-      "time_display": "23:13 ET / 12:13 BJ"
     }
   ],
   "ticker_news": {
@@ -2432,6 +2431,13 @@
         "pub_ts": 1796338728.0
       },
       {
+        "title": "Zacks Investment Ideas feature highlights: Bloom Energy, Tesla and SpaceX",
+        "url": "https://finance.yahoo.com/energy/articles/zacks-investment-ideas-feature-highlights-061400694.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 01:14 ET",
+        "pub_ts": 1796364840.0
+      },
+      {
         "title": "SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
         "url": "https://stocktwits.com/news-articles/markets/equity/spacex-week-nvidia-orbital-computer-tesla-merger-talks-rklb-fly-asts-leave-it-in-dust/cN54ZeMR9re?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2444,13 +2450,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 23:33 ET",
         "pub_ts": 1796358780.0
-      },
-      {
-        "title": "Elon Musk Needles MKBHD on Head-Shaving Bet, Says Tesla Will Sell ‘a Few’ Cybercabs in December: Crypto Punters Aren’t Convinced",
-        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63861194/elon-musk-cybercab-marques-brownlee-deliveries-head-shaving-bet?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 22:30 ET",
-        "pub_ts": 1796355055.0
       }
     ],
     "HPE": [
@@ -3428,14 +3427,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796368120.2916899,
-    "IWM": 1796368120.2916899,
-    "SOXX": 1796368120.2916899,
-    "SPY": 1796368120.2916899,
+    "DIA": 1796370290.3579323,
+    "IWM": 1796370290.3579323,
+    "SOXX": 1796370290.3579323,
+    "SPY": 1796370290.3579323,
     "QQQ": 1796368757.186917,
-    "KORU": 1796368120.2916899,
-    "SOXL": 1796368120.2916899,
-    "SMH": 1796368120.2916899,
+    "KORU": 1796370290.3579323,
+    "SOXL": 1796370290.3579323,
+    "SMH": 1796370290.3579323,
     "KSTR": 1796368757.186917,
     "TLT": 1796368757.186917,
     "SQQQ": 1796368757.186917,
@@ -3470,21 +3469,21 @@
     "AAOI": 1796369081.002622,
     "LITE": 1796369081.002622,
     "GLW": 1796369081.002622,
-    "ASTS": 1796368120.2916899,
+    "ASTS": 1796370290.3579323,
     "FN": 1796369081.002622,
-    "SPCX": 1796368120.2916899,
-    "RKLB": 1796368120.2916899,
-    "FLY": 1796368120.2916899,
-    "LUNR": 1796368120.2916899,
-    "NASA": 1796368120.2916899,
-    "KO": 1796368120.2916899,
-    "INTC": 1796368120.2916899,
-    "AXP": 1796368120.2916899,
+    "SPCX": 1796370290.3579323,
+    "RKLB": 1796370290.3579323,
+    "FLY": 1796370290.3579323,
+    "LUNR": 1796370290.3579323,
+    "NASA": 1796370290.3579323,
+    "KO": 1796370290.3579323,
+    "INTC": 1796370290.3579323,
+    "AXP": 1796370290.3579323,
     "VRT": 1796368120.2916899,
-    "DELL": 1796368120.2916899,
-    "CEG": 1796368120.2916899,
-    "TSLA": 1796368120.2916899,
-    "HPE": 1796368120.2916899,
+    "DELL": 1796370290.3579323,
+    "CEG": 1796370290.3579323,
+    "TSLA": 1796370290.3579323,
+    "HPE": 1796370290.3579323,
     "OKLO": 1796368120.2916899,
     "FPS": 1796368120.2916899,
     "MU": 1796368757.186917,
@@ -3509,7 +3508,7 @@
     "CAT": 1796369346.1671004,
     "ANT": 1796368120.2916899,
     "XAUUSD": 1796369346.1671004,
-    "TQQQ": 1796368120.2916899,
+    "TQQQ": 1796370290.3579323,
     "SKHYNIX": 1796369081.002622,
     "SAMSUNG": 1796369081.002622
   },
@@ -3529,10 +3528,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 359 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 346 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 359,
+    "minutes_left": 346,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
