@@ -146,8 +146,8 @@
       "last_notified_at": 0.0
     },
     "KOSPI": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796344929.2056746
     },
     "SAMSUNG": {
       "state": "NORMAL",
@@ -182,16 +182,16 @@
       "last_notified_at": 0.0
     },
     "AMD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796344929.2056746
     },
     "COIN": {
       "state": "STOP_LOSS",
       "last_notified_at": 1796340922.7807288
     },
     "SOXX": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796344929.2056746
     },
     "NOW": {
       "state": "STOP_LOSS",
