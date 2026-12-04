@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796411127.965,
-  "updated_at_et": "12-04 14:05 ET",
-  "updated_at_kst": "04:05 KST",
+  "updated_at_ts": 1796411186.178,
+  "updated_at_et": "12-04 14:06 ET",
+  "updated_at_kst": "04:06 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -1168,6 +1168,13 @@
     ],
     "MSFT": [
       {
+        "title": "Billionaire Paul Tudor Jones’ Firm Cut Its Microsoft Shares 93.9% and Opened New SK hynix and Iridium Positions",
+        "url": "https://247wallst.com/investing/2026/12/04/billionaire-paul-tudor-jones-firm-cut-its-microsoft-shares-93-9-and-opened-new-sk-hynix-and-iridium-positions/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 13:37 ET",
+        "pub_ts": 1796409421.0
+      },
+      {
         "title": "This Fidelity Value ETF Counts Nvidia, Apple and Microsoft as Its Top Three Holdings and Trades at About 17 Times Earnings",
         "url": "https://247wallst.com/investing/etf/2026/12/04/this-fidelity-value-etf-counts-nvidia-apple-and-microsoft-as-its-top-three-holdings-and-trades-at-about-17-times-earnings/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1194,13 +1201,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 11:17 ET",
         "pub_ts": 1796401054.0
-      },
-      {
-        "title": "Retail Analytics Market Report 2026-2034 Forecasts Growth from $12.1 Billion (2025) to $46.3 Billion by 2034, Profiling Microsoft, Oracle, SAP, IBM, Adobe, SAS & Other Key Players",
-        "url": "https://finance.yahoo.com/technology/articles/retail-analytics-market-report-2026-161200737.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 11:12 ET",
-        "pub_ts": 1796400720.0
       }
     ],
     "GOOGL": [
@@ -1723,6 +1723,13 @@
     ],
     "CRDO": [
       {
+        "title": "Credo Technology Stock Gets Hammered as AI Chip Selloff Deepens",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-stock-gets-hammered-185231907.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 13:52 ET",
+        "pub_ts": 1796410351.0
+      },
+      {
         "title": "Credo Sinks 10% as Report of OpenAI Revenue Shortfall Hits AI Connectivity Stocks",
         "url": "https://www.tikr.com/blog/credo-sinks-10-as-report-of-openai-revenue-shortfall-hits-ai-connectivity-stocks?ref=yahoofinance&tlnk=yf-261204-m5q42p98&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1749,13 +1756,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 20:11 ET",
         "pub_ts": 1796346703.0
-      },
-      {
-        "title": "Credo Technology Is Down 40% in a Year as Revenue Doubles. Time to Buy?",
-        "url": "https://www.tikr.com/blog/credo-technology-is-down-40-in-a-year-as-revenue-doubles-time-to-buy?ref=yahoofinance&tlnk=yf-261203-c9c34gmq&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 17:53 ET",
-        "pub_ts": 1796338433.0
       }
     ],
     "MRVL": [
@@ -2722,6 +2722,20 @@
     ],
     "MSTR": [
       {
+        "title": "MSTR, COIN Stocks Get Upgrades On ‘Potential’ Bitcoin Bottom But Monness Crespi Says Macro Cycle 'Likely Subsumes Any Recovery'",
+        "url": "https://stocktwits.com/news-articles/markets/equity/bitcoin-crash-below-50-k-mstr-coin-stocks-upgrades-analyst-calls-bottom/cN5IdoUR9s1?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 13:48 ET",
+        "pub_ts": 1796410101.0
+      },
+      {
+        "title": "The Bull Case for Strategy Stock Is About More Than Bitcoin",
+        "url": "https://247wallst.com/investing/2026/12/04/the-bull-case-for-strategy-stock-is-about-more-than-bitcoin/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 13:33 ET",
+        "pub_ts": 1796409190.0
+      },
+      {
         "title": "Strategy’s Saylor Calls Bitcoin Quantum Fears a Marketing Campaign for Anthropic",
         "url": "https://www.cryptoprowl.com/releases/strategys-saylor-calls-bitcoin-quantum-fears-a-marketing-campaign-for-anthropic-8237?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2741,20 +2755,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 08:16 ET",
         "pub_ts": 1796390160.0
-      },
-      {
-        "title": "Strategy (MSTR) Is Facing Fresh Pressure From Bitcoin Risks",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-mstr-facing-fresh-pressure-131411327.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 08:14 ET",
-        "pub_ts": 1796390051.0
-      },
-      {
-        "title": "Strategy Stocks Plunge 14.92% as Bitcoin Sinks to a Two-Year Low on Encryption Fears",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-stocks-plunge-14-92-121239898.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:12 ET",
-        "pub_ts": 1796386359.0
       }
     ],
     "SNDK": [
@@ -3457,29 +3457,29 @@
     "AVGO": 1796410922.1609325,
     "AMAT": 1796410922.1609325,
     "QCOM": 1796410922.1609325,
-    "MSFT": 1796409658.585187,
-    "GOOGL": 1796409658.585187,
+    "MSFT": 1796411186.1784904,
+    "GOOGL": 1796411186.1784904,
     "ASML": 1796410922.1609325,
     "KOSPI": 1796410922.1609325,
-    "META": 1796409658.585187,
-    "AAPL": 1796409658.585187,
-    "AMZN": 1796409658.585187,
-    "PLTR": 1796409658.585187,
-    "CRWV": 1796409658.585187,
-    "NBIS": 1796409658.585187,
-    "NOW": 1796409658.585187,
-    "BE": 1796409658.585187,
-    "APLD": 1796409658.585187,
-    "VST": 1796409658.585187,
-    "COHR": 1796409658.585187,
-    "CRDO": 1796409658.585187,
-    "MRVL": 1796409658.585187,
-    "AXTI": 1796409658.585187,
-    "AAOI": 1796409658.585187,
-    "LITE": 1796409658.585187,
-    "GLW": 1796409658.585187,
+    "META": 1796411186.1784904,
+    "AAPL": 1796411186.1784904,
+    "AMZN": 1796411186.1784904,
+    "PLTR": 1796411186.1784904,
+    "CRWV": 1796411186.1784904,
+    "NBIS": 1796411186.1784904,
+    "NOW": 1796411186.1784904,
+    "BE": 1796411186.1784904,
+    "APLD": 1796411186.1784904,
+    "VST": 1796411186.1784904,
+    "COHR": 1796411186.1784904,
+    "CRDO": 1796411186.1784904,
+    "MRVL": 1796411186.1784904,
+    "AXTI": 1796411186.1784904,
+    "AAOI": 1796411186.1784904,
+    "LITE": 1796411186.1784904,
+    "GLW": 1796411186.1784904,
     "ASTS": 1796410268.7902844,
-    "FN": 1796409658.585187,
+    "FN": 1796411186.1784904,
     "SPCX": 1796410268.7902844,
     "RKLB": 1796410268.7902844,
     "FLY": 1796410268.7902844,
@@ -3497,10 +3497,10 @@
     "FPS": 1796410922.1609325,
     "MU": 1796410922.1609325,
     "SKHY": 1796410922.1609325,
-    "WDC": 1796409658.585187,
-    "STX": 1796409658.585187,
-    "MSTR": 1796409658.585187,
-    "SNDK": 1796409658.585187,
+    "WDC": 1796411186.1784904,
+    "STX": 1796411186.1784904,
+    "MSTR": 1796411186.1784904,
+    "SNDK": 1796411186.1784904,
     "CRWD": 1796409852.2680204,
     "BTC-USD": 1796409852.2680204,
     "COIN": 1796409852.2680204,
