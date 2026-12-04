@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796345089.66,
-  "updated_at_et": "12-03 19:44 ET",
-  "updated_at_kst": "09:44 KST",
+  "updated_at_ts": 1796345290.657,
+  "updated_at_et": "12-03 19:48 ET",
+  "updated_at_kst": "09:48 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -920,8 +920,8 @@
         "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 18:46 ET",
-        "pub_ts": 1796341618.0
+        "time": "12-03 19:21 ET",
+        "pub_ts": 1796343676.0
       },
       {
         "title": "Nvidia Reportedly Rolls Out Fast-Vesting Stock Grants To Prevent Talent Drain Amid Huang Scandal",
@@ -1243,6 +1243,20 @@
     ],
     "KOSPI": [
       {
+        "title": "Samsung Electronics Stocks Rise 2.81% as KOSPI Reclaims 5,500",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-stocks-rise-2-165048247.html",
+        "source": "GuruFocus.com",
+        "time": "12-03 11:50 ET",
+        "pub_ts": 1796316648.0
+      },
+      {
+        "title": "SK hynix Stocks Rise 3.56% as Foreign Buyers Lead Sixth Straight KOSPI Gain",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-rise-3-161312006.html",
+        "source": "GuruFocus.com",
+        "time": "12-03 11:13 ET",
+        "pub_ts": 1796314392.0
+      },
+      {
         "title": "Is the KOSPI Selloff Over? Morgan Stanley Gives a New 2027 Prediction",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/kospi-selloff-over-morgan-stanley-050000581.html",
         "source": "BeInCrypto",
@@ -1262,20 +1276,6 @@
         "source": "Barrons.com",
         "time": "11-30 08:51 ET",
         "pub_ts": 1796046719.0
-      },
-      {
-        "title": "Tech Optimism Guides Asian Stock Markets Higher",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/tech-optimism-guides-asian-stock-104551904.html",
-        "source": "MT Newswires",
-        "time": "11-30 05:45 ET",
-        "pub_ts": 1796035551.0
-      },
-      {
-        "title": "SK Hynix Stock Rises Nearly 9% in Seoul as KOSPI Rallies: Dow Futures Gain 153 Points",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stock-rises-nearly-071451004.html",
-        "source": "Benzinga",
-        "time": "11-30 02:14 ET",
-        "pub_ts": 1796022891.0
       }
     ],
     "META": [
@@ -2763,8 +2763,8 @@
         "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 18:46 ET",
-        "pub_ts": 1796341618.0
+        "time": "12-03 19:21 ET",
+        "pub_ts": 1796343676.0
       },
       {
         "title": "CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle",
@@ -2797,6 +2797,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
+        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures%3A-stocks.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 19:21 ET",
+        "pub_ts": 1796343676.0
+      },
+      {
+        "title": "Top 3 Australian Healthcare Stocks To Watch In December 2026",
+        "url": "https://finance.yahoo.com/healthcare/articles/top-3-australian-healthcare-stocks-001717075.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 19:17 ET",
+        "pub_ts": 1796343437.0
+      },
+      {
         "title": "BlackRock reveals how ready crypto is for quantum threat",
         "url": "https://www.thestreet.com/crypto/markets/blackrock-reveals-how-ready-crypto-is-for-quantum-threat?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2816,20 +2830,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 18:47 ET",
         "pub_ts": 1796341667.0
-      },
-      {
-        "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
-        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures%3A-stocks.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 18:46 ET",
-        "pub_ts": 1796341618.0
-      },
-      {
-        "title": "Will AI and Quantum Break Bitcoin in 2027? What Experts are Saying",
-        "url": "https://beincrypto.com/will-ai-quantum-break-bitcoin-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 18:21 ET",
-        "pub_ts": 1796340087.0
       }
     ],
     "COIN": [
@@ -3370,32 +3370,32 @@
     ],
     "SAMSUNG": [
       {
+        "title": "Is Samsung Electronics (KOSE:A005930) Trading At A Discount After Export Curbs?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-kose-a005930-trading-171457827.html",
+        "source": "Simply Wall St.",
+        "time": "12-03 12:14 ET",
+        "pub_ts": 1796318097.0
+      },
+      {
+        "title": "Samsung Electronics Stocks Rise 2.81% as KOSPI Reclaims 5,500",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-stocks-rise-2-165048247.html",
+        "source": "GuruFocus.com",
+        "time": "12-03 11:50 ET",
+        "pub_ts": 1796316648.0
+      },
+      {
+        "title": "Middle East and Africa 3D 4D Technology Market Forecast to Grow from $27.40 Billion (2025) to $115.75 Billion by 2035, Profiling Sony, Samsung, LG, Philips, Barco, Stratasys & Other Key Players",
+        "url": "https://finance.yahoo.com/technology/articles/middle-east-africa-3d-4d-155800663.html",
+        "source": "GlobeNewswire",
+        "time": "12-03 10:58 ET",
+        "pub_ts": 1796313480.0
+      },
+      {
         "title": "Apple’s iPhone Duo Narrows Early Sales Gap With Samsung’s Galaxy Z Fold8 Series",
         "url": "https://finance.yahoo.com/technology/articles/apple-iphone-duo-narrows-early-145650326.html",
         "source": "InvestorsHub",
         "time": "12-03 09:56 ET",
         "pub_ts": 1796309810.0
-      },
-      {
-        "title": "Core Network Software Market Report 2026 Forecasts Growth from $20.77 Billion (2025) to $31.82 Billion by 2030, Profiling Ericsson, Huawei, Nokia, Cisco, Samsung, Oracle & Other Key Players",
-        "url": "https://finance.yahoo.com/technology/articles/core-network-software-market-report-143700260.html",
-        "source": "GlobeNewswire",
-        "time": "12-03 09:37 ET",
-        "pub_ts": 1796308620.0
-      },
-      {
-        "title": "Apple’s Global Smartphone Revenue Share Rises To 50% In Q3 Even As iPhone Shipments Fall, Reports Counterpoint Research",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-global-smartphone-revenue-share-135530928.html",
-        "source": "Stocktwits",
-        "time": "12-03 08:55 ET",
-        "pub_ts": 1796306130.0
-      },
-      {
-        "title": "Apple’s iPhone Duo closes in on Samsung’s Fold8 in early sales",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-iphone-duo-closes-samsung-132417078.html",
-        "source": "Investing.com",
-        "time": "12-03 08:24 ET",
-        "pub_ts": 1796304257.0
       }
     ]
   },
@@ -3404,27 +3404,27 @@
     "IWM": 1796344499.081592,
     "SOXX": 1796344499.081592,
     "SPY": 1796344499.081592,
-    "QQQ": 1796343626.4959974,
+    "QQQ": 1796345290.6572843,
     "KORU": 1796344499.081592,
     "SOXL": 1796344499.081592,
     "SMH": 1796344499.081592,
-    "KSTR": 1796343626.4959974,
-    "TLT": 1796343626.4959974,
-    "SQQQ": 1796343626.4959974,
-    "GLD": 1796343626.4959974,
-    "IGV": 1796343626.4959974,
-    "SOXS": 1796343626.4959974,
-    "VIXY": 1796343626.4959974,
-    "NVDA": 1796343626.4959974,
-    "TSM": 1796343626.4959974,
-    "AMD": 1796343626.4959974,
-    "AVGO": 1796343626.4959974,
-    "AMAT": 1796343626.4959974,
-    "QCOM": 1796343626.4959974,
+    "KSTR": 1796345290.6572843,
+    "TLT": 1796345290.6572843,
+    "SQQQ": 1796345290.6572843,
+    "GLD": 1796345290.6572843,
+    "IGV": 1796345290.6572843,
+    "SOXS": 1796345290.6572843,
+    "VIXY": 1796345290.6572843,
+    "NVDA": 1796345290.6572843,
+    "TSM": 1796345290.6572843,
+    "AMD": 1796345290.6572843,
+    "AVGO": 1796345290.6572843,
+    "AMAT": 1796345290.6572843,
+    "QCOM": 1796345290.6572843,
     "MSFT": 1796343691.2641,
     "GOOGL": 1796343691.2641,
-    "ASML": 1796343626.4959974,
-    "KOSPI": 1796343626.4959974,
+    "ASML": 1796345290.6572843,
+    "KOSPI": 1796345290.6572843,
     "META": 1796343691.2641,
     "AAPL": 1796343691.2641,
     "AMZN": 1796343691.2641,
@@ -3459,14 +3459,14 @@
     "HPE": 1796344499.081592,
     "OKLO": 1796344499.081592,
     "FPS": 1796344499.081592,
-    "MU": 1796343626.4959974,
-    "SKHY": 1796343626.4959974,
-    "WDC": 1796343626.4959974,
-    "STX": 1796343626.4959974,
-    "MSTR": 1796343626.4959974,
-    "SNDK": 1796343626.4959974,
-    "CRWD": 1796343626.4959974,
-    "BTC-USD": 1796343626.4959974,
+    "MU": 1796345290.6572843,
+    "SKHY": 1796345290.6572843,
+    "WDC": 1796345290.6572843,
+    "STX": 1796345290.6572843,
+    "MSTR": 1796345290.6572843,
+    "SNDK": 1796345290.6572843,
+    "CRWD": 1796345290.6572843,
+    "BTC-USD": 1796345290.6572843,
     "COIN": 1796343691.2641,
     "LLY": 1796343691.2641,
     "ORCL": 1796343691.2641,
@@ -3483,7 +3483,7 @@
     "XAUUSD": 1796343999.8635015,
     "TQQQ": 1796344499.081592,
     "SKHYNIX": 1796343999.8635015,
-    "SAMSUNG": 1796343626.4959974
+    "SAMSUNG": 1796345290.6572843
   },
   "opex_shield": {
     "date": "2026-12-03",
