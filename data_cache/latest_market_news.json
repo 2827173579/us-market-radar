@@ -1,29 +1,42 @@
 {
-  "updated_at_ts": 1796389411.387,
-  "updated_at_et": "12-04 08:03 ET",
-  "updated_at_kst": "22:03 KST",
+  "updated_at_ts": 1796389480.102,
+  "updated_at_et": "12-04 08:04 ET",
+  "updated_at_kst": "22:04 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Non-Farm Employment Change_2026-12-04T08:30:00-05:00",
-      "name": "美国Non-Farm Employment Change",
-      "country": "USD",
+      "event_id": "1599869",
+      "name": "美国11月非农就业人口变动(万人)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796391000.0,
       "pub_time_et": "12-04 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "165K",
-      "forecast": "92K",
+      "previous": "16.5万人",
+      "forecast": "9万人",
       "actual": "待公布",
-      "unit": "",
+      "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 27,
+      "minutes_left": 26,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204210325346800",
+      "title": "七天六板牛股澄清：昇腾服务器采购占比仅2.3% | 盘后公告精选",
+      "summary": "半导体巨头豪掷超84亿元拟收购一光电企业；老牌整车龙头以近22亿元出让子公司；华为概念人气股澄清昇腾服务器采购占比仅2.3%……今日盘后有哪些值得关注的公告？",
+      "keywords": [
+        "半导体"
+      ],
+      "pub_ts": 1796389405.0,
+      "time_et": "12-04 08:03 ET",
+      "time_bj": "21:03 BJ",
+      "time_kst": "22:03 KST",
+      "time_display": "08:03 ET / 21:03 BJ"
+    },
     {
       "id": "20261204210003703800",
       "title": "夜盘开盘，国内期货主力合约跌多涨少，沪银跌近5%，液化石油气（LPG）、沪锡、燃料油跌超…",
@@ -361,21 +374,6 @@
       "time_bj": "17:00 BJ",
       "time_kst": "18:00 KST",
       "time_display": "04:00 ET / 17:00 BJ"
-    },
-    {
-      "id": "20261204162650218800",
-      "title": "【阿里开源Qwen4-35B-A3B 平头哥真武芯片提供大规模推理服务】 12月4日讯，…",
-      "summary": "【阿里开源Qwen4-35B-A3B 平头哥真武芯片提供大规模推理服务】 12月4日讯，阿里12月4日开源Qwen4系列首款中小尺寸模型Qwen4-35B-A3B，该模型原生支持多模态理解与百万上下文，智能水平和推理速度均显著提升。 目前，Qwen4-35B-A3B已上架千问AI平台，并基于平头哥真武芯片算力对外提供稳定、快速的大规模推理服务。",
-      "keywords": [
-        "芯片",
-        "AI",
-        "算力"
-      ],
-      "pub_ts": 1796372810.0,
-      "time_et": "12-04 03:26 ET",
-      "time_bj": "16:26 BJ",
-      "time_kst": "17:26 KST",
-      "time_display": "03:26 ET / 16:26 BJ"
     }
   ],
   "ticker_news": {
@@ -3527,10 +3525,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Non-Farm Employment Change】· 距公布约 27 分钟（12-04 08:30 ET / 22:30 KST）",
-    "detail": "前值 165K ｜ 预期 92K ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Non-Farm Employment Change",
-    "minutes_left": 27,
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 26 分钟（12-04 08:30 ET / 22:30 KST）",
+    "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国11月非农就业人口变动(万人)",
+    "minutes_left": 26,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
