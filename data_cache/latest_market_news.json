@@ -1,29 +1,42 @@
 {
-  "updated_at_ts": 1796372535.771,
-  "updated_at_et": "12-04 03:22 ET",
-  "updated_at_kst": "17:22 KST",
+  "updated_at_ts": 1796372757.691,
+  "updated_at_et": "12-04 03:25 ET",
+  "updated_at_kst": "17:25 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Non-Farm Employment Change_2026-12-04T08:30:00-05:00",
-      "name": "美国Non-Farm Employment Change",
-      "country": "USD",
+      "event_id": "1599869",
+      "name": "美国11月非农就业人口变动(万人)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796391000.0,
       "pub_time_et": "12-04 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "165K",
-      "forecast": "92K",
+      "previous": "16.5万人",
+      "forecast": "9万人",
       "actual": "待公布",
-      "unit": "",
+      "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 308,
+      "minutes_left": 305,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204162351402800",
+      "title": "整理：每日债券市场要闻速递（2026-12-04）",
+      "summary": "1. 央行：12月4日开展8000亿元买断式逆回购操作，期限为3个月。 2. 万科：拟将“22万科MTN004”部分本金展期三年并提供增信。 3. 重庆安排招标275.47亿元地方债，20年期专项债规模居首。 4. 高盛：预计主权风险将在2027年主导欧元区政府债券利差的定价。 5. 日本央行警惕明年通胀压力进一步加剧，市场或低估加息风险。 6. 日本拟放宽贷款监管，吸引外资银行和债权基金进入企业信贷市场。 7. 日本企业外币债券发行规模达1300亿美元创历史新高。 8. 印度央行意外加息50个基点，为四年来首次大幅加息。 9. 印度央行放宽企业债外资准入：设统一路径并取消非居民个人投资额度限制。 10. 穆迪将耐克高级无担保债务评级从A2下调至A3，维持负面展望。 11. 国泰海通资管发布偏债ETF-FOF配置逻辑，权益仓位5%—30%。",
+      "keywords": [
+        "加息"
+      ],
+      "pub_ts": 1796372631.0,
+      "time_et": "12-04 03:23 ET",
+      "time_bj": "16:23 BJ",
+      "time_kst": "17:23 KST",
+      "time_display": "03:23 ET / 16:23 BJ"
+    },
     {
       "id": "20261204161925674800",
       "title": "花旗看好2027年欧洲股市，预计仍有11%上涨空间",
@@ -366,20 +379,6 @@
       "time_bj": "13:40 BJ",
       "time_kst": "14:40 KST",
       "time_display": "00:40 ET / 13:40 BJ"
-    },
-    {
-      "id": "20261204133619116800",
-      "title": "【现货金银持续走低】 12月4日讯，现货黄金跌势不止，跌破3650美元/盎司，日内跌2.…",
-      "summary": "【现货金银持续走低】 12月4日讯，现货黄金跌势不止，跌破3650美元/盎司，日内跌2.23%。现货白银日内大跌5%，现报43.62美元/盎司。",
-      "keywords": [
-        "现货黄金",
-        "黄金"
-      ],
-      "pub_ts": 1796362579.0,
-      "time_et": "12-04 00:36 ET",
-      "time_bj": "13:36 BJ",
-      "time_kst": "14:36 KST",
-      "time_display": "00:36 ET / 13:36 BJ"
     }
   ],
   "ticker_news": {
@@ -3308,6 +3307,13 @@
     ],
     "ANT": [
       {
+        "title": "Anthropic Just Got More Good News. Is the AI Stock a Buy?",
+        "url": "https://www.fool.com/investing/2026/12/04/anthropic-just-got-more-good-news-is-the-ai-stock-a-buy/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 02:50 ET",
+        "pub_ts": 1796370602.0
+      },
+      {
         "title": "Anthropic vs. SpaceX: Which Stock Will Rise 100% First?",
         "url": "https://www.fool.com/investing/2026/12/04/anthropic-vs-spacex-which-stock-will-rise-100-first/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3334,13 +3340,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 00:04 ET",
         "pub_ts": 1796360690.0
-      },
-      {
-        "title": "Anthropic To Join Nasdaq-100 — Here’s How It Stacks Up Against Market Giants",
-        "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-to-join-nasdaq-100-here-s-how-it-stacks-up-against-market-giants/cN54mF1R9rI?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 00:01 ET",
-        "pub_ts": 1796360490.0
       }
     ],
     "XAUUSD": [
@@ -3434,27 +3433,27 @@
     "IWM": 1796372124.1579628,
     "SOXX": 1796372124.1579628,
     "SPY": 1796372124.1579628,
-    "QQQ": 1796371154.16692,
+    "QQQ": 1796372757.6914806,
     "KORU": 1796372124.1579628,
     "SOXL": 1796372124.1579628,
     "SMH": 1796372124.1579628,
-    "KSTR": 1796371154.16692,
-    "TLT": 1796371154.16692,
-    "SQQQ": 1796371154.16692,
-    "GLD": 1796371154.16692,
-    "IGV": 1796371154.16692,
-    "SOXS": 1796371154.16692,
-    "VIXY": 1796371154.16692,
-    "NVDA": 1796371154.16692,
-    "TSM": 1796371154.16692,
-    "AMD": 1796371154.16692,
-    "AVGO": 1796371154.16692,
-    "AMAT": 1796371154.16692,
-    "QCOM": 1796371154.16692,
+    "KSTR": 1796372757.6914806,
+    "TLT": 1796372757.6914806,
+    "SQQQ": 1796372757.6914806,
+    "GLD": 1796372757.6914806,
+    "IGV": 1796372757.6914806,
+    "SOXS": 1796372757.6914806,
+    "VIXY": 1796372757.6914806,
+    "NVDA": 1796372757.6914806,
+    "TSM": 1796372757.6914806,
+    "AMD": 1796372757.6914806,
+    "AVGO": 1796372757.6914806,
+    "AMAT": 1796372757.6914806,
+    "QCOM": 1796372757.6914806,
     "MSFT": 1796371586.4668543,
     "GOOGL": 1796371586.4668543,
-    "ASML": 1796371154.16692,
-    "KOSPI": 1796371154.16692,
+    "ASML": 1796372757.6914806,
+    "KOSPI": 1796372757.6914806,
     "META": 1796371586.4668543,
     "AAPL": 1796371586.4668543,
     "AMZN": 1796371586.4668543,
@@ -3482,15 +3481,15 @@
     "KO": 1796372244.8901248,
     "INTC": 1796372244.8901248,
     "AXP": 1796372244.8901248,
-    "VRT": 1796371154.16692,
+    "VRT": 1796372757.6914806,
     "DELL": 1796372244.8901248,
     "CEG": 1796372244.8901248,
     "TSLA": 1796372244.8901248,
     "HPE": 1796372244.8901248,
-    "OKLO": 1796371154.16692,
-    "FPS": 1796371154.16692,
-    "MU": 1796371154.16692,
-    "SKHY": 1796371154.16692,
+    "OKLO": 1796372757.6914806,
+    "FPS": 1796372757.6914806,
+    "MU": 1796372757.6914806,
+    "SKHY": 1796372757.6914806,
     "WDC": 1796371586.4668543,
     "STX": 1796371586.4668543,
     "MSTR": 1796371586.4668543,
@@ -3509,7 +3508,7 @@
     "XOM": 1796372124.1579628,
     "PEP": 1796372124.1579628,
     "CAT": 1796372124.1579628,
-    "ANT": 1796371154.16692,
+    "ANT": 1796372757.6914806,
     "XAUUSD": 1796372124.1579628,
     "TQQQ": 1796372124.1579628,
     "SKHYNIX": 1796372124.1579628,
@@ -3531,10 +3530,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Non-Farm Employment Change】· 距公布约 308 分钟（12-04 08:30 ET / 22:30 KST）",
-    "detail": "前值 165K ｜ 预期 92K ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Non-Farm Employment Change",
-    "minutes_left": 308,
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 305 分钟（12-04 08:30 ET / 22:30 KST）",
+    "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国11月非农就业人口变动(万人)",
+    "minutes_left": 305,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
