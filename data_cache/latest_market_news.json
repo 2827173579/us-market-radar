@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796399001.182,
-  "updated_at_et": "12-04 10:43 ET",
-  "updated_at_kst": "00:43 KST",
+  "updated_at_ts": 1796399065.364,
+  "updated_at_et": "12-04 10:44 ET",
+  "updated_at_kst": "00:44 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -24,6 +24,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204234301581800",
+      "title": "美国白宫国家经济委员会主任哈塞特：美国11月非农就业报告并非令人困惑的数字。这就是充分就…",
+      "summary": "美国白宫国家经济委员会主任哈塞特：美国11月非农就业报告并非令人困惑的数字。这就是充分就业的样子。",
+      "keywords": [
+        "非农"
+      ],
+      "pub_ts": 1796398981.0,
+      "time_et": "12-04 10:43 ET",
+      "time_bj": "23:43 BJ",
+      "time_kst": "00:43 KST",
+      "time_display": "10:43 ET / 23:43 BJ"
+    },
     {
       "id": "20261204233746626800",
       "title": "甲骨文(ORCL.N)股价下跌8.2%，跌至三年多来最低水平，最低报98.69美元。",
@@ -367,21 +380,6 @@
       "time_bj": "21:46 BJ",
       "time_kst": "22:46 KST",
       "time_display": "08:46 ET / 21:46 BJ"
-    },
-    {
-      "id": "20261204214125352800",
-      "title": "美国总统特朗普：英伟达(NVDA.O)的下一代芯片远胜Blackwell。",
-      "summary": "美国总统特朗普：英伟达(NVDA.O)的下一代芯片远胜Blackwell。",
-      "keywords": [
-        "芯片",
-        "英伟达",
-        "特朗普"
-      ],
-      "pub_ts": 1796391685.0,
-      "time_et": "12-04 08:41 ET",
-      "time_bj": "21:41 BJ",
-      "time_kst": "22:41 KST",
-      "time_display": "08:41 ET / 21:41 BJ"
     }
   ],
   "ticker_news": {
