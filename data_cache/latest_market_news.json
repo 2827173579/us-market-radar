@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796362573.566,
-  "updated_at_et": "12-04 00:36 ET",
-  "updated_at_kst": "14:36 KST",
+  "updated_at_ts": 1796362621.48,
+  "updated_at_et": "12-04 00:37 ET",
+  "updated_at_kst": "14:37 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,13 +17,27 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 474,
+      "minutes_left": 473,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204133619116800",
+      "title": "【现货金银持续走低】 12月4日讯，现货黄金跌势不止，跌破3650美元/盎司，日内跌2.…",
+      "summary": "【现货金银持续走低】 12月4日讯，现货黄金跌势不止，跌破3650美元/盎司，日内跌2.23%。现货白银日内大跌5%，现报43.62美元/盎司。",
+      "keywords": [
+        "现货黄金",
+        "黄金"
+      ],
+      "pub_ts": 1796362579.0,
+      "time_et": "12-04 00:36 ET",
+      "time_bj": "13:36 BJ",
+      "time_kst": "14:36 KST",
+      "time_display": "00:36 ET / 13:36 BJ"
+    },
     {
       "id": "20261204133215828800",
       "title": "现货黄金日内跌2.00%，失守3660美元/盎司，现报3658.26美元/盎司。",
@@ -360,19 +374,6 @@
       "time_bj": "09:48 BJ",
       "time_kst": "10:48 KST",
       "time_display": "20:48 ET / 09:48 BJ"
-    },
-    {
-      "id": "20261204093243030800",
-      "title": "A股存储芯片板块盘初上涨，国芯科技涨超15%，频准激光、成都华微、复旦微电等涨超8%，先…",
-      "summary": "A股存储芯片板块盘初上涨，国芯科技涨超15%，频准激光、成都华微、复旦微电等涨超8%，先导基电、紫光国微等跟涨。",
-      "keywords": [
-        "芯片"
-      ],
-      "pub_ts": 1796347963.0,
-      "time_et": "12-03 20:32 ET",
-      "time_bj": "09:32 BJ",
-      "time_kst": "10:32 KST",
-      "time_display": "20:32 ET / 09:32 BJ"
     }
   ],
   "ticker_news": {
@@ -3524,10 +3525,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 474 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 473 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 474,
+    "minutes_left": 473,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
