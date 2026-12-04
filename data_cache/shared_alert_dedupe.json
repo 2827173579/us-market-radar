@@ -8367,9 +8367,25 @@
     "copy_close:2026-12-04:XAUUSD_LONG_2026-11-27:T5_WIN": {
       "device": "PC",
       "ts": 1796417457.9002633
+    },
+    "2026-12-04:SR_ANCHOR_POST:SPY:S1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796418005.8384507
+    },
+    "2026-12-04:SR_ANCHOR_POST:SOXX:S2:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796418007.0718257
+    },
+    "2026-12-04:SR_ANCHOR_POST:TQQQ:S2:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796418008.48152
+    },
+    "2026-12-04:SR_ANCHOR_POST:SQQQ:R2:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796418010.0885737
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796417904.675844,
-  "updated_at": "2026-12-04T20:58:24.675900+00:00"
+  "last_heartbeat_ts": 1796417965.1940126,
+  "updated_at": "2026-12-04T21:00:10.088637+00:00"
 }
