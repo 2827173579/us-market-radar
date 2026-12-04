@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796384461.181,
-  "updated_at_et": "12-04 06:41 ET",
-  "updated_at_kst": "20:41 KST",
+  "updated_at_ts": 1796384533.67,
+  "updated_at_et": "12-04 06:42 ET",
+  "updated_at_kst": "20:42 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,13 +17,26 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 109,
+      "minutes_left": 108,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204194054070800",
+      "title": "多家机构紧急调整预期！英国央行12月加息预期升温",
+      "summary": "随着英国通胀压力持续发酵，摩根士丹利、法国巴黎银行等大行已将英国央行下一次加息预期提前至12月17日，市场定价更是逼近90%……点击查看...",
+      "keywords": [
+        "加息"
+      ],
+      "pub_ts": 1796384454.0,
+      "time_et": "12-04 06:40 ET",
+      "time_bj": "19:40 BJ",
+      "time_kst": "20:40 KST",
+      "time_display": "06:40 ET / 19:40 BJ"
+    },
     {
       "id": "20261204193509810800",
       "title": "AI盯上加密这把锁，谁遭殃谁受益？",
@@ -370,21 +383,6 @@
       "time_bj": "15:20 BJ",
       "time_kst": "16:20 KST",
       "time_display": "02:20 ET / 15:20 BJ"
-    },
-    {
-      "id": "20261204151501482800",
-      "title": "整理：A股每日市场要闻回顾（2026-12-04）",
-      "summary": "重要新闻 1. 10万元起买，大额存单门槛减半，多家银行四季度集中上新。 2. 核电冷却剂泄漏探测有了“国际标尺”，我国在核电安全仪控领域实现国际标准新突破。 3. 机构：2026年第三季度长江存储NAND闪存比特出货量位居第三，市场份额为16%。 个股新闻 1. 主力资金流向数据显示，华胜天成主力资金净流入34.09亿元居首位，中国长城、四川长虹、东方海洋、张江高科获主力资金净流入居前；中际旭创主力资金净流出23.82亿元居首位，新易盛、天孚通信、东山精密、光迅科技主力资金净流出居前。 2. 富信科技：应用于1.6T光模块的Micro TEC已小批出货。 3. 先导基电：自研国产先进制程低能大束流离子注入机已向国内头部客户交付。 4. 美格智能发布自研MAOS智能体运行时系统。 5. 华熙生物：正在改变过去依赖流量采买、价格促销及达人直播的经营模式。 6. 一博科技：公司与国内外众多芯片公司已建立长期业务合作。 7. 彩讯股份：全资子公司基智智能计划将智算能力延伸至东南亚、中东等市场。 8. 润邦股份：子公司润邦海洋SPP40系列海工船第五条船顺利交付、第八条船开工。 9. 富信科技：推进产品应用领域战略性调整，通信领域收入同比大增。",
-      "keywords": [
-        "芯片",
-        "中东",
-        "存储"
-      ],
-      "pub_ts": 1796368501.0,
-      "time_et": "12-04 02:15 ET",
-      "time_bj": "15:15 BJ",
-      "time_kst": "16:15 KST",
-      "time_display": "02:15 ET / 15:15 BJ"
     }
   ],
   "ticker_news": {
@@ -2832,11 +2830,32 @@
     ],
     "BTC-USD": [
       {
-        "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
-        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
+        "title": "Bitcoin Nears $50K, Hits Over 2-Year Low As Quantum Fears, Metaplanet Sale Plan Trigger $3B In Liquidations",
+        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-price-50k-quantum-fears-metaplanet-btc-sale-liquidations/cN54H2xR9rM?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 05:51 ET",
-        "pub_ts": 1796381468.0
+        "time": "12-04 06:33 ET",
+        "pub_ts": 1796384014.0
+      },
+      {
+        "title": "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
+        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:33 ET",
+        "pub_ts": 1796383985.0
+      },
+      {
+        "title": "The Fed Could Hike Interest Rates Yet Again in December. Here's What That Means for Bitcoin.",
+        "url": "https://www.fool.com/investing/2026/12/04/the-fed-could-hike-interest-rates-yet-again-in-december-heres-what-that-means-for-bitcoin/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:20 ET",
+        "pub_ts": 1796383202.0
+      },
+      {
+        "title": "Bitcoin Is Falling Again. Is It Time To Buy?",
+        "url": "https://www.trefis.com/stock/ibit/articles/631293/bitcoin-is-falling-again-is-it-time-to-buy/2026-12-04?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:02 ET",
+        "pub_ts": 1796382166.0
       },
       {
         "title": "Bitcoin is safe for now, but the ominous 'Q-day' timeline keeps moving up",
@@ -2844,27 +2863,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 06:00 ET",
         "pub_ts": 1796382000.0
-      },
-      {
-        "title": "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off",
-        "url": "https://investorshub.advfn.com/market-news/article/41261/cryptocurrency-market-value-falls-below-2-trillion-as-encryption-security-warnings-trigger-bitcoin-sell-off?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 05:55 ET",
-        "pub_ts": 1796381722.0
-      },
-      {
-        "title": "Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls",
-        "url": "https://finance.yahoo.com/markets/crypto/article/mark-cuban-still-owns-millions-in-crypto-his-brutal-warning-should-worry-bitcoin-bulls-105228158.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 05:52 ET",
-        "pub_ts": 1796381548.0
-      },
-      {
-        "title": "Metaplanet May Sell 15% of Its Bitcoin Holdings, Scraps 100,000 BTC Target",
-        "url": "https://www.ccn.com/news/crypto/metaplanet-bitcoin-sale-100000-btc-target/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 05:52 ET",
-        "pub_ts": 1796381536.0
       }
     ],
     "COIN": [
@@ -2987,6 +2985,13 @@
         "pub_ts": 1796376122.0
       },
       {
+        "title": "Deutsche Bank Sees 31% Downside in Moderna After Its 950% Run",
+        "url": "https://www.tikr.com/blog/deutsche-bank-sees-31-downside-in-moderna-after-its-950-run?ref=yahoofinance&tlnk=yf-261204-fmrf7gm4&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 00:41 ET",
+        "pub_ts": 1796362911.0
+      },
+      {
         "title": "Moderna Has Ripped 734% in 2026. Is It Too Late to Buy Before Its Kidney Cancer Data?",
         "url": "https://www.tikr.com/blog/moderna-has-ripped-734-in-2026-is-it-too-late-to-buy-before-its-kidney-cancer-data?ref=yahoofinance&tlnk=yf-261203-fvpj594v&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3006,13 +3011,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 14:28 ET",
         "pub_ts": 1796326080.0
-      },
-      {
-        "title": "Could You Have Seen Moderna's $24-To-$253 Run Coming?",
-        "url": "https://www.trefis.com/stock/mrna/articles/631061/could-you-have-seen-moderna-s-24-to-253-run-coming/2026-12-03?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 14:01 ET",
-        "pub_ts": 1796324501.0
       }
     ],
     "MCD": [
@@ -3500,12 +3498,12 @@
     "STX": 1796384240.2789626,
     "MSTR": 1796384240.2789626,
     "SNDK": 1796384240.2789626,
-    "CRWD": 1796382973.8858035,
-    "BTC-USD": 1796382973.8858035,
-    "COIN": 1796382973.8858035,
-    "LLY": 1796382973.8858035,
+    "CRWD": 1796384533.6704676,
+    "BTC-USD": 1796384533.6704676,
+    "COIN": 1796384533.6704676,
+    "LLY": 1796384533.6704676,
     "ORCL": 1796383282.7778714,
-    "MRNA": 1796382973.8858035,
+    "MRNA": 1796384533.6704676,
     "MCD": 1796383282.7778714,
     "NKE": 1796383282.7778714,
     "V": 1796383282.7778714,
@@ -3536,10 +3534,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 109 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 108 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 109,
+    "minutes_left": 108,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
