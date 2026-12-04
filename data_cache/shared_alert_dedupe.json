@@ -7087,9 +7087,17 @@
     "2026-12-04:SR_ANCHOR:SAMSUNG:S1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796352245.99432
+    },
+    "2026-12-03:MSTR/COIN/NOW:5M_ENTRY+STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796352647.7723808
+    },
+    "2026-12-03:DEFENSIVE_FLIGHT:yellow:+1.0": {
+      "device": "PC",
+      "ts": 1796352650.3906386
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796352214.0606194,
-  "updated_at": "2026-12-04T02:44:05.994625+00:00"
+  "last_heartbeat_ts": 1796352343.856727,
+  "updated_at": "2026-12-04T02:50:50.390674+00:00"
 }
