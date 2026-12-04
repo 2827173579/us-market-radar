@@ -8355,9 +8355,13 @@
     "2026-12-04:SR_ANCHOR:TQQQ:S2:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796416162.3307612
+    },
+    "2026-12-04:SR_ANCHOR:SPY:S1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796416786.764032
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796416696.6507447,
-  "updated_at": "2026-12-04T20:38:16.650802+00:00"
+  "last_heartbeat_ts": 1796416747.9269893,
+  "updated_at": "2026-12-04T20:39:46.769192+00:00"
 }
