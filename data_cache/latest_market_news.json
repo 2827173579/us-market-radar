@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796363795.505,
-  "updated_at_et": "12-04 00:56 ET",
-  "updated_at_kst": "14:56 KST",
+  "updated_at_ts": 1796364032.466,
+  "updated_at_et": "12-04 01:00 ET",
+  "updated_at_kst": "15:00 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,13 +17,44 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 454,
+      "minutes_left": 450,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204135904902800",
+      "title": "美日财长磋商未见实质行动，强劲非农恐再引爆日元抛售",
+      "summary": "美日财长就日元疲软沟通，但双方仅承诺加强协调，未释放具体干预信号，美日逼近161.50和162关键关口。若非农强劲，美元或进一步走高，日元将再度承压。点击查看",
+      "keywords": [
+        "非农"
+      ],
+      "pub_ts": 1796363944.0,
+      "time_et": "12-04 00:59 ET",
+      "time_bj": "13:59 BJ",
+      "time_kst": "14:59 KST",
+      "time_display": "00:59 ET / 13:59 BJ"
+    },
+    {
+      "id": "20261204135607585800",
+      "title": "华尔街押注年末美股再掀“逼空式上涨”！特斯拉、芯片股看涨期权吸金",
+      "summary": "投资者正大举买入标普500、纳指100、半导体股及特斯拉看涨期权，押注年末美股继续走高。对冲基金可能成为追涨动力，但地区性银行期权市场却出现明显避险。点击查看",
+      "keywords": [
+        "芯片",
+        "半导体",
+        "标普",
+        "特斯拉",
+        "纳指",
+        "美股"
+      ],
+      "pub_ts": 1796363767.0,
+      "time_et": "12-04 00:56 ET",
+      "time_bj": "13:56 BJ",
+      "time_kst": "14:56 KST",
+      "time_display": "00:56 ET / 13:56 BJ"
+    },
     {
       "id": "20261204135418800800",
       "title": "【日本央行警惕明年通胀压力进一步加剧，市场或低估加息风险】 12月4日讯，据路透援引知情…",
@@ -347,32 +378,6 @@
       "time_bj": "11:00 BJ",
       "time_kst": "12:00 KST",
       "time_display": "22:00 ET / 11:00 BJ"
-    },
-    {
-      "id": "20261204105624881800",
-      "title": "SC原油主力合约日内大跌4.00%，现报597.90元/桶。",
-      "summary": "SC原油主力合约日内大跌4.00%，现报597.90元/桶。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796352984.0,
-      "time_et": "12-03 21:56 ET",
-      "time_bj": "10:56 BJ",
-      "time_kst": "11:56 KST",
-      "time_display": "21:56 ET / 10:56 BJ"
-    },
-    {
-      "id": "20261204105431941800",
-      "title": "原油和成品油走势开始分化，裂解价差的定价权已经变了？",
-      "summary": "浮仓转成陆上库存，过剩从预期变成现实；可柴油暴跌、原油抗跌，裂解价差收敛却传不到原油端。柴油持仓已跌到冲突以来最低，空头仍不愿意入场......",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796352871.0,
-      "time_et": "12-03 21:54 ET",
-      "time_bj": "10:54 BJ",
-      "time_kst": "11:54 KST",
-      "time_display": "21:54 ET / 10:54 BJ"
     }
   ],
   "ticker_news": {
@@ -933,6 +938,20 @@
     ],
     "NVDA": [
       {
+        "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
+        "url": "https://finance.yahoo.com/markets/articles/asian-shares-fall-us-stocks-053600516.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 00:36 ET",
+        "pub_ts": 1796362560.0
+      },
+      {
+        "title": "SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
+        "url": "https://stocktwits.com/news-articles/markets/equity/spacex-week-nvidia-orbital-computer-tesla-merger-talks-rklb-fly-asts-leave-it-in-dust/cN54ZeMR9re?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 00:23 ET",
+        "pub_ts": 1796361800.0
+      },
+      {
         "title": "NVIDIA Partnership Could Be A Game Changer For Corsair Stock (CRSR)",
         "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-partnership-could-game-changer-051422129.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -940,32 +959,18 @@
         "pub_ts": 1796361262.0
       },
       {
-        "title": "AP Top Financial News at 12:22 a.m. EST",
-        "url": "https://finance.yahoo.com/economy/articles/ap-top-financial-news-12-050000189.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 00:00 ET",
-        "pub_ts": 1796360400.0
-      },
-      {
-        "title": "AP Top Extended Financial Headlines at 12:22 a.m. EST",
+        "title": "AP Top Extended Financial Headlines at 12:36 a.m. EST",
         "url": "https://finance.yahoo.com/economy/articles/ap-top-extended-financial-headlines-050000928.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-04 00:00 ET",
         "pub_ts": 1796360400.0
       },
       {
-        "title": "‘Maybe We’d Like to See These Guys Broken Up’: Elizabeth Warren Targets Nvidia as Polymarket Bettors Have Eyes on Jensen Huang",
-        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63861388/elizabeth-warren-jensen-huang-nvidia-polymarket-prediction-market?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+        "title": "AP Top Financial News at 12:36 a.m. EST",
+        "url": "https://finance.yahoo.com/economy/articles/ap-top-financial-news-12-050000189.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 23:44 ET",
-        "pub_ts": 1796359493.0
-      },
-      {
-        "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
-        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 23:08 ET",
-        "pub_ts": 1796357315.0
+        "time": "12-04 00:00 ET",
+        "pub_ts": 1796360400.0
       }
     ],
     "TSM": [
@@ -3427,27 +3432,27 @@
     "IWM": 1796363380.4978733,
     "SOXX": 1796363380.4978733,
     "SPY": 1796363380.4978733,
-    "QQQ": 1796362500.4917257,
+    "QQQ": 1796364032.4659007,
     "KORU": 1796363380.4978733,
     "SOXL": 1796363380.4978733,
     "SMH": 1796363380.4978733,
-    "KSTR": 1796362500.4917257,
-    "TLT": 1796362500.4917257,
-    "SQQQ": 1796362500.4917257,
-    "GLD": 1796362500.4917257,
-    "IGV": 1796362500.4917257,
-    "SOXS": 1796362500.4917257,
-    "VIXY": 1796362500.4917257,
-    "NVDA": 1796362500.4917257,
-    "TSM": 1796362500.4917257,
-    "AMD": 1796362500.4917257,
-    "AVGO": 1796362500.4917257,
-    "AMAT": 1796362500.4917257,
-    "QCOM": 1796362500.4917257,
+    "KSTR": 1796364032.4659007,
+    "TLT": 1796364032.4659007,
+    "SQQQ": 1796364032.4659007,
+    "GLD": 1796364032.4659007,
+    "IGV": 1796364032.4659007,
+    "SOXS": 1796364032.4659007,
+    "VIXY": 1796364032.4659007,
+    "NVDA": 1796364032.4659007,
+    "TSM": 1796364032.4659007,
+    "AMD": 1796364032.4659007,
+    "AVGO": 1796364032.4659007,
+    "AMAT": 1796364032.4659007,
+    "QCOM": 1796364032.4659007,
     "MSFT": 1796362800.277099,
     "GOOGL": 1796362800.277099,
-    "ASML": 1796362500.4917257,
-    "KOSPI": 1796362500.4917257,
+    "ASML": 1796364032.4659007,
+    "KOSPI": 1796364032.4659007,
     "META": 1796362800.277099,
     "AAPL": 1796362800.277099,
     "AMZN": 1796362800.277099,
@@ -3482,12 +3487,12 @@
     "HPE": 1796363380.4978733,
     "OKLO": 1796363380.4978733,
     "FPS": 1796363380.4978733,
-    "MU": 1796362500.4917257,
-    "SKHY": 1796362500.4917257,
-    "WDC": 1796362500.4917257,
-    "STX": 1796362500.4917257,
-    "MSTR": 1796362500.4917257,
-    "SNDK": 1796362500.4917257,
+    "MU": 1796364032.4659007,
+    "SKHY": 1796364032.4659007,
+    "WDC": 1796364032.4659007,
+    "STX": 1796364032.4659007,
+    "MSTR": 1796364032.4659007,
+    "SNDK": 1796364032.4659007,
     "CRWD": 1796362800.277099,
     "BTC-USD": 1796362800.277099,
     "COIN": 1796362800.277099,
@@ -3524,10 +3529,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 454 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 450 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 454,
+    "minutes_left": 450,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
