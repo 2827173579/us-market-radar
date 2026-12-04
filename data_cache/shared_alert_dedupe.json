@@ -8431,9 +8431,13 @@
     "JIN10_FLASH:20261205054803920800": {
       "device": "PC",
       "ts": 1796421155.2744894
+    },
+    "2026-12-04:SR_ANCHOR_POST:SOXX:S2:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796421550.2670271
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796421461.5843127,
-  "updated_at": "2026-12-04T21:57:41.584363+00:00"
+  "last_heartbeat_ts": 1796421511.6601524,
+  "updated_at": "2026-12-04T21:59:10.267094+00:00"
 }
