@@ -14,8 +14,8 @@
       "last_notified_at": 0.0
     },
     "AMZN": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796417201.8921034
     },
     "DIA": {
       "state": "NORMAL",
@@ -159,15 +159,15 @@
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796409927.7663958
+      "last_notified_at": 1796417201.8921034
     },
     "VRT": {
       "state": "NORMAL",
       "last_notified_at": 0.0
     },
     "GLD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796417201.8921034
     },
     "MU": {
       "state": "NORMAL",
@@ -196,6 +196,10 @@
     "NOW": {
       "state": "STOP_LOSS",
       "last_notified_at": 1796389036.0605242
+    },
+    "ORCL": {
+      "state": "STOP_LOSS",
+      "last_notified_at": 1796417201.8921034
     }
   },
   "position_peaks": {}
