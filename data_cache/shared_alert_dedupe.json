@@ -7230,7 +7230,7 @@
     },
     "2026-12-04:XAUUSD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796390861.5799618
+      "ts": 1796398640.3788257
     },
     "2026-12-04:SR_ANCHOR:SAMSUNG:S2:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -7854,7 +7854,7 @@
     },
     "2026-12-04:BLUE_BAND:QQQ:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796398253.161807
+      "ts": 1796398598.4477594
     },
     "2026-12-04:SR_ANCHOR:SPY:S1:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -8083,9 +8083,13 @@
     "2026-12-04:SR_ANCHOR:BTC-USD:PDL:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796398575.8219461
+    },
+    "2026-12-04:SR_ANCHOR:TQQQ:S2:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796398642.7414203
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796398522.0218318,
-  "updated_at": "2026-12-04T15:36:15.821999+00:00"
+  "last_heartbeat_ts": 1796398586.1708596,
+  "updated_at": "2026-12-04T15:37:22.741468+00:00"
 }
