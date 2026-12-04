@@ -7838,7 +7838,7 @@
     },
     "2026-12-04:BLUE_BAND:SQQQ:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796402735.051001
+      "ts": 1796403322.2647376
     },
     "2026-12-04:SR_ANCHOR:SOXX:S2:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -8215,9 +8215,17 @@
     "2026-12-04:DEFENSIVE_FLIGHT:red:+9.4": {
       "device": "PC",
       "ts": 1796403306.7433558
+    },
+    "2026-12-04:SR_ANCHOR:SOXS:R2:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796403336.0657544
+    },
+    "2026-12-04:AMZN/SPY:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796403369.3616269
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796403090.6432126,
-  "updated_at": "2026-12-04T16:55:06.743405+00:00"
+  "last_heartbeat_ts": 1796403318.0374439,
+  "updated_at": "2026-12-04T16:56:09.361684+00:00"
 }
