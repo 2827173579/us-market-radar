@@ -6895,9 +6895,13 @@
     "2026-12-04:BLUE_BAND:SAMSUNG:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
       "ts": 1796344143.7592616
+    },
+    "2026-12-03:RKLB/SOXX:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796344233.0034199
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796344095.475568,
-  "updated_at": "2026-12-04T00:29:03.759301+00:00"
+  "last_heartbeat_ts": 1796344154.4072623,
+  "updated_at": "2026-12-04T00:30:33.003475+00:00"
 }
