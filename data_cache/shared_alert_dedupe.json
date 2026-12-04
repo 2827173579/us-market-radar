@@ -7435,9 +7435,13 @@
     "2026-12-04:VIX_REGIME:BACKWARDATION_BRAKE": {
       "device": "PC",
       "ts": 1796373373.0514376
+    },
+    "2026-12-04:MSTR/COIN/NOW:STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796374605.6214914
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796374355.235272,
-  "updated_at": "2026-12-04T08:52:35.235325+00:00"
+  "last_heartbeat_ts": 1796374408.3481932,
+  "updated_at": "2026-12-04T08:56:45.621565+00:00"
 }
