@@ -7195,9 +7195,13 @@
     "2026-12-04:SR_ANCHOR:KOSPI:S1:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796358194.0883722
+    },
+    "JIN10_FLASH:20261204123350884800": {
+      "device": "PC",
+      "ts": 1796358926.7038493
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796358875.5934923,
-  "updated_at": "2026-12-04T04:35:23.433228+00:00"
+  "last_heartbeat_ts": 1796358934.9720578,
+  "updated_at": "2026-12-04T04:35:34.972110+00:00"
 }
