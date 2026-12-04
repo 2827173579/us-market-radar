@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796348891.388,
-  "updated_at_et": "12-03 20:48 ET",
-  "updated_at_kst": "10:48 KST",
+  "updated_at_ts": 1796349095.996,
+  "updated_at_et": "12-03 20:51 ET",
+  "updated_at_kst": "10:51 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261204094837049800",
+      "title": "港股半导体芯片股持续走强，国民技术(02701.HK)涨超18%，上海复旦(01385.…",
+      "summary": "港股半导体芯片股持续走强，国民技术(02701.HK)涨超18%，上海复旦(01385.HK)、兆易创新(03986.HK)涨超12%，澜起科技(06809.HK)涨超7%，壁仞科技(06082.HK)、中电华大科技(00085.HK)等均涨超6%。",
+      "keywords": [
+        "芯片",
+        "半导体"
+      ],
+      "pub_ts": 1796348917.0,
+      "time_et": "12-03 20:48 ET",
+      "time_bj": "09:48 BJ",
+      "time_kst": "10:48 KST",
+      "time_display": "20:48 ET / 09:48 BJ"
+    },
     {
       "id": "20261204093243030800",
       "title": "A股存储芯片板块盘初上涨，国芯科技涨超15%，频准激光、成都华微、复旦微电等涨超8%，先…",
@@ -340,19 +354,6 @@
       "time_bj": "23:11 BJ",
       "time_kst": "00:11 KST",
       "time_display": "10:11 ET / 23:11 BJ"
-    },
-    {
-      "id": "20261203224502139800",
-      "title": "美国11月标普全球服务业PMI终值 53.8，前值54.7。",
-      "summary": "美国11月标普全球服务业PMI终值 53.8，前值54.7。",
-      "keywords": [
-        "标普"
-      ],
-      "pub_ts": 1796309102.0,
-      "time_et": "12-03 09:45 ET",
-      "time_bj": "22:45 BJ",
-      "time_kst": "23:45 KST",
-      "time_display": "09:45 ET / 22:45 BJ"
     }
   ],
   "ticker_news": {
@@ -2245,6 +2246,13 @@
     ],
     "AXP": [
       {
+        "title": "Should Card Partnership Growth Require Action From Delta (DAL) Investors?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/card-partnership-growth-require-action-011300325.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 20:13 ET",
+        "pub_ts": 1796346780.0
+      },
+      {
         "title": "American Express Declares Regular Quarterly Dividend on Common Shares",
         "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-declares-regular-quarterly-211500931.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2271,13 +2279,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 07:26 ET",
         "pub_ts": 1796300760.0
-      },
-      {
-        "title": "American Express (AXP) Stock May Be 25% Below Fair Value On New Card Launch",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-axp-stock-may-232254685.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 18:22 ET",
-        "pub_ts": 1796253774.0
       }
     ],
     "VRT": [
@@ -3295,11 +3296,11 @@
         "pub_ts": 1796334142.0
       },
       {
-        "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
-        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures%3A-stocks.html?.tsrc=rss",
+        "title": "Dow Jones Futures Fall After Palo Alto, Anthropic Lead New Buys; Jobs Report Due",
+        "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall-after.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 20:24 ET",
-        "pub_ts": 1796347468.0
+        "time": "12-03 20:47 ET",
+        "pub_ts": 1796348874.0
       },
       {
         "title": "Anthropic, PBC to Join the Nasdaq-100 Index®; Inclusion to Coincide with Annual December Reconstitution",
@@ -3403,14 +3404,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796347581.3633394,
-    "IWM": 1796347581.3633394,
-    "SOXX": 1796347581.3633394,
-    "SPY": 1796347581.3633394,
+    "DIA": 1796349095.9955952,
+    "IWM": 1796349095.9955952,
+    "SOXX": 1796349095.9955952,
+    "SPY": 1796349095.9955952,
     "QQQ": 1796348468.5006394,
-    "KORU": 1796347581.3633394,
-    "SOXL": 1796347581.3633394,
-    "SMH": 1796347581.3633394,
+    "KORU": 1796349095.9955952,
+    "SOXL": 1796349095.9955952,
+    "SMH": 1796349095.9955952,
     "KSTR": 1796348468.5006394,
     "TLT": 1796348468.5006394,
     "SQQQ": 1796348468.5006394,
@@ -3445,23 +3446,23 @@
     "AAOI": 1796348543.898565,
     "LITE": 1796348543.898565,
     "GLW": 1796348734.9131753,
-    "ASTS": 1796347581.3633394,
+    "ASTS": 1796349095.9955952,
     "FN": 1796348543.898565,
-    "SPCX": 1796347581.3633394,
-    "RKLB": 1796347581.3633394,
-    "FLY": 1796347581.3633394,
-    "LUNR": 1796347581.3633394,
-    "NASA": 1796347581.3633394,
-    "KO": 1796347581.3633394,
-    "INTC": 1796347581.3633394,
-    "AXP": 1796347581.3633394,
-    "VRT": 1796347581.3633394,
-    "DELL": 1796347581.3633394,
-    "CEG": 1796347581.3633394,
-    "TSLA": 1796347581.3633394,
-    "HPE": 1796347581.3633394,
-    "OKLO": 1796347581.3633394,
-    "FPS": 1796347581.3633394,
+    "SPCX": 1796349095.9955952,
+    "RKLB": 1796349095.9955952,
+    "FLY": 1796349095.9955952,
+    "LUNR": 1796349095.9955952,
+    "NASA": 1796349095.9955952,
+    "KO": 1796349095.9955952,
+    "INTC": 1796349095.9955952,
+    "AXP": 1796349095.9955952,
+    "VRT": 1796349095.9955952,
+    "DELL": 1796349095.9955952,
+    "CEG": 1796349095.9955952,
+    "TSLA": 1796349095.9955952,
+    "HPE": 1796349095.9955952,
+    "OKLO": 1796349095.9955952,
+    "FPS": 1796349095.9955952,
     "MU": 1796348468.5006394,
     "SKHY": 1796348468.5006394,
     "WDC": 1796348468.5006394,
@@ -3482,9 +3483,9 @@
     "XOM": 1796348734.9131753,
     "PEP": 1796348734.9131753,
     "CAT": 1796348734.9131753,
-    "ANT": 1796347581.3633394,
+    "ANT": 1796349095.9955952,
     "XAUUSD": 1796348734.9131753,
-    "TQQQ": 1796347581.3633394,
+    "TQQQ": 1796349095.9955952,
     "SKHYNIX": 1796348734.9131753,
     "SAMSUNG": 1796348468.5006394
   },
@@ -3505,7 +3506,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (20:32 ET / 09:32 BJ) [芯片]：A股存储芯片板块盘初上涨，国芯科技涨超15%，频准激光、成都华微、复旦微电等涨超8%，先导基电、紫光国微等跟涨。",
+    "detail": "⚡ 最新核心快讯 (20:48 ET / 09:48 BJ) [芯片] [半导体]：港股半导体芯片股持续走强，国民技术(02701.HK)涨超18%，上海复旦(01385.HK)、兆易创新(03986.HK)涨超12%，澜起科技(06809.HK)涨超7%，壁仞科技(060",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
