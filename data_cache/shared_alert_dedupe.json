@@ -6914,7 +6914,7 @@
     },
     "2026-12-04:BLUE_BAND:BTC-USD:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796344355.3198173
+      "ts": 1796347036.0639796
     },
     "2026-12-04:SR_ANCHOR:BTC-USD:S2:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -6922,7 +6922,7 @@
     },
     "2026-12-04:BLUE_BAND:SAMSUNG:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796346061.1584063
+      "ts": 1796347230.6984656
     },
     "2026-12-03:GLW/BTC-USD:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
@@ -6930,15 +6930,15 @@
     },
     "2026-12-04:BLUE_BAND:SAMSUNG:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796346088.4601452
+      "ts": 1796347035.0623865
     },
     "2026-12-04:BLUE_BAND:SKHYNIX:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796346210.4618626
+      "ts": 1796347200.6798003
     },
     "2026-12-04:BLUE_BAND:SKHYNIX:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796346010.7437758
+      "ts": 1796347050.7644699
     },
     "2026-12-03:QQQ/SPY:5M_ENTRY": {
       "device": "PC",
@@ -6994,6 +6994,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796346955.9892895,
-  "updated_at": "2026-12-04T01:16:50.958993+00:00"
+  "last_heartbeat_ts": 1796347023.1708004,
+  "updated_at": "2026-12-04T01:20:30.755575+00:00"
 }
