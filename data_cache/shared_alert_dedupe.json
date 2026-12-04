@@ -7179,9 +7179,13 @@
     "2026-12-04:SR_ANCHOR:SKHYNIX:S1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796357472.886499
+    },
+    "2026-12-04:SR_ANCHOR:SKHYNIX:S1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796357517.448171
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796357457.526349,
-  "updated_at": "2026-12-04T04:11:31.848988+00:00"
+  "last_heartbeat_ts": 1796357504.2858546,
+  "updated_at": "2026-12-04T04:11:57.448235+00:00"
 }
