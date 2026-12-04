@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796390980.791,
-  "updated_at_et": "12-04 08:29 ET",
-  "updated_at_kst": "22:29 KST",
+  "updated_at_ts": 1796391224.088,
+  "updated_at_et": "12-04 08:33 ET",
+  "updated_at_kst": "22:33 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -14,16 +14,97 @@
       "pub_time_kst": "22:30 KST",
       "previous": "16.5万人",
       "forecast": "9万人",
-      "actual": "待公布",
+      "actual": "-0.6万人",
       "unit": "万人",
-      "status": "countdown_15m",
-      "minutes_left": 1,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "status": "released",
+      "minutes_left": 0,
+      "impact_tone": "neutral",
+      "impact_note": "就业放缓低于预期（强化降息预期 · 关注衰退风险）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204213221936800",
+      "title": "美国非农数据公布后，现货黄金短线走高近70美元，报3704美元/盎司。现货白银报44.7…",
+      "summary": "美国非农数据公布后，现货黄金短线走高近70美元，报3704美元/盎司。现货白银报44.78美元/盎司。",
+      "keywords": [
+        "非农",
+        "现货黄金",
+        "黄金"
+      ],
+      "pub_ts": 1796391141.0,
+      "time_et": "12-04 08:32 ET",
+      "time_bj": "21:32 BJ",
+      "time_kst": "22:32 KST",
+      "time_display": "08:32 ET / 21:32 BJ"
+    },
+    {
+      "id": "20261204213215776800",
+      "title": "美国就业数据公布后，美国短期利率期货大幅上涨，市场削减对美联储加息的押注。",
+      "summary": "美国就业数据公布后，美国短期利率期货大幅上涨，市场削减对美联储加息的押注。",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796391135.0,
+      "time_et": "12-04 08:32 ET",
+      "time_bj": "21:32 BJ",
+      "time_kst": "22:32 KST",
+      "time_display": "08:32 ET / 21:32 BJ"
+    },
+    {
+      "id": "20261204213152944800",
+      "title": "【美国9月和10月非农就业新增人数合计下修7.8万人】 12月4日讯，美国劳工统计局：9…",
+      "summary": "【美国9月和10月非农就业新增人数合计下修7.8万人】 12月4日讯，美国劳工统计局：9月份非农新增就业人数从6万人下修至0.3万人；10月份非农新增就业人数从16.5万人下修至14.4万人。修正后，9月和10月新增就业人数合计较修正前低7.8万人。",
+      "keywords": [
+        "非农"
+      ],
+      "pub_ts": 1796391112.0,
+      "time_et": "12-04 08:31 ET",
+      "time_bj": "21:31 BJ",
+      "time_kst": "22:31 KST",
+      "time_display": "08:31 ET / 21:31 BJ"
+    },
+    {
+      "id": "20261204213119081800",
+      "title": "美国非农数据公布后，美元指数DXY短线跳水40余点，失守105，日内跌幅0.04%。",
+      "summary": "美国非农数据公布后，美元指数DXY短线跳水40余点，失守105，日内跌幅0.04%。",
+      "keywords": [
+        "非农"
+      ],
+      "pub_ts": 1796391079.0,
+      "time_et": "12-04 08:31 ET",
+      "time_bj": "21:31 BJ",
+      "time_kst": "22:31 KST",
+      "time_display": "08:31 ET / 21:31 BJ"
+    },
+    {
+      "id": "20261204213024719800",
+      "title": "【美国11月非农意外负增长】 12月4日讯，美国11月季调后非农就业人口减少0.6万人，…",
+      "summary": "【美国11月非农意外负增长】 12月4日讯，美国11月季调后非农就业人口减少0.6万人，为7月以来首度出现负增长，市场预期增长9万人。",
+      "keywords": [
+        "非农"
+      ],
+      "pub_ts": 1796391024.0,
+      "time_et": "12-04 08:30 ET",
+      "time_bj": "21:30 BJ",
+      "time_kst": "22:30 KST",
+      "time_display": "08:30 ET / 21:30 BJ"
+    },
+    {
+      "id": "20261204213005937800",
+      "title": "美国11月季调后非农就业人口 -0.6万人，预期9万人，前值由16.5万人修正为14.4…",
+      "summary": "美国11月季调后非农就业人口 -0.6万人，预期9万人，前值由16.5万人修正为14.4万人。",
+      "keywords": [
+        "非农"
+      ],
+      "pub_ts": 1796391005.0,
+      "time_et": "12-04 08:30 ET",
+      "time_bj": "21:30 BJ",
+      "time_kst": "22:30 KST",
+      "time_display": "08:30 ET / 21:30 BJ"
+    },
     {
       "id": "20261204212136141800",
       "title": "【非农公布前 美联储12月加息的概率为87.5%】 12月4日讯，美国11月非农公布前，…",
@@ -288,91 +369,6 @@
       "time_bj": "19:35 BJ",
       "time_kst": "20:35 KST",
       "time_display": "06:35 ET / 19:35 BJ"
-    },
-    {
-      "id": "20261204190536794800",
-      "title": "【大唐电信：抗量子密码芯片相关研发处于预研阶段尚未产品化】 12月4日讯，大唐电信公告，…",
-      "summary": "【大唐电信：抗量子密码芯片相关研发处于预研阶段尚未产品化】 12月4日讯，大唐电信公告，公司股票交易在2026年12月2日和3日连续2个交易日收盘价格涨幅偏离值累计达到20%，属于股票交易价格异常波动的情形，公司已于2026年12月4日披露了股票交易异常波动公告。2026年12月4日，公司股票价格以涨停价收盘，自2026年12月1日收盘以来，公司A股股票收盘价格累计涨幅约33.06%。公司注意到近期市场对抗量子密码概念的关注，目前公司抗量子密码芯片相关研发处于预研阶段，尚未实现产品化。公司2026年前三季度营业收入较去年同期下滑13.68%，归属于上市公司股东的净利润亏损1.47亿元。",
-      "keywords": [
-        "芯片"
-      ],
-      "pub_ts": 1796382336.0,
-      "time_et": "12-04 06:05 ET",
-      "time_bj": "19:05 BJ",
-      "time_kst": "20:05 KST",
-      "time_display": "06:05 ET / 19:05 BJ"
-    },
-    {
-      "id": "20261204184259180800",
-      "title": "非农携加息预期考验风险资产，东京示警为金银注入反弹悬念 | 每日市场观察12.04",
-      "summary": "非农数据即将揭晓，强势前瞻指标已令美债收益率重返高位，牵制美股回升步伐。日本当局释放果断干预信号，若汇市掀起波澜，叠加大宗商品周末前调仓，贵金属波动空间或打开。",
-      "keywords": [
-        "加息",
-        "非农",
-        "美债",
-        "美股"
-      ],
-      "pub_ts": 1796380979.0,
-      "time_et": "12-04 05:42 ET",
-      "time_bj": "18:42 BJ",
-      "time_kst": "19:42 KST",
-      "time_display": "05:42 ET / 18:42 BJ"
-    },
-    {
-      "id": "20261204182454102800",
-      "title": "【6.4万元特斯拉TAD辅助驾驶面向中国大陆车主分批推送】 12月4日讯，根据特斯拉中国…",
-      "summary": "【6.4万元特斯拉TAD辅助驾驶面向中国大陆车主分批推送】 12月4日讯，根据特斯拉中国官网信息及官方软件更新公告，特斯拉已开始面向中国大陆地区分批次推送“特斯拉辅助驾驶”（Tesla Assisted Driving）功能，涉及软件版本为2026.26.300.12及2026.14.300.5。特斯拉官方确认，“特斯拉辅助驾驶”已在中国大陆地区正式“开通”。符合条件的车辆完成交付并购买该套件后，预计需要2至6周完成开通准备。根据特斯拉官方OTA公告，此次升级的“特斯拉辅助驾驶”在驾驶人监管下，可在特定场景实现辅助变道、按导航路线进行岔道选择、绕过其他车辆和障碍物及左右转向等功能（对应FSD V14）。",
-      "keywords": [
-        "特斯拉"
-      ],
-      "pub_ts": 1796379894.0,
-      "time_et": "12-04 05:24 ET",
-      "time_bj": "18:24 BJ",
-      "time_kst": "19:24 KST",
-      "time_display": "05:24 ET / 18:24 BJ"
-    },
-    {
-      "id": "20261204180037313800",
-      "title": "经合组织：预计美联储还将加息两次，随后将于2028年降息。",
-      "summary": "经合组织：预计美联储还将加息两次，随后将于2028年降息。",
-      "keywords": [
-        "美联储",
-        "降息",
-        "加息"
-      ],
-      "pub_ts": 1796378437.0,
-      "time_et": "12-04 05:00 ET",
-      "time_bj": "18:00 BJ",
-      "time_kst": "19:00 KST",
-      "time_display": "05:00 ET / 18:00 BJ"
-    },
-    {
-      "id": "20261204175554209800",
-      "title": "Anthropic将于12月纳入纳指100，或吸引127亿美元资金",
-      "summary": "Anthropic将于12月21日正式纳入纳斯达克100指数。此次调整将带来约127亿美元的被动买入需求，但其指数权重可能受到流通股规模限制。点击查看…",
-      "keywords": [
-        "纳斯达克",
-        "Anthropic",
-        "纳指"
-      ],
-      "pub_ts": 1796378154.0,
-      "time_et": "12-04 04:55 ET",
-      "time_bj": "17:55 BJ",
-      "time_kst": "18:55 KST",
-      "time_display": "04:55 ET / 17:55 BJ"
-    },
-    {
-      "id": "20261204175159167800",
-      "title": "财料",
-      "summary": "从本周日起，美股新增7小时夜盘时段，一天23小时交易“不打烊”！",
-      "keywords": [
-        "美股"
-      ],
-      "pub_ts": 1796377919.0,
-      "time_et": "12-04 04:51 ET",
-      "time_bj": "17:51 BJ",
-      "time_kst": "18:51 KST",
-      "time_display": "04:51 ET / 17:51 BJ"
     }
   ],
   "ticker_news": {
@@ -1932,13 +1928,6 @@
     ],
     "ASTS": [
       {
-        "title": "SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
-        "url": "https://stocktwits.com/news-articles/markets/equity/spacex-week-nvidia-orbital-computer-tesla-merger-talks-rklb-fly-asts-leave-it-in-dust/cN54ZeMR9re?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 00:23 ET",
-        "pub_ts": 1796361800.0
-      },
-      {
         "title": "Rocket Lab Rises 5%, AST SpaceMobile Advances 4% as Space Stocks Extend a Weeklong Rally; SpaceX Dips",
         "url": "https://247wallst.com/investing/2026/12/03/rocket-lab-and-ast-spacemobile-advance-4-as-space-stocks-extend-a-weeklong-rally-spacex-dips/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1965,6 +1954,13 @@
         "source": "Yahoo Finance",
         "time": "12-02 09:20 ET",
         "pub_ts": 1796221245.0
+      },
+      {
+        "title": "AST SpaceMobile Soars 25% in a Week, but Two Analysts Just Cut Their Targets to $30",
+        "url": "https://www.tikr.com/blog/ast-spacemobile-soars-25-in-a-week-but-two-analysts-just-cut-their-targets-to-30?ref=yahoofinance&tlnk=yf-261202-8rc37qmg&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-02 02:01 ET",
+        "pub_ts": 1796194900.0
       }
     ],
     "FN": [
@@ -2006,42 +2002,49 @@
     ],
     "SPCX": [
       {
+        "title": "Is Bloom Energy (BE) A Bargain Following Its $24b SpaceX Partnership?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-bargain-following-24b-131341546.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:13 ET",
+        "pub_ts": 1796390021.0
+      },
+      {
+        "title": "SpaceX Stock Is Taking a Hit From OpenAI’s Sales Slowdown",
+        "url": "https://finance.yahoo.com/m/f026fcde-d8a0-31fe-90b5-eacb4bb98c29/spacex-stock-is-taking-a-hit.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:08 ET",
+        "pub_ts": 1796389680.0
+      },
+      {
+        "title": "If You'd Invested $10,000 in SpaceX at Its IPO, Here's What You'd Have Today",
+        "url": "https://www.fool.com/investing/2026/12/04/if-invest-usd10000-spacex-stock-ipo-what-have-today/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:00 ET",
+        "pub_ts": 1796389202.0
+      },
+      {
+        "title": "Tesla's Chair Just Said No SpaceX Deal Has Been Reached. History Says It's Pretty Clear Which Stock Wins If One Is.",
+        "url": "https://www.fool.com/investing/2026/12/04/spacex-and-tesla-could-soon-merge-and-history-says-it-s-obvious-what-comes-next/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:00 ET",
+        "pub_ts": 1796389202.0
+      },
+      {
         "title": "OpenAI Reverses Its Cursor Cutoff After a New Deal With SpaceX. That’s Good News for Grok Build",
         "url": "https://www.tikr.com/blog/openai-reverses-its-cursor-cutoff-after-a-new-deal-with-spacex-thats-good-news-for-grok-build?ref=yahoofinance&tlnk=yf-261204-664vm5f4&.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-04 07:21 ET",
         "pub_ts": 1796386909.0
-      },
-      {
-        "title": "SpaceX Stocks Move Lower as ARK Adds Shares Ahead of Tesla Meeting",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-stocks-move-lower-ark-121258283.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:12 ET",
-        "pub_ts": 1796386378.0
-      },
-      {
-        "title": "Tesla Stocks Move Lower Before Shareholder Vote With No SpaceX Deal on Ballot",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-move-lower-shareholder-121036053.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:10 ET",
-        "pub_ts": 1796386236.0
-      },
-      {
-        "title": "Bank of America weighs in on Tesla and SpaceX merger talks",
-        "url": "https://www.thestreet.com/investing/stocks/bank-of-america-weighs-in-on-tesla-and-spacex-merger-talks?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:03 ET",
-        "pub_ts": 1796385780.0
-      },
-      {
-        "title": "Tesla At $425 Prices In Four Centuries Of Profit",
-        "url": "https://www.trefis.com/stock/tsla/articles/631307/tesla-at-425-prices-in-four-centuries-of-profit/2026-12-04?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 06:43 ET",
-        "pub_ts": 1796384582.0
       }
     ],
     "RKLB": [
+      {
+        "title": "Rocket Lab Stock Is Down 66%. Is It Cheap Enough to Buy Yet?",
+        "url": "https://www.fool.com/investing/2026/12/04/rocket-lab-stock-is-down-66-is-it-cheap-enough-to-buy-yet/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:05 ET",
+        "pub_ts": 1796389502.0
+      },
       {
         "title": "Could a $5,000 Investment in This Stock Become $25,000 by 2030?",
         "url": "https://247wallst.com/investing/2026/12/04/could-a-5000-investment-in-this-stock-become-25000-by-2030/?.tsrc=rss",
@@ -2069,13 +2072,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 12:54 ET",
         "pub_ts": 1796320466.0
-      },
-      {
-        "title": "Yorkville Ives Initiates Coverage Of RKLB Stock – Highlights Market’s Recognition Of Generational Shift In US Military, Space Technology",
-        "url": "https://stocktwits.com/news-articles/markets/equity/yorkville-ives-initiates-coverage-of-rklb-stock-highlights-market-s-recognition-of-generational-shift-in-us-military-space-technology/cN55DxCR9A1?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 12:47 ET",
-        "pub_ts": 1796320040.0
       }
     ],
     "FLY": [
@@ -2931,6 +2927,13 @@
     ],
     "ORCL": [
       {
+        "title": "Microsoft, Oracle, Nvidia, Anthropic, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/ab741ddd-753f-3629-a770-be733b57a690/microsoft%2C-oracle%2C-nvidia%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 07:36 ET",
+        "pub_ts": 1796387760.0
+      },
+      {
         "title": "Post-Quantum Calls for Immediate Deployment of Quantum-Safe Security as AI Advances Accelerate Cryptographic Threats",
         "url": "https://finance.yahoo.com/technology/ai/articles/post-quantum-calls-immediate-deployment-122400881.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2957,13 +2960,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 06:21 ET",
         "pub_ts": 1796383301.0
-      },
-      {
-        "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
-        "url": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 01:10 ET",
-        "pub_ts": 1796364613.0
       }
     ],
     "MRNA": [
@@ -3079,6 +3075,13 @@
     ],
     "V": [
       {
+        "title": "New Visa Data Tool Measures Financial Connectivity Across 42 Economies",
+        "url": "https://finance.yahoo.com/economy/policy/articles/visa-data-tool-measures-financial-130000944.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:00 ET",
+        "pub_ts": 1796389200.0
+      },
+      {
         "title": "Visa's New Dividend Gives 2008 IPO Investors a 28% Yield on Their Original Investment",
         "url": "https://www.fool.com/investing/2026/12/03/visa-s-new-dividend-gives-2008-ipo-investors-a-28-yield-on-their-original-investment/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3105,13 +3108,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 08:31 ET",
         "pub_ts": 1796304660.0
-      },
-      {
-        "title": "Everli and Visa announce exclusive partnership to power every order, as Visa showcases Everli as its model for marketplace payments",
-        "url": "https://finance.yahoo.com/small-business/articles/everli-visa-announce-exclusive-partnership-123000622.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 07:30 ET",
-        "pub_ts": 1796301000.0
       }
     ],
     "JPM": [
@@ -3153,6 +3149,13 @@
     ],
     "WMT": [
       {
+        "title": "AAF Announces the Advertising Hall of Fame Class of 2027",
+        "url": "https://finance.yahoo.com/media-advertising/articles/aaf-announces-advertising-hall-fame-131500906.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:15 ET",
+        "pub_ts": 1796390100.0
+      },
+      {
         "title": "Walmart Offers to Buy Back Flipkart Employee Shares as IPO Plans Delayed",
         "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-offers-buy-back-flipkart-094748703.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3179,13 +3182,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 01:51 ET",
         "pub_ts": 1796367060.0
-      },
-      {
-        "title": "Walmart (WMT) Adds Four Texas Clubs As Mexico AI Store Rollout Expands",
-        "url": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-adds-four-texas-171249418.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 12:12 ET",
-        "pub_ts": 1796317969.0
       }
     ],
     "XOM": [
@@ -3248,11 +3244,11 @@
         "pub_ts": 1796315597.0
       },
       {
-        "title": "Why Is Everyone Ignoring PepsiCo's High Cash Yield?",
-        "url": "https://www.trefis.com/stock/pep/articles/630883/why-is-everyone-ignoring-pepsico-s-high-cash-yield/2026-12-03?.tsrc=rss",
+        "title": "These 5 Dividend Kings Have Raised Their Payouts for a Combined 302 Years",
+        "url": "https://247wallst.com/investing/2026/12/04/these-5-dividend-kings-have-raised-their-payouts-for-a-combined-302-years/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 06:49 ET",
-        "pub_ts": 1796298563.0
+        "time": "12-04 08:03 ET",
+        "pub_ts": 1796389406.0
       },
       {
         "title": "Warren Buffett Backed Kraft Heinz and Kroger. Here’s How Much You’d Need to Earn $20,000 a Year",
@@ -3423,14 +3419,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796389550.5887158,
-    "IWM": 1796389550.5887158,
-    "SOXX": 1796389550.5887158,
-    "SPY": 1796389550.5887158,
+    "DIA": 1796391224.087904,
+    "IWM": 1796391224.087904,
+    "SOXX": 1796391224.087904,
+    "SPY": 1796391224.087904,
     "QQQ": 1796390194.7958457,
-    "KORU": 1796389550.5887158,
-    "SOXL": 1796389550.5887158,
-    "SMH": 1796389550.5887158,
+    "KORU": 1796391224.087904,
+    "SOXL": 1796391224.087904,
+    "SMH": 1796391224.087904,
     "KSTR": 1796390194.7958457,
     "TLT": 1796390194.7958457,
     "SQQQ": 1796390194.7958457,
@@ -3465,12 +3461,12 @@
     "AAOI": 1796390600.0086613,
     "LITE": 1796390600.0086613,
     "GLW": 1796390600.0086613,
-    "ASTS": 1796389550.5887158,
+    "ASTS": 1796391224.087904,
     "FN": 1796390600.0086613,
-    "SPCX": 1796389550.5887158,
-    "RKLB": 1796389550.5887158,
-    "FLY": 1796389550.5887158,
-    "LUNR": 1796389550.5887158,
+    "SPCX": 1796391224.087904,
+    "RKLB": 1796391224.087904,
+    "FLY": 1796391224.087904,
+    "LUNR": 1796391224.087904,
     "NASA": 1796389628.1683006,
     "KO": 1796389628.1683006,
     "INTC": 1796389628.1683006,
@@ -3492,21 +3488,21 @@
     "BTC-USD": 1796390833.0679278,
     "COIN": 1796390833.0679278,
     "LLY": 1796390833.0679278,
-    "ORCL": 1796389550.5887158,
+    "ORCL": 1796391224.087904,
     "MRNA": 1796390833.0679278,
-    "MCD": 1796389550.5887158,
-    "NKE": 1796389550.5887158,
-    "V": 1796389550.5887158,
-    "JPM": 1796389550.5887158,
-    "WMT": 1796389550.5887158,
-    "XOM": 1796389550.5887158,
-    "PEP": 1796389550.5887158,
-    "CAT": 1796389550.5887158,
+    "MCD": 1796391224.087904,
+    "NKE": 1796391224.087904,
+    "V": 1796391224.087904,
+    "JPM": 1796391224.087904,
+    "WMT": 1796391224.087904,
+    "XOM": 1796391224.087904,
+    "PEP": 1796391224.087904,
+    "CAT": 1796391224.087904,
     "ANT": 1796390194.7958457,
-    "XAUUSD": 1796389550.5887158,
-    "TQQQ": 1796389550.5887158,
-    "SKHYNIX": 1796389550.5887158,
-    "SAMSUNG": 1796389550.5887158
+    "XAUUSD": 1796391224.087904,
+    "TQQQ": 1796391224.087904,
+    "SKHYNIX": 1796391224.087904,
+    "SAMSUNG": 1796391224.087904
   },
   "opex_shield": {
     "date": "2026-12-04",
@@ -3523,11 +3519,11 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "countdown_15m",
-    "headline": "⚠️ 宏观防插针预警：距离【美国11月非农就业人口变动(万人)】公布还有 1 分钟，盘口极易上下剧烈插针，暂停左侧盲目挂单！",
-    "detail": "公布时间 12-04 08:30 ET / 22:30 KST ｜ 前值 16.5万人 · 预期 9万人",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国11月非农就业人口变动(万人)】· 公布值 -0.6万人（前值 16.5万人 / 预期 9万人）",
+    "detail": "就业放缓低于预期（强化降息预期 · 关注衰退风险） · 12-04 08:30 ET / 22:30 KST",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 1,
+    "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,

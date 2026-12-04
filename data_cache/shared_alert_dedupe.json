@@ -6790,7 +6790,7 @@
     },
     "2026-12-04:BLUE_BAND:BTC-USD:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796388272.364258
+      "ts": 1796391023.0811348
     },
     "2026-12-03:MU/SKHY/SPY/SOXX:5M_ENTRY": {
       "device": "PC",
@@ -7022,7 +7022,7 @@
     },
     "2026-12-04:BLUE_BAND:BTC-USD:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796388312.97052
+      "ts": 1796391126.306494
     },
     "2026-12-03:TSM/AXP:5M_ENTRY": {
       "device": "PC",
@@ -7138,7 +7138,7 @@
     },
     "2026-12-04:BLUE_BAND:XAUUSD:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796375447.7585626
+      "ts": 1796391281.8761463
     },
     "JIN10_FLASH:20261204113029401800": {
       "device": "PC",
@@ -7150,7 +7150,7 @@
     },
     "2026-12-04:BLUE_BAND:XAUUSD:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796374996.6417048
+      "ts": 1796391083.6657913
     },
     "JIN10_FLASH:20261204115119160800": {
       "device": "PC",
@@ -7619,9 +7619,21 @@
     "JIN10_FLASH:20261204212030495800": {
       "device": "PC",
       "ts": 1796390713.0512824
+    },
+    "JIN10_ACTUAL:2026-12-04:非农就业(NFP)": {
+      "device": "PC",
+      "ts": 1796391010.7701044
+    },
+    "2026-12-04:SR_ANCHOR:XAUUSD:S1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796391036.7645965
+    },
+    "2026-12-04:DEFENSIVE_FLIGHT:red:+5.6": {
+      "device": "PC",
+      "ts": 1796391308.5777376
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796390947.5676641,
-  "updated_at": "2026-12-04T13:29:07.567713+00:00"
+  "last_heartbeat_ts": 1796391015.08381,
+  "updated_at": "2026-12-04T13:35:08.577788+00:00"
 }
