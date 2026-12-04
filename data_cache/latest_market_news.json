@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796398629.798,
-  "updated_at_et": "12-04 10:37 ET",
-  "updated_at_kst": "00:37 KST",
+  "updated_at_ts": 1796398861.861,
+  "updated_at_et": "12-04 10:41 ET",
+  "updated_at_kst": "00:41 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -24,6 +24,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204233746626800",
+      "title": "甲骨文(ORCL.N)股价下跌8.2%，跌至三年多来最低水平，最低报98.69美元。",
+      "summary": "甲骨文(ORCL.N)股价下跌8.2%，跌至三年多来最低水平，最低报98.69美元。",
+      "keywords": [
+        "甲骨文"
+      ],
+      "pub_ts": 1796398666.0,
+      "time_et": "12-04 10:37 ET",
+      "time_bj": "23:37 BJ",
+      "time_kst": "00:37 KST",
+      "time_display": "10:37 ET / 23:37 BJ"
+    },
     {
       "id": "20261204232508579800",
       "title": "英伟达(NVDA.O)股价延续跌势，下跌9%，创下日内新低。",
@@ -365,20 +378,6 @@
         "特朗普"
       ],
       "pub_ts": 1796391685.0,
-      "time_et": "12-04 08:41 ET",
-      "time_bj": "21:41 BJ",
-      "time_kst": "22:41 KST",
-      "time_display": "08:41 ET / 21:41 BJ"
-    },
-    {
-      "id": "20261204214113097800",
-      "title": "“美联储传声筒”Nick Timiraos”评非农数据：截至11月的六个月内，美国私营部…",
-      "summary": "“美联储传声筒”Nick Timiraos”评非农数据：截至11月的六个月内，美国私营部门雇主平均新增了6.1万个就业岗位。虽然这一数字低于近几个月，但仍高于一年前同期每月平均2.6万个就业岗位的水平。",
-      "keywords": [
-        "美联储",
-        "非农"
-      ],
-      "pub_ts": 1796391673.0,
       "time_et": "12-04 08:41 ET",
       "time_bj": "21:41 BJ",
       "time_kst": "22:41 KST",
@@ -2830,39 +2829,39 @@
     ],
     "BTC-USD": [
       {
-        "title": "Big Tech, Crypto stocks get hit hard as encryption concerns rise",
-        "url": "https://finance.yahoo.com/video/big-tech-crypto-stocks-get-hit-hard-as-encryption-concerns-rise-150240013.html?.tsrc=rss",
+        "title": "Friday rundown: Weak jobs report and tech sector getting hit",
+        "url": "https://finance.yahoo.com/video/friday-rundown-weak-jobs-report-and-tech-sector-getting-hit-152252543.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 10:02 ET",
-        "pub_ts": 1796396560.0
+        "time": "12-04 10:22 ET",
+        "pub_ts": 1796397772.0
       },
       {
-        "title": "Bitcoin Is Pushed Near a ‘Death Cross’ Amid AI Security Fears",
-        "url": "https://finance.yahoo.com/m/abd4dab2-e372-332c-8065-acdf0cd049bf/bitcoin-is-pushed-near-a.html?.tsrc=rss",
+        "title": "TeraWulf Plans $5B Bond Sale to Fund Anthropic Data Center in Kentucky",
+        "url": "https://www.cryptoprowl.com/releases/terawulf-plans-5b-bond-sale-to-fund-anthropic-data-center-in-kentucky-8221?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 09:59 ET",
-        "pub_ts": 1796396340.0
+        "time": "12-04 10:17 ET",
+        "pub_ts": 1796397420.0
       },
       {
-        "title": "Tech Stocks Slide After OpenAI Slowdown",
-        "url": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?.tsrc=rss",
+        "title": "Bitcoin slides closer to $50,000 as tech doubts deepen",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 09:55 ET",
-        "pub_ts": 1796396100.0
+        "time": "12-04 10:13 ET",
+        "pub_ts": 1796397232.0
       },
       {
-        "title": "Could Bitcoin’s biggest strength become its biggest weakness? BCA explains",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/could-bitcoin-biggest-strength-become-145148390.html?.tsrc=rss",
+        "title": "He Died With $340,000 of Bitcoin and the 24 Recovery Words in His Head. The Step-Up Would Have Erased Every Dollar of Gain, if Anyone Could Open the Wallet",
+        "url": "https://247wallst.com/personal-finance/2026/12/04/he-died-with-340000-of-bitcoin-and-the-24-recovery-words-in-his-head-the-step-up-would-have-erased-every-dollar-of-gain-if-anyone-could-open-the-wallet/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 09:51 ET",
-        "pub_ts": 1796395908.0
+        "time": "12-04 10:12 ET",
+        "pub_ts": 1796397179.0
       },
       {
-        "title": "Bitcoin tumbles to $51,000 as AI security fears wipe $190 billion from crypto market",
-        "url": "https://www.proactiveinvestors.com/companies/news/1102997/bitcoin-tumbles-to-51-000-as-ai-security-fears-wipe-190-billion-from-crypto-market-1102997.html?.tsrc=rss",
+        "title": "Musk Says There’s “No Immediate Risk” to Your Crypto. So Why Did Coinbase Declare a Code Red?",
+        "url": "https://www.tikr.com/blog/musk-says-theres-no-immediate-risk-to-your-crypto-so-why-did-coinbase-declare-a-code-red?ref=yahoofinance&tlnk=yf-261204-rwwppvvq&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 09:38 ET",
-        "pub_ts": 1796395080.0
+        "time": "12-04 10:11 ET",
+        "pub_ts": 1796397061.0
       }
     ],
     "COIN": [
@@ -2872,6 +2871,13 @@
         "source": "Yahoo Finance",
         "time": "12-04 05:08 ET",
         "pub_ts": 1796378904.0
+      },
+      {
+        "title": "Musk Says There’s “No Immediate Risk” to Your Crypto. So Why Did Coinbase Declare a Code Red?",
+        "url": "https://www.tikr.com/blog/musk-says-theres-no-immediate-risk-to-your-crypto-so-why-did-coinbase-declare-a-code-red?ref=yahoofinance&tlnk=yf-261204-rwwppvvq&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 10:11 ET",
+        "pub_ts": 1796397061.0
       },
       {
         "title": "Cathie Wood Buys Crypto Stocks As Prices Collapse",
@@ -2893,13 +2899,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 08:30 ET",
         "pub_ts": 1796391007.0
-      },
-      {
-        "title": "Cathie Wood Just Bought $13 Million of Coinbase Global Across 2 ARK Funds",
-        "url": "https://www.tikr.com/blog/cathie-wood-just-bought-13-million-of-coinbase-global-across-2-ark-funds?ref=yahoofinance&tlnk=yf-261204-wx646qq5&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 08:05 ET",
-        "pub_ts": 1796389544.0
       }
     ],
     "LLY": [
@@ -3498,12 +3497,12 @@
     "STX": 1796398435.5908134,
     "MSTR": 1796398435.5908134,
     "SNDK": 1796398435.5908134,
-    "CRWD": 1796397202.6667972,
-    "BTC-USD": 1796397202.6667972,
-    "COIN": 1796397202.6667972,
-    "LLY": 1796397202.6667972,
+    "CRWD": 1796398861.8605962,
+    "BTC-USD": 1796398861.8605962,
+    "COIN": 1796398861.8605962,
+    "LLY": 1796398861.8605962,
     "ORCL": 1796397579.5049465,
-    "MRNA": 1796397202.6667972,
+    "MRNA": 1796398861.8605962,
     "MCD": 1796397579.5049465,
     "NKE": 1796397579.5049465,
     "V": 1796397579.5049465,
