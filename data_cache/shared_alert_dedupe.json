@@ -8483,9 +8483,13 @@
     "2026-12-04:DEFENSIVE_FLIGHT:red:+2.1": {
       "device": "PC",
       "ts": 1796427274.5213327
+    },
+    "2026-12-04:DEFENSIVE_FLIGHT:yellow:+1.7": {
+      "device": "PC",
+      "ts": 1796427707.9699814
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796427614.0505943,
-  "updated_at": "2026-12-04T23:40:14.050648+00:00"
+  "last_heartbeat_ts": 1796427664.5309937,
+  "updated_at": "2026-12-04T23:41:47.970029+00:00"
 }
