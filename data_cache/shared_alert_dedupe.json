@@ -8003,9 +8003,17 @@
     "JIN10_FLASH:20261204230750994800": {
       "device": "PC",
       "ts": 1796396934.6407454
+    },
+    "2026-12-04:SR_ANCHOR:SPY:S1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796396971.0638077
+    },
+    "2026-12-04:SR_ANCHOR:TQQQ:S2:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796396984.9376235
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796396711.8616118,
-  "updated_at": "2026-12-04T15:08:57.975356+00:00"
+  "last_heartbeat_ts": 1796396950.8798265,
+  "updated_at": "2026-12-04T15:09:44.937677+00:00"
 }
