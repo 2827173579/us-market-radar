@@ -8419,9 +8419,13 @@
     "2026-12-04:SR_ANCHOR_POST:SQQQ:R2:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796419116.0750265
+    },
+    "2026-12-04:DEFENSIVE_FLIGHT:blue:+0.7": {
+      "device": "PC",
+      "ts": 1796419869.6109214
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796419590.9818432,
-  "updated_at": "2026-12-04T21:27:14.235979+00:00"
+  "last_heartbeat_ts": 1796419645.7573292,
+  "updated_at": "2026-12-04T21:31:09.611048+00:00"
 }

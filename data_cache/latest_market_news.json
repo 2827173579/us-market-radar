@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796419623.971,
-  "updated_at_et": "12-04 16:27 ET",
-  "updated_at_kst": "06:27 KST",
+  "updated_at_ts": 1796419848.957,
+  "updated_at_et": "12-04 16:30 ET",
+  "updated_at_kst": "06:30 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -675,11 +675,11 @@
         "pub_ts": 1796158366.0
       },
       {
-        "title": "Update: Communication Services, Technology Push US Equity Indexes Higher Amid Soaring Treasury Yields",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/communication-services-technology-push-us-174254492.html?.tsrc=rss",
+        "title": "Waiting On IGV To Catch Chips? History Is Mixed",
+        "url": "https://www.trefis.com/stock/igv/articles/630851/waiting-on-igv-to-catch-chips-history-is-mixed/2026-12-03?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-01 12:42 ET",
-        "pub_ts": 1796146974.0
+        "time": "12-03 14:36 ET",
+        "pub_ts": 1796326599.0
       }
     ],
     "KSTR": [
@@ -2016,6 +2016,13 @@
     ],
     "SPCX": [
       {
+        "title": "Is There Really a 95% Chance Tesla and SpaceX Merge to Create a $3.4 Trillion AI Giant?",
+        "url": "https://www.fool.com/investing/2026/12/04/is-there-really-a-95-chance-tesla-and-spacex-merge-to-create-a-usd3-4-trillion-ai-giant/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 16:08 ET",
+        "pub_ts": 1796418490.0
+      },
+      {
         "title": "Elon Musk's Tesla-SpaceX Merger Could Dilute SpaceX Shareholders by Up to 50%, Says Paul Kedrosky",
         "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63892788/spacex-tesla-merger-dilution-kedrosky?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2042,13 +2049,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 14:00 ET",
         "pub_ts": 1796410808.0
-      },
-      {
-        "title": "SpaceX Wants Data Centers in Orbit and a Cell Network on the Ground. Which Is Closer?",
-        "url": "https://www.fool.com/investing/2026/12/04/spacex-wants-data-centers-in-orbit-and-a-cell-network-on-the-ground-which-is-closer/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 14:00 ET",
-        "pub_ts": 1796410802.0
       }
     ],
     "RKLB": [
@@ -3133,6 +3133,13 @@
         "pub_ts": 1796397448.0
       },
       {
+        "title": "JPMorgan Has Raised Its Dividend 57% While Keeping Its Payout Ratio Below One-Third",
+        "url": "https://247wallst.com/investing/2026/12/04/jpmorgan-has-raised-its-dividend-57-while-keeping-its-payout-ratio-below-one-third/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 15:47 ET",
+        "pub_ts": 1796417276.0
+      },
+      {
         "title": "JPMorgan nears potential €250 million Paris office sale to tenant Barclays -report",
         "url": "https://finance.yahoo.com/real-estate/articles/jpmorgan-nears-potential-250-million-171800106.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3152,13 +3159,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 06:00 ET",
         "pub_ts": 1796382000.0
-      },
-      {
-        "title": "JPMorgan Sees Near-Term Bitcoin and Gold Recovery as Momentum Traders Cover Shorts",
-        "url": "https://www.cryptoprowl.com/releases/jpmorgan-sees-near-term-bitcoin-and-gold-recovery-as-momentum-traders-cover-shorts-8216?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 00:26 ET",
-        "pub_ts": 1796361960.0
       }
     ],
     "WMT": [
@@ -3433,14 +3433,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796418135.2886198,
-    "IWM": 1796418135.2886198,
-    "SOXX": 1796418135.2886198,
-    "SPY": 1796418135.2886198,
+    "DIA": 1796419848.9572337,
+    "IWM": 1796419848.9572337,
+    "SOXX": 1796419848.9572337,
+    "SPY": 1796419848.9572337,
     "QQQ": 1796418729.7622561,
-    "KORU": 1796418135.2886198,
-    "SOXL": 1796418135.2886198,
-    "SMH": 1796418135.2886198,
+    "KORU": 1796419848.9572337,
+    "SOXL": 1796419848.9572337,
+    "SMH": 1796419848.9572337,
     "KSTR": 1796418729.7622561,
     "TLT": 1796418729.7622561,
     "SQQQ": 1796418729.7622561,
@@ -3475,12 +3475,12 @@
     "AAOI": 1796419208.5592053,
     "LITE": 1796419208.5592053,
     "GLW": 1796419208.5592053,
-    "ASTS": 1796418135.2886198,
+    "ASTS": 1796419848.9572337,
     "FN": 1796419208.5592053,
-    "SPCX": 1796418135.2886198,
-    "RKLB": 1796418135.2886198,
-    "FLY": 1796418135.2886198,
-    "LUNR": 1796418135.2886198,
+    "SPCX": 1796419848.9572337,
+    "RKLB": 1796419848.9572337,
+    "FLY": 1796419848.9572337,
+    "LUNR": 1796419848.9572337,
     "NASA": 1796418510.5656242,
     "KO": 1796418510.5656242,
     "INTC": 1796418510.5656242,
@@ -3502,21 +3502,21 @@
     "BTC-USD": 1796419388.0683165,
     "COIN": 1796419388.0683165,
     "LLY": 1796419388.0683165,
-    "ORCL": 1796418135.2886198,
+    "ORCL": 1796419848.9572337,
     "MRNA": 1796419388.0683165,
-    "MCD": 1796418135.2886198,
-    "NKE": 1796418135.2886198,
-    "V": 1796418135.2886198,
-    "JPM": 1796418135.2886198,
-    "WMT": 1796418135.2886198,
-    "XOM": 1796418135.2886198,
-    "PEP": 1796418135.2886198,
-    "CAT": 1796418135.2886198,
+    "MCD": 1796419848.9572337,
+    "NKE": 1796419848.9572337,
+    "V": 1796419848.9572337,
+    "JPM": 1796419848.9572337,
+    "WMT": 1796419848.9572337,
+    "XOM": 1796419848.9572337,
+    "PEP": 1796419848.9572337,
+    "CAT": 1796419848.9572337,
     "ANT": 1796418729.7622561,
-    "XAUUSD": 1796418135.2886198,
-    "TQQQ": 1796418135.2886198,
-    "SKHYNIX": 1796418135.2886198,
-    "SAMSUNG": 1796418135.2886198
+    "XAUUSD": 1796419848.9572337,
+    "TQQQ": 1796419848.9572337,
+    "SKHYNIX": 1796419848.9572337,
+    "SAMSUNG": 1796419848.9572337
   },
   "opex_shield": {
     "date": "2026-12-04",
