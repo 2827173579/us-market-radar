@@ -7251,9 +7251,13 @@
     "2026-12-04:SR_ANCHOR:XAUUSD:S1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796362351.0614073
+    },
+    "JIN10_FLASH:20261204133215828800": {
+      "device": "PC",
+      "ts": 1796362544.1767101
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796362308.063767,
-  "updated_at": "2026-12-04T05:32:31.061453+00:00"
+  "last_heartbeat_ts": 1796362553.0829566,
+  "updated_at": "2026-12-04T05:35:53.083004+00:00"
 }
