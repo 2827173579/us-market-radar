@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796389702.602,
-  "updated_at_et": "12-04 08:08 ET",
-  "updated_at_kst": "22:08 KST",
+  "updated_at_ts": 1796389976.769,
+  "updated_at_et": "12-04 08:12 ET",
+  "updated_at_kst": "22:12 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,13 +17,26 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 22,
+      "minutes_left": 18,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204211120535800",
+      "title": "SC原油主力合约跌超3%，现报587.8元/桶。",
+      "summary": "SC原油主力合约跌超3%，现报587.8元/桶。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796389880.0,
+      "time_et": "12-04 08:11 ET",
+      "time_bj": "21:11 BJ",
+      "time_kst": "22:11 KST",
+      "time_display": "08:11 ET / 21:11 BJ"
+    },
     {
       "id": "20261204210545889800",
       "title": "【据悉SK海力士放弃在纽约州投资450亿美元建厂计划】 12月4日讯，据路透社报道，两名…",
@@ -360,21 +373,6 @@
       "time_bj": "17:09 BJ",
       "time_kst": "18:09 KST",
       "time_display": "04:09 ET / 17:09 BJ"
-    },
-    {
-      "id": "20261204170134662800",
-      "title": "高盛超六成客户押注原油下跌，交易台却逆势布局布油上行敞口｜原油头条",
-      "summary": "在布油曲线呈近月升水、美联储降息预期面临重估及霍尔木兹海峡风险未消的背景下，高盛策略师警告若明年海湾供应锐减，2027年春季布油均价或触及这一峰值。",
-      "keywords": [
-        "美联储",
-        "降息",
-        "原油"
-      ],
-      "pub_ts": 1796374894.0,
-      "time_et": "12-04 04:01 ET",
-      "time_bj": "17:01 BJ",
-      "time_kst": "18:01 KST",
-      "time_display": "04:01 ET / 17:01 BJ"
     }
   ],
   "ticker_news": {
@@ -3526,10 +3524,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 22 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 18 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 22,
+    "minutes_left": 18,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
