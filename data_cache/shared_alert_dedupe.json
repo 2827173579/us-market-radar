@@ -6899,9 +6899,17 @@
     "2026-12-03:RKLB/SOXX:5M_ENTRY": {
       "device": "PC",
       "ts": 1796344233.0034199
+    },
+    "2026-12-03:TSM/QQQ/SPY:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796344286.742117
+    },
+    "2026-12-04:SR_ANCHOR:BTC-USD:S2:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796344288.9558592
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796344154.4072623,
-  "updated_at": "2026-12-04T00:30:33.003475+00:00"
+  "last_heartbeat_ts": 1796344244.2170117,
+  "updated_at": "2026-12-04T00:31:28.955905+00:00"
 }
