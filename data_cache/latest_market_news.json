@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796402270.178,
-  "updated_at_et": "12-04 11:37 ET",
-  "updated_at_kst": "01:37 KST",
+  "updated_at_ts": 1796402339.359,
+  "updated_at_et": "12-04 11:38 ET",
+  "updated_at_kst": "01:38 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Non-Farm Employment Change_2026-12-04T08:30:00-05:00",
-      "name": "美国Non-Farm Employment Change",
-      "country": "USD",
+      "event_id": "1599869",
+      "name": "美国11月非农就业人口变动(万人)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796391000.0,
       "pub_time_et": "12-04 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "165K",
-      "forecast": "92K",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "previous": "16.5万人",
+      "forecast": "9万人",
+      "actual": "-0.6万人",
+      "unit": "万人",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "就业放缓低于预期（强化降息预期 · 关注衰退风险）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -2015,6 +2015,13 @@
     ],
     "SPCX": [
       {
+        "title": "What a combined Tesla and SpaceX would look like in one chart",
+        "url": "https://finance.yahoo.com/technology/article/what-a-combined-tesla-and-spacex-would-look-like-in-one-chart-162156624.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 11:21 ET",
+        "pub_ts": 1796401316.0
+      },
+      {
         "title": "What is SpaceX's Starmind, Elon Musk's plan to put data centers in space?",
         "url": "https://finance.yahoo.com/technology/article/what-is-spacexs-starmind-elon-musks-plan-to-put-data-centers-in-space-152308174.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2029,25 +2036,18 @@
         "pub_ts": 1796395830.0
       },
       {
+        "title": "Tesla Falls 3% as Chair Says No SpaceX Merger Yet: “We Cannot Guarantee That We Will”",
+        "url": "https://www.tikr.com/blog/tesla-falls-3-as-chair-says-no-spacex-merger-yet-we-cannot-guarantee-that-we-will?ref=yahoofinance&tlnk=yf-261204-hf7fq6qp&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 11:18 ET",
+        "pub_ts": 1796401101.0
+      },
+      {
         "title": "SpaceX Deal Is “The Only Way To Bail Out Tesla Shareholders,” Per New Constructs. Now, Tesla’s Chair Says “We Have Not Yet Reached Agreement, And We Cannot Guarantee That We Will”",
         "url": "https://247wallst.com/investing/2026/12/04/spacex-deal-is-the-only-way-to-bail-out-tesla-shareholders-per-new-constructs-now-teslas-chair-says-we-have-not-yet-reached-agreement-and-we-cannot-guarantee-that-we-will/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-04 10:37 ET",
         "pub_ts": 1796398663.0
-      },
-      {
-        "title": "Anthropic Gets Fast-Tracked Into The Nasdaq-100 Just Weeks After Its IPO. Elon Musk's SpaceX Got The Same Treatment.",
-        "url": "https://www.ibtimes.com/anthropic-nasdaq-100-index-fund-purchases-3810521?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 10:34 ET",
-        "pub_ts": 1796398495.0
-      },
-      {
-        "title": "AI coding startup Cognition now worth $78 billion",
-        "url": "https://www.axios.com/2026/12/04/cognition-ai-coding-valuation#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 10:31 ET",
-        "pub_ts": 1796398311.0
       }
     ],
     "RKLB": [
@@ -2947,32 +2947,32 @@
         "pub_ts": 1796397772.0
       },
       {
+        "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
+        "url": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 10:17 ET",
+        "pub_ts": 1796397448.0
+      },
+      {
+        "title": "Asia-Pacific Clinical Data Analytics Solutions Market Forecast to Reach $1,740.7 Million by 2030 as China Leads, Profiling IQVIA, Oracle, IBM, SAS, Veeva, Medidata & Other Key Players",
+        "url": "https://finance.yahoo.com/healthcare/articles/asia-pacific-clinical-data-analytics-162400118.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 11:24 ET",
+        "pub_ts": 1796401440.0
+      },
+      {
+        "title": "Retail Analytics Market Report 2026-2034 Forecasts Growth from $12.1 Billion (2025) to $46.3 Billion by 2034, Profiling Microsoft, Oracle, SAP, IBM, Adobe, SAS & Other Key Players",
+        "url": "https://finance.yahoo.com/technology/articles/retail-analytics-market-report-2026-161200737.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 11:12 ET",
+        "pub_ts": 1796400720.0
+      },
+      {
         "title": "Oracle Stock Just Fell Nearly 7%, and Its AI Spending Raises Questions About the Dividend",
         "url": "https://247wallst.com/investing/2026/12/04/oracle-stock-just-fell-nearly-7-and-its-ai-spending-raises-questions-about-the-dividend/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-04 10:47 ET",
         "pub_ts": 1796399227.0
-      },
-      {
-        "title": "‘Could Be the WorldCom of This Cycle,’ Says Michael Burry. Oracle Just Dropped 7%. Here’s What It Means for a 64-Year-Old With $100,000 in Oracle",
-        "url": "https://247wallst.com/investing/2026/12/04/could-be-the-worldcom-of-this-cycle-says-michael-burry-oracle-just-dropped-7-heres-what-it-means-for-a-64-year-old-with-100000-in-oracle/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 10:08 ET",
-        "pub_ts": 1796396930.0
-      },
-      {
-        "title": "Oracle shares slide as OpenAI revenue concerns revive fears over AI spending",
-        "url": "https://www.proactiveinvestors.com/companies/news/1103003/oracle-shares-slide-as-openai-revenue-concerns-revive-fears-over-ai-spending-1103003.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 10:06 ET",
-        "pub_ts": 1796396760.0
-      },
-      {
-        "title": "Oracle Sinks 7% as OpenAI’s Revenue Stalls at $50 Billion, Nearly 20% Below Target",
-        "url": "https://www.tikr.com/blog/oracle-sinks-7-as-openais-revenue-stalls-at-50-billion-nearly-20-below-target?ref=yahoofinance&tlnk=yf-261204-g33mr52v&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 09:55 ET",
-        "pub_ts": 1796396111.0
       }
     ],
     "MRNA": [
@@ -3125,6 +3125,13 @@
     ],
     "JPM": [
       {
+        "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
+        "url": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 10:17 ET",
+        "pub_ts": 1796397448.0
+      },
+      {
         "title": "Dimon Says JPMorgan Can Deploy Capital at “Very Attractive Returns.” Buybacks Just Fell to $664 Million",
         "url": "https://www.tikr.com/blog/dimon-says-jpmorgan-can-deploy-capital-at-very-attractive-returns-buybacks-just-fell-to-664-million?ref=yahoofinance&tlnk=yf-261204-qvv58w2j&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3151,13 +3158,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 20:08 ET",
         "pub_ts": 1796346538.0
-      },
-      {
-        "title": "Merrill Has Gone on a Hiring Tear in Recent Weeks, Recruiting Financial Advisors With $3.4 Billion",
-        "url": "https://finance.yahoo.com/m/6c907bbd-fd97-3ed1-a7ed-dac46a52d2cb/merrill-has-gone-on-a-hiring.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 16:57 ET",
-        "pub_ts": 1796335020.0
       }
     ],
     "WMT": [
@@ -3432,14 +3432,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796400778.4939992,
-    "IWM": 1796400778.4939992,
-    "SOXX": 1796400778.4939992,
-    "SPY": 1796400778.4939992,
+    "DIA": 1796402339.359429,
+    "IWM": 1796402339.359429,
+    "SOXX": 1796402339.359429,
+    "SPY": 1796402339.359429,
     "QQQ": 1796401411.2671692,
-    "KORU": 1796400778.4939992,
-    "SOXL": 1796400778.4939992,
-    "SMH": 1796400778.4939992,
+    "KORU": 1796402339.359429,
+    "SOXL": 1796402339.359429,
+    "SMH": 1796402339.359429,
     "KSTR": 1796401411.2671692,
     "TLT": 1796401411.2671692,
     "SQQQ": 1796401411.2671692,
@@ -3474,12 +3474,12 @@
     "AAOI": 1796401655.063468,
     "LITE": 1796401655.063468,
     "GLW": 1796401655.063468,
-    "ASTS": 1796400778.4939992,
+    "ASTS": 1796402339.359429,
     "FN": 1796401655.063468,
-    "SPCX": 1796400778.4939992,
-    "RKLB": 1796400778.4939992,
-    "FLY": 1796400778.4939992,
-    "LUNR": 1796400778.4939992,
+    "SPCX": 1796402339.359429,
+    "RKLB": 1796402339.359429,
+    "FLY": 1796402339.359429,
+    "LUNR": 1796402339.359429,
     "NASA": 1796400872.3035493,
     "KO": 1796400872.3035493,
     "INTC": 1796400872.3035493,
@@ -3501,21 +3501,21 @@
     "BTC-USD": 1796402068.4091773,
     "COIN": 1796402068.4091773,
     "LLY": 1796402068.4091773,
-    "ORCL": 1796400778.4939992,
+    "ORCL": 1796402339.359429,
     "MRNA": 1796402068.4091773,
-    "MCD": 1796400778.4939992,
-    "NKE": 1796400778.4939992,
-    "V": 1796400778.4939992,
-    "JPM": 1796400778.4939992,
-    "WMT": 1796400778.4939992,
-    "XOM": 1796400778.4939992,
-    "PEP": 1796400778.4939992,
-    "CAT": 1796400778.4939992,
+    "MCD": 1796402339.359429,
+    "NKE": 1796402339.359429,
+    "V": 1796402339.359429,
+    "JPM": 1796402339.359429,
+    "WMT": 1796402339.359429,
+    "XOM": 1796402339.359429,
+    "PEP": 1796402339.359429,
+    "CAT": 1796402339.359429,
     "ANT": 1796401411.2671692,
-    "XAUUSD": 1796400778.4939992,
-    "TQQQ": 1796400778.4939992,
-    "SKHYNIX": 1796400778.4939992,
-    "SAMSUNG": 1796400778.4939992
+    "XAUUSD": 1796402339.359429,
+    "TQQQ": 1796402339.359429,
+    "SKHYNIX": 1796402339.359429,
+    "SAMSUNG": 1796402339.359429
   },
   "opex_shield": {
     "date": "2026-12-04",
@@ -3532,10 +3532,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Non-Farm Employment Change】· 距公布约 0 分钟（12-04 08:30 ET / 22:30 KST）",
-    "detail": "前值 165K ｜ 预期 92K ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Non-Farm Employment Change",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国11月非农就业人口变动(万人)】· 公布值 -0.6万人（前值 16.5万人 / 预期 9万人）",
+    "detail": "就业放缓低于预期（强化降息预期 · 关注衰退风险） · 12-04 08:30 ET / 22:30 KST",
+    "event_name": "美国11月非农就业人口变动(万人)",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-04",

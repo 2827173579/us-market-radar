@@ -7946,7 +7946,7 @@
     },
     "2026-12-04:SR_ANCHOR:SOXS:R2:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
-      "ts": 1796396185.7616096
+      "ts": 1796402360.3908358
     },
     "2026-12-04:CEG/BE:5M_ENTRY": {
       "device": "PC",
@@ -8046,7 +8046,7 @@
     },
     "2026-12-04:BLUE_BAND:SPY:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796398937.468463
+      "ts": 1796402359.3808799
     },
     "JIN10_FLASH:20261204231651829800": {
       "device": "PC",
@@ -8202,6 +8202,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796402224.5877757,
-  "updated_at": "2026-12-04T16:38:09.779073+00:00"
+  "last_heartbeat_ts": 1796402299.2016044,
+  "updated_at": "2026-12-04T16:39:20.390937+00:00"
 }
