@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796364446.777,
-  "updated_at_et": "12-04 01:07 ET",
-  "updated_at_kst": "15:07 KST",
+  "updated_at_ts": 1796364786.898,
+  "updated_at_et": "12-04 01:13 ET",
+  "updated_at_kst": "15:13 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 443,
+      "minutes_left": 437,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -3128,6 +3128,13 @@
         "pub_ts": 1796315597.0
       },
       {
+        "title": "JPMorgan Sees Near-Term Bitcoin and Gold Recovery as Momentum Traders Cover Shorts",
+        "url": "https://www.cryptoprowl.com/releases/jpmorgan-sees-near-term-bitcoin-and-gold-recovery-as-momentum-traders-cover-shorts-8216?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 00:26 ET",
+        "pub_ts": 1796361960.0
+      },
+      {
         "title": "NWPX Infrastructure (NWPX) Stock Fair Value Moves Lower As Analysts Cut Growth Expectations",
         "url": "https://finance.yahoo.com/markets/stocks/articles/nwpx-infrastructure-nwpx-stock-fair-010858840.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3147,13 +3154,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 16:45 ET",
         "pub_ts": 1796334302.0
-      },
-      {
-        "title": "JPMorgan (JPM) Has Been Hard to Ignore as Hedge Funds Remained Keen on Dow Jones Stocks",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-jpm-hard-ignore-hedge-213029090.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 16:30 ET",
-        "pub_ts": 1796333429.0
       }
     ],
     "WMT": [
@@ -3496,19 +3496,19 @@
     "CRWD": 1796364446.7772083,
     "BTC-USD": 1796364446.7772083,
     "COIN": 1796364446.7772083,
-    "LLY": 1796362849.7884266,
-    "ORCL": 1796362849.7884266,
-    "MRNA": 1796362849.7884266,
-    "MCD": 1796362849.7884266,
-    "NKE": 1796362849.7884266,
-    "V": 1796362849.7884266,
-    "JPM": 1796362849.7884266,
-    "WMT": 1796362849.7884266,
-    "XOM": 1796362849.7884266,
-    "PEP": 1796362849.7884266,
-    "CAT": 1796362849.7884266,
+    "LLY": 1796364786.8982632,
+    "ORCL": 1796364786.8982632,
+    "MRNA": 1796364786.8982632,
+    "MCD": 1796364786.8982632,
+    "NKE": 1796364786.8982632,
+    "V": 1796364786.8982632,
+    "JPM": 1796364786.8982632,
+    "WMT": 1796364786.8982632,
+    "XOM": 1796364786.8982632,
+    "PEP": 1796364786.8982632,
+    "CAT": 1796364786.8982632,
     "ANT": 1796363380.4978733,
-    "XAUUSD": 1796362849.7884266,
+    "XAUUSD": 1796364786.8982632,
     "TQQQ": 1796363380.4978733,
     "SKHYNIX": 1796364446.7772083,
     "SAMSUNG": 1796364446.7772083
@@ -3529,10 +3529,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 443 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 437 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 443,
+    "minutes_left": 437,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
