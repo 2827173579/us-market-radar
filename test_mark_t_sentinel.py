@@ -111,13 +111,20 @@ class TestMarkTSentinel(unittest.TestCase):
             {}, parsed, live_quotes, snapshot, now_ts=1796355000, ext_fetcher=_fake_ext
         )
         self.assertEqual(meta["total_count"], 10)
+        # 所有含买点的正T标的，未触发买点前 sell_armed 一律为 False，严禁没接货前误报卖点！
         self.assertFalse(state["items"]["NBIS"]["sell_armed"])
         self.assertFalse(state["items"]["LITE"]["sell_armed"])
-        self.assertTrue(state["items"]["COHR"]["sell_armed"])
+        self.assertFalse(state["items"]["COHR"]["sell_armed"])
 
-        # 第 1 轮：NBIS=109.87 > 104.60 / LITE=589.36 > 584.70 绝不误报 SELL！
+        # 第 1 轮：NBIS=109.87 / LITE=589.36 均高于卖点，且未触发买点 -> 绝不误报 SELL！
         alerts_0 = mts.evaluate_watch_triggers(state, live_quotes, snapshot, now_ts=1796355015, ext_fetcher=_fake_ext)
         self.assertEqual(alerts_0, [])
+
+        # 第 1.5 轮：复现 LITE 夜盘在卖点附近反复拉扯（582.5 -> 584.86）但从未跌到买点 559.40 -> 绝不误报 SELL！
+        live_quotes["q"]["LITE"]["ep"] = 582.50
+        self.assertEqual(mts.evaluate_watch_triggers(state, live_quotes, snapshot, now_ts=1796355020, ext_fetcher=_fake_ext), [])
+        live_quotes["q"]["LITE"]["ep"] = 584.86
+        self.assertEqual(mts.evaluate_watch_triggers(state, live_quotes, snapshot, now_ts=1796355025, ext_fetcher=_fake_ext), [])
 
         # 第 2 轮：COHR 夜盘跌至 $245.80（触发买点 <= 246.30 且扎进量化 S2 猎杀区）；AEHR 跌至 $52.10（池外触发买点）
         live_quotes["q"]["COHR"]["ep"] = 245.80
@@ -141,23 +148,31 @@ class TestMarkTSentinel(unittest.TestCase):
         )
         self.assertEqual(alerts_dup, [])
 
-        # 第 4 轮：COHR 反弹至 $259.50 -> 触发正T止盈 SELL；AXTI 直接跳空跌至 $35.00 -> 单发 STOP（合并跌穿买点）
+        # 第 4 轮：COHR 买点已触发后反弹至 $259.50 -> 触发正T止盈 SELL（且上方最近压制应提示 S1 $265.00 而非跳过到 R2）；
+        # AXTI 直接跳空跌至 $35.00 -> 单发 STOP（合并跌穿买点）
         live_quotes["q"]["COHR"]["ep"] = 259.50
         live_quotes["q"]["AXTI"]["ep"] = 35.00
-        # NBIS 先回落至 104.00（< 104.60*0.997）激活卖点，下一轮反弹才触发
+        # NBIS 未触发买点前即便 104.00 -> 104.80 反复穿越卖点，也绝不误报 SELL！
         live_quotes["q"]["NBIS"]["ep"] = 104.00
         alerts_4 = mts.evaluate_watch_triggers(state, live_quotes, snapshot, now_ts=1796355060, ext_fetcher=_fake_ext)
         by_tk_4 = {a["ticker"]: a for a in alerts_4}
         self.assertEqual(by_tk_4["COHR"]["type"], "SELL")
         self.assertTrue(by_tk_4["COHR"]["had_buy_trigger"])
+        self.assertIn("S1 $265.00", by_tk_4["COHR"]["quant_summary"])
         self.assertEqual(by_tk_4["AXTI"]["type"], "STOP")
         self.assertTrue(by_tk_4["AXTI"]["also_below_buy"])
-        self.assertTrue(state["items"]["NBIS"]["sell_armed"])
+        self.assertFalse(state["items"]["NBIS"]["sell_armed"])
 
-        # 第 5 轮：NBIS 重新反弹至 $104.80 -> 触发 SELL
+        # 第 5 轮：NBIS 未触买点直接反弹到 104.80 -> 不报 SELL；纯卖点标的（无买点）才可直接触发 SELL
         live_quotes["q"]["NBIS"]["ep"] = 104.80
         alerts_5 = mts.evaluate_watch_triggers(state, live_quotes, snapshot, now_ts=1796355075, ext_fetcher=_fake_ext)
-        self.assertEqual([(a["ticker"], a["type"]) for a in alerts_5], [("NBIS", "SELL")])
+        self.assertEqual(alerts_5, [])
+        st_sell_only, _ = mts.merge_watchlist_entries(
+            {}, mts.parse_mark_message("nbis 卖出 105.0"), live_quotes, snapshot, now_ts=1796355076
+        )
+        live_quotes["q"]["NBIS"]["ep"] = 105.20
+        al_so = mts.evaluate_watch_triggers(st_sell_only, live_quotes, snapshot, now_ts=1796355080)
+        self.assertEqual([(a["ticker"], a["type"]) for a in al_so], [("NBIS", "SELL")])
 
     def test_partial_merge_cross_day_replace_and_channel_commands(self):
         self.assertEqual(mts.parse_channel_command("列表"), {"cmd": "list"})

@@ -459,8 +459,19 @@ def build_quant_resonance_summary(
         else:
             parts.append("已失守近端量化支撑区，严守止损纪律防深套")
     elif trigger_type == "SELL":
-        if r2:
-            parts.append(f"上方进阶阻力 R2 {_fmt_px(r2)}，可优先落袋正T利润")
+        # 挑选现价上方最近一道阻力/压力位（若现价在 S1 下方则 S1 转为上档压制）
+        above_lvls = []
+        if s1 and s1 > live_px * 1.002:
+            above_lvls.append(("原支撑转压制 S1", s1))
+        if r1 and r1 > live_px * 1.002:
+            above_lvls.append(("阻力 R1", r1))
+        if r2 and r2 > live_px * 1.002:
+            above_lvls.append(("进阶阻力 R2", r2))
+        if above_lvls:
+            lbl_n, px_n = min(above_lvls, key=lambda x: x[1])
+            parts.append(f"上方最近压制 {lbl_n} {_fmt_px(px_n)}，可优先落袋正T利润")
+        elif r2:
+            parts.append(f"已突破上方主要阻力区 (R2 {_fmt_px(r2)})，可按计划落袋或移动止盈")
 
     if session_code != "REGULAR":
         parts.append(f"🌙 当前为{price_info.get('price_label', '薄盘时段')}，盘口点差偏宽，挂单优先用限价单")
@@ -519,14 +530,18 @@ def merge_watchlist_entries(
         sell_triggered = False if (is_new or sell_changed) else bool(prev.get("sell_triggered", False))
         stop_triggered = False if (is_new or stop_changed) else bool(prev.get("stop_triggered", False))
 
-        # 卖点武装状态：若当前现价已高于卖点，先置 False，避免刚粘贴就误报卖出；回落至卖点下方 >=0.3% 或触发买点后自动武装
-        if is_new or sell_changed:
-            if new_sell is not None and cur_px is not None:
+        # 卖点武装状态：
+        #   - 正T计划（含买点 buy）：必须先触发买点 (buy_triggered=True) 才允许触发卖点止盈，绝不在没接货前误报卖出！
+        #   - 纯卖点计划（仅给 sell 无 buy）：现价低于卖点时武装，若录入时已高于卖点则等回落 >=0.3% 后武装。
+        if is_new or sell_changed or buy_changed:
+            if new_buy is not None:
+                sell_armed = bool(buy_triggered)
+            elif new_sell is not None and cur_px is not None:
                 sell_armed = bool(cur_px < new_sell)
             else:
                 sell_armed = True
         else:
-            sell_armed = bool(prev.get("sell_armed", True))
+            sell_armed = bool(prev.get("sell_armed", False if new_buy is not None else True))
 
         existing[tk] = {
             "ticker": tk,
@@ -583,8 +598,10 @@ def evaluate_watch_triggers(
         sell_p = _sf(w.get("sell"))
         stop_p = _sf(w.get("stop"))
 
-        # 卖点回落再武装：录入时高于卖点的标的，一旦回落到卖点下方 >=0.3%，激活卖点监控
-        if sell_p is not None and not w.get("sell_armed", True):
+        # 卖点武装护栏：
+        #   - 有买点的正T标的：严格要求 buy_triggered=True 后才允许触发 SELL，绝不在还没触发买点前误报卖点！
+        #   - 纯卖点（无买点）标的：录入时高于卖点则回落至卖点下方 >=0.3% 后再武装。
+        if buy_p is None and sell_p is not None and not w.get("sell_armed", True):
             if px <= sell_p * (1.0 - SELL_REARM_BUFFER_PCT):
                 w["sell_armed"] = True
 
@@ -623,8 +640,9 @@ def evaluate_watch_triggers(
             })
             continue
 
-        # 优先级 3：卖出/止盈点位（仅当 sell_armed=True）
-        if sell_p is not None and not w.get("sell_triggered", False) and w.get("sell_armed", True) and px >= sell_p:
+        # 优先级 3：卖出/止盈点位（正T标的必须先触发买点；纯卖点标的需 sell_armed=True）
+        can_sell = bool(w.get("buy_triggered", False)) if buy_p is not None else bool(w.get("sell_armed", True))
+        if sell_p is not None and not w.get("sell_triggered", False) and can_sell and px >= sell_p:
             w["sell_triggered"] = True
             w["sell_triggered_ts"] = now_t
             alerts.append({
@@ -672,7 +690,9 @@ def build_confirmation_embed(
         else:
             tag_bits.append("池外自动补采")
 
-        if w.get("sell") and not w.get("sell_armed", True):
+        if w.get("buy") and not w.get("buy_triggered"):
+            tag_bits.append("待触买点")
+        elif w.get("sell") and not w.get("sell_armed", True):
             tag_bits.append("待回落激活卖点")
 
         status_flags = []
