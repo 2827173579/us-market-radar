@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796396682.992,
-  "updated_at_et": "12-04 10:04 ET",
-  "updated_at_kst": "00:04 KST",
+  "updated_at_ts": 1796396917.001,
+  "updated_at_et": "12-04 10:08 ET",
+  "updated_at_kst": "00:08 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -24,6 +24,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204230750994800",
+      "title": "美国白宫国家经济委员会主任哈塞特：非农数字低于预期，令人感到意外。",
+      "summary": "美国白宫国家经济委员会主任哈塞特：非农数字低于预期，令人感到意外。",
+      "keywords": [
+        "非农"
+      ],
+      "pub_ts": 1796396870.0,
+      "time_et": "12-04 10:07 ET",
+      "time_bj": "23:07 BJ",
+      "time_kst": "00:07 KST",
+      "time_display": "10:07 ET / 23:07 BJ"
+    },
     {
       "id": "20261204225017251800",
       "title": "美股三大股指走低，纳指下跌2%",
@@ -372,19 +385,6 @@
         "非农"
       ],
       "pub_ts": 1796391112.0,
-      "time_et": "12-04 08:31 ET",
-      "time_bj": "21:31 BJ",
-      "time_kst": "22:31 KST",
-      "time_display": "08:31 ET / 21:31 BJ"
-    },
-    {
-      "id": "20261204213119081800",
-      "title": "美国非农数据公布后，美元指数DXY短线跳水40余点，失守105，日内跌幅0.04%。",
-      "summary": "美国非农数据公布后，美元指数DXY短线跳水40余点，失守105，日内跌幅0.04%。",
-      "keywords": [
-        "非农"
-      ],
-      "pub_ts": 1796391079.0,
       "time_et": "12-04 08:31 ET",
       "time_bj": "21:31 BJ",
       "time_kst": "22:31 KST",
@@ -1171,6 +1171,27 @@
     ],
     "MSFT": [
       {
+        "title": "Large Language Model (LLM) Content Filtering Global Market Report 2026 | Capitalize on 25.6% CAGR Through 2030 with Microsoft, Alphabet, OpenAI, Anthropic, and Mistral AI",
+        "url": "https://finance.yahoo.com/technology/ai/articles/large-language-model-llm-content-145100979.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:51 ET",
+        "pub_ts": 1796395860.0
+      },
+      {
+        "title": "Global AI DevOps Market Analysis Report 2026-2030 | Capitalize on 22% Growth with AWS, Microsoft, Google, IBM, and Oracle",
+        "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-devops-market-analysis-144200080.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:42 ET",
+        "pub_ts": 1796395320.0
+      },
+      {
+        "title": "Assistive Technology for Students with Learning Disabilities - Global Market Report 2026 | Microsoft, Texthelp, and Tobii Dynavox Compete for Share in the $4.4 Billion-Projected Market",
+        "url": "https://finance.yahoo.com/technology/articles/assistive-technology-students-learning-disabilities-143600892.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:36 ET",
+        "pub_ts": 1796394960.0
+      },
+      {
         "title": "Stock Market Today: OpenAI’s Big Whiff Rattles Tech Stocks",
         "url": "https://247wallst.com/investing/2026/12/04/stock-market-today-openais-big-whiff-rattles-tech-stocks/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1183,64 +1204,43 @@
         "source": "Yahoo Finance",
         "time": "12-04 09:05 ET",
         "pub_ts": 1796393157.0
-      },
-      {
-        "title": "These 3 Cybersecurity Stocks Could Be the Biggest Winners of the Encryption Scare",
-        "url": "https://www.fool.com/investing/2026/12/04/these-3-cybersecurity-stocks-could-be-the-biggest-winners-of-the-encryption-scare/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 08:31 ET",
-        "pub_ts": 1796391062.0
-      },
-      {
-        "title": "Anthropic Stock Joins Nasdaq 100 As Encryption Warning Draws Attention",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-joins-nasdaq-100-131021413.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 08:10 ET",
-        "pub_ts": 1796389821.0
-      },
-      {
-        "title": "martinwolf Advises Work 365 in Sale to Aries Global",
-        "url": "https://finance.yahoo.com/technology/ai/articles/martinwolf-advises-365-sale-aries-130000673.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 08:00 ET",
-        "pub_ts": 1796389200.0
       }
     ],
     "GOOGL": [
       {
-        "title": "Rivian and Ford upgraded, Coca-Cola downgraded: Wall Street's top analyst calls",
-        "url": "https://finance.yahoo.com/news/qualcomm-downgraded-rivian-upgraded-wall-133405953.html?.tsrc=rss",
+        "title": "AI in Precision Medicine - Global Strategic Business Report 2026 Forecasts Growth from $3 Billion (2025) to $24.9 Billion by 2032, Profiling Alphabet, AstraZeneca, IBM, GE HealthCare & Other Key Players",
+        "url": "https://finance.yahoo.com/healthcare/articles/ai-precision-medicine-global-strategic-150100495.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 09:34 ET",
-        "pub_ts": 1796394884.0
+        "time": "12-04 10:01 ET",
+        "pub_ts": 1796396460.0
       },
       {
-        "title": "Kraken launches U.S.-regulated single-stock perpetual futures on Kraken Pro",
-        "url": "https://finance.yahoo.com/markets/options/articles/kraken-launches-u-regulated-single-142445937.html?.tsrc=rss",
+        "title": "Large Language Model (LLM) Content Filtering Global Market Report 2026 | Capitalize on 25.6% CAGR Through 2030 with Microsoft, Alphabet, OpenAI, Anthropic, and Mistral AI",
+        "url": "https://finance.yahoo.com/technology/ai/articles/large-language-model-llm-content-145100979.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 09:24 ET",
-        "pub_ts": 1796394285.0
+        "time": "12-04 09:51 ET",
+        "pub_ts": 1796395860.0
       },
       {
-        "title": "Market Chatter: YouTube Considers Allowing Yahoo, Trade Desk Sell Its Ads",
-        "url": "https://finance.yahoo.com/media-advertising/articles/market-chatter-youtube-considers-allowing-141824241.html?.tsrc=rss",
+        "title": "Jim Cramer: Berkshire Beat the S&P 500 Over 25 Years. “That Is a Real Trouncing”",
+        "url": "https://247wallst.com/investing/2026/12/04/jim-cramer-berkshire-beat-the-sp-500-over-25-years-that-is-a-real-trouncing/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 09:18 ET",
-        "pub_ts": 1796393904.0
+        "time": "12-04 09:48 ET",
+        "pub_ts": 1796395734.0
       },
       {
-        "title": "Stock Market Today: OpenAI’s Big Whiff Rattles Tech Stocks",
-        "url": "https://247wallst.com/investing/2026/12/04/stock-market-today-openais-big-whiff-rattles-tech-stocks/?.tsrc=rss",
+        "title": "Opinion: Musk Sees Superintelligence and Robot Makers “Bigger Than the U.S. Economy.” Tesla’s Numbers Say It’s a Long Climb",
+        "url": "https://www.tikr.com/blog/opinion-musk-sees-superintelligence-and-robot-makers-bigger-than-the-u-s-economy-teslas-numbers-say-its-a-long-climb?ref=yahoofinance&tlnk=yf-261204-cmwhq4fr&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 09:15 ET",
-        "pub_ts": 1796393746.0
+        "time": "12-04 09:47 ET",
+        "pub_ts": 1796395653.0
       },
       {
-        "title": "2 AI Infrastructure Stocks That Could Help Make You a Fortune",
-        "url": "https://www.fool.com/investing/2026/12/04/2-ai-infrastructure-stocks-that-could-help-make-you-a-fortune/?.tsrc=rss",
+        "title": "Global AI DevOps Market Analysis Report 2026-2030 | Capitalize on 22% Growth with AWS, Microsoft, Google, IBM, and Oracle",
+        "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-devops-market-analysis-144200080.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 09:15 ET",
-        "pub_ts": 1796393702.0
+        "time": "12-04 09:42 ET",
+        "pub_ts": 1796395320.0
       }
     ],
     "ASML": [
@@ -1356,6 +1356,20 @@
     ],
     "AAPL": [
       {
+        "title": "Sleep Fragmentation Analytics Market Outlook Report 2026-2030: Capitalize on AI and Wearables with Apple, Google, Samsung, Garmin and ResMed",
+        "url": "https://finance.yahoo.com/healthcare/articles/sleep-fragmentation-analytics-market-outlook-143800801.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:38 ET",
+        "pub_ts": 1796395080.0
+      },
+      {
+        "title": "Global Wearable and IoMT Medical Devices Market Report 2026-2030 | Capitalize on AI Remote Monitoring with Key Players Apple, Samsung, Abbott, and Medtronic",
+        "url": "https://finance.yahoo.com/healthcare/articles/global-wearable-iomt-medical-devices-143700722.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:37 ET",
+        "pub_ts": 1796395020.0
+      },
+      {
         "title": "Apple and Nvidia Can't Make Their Chips Without This Foundry Company. Here's Why Its Stock Could Soar.",
         "url": "https://www.fool.com/investing/2026/12/04/apple-and-nvidia-can-t-make-their-chips-without-this-foundry-company-here-s-why-its-stock-could-soar/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1375,23 +1389,23 @@
         "source": "Yahoo Finance",
         "time": "12-04 07:24 ET",
         "pub_ts": 1796387040.0
-      },
-      {
-        "title": "Democrats Take the Gavel in January With Apple and Meta in Sight—The Hidden Trap Retail Bulls Are Ignoring",
-        "url": "https://247wallst.com/investing/2026/12/04/democrats-take-the-gavel-in-january-with-apple-and-meta-in-sight-the-hidden-trap-retail-bulls-are-ignoring/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:15 ET",
-        "pub_ts": 1796386506.0
-      },
-      {
-        "title": "Apple Stocks Fall 1.43% as November App Store Growth Slows to 6%",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-fall-1-43-121320272.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:13 ET",
-        "pub_ts": 1796386400.0
       }
     ],
     "AMZN": [
+      {
+        "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+        "url": "https://finance.yahoo.com/technology/ai/articles/no-amazon-didn-t-lay-142953150.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:29 ET",
+        "pub_ts": 1796394593.0
+      },
+      {
+        "title": "Amazon reportedly cuts roughly 1,000 corporate roles",
+        "url": "https://www.retail-insight-network.com/news/amazon-cuts-roughly-1000-corporate-roles/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:27 ET",
+        "pub_ts": 1796394477.0
+      },
       {
         "title": "She Moved Her Prescriptions to Amazon at 70 for Three-Hour Delivery and Pays $13,200 a Year in Cash for One Heart Drug. Amazon Won’t Rebill Her Plan. Her Medicare Card Caps It at $2,400",
         "url": "https://247wallst.com/personal-finance/2026/12/04/she-moves-her-prescriptions-to-amazon-at-70-for-three-hour-delivery-and-pays-cash-for-her-1100-a-month-heart-drug-thats-13200-a-year-handing-amazon-her-medicare-drug-plan-card-caps-it-at-240/?.tsrc=rss",
@@ -1412,20 +1426,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 07:31 ET",
         "pub_ts": 1796387500.0
-      },
-      {
-        "title": "Post-Quantum Calls for Immediate Deployment of Quantum-Safe Security as AI Advances Accelerate Cryptographic Threats",
-        "url": "https://finance.yahoo.com/technology/ai/articles/post-quantum-calls-immediate-deployment-122400881.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:24 ET",
-        "pub_ts": 1796387040.0
-      },
-      {
-        "title": "Amazon Stocks Slide 2.03% While AWS Promises 10x Compute From Trainium 4",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stocks-slide-2-03-121323187.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:13 ET",
-        "pub_ts": 1796386403.0
       }
     ],
     "PLTR": [
@@ -1578,6 +1578,13 @@
     ],
     "BE": [
       {
+        "title": "Bloom Energy Falls 5% as OpenAI Revenue Report Revives AI Fears",
+        "url": "https://www.tikr.com/blog/bloom-energy-falls-5-as-openai-revenue-report-revives-ai-fears?ref=yahoofinance&tlnk=yf-261204-52gp5r56&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:43 ET",
+        "pub_ts": 1796395430.0
+      },
+      {
         "title": "Is Bloom Energy (BE) A Bargain Following Its $24b SpaceX Partnership?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-bargain-following-24b-131341546.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1604,13 +1611,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 01:14 ET",
         "pub_ts": 1796364840.0
-      },
-      {
-        "title": "Elon Musk's Starbase power plan takes a twist as one stock soars",
-        "url": "https://www.thestreet.com/investing/bloom-energy-spacex-starbase-fuel-cells?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 12:47 ET",
-        "pub_ts": 1796320020.0
       }
     ],
     "APLD": [
@@ -1874,6 +1874,13 @@
     ],
     "LITE": [
       {
+        "title": "Lumentum Sinks 7% as OpenAI’s Reported Revenue Shortfall Hits AI Stocks",
+        "url": "https://www.tikr.com/blog/lumentum-sinks-7-as-openais-reported-revenue-shortfall-hits-ai-stocks?ref=yahoofinance&tlnk=yf-261204-g3h3w26m&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:37 ET",
+        "pub_ts": 1796395057.0
+      },
+      {
         "title": "Marvell Rises 5% as Chip Stocks Rebound, but Investors Still Doubt the Lumentum Math",
         "url": "https://www.tikr.com/blog/marvell-rises-5-as-chip-stocks-rebound-but-investors-still-doubt-the-lumentum-math?ref=yahoofinance&tlnk=yf-261203-wjxwvw33&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1900,16 +1907,16 @@
         "source": "Yahoo Finance",
         "time": "12-03 12:45 ET",
         "pub_ts": 1796319952.0
-      },
-      {
-        "title": "Lumentum Sinks 14% in a Month. Its CEO Said Marvell’s Numbers Would “Really, Really Surprise.” Did They?",
-        "url": "https://www.tikr.com/blog/lumentum-sinks-14-in-a-month-its-ceo-said-marvells-numbers-would-really-really-surprise-did-they?ref=yahoofinance&tlnk=yf-261203-8wxvx36f&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 05:00 ET",
-        "pub_ts": 1796292001.0
       }
     ],
     "GLW": [
+      {
+        "title": "How Much Upside is Left in Corning (GLW)? Wall Street Analysts Think 41.92%",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/much-upside-left-corning-glw-135503916.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 08:55 ET",
+        "pub_ts": 1796392503.0
+      },
       {
         "title": "Here's How Much a $1000 Investment in Corning Made 10 Years Ago Would Be Worth Today",
         "url": "https://finance.yahoo.com/markets/stocks/articles/heres-much-1000-investment-corning-123003958.html?.tsrc=rss",
@@ -1937,13 +1944,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 10:17 ET",
         "pub_ts": 1796224620.0
-      },
-      {
-        "title": "Can Corning's Healthcare Innovations Create New Growth Opportunities?",
-        "url": "https://finance.yahoo.com/healthcare/articles/cornings-healthcare-innovations-create-growth-132100816.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 08:21 ET",
-        "pub_ts": 1796131260.0
       }
     ],
     "ASTS": [
@@ -2762,6 +2762,13 @@
     ],
     "SNDK": [
       {
+        "title": "3 Semiconductor Stocks, 3 Different Opportunities: Micron, SanDisk, and Intel",
+        "url": "https://247wallst.com/investing/2026/12/04/3-semiconductor-stocks-3-different-opportunities-micron-sandisk-and-intel/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 09:33 ET",
+        "pub_ts": 1796394782.0
+      },
+      {
         "title": "Sandisk’s CEO Calls Entering NAND “Relatively Impossible.” That’s His Answer to Cracking Spot Prices",
         "url": "https://www.tikr.com/blog/sandisks-ceo-calls-entering-nand-relatively-impossible-thats-his-answer-to-cracking-spot-prices?ref=yahoofinance&tlnk=yf-261204-6p95g2gr&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2788,13 +2795,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 15:11 ET",
         "pub_ts": 1796328689.0
-      },
-      {
-        "title": "Billionaire Ray Dalio’s Bridgewater Grew Its SanDisk Stake From 317 Shares to 66,756",
-        "url": "https://247wallst.com/investing/2026/12/03/billionaire-ray-dalios-bridgewater-grew-its-sandisk-stake-from-317-shares-to-66756/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 14:33 ET",
-        "pub_ts": 1796326405.0
       }
     ],
     "CRWD": [
@@ -3460,29 +3460,29 @@
     "AVGO": 1796396552.9935453,
     "AMAT": 1796396552.9935453,
     "QCOM": 1796396552.9935453,
-    "MSFT": 1796395296.3779922,
-    "GOOGL": 1796395296.3779922,
+    "MSFT": 1796396917.0007603,
+    "GOOGL": 1796396917.0007603,
     "ASML": 1796396552.9935453,
     "KOSPI": 1796396552.9935453,
-    "META": 1796395296.3779922,
-    "AAPL": 1796395296.3779922,
-    "AMZN": 1796395296.3779922,
-    "PLTR": 1796395296.3779922,
-    "CRWV": 1796395296.3779922,
-    "NBIS": 1796395296.3779922,
-    "NOW": 1796395296.3779922,
-    "BE": 1796395296.3779922,
-    "APLD": 1796395296.3779922,
-    "VST": 1796395296.3779922,
-    "COHR": 1796395296.3779922,
-    "CRDO": 1796395296.3779922,
-    "MRVL": 1796395296.3779922,
-    "AXTI": 1796395296.3779922,
-    "AAOI": 1796395296.3779922,
-    "LITE": 1796395296.3779922,
-    "GLW": 1796395296.3779922,
+    "META": 1796396917.0007603,
+    "AAPL": 1796396917.0007603,
+    "AMZN": 1796396917.0007603,
+    "PLTR": 1796396917.0007603,
+    "CRWV": 1796396917.0007603,
+    "NBIS": 1796396917.0007603,
+    "NOW": 1796396917.0007603,
+    "BE": 1796396917.0007603,
+    "APLD": 1796396917.0007603,
+    "VST": 1796396917.0007603,
+    "COHR": 1796396917.0007603,
+    "CRDO": 1796396917.0007603,
+    "MRVL": 1796396917.0007603,
+    "AXTI": 1796396917.0007603,
+    "AAOI": 1796396917.0007603,
+    "LITE": 1796396917.0007603,
+    "GLW": 1796396917.0007603,
     "ASTS": 1796395933.9868731,
-    "FN": 1796395296.3779922,
+    "FN": 1796396917.0007603,
     "SPCX": 1796395933.9868731,
     "RKLB": 1796395933.9868731,
     "FLY": 1796395933.9868731,
@@ -3500,10 +3500,10 @@
     "FPS": 1796396552.9935453,
     "MU": 1796396552.9935453,
     "SKHY": 1796396552.9935453,
-    "WDC": 1796395296.3779922,
-    "STX": 1796395296.3779922,
-    "MSTR": 1796395296.3779922,
-    "SNDK": 1796395296.3779922,
+    "WDC": 1796396917.0007603,
+    "STX": 1796396917.0007603,
+    "MSTR": 1796396917.0007603,
+    "SNDK": 1796396917.0007603,
     "CRWD": 1796395659.5801868,
     "BTC-USD": 1796395659.5801868,
     "COIN": 1796395659.5801868,
