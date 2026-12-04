@@ -7183,9 +7183,17 @@
     "2026-12-04:SR_ANCHOR:SKHYNIX:S1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796357517.448171
+    },
+    "JIN10_FLASH:20261204121153089800": {
+      "device": "PC",
+      "ts": 1796357836.7014196
+    },
+    "JIN10_FLASH:20261204121354636800": {
+      "device": "PC",
+      "ts": 1796357838.06806
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796357586.9823675,
-  "updated_at": "2026-12-04T04:17:11.060313+00:00"
+  "last_heartbeat_ts": 1796357845.2742214,
+  "updated_at": "2026-12-04T04:17:25.274279+00:00"
 }
