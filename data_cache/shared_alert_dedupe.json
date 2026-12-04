@@ -7023,9 +7023,13 @@
     "2026-12-04:BLUE_BAND:BTC-USD:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
       "ts": 1796348097.3778412
+    },
+    "2026-12-03:TSM/AXP:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796348706.0972738
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796348580.6928005,
-  "updated_at": "2026-12-04T01:43:00.692846+00:00"
+  "last_heartbeat_ts": 1796348641.1969318,
+  "updated_at": "2026-12-04T01:45:06.097334+00:00"
 }
