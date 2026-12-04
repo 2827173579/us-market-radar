@@ -6,8 +6,8 @@
       "last_notified_at": 0.0
     },
     "SPY": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796344732.28596
     },
     "QCOM": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -54,8 +54,8 @@
       "last_notified_at": 0.0
     },
     "QQQ": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796344732.28596
     },
     "COHR": {
       "state": "NORMAL",
@@ -182,16 +182,16 @@
       "last_notified_at": 1796344517.5929027
     },
     "AMD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796344070.5680382
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "COIN": {
       "state": "STOP_LOSS",
       "last_notified_at": 1796340922.7807288
     },
     "SOXX": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796344231.6919703
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "NOW": {
       "state": "STOP_LOSS",

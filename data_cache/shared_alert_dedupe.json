@@ -6922,7 +6922,7 @@
     },
     "2026-12-04:BLUE_BAND:SAMSUNG:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796344514.9648955
+      "ts": 1796344736.6142716
     },
     "2026-12-03:GLW/BTC-USD:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
@@ -6930,10 +6930,26 @@
     },
     "2026-12-04:BLUE_BAND:SAMSUNG:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796344521.4429715
+      "ts": 1796344708.8601882
+    },
+    "2026-12-04:BLUE_BAND:SKHYNIX:BREAK_ABOVE_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796344622.1170921
+    },
+    "2026-12-04:BLUE_BAND:SKHYNIX:FALL_BELOW_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796344649.2091665
+    },
+    "2026-12-03:QQQ/SPY:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796344733.1611524
+    },
+    "2026-12-03:DEFENSIVE_FLIGHT:blue:-0.3": {
+      "device": "PC",
+      "ts": 1796344735.6152868
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796344450.1650321,
-  "updated_at": "2026-12-04T00:35:21.443020+00:00"
+  "last_heartbeat_ts": 1796344531.1212509,
+  "updated_at": "2026-12-04T00:38:56.614321+00:00"
 }
