@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796376343.96,
-  "updated_at_et": "12-04 04:25 ET",
-  "updated_at_kst": "18:25 KST",
+  "updated_at_ts": 1796376579.374,
+  "updated_at_et": "12-04 04:29 ET",
+  "updated_at_kst": "18:29 KST",
   "macro_calendar": [
     {
-      "event_id": "1599869",
-      "name": "美国11月非农就业人口变动(万人)",
-      "country": "美国",
+      "event_id": "ff_Non-Farm Employment Change_2026-12-04T08:30:00-05:00",
+      "name": "美国Non-Farm Employment Change",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796391000.0,
       "pub_time_et": "12-04 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "16.5万人",
-      "forecast": "9万人",
+      "previous": "165K",
+      "forecast": "92K",
       "actual": "待公布",
-      "unit": "万人",
+      "unit": "",
       "status": "upcoming",
-      "minutes_left": 245,
+      "minutes_left": 241,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -2831,11 +2831,25 @@
     ],
     "BTC-USD": [
       {
+        "title": "OpenAI reportedly trails internal targets; Bitcoin slumps - what’s moving markets",
+        "url": "https://finance.yahoo.com/markets/articles/openai-reportedly-trails-internal-targets-092014650.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 04:20 ET",
+        "pub_ts": 1796376014.0
+      },
+      {
+        "title": "Crypto Market Value Sinks Below $2 Trillion on AI, Quantum Panic",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-value-sinks-below-071226216.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 02:12 ET",
+        "pub_ts": 1796368346.0
+      },
+      {
         "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
         "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 03:55 ET",
-        "pub_ts": 1796374538.0
+        "time": "12-04 04:03 ET",
+        "pub_ts": 1796375029.0
       },
       {
         "title": "Benjamin Cowen Warns of $30,000 Bitcoin Crash as ETFs Shed $716M Ahead of US Jobs Report",
@@ -2850,20 +2864,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 03:33 ET",
         "pub_ts": 1796373203.0
-      },
-      {
-        "title": "Bitcoin Slide Puts Yubico Stock and Encryption Shares Back on Investor Screens",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slide-puts-yubico-stock-081220236.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 03:12 ET",
-        "pub_ts": 1796371940.0
-      },
-      {
-        "title": "Congress sends Trump bill making bitcoin miners and data centers pay their own grid costs",
-        "url": "https://cryptonews.com/news/congress-bill-bitcoin-miners-grid-costs/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 03:10 ET",
-        "pub_ts": 1796371829.0
       }
     ],
     "COIN": [
@@ -3499,12 +3499,12 @@
     "STX": 1796376192.8922448,
     "MSTR": 1796376192.8922448,
     "SNDK": 1796376192.8922448,
-    "CRWD": 1796374967.6705017,
-    "BTC-USD": 1796374967.6705017,
-    "COIN": 1796374967.6705017,
-    "LLY": 1796374967.6705017,
+    "CRWD": 1796376579.3736804,
+    "BTC-USD": 1796376579.3736804,
+    "COIN": 1796376579.3736804,
+    "LLY": 1796376579.3736804,
     "ORCL": 1796375253.8796074,
-    "MRNA": 1796374967.6705017,
+    "MRNA": 1796376579.3736804,
     "MCD": 1796375253.8796074,
     "NKE": 1796375253.8796074,
     "V": 1796375253.8796074,
@@ -3535,10 +3535,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 245 分钟（12-04 08:30 ET / 22:30 KST）",
-    "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 245,
+    "headline": "📅 今日美股重磅预告【美国Non-Farm Employment Change】· 距公布约 241 分钟（12-04 08:30 ET / 22:30 KST）",
+    "detail": "前值 165K ｜ 预期 92K ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Non-Farm Employment Change",
+    "minutes_left": 241,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
