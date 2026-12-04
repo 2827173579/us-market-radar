@@ -8011,9 +8011,21 @@
     "2026-12-04:SR_ANCHOR:TQQQ:S2:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796396984.9376235
+    },
+    "2026-12-04:SR_ANCHOR:SPY:S1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796397046.7678201
+    },
+    "2026-12-04:SR_ANCHOR:SMH:S2:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796397062.4642289
+    },
+    "2026-12-04:SR_ANCHOR:TQQQ:S2:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796397064.2572086
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796396950.8798265,
-  "updated_at": "2026-12-04T15:09:44.937677+00:00"
+  "last_heartbeat_ts": 1796397001.9626715,
+  "updated_at": "2026-12-04T15:11:04.257270+00:00"
 }
