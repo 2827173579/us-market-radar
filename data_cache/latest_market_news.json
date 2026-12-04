@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796383282.778,
-  "updated_at_et": "12-04 06:21 ET",
-  "updated_at_kst": "20:21 KST",
+  "updated_at_ts": 1796383362.296,
+  "updated_at_et": "12-04 06:22 ET",
+  "updated_at_kst": "20:22 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "万人",
       "status": "upcoming",
-      "minutes_left": 129,
+      "minutes_left": 128,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2278,6 +2278,13 @@
     ],
     "AXP": [
       {
+        "title": "Last chance: InvestorsHub’s Black Friday sale ends tonight",
+        "url": "https://investorshub.advfn.com/market-news/article/40518/last-chance-investorshubs-black-friday-sale-ends-tonight?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 06:00 ET",
+        "pub_ts": 1796382000.0
+      },
+      {
         "title": "Should Card Partnership Growth Require Action From Delta (DAL) Investors?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/card-partnership-growth-require-action-011300325.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2304,13 +2311,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 08:00 ET",
         "pub_ts": 1796302800.0
-      },
-      {
-        "title": "American Express Taps Fetch's 13 Million Users: What Lies Ahead?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-taps-fetchs-13-122600443.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 07:26 ET",
-        "pub_ts": 1796300760.0
       }
     ],
     "VRT": [
@@ -3484,15 +3484,15 @@
     "RKLB": 1796383282.7778714,
     "FLY": 1796383282.7778714,
     "LUNR": 1796383282.7778714,
-    "NASA": 1796381785.7003417,
-    "KO": 1796381785.7003417,
-    "INTC": 1796381785.7003417,
-    "AXP": 1796381785.7003417,
+    "NASA": 1796383362.2964625,
+    "KO": 1796383362.2964625,
+    "INTC": 1796383362.2964625,
+    "AXP": 1796383362.2964625,
     "VRT": 1796382371.6680617,
-    "DELL": 1796381785.7003417,
-    "CEG": 1796381785.7003417,
-    "TSLA": 1796381785.7003417,
-    "HPE": 1796381785.7003417,
+    "DELL": 1796383362.2964625,
+    "CEG": 1796383362.2964625,
+    "TSLA": 1796383362.2964625,
+    "HPE": 1796383362.2964625,
     "OKLO": 1796382371.6680617,
     "FPS": 1796382371.6680617,
     "MU": 1796382371.6680617,
@@ -3537,10 +3537,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 129 分钟（12-04 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月非农就业人口变动(万人)】· 距公布约 128 分钟（12-04 08:30 ET / 22:30 KST）",
     "detail": "前值 16.5万人 ｜ 预期 9万人 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月非农就业人口变动(万人)",
-    "minutes_left": 129,
+    "minutes_left": 128,
     "opex_shield": {
       "date": "2026-12-04",
       "active": false,
