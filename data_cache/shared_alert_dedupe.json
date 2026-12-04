@@ -7458,7 +7458,7 @@
     },
     "2026-12-04:WDC:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796384886.0157425
+      "ts": 1796385665.493158
     },
     "JIN10_FLASH:20261204171351244800": {
       "device": "PC",
@@ -7535,9 +7535,17 @@
     "JIN10_FLASH:20261204195127781800": {
       "device": "PC",
       "ts": 1796385205.83556
+    },
+    "2026-12-04:SR_ANCHOR_PRE:QQQ:S1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796385608.795325
+    },
+    "2026-12-04:SR_ANCHOR_PRE:SOXX:S1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796385669.310754
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796385524.2022128,
-  "updated_at": "2026-12-04T11:58:44.202256+00:00"
+  "last_heartbeat_ts": 1796385598.662673,
+  "updated_at": "2026-12-04T12:01:09.310801+00:00"
 }
