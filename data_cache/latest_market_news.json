@@ -1,29 +1,44 @@
 {
-  "updated_at_ts": 1796393138.084,
-  "updated_at_et": "12-04 09:05 ET",
-  "updated_at_kst": "23:05 KST",
+  "updated_at_ts": 1796393222.458,
+  "updated_at_et": "12-04 09:07 ET",
+  "updated_at_kst": "23:07 KST",
   "macro_calendar": [
     {
-      "event_id": "1599869",
-      "name": "美国11月非农就业人口变动(万人)",
-      "country": "美国",
+      "event_id": "ff_Non-Farm Employment Change_2026-12-04T08:30:00-05:00",
+      "name": "美国Non-Farm Employment Change",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796391000.0,
       "pub_time_et": "12-04 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "16.5万人",
-      "forecast": "9万人",
-      "actual": "-0.6万人",
-      "unit": "万人",
-      "status": "released",
+      "previous": "165K",
+      "forecast": "92K",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "就业放缓低于预期（强化降息预期 · 关注衰退风险）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261204220539590800",
+      "title": "【CME“美联储观察”：美联储12月加息概率仍维持在92.6%】 12月4日讯，美国11…",
+      "summary": "【CME“美联储观察”：美联储12月加息概率仍维持在92.6%】 12月4日讯，美国11月非农就业人数意外减少6000人，远低于市场预期的增加9万人；9月和10月非农就业人数合计下修7.8万人。尽管劳动力市场走弱，预测市场仍坚定押注美联储将在12月加息，CME“美联储观察”工具显示：美联储12月加息25个基点的概率为92.6%，维持利率不变的概率为0%，更大幅度加息的概率为7.4%。交易员继续押注美联储下周加息，但正在下调对2027年进一步加息的预期。",
+      "keywords": [
+        "美联储",
+        "加息",
+        "非农"
+      ],
+      "pub_ts": 1796393139.0,
+      "time_et": "12-04 09:05 ET",
+      "time_bj": "22:05 BJ",
+      "time_kst": "23:05 KST",
+      "time_display": "09:05 ET / 22:05 BJ"
+    },
     {
       "id": "20261204220058259800",
       "title": "英伟达(NVDA.O)盘前迅速下挫，跌幅达7.4%。",
@@ -362,19 +377,6 @@
       "time_bj": "21:03 BJ",
       "time_kst": "22:03 KST",
       "time_display": "08:03 ET / 21:03 BJ"
-    },
-    {
-      "id": "20261204210003703800",
-      "title": "夜盘开盘，国内期货主力合约跌多涨少，沪银跌近5%，液化石油气（LPG）、沪锡、燃料油跌超…",
-      "summary": "夜盘开盘，国内期货主力合约跌多涨少，沪银跌近5%，液化石油气（LPG）、沪锡、燃料油跌超3%，SC原油、纯苯跌近3%，聚丙烯、苯乙烯（EB）、沪金跌超2%。涨幅方面，豆一、沪铝、铝合金小幅上涨。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796389203.0,
-      "time_et": "12-04 08:00 ET",
-      "time_bj": "21:00 BJ",
-      "time_kst": "22:00 KST",
-      "time_display": "08:00 ET / 21:00 BJ"
     }
   ],
   "ticker_news": {
@@ -3525,10 +3527,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国11月非农就业人口变动(万人)】· 公布值 -0.6万人（前值 16.5万人 / 预期 9万人）",
-    "detail": "就业放缓低于预期（强化降息预期 · 关注衰退风险） · 12-04 08:30 ET / 22:30 KST",
-    "event_name": "美国11月非农就业人口变动(万人)",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Non-Farm Employment Change】· 距公布约 0 分钟（12-04 08:30 ET / 22:30 KST）",
+    "detail": "前值 165K ｜ 预期 92K ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Non-Farm Employment Change",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-04",
