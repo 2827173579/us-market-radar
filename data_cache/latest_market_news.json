@@ -1,9 +1,27 @@
 {
-  "updated_at_ts": 1796482864.364,
-  "updated_at_et": "12-05 10:01 ET",
-  "updated_at_kst": "00:01 KST",
+  "updated_at_ts": 1796484704.763,
+  "updated_at_et": "12-05 10:31 ET",
+  "updated_at_kst": "00:31 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261205230237727800",
+      "title": "整理：周六重要消息汇总",
+      "summary": "国内新闻 1. 天问二号探测器首次成功开展小行星采样。 2. 世界最快高铁列车CR450动车组近日完成设计定型。 3. 国家级脑机接口数据中心启动筹建。 4. 国务院安委会决定对福建宁德福鼎段吉坑隧道车辆着火事故查处挂牌督办。 5. 国务院安委办召开视频会议，调度部署全国安全防范工作。 6. 礼来：中国首个获批口服GLP-1减重药物穆优达上市。 国际新闻 1. 沙特阿美大幅下调1月亚洲原油售价至数十年来最低水平。 2. 美国议员公布英伟达CEO黄仁勋在闭门作证的证词记录。 3. 美国当局警示AI威胁，谷歌与Mozilla拟淘汰主流加密标准P-256。 4. 特朗普宣布华尔兹出任白宫新闻秘书，华尔兹曾误将记者拉入作战指挥群。 5. 中东局势 — ①胡塞武装称打击沙特利雅得金融中心。 ②伊朗外长：与美方谈判的所有渠道仍敞开。 ③伊朗伊斯兰革命卫队称扣押一艘美军无人舰艇。 ④胡塞武装威胁打击利雅得地标和沙特阿美总部。 ⑤卡塔尔首相：正与巴基斯坦尽一切努力推动美伊和平协议。 ⑥沙特领导的联军要求平民撤离也门萨那的也门石油公司/萨巴哈中央站区域。 ⑦特朗普称伊朗战争带来的政治代价微不足道，暗示可能爆发全面战争。 ⑧伊朗官员称美军F-16战机坠毁是被友军误击，伊朗半官方媒体撤回伊朗击落战机的报道。",
+      "keywords": [
+        "英伟达",
+        "特朗普",
+        "中东",
+        "原油",
+        "AI",
+        "数据中心"
+      ],
+      "pub_ts": 1796482957.0,
+      "time_et": "12-05 10:02 ET",
+      "time_bj": "23:02 BJ",
+      "time_kst": "00:02 KST",
+      "time_display": "10:02 ET / 23:02 BJ"
+    },
     {
       "id": "20261205192512294800",
       "title": "美联储领衔全球央行年末大考！CPI压轴登场，黄金反弹成色几何？",
@@ -348,20 +366,6 @@
       "time_bj": "02:08 BJ",
       "time_kst": "03:08 KST",
       "time_display": "13:08 ET / 02:08 BJ"
-    },
-    {
-      "id": "20261205012232080800",
-      "title": "现货黄金站上3770美元/盎司，日内涨1%。",
-      "summary": "现货黄金站上3770美元/盎司，日内涨1%。",
-      "keywords": [
-        "现货黄金",
-        "黄金"
-      ],
-      "pub_ts": 1796404952.0,
-      "time_et": "12-04 12:22 ET",
-      "time_bj": "01:22 BJ",
-      "time_kst": "02:22 KST",
-      "time_display": "12:22 ET / 01:22 BJ"
     }
   ],
   "ticker_news": {
@@ -922,39 +926,39 @@
     ],
     "NVDA": [
       {
+        "title": "Meet the 1 Dividend King I'd Buy With $2,500, Even If the Nasdaq Correction Gets Worse",
+        "url": "https://www.fool.com/investing/2026/12/05/meet-the-1-dividend-king-id-buy-with-2500-even-if-the-nasdaq-correction-gets-worse/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 10:16 ET",
+        "pub_ts": 1796483762.0
+      },
+      {
+        "title": "“It’s Hard to Be Nvidia Shareholders”: Jim Cramer’s Club May Trim Nvidia Stock",
+        "url": "https://247wallst.com/investing/2026/12/05/its-hard-to-be-nvidia-shareholders-jim-cramers-club-may-trim-nvidia-stock/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 10:08 ET",
+        "pub_ts": 1796483305.0
+      },
+      {
+        "title": "Stock Market Week Ahead: Two Key Challenges For Early December",
+        "url": "https://finance.yahoo.com/m/ee798a38-61bd-349c-ba0e-f8b7b89de68c/stock-market-week-ahead%3A-two.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 10:07 ET",
+        "pub_ts": 1796483241.0
+      },
+      {
+        "title": "SpaceX Is Building 3GW on “If You Build It, They Will Come.” GPU Rents Just Eased 10%, per SemiAnalysis",
+        "url": "https://www.tikr.com/blog/spacex-is-building-3gw-on-if-you-build-it-they-will-come-gpu-rents-just-eased-10-per-semianalysis?ref=yahoofinance&tlnk=yf-261205-9gw48pjq&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 09:35 ET",
+        "pub_ts": 1796481336.0
+      },
+      {
         "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
         "url": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-05 09:21 ET",
         "pub_ts": 1796480462.0
-      },
-      {
-        "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 09:11 ET",
-        "pub_ts": 1796479868.0
-      },
-      {
-        "title": "Forget Nvidia: Cerebras Has More to Lose From OpenAI’s Revenue Stall",
-        "url": "https://www.tikr.com/blog/forget-nvidia-cerebras-has-more-to-lose-from-openais-revenue-stall?ref=yahoofinance&tlnk=yf-261205-884m96v7&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 09:05 ET",
-        "pub_ts": 1796479528.0
-      },
-      {
-        "title": "The Nvidia Bump Is Mostly Gone for Cerebras Stock",
-        "url": "https://247wallst.com/investing/2026/12/05/the-nvidia-bump-is-mostly-gone-for-cerebras-stock/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 08:37 ET",
-        "pub_ts": 1796477825.0
-      },
-      {
-        "title": "How to Know If You Have Enough to Retire in 2028 — A Simple Framework",
-        "url": "https://www.fool.com/retirement/2026/12/05/how-to-know-if-you-have-enough-to-retire-in-2028-a-simple-framework/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 08:35 ET",
-        "pub_ts": 1796477716.0
       }
     ],
     "TSM": [
@@ -1181,6 +1185,13 @@
     ],
     "GOOGL": [
       {
+        "title": "No Tesla App Store: Musk Says Its Install Base Is “Off by a Few Orders of Magnitude” From iOS",
+        "url": "https://www.tikr.com/blog/no-tesla-app-store-musk-says-its-install-base-is-off-by-a-few-orders-of-magnitude-from-ios?ref=yahoofinance&tlnk=yf-261205-3v8mxmg7&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 09:51 ET",
+        "pub_ts": 1796482265.0
+      },
+      {
         "title": "Elon Musk Is Becoming the Landlord of the AI Industry. And the Rent Is Nearly $1 Billion a Month.",
         "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-becoming-landlord-ai-140000756.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1207,13 +1218,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 06:05 ET",
         "pub_ts": 1796468730.0
-      },
-      {
-        "title": "Africa’s richest man pitched a ‘people’s IPO.’ He made $29 billion; debut-day buyers are underwater",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/africa-richest-man-pitched-people-105300950.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 05:53 ET",
-        "pub_ts": 1796467980.0
       }
     ],
     "ASML": [
@@ -1544,6 +1548,13 @@
     ],
     "BE": [
       {
+        "title": "Redburn Sees a “Substantial Oversupply” of Gas Turbines. Bloom Energy Has a Big Problem",
+        "url": "https://www.tikr.com/blog/redburn-sees-a-substantial-oversupply-of-gas-turbines-bloom-energy-has-a-big-problem?ref=yahoofinance&tlnk=yf-261205-6p3rqw3m&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 09:51 ET",
+        "pub_ts": 1796482307.0
+      },
+      {
         "title": "The Vineland Lawsuit Targets 62 Gas Generators. Bloom Energy’s 328 MW of Fuel Cells Replace Them",
         "url": "https://www.tikr.com/blog/the-vineland-lawsuit-targets-62-gas-generators-bloom-energys-328-mw-of-fuel-cells-replace-them?ref=yahoofinance&tlnk=yf-261205-jmj48p22&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1570,13 +1581,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 14:17 ET",
         "pub_ts": 1796411837.0
-      },
-      {
-        "title": "Should You Buy BE as Growth Accelerates Despite a Premium Valuation?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/buy-growth-accelerates-despite-premium-160800769.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 11:08 ET",
-        "pub_ts": 1796400480.0
       }
     ],
     "APLD": [
@@ -1729,6 +1733,13 @@
     ],
     "MRVL": [
       {
+        "title": "Marvell Stock Has Shed More Than $140 Billion Since June. What Went Wrong?",
+        "url": "https://www.fool.com/investing/2026/12/05/marvell-stock-has-shed-more-than-usd140-billion-since-june-what-went-wrong/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 09:40 ET",
+        "pub_ts": 1796481602.0
+      },
+      {
         "title": "Jim Cramer Calls Marvell’s Lumentum Deal “One of the Worst Deals I’ve Ever Seen.” Marvell’s Own Projections Explain Why",
         "url": "https://www.tikr.com/blog/jim-cramer-calls-marvells-lumentum-deal-one-of-the-worst-deals-ive-ever-seen-marvells-own-projections-explain-why?ref=yahoofinance&tlnk=yf-261205-85g98qjr&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1755,13 +1766,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 10:21 ET",
         "pub_ts": 1796397680.0
-      },
-      {
-        "title": "Marvell Sinks 7% as OpenAI Revenue Shortfall Report Hits AI Chip Stocks",
-        "url": "https://www.tikr.com/blog/marvell-sinks-7-as-openai-revenue-shortfall-report-hits-ai-chip-stocks?ref=yahoofinance&tlnk=yf-261204-cp4pc3mr&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 10:11 ET",
-        "pub_ts": 1796397108.0
       }
     ],
     "AXTI": [
@@ -1988,6 +1992,13 @@
     ],
     "SPCX": [
       {
+        "title": "SpaceX Is Building 3GW on “If You Build It, They Will Come.” GPU Rents Just Eased 10%, per SemiAnalysis",
+        "url": "https://www.tikr.com/blog/spacex-is-building-3gw-on-if-you-build-it-they-will-come-gpu-rents-just-eased-10-per-semianalysis?ref=yahoofinance&tlnk=yf-261205-9gw48pjq&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 09:35 ET",
+        "pub_ts": 1796481336.0
+      },
+      {
         "title": "Elon Musk Is Becoming the Landlord of the AI Industry. And the Rent Is Nearly $1 Billion a Month.",
         "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-becoming-landlord-ai-140000756.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2014,16 +2025,16 @@
         "source": "Yahoo Finance",
         "time": "12-05 07:25 ET",
         "pub_ts": 1796473502.0
-      },
-      {
-        "title": "SpaceX is opening the door to retail investors. It’s time Wall Street did, too.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-opening-door-retail-investors-110000305.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 06:00 ET",
-        "pub_ts": 1796468400.0
       }
     ],
     "RKLB": [
+      {
+        "title": "2 Things Every Rocket Lab Investor Should Know Heading Into 2027",
+        "url": "https://www.fool.com/investing/2026/12/05/2-things-every-rocket-lab-investor-should-know-heading-into-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 10:05 ET",
+        "pub_ts": 1796483103.0
+      },
       {
         "title": "Where Could Rocket Lab Stock Be in 5 Years? Start With the Business It Already Has.",
         "url": "https://www.fool.com/investing/2026/12/05/where-could-rocket-lab-stock-be-in-5-years-start-with-the-business-it-already-has/?.tsrc=rss",
@@ -2051,13 +2062,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 08:05 ET",
         "pub_ts": 1796389502.0
-      },
-      {
-        "title": "Could a $5,000 Investment in This Stock Become $25,000 by 2030?",
-        "url": "https://247wallst.com/investing/2026/12/04/could-a-5000-investment-in-this-stock-become-25000-by-2030/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:47 ET",
-        "pub_ts": 1796388426.0
       }
     ],
     "FLY": [
@@ -2395,6 +2399,13 @@
     ],
     "TSLA": [
       {
+        "title": "No Tesla App Store: Musk Says Its Install Base Is “Off by a Few Orders of Magnitude” From iOS",
+        "url": "https://www.tikr.com/blog/no-tesla-app-store-musk-says-its-install-base-is-off-by-a-few-orders-of-magnitude-from-ios?ref=yahoofinance&tlnk=yf-261205-3v8mxmg7&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 09:51 ET",
+        "pub_ts": 1796482265.0
+      },
+      {
         "title": "If You Had Invested $10,000 in Tesla Instead of an S&P 500 ETF, How Much Would You Have Today?",
         "url": "https://247wallst.com/investing/2026/12/05/if-you-had-invested-10000-in-tesla-instead-of-an-sp-500-etf-how-much-would-you-have-today/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2421,13 +2432,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 08:11 ET",
         "pub_ts": 1796476274.0
-      },
-      {
-        "title": "Tesla Says Terafab Will Produce “1 Million Wafers a Month” After 2032. First Comes the Capex Bill",
-        "url": "https://www.tikr.com/blog/tesla-says-terafab-will-produce-1-million-wafers-a-month-after-2032-first-comes-the-capex-bill?ref=yahoofinance&tlnk=yf-261205-gcxc52m6&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 08:02 ET",
-        "pub_ts": 1796475746.0
       }
     ],
     "HPE": [
@@ -2543,6 +2547,27 @@
     ],
     "MU": [
       {
+        "title": "Billionaire David Tepper’s Appaloosa Has Nearly 42% of Its $7.6 Billion Stock Portfolio in Just 3 Stocks",
+        "url": "https://247wallst.com/investing/2026/12/05/billionaire-david-teppers-appaloosa-has-nearly-42-of-its-7-6-billion-stock-portfolio-in-just-3-stocks/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 10:14 ET",
+        "pub_ts": 1796483666.0
+      },
+      {
+        "title": "Micron’s President Says It Had “Between 10 and 15” DRAM Rivals in 2000. Now It Has 2",
+        "url": "https://www.tikr.com/blog/microns-president-says-it-had-between-10-and-15-dram-rivals-in-2000-now-it-has-2?ref=yahoofinance&tlnk=yf-261205-rxhfvw4v&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 10:06 ET",
+        "pub_ts": 1796483170.0
+      },
+      {
+        "title": "Micron Is Down 11% in a Month. Goldman Sachs Just Upgraded It to Buy With a $1,100 Target. Can MU Get Back to $800?",
+        "url": "https://247wallst.com/investing/2026/12/05/micron-is-down-11-in-a-month-goldman-sachs-just-upgraded-it-to-buy-with-a-1100-target-can-mu-get-back-to-800/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 09:42 ET",
+        "pub_ts": 1796481732.0
+      },
+      {
         "title": "Musk Says “Memory Bandwidth Is a Constraint” for Tesla’s Next AI Chip. That’s Good News for Micron",
         "url": "https://www.tikr.com/blog/musk-says-memory-bandwidth-is-a-constraint-for-teslas-next-ai-chip-thats-good-news-for-micron?ref=yahoofinance&tlnk=yf-261205-r9c7w36f&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2555,27 +2580,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 07:07 ET",
         "pub_ts": 1796472475.0
-      },
-      {
-        "title": "Micron and Sandisk Can't Make AI Memory Chips Without This Equipment Company. Here's Why Its Stock Could Soar.",
-        "url": "https://www.fool.com/investing/2026/12/05/micron-and-sandisk-can-t-make-ai-memory-chips-without-this-growth-stock-here-s-why-it-could-soar/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 04:57 ET",
-        "pub_ts": 1796464622.0
-      },
-      {
-        "title": "Forget Micron: Kioxia’s U.S. Listing Hits Sandisk, Which Owns 49.9% of Their Shared Flash Venture",
-        "url": "https://www.tikr.com/blog/forget-micron-kioxias-u-s-listing-hits-sandisk-which-owns-49-9-of-their-shared-flash-venture?ref=yahoofinance&tlnk=yf-261205-6wcq8jvm&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 00:06 ET",
-        "pub_ts": 1796447175.0
-      },
-      {
-        "title": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here’s the Better Buy.",
-        "url": "https://www.fool.com/investing/2026/12/04/micron-vs-taiwan-semiconductor-the-capex-supercycle-is-big-enough-for-both-here-s-the-better-buy/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 20:20 ET",
-        "pub_ts": 1796433602.0
       }
     ],
     "SKHY": [
@@ -2691,6 +2695,13 @@
     ],
     "MSTR": [
       {
+        "title": "Coinbase Sinks 15% in a Week to a 52-Week Low, but Its CEO Says “No Immediate Threat”. Time to Buy?",
+        "url": "https://www.tikr.com/blog/coinbase-sinks-15-in-a-week-to-a-52-week-low-but-its-ceo-says-no-immediate-threat-time-to-buy?ref=yahoofinance&tlnk=yf-261205-qx53hcc8&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 09:35 ET",
+        "pub_ts": 1796481352.0
+      },
+      {
         "title": "Saylor's paper loss on bitcoin hits $27 billion",
         "url": "https://www.thestreet.com/crypto/markets/saylors-paper-loss-on-bitcoin-hits-27-billion?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2717,13 +2728,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 19:00 ET",
         "pub_ts": 1796428800.0
-      },
-      {
-        "title": "Strategy Sinks 9% as Bitcoin Hits 28-Month Low on Quantum Fears: Saylor Says There’s “No Credible Quantum Computer”",
-        "url": "https://www.tikr.com/blog/strategy-sinks-9-as-bitcoin-hits-28-month-low-on-quantum-fears-saylor-says-theres-no-credible-quantum-computer?ref=yahoofinance&tlnk=yf-261204-9gp2mqp9&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 17:50 ET",
-        "pub_ts": 1796424644.0
       }
     ],
     "SNDK": [
@@ -2802,6 +2806,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Coinbase Sinks 15% in a Week to a 52-Week Low, but Its CEO Says “No Immediate Threat”. Time to Buy?",
+        "url": "https://www.tikr.com/blog/coinbase-sinks-15-in-a-week-to-a-52-week-low-but-its-ceo-says-no-immediate-threat-time-to-buy?ref=yahoofinance&tlnk=yf-261205-qx53hcc8&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 09:35 ET",
+        "pub_ts": 1796481352.0
+      },
+      {
         "title": "One thing to remember as the investing world goes haywire",
         "url": "https://finance.yahoo.com/markets/article/one-thing-to-remember-as-the-investing-world-goes-haywire-143250694.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2828,16 +2839,16 @@
         "source": "Yahoo Finance",
         "time": "12-05 08:41 ET",
         "pub_ts": 1796478077.0
-      },
-      {
-        "title": "Bitcoin's Security Faces a Test From New Technology",
-        "url": "https://finance.yahoo.com/video/bitcoins-security-faces-test-technology-133646375.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 08:36 ET",
-        "pub_ts": 1796477806.0
       }
     ],
     "COIN": [
+      {
+        "title": "Coinbase Sinks 15% in a Week to a 52-Week Low, but Its CEO Says “No Immediate Threat”. Time to Buy?",
+        "url": "https://www.tikr.com/blog/coinbase-sinks-15-in-a-week-to-a-52-week-low-but-its-ceo-says-no-immediate-threat-time-to-buy?ref=yahoofinance&tlnk=yf-261205-qx53hcc8&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 09:35 ET",
+        "pub_ts": 1796481352.0
+      },
       {
         "title": "Could Coinbase Really Climb %71? Goldman Sachs Just Cut Its Target for the Third Time Since October",
         "url": "https://www.tikr.com/blog/could-coinbase-really-climb-%71-goldman-sachs-just-cut-its-target-for-the-third-time-since-october?ref=yahoofinance&tlnk=yf-261205-jrpgfmj2&.tsrc=rss",
@@ -2865,13 +2876,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 15:40 ET",
         "pub_ts": 1796416802.0
-      },
-      {
-        "title": "Young New Yorker charged in Coinbase impersonation scam",
-        "url": "https://www.thestreet.com/crypto/markets/young-new-yorker-charged-in-coinbase-impersonation-scam?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 15:30 ET",
-        "pub_ts": 1796416200.0
       }
     ],
     "LLY": [
@@ -3412,90 +3416,90 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796482570.366678,
-    "IWM": 1796482570.366678,
-    "SOXX": 1796482570.366678,
-    "SPY": 1796482570.366678,
-    "QQQ": 1796482864.3637881,
-    "KORU": 1796482570.366678,
-    "SOXL": 1796482570.366678,
-    "SMH": 1796482570.366678,
-    "KSTR": 1796482864.3637881,
-    "TLT": 1796481346.9685524,
-    "SQQQ": 1796481346.9685524,
-    "GLD": 1796481346.9685524,
-    "IGV": 1796481346.9685524,
-    "SOXS": 1796481346.9685524,
-    "VIXY": 1796481346.9685524,
-    "NVDA": 1796481346.9685524,
-    "TSM": 1796481346.9685524,
-    "AMD": 1796481346.9685524,
-    "AVGO": 1796481346.9685524,
-    "AMAT": 1796481346.9685524,
-    "QCOM": 1796481346.9685524,
-    "MSFT": 1796481634.2018368,
-    "GOOGL": 1796481634.2018368,
-    "ASML": 1796481346.9685524,
-    "KOSPI": 1796482864.3637881,
-    "META": 1796481634.2018368,
-    "AAPL": 1796481634.2018368,
-    "AMZN": 1796481634.2018368,
-    "PLTR": 1796481634.2018368,
-    "CRWV": 1796481634.2018368,
-    "NBIS": 1796481634.2018368,
-    "NOW": 1796481634.2018368,
-    "BE": 1796481634.2018368,
-    "APLD": 1796481634.2018368,
-    "VST": 1796481634.2018368,
-    "COHR": 1796481634.2018368,
-    "CRDO": 1796481634.2018368,
-    "MRVL": 1796481634.2018368,
-    "AXTI": 1796481634.2018368,
-    "AAOI": 1796481634.2018368,
-    "LITE": 1796481634.2018368,
-    "GLW": 1796481634.2018368,
-    "ASTS": 1796482570.366678,
-    "FN": 1796481634.2018368,
-    "SPCX": 1796482570.366678,
-    "RKLB": 1796482864.3637881,
-    "FLY": 1796482864.3637881,
-    "LUNR": 1796482864.3637881,
-    "NASA": 1796482864.3637881,
-    "KO": 1796482864.3637881,
-    "INTC": 1796482864.3637881,
-    "AXP": 1796482864.3637881,
-    "VRT": 1796481346.9685524,
-    "DELL": 1796482864.3637881,
-    "CEG": 1796482864.3637881,
-    "TSLA": 1796482864.3637881,
-    "HPE": 1796482864.3637881,
-    "OKLO": 1796481346.9685524,
-    "FPS": 1796481346.9685524,
-    "MU": 1796481346.9685524,
-    "SKHY": 1796481346.9685524,
-    "WDC": 1796481634.2018368,
-    "STX": 1796481634.2018368,
-    "MSTR": 1796481634.2018368,
-    "SNDK": 1796481634.2018368,
-    "CRWD": 1796482570.366678,
-    "BTC-USD": 1796482570.366678,
-    "COIN": 1796482570.366678,
-    "LLY": 1796482570.366678,
-    "ORCL": 1796482864.3637881,
-    "MRNA": 1796482570.366678,
-    "MCD": 1796482864.3637881,
-    "NKE": 1796482864.3637881,
-    "V": 1796482864.3637881,
-    "JPM": 1796482864.3637881,
-    "WMT": 1796482864.3637881,
-    "XOM": 1796482864.3637881,
-    "PEP": 1796482864.3637881,
-    "CAT": 1796481300.284205,
-    "ANT": 1796481346.9685524,
+    "DIA": 1796484075.877499,
+    "IWM": 1796484075.877499,
+    "SOXX": 1796484075.877499,
+    "SPY": 1796484075.877499,
+    "QQQ": 1796484393.2960544,
+    "KORU": 1796484075.877499,
+    "SOXL": 1796484075.877499,
+    "SMH": 1796484075.877499,
+    "KSTR": 1796484393.2960544,
+    "TLT": 1796484436.38747,
+    "SQQQ": 1796484436.38747,
+    "GLD": 1796484436.38747,
+    "IGV": 1796484436.38747,
+    "SOXS": 1796484436.38747,
+    "VIXY": 1796484436.38747,
+    "NVDA": 1796484436.38747,
+    "TSM": 1796484436.38747,
+    "AMD": 1796484436.38747,
+    "AVGO": 1796484436.38747,
+    "AMAT": 1796484436.38747,
+    "QCOM": 1796484436.38747,
+    "MSFT": 1796484704.7627697,
+    "GOOGL": 1796484704.7627697,
+    "ASML": 1796484436.38747,
+    "KOSPI": 1796484393.2960544,
+    "META": 1796484704.7627697,
+    "AAPL": 1796484704.7627697,
+    "AMZN": 1796484704.7627697,
+    "PLTR": 1796484704.7627697,
+    "CRWV": 1796484704.7627697,
+    "NBIS": 1796484704.7627697,
+    "NOW": 1796484704.7627697,
+    "BE": 1796484704.7627697,
+    "APLD": 1796484704.7627697,
+    "VST": 1796484704.7627697,
+    "COHR": 1796484704.7627697,
+    "CRDO": 1796484704.7627697,
+    "MRVL": 1796484704.7627697,
+    "AXTI": 1796484704.7627697,
+    "AAOI": 1796484704.7627697,
+    "LITE": 1796484704.7627697,
+    "GLW": 1796484704.7627697,
+    "ASTS": 1796484075.877499,
+    "FN": 1796484704.7627697,
+    "SPCX": 1796484075.877499,
+    "RKLB": 1796484393.2960544,
+    "FLY": 1796484393.2960544,
+    "LUNR": 1796484393.2960544,
+    "NASA": 1796484393.2960544,
+    "KO": 1796484393.2960544,
+    "INTC": 1796484393.2960544,
+    "AXP": 1796484393.2960544,
+    "VRT": 1796484436.38747,
+    "DELL": 1796484393.2960544,
+    "CEG": 1796484393.2960544,
+    "TSLA": 1796484393.2960544,
+    "HPE": 1796484393.2960544,
+    "OKLO": 1796484436.38747,
+    "FPS": 1796484436.38747,
+    "MU": 1796484436.38747,
+    "SKHY": 1796484436.38747,
+    "WDC": 1796484704.7627697,
+    "STX": 1796484704.7627697,
+    "MSTR": 1796484704.7627697,
+    "SNDK": 1796484704.7627697,
+    "CRWD": 1796484075.877499,
+    "BTC-USD": 1796484075.877499,
+    "COIN": 1796484075.877499,
+    "LLY": 1796484075.877499,
+    "ORCL": 1796484393.2960544,
+    "MRNA": 1796484075.877499,
+    "MCD": 1796484393.2960544,
+    "NKE": 1796484393.2960544,
+    "V": 1796484393.2960544,
+    "JPM": 1796484393.2960544,
+    "WMT": 1796484393.2960544,
+    "XOM": 1796484393.2960544,
+    "PEP": 1796484393.2960544,
+    "CAT": 1796484436.38747,
+    "ANT": 1796484436.38747,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796482570.366678,
-    "SKHYNIX": 1796482864.3637881,
-    "SAMSUNG": 1796482864.3637881
+    "TQQQ": 1796484075.877499,
+    "SKHYNIX": 1796484393.2960544,
+    "SAMSUNG": 1796484393.2960544
   },
   "opex_shield": {
     "date": "2026-12-05",
@@ -3514,7 +3518,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (06:25 ET / 19:25 BJ) [美联储] [非农] [CPI]：全球央行年底“扎堆”议息，爆冷非农恐“杀死”美联储激进鹰派；CPI或揭露核心通胀压力，黄金反弹还是技术性修正？美政府停摆倒计时，AI动荡远未到头。点击查看...",
+    "detail": "⚡ 最新核心快讯 (10:02 ET / 23:02 BJ) [英伟达] [特朗普] [中东]：国内新闻 1. 天问二号探测器首次成功开展小行星采样。 2. 世界最快高铁列车CR450动车组近日完成设计定型。 3. 国家级脑机接口数据中心启动筹建。 4. 国务院安委会决定对福建宁德福鼎",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
