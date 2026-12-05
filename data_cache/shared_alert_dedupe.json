@@ -8507,9 +8507,17 @@
     "2026-12-05:SR_ANCHOR:BTC-USD:S1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796428862.3655994
+    },
+    "2026-12-05:BLUE_BAND:BTC-USD:BREAK_ABOVE_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796428863.8599305
+    },
+    "2026-12-05:BLUE_BAND:BTC-USD:FALL_BELOW_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796428904.3605623
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796428797.7816148,
-  "updated_at": "2026-12-05T00:01:02.365655+00:00"
+  "last_heartbeat_ts": 1796428872.9900908,
+  "updated_at": "2026-12-05T00:01:44.360792+00:00"
 }
