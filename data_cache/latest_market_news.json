@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796431587.295,
-  "updated_at_et": "12-04 19:46 ET",
-  "updated_at_kst": "09:46 KST",
+  "updated_at_ts": 1796431647.996,
+  "updated_at_et": "12-04 19:47 ET",
+  "updated_at_kst": "09:47 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -24,6 +24,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261205084616885800",
+      "title": "台积电(TSM.N)表示，其在亚利桑那州的正式投资额仍为2650亿美元。",
+      "summary": "台积电(TSM.N)表示，其在亚利桑那州的正式投资额仍为2650亿美元。",
+      "keywords": [
+        "台积电"
+      ],
+      "pub_ts": 1796431576.0,
+      "time_et": "12-04 19:46 ET",
+      "time_bj": "08:46 BJ",
+      "time_kst": "09:46 KST",
+      "time_display": "19:46 ET / 08:46 BJ"
+    },
     {
       "id": "20261205084214785800",
       "title": "冲突情况： 1. 伊朗：昨晚以来三艘油轮在霍尔木兹海峡触雷爆炸起火，另有两艘折返波斯湾。…",
@@ -355,24 +368,6 @@
       "time_bj": "23:07 BJ",
       "time_kst": "00:07 KST",
       "time_display": "10:07 ET / 23:07 BJ"
-    },
-    {
-      "id": "20261204225017251800",
-      "title": "美股三大股指走低，纳指下跌2%",
-      "summary": "纳指跌幅扩大至2%，标普500指数跌幅扩大至1%，道指转跌。英伟达(NVDA.O)跌超8%，Anthropic(ANT.O)下跌6.3%，SK海力士(SKHY.O)下跌7%。",
-      "keywords": [
-        "英伟达",
-        "标普",
-        "Anthropic",
-        "海力士",
-        "纳指",
-        "美股"
-      ],
-      "pub_ts": 1796395817.0,
-      "time_et": "12-04 09:50 ET",
-      "time_bj": "22:50 BJ",
-      "time_kst": "23:50 KST",
-      "time_display": "09:50 ET / 22:50 BJ"
     }
   ],
   "ticker_news": {

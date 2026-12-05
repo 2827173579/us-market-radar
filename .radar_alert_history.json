@@ -159,15 +159,15 @@
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796424429.8601742
+      "last_notified_at": 1796431657.3628125
     },
     "VRT": {
       "state": "NORMAL",
       "last_notified_at": 0.0
     },
     "GLD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796431598.8644216
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "MU": {
       "state": "NORMAL",
@@ -199,7 +199,7 @@
     },
     "ORCL": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796424429.8601742
+      "last_notified_at": 1796431657.3628125
     }
   },
   "position_peaks": {}
