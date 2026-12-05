@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796439687.919,
-  "updated_at_et": "12-04 22:01 ET",
-  "updated_at_kst": "12:01 KST",
+  "updated_at_ts": 1796441521.082,
+  "updated_at_et": "12-04 22:32 ET",
+  "updated_at_kst": "12:32 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -24,6 +24,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261205111825392800",
+      "title": "【特朗普称伊朗战争带来的政治代价微不足道，暗示可能爆发全面战争】 12月5日讯，据纽约时…",
+      "summary": "【特朗普称伊朗战争带来的政治代价微不足道，暗示可能爆发全面战争】 12月5日讯，据纽约时报，美国总统特朗普表示，共和党在中期选举中的失利，是为对抗伊朗而付出的“微不足道的代价”；他还暗示，美国可能很快会在该地区重启大规模打击行动。“我们必须采取那次行动，”特朗普说道，“不管别人怎么说，但我们必须采取那次行动，这只是微不足道的代价。”特朗普明确表示，他正在认真考虑恢复大规模打击行动。他说：“现在的问题是，我们可以随时迅速介入，”“我们也可以再等一会儿。我们想什么时候彻底解决他们都可以。但我们还在等，我们正试图表现得友善一些。但友善通常没什么用，我得先把话挑明了。”他并未提及以色列看守总理内塔尼亚胡。据了解相关沟通情况的美国官员透露，内塔尼亚胡及其他以色列高层官员一直在敦促特朗普加入以方行列，重返大规模作战。",
+      "keywords": [
+        "特朗普"
+      ],
+      "pub_ts": 1796440705.0,
+      "time_et": "12-04 22:18 ET",
+      "time_bj": "11:18 BJ",
+      "time_kst": "12:18 KST",
+      "time_display": "22:18 ET / 11:18 BJ"
+    },
     {
       "id": "20261205093437943800",
       "title": "一周热榜精选：负非农为美联储上难度！AI密码学危机引发资金转向",
@@ -363,22 +376,6 @@
       "time_bj": "23:22 BJ",
       "time_kst": "00:22 KST",
       "time_display": "10:22 ET / 23:22 BJ"
-    },
-    {
-      "id": "20261204231707031800",
-      "title": "整理：欧盘美盘重要新闻汇总（2026-12-04）",
-      "summary": "国内新闻 1. 证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见。 2. 证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见。 国际新闻 1. 英伟达据悉推迟提交10-Q文件。 2. 据悉SK海力士放弃在纽约州投资450亿美元建厂计划。 3. 美国11月非农就业意外减少6000个，失业率意外回落。 4. 铠侠拟在美上市，将回购2.2万亿日元股票抵消新股发行稀释效应。 5. 知情人士：日本央行警惕明年通胀压力进一步加剧，市场或低估加息风险。",
-      "keywords": [
-        "加息",
-        "非农",
-        "英伟达",
-        "海力士"
-      ],
-      "pub_ts": 1796397427.0,
-      "time_et": "12-04 10:17 ET",
-      "time_bj": "23:17 BJ",
-      "time_kst": "00:17 KST",
-      "time_display": "10:17 ET / 23:17 BJ"
     }
   ],
   "ticker_news": {
@@ -942,8 +939,8 @@
         "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
         "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 21:27 ET",
-        "pub_ts": 1796437667.0
+        "time": "12-04 21:58 ET",
+        "pub_ts": 1796439481.0
       },
       {
         "title": "Alibaba (BABA) Shifts From Nvidia Chips And Signs Vehicle AI Deal",
@@ -1027,6 +1024,13 @@
         "pub_ts": 1796422666.0
       },
       {
+        "title": "Jensen Huang Got a Brutal Bipartisan Grilling This Week. AMD CEO Lisa Su Joined President Trump at Taiwan Semiconductor's Groundbreaking.",
+        "url": "https://www.barchart.com/story/news/9147319/jensen-huang-got-a-brutal-bipartisan-grilling-this-week-amd-ceo-lisa-su-joined-president-trump-at-taiwan-semiconductor-s-groundbreaking?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 15:56 ET",
+        "pub_ts": 1796417817.0
+      },
+      {
         "title": "AMD Stock Is Down Around 30% From Its All-Time High. Is It Time to Buy This Beaten-Down AI Giant?",
         "url": "https://www.fool.com/investing/2026/12/04/amd-stock-is-down-around-30-from-its-all-time-high-is-it-time-to-buy-this-beaten-down-ai-giant/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1039,13 +1043,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 13:35 ET",
         "pub_ts": 1796409302.0
-      },
-      {
-        "title": "Is AMD Stock a Buy Right Now?",
-        "url": "https://www.fool.com/investing/2026/12/04/is-amd-stock-a-buy-right-now/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 13:25 ET",
-        "pub_ts": 1796408702.0
       }
     ],
     "AVGO": [
@@ -1309,6 +1306,13 @@
     ],
     "META": [
       {
+        "title": "CoreWeave borrows like a blue chip as its bonds trade like junk",
+        "url": "https://www.thestreet.com/investing/coreweave-borrows-like-blue-chip-bonds-trade-like-junk?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 21:37 ET",
+        "pub_ts": 1796438220.0
+      },
+      {
         "title": "Apple's Biggest Cash Cow Faces Bold New Threat From Meta",
         "url": "https://finance.yahoo.com/technology/articles/apples-biggest-cash-cow-faces-201619883.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1335,13 +1339,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 14:09 ET",
         "pub_ts": 1796411365.0
-      },
-      {
-        "title": "Billionaire who sued Zuckerberg considers Amazon over Cloudflare",
-        "url": "https://www.thestreet.com/crypto/markets/billionaire-who-sued-zuckerberg-considers-amazon-over-cloudflare?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 13:03 ET",
-        "pub_ts": 1796407438.0
       }
     ],
     "AAPL": [
@@ -1374,11 +1371,11 @@
         "pub_ts": 1796415379.0
       },
       {
-        "title": "This Fidelity Value ETF Counts Nvidia, Apple and Microsoft as Its Top Three Holdings and Trades at About 17 Times Earnings",
-        "url": "https://247wallst.com/investing/etf/2026/12/04/this-fidelity-value-etf-counts-nvidia-apple-and-microsoft-as-its-top-three-holdings-and-trades-at-about-17-times-earnings/?.tsrc=rss",
+        "title": "Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX",
+        "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-overtakes-tesla-hitting-1-7-trillion-market-cap-but-still-trails-space-x/cN5IBqER9sm?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 12:33 ET",
-        "pub_ts": 1796405597.0
+        "time": "12-04 16:57 ET",
+        "pub_ts": 1796421432.0
       }
     ],
     "AMZN": [
@@ -1457,6 +1454,13 @@
     ],
     "CRWV": [
       {
+        "title": "CoreWeave borrows like a blue chip as its bonds trade like junk",
+        "url": "https://www.thestreet.com/investing/coreweave-borrows-like-blue-chip-bonds-trade-like-junk?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 21:37 ET",
+        "pub_ts": 1796438220.0
+      },
+      {
         "title": "CoreWeave (CRWV) Faces Wall Street Reality Check",
         "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-faces-wall-street-014720736.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1483,16 +1487,16 @@
         "source": "Yahoo Finance",
         "time": "12-04 12:38 ET",
         "pub_ts": 1796405880.0
-      },
-      {
-        "title": "OpenAI Growth Fears Add To Pain For Oracle Stock, CoreWeave",
-        "url": "https://finance.yahoo.com/m/efea8741-e0ac-3868-b200-4976225c6eb8/openai-growth-fears-add-to.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 11:46 ET",
-        "pub_ts": 1796402801.0
       }
     ],
     "NBIS": [
+      {
+        "title": "Nebius Group Outlines Funding Plan for $45 Billion AI Build-Out Amid Capacity Delays",
+        "url": "https://www.marketbeat.com/instant-alerts/event-nebius-group-outlines-funding-plan-for-45-billion-ai-build-out-amid-capacity-delays-2026-12-04/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 22:12 ET",
+        "pub_ts": 1796440329.0
+      },
       {
         "title": "Nebius Group (NBIS) is Losing Big Ahead of This Crucial Event",
         "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-group-nbis-losing-big-012826309.html?.tsrc=rss",
@@ -1520,13 +1524,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 13:25 ET",
         "pub_ts": 1796408726.0
-      },
-      {
-        "title": "Nebius Sinks 10% as OpenAI Revenue Miss Hits Neoclouds: Analyst Says It “Reopened a Wound”",
-        "url": "https://www.tikr.com/blog/nebius-sinks-10-as-openai-revenue-miss-hits-neoclouds-analyst-says-it-reopened-a-wound?ref=yahoofinance&tlnk=yf-261204-3rmcpg3p&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 09:59 ET",
-        "pub_ts": 1796396372.0
       }
     ],
     "NOW": [
@@ -1568,6 +1565,13 @@
     ],
     "BE": [
       {
+        "title": "Gas Turbines Are Sold Out. That’s Bloom Energy’s Opening, and Its Biggest Risk.",
+        "url": "https://www.fool.com/investing/2026/12/04/gas-turbines-are-sold-out-thats-bloom-energys-opening-and-its-biggest-risk/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 22:05 ET",
+        "pub_ts": 1796439902.0
+      },
+      {
         "title": "This stock rose 35% on SpaceX anointment, with 62% potential upside, one analyst says",
         "url": "https://financialpost.com/investing/stock-rose-35-spacex-anointment-potential-upside/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1594,13 +1598,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 10:25 ET",
         "pub_ts": 1796397900.0
-      },
-      {
-        "title": "Bloom Energy Falls 5% as OpenAI Revenue Report Revives AI Fears",
-        "url": "https://www.tikr.com/blog/bloom-energy-falls-5-as-openai-revenue-report-revives-ai-fears?ref=yahoofinance&tlnk=yf-261204-52gp5r56&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 09:43 ET",
-        "pub_ts": 1796395430.0
       }
     ],
     "APLD": [
@@ -3429,90 +3426,90 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796438821.460357,
-    "IWM": 1796438821.460357,
-    "SOXX": 1796438821.460357,
-    "SPY": 1796438821.460357,
-    "QQQ": 1796439105.6627557,
-    "KORU": 1796438821.460357,
-    "SOXL": 1796438821.460357,
-    "SMH": 1796438821.460357,
-    "KSTR": 1796439105.6627557,
-    "TLT": 1796439105.6627557,
-    "SQQQ": 1796439105.6627557,
-    "GLD": 1796439105.6627557,
-    "IGV": 1796439105.6627557,
-    "SOXS": 1796439105.6627557,
-    "VIXY": 1796439105.6627557,
-    "NVDA": 1796439105.6627557,
-    "TSM": 1796439105.6627557,
-    "AMD": 1796439105.6627557,
-    "AVGO": 1796439105.6627557,
-    "AMAT": 1796439105.6627557,
-    "QCOM": 1796439105.6627557,
-    "MSFT": 1796438206.787924,
-    "GOOGL": 1796438206.787924,
-    "ASML": 1796439105.6627557,
-    "KOSPI": 1796439105.6627557,
-    "META": 1796438206.787924,
-    "AAPL": 1796438206.787924,
-    "AMZN": 1796438206.787924,
-    "PLTR": 1796438206.787924,
-    "CRWV": 1796438206.787924,
-    "NBIS": 1796438206.787924,
-    "NOW": 1796438206.787924,
-    "BE": 1796438206.787924,
-    "APLD": 1796438206.787924,
-    "VST": 1796438206.787924,
-    "COHR": 1796438206.787924,
-    "CRDO": 1796438206.787924,
-    "MRVL": 1796438206.787924,
-    "AXTI": 1796438206.787924,
-    "AAOI": 1796438206.787924,
-    "LITE": 1796438206.787924,
-    "GLW": 1796438206.787924,
-    "ASTS": 1796438821.460357,
-    "FN": 1796438206.787924,
-    "SPCX": 1796438821.460357,
-    "RKLB": 1796438821.460357,
-    "FLY": 1796438821.460357,
-    "LUNR": 1796438821.460357,
-    "NASA": 1796438875.992621,
-    "KO": 1796438875.992621,
-    "INTC": 1796438875.992621,
-    "AXP": 1796438875.992621,
-    "VRT": 1796439105.6627557,
-    "DELL": 1796438875.992621,
-    "CEG": 1796438875.992621,
-    "TSLA": 1796438875.992621,
-    "HPE": 1796438875.992621,
-    "OKLO": 1796439105.6627557,
-    "FPS": 1796439105.6627557,
-    "MU": 1796439105.6627557,
-    "SKHY": 1796439105.6627557,
-    "WDC": 1796438206.787924,
-    "STX": 1796438206.787924,
-    "MSTR": 1796438206.787924,
-    "SNDK": 1796438206.787924,
-    "CRWD": 1796438472.0654745,
-    "BTC-USD": 1796438472.0654745,
-    "COIN": 1796438472.0654745,
-    "LLY": 1796438472.0654745,
-    "ORCL": 1796438821.460357,
-    "MRNA": 1796438472.0654745,
-    "MCD": 1796438821.460357,
-    "NKE": 1796438821.460357,
-    "V": 1796438821.460357,
-    "JPM": 1796438821.460357,
-    "WMT": 1796438821.460357,
-    "XOM": 1796438821.460357,
-    "PEP": 1796438821.460357,
-    "CAT": 1796438821.460357,
-    "ANT": 1796439105.6627557,
-    "XAUUSD": 1796438821.460357,
-    "TQQQ": 1796438821.460357,
-    "SKHYNIX": 1796438821.460357,
-    "SAMSUNG": 1796438821.460357
+    "DIA": 1796440327.5772152,
+    "IWM": 1796440327.5772152,
+    "SOXX": 1796440327.5772152,
+    "SPY": 1796440327.5772152,
+    "QQQ": 1796440678.1865776,
+    "KORU": 1796440327.5772152,
+    "SOXL": 1796440327.5772152,
+    "SMH": 1796440327.5772152,
+    "KSTR": 1796440678.1865776,
+    "TLT": 1796440678.1865776,
+    "SQQQ": 1796440678.1865776,
+    "GLD": 1796440678.1865776,
+    "IGV": 1796440678.1865776,
+    "SOXS": 1796440678.1865776,
+    "VIXY": 1796440678.1865776,
+    "NVDA": 1796440678.1865776,
+    "TSM": 1796440678.1865776,
+    "AMD": 1796440678.1865776,
+    "AVGO": 1796440678.1865776,
+    "AMAT": 1796440678.1865776,
+    "QCOM": 1796440678.1865776,
+    "MSFT": 1796441309.5978017,
+    "GOOGL": 1796441309.5978017,
+    "ASML": 1796440678.1865776,
+    "KOSPI": 1796440678.1865776,
+    "META": 1796441309.5978017,
+    "AAPL": 1796441309.5978017,
+    "AMZN": 1796441309.5978017,
+    "PLTR": 1796441309.5978017,
+    "CRWV": 1796441309.5978017,
+    "NBIS": 1796441309.5978017,
+    "NOW": 1796441309.5978017,
+    "BE": 1796441309.5978017,
+    "APLD": 1796441309.5978017,
+    "VST": 1796441309.5978017,
+    "COHR": 1796441309.5978017,
+    "CRDO": 1796441309.5978017,
+    "MRVL": 1796441309.5978017,
+    "AXTI": 1796441309.5978017,
+    "AAOI": 1796441309.5978017,
+    "LITE": 1796441309.5978017,
+    "GLW": 1796441309.5978017,
+    "ASTS": 1796440327.5772152,
+    "FN": 1796441309.5978017,
+    "SPCX": 1796440327.5772152,
+    "RKLB": 1796440327.5772152,
+    "FLY": 1796440327.5772152,
+    "LUNR": 1796440327.5772152,
+    "NASA": 1796440408.902681,
+    "KO": 1796440408.902681,
+    "INTC": 1796440408.902681,
+    "AXP": 1796440408.902681,
+    "VRT": 1796440678.1865776,
+    "DELL": 1796440408.902681,
+    "CEG": 1796440408.902681,
+    "TSLA": 1796440408.902681,
+    "HPE": 1796440408.902681,
+    "OKLO": 1796440678.1865776,
+    "FPS": 1796440678.1865776,
+    "MU": 1796440678.1865776,
+    "SKHY": 1796440678.1865776,
+    "WDC": 1796441309.5978017,
+    "STX": 1796441309.5978017,
+    "MSTR": 1796441309.5978017,
+    "SNDK": 1796441309.5978017,
+    "CRWD": 1796441521.0822923,
+    "BTC-USD": 1796441521.0822923,
+    "COIN": 1796441521.0822923,
+    "LLY": 1796441521.0822923,
+    "ORCL": 1796440327.5772152,
+    "MRNA": 1796441521.0822923,
+    "MCD": 1796440327.5772152,
+    "NKE": 1796440327.5772152,
+    "V": 1796440327.5772152,
+    "JPM": 1796440327.5772152,
+    "WMT": 1796440327.5772152,
+    "XOM": 1796440327.5772152,
+    "PEP": 1796440327.5772152,
+    "CAT": 1796440327.5772152,
+    "ANT": 1796440678.1865776,
+    "XAUUSD": 1796440327.5772152,
+    "TQQQ": 1796440327.5772152,
+    "SKHYNIX": 1796440327.5772152,
+    "SAMSUNG": 1796440327.5772152
   },
   "opex_shield": {
     "date": "2026-12-04",
