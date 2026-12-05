@@ -8566,7 +8566,7 @@
     },
     "2026-12-05:SR_ANCHOR:BTC-USD:S1:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
-      "ts": 1796495518.677035
+      "ts": 1796506815.4668741
     },
     "2026-12-05:SR_ANCHOR:BTC-USD:S1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -8574,7 +8574,7 @@
     },
     "2026-12-05:SR_ANCHOR:BTC-USD:S1:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
-      "ts": 1796501902.8157222
+      "ts": 1796505507.9853861
     },
     "2026-12-04:DEFENSIVE_FLIGHT:red:+3.5": {
       "device": "PC",
@@ -8662,6 +8662,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796505137.9793673,
-  "updated_at": "2026-12-05T21:14:46.377341+00:00"
+  "last_heartbeat_ts": 1796507100.06142,
+  "updated_at": "2026-12-05T21:45:00.061469+00:00"
 }
