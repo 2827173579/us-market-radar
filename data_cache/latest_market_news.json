@@ -1,9 +1,35 @@
 {
-  "updated_at_ts": 1796454318.723,
-  "updated_at_et": "12-05 02:05 ET",
-  "updated_at_kst": "16:05 KST",
+  "updated_at_ts": 1796456185.381,
+  "updated_at_et": "12-05 02:36 ET",
+  "updated_at_kst": "16:36 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261205152520075800",
+      "title": "消息人士：沙特将1月份销往亚洲的“阿拉伯轻质原油”官方售价定为较阿曼/迪拜原油均价贴水8…",
+      "summary": "消息人士：沙特将1月份销往亚洲的“阿拉伯轻质原油”官方售价定为较阿曼/迪拜原油均价贴水8美元/桶。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796455520.0,
+      "time_et": "12-05 02:25 ET",
+      "time_bj": "15:25 BJ",
+      "time_kst": "16:25 KST",
+      "time_display": "02:25 ET / 15:25 BJ"
+    },
+    {
+      "id": "20261205151712385800",
+      "title": "黄金上方期权资金高度集中，突破与回撤博弈酝酿？——增强版同步发布！",
+      "summary": "黄金期权出现复杂情景。看涨期权在现价及上方迎来爆发式增仓，远端看跌期权也同步异动。但现价下方看涨资金布局相对薄弱，让潜在的突破行情多了一层不确定性。",
+      "keywords": [
+        "黄金"
+      ],
+      "pub_ts": 1796455032.0,
+      "time_et": "12-05 02:17 ET",
+      "time_bj": "15:17 BJ",
+      "time_kst": "16:17 KST",
+      "time_display": "02:17 ET / 15:17 BJ"
+    },
     {
       "id": "20261205124654391800",
       "title": "【美国当局警示AI威胁，谷歌与Mozilla拟淘汰主流加密标准P-256】 12月5日讯…",
@@ -333,32 +359,6 @@
       "time_bj": "23:47 BJ",
       "time_kst": "00:47 KST",
       "time_display": "10:47 ET / 23:47 BJ"
-    },
-    {
-      "id": "20261204234301581800",
-      "title": "美国白宫国家经济委员会主任哈塞特：美国11月非农就业报告并非令人困惑的数字。这就是充分就…",
-      "summary": "美国白宫国家经济委员会主任哈塞特：美国11月非农就业报告并非令人困惑的数字。这就是充分就业的样子。",
-      "keywords": [
-        "非农"
-      ],
-      "pub_ts": 1796398981.0,
-      "time_et": "12-04 10:43 ET",
-      "time_bj": "23:43 BJ",
-      "time_kst": "00:43 KST",
-      "time_display": "10:43 ET / 23:43 BJ"
-    },
-    {
-      "id": "20261204233746626800",
-      "title": "甲骨文(ORCL.N)股价下跌8.2%，跌至三年多来最低水平，最低报98.69美元。",
-      "summary": "甲骨文(ORCL.N)股价下跌8.2%，跌至三年多来最低水平，最低报98.69美元。",
-      "keywords": [
-        "甲骨文"
-      ],
-      "pub_ts": 1796398666.0,
-      "time_et": "12-04 10:37 ET",
-      "time_bj": "23:37 BJ",
-      "time_kst": "00:37 KST",
-      "time_display": "10:37 ET / 23:37 BJ"
     }
   ],
   "ticker_news": {
@@ -919,6 +919,13 @@
     ],
     "NVDA": [
       {
+        "title": "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up?",
+        "url": "https://www.fool.com/investing/2026/12/05/nvidia-stock-is-down-more-than-40-is-it-time-to-load-up/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 01:55 ET",
+        "pub_ts": 1796453702.0
+      },
+      {
         "title": "Jensen Huang Says He Communicates With Trump, Howard Lutnick As His Two Primary White House Contacts",
         "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-reveals-communicates-with-trump-howard-lutnick/cN5Ju9BR9sA?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -945,16 +952,16 @@
         "source": "Yahoo Finance",
         "time": "12-04 22:14 ET",
         "pub_ts": 1796440475.0
-      },
-      {
-        "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 21:58 ET",
-        "pub_ts": 1796439481.0
       }
     ],
     "TSM": [
+      {
+        "title": "Trump Admin Reportedly Insists TSMC’s Arizona Investment Is Now At $365B Despite Denial From Chipmaker",
+        "url": "https://stocktwits.com/news-articles/markets/equity/trump-insists-tsmc-arizona-investment-365b-despite-denial/cN5JvkHR9sr?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 02:22 ET",
+        "pub_ts": 1796455342.0
+      },
       {
         "title": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here’s the Better Buy.",
         "url": "https://www.fool.com/investing/2026/12/04/micron-vs-taiwan-semiconductor-the-capex-supercycle-is-big-enough-for-both-here-s-the-better-buy/?.tsrc=rss",
@@ -982,13 +989,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 17:07 ET",
         "pub_ts": 1796422055.0
-      },
-      {
-        "title": "Trump Says TSMC Has “Close to 100% of the Market.” Its $265 Billion U.S. Investment Has a Price",
-        "url": "https://www.tikr.com/blog/trump-says-tsmc-has-close-to-100-of-the-market-its-265-billion-u-s-investment-has-a-price?ref=yahoofinance&tlnk=yf-261204-gxc934gm&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 16:59 ET",
-        "pub_ts": 1796421558.0
       }
     ],
     "AMD": [
@@ -2399,6 +2399,13 @@
     ],
     "TSLA": [
       {
+        "title": "Elon Musk agrees Bitcoin can recover from crash",
+        "url": "https://www.thestreet.com/crypto/markets/elon-musk-agrees-bitcoin-can-recover-from-crash?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 01:28 ET",
+        "pub_ts": 1796452117.0
+      },
+      {
         "title": "Musk’s Terafab Could Need 100 EUV Machines. ASML Sees It as “Too Ambitious.” Here’s the Upside if It Isn’t",
         "url": "https://www.tikr.com/blog/musks-terafab-could-need-100-euv-machines-asml-sees-it-as-too-ambitious-heres-the-upside-if-it-isnt?ref=yahoofinance&tlnk=yf-261205-whp4fx3p&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2425,13 +2432,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 18:30 ET",
         "pub_ts": 1796427005.0
-      },
-      {
-        "title": "Elon Musk says AI and robot companies will be ‘bigger than the US economy’ — and Tesla shares 'will be worth a lot’",
-        "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-says-ai-robot-230000808.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 18:00 ET",
-        "pub_ts": 1796425200.0
       }
     ],
     "HPE": [
@@ -2806,6 +2806,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Bitcoin languishes below $45k as security fears shake institutional confidence",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-languishes-below-45k-security-071735856.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 02:17 ET",
+        "pub_ts": 1796455055.0
+      },
+      {
         "title": "Elon Musk agrees Bitcoin can recover from crash",
         "url": "https://www.thestreet.com/crypto/markets/elon-musk-agrees-bitcoin-can-recover-from-crash?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2832,13 +2839,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 22:16 ET",
         "pub_ts": 1796440592.0
-      },
-      {
-        "title": "TeraWulf (WULF) Investors Are Losing Appetite Over This Multi-Billion-Dollar Plan",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/terawulf-wulf-investors-losing-appetite-015838396.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 20:58 ET",
-        "pub_ts": 1796435918.0
       }
     ],
     "COIN": [
@@ -3102,13 +3102,6 @@
     ],
     "JPM": [
       {
-        "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
-        "url": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 10:17 ET",
-        "pub_ts": 1796397448.0
-      },
-      {
         "title": "JPMorgan Has Raised Its Dividend 57% While Keeping Its Payout Ratio Below One-Third",
         "url": "https://247wallst.com/investing/2026/12/04/jpmorgan-has-raised-its-dividend-57-while-keeping-its-payout-ratio-below-one-third/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3121,6 +3114,13 @@
         "source": "Yahoo Finance",
         "time": "12-04 12:18 ET",
         "pub_ts": 1796404680.0
+      },
+      {
+        "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
+        "url": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 10:17 ET",
+        "pub_ts": 1796397448.0
       },
       {
         "title": "Dimon Says JPMorgan Can Deploy Capital at “Very Attractive Returns.” Buybacks Just Fell to $664 Million",
@@ -3409,90 +3409,90 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796454318.7225451,
-    "IWM": 1796454318.7225451,
-    "SOXX": 1796454318.7225451,
-    "SPY": 1796454318.7225451,
-    "QQQ": 1796453068.1834369,
-    "KORU": 1796454318.7225451,
-    "SOXL": 1796454318.7225451,
-    "SMH": 1796454318.7225451,
-    "KSTR": 1796453068.1834369,
-    "TLT": 1796453068.1834369,
-    "SQQQ": 1796453068.1834369,
-    "GLD": 1796453068.1834369,
-    "IGV": 1796453068.1834369,
-    "SOXS": 1796453068.1834369,
-    "VIXY": 1796453068.1834369,
-    "NVDA": 1796453068.1834369,
-    "TSM": 1796453068.1834369,
-    "AMD": 1796453068.1834369,
-    "AVGO": 1796453068.1834369,
-    "AMAT": 1796453068.1834369,
-    "QCOM": 1796453068.1834369,
-    "MSFT": 1796453692.0681343,
-    "GOOGL": 1796453692.0681343,
-    "ASML": 1796453068.1834369,
-    "KOSPI": 1796453068.1834369,
-    "META": 1796453692.0681343,
-    "AAPL": 1796453692.0681343,
-    "AMZN": 1796453692.0681343,
-    "PLTR": 1796453692.0681343,
-    "CRWV": 1796453692.0681343,
-    "NBIS": 1796453692.0681343,
-    "NOW": 1796453692.0681343,
-    "BE": 1796453692.0681343,
-    "APLD": 1796453692.0681343,
-    "VST": 1796453692.0681343,
-    "COHR": 1796453692.0681343,
-    "CRDO": 1796453692.0681343,
-    "MRVL": 1796453692.0681343,
-    "AXTI": 1796453692.0681343,
-    "AAOI": 1796453692.0681343,
-    "LITE": 1796453692.0681343,
-    "GLW": 1796453692.0681343,
-    "ASTS": 1796454318.7225451,
-    "FN": 1796453692.0681343,
-    "SPCX": 1796454318.7225451,
-    "RKLB": 1796454318.7225451,
-    "FLY": 1796454318.7225451,
-    "LUNR": 1796454318.7225451,
-    "NASA": 1796454318.7225451,
-    "KO": 1796454318.7225451,
-    "INTC": 1796452781.6821194,
-    "AXP": 1796452781.6821194,
-    "VRT": 1796453068.1834369,
-    "DELL": 1796452781.6821194,
-    "CEG": 1796452781.6821194,
-    "TSLA": 1796452781.6821194,
-    "HPE": 1796452781.6821194,
-    "OKLO": 1796453068.1834369,
-    "FPS": 1796453068.1834369,
-    "MU": 1796453068.1834369,
-    "SKHY": 1796453068.1834369,
-    "WDC": 1796453692.0681343,
-    "STX": 1796453692.0681343,
-    "MSTR": 1796453692.0681343,
-    "SNDK": 1796453692.0681343,
-    "CRWD": 1796453964.3831189,
-    "BTC-USD": 1796453964.3831189,
-    "COIN": 1796453964.3831189,
-    "LLY": 1796453964.3831189,
-    "ORCL": 1796454318.7225451,
-    "MRNA": 1796453964.3831189,
-    "MCD": 1796454318.7225451,
-    "NKE": 1796454318.7225451,
-    "V": 1796454318.7225451,
-    "JPM": 1796454318.7225451,
-    "WMT": 1796454318.7225451,
-    "XOM": 1796454318.7225451,
-    "PEP": 1796454318.7225451,
-    "CAT": 1796452781.6821194,
-    "ANT": 1796453068.1834369,
-    "XAUUSD": 1796452781.6821194,
-    "TQQQ": 1796454318.7225451,
-    "SKHYNIX": 1796454318.7225451,
-    "SAMSUNG": 1796454318.7225451
+    "DIA": 1796455825.4783611,
+    "IWM": 1796455825.4783611,
+    "SOXX": 1796455825.4783611,
+    "SPY": 1796455825.4783611,
+    "QQQ": 1796456185.3814332,
+    "KORU": 1796455825.4783611,
+    "SOXL": 1796455825.4783611,
+    "SMH": 1796455825.4783611,
+    "KSTR": 1796456185.3814332,
+    "TLT": 1796456185.3814332,
+    "SQQQ": 1796456185.3814332,
+    "GLD": 1796456185.3814332,
+    "IGV": 1796456185.3814332,
+    "SOXS": 1796456185.3814332,
+    "VIXY": 1796456185.3814332,
+    "NVDA": 1796456185.3814332,
+    "TSM": 1796456185.3814332,
+    "AMD": 1796456185.3814332,
+    "AVGO": 1796456185.3814332,
+    "AMAT": 1796456185.3814332,
+    "QCOM": 1796456185.3814332,
+    "MSFT": 1796455198.4582205,
+    "GOOGL": 1796455198.4582205,
+    "ASML": 1796456185.3814332,
+    "KOSPI": 1796456185.3814332,
+    "META": 1796455198.4582205,
+    "AAPL": 1796455198.4582205,
+    "AMZN": 1796455198.4582205,
+    "PLTR": 1796455198.4582205,
+    "CRWV": 1796455198.4582205,
+    "NBIS": 1796455198.4582205,
+    "NOW": 1796455198.4582205,
+    "BE": 1796455198.4582205,
+    "APLD": 1796455198.4582205,
+    "VST": 1796455198.4582205,
+    "COHR": 1796455198.4582205,
+    "CRDO": 1796455198.4582205,
+    "MRVL": 1796455198.4582205,
+    "AXTI": 1796455198.4582205,
+    "AAOI": 1796455198.4582205,
+    "LITE": 1796455198.4582205,
+    "GLW": 1796455198.4582205,
+    "ASTS": 1796455825.4783611,
+    "FN": 1796455198.4582205,
+    "SPCX": 1796455825.4783611,
+    "RKLB": 1796455825.4783611,
+    "FLY": 1796455825.4783611,
+    "LUNR": 1796455825.4783611,
+    "NASA": 1796455825.4783611,
+    "KO": 1796455825.4783611,
+    "INTC": 1796455871.8640122,
+    "AXP": 1796455871.8640122,
+    "VRT": 1796456185.3814332,
+    "DELL": 1796455871.8640122,
+    "CEG": 1796455871.8640122,
+    "TSLA": 1796455871.8640122,
+    "HPE": 1796455871.8640122,
+    "OKLO": 1796456185.3814332,
+    "FPS": 1796456185.3814332,
+    "MU": 1796456185.3814332,
+    "SKHY": 1796456185.3814332,
+    "WDC": 1796455198.4582205,
+    "STX": 1796455198.4582205,
+    "MSTR": 1796455198.4582205,
+    "SNDK": 1796455198.4582205,
+    "CRWD": 1796455514.0692227,
+    "BTC-USD": 1796455514.0692227,
+    "COIN": 1796455514.0692227,
+    "LLY": 1796455514.0692227,
+    "ORCL": 1796455825.4783611,
+    "MRNA": 1796455514.0692227,
+    "MCD": 1796455825.4783611,
+    "NKE": 1796455825.4783611,
+    "V": 1796455825.4783611,
+    "JPM": 1796455825.4783611,
+    "WMT": 1796455825.4783611,
+    "XOM": 1796455825.4783611,
+    "PEP": 1796455825.4783611,
+    "CAT": 1796455871.8640122,
+    "ANT": 1796456185.3814332,
+    "XAUUSD": 1796455871.8640122,
+    "TQQQ": 1796455825.4783611,
+    "SKHYNIX": 1796455825.4783611,
+    "SAMSUNG": 1796455825.4783611
   },
   "opex_shield": {
     "date": "2026-12-05",
@@ -3511,7 +3511,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (23:46 ET / 12:46 BJ) [人工智能] [AI] [谷歌]：【美国当局警示AI威胁，谷歌与Mozilla拟淘汰主流加密标准P-256】 12月5日讯，网页浏览器开发商谷歌和火狐母公司Mozilla于周五宣布，正着手弃用一项广泛使用的加密标准。此前，美",
+    "detail": "⚡ 最新核心快讯 (02:25 ET / 15:25 BJ) [原油]：消息人士：沙特将1月份销往亚洲的“阿拉伯轻质原油”官方售价定为较阿曼/迪拜原油均价贴水8美元/桶。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
