@@ -886,6 +886,19 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
     # 美股盘前 (07:00-09:30 ET) / 盘后 (16:00-18:30 ET) 黄金活跃窗（仅开放精选 8 标的 S/R 提醒，严禁推蓝带）
     ext_sr_window = "" if us_open else _get_us_ext_sr_window(cur_et, session_code=session_code)
 
+    # 美股 23/5 维护期静默护盾（20:00-21:00 ET 清算维护 & 03:55-04:00 ET 交接缓冲）：
+    # 暂停所有美股盘口/保护告警，纯加密 BTC-USD / 24H 商品 / 韩股 KRX 均不受影响！
+    us_mute_reason = ""
+    try:
+        import us_session_23x5 as _u235_cbs
+        _us_muted, _us_mute_reason = _u235_cbs.is_us_alert_muted_now(cur_et)
+        if _us_muted:
+            us_open = False
+            ext_sr_window = ""
+            us_mute_reason = _us_mute_reason
+    except Exception:
+        pass
+
     # 预先构建输入标的集合，确保仅对实际携带数据的 24H / 延展标的放行（兼容纯美股单测门控）
     pre_by_tk = intraday_forecasts.get("by_ticker") if (isinstance(intraday_forecasts, dict) and isinstance(intraday_forecasts.get("by_ticker"), dict)) else {}
     pre_quote_keys: set = set()
@@ -928,7 +941,9 @@ def _dispatch_qqq_soxx_band_alerts_unlocked(
     active_sr_tickers = tuple(tk for tk in eff_sr_tickers if _is_ticker_active_now(tk, for_sr=True))
 
     if not active_band_tickers and not active_sr_tickers:
-        if cur_et.weekday() >= 5 and cur_kst.weekday() >= 5:
+        if us_mute_reason:
+            res["blocked_reason"] = us_mute_reason
+        elif cur_et.weekday() >= 5 and cur_kst.weekday() >= 5:
             res["blocked_reason"] = "WEEKEND"
         elif session_code is not None and str(session_code).upper() != "REGULAR":
             res["blocked_reason"] = f"SESSION_{str(session_code).upper()}"

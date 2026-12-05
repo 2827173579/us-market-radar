@@ -64,9 +64,11 @@ class TestMarkDistillLogger(unittest.TestCase):
         # 周五美东 10:15 ET -> 归属周五 2026-12-04
         fri_rth = datetime(2026, 12, 4, 10, 15, tzinfo=ET_TZ).timestamp()
         self.assertEqual(mdl.resolve_trade_date_et(fri_rth), "2026-12-04")
-        # 周五美东 16:30 ET 收盘后 -> 归属下周一 2026-12-07
+        # 周五美东 16:30 ET 盘后（未到周日 21:00 ET 开盘前）-> 仍归属周五 2026-12-04；周日 21:00 ET 正式切入周一 2026-12-07
         fri_post = datetime(2026, 12, 4, 16, 30, tzinfo=ET_TZ).timestamp()
-        self.assertEqual(mdl.resolve_trade_date_et(fri_post), "2026-12-07")
+        self.assertEqual(mdl.resolve_trade_date_et(fri_post), "2026-12-04")
+        sun_open = datetime(2026, 12, 6, 21, 0, tzinfo=ET_TZ).timestamp()
+        self.assertEqual(mdl.resolve_trade_date_et(sun_open), "2026-12-07")
 
     def test_t0_feature_freeze_zero_future_leakage_and_anchor_geometry(self):
         bars = _make_daily_bars(65, base_px=240.0, include_future_date="2026-12-04")

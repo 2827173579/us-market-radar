@@ -1765,11 +1765,15 @@ def build_mark_embed_dict(
     session_code = str(lq.get("session") or snap_doc.get("session_code") or "REGULAR").upper()
 
     sess_cn_map = {
-        "REGULAR": "盘中现价",
-        "PRE_MARKET": "盘前薄盘",
-        "POST_MARKET": "盘后薄盘",
-        "OVERNIGHT": "夜盘薄盘",
+        "REGULAR": "常规盘",
+        "PRE_MARKET": "盘前",
+        "POST_MARKET": "盘后",
+        "AFTER_HOURS": "盘后",
+        "OVERNIGHT": "官方夜盘 23/5",
+        "OVERNIGHT_23X5": "官方夜盘 23/5",
+        "MAINTENANCE_PAUSE": "维护休市",
         "WEEKEND": "休市参考",
+        "WEEKEND_CLOSED": "休市参考",
         "HOLIDAY": "休市参考",
     }
     sess_lbl = sess_cn_map.get(session_code, "实时价")

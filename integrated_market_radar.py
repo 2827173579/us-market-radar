@@ -1139,13 +1139,20 @@ def now_et_str(fmt="%Y-%m-%d %H:%M:%S"):
 
 def get_us_market_session(now_et=None):
     """
-    判断美东时间 (America/New_York) 交易时段（统一对接 us_market_calendar，支持半日市 13:00 ET 收盘 / 17:00 ET 盘后结束）：
-    - 周末休市 (WEEKEND): 周五盘后结束后 (常规 20:00 / 半日市 17:00) ~ 周日 20:00 ET 夜盘开启前
-    - 美股夜盘 (OVERNIGHT, Blue Ocean ATS): 其余 24/5 夜间时段
-    - 盘前交易 (PRE_MARKET): 周一至周五 04:00 ~ 09:30 ET
-    - 常规盘中 (REGULAR): 周一至周五 09:30 ~ close_min (常规 16:00 / 半日市 13:00 ET)
-    - 盘后交易 (POST_MARKET): 周一至周五 close_min ~ ah_end_min (常规 20:00 / 半日市 17:00 ET)
+    判断美东时间 (America/New_York) 交易时段（统一对接 us_session_23x5 + us_market_calendar）：
+    - 维护休市 (MAINTENANCE_PAUSE): 周一至周四 20:00 ~ 21:00 ET（每日 1 小时清算维护停盘）
+    - 官方夜盘 23/5 (OVERNIGHT_23X5): 周日至周四 21:00 ~ 04:00 ET
+    - 盘前交易 (PRE_MARKET): 交易日 04:00 ~ 09:30 ET
+    - 常规盘中 (REGULAR): 交易日 09:30 ~ close_min (常规 16:00 / 半日市 13:00 ET)
+    - 盘后交易 (POST_MARKET): 交易日 close_min ~ ah_end_min (常规 20:00 / 半日市 17:00 ET)
+    - 周末/节假日休市 (WEEKEND / HOLIDAY): 周五盘后结束后 ~ 周日 21:00 ET 及法定节假日
     """
+    try:
+        import us_session_23x5 as _u235
+        _info = _u235.get_us_session_23x5_info(now_et)
+        return _info["legacy_session_code"], _info["badge_cn"]
+    except Exception:
+        pass
     try:
         import us_market_calendar as _umc
         return _umc.classify_us_market_session(now_et, post_market_code="POST_MARKET")
@@ -1256,12 +1263,16 @@ def fetch_intraday_5m_and_ext_data(tickers):
                 elif _today_close_min <= _d < _today_ah_end_min:
                     _ext_mask = (ny_idx.date == _today) & (ny_hr >= _today_close_hr) & (ny_hr < _today_ah_end_hr)
                     _price_kind = "postmarket"
-                elif _d >= _today_ah_end_min or _d < 4 * 60:
-                    _ext_mask = (ny_idx.date == _today) & (ny_hr >= _today_ah_end_hr) if _d >= _today_ah_end_min else (ny_idx.date == _today) & (ny_hr < 4.0)
+                elif _d >= 21 * 60 or _d < 4 * 60:
+                    _ext_mask = (ny_idx.date == _today) & (ny_hr >= 21.0) if _d >= 21 * 60 else (ny_idx.date == _today) & (ny_hr < 4.0)
                     _price_kind = "overnight"
                     if not bool(np.any(_ext_mask)):
                         _ext_mask = (ny_idx.date == last_date) & (ny_hr >= _last_close_hr) & (ny_hr < _last_ah_end_hr)
                         _price_kind = "postmarket"
+                elif _d >= _today_ah_end_min:
+                    # 20:00-21:00 ET 维护休市窗：沿用当日盘后最新 bar，不混入夜盘
+                    _ext_mask = (ny_idx.date == last_date) & (ny_hr >= _last_close_hr) & (ny_hr < _last_ah_end_hr)
+                    _price_kind = "postmarket"
                 ext_price = 0.0
                 ext_time = ""
                 if _ext_mask is not None and bool(np.any(_ext_mask)):
@@ -1284,8 +1295,29 @@ def fetch_intraday_5m_and_ext_data(tickers):
 
                 pmh_val = 0.0
                 pml_val = 0.0
+                onh_val = 0.0
+                onl_val = 0.0
+                on_vol_val = 0.0
                 _in_premarket_now = (4 * 60 <= _d < 9 * 60 + 30)
                 pm_target_date = _today if _in_premarket_now else last_date
+                # 官方夜盘 23/5 严格隔离：仅取前自然日 21:00-24:00 ET 与目标交易日 00:00-04:00 ET（无夜盘 bar 时优雅为空）
+                try:
+                    _on_trade_d = pm_target_date
+                    if _d >= 21 * 60:
+                        _on_trade_d = _today + timedelta(days=1)
+                    elif _d < 4 * 60:
+                        _on_trade_d = _today
+                    _on_prev_d = _on_trade_d - timedelta(days=1)
+                    on_mask = ((ny_idx.date == _on_prev_d) & (ny_hr >= 21.0)) | ((ny_idx.date == _on_trade_d) & (ny_hr < 4.0))
+                    if on_mask.any():
+                        onh_val = float(h[on_mask].max())
+                        onl_val = float(l[on_mask].min())
+                        on_vol_val = float(v[on_mask].sum())
+                except Exception:
+                    onh_val = 0.0
+                    onl_val = 0.0
+                    on_vol_val = 0.0
+                # 盘前高低点严格仅取 04:00-09:30 ET，杜绝夜盘插针污染 PMH/PML
                 pm_mask = (ny_idx.date == pm_target_date) & (ny_hr >= 4.0) & (ny_hr < 9.5)
                 if pm_mask.any():
                     pmh_val = float(h[pm_mask].max())
@@ -1359,6 +1391,9 @@ def fetch_intraday_5m_and_ext_data(tickers):
                     _price_kind = "krx_regular"
                     pmh_val = 0.0
                     pml_val = 0.0
+                    onh_val = 0.0
+                    onl_val = 0.0
+                    on_vol_val = 0.0
                     try:
                         from zoneinfo import ZoneInfo as _ZiKrx
                         _kst_tz = _ZiKrx("Asia/Seoul")
@@ -1544,6 +1579,9 @@ def fetch_intraday_5m_and_ext_data(tickers):
                     "rth_date": rth_date,
                     "pmh": round(pmh_val, 2) if pmh_val > 0 else 0.0,
                     "pml": round(pml_val, 2) if pml_val > 0 else 0.0,
+                    "onh": round(onh_val, 2) if onh_val > 0 else None,
+                    "onl": round(onl_val, 2) if onl_val > 0 else None,
+                    "overnight_vol": round(on_vol_val, 2) if onh_val > 0 else 0.0,
                     "pm_date": pm_date_str,
                     "price_kind": _price_kind,
                     "rth_5m_series": rth_5m_series,
@@ -6556,12 +6594,26 @@ def build_latest_radar_snapshot(
         "REGULAR": "常规盘中",
         "PRE_MARKET": "盘前交易",
         "POST_MARKET": "盘后交易",
-        "OVERNIGHT": "美股夜盘",
+        "AFTER_HOURS": "盘后交易",
+        "OVERNIGHT": "官方夜盘 23/5",
+        "OVERNIGHT_23X5": "官方夜盘 23/5",
+        "MAINTENANCE_PAUSE": "维护休市",
         "HOLIDAY": "节假日休市",
         "WEEKEND": "周末休市",
+        "WEEKEND_CLOSED": "周末休市",
     }
     sess_name_clean = str(session_name or "").strip() or sess_name_map.get(sess, sess)
     cur_et_dt = _coerce_et_datetime_for_snapshot(now_et=now_et, now_str=now_str)
+    try:
+        import us_session_23x5 as _u235_snap
+        _session_23x5_out = _u235_snap.get_us_session_23x5_info(cur_et_dt)
+    except Exception:
+        _session_23x5_out = {
+            "state": sess,
+            "badge_cn": sess_name_clean,
+            "is_handover_buffer": False,
+            "is_us_alert_muted": False,
+        }
     updated_at_et = str(now_str or cur_et_dt.strftime("%Y-%m-%d %H:%M:%S"))
     wi = weather_info if isinstance(weather_info, dict) else {}
 
@@ -6964,6 +7016,8 @@ def build_latest_radar_snapshot(
             "badge": str(div_obj.get("badge") or ip_entry.get("status_message") or ""),
             "pmh": _snap_opt_float(ip_entry.get("pmh"), 2),
             "pml": _snap_opt_float(ip_entry.get("pml"), 2),
+            "onh": _snap_opt_float(src.get("onh") if src.get("onh") is not None else ip_entry.get("onh"), 2),
+            "onl": _snap_opt_float(src.get("onl") if src.get("onl") is not None else ip_entry.get("onl"), 2),
             "p25": slot_p25,
             "p50": slot_p50,
             "p75": slot_p75,
@@ -7153,6 +7207,7 @@ def build_latest_radar_snapshot(
         "updated_at_utc": datetime.now(timezone.utc).isoformat(),
         "session_code": sess,
         "session_name": sess_name_clean,
+        "session_23x5": _session_23x5_out,
         "market_regime": str(wi.get("market_regime") or ai_doc.get("market_regime") or "NEUTRAL_CHOP"),
         "market_regime_cn": str(wi.get("market_regime_cn") or ai_doc.get("market_regime_cn") or ""),
         "weather": str(wi.get("weather") or "阴天防守"),
@@ -9756,9 +9811,16 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
                 continue
             _anc = _sr_anchors_map.get(_dtk) if isinstance(_sr_anchors_map, dict) else {}
             _id5 = intraday_map.get(_dtk) if isinstance(intraday_map, dict) else {}
+            if isinstance(_id5, dict):
+                if _id5.get("onh") is not None:
+                    _dit["onh"] = _id5.get("onh")
+                if _id5.get("onl") is not None:
+                    _dit["onl"] = _id5.get("onl")
+                if _id5.get("overnight_vol"):
+                    _dit["overnight_vol"] = _id5.get("overnight_vol")
             _px_d = (
                 (_id5 or {}).get("ext_price")
-                if (session_code in ("PRE_MARKET", "POST_MARKET", "OVERNIGHT") and (_id5 or {}).get("ext_price"))
+                if (session_code in ("PRE_MARKET", "POST_MARKET", "AFTER_HOURS", "OVERNIGHT", "OVERNIGHT_23X5", "MAINTENANCE_PAUSE") and (_id5 or {}).get("ext_price"))
                 else (_dit.get("active_price") or _dit.get("last") or _dit.get("price"))
             )
             _pdl_val = None

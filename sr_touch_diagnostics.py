@@ -469,13 +469,17 @@ def diagnose_sr_touch(
     # 3. 盘后/夜盘薄盘参考校验（严禁把薄盘波动当成机构实锤破位）
     sess_u = str(session_code or "REGULAR").strip().upper()
     after_hours_note = ""
-    if sess_u in ("PRE_MARKET", "POST_MARKET", "OVERNIGHT") and tk_u not in CRYPTO_24H_TICKERS and not is_pts:
+    if sess_u in ("PRE_MARKET", "POST_MARKET", "AFTER_HOURS", "OVERNIGHT", "OVERNIGHT_23X5", "MAINTENANCE_PAUSE") and tk_u not in CRYPTO_24H_TICKERS and not is_pts:
         ext_px_f = _sf(ext_price)
         sp_f = _sf(spread_bps)
         if ext_px_f and ext_px_f > 0 and s1_f > 0:
             diff_s1 = (ext_px_f - s1_f) / s1_f * 100.0
             if abs(diff_s1) <= (3.0 if is_3x else 1.5):
-                sess_cn = "盘前" if sess_u == "PRE_MARKET" else ("盘后" if sess_u == "POST_MARKET" else "夜盘")
+                sess_cn = (
+                    "盘前" if sess_u == "PRE_MARKET"
+                    else ("盘后" if sess_u in ("POST_MARKET", "AFTER_HOURS")
+                          else ("维护停盘" if sess_u == "MAINTENANCE_PAUSE" else "夜盘"))
+                )
                 status_cn = f"站稳S1 ({diff_s1:+.1f}%)" if ext_px_f >= s1_f else f"暂破S1 ({diff_s1:+.1f}%)"
                 sp_tag = ""
                 if sp_f is not None and sp_f >= 0:

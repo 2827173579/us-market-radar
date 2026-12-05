@@ -300,17 +300,27 @@ def fetch_yahoo_out_of_pool_quote(ticker: str, timeout: float = 6.0) -> Optional
         return None
 
 
+_CRYPTO_TICKERS = frozenset({"BTC-USD", "ETH-USD", "SOL-USD", "BTCUSDT", "ETHUSDT", "SOLUSDT"})
+
+
+def _is_crypto_ticker(ticker: str) -> bool:
+    tk = str(ticker or "").strip().upper()
+    return tk in _CRYPTO_TICKERS or tk.endswith("-USD") or tk.endswith("USDT")
+
+
 def _session_price_label(session_code: str, used_ext: bool) -> str:
     sc = str(session_code or "").upper()
     if sc == "REGULAR" and not used_ext:
-        return "盘中现价"
+        return "常规盘"
     if sc == "PRE_MARKET":
-        return "盘前薄盘"
-    if sc == "POST_MARKET":
-        return "盘后薄盘"
-    if sc == "OVERNIGHT":
-        return "夜盘薄盘"
-    if sc in ("WEEKEND", "HOLIDAY"):
+        return "盘前"
+    if sc in ("POST_MARKET", "AFTER_HOURS"):
+        return "盘后"
+    if sc in ("OVERNIGHT", "OVERNIGHT_23X5"):
+        return "官方夜盘 23/5"
+    if sc == "MAINTENANCE_PAUSE":
+        return "维护休市"
+    if sc in ("WEEKEND", "WEEKEND_CLOSED", "HOLIDAY"):
         return "休市参考"
     return "盘外薄盘" if used_ext else "现价"
 
@@ -594,6 +604,55 @@ def merge_watchlist_entries(
     }
 
 
+def reset_extended_buy_locks_at_rth_open(
+    state: Dict[str, Any],
+    now_ts: Optional[float] = None,
+    session_override: Optional[str] = None,
+) -> List[str]:
+    """
+    09:30 ET 开盘重置护栏：
+    进入美股常规盘 (REGULAR) 时，自动重置仅在官方夜盘 23/5 或盘前薄盘触发过的买入提醒锁，
+    避免盘外插针提前消耗常规盘正式买入提醒（每个交易日每只标的最多重置一次）。
+    """
+    items = state.get("items") or {}
+    if not items:
+        return []
+    now_t = float(now_ts if now_ts is not None else time.time())
+    dt_et = datetime.fromtimestamp(now_t, tz=ET_TZ)
+    try:
+        import us_session_23x5 as _u235
+        sinfo = _u235.get_us_session_23x5_info(dt_et)
+        cur_state = str(session_override or sinfo["state"]).upper()
+        trade_date_et = sinfo["trade_date_et"]
+    except Exception:
+        cur_state = str(session_override or ("REGULAR" if (9 * 60 + 30 <= dt_et.hour * 60 + dt_et.minute < 16 * 60) else "OVERNIGHT_23X5")).upper()
+        trade_date_et = dt_et.strftime("%Y-%m-%d")
+
+    if cur_state != "REGULAR":
+        return []
+
+    reset_tks: List[str] = []
+    for tk, w in items.items():
+        if not isinstance(w, dict) or _is_crypto_ticker(tk):
+            continue
+        if not w.get("buy_triggered"):
+            continue
+        if w.get("sell_triggered") or w.get("stop_triggered"):
+            continue
+        if w.get("rth_buy_reset_date") == trade_date_et:
+            continue
+        trig_sess = str(w.get("buy_triggered_session") or "").upper()
+        if trig_sess in ("OVERNIGHT_23X5", "OVERNIGHT", "PRE_MARKET"):
+            w["buy_triggered"] = False
+            w["sell_armed"] = False
+            w["rth_buy_reset_date"] = trade_date_et
+            w["buy_triggered_session"] = ""
+            reset_tks.append(tk)
+    if reset_tks:
+        state["_ext_price_dirty"] = True
+    return reset_tks
+
+
 def evaluate_watch_triggers(
     state: Dict[str, Any],
     live_quotes: Dict[str, Any],
@@ -602,16 +661,40 @@ def evaluate_watch_triggers(
     ext_fetcher=fetch_yahoo_out_of_pool_quote,
 ) -> List[Dict[str, Any]]:
     """
-    24H 全天候检查所有盯盘标的，返回本轮触发的告警列表，并原地更新 state 去重标记。
+    24H 全天候检查所有盯盘标的，返回本轮触发的告警列表，并原地更新 state 去重标记：
+      - 维护期 (20:00-21:00 ET) 与交接缓冲 (03:55-04:00 ET) 自动静默美股告警（纯加密 BTC 不受影响）；
+      - 09:30 ET 进入常规盘时自动重置仅在夜盘/盘前薄盘触发过的买入提醒锁。
     """
     items = state.get("items") or {}
     if not items:
         return []
     now_t = float(now_ts if now_ts is not None else time.time())
+    dt_et = datetime.fromtimestamp(now_t, tz=ET_TZ)
+
+    us_muted = False
+    us_trade_date_et = dt_et.strftime("%Y-%m-%d")
+    clock_state = None
+    try:
+        import us_session_23x5 as _u235
+        sinfo = _u235.get_us_session_23x5_info(dt_et)
+        us_muted = bool(sinfo.get("is_us_alert_muted", False))
+        us_trade_date_et = str(sinfo.get("trade_date_et") or us_trade_date_et)
+        clock_state = str(sinfo.get("state") or "")
+    except Exception:
+        pass
+
+    # 若外部行情文件未指定时段，按时钟状态兜底；进入 REGULAR 自动执行 09:30 ET 盘外买入锁重置
+    lq_sess = str((live_quotes.get("session") if isinstance(live_quotes, dict) else "") or "").upper()
+    eff_rth_state = "REGULAR" if (lq_sess == "REGULAR" or clock_state == "REGULAR") else (lq_sess or clock_state)
+    reset_extended_buy_locks_at_rth_open(state, now_ts=now_t, session_override=eff_rth_state)
+
     alerts: List[Dict[str, Any]] = []
 
     for tk, w in items.items():
         if not isinstance(w, dict):
+            continue
+        # 维护停盘 (20:00-21:00 ET) 与交接缓冲 (03:55-04:00 ET) 暂停美股告警，纯加密不受影响
+        if us_muted and not _is_crypto_ticker(tk):
             continue
         pinfo = resolve_live_price_for_ticker(tk, live_quotes, snapshot, ext_fetcher=ext_fetcher)
         if not pinfo:
@@ -642,6 +725,8 @@ def evaluate_watch_triggers(
             if also_below_buy:
                 w["buy_triggered"] = True
                 w["buy_triggered_ts"] = now_t
+                w["buy_triggered_session"] = str(pinfo.get("session_code") or clock_state or "REGULAR").upper()
+                w["buy_triggered_trade_date"] = us_trade_date_et
             alerts.append({
                 "type": "STOP",
                 "ticker": tk,
@@ -657,6 +742,8 @@ def evaluate_watch_triggers(
         if buy_p is not None and not w.get("buy_triggered", False) and px <= buy_p:
             w["buy_triggered"] = True
             w["buy_triggered_ts"] = now_t
+            w["buy_triggered_session"] = str(pinfo.get("session_code") or clock_state or "REGULAR").upper()
+            w["buy_triggered_trade_date"] = us_trade_date_et
             w["sell_armed"] = True  # 触发买点后必然武装正T卖点
             alerts.append({
                 "type": "BUY",
@@ -769,7 +856,7 @@ def build_trigger_embed(alert: Dict[str, Any]) -> Dict[str, Any]:
     now_kst = datetime.now(KST_TZ).strftime("%m-%d %H:%M KST")
 
     if atype == "BUY":
-        title = f"🟢 【{tk}】触发 Mark 买入点位 ({_fmt_px(w.get('buy'))})"
+        title = f"🟢 【{tk}】触发 Mark 买入点位 ({_fmt_px(w.get('buy'))}) · {px_lbl}"
         color = 0x10B981
         target_line = (
             f"**{px_lbl}**：`{_fmt_px(px)}` (≤ 买点 `{_fmt_px(w.get('buy'))}`)\n"
@@ -777,7 +864,7 @@ def build_trigger_embed(alert: Dict[str, Any]) -> Dict[str, Any]:
         )
     elif atype == "SELL":
         sub = "正T止盈到位" if alert.get("had_buy_trigger") else "触发卖出点位 · 底仓参考"
-        title = f"🟣 【{tk}】{sub} ({_fmt_px(w.get('sell'))})"
+        title = f"🟣 【{tk}】{sub} ({_fmt_px(w.get('sell'))}) · {px_lbl}"
         color = 0xA855F7
         target_line = (
             f"**{px_lbl}**：`{_fmt_px(px)}` (≥ 卖点 `{_fmt_px(w.get('sell'))}`)\n"
@@ -785,7 +872,7 @@ def build_trigger_embed(alert: Dict[str, Any]) -> Dict[str, Any]:
         )
     else:
         extra = "（已同步跌穿买点）" if alert.get("also_below_buy") else ""
-        title = f"🔴 【{tk}】触发 Mark 止损点位 ({_fmt_px(w.get('stop'))}){extra}"
+        title = f"🔴 【{tk}】触发 Mark 止损点位 ({_fmt_px(w.get('stop'))}){extra} · {px_lbl}"
         color = 0xEF4444
         target_line = (
             f"**{px_lbl}**：`{_fmt_px(px)}` (≤ 止损 `{_fmt_px(w.get('stop'))}`)\n"

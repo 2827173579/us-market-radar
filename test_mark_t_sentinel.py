@@ -137,7 +137,7 @@ class TestMarkTSentinel(unittest.TestCase):
         cohr_alert = [a for a in alerts_1 if a["ticker"] == "COHR"][0]
         self.assertIn("猎杀区(S2", cohr_alert["quant_summary"])
         self.assertIn("暴雨空仓", cohr_alert["quant_summary"])
-        self.assertIn("夜盘薄盘", cohr_alert["quant_summary"])
+        self.assertIn("官方夜盘 23/5", cohr_alert["quant_summary"])
         aehr_alert = [a for a in alerts_1 if a["ticker"] == "AEHR"][0]
         self.assertIn("池外标的", aehr_alert["quant_summary"])
 

@@ -49,21 +49,23 @@ def _sf(val: Any) -> Optional[float]:
 
 def resolve_trade_date_et(now_ts: Optional[float] = None) -> str:
     """
-    解析点位归属的美股交易日 (YYYY-MM-DD, ET)：
-      - 周一至周五 < 16:00 ET -> 当天；
-      - 周一至周四 >= 16:00 ET（盘后/夜盘发次日正T计划）-> 次日；
-      - 周五 >= 16:00 ET / 周六 / 周日 -> 下周一。
+    统一对齐美股 23/5 交易日归属函数 (`us_session_23x5.resolve_us_trade_date_et`)：
+      - 21:00 ET 起正式切入下一个美股交易日（例如周日 21:00 ET 归属周一，周四 22:35 ET 归属周五）；
+      - 交易日 00:00-20:59 ET 归属当日；周末/节假日未到 21:00 ET 前归属最近交易日。
     """
     dt = datetime.fromtimestamp(float(now_ts) if now_ts is not None else time.time(), tz=ET_TZ)
-    d = dt.date()
-    wd = d.weekday()  # Mon=0 .. Sun=6
-    if wd <= 4 and dt.hour < 16:
-        return d.strftime("%Y-%m-%d")
-    if wd <= 3 and dt.hour >= 16:
-        return (d + timedelta(days=1)).strftime("%Y-%m-%d")
-    # Fri >= 16:00 -> +3d, Sat -> +2d, Sun -> +1d
-    add_days = 7 - wd
-    return (d + timedelta(days=add_days)).strftime("%Y-%m-%d")
+    try:
+        import us_session_23x5 as _u235
+        return _u235.resolve_us_trade_date_et(dt)
+    except Exception:
+        d = dt.date()
+        wd = d.weekday()
+        if wd <= 4 and dt.hour < 21:
+            return d.strftime("%Y-%m-%d")
+        if wd <= 3 and dt.hour >= 21:
+            return (d + timedelta(days=1)).strftime("%Y-%m-%d")
+        add_days = 7 - wd
+        return (d + timedelta(days=add_days)).strftime("%Y-%m-%d")
 
 
 def _append_jsonl_record(path: str, record: Dict[str, Any]) -> None:
@@ -172,9 +174,15 @@ def fetch_yahoo_rth_5m_bars(ticker: str, trade_date_et: str, timeout: float = 8.
     if not tk or not trade_date_et:
         return []
     try:
+        import us_market_calendar as _umc
         d_obj = datetime.strptime(trade_date_et, "%Y-%m-%d").date()
+        close_min = _umc.get_us_market_close_minutes(d_obj)
+    except Exception:
+        d_obj = datetime.strptime(trade_date_et, "%Y-%m-%d").date()
+        close_min = 16 * 60
+    try:
         start_dt = datetime(d_obj.year, d_obj.month, d_obj.day, 9, 30, tzinfo=ET_TZ)
-        end_dt = datetime(d_obj.year, d_obj.month, d_obj.day, 16, 5, tzinfo=ET_TZ)
+        end_dt = datetime(d_obj.year, d_obj.month, d_obj.day, close_min // 60, close_min % 60, tzinfo=ET_TZ) + timedelta(minutes=5)
         p1 = int(start_dt.timestamp()) - 300
         p2 = int(end_dt.timestamp()) + 300
     except Exception:
@@ -214,7 +222,7 @@ def fetch_yahoo_rth_5m_bars(ticker: str, trade_date_et: str, timeout: float = 8.
             if dt_et.strftime("%Y-%m-%d") != trade_date_et:
                 continue
             hm = dt_et.hour * 60 + dt_et.minute
-            if hm < 9 * 60 + 30 or hm >= 16 * 60:
+            if hm < 9 * 60 + 30 or hm >= close_min:
                 continue
             o = _sf(opens[i]) if i < len(opens) else None
             h = _sf(highs[i]) if i < len(highs) else None
@@ -571,7 +579,34 @@ def grade_sample_on_5m_bars(
     if buy_px is None or buy_px <= 0 or not bars_5m:
         return None
 
-    ordered = sorted(bars_5m, key=lambda b: int(b.get("ts") or 0))
+    # 强制隔离常规盘：若 bar 携带 time_et，严格仅保留 09:30 <= time_et < close_min（常规 16:00 / 半日市 13:00 ET）
+    close_min_g = 16 * 60
+    td_g = str(sample.get("trade_date_et") or "")
+    if td_g:
+        try:
+            import us_market_calendar as _umc_g
+            close_min_g = _umc_g.get_us_market_close_minutes(datetime.strptime(td_g, "%Y-%m-%d").date())
+        except Exception:
+            close_min_g = 16 * 60
+
+    filtered_bars: List[Dict[str, Any]] = []
+    for b in bars_5m:
+        if not isinstance(b, dict):
+            continue
+        bt_str = str(b.get("time_et") or "").strip()
+        if bt_str and ":" in bt_str:
+            try:
+                hh, mm = bt_str.split(":", 1)
+                hm_b = int(hh) * 60 + int(mm)
+                if hm_b < 9 * 60 + 30 or hm_b >= close_min_g:
+                    continue
+            except Exception:
+                pass
+        filtered_bars.append(b)
+    if not filtered_bars:
+        return None
+
+    ordered = sorted(filtered_bars, key=lambda b: int(b.get("ts") or 0))
     day_lows = [_sf(b.get("low")) for b in ordered if _sf(b.get("low")) is not None]
     day_highs = [_sf(b.get("high")) for b in ordered if _sf(b.get("high")) is not None]
     if not day_lows or not day_highs:
@@ -705,7 +740,12 @@ def grade_due_samples(
     """
     now_et = datetime.fromtimestamp(float(now_ts) if now_ts is not None else time.time(), tz=ET_TZ)
     today_et = now_et.strftime("%Y-%m-%d")
-    after_close_gate = (now_et.hour * 60 + now_et.minute) >= (16 * 60 + 15)
+    try:
+        import us_market_calendar as _umc_due
+        today_close_min = _umc_due.get_us_market_close_minutes(now_et.date())
+    except Exception:
+        today_close_min = 16 * 60
+    after_close_gate = (now_et.hour * 60 + now_et.minute) >= (today_close_min + 15)
 
     samples = load_jsonl_records(samples_path)
     if not samples:

@@ -393,16 +393,18 @@ def resolve_long_tp_sl_ordering_guard(
 
 
 def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_str="", has_realtime=False, target_watchlist=None, terminal_notifications=None, session_code="REGULAR", session_name="常规盘中", sync_side_effects=False, sync_dir=None, daily_sr_anchors=None, apac_doc=None, apac_ml_doc=None, apac_intraday_doc=None, rebuild_predict_html=True, live_quotes_url=None):
-    is_overnight = (session_code == "OVERNIGHT")
-    if session_code == "OVERNIGHT":
-        session_badge_html = '<span class="tool-link" style="color: #c084fc; border: 1px solid rgba(192, 132, 252, 0.45); background: rgba(192, 132, 252, 0.12); padding: 4px 7px; font-weight: 700;">🌌 美股夜盘</span>'
-    elif session_code == "POST_MARKET":
+    is_overnight = (session_code in ("OVERNIGHT", "OVERNIGHT_23X5"))
+    if session_code == "MAINTENANCE_PAUSE":
+        session_badge_html = '<span class="tool-link" style="color: #fbbf24; border: 1px solid rgba(251, 191, 36, 0.45); background: rgba(251, 191, 36, 0.14); padding: 4px 7px; font-weight: 700;">🛠️ 维护休市</span>'
+    elif session_code in ("OVERNIGHT", "OVERNIGHT_23X5"):
+        session_badge_html = '<span class="tool-link" style="color: #c084fc; border: 1px solid rgba(192, 132, 252, 0.45); background: rgba(192, 132, 252, 0.12); padding: 4px 7px; font-weight: 700;">🌙 官方夜盘 23/5</span>'
+    elif session_code in ("POST_MARKET", "AFTER_HOURS"):
         session_badge_html = '<span class="tool-link" style="color: #93c5fd; border: 1px solid rgba(147, 197, 253, 0.4); background: rgba(147, 197, 253, 0.1); padding: 4px 7px; font-weight: 700;">🌙 盘后交易</span>'
     elif session_code == "PRE_MARKET":
         session_badge_html = '<span class="tool-link" style="color: #fb923c; border: 1px solid rgba(251, 146, 60, 0.4); background: rgba(251, 146, 60, 0.1); padding: 4px 7px; font-weight: 700;">🌅 盘前交易</span>'
     elif session_code == "HOLIDAY":
         session_badge_html = '<span class="tool-link" style="color: #9ca3af; border: 1px solid rgba(156, 163, 175, 0.45); background: rgba(156, 163, 175, 0.14); padding: 4px 7px; font-weight: 700;">🏖️ 节假日休市</span>'
-    elif session_code == "WEEKEND":
+    elif session_code in ("WEEKEND", "WEEKEND_CLOSED"):
         session_badge_html = '<span class="tool-link" style="color: #9ca3af; border: 1px solid rgba(156, 163, 175, 0.4); background: rgba(156, 163, 175, 0.1); padding: 4px 7px;">☕ 周末休市</span>'
     else:
         session_badge_html = '<span class="tool-link" style="color: #4ade80; border: 1px solid rgba(74, 222, 128, 0.4); background: rgba(74, 222, 128, 0.1); padding: 4px 7px; font-weight: 700;">🟢 常规盘中</span>'
@@ -5955,6 +5957,9 @@ def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_
             const prevClose = _ipNum(item.prev_close, null);
             const pmh = _ipNum(item.pmh, null);
             const pml = _ipNum(item.pml, null);
+            const _tkObjOn = STOCKS_DATA.find(s => s.ticker === ticker) || MACRO_DATA[ticker] || {};
+            const onh = _ipNum(item.onh !== undefined ? item.onh : _tkObjOn.onh, null);
+            const onl = _ipNum(item.onl !== undefined ? item.onl : _tkObjOn.onl, null);
             const utcOpen = _ipNum(item.utc_open !== undefined ? item.utc_open : item.anchor_open, p50[0] || 100);
             const high24 = _ipNum(item.high_24h, null);
             const low24 = _ipNum(item.low_24h, null);
@@ -6004,6 +6009,9 @@ def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_
                         <span style="color:${pal.accent};">${escapeNewsHtml(ancTag)} ${fmt(anchorOpen)}${uTag}</span>
                     `;
                 } else {
+                    const onBadgeHtml = (onh !== null && onh > 0 && onl !== null && onl > 0)
+                        ? `<span style="color:#c084fc;">ONH ${fmt(onh)}</span><span style="color:#a78bfa;">ONL ${fmt(onl)}</span>`
+                        : "";
                     lvBar.innerHTML = `
                         <span style="display:inline-flex;align-items:center;gap:4px;"><span style="width:10px;height:10px;background:${pal.svgCorridorFill};border:1px solid ${pal.accent};display:inline-block;border-radius:2px;"></span>正常波动带 (P25~P75)</span>
                         <span style="color:${pal.svgP50}; font-weight:600;">┈ 预期中位线 (P50)</span>
@@ -6011,6 +6019,7 @@ def build_futu_terminal_html(stocks_data, macro_data, weather_info, update_time_
                         <span style="color:${pal.sub};">昨收 ${fmt(prevClose)}</span>
                         <span style="color:${pal.warn};">盘前高 ${fmt(pmh)}</span>
                         <span style="color:${pal.accent};">盘前低 ${fmt(pml)}</span>
+                        ${onBadgeHtml}
                     `;
                 }
             }
