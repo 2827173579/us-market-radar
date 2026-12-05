@@ -8278,7 +8278,7 @@
     },
     "2026-12-04:GLD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796433907.5903747
+      "ts": 1796437586.9180498
     },
     "copy_close:2026-12-04:ORCL_SHORT_2026-12-03:TP_HIT": {
       "device": "PC",
@@ -8571,9 +8571,13 @@
     "2026-12-05:SR_ANCHOR:BTC-USD:S1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796435717.5648384
+    },
+    "2026-12-05:SR_ANCHOR:BTC-USD:S1:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796436356.9572735
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796435988.8055613,
-  "updated_at": "2026-12-05T01:59:48.805615+00:00"
+  "last_heartbeat_ts": 1796437819.6990583,
+  "updated_at": "2026-12-05T02:30:19.699111+00:00"
 }
