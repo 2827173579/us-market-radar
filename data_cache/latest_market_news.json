@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796430497.596,
-  "updated_at_et": "12-04 19:28 ET",
-  "updated_at_kst": "09:28 KST",
+  "updated_at_ts": 1796430713.28,
+  "updated_at_et": "12-04 19:31 ET",
+  "updated_at_kst": "09:31 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -24,6 +24,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261205082856536800",
+      "title": "全球最大白银ETF--iShares Silver Trust持仓较上日减少56.13吨…",
+      "summary": "全球最大白银ETF--iShares Silver Trust持仓较上日减少56.13吨，当前持仓量为15544.29吨。欢迎点击查看数据中心..",
+      "keywords": [
+        "数据中心"
+      ],
+      "pub_ts": 1796430536.0,
+      "time_et": "12-04 19:28 ET",
+      "time_bj": "08:28 BJ",
+      "time_kst": "09:28 KST",
+      "time_display": "19:28 ET / 08:28 BJ"
+    },
     {
       "id": "20261205082459229800",
       "title": "全球最大黄金ETF--SPDR Gold Trust持仓较上日增加1.709吨，当前持仓…",
@@ -359,19 +372,6 @@
       "time_bj": "22:47 BJ",
       "time_kst": "23:47 KST",
       "time_display": "09:47 ET / 22:47 BJ"
-    },
-    {
-      "id": "20261204223748150800",
-      "title": "空头回补推动美股反弹，华尔街却质疑涨势能否持续",
-      "summary": "美股自11月低点反弹以来，高做空比例股票大幅跑赢大盘。空头回补及系统化资金重新配置成为重要推动力，但长期资金尚未积极入场。点击查看…",
-      "keywords": [
-        "美股"
-      ],
-      "pub_ts": 1796395068.0,
-      "time_et": "12-04 09:37 ET",
-      "time_bj": "22:37 BJ",
-      "time_kst": "23:37 KST",
-      "time_display": "09:37 ET / 22:37 BJ"
     }
   ],
   "ticker_news": {
@@ -2819,39 +2819,39 @@
     ],
     "BTC-USD": [
       {
+        "title": "Bitcoin's Perfect Storm Jolts Strategy Out Of Digital Credit Fantasy",
+        "url": "https://finance.yahoo.com/m/0681b5e3-216d-3a88-92fd-dc2ad4529bdb/bitcoin%27s-perfect-storm-jolts.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 19:16 ET",
+        "pub_ts": 1796429784.0
+      },
+      {
+        "title": "Standard Chartered revises Bitcoin price targets on AI threats",
+        "url": "https://www.thestreet.com/crypto/markets/standard-chartered-revises-bitcoin-price-targets-on-ai-threats?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 19:06 ET",
+        "pub_ts": 1796429211.0
+      },
+      {
+        "title": "Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/michael-saylor-brushes-off-bitcoin-000000669.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 19:00 ET",
+        "pub_ts": 1796428800.0
+      },
+      {
+        "title": "Bitcoin Crashes to $42K, Lowest Since February 2024, as Leveraged Dip Buyers Get Wiped Out",
+        "url": "https://cryptonews.com/exclusives/bitcoin-crashes-42000-leveraged-dip-buyers-liquidated/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 18:27 ET",
+        "pub_ts": 1796426842.0
+      },
+      {
         "title": "Why Bitcoin Keeps Falling",
         "url": "https://www.fool.com/investing/2026/12/04/why-bitcoin-keeps-falling/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-04 18:05 ET",
         "pub_ts": 1796425502.0
-      },
-      {
-        "title": "Quantum stocks' big week runs into an OpenAI rumor — which is still bad for bitcoin",
-        "url": "https://finance.yahoo.com/technology/article/quantum-stocks-big-week-runs-into-an-openai-rumor--which-is-still-bad-for-bitcoin-224206123.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 17:42 ET",
-        "pub_ts": 1796424126.0
-      },
-      {
-        "title": "S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin — NVDA, TSLA, IBM, ANT In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 17:58 ET",
-        "pub_ts": 1796425088.0
-      },
-      {
-        "title": "Strategy Sinks 9% as Bitcoin Hits 28-Month Low on Quantum Fears: Saylor Says There’s “No Credible Quantum Computer”",
-        "url": "https://www.tikr.com/blog/strategy-sinks-9-as-bitcoin-hits-28-month-low-on-quantum-fears-saylor-says-theres-no-credible-quantum-computer?ref=yahoofinance&tlnk=yf-261204-9gp2mqp9&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 17:50 ET",
-        "pub_ts": 1796424644.0
-      },
-      {
-        "title": "Morgan Stanley sends sharp warning on Circle, Coinbase",
-        "url": "https://www.thestreet.com/crypto/investing/morgan-stanley-sends-sharp-warning-on-circle-coinbase?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 17:45 ET",
-        "pub_ts": 1796424300.0
       }
     ],
     "COIN": [
@@ -3487,12 +3487,12 @@
     "STX": 1796430277.973725,
     "MSTR": 1796430277.973725,
     "SNDK": 1796430277.973725,
-    "CRWD": 1796429048.4899495,
-    "BTC-USD": 1796429048.4899495,
-    "COIN": 1796429048.4899495,
-    "LLY": 1796429048.4899495,
+    "CRWD": 1796430713.280205,
+    "BTC-USD": 1796430713.280205,
+    "COIN": 1796430713.280205,
+    "LLY": 1796430713.280205,
     "ORCL": 1796429421.2714965,
-    "MRNA": 1796429048.4899495,
+    "MRNA": 1796430713.280205,
     "MCD": 1796429421.2714965,
     "NKE": 1796429421.2714965,
     "V": 1796429421.2714965,
