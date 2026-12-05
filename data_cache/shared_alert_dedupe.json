@@ -8498,7 +8498,7 @@
     },
     "2026-12-05:BLUE_BAND:BTC-USD:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796458738.4722183
+      "ts": 1796492818.9772637
     },
     "2026-12-05:SR_ANCHOR:BTC-USD:S2:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -8518,7 +8518,7 @@
     },
     "2026-12-05:BLUE_BAND:BTC-USD:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796462194.4247804
+      "ts": 1796492888.2574716
     },
     "2026-12-04:FLY:TAKE_PROFIT": {
       "device": "PC",
@@ -8606,11 +8606,11 @@
     },
     "2026-12-05:GLD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796489747.1064844
+      "ts": 1796493508.4711485
     },
     "2026-12-05:MSTR:STOP_LOSS": {
       "device": "PC",
-      "ts": 1796478753.046061
+      "ts": 1796493244.106196
     },
     "2026-12-05:BTC-USD/ORCL:STOP_LOSS": {
       "device": "PC",
@@ -8658,6 +8658,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796492076.7025552,
-  "updated_at": "2026-12-05T17:34:36.702609+00:00"
+  "last_heartbeat_ts": 1796493933.192305,
+  "updated_at": "2026-12-05T18:05:33.192357+00:00"
 }
