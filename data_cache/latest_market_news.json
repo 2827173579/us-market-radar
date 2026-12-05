@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796431768.162,
-  "updated_at_et": "12-04 19:49 ET",
-  "updated_at_kst": "09:49 KST",
+  "updated_at_ts": 1796432000.772,
+  "updated_at_et": "12-04 19:53 ET",
+  "updated_at_kst": "09:53 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -1298,13 +1298,6 @@
     ],
     "META": [
       {
-        "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
-        "url": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 10:17 ET",
-        "pub_ts": 1796397448.0
-      },
-      {
         "title": "Apple's Biggest Cash Cow Faces Bold New Threat From Meta",
         "url": "https://finance.yahoo.com/technology/articles/apples-biggest-cash-cow-faces-201619883.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1331,6 +1324,13 @@
         "source": "Yahoo Finance",
         "time": "12-04 14:09 ET",
         "pub_ts": 1796411365.0
+      },
+      {
+        "title": "Billionaire who sued Zuckerberg considers Amazon over Cloudflare",
+        "url": "https://www.thestreet.com/crypto/markets/billionaire-who-sued-zuckerberg-considers-amazon-over-cloudflare?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 13:03 ET",
+        "pub_ts": 1796407438.0
       }
     ],
     "AAPL": [
@@ -1340,6 +1340,13 @@
         "source": "Yahoo Finance",
         "time": "12-04 13:52 ET",
         "pub_ts": 1796410325.0
+      },
+      {
+        "title": "Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time.",
+        "url": "https://www.fool.com/investing/2026/12/04/warren-buffett-said-he-didn-t-understand-tech-here-s-how-apple-became-berkshire-hathaway-s-biggest-winner-of-all-time/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 19:42 ET",
+        "pub_ts": 1796431321.0
       },
       {
         "title": "Post-AI Encryption: What the Federal Warning Means for Your Organization, and What to Do First",
@@ -1361,13 +1368,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 12:33 ET",
         "pub_ts": 1796405597.0
-      },
-      {
-        "title": "Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX",
-        "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-overtakes-tesla-hitting-1-7-trillion-market-cap-but-still-trails-space-x/cN5IBqER9sm?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 16:57 ET",
-        "pub_ts": 1796421432.0
       }
     ],
     "AMZN": [
@@ -1483,6 +1483,13 @@
     ],
     "NBIS": [
       {
+        "title": "Nebius Group Maps Out Financing for $45 Billion AI Buildout and 1-Gigawatt Expansion",
+        "url": "https://www.marketbeat.com/instant-alerts/event-nebius-group-maps-out-financing-for-45-billion-ai-buildout-and-1-gigawatt-expansion-2026-12-04/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 19:12 ET",
+        "pub_ts": 1796429529.0
+      },
+      {
         "title": "Nebius Stocks Tumble 11.89% as Neocloud Selloff Deepens on OpenAI Report",
         "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-stocks-tumble-11-89-183558730.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1509,13 +1516,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 07:14 ET",
         "pub_ts": 1796386471.0
-      },
-      {
-        "title": "Nebius Soars 35% in a Week on Snowflake Expansion and Nasdaq-100 Hopes: SemiAnalysis’ Dylan Patel Says It “Struck Gold”",
-        "url": "https://www.tikr.com/blog/nebius-soars-35-in-a-week-on-snowflake-expansion-and-nasdaq-100-hopes-semianalysis-dylan-patel-says-it-struck-gold?ref=yahoofinance&tlnk=yf-261203-8h7qgr24&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 17:54 ET",
-        "pub_ts": 1796338484.0
       }
     ],
     "NOW": [
@@ -3439,29 +3439,29 @@
     "AVGO": 1796431398.374107,
     "AMAT": 1796431398.374107,
     "QCOM": 1796431398.374107,
-    "MSFT": 1796430277.973725,
-    "GOOGL": 1796430277.973725,
+    "MSFT": 1796432000.772145,
+    "GOOGL": 1796432000.772145,
     "ASML": 1796431398.374107,
     "KOSPI": 1796431398.374107,
-    "META": 1796430277.973725,
-    "AAPL": 1796430277.973725,
-    "AMZN": 1796430277.973725,
-    "PLTR": 1796430277.973725,
-    "CRWV": 1796430277.973725,
-    "NBIS": 1796430277.973725,
-    "NOW": 1796430277.973725,
-    "BE": 1796430277.973725,
-    "APLD": 1796430277.973725,
-    "VST": 1796430277.973725,
-    "COHR": 1796430277.973725,
-    "CRDO": 1796430277.973725,
-    "MRVL": 1796430277.973725,
-    "AXTI": 1796430277.973725,
-    "AAOI": 1796430277.973725,
-    "LITE": 1796430277.973725,
-    "GLW": 1796430277.973725,
+    "META": 1796432000.772145,
+    "AAPL": 1796432000.772145,
+    "AMZN": 1796432000.772145,
+    "PLTR": 1796432000.772145,
+    "CRWV": 1796432000.772145,
+    "NBIS": 1796432000.772145,
+    "NOW": 1796432000.772145,
+    "BE": 1796432000.772145,
+    "APLD": 1796432000.772145,
+    "VST": 1796432000.772145,
+    "COHR": 1796432000.772145,
+    "CRDO": 1796432000.772145,
+    "MRVL": 1796432000.772145,
+    "AXTI": 1796432000.772145,
+    "AAOI": 1796432000.772145,
+    "LITE": 1796432000.772145,
+    "GLW": 1796432000.772145,
     "ASTS": 1796430974.8780112,
-    "FN": 1796430277.973725,
+    "FN": 1796432000.772145,
     "SPCX": 1796430974.8780112,
     "RKLB": 1796430974.8780112,
     "FLY": 1796430974.8780112,
@@ -3479,10 +3479,10 @@
     "FPS": 1796431398.374107,
     "MU": 1796431398.374107,
     "SKHY": 1796431398.374107,
-    "WDC": 1796430277.973725,
-    "STX": 1796430277.973725,
-    "MSTR": 1796430277.973725,
-    "SNDK": 1796430277.973725,
+    "WDC": 1796432000.772145,
+    "STX": 1796432000.772145,
+    "MSTR": 1796432000.772145,
+    "SNDK": 1796432000.772145,
     "CRWD": 1796430713.280205,
     "BTC-USD": 1796430713.280205,
     "COIN": 1796430713.280205,
