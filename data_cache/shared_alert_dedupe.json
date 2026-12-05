@@ -8498,7 +8498,7 @@
     },
     "2026-12-05:BLUE_BAND:BTC-USD:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796428859.6213984
+      "ts": 1796430952.471936
     },
     "2026-12-05:SR_ANCHOR:BTC-USD:S2:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -8534,6 +8534,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796430873.6514997,
-  "updated_at": "2026-12-05T00:35:10.280578+00:00"
+  "last_heartbeat_ts": 1796430936.2546325,
+  "updated_at": "2026-12-05T00:35:52.471995+00:00"
 }
