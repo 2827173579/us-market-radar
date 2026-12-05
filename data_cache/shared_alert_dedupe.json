@@ -8519,9 +8519,13 @@
     "2026-12-05:BLUE_BAND:BTC-USD:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
       "ts": 1796429175.501587
+    },
+    "2026-12-04:FLY:TAKE_PROFIT": {
+      "device": "PC",
+      "ts": 1796429662.2109683
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796429556.7564642,
-  "updated_at": "2026-12-05T00:12:36.756596+00:00"
+  "last_heartbeat_ts": 1796429616.071519,
+  "updated_at": "2026-12-05T00:14:22.211027+00:00"
 }
