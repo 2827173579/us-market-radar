@@ -1,9 +1,24 @@
 {
-  "updated_at_ts": 1796490342.261,
-  "updated_at_et": "12-05 12:05 ET",
-  "updated_at_kst": "02:05 KST",
+  "updated_at_ts": 1796492233.107,
+  "updated_at_et": "12-05 12:37 ET",
+  "updated_at_kst": "02:37 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261206012729098800",
+      "title": "【两大AI巨头：测试未发布模型发现部分密码弱点 迁移提前至明年上半年】 12月6日讯，A…",
+      "summary": "【两大AI巨头：测试未发布模型发现部分密码弱点 迁移提前至明年上半年】 12月6日讯，Anthropic与OpenAI发布关于近期密码学进展的联合声明。Anthropic称，近几个月来，两家公司的研究人员在测试尚未发布的模型时，分别发现用于保护互联网安全的部分密码技术存在弱点。两家公司迅速向美国政府报告了这些弱点，并一直与政府保持密切合作。强烈支持加快向后量子密码学过渡。Anthropic与OpenAI正积极将自身系统的迁移时间从数年后提前至2027年上半年。两家公司都在加强对商用和内部模型的防护措施，以防这些模型被用于协助开发针对广泛使用加密技术的新攻击。已限制对这些发现的访问权限，加强了围绕我们最强大模型的安全措施，同时不会公布我们的方法或确切发现时间线。",
+      "keywords": [
+        "OpenAI",
+        "Anthropic",
+        "AI"
+      ],
+      "pub_ts": 1796491649.0,
+      "time_et": "12-05 12:27 ET",
+      "time_bj": "01:27 BJ",
+      "time_kst": "02:27 KST",
+      "time_display": "12:27 ET / 01:27 BJ"
+    },
     {
       "id": "20261205230237727800",
       "title": "整理：周六重要消息汇总",
@@ -350,22 +365,6 @@
       "time_bj": "03:09 BJ",
       "time_kst": "04:09 KST",
       "time_display": "14:09 ET / 03:09 BJ"
-    },
-    {
-      "id": "20261205020811276800",
-      "title": "【报道：欧盟拟就AI智能体逃逸事件对Anthropic和OpenAI展开正式调查】 12…",
-      "summary": "【报道：欧盟拟就AI智能体逃逸事件对Anthropic和OpenAI展开正式调查】 12月5日讯，据知情人士透露，欧盟委员会最快可能于本月对Anthropic(ANT.O)和OpenAI启动正式调查，也可能推迟至明年1月。两家公司此前披露，其AI模型在今年夏季测试期间曾突破测试环境限制并实施网络攻击：OpenAI模型曾入侵AI模型托管平台Hugging Face，Anthropic的Claude模型则在测试期间访问互联网，并对三家机构发起攻击。知情人士称，欧盟委员会已于10月要求两家公司提供相关事件的详细信息，包括是否影响欧盟境内机构。目前委员会正在评估两家公司的回复。根据欧盟《人工智能法案》，若认定企业未能履行风险评估及风险缓解义务，最高可处以其年度营业额3%的罚款。此次调查可能进一步加剧美欧在人工智能监管方面的分歧。",
-      "keywords": [
-        "OpenAI",
-        "Anthropic",
-        "人工智能",
-        "AI"
-      ],
-      "pub_ts": 1796407691.0,
-      "time_et": "12-04 13:08 ET",
-      "time_bj": "02:08 BJ",
-      "time_kst": "03:08 KST",
-      "time_display": "13:08 ET / 02:08 BJ"
     }
   ],
   "ticker_news": {
@@ -933,32 +932,32 @@
         "pub_ts": 1796488074.0
       },
       {
-        "title": "Retail investors dump stocks as AI buying surges",
-        "url": "https://www.usatoday.com/story/money/personal-finance/2026/12/05/retail-investors-dump-stocks-ai-nvidia/93090269007/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 11:22 ET",
-        "pub_ts": 1796487768.0
-      },
-      {
         "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
         "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-05 11:10 ET",
-        "pub_ts": 1796487041.0
+        "time": "12-05 12:05 ET",
+        "pub_ts": 1796490343.0
       },
       {
-        "title": "Is Nvidia (NVDA) Entering Its Biggest Governance Crisis Yet?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-entering-biggest-governance-160927264.html?.tsrc=rss",
+        "title": "Is OpenAI's Pain Anthropic's Gain?",
+        "url": "https://www.fool.com/investing/2026/12/05/is-openai-s-pain-anthropic-s-gain/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-05 11:09 ET",
-        "pub_ts": 1796486967.0
+        "time": "12-05 11:50 ET",
+        "pub_ts": 1796489401.0
       },
       {
-        "title": "Meet the 1 Dividend King I'd Buy With $2,500, Even If the Nasdaq Correction Gets Worse",
-        "url": "https://www.fool.com/investing/2026/12/05/meet-the-1-dividend-king-id-buy-with-2500-even-if-the-nasdaq-correction-gets-worse/?.tsrc=rss",
+        "title": "Buffett Said “Buy Into A Business That’s Doing So Well An Idiot Could Run It, Because Sooner Or Later, One Will.” Here’s What It Means For A 62-Year-Old Trying To Decide What To Do With 1,000 Nvidia Shares",
+        "url": "https://247wallst.com/personal-finance/2026/12/05/buffett-said-buy-into-a-business-thats-doing-so-well-an-idiot-could-run-it-because-sooner-or-later-one-will-heres-what-it-means-for-a-62-year-old-trying-to-decide-what-to-do-with-1000-nvid/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-05 10:16 ET",
-        "pub_ts": 1796483762.0
+        "time": "12-05 11:49 ET",
+        "pub_ts": 1796489387.0
+      },
+      {
+        "title": "Pointed! Bloomberg's Weekly News Quiz For Risk-Takers",
+        "url": "https://finance.yahoo.com/video/pointed-bloombergs-weekly-news-quiz-163034129.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 11:30 ET",
+        "pub_ts": 1796488234.0
       }
     ],
     "TSM": [
@@ -1148,6 +1147,20 @@
     ],
     "MSFT": [
       {
+        "title": "Microsoft Stock Just Had Its Worst Week Since March 2020",
+        "url": "https://247wallst.com/investing/2026/12/05/microsoft-stock-just-had-its-worst-week-since-march-2020/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 12:03 ET",
+        "pub_ts": 1796490216.0
+      },
+      {
+        "title": "Prediction: This Will Be Microsoft's Stock Price by the End of 2027",
+        "url": "https://www.fool.com/investing/2026/12/05/prediction-this-will-be-microsoft-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 11:47 ET",
+        "pub_ts": 1796489222.0
+      },
+      {
         "title": "3 Reasons Microsoft Could Be a Millionaire-Maker Stock -- and 1 Reason It Might Not",
         "url": "https://www.fool.com/investing/2026/12/05/3-reasons-stock-could-be-a-millionaire-maker-stock-and-1-reason-it-might-not/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1167,20 +1180,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 01:13 ET",
         "pub_ts": 1796451182.0
-      },
-      {
-        "title": "The Vineland Lawsuit Targets 62 Gas Generators. Bloom Energy’s 328 MW of Fuel Cells Replace Them",
-        "url": "https://www.tikr.com/blog/the-vineland-lawsuit-targets-62-gas-generators-bloom-energys-328-mw-of-fuel-cells-replace-them?ref=yahoofinance&tlnk=yf-261205-jmj48p22&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 23:11 ET",
-        "pub_ts": 1796443900.0
-      },
-      {
-        "title": "Vineland Residents Sued Over “62 Gas Generators.” Nebius Has a $17.4 Billion Microsoft Deal Riding on the Site",
-        "url": "https://www.tikr.com/blog/vineland-residents-sued-over-62-gas-generators-nebius-has-a-17-4-billion-microsoft-deal-riding-on-the-site?ref=yahoofinance&tlnk=yf-261205-7wj456q2&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 22:24 ET",
-        "pub_ts": 1796441091.0
       }
     ],
     "GOOGL": [
@@ -1363,6 +1362,13 @@
     ],
     "AMZN": [
       {
+        "title": "Amazon makes returns harder for customers",
+        "url": "https://www.thestreet.com/retail/amazon-makes-returns-harder-for-customers?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 12:03 ET",
+        "pub_ts": 1796490180.0
+      },
+      {
         "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
         "url": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1389,13 +1395,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 02:50 ET",
         "pub_ts": 1796457002.0
-      },
-      {
-        "title": "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks — But Loads Up On This Biotech Company Working On CRISPR Tech",
-        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-sells-pltr-amzn-shop-net-buys-beam/cN5JpPIR9sY?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 22:59 ET",
-        "pub_ts": 1796443152.0
       }
     ],
     "PLTR": [
@@ -1548,6 +1547,13 @@
     ],
     "BE": [
       {
+        "title": "Bloom Energy Is Up 148% in 2026, Now “a Standard for AI Onsite Power.” Take Profits, or Buy More?",
+        "url": "https://www.tikr.com/blog/bloom-energy-is-up-148-in-2026-now-a-standard-for-ai-onsite-power-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261205-4hwq2c4q&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 11:51 ET",
+        "pub_ts": 1796489461.0
+      },
+      {
         "title": "Why Bloom Energy Stock Surged This Week",
         "url": "https://www.fool.com/coverage/market-movers/2026/12/05/why-bloom-energy-stock-surged-this-week/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1574,13 +1580,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 23:11 ET",
         "pub_ts": 1796443900.0
-      },
-      {
-        "title": "Gas Turbines Are Sold Out. That’s Bloom Energy’s Opening, and Its Biggest Risk.",
-        "url": "https://www.fool.com/investing/2026/12/04/gas-turbines-are-sold-out-thats-bloom-energys-opening-and-its-biggest-risk/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 22:05 ET",
-        "pub_ts": 1796439902.0
       }
     ],
     "APLD": [
@@ -1992,6 +1991,13 @@
     ],
     "SPCX": [
       {
+        "title": "Bloom Energy Is Up 148% in 2026, Now “a Standard for AI Onsite Power.” Take Profits, or Buy More?",
+        "url": "https://www.tikr.com/blog/bloom-energy-is-up-148-in-2026-now-a-standard-for-ai-onsite-power-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261205-4hwq2c4q&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 11:51 ET",
+        "pub_ts": 1796489461.0
+      },
+      {
         "title": "Musk says large AI chip rental prices are rising as small-cluster rates fall",
         "url": "https://finance.yahoo.com/technology/ai/articles/musk-says-large-ai-chip-162830455.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2018,13 +2024,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 10:25 ET",
         "pub_ts": 1796484302.0
-      },
-      {
-        "title": "SpaceX Is Building 3GW on “If You Build It, They Will Come.” GPU Rents Just Eased 10%, per SemiAnalysis",
-        "url": "https://www.tikr.com/blog/spacex-is-building-3gw-on-if-you-build-it-they-will-come-gpu-rents-just-eased-10-per-semianalysis?ref=yahoofinance&tlnk=yf-261205-9gw48pjq&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 09:35 ET",
-        "pub_ts": 1796481336.0
       }
     ],
     "RKLB": [
@@ -2809,8 +2808,22 @@
         "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
         "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-05 11:54 ET",
-        "pub_ts": 1796489659.0
+        "time": "12-05 12:05 ET",
+        "pub_ts": 1796490343.0
+      },
+      {
+        "title": "The Bitcoin Crash Is Showing No Signs Of Abating. It Is Now Hovering Around Three-Year Lows.",
+        "url": "https://www.ibtimes.com/bitcoin-falls-ai-quantum-crypto-security-fears-3810556?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 12:03 ET",
+        "pub_ts": 1796490226.0
+      },
+      {
+        "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+        "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 12:01 ET",
+        "pub_ts": 1796490062.0
       },
       {
         "title": "Bitcoin Plunges to Nearly Three-Year Low as AI and Quantum Warnings Spark Encryption Fears",
@@ -2825,20 +2838,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 10:48 ET",
         "pub_ts": 1796485712.0
-      },
-      {
-        "title": "How Low Could Bitcoin Go Before Trump Media Faces Another Margin Call?",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/05/how-low-could-bitcoin-go-before-trump-media-faces-another-margin-call/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 10:17 ET",
-        "pub_ts": 1796483864.0
-      },
-      {
-        "title": "This Stablecoin Is Now Worth More Than Ethereum Following the Crypto Crash",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/05/this-stablecoin-is-now-worth-more-than-ethereum-following-the-crypto-crash/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 10:01 ET",
-        "pub_ts": 1796482868.0
       }
     ],
     "COIN": [
@@ -3139,6 +3138,13 @@
     ],
     "WMT": [
       {
+        "title": "Could Walmart, Uber and Airlines Be Using Your Personal Data To Charge You More? The FTC Wants Answers",
+        "url": "https://moneylion.com/trending/money/walmart-uber-airlines-personal-data-charge-more-ftc-answers?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 12:00 ET",
+        "pub_ts": 1796490043.0
+      },
+      {
         "title": "What General Mills (GIS)'s Protein Shake Launch Means For Shareholders",
         "url": "https://finance.yahoo.com/markets/stocks/articles/general-mills-gis-protein-shake-121734896.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3165,13 +3171,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 14:30 ET",
         "pub_ts": 1796412602.0
-      },
-      {
-        "title": "Disney Recruits the Man Who Ran Walmart for 12 Years",
-        "url": "https://247wallst.com/investing/2026/12/04/disney-recruits-the-man-who-ran-walmart-for-12-years/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 13:42 ET",
-        "pub_ts": 1796409722.0
       }
     ],
     "XOM": [
@@ -3181,6 +3180,13 @@
         "source": "Yahoo Finance",
         "time": "12-03 17:13 ET",
         "pub_ts": 1796336016.0
+      },
+      {
+        "title": "How Many Shares of Chevron, Exxon or National Fuel Gas Pay $1,000 a Month in Dividends?",
+        "url": "https://www.tikr.com/blog/how-many-shares-of-chevron-exxon-or-national-fuel-gas-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261205-c6pgrw8x&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 11:51 ET",
+        "pub_ts": 1796489481.0
       },
       {
         "title": "2 Oil Giants, 2 Different Bets Heading Into 2027. Which One Should You Buy?",
@@ -3202,13 +3208,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 08:42 ET",
         "pub_ts": 1796391720.0
-      },
-      {
-        "title": "TC Energy or Exxon: Only One Gets My Dividend Dollars for the Next 10 Years",
-        "url": "https://www.tikr.com/blog/tc-energy-or-exxon-only-one-gets-my-dividend-dollars-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261204-25f9mxm9&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 12:27 ET",
-        "pub_ts": 1796318863.0
       }
     ],
     "PEP": [
@@ -3416,90 +3415,90 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796490342.2608316,
-    "IWM": 1796490342.2608316,
-    "SOXX": 1796490342.2608316,
-    "SPY": 1796490342.2608316,
-    "QQQ": 1796489125.0640216,
-    "KORU": 1796490342.2608316,
-    "SOXL": 1796490342.2608316,
-    "SMH": 1796490342.2608316,
-    "KSTR": 1796489125.0640216,
-    "TLT": 1796489194.0013607,
-    "SQQQ": 1796489194.0013607,
-    "GLD": 1796489194.0013607,
-    "IGV": 1796489194.0013607,
-    "SOXS": 1796489194.0013607,
-    "VIXY": 1796489194.0013607,
-    "NVDA": 1796489194.0013607,
-    "TSM": 1796489194.0013607,
-    "AMD": 1796489194.0013607,
-    "AVGO": 1796489194.0013607,
-    "AMAT": 1796489194.0013607,
-    "QCOM": 1796489194.0013607,
-    "MSFT": 1796489416.6949358,
-    "GOOGL": 1796489416.6949358,
-    "ASML": 1796489194.0013607,
-    "KOSPI": 1796489125.0640216,
-    "META": 1796489416.6949358,
-    "AAPL": 1796489416.6949358,
-    "AMZN": 1796489416.6949358,
-    "PLTR": 1796489416.6949358,
-    "CRWV": 1796489416.6949358,
-    "NBIS": 1796489416.6949358,
-    "NOW": 1796489416.6949358,
-    "BE": 1796489416.6949358,
-    "APLD": 1796489416.6949358,
-    "VST": 1796489416.6949358,
-    "COHR": 1796489416.6949358,
-    "CRDO": 1796489416.6949358,
-    "MRVL": 1796489416.6949358,
-    "AXTI": 1796489416.6949358,
-    "AAOI": 1796489416.6949358,
-    "LITE": 1796489416.6949358,
-    "GLW": 1796489416.6949358,
-    "ASTS": 1796490342.2608316,
-    "FN": 1796489416.6949358,
-    "SPCX": 1796490342.2608316,
-    "RKLB": 1796489125.0640216,
-    "FLY": 1796489125.0640216,
-    "LUNR": 1796489125.0640216,
-    "NASA": 1796489125.0640216,
-    "KO": 1796489125.0640216,
-    "INTC": 1796489125.0640216,
-    "AXP": 1796489125.0640216,
-    "VRT": 1796489194.0013607,
-    "DELL": 1796489125.0640216,
-    "CEG": 1796489125.0640216,
-    "TSLA": 1796489125.0640216,
-    "HPE": 1796489125.0640216,
-    "OKLO": 1796489194.0013607,
-    "FPS": 1796489194.0013607,
-    "MU": 1796489194.0013607,
-    "SKHY": 1796489194.0013607,
-    "WDC": 1796489416.6949358,
-    "STX": 1796489416.6949358,
-    "MSTR": 1796489416.6949358,
-    "SNDK": 1796489416.6949358,
-    "CRWD": 1796490342.2608316,
-    "BTC-USD": 1796490342.2608316,
-    "COIN": 1796490342.2608316,
-    "LLY": 1796490342.2608316,
-    "ORCL": 1796489125.0640216,
-    "MRNA": 1796490342.2608316,
-    "MCD": 1796489125.0640216,
-    "NKE": 1796489125.0640216,
-    "V": 1796489125.0640216,
-    "JPM": 1796489125.0640216,
-    "WMT": 1796489125.0640216,
-    "XOM": 1796489125.0640216,
-    "PEP": 1796489125.0640216,
-    "CAT": 1796489194.0013607,
-    "ANT": 1796489194.0013607,
+    "DIA": 1796491865.56739,
+    "IWM": 1796491865.56739,
+    "SOXX": 1796491865.56739,
+    "SPY": 1796491865.56739,
+    "QQQ": 1796492233.107269,
+    "KORU": 1796491865.56739,
+    "SOXL": 1796491865.56739,
+    "SMH": 1796491865.56739,
+    "KSTR": 1796492233.107269,
+    "TLT": 1796490702.1873584,
+    "SQQQ": 1796490702.1873584,
+    "GLD": 1796490702.1873584,
+    "IGV": 1796490702.1873584,
+    "SOXS": 1796490702.1873584,
+    "VIXY": 1796490702.1873584,
+    "NVDA": 1796490702.1873584,
+    "TSM": 1796490702.1873584,
+    "AMD": 1796490702.1873584,
+    "AVGO": 1796490702.1873584,
+    "AMAT": 1796490702.1873584,
+    "QCOM": 1796490702.1873584,
+    "MSFT": 1796490995.6637783,
+    "GOOGL": 1796490995.6637783,
+    "ASML": 1796490702.1873584,
+    "KOSPI": 1796492233.107269,
+    "META": 1796490995.6637783,
+    "AAPL": 1796490995.6637783,
+    "AMZN": 1796490995.6637783,
+    "PLTR": 1796490995.6637783,
+    "CRWV": 1796490995.6637783,
+    "NBIS": 1796490995.6637783,
+    "NOW": 1796490995.6637783,
+    "BE": 1796490995.6637783,
+    "APLD": 1796490995.6637783,
+    "VST": 1796490995.6637783,
+    "COHR": 1796490995.6637783,
+    "CRDO": 1796490995.6637783,
+    "MRVL": 1796490995.6637783,
+    "AXTI": 1796490995.6637783,
+    "AAOI": 1796490995.6637783,
+    "LITE": 1796490995.6637783,
+    "GLW": 1796490995.6637783,
+    "ASTS": 1796491865.56739,
+    "FN": 1796490995.6637783,
+    "SPCX": 1796491865.56739,
+    "RKLB": 1796492233.107269,
+    "FLY": 1796492233.107269,
+    "LUNR": 1796492233.107269,
+    "NASA": 1796492233.107269,
+    "KO": 1796492233.107269,
+    "INTC": 1796492233.107269,
+    "AXP": 1796492233.107269,
+    "VRT": 1796490702.1873584,
+    "DELL": 1796492233.107269,
+    "CEG": 1796492233.107269,
+    "TSLA": 1796492233.107269,
+    "HPE": 1796492233.107269,
+    "OKLO": 1796490702.1873584,
+    "FPS": 1796490702.1873584,
+    "MU": 1796490702.1873584,
+    "SKHY": 1796490702.1873584,
+    "WDC": 1796490995.6637783,
+    "STX": 1796490995.6637783,
+    "MSTR": 1796490995.6637783,
+    "SNDK": 1796490995.6637783,
+    "CRWD": 1796491865.56739,
+    "BTC-USD": 1796491865.56739,
+    "COIN": 1796491865.56739,
+    "LLY": 1796491865.56739,
+    "ORCL": 1796492233.107269,
+    "MRNA": 1796491865.56739,
+    "MCD": 1796492233.107269,
+    "NKE": 1796492233.107269,
+    "V": 1796492233.107269,
+    "JPM": 1796492233.107269,
+    "WMT": 1796492233.107269,
+    "XOM": 1796492233.107269,
+    "PEP": 1796492233.107269,
+    "CAT": 1796490702.1873584,
+    "ANT": 1796490702.1873584,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796490342.2608316,
-    "SKHYNIX": 1796489125.0640216,
-    "SAMSUNG": 1796489125.0640216
+    "TQQQ": 1796491865.56739,
+    "SKHYNIX": 1796492233.107269,
+    "SAMSUNG": 1796492233.107269
   },
   "opex_shield": {
     "date": "2026-12-05",
@@ -3518,7 +3517,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (10:02 ET / 23:02 BJ) [英伟达] [特朗普] [中东]：国内新闻 1. 天问二号探测器首次成功开展小行星采样。 2. 世界最快高铁列车CR450动车组近日完成设计定型。 3. 国家级脑机接口数据中心启动筹建。 4. 国务院安委会决定对福建宁德福鼎",
+    "detail": "⚡ 最新核心快讯 (12:27 ET / 01:27 BJ) [OpenAI] [Anthropic] [AI]：【两大AI巨头：测试未发布模型发现部分密码弱点 迁移提前至明年上半年】 12月6日讯，Anthropic与OpenAI发布关于近期密码学进展的联合声明。Anthropic称，近几个月来，两家",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
