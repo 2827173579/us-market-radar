@@ -166,8 +166,8 @@
       "last_notified_at": 0.0
     },
     "GLD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796433906.5953372
     },
     "MU": {
       "state": "NORMAL",
@@ -187,7 +187,7 @@
     },
     "COIN": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796425782.276
+      "last_notified_at": 1796432992.9783368
     },
     "SOXX": {
       "state": "NORMAL",
@@ -195,7 +195,7 @@
     },
     "NOW": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796389036.0605242
+      "last_notified_at": 1796432659.7859716
     },
     "ORCL": {
       "state": "STOP_LOSS",

@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796432349.003,
-  "updated_at_et": "12-04 19:59 ET",
-  "updated_at_kst": "09:59 KST",
+  "updated_at_ts": 1796434188.566,
+  "updated_at_et": "12-04 20:29 ET",
+  "updated_at_kst": "10:29 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -24,6 +24,39 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261205091851934800",
+      "title": "财料",
+      "summary": "美国非农新增就业意外负增长，12月美联储还能顺利加息吗？一图读懂11月美国非农就业报告",
+      "keywords": [
+        "美联储",
+        "加息",
+        "非农"
+      ],
+      "pub_ts": 1796433531.0,
+      "time_et": "12-04 20:18 ET",
+      "time_bj": "09:18 BJ",
+      "time_kst": "10:18 KST",
+      "time_display": "20:18 ET / 09:18 BJ"
+    },
+    {
+      "id": "20261205091237838800",
+      "title": "整理：昨日今晨重要新闻汇总（2026-12-05）",
+      "summary": "国内新闻 1. 证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见。 2. 证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见。 3. 《涉企收费违法行为处理办法》公布。 4. 多家地方性中小银行下调存款利率。 国际新闻 1. Anthropic将于12月21日纳入纳斯达克100指数，或带来超120亿美元被动买盘。 2. OpenAI 11月营收指标较内部预期低近20%，AI交易再受冲击。OpenAI要求员工上市前要将营收作为核心目标。 3. 欧盟拟就AI智能体逃逸事件对Anthropic和OpenAI展开正式调查。 4. 印度央行意外加息50个基点，加大通胀抑制力度。 5. 日韩股市高开低收，韩股时隔两周触发程序性交易暂停。 6. 知情人士：日本央行警惕明年通胀压力进一步加剧，市场或低估加息风险。 7. 美国11月非农就业意外减少6000个，失业率意外回落。 8. 美国白宫国家经济委员会主任哈塞特：11月非农数据就是充分就业，不存在美联储加息的上行压力。 9. 英伟达确认因黄仁勋风波推迟提交季度报告。 10. 中东局势— ①巴基斯坦总理办公室称，邀请伊朗和美国双方前往伊斯兰堡进行会谈。 ②特朗普称美军F-16战机在霍尔木兹海峡附近坠毁，飞行员状况良好。 ③《华盛顿邮报》援引一名未具名官员的话称，五角大楼正将此次事件视为伊朗军队使用地对空导弹将战机击落的可能性极高的事件。",
+      "keywords": [
+        "美联储",
+        "加息",
+        "非农",
+        "英伟达",
+        "特朗普",
+        "中东"
+      ],
+      "pub_ts": 1796433157.0,
+      "time_et": "12-04 20:12 ET",
+      "time_bj": "09:12 BJ",
+      "time_kst": "10:12 KST",
+      "time_display": "20:12 ET / 09:12 BJ"
+    },
     {
       "id": "20261205084616885800",
       "title": "台积电(TSM.N)表示，其在亚利桑那州的正式投资额仍为2650亿美元。",
@@ -342,32 +375,6 @@
       "time_bj": "23:16 BJ",
       "time_kst": "00:16 KST",
       "time_display": "10:16 ET / 23:16 BJ"
-    },
-    {
-      "id": "20261204231252831800",
-      "title": "美、布两油短线下跌近1美元，WTI原油日内大跌3.00%，现报81.78美元/桶。此前巴…",
-      "summary": "美、布两油短线下跌近1美元，WTI原油日内大跌3.00%，现报81.78美元/桶。此前巴基斯坦总理办公室称，邀请伊朗和美国双方前往伊斯兰堡进行会谈。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796397172.0,
-      "time_et": "12-04 10:12 ET",
-      "time_bj": "23:12 BJ",
-      "time_kst": "00:12 KST",
-      "time_display": "10:12 ET / 23:12 BJ"
-    },
-    {
-      "id": "20261204230750994800",
-      "title": "美国白宫国家经济委员会主任哈塞特：非农数字低于预期，令人感到意外。",
-      "summary": "美国白宫国家经济委员会主任哈塞特：非农数字低于预期，令人感到意外。",
-      "keywords": [
-        "非农"
-      ],
-      "pub_ts": 1796396870.0,
-      "time_et": "12-04 10:07 ET",
-      "time_bj": "23:07 BJ",
-      "time_kst": "00:07 KST",
-      "time_display": "10:07 ET / 23:07 BJ"
     }
   ],
   "ticker_news": {
@@ -942,6 +949,13 @@
         "pub_ts": 1796426959.0
       },
       {
+        "title": "NVDA Stock Drops After-Hours: Nvidia’s Jensen Huang On Another Capitol Hill Hot Seat Next Week",
+        "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-drops-after-hours-nvidia-s-jensen-huang-on-another-capitol-hill-hot-seat-next-week/cN5JZ2ZR9sF?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 19:51 ET",
+        "pub_ts": 1796431882.0
+      },
+      {
         "title": "Nvidia Says No Issues In Older Earnings Reports, Yet ‘Material Weaknesses’ Hold Up Q3 Filing",
         "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-says-no-issues-in-older-earnings-reports-yet-material-weaknesses-hold-up-q3-filing/cN5JmqOR9sV?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -954,13 +968,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 19:20 ET",
         "pub_ts": 1796430002.0
-      },
-      {
-        "title": "The FDA Is About to Rule on Psilocybin Therapy — Here’s What Investors Need to Know",
-        "url": "https://www.fool.com/investing/2026/12/04/the-fda-is-about-to-rule-on-psilocybin-therapy-heres-what-investors-need-to-know/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 19:19 ET",
-        "pub_ts": 1796429971.0
       }
     ],
     "TSM": [
@@ -1134,15 +1141,15 @@
         "pub_ts": 1796397724.0
       },
       {
-        "title": "QCOM Plummets 22% in the Past Six Months: Time to Reassess the Stock?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/qcom-plummets-22-past-six-150300620.html?.tsrc=rss",
+        "title": "Situation Awareness System - Global Strategic Business Report 2026: Capitalize on the $44.2B Market by 2032 as BAE Systems, Collins Aerospace, Honeywell, Microsoft and Qualcomm Accelerate AI Adoption",
+        "url": "https://finance.yahoo.com/technology/ai/articles/situation-awareness-system-global-strategic-150300988.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-04 10:03 ET",
         "pub_ts": 1796396580.0
       },
       {
-        "title": "Situation Awareness System - Global Strategic Business Report 2026: Capitalize on the $44.2B Market by 2032 as BAE Systems, Collins Aerospace, Honeywell, Microsoft and Qualcomm Accelerate AI Adoption",
-        "url": "https://finance.yahoo.com/technology/ai/articles/situation-awareness-system-global-strategic-150300988.html?.tsrc=rss",
+        "title": "QCOM Plummets 22% in the Past Six Months: Time to Reassess the Stock?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/qcom-plummets-22-past-six-150300620.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-04 10:03 ET",
         "pub_ts": 1796396580.0
@@ -1187,6 +1194,13 @@
     ],
     "GOOGL": [
       {
+        "title": "Google reveals major deadline amid quantum risks",
+        "url": "https://www.thestreet.com/crypto/policy/google-reveals-major-deadline-amid-quantum-risks?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 20:00 ET",
+        "pub_ts": 1796432400.0
+      },
+      {
         "title": "Standard Chartered revises Bitcoin price targets on AI threats",
         "url": "https://www.thestreet.com/crypto/markets/standard-chartered-revises-bitcoin-price-targets-on-ai-threats?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1213,13 +1227,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 17:42 ET",
         "pub_ts": 1796424120.0
-      },
-      {
-        "title": "Post-AI Encryption: What the Federal Warning Means for Your Organization, and What to Do First",
-        "url": "https://finance.yahoo.com/technology/ai/articles/post-ai-encryption-federal-warning-223500857.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 17:35 ET",
-        "pub_ts": 1796423700.0
       }
     ],
     "ASML": [
@@ -2815,6 +2822,27 @@
     ],
     "BTC-USD": [
       {
+        "title": "Quantum stocks' big week runs into an OpenAI rumor — which is still bad for bitcoin",
+        "url": "https://finance.yahoo.com/technology/article/quantum-stocks-big-week-runs-into-an-openai-rumor--which-is-still-bad-for-bitcoin-224206123.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 17:42 ET",
+        "pub_ts": 1796424126.0
+      },
+      {
+        "title": "Google reveals major deadline amid quantum risks",
+        "url": "https://www.thestreet.com/crypto/policy/google-reveals-major-deadline-amid-quantum-risks?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 20:00 ET",
+        "pub_ts": 1796432400.0
+      },
+      {
+        "title": "Trump Media Reportedly Hit With Margin Call On $200 Million Loan As Bitcoin Price Plummets",
+        "url": "https://247wallst.com/investing/2026/12/04/trump-media-reportedly-hit-with-margin-call-on-200-million-loan-as-bitcoin-price-plummets/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 19:53 ET",
+        "pub_ts": 1796431981.0
+      },
+      {
         "title": "Bitcoin's Perfect Storm Jolts Strategy Out Of Digital Credit Fantasy",
         "url": "https://finance.yahoo.com/m/0681b5e3-216d-3a88-92fd-dc2ad4529bdb/bitcoin%27s-perfect-storm-jolts.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2827,27 +2855,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 19:06 ET",
         "pub_ts": 1796429211.0
-      },
-      {
-        "title": "Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/michael-saylor-brushes-off-bitcoin-000000669.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 19:00 ET",
-        "pub_ts": 1796428800.0
-      },
-      {
-        "title": "Bitcoin Crashes to $42K, Lowest Since February 2024, as Leveraged Dip Buyers Get Wiped Out",
-        "url": "https://cryptonews.com/exclusives/bitcoin-crashes-42000-leveraged-dip-buyers-liquidated/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 18:27 ET",
-        "pub_ts": 1796426842.0
-      },
-      {
-        "title": "Why Bitcoin Keeps Falling",
-        "url": "https://www.fool.com/investing/2026/12/04/why-bitcoin-keeps-falling/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 18:05 ET",
-        "pub_ts": 1796425502.0
       }
     ],
     "COIN": [
@@ -2880,11 +2887,11 @@
         "pub_ts": 1796399580.0
       },
       {
-        "title": "Why Coinbase declared a 'code red': CSO talks quantum readiness",
-        "url": "https://finance.yahoo.com/video/why-coinbase-declared-a-code-red-cso-talks-quantum-readiness-155054214.html?.tsrc=rss",
+        "title": "Morgan Stanley sends sharp warning on Circle, Coinbase",
+        "url": "https://www.thestreet.com/crypto/investing/morgan-stanley-sends-sharp-warning-on-circle-coinbase?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 10:50 ET",
-        "pub_ts": 1796399454.0
+        "time": "12-04 17:45 ET",
+        "pub_ts": 1796424300.0
       }
     ],
     "LLY": [
@@ -3303,6 +3310,13 @@
         "pub_ts": 1796421438.0
       },
       {
+        "title": "Could $25,000 Invested in Anthropic Help You Retire Early?",
+        "url": "https://www.fool.com/investing/2026/12/04/could-25-000-invested-in-anthropic-help-you-retire-early/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 19:52 ET",
+        "pub_ts": 1796431922.0
+      },
+      {
         "title": "Anthropic (ANT) Joins NSA Quantum Encryption Warning After Research Exposes Future Risks",
         "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ant-joins-nsa-quantum-231702343.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3322,13 +3336,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 17:35 ET",
         "pub_ts": 1796423700.0
-      },
-      {
-        "title": "Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX",
-        "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-overtakes-tesla-hitting-1-7-trillion-market-cap-but-still-trails-space-x/cN5IBqER9sm?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 16:57 ET",
-        "pub_ts": 1796421432.0
       }
     ],
     "XAUUSD": [
@@ -3418,90 +3425,90 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796430974.8780112,
-    "IWM": 1796430974.8780112,
-    "SOXX": 1796430974.8780112,
-    "SPY": 1796430974.8780112,
-    "QQQ": 1796431398.374107,
-    "KORU": 1796430974.8780112,
-    "SOXL": 1796430974.8780112,
-    "SMH": 1796430974.8780112,
-    "KSTR": 1796431398.374107,
-    "TLT": 1796431398.374107,
-    "SQQQ": 1796431398.374107,
-    "GLD": 1796431398.374107,
-    "IGV": 1796431398.374107,
-    "SOXS": 1796431398.374107,
-    "VIXY": 1796431398.374107,
-    "NVDA": 1796431398.374107,
-    "TSM": 1796431398.374107,
-    "AMD": 1796431398.374107,
-    "AVGO": 1796431398.374107,
-    "AMAT": 1796431398.374107,
-    "QCOM": 1796431398.374107,
-    "MSFT": 1796432000.772145,
-    "GOOGL": 1796432000.772145,
-    "ASML": 1796431398.374107,
-    "KOSPI": 1796431398.374107,
-    "META": 1796432000.772145,
-    "AAPL": 1796432000.772145,
-    "AMZN": 1796432000.772145,
-    "PLTR": 1796432000.772145,
-    "CRWV": 1796432000.772145,
-    "NBIS": 1796432000.772145,
-    "NOW": 1796432000.772145,
-    "BE": 1796432000.772145,
-    "APLD": 1796432000.772145,
-    "VST": 1796432000.772145,
-    "COHR": 1796432000.772145,
-    "CRDO": 1796432000.772145,
-    "MRVL": 1796432000.772145,
-    "AXTI": 1796432000.772145,
-    "AAOI": 1796432000.772145,
-    "LITE": 1796432000.772145,
-    "GLW": 1796432000.772145,
-    "ASTS": 1796430974.8780112,
-    "FN": 1796432000.772145,
-    "SPCX": 1796430974.8780112,
-    "RKLB": 1796430974.8780112,
-    "FLY": 1796430974.8780112,
-    "LUNR": 1796430974.8780112,
-    "NASA": 1796431032.4034555,
-    "KO": 1796431032.4034555,
-    "INTC": 1796431032.4034555,
-    "AXP": 1796431032.4034555,
-    "VRT": 1796431398.374107,
-    "DELL": 1796431032.4034555,
-    "CEG": 1796431032.4034555,
-    "TSLA": 1796431032.4034555,
-    "HPE": 1796431032.4034555,
-    "OKLO": 1796431398.374107,
-    "FPS": 1796431398.374107,
-    "MU": 1796431398.374107,
-    "SKHY": 1796431398.374107,
-    "WDC": 1796432000.772145,
-    "STX": 1796432000.772145,
-    "MSTR": 1796432000.772145,
-    "SNDK": 1796432000.772145,
-    "CRWD": 1796432235.582565,
-    "BTC-USD": 1796432235.582565,
-    "COIN": 1796432235.582565,
-    "LLY": 1796432235.582565,
-    "ORCL": 1796430974.8780112,
-    "MRNA": 1796432235.582565,
-    "MCD": 1796430974.8780112,
-    "NKE": 1796430974.8780112,
-    "V": 1796430974.8780112,
-    "JPM": 1796430974.8780112,
-    "WMT": 1796430974.8780112,
-    "XOM": 1796430974.8780112,
-    "PEP": 1796430974.8780112,
-    "CAT": 1796430974.8780112,
-    "ANT": 1796431398.374107,
-    "XAUUSD": 1796430974.8780112,
-    "TQQQ": 1796430974.8780112,
-    "SKHYNIX": 1796430974.8780112,
-    "SAMSUNG": 1796430974.8780112
+    "DIA": 1796434145.9655125,
+    "IWM": 1796434145.9655125,
+    "SOXX": 1796434145.9655125,
+    "SPY": 1796434145.9655125,
+    "QQQ": 1796432904.2593048,
+    "KORU": 1796434145.9655125,
+    "SOXL": 1796434145.9655125,
+    "SMH": 1796434145.9655125,
+    "KSTR": 1796432904.2593048,
+    "TLT": 1796432904.2593048,
+    "SQQQ": 1796432904.2593048,
+    "GLD": 1796432904.2593048,
+    "IGV": 1796432904.2593048,
+    "SOXS": 1796432904.2593048,
+    "VIXY": 1796432904.2593048,
+    "NVDA": 1796432904.2593048,
+    "TSM": 1796432904.2593048,
+    "AMD": 1796432904.2593048,
+    "AVGO": 1796432904.2593048,
+    "AMAT": 1796432904.2593048,
+    "QCOM": 1796432904.2593048,
+    "MSFT": 1796433526.993764,
+    "GOOGL": 1796433526.993764,
+    "ASML": 1796432904.2593048,
+    "KOSPI": 1796432904.2593048,
+    "META": 1796433526.993764,
+    "AAPL": 1796433526.993764,
+    "AMZN": 1796433526.993764,
+    "PLTR": 1796433526.993764,
+    "CRWV": 1796433526.993764,
+    "NBIS": 1796433526.993764,
+    "NOW": 1796433526.993764,
+    "BE": 1796433526.993764,
+    "APLD": 1796433526.993764,
+    "VST": 1796433526.993764,
+    "COHR": 1796433526.993764,
+    "CRDO": 1796433526.993764,
+    "MRVL": 1796433526.993764,
+    "AXTI": 1796433526.993764,
+    "AAOI": 1796433526.993764,
+    "LITE": 1796433526.993764,
+    "GLW": 1796433526.993764,
+    "ASTS": 1796434145.9655125,
+    "FN": 1796433526.993764,
+    "SPCX": 1796434145.9655125,
+    "RKLB": 1796434145.9655125,
+    "FLY": 1796434145.9655125,
+    "LUNR": 1796434145.9655125,
+    "NASA": 1796432698.1750333,
+    "KO": 1796432698.1750333,
+    "INTC": 1796432698.1750333,
+    "AXP": 1796432698.1750333,
+    "VRT": 1796432904.2593048,
+    "DELL": 1796432698.1750333,
+    "CEG": 1796432698.1750333,
+    "TSLA": 1796432698.1750333,
+    "HPE": 1796432698.1750333,
+    "OKLO": 1796432904.2593048,
+    "FPS": 1796432904.2593048,
+    "MU": 1796432904.2593048,
+    "SKHY": 1796432904.2593048,
+    "WDC": 1796433526.993764,
+    "STX": 1796433526.993764,
+    "MSTR": 1796433526.993764,
+    "SNDK": 1796433526.993764,
+    "CRWD": 1796433834.8060925,
+    "BTC-USD": 1796433834.8060925,
+    "COIN": 1796433834.8060925,
+    "LLY": 1796433834.8060925,
+    "ORCL": 1796434145.9655125,
+    "MRNA": 1796433834.8060925,
+    "MCD": 1796434145.9655125,
+    "NKE": 1796434145.9655125,
+    "V": 1796434145.9655125,
+    "JPM": 1796434145.9655125,
+    "WMT": 1796434145.9655125,
+    "XOM": 1796434145.9655125,
+    "PEP": 1796434145.9655125,
+    "CAT": 1796434145.9655125,
+    "ANT": 1796432904.2593048,
+    "XAUUSD": 1796434145.9655125,
+    "TQQQ": 1796434145.9655125,
+    "SKHYNIX": 1796434145.9655125,
+    "SAMSUNG": 1796434145.9655125
   },
   "opex_shield": {
     "date": "2026-12-04",
