@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796431150.859,
-  "updated_at_et": "12-04 19:39 ET",
-  "updated_at_kst": "09:39 KST",
+  "updated_at_ts": 1796431398.374,
+  "updated_at_et": "12-04 19:43 ET",
+  "updated_at_kst": "09:43 KST",
   "macro_calendar": [
     {
       "event_id": "1599869",
@@ -24,6 +24,20 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261205084214785800",
+      "title": "冲突情况： 1. 伊朗：昨晚以来三艘油轮在霍尔木兹海峡触雷爆炸起火，另有两艘折返波斯湾。…",
+      "summary": "冲突情况： 1. 伊朗：昨晚以来三艘油轮在霍尔木兹海峡触雷爆炸起火，另有两艘折返波斯湾。 2. 美国中央司令部：12月3日打击了另一架试图在霍尔木兹海峡布设水雷的伊朗海上无人机。 和平谈判： 1. 伊朗总统佩泽希齐扬：伊朗坚持通过和平方式解决冲突以结束战争；但强调保留自卫权。 2. 美官员称万斯会见卡塔尔及阿联酋官员，协调对伊朗沟通。 3. 伊朗外长阿拉格齐将赴卡塔尔出席多哈论坛。 4. 伊朗外长：伊朗将根据自身利益决定是否接受斡旋。 5. 巴基斯坦总理办公室：巴基斯坦邀请伊朗和美国双方前往伊斯兰堡，并准备主办这些会谈。 海峡情况： 1. 特朗普称美军F-16战机在霍尔木兹海峡附近坠毁，飞行员状况良好。 2. 《华盛顿邮报》援引一名未具名官员的话称，五角大楼正将此次事件视为伊朗军队使用地对空导弹将战机击落的可能性极高的事件。 3. 伊朗革命卫队称霍尔木兹海峡以东一艘违规油轮发生爆炸。 其他情况： 1. 据卡塔尔通讯社：土耳其外长抵达多哈。 2. 以色列组阁牵头人埃森科特与盟友就尽快组阁达成一致。 3. 卡塔尔埃米尔与美国总统特朗普通电话，讨论地区局势降级、海上安全及加沙问题。 4. 据伊朗媒体报道，伊朗总统佩泽希齐扬被推举为经济合作组织（ECO）临时主席。 5. 埃森科特称正全力推进下周组阁，必要时将提交少数派政府方案。 6. 英媒：英国否认伊朗寻求其协助打破美伊谈判僵局，但表示正推动缓和局势。",
+      "keywords": [
+        "特朗普",
+        "中东"
+      ],
+      "pub_ts": 1796431334.0,
+      "time_et": "12-04 19:42 ET",
+      "time_bj": "08:42 BJ",
+      "time_kst": "09:42 KST",
+      "time_display": "19:42 ET / 08:42 BJ"
+    },
     {
       "id": "20261205082856536800",
       "title": "全球最大白银ETF--iShares Silver Trust持仓较上日减少56.13吨…",
@@ -359,19 +373,6 @@
       "time_bj": "22:50 BJ",
       "time_kst": "23:50 KST",
       "time_display": "09:50 ET / 22:50 BJ"
-    },
-    {
-      "id": "20261204224739793800",
-      "title": "Anthropic(ANT.O)跌至盘中低点，跌幅5.7%。",
-      "summary": "Anthropic(ANT.O)跌至盘中低点，跌幅5.7%。",
-      "keywords": [
-        "Anthropic"
-      ],
-      "pub_ts": 1796395659.0,
-      "time_et": "12-04 09:47 ET",
-      "time_bj": "22:47 BJ",
-      "time_kst": "23:47 KST",
-      "time_display": "09:47 ET / 22:47 BJ"
     }
   ],
   "ticker_news": {
@@ -932,6 +933,13 @@
     ],
     "NVDA": [
       {
+        "title": "Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
+        "url": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 19:26 ET",
+        "pub_ts": 1796430368.0
+      },
+      {
         "title": "Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know?",
         "url": "https://finance.yahoo.com/technology/article/nvidia-delays-10-q-report-after-revealing-a-breakdown-in-internal-safeguards-what-else-dont-investors-know-232919684.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -939,41 +947,34 @@
         "pub_ts": 1796426959.0
       },
       {
-        "title": "Prediction: Nvidia Will Be a $5 Trillion Company Again. Here's When I Think It'll Happen.",
-        "url": "https://www.fool.com/investing/2026/12/04/prediction-nvidia-will-be-a-5-trillion-company-again-here-s-when-i-think-it-ll-happen/?.tsrc=rss",
+        "title": "Nvidia Says No Issues In Older Earnings Reports, Yet ‘Material Weaknesses’ Hold Up Q3 Filing",
+        "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-says-no-issues-in-older-earnings-reports-yet-material-weaknesses-hold-up-q3-filing/cN5JmqOR9sV?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 18:35 ET",
-        "pub_ts": 1796427302.0
+        "time": "12-04 19:37 ET",
+        "pub_ts": 1796431061.0
       },
       {
-        "title": "Trump tells Congress to go easy on Jensen Huang after blistering testimony: 'I personally don’t want to lose Babe Ruth'",
-        "url": "https://finance.yahoo.com/technology/ai/articles/trump-tells-congress-easy-jensen-233000527.html?.tsrc=rss",
+        "title": "2 Key Takeaways From Nvidia CEO Jensen Huang's Latest All-Hands Meeting",
+        "url": "https://www.fool.com/investing/2026/12/04/2-key-takeaways-from-nvidia-ceo-jensen-huang-s-latest-all-hands-meeting/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 18:30 ET",
-        "pub_ts": 1796427000.0
+        "time": "12-04 19:20 ET",
+        "pub_ts": 1796430002.0
       },
       {
-        "title": "Jensen Huang and Good Governance",
-        "url": "https://finance.yahoo.com/m/98ef54f5-01ae-3b65-b1d2-6d523d9282e3/jensen-huang-and-good.html?.tsrc=rss",
+        "title": "The FDA Is About to Rule on Psilocybin Therapy — Here’s What Investors Need to Know",
+        "url": "https://www.fool.com/investing/2026/12/04/the-fda-is-about-to-rule-on-psilocybin-therapy-heres-what-investors-need-to-know/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 18:22 ET",
-        "pub_ts": 1796426520.0
-      },
-      {
-        "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-misses-sec-deadline-filing-231950246.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 18:19 ET",
-        "pub_ts": 1796426390.0
+        "time": "12-04 19:19 ET",
+        "pub_ts": 1796429971.0
       }
     ],
     "TSM": [
       {
-        "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
-        "url": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html?.tsrc=rss",
+        "title": "3 Stocks Retail Investors Are Watching As TSMC Expands Its Arizona Chip Buildout",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-retail-investors-watching-001542364.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 10:17 ET",
-        "pub_ts": 1796397448.0
+        "time": "12-04 19:15 ET",
+        "pub_ts": 1796429742.0
       },
       {
         "title": "3 Semiconductor Stocks Riding TSMC Arizona Spending Including Lam Research Stock",
@@ -1138,15 +1139,15 @@
         "pub_ts": 1796397724.0
       },
       {
-        "title": "Situation Awareness System - Global Strategic Business Report 2026: Capitalize on the $44.2B Market by 2032 as BAE Systems, Collins Aerospace, Honeywell, Microsoft and Qualcomm Accelerate AI Adoption",
-        "url": "https://finance.yahoo.com/technology/ai/articles/situation-awareness-system-global-strategic-150300988.html?.tsrc=rss",
+        "title": "QCOM Plummets 22% in the Past Six Months: Time to Reassess the Stock?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/qcom-plummets-22-past-six-150300620.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-04 10:03 ET",
         "pub_ts": 1796396580.0
       },
       {
-        "title": "QCOM Plummets 22% in the Past Six Months: Time to Reassess the Stock?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/qcom-plummets-22-past-six-150300620.html?.tsrc=rss",
+        "title": "Situation Awareness System - Global Strategic Business Report 2026: Capitalize on the $44.2B Market by 2032 as BAE Systems, Collins Aerospace, Honeywell, Microsoft and Qualcomm Accelerate AI Adoption",
+        "url": "https://finance.yahoo.com/technology/ai/articles/situation-awareness-system-global-strategic-150300988.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-04 10:03 ET",
         "pub_ts": 1796396580.0
@@ -1228,6 +1229,13 @@
     ],
     "ASML": [
       {
+        "title": "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer’s AI Chip Ramp",
+        "url": "https://finance.yahoo.com/technology/ai/articles/asml-holding-enxtam-asml-machine-001935739.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 19:19 ET",
+        "pub_ts": 1796429975.0
+      },
+      {
         "title": "ASML (ASML) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
         "url": "https://finance.yahoo.com/markets/stocks/articles/asml-asml-sees-more-significant-214502828.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1254,13 +1262,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 10:35 ET",
         "pub_ts": 1796398502.0
-      },
-      {
-        "title": "Semiconductor Metrology & Inspection Equipment Market Forecast to Grow from $10.79 Billion (2026) to $22.48 Billion by 2032, Profiling KLA, Applied Materials, ASML, Onto Innovation & Other Key Players",
-        "url": "https://finance.yahoo.com/technology/articles/semiconductor-metrology-inspection-equipment-market-142400971.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 09:24 ET",
-        "pub_ts": 1796394240.0
       }
     ],
     "KOSPI": [
@@ -3426,27 +3427,27 @@
     "IWM": 1796430974.8780112,
     "SOXX": 1796430974.8780112,
     "SPY": 1796430974.8780112,
-    "QQQ": 1796429769.9016218,
+    "QQQ": 1796431398.374107,
     "KORU": 1796430974.8780112,
     "SOXL": 1796430974.8780112,
     "SMH": 1796430974.8780112,
-    "KSTR": 1796429769.9016218,
-    "TLT": 1796429769.9016218,
-    "SQQQ": 1796429769.9016218,
-    "GLD": 1796429769.9016218,
-    "IGV": 1796429769.9016218,
-    "SOXS": 1796429769.9016218,
-    "VIXY": 1796429769.9016218,
-    "NVDA": 1796429769.9016218,
-    "TSM": 1796429769.9016218,
-    "AMD": 1796429769.9016218,
-    "AVGO": 1796429769.9016218,
-    "AMAT": 1796429769.9016218,
-    "QCOM": 1796429769.9016218,
+    "KSTR": 1796431398.374107,
+    "TLT": 1796431398.374107,
+    "SQQQ": 1796431398.374107,
+    "GLD": 1796431398.374107,
+    "IGV": 1796431398.374107,
+    "SOXS": 1796431398.374107,
+    "VIXY": 1796431398.374107,
+    "NVDA": 1796431398.374107,
+    "TSM": 1796431398.374107,
+    "AMD": 1796431398.374107,
+    "AVGO": 1796431398.374107,
+    "AMAT": 1796431398.374107,
+    "QCOM": 1796431398.374107,
     "MSFT": 1796430277.973725,
     "GOOGL": 1796430277.973725,
-    "ASML": 1796429769.9016218,
-    "KOSPI": 1796429769.9016218,
+    "ASML": 1796431398.374107,
+    "KOSPI": 1796431398.374107,
     "META": 1796430277.973725,
     "AAPL": 1796430277.973725,
     "AMZN": 1796430277.973725,
@@ -3474,15 +3475,15 @@
     "KO": 1796431032.4034555,
     "INTC": 1796431032.4034555,
     "AXP": 1796431032.4034555,
-    "VRT": 1796429769.9016218,
+    "VRT": 1796431398.374107,
     "DELL": 1796431032.4034555,
     "CEG": 1796431032.4034555,
     "TSLA": 1796431032.4034555,
     "HPE": 1796431032.4034555,
-    "OKLO": 1796429769.9016218,
-    "FPS": 1796429769.9016218,
-    "MU": 1796429769.9016218,
-    "SKHY": 1796429769.9016218,
+    "OKLO": 1796431398.374107,
+    "FPS": 1796431398.374107,
+    "MU": 1796431398.374107,
+    "SKHY": 1796431398.374107,
     "WDC": 1796430277.973725,
     "STX": 1796430277.973725,
     "MSTR": 1796430277.973725,
@@ -3501,7 +3502,7 @@
     "XOM": 1796430974.8780112,
     "PEP": 1796430974.8780112,
     "CAT": 1796430974.8780112,
-    "ANT": 1796429769.9016218,
+    "ANT": 1796431398.374107,
     "XAUUSD": 1796430974.8780112,
     "TQQQ": 1796430974.8780112,
     "SKHYNIX": 1796430974.8780112,
