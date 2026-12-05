@@ -8574,7 +8574,7 @@
     },
     "2026-12-05:SR_ANCHOR:BTC-USD:S1:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
-      "ts": 1796490076.857203
+      "ts": 1796498040.577068
     },
     "2026-12-04:DEFENSIVE_FLIGHT:red:+3.5": {
       "device": "PC",
@@ -8602,7 +8602,7 @@
     },
     "2026-12-05:COIN:STOP_LOSS": {
       "device": "PC",
-      "ts": 1796490764.585617
+      "ts": 1796497994.430574
     },
     "2026-12-05:GLD:5M_ENTRY": {
       "device": "PC",
@@ -8662,6 +8662,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796497647.6080616,
-  "updated_at": "2026-12-05T19:08:04.273981+00:00"
+  "last_heartbeat_ts": 1796499486.1865742,
+  "updated_at": "2026-12-05T19:38:06.186629+00:00"
 }
