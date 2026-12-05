@@ -8491,9 +8491,25 @@
     "2026-12-04:DEFENSIVE_FLIGHT:red:+2.4": {
       "device": "PC",
       "ts": 1796428495.930467
+    },
+    "JIN10_FLASH:20261205075821373800": {
+      "device": "PC",
+      "ts": 1796428789.8133588
+    },
+    "2026-12-05:BLUE_BAND:BTC-USD:RECLAIM_ABOVE_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796428859.6213984
+    },
+    "2026-12-05:SR_ANCHOR:BTC-USD:S2:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796428860.6646328
+    },
+    "2026-12-05:SR_ANCHOR:BTC-USD:S1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796428862.3655994
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796428619.7800126,
-  "updated_at": "2026-12-04T23:56:59.780154+00:00"
+  "last_heartbeat_ts": 1796428797.7816148,
+  "updated_at": "2026-12-05T00:01:02.365655+00:00"
 }
