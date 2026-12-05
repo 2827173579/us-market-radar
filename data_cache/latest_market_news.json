@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796463779.368,
-  "updated_at_et": "12-05 04:42 ET",
-  "updated_at_kst": "18:42 KST",
+  "updated_at_ts": 1796465649.668,
+  "updated_at_et": "12-05 05:14 ET",
+  "updated_at_kst": "19:14 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261205175046482800",
+      "title": "【期货盯盘神器专属文章】美联储加息预期升温，宏观风险厌恶情绪蔓延导致CBOT大豆价格回落…",
+      "summary": "【期货盯盘神器专属文章】美联储加息预期升温，宏观风险厌恶情绪蔓延导致CBOT大豆价格回落，出口追赶能否成为反弹催化剂？",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796464246.0,
+      "time_et": "12-05 04:50 ET",
+      "time_bj": "17:50 BJ",
+      "time_kst": "18:50 KST",
+      "time_display": "04:50 ET / 17:50 BJ"
+    },
     {
       "id": "20261205152520075800",
       "title": "消息人士：沙特将1月份销往亚洲的“阿拉伯轻质原油”官方售价定为较阿曼/迪拜原油均价贴水8…",
@@ -345,20 +359,6 @@
       "time_bj": "23:49 BJ",
       "time_kst": "00:49 KST",
       "time_display": "10:49 ET / 23:49 BJ"
-    },
-    {
-      "id": "20261204234708630800",
-      "title": "美国白宫国家经济委员会主任哈塞特：似乎并不存在美联储加息的上行压力。",
-      "summary": "美国白宫国家经济委员会主任哈塞特：似乎并不存在美联储加息的上行压力。",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796399228.0,
-      "time_et": "12-04 10:47 ET",
-      "time_bj": "23:47 BJ",
-      "time_kst": "00:47 KST",
-      "time_display": "10:47 ET / 23:47 BJ"
     }
   ],
   "ticker_news": {
@@ -489,6 +489,13 @@
         "pub_ts": 1796393371.0
       },
       {
+        "title": "‘It’s Not a Million, It’s Like 10 Million’: Dave Ramsey to Newlyweds With $85,000 in Debt",
+        "url": "https://247wallst.com/personal-finance/2026/12/05/its-not-a-million-its-like-10-million-dave-ramsey-to-newlyweds-with-85000-in-debt/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 04:46 ET",
+        "pub_ts": 1796464012.0
+      },
+      {
         "title": "Buying SPY At Once Won 38 Of 47 Dips",
         "url": "https://www.trefis.com/stock/spy/articles/631316/buying-spy-at-once-won-38-of-47-dips/2026-12-04?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -501,13 +508,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 17:58 ET",
         "pub_ts": 1796425088.0
-      },
-      {
-        "title": "Jim Cramer Says Investors Should Take “Tons of Risk” Until Their Late 20s",
-        "url": "https://247wallst.com/investing/2026/12/04/jim-cramer-says-investors-should-take-tons-of-risk-until-their-late-20s/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 17:19 ET",
-        "pub_ts": 1796422752.0
       }
     ],
     "QQQ": [
@@ -919,6 +919,20 @@
     ],
     "NVDA": [
       {
+        "title": "Is Nvidia Stock a Buy Below $140?",
+        "url": "https://www.fool.com/investing/2026/12/05/is-nvidia-stock-a-buy-below-usd140/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 04:46 ET",
+        "pub_ts": 1796463962.0
+      },
+      {
+        "title": "Nvidia Is Facing A 'Category Five Storm,' Says Dan Ives — But He Sees A Buying Opportunity",
+        "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-facing-category-five-storm-dan-ives-but-sees-buying-opportunity/cN5Jz59R9st?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 04:36 ET",
+        "pub_ts": 1796463399.0
+      },
+      {
         "title": "If You Can Only Buy 1 “Magnificent Seven” Stock Before 2027, Make It This 1",
         "url": "https://www.fool.com/investing/2026/12/05/if-you-can-only-buy-1-magnificent-seven-stock-before-2027-make-it-this-1/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -938,20 +952,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 02:14 ET",
         "pub_ts": 1796454882.0
-      },
-      {
-        "title": "3 Australian Undervalued Tech Stocks For December 2026",
-        "url": "https://finance.yahoo.com/technology/articles/3-australian-undervalued-tech-stocks-071310628.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 02:13 ET",
-        "pub_ts": 1796454790.0
-      },
-      {
-        "title": "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up?",
-        "url": "https://www.fool.com/investing/2026/12/05/nvidia-stock-is-down-more-than-40-is-it-time-to-load-up/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 01:55 ET",
-        "pub_ts": 1796453702.0
       }
     ],
     "TSM": [
@@ -1155,6 +1155,13 @@
         "pub_ts": 1796451182.0
       },
       {
+        "title": "The Vineland Lawsuit Targets 62 Gas Generators. Bloom Energy’s 328 MW of Fuel Cells Replace Them",
+        "url": "https://www.tikr.com/blog/the-vineland-lawsuit-targets-62-gas-generators-bloom-energys-328-mw-of-fuel-cells-replace-them?ref=yahoofinance&tlnk=yf-261205-jmj48p22&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 23:11 ET",
+        "pub_ts": 1796443900.0
+      },
+      {
         "title": "Vineland Residents Sued Over “62 Gas Generators.” Nebius Has a $17.4 Billion Microsoft Deal Riding on the Site",
         "url": "https://www.tikr.com/blog/vineland-residents-sued-over-62-gas-generators-nebius-has-a-17-4-billion-microsoft-deal-riding-on-the-site?ref=yahoofinance&tlnk=yf-261205-7wj456q2&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1167,13 +1174,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 17:35 ET",
         "pub_ts": 1796423700.0
-      },
-      {
-        "title": "Microsoft’s (MSFT) Cloud Momentum Appears Priced In for 2027",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-cloud-momentum-appears-211600384.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 16:16 ET",
-        "pub_ts": 1796418960.0
       }
     ],
     "GOOGL": [
@@ -1333,6 +1333,13 @@
         "pub_ts": 1796410325.0
       },
       {
+        "title": "The Small-Cap Cousin of VIG Most Dividend Investors Have Never Heard Of",
+        "url": "https://247wallst.com/investing/etf/2026/12/05/the-small-cap-cousin-of-vig-most-dividend-investors-have-never-heard-of/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 04:29 ET",
+        "pub_ts": 1796462997.0
+      },
+      {
         "title": "Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time.",
         "url": "https://www.fool.com/investing/2026/12/04/warren-buffett-said-he-didn-t-understand-tech-here-s-how-apple-became-berkshire-hathaway-s-biggest-winner-of-all-time/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1352,13 +1359,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 15:16 ET",
         "pub_ts": 1796415379.0
-      },
-      {
-        "title": "If You Can Only Buy 1 “Magnificent Seven” Stock Before 2027, Make It This 1",
-        "url": "https://www.fool.com/investing/2026/12/05/if-you-can-only-buy-1-magnificent-seven-stock-before-2027-make-it-this-1/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 04:15 ET",
-        "pub_ts": 1796462102.0
       }
     ],
     "AMZN": [
@@ -1548,6 +1548,13 @@
     ],
     "BE": [
       {
+        "title": "The Vineland Lawsuit Targets 62 Gas Generators. Bloom Energy’s 328 MW of Fuel Cells Replace Them",
+        "url": "https://www.tikr.com/blog/the-vineland-lawsuit-targets-62-gas-generators-bloom-energys-328-mw-of-fuel-cells-replace-them?ref=yahoofinance&tlnk=yf-261205-jmj48p22&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 23:11 ET",
+        "pub_ts": 1796443900.0
+      },
+      {
         "title": "Gas Turbines Are Sold Out. That’s Bloom Energy’s Opening, and Its Biggest Risk.",
         "url": "https://www.fool.com/investing/2026/12/04/gas-turbines-are-sold-out-thats-bloom-energys-opening-and-its-biggest-risk/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1574,13 +1581,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 11:08 ET",
         "pub_ts": 1796400480.0
-      },
-      {
-        "title": "BE Gains 14.5% in a Week as Power Demand Grows: Can the Rally Last?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/gains-14-5-week-power-152500519.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 10:25 ET",
-        "pub_ts": 1796397900.0
       }
     ],
     "APLD": [
@@ -2177,6 +2177,13 @@
     ],
     "KO": [
       {
+        "title": "4 Dividend Stocks With Higher Yields Than Coca-Cola",
+        "url": "https://www.fool.com/investing/2026/12/05/4-dividend-stocks-with-higher-yields-than-coca-cola/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 04:35 ET",
+        "pub_ts": 1796463302.0
+      },
+      {
         "title": "Coca-Cola (KO) After The Regal Deal Still Looks Slightly Undervalued",
         "url": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-regal-deal-031317796.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2203,13 +2210,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 08:25 ET",
         "pub_ts": 1796390757.0
-      },
-      {
-        "title": "Prediction: This High-Yield Stock Will Pay Investors More Dividends in 2027 Than Ever Before",
-        "url": "https://www.fool.com/investing/2026/12/04/prediction-this-high-yield-stock-will-pay-investors-more-dividends-in-2027-than-ever-before/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 07:32 ET",
-        "pub_ts": 1796387522.0
       }
     ],
     "INTC": [
@@ -2850,13 +2850,6 @@
         "pub_ts": 1796409002.0
       },
       {
-        "title": "Cathie Wood's ARK buys Coinbase, and Circle and sells Cloudflare",
-        "url": "https://finance.yahoo.com/video/cathie-woods-ark-buys-coinbase-180000004.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 13:00 ET",
-        "pub_ts": 1796407200.0
-      },
-      {
         "title": "Crypto Companies Rush to Become Quantum Resistant as Bitcoin Sell-Off Deepens",
         "url": "https://coingape.com/block-of-fame/pulse/crypto-companies-rush-to-become-quantum-resistant-as-bitcoin-sell-off-deepens/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2876,6 +2869,13 @@
         "source": "Yahoo Finance",
         "time": "12-04 15:40 ET",
         "pub_ts": 1796416802.0
+      },
+      {
+        "title": "Young New Yorker charged in Coinbase impersonation scam",
+        "url": "https://www.thestreet.com/crypto/markets/young-new-yorker-charged-in-coinbase-impersonation-scam?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 15:30 ET",
+        "pub_ts": 1796416200.0
       }
     ],
     "LLY": [
@@ -3409,90 +3409,90 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796463698.8874998,
-    "IWM": 1796463698.8874998,
-    "SOXX": 1796463698.8874998,
-    "SPY": 1796463698.8874998,
-    "QQQ": 1796462753.2652924,
-    "KORU": 1796463698.8874998,
-    "SOXL": 1796463698.8874998,
-    "SMH": 1796463698.8874998,
-    "KSTR": 1796462753.2652924,
-    "TLT": 1796462800.458974,
-    "SQQQ": 1796462800.458974,
-    "GLD": 1796462800.458974,
-    "IGV": 1796462800.458974,
-    "SOXS": 1796462800.458974,
-    "VIXY": 1796462800.458974,
-    "NVDA": 1796462800.458974,
-    "TSM": 1796462800.458974,
-    "AMD": 1796462800.458974,
-    "AVGO": 1796462800.458974,
-    "AMAT": 1796462800.458974,
-    "QCOM": 1796462800.458974,
-    "MSFT": 1796463150.4910746,
-    "GOOGL": 1796463150.4910746,
-    "ASML": 1796462800.458974,
-    "KOSPI": 1796462753.2652924,
-    "META": 1796463150.4910746,
-    "AAPL": 1796463150.4910746,
-    "AMZN": 1796463150.4910746,
-    "PLTR": 1796463150.4910746,
-    "CRWV": 1796463150.4910746,
-    "NBIS": 1796463150.4910746,
-    "NOW": 1796463150.4910746,
-    "BE": 1796463150.4910746,
-    "APLD": 1796463150.4910746,
-    "VST": 1796463150.4910746,
-    "COHR": 1796463150.4910746,
-    "CRDO": 1796463150.4910746,
-    "MRVL": 1796463150.4910746,
-    "AXTI": 1796463150.4910746,
-    "AAOI": 1796463150.4910746,
-    "LITE": 1796463150.4910746,
-    "GLW": 1796463150.4910746,
-    "ASTS": 1796463698.8874998,
-    "FN": 1796463150.4910746,
-    "SPCX": 1796463698.8874998,
-    "RKLB": 1796462753.2652924,
-    "FLY": 1796462753.2652924,
-    "LUNR": 1796462753.2652924,
-    "NASA": 1796462753.2652924,
-    "KO": 1796462753.2652924,
-    "INTC": 1796462753.2652924,
-    "AXP": 1796462753.2652924,
-    "VRT": 1796462800.458974,
-    "DELL": 1796462753.2652924,
-    "CEG": 1796462753.2652924,
-    "TSLA": 1796462753.2652924,
-    "HPE": 1796462753.2652924,
-    "OKLO": 1796462800.458974,
-    "FPS": 1796462800.458974,
-    "MU": 1796462800.458974,
-    "SKHY": 1796462800.458974,
-    "WDC": 1796463150.4910746,
-    "STX": 1796463150.4910746,
-    "MSTR": 1796463150.4910746,
-    "SNDK": 1796463150.4910746,
-    "CRWD": 1796463698.8874998,
-    "BTC-USD": 1796463698.8874998,
-    "COIN": 1796463698.8874998,
-    "LLY": 1796463698.8874998,
-    "ORCL": 1796462753.2652924,
-    "MRNA": 1796463698.8874998,
-    "MCD": 1796462753.2652924,
-    "NKE": 1796462753.2652924,
-    "V": 1796462753.2652924,
-    "JPM": 1796462753.2652924,
-    "WMT": 1796462753.2652924,
-    "XOM": 1796462753.2652924,
-    "PEP": 1796462753.2652924,
-    "CAT": 1796462753.2652924,
-    "ANT": 1796462800.458974,
-    "XAUUSD": 1796462800.458974,
-    "TQQQ": 1796463698.8874998,
-    "SKHYNIX": 1796462753.2652924,
-    "SAMSUNG": 1796462753.2652924
+    "DIA": 1796465233.6776526,
+    "IWM": 1796465233.6776526,
+    "SOXX": 1796465233.6776526,
+    "SPY": 1796465233.6776526,
+    "QQQ": 1796464301.0948098,
+    "KORU": 1796465233.6776526,
+    "SOXL": 1796465233.6776526,
+    "SMH": 1796465233.6776526,
+    "KSTR": 1796464301.0948098,
+    "TLT": 1796464361.0082247,
+    "SQQQ": 1796464361.0082247,
+    "GLD": 1796464361.0082247,
+    "IGV": 1796464361.0082247,
+    "SOXS": 1796464361.0082247,
+    "VIXY": 1796464361.0082247,
+    "NVDA": 1796464361.0082247,
+    "TSM": 1796464361.0082247,
+    "AMD": 1796464361.0082247,
+    "AVGO": 1796464361.0082247,
+    "AMAT": 1796464361.0082247,
+    "QCOM": 1796464361.0082247,
+    "MSFT": 1796464686.4732146,
+    "GOOGL": 1796464686.4732146,
+    "ASML": 1796464361.0082247,
+    "KOSPI": 1796464301.0948098,
+    "META": 1796464686.4732146,
+    "AAPL": 1796464686.4732146,
+    "AMZN": 1796464686.4732146,
+    "PLTR": 1796464686.4732146,
+    "CRWV": 1796464686.4732146,
+    "NBIS": 1796464686.4732146,
+    "NOW": 1796464686.4732146,
+    "BE": 1796464686.4732146,
+    "APLD": 1796464686.4732146,
+    "VST": 1796464686.4732146,
+    "COHR": 1796464686.4732146,
+    "CRDO": 1796464686.4732146,
+    "MRVL": 1796464686.4732146,
+    "AXTI": 1796464686.4732146,
+    "AAOI": 1796464686.4732146,
+    "LITE": 1796464686.4732146,
+    "GLW": 1796464686.4732146,
+    "ASTS": 1796465233.6776526,
+    "FN": 1796464686.4732146,
+    "SPCX": 1796465233.6776526,
+    "RKLB": 1796464301.0948098,
+    "FLY": 1796464301.0948098,
+    "LUNR": 1796464301.0948098,
+    "NASA": 1796464301.0948098,
+    "KO": 1796464301.0948098,
+    "INTC": 1796464301.0948098,
+    "AXP": 1796464301.0948098,
+    "VRT": 1796464361.0082247,
+    "DELL": 1796464301.0948098,
+    "CEG": 1796464301.0948098,
+    "TSLA": 1796464301.0948098,
+    "HPE": 1796464301.0948098,
+    "OKLO": 1796464361.0082247,
+    "FPS": 1796464361.0082247,
+    "MU": 1796464361.0082247,
+    "SKHY": 1796464361.0082247,
+    "WDC": 1796464686.4732146,
+    "STX": 1796464686.4732146,
+    "MSTR": 1796464686.4732146,
+    "SNDK": 1796464686.4732146,
+    "CRWD": 1796465233.6776526,
+    "BTC-USD": 1796465233.6776526,
+    "COIN": 1796465233.6776526,
+    "LLY": 1796465233.6776526,
+    "ORCL": 1796464301.0948098,
+    "MRNA": 1796465233.6776526,
+    "MCD": 1796464301.0948098,
+    "NKE": 1796464301.0948098,
+    "V": 1796464301.0948098,
+    "JPM": 1796464301.0948098,
+    "WMT": 1796464301.0948098,
+    "XOM": 1796464301.0948098,
+    "PEP": 1796464301.0948098,
+    "CAT": 1796464301.0948098,
+    "ANT": 1796464361.0082247,
+    "XAUUSD": 1796464361.0082247,
+    "TQQQ": 1796465233.6776526,
+    "SKHYNIX": 1796464301.0948098,
+    "SAMSUNG": 1796464301.0948098
   },
   "opex_shield": {
     "date": "2026-12-05",
@@ -3511,7 +3511,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (02:25 ET / 15:25 BJ) [原油]：消息人士：沙特将1月份销往亚洲的“阿拉伯轻质原油”官方售价定为较阿曼/迪拜原油均价贴水8美元/桶。",
+    "detail": "⚡ 最新核心快讯 (04:50 ET / 17:50 BJ) [美联储] [加息]：【期货盯盘神器专属文章】美联储加息预期升温，宏观风险厌恶情绪蔓延导致CBOT大豆价格回落，出口追赶能否成为反弹催化剂？",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
