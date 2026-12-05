@@ -271,17 +271,20 @@ class TestUsSession23x5(unittest.TestCase):
         )
         self.assertIn("🌙 官方夜盘 23/5", html_on)
 
-        # node --check 严格校验生成的前端主脚本语法
-        scripts = re.findall(r"<script(?:\s[^>]*)?>(.*?)</script>", html_on, flags=re.S)
-        main_js = max(scripts, key=len)
-        with tempfile.NamedTemporaryFile("w", suffix=".js", encoding="utf-8", delete=False) as tf:
-            tf.write(main_js)
-            js_path = tf.name
-        try:
-            res = subprocess.run(["node", "--check", js_path], capture_output=True, text=True)
-            self.assertEqual(res.returncode, 0, msg=res.stderr)
-        finally:
-            os.unlink(js_path)
+        # node --check 严格校验生成的前端主脚本语法（若运行环境未装 node 则跳过子进程校验）
+        import shutil
+        node_bin = shutil.which("node")
+        if node_bin:
+            scripts = re.findall(r"<script(?:\s[^>]*)?>(.*?)</script>", html_on, flags=re.S)
+            main_js = max(scripts, key=len)
+            with tempfile.NamedTemporaryFile("w", suffix=".js", encoding="utf-8", delete=False) as tf:
+                tf.write(main_js)
+                js_path = tf.name
+            try:
+                res = subprocess.run([node_bin, "--check", js_path], capture_output=True, text=True)
+                self.assertEqual(res.returncode, 0, msg=res.stderr)
+            finally:
+                os.unlink(js_path)
 
 
 if __name__ == "__main__":
