@@ -1,9 +1,24 @@
 {
-  "updated_at_ts": 1796518390.875,
-  "updated_at_et": "12-05 19:53 ET",
-  "updated_at_kst": "09:53 KST",
+  "updated_at_ts": 1796520211.167,
+  "updated_at_et": "12-05 20:23 ET",
+  "updated_at_kst": "10:23 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261206091518991800",
+      "title": "【美国众议院将召开听证会 审议美国应对“AI引发的加密威胁”的准备情况】 12月6日讯，…",
+      "summary": "【美国众议院将召开听证会 审议美国应对“AI引发的加密威胁”的准备情况】 12月6日讯，继人工智能公司Anthropic的一项研究引发了人们对“旨在抵御量子计算机攻击的加密方法”安全性的担忧后，美国众议院的一个小组委员会将审议联邦机构及关键基础设施运营方是否已做好准备，以应对人工智能对加密技术构成的威胁。根据官方通知，众议院国土安全委员会下属的“网络安全与基础设施保护小组委员会”将于12月10日举行听证会。该小组委员会由共和党众议员安迪·奥格尔斯担任主席。该委员会在12月3日发布的媒体通告中表示，此次听证会将审议联邦机构及关键基础设施运营方在应对网络攻击、人工智能相关威胁以及大规模技术故障方面的准备情况。议员们还将评估现有的网络安全框架，并总结近期服务中断事件所带来的经验教训。",
+      "keywords": [
+        "Anthropic",
+        "人工智能",
+        "AI"
+      ],
+      "pub_ts": 1796519718.0,
+      "time_et": "12-05 20:15 ET",
+      "time_bj": "09:15 BJ",
+      "time_kst": "10:15 KST",
+      "time_display": "20:15 ET / 09:15 BJ"
+    },
     {
       "id": "20261206082237486800",
       "title": "整理：昨日今晨重要新闻汇总（2026-12-06）",
@@ -356,21 +371,6 @@
       "time_bj": "05:02 BJ",
       "time_kst": "06:02 KST",
       "time_display": "16:02 ET / 05:02 BJ"
-    },
-    {
-      "id": "20261205042615408800",
-      "title": "道指扩大跌幅至1%，纳指现跌2.8%，标普500指数跌1.8%。",
-      "summary": "道指扩大跌幅至1%，纳指现跌2.8%，标普500指数跌1.8%。",
-      "keywords": [
-        "标普",
-        "纳指",
-        "道指"
-      ],
-      "pub_ts": 1796415975.0,
-      "time_et": "12-04 15:26 ET",
-      "time_bj": "04:26 BJ",
-      "time_kst": "05:26 KST",
-      "time_display": "15:26 ET / 04:26 BJ"
     }
   ],
   "ticker_news": {
@@ -931,18 +931,25 @@
     ],
     "NVDA": [
       {
+        "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 19:54 ET",
+        "pub_ts": 1796518468.0
+      },
+      {
+        "title": "Prediction: The AI Trade Will Do This by the End of 2027",
+        "url": "https://www.fool.com/investing/2026/12/05/prediction-the-ai-trade-will-do-this-by-the-end-of-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 19:20 ET",
+        "pub_ts": 1796516402.0
+      },
+      {
         "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
         "url": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-05 18:40 ET",
         "pub_ts": 1796514001.0
-      },
-      {
-        "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 18:36 ET",
-        "pub_ts": 1796513765.0
       },
       {
         "title": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today",
@@ -957,13 +964,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 18:11 ET",
         "pub_ts": 1796512297.0
-      },
-      {
-        "title": "‘I Don’t Dispute That There Is Smuggling’: 5 Takeaways From Nvidia CEO Jensen Huang’s House Interview",
-        "url": "https://finance.yahoo.com/m/6d78d3e2-1995-3655-9cbc-580ff46b31fc/%E2%80%98i-don%E2%80%99t-dispute-that-there.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 17:38 ET",
-        "pub_ts": 1796510280.0
       }
     ],
     "TSM": [
@@ -1190,6 +1190,13 @@
     ],
     "GOOGL": [
       {
+        "title": "Constellation’s Google Deal Is Large. The First Added Power Is Still Years Away",
+        "url": "https://finance.yahoo.com/energy/articles/constellation-google-deal-large-first-004510213.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 19:45 ET",
+        "pub_ts": 1796517910.0
+      },
+      {
         "title": "Prediction: The AI Trade Will Do This by the End of 2027",
         "url": "https://www.fool.com/investing/2026/12/05/prediction-the-ai-trade-will-do-this-by-the-end-of-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1216,13 +1223,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 17:07 ET",
         "pub_ts": 1796508441.0
-      },
-      {
-        "title": "David Sacks on Warren Buffett: He Wanted Businesses Simple Enough to Be “Run by Monkeys”",
-        "url": "https://247wallst.com/investing/2026/12/05/david-sacks-on-warren-buffett-he-wanted-businesses-simple-enough-to-be-run-by-monkeys/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 13:17 ET",
-        "pub_ts": 1796494627.0
       }
     ],
     "ASML": [
@@ -1345,6 +1345,13 @@
         "pub_ts": 1796500892.0
       },
       {
+        "title": "Siri, Buy Me an iPhone: What Apple’s Bet on AI Commerce Means for AAPL Stock",
+        "url": "https://www.barchart.com/story/news/9157524/siri-buy-me-an-iphone-what-apples-bet-on-ai-commerce-means-for-aapl-stock?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 13:30 ET",
+        "pub_ts": 1796495402.0
+      },
+      {
         "title": "Palo Alto Jumped 14% as Cybersecurity Stocks Rallied. Fundamentals Don’t Fully Justify the Rally.",
         "url": "https://www.barchart.com/story/news/9157017/palo-alto-jumped-14-as-cybersecurity-stocks-rallied-fundamentals-dont-fully-justify-the-rally?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1357,13 +1364,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 06:50 ET",
         "pub_ts": 1796471402.0
-      },
-      {
-        "title": "Quote Of The Day By Steve Jobs: 'Innovation Distinguishes Between A...'",
-        "url": "https://www.moneydigest.com/2331246/quote-of-the-day-steve-jobs-innovation-leadership/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 06:30 ET",
-        "pub_ts": 1796470200.0
       }
     ],
     "AMZN": [
@@ -2018,18 +2018,18 @@
         "pub_ts": 1796508000.0
       },
       {
+        "title": "Welders vs. rocket scientists? SpaceX president says the company’s skilled tradespeople earn more money than starting engineers",
+        "url": "https://finance.yahoo.com/economy/articles/welders-vs-rocket-scientists-spacex-215024937.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 16:50 ET",
+        "pub_ts": 1796507424.0
+      },
+      {
         "title": "Here's What $10,000 Split Evenly Across SpaceX, Rocket Lab, and AST SpaceMobile Could Be Worth by 2030",
         "url": "https://www.fool.com/investing/2026/12/05/heres-what-10000-split-evenly-across-spacex-rocket-lab-and-ast-spacemobile-could-be-worth-by-2030/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-05 16:50 ET",
         "pub_ts": 1796507402.0
-      },
-      {
-        "title": "SpaceX’s Starlink Nearly Doubled Its Subscribers While Revenue per User Slid 17%",
-        "url": "https://www.fool.com/investing/2026/12/05/spacex-starlink-doubled-subscribers-while-revenue-per-user-slid-17/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 16:05 ET",
-        "pub_ts": 1796504702.0
       }
     ],
     "RKLB": [
@@ -2367,6 +2367,13 @@
     ],
     "CEG": [
       {
+        "title": "Constellation’s Google Deal Is Large. The First Added Power Is Still Years Away",
+        "url": "https://finance.yahoo.com/energy/articles/constellation-google-deal-large-first-004510213.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 19:45 ET",
+        "pub_ts": 1796517910.0
+      },
+      {
         "title": "Oklo vs. Constellation: Build New Reactors or Own Existing Ones? Which Nuclear Bet Is Safer?",
         "url": "https://www.fool.com/investing/2026/12/05/oklo-vs-constellation-build-new-reactors-or-own-existing-ones-which-nuclear-bet-is-safer/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2393,16 +2400,30 @@
         "source": "Yahoo Finance",
         "time": "12-03 10:09 ET",
         "pub_ts": 1796310583.0
-      },
-      {
-        "title": "Constellation Energy Corporation (CEG) Recently Broke Out Above the 20-Day Moving Average",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/constellation-energy-corporation-ceg-recently-133502301.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 08:35 ET",
-        "pub_ts": 1796304902.0
       }
     ],
     "TSLA": [
+      {
+        "title": "Musk Is “99% Confident” FSD Will Work Everywhere on Earth. China Just Gave Only a Partial Nod",
+        "url": "https://www.tikr.com/blog/musk-is-99-confident-fsd-will-work-everywhere-on-earth-china-just-gave-only-a-partial-nod?ref=yahoofinance&tlnk=yf-261205-x37pwx3f&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 19:35 ET",
+        "pub_ts": 1796517357.0
+      },
+      {
+        "title": "Elon Musk’s Tesla Stake Has Lost $55 Billion Since Last December. Pledged Shares Fell to 207 Million From 236 Million",
+        "url": "https://www.tikr.com/blog/elon-musks-tesla-stake-has-lost-56-billion-since-last-december-pledged-shares-fell-to-207-million-from-236-million?ref=yahoofinance&tlnk=yf-261205-43h5m3c2&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 19:20 ET",
+        "pub_ts": 1796516431.0
+      },
+      {
+        "title": "Musk Says “Demand Exceeds Production Right Now” at Tesla. Europe’s November Numbers Back Him",
+        "url": "https://www.tikr.com/blog/musk-says-demand-exceeds-production-right-now-at-tesla-europes-november-numbers-back-him?ref=yahoofinance&tlnk=yf-261205-f7wxv5x4&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 19:20 ET",
+        "pub_ts": 1796516428.0
+      },
       {
         "title": "Tesla's European Comeback Is in Full Swing, but There's a Catch",
         "url": "https://www.fool.com/investing/2026/12/05/tesla-s-european-comeback-is-in-full-swing-but-there-s-a-catch/?.tsrc=rss",
@@ -2416,27 +2437,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 18:20 ET",
         "pub_ts": 1796512824.0
-      },
-      {
-        "title": "Elon Musk Told Tesla Shareholders ‘Money Is So Necessary Today’ but Said 10 Years From Now, Currency in the Conventional Sense ‘Most Likely Will Not’ Be Relevant",
-        "url": "https://247wallst.com/investing/2026/12/05/elon-musk-told-tesla-shareholders-money-is-so-necessary-today-but-said-10-years-from-now-currency-in-the-conventional-sense-most-likely-will-not-be-relevant/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 17:16 ET",
-        "pub_ts": 1796508997.0
-      },
-      {
-        "title": "Tesla (TSLA) Stock Still Looks Expensive Despite Its 68% Run",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-stock-still-looks-220744748.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 17:07 ET",
-        "pub_ts": 1796508464.0
-      },
-      {
-        "title": "Musk Says AI Won’t Shrink Tesla’s Software Team: Others Say It Will, “but That’s Not True of Us”",
-        "url": "https://www.tikr.com/blog/musk-says-ai-wont-shrink-teslas-software-team-others-say-it-will-but-thats-not-true-of-us?ref=yahoofinance&tlnk=yf-261205-w6955g6m&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 17:05 ET",
-        "pub_ts": 1796508323.0
       }
     ],
     "HPE": [
@@ -2814,8 +2814,8 @@
         "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
         "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-05 18:36 ET",
-        "pub_ts": 1796513765.0
+        "time": "12-05 19:54 ET",
+        "pub_ts": 1796518468.0
       },
       {
         "title": "Cathie Wood sends critical message on quantum 'red alert'",
@@ -3421,90 +3421,90 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796518390.8751414,
-    "IWM": 1796518390.8751414,
-    "SOXX": 1796518390.8751414,
-    "SPY": 1796518390.8751414,
-    "QQQ": 1796517114.3678792,
-    "KORU": 1796518390.8751414,
-    "SOXL": 1796518390.8751414,
-    "SMH": 1796518390.8751414,
-    "KSTR": 1796517114.3678792,
-    "TLT": 1796517163.50146,
-    "SQQQ": 1796517163.50146,
-    "GLD": 1796517163.50146,
-    "IGV": 1796517163.50146,
-    "SOXS": 1796517163.50146,
-    "VIXY": 1796517163.50146,
-    "NVDA": 1796517163.50146,
-    "TSM": 1796517163.50146,
-    "AMD": 1796517163.50146,
-    "AVGO": 1796517163.50146,
-    "AMAT": 1796517163.50146,
-    "QCOM": 1796517163.50146,
-    "MSFT": 1796517398.9033556,
-    "GOOGL": 1796517398.9033556,
-    "ASML": 1796517163.50146,
-    "KOSPI": 1796517114.3678792,
-    "META": 1796517398.9033556,
-    "AAPL": 1796517398.9033556,
-    "AMZN": 1796517398.9033556,
-    "PLTR": 1796517398.9033556,
-    "CRWV": 1796517398.9033556,
-    "NBIS": 1796517398.9033556,
-    "NOW": 1796517398.9033556,
-    "BE": 1796517398.9033556,
-    "APLD": 1796517398.9033556,
-    "VST": 1796517398.9033556,
-    "COHR": 1796517398.9033556,
-    "CRDO": 1796517398.9033556,
-    "MRVL": 1796517398.9033556,
-    "AXTI": 1796517398.9033556,
-    "AAOI": 1796517398.9033556,
-    "LITE": 1796517398.9033556,
-    "GLW": 1796517398.9033556,
-    "ASTS": 1796518390.8751414,
-    "FN": 1796517398.9033556,
-    "SPCX": 1796518390.8751414,
-    "RKLB": 1796517114.3678792,
-    "FLY": 1796517114.3678792,
-    "LUNR": 1796517114.3678792,
-    "NASA": 1796517114.3678792,
-    "KO": 1796517114.3678792,
-    "INTC": 1796517114.3678792,
-    "AXP": 1796517114.3678792,
-    "VRT": 1796517163.50146,
-    "DELL": 1796517114.3678792,
-    "CEG": 1796517114.3678792,
-    "TSLA": 1796517114.3678792,
-    "HPE": 1796517114.3678792,
-    "OKLO": 1796517163.50146,
-    "FPS": 1796517163.50146,
-    "MU": 1796517163.50146,
-    "SKHY": 1796517163.50146,
-    "WDC": 1796517398.9033556,
-    "STX": 1796517398.9033556,
-    "MSTR": 1796517398.9033556,
-    "SNDK": 1796517398.9033556,
-    "CRWD": 1796518390.8751414,
-    "BTC-USD": 1796518390.8751414,
-    "COIN": 1796518390.8751414,
-    "LLY": 1796518390.8751414,
-    "ORCL": 1796517114.3678792,
-    "MRNA": 1796518390.8751414,
-    "MCD": 1796517114.3678792,
-    "NKE": 1796517114.3678792,
-    "V": 1796517114.3678792,
-    "JPM": 1796517114.3678792,
-    "WMT": 1796517114.3678792,
-    "XOM": 1796517114.3678792,
-    "PEP": 1796517114.3678792,
-    "CAT": 1796517163.50146,
-    "ANT": 1796517163.50146,
+    "DIA": 1796519892.060846,
+    "IWM": 1796519892.060846,
+    "SOXX": 1796519892.060846,
+    "SPY": 1796519892.060846,
+    "QQQ": 1796520211.1665115,
+    "KORU": 1796519892.060846,
+    "SOXL": 1796519892.060846,
+    "SMH": 1796519892.060846,
+    "KSTR": 1796520211.1665115,
+    "TLT": 1796518666.185071,
+    "SQQQ": 1796518666.185071,
+    "GLD": 1796518666.185071,
+    "IGV": 1796518666.185071,
+    "SOXS": 1796518666.185071,
+    "VIXY": 1796518666.185071,
+    "NVDA": 1796518666.185071,
+    "TSM": 1796518666.185071,
+    "AMD": 1796518666.185071,
+    "AVGO": 1796518666.185071,
+    "AMAT": 1796518666.185071,
+    "QCOM": 1796518666.185071,
+    "MSFT": 1796519029.268448,
+    "GOOGL": 1796519029.268448,
+    "ASML": 1796518666.185071,
+    "KOSPI": 1796520211.1665115,
+    "META": 1796519029.268448,
+    "AAPL": 1796519029.268448,
+    "AMZN": 1796519029.268448,
+    "PLTR": 1796519029.268448,
+    "CRWV": 1796519029.268448,
+    "NBIS": 1796519029.268448,
+    "NOW": 1796519029.268448,
+    "BE": 1796519029.268448,
+    "APLD": 1796519029.268448,
+    "VST": 1796519029.268448,
+    "COHR": 1796519029.268448,
+    "CRDO": 1796519029.268448,
+    "MRVL": 1796519029.268448,
+    "AXTI": 1796519029.268448,
+    "AAOI": 1796519029.268448,
+    "LITE": 1796519029.268448,
+    "GLW": 1796519029.268448,
+    "ASTS": 1796519892.060846,
+    "FN": 1796519029.268448,
+    "SPCX": 1796519892.060846,
+    "RKLB": 1796520211.1665115,
+    "FLY": 1796520211.1665115,
+    "LUNR": 1796520211.1665115,
+    "NASA": 1796520211.1665115,
+    "KO": 1796520211.1665115,
+    "INTC": 1796520211.1665115,
+    "AXP": 1796520211.1665115,
+    "VRT": 1796518666.185071,
+    "DELL": 1796520211.1665115,
+    "CEG": 1796520211.1665115,
+    "TSLA": 1796520211.1665115,
+    "HPE": 1796520211.1665115,
+    "OKLO": 1796518666.185071,
+    "FPS": 1796518666.185071,
+    "MU": 1796518666.185071,
+    "SKHY": 1796518666.185071,
+    "WDC": 1796519029.268448,
+    "STX": 1796519029.268448,
+    "MSTR": 1796519029.268448,
+    "SNDK": 1796519029.268448,
+    "CRWD": 1796519892.060846,
+    "BTC-USD": 1796519892.060846,
+    "COIN": 1796519892.060846,
+    "LLY": 1796519892.060846,
+    "ORCL": 1796520211.1665115,
+    "MRNA": 1796519892.060846,
+    "MCD": 1796520211.1665115,
+    "NKE": 1796520211.1665115,
+    "V": 1796520211.1665115,
+    "JPM": 1796520211.1665115,
+    "WMT": 1796520211.1665115,
+    "XOM": 1796520211.1665115,
+    "PEP": 1796520211.1665115,
+    "CAT": 1796518666.185071,
+    "ANT": 1796518666.185071,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796518390.8751414,
-    "SKHYNIX": 1796517114.3678792,
-    "SAMSUNG": 1796517114.3678792
+    "TQQQ": 1796519892.060846,
+    "SKHYNIX": 1796520211.1665115,
+    "SAMSUNG": 1796520211.1665115
   },
   "opex_shield": {
     "date": "2026-12-05",
@@ -3523,7 +3523,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (19:22 ET / 08:22 BJ) [英伟达] [特朗普] [中东]：国内新闻 1. 天问二号探测器首次成功开展小行星采样。 2. 世界最快高铁列车CR450动车组近日完成设计定型。 3. 国家级脑机接口数据中心启动筹建。 4. 国务院安委会决定对福建宁德福鼎",
+    "detail": "⚡ 最新核心快讯 (20:15 ET / 09:15 BJ) [Anthropic] [人工智能] [AI]：【美国众议院将召开听证会 审议美国应对“AI引发的加密威胁”的准备情况】 12月6日讯，继人工智能公司Anthropic的一项研究引发了人们对“旨在抵御量子计算机攻击的加密方法”安全性的担忧",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
