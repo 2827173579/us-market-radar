@@ -1,9 +1,45 @@
 {
-  "updated_at_ts": 1796595207.374,
-  "updated_at_et": "12-06 17:13 ET",
-  "updated_at_kst": "07:13 KST",
+  "updated_at_ts": 1796597129.574,
+  "updated_at_et": "12-06 17:45 ET",
+  "updated_at_kst": "07:45 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261207063356316800",
+      "title": "整理：昨日今晨重要新闻汇总（2026-12-07）",
+      "summary": "国内新闻 1. 我国为重复使用火箭设立标准体系。 2. 国家航天局发布首批商业航天公共试验与中试验证平台目录。 3. 证监会：已将加强对上市公司分红监管、加强对上市公司收购的监管等工作纳入专项行动。 国际新闻 1. 密码学热点—①NSA考虑对AI密码学研究实施广泛限制，开展相关研究需获得许可。②Anthropic、OpenAI联合声明：AI找到密码学漏洞，支持加快转向后量子密码学。③美国众议院将召开听证会，审议“AI引发的加密威胁”的准备情况。④美媒披露NSA限制AI密码学幕后：算力够多或已破解，曾禁用若干模型。 2. 特朗普：利率过高美联储难辞其咎，我们需要大幅降息。 3. 美国中情局局长警告古巴可能面临类似针对马杜罗的行动。 4. 美国司法部长：没有证据表明英伟达或黄仁勋犯有罪行。 5. 日媒：日本央行已告知政府拟年内第三次加息，利率将升至1.5%。 6. 中东局势— ①以色列正直党领导人埃森科特宣布已成功组阁。 ②胡塞武装证实打击沙特地标费萨利亚塔。 ③伊拉克提议多国组团斡旋美以伊冲突。 ④伊朗外长：若美国满足伊方要求，霍尔木兹海峡将立即开。 ⑤美军证实其F-16战机飞行员因遭友军误击而弹射。",
+      "keywords": [
+        "美联储",
+        "降息",
+        "加息",
+        "英伟达",
+        "特朗普",
+        "中东"
+      ],
+      "pub_ts": 1796596436.0,
+      "time_et": "12-06 17:33 ET",
+      "time_bj": "06:33 BJ",
+      "time_kst": "07:33 KST",
+      "time_display": "17:33 ET / 06:33 BJ"
+    },
+    {
+      "id": "20261207061354608800",
+      "title": "本周重要事件与数据预告：美联储领衔超级央行周、美股启动5/23小时交易、中美CPI",
+      "summary": "1. 周一 ：①数据：英国11月Halifax季调后房价指数月率；瑞士11月季调后失业率；欧元区12月Sentix投资者信心指数、第三季度GDP年率修正值、第三季度季调后就业人数季率初值； 中国11月外汇储备 。②事件：英国央行行长贝利发表讲话；埃尔南德斯德科斯出席欧洲议会举办的欧洲央行行长候选人听证会； 北京时间12月7日上午10点起，纳斯达克交易所开始23小时交易 。 2. 周二 ：①数据：美国11月纽约联储1年通胀预期；日本10月贸易帐； 澳大利亚至12月8日澳洲联储利率决定 ；德国10月季调后工业产出月率；法国10月贸易帐；美国11月NFIB小型企业信心指数；美国至11月21日当周ADP就业人数周度变动；美国10月贸易帐； 中国11月贸易帐 。②事件： 澳洲联储公布利率决议，澳洲联储主席布洛克召开货币政策新闻发布会 。 3. 周三 ：①数据：美国至12月4日当周API、EIA原油库存；新西兰至12月9日联储利率决定； 中国11月CPI年率 ；德国10月季调后贸易帐；加拿大至12月9日央行利率决定；美国11月成屋销售总数年化、10月批发销售月率。②事件：EIA公布月度短期能源展望报告； 新西兰联储公布利率决议和货币政策声明 ；欧洲央行行长拉加德发表讲话； 加拿大央行公布利率决议，加拿大央行行长麦克勒姆和高级副行长罗杰斯召开货币政策新闻发布会 。③财报：博通（美股盘后）。 4. 周四 ：①数据： 美联储12月利率决定 ；德国11月CPI月率终值；瑞士至12月10日央行政策利率； 美国11月CPI 、至12月5日当周初请失业金人数、至12月4日当周EIA天然气库存；中国11月M2货币供应年率（待定）。②事件： 美联储FOMC公布利率决议和经济预期摘要，美联储主席沃什召开货币政策新闻发布会 ；瑞士央行公布利率决议；国内成品油将开启新一轮调价窗口。 5. 周五 ：①数据：英国10月三个月GDP月率、10月制造业产出月率、10月季调后商品贸易帐、10月工业产出月率；法国11月CPI月率终值。②事件： IEA公布月度原油市场报告 ；2027年FOMC票委、芝加哥联储主席古尔斯比发表讲话。 6. 周六 ：①数据：美国至12月11日当周石油钻井总数。②事件：美联储理事丽莎·库克、沃勒发表讲话。",
+      "keywords": [
+        "美联储",
+        "CPI",
+        "原油",
+        "纳斯达克",
+        "博通",
+        "美股"
+      ],
+      "pub_ts": 1796595234.0,
+      "time_et": "12-06 17:13 ET",
+      "time_bj": "06:13 BJ",
+      "time_kst": "07:13 KST",
+      "time_display": "17:13 ET / 06:13 BJ"
+    },
     {
       "id": "20261207055609883800",
       "title": "冲突情况： 1. 伊朗警告：伊美局势“随时可能失控”。 2. 美军证实F-16飞行员因遭…",
@@ -347,33 +383,6 @@
       "time_bj": "12:46 BJ",
       "time_kst": "13:46 KST",
       "time_display": "23:46 ET / 12:46 BJ"
-    },
-    {
-      "id": "20261205121749580800",
-      "title": "美国总统特朗普：很高兴宣布，我们的美国驻联合国大使迈克尔·沃尔兹将出任白宫新闻秘书。",
-      "summary": "美国总统特朗普：很高兴宣布，我们的美国驻联合国大使迈克尔·沃尔兹将出任白宫新闻秘书。",
-      "keywords": [
-        "特朗普"
-      ],
-      "pub_ts": 1796444269.0,
-      "time_et": "12-04 23:17 ET",
-      "time_bj": "12:17 BJ",
-      "time_kst": "13:17 KST",
-      "time_display": "23:17 ET / 12:17 BJ"
-    },
-    {
-      "id": "20261205120004723800",
-      "title": "【国家级脑机接口数据中心启动筹建】 12月5日讯，在5日举行的浦江创新论坛2026脑机接…",
-      "summary": "【国家级脑机接口数据中心启动筹建】 12月5日讯，在5日举行的浦江创新论坛2026脑机接口大会开幕式上，国家级脑机接口数据中心筹建启动。该数据中心是临港实验室牵头建设的脑机数据核心基础设施，依托高性能算力底座、自主可控的数据治理体系和行业级可信数据空间，汇聚多模态、全类型的脑机接口临床与科研数据，为全行业提供从数据全生命周期管理、隐私计算协同分析，到脑机接口基座模型训练等的一站式服务。",
-      "keywords": [
-        "算力",
-        "数据中心"
-      ],
-      "pub_ts": 1796443204.0,
-      "time_et": "12-04 23:00 ET",
-      "time_bj": "12:00 BJ",
-      "time_kst": "13:00 KST",
-      "time_display": "23:00 ET / 12:00 BJ"
     }
   ],
   "ticker_news": {
@@ -934,18 +943,25 @@
     ],
     "NVDA": [
       {
+        "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
+        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 17:22 ET",
+        "pub_ts": 1796595762.0
+      },
+      {
+        "title": "Why AI Wiz Turned Hedge Fund Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks",
+        "url": "https://www.fool.com/investing/2026/12/06/why-ai-wiz-turned-hedge-fund-manager-leopold-aschenbrenner-is-bearish-on-nvidia-and-bullish-on-these-ai-stocks/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 17:20 ET",
+        "pub_ts": 1796595602.0
+      },
+      {
         "title": "Nvidia Turned $1,000 Into $62,810 in 10 Years, Even After Falling 42% Since October",
         "url": "https://www.tikr.com/blog/nvidia-turned-1000-into-62484-in-10-years-even-after-falling-42-since-october?ref=yahoofinance&tlnk=yf-261206-9wx5hrm6&.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-06 17:06 ET",
         "pub_ts": 1796594785.0
-      },
-      {
-        "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
-        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 16:51 ET",
-        "pub_ts": 1796593891.0
       },
       {
         "title": "Stock Futures, 23-Hour Trading, the Fed, Nvidia’s Huang, and Much More",
@@ -960,13 +976,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 15:15 ET",
         "pub_ts": 1796588147.0
-      },
-      {
-        "title": "No Customer Is as Demanding as Elon': Michael Dell on Building Musk's AI Supercomputer in 122 Days",
-        "url": "https://finance.yahoo.com/technology/ai/articles/no-customer-demanding-elon-michael-193006224.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 14:30 ET",
-        "pub_ts": 1796585406.0
       }
     ],
     "TSM": [
@@ -1045,6 +1054,13 @@
     ],
     "AVGO": [
       {
+        "title": "Nvidia Turned $1,000 Into $62,810 in 10 Years, Even After Falling 42% Since October",
+        "url": "https://www.tikr.com/blog/nvidia-turned-1000-into-62484-in-10-years-even-after-falling-42-since-october?ref=yahoofinance&tlnk=yf-261206-9wx5hrm6&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 17:06 ET",
+        "pub_ts": 1796594785.0
+      },
+      {
         "title": "Broadcom's $115B AI promise faces its biggest test yet",
         "url": "https://www.thestreet.com/investing/stocks/broadcom-115b-ai-promise-faces-biggest-test-yet?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1071,13 +1087,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 09:21 ET",
         "pub_ts": 1796566878.0
-      },
-      {
-        "title": "Not Good: TSMC’s C.C. Wei Told Broadcom’s Hock Tan He Has “Other Good Friends.” Broadcom Needs More Wafers",
-        "url": "https://www.tikr.com/blog/not-good-tsmcs-c-c-wei-told-broadcoms-hock-tan-he-has-other-good-friends-broadcom-needs-more-wafers?ref=yahoofinance&tlnk=yf-261206-cjv5vcxp&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 09:17 ET",
-        "pub_ts": 1796566629.0
       }
     ],
     "AMAT": [
@@ -1193,6 +1202,13 @@
     ],
     "GOOGL": [
       {
+        "title": "1 Reason Alphabet Could Be the Best Quantum Computing Stock to Buy Before 2027",
+        "url": "https://www.fool.com/investing/2026/12/06/1-reason-alphabet-could-be-the-best-quantum-computing-stock-to-buy-before-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 16:50 ET",
+        "pub_ts": 1796593802.0
+      },
+      {
         "title": "Broadcom's $115B AI promise faces its biggest test yet",
         "url": "https://www.thestreet.com/investing/stocks/broadcom-115b-ai-promise-faces-biggest-test-yet?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1219,13 +1235,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 14:06 ET",
         "pub_ts": 1796583994.0
-      },
-      {
-        "title": "2 Top Cloud Stocks to Buy for 2027 and Beyond",
-        "url": "https://www.fool.com/investing/2026/12/06/2-top-cloud-stocks-to-buy-for-2027-and-beyond/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 13:50 ET",
-        "pub_ts": 1796583002.0
       }
     ],
     "ASML": [
@@ -2333,6 +2342,13 @@
     ],
     "DELL": [
       {
+        "title": "Dell Technologies (DELL) Stock Fair Value Falls As Analysts Turn More Cautious On AI Valuation",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-dell-stock-fair-220626955.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 17:06 ET",
+        "pub_ts": 1796594786.0
+      },
+      {
         "title": "Michael Dell Says Its Infrastructure Business Is “Roughly 4 Times Larger” Than Its Nearest Rival. It Trades at 11x Earnings",
         "url": "https://www.tikr.com/blog/michael-dell-says-its-infrastructure-business-is-roughly-4-times-larger-than-its-nearest-rival-it-trades-at-11x-earnings?ref=yahoofinance&tlnk=yf-261205-85w2xg6r&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2359,13 +2375,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 11:17 ET",
         "pub_ts": 1796401067.0
-      },
-      {
-        "title": "Why Wall Street Is Selling AI Winners Like Dell and Semtech",
-        "url": "https://247wallst.com/videos/why-wall-street-is-selling-ai-winners-like-dell-and-semtech/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 11:11 ET",
-        "pub_ts": 1796400693.0
       }
     ],
     "CEG": [
@@ -2817,8 +2826,15 @@
         "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
         "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-06 16:51 ET",
-        "pub_ts": 1796593891.0
+        "time": "12-06 17:22 ET",
+        "pub_ts": 1796595762.0
+      },
+      {
+        "title": "Why Michael Saylor Won't Back a Bitcoin Freeze for Satoshi's Coins",
+        "url": "https://beincrypto.com/why-saylor-wont-back-bitcoin-freeze/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 17:00 ET",
+        "pub_ts": 1796594400.0
       },
       {
         "title": "Crypto Sentiment Just Hit a Record Low. Why That Could Be Good News for Bitcoin Investors.",
@@ -2840,13 +2856,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 15:06 ET",
         "pub_ts": 1796587560.0
-      },
-      {
-        "title": "Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply?",
-        "url": "https://beincrypto.com/trump-giant-rate-cut-fed-hike/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 15:00 ET",
-        "pub_ts": 1796587200.0
       }
     ],
     "COIN": [
@@ -3295,39 +3304,39 @@
     ],
     "ANT": [
       {
-        "title": "Alibaba’s Qwen4 Matched Claude Sonnet 5.5 on Accounting at 1/167th of the Cost. Bad News for Anthropic",
-        "url": "https://www.tikr.com/blog/alibabas-qwen4-matched-claude-sonnet-5-5-on-accounting-at-1-167th-of-the-cost-bad-news-for-anthropic?ref=yahoofinance&tlnk=yf-261206-hrc9qq65&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 16:05 ET",
-        "pub_ts": 1796591128.0
+        "title": "Anthropic Is Now Worth More Than Meta Platforms. Here's the Better Buy for 2027.",
+        "url": "https://finnhub.io/api/news?id=8401604e2bb548e0dd74c92c217bed35037ff516ce05edc80145ca87be69ac4c",
+        "source": "Yahoo",
+        "time": "12-06 06:50 ET",
+        "pub_ts": 1796557802.0
       },
       {
-        "title": "Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI",
-        "url": "https://www.tikr.com/blog/musk-says-anthropics-founders-left-openai-because-they-didnt-trust-sam-altman-for-good-reason-microsoft-backs-openai?ref=yahoofinance&tlnk=yf-261206-7vgq9qm8&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 16:05 ET",
-        "pub_ts": 1796591118.0
+        "title": "Anthropic vs. Alphabet: Which Is the Better AI Stock to Own for the Next 5 Years?",
+        "url": "https://finnhub.io/api/news?id=99a4aa848b672074536a3d01283a5f80d28fbb28f0b839769c2b1e62fb19d22d",
+        "source": "Yahoo",
+        "time": "12-06 05:52 ET",
+        "pub_ts": 1796554322.0
       },
       {
-        "title": "Where Will Anthropic's Stock Be in 1 Year? Wall Street's Answer Might Surprise You.",
-        "url": "https://www.fool.com/investing/2026/12/06/where-will-anthropic-s-stock-be-in-1-year-wall-street-s-answer-might-surprise-you/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 14:54 ET",
-        "pub_ts": 1796586888.0
+        "title": "Why Anthropic Is a Must-Own Stock",
+        "url": "https://finnhub.io/api/news?id=c509eb16c30b7b733714b4b23c08f735252ea47380f115df99de940939b7abf8",
+        "source": "Yahoo",
+        "time": "12-06 04:50 ET",
+        "pub_ts": 1796550602.0
       },
       {
-        "title": "I Missed Anthropic's Dip. Here's Why I'm Not Chasing the Stock at $120.",
-        "url": "https://www.fool.com/investing/2026/12/06/i-missed-anthropic-s-dip-here-s-why-i-m-not-chasing-the-stock-at-usd120/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 14:25 ET",
-        "pub_ts": 1796585102.0
+        "title": "SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do?",
+        "url": "https://finnhub.io/api/news?id=a7d9d3689e24b825dec91deda5e74dc1aa55cb55be75a416c105faf4923de57e",
+        "source": "Yahoo",
+        "time": "12-06 04:35 ET",
+        "pub_ts": 1796549702.0
       },
       {
-        "title": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First?",
-        "url": "https://www.fool.com/investing/2026/12/06/anthropic-at-usd121-or-nvidia-at-usd139-which-ai-stock-would-i-buy-first/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 13:11 ET",
-        "pub_ts": 1796580662.0
+        "title": "Anthropic Trained Frontier Claude Models on Under 1e26 FLOPs. Chamath Says That’s “Within Reach to Tens of Companies”",
+        "url": "https://finnhub.io/api/news?id=54028b13d42b17834061fc9ade3d164c90cffc37479af06eba79752782b64638",
+        "source": "Yahoo",
+        "time": "12-06 03:45 ET",
+        "pub_ts": 1796546733.0
       }
     ],
     "XAUUSD": [
@@ -3424,90 +3433,90 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796594872.4990845,
-    "IWM": 1796594872.4990845,
-    "SOXX": 1796594872.4990845,
-    "SPY": 1796594872.4990845,
-    "QQQ": 1796595207.3735473,
-    "KORU": 1796594872.4990845,
-    "SOXL": 1796594872.4990845,
-    "SMH": 1796594872.4990845,
-    "KSTR": 1796595207.3735473,
-    "TLT": 1796595207.3735473,
-    "SQQQ": 1796595207.3735473,
-    "GLD": 1796595207.3735473,
-    "IGV": 1796595207.3735473,
-    "SOXS": 1796595207.3735473,
-    "VIXY": 1796595207.3735473,
-    "NVDA": 1796595207.3735473,
-    "TSM": 1796595207.3735473,
-    "AMD": 1796595207.3735473,
-    "AVGO": 1796593678.2784047,
-    "AMAT": 1796593678.2784047,
-    "QCOM": 1796593678.2784047,
-    "MSFT": 1796593970.983603,
-    "GOOGL": 1796593970.983603,
-    "ASML": 1796593678.2784047,
-    "KOSPI": 1796595207.3735473,
-    "META": 1796593970.983603,
-    "AAPL": 1796593970.983603,
-    "AMZN": 1796593970.983603,
-    "PLTR": 1796593970.983603,
-    "CRWV": 1796593970.983603,
-    "NBIS": 1796593970.983603,
-    "NOW": 1796593970.983603,
-    "BE": 1796593970.983603,
-    "APLD": 1796593970.983603,
-    "VST": 1796593970.983603,
-    "COHR": 1796593970.983603,
-    "CRDO": 1796593970.983603,
-    "MRVL": 1796593970.983603,
-    "AXTI": 1796593970.983603,
-    "AAOI": 1796593970.983603,
-    "LITE": 1796593970.983603,
-    "GLW": 1796593970.983603,
-    "ASTS": 1796594872.4990845,
-    "FN": 1796593970.983603,
-    "SPCX": 1796594872.4990845,
-    "RKLB": 1796595207.3735473,
-    "FLY": 1796595207.3735473,
-    "LUNR": 1796595207.3735473,
-    "NASA": 1796595207.3735473,
-    "KO": 1796595207.3735473,
-    "INTC": 1796595207.3735473,
-    "AXP": 1796595207.3735473,
-    "VRT": 1796593678.2784047,
-    "DELL": 1796595207.3735473,
-    "CEG": 1796595207.3735473,
-    "TSLA": 1796595207.3735473,
-    "HPE": 1796595207.3735473,
-    "OKLO": 1796593678.2784047,
-    "FPS": 1796593678.2784047,
-    "MU": 1796593678.2784047,
-    "SKHY": 1796593970.983603,
-    "WDC": 1796594040.6040983,
-    "STX": 1796594040.6040983,
-    "MSTR": 1796594040.6040983,
-    "SNDK": 1796594040.6040983,
-    "CRWD": 1796594872.4990845,
-    "BTC-USD": 1796594872.4990845,
-    "COIN": 1796594872.4990845,
-    "LLY": 1796594872.4990845,
-    "ORCL": 1796595207.3735473,
-    "MRNA": 1796594872.4990845,
-    "MCD": 1796593678.2784047,
-    "NKE": 1796593678.2784047,
-    "V": 1796593678.2784047,
-    "JPM": 1796593678.2784047,
-    "WMT": 1796593970.983603,
-    "XOM": 1796593678.2784047,
-    "PEP": 1796593678.2784047,
-    "CAT": 1796593970.983603,
-    "ANT": 1796593970.983603,
+    "DIA": 1796596482.8656514,
+    "IWM": 1796596482.8656514,
+    "SOXX": 1796596482.8656514,
+    "SPY": 1796596482.8656514,
+    "QQQ": 1796596734.8032925,
+    "KORU": 1796596482.8656514,
+    "SOXL": 1796596482.8656514,
+    "SMH": 1796596482.8656514,
+    "KSTR": 1796596734.8032925,
+    "TLT": 1796596734.8032925,
+    "SQQQ": 1796596734.8032925,
+    "GLD": 1796596734.8032925,
+    "IGV": 1796596734.8032925,
+    "SOXS": 1796596734.8032925,
+    "VIXY": 1796596734.8032925,
+    "NVDA": 1796596734.8032925,
+    "TSM": 1796596734.8032925,
+    "AMD": 1796596734.8032925,
+    "AVGO": 1796596779.8660097,
+    "AMAT": 1796596779.8660097,
+    "QCOM": 1796596779.8660097,
+    "MSFT": 1796597129.574333,
+    "GOOGL": 1796597129.574333,
+    "ASML": 1796596779.8660097,
+    "KOSPI": 1796596734.8032925,
+    "META": 1796597129.574333,
+    "AAPL": 1796597129.574333,
+    "AMZN": 1796597129.574333,
+    "PLTR": 1796597129.574333,
+    "CRWV": 1796597129.574333,
+    "NBIS": 1796597129.574333,
+    "NOW": 1796597129.574333,
+    "BE": 1796597129.574333,
+    "APLD": 1796597129.574333,
+    "VST": 1796597129.574333,
+    "COHR": 1796597129.574333,
+    "CRDO": 1796597129.574333,
+    "MRVL": 1796597129.574333,
+    "AXTI": 1796597129.574333,
+    "AAOI": 1796597129.574333,
+    "LITE": 1796597129.574333,
+    "GLW": 1796597129.574333,
+    "ASTS": 1796596482.8656514,
+    "FN": 1796597129.574333,
+    "SPCX": 1796596482.8656514,
+    "RKLB": 1796596734.8032925,
+    "FLY": 1796596734.8032925,
+    "LUNR": 1796596734.8032925,
+    "NASA": 1796596734.8032925,
+    "KO": 1796596734.8032925,
+    "INTC": 1796596734.8032925,
+    "AXP": 1796596734.8032925,
+    "VRT": 1796596779.8660097,
+    "DELL": 1796596734.8032925,
+    "CEG": 1796596734.8032925,
+    "TSLA": 1796596734.8032925,
+    "HPE": 1796596734.8032925,
+    "OKLO": 1796596779.8660097,
+    "FPS": 1796596779.8660097,
+    "MU": 1796596779.8660097,
+    "SKHY": 1796597129.574333,
+    "WDC": 1796595562.582265,
+    "STX": 1796595562.582265,
+    "MSTR": 1796595562.582265,
+    "SNDK": 1796595562.582265,
+    "CRWD": 1796596482.8656514,
+    "BTC-USD": 1796596482.8656514,
+    "COIN": 1796596482.8656514,
+    "LLY": 1796596482.8656514,
+    "ORCL": 1796596734.8032925,
+    "MRNA": 1796596482.8656514,
+    "MCD": 1796596779.8660097,
+    "NKE": 1796596779.8660097,
+    "V": 1796596779.8660097,
+    "JPM": 1796596779.8660097,
+    "WMT": 1796597129.574333,
+    "XOM": 1796596779.8660097,
+    "PEP": 1796596779.8660097,
+    "CAT": 1796597129.574333,
+    "ANT": 1796597129.574333,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796594872.4990845,
-    "SKHYNIX": 1796593678.2784047,
-    "SAMSUNG": 1796593678.2784047
+    "TQQQ": 1796596482.8656514,
+    "SKHYNIX": 1796596779.8660097,
+    "SAMSUNG": 1796596779.8660097
   },
   "opex_shield": {
     "date": "2026-12-06",
@@ -3526,7 +3535,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (16:56 ET / 05:56 BJ) [中东]：冲突情况： 1. 伊朗警告：伊美局势“随时可能失控”。 2. 美军证实F-16飞行员因遭友机错误瞄准紧急弹射。 3. 也门政府军：对17个胡塞武装目标进行了军事行动。 4. 哈马斯军事负责人",
+    "detail": "⚡ 最新核心快讯 (17:33 ET / 06:33 BJ) [美联储] [降息] [加息]：国内新闻 1. 我国为重复使用火箭设立标准体系。 2. 国家航天局发布首批商业航天公共试验与中试验证平台目录。 3. 证监会：已将加强对上市公司分红监管、加强对上市公司收购的监管等工作纳入专",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
