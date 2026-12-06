@@ -1,9 +1,56 @@
 {
-  "updated_at_ts": 1796597129.574,
-  "updated_at_et": "12-06 17:45 ET",
-  "updated_at_kst": "07:45 KST",
+  "updated_at_ts": 1796599003.89,
+  "updated_at_et": "12-06 18:16 ET",
+  "updated_at_kst": "08:16 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261207071120741800",
+      "title": "现货黄金盘初升破3800美元/盎司，为11月18日以来首次，日内涨0.14%。",
+      "summary": "现货黄金盘初升破3800美元/盎司，为11月18日以来首次，日内涨0.14%。",
+      "keywords": [
+        "现货黄金",
+        "黄金"
+      ],
+      "pub_ts": 1796598680.0,
+      "time_et": "12-06 18:11 ET",
+      "time_bj": "07:11 BJ",
+      "time_kst": "08:11 KST",
+      "time_display": "18:11 ET / 07:11 BJ"
+    },
+    {
+      "id": "20261207070505321800",
+      "title": "全球财经早餐 | 2026年12月7日",
+      "summary": "美国11非农爆冷转负，特朗普再催美联储大幅降息；NSA考虑对AI密码学研究实施广泛限制，埃森科特宣布已成功组阁……上周五至今，全球都发生了哪些大事？",
+      "keywords": [
+        "美联储",
+        "降息",
+        "非农",
+        "特朗普",
+        "AI"
+      ],
+      "pub_ts": 1796598305.0,
+      "time_et": "12-06 18:05 ET",
+      "time_bj": "07:05 BJ",
+      "time_kst": "08:05 KST",
+      "time_display": "18:05 ET / 07:05 BJ"
+    },
+    {
+      "id": "20261207065041793800",
+      "title": "特朗普怒批美联储利率过高，要求“大幅降息”！",
+      "summary": "距离美联储公布利率决议仅剩数日，特朗普再次公开施压，要求大幅降息，甚至声称美国不存在真正的通胀。然而，能源价格等因素仍推高物价，本周加息概率已超95%。点击查看",
+      "keywords": [
+        "美联储",
+        "降息",
+        "加息",
+        "特朗普"
+      ],
+      "pub_ts": 1796597441.0,
+      "time_et": "12-06 17:50 ET",
+      "time_bj": "06:50 BJ",
+      "time_kst": "07:50 KST",
+      "time_display": "17:50 ET / 06:50 BJ"
+    },
     {
       "id": "20261207063356316800",
       "title": "整理：昨日今晨重要新闻汇总（2026-12-07）",
@@ -342,47 +389,6 @@
       "time_bj": "17:50 BJ",
       "time_kst": "18:50 KST",
       "time_display": "04:50 ET / 17:50 BJ"
-    },
-    {
-      "id": "20261205152520075800",
-      "title": "消息人士：沙特将1月份销往亚洲的“阿拉伯轻质原油”官方售价定为较阿曼/迪拜原油均价贴水8…",
-      "summary": "消息人士：沙特将1月份销往亚洲的“阿拉伯轻质原油”官方售价定为较阿曼/迪拜原油均价贴水8美元/桶。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796455520.0,
-      "time_et": "12-05 02:25 ET",
-      "time_bj": "15:25 BJ",
-      "time_kst": "16:25 KST",
-      "time_display": "02:25 ET / 15:25 BJ"
-    },
-    {
-      "id": "20261205151712385800",
-      "title": "黄金上方期权资金高度集中，突破与回撤博弈酝酿？——增强版同步发布！",
-      "summary": "黄金期权出现复杂情景。看涨期权在现价及上方迎来爆发式增仓，远端看跌期权也同步异动。但现价下方看涨资金布局相对薄弱，让潜在的突破行情多了一层不确定性。",
-      "keywords": [
-        "黄金"
-      ],
-      "pub_ts": 1796455032.0,
-      "time_et": "12-05 02:17 ET",
-      "time_bj": "15:17 BJ",
-      "time_kst": "16:17 KST",
-      "time_display": "02:17 ET / 15:17 BJ"
-    },
-    {
-      "id": "20261205124654391800",
-      "title": "【美国当局警示AI威胁，谷歌与Mozilla拟淘汰主流加密标准P-256】 12月5日讯…",
-      "summary": "【美国当局警示AI威胁，谷歌与Mozilla拟淘汰主流加密标准P-256】 12月5日讯，网页浏览器开发商谷歌和火狐母公司Mozilla于周五宣布，正着手弃用一项广泛使用的加密标准。此前，美国国家安全局（NSA）曾发布一则语焉不详的警告，称基于人工智能的某些发现对加密技术构成了“重大威胁”。该标准基于椭圆曲线密码学（ECC），这种技术利用椭圆曲线的数学特性来保护数据免受窃听或身份伪造。谷歌表示，3月15日之后，任何用户若访问使用“P-256”椭圆曲线签发数字证书的网站，浏览器都将弹出全屏警告。火狐浏览器开发商Mozilla在一篇博文称，该公司也在努力淘汰使用P-256的证书，具体措施包括替换掉使用该曲线衍生算法的浏览器组件，不过其并未给出这一调整的具体时间表。专家们正试图从NSA周三发布的声明中寻找线索，以判断哪些加密算法可能面临风险。多位密码学家都将目光指向了P-256。尽管NSA早在2015年就已将其从推荐列表中剔除，但P-256目前在互联网上仍被广泛使用。",
-      "keywords": [
-        "人工智能",
-        "AI",
-        "谷歌"
-      ],
-      "pub_ts": 1796446014.0,
-      "time_et": "12-04 23:46 ET",
-      "time_bj": "12:46 BJ",
-      "time_kst": "13:46 KST",
-      "time_display": "23:46 ET / 12:46 BJ"
     }
   ],
   "ticker_news": {
@@ -943,11 +949,11 @@
     ],
     "NVDA": [
       {
-        "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
-        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss",
+        "title": "Dow Jones Futures Fall With Nvidia In Focus. 23-Hour Trading Begins.",
+        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-with.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-06 17:22 ET",
-        "pub_ts": 1796595762.0
+        "time": "12-06 18:04 ET",
+        "pub_ts": 1796598280.0
       },
       {
         "title": "Why AI Wiz Turned Hedge Fund Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks",
@@ -964,18 +970,18 @@
         "pub_ts": 1796594785.0
       },
       {
+        "title": "Macro Hedge Funds Just Couldn’t Resist the AI Stock Boom",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/macro-hedge-funds-just-couldn-220029703.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 17:00 ET",
+        "pub_ts": 1796594429.0
+      },
+      {
         "title": "Stock Futures, 23-Hour Trading, the Fed, Nvidia’s Huang, and Much More",
         "url": "https://finance.yahoo.com/m/6e85b09d-85c4-334b-8bf3-297f89687160/stock-futures%2C-23-hour.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-06 16:04 ET",
         "pub_ts": 1796591040.0
-      },
-      {
-        "title": "Nvidia Is Expected to Miss Its 10-Q Deadline. Here's What Happened the Last Time, in 2006.",
-        "url": "https://www.fool.com/investing/2026/12/06/nvidia-is-expected-to-miss-its-10-q-deadline-here-s-what-happened-the-last-time-in-2006/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 15:15 ET",
-        "pub_ts": 1796588147.0
       }
     ],
     "TSM": [
@@ -2437,18 +2443,18 @@
         "pub_ts": 1796580276.0
       },
       {
+        "title": "Jensen Huang Says ‘Physical AI Has Arrived.’ These Are the Top 10 Robotics and Physical AI Stocks Already Making Money From It.",
+        "url": "https://www.barchart.com/story/news/9162016/jensen-huang-says-physical-ai-has-arrived-these-are-the-top-10-robotics-and-physical-ai-stocks-already-making-money-from-it?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 11:48 ET",
+        "pub_ts": 1796575696.0
+      },
+      {
         "title": "Jim Chanos Says Uber “Trades at Only 2x Revenues,” About What Waymo Is Worth. That’s a Warning for Tesla",
         "url": "https://www.tikr.com/blog/jim-chanos-says-uber-trades-at-only-2x-revenues-about-what-waymo-is-worth-thats-a-warning-for-tesla?ref=yahoofinance&tlnk=yf-261206-hc4hc6hv&.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-06 08:51 ET",
         "pub_ts": 1796565066.0
-      },
-      {
-        "title": "Here's When Betting Markets Expect a SpaceX-Tesla Merger to Happen",
-        "url": "https://www.fool.com/investing/2026/12/06/here-s-when-betting-markets-expect-a-spacex-tesla-merger-to-happen/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 08:00 ET",
-        "pub_ts": 1796562002.0
       }
     ],
     "HPE": [
@@ -2712,6 +2718,13 @@
     ],
     "MSTR": [
       {
+        "title": "Why Michael Saylor Won't Back a Bitcoin Freeze for Satoshi's Coins",
+        "url": "https://beincrypto.com/why-saylor-wont-back-bitcoin-freeze/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 17:00 ET",
+        "pub_ts": 1796594400.0
+      },
+      {
         "title": "Strategy Has $4.5 Billion to Ride Out Bitcoin’s Quantum Scare. Monday’s Filing Shows the Burn Rate",
         "url": "https://www.tikr.com/blog/strategy-has-4-5-billion-to-ride-out-bitcoins-quantum-scare-mondays-filing-shows-the-burn-rate?ref=yahoofinance&tlnk=yf-261206-qgh7rcmc&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2738,13 +2751,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 11:21 ET",
         "pub_ts": 1796574073.0
-      },
-      {
-        "title": "Coinbase Sinks 15% in a Week to a 52-Week Low, but Its CEO Says “No Immediate Threat”. Time to Buy?",
-        "url": "https://www.tikr.com/blog/coinbase-sinks-15-in-a-week-to-a-52-week-low-but-its-ceo-says-no-immediate-threat-time-to-buy?ref=yahoofinance&tlnk=yf-261205-qx53hcc8&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 09:35 ET",
-        "pub_ts": 1796481352.0
       }
     ],
     "SNDK": [
@@ -2823,11 +2829,18 @@
     ],
     "BTC-USD": [
       {
+        "title": "Crypto Market Today, Dec. 6: Crypto Rally as OpenAI and Anthropic Calm Crypto Security Fears",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/06/crypto-market-today-dec-6-crypto-rally-as-openai-and-anthropic-calm-crypto-security-fears/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 17:57 ET",
+        "pub_ts": 1796597865.0
+      },
+      {
         "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
         "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-06 17:22 ET",
-        "pub_ts": 1796595762.0
+        "time": "12-06 17:40 ET",
+        "pub_ts": 1796596850.0
       },
       {
         "title": "Why Michael Saylor Won't Back a Bitcoin Freeze for Satoshi's Coins",
@@ -2849,13 +2862,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 16:09 ET",
         "pub_ts": 1796591393.0
-      },
-      {
-        "title": "Tether’s Safety Buffer Has Shrunk 68%. Is USDT Now at Risk?",
-        "url": "https://beincrypto.com/tether-safety-buffer-drops-68-percent-usdt-risk/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 15:06 ET",
-        "pub_ts": 1796587560.0
       }
     ],
     "COIN": [
@@ -3156,18 +3162,18 @@
     ],
     "WMT": [
       {
+        "title": "Dollar General bets big on $1 items",
+        "url": "https://www.thestreet.com/retail/dollar-general-leans-into-something-walmart-doesnt-offer?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 18:06 ET",
+        "pub_ts": 1796598404.0
+      },
+      {
         "title": "Walmart and Costco Trade at 40-50x, Micron at 4x. D.A. Wallach Sees “Tremendous Undervaluation”",
         "url": "https://www.tikr.com/blog/walmart-and-costco-trade-at-40-50x-micron-at-4x-d-a-wallach-sees-tremendous-undervaluation?ref=yahoofinance&tlnk=yf-261206-686rq66v&.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-06 14:50 ET",
         "pub_ts": 1796586658.0
-      },
-      {
-        "title": "Dollar General admits an important pricing problem",
-        "url": "https://www.thestreet.com/retail/dollar-general-leans-into-something-walmart-doesnt-offer?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 13:17 ET",
-        "pub_ts": 1796581020.0
       },
       {
         "title": "Walmart's E-Commerce Is Growing Faster Than Amazon's. Is It the Better Buy for the Holiday Season?",
@@ -3304,39 +3310,39 @@
     ],
     "ANT": [
       {
-        "title": "Anthropic Is Now Worth More Than Meta Platforms. Here's the Better Buy for 2027.",
-        "url": "https://finnhub.io/api/news?id=8401604e2bb548e0dd74c92c217bed35037ff516ce05edc80145ca87be69ac4c",
-        "source": "Yahoo",
-        "time": "12-06 06:50 ET",
-        "pub_ts": 1796557802.0
+        "title": "Crypto Market Today, Dec. 6: Crypto Rally as OpenAI and Anthropic Calm Crypto Security Fears",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/06/crypto-market-today-dec-6-crypto-rally-as-openai-and-anthropic-calm-crypto-security-fears/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 17:57 ET",
+        "pub_ts": 1796597865.0
       },
       {
-        "title": "Anthropic vs. Alphabet: Which Is the Better AI Stock to Own for the Next 5 Years?",
-        "url": "https://finnhub.io/api/news?id=99a4aa848b672074536a3d01283a5f80d28fbb28f0b839769c2b1e62fb19d22d",
-        "source": "Yahoo",
-        "time": "12-06 05:52 ET",
-        "pub_ts": 1796554322.0
+        "title": "Why AI Wiz Turned Hedge Fund Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks",
+        "url": "https://www.fool.com/investing/2026/12/06/why-ai-wiz-turned-hedge-fund-manager-leopold-aschenbrenner-is-bearish-on-nvidia-and-bullish-on-these-ai-stocks/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 17:20 ET",
+        "pub_ts": 1796595602.0
       },
       {
-        "title": "Why Anthropic Is a Must-Own Stock",
-        "url": "https://finnhub.io/api/news?id=c509eb16c30b7b733714b4b23c08f735252ea47380f115df99de940939b7abf8",
-        "source": "Yahoo",
-        "time": "12-06 04:50 ET",
-        "pub_ts": 1796550602.0
+        "title": "Alibaba’s Qwen4 Matched Claude Sonnet 5.5 on Accounting at 1/167th of the Cost. Bad News for Anthropic",
+        "url": "https://www.tikr.com/blog/alibabas-qwen4-matched-claude-sonnet-5-5-on-accounting-at-1-167th-of-the-cost-bad-news-for-anthropic?ref=yahoofinance&tlnk=yf-261206-hrc9qq65&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 16:05 ET",
+        "pub_ts": 1796591128.0
       },
       {
-        "title": "SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do?",
-        "url": "https://finnhub.io/api/news?id=a7d9d3689e24b825dec91deda5e74dc1aa55cb55be75a416c105faf4923de57e",
-        "source": "Yahoo",
-        "time": "12-06 04:35 ET",
-        "pub_ts": 1796549702.0
+        "title": "Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI",
+        "url": "https://www.tikr.com/blog/musk-says-anthropics-founders-left-openai-because-they-didnt-trust-sam-altman-for-good-reason-microsoft-backs-openai?ref=yahoofinance&tlnk=yf-261206-7vgq9qm8&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 16:05 ET",
+        "pub_ts": 1796591118.0
       },
       {
-        "title": "Anthropic Trained Frontier Claude Models on Under 1e26 FLOPs. Chamath Says That’s “Within Reach to Tens of Companies”",
-        "url": "https://finnhub.io/api/news?id=54028b13d42b17834061fc9ade3d164c90cffc37479af06eba79752782b64638",
-        "source": "Yahoo",
-        "time": "12-06 03:45 ET",
-        "pub_ts": 1796546733.0
+        "title": "Where Will Anthropic's Stock Be in 1 Year? Wall Street's Answer Might Surprise You.",
+        "url": "https://www.fool.com/investing/2026/12/06/where-will-anthropic-s-stock-be-in-1-year-wall-street-s-answer-might-surprise-you/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 14:54 ET",
+        "pub_ts": 1796586888.0
       }
     ],
     "XAUUSD": [
@@ -3433,90 +3439,90 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796596482.8656514,
-    "IWM": 1796596482.8656514,
-    "SOXX": 1796596482.8656514,
-    "SPY": 1796596482.8656514,
-    "QQQ": 1796596734.8032925,
-    "KORU": 1796596482.8656514,
-    "SOXL": 1796596482.8656514,
-    "SMH": 1796596482.8656514,
-    "KSTR": 1796596734.8032925,
-    "TLT": 1796596734.8032925,
-    "SQQQ": 1796596734.8032925,
-    "GLD": 1796596734.8032925,
-    "IGV": 1796596734.8032925,
-    "SOXS": 1796596734.8032925,
-    "VIXY": 1796596734.8032925,
-    "NVDA": 1796596734.8032925,
-    "TSM": 1796596734.8032925,
-    "AMD": 1796596734.8032925,
-    "AVGO": 1796596779.8660097,
-    "AMAT": 1796596779.8660097,
-    "QCOM": 1796596779.8660097,
-    "MSFT": 1796597129.574333,
-    "GOOGL": 1796597129.574333,
-    "ASML": 1796596779.8660097,
-    "KOSPI": 1796596734.8032925,
-    "META": 1796597129.574333,
-    "AAPL": 1796597129.574333,
-    "AMZN": 1796597129.574333,
-    "PLTR": 1796597129.574333,
-    "CRWV": 1796597129.574333,
-    "NBIS": 1796597129.574333,
-    "NOW": 1796597129.574333,
-    "BE": 1796597129.574333,
-    "APLD": 1796597129.574333,
-    "VST": 1796597129.574333,
-    "COHR": 1796597129.574333,
-    "CRDO": 1796597129.574333,
-    "MRVL": 1796597129.574333,
-    "AXTI": 1796597129.574333,
-    "AAOI": 1796597129.574333,
-    "LITE": 1796597129.574333,
-    "GLW": 1796597129.574333,
-    "ASTS": 1796596482.8656514,
-    "FN": 1796597129.574333,
-    "SPCX": 1796596482.8656514,
-    "RKLB": 1796596734.8032925,
-    "FLY": 1796596734.8032925,
-    "LUNR": 1796596734.8032925,
-    "NASA": 1796596734.8032925,
-    "KO": 1796596734.8032925,
-    "INTC": 1796596734.8032925,
-    "AXP": 1796596734.8032925,
-    "VRT": 1796596779.8660097,
-    "DELL": 1796596734.8032925,
-    "CEG": 1796596734.8032925,
-    "TSLA": 1796596734.8032925,
-    "HPE": 1796596734.8032925,
-    "OKLO": 1796596779.8660097,
-    "FPS": 1796596779.8660097,
-    "MU": 1796596779.8660097,
-    "SKHY": 1796597129.574333,
-    "WDC": 1796595562.582265,
-    "STX": 1796595562.582265,
-    "MSTR": 1796595562.582265,
-    "SNDK": 1796595562.582265,
-    "CRWD": 1796596482.8656514,
-    "BTC-USD": 1796596482.8656514,
-    "COIN": 1796596482.8656514,
-    "LLY": 1796596482.8656514,
-    "ORCL": 1796596734.8032925,
-    "MRNA": 1796596482.8656514,
-    "MCD": 1796596779.8660097,
-    "NKE": 1796596779.8660097,
-    "V": 1796596779.8660097,
-    "JPM": 1796596779.8660097,
-    "WMT": 1796597129.574333,
-    "XOM": 1796596779.8660097,
-    "PEP": 1796596779.8660097,
-    "CAT": 1796597129.574333,
-    "ANT": 1796597129.574333,
+    "DIA": 1796598002.6987638,
+    "IWM": 1796598002.6987638,
+    "SOXX": 1796598002.6987638,
+    "SPY": 1796598002.6987638,
+    "QQQ": 1796598395.6072545,
+    "KORU": 1796598002.6987638,
+    "SOXL": 1796598002.6987638,
+    "SMH": 1796598002.6987638,
+    "KSTR": 1796598395.6072545,
+    "TLT": 1796598395.6072545,
+    "SQQQ": 1796598395.6072545,
+    "GLD": 1796598395.6072545,
+    "IGV": 1796598395.6072545,
+    "SOXS": 1796598395.6072545,
+    "VIXY": 1796598395.6072545,
+    "NVDA": 1796598395.6072545,
+    "TSM": 1796598395.6072545,
+    "AMD": 1796598395.6072545,
+    "AVGO": 1796598472.0665684,
+    "AMAT": 1796598472.0665684,
+    "QCOM": 1796598472.0665684,
+    "MSFT": 1796598655.8981671,
+    "GOOGL": 1796598655.8981671,
+    "ASML": 1796598472.0665684,
+    "KOSPI": 1796598395.6072545,
+    "META": 1796598655.8981671,
+    "AAPL": 1796598655.8981671,
+    "AMZN": 1796598655.8981671,
+    "PLTR": 1796598655.8981671,
+    "CRWV": 1796598655.8981671,
+    "NBIS": 1796598655.8981671,
+    "NOW": 1796598655.8981671,
+    "BE": 1796598655.8981671,
+    "APLD": 1796598655.8981671,
+    "VST": 1796598655.8981671,
+    "COHR": 1796598655.8981671,
+    "CRDO": 1796598655.8981671,
+    "MRVL": 1796598655.8981671,
+    "AXTI": 1796598655.8981671,
+    "AAOI": 1796598655.8981671,
+    "LITE": 1796598655.8981671,
+    "GLW": 1796598655.8981671,
+    "ASTS": 1796598002.6987638,
+    "FN": 1796598655.8981671,
+    "SPCX": 1796598002.6987638,
+    "RKLB": 1796598395.6072545,
+    "FLY": 1796598395.6072545,
+    "LUNR": 1796598395.6072545,
+    "NASA": 1796598395.6072545,
+    "KO": 1796598395.6072545,
+    "INTC": 1796598395.6072545,
+    "AXP": 1796598395.6072545,
+    "VRT": 1796598472.0665684,
+    "DELL": 1796598395.6072545,
+    "CEG": 1796598395.6072545,
+    "TSLA": 1796598395.6072545,
+    "HPE": 1796598395.6072545,
+    "OKLO": 1796598472.0665684,
+    "FPS": 1796598472.0665684,
+    "MU": 1796598472.0665684,
+    "SKHY": 1796598655.8981671,
+    "WDC": 1796598706.4868958,
+    "STX": 1796598706.4868958,
+    "MSTR": 1796598706.4868958,
+    "SNDK": 1796598706.4868958,
+    "CRWD": 1796598002.6987638,
+    "BTC-USD": 1796598002.6987638,
+    "COIN": 1796598002.6987638,
+    "LLY": 1796598002.6987638,
+    "ORCL": 1796598395.6072545,
+    "MRNA": 1796598002.6987638,
+    "MCD": 1796598472.0665684,
+    "NKE": 1796598472.0665684,
+    "V": 1796598472.0665684,
+    "JPM": 1796598472.0665684,
+    "WMT": 1796598655.8981671,
+    "XOM": 1796598472.0665684,
+    "PEP": 1796598472.0665684,
+    "CAT": 1796598655.8981671,
+    "ANT": 1796598655.8981671,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796596482.8656514,
-    "SKHYNIX": 1796596779.8660097,
-    "SAMSUNG": 1796596779.8660097
+    "TQQQ": 1796598002.6987638,
+    "SKHYNIX": 1796598472.0665684,
+    "SAMSUNG": 1796598472.0665684
   },
   "opex_shield": {
     "date": "2026-12-06",
@@ -3535,7 +3541,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (17:33 ET / 06:33 BJ) [美联储] [降息] [加息]：国内新闻 1. 我国为重复使用火箭设立标准体系。 2. 国家航天局发布首批商业航天公共试验与中试验证平台目录。 3. 证监会：已将加强对上市公司分红监管、加强对上市公司收购的监管等工作纳入专",
+    "detail": "⚡ 最新核心快讯 (18:11 ET / 07:11 BJ) [现货黄金] [黄金]：现货黄金盘初升破3800美元/盎司，为11月18日以来首次，日内涨0.14%。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {

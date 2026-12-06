@@ -154,8 +154,8 @@
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796598671.6989286
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
@@ -199,7 +199,7 @@
     },
     "ORCL": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796591429.109395
+      "last_notified_at": 1796598671.6989286
     }
   },
   "position_peaks": {}
