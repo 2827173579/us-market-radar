@@ -8739,9 +8739,13 @@
     "2026-12-06:ORCL:STOP_LOSS": {
       "device": "PC",
       "ts": 1796547895.444679
+    },
+    "2026-12-06:GLD/COIN:5M_ENTRY+STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796548906.9752345
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796548002.2704043,
-  "updated_at": "2026-12-06T09:06:42.270456+00:00"
+  "last_heartbeat_ts": 1796549925.58401,
+  "updated_at": "2026-12-06T09:38:45.584072+00:00"
 }
