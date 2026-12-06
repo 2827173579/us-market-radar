@@ -1,9 +1,27 @@
 {
-  "updated_at_ts": 1796516505.978,
-  "updated_at_et": "12-05 19:21 ET",
-  "updated_at_kst": "09:21 KST",
+  "updated_at_ts": 1796518390.875,
+  "updated_at_et": "12-05 19:53 ET",
+  "updated_at_kst": "09:53 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261206082237486800",
+      "title": "整理：昨日今晨重要新闻汇总（2026-12-06）",
+      "summary": "国内新闻 1. 天问二号探测器首次成功开展小行星采样。 2. 世界最快高铁列车CR450动车组近日完成设计定型。 3. 国家级脑机接口数据中心启动筹建。 4. 国务院安委会决定对福建宁德福鼎段吉坑隧道车辆着火事故查处挂牌督办。 5. 国务院安委办召开视频会议，调度部署全国安全防范工作。 6. 礼来：中国首个获批口服GLP-1减重药物穆优达上市。 7. 中国驻沙特使馆发布安全提醒。 国际新闻 1. 沙特阿美大幅下调1月亚洲原油售价至数十年来最低水平。 2. 美国议员公布英伟达CEO黄仁勋在闭门作证的证词记录。 3. 美国当局警示AI威胁，谷歌与Mozilla拟淘汰主流加密标准P-256。 4. 特朗普宣布华尔兹出任白宫新闻秘书，华尔兹曾误将记者拉入作战指挥群。 5. Anthropic/OpenAI声明：测试未发布模型时发现部分密码弱点，加密系统迁移提前至明年上半年。 6. 委内瑞拉反对派领导人马查多的车队遭投掷石块和瓶子，无人受伤。 7. 美防长赫格塞思呼吁国会通过1.5万亿美元国防预算。 8. 马斯克：拟为Grok推理租用算力，以腾出Colossus 2用于训练。 9. 中东局势— ①胡塞武装称打击沙特利雅得金融中心。 ②伊朗外长：与美方谈判的所有渠道仍敞开。 ③伊朗伊斯兰革命卫队称扣押一艘美军无人舰艇。 ④胡塞武装威胁打击利雅得地标和沙特阿美总部。 ⑤卡塔尔首相：正与巴基斯坦尽一切努力推动美伊和平协议。 ⑥沙特领导的联军要求平民撤离也门萨那的也门石油公司/萨巴哈中央站区域。 ⑦特朗普称伊朗战争带来的政治代价微不足道，暗示可能爆发全面战争。 ⑧伊朗官员称美军F-16战机坠毁是被友军误击，伊朗半官方媒体撤回伊朗击落战机的报道。 ⑨伊朗革命卫队：今天下午，五艘违规油轮在霍尔木兹海峡东部非正规航道进行船对船转运时发生爆炸。 ⑩沙特阿拉伯对也门首都萨那一燃料储存设施发动了空袭。",
+      "keywords": [
+        "英伟达",
+        "特朗普",
+        "中东",
+        "原油",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "pub_ts": 1796516557.0,
+      "time_et": "12-05 19:22 ET",
+      "time_bj": "08:22 BJ",
+      "time_kst": "09:22 KST",
+      "time_display": "19:22 ET / 08:22 BJ"
+    },
     {
       "id": "20261206080938742800",
       "title": "冲突情况： 1. 伊媒：一架美国F-16战斗机被伊朗防空系统锁定并击落。 2. 伊朗官员…",
@@ -353,19 +371,6 @@
       "time_bj": "04:26 BJ",
       "time_kst": "05:26 KST",
       "time_display": "15:26 ET / 04:26 BJ"
-    },
-    {
-      "id": "20261205042226248800",
-      "title": "美国总统特朗普：我们必须降低利率。",
-      "summary": "美国总统特朗普：我们必须降低利率。",
-      "keywords": [
-        "特朗普"
-      ],
-      "pub_ts": 1796415746.0,
-      "time_et": "12-04 15:22 ET",
-      "time_bj": "04:22 BJ",
-      "time_kst": "05:22 KST",
-      "time_display": "15:22 ET / 04:22 BJ"
     }
   ],
   "ticker_news": {
@@ -482,6 +487,13 @@
     ],
     "SPY": [
       {
+        "title": "Jim Cramer Says Put Half Your Savings in Index Funds as a Hedge Against Your Own Mistakes",
+        "url": "https://247wallst.com/investing/2026/12/05/jim-cramer-says-put-half-your-savings-in-index-funds-as-a-hedge-against-your-own-mistakes/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 19:17 ET",
+        "pub_ts": 1796516276.0
+      },
+      {
         "title": "If You Had Invested $10,000 in Tesla Instead of an S&P 500 ETF, How Much Would You Have Today?",
         "url": "https://247wallst.com/investing/2026/12/05/if-you-had-invested-10000-in-tesla-instead-of-an-sp-500-etf-how-much-would-you-have-today/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -508,13 +520,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 10:47 ET",
         "pub_ts": 1796485654.0
-      },
-      {
-        "title": "‘It’s Not a Million, It’s Like 10 Million’: Dave Ramsey to Newlyweds With $85,000 in Debt",
-        "url": "https://247wallst.com/personal-finance/2026/12/05/its-not-a-million-its-like-10-million-dave-ramsey-to-newlyweds-with-85000-in-debt/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 04:46 ET",
-        "pub_ts": 1796464012.0
       }
     ],
     "QQQ": [
@@ -1185,6 +1190,13 @@
     ],
     "GOOGL": [
       {
+        "title": "Prediction: The AI Trade Will Do This by the End of 2027",
+        "url": "https://www.fool.com/investing/2026/12/05/prediction-the-ai-trade-will-do-this-by-the-end-of-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 19:20 ET",
+        "pub_ts": 1796516402.0
+      },
+      {
         "title": "Musk Says Robotaxi Is “Coming Soon” to Las Vegas and Arizona. Waymo Already Drives Phoenix",
         "url": "https://www.tikr.com/blog/musk-says-robotaxi-is-coming-soon-to-las-vegas-and-arizona-waymo-already-drives-phoenix?ref=yahoofinance&tlnk=yf-261205-6xf57qx9&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1211,13 +1223,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 13:17 ET",
         "pub_ts": 1796494627.0
-      },
-      {
-        "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
-        "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 11:01 ET",
-        "pub_ts": 1796486462.0
       }
     ],
     "ASML": [
@@ -2399,6 +2404,13 @@
     ],
     "TSLA": [
       {
+        "title": "Tesla's European Comeback Is in Full Swing, but There's a Catch",
+        "url": "https://www.fool.com/investing/2026/12/05/tesla-s-european-comeback-is-in-full-swing-but-there-s-a-catch/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 19:05 ET",
+        "pub_ts": 1796515502.0
+      },
+      {
         "title": "Musk Says Robotaxi Is “Coming Soon” to Las Vegas and Arizona. Waymo Already Drives Phoenix",
         "url": "https://www.tikr.com/blog/musk-says-robotaxi-is-coming-soon-to-las-vegas-and-arizona-waymo-already-drives-phoenix?ref=yahoofinance&tlnk=yf-261205-6xf57qx9&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2425,13 +2437,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 17:05 ET",
         "pub_ts": 1796508323.0
-      },
-      {
-        "title": "Musk Calls “a $2 Trillion Budget Deficit” Every Year “Pretty Significant.” Interest Now Tops Defense Spending",
-        "url": "https://www.tikr.com/blog/musk-calls-a-2-trillion-budget-deficit-every-year-pretty-significant-interest-now-tops-defense-spending?ref=yahoofinance&tlnk=yf-261205-hm35f4qh&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 12:35 ET",
-        "pub_ts": 1796492118.0
       }
     ],
     "HPE": [
@@ -3139,6 +3144,13 @@
     ],
     "WMT": [
       {
+        "title": "Price Check: Milk and cereal at Walmart, Publix, Kroger, more",
+        "url": "https://www.thestreet.com/retail/price-check-milk-and-cereal-at-walmart-publix-kroger-more?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 19:00 ET",
+        "pub_ts": 1796515200.0
+      },
+      {
         "title": "Celsius vs. On: Which Stock Is a Better Buy for 2027?",
         "url": "https://www.fool.com/coverage/better-buy/2026/12/05/celsius-vs-on-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3165,13 +3177,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 07:17 ET",
         "pub_ts": 1796473054.0
-      },
-      {
-        "title": "Doug McMillon Started at Walmart Unloading Trucks for $6.50 an Hour in 1984 and Retired as CEO With More Than $500 Million in Stock. Disney Just Gave Him the Board Seat Bob Iger Is Leaving",
-        "url": "https://247wallst.com/investing/2026/12/04/doug-mcmillon-started-at-walmart-unloading-trucks-for-6-50-an-hour-in-1984-and-retired-as-ceo-with-more-than-500-million-in-stock-disney-just-gave-him-the-board-seat-bob-iger-is-leaving/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 17:23 ET",
-        "pub_ts": 1796422980.0
       }
     ],
     "XOM": [
@@ -3416,90 +3421,90 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796515276.2904327,
-    "IWM": 1796515276.2904327,
-    "SOXX": 1796515276.2904327,
-    "SPY": 1796515276.2904327,
-    "QQQ": 1796515554.6008804,
-    "KORU": 1796515276.2904327,
-    "SOXL": 1796515276.2904327,
-    "SMH": 1796515276.2904327,
-    "KSTR": 1796515554.6008804,
-    "TLT": 1796515639.0603209,
-    "SQQQ": 1796515639.0603209,
-    "GLD": 1796515639.0603209,
-    "IGV": 1796515639.0603209,
-    "SOXS": 1796515639.0603209,
-    "VIXY": 1796515639.0603209,
-    "NVDA": 1796515639.0603209,
-    "TSM": 1796515639.0603209,
-    "AMD": 1796515639.0603209,
-    "AVGO": 1796515639.0603209,
-    "AMAT": 1796515639.0603209,
-    "QCOM": 1796515639.0603209,
-    "MSFT": 1796515886.5742004,
-    "GOOGL": 1796515886.5742004,
-    "ASML": 1796515639.0603209,
-    "KOSPI": 1796515554.6008804,
-    "META": 1796515886.5742004,
-    "AAPL": 1796515886.5742004,
-    "AMZN": 1796515886.5742004,
-    "PLTR": 1796515886.5742004,
-    "CRWV": 1796515886.5742004,
-    "NBIS": 1796515886.5742004,
-    "NOW": 1796515886.5742004,
-    "BE": 1796515886.5742004,
-    "APLD": 1796515886.5742004,
-    "VST": 1796515886.5742004,
-    "COHR": 1796515886.5742004,
-    "CRDO": 1796515886.5742004,
-    "MRVL": 1796515886.5742004,
-    "AXTI": 1796515886.5742004,
-    "AAOI": 1796515886.5742004,
-    "LITE": 1796515886.5742004,
-    "GLW": 1796515886.5742004,
-    "ASTS": 1796515276.2904327,
-    "FN": 1796515886.5742004,
-    "SPCX": 1796515276.2904327,
-    "RKLB": 1796515554.6008804,
-    "FLY": 1796515554.6008804,
-    "LUNR": 1796515554.6008804,
-    "NASA": 1796515554.6008804,
-    "KO": 1796515554.6008804,
-    "INTC": 1796515554.6008804,
-    "AXP": 1796515554.6008804,
-    "VRT": 1796515639.0603209,
-    "DELL": 1796515554.6008804,
-    "CEG": 1796515554.6008804,
-    "TSLA": 1796515554.6008804,
-    "HPE": 1796515554.6008804,
-    "OKLO": 1796515639.0603209,
-    "FPS": 1796515639.0603209,
-    "MU": 1796515639.0603209,
-    "SKHY": 1796515639.0603209,
-    "WDC": 1796515886.5742004,
-    "STX": 1796515886.5742004,
-    "MSTR": 1796515886.5742004,
-    "SNDK": 1796515886.5742004,
-    "CRWD": 1796515276.2904327,
-    "BTC-USD": 1796515276.2904327,
-    "COIN": 1796515276.2904327,
-    "LLY": 1796515276.2904327,
-    "ORCL": 1796515554.6008804,
-    "MRNA": 1796515276.2904327,
-    "MCD": 1796515554.6008804,
-    "NKE": 1796515554.6008804,
-    "V": 1796515554.6008804,
-    "JPM": 1796515554.6008804,
-    "WMT": 1796515554.6008804,
-    "XOM": 1796515554.6008804,
-    "PEP": 1796515554.6008804,
-    "CAT": 1796515639.0603209,
-    "ANT": 1796515639.0603209,
+    "DIA": 1796518390.8751414,
+    "IWM": 1796518390.8751414,
+    "SOXX": 1796518390.8751414,
+    "SPY": 1796518390.8751414,
+    "QQQ": 1796517114.3678792,
+    "KORU": 1796518390.8751414,
+    "SOXL": 1796518390.8751414,
+    "SMH": 1796518390.8751414,
+    "KSTR": 1796517114.3678792,
+    "TLT": 1796517163.50146,
+    "SQQQ": 1796517163.50146,
+    "GLD": 1796517163.50146,
+    "IGV": 1796517163.50146,
+    "SOXS": 1796517163.50146,
+    "VIXY": 1796517163.50146,
+    "NVDA": 1796517163.50146,
+    "TSM": 1796517163.50146,
+    "AMD": 1796517163.50146,
+    "AVGO": 1796517163.50146,
+    "AMAT": 1796517163.50146,
+    "QCOM": 1796517163.50146,
+    "MSFT": 1796517398.9033556,
+    "GOOGL": 1796517398.9033556,
+    "ASML": 1796517163.50146,
+    "KOSPI": 1796517114.3678792,
+    "META": 1796517398.9033556,
+    "AAPL": 1796517398.9033556,
+    "AMZN": 1796517398.9033556,
+    "PLTR": 1796517398.9033556,
+    "CRWV": 1796517398.9033556,
+    "NBIS": 1796517398.9033556,
+    "NOW": 1796517398.9033556,
+    "BE": 1796517398.9033556,
+    "APLD": 1796517398.9033556,
+    "VST": 1796517398.9033556,
+    "COHR": 1796517398.9033556,
+    "CRDO": 1796517398.9033556,
+    "MRVL": 1796517398.9033556,
+    "AXTI": 1796517398.9033556,
+    "AAOI": 1796517398.9033556,
+    "LITE": 1796517398.9033556,
+    "GLW": 1796517398.9033556,
+    "ASTS": 1796518390.8751414,
+    "FN": 1796517398.9033556,
+    "SPCX": 1796518390.8751414,
+    "RKLB": 1796517114.3678792,
+    "FLY": 1796517114.3678792,
+    "LUNR": 1796517114.3678792,
+    "NASA": 1796517114.3678792,
+    "KO": 1796517114.3678792,
+    "INTC": 1796517114.3678792,
+    "AXP": 1796517114.3678792,
+    "VRT": 1796517163.50146,
+    "DELL": 1796517114.3678792,
+    "CEG": 1796517114.3678792,
+    "TSLA": 1796517114.3678792,
+    "HPE": 1796517114.3678792,
+    "OKLO": 1796517163.50146,
+    "FPS": 1796517163.50146,
+    "MU": 1796517163.50146,
+    "SKHY": 1796517163.50146,
+    "WDC": 1796517398.9033556,
+    "STX": 1796517398.9033556,
+    "MSTR": 1796517398.9033556,
+    "SNDK": 1796517398.9033556,
+    "CRWD": 1796518390.8751414,
+    "BTC-USD": 1796518390.8751414,
+    "COIN": 1796518390.8751414,
+    "LLY": 1796518390.8751414,
+    "ORCL": 1796517114.3678792,
+    "MRNA": 1796518390.8751414,
+    "MCD": 1796517114.3678792,
+    "NKE": 1796517114.3678792,
+    "V": 1796517114.3678792,
+    "JPM": 1796517114.3678792,
+    "WMT": 1796517114.3678792,
+    "XOM": 1796517114.3678792,
+    "PEP": 1796517114.3678792,
+    "CAT": 1796517163.50146,
+    "ANT": 1796517163.50146,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796515276.2904327,
-    "SKHYNIX": 1796515554.6008804,
-    "SAMSUNG": 1796515554.6008804
+    "TQQQ": 1796518390.8751414,
+    "SKHYNIX": 1796517114.3678792,
+    "SAMSUNG": 1796517114.3678792
   },
   "opex_shield": {
     "date": "2026-12-05",
@@ -3518,7 +3523,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (19:09 ET / 08:09 BJ) [中东] [原油]：冲突情况： 1. 伊媒：一架美国F-16战斗机被伊朗防空系统锁定并击落。 2. 伊朗官员：美军F-16战机坠毁是被友军误击。 3. 伊朗伊斯兰革命卫队称扣押一艘美军无人舰艇。 4. 胡塞武装",
+    "detail": "⚡ 最新核心快讯 (19:22 ET / 08:22 BJ) [英伟达] [特朗普] [中东]：国内新闻 1. 天问二号探测器首次成功开展小行星采样。 2. 世界最快高铁列车CR450动车组近日完成设计定型。 3. 国家级脑机接口数据中心启动筹建。 4. 国务院安委会决定对福建宁德福鼎",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
