@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796570810.291,
-  "updated_at_et": "12-06 10:26 ET",
-  "updated_at_kst": "00:26 KST",
+  "updated_at_ts": 1796572694.511,
+  "updated_at_et": "12-06 10:58 ET",
+  "updated_at_kst": "00:58 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -942,8 +942,15 @@
         "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
         "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-06 10:10 ET",
-        "pub_ts": 1796569824.0
+        "time": "12-06 10:33 ET",
+        "pub_ts": 1796571219.0
+      },
+      {
+        "title": "Nvidia's Q-10 Report Is Late. Here's What You Need to Know.",
+        "url": "https://www.fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 10:25 ET",
+        "pub_ts": 1796570702.0
       },
       {
         "title": "3 Popular AI Stocks to Sell Before They Fall Up to 94% in 2027, According to Wall Street",
@@ -958,13 +965,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 09:35 ET",
         "pub_ts": 1796567731.0
-      },
-      {
-        "title": "Prediction: 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now",
-        "url": "https://www.fool.com/investing/2026/12/06/predict-stocks-worth-more-than-nvidia-10-years-from-now/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 09:05 ET",
-        "pub_ts": 1796565902.0
       }
     ],
     "TSM": [
@@ -1191,6 +1191,13 @@
     ],
     "GOOGL": [
       {
+        "title": "AWS CEO Sees “50 to 90%” of Workloads on Open-Weights Models. That’s Good News for Amazon and Alphabet",
+        "url": "https://www.tikr.com/blog/aws-ceo-sees-50-to-90-of-workloads-on-open-weights-models-thats-good-news-for-amazon-and-alphabet?ref=yahoofinance&tlnk=yf-261206-rhcxw6h5&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 10:21 ET",
+        "pub_ts": 1796570481.0
+      },
+      {
         "title": "Jim Cramer singles out one stock from Buffett's investing empire",
         "url": "https://www.thestreet.com/investing/jim-cramer-berkshire-hathaway-stock?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1217,13 +1224,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 07:40 ET",
         "pub_ts": 1796560802.0
-      },
-      {
-        "title": "Why One Wall Street Analyst Sees 60% Upside in Broadcom",
-        "url": "https://www.fool.com/investing/2026/12/06/why-one-wall-street-analyst-sees-60-upside-in-broadcom/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 06:32 ET",
-        "pub_ts": 1796556722.0
       }
     ],
     "ASML": [
@@ -1332,6 +1332,13 @@
     ],
     "AAPL": [
       {
+        "title": "Apple (AAPL) Faces IPhone Duo Repair Part Shortages Six Weeks After Launch",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-faces-iphone-duo-150928763.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 10:09 ET",
+        "pub_ts": 1796569768.0
+      },
+      {
         "title": "Apple’s First Folding iPhone Is an “Insane, Imperfect Device,” Says NYT’s Kevin Roose. That’s Upside for Apple’s 4% Growth Forecast",
         "url": "https://www.tikr.com/blog/apples-first-folding-iphone-is-an-insane-imperfect-device-says-nyts-kevin-roose-thats-upside-for-apples-4-growth-forecast?ref=yahoofinance&tlnk=yf-261206-6vqxgjc9&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1358,16 +1365,23 @@
         "source": "Yahoo Finance",
         "time": "12-05 15:09 ET",
         "pub_ts": 1796501391.0
-      },
-      {
-        "title": "Billionaire Duan Yongping’s H&H International Has 78% of Its $17.2 Billion Stock Portfolio in 3 Stocks, Led by Apple",
-        "url": "https://247wallst.com/investing/2026/12/05/billionaire-duan-yongpings-hh-international-has-78-of-its-17-2-billion-stock-portfolio-in-3-stocks-led-by-apple/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 15:01 ET",
-        "pub_ts": 1796500892.0
       }
     ],
     "AMZN": [
+      {
+        "title": "AWS CEO Sees “50 to 90%” of Workloads on Open-Weights Models. That’s Good News for Amazon and Alphabet",
+        "url": "https://www.tikr.com/blog/aws-ceo-sees-50-to-90-of-workloads-on-open-weights-models-thats-good-news-for-amazon-and-alphabet?ref=yahoofinance&tlnk=yf-261206-rhcxw6h5&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 10:21 ET",
+        "pub_ts": 1796570481.0
+      },
+      {
+        "title": "Wealth Tax Debate Puts Amazon Stock And Consumer Discretionary Spending In Focus",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/wealth-tax-debate-puts-amazon-150928610.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 10:09 ET",
+        "pub_ts": 1796569768.0
+      },
       {
         "title": "Tech Sell-Off: The 1 \"Magnificent Seven\" Stock Most Likely to Double by 2030",
         "url": "https://www.fool.com/investing/2026/12/06/tech-sell-off-the-1-magnificent-seven-stock-most-likely-to-double-by-2030/?.tsrc=rss",
@@ -1388,20 +1402,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 08:10 ET",
         "pub_ts": 1796562602.0
-      },
-      {
-        "title": "With ULA and Blue Origin Grounded, Can Europe Save Amazon's LEO Satellite Plans?",
-        "url": "https://www.fool.com/investing/2026/12/06/ula-and-blue-origin-grounded-can-europe-save-amazon-leo-satellite-plans/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 05:25 ET",
-        "pub_ts": 1796552702.0
-      },
-      {
-        "title": "Bank of America delivers a clear 2027 message on Amazon stock",
-        "url": "https://www.thestreet.com/investing/stocks/bank-of-america-amazon-stock-2027-outlook?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 21:37 ET",
-        "pub_ts": 1796524620.0
       }
     ],
     "PLTR": [
@@ -1628,6 +1628,13 @@
     ],
     "VST": [
       {
+        "title": "BMO Cut Its Vistra Target to $190 From $196. It Still Sees 47% Upside",
+        "url": "https://www.tikr.com/blog/bmo-cut-its-vistra-target-to-190-from-196-it-still-sees-47-upside?ref=yahoofinance&tlnk=yf-261206-8hrx6rj5&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 05:23 ET",
+        "pub_ts": 1796552595.0
+      },
+      {
         "title": "This Power Producer Sells Electricity Straight to AI Data Centers. Here’s the Catch.",
         "url": "https://www.fool.com/investing/2026/12/05/this-power-producer-sells-electricity-straight-to-ai-data-centers-heres-the-catch/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1654,13 +1661,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 07:19 ET",
         "pub_ts": 1796386773.0
-      },
-      {
-        "title": "ERock Will Supply Generators for 486-MW Texas Data Center Campus",
-        "url": "https://www.powermag.com/erock-will-supply-generators-for-486-mw-texas-data-center-campus/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 17:06 ET",
-        "pub_ts": 1796335616.0
       }
     ],
     "COHR": [
@@ -2812,18 +2812,18 @@
     ],
     "BTC-USD": [
       {
+        "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
+        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 10:19 ET",
+        "pub_ts": 1796570368.0
+      },
+      {
         "title": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
         "url": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-06 09:00 ET",
         "pub_ts": 1796565607.0
-      },
-      {
-        "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
-        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 08:48 ET",
-        "pub_ts": 1796564932.0
       },
       {
         "title": "Bitcoin’s Loss Could Be Gold’s Gain: Peter Schiff Predicts Crypto Collapse Will Send Gold Higher",
@@ -2886,6 +2886,13 @@
     ],
     "LLY": [
       {
+        "title": "The Best 3 Healthcare Stocks to Buy for 2027",
+        "url": "https://www.fool.com/investing/2026/12/06/the-best-3-healthcare-stocks-to-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 10:20 ET",
+        "pub_ts": 1796570402.0
+      },
+      {
         "title": "Eli Lilly Is Up 40% in a Year. Guggenheim Still Sees Room to Run to $1,553",
         "url": "https://www.tikr.com/blog/eli-lilly-is-up-40-in-a-year-guggenheim-still-sees-room-to-run-to-1553?ref=yahoofinance&tlnk=yf-261206-vgqf6p6g&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2912,13 +2919,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 16:11 ET",
         "pub_ts": 1796418661.0
-      },
-      {
-        "title": "If You Invest $10,000 in Eli Lilly Today, Here’s What It Could Be Worth by 2030",
-        "url": "https://247wallst.com/investing/2026/12/04/if-you-invest-10000-in-eli-lilly-today-heres-what-it-could-be-worth-by-2030/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 12:03 ET",
-        "pub_ts": 1796403824.0
       }
     ],
     "ORCL": [
@@ -3422,90 +3422,90 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796569881.3045726,
-    "IWM": 1796569881.3045726,
-    "SOXX": 1796569881.3045726,
-    "SPY": 1796569881.3045726,
-    "QQQ": 1796570220.6870568,
-    "KORU": 1796569881.3045726,
-    "SOXL": 1796569881.3045726,
-    "SMH": 1796569881.3045726,
-    "KSTR": 1796570220.6870568,
-    "TLT": 1796570299.3957,
-    "SQQQ": 1796570299.3957,
-    "GLD": 1796570299.3957,
-    "IGV": 1796570220.6870568,
-    "SOXS": 1796570299.3957,
-    "VIXY": 1796570299.3957,
-    "NVDA": 1796570299.3957,
-    "TSM": 1796570299.3957,
-    "AMD": 1796570299.3957,
-    "AVGO": 1796570299.3957,
-    "AMAT": 1796570299.3957,
-    "QCOM": 1796570299.3957,
-    "MSFT": 1796570473.4968297,
-    "GOOGL": 1796570473.4968297,
-    "ASML": 1796570299.3957,
-    "KOSPI": 1796570220.6870568,
-    "META": 1796570473.4968297,
-    "AAPL": 1796570473.4968297,
-    "AMZN": 1796570473.4968297,
-    "PLTR": 1796570473.4968297,
-    "CRWV": 1796570473.4968297,
-    "NBIS": 1796570473.4968297,
-    "NOW": 1796570473.4968297,
-    "BE": 1796570473.4968297,
-    "APLD": 1796570473.4968297,
-    "VST": 1796570473.4968297,
-    "COHR": 1796570473.4968297,
-    "CRDO": 1796570473.4968297,
-    "MRVL": 1796570473.4968297,
-    "AXTI": 1796570473.4968297,
-    "AAOI": 1796570473.4968297,
-    "LITE": 1796570473.4968297,
-    "GLW": 1796570473.4968297,
-    "ASTS": 1796569881.3045726,
-    "FN": 1796570473.4968297,
-    "SPCX": 1796569881.3045726,
-    "RKLB": 1796570220.6870568,
-    "FLY": 1796570220.6870568,
-    "LUNR": 1796570220.6870568,
-    "NASA": 1796570220.6870568,
-    "KO": 1796570220.6870568,
-    "INTC": 1796570220.6870568,
-    "AXP": 1796570220.6870568,
-    "VRT": 1796570299.3957,
-    "DELL": 1796570220.6870568,
-    "CEG": 1796570220.6870568,
-    "TSLA": 1796570220.6870568,
-    "HPE": 1796570220.6870568,
-    "OKLO": 1796570299.3957,
-    "FPS": 1796570299.3957,
-    "MU": 1796570299.3957,
-    "SKHY": 1796570299.3957,
-    "WDC": 1796570473.4968297,
-    "STX": 1796570473.4968297,
-    "MSTR": 1796570473.4968297,
-    "SNDK": 1796570473.4968297,
-    "CRWD": 1796569881.3045726,
-    "BTC-USD": 1796569881.3045726,
-    "COIN": 1796569881.3045726,
-    "LLY": 1796569881.3045726,
-    "ORCL": 1796570220.6870568,
-    "MRNA": 1796569881.3045726,
-    "MCD": 1796570220.6870568,
-    "NKE": 1796570220.6870568,
-    "V": 1796570220.6870568,
-    "JPM": 1796570220.6870568,
-    "WMT": 1796570299.3957,
-    "XOM": 1796570220.6870568,
-    "PEP": 1796570220.6870568,
-    "CAT": 1796570299.3957,
-    "ANT": 1796570299.3957,
+    "DIA": 1796571444.682817,
+    "IWM": 1796571444.682817,
+    "SOXX": 1796571444.682817,
+    "SPY": 1796571444.682817,
+    "QQQ": 1796571759.7769,
+    "KORU": 1796571444.682817,
+    "SOXL": 1796571444.682817,
+    "SMH": 1796571444.682817,
+    "KSTR": 1796571759.7769,
+    "TLT": 1796571804.365188,
+    "SQQQ": 1796571804.365188,
+    "GLD": 1796571804.365188,
+    "IGV": 1796571759.7769,
+    "SOXS": 1796571804.365188,
+    "VIXY": 1796571804.365188,
+    "NVDA": 1796571804.365188,
+    "TSM": 1796571804.365188,
+    "AMD": 1796571804.365188,
+    "AVGO": 1796571804.365188,
+    "AMAT": 1796571804.365188,
+    "QCOM": 1796571804.365188,
+    "MSFT": 1796572080.4822013,
+    "GOOGL": 1796572080.4822013,
+    "ASML": 1796571804.365188,
+    "KOSPI": 1796571759.7769,
+    "META": 1796572080.4822013,
+    "AAPL": 1796572080.4822013,
+    "AMZN": 1796572080.4822013,
+    "PLTR": 1796572080.4822013,
+    "CRWV": 1796572080.4822013,
+    "NBIS": 1796572080.4822013,
+    "NOW": 1796572080.4822013,
+    "BE": 1796572080.4822013,
+    "APLD": 1796572080.4822013,
+    "VST": 1796572080.4822013,
+    "COHR": 1796572080.4822013,
+    "CRDO": 1796572080.4822013,
+    "MRVL": 1796572080.4822013,
+    "AXTI": 1796572080.4822013,
+    "AAOI": 1796572080.4822013,
+    "LITE": 1796572080.4822013,
+    "GLW": 1796572080.4822013,
+    "ASTS": 1796571444.682817,
+    "FN": 1796572080.4822013,
+    "SPCX": 1796571444.682817,
+    "RKLB": 1796571759.7769,
+    "FLY": 1796571759.7769,
+    "LUNR": 1796571759.7769,
+    "NASA": 1796571759.7769,
+    "KO": 1796571759.7769,
+    "INTC": 1796571759.7769,
+    "AXP": 1796571759.7769,
+    "VRT": 1796571804.365188,
+    "DELL": 1796571759.7769,
+    "CEG": 1796571759.7769,
+    "TSLA": 1796571759.7769,
+    "HPE": 1796571759.7769,
+    "OKLO": 1796571804.365188,
+    "FPS": 1796571804.365188,
+    "MU": 1796571804.365188,
+    "SKHY": 1796571804.365188,
+    "WDC": 1796572080.4822013,
+    "STX": 1796572080.4822013,
+    "MSTR": 1796572080.4822013,
+    "SNDK": 1796572080.4822013,
+    "CRWD": 1796571444.682817,
+    "BTC-USD": 1796571444.682817,
+    "COIN": 1796571444.682817,
+    "LLY": 1796571444.682817,
+    "ORCL": 1796571759.7769,
+    "MRNA": 1796571444.682817,
+    "MCD": 1796571759.7769,
+    "NKE": 1796571759.7769,
+    "V": 1796571759.7769,
+    "JPM": 1796571759.7769,
+    "WMT": 1796571804.365188,
+    "XOM": 1796571759.7769,
+    "PEP": 1796571759.7769,
+    "CAT": 1796571804.365188,
+    "ANT": 1796571804.365188,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796569881.3045726,
-    "SKHYNIX": 1796570220.6870568,
-    "SAMSUNG": 1796570220.6870568
+    "TQQQ": 1796571444.682817,
+    "SKHYNIX": 1796571759.7769,
+    "SAMSUNG": 1796571759.7769
   },
   "opex_shield": {
     "date": "2026-12-06",
