@@ -1,9 +1,26 @@
 {
-  "updated_at_ts": 1796585778.774,
-  "updated_at_et": "12-06 14:36 ET",
-  "updated_at_kst": "04:36 KST",
+  "updated_at_ts": 1796587760.383,
+  "updated_at_et": "12-06 15:09 ET",
+  "updated_at_kst": "05:09 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261207035624990800",
+      "title": "【据悉美国家安全局考虑对AI行业涉密码学工作实施广泛限制】 12月7日讯，知情人士透露，…",
+      "summary": "【据悉美国家安全局考虑对AI行业涉密码学工作实施广泛限制】 12月7日讯，知情人士透露，美国国家安全局（NSA）要求那些利用人工智能从事敏感密码学研究的研究人员必须持有美国安全许可。在NSA的压力下，Anthropic、OpenAI和谷歌已暂停了相关的敏感密码学研究工作。NSA正考虑对人工智能行业内涉及AI技术的密码学工作实施广泛限制。",
+      "keywords": [
+        "OpenAI",
+        "Anthropic",
+        "人工智能",
+        "AI",
+        "谷歌"
+      ],
+      "pub_ts": 1796586984.0,
+      "time_et": "12-06 14:56 ET",
+      "time_bj": "03:56 BJ",
+      "time_kst": "04:56 KST",
+      "time_display": "14:56 ET / 03:56 BJ"
+    },
     {
       "id": "20261206231836302800",
       "title": "【特朗普：利率过高美联储难辞其咎，我们需要大幅降息】 12月6日讯，特朗普在社交平台上发…",
@@ -357,21 +374,6 @@
       "time_bj": "09:34 BJ",
       "time_kst": "10:34 KST",
       "time_display": "20:34 ET / 09:34 BJ"
-    },
-    {
-      "id": "20261205091851934800",
-      "title": "财料",
-      "summary": "美国非农新增就业意外负增长，12月美联储还能顺利加息吗？一图读懂11月美国非农就业报告",
-      "keywords": [
-        "美联储",
-        "加息",
-        "非农"
-      ],
-      "pub_ts": 1796433531.0,
-      "time_et": "12-04 20:18 ET",
-      "time_bj": "09:18 BJ",
-      "time_kst": "10:18 KST",
-      "time_display": "20:18 ET / 09:18 BJ"
     }
   ],
   "ticker_news": {
@@ -932,6 +934,20 @@
     ],
     "NVDA": [
       {
+        "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
+        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 14:49 ET",
+        "pub_ts": 1796586573.0
+      },
+      {
+        "title": "Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be ‘a hawkish signal,’ a top economist says",
+        "url": "https://finance.yahoo.com/economy/policy/articles/investors-expect-fed-pencil-2-193000129.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 14:30 ET",
+        "pub_ts": 1796585400.0
+      },
+      {
         "title": "The Stock Market Is Doing Something for Only the 8th Time in 76 Years, and History Says It's Clear What Comes Next for Stocks",
         "url": "https://www.fool.com/investing/2026/12/06/the-stock-market-is-doing-something-for-only-the-8th-time-in-76-years-and-history-says-it-s-clear-what-comes-next-for-stocks/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -946,25 +962,11 @@
         "pub_ts": 1796583994.0
       },
       {
-        "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
-        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 14:04 ET",
-        "pub_ts": 1796583841.0
-      },
-      {
         "title": "Nvidia’s Suits Could Bring “One of the Largest Settlements in Securities-Fraud History.” Here’s What That Would Cost",
         "url": "https://www.tikr.com/blog/nvidias-suits-could-bring-one-of-the-largest-settlements-in-securities-fraud-history-heres-what-that-would-cost?ref=yahoofinance&tlnk=yf-261206-v798vp4c&.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-06 13:21 ET",
         "pub_ts": 1796581283.0
-      },
-      {
-        "title": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First?",
-        "url": "https://www.fool.com/investing/2026/12/06/anthropic-at-usd121-or-nvidia-at-usd139-which-ai-stock-would-i-buy-first/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 13:11 ET",
-        "pub_ts": 1796580662.0
       }
     ],
     "TSM": [
@@ -1191,6 +1193,13 @@
     ],
     "GOOGL": [
       {
+        "title": "Elon Musk Says Google Wants More SpaceX Compute. Here's What He Didn't Say.",
+        "url": "https://www.fool.com/investing/2026/12/06/elon-musk-says-google-wants-more-spacex-compute-here-s-what-he-didn-t-say/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 14:06 ET",
+        "pub_ts": 1796583994.0
+      },
+      {
         "title": "2 Top Cloud Stocks to Buy for 2027 and Beyond",
         "url": "https://www.fool.com/investing/2026/12/06/2-top-cloud-stocks-to-buy-for-2027-and-beyond/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1217,16 +1226,16 @@
         "source": "Yahoo Finance",
         "time": "12-06 10:21 ET",
         "pub_ts": 1796570481.0
-      },
-      {
-        "title": "Jim Cramer singles out one stock from Buffett's investing empire",
-        "url": "https://www.thestreet.com/investing/jim-cramer-berkshire-hathaway-stock?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 09:03 ET",
-        "pub_ts": 1796565780.0
       }
     ],
     "ASML": [
+      {
+        "title": "Apple vs. ASML: Which Stock Is a Better Buy for 2027?",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/06/apple-vs-asml-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 14:18 ET",
+        "pub_ts": 1796584699.0
+      },
       {
         "title": "Over Half of ASML’s Low-NA EUV Orders “Now Come From DRAM,” per SemiAnalysis. That Ties ASML to Memory",
         "url": "https://www.tikr.com/blog/over-half-of-asmls-low-na-euv-orders-now-come-from-dram-per-semianalysis-that-ties-asml-to-memory?ref=yahoofinance&tlnk=yf-261206-33g2q24g&.tsrc=rss",
@@ -1254,13 +1263,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 20:02 ET",
         "pub_ts": 1796432551.0
-      },
-      {
-        "title": "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer’s AI Chip Ramp",
-        "url": "https://finance.yahoo.com/technology/ai/articles/asml-holding-enxtam-asml-machine-001935739.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 19:19 ET",
-        "pub_ts": 1796429975.0
       }
     ],
     "KOSPI": [
@@ -1332,6 +1334,13 @@
     ],
     "AAPL": [
       {
+        "title": "Apple vs. ASML: Which Stock Is a Better Buy for 2027?",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/06/apple-vs-asml-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 14:18 ET",
+        "pub_ts": 1796584699.0
+      },
+      {
         "title": "Microsoft Trades at 18x and Apple at 33x. Bloomberg Intelligence Says “the Delta Is Just Too Wide”",
         "url": "https://www.tikr.com/blog/microsoft-trades-at-18x-and-apple-at-33x-bloomberg-intelligence-says-the-delta-is-just-too-wide?ref=yahoofinance&tlnk=yf-261206-wvq3mm9f&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1358,16 +1367,16 @@
         "source": "Yahoo Finance",
         "time": "12-06 08:20 ET",
         "pub_ts": 1796563227.0
-      },
-      {
-        "title": "Dan Ives Calls Apple “the Single Best Buy Here.” Here’s What It Has to Deliver",
-        "url": "https://www.tikr.com/blog/dan-ives-calls-apple-the-single-best-buy-here-heres-what-it-has-to-deliver?ref=yahoofinance&tlnk=yf-261206-cff38p89&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 01:27 ET",
-        "pub_ts": 1796538462.0
       }
     ],
     "AMZN": [
+      {
+        "title": "Harvard finds just 2.9% of Americans pay for AI, and the biggest providers keep fewer than half their subscribers a year",
+        "url": "https://finance.yahoo.com/technology/ai/articles/harvard-finds-just-2-9-161227420.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 11:12 ET",
+        "pub_ts": 1796573547.0
+      },
       {
         "title": "AWS CEO Sees “50 to 90%” of Workloads on Open-Weights Models. That’s Good News for Amazon and Alphabet",
         "url": "https://www.tikr.com/blog/aws-ceo-sees-50-to-90-of-workloads-on-open-weights-models-thats-good-news-for-amazon-and-alphabet?ref=yahoofinance&tlnk=yf-261206-rhcxw6h5&.tsrc=rss",
@@ -1395,13 +1404,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 08:51 ET",
         "pub_ts": 1796565060.0
-      },
-      {
-        "title": "Walmart's E-Commerce Is Growing Faster Than Amazon's. Is It the Better Buy for the Holiday Season?",
-        "url": "https://www.fool.com/investing/2026/12/06/walmart-s-e-commerce-is-growing-faster-than-amazon-s-is-it-the-better-buy-for-the-holiday-season/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 08:10 ET",
-        "pub_ts": 1796562602.0
       }
     ],
     "PLTR": [
@@ -2183,6 +2185,13 @@
     ],
     "KO": [
       {
+        "title": "Warren Buffett Turned $1.3 Billion Into More Than $37 Billion With 1 Stock You Already Know",
+        "url": "https://www.fool.com/investing/2026/12/06/warren-buffett-turn-usd1-3-billion-into-usd37-billion-with-stock-you-already-know-ko/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 14:55 ET",
+        "pub_ts": 1796586902.0
+      },
+      {
         "title": "$5,000 a Month in Dividends: What It Takes if You Start at 40, at 50, or at 60",
         "url": "https://247wallst.com/personal-finance/2026/12/06/5000-a-month-in-dividends-what-it-takes-if-you-start-at-40-at-50-or-at-60/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2209,13 +2218,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 22:13 ET",
         "pub_ts": 1796440397.0
-      },
-      {
-        "title": "Can Affordable Packaging and New Products Drive Growth Beyond Coca-Cola’s (KO) Core Soft Drinks Business?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/affordable-packaging-products-drive-growth-020857206.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 21:08 ET",
-        "pub_ts": 1796436537.0
       }
     ],
     "INTC": [
@@ -2553,6 +2555,13 @@
     ],
     "MU": [
       {
+        "title": "Intel and Micron Stock Have Each Lost at Least 40% Since June. Only 1 Looks Better Set Up for 2027 to Me.",
+        "url": "https://www.fool.com/investing/2026/12/06/intel-and-micron-stock-have-each-lost-at-least-40-since-june-only-1-looks-better-set-up-for-2027-to-me/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 14:13 ET",
+        "pub_ts": 1796584382.0
+      },
+      {
         "title": "Micron Is the Most Divisive Stock in the S&P 500. Why That Could Be Bad News.",
         "url": "https://www.fool.com/investing/2026/12/06/micron-is-the-most-divisive-stock-in-the-s-and-p-500-why-that-could-be-bad-news/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2579,13 +2588,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 08:05 ET",
         "pub_ts": 1796562325.0
-      },
-      {
-        "title": "MU, SNDK Valuations Sink As Analysts Bet On Memory Bust — Beth Kindig Explains Why Wall Street Could Be Wrong",
-        "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-valuations-sink-analysts-bet-memory-bust-beth-kindig-wall-street-wrong/cN5fdraR9sU?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 04:17 ET",
-        "pub_ts": 1796548636.0
       }
     ],
     "SKHY": [
@@ -2701,6 +2703,13 @@
     ],
     "MSTR": [
       {
+        "title": "Strategy Has $4.5 Billion to Ride Out Bitcoin’s Quantum Scare. Monday’s Filing Shows the Burn Rate",
+        "url": "https://www.tikr.com/blog/strategy-has-4-5-billion-to-ride-out-bitcoins-quantum-scare-mondays-filing-shows-the-burn-rate?ref=yahoofinance&tlnk=yf-261206-qgh7rcmc&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 14:17 ET",
+        "pub_ts": 1796584679.0
+      },
+      {
         "title": "Joe Weisenthal Says Bitcoin’s Decentralization Is Now Its “Biggest Perceived Liability.” Strategy Owns the Risk",
         "url": "https://www.tikr.com/blog/joe-weisenthal-says-bitcoins-decentralization-is-now-its-biggest-perceived-liability-strategy-owns-the-risk?ref=yahoofinance&tlnk=yf-261206-wfmqvx75&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2727,13 +2736,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 09:35 ET",
         "pub_ts": 1796481352.0
-      },
-      {
-        "title": "Saylor's paper loss on bitcoin hits $27 billion",
-        "url": "https://www.thestreet.com/crypto/markets/saylors-paper-loss-on-bitcoin-hits-27-billion?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 01:18 ET",
-        "pub_ts": 1796451495.0
       }
     ],
     "SNDK": [
@@ -2812,18 +2814,25 @@
     ],
     "BTC-USD": [
       {
+        "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
+        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 14:49 ET",
+        "pub_ts": 1796586573.0
+      },
+      {
+        "title": "Could Bitcoin Go to Zero? Gemini Neon Responds to Peter Schiff",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/06/could-bitcoin-go-to-zero-gemini-neon-responds-to-peter-schiff/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 14:37 ET",
+        "pub_ts": 1796585840.0
+      },
+      {
         "title": "Strategy Has $4.5 Billion to Ride Out Bitcoin’s Quantum Scare. Monday’s Filing Shows the Burn Rate",
         "url": "https://www.tikr.com/blog/strategy-has-4-5-billion-to-ride-out-bitcoins-quantum-scare-mondays-filing-shows-the-burn-rate?ref=yahoofinance&tlnk=yf-261206-qgh7rcmc&.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-06 14:17 ET",
         "pub_ts": 1796584679.0
-      },
-      {
-        "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
-        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 14:04 ET",
-        "pub_ts": 1796583841.0
       },
       {
         "title": "Joe Weisenthal Says Bitcoin’s Decentralization Is Now Its “Biggest Perceived Liability.” Strategy Owns the Risk",
@@ -2838,13 +2847,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 13:39 ET",
         "pub_ts": 1796582344.0
-      },
-      {
-        "title": "Bank of America’s New Patent Names the XRP Ledger: Could It Create Demand for XRP?",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/06/bank-of-americas-new-patent-names-the-xrp-ledger-could-it-create-demand-for-xrp/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 13:31 ET",
-        "pub_ts": 1796581871.0
       }
     ],
     "COIN": [
@@ -3293,6 +3295,20 @@
     ],
     "ANT": [
       {
+        "title": "Where Will Anthropic's Stock Be in 1 Year? Wall Street's Answer Might Surprise You.",
+        "url": "https://www.fool.com/investing/2026/12/06/where-will-anthropic-s-stock-be-in-1-year-wall-street-s-answer-might-surprise-you/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 14:54 ET",
+        "pub_ts": 1796586888.0
+      },
+      {
+        "title": "I Missed Anthropic's Dip. Here's Why I'm Not Chasing the Stock at $120.",
+        "url": "https://www.fool.com/investing/2026/12/06/i-missed-anthropic-s-dip-here-s-why-i-m-not-chasing-the-stock-at-usd120/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 14:25 ET",
+        "pub_ts": 1796585102.0
+      },
+      {
         "title": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First?",
         "url": "https://www.fool.com/investing/2026/12/06/anthropic-at-usd121-or-nvidia-at-usd139-which-ai-stock-would-i-buy-first/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3300,32 +3316,18 @@
         "pub_ts": 1796580662.0
       },
       {
+        "title": "What SpaceX’s Plans to Rent AI Computing Capacity Means for Anthropic",
+        "url": "https://finance.yahoo.com/m/38068687-b131-306b-b686-596276e08279/what-spacex%E2%80%99s-plans-to-rent.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 12:18 ET",
+        "pub_ts": 1796577480.0
+      },
+      {
         "title": "Satya Nadella Says Copilot Fusion Leads Coding Agents at “Up to 67% Lower Cost per Task.” A Warning for Anthropic’s Claude Code",
         "url": "https://www.tikr.com/blog/satya-nadella-says-copilot-fusion-leads-coding-agents-at-up-to-67-lower-cost-per-task-a-warning-for-anthropics-claude-code?ref=yahoofinance&tlnk=yf-261206-6784pm6x&.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-06 11:51 ET",
         "pub_ts": 1796575909.0
-      },
-      {
-        "title": "Cryptography Fears Mount, but OpenAI and Anthropic See No Immediate Threat",
-        "url": "https://www.cryptoprowl.com/releases/cryptography-fears-mount-but-openai-and-anthropic-see-no-immediate-threat-8244?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 11:26 ET",
-        "pub_ts": 1796574360.0
-      },
-      {
-        "title": "Anthropic Just Overtook Meta in Market Value. One Posted an Operating Loss. Time to Buy Meta?",
-        "url": "https://www.tikr.com/blog/anthropic-just-overtook-meta-in-market-value-one-posted-an-operating-loss-time-to-buy-meta?ref=yahoofinance&tlnk=yf-261206-3jjx9q64&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 11:05 ET",
-        "pub_ts": 1796573132.0
-      },
-      {
-        "title": "Should You Buy Anthropic Stock Before 2027? Here's What I'm Doing.",
-        "url": "https://www.fool.com/investing/2026/12/06/should-you-buy-anthropic-stock-before-2027-here-s-what-i-m-doing/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 07:35 ET",
-        "pub_ts": 1796560502.0
       }
     ],
     "XAUUSD": [
@@ -3422,90 +3424,90 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796585399.0937657,
-    "IWM": 1796585399.0937657,
-    "SOXX": 1796585399.0937657,
-    "SPY": 1796585399.0937657,
-    "QQQ": 1796585778.7739496,
-    "KORU": 1796585399.0937657,
-    "SOXL": 1796585399.0937657,
-    "SMH": 1796585399.0937657,
-    "KSTR": 1796585778.7739496,
-    "TLT": 1796585778.7739496,
-    "SQQQ": 1796585778.7739496,
-    "GLD": 1796585778.7739496,
-    "IGV": 1796585778.7739496,
-    "SOXS": 1796585778.7739496,
-    "VIXY": 1796585778.7739496,
-    "NVDA": 1796585778.7739496,
-    "TSM": 1796585778.7739496,
-    "AMD": 1796585778.7739496,
-    "AVGO": 1796584211.2622833,
-    "AMAT": 1796584211.2622833,
-    "QCOM": 1796584211.2622833,
-    "MSFT": 1796584573.0789506,
-    "GOOGL": 1796584573.0789506,
-    "ASML": 1796584211.2622833,
-    "KOSPI": 1796585778.7739496,
-    "META": 1796584573.0789506,
-    "AAPL": 1796584573.0789506,
-    "AMZN": 1796584573.0789506,
-    "PLTR": 1796584573.0789506,
-    "CRWV": 1796584573.0789506,
-    "NBIS": 1796584573.0789506,
-    "NOW": 1796584573.0789506,
-    "BE": 1796584573.0789506,
-    "APLD": 1796584573.0789506,
-    "VST": 1796584573.0789506,
-    "COHR": 1796584573.0789506,
-    "CRDO": 1796584573.0789506,
-    "MRVL": 1796584573.0789506,
-    "AXTI": 1796584573.0789506,
-    "AAOI": 1796584573.0789506,
-    "LITE": 1796584573.0789506,
-    "GLW": 1796584573.0789506,
-    "ASTS": 1796585399.0937657,
-    "FN": 1796584573.0789506,
-    "SPCX": 1796585399.0937657,
-    "RKLB": 1796585778.7739496,
-    "FLY": 1796585778.7739496,
-    "LUNR": 1796585778.7739496,
-    "NASA": 1796585778.7739496,
-    "KO": 1796585778.7739496,
-    "INTC": 1796585778.7739496,
-    "AXP": 1796585778.7739496,
-    "VRT": 1796584211.2622833,
-    "DELL": 1796585778.7739496,
-    "CEG": 1796585778.7739496,
-    "TSLA": 1796585778.7739496,
-    "HPE": 1796585778.7739496,
-    "OKLO": 1796584211.2622833,
-    "FPS": 1796584211.2622833,
-    "MU": 1796584211.2622833,
-    "SKHY": 1796584573.0789506,
-    "WDC": 1796584635.2655535,
-    "STX": 1796584635.2655535,
-    "MSTR": 1796584635.2655535,
-    "SNDK": 1796584635.2655535,
-    "CRWD": 1796585399.0937657,
-    "BTC-USD": 1796585399.0937657,
-    "COIN": 1796585399.0937657,
-    "LLY": 1796585399.0937657,
-    "ORCL": 1796585778.7739496,
-    "MRNA": 1796585399.0937657,
-    "MCD": 1796584211.2622833,
-    "NKE": 1796584211.2622833,
-    "V": 1796584211.2622833,
-    "JPM": 1796584211.2622833,
-    "WMT": 1796584573.0789506,
-    "XOM": 1796584211.2622833,
-    "PEP": 1796584211.2622833,
-    "CAT": 1796584573.0789506,
-    "ANT": 1796584573.0789506,
+    "DIA": 1796587064.7806416,
+    "IWM": 1796587064.7806416,
+    "SOXX": 1796587064.7806416,
+    "SPY": 1796587064.7806416,
+    "QQQ": 1796587302.4567916,
+    "KORU": 1796587064.7806416,
+    "SOXL": 1796587064.7806416,
+    "SMH": 1796587064.7806416,
+    "KSTR": 1796587302.4567916,
+    "TLT": 1796587302.4567916,
+    "SQQQ": 1796587302.4567916,
+    "GLD": 1796587302.4567916,
+    "IGV": 1796587302.4567916,
+    "SOXS": 1796587302.4567916,
+    "VIXY": 1796587302.4567916,
+    "NVDA": 1796587302.4567916,
+    "TSM": 1796587302.4567916,
+    "AMD": 1796587302.4567916,
+    "AVGO": 1796587347.7765589,
+    "AMAT": 1796587347.7765589,
+    "QCOM": 1796587347.7765589,
+    "MSFT": 1796587760.383018,
+    "GOOGL": 1796587760.383018,
+    "ASML": 1796587347.7765589,
+    "KOSPI": 1796587302.4567916,
+    "META": 1796587760.383018,
+    "AAPL": 1796587760.383018,
+    "AMZN": 1796587760.383018,
+    "PLTR": 1796587760.383018,
+    "CRWV": 1796587760.383018,
+    "NBIS": 1796587760.383018,
+    "NOW": 1796587760.383018,
+    "BE": 1796587760.383018,
+    "APLD": 1796587760.383018,
+    "VST": 1796587760.383018,
+    "COHR": 1796587760.383018,
+    "CRDO": 1796587760.383018,
+    "MRVL": 1796587760.383018,
+    "AXTI": 1796587760.383018,
+    "AAOI": 1796587760.383018,
+    "LITE": 1796587760.383018,
+    "GLW": 1796587760.383018,
+    "ASTS": 1796587064.7806416,
+    "FN": 1796587760.383018,
+    "SPCX": 1796587064.7806416,
+    "RKLB": 1796587302.4567916,
+    "FLY": 1796587302.4567916,
+    "LUNR": 1796587302.4567916,
+    "NASA": 1796587302.4567916,
+    "KO": 1796587302.4567916,
+    "INTC": 1796587302.4567916,
+    "AXP": 1796587302.4567916,
+    "VRT": 1796587347.7765589,
+    "DELL": 1796587302.4567916,
+    "CEG": 1796587302.4567916,
+    "TSLA": 1796587302.4567916,
+    "HPE": 1796587302.4567916,
+    "OKLO": 1796587347.7765589,
+    "FPS": 1796587347.7765589,
+    "MU": 1796587347.7765589,
+    "SKHY": 1796587760.383018,
+    "WDC": 1796586148.322111,
+    "STX": 1796586148.322111,
+    "MSTR": 1796586148.322111,
+    "SNDK": 1796586148.322111,
+    "CRWD": 1796587064.7806416,
+    "BTC-USD": 1796587064.7806416,
+    "COIN": 1796587064.7806416,
+    "LLY": 1796587064.7806416,
+    "ORCL": 1796587302.4567916,
+    "MRNA": 1796587064.7806416,
+    "MCD": 1796587347.7765589,
+    "NKE": 1796587347.7765589,
+    "V": 1796587347.7765589,
+    "JPM": 1796587347.7765589,
+    "WMT": 1796587760.383018,
+    "XOM": 1796587347.7765589,
+    "PEP": 1796587347.7765589,
+    "CAT": 1796587760.383018,
+    "ANT": 1796587760.383018,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796585399.0937657,
-    "SKHYNIX": 1796584211.2622833,
-    "SAMSUNG": 1796584211.2622833
+    "TQQQ": 1796587064.7806416,
+    "SKHYNIX": 1796587347.7765589,
+    "SAMSUNG": 1796587347.7765589
   },
   "opex_shield": {
     "date": "2026-12-06",
@@ -3524,7 +3526,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (10:18 ET / 23:18 BJ) [美联储] [降息] [特朗普]：【特朗普：利率过高美联储难辞其咎，我们需要大幅降息】 12月6日讯，特朗普在社交平台上发文称，美国利率太高了！美联储难辞其咎！我们支付的利率比那些没有我们的贸易支持就会破产的国家还要高。没有",
+    "detail": "⚡ 最新核心快讯 (14:56 ET / 03:56 BJ) [OpenAI] [Anthropic] [人工智能]：【据悉美国家安全局考虑对AI行业涉密码学工作实施广泛限制】 12月7日讯，知情人士透露，美国国家安全局（NSA）要求那些利用人工智能从事敏感密码学研究的研究人员必须持有美国安全许可。在NSA",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
