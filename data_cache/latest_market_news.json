@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796522076.786,
-  "updated_at_et": "12-05 20:54 ET",
-  "updated_at_kst": "10:54 KST",
+  "updated_at_ts": 1796523962.492,
+  "updated_at_et": "12-05 21:26 ET",
+  "updated_at_kst": "11:26 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261206100332832800",
+      "title": "黄金投资者周报上新！",
+      "summary": "黄金重回下降楔形形态，为此前11月跌势为“假破位”的判断提供支持。不过，金价上方并非畅通无阻，这一水平附近汇集多重压力......点击查看...",
+      "keywords": [
+        "黄金"
+      ],
+      "pub_ts": 1796522612.0,
+      "time_et": "12-05 21:03 ET",
+      "time_bj": "10:03 BJ",
+      "time_kst": "11:03 KST",
+      "time_display": "21:03 ET / 10:03 BJ"
+    },
     {
       "id": "20261206091518991800",
       "title": "【美国众议院将召开听证会 审议美国应对“AI引发的加密威胁”的准备情况】 12月6日讯，…",
@@ -353,24 +366,6 @@
       "time_bj": "05:48 BJ",
       "time_kst": "06:48 KST",
       "time_display": "16:48 ET / 05:48 BJ"
-    },
-    {
-      "id": "20261205050210893800",
-      "title": "【美股收盘：三大股指低收 英伟达跌超7%】 12月5日讯，美股周五收盘，道指初步收跌0.…",
-      "summary": "【美股收盘：三大股指低收 英伟达跌超7%】 12月5日讯，美股周五收盘，道指初步收跌0.78%，标普500指数跌1.48%，纳指跌2.37%；费城半导体指数跌6.4%，Arm(ARM.O)跌10.15%，AMD(AMD.O)跌8.01%，英伟达(NVDA.O)跌7.81%，美光科技(MU.O)跌4.47%。纳斯达克中国金龙指数跌1.09%，百度(BIDU.O)跌4.68%，阿里巴巴(BABA.N)跌2.18%。",
-      "keywords": [
-        "半导体",
-        "英伟达",
-        "纳斯达克",
-        "标普",
-        "AMD",
-        "美光"
-      ],
-      "pub_ts": 1796418130.0,
-      "time_et": "12-04 16:02 ET",
-      "time_bj": "05:02 BJ",
-      "time_kst": "06:02 KST",
-      "time_display": "16:02 ET / 05:02 BJ"
     }
   ],
   "ticker_news": {
@@ -1153,6 +1148,13 @@
     ],
     "MSFT": [
       {
+        "title": "Apple, Google and Microsoft issue a rare warning on encryption",
+        "url": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 21:03 ET",
+        "pub_ts": 1796522580.0
+      },
+      {
         "title": "Microsoft (MSFT) Deepens AI Tie With Multiyear Azure Commitment",
         "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-deepens-ai-tie-210829951.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1179,16 +1181,16 @@
         "source": "Yahoo Finance",
         "time": "12-05 12:03 ET",
         "pub_ts": 1796490216.0
-      },
-      {
-        "title": "Prediction: This Will Be Microsoft's Stock Price by the End of 2027",
-        "url": "https://www.fool.com/investing/2026/12/05/prediction-this-will-be-microsoft-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 11:47 ET",
-        "pub_ts": 1796489222.0
       }
     ],
     "GOOGL": [
+      {
+        "title": "Apple, Google and Microsoft issue a rare warning on encryption",
+        "url": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 21:03 ET",
+        "pub_ts": 1796522580.0
+      },
       {
         "title": "Constellation’s Google Deal Is Large. The First Added Power Is Still Years Away",
         "url": "https://finance.yahoo.com/energy/articles/constellation-google-deal-large-first-004510213.html?.tsrc=rss",
@@ -1216,13 +1218,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 19:20 ET",
         "pub_ts": 1796516402.0
-      },
-      {
-        "title": "Musk Says Robotaxi Is “Coming Soon” to Las Vegas and Arizona. Waymo Already Drives Phoenix",
-        "url": "https://www.tikr.com/blog/musk-says-robotaxi-is-coming-soon-to-las-vegas-and-arizona-waymo-already-drives-phoenix?ref=yahoofinance&tlnk=yf-261205-6xf57qx9&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 18:20 ET",
-        "pub_ts": 1796512824.0
       }
     ],
     "ASML": [
@@ -1331,6 +1326,13 @@
     ],
     "AAPL": [
       {
+        "title": "Apple, Google and Microsoft issue a rare warning on encryption",
+        "url": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 21:03 ET",
+        "pub_ts": 1796522580.0
+      },
+      {
         "title": "What Apple Shareholders Got Right",
         "url": "https://finance.yahoo.com/markets/stocks/articles/apple-shareholders-got-200951763.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1357,16 +1359,16 @@
         "source": "Yahoo Finance",
         "time": "12-05 12:00 ET",
         "pub_ts": 1796490002.0
-      },
-      {
-        "title": "Prediction: Apple Stock Will Be Worth This Much by the End of 2027",
-        "url": "https://www.fool.com/investing/2026/12/05/prediction-apple-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 06:50 ET",
-        "pub_ts": 1796471402.0
       }
     ],
     "AMZN": [
+      {
+        "title": "Apple, Google and Microsoft issue a rare warning on encryption",
+        "url": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 21:03 ET",
+        "pub_ts": 1796522580.0
+      },
       {
         "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
         "url": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/?.tsrc=rss",
@@ -1394,13 +1396,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 06:37 ET",
         "pub_ts": 1796470622.0
-      },
-      {
-        "title": "310,000 refugees in jobs since 2022: How Chobani founder’s Tent network made the case to employers",
-        "url": "https://finance.yahoo.com/small-business/articles/310-000-refugees-jobs-since-111500152.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 06:15 ET",
-        "pub_ts": 1796469300.0
       }
     ],
     "PLTR": [
@@ -2811,6 +2806,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Trump Media Got a Margin Call On A $200 Million Loan As Bitcoin Cratered. Could These Bitcoin Treasury Companies Be Next?",
+        "url": "https://247wallst.com/investing/2026/12/05/trump-media-got-a-margin-call-on-a-200-million-loan-as-bitcoin-cratered-could-these-bitcoin-treasury-companies-be-next/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 20:36 ET",
+        "pub_ts": 1796521006.0
+      },
+      {
         "title": "Bitcoin’s 4-Year Cycle Looks Intact: How Low Could BTC Go Next?",
         "url": "https://beincrypto.com/bitcoin-post-halving-bear-market-cycle/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2837,16 +2839,16 @@
         "source": "Yahoo Finance",
         "time": "12-05 17:16 ET",
         "pub_ts": 1796508997.0
-      },
-      {
-        "title": "Bitcoin Falls to $40,833, Its Lowest Price Since January 2024",
-        "url": "https://cryptonews.com/exclusives/bitcoin-falls-40833-lowest-since-january-2024/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 16:35 ET",
-        "pub_ts": 1796506530.0
       }
     ],
     "COIN": [
+      {
+        "title": "Trump Media Got a Margin Call On A $200 Million Loan As Bitcoin Cratered. Could These Bitcoin Treasury Companies Be Next?",
+        "url": "https://247wallst.com/investing/2026/12/05/trump-media-got-a-margin-call-on-a-200-million-loan-as-bitcoin-cratered-could-these-bitcoin-treasury-companies-be-next/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 20:36 ET",
+        "pub_ts": 1796521006.0
+      },
       {
         "title": "Coinbase Global vs. PayPal: Which Stock Is a Better Buy for 2027?",
         "url": "https://www.fool.com/coverage/better-buy/2026/12/05/coinbase-global-vs-paypal-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
@@ -2874,13 +2876,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 03:11 ET",
         "pub_ts": 1796458301.0
-      },
-      {
-        "title": "Morgan Stanley sends sharp warning on Circle, Coinbase",
-        "url": "https://www.thestreet.com/crypto/investing/morgan-stanley-sends-sharp-warning-on-circle-coinbase?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 17:45 ET",
-        "pub_ts": 1796424300.0
       }
     ],
     "LLY": [
@@ -2922,6 +2917,13 @@
     ],
     "ORCL": [
       {
+        "title": "Apple, Google and Microsoft issue a rare warning on encryption",
+        "url": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-05 21:03 ET",
+        "pub_ts": 1796522580.0
+      },
+      {
         "title": "Michael Burry sends a strong signal to Oracle stock investors",
         "url": "https://www.thestreet.com/investing/stocks/michael-burry-sends-a-strong-signal-to-oracle-stock-investors?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2948,13 +2950,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 06:38 ET",
         "pub_ts": 1796470680.0
-      },
-      {
-        "title": "Michael Burry Can’t Find a Price to Buy Oracle and Cites “WorldCom.” Its Credit Swaps Hit a Record",
-        "url": "https://www.tikr.com/blog/michael-burry-cant-find-a-price-to-buy-oracle-and-cites-worldcom-its-credit-swaps-hit-a-record?ref=yahoofinance&tlnk=yf-261205-r56r33p7&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 20:24 ET",
-        "pub_ts": 1796433848.0
       }
     ],
     "MRNA": [
@@ -3421,90 +3416,90 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796521480.976267,
-    "IWM": 1796521480.976267,
-    "SOXX": 1796521480.976267,
-    "SPY": 1796521480.976267,
-    "QQQ": 1796521718.7701042,
-    "KORU": 1796521480.976267,
-    "SOXL": 1796521480.976267,
-    "SMH": 1796521480.976267,
-    "KSTR": 1796521718.7701042,
-    "TLT": 1796521761.8742142,
-    "SQQQ": 1796521761.8742142,
-    "GLD": 1796521761.8742142,
-    "IGV": 1796521761.8742142,
-    "SOXS": 1796521761.8742142,
-    "VIXY": 1796521761.8742142,
-    "NVDA": 1796521761.8742142,
-    "TSM": 1796521761.8742142,
-    "AMD": 1796521761.8742142,
-    "AVGO": 1796521761.8742142,
-    "AMAT": 1796521761.8742142,
-    "QCOM": 1796521761.8742142,
-    "MSFT": 1796522076.7855115,
-    "GOOGL": 1796522076.7855115,
-    "ASML": 1796521761.8742142,
-    "KOSPI": 1796521718.7701042,
-    "META": 1796522076.7855115,
-    "AAPL": 1796522076.7855115,
-    "AMZN": 1796522076.7855115,
-    "PLTR": 1796522076.7855115,
-    "CRWV": 1796522076.7855115,
-    "NBIS": 1796522076.7855115,
-    "NOW": 1796522076.7855115,
-    "BE": 1796522076.7855115,
-    "APLD": 1796522076.7855115,
-    "VST": 1796522076.7855115,
-    "COHR": 1796522076.7855115,
-    "CRDO": 1796522076.7855115,
-    "MRVL": 1796522076.7855115,
-    "AXTI": 1796522076.7855115,
-    "AAOI": 1796522076.7855115,
-    "LITE": 1796522076.7855115,
-    "GLW": 1796522076.7855115,
-    "ASTS": 1796521480.976267,
-    "FN": 1796522076.7855115,
-    "SPCX": 1796521480.976267,
-    "RKLB": 1796521718.7701042,
-    "FLY": 1796521718.7701042,
-    "LUNR": 1796521718.7701042,
-    "NASA": 1796521718.7701042,
-    "KO": 1796521718.7701042,
-    "INTC": 1796521718.7701042,
-    "AXP": 1796521718.7701042,
-    "VRT": 1796521761.8742142,
-    "DELL": 1796521718.7701042,
-    "CEG": 1796521718.7701042,
-    "TSLA": 1796521718.7701042,
-    "HPE": 1796521718.7701042,
-    "OKLO": 1796521761.8742142,
-    "FPS": 1796521761.8742142,
-    "MU": 1796521761.8742142,
-    "SKHY": 1796521761.8742142,
-    "WDC": 1796522076.7855115,
-    "STX": 1796522076.7855115,
-    "MSTR": 1796522076.7855115,
-    "SNDK": 1796522076.7855115,
-    "CRWD": 1796521480.976267,
-    "BTC-USD": 1796521480.976267,
-    "COIN": 1796521480.976267,
-    "LLY": 1796521480.976267,
-    "ORCL": 1796521718.7701042,
-    "MRNA": 1796521480.976267,
-    "MCD": 1796521718.7701042,
-    "NKE": 1796521718.7701042,
-    "V": 1796521718.7701042,
-    "JPM": 1796521718.7701042,
-    "WMT": 1796521718.7701042,
-    "XOM": 1796521718.7701042,
-    "PEP": 1796521718.7701042,
-    "CAT": 1796521761.8742142,
-    "ANT": 1796521761.8742142,
+    "DIA": 1796523005.698905,
+    "IWM": 1796523005.698905,
+    "SOXX": 1796523005.698905,
+    "SPY": 1796523005.698905,
+    "QQQ": 1796523353.3644762,
+    "KORU": 1796523005.698905,
+    "SOXL": 1796523005.698905,
+    "SMH": 1796523005.698905,
+    "KSTR": 1796523353.3644762,
+    "TLT": 1796523402.0926359,
+    "SQQQ": 1796523402.0926359,
+    "GLD": 1796523402.0926359,
+    "IGV": 1796523402.0926359,
+    "SOXS": 1796523402.0926359,
+    "VIXY": 1796523402.0926359,
+    "NVDA": 1796523402.0926359,
+    "TSM": 1796523402.0926359,
+    "AMD": 1796523402.0926359,
+    "AVGO": 1796523402.0926359,
+    "AMAT": 1796523402.0926359,
+    "QCOM": 1796523402.0926359,
+    "MSFT": 1796523580.673989,
+    "GOOGL": 1796523580.673989,
+    "ASML": 1796523402.0926359,
+    "KOSPI": 1796523353.3644762,
+    "META": 1796523580.673989,
+    "AAPL": 1796523580.673989,
+    "AMZN": 1796523580.673989,
+    "PLTR": 1796523580.673989,
+    "CRWV": 1796523580.673989,
+    "NBIS": 1796523580.673989,
+    "NOW": 1796523580.673989,
+    "BE": 1796523580.673989,
+    "APLD": 1796523580.673989,
+    "VST": 1796523580.673989,
+    "COHR": 1796523580.673989,
+    "CRDO": 1796523580.673989,
+    "MRVL": 1796523580.673989,
+    "AXTI": 1796523580.673989,
+    "AAOI": 1796523580.673989,
+    "LITE": 1796523580.673989,
+    "GLW": 1796523580.673989,
+    "ASTS": 1796523005.698905,
+    "FN": 1796523580.673989,
+    "SPCX": 1796523005.698905,
+    "RKLB": 1796523353.3644762,
+    "FLY": 1796523353.3644762,
+    "LUNR": 1796523353.3644762,
+    "NASA": 1796523353.3644762,
+    "KO": 1796523353.3644762,
+    "INTC": 1796523353.3644762,
+    "AXP": 1796523353.3644762,
+    "VRT": 1796523402.0926359,
+    "DELL": 1796523353.3644762,
+    "CEG": 1796523353.3644762,
+    "TSLA": 1796523353.3644762,
+    "HPE": 1796523353.3644762,
+    "OKLO": 1796523402.0926359,
+    "FPS": 1796523402.0926359,
+    "MU": 1796523402.0926359,
+    "SKHY": 1796523402.0926359,
+    "WDC": 1796523580.673989,
+    "STX": 1796523580.673989,
+    "MSTR": 1796523580.673989,
+    "SNDK": 1796523580.673989,
+    "CRWD": 1796523005.698905,
+    "BTC-USD": 1796523005.698905,
+    "COIN": 1796523005.698905,
+    "LLY": 1796523005.698905,
+    "ORCL": 1796523353.3644762,
+    "MRNA": 1796523005.698905,
+    "MCD": 1796523353.3644762,
+    "NKE": 1796523353.3644762,
+    "V": 1796523353.3644762,
+    "JPM": 1796523353.3644762,
+    "WMT": 1796523353.3644762,
+    "XOM": 1796523353.3644762,
+    "PEP": 1796523353.3644762,
+    "CAT": 1796523402.0926359,
+    "ANT": 1796523402.0926359,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796521480.976267,
-    "SKHYNIX": 1796521718.7701042,
-    "SAMSUNG": 1796521718.7701042
+    "TQQQ": 1796523005.698905,
+    "SKHYNIX": 1796523353.3644762,
+    "SAMSUNG": 1796523353.3644762
   },
   "opex_shield": {
     "date": "2026-12-05",
@@ -3523,7 +3518,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (20:15 ET / 09:15 BJ) [Anthropic] [人工智能] [AI]：【美国众议院将召开听证会 审议美国应对“AI引发的加密威胁”的准备情况】 12月6日讯，继人工智能公司Anthropic的一项研究引发了人们对“旨在抵御量子计算机攻击的加密方法”安全性的担忧",
+    "detail": "⚡ 最新核心快讯 (21:03 ET / 10:03 BJ) [黄金]：黄金重回下降楔形形态，为此前11月跌势为“假破位”的判断提供支持。不过，金价上方并非畅通无阻，这一水平附近汇集多重压力......点击查看...",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
