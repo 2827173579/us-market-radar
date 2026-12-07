@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796638225.069,
-  "updated_at_et": "12-07 05:10 ET",
-  "updated_at_kst": "19:10 KST",
+  "updated_at_ts": 1796638310.094,
+  "updated_at_et": "12-07 05:11 ET",
+  "updated_at_kst": "19:11 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -918,6 +918,13 @@
     ],
     "NVDA": [
       {
+        "title": "Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs",
+        "url": "https://finance.yahoo.com/markets/stocks/article/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 04:56 ET",
+        "pub_ts": 1796637372.0
+      },
+      {
         "title": "Prediction: Dec. 17 Will Be a Crucial Moment for Nvidia Stock",
         "url": "https://www.fool.com/investing/2026/12/07/prediction-dec-17-will-be-a-crucial-moment-for-nvidia-stock/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -944,16 +951,23 @@
         "source": "Yahoo Finance",
         "time": "12-07 03:35 ET",
         "pub_ts": 1796632500.0
-      },
-      {
-        "title": "Tech Turmoil to Roll Into This Week: Market Analysis",
-        "url": "https://finance.yahoo.com/video/tech-turmoil-roll-week-market-081926906.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 03:19 ET",
-        "pub_ts": 1796631566.0
       }
     ],
     "TSM": [
+      {
+        "title": "TSMC Breaks Even at Just 25% Utilization and Has an “Enormous Advantage,” per SemiAnalysis. Time to Buy?",
+        "url": "https://www.tikr.com/blog/tsmc-breaks-even-at-just-25-utilization-and-has-an-enormous-advantage-per-semianalysis-time-to-buy?ref=yahoofinance&tlnk=yf-261207-7wffjp3r&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 23:17 ET",
+        "pub_ts": 1796617044.0
+      },
+      {
+        "title": "TSMC’s CEO Says Toolmakers “Did Not Give Us Enough Tools.” That’s Good News for ASML",
+        "url": "https://www.tikr.com/blog/tsmcs-ceo-says-toolmakers-did-not-give-us-enough-tools-thats-good-news-for-asml?ref=yahoofinance&tlnk=yf-261207-6vr47c93&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 22:57 ET",
+        "pub_ts": 1796615851.0
+      },
       {
         "title": "Taiwan Semiconductor Manufacturing Company Limited (TSM): Profit Is Soaring While the Stock Falls",
         "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-company-limited-155121656.html?.tsrc=rss",
@@ -974,20 +988,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 16:32 ET",
         "pub_ts": 1796506368.0
-      },
-      {
-        "title": "Lam Research Is Down 11% in a Month. TSMC’s CEO Tells Customers “I Don’t Have Any More Wafers to Share”",
-        "url": "https://www.tikr.com/blog/lam-research-is-down-11-in-a-month-tsmcs-ceo-tells-customers-i-dont-have-any-more-wafers-to-share?ref=yahoofinance&tlnk=yf-261205-5262w2j5&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 14:06 ET",
-        "pub_ts": 1796497592.0
-      },
-      {
-        "title": "TSMC Is Down 26% From Its October High, but C.C. Wei Doesn’t Have “Any More Wafers to Share”",
-        "url": "https://www.tikr.com/blog/tsmc-is-down-26-from-its-october-high-but-c-c-wei-doesnt-have-any-more-wafers-to-share?ref=yahoofinance&tlnk=yf-261205-hqfg3gwh&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 10:36 ET",
-        "pub_ts": 1796484993.0
       }
     ],
     "AMD": [
@@ -3412,27 +3412,27 @@
     "IWM": 1796637590.0017073,
     "SOXX": 1796637590.0017073,
     "SPY": 1796637590.0017073,
-    "QQQ": 1796636733.165148,
+    "QQQ": 1796638310.0944161,
     "KORU": 1796637590.0017073,
     "SOXL": 1796637590.0017073,
     "SMH": 1796637590.0017073,
-    "KSTR": 1796636733.165148,
-    "TLT": 1796636733.165148,
-    "SQQQ": 1796636733.165148,
-    "GLD": 1796636733.165148,
-    "IGV": 1796636733.165148,
-    "SOXS": 1796636733.165148,
-    "VIXY": 1796636733.165148,
-    "NVDA": 1796636733.165148,
-    "TSM": 1796636733.165148,
-    "AMD": 1796636733.165148,
+    "KSTR": 1796638310.0944161,
+    "TLT": 1796638310.0944161,
+    "SQQQ": 1796638310.0944161,
+    "GLD": 1796638310.0944161,
+    "IGV": 1796638310.0944161,
+    "SOXS": 1796638310.0944161,
+    "VIXY": 1796638310.0944161,
+    "NVDA": 1796638310.0944161,
+    "TSM": 1796638310.0944161,
+    "AMD": 1796638310.0944161,
     "AVGO": 1796636818.759126,
     "AMAT": 1796636818.759126,
     "QCOM": 1796636818.759126,
     "MSFT": 1796636818.759126,
     "GOOGL": 1796636818.759126,
     "ASML": 1796636818.759126,
-    "KOSPI": 1796636733.165148,
+    "KOSPI": 1796638310.0944161,
     "META": 1796636818.759126,
     "AAPL": 1796636818.759126,
     "AMZN": 1796636818.759126,
@@ -3453,18 +3453,18 @@
     "ASTS": 1796637590.0017073,
     "FN": 1796636909.0953772,
     "SPCX": 1796637590.0017073,
-    "RKLB": 1796636733.165148,
-    "FLY": 1796636733.165148,
-    "LUNR": 1796636733.165148,
-    "NASA": 1796636733.165148,
-    "KO": 1796636733.165148,
-    "INTC": 1796636733.165148,
-    "AXP": 1796636733.165148,
+    "RKLB": 1796638310.0944161,
+    "FLY": 1796638310.0944161,
+    "LUNR": 1796638310.0944161,
+    "NASA": 1796638310.0944161,
+    "KO": 1796638310.0944161,
+    "INTC": 1796638310.0944161,
+    "AXP": 1796638310.0944161,
     "VRT": 1796636818.759126,
-    "DELL": 1796636733.165148,
-    "CEG": 1796636733.165148,
-    "TSLA": 1796636733.165148,
-    "HPE": 1796636733.165148,
+    "DELL": 1796638310.0944161,
+    "CEG": 1796638310.0944161,
+    "TSLA": 1796638310.0944161,
+    "HPE": 1796638310.0944161,
     "OKLO": 1796636818.759126,
     "FPS": 1796636818.759126,
     "MU": 1796636818.759126,
@@ -3477,7 +3477,7 @@
     "BTC-USD": 1796637590.0017073,
     "COIN": 1796637590.0017073,
     "LLY": 1796637590.0017073,
-    "ORCL": 1796636733.165148,
+    "ORCL": 1796638310.0944161,
     "MRNA": 1796637590.0017073,
     "MCD": 1796636818.759126,
     "NKE": 1796636818.759126,
