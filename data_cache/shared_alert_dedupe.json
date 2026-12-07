@@ -9686,7 +9686,7 @@
     },
     "2026-12-07:BLUE_BAND:SMH:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796674203.0868196
+      "ts": 1796674824.1643784
     },
     "2026-12-07:BLUE_BAND:SMH:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
@@ -9883,9 +9883,13 @@
     "KOL_OPEN:2026-12-07:KOL_ASML_SHORT_2026-12-07_3": {
       "device": "PC",
       "ts": 1796674190.6401
+    },
+    "2026-12-07:DEFENSIVE_FLIGHT:red:+7.0": {
+      "device": "PC",
+      "ts": 1796674841.9771066
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796674554.0663059,
-  "updated_at": "2026-12-07T20:15:54.066361+00:00"
+  "last_heartbeat_ts": 1796674781.7789032,
+  "updated_at": "2026-12-07T20:20:41.977785+00:00"
 }
