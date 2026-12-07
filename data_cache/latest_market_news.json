@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796620486.124,
-  "updated_at_et": "12-07 00:14 ET",
-  "updated_at_kst": "14:14 KST",
+  "updated_at_ts": 1796620591.371,
+  "updated_at_et": "12-07 00:16 ET",
+  "updated_at_kst": "14:16 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1035,6 +1035,13 @@
     ],
     "AVGO": [
       {
+        "title": "Broadcom Reports Dec. 9. History Says What the Stock Usually Does the Month After Its December Report.",
+        "url": "https://www.fool.com/investing/2026/12/06/broadcom-reports-dec-9-history-says-what-the-stock-usually-does-the-month-after-its-december-report/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 23:56 ET",
+        "pub_ts": 1796619362.0
+      },
+      {
         "title": "Investors hope Broadcom earnings can right markets",
         "url": "https://www.thestreet.com/investing/broadcom-faces-a-big-ask-from-investors?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1061,13 +1068,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 16:33 ET",
         "pub_ts": 1796592780.0
-      },
-      {
-        "title": "Fed Interest Rates, Home Sales, Broadcom, Costco, Toll Brothers, Lululemon, and More to Watch This Week",
-        "url": "https://finance.yahoo.com/m/0e571dc3-4ef0-373a-bc48-cb115d67ccae/fed-interest-rates%2C-home.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 14:00 ET",
-        "pub_ts": 1796583600.0
       }
     ],
     "AMAT": [
@@ -3432,12 +3432,12 @@
     "NVDA": 1796620486.124045,
     "TSM": 1796620486.124045,
     "AMD": 1796620486.124045,
-    "AVGO": 1796618981.7989516,
-    "AMAT": 1796618981.7989516,
-    "QCOM": 1796618981.7989516,
+    "AVGO": 1796620591.370562,
+    "AMAT": 1796620591.370562,
+    "QCOM": 1796620591.370562,
     "MSFT": 1796619326.6958468,
     "GOOGL": 1796619326.6958468,
-    "ASML": 1796618981.7989516,
+    "ASML": 1796620591.370562,
     "KOSPI": 1796620486.124045,
     "META": 1796619326.6958468,
     "AAPL": 1796619326.6958468,
@@ -3466,14 +3466,14 @@
     "KO": 1796620486.124045,
     "INTC": 1796620486.124045,
     "AXP": 1796620486.124045,
-    "VRT": 1796618981.7989516,
+    "VRT": 1796620591.370562,
     "DELL": 1796620486.124045,
     "CEG": 1796620486.124045,
     "TSLA": 1796620486.124045,
     "HPE": 1796620486.124045,
-    "OKLO": 1796618981.7989516,
-    "FPS": 1796618981.7989516,
-    "MU": 1796618981.7989516,
+    "OKLO": 1796620591.370562,
+    "FPS": 1796620591.370562,
+    "MU": 1796620591.370562,
     "SKHY": 1796619326.6958468,
     "WDC": 1796619539.2587557,
     "STX": 1796619539.2587557,
@@ -3485,19 +3485,19 @@
     "LLY": 1796620156.2947004,
     "ORCL": 1796620486.124045,
     "MRNA": 1796620156.2947004,
-    "MCD": 1796618981.7989516,
-    "NKE": 1796618981.7989516,
-    "V": 1796618981.7989516,
-    "JPM": 1796618981.7989516,
+    "MCD": 1796620591.370562,
+    "NKE": 1796620591.370562,
+    "V": 1796620591.370562,
+    "JPM": 1796620591.370562,
     "WMT": 1796619326.6958468,
-    "XOM": 1796618981.7989516,
-    "PEP": 1796618981.7989516,
+    "XOM": 1796620591.370562,
+    "PEP": 1796620591.370562,
     "CAT": 1796619326.6958468,
     "ANT": 1796619539.2587557,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796620156.2947004,
-    "SKHYNIX": 1796618981.7989516,
-    "SAMSUNG": 1796618981.7989516
+    "SKHYNIX": 1796620591.370562,
+    "SAMSUNG": 1796620591.370562
   },
   "opex_shield": {
     "date": "2026-12-07",
