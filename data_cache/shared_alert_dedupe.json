@@ -8810,7 +8810,7 @@
     },
     "2026-12-06:XAUUSD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796611416.4941654
+      "ts": 1796612708.2502549
     },
     "JIN10_FLASH:20261207080113731800": {
       "device": "PC",
@@ -9003,9 +9003,13 @@
     "JIN10_FLASH:20261207110128180800": {
       "device": "PC",
       "ts": 1796612579.960161
+    },
+    "2026-12-07:BLUE_BAND:SAMSUNG:RECLAIM_ABOVE_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796612710.8051977
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796612590.0629072,
-  "updated_at": "2026-12-07T03:03:10.062970+00:00"
+  "last_heartbeat_ts": 1796612652.8310683,
+  "updated_at": "2026-12-07T03:05:10.805261+00:00"
 }
