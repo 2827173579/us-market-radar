@@ -1,9 +1,24 @@
 {
-  "updated_at_ts": 1796684583.662,
-  "updated_at_et": "12-07 18:03 ET",
-  "updated_at_kst": "08:03 KST",
+  "updated_at_ts": 1796684840.305,
+  "updated_at_et": "12-07 18:07 ET",
+  "updated_at_kst": "08:07 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261208070432784800",
+      "title": "全球财经早餐 | 2026年12月8日",
+      "summary": "特朗普喊话民主党别让政府停摆，伊朗称核谈未获授权但仍有外交解决方案，特斯拉与SpaceX合并谈崩，中国央行黄金储备“25连增”。昨日今晨，全球都发生了哪些大事？",
+      "keywords": [
+        "特朗普",
+        "特斯拉",
+        "黄金"
+      ],
+      "pub_ts": 1796684672.0,
+      "time_et": "12-07 18:04 ET",
+      "time_bj": "07:04 BJ",
+      "time_kst": "08:04 KST",
+      "time_display": "18:04 ET / 07:04 BJ"
+    },
     {
       "id": "20261208065000001800",
       "title": "【今日重点关注的财经数据与事件：2026年12月8日 周二】 ① 待定 中国11月贸易帐…",
@@ -350,20 +365,6 @@
       "time_bj": "20:27 BJ",
       "time_kst": "21:27 KST",
       "time_display": "07:27 ET / 20:27 BJ"
-    },
-    {
-      "id": "20261207202621386800",
-      "title": "资管机构重仓押注美元，但多头核心逻辑已被动摇？",
-      "summary": "资管机构在非农公布前持有近2万手美元净多仓。美国11月就业意外减少，市场下调后续加息预期，部分机构警惕美元回调。点击查看…",
-      "keywords": [
-        "加息",
-        "非农"
-      ],
-      "pub_ts": 1796646381.0,
-      "time_et": "12-07 07:26 ET",
-      "time_bj": "20:26 BJ",
-      "time_kst": "21:26 KST",
-      "time_display": "07:26 ET / 20:26 BJ"
     }
   ],
   "ticker_news": {
@@ -1146,6 +1147,20 @@
     ],
     "MSFT": [
       {
+        "title": "Wall Street is sorting the AI trade by who can pay for it",
+        "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 17:22 ET",
+        "pub_ts": 1796682130.0
+      },
+      {
+        "title": "Accenture vs. Microsoft: Which Stock Is a Better Buy for 2027?",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/07/accenture-vs-microsoft-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 17:41 ET",
+        "pub_ts": 1796683292.0
+      },
+      {
         "title": "Claude Swapped Microsoft for Zeta Global (ZETA) and It Worked",
         "url": "https://finance.yahoo.com/markets/stocks/articles/claude-swapped-microsoft-zeta-global-222629590.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1165,20 +1180,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 13:05 ET",
         "pub_ts": 1796666757.0
-      },
-      {
-        "title": "Microsoft Stock Just Had Its Worst Week Since 2020 While the Market Barely Moved. History Says What Usually Comes Next.",
-        "url": "https://www.fool.com/investing/2026/12/07/microsoft-stock-just-had-its-worst-week-since-2020-while-the-market-barely-moved-history-says-what-usually-comes-next/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 13:01 ET",
-        "pub_ts": 1796666462.0
-      },
-      {
-        "title": "International Business Machines vs. ServiceNow: Which Tech Stock Is a Better Buy for 2027?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/07/international-business-machines-vs-servicenow-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 16:35 ET",
-        "pub_ts": 1796679325.0
       }
     ],
     "GOOGL": [
@@ -1287,6 +1288,13 @@
     ],
     "META": [
       {
+        "title": "Wall Street is sorting the AI trade by who can pay for it",
+        "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 17:22 ET",
+        "pub_ts": 1796682130.0
+      },
+      {
         "title": "Meta Fights Bid To Revive Suit Over Ads For Pump-And-Dump Scams",
         "url": "https://www.mediapost.com/publications/article/419940/meta-fights-bid-to-revive-suit-over-ads-for-pump-a.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1313,22 +1321,15 @@
         "source": "Yahoo Finance",
         "time": "12-07 12:35 ET",
         "pub_ts": 1796664903.0
-      },
-      {
-        "title": "Linux Foundation Announces Intent to Launch Velox Foundation",
-        "url": "https://finance.yahoo.com/technology/ai/articles/linux-foundation-announces-intent-launch-170000814.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 12:00 ET",
-        "pub_ts": 1796662800.0
       }
     ],
     "AAPL": [
       {
-        "title": "Apple is considering an App Store for AI agents: Report",
-        "url": "https://finance.yahoo.com/technology/article/apple-is-considering-an-app-store-for-ai-agents-report-144629154.html?.tsrc=rss",
+        "title": "Apple Stock Is Expensive. Don’t Sell It.",
+        "url": "https://finance.yahoo.com/m/f36ce493-3d90-3b22-a5dd-3fd38b8f0d82/apple-stock-is-expensive..html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 09:46 ET",
-        "pub_ts": 1796654789.0
+        "time": "12-07 16:24 ET",
+        "pub_ts": 1796678640.0
       },
       {
         "title": "Brave Sues Google Over Alleged Antitrust Violations",
@@ -1361,6 +1362,13 @@
     ],
     "AMZN": [
       {
+        "title": "Wall Street is sorting the AI trade by who can pay for it",
+        "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 17:22 ET",
+        "pub_ts": 1796682130.0
+      },
+      {
         "title": "Amazon's Profit Got An Anthropic Boost. Its Stock Didn't.",
         "url": "https://www.trefis.com/stock/amzn/articles/631897/amazon-s-profit-got-an-anthropic-boost-its-stock-didn-t/2026-12-07?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1387,16 +1395,16 @@
         "source": "Yahoo Finance",
         "time": "12-07 14:26 ET",
         "pub_ts": 1796671560.0
-      },
-      {
-        "title": "Amazon Makes Bold Move in Satellite Internet Race",
-        "url": "https://finance.yahoo.com/technology/articles/amazon-makes-bold-move-satellite-191327703.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 14:13 ET",
-        "pub_ts": 1796670807.0
       }
     ],
     "PLTR": [
+      {
+        "title": "Ukraine’s MDP seeks $1bn funding round with Palantir as potential lead investor",
+        "url": "https://www.intellinews.com/ukraines-mdp-seeks-1bn-funding-round-with-palantir-as-potential-lead-investor/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 17:36 ET",
+        "pub_ts": 1796682982.0
+      },
       {
         "title": "CrowdStrike vs. Palantir: Which Stock Is the Better Buy for 2027?",
         "url": "https://www.fool.com/investing/2026/12/07/crowdstrike-vs-palantir-which-stock-is-the-better-buy-for-2027/?.tsrc=rss",
@@ -1424,22 +1432,29 @@
         "source": "Yahoo Finance",
         "time": "12-07 09:00 ET",
         "pub_ts": 1796652000.0
-      },
-      {
-        "title": "Stanley Druckenmiller, Cathie Wood and Another Famous Investor Own Palantir. Here’s Who Bought Recently",
-        "url": "https://www.tikr.com/blog/palantir-stock-druckenmiller-cathie-wood-13f-buying?ref=yahoofinance&tlnk=yf-261207-29cfgvvc&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 08:40 ET",
-        "pub_ts": 1796650823.0
       }
     ],
     "CRWV": [
+      {
+        "title": "Wall Street is sorting the AI trade by who can pay for it",
+        "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 17:22 ET",
+        "pub_ts": 1796682130.0
+      },
       {
         "title": "Wall Street is getting pickier about the AI build-out. Here's how.",
         "url": "https://finance.yahoo.com/video/wall-street-is-getting-pickier-about-the-ai-build-out-heres-how-213821210.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-07 16:38 ET",
         "pub_ts": 1796679501.0
+      },
+      {
+        "title": "Tesla, SpaceX, Nvidia, Oracle, CoreWeave, Coinbase, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/2b11f5a6-2627-3129-a462-e31846d2811d/tesla%2C-spacex%2C-nvidia%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 16:26 ET",
+        "pub_ts": 1796678760.0
       },
       {
         "title": "Nebius, CoreWeave, and IREN compared: balance sheet, growth, and risk",
@@ -1454,20 +1469,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 15:56 ET",
         "pub_ts": 1796676985.0
-      },
-      {
-        "title": "Musk Admits SpaceX Is Short of Compute: “We Ourselves Desperately Want to Rent.” Good News for CoreWeave",
-        "url": "https://www.tikr.com/blog/musk-admits-spacex-is-short-of-compute-we-ourselves-desperately-want-to-rent-good-news-for-coreweave?ref=yahoofinance&tlnk=yf-261207-6gxx9rxm&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 14:37 ET",
-        "pub_ts": 1796672244.0
-      },
-      {
-        "title": "Nasdaq Drops as Tesla and Nvidia Rout Deepens Tech Selloff",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-drops-tesla-nvidia-rout-190650740.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 14:06 ET",
-        "pub_ts": 1796670410.0
       }
     ],
     "NBIS": [
@@ -3432,20 +3433,20 @@
     "NVDA": 1796684184.0658646,
     "TSM": 1796684184.0658646,
     "AMD": 1796684184.0658646,
-    "AVGO": 1796683298.3957663,
-    "AMAT": 1796683298.3957663,
-    "QCOM": 1796683298.3957663,
-    "MSFT": 1796683298.3957663,
-    "GOOGL": 1796683298.3957663,
-    "ASML": 1796683298.3957663,
+    "AVGO": 1796684840.304676,
+    "AMAT": 1796684840.304676,
+    "QCOM": 1796684840.304676,
+    "MSFT": 1796684840.304676,
+    "GOOGL": 1796684840.304676,
+    "ASML": 1796684840.304676,
     "KOSPI": 1796684184.0658646,
-    "META": 1796683298.3957663,
-    "AAPL": 1796683298.3957663,
-    "AMZN": 1796683298.3957663,
-    "PLTR": 1796683298.3957663,
-    "CRWV": 1796683298.3957663,
+    "META": 1796684840.304676,
+    "AAPL": 1796684840.304676,
+    "AMZN": 1796684840.304676,
+    "PLTR": 1796684840.304676,
+    "CRWV": 1796684840.304676,
     "NBIS": 1796683634.0712254,
-    "NOW": 1796683298.3957663,
+    "NOW": 1796684840.304676,
     "BE": 1796683634.0712254,
     "APLD": 1796683634.0712254,
     "VST": 1796683634.0712254,
@@ -3466,12 +3467,12 @@
     "KO": 1796684184.0658646,
     "INTC": 1796684184.0658646,
     "AXP": 1796684184.0658646,
-    "VRT": 1796683298.3957663,
+    "VRT": 1796684840.304676,
     "DELL": 1796684184.0658646,
     "CEG": 1796684184.0658646,
     "TSLA": 1796684184.0658646,
     "HPE": 1796684184.0658646,
-    "OKLO": 1796683298.3957663,
+    "OKLO": 1796684840.304676,
     "FPS": 1796683634.0712254,
     "MU": 1796683634.0712254,
     "SKHY": 1796683634.0712254,
@@ -3516,7 +3517,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (17:50 ET / 06:50 BJ) [原油]：【今日重点关注的财经数据与事件：2026年12月8日 周二】 ① 待定 中国11月贸易帐 ② 07:50 日本10月贸易帐 ③ 11:30 澳洲联储公布利率决议 ④ 12:30 澳洲联储主席",
+    "detail": "⚡ 最新核心快讯 (18:04 ET / 07:04 BJ) [特朗普] [特斯拉] [黄金]：特朗普喊话民主党别让政府停摆，伊朗称核谈未获授权但仍有外交解决方案，特斯拉与SpaceX合并谈崩，中国央行黄金储备“25连增”。昨日今晨，全球都发生了哪些大事？",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
