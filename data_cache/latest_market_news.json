@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796617379.391,
-  "updated_at_et": "12-06 23:22 ET",
-  "updated_at_kst": "13:22 KST",
+  "updated_at_ts": 1796617460.591,
+  "updated_at_et": "12-06 23:24 ET",
+  "updated_at_kst": "13:24 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1030,6 +1030,13 @@
     ],
     "AVGO": [
       {
+        "title": "Investors hope Broadcom earnings can right markets",
+        "url": "https://www.thestreet.com/investing/broadcom-faces-a-big-ask-from-investors?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 23:07 ET",
+        "pub_ts": 1796616420.0
+      },
+      {
         "title": "Why Are Broadcom (AVGO) Shares Falling On AI Demand And Regulatory Worries?",
         "url": "https://finance.yahoo.com/technology/ai/articles/why-broadcom-avgo-shares-falling-231315731.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1056,13 +1063,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 14:00 ET",
         "pub_ts": 1796583600.0
-      },
-      {
-        "title": "Broadcom Inc. (AVGO): Custom AI Chips Are Booming, but the Stock Isn’t",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-avgo-custom-ai-155213328.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 10:52 ET",
-        "pub_ts": 1796572333.0
       }
     ],
     "AMAT": [
@@ -3427,12 +3427,12 @@
     "NVDA": 1796617379.3905675,
     "TSM": 1796617379.3905675,
     "AMD": 1796617379.3905675,
-    "AVGO": 1796615867.6849494,
-    "AMAT": 1796615867.6849494,
-    "QCOM": 1796615867.6849494,
+    "AVGO": 1796617460.5908296,
+    "AMAT": 1796617460.5908296,
+    "QCOM": 1796617460.5908296,
     "MSFT": 1796616197.6735034,
     "GOOGL": 1796616197.6735034,
-    "ASML": 1796615867.6849494,
+    "ASML": 1796617460.5908296,
     "KOSPI": 1796617379.3905675,
     "META": 1796616197.6735034,
     "AAPL": 1796616197.6735034,
@@ -3461,14 +3461,14 @@
     "KO": 1796617379.3905675,
     "INTC": 1796617379.3905675,
     "AXP": 1796617379.3905675,
-    "VRT": 1796615867.6849494,
+    "VRT": 1796617460.5908296,
     "DELL": 1796617379.3905675,
     "CEG": 1796617379.3905675,
     "TSLA": 1796617379.3905675,
     "HPE": 1796617379.3905675,
-    "OKLO": 1796615867.6849494,
-    "FPS": 1796615867.6849494,
-    "MU": 1796615867.6849494,
+    "OKLO": 1796617460.5908296,
+    "FPS": 1796617460.5908296,
+    "MU": 1796617460.5908296,
     "SKHY": 1796616197.6735034,
     "WDC": 1796616295.078021,
     "STX": 1796616295.078021,
@@ -3480,19 +3480,19 @@
     "LLY": 1796616991.2719376,
     "ORCL": 1796617379.3905675,
     "MRNA": 1796616991.2719376,
-    "MCD": 1796615867.6849494,
-    "NKE": 1796615867.6849494,
-    "V": 1796615867.6849494,
-    "JPM": 1796615867.6849494,
+    "MCD": 1796617460.5908296,
+    "NKE": 1796617460.5908296,
+    "V": 1796617460.5908296,
+    "JPM": 1796617460.5908296,
     "WMT": 1796616197.6735034,
-    "XOM": 1796615867.6849494,
-    "PEP": 1796615867.6849494,
+    "XOM": 1796617460.5908296,
+    "PEP": 1796617460.5908296,
     "CAT": 1796616197.6735034,
     "ANT": 1796616295.078021,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796616991.2719376,
-    "SKHYNIX": 1796615867.6849494,
-    "SAMSUNG": 1796615867.6849494
+    "SKHYNIX": 1796617460.5908296,
+    "SAMSUNG": 1796617460.5908296
   },
   "opex_shield": {
     "date": "2026-12-06",
