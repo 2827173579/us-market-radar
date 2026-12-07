@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796632029.066,
-  "updated_at_et": "12-07 03:27 ET",
-  "updated_at_kst": "17:27 KST",
+  "updated_at_ts": 1796632099.581,
+  "updated_at_et": "12-07 03:28 ET",
+  "updated_at_kst": "17:28 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261207162801053800",
+      "title": "WTI原油日内涨超2%，现报84.70美元/桶。布伦特原油涨1.9%，现报93.2美元/…",
+      "summary": "WTI原油日内涨超2%，现报84.70美元/桶。布伦特原油涨1.9%，现报93.2美元/桶。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796632081.0,
+      "time_et": "12-07 03:28 ET",
+      "time_bj": "16:28 BJ",
+      "time_kst": "17:28 KST",
+      "time_display": "03:28 ET / 16:28 BJ"
+    },
     {
       "id": "20261207161636036800",
       "title": "整理：每日投行/机构观点梳理（2026-12-07）",
@@ -335,24 +348,6 @@
       "time_bj": "12:57 BJ",
       "time_kst": "13:57 KST",
       "time_display": "23:57 ET / 12:57 BJ"
-    },
-    {
-      "id": "20261207123244612800",
-      "title": "美联储在前CPI在后，金价能走出多少种剧本？",
-      "summary": "非农转负、特朗普张口就要“巨幅降息”，市场却重注押加息，黄金夹在中间先涨了一轮。喊话、数据和真金白银的押注，这场看似矛盾的剧本，藏着什么没被看懂的信号？一文拆解接下来的剧本该听谁的！",
-      "keywords": [
-        "美联储",
-        "降息",
-        "加息",
-        "非农",
-        "CPI",
-        "特朗普"
-      ],
-      "pub_ts": 1796617964.0,
-      "time_et": "12-06 23:32 ET",
-      "time_bj": "12:32 BJ",
-      "time_kst": "13:32 KST",
-      "time_display": "23:32 ET / 12:32 BJ"
     }
   ],
   "ticker_news": {
@@ -1350,6 +1345,13 @@
     ],
     "AMZN": [
       {
+        "title": "SentinelOne (S) Brings Prompt Security Guardrails To Enterprise AI Across AWS",
+        "url": "https://finance.yahoo.com/technology/ai/articles/sentinelone-brings-prompt-security-guardrails-080914439.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 03:09 ET",
+        "pub_ts": 1796630954.0
+      },
+      {
         "title": "Amazon Could Scrap NYC Warehouse Plans Over Mamdani's Bill. Bill Ackman: 'This Would Be Bad'",
         "url": "https://finance.yahoo.com/economy/policy/articles/amazon-could-scrap-nyc-warehouse-003006714.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1376,13 +1378,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 10:21 ET",
         "pub_ts": 1796570481.0
-      },
-      {
-        "title": "Wealth Tax Debate Puts Amazon Stock And Consumer Discretionary Spending In Focus",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/wealth-tax-debate-puts-amazon-150928610.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 10:09 ET",
-        "pub_ts": 1796569768.0
       }
     ],
     "PLTR": [
@@ -1424,6 +1419,13 @@
     ],
     "CRWV": [
       {
+        "title": "CRWV And NBIS Could Win In All 3 AI Scenarios, Says Morgan Stanley — Neocloud Spending Forecast Falls 40%",
+        "url": "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-win-3-ai-scenarios-morgan-stanley-neocloud-spending-forecast-falls/cN5W9xVR9tt?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 03:02 ET",
+        "pub_ts": 1796630522.0
+      },
+      {
         "title": "CoreWeave CFO Defends AI Cloud Financing After $4.3B Raise: ‘We’ve Spent Years Developing And Proving This Model’",
         "url": "https://stocktwits.com/news-articles/markets/equity/core-weave-cfo-defends-ai-cloud-financing-after-4-3-b-raise-we-ve-spent-years-developing-and-proving-this-model/cN5WPfGR9ti?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1450,16 +1452,16 @@
         "source": "Yahoo Finance",
         "time": "12-05 08:00 ET",
         "pub_ts": 1796475626.0
-      },
-      {
-        "title": "CoreWeave Sees Under $5 Billion in New Capital Needed for 2027 Backlog as AI Prices Rise",
-        "url": "https://www.marketbeat.com/instant-alerts/event-coreweave-sees-under-5-billion-in-new-capital-needed-for-2027-backlog-as-ai-prices-rise-2026-12-05/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 07:12 ET",
-        "pub_ts": 1796472729.0
       }
     ],
     "NBIS": [
+      {
+        "title": "CRWV And NBIS Could Win In All 3 AI Scenarios, Says Morgan Stanley — Neocloud Spending Forecast Falls 40%",
+        "url": "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-win-3-ai-scenarios-morgan-stanley-neocloud-spending-forecast-falls/cN5W9xVR9tt?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 03:02 ET",
+        "pub_ts": 1796630522.0
+      },
       {
         "title": "Elon Musk Calls SpaceX’s GPU Rental Offers ‘Eye-Wateringly High’ — Here’s What CRWV And NBIS Are Charging",
         "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-spacex-gpu-rental-offers-eye-wateringly-high-what-crwv-nbis-charging/cN5WbRqR9tB?.tsrc=rss",
@@ -1487,13 +1489,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 20:28 ET",
         "pub_ts": 1796434106.0
-      },
-      {
-        "title": "Nebius Group Maps Out Financing for $45 Billion AI Buildout and 1-Gigawatt Expansion",
-        "url": "https://www.marketbeat.com/instant-alerts/event-nebius-group-maps-out-financing-for-45-billion-ai-buildout-and-1-gigawatt-expansion-2026-12-04/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 19:12 ET",
-        "pub_ts": 1796429529.0
       }
     ],
     "NOW": [
@@ -1535,6 +1530,13 @@
     ],
     "BE": [
       {
+        "title": "BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week — Morningstar Sees 52% Downside But Retail Says ‘Buy’ The Dip",
+        "url": "https://stocktwits.com/news-articles/markets/equity/be-stock-dips-after-outperforming-panw-crwd-sndk-mu-last-week-morningstar-sees-52-downside-but-retail-says-buy-the-dip/cN5WBtWR9ts?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 02:59 ET",
+        "pub_ts": 1796630350.0
+      },
+      {
         "title": "Bloom Energy Makes the Power. Vertiv Protects It. Which Part of the AI Data Center Power Stack Has More to Gain?",
         "url": "https://www.fool.com/investing/2026/12/06/bloom-energy-makes-the-power-vertiv-protects-it-which-part-of-the-ai-data-center-power-stack-has-more-to-gain/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1561,13 +1563,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 11:51 ET",
         "pub_ts": 1796489461.0
-      },
-      {
-        "title": "Why Bloom Energy Stock Surged This Week",
-        "url": "https://www.fool.com/coverage/market-movers/2026/12/05/why-bloom-energy-stock-surged-this-week/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 10:45 ET",
-        "pub_ts": 1796485510.0
       }
     ],
     "APLD": [
@@ -2571,6 +2566,27 @@
     ],
     "SKHY": [
       {
+        "title": "SK hynix (KOSE:A000660) Shares Slide As AI Demand Doubts Clash With 2027 Output Cover",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-kose-a000660-shares-080958175.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 03:09 ET",
+        "pub_ts": 1796630998.0
+      },
+      {
+        "title": "Samsung And SK Hynix Reportedly Face Pricier Parts — China’s Micron Rival Tops AI Memory Yield Estimates",
+        "url": "https://stocktwits.com/news-articles/markets/equity/samsung-skhynix-pricier-parts-china-micron-rival-tops-ai-memory-yield-estimates/cN5Wab5R9tM?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 03:06 ET",
+        "pub_ts": 1796630765.0
+      },
+      {
+        "title": "BofA sees global memory demand running strong till 2030",
+        "url": "https://finance.yahoo.com/technology/articles/bofa-sees-global-memory-demand-075431056.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 02:54 ET",
+        "pub_ts": 1796630071.0
+      },
+      {
         "title": "SK Hynix (KOSE:A000660) Stock May Be Undervalued On Buyback And US Factory Plan",
         "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-kose-a000660-stock-121247525.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2583,27 +2599,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 17:22 ET",
         "pub_ts": 1796422924.0
-      },
-      {
-        "title": "Trump’s Team “Could Not Clear a Path” for SK Hynix’s $45 Billion New York Plant. Micron’s U.S. Expansion Stands Alone",
-        "url": "https://www.tikr.com/blog/trumps-team-could-not-clear-a-path-for-sk-hynixs-45-billion-new-york-plant-microns-u-s-expansion-stands-alone?ref=yahoofinance&tlnk=yf-261204-98xfjpg7&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 17:05 ET",
-        "pub_ts": 1796421952.0
-      },
-      {
-        "title": "This $45 Billion Catalyst Means You Should Watch SK Hynix Stock Closely Today",
-        "url": "https://www.barchart.com/story/news/9146357/this-45-billion-catalyst-means-you-should-watch-sk-hynix-stock-closely-today?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 14:46 ET",
-        "pub_ts": 1796413604.0
-      },
-      {
-        "title": "New York loses a shot at ‘thousands of good-paying jobs’ as SK Hynix pulls the plug on a roughly $45B chip project",
-        "url": "https://finance.yahoo.com/technology/articles/york-loses-shot-thousands-good-192500432.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 14:25 ET",
-        "pub_ts": 1796412300.0
       }
     ],
     "WDC": [
@@ -3424,29 +3419,29 @@
     "AVGO": 1796631810.8016698,
     "AMAT": 1796631810.8016698,
     "QCOM": 1796631810.8016698,
-    "MSFT": 1796630551.0780928,
-    "GOOGL": 1796630551.0780928,
+    "MSFT": 1796632099.5807447,
+    "GOOGL": 1796632099.5807447,
     "ASML": 1796631810.8016698,
     "KOSPI": 1796631678.4642513,
-    "META": 1796630551.0780928,
-    "AAPL": 1796630551.0780928,
-    "AMZN": 1796630551.0780928,
-    "PLTR": 1796630551.0780928,
-    "CRWV": 1796630551.0780928,
-    "NBIS": 1796630551.0780928,
-    "NOW": 1796630551.0780928,
-    "BE": 1796630551.0780928,
-    "APLD": 1796630551.0780928,
-    "VST": 1796630551.0780928,
-    "COHR": 1796630551.0780928,
-    "CRDO": 1796630551.0780928,
-    "MRVL": 1796630551.0780928,
-    "AXTI": 1796630551.0780928,
-    "AAOI": 1796630551.0780928,
-    "LITE": 1796630551.0780928,
-    "GLW": 1796630551.0780928,
+    "META": 1796632099.5807447,
+    "AAPL": 1796632099.5807447,
+    "AMZN": 1796632099.5807447,
+    "PLTR": 1796632099.5807447,
+    "CRWV": 1796632099.5807447,
+    "NBIS": 1796632099.5807447,
+    "NOW": 1796632099.5807447,
+    "BE": 1796632099.5807447,
+    "APLD": 1796632099.5807447,
+    "VST": 1796632099.5807447,
+    "COHR": 1796632099.5807447,
+    "CRDO": 1796632099.5807447,
+    "MRVL": 1796632099.5807447,
+    "AXTI": 1796632099.5807447,
+    "AAOI": 1796632099.5807447,
+    "LITE": 1796632099.5807447,
+    "GLW": 1796632099.5807447,
     "ASTS": 1796631440.7611582,
-    "FN": 1796630551.0780928,
+    "FN": 1796632099.5807447,
     "SPCX": 1796631440.7611582,
     "RKLB": 1796631678.4642513,
     "FLY": 1796631678.4642513,
@@ -3463,8 +3458,8 @@
     "OKLO": 1796631810.8016698,
     "FPS": 1796631810.8016698,
     "MU": 1796631810.8016698,
-    "SKHY": 1796630551.0780928,
-    "WDC": 1796630551.0780928,
+    "SKHY": 1796632099.5807447,
+    "WDC": 1796632099.5807447,
     "STX": 1796630799.066238,
     "MSTR": 1796630799.066238,
     "SNDK": 1796630799.066238,
@@ -3478,10 +3473,10 @@
     "NKE": 1796631810.8016698,
     "V": 1796631810.8016698,
     "JPM": 1796631810.8016698,
-    "WMT": 1796630551.0780928,
+    "WMT": 1796632099.5807447,
     "XOM": 1796631810.8016698,
     "PEP": 1796631810.8016698,
-    "CAT": 1796630551.0780928,
+    "CAT": 1796632099.5807447,
     "ANT": 1796630799.066238,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796631440.7611582,
@@ -3505,7 +3500,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (03:16 ET / 16:16 BJ) [美联储] [加息] [非农]：国外 1. 巴克莱：预计美联储本周加息25个基点。 2. 贝莱德：黄金仍是长期投资组合的良好分散工具。 3. 巴克莱：预计韩元持续升值，明年年底兑美元为1230。 4. 美银警告：股市低估经",
+    "detail": "⚡ 最新核心快讯 (03:28 ET / 16:28 BJ) [原油]：WTI原油日内涨超2%，现报84.70美元/桶。布伦特原油涨1.9%，现报93.2美元/桶。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
