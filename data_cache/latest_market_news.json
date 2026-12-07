@@ -1,9 +1,24 @@
 {
-  "updated_at_ts": 1796634972.793,
-  "updated_at_et": "12-07 04:16 ET",
-  "updated_at_kst": "18:16 KST",
+  "updated_at_ts": 1796635200.868,
+  "updated_at_et": "12-07 04:20 ET",
+  "updated_at_kst": "18:20 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261207171702783800",
+      "title": "非农转负撼动不了12月加息，市场真正担心的仍是AI融资 | 每日市场观察12.07",
+      "summary": "非农转负推动远期加息预期松动，但12月加息仍是基准；系统性卖盘逐步退潮，AI板块却面临收入兑现不及预期、融资成本攀升与信用利差扩大的新一轮考验。",
+      "keywords": [
+        "加息",
+        "非农",
+        "AI"
+      ],
+      "pub_ts": 1796635022.0,
+      "time_et": "12-07 04:17 ET",
+      "time_bj": "17:17 BJ",
+      "time_kst": "18:17 KST",
+      "time_display": "04:17 ET / 17:17 BJ"
+    },
     {
       "id": "20261207164453435800",
       "title": "随着美联储会议和CPI报告发布，美元涨势将面临重大考验！",
@@ -342,20 +357,6 @@
       "time_bj": "14:20 BJ",
       "time_kst": "15:20 KST",
       "time_display": "01:20 ET / 14:20 BJ"
-    },
-    {
-      "id": "20261207141724070800",
-      "title": "美联储本周加息几乎板上钉钉，超四成经济学家甚至敦促猛加50基点！",
-      "summary": "外媒调查显示，84%受调经济学家预计美联储本周将加息25个基点，71%预计明年1月再加一次，但其中逾四成受调者主张应一次性加息50个基点。点击查看...",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796624244.0,
-      "time_et": "12-07 01:17 ET",
-      "time_bj": "14:17 BJ",
-      "time_kst": "15:17 KST",
-      "time_display": "01:17 ET / 14:17 BJ"
     }
   ],
   "ticker_news": {
@@ -916,6 +917,13 @@
     ],
     "NVDA": [
       {
+        "title": "Market Chatter: DOJ Probes Alice Huang for Possible Crimes Tied to Acting as Foreign Government Agent",
+        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-doj-probes-alice-091342297.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 04:13 ET",
+        "pub_ts": 1796634822.0
+      },
+      {
         "title": "European shares slip as Nvidia jitters, central bank rate-hike week weigh",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-nvidia-jitters-083500716.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -942,13 +950,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 03:07 ET",
         "pub_ts": 1796630837.0
-      },
-      {
-        "title": "NVDA Slips After South Korean Cloud Hack Linked To GPU Flaw — CEO Jensen Huang Faces Another Congressional Hearing",
-        "url": "https://stocktwits.com/news-articles/markets/equity/nvda-slips-after-south-korean-cloud-hack-linked-to-gpu-flaw-ceo-jensen-huang-faces-another-congressional-hearing/cN5WJWgR9to?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 02:05 ET",
-        "pub_ts": 1796627115.0
       }
     ],
     "TSM": [
@@ -997,6 +998,13 @@
         "pub_ts": 1796620549.0
       },
       {
+        "title": "Chamath Says Nvidia’s “King of the Kings” Era Won’t Come Back. That’s Good News for AMD",
+        "url": "https://www.tikr.com/blog/chamath-says-nvidias-king-of-the-kings-era-wont-come-back-thats-good-news-for-amd?ref=yahoofinance&tlnk=yf-261207-frqwf437&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 22:26 ET",
+        "pub_ts": 1796613962.0
+      },
+      {
         "title": "$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329",
         "url": "https://www.tikr.com/blog/1000-in-amd-10-years-ago-is-worth-52889-today-1000-in-the-sp-500-just-3329?ref=yahoofinance&tlnk=yf-261206-c3x2vcvm&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1016,13 +1024,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 13:08 ET",
         "pub_ts": 1796494132.0
-      },
-      {
-        "title": "Core Scientific CEO speaks on tightening credit markets, AMD deal financing, CoreWeave credit risk",
-        "url": "https://blockspace.media/short/core-scientific-ceo-speaks-on-tightening-credit-markets-amd-deal-financing-coreweave-credit-risk/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 17:32 ET",
-        "pub_ts": 1796423532.0
       }
     ],
     "AVGO": [
@@ -2389,6 +2390,13 @@
     ],
     "TSLA": [
       {
+        "title": "Here's What Tesla Shares Could Be Worth After a SpaceX Merger",
+        "url": "https://www.fool.com/investing/2026/12/07/here-s-what-tesla-shares-could-be-worth-after-a-spacex-merger/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 04:10 ET",
+        "pub_ts": 1796634602.0
+      },
+      {
         "title": "Elon Musk Says Robots and Robotaxis Could Be 95% of Tesla's Revenue as the Cybertruck Winds Down",
         "url": "https://finance.yahoo.com/technology/articles/elon-musk-says-robots-robotaxis-043005490.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2415,13 +2423,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 18:52 ET",
         "pub_ts": 1796601173.0
-      },
-      {
-        "title": "Could Tesla’s robotaxis become a multibillion-dollar cash machine?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/could-tesla-robotaxis-become-multibillion-203638038.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 15:36 ET",
-        "pub_ts": 1796589398.0
       }
     ],
     "HPE": [
@@ -3410,27 +3411,27 @@
     "IWM": 1796634568.1898608,
     "SOXX": 1796634568.1898608,
     "SPY": 1796634568.1898608,
-    "QQQ": 1796633486.0806177,
+    "QQQ": 1796635200.8675976,
     "KORU": 1796634568.1898608,
     "SOXL": 1796634568.1898608,
     "SMH": 1796634568.1898608,
-    "KSTR": 1796633486.0806177,
-    "TLT": 1796633486.0806177,
-    "SQQQ": 1796633486.0806177,
-    "GLD": 1796633486.0806177,
-    "IGV": 1796633486.0806177,
-    "SOXS": 1796633486.0806177,
-    "VIXY": 1796633486.0806177,
-    "NVDA": 1796633486.0806177,
-    "TSM": 1796633486.0806177,
-    "AMD": 1796633486.0806177,
+    "KSTR": 1796635200.8675976,
+    "TLT": 1796635200.8675976,
+    "SQQQ": 1796635200.8675976,
+    "GLD": 1796635200.8675976,
+    "IGV": 1796635200.8675976,
+    "SOXS": 1796635200.8675976,
+    "VIXY": 1796635200.8675976,
+    "NVDA": 1796635200.8675976,
+    "TSM": 1796635200.8675976,
+    "AMD": 1796635200.8675976,
     "AVGO": 1796633568.2631462,
     "AMAT": 1796633568.2631462,
     "QCOM": 1796633568.2631462,
     "MSFT": 1796633632.5824075,
     "GOOGL": 1796633632.5824075,
     "ASML": 1796633568.2631462,
-    "KOSPI": 1796633486.0806177,
+    "KOSPI": 1796635200.8675976,
     "META": 1796633632.5824075,
     "AAPL": 1796633632.5824075,
     "AMZN": 1796633632.5824075,
@@ -3451,18 +3452,18 @@
     "ASTS": 1796634568.1898608,
     "FN": 1796633632.5824075,
     "SPCX": 1796634568.1898608,
-    "RKLB": 1796633486.0806177,
-    "FLY": 1796633486.0806177,
-    "LUNR": 1796633486.0806177,
-    "NASA": 1796633486.0806177,
-    "KO": 1796633486.0806177,
-    "INTC": 1796633486.0806177,
-    "AXP": 1796633486.0806177,
+    "RKLB": 1796635200.8675976,
+    "FLY": 1796635200.8675976,
+    "LUNR": 1796635200.8675976,
+    "NASA": 1796635200.8675976,
+    "KO": 1796635200.8675976,
+    "INTC": 1796635200.8675976,
+    "AXP": 1796635200.8675976,
     "VRT": 1796633568.2631462,
-    "DELL": 1796633486.0806177,
-    "CEG": 1796633486.0806177,
-    "TSLA": 1796633486.0806177,
-    "HPE": 1796633486.0806177,
+    "DELL": 1796635200.8675976,
+    "CEG": 1796635200.8675976,
+    "TSLA": 1796635200.8675976,
+    "HPE": 1796635200.8675976,
     "OKLO": 1796633568.2631462,
     "FPS": 1796633568.2631462,
     "MU": 1796633568.2631462,
@@ -3475,7 +3476,7 @@
     "BTC-USD": 1796634568.1898608,
     "COIN": 1796634568.1898608,
     "LLY": 1796634568.1898608,
-    "ORCL": 1796633486.0806177,
+    "ORCL": 1796635200.8675976,
     "MRNA": 1796634568.1898608,
     "MCD": 1796633568.2631462,
     "NKE": 1796633568.2631462,
@@ -3508,7 +3509,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (03:44 ET / 16:44 BJ) [美联储] [加息] [CPI]：美联储本周加息已被市场计入，点阵图和美国通胀数据将检验美元涨势，机构对明年加息时点和次数却看法不一……点击查看…",
+    "detail": "⚡ 最新核心快讯 (04:17 ET / 17:17 BJ) [加息] [非农] [AI]：非农转负推动远期加息预期松动，但12月加息仍是基准；系统性卖盘逐步退潮，AI板块却面临收入兑现不及预期、融资成本攀升与信用利差扩大的新一轮考验。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
