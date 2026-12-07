@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796626733.594,
-  "updated_at_et": "12-07 01:58 ET",
-  "updated_at_kst": "15:58 KST",
+  "updated_at_ts": 1796627014.067,
+  "updated_at_et": "12-07 02:03 ET",
+  "updated_at_kst": "16:03 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261207150104394800",
+      "title": "午盘收盘，国内期货主力合约涨跌互现。集运欧线、纯碱、苹果跌近3%，铸造铝、玻璃、鸡蛋、红…",
+      "summary": "午盘收盘，国内期货主力合约涨跌互现。集运欧线、纯碱、苹果跌近3%，铸造铝、玻璃、鸡蛋、红枣、沪铝、生猪、聚氯乙烯（PVC）、氧化铝、工业硅、焦煤跌超2%。涨幅方面，铂涨超4%，钯、合成橡胶、20号胶涨超3%，橡胶涨近3%，烧碱涨超2%，苯乙烯（EB）涨超1%。",
+      "keywords": [
+        "苹果"
+      ],
+      "pub_ts": 1796626864.0,
+      "time_et": "12-07 02:01 ET",
+      "time_bj": "15:01 BJ",
+      "time_kst": "16:01 KST",
+      "time_display": "02:01 ET / 15:01 BJ"
+    },
     {
       "id": "20261207144735936800",
       "title": "整理：每日电动车行业动态汇总（2026-12-07）",
@@ -344,20 +357,6 @@
       "time_bj": "10:04 BJ",
       "time_kst": "11:04 KST",
       "time_display": "21:04 ET / 10:04 BJ"
-    },
-    {
-      "id": "20261207100114771800",
-      "title": "【美国股市正式启动23小时交易模式】 12月7日讯，美国股市于当地时间2026年12月6…",
-      "summary": "【美国股市正式启动23小时交易模式】 12月7日讯，美国股市于当地时间2026年12月6日（北京时间12月7日10:00）正式启动每周5天、每天23小时交易模式。隔夜交易时段，英伟达(NVDA.O)跌约0.4%，Anthropic(ANT.O)涨0.6%。",
-      "keywords": [
-        "英伟达",
-        "Anthropic"
-      ],
-      "pub_ts": 1796608874.0,
-      "time_et": "12-06 21:01 ET",
-      "time_bj": "10:01 BJ",
-      "time_kst": "11:01 KST",
-      "time_display": "21:01 ET / 10:01 BJ"
     }
   ],
   "ticker_news": {
@@ -918,6 +917,20 @@
     ],
     "NVDA": [
       {
+        "title": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-slide-nvidia-reviews-062338674.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 01:23 ET",
+        "pub_ts": 1796624618.0
+      },
+      {
+        "title": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipments: ‘Highly Concerned’",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-china-chip-troubles-deepen-055505851.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 00:55 ET",
+        "pub_ts": 1796622905.0
+      },
+      {
         "title": "3 AI Infrastructure Stocks Retail Investors May Watch as Nvidia China Pressure Grows",
         "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-retail-051750684.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -932,25 +945,11 @@
         "pub_ts": 1796620549.0
       },
       {
-        "title": "Asian shares trade mixed as caution sets in over AI-related shares",
+        "title": "Asian shares mostly decline as caution sets in over AI-related shares",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-trade-mixed-caution-050217810.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-07 00:02 ET",
         "pub_ts": 1796619737.0
-      },
-      {
-        "title": "Trump demands giant Fed rate cuts as Warsh faces another hike",
-        "url": "https://www.thestreet.com/fed/trump-fed-rate-cuts-kevin-warsh-interest-rate-hike?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 23:50 ET",
-        "pub_ts": 1796619045.0
-      },
-      {
-        "title": "Dow Jones Futures Fall As 23-Hour Stock Trading Begins; Nvidia In Focus",
-        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 23:09 ET",
-        "pub_ts": 1796616557.0
       }
     ],
     "TSM": [
@@ -3412,27 +3411,27 @@
     "IWM": 1796626579.9774206,
     "SOXX": 1796626579.9774206,
     "SPY": 1796626579.9774206,
-    "QQQ": 1796625270.3023038,
+    "QQQ": 1796627014.0673757,
     "KORU": 1796626579.9774206,
     "SOXL": 1796626579.9774206,
     "SMH": 1796626579.9774206,
-    "KSTR": 1796625270.3023038,
-    "TLT": 1796625270.3023038,
-    "SQQQ": 1796625270.3023038,
-    "GLD": 1796625270.3023038,
-    "IGV": 1796625270.3023038,
-    "SOXS": 1796625270.3023038,
-    "VIXY": 1796625270.3023038,
-    "NVDA": 1796625270.3023038,
-    "TSM": 1796625270.3023038,
-    "AMD": 1796625270.3023038,
+    "KSTR": 1796627014.0673757,
+    "TLT": 1796627014.0673757,
+    "SQQQ": 1796627014.0673757,
+    "GLD": 1796627014.0673757,
+    "IGV": 1796627014.0673757,
+    "SOXS": 1796627014.0673757,
+    "VIXY": 1796627014.0673757,
+    "NVDA": 1796627014.0673757,
+    "TSM": 1796627014.0673757,
+    "AMD": 1796627014.0673757,
     "AVGO": 1796625364.6086051,
     "AMAT": 1796625364.6086051,
     "QCOM": 1796625364.6086051,
     "MSFT": 1796625676.469828,
     "GOOGL": 1796625676.469828,
     "ASML": 1796625364.6086051,
-    "KOSPI": 1796625270.3023038,
+    "KOSPI": 1796627014.0673757,
     "META": 1796625676.469828,
     "AAPL": 1796625676.469828,
     "AMZN": 1796625676.469828,
@@ -3453,18 +3452,18 @@
     "ASTS": 1796626579.9774206,
     "FN": 1796625676.469828,
     "SPCX": 1796626579.9774206,
-    "RKLB": 1796625270.3023038,
-    "FLY": 1796625270.3023038,
-    "LUNR": 1796625270.3023038,
-    "NASA": 1796625270.3023038,
-    "KO": 1796625270.3023038,
-    "INTC": 1796625270.3023038,
-    "AXP": 1796625270.3023038,
+    "RKLB": 1796627014.0673757,
+    "FLY": 1796627014.0673757,
+    "LUNR": 1796627014.0673757,
+    "NASA": 1796627014.0673757,
+    "KO": 1796627014.0673757,
+    "INTC": 1796627014.0673757,
+    "AXP": 1796627014.0673757,
     "VRT": 1796625364.6086051,
-    "DELL": 1796625270.3023038,
-    "CEG": 1796625270.3023038,
-    "TSLA": 1796625270.3023038,
-    "HPE": 1796625270.3023038,
+    "DELL": 1796627014.0673757,
+    "CEG": 1796627014.0673757,
+    "TSLA": 1796627014.0673757,
+    "HPE": 1796627014.0673757,
     "OKLO": 1796625364.6086051,
     "FPS": 1796625364.6086051,
     "MU": 1796625364.6086051,
@@ -3477,7 +3476,7 @@
     "BTC-USD": 1796626579.9774206,
     "COIN": 1796626579.9774206,
     "LLY": 1796626579.9774206,
-    "ORCL": 1796625270.3023038,
+    "ORCL": 1796627014.0673757,
     "MRNA": 1796626579.9774206,
     "MCD": 1796625364.6086051,
     "NKE": 1796625364.6086051,
@@ -3510,7 +3509,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (01:47 ET / 14:47 BJ) [纳斯达克] [特斯拉]：1. 4万元特斯拉TAD辅助驾驶面向中国大陆车主分批推送。 2. 特斯拉上海工厂500万辆整车下线，占世界市场二分之一。 3. 特斯拉美国上调Model Y L价格和Cybertruck定金",
+    "detail": "⚡ 最新核心快讯 (02:01 ET / 15:01 BJ) [苹果]：午盘收盘，国内期货主力合约涨跌互现。集运欧线、纯碱、苹果跌近3%，铸造铝、玻璃、鸡蛋、红枣、沪铝、生猪、聚氯乙烯（PVC）、氧化铝、工业硅、焦煤跌超2%。涨幅方面，铂涨超4%，钯、合成橡胶、",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
