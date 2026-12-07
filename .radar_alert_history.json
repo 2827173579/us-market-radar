@@ -6,8 +6,8 @@
       "last_notified_at": 0.0
     },
     "SPY": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796654853.4858043
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "QCOM": {
       "state": "NORMAL",
@@ -26,8 +26,8 @@
       "last_notified_at": 0.0
     },
     "FLY": {
-      "state": "TAKE_PROFIT",
-      "last_notified_at": 1796654853.4858043
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "IWM": {
       "state": "NORMAL",
@@ -62,12 +62,12 @@
       "last_notified_at": 0.0
     },
     "IGV": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796654853.4858043
-    },
-    "NKE": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "NKE": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796655125.276344
     },
     "MSFT": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -166,8 +166,8 @@
       "last_notified_at": 0.0
     },
     "GLD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796654615.1854277
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "MU": {
       "state": "NORMAL",

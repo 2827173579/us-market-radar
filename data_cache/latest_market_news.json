@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796654839.762,
-  "updated_at_et": "12-07 09:47 ET",
-  "updated_at_kst": "23:47 KST",
+  "updated_at_ts": 1796655100.758,
+  "updated_at_et": "12-07 09:51 ET",
+  "updated_at_kst": "23:51 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261207224739076800",
+      "title": "美股迈向全天候交易，散户面临流动性与税务多重风险",
+      "summary": "美股正加速迈向“永不眠”的交易时代，但业内警告，全天候交易潜藏流动性匮乏、过度交易及税务陷阱，散户风险尤甚。点击查看…",
+      "keywords": [
+        "美股"
+      ],
+      "pub_ts": 1796654859.0,
+      "time_et": "12-07 09:47 ET",
+      "time_bj": "22:47 BJ",
+      "time_kst": "23:47 KST",
+      "time_display": "09:47 ET / 22:47 BJ"
+    },
     {
       "id": "20261207223459707800",
       "title": "纳斯达克中国金龙指数涨超2%，京东(JD.O)、哔哩哔哩(BILI.O)、腾讯音乐(TM…",
@@ -346,19 +359,6 @@
       "time_bj": "17:55 BJ",
       "time_kst": "18:55 KST",
       "time_display": "04:55 ET / 17:55 BJ"
-    },
-    {
-      "id": "20261207174233634800",
-      "title": "美股启动每日23小时交易，但隔夜时段成交清淡，六成华尔街巨头选择“不跟”",
-      "summary": "尽管五家美国交易所将交易时长延长至每天约23小时，但与亚洲投资者告别熬夜的兴奋形成鲜明对比的是，花旗、道富等约六成华尔街机构选择按兵不动。点击查看...",
-      "keywords": [
-        "美股"
-      ],
-      "pub_ts": 1796636553.0,
-      "time_et": "12-07 04:42 ET",
-      "time_bj": "17:42 BJ",
-      "time_kst": "18:42 KST",
-      "time_display": "04:42 ET / 17:42 BJ"
     }
   ],
   "ticker_news": {
@@ -1541,6 +1541,13 @@
     ],
     "BE": [
       {
+        "title": "Bloom Energy Sinks 9% as AI Spending Fears Return: Morningstar Calls It “At Best, Priced to Perfection”",
+        "url": "https://www.tikr.com/blog/bloom-energy-sinks-9-as-ai-spending-fears-return-morningstar-calls-it-at-best-priced-to-perfection?ref=yahoofinance&tlnk=yf-261207-c8xq7jmf&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 09:33 ET",
+        "pub_ts": 1796654009.0
+      },
+      {
         "title": "BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week — Morningstar Sees 52% Downside But Retail Says ‘Buy’ The Dip",
         "url": "https://stocktwits.com/news-articles/markets/equity/be-stock-dips-after-outperforming-panw-crwd-sndk-mu-last-week-morningstar-sees-52-downside-but-retail-says-buy-the-dip/cN5WBtWR9ts?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1567,13 +1574,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 15:35 ET",
         "pub_ts": 1796502902.0
-      },
-      {
-        "title": "Bloom Energy Is Up 148% in 2026, Now “a Standard for AI Onsite Power.” Take Profits, or Buy More?",
-        "url": "https://www.tikr.com/blog/bloom-energy-is-up-148-in-2026-now-a-standard-for-ai-onsite-power-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261205-4hwq2c4q&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 11:51 ET",
-        "pub_ts": 1796489461.0
       }
     ],
     "APLD": [
@@ -1652,6 +1652,13 @@
     ],
     "COHR": [
       {
+        "title": "Coherent Sinks 9% as Nvidia’s Missed Filing Hits AI Optics: Citi Flags “Governance and Compliance Overhang”",
+        "url": "https://www.tikr.com/blog/coherent-sinks-9-as-nvidias-missed-filing-hits-ai-optics-citi-flags-governance-and-compliance-overhang?ref=yahoofinance&tlnk=yf-261207-49993g23&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 09:32 ET",
+        "pub_ts": 1796653972.0
+      },
+      {
         "title": "Coherent CEO and CFO to Participate in Fireside Chat at Barclays 24th Annual Global Technology Conference",
         "url": "https://finance.yahoo.com/technology/articles/coherent-ceo-cfo-participate-fireside-140000244.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1678,13 +1685,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 19:50 ET",
         "pub_ts": 1796604632.0
-      },
-      {
-        "title": "Coherent Sinks 7%, Astera Labs Down 7% as OpenAI Revenue Shortfall Report Hits AI Optics",
-        "url": "https://www.tikr.com/blog/coherent-sinks-7-astera-labs-down-7-as-openai-revenue-shortfall-report-hits-ai-optics?ref=yahoofinance&tlnk=yf-261204-mq5p268p&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 11:38 ET",
-        "pub_ts": 1796402333.0
       }
     ],
     "CRDO": [
@@ -1733,6 +1733,20 @@
         "pub_ts": 1796651110.0
       },
       {
+        "title": "Marvell (MRVL) Is Considered a Good Investment by Brokers: Is That True?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-mrvl-considered-good-investment-133003971.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 08:30 ET",
+        "pub_ts": 1796650203.0
+      },
+      {
+        "title": "Investing in Marvell (MRVL)? Don't Miss Assessing Its International Revenue Trends",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/investing-marvell-mrvl-dont-miss-131505859.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 08:15 ET",
+        "pub_ts": 1796649305.0
+      },
+      {
         "title": "Lumentum and Marvell Defend Deal, Point to $1 Billion in Cost Synergies and AI Demand",
         "url": "https://www.marketbeat.com/instant-alerts/event-lumentum-and-marvell-defend-deal-point-to-1-billion-in-cost-synergies-and-ai-demand-2026-12-07/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1745,20 +1759,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 07:30 ET",
         "pub_ts": 1796646602.0
-      },
-      {
-        "title": "Why Did Marvell Stock Fall On Friday?",
-        "url": "https://www.trefis.com/stock/mrvl/articles/631857/why-did-marvell-stock-fall-on-friday/2026-12-07?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 06:10 ET",
-        "pub_ts": 1796641809.0
-      },
-      {
-        "title": "Prediction: This Will Be Marvell's Stock Price by the End of 2027",
-        "url": "https://www.fool.com/investing/2026/12/06/prediction-this-will-be-marvells-stock-price-by-the-end-of-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 09:48 ET",
-        "pub_ts": 1796568482.0
       }
     ],
     "AXTI": [
@@ -2540,39 +2540,39 @@
     ],
     "MU": [
       {
-        "title": "Nvidia leads chip stocks lower as Micron gets a downgrade",
+        "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
         "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-07 08:28 ET",
         "pub_ts": 1796650103.0
       },
       {
-        "title": "NinjaTrader Launches Single Stock Perpetual Futures",
-        "url": "https://finance.yahoo.com/markets/options/articles/ninjatrader-launches-single-stock-perpetual-140000087.html?.tsrc=rss",
+        "title": "Micron's Enterprise SSD Revenue Nearly Quadruples in 6 Months After AI Pivot",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63912549/micron-enterprise-ssd-revenue-growth?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 09:00 ET",
-        "pub_ts": 1796652000.0
+        "time": "12-07 09:45 ET",
+        "pub_ts": 1796654710.0
       },
       {
-        "title": "Micron Technology Stock: Should You Buy It Before Dec. 17?",
-        "url": "https://www.fool.com/investing/2026/12/07/micron-technology-stock-should-you-buy-it-before-dec-17/?.tsrc=rss",
+        "title": "Wall Street analyst delivers a harsh reality check to Micron investors",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analyst-delivers-harsh-143102290.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 08:46 ET",
-        "pub_ts": 1796651162.0
+        "time": "12-07 09:31 ET",
+        "pub_ts": 1796653862.0
       },
       {
-        "title": "Why Bernstein is downgrading only Micron among memory stocks",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/why-bernstein-downgrading-only-micron-131156876.html?.tsrc=rss",
+        "title": "A 65-Year-Old Who Bought 1,000 Micron Shares at $237 a Year Ago Just Saw Bernstein’s Downgrade Knock It Lower. Here’s What’s Left of His $490,000 Gain",
+        "url": "https://247wallst.com/investing/2026/12/07/a-65-year-old-who-bought-1000-micron-shares-at-237-a-year-ago-just-saw-bernsteins-downgrade-knock-it-lower-heres-whats-left-of-his-490000-gain/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 08:11 ET",
-        "pub_ts": 1796649116.0
+        "time": "12-07 09:19 ET",
+        "pub_ts": 1796653141.0
       },
       {
-        "title": "Why Micron Stock Isn’t Getting a Boost From Buyback Hopes",
-        "url": "https://finance.yahoo.com/m/d844f565-cf59-3013-b5e7-eb1a5e4ce84d/why-micron-stock-isn%E2%80%99t.html?.tsrc=rss",
+        "title": "MU Stock Alert: Bernstein Downgrades Micron and Delivers a Brutal 42% Target Cut",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/mu-stock-alert-bernstein-downgrades-140856215.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 07:40 ET",
-        "pub_ts": 1796647200.0
+        "time": "12-07 09:08 ET",
+        "pub_ts": 1796652536.0
       }
     ],
     "SKHY": [
@@ -2635,18 +2635,18 @@
         "pub_ts": 1796305500.0
       },
       {
+        "title": "A 65-Year-Old Who Bought 1,000 Micron Shares at $237 a Year Ago Just Saw Bernstein’s Downgrade Knock It Lower. Here’s What’s Left of His $490,000 Gain",
+        "url": "https://247wallst.com/investing/2026/12/07/a-65-year-old-who-bought-1000-micron-shares-at-237-a-year-ago-just-saw-bernsteins-downgrade-knock-it-lower-heres-whats-left-of-his-490000-gain/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 09:19 ET",
+        "pub_ts": 1796653141.0
+      },
+      {
         "title": "Goldman Sachs Just Downgraded Seagate With a $700 Target, and It’s Not About Demand",
         "url": "https://www.tikr.com/blog/goldman-sachs-just-downgraded-seagate-with-a-700-target-and-its-not-about-demand?ref=yahoofinance&tlnk=yf-261204-hgfq3x5c&.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-03 23:22 ET",
         "pub_ts": 1796358129.0
-      },
-      {
-        "title": "Jay Woods Eyes 25% Bounce in SanDisk Stock After Nearly 70% Drop",
-        "url": "https://beincrypto.com/jay-woods-sandisk-stock-bounce-call/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 21:00 ET",
-        "pub_ts": 1796263200.0
       }
     ],
     "STX": [
@@ -3095,6 +3095,13 @@
     ],
     "JPM": [
       {
+        "title": "Jamie Dimon warns of '10 times more errors' as companies race to counter AI threats",
+        "url": "https://finance.yahoo.com/markets/article/jamie-dimon-warns-of-10-times-more-errors-as-companies-race-to-counter-ai-threats-144635699.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 09:46 ET",
+        "pub_ts": 1796654795.0
+      },
+      {
         "title": "Why private equity may be eyeing law firms like Morgan & Morgan",
         "url": "https://finance.yahoo.com/video/why-private-equity-may-eyeing-120000576.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3109,25 +3116,18 @@
         "pub_ts": 1796641200.0
       },
       {
-        "title": "JPMorgan Chase & Co. (JPM) Is a Trending Stock: Facts to Know Before Betting on It",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-jpm-trending-130002264.html?.tsrc=rss",
+        "title": "Why JPMorgan favors this European building materials stock for 2027",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-jpmorgan-favors-european-building-143249626.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 08:00 ET",
-        "pub_ts": 1796648402.0
+        "time": "12-07 09:32 ET",
+        "pub_ts": 1796653969.0
       },
       {
-        "title": "Claris Biotherapeutics to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-        "url": "https://finance.yahoo.com/healthcare/articles/claris-biotherapeutics-present-45th-annual-130000548.html?.tsrc=rss",
+        "title": "J.P. Morgan Releases 2027 Alternative Investments Outlook, Highlighting Selectivity and Expertise as Private and Public Markets Converge",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/j-p-morgan-releases-2027-143000064.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 08:00 ET",
-        "pub_ts": 1796648400.0
-      },
-      {
-        "title": "Jamie Dimon Says It’s Like “Buying A Fire Extinguisher From The Arsonists” As AI Could Force Banks Into a $25 Billion Encryption Rush",
-        "url": "https://247wallst.com/investing/2026/12/07/jamie-dimon-says-its-like-buying-a-fire-extinguisher-from-the-arsonists-as-ai-could-force-banks-into-a-25-billion-encryption-rush/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 05:35 ET",
-        "pub_ts": 1796639714.0
+        "time": "12-07 09:30 ET",
+        "pub_ts": 1796653800.0
       }
     ],
     "WMT": [
@@ -3439,20 +3439,20 @@
     "AMZN": 1796654764.1934826,
     "PLTR": 1796654764.1934826,
     "CRWV": 1796654764.1934826,
-    "NBIS": 1796653490.6605554,
+    "NBIS": 1796655100.7579632,
     "NOW": 1796654764.1934826,
-    "BE": 1796653490.6605554,
-    "APLD": 1796653490.6605554,
-    "VST": 1796653490.6605554,
-    "COHR": 1796653490.6605554,
-    "CRDO": 1796653490.6605554,
-    "MRVL": 1796653490.6605554,
-    "AXTI": 1796653490.6605554,
-    "AAOI": 1796653490.6605554,
-    "LITE": 1796653490.6605554,
-    "GLW": 1796653490.6605554,
+    "BE": 1796655100.7579632,
+    "APLD": 1796655100.7579632,
+    "VST": 1796655100.7579632,
+    "COHR": 1796655100.7579632,
+    "CRDO": 1796655100.7579632,
+    "MRVL": 1796655100.7579632,
+    "AXTI": 1796655100.7579632,
+    "AAOI": 1796655100.7579632,
+    "LITE": 1796655100.7579632,
+    "GLW": 1796655100.7579632,
     "ASTS": 1796653824.5696342,
-    "FN": 1796653490.6605554,
+    "FN": 1796655100.7579632,
     "SPCX": 1796653824.5696342,
     "RKLB": 1796654112.465752,
     "FLY": 1796654112.465752,
@@ -3467,10 +3467,10 @@
     "TSLA": 1796654112.465752,
     "HPE": 1796654112.465752,
     "OKLO": 1796654764.1934826,
-    "FPS": 1796653490.6605554,
-    "MU": 1796653490.6605554,
-    "SKHY": 1796653490.6605554,
-    "WDC": 1796653490.6605554,
+    "FPS": 1796655100.7579632,
+    "MU": 1796655100.7579632,
+    "SKHY": 1796655100.7579632,
+    "WDC": 1796655100.7579632,
     "STX": 1796653824.5696342,
     "MSTR": 1796653824.5696342,
     "SNDK": 1796653824.5696342,
@@ -3480,19 +3480,19 @@
     "LLY": 1796653824.5696342,
     "ORCL": 1796654112.465752,
     "MRNA": 1796653824.5696342,
-    "MCD": 1796653490.6605554,
-    "NKE": 1796653490.6605554,
-    "V": 1796653490.6605554,
-    "JPM": 1796653490.6605554,
+    "MCD": 1796655100.7579632,
+    "NKE": 1796655100.7579632,
+    "V": 1796655100.7579632,
+    "JPM": 1796655100.7579632,
     "WMT": 1796653824.5696342,
-    "XOM": 1796653490.6605554,
-    "PEP": 1796653490.6605554,
+    "XOM": 1796655100.7579632,
+    "PEP": 1796655100.7579632,
     "CAT": 1796653824.5696342,
     "ANT": 1796653824.5696342,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796653824.5696342,
-    "SKHYNIX": 1796653490.6605554,
-    "SAMSUNG": 1796653579.8189197
+    "SKHYNIX": 1796655100.7579632,
+    "SAMSUNG": 1796655100.7579632
   },
   "opex_shield": {
     "date": "2026-12-07",
@@ -3511,7 +3511,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (09:34 ET / 22:34 BJ) [纳斯达克]：纳斯达克中国金龙指数涨超2%，京东(JD.O)、哔哩哔哩(BILI.O)、腾讯音乐(TME.N)涨近4%，百度(BIDU.O)涨超3%，阿里巴巴(BABA.N)涨2.4%。",
+    "detail": "⚡ 最新核心快讯 (09:47 ET / 22:47 BJ) [美股]：美股正加速迈向“永不眠”的交易时代，但业内警告，全天候交易潜藏流动性匮乏、过度交易及税务陷阱，散户风险尤甚。点击查看…",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
