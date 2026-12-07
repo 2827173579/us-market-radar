@@ -9403,9 +9403,13 @@
     "2026-12-07:SR_ANCHOR_PRE:SQQQ:R1:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796646480.891586
+    },
+    "JIN10_FLASH:20261207202749984800": {
+      "device": "PC",
+      "ts": 1796646548.1793356
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796646482.1478972,
-  "updated_at": "2026-12-07T12:28:02.147944+00:00"
+  "last_heartbeat_ts": 1796646557.1746747,
+  "updated_at": "2026-12-07T12:29:17.174722+00:00"
 }
