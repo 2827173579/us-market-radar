@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796613948.876,
-  "updated_at_et": "12-06 22:25 ET",
-  "updated_at_kst": "12:25 KST",
+  "updated_at_ts": 1796614227.659,
+  "updated_at_et": "12-06 22:30 ET",
+  "updated_at_kst": "12:30 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -513,6 +513,13 @@
     ],
     "QQQ": [
       {
+        "title": "Is Invesco QQQ a Buy After the Tech Sell-Off?",
+        "url": "https://www.fool.com/investing/2026/12/06/is-invesco-qqq-a-buy-after-the-tech-sell-off/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 22:14 ET",
+        "pub_ts": 1796613242.0
+      },
+      {
         "title": "Billionaire Israel Englander Buys an Index Fund That Could Turn $500 Per Month Into $614,600 as the AI Boom Unfolds",
         "url": "https://www.fool.com/investing/2026/12/05/israel-englander-buy-index-fund-turn-500-into-614600-ai-boom/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -539,13 +546,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 08:54 ET",
         "pub_ts": 1796392453.0
-      },
-      {
-        "title": "QQQ's Quick Recoveries Hide One 16-Year Wait",
-        "url": "https://www.trefis.com/stock/qqq/articles/631284/qqq-s-quick-recoveries-hide-one-16-year-wait/2026-12-04?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 06:17 ET",
-        "pub_ts": 1796383049.0
       }
     ],
     "KORU": [
@@ -923,8 +923,15 @@
         "title": "Dow Jones Futures Fall As 23-Hour Stock Market Trading Begins; Nvidia In Focus",
         "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-06 21:53 ET",
-        "pub_ts": 1796612022.0
+        "time": "12-06 22:23 ET",
+        "pub_ts": 1796613794.0
+      },
+      {
+        "title": "Chamath Palihapitiya Bets Against Crypto As AI Advances — Burry Points To NVDA Jitters And Says Bitcoin Isn’t Worth $1K",
+        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/chamath-palihapitiya-bets-against-crypto-burry-nvda-jitters-bitcoin-worth/cN5W25lR9tg?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 22:10 ET",
+        "pub_ts": 1796613032.0
       },
       {
         "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
@@ -946,13 +953,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 20:31 ET",
         "pub_ts": 1796607068.0
-      },
-      {
-        "title": "U.S. stock index futures fall as markets weigh rate hike risks, Nvidia relief",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 19:30 ET",
-        "pub_ts": 1796603406.0
       }
     ],
     "TSM": [
@@ -3414,27 +3414,27 @@
     "IWM": 1796613827.5865023,
     "SOXX": 1796613827.5865023,
     "SPY": 1796613827.5865023,
-    "QQQ": 1796612535.2719169,
+    "QQQ": 1796614227.6588995,
     "KORU": 1796613827.5865023,
     "SOXL": 1796613827.5865023,
     "SMH": 1796613827.5865023,
-    "KSTR": 1796612535.2719169,
-    "TLT": 1796612535.2719169,
-    "SQQQ": 1796612535.2719169,
-    "GLD": 1796612535.2719169,
-    "IGV": 1796612535.2719169,
-    "SOXS": 1796612535.2719169,
-    "VIXY": 1796612535.2719169,
-    "NVDA": 1796612535.2719169,
-    "TSM": 1796612535.2719169,
-    "AMD": 1796612535.2719169,
+    "KSTR": 1796614227.6588995,
+    "TLT": 1796614227.6588995,
+    "SQQQ": 1796614227.6588995,
+    "GLD": 1796614227.6588995,
+    "IGV": 1796614227.6588995,
+    "SOXS": 1796614227.6588995,
+    "VIXY": 1796614227.6588995,
+    "NVDA": 1796614227.6588995,
+    "TSM": 1796614227.6588995,
+    "AMD": 1796614227.6588995,
     "AVGO": 1796612622.6927283,
     "AMAT": 1796612622.6927283,
     "QCOM": 1796612622.6927283,
     "MSFT": 1796612920.214634,
     "GOOGL": 1796612920.214634,
     "ASML": 1796612622.6927283,
-    "KOSPI": 1796612535.2719169,
+    "KOSPI": 1796614227.6588995,
     "META": 1796612920.214634,
     "AAPL": 1796612920.214634,
     "AMZN": 1796612920.214634,
@@ -3455,18 +3455,18 @@
     "ASTS": 1796613827.5865023,
     "FN": 1796612920.214634,
     "SPCX": 1796613827.5865023,
-    "RKLB": 1796612535.2719169,
-    "FLY": 1796612535.2719169,
-    "LUNR": 1796612535.2719169,
-    "NASA": 1796612535.2719169,
-    "KO": 1796612535.2719169,
-    "INTC": 1796612535.2719169,
-    "AXP": 1796612535.2719169,
+    "RKLB": 1796614227.6588995,
+    "FLY": 1796614227.6588995,
+    "LUNR": 1796614227.6588995,
+    "NASA": 1796614227.6588995,
+    "KO": 1796614227.6588995,
+    "INTC": 1796614227.6588995,
+    "AXP": 1796614227.6588995,
     "VRT": 1796612622.6927283,
-    "DELL": 1796612535.2719169,
-    "CEG": 1796612535.2719169,
-    "TSLA": 1796612535.2719169,
-    "HPE": 1796612535.2719169,
+    "DELL": 1796614227.6588995,
+    "CEG": 1796614227.6588995,
+    "TSLA": 1796614227.6588995,
+    "HPE": 1796614227.6588995,
     "OKLO": 1796612622.6927283,
     "FPS": 1796612622.6927283,
     "MU": 1796612622.6927283,
@@ -3479,7 +3479,7 @@
     "BTC-USD": 1796613827.5865023,
     "COIN": 1796613827.5865023,
     "LLY": 1796613827.5865023,
-    "ORCL": 1796612535.2719169,
+    "ORCL": 1796614227.6588995,
     "MRNA": 1796613827.5865023,
     "MCD": 1796612622.6927283,
     "NKE": 1796612622.6927283,
