@@ -9102,7 +9102,7 @@
     },
     "2026-12-07:GLD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796666144.346196
+      "ts": 1796667393.8163223
     },
     "JIN10_FLASH:20261207135413751800": {
       "device": "PC",
@@ -9823,9 +9823,17 @@
     "2026-12-07:DEFENSIVE_FLIGHT:red:+7.9": {
       "device": "PC",
       "ts": 1796666418.17976
+    },
+    "2026-12-07:SR_ANCHOR:SPY:S1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796667299.7651243
+    },
+    "2026-12-07:DEFENSIVE_FLIGHT:red:+7.2": {
+      "device": "PC",
+      "ts": 1796667396.1677165
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796667227.27672,
-  "updated_at": "2026-12-07T18:13:47.276819+00:00"
+  "last_heartbeat_ts": 1796667300.950062,
+  "updated_at": "2026-12-07T18:16:36.167784+00:00"
 }
