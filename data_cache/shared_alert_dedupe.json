@@ -8870,7 +8870,7 @@
     },
     "2026-12-07:SR_ANCHOR:KOSPI:S2:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
-      "ts": 1796604063.1812513
+      "ts": 1796622339.9704826
     },
     "2026-12-06:GLD:5M_ENTRY+TAKE_PROFIT": {
       "device": "PC",
@@ -9099,9 +9099,13 @@
     "2026-12-07:XAUUSD:5M_ENTRY+TAKE_PROFIT": {
       "device": "PC",
       "ts": 1796622229.8327465
+    },
+    "2026-12-07:GLD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796622499.0918818
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796622156.4202418,
-  "updated_at": "2026-12-07T05:43:49.832806+00:00"
+  "last_heartbeat_ts": 1796622240.5792892,
+  "updated_at": "2026-12-07T05:48:19.091940+00:00"
 }
