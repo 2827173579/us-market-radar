@@ -9683,9 +9683,17 @@
     "2026-12-07:BLUE_BAND:SOXX:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
       "ts": 1796655262.8711746
+    },
+    "2026-12-07:BLUE_BAND:SMH:FALL_BELOW_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796655307.4794533
+    },
+    "2026-12-07:BLUE_BAND:SMH:BREAK_ABOVE_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796655321.1808279
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796655209.7049882,
-  "updated_at": "2026-12-07T14:54:22.871359+00:00"
+  "last_heartbeat_ts": 1796655277.2684155,
+  "updated_at": "2026-12-07T14:55:21.180877+00:00"
 }
