@@ -9367,9 +9367,21 @@
     "2026-12-07:SR_ANCHOR_PRE:SOXS:R2:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796645578.7870514
+    },
+    "JIN10_FLASH:20261207201016788800": {
+      "device": "PC",
+      "ts": 1796645625.5653102
+    },
+    "2026-12-07:SR_ANCHOR_PRE:QQQ:S1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796645684.9715862
+    },
+    "2026-12-07:DEFENSIVE_FLIGHT:red:+4.1": {
+      "device": "PC",
+      "ts": 1796645743.0630262
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796645385.2582376,
-  "updated_at": "2026-12-07T12:13:41.061665+00:00"
+  "last_heartbeat_ts": 1796645635.1814408,
+  "updated_at": "2026-12-07T12:15:43.063087+00:00"
 }
