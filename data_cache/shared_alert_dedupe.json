@@ -8990,7 +8990,7 @@
     },
     "2026-12-07:BLUE_BAND:KOSPI:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796612033.6651263
+      "ts": 1796616616.8089807
     },
     "2026-12-07:BLUE_BAND:SKHYNIX:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
@@ -9054,6 +9054,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796616489.7770739,
-  "updated_at": "2026-12-07T04:08:09.777131+00:00"
+  "last_heartbeat_ts": 1796616557.2749734,
+  "updated_at": "2026-12-07T04:10:16.809034+00:00"
 }
