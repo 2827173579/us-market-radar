@@ -9743,9 +9743,13 @@
     "2026-12-07:BLUE_BAND:SPY:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
       "ts": 1796656944.7920368
+    },
+    "2026-12-07:SR_ANCHOR:SOXL:S2:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796656948.828089
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796656697.05664,
-  "updated_at": "2026-12-07T15:22:25.671992+00:00"
+  "last_heartbeat_ts": 1796656957.7885926,
+  "updated_at": "2026-12-07T15:22:37.788647+00:00"
 }
