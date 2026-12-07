@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796645341.308,
-  "updated_at_et": "12-07 07:09 ET",
-  "updated_at_kst": "21:09 KST",
+  "updated_at_ts": 1796645586.279,
+  "updated_at_et": "12-07 07:13 ET",
+  "updated_at_kst": "21:13 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261207201016788800",
+      "title": "技术刘Pro：中国央行增持黄金提振市场情绪，但3800美元上方抛压仍待消化",
+      "summary": "黄金筹码呈现向上堆积态势，中国央行继续增持黄金提振市场情绪，但价格仍未能重回3800美元关口；当前筹码主要集中于37XX—37XX，上方获利回吐压力仍待消化",
+      "keywords": [
+        "黄金"
+      ],
+      "pub_ts": 1796645416.0,
+      "time_et": "12-07 07:10 ET",
+      "time_bj": "20:10 BJ",
+      "time_kst": "21:10 KST",
+      "time_display": "07:10 ET / 20:10 BJ"
+    },
     {
       "id": "20261207200819764800",
       "title": "挂单报告：国际金多空博弈激烈 国际银留意上行押注",
@@ -339,22 +352,6 @@
       "time_bj": "15:48 BJ",
       "time_kst": "16:48 KST",
       "time_display": "02:48 ET / 15:48 BJ"
-    },
-    {
-      "id": "20261207153946546800",
-      "title": "非农后黄金上攻信心反倒松动，美联储决议临近令多头转向防守｜市场赔率数据表",
-      "summary": "美联储本周加息25个基点几成定局，但明年1月继续加息的概率并未同步走高，紧缩路径分歧开始显现；黄金12月下触3600美元的概率升至X%，市场防守情绪有所增强。",
-      "keywords": [
-        "美联储",
-        "加息",
-        "非农",
-        "黄金"
-      ],
-      "pub_ts": 1796629186.0,
-      "time_et": "12-07 02:39 ET",
-      "time_bj": "15:39 BJ",
-      "time_kst": "16:39 KST",
-      "time_display": "02:39 ET / 15:39 BJ"
     }
   ],
   "ticker_news": {
@@ -365,6 +362,13 @@
         "source": "Yahoo Finance",
         "time": "12-01 06:11 ET",
         "pub_ts": 1796123477.0
+      },
+      {
+        "title": "Fed Decision, Broadcom Earnings, Bitcoin's Losing Streak: 3 Charts To Watch This Week",
+        "url": "https://stocktwits.com/news-articles/markets/equity/fed-decision-broadcom-earnings-bitcoin-s-losing-streak-3-charts-to-watch-this-week/cN5WL6kR9M7?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 06:51 ET",
+        "pub_ts": 1796644263.0
       },
       {
         "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
@@ -386,13 +390,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 09:22 ET",
         "pub_ts": 1796394120.0
-      },
-      {
-        "title": "S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony — NVDA, COIN, AI, TSLA In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-higher-as-investors-digest-jensen-huang-s-public-testimony-nvda-coin-ai-tsla-in-focus/cN5ddSUR9Ap?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 18:08 ET",
-        "pub_ts": 1796339307.0
       }
     ],
     "IWM": [
@@ -499,11 +496,11 @@
         "pub_ts": 1796481226.0
       },
       {
-        "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63903538/stock-market-will-sp-500-open-up-or-down-today-89?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+        "title": "Fed Decision, Broadcom Earnings, Bitcoin's Losing Streak: 3 Charts To Watch This Week",
+        "url": "https://stocktwits.com/news-articles/markets/equity/fed-decision-broadcom-earnings-bitcoin-s-losing-streak-3-charts-to-watch-this-week/cN5WL6kR9M7?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 01:25 ET",
-        "pub_ts": 1796624716.0
+        "time": "12-07 06:51 ET",
+        "pub_ts": 1796644263.0
       }
     ],
     "QQQ": [
@@ -1981,6 +1978,13 @@
     ],
     "SPCX": [
       {
+        "title": "Tesla and SpaceX call off merger talks",
+        "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 07:12 ET",
+        "pub_ts": 1796645524.0
+      },
+      {
         "title": "Prediction: This Is What $15,000 Split Between Nvidia, SpaceX, and Anthropic Will Be Worth in 2028",
         "url": "https://www.fool.com/investing/2026/12/07/prediction-this-is-what-usd15-000-split-between-nvidia-spacex-and-anthropic-will-be-worth-in-2028/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2007,13 +2011,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 23:25 ET",
         "pub_ts": 1796617554.0
-      },
-      {
-        "title": "Elon Musk Just Put a One-Week Clock on His SpaceX Giveaway: 'Be Sure to Claim Your Child's Account'",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-just-put-one-040536566.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 23:05 ET",
-        "pub_ts": 1796616336.0
       }
     ],
     "RKLB": [
@@ -2795,25 +2792,11 @@
     ],
     "BTC-USD": [
       {
-        "title": "Bitcoin Rebounds, but Its Exposed Wallets Pose a Years-Long Overhang",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rebounds-exposed-wallets-pose-113509470.html?.tsrc=rss",
+        "title": "European stocks edge higher after falls for Asian tech",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-traders-struggle-recover-031250372.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 06:35 ET",
-        "pub_ts": 1796643309.0
-      },
-      {
-        "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
-        "url": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 06:28 ET",
-        "pub_ts": 1796642915.0
-      },
-      {
-        "title": "Robert Kiyosaki surprisingly dumps all his crypto: 'I'm 100% out of crypto' as bitcoin crash deepens",
-        "url": "https://finance.yahoo.com/markets/crypto/article/robert-kiyosaki-surprisingly-dumps-all-his-crypto-im-100-out-of-crypto-as-bitcoin-crash-deepens-111817601.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 06:18 ET",
-        "pub_ts": 1796642297.0
+        "time": "12-07 07:04 ET",
+        "pub_ts": 1796645097.0
       },
       {
         "title": "Stock market today: Dow, S&P 500, Nasdaq futures mixed ahead of busy week, bitcoin stabilizes",
@@ -2823,14 +2806,35 @@
         "pub_ts": 1796635700.0
       },
       {
-        "title": "Why Did Robinhood Stock Fall?",
-        "url": "https://www.trefis.com/stock/hood/articles/631864/why-did-robinhood-stock-fall-2/2026-12-07?.tsrc=rss",
+        "title": "Treasury scraps paper shares for investors",
+        "url": "https://uk.finance.yahoo.com/news/treasury-scraps-paper-shares-investors-115953388.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 06:12 ET",
-        "pub_ts": 1796641936.0
+        "time": "12-07 06:59 ET",
+        "pub_ts": 1796644793.0
+      },
+      {
+        "title": "Fed Decision, Broadcom Earnings, Bitcoin's Losing Streak: 3 Charts To Watch This Week",
+        "url": "https://stocktwits.com/news-articles/markets/equity/fed-decision-broadcom-earnings-bitcoin-s-losing-streak-3-charts-to-watch-this-week/cN5WL6kR9M7?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 06:51 ET",
+        "pub_ts": 1796644263.0
+      },
+      {
+        "title": "Bitcoin rebounds as Binance CEO challenges a growing investor fear",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rebounds-binance-ceo-challenges-114236421.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 06:42 ET",
+        "pub_ts": 1796643756.0
       }
     ],
     "COIN": [
+      {
+        "title": "Can You Wait Years For Coinbase Stock To Recover?",
+        "url": "https://www.trefis.com/stock/coin/articles/631753/can-you-wait-years-for-coinbase-stock-to-recover/2026-12-07?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 06:41 ET",
+        "pub_ts": 1796643712.0
+      },
       {
         "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
         "url": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan?.tsrc=rss",
@@ -2858,16 +2862,23 @@
         "source": "Yahoo Finance",
         "time": "12-07 00:49 ET",
         "pub_ts": 1796622572.0
-      },
-      {
-        "title": "Coinbase Global (COIN) Issued A $250 Million Bitcoin Backed Loan That Draws Scrutiny",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-issued-250-210953982.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 16:09 ET",
-        "pub_ts": 1796591393.0
       }
     ],
     "LLY": [
+      {
+        "title": "Lilly to showcase depth and breadth of clinical stage pipeline at Innovation Day 2026",
+        "url": "https://finance.yahoo.com/healthcare/articles/lilly-showcase-depth-breadth-clinical-120000365.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 07:00 ET",
+        "pub_ts": 1796644800.0
+      },
+      {
+        "title": "Eli Lilly Is “Worth 7 Novo Nordisks.” Can the FDA’s Nod for Novo’s Higher-Dose Ozempic Pill Close the Gap?",
+        "url": "https://www.tikr.com/blog/eli-lilly-is-worth-7-novo-nordisks-can-the-fdas-nod-for-novos-higher-dose-ozempic-pill-close-the-gap?ref=yahoofinance&tlnk=yf-261207-7rf2x3f8&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 06:57 ET",
+        "pub_ts": 1796644666.0
+      },
       {
         "title": "Lilly's retatrutide is the first therapy to deliver superior weight loss vs. Zepbound (tirzepatide) in head-to-head Phase 3 trial",
         "url": "https://finance.yahoo.com/healthcare/articles/lillys-retatrutide-first-therapy-deliver-113000475.html?.tsrc=rss",
@@ -2888,20 +2899,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 10:20 ET",
         "pub_ts": 1796570402.0
-      },
-      {
-        "title": "Eli Lilly Is Up 40% in a Year. Guggenheim Still Sees Room to Run to $1,553",
-        "url": "https://www.tikr.com/blog/eli-lilly-is-up-40-in-a-year-guggenheim-still-sees-room-to-run-to-1553?ref=yahoofinance&tlnk=yf-261206-vgqf6p6g&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 02:02 ET",
-        "pub_ts": 1796540566.0
-      },
-      {
-        "title": "Eli Lilly Stock Is Near $1,400 a Share. Is a Stock Split Next?",
-        "url": "https://www.fool.com/investing/2026/12/05/eli-lilly-stock-is-near-1400-a-share-is-a-stock-split-next/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 15:50 ET",
-        "pub_ts": 1796503802.0
       }
     ],
     "ORCL": [
@@ -3405,14 +3402,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796643979.369816,
-    "IWM": 1796643979.369816,
-    "SOXX": 1796643979.369816,
-    "SPY": 1796643979.369816,
+    "DIA": 1796645586.279017,
+    "IWM": 1796645586.279017,
+    "SOXX": 1796645586.279017,
+    "SPY": 1796645586.279017,
     "QQQ": 1796644578.7972088,
-    "KORU": 1796643979.369816,
-    "SOXL": 1796643979.369816,
-    "SMH": 1796643979.369816,
+    "KORU": 1796645586.279017,
+    "SOXL": 1796645586.279017,
+    "SMH": 1796645586.279017,
     "KSTR": 1796644578.7972088,
     "TLT": 1796644578.7972088,
     "SQQQ": 1796644578.7972088,
@@ -3447,9 +3444,9 @@
     "AAOI": 1796645265.5036168,
     "LITE": 1796645265.5036168,
     "GLW": 1796645265.5036168,
-    "ASTS": 1796643979.369816,
+    "ASTS": 1796645586.279017,
     "FN": 1796645265.5036168,
-    "SPCX": 1796643979.369816,
+    "SPCX": 1796645586.279017,
     "RKLB": 1796644578.7972088,
     "FLY": 1796644578.7972088,
     "LUNR": 1796644578.7972088,
@@ -3470,12 +3467,12 @@
     "STX": 1796645265.5036168,
     "MSTR": 1796645265.5036168,
     "SNDK": 1796645265.5036168,
-    "CRWD": 1796643979.369816,
-    "BTC-USD": 1796643979.369816,
-    "COIN": 1796643979.369816,
-    "LLY": 1796643979.369816,
+    "CRWD": 1796645586.279017,
+    "BTC-USD": 1796645586.279017,
+    "COIN": 1796645586.279017,
+    "LLY": 1796645586.279017,
     "ORCL": 1796644578.7972088,
-    "MRNA": 1796643979.369816,
+    "MRNA": 1796645586.279017,
     "MCD": 1796645169.4588168,
     "NKE": 1796645169.4588168,
     "V": 1796645169.4588168,
@@ -3486,7 +3483,7 @@
     "CAT": 1796645265.5036168,
     "ANT": 1796645265.5036168,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796643979.369816,
+    "TQQQ": 1796645586.279017,
     "SKHYNIX": 1796645169.4588168,
     "SAMSUNG": 1796645169.4588168
   },
@@ -3507,7 +3504,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (07:08 ET / 20:08 BJ) [现货黄金] [黄金]：根据最新经纪商挂单数据，国际现货黄金逼近3750大关，现价下方挂单密集；国际现货白银留意一处多单押注……点击查看最新报告",
+    "detail": "⚡ 最新核心快讯 (07:10 ET / 20:10 BJ) [黄金]：黄金筹码呈现向上堆积态势，中国央行继续增持黄金提振市场情绪，但价格仍未能重回3800美元关口；当前筹码主要集中于37XX—37XX，上方获利回吐压力仍待消化",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {

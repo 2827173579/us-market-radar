@@ -9110,7 +9110,7 @@
     },
     "2026-12-07:MSTR:STOP_LOSS": {
       "device": "PC",
-      "ts": 1796631070.5679424
+      "ts": 1796645621.0616035
     },
     "JIN10_FLASH:20261207141724070800": {
       "device": "PC",
@@ -9359,9 +9359,17 @@
     "2026-12-07:SR_ANCHOR_PRE:TQQQ:S1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796644989.8645692
+    },
+    "JIN10_FLASH:20261207200819764800": {
+      "device": "PC",
+      "ts": 1796645377.0870621
+    },
+    "2026-12-07:SR_ANCHOR_PRE:SOXS:R2:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796645578.7870514
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796645308.3732126,
-  "updated_at": "2026-12-07T12:08:28.373266+00:00"
+  "last_heartbeat_ts": 1796645385.2582376,
+  "updated_at": "2026-12-07T12:13:41.061665+00:00"
 }
