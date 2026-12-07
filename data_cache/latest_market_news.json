@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796610807.263,
-  "updated_at_et": "12-06 21:33 ET",
-  "updated_at_kst": "11:33 KST",
+  "updated_at_ts": 1796611024.585,
+  "updated_at_et": "12-06 21:37 ET",
+  "updated_at_kst": "11:37 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -932,11 +932,18 @@
     ],
     "NVDA": [
       {
-        "title": "Dow Jones Futures Fall With Nvidia In Focus. 23-Hour Trading About To Start.",
-        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-with.html?.tsrc=rss",
+        "title": "Dow Jones Futures Fall As 23-Hour Stock Market Trading Begins; Nvidia In Focus",
+        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-06 20:56 ET",
-        "pub_ts": 1796608561.0
+        "time": "12-06 21:25 ET",
+        "pub_ts": 1796610321.0
+      },
+      {
+        "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+        "url": "https://stocktwits.com/news-articles/markets/equity/ant-spcx-nvda-gme-dash-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5WRaER9t9?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 21:01 ET",
+        "pub_ts": 1796608918.0
       },
       {
         "title": "The Best 3 ETFs to Buy for 2027 That Don't Lean on AI Stocks",
@@ -946,25 +953,18 @@
         "pub_ts": 1796607182.0
       },
       {
+        "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 20:31 ET",
+        "pub_ts": 1796607068.0
+      },
+      {
         "title": "U.S. stock index futures fall as markets weigh rate hike risks, Nvidia relief",
         "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-06 19:30 ET",
         "pub_ts": 1796603406.0
-      },
-      {
-        "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week",
-        "url": "https://finance.yahoo.com/m/6e85b09d-85c4-334b-8bf3-297f89687160/stock-futures-edge-higher.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 18:27 ET",
-        "pub_ts": 1796599620.0
-      },
-      {
-        "title": "Cramer Says Jensen Huang Needs a Trump Pardon to Keep Running Nvidia",
-        "url": "https://beincrypto.com/cramer-jensen-huang-trump-pardon/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 18:00 ET",
-        "pub_ts": 1796598000.0
       }
     ],
     "TSM": [
@@ -2923,6 +2923,13 @@
     ],
     "ORCL": [
       {
+        "title": "ORCL Dips To Over 3-Year Low: Debt Fears Rise Ahead Of Q2 Results As OpenAI Growth Concerns Rattle Investors",
+        "url": "https://stocktwits.com/news-articles/markets/equity/orcl-dips-to-over-3-year-low-debt-fears-rise-ahead-of-q2-results-as-open-ai-growth-concerns-rattle-investors/cN5WRvSR9ta?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 21:23 ET",
+        "pub_ts": 1796610229.0
+      },
+      {
         "title": "A $3.2 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
         "url": "https://www.tikr.com/blog/a-3-2-billion-fund-bought-these-3-dividend-stocks-last-quarter-2?ref=yahoofinancedividend&tlnk=yf-261206-j26366mm&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2949,13 +2956,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 14:47 ET",
         "pub_ts": 1796500020.0
-      },
-      {
-        "title": "Oracle, Broadcom and Microsoft Fell After OpenAI’s Reported Revenue Miss. How Safe Are Their Dividends?",
-        "url": "https://www.tikr.com/blog/oracle-broadcom-and-microsoft-fell-after-openais-reported-revenue-miss-how-safe-are-their-dividends?ref=yahoofinancedividend&tlnk=yf-261205-f422m346&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 14:35 ET",
-        "pub_ts": 1796499326.0
       }
     ],
     "MRNA": [
@@ -3426,27 +3426,27 @@
     "IWM": 1796610653.7623334,
     "SOXX": 1796610653.7623334,
     "SPY": 1796610653.7623334,
-    "QQQ": 1796609317.159869,
+    "QQQ": 1796611024.5845914,
     "KORU": 1796610653.7623334,
     "SOXL": 1796610653.7623334,
     "SMH": 1796610653.7623334,
-    "KSTR": 1796609317.159869,
-    "TLT": 1796609317.159869,
-    "SQQQ": 1796609317.159869,
-    "GLD": 1796609317.159869,
-    "IGV": 1796609317.159869,
-    "SOXS": 1796609317.159869,
-    "VIXY": 1796609317.159869,
-    "NVDA": 1796609317.159869,
-    "TSM": 1796609317.159869,
-    "AMD": 1796609317.159869,
+    "KSTR": 1796611024.5845914,
+    "TLT": 1796611024.5845914,
+    "SQQQ": 1796611024.5845914,
+    "GLD": 1796611024.5845914,
+    "IGV": 1796611024.5845914,
+    "SOXS": 1796611024.5845914,
+    "VIXY": 1796611024.5845914,
+    "NVDA": 1796611024.5845914,
+    "TSM": 1796611024.5845914,
+    "AMD": 1796611024.5845914,
     "AVGO": 1796609399.274653,
     "AMAT": 1796609399.274653,
     "QCOM": 1796609399.274653,
     "MSFT": 1796609811.957218,
     "GOOGL": 1796609811.957218,
     "ASML": 1796609399.274653,
-    "KOSPI": 1796609317.159869,
+    "KOSPI": 1796611024.5845914,
     "META": 1796609811.957218,
     "AAPL": 1796609811.957218,
     "AMZN": 1796609811.957218,
@@ -3467,18 +3467,18 @@
     "ASTS": 1796610653.7623334,
     "FN": 1796609811.957218,
     "SPCX": 1796610653.7623334,
-    "RKLB": 1796609317.159869,
-    "FLY": 1796609317.159869,
-    "LUNR": 1796609317.159869,
-    "NASA": 1796609317.159869,
-    "KO": 1796609317.159869,
-    "INTC": 1796609317.159869,
-    "AXP": 1796609317.159869,
+    "RKLB": 1796611024.5845914,
+    "FLY": 1796611024.5845914,
+    "LUNR": 1796611024.5845914,
+    "NASA": 1796611024.5845914,
+    "KO": 1796611024.5845914,
+    "INTC": 1796611024.5845914,
+    "AXP": 1796611024.5845914,
     "VRT": 1796609399.274653,
-    "DELL": 1796609317.159869,
-    "CEG": 1796609317.159869,
-    "TSLA": 1796609317.159869,
-    "HPE": 1796609317.159869,
+    "DELL": 1796611024.5845914,
+    "CEG": 1796611024.5845914,
+    "TSLA": 1796611024.5845914,
+    "HPE": 1796611024.5845914,
     "OKLO": 1796609399.274653,
     "FPS": 1796609399.274653,
     "MU": 1796609399.274653,
@@ -3491,7 +3491,7 @@
     "BTC-USD": 1796610653.7623334,
     "COIN": 1796610653.7623334,
     "LLY": 1796610653.7623334,
-    "ORCL": 1796609317.159869,
+    "ORCL": 1796611024.5845914,
     "MRNA": 1796610653.7623334,
     "MCD": 1796609399.274653,
     "NKE": 1796609399.274653,
