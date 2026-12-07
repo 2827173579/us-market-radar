@@ -2,7 +2,7 @@
   {
     "id": "DEF_FLIGHT_2026-12-07",
     "date_et": "2026-12-07",
-    "time": "12-07 00:52",
+    "time": "12-07 00:53",
     "category": "defensive_flight",
     "cat_label": "🚨 防御起飞",
     "level": "danger",
@@ -17,22 +17,22 @@
   {
     "id": "TP_SKHYNIX_2026-12-07",
     "date_et": "2026-12-07",
-    "time": "12-07 00:52",
+    "time": "12-07 00:53",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
     "ticker": "SKHYNIX",
     "name": "SK海力士(币安)",
     "cat": "存储芯片",
-    "price": 935.04,
-    "pct_change": -2.12,
+    "price": 934.18,
+    "pct_change": -2.16,
     "title": "🟣 SKHYNIX (SK海力士(币安)) 极度超买，触发高位减仓指令",
-    "desc": "偏离 MA50 +1.1%，RSI 51.5，进入极端冲顶兑现区，建议分批减半锁定利润！"
+    "desc": "偏离 MA50 +1.0%，RSI 51.5，进入极端冲顶兑现区，建议分批减半锁定利润！"
   },
   {
     "id": "TP_VIXY_2026-12-07",
     "date_et": "2026-12-07",
-    "time": "12-07 00:52",
+    "time": "12-07 00:53",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
@@ -47,7 +47,7 @@
   {
     "id": "TP_SQQQ_2026-12-07",
     "date_et": "2026-12-07",
-    "time": "12-07 00:52",
+    "time": "12-07 00:53",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
@@ -62,7 +62,7 @@
   {
     "id": "TP_SOXS_2026-12-07",
     "date_et": "2026-12-07",
-    "time": "12-07 00:52",
+    "time": "12-07 00:53",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
@@ -77,7 +77,7 @@
   {
     "id": "WEATHER_暴雨空仓_2026-12-07",
     "date_et": "2026-12-07",
-    "time": "12-07 00:52",
+    "time": "12-07 00:53",
     "category": "macro_weather",
     "cat_label": "⛅ 宏观气象",
     "level": "info",
