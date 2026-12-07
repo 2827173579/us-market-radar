@@ -9018,7 +9018,7 @@
     },
     "2026-12-07:BLUE_BAND:XAUUSD:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796638091.589481
+      "ts": 1796655866.9356468
     },
     "JIN10_FLASH:20261207111255001800": {
       "device": "PC",
@@ -9590,7 +9590,7 @@
     },
     "2026-12-07:BLUE_BAND:QQQ:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796655096.8612022
+      "ts": 1796655811.479494
     },
     "2026-12-07:BLUE_BAND:TQQQ:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
@@ -9630,15 +9630,15 @@
     },
     "2026-12-07:BLUE_BAND:SQQQ:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796655050.3465059
+      "ts": 1796655829.1988041
     },
     "2026-12-07:BLUE_BAND:QQQ:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796655082.56516
+      "ts": 1796655857.5932744
     },
     "2026-12-07:BLUE_BAND:SQQQ:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796655097.97654
+      "ts": 1796655815.3644328
     },
     "2026-12-07:NKE:5M_ENTRY": {
       "device": "PC",
@@ -9654,7 +9654,7 @@
     },
     "2026-12-07:BLUE_BAND:SOXL:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796655174.2784097
+      "ts": 1796655827.6858277
     },
     "2026-12-07:BLUE_BAND:SOXS:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
@@ -9662,7 +9662,7 @@
     },
     "2026-12-07:BLUE_BAND:SOXL:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796655186.2339954
+      "ts": 1796655813.9053552
     },
     "2026-12-07:DIA:5M_ENTRY": {
       "device": "PC",
@@ -9678,11 +9678,11 @@
     },
     "2026-12-07:BLUE_BAND:SOXX:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796655201.039461
+      "ts": 1796655865.614386
     },
     "2026-12-07:BLUE_BAND:SOXX:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796655262.8711746
+      "ts": 1796655859.0717893
     },
     "2026-12-07:BLUE_BAND:SMH:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
@@ -9703,9 +9703,13 @@
     "2026-12-07:SPY/IGV:5M_ENTRY": {
       "device": "PC",
       "ts": 1796655790.71172
+    },
+    "KOL_CLOSE:2026-12-07:KOL_COIN_SHORT_2026-12-04_1:SL_HIT": {
+      "device": "PC",
+      "ts": 1796655861.2047977
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796655474.8916044,
-  "updated_at": "2026-12-07T15:03:10.711780+00:00"
+  "last_heartbeat_ts": 1796655805.328866,
+  "updated_at": "2026-12-07T15:04:26.935700+00:00"
 }
