@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796610568.491,
-  "updated_at_et": "12-06 21:29 ET",
-  "updated_at_kst": "11:29 KST",
+  "updated_at_ts": 1796610653.762,
+  "updated_at_et": "12-06 21:30 ET",
+  "updated_at_kst": "11:30 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1998,6 +1998,13 @@
     ],
     "SPCX": [
       {
+        "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+        "url": "https://stocktwits.com/news-articles/markets/equity/ant-spcx-nvda-gme-dash-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5WRaER9t9?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 21:01 ET",
+        "pub_ts": 1796608918.0
+      },
+      {
         "title": "Elon Musk Calls SpaceX’s GPU Rental Offers ‘Eye-Wateringly High’ — Here’s What CRWV And NBIS Are Charging",
         "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-spacex-gpu-rental-offers-eye-wateringly-high-what-crwv-nbis-charging/cN5WbRqR9tB?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2024,13 +2031,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 16:28 ET",
         "pub_ts": 1796592480.0
-      },
-      {
-        "title": "SpaceX Stock: The 1 Thing Keeping Me From Buying",
-        "url": "https://www.fool.com/investing/2026/12/06/spacex-stock-the-1-thing-keeping-me-from-buying/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 16:01 ET",
-        "pub_ts": 1796590860.0
       }
     ],
     "RKLB": [
@@ -2812,11 +2812,18 @@
     ],
     "BTC-USD": [
       {
-        "title": "Dow Jones Futures Fall With Nvidia In Focus. 23-Hour Trading About To Start.",
-        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-with.html?.tsrc=rss",
+        "title": "Dow Jones Futures Fall As 23-Hour Stock Market Trading Begins; Nvidia In Focus",
+        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-06 20:56 ET",
-        "pub_ts": 1796608561.0
+        "time": "12-06 21:19 ET",
+        "pub_ts": 1796609963.0
+      },
+      {
+        "title": "Bitcoin Breaks Below Cathie Wood's Bottom Call: Is a $20,000 Low Next?",
+        "url": "https://beincrypto.com/bitcoin-breaks-cathie-wood-bottom-call/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 20:30 ET",
+        "pub_ts": 1796607000.0
       },
       {
         "title": "VARA Kept Its IREN Bet. Can the Bitcoin Miner’s AI Cloud Pivot Pay Off?",
@@ -2838,13 +2845,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 17:57 ET",
         "pub_ts": 1796597865.0
-      },
-      {
-        "title": "Why Michael Saylor Won't Back a Bitcoin Freeze for Satoshi's Coins",
-        "url": "https://beincrypto.com/why-saylor-wont-back-bitcoin-freeze/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 17:00 ET",
-        "pub_ts": 1796594400.0
       }
     ],
     "COIN": [
@@ -3422,14 +3422,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796609075.1837323,
-    "IWM": 1796609075.1837323,
-    "SOXX": 1796609075.1837323,
-    "SPY": 1796609075.1837323,
+    "DIA": 1796610653.7623334,
+    "IWM": 1796610653.7623334,
+    "SOXX": 1796610653.7623334,
+    "SPY": 1796610653.7623334,
     "QQQ": 1796609317.159869,
-    "KORU": 1796609075.1837323,
-    "SOXL": 1796609075.1837323,
-    "SMH": 1796609075.1837323,
+    "KORU": 1796610653.7623334,
+    "SOXL": 1796610653.7623334,
+    "SMH": 1796610653.7623334,
     "KSTR": 1796609317.159869,
     "TLT": 1796609317.159869,
     "SQQQ": 1796609317.159869,
@@ -3464,9 +3464,9 @@
     "AAOI": 1796609811.957218,
     "LITE": 1796609811.957218,
     "GLW": 1796609811.957218,
-    "ASTS": 1796609075.1837323,
+    "ASTS": 1796610653.7623334,
     "FN": 1796609811.957218,
-    "SPCX": 1796609075.1837323,
+    "SPCX": 1796610653.7623334,
     "RKLB": 1796609317.159869,
     "FLY": 1796609317.159869,
     "LUNR": 1796609317.159869,
@@ -3487,12 +3487,12 @@
     "STX": 1796609894.3665912,
     "MSTR": 1796609894.3665912,
     "SNDK": 1796609894.3665912,
-    "CRWD": 1796609075.1837323,
-    "BTC-USD": 1796609075.1837323,
-    "COIN": 1796609075.1837323,
-    "LLY": 1796609075.1837323,
+    "CRWD": 1796610653.7623334,
+    "BTC-USD": 1796610653.7623334,
+    "COIN": 1796610653.7623334,
+    "LLY": 1796610653.7623334,
     "ORCL": 1796609317.159869,
-    "MRNA": 1796609075.1837323,
+    "MRNA": 1796610653.7623334,
     "MCD": 1796609399.274653,
     "NKE": 1796609399.274653,
     "V": 1796609399.274653,
@@ -3503,7 +3503,7 @@
     "CAT": 1796609811.957218,
     "ANT": 1796609811.957218,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796609075.1837323,
+    "TQQQ": 1796610653.7623334,
     "SKHYNIX": 1796609399.274653,
     "SAMSUNG": 1796609399.274653
   },
