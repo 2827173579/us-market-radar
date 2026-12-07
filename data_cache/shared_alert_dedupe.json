@@ -9762,7 +9762,7 @@
     },
     "2026-12-07:SR_ANCHOR:SMH:PML:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
-      "ts": 1796662716.5600944
+      "ts": 1796668043.52221
     },
     "2026-12-07:SR_ANCHOR:SPY:S1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -9835,9 +9835,13 @@
     "2026-12-07:XAUUSD/META:5M_ENTRY": {
       "device": "PC",
       "ts": 1796667904.055491
+    },
+    "KOL_CLOSE:2026-12-07:KOL_AMAT_SHORT_2026-12-07_1:SL_HIT": {
+      "device": "PC",
+      "ts": 1796668041.5364988
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796667916.5599046,
-  "updated_at": "2026-12-07T18:25:16.559966+00:00"
+  "last_heartbeat_ts": 1796667992.8213491,
+  "updated_at": "2026-12-07T18:27:23.522266+00:00"
 }
