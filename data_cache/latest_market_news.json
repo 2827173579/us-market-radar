@@ -1,9 +1,24 @@
 {
-  "updated_at_ts": 1796652904.962,
-  "updated_at_et": "12-07 09:15 ET",
-  "updated_at_kst": "23:15 KST",
+  "updated_at_ts": 1796653189.474,
+  "updated_at_et": "12-07 09:19 ET",
+  "updated_at_kst": "23:19 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261207221435164800",
+      "title": "黄金“恐惧因子”由负转正：投资者开始押注美联储加息犯错？",
+      "summary": "12月加息25个基点已被市场充分消化。黄金定价模型中的“恐惧因子”已经由负转正。这一变化可能意味着，黄金正在提前交易美联储加息后的政策逆转。点击查看...",
+      "keywords": [
+        "美联储",
+        "加息",
+        "黄金"
+      ],
+      "pub_ts": 1796652875.0,
+      "time_et": "12-07 09:14 ET",
+      "time_bj": "22:14 BJ",
+      "time_kst": "23:14 KST",
+      "time_display": "09:14 ET / 22:14 BJ"
+    },
     {
       "id": "20261207215234699800",
       "title": "美股三大股指期货延续跌势，纳斯达克100指数期货跌幅达1.3%，标普500指数期货下跌0…",
@@ -345,20 +360,6 @@
       "time_bj": "16:35 BJ",
       "time_kst": "17:35 KST",
       "time_display": "03:35 ET / 16:35 BJ"
-    },
-    {
-      "id": "20261207163350600800",
-      "title": "【香港交易所拟推人民币黄金期货，由上海黄金交易所提供实物交割支持】 12月7日讯，香港交…",
-      "summary": "【香港交易所拟推人民币黄金期货，由上海黄金交易所提供实物交割支持】 12月7日讯，香港交易及结算所有限公司今天宣布，计划与上海黄金交易所合作推出以人民币计价、实物交割的黄金期货合约。新合约拟于2027年下半年推出，待监管批准。合约标的是纯度不低于99.99%的1公斤金锭。该合约计划在香港交易所旗下的香港期货交易所（香港期交所）交易，支持收市后交易及假期交易。实物交割将通过上海黄金交易所的黄金账户系统及其国际板的指定金库进行。香港交易所市场主管余学勤表示，这项合作也将进一步支持香港建设国际黄金交易中心及离岸人民币业务枢纽，推动人民币国际化进程。新产品将进一步丰富市场上的人民币计价投资及风险管理工具，服务对象包括贵金属银行、精炼厂和其他现货黄金产业参与者，以及有意投资人民币资产和黄金的资产管理公司和自营交易机构。",
-      "keywords": [
-        "现货黄金",
-        "黄金"
-      ],
-      "pub_ts": 1796632430.0,
-      "time_et": "12-07 03:33 ET",
-      "time_bj": "16:33 BJ",
-      "time_kst": "17:33 KST",
-      "time_display": "03:33 ET / 16:33 BJ"
     }
   ],
   "ticker_news": {
@@ -1030,6 +1031,20 @@
     ],
     "AVGO": [
       {
+        "title": "NinjaTrader Launches Single Stock Perpetual Futures",
+        "url": "https://finance.yahoo.com/markets/options/articles/ninjatrader-launches-single-stock-perpetual-140000087.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 09:00 ET",
+        "pub_ts": 1796652000.0
+      },
+      {
+        "title": "Broadcom Reports Into an AI Chip Selloff. What Investors Should Watch",
+        "url": "https://247wallst.com/investing/2026/12/07/broadcom-reports-into-an-ai-chip-selloff-what-investors-should-watch/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 08:47 ET",
+        "pub_ts": 1796651248.0
+      },
+      {
         "title": "What Is Driving Broadcom Stock?",
         "url": "https://www.trefis.com/stock/avgo/articles/631846/what-is-driving-broadcom-stock/2026-12-07?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1049,20 +1064,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 07:19 ET",
         "pub_ts": 1796645989.0
-      },
-      {
-        "title": "Fed Decision, Broadcom Earnings, Bitcoin's Losing Streak: 3 Charts To Watch This Week",
-        "url": "https://stocktwits.com/news-articles/markets/equity/fed-decision-broadcom-earnings-bitcoin-s-losing-streak-3-charts-to-watch-this-week/cN5WL6kR9M7?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 06:51 ET",
-        "pub_ts": 1796644263.0
-      },
-      {
-        "title": "Opinion: 16x Earnings Would Put Broadcom Stock Back at $482. Its 5-Year Average Is 24x",
-        "url": "https://www.tikr.com/blog/opinion-16x-earnings-would-put-broadcom-stock-back-at-482-its-5-year-average-is-24x?ref=yahoofinance&tlnk=yf-261207-phr3f7pp&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 06:50 ET",
-        "pub_ts": 1796644221.0
       }
     ],
     "AMAT": [
@@ -1141,11 +1142,32 @@
     ],
     "MSFT": [
       {
-        "title": "Microsoft stock is getting crushed. OpenAI's slowdown may be to blame",
-        "url": "https://finance.yahoo.com/markets/article/microsoft-stock-is-getting-crushed-openais-slowdown-may-be-to-blame-105251901.html?.tsrc=rss",
+        "title": "After Two Weeks of Outages and Breaches, CISOs Name the 100 Peers They Trust Most",
+        "url": "https://finance.yahoo.com/technology/ai/articles/two-weeks-outages-breaches-cisos-140600749.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 05:52 ET",
-        "pub_ts": 1796640771.0
+        "time": "12-07 09:06 ET",
+        "pub_ts": 1796652360.0
+      },
+      {
+        "title": "Jump Surpasses 55,000 Financial Professionals as Firms Seek AI That Fits Their Workflows and Meets Security and Compliance Requirements",
+        "url": "https://finance.yahoo.com/technology/ai/articles/jump-surpasses-55-000-financial-140000037.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 09:00 ET",
+        "pub_ts": 1796652000.0
+      },
+      {
+        "title": "NinjaTrader Launches Single Stock Perpetual Futures",
+        "url": "https://finance.yahoo.com/markets/options/articles/ninjatrader-launches-single-stock-perpetual-140000087.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 09:00 ET",
+        "pub_ts": 1796652000.0
+      },
+      {
+        "title": "Here is What to Know Beyond Why Microsoft Corporation (MSFT) is a Trending Stock",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-microsoft-corporation-130004690.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 08:00 ET",
+        "pub_ts": 1796648404.0
       },
       {
         "title": "Microsoft Stock Just Had Its Worst Week Since 2020 as Nadella Posts AI Essay",
@@ -1153,30 +1175,30 @@
         "source": "Yahoo Finance",
         "time": "12-07 07:22 ET",
         "pub_ts": 1796646160.0
-      },
-      {
-        "title": "CoreWeave, Nebius Stocks Slip as Neocloud Forecast Loses $515 Billion",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-nebius-stocks-slip-neocloud-121139078.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 07:11 ET",
-        "pub_ts": 1796645499.0
-      },
-      {
-        "title": "Stock Futures Mixed As Investors Brace For Fed Decision — MSFT, NVDA, ORCL, SOFI In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-as-investors-brace-for-fed-decision-msft-nvda-orcl-sofi-in-focus/cN5WWWKR9MP?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 05:51 ET",
-        "pub_ts": 1796640677.0
-      },
-      {
-        "title": "Satya Nadella Says the Question Is Now “How Much Intelligence the Task Is Worth.” That’s Microsoft’s Hedge on OpenAI",
-        "url": "https://www.tikr.com/blog/satya-nadella-says-the-question-is-now-how-much-intelligence-the-task-is-worth-thats-microsofts-hedge-on-openai?ref=yahoofinance&tlnk=yf-261207-95jxx8qh&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 04:50 ET",
-        "pub_ts": 1796637022.0
       }
     ],
     "GOOGL": [
+      {
+        "title": "The 2 paths to getting equal priced, accessible AI models",
+        "url": "https://finance.yahoo.com/video/the-2-paths-to-getting-equal-priced-accessible-ai-models-141558803.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 09:15 ET",
+        "pub_ts": 1796652958.0
+      },
+      {
+        "title": "Goodix Next-Gen Security Chip Eases the Smart-Device Transition to PQC",
+        "url": "https://finance.yahoo.com/technology/ai/articles/goodix-next-gen-security-chip-140600035.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 09:06 ET",
+        "pub_ts": 1796652360.0
+      },
+      {
+        "title": "NinjaTrader Launches Single Stock Perpetual Futures",
+        "url": "https://finance.yahoo.com/markets/options/articles/ninjatrader-launches-single-stock-perpetual-140000087.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 09:00 ET",
+        "pub_ts": 1796652000.0
+      },
       {
         "title": "Prediction: 2028 Could Be a Huge Year for This Magnificent 7 Stock",
         "url": "https://247wallst.com/investing/2026/12/07/prediction-2028-could-be-a-huge-year-for-this-magnificent-7-stock/?.tsrc=rss",
@@ -1190,27 +1212,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 08:28 ET",
         "pub_ts": 1796650082.0
-      },
-      {
-        "title": "What Is Driving Broadcom Stock?",
-        "url": "https://www.trefis.com/stock/avgo/articles/631846/what-is-driving-broadcom-stock/2026-12-07?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 08:00 ET",
-        "pub_ts": 1796648449.0
-      },
-      {
-        "title": "UiPath Brings Enterprise Agentic AI Across All Self-Hosted Deployment Options with Automation Suite 2.2610",
-        "url": "https://finance.yahoo.com/technology/ai/articles/uipath-brings-enterprise-agentic-ai-130000729.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 08:00 ET",
-        "pub_ts": 1796648400.0
-      },
-      {
-        "title": "23/5 trading's first night: Nvidia's overnight traders won back nearly $80 billion",
-        "url": "https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 07:54 ET",
-        "pub_ts": 1796648088.0
       }
     ],
     "ASML": [
@@ -1333,6 +1334,13 @@
         "pub_ts": 1796641200.0
       },
       {
+        "title": "NinjaTrader Launches Single Stock Perpetual Futures",
+        "url": "https://finance.yahoo.com/markets/options/articles/ninjatrader-launches-single-stock-perpetual-140000087.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 09:00 ET",
+        "pub_ts": 1796652000.0
+      },
+      {
         "title": "Update: US Department of State Reportedly Concerned Over UK Government Proposal to Extend BBC Licensing Fee to Streaming Platforms",
         "url": "https://finance.yahoo.com/media-advertising/articles/us-department-state-reportedly-concerned-104701324.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1345,16 +1353,23 @@
         "source": "Yahoo Finance",
         "time": "12-07 02:20 ET",
         "pub_ts": 1796628000.0
-      },
-      {
-        "title": "Apple vs. ASML: Which Stock Is a Better Buy for 2027?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/06/apple-vs-asml-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 14:18 ET",
-        "pub_ts": 1796584699.0
       }
     ],
     "AMZN": [
+      {
+        "title": "Neo Launches on AWS Marketplace, Adds Visibility Into AI Agents Built on Amazon Bedrock",
+        "url": "https://finance.yahoo.com/technology/ai/articles/neo-launches-aws-marketplace-adds-140000217.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 09:00 ET",
+        "pub_ts": 1796652000.0
+      },
+      {
+        "title": "NinjaTrader Launches Single Stock Perpetual Futures",
+        "url": "https://finance.yahoo.com/markets/options/articles/ninjatrader-launches-single-stock-perpetual-140000087.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 09:00 ET",
+        "pub_ts": 1796652000.0
+      },
       {
         "title": "Prediction: 2028 Could Be a Huge Year for This Magnificent 7 Stock",
         "url": "https://247wallst.com/investing/2026/12/07/prediction-2028-could-be-a-huge-year-for-this-magnificent-7-stock/?.tsrc=rss",
@@ -1370,28 +1385,21 @@
         "pub_ts": 1796650141.0
       },
       {
-        "title": "Amazon makes a bold bet on Jeff Bezos' $140 billion space venture",
-        "url": "https://finance.yahoo.com/technology/articles/amazon-makes-bold-bet-jeff-121034901.html?.tsrc=rss",
+        "title": "Amazon.com, Inc. (AMZN) is Attracting Investor Attention: Here is What You Should Know",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-inc-amzn-attracting-130004011.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 07:10 ET",
-        "pub_ts": 1796645434.0
-      },
-      {
-        "title": "Can Amazon Still Afford Its Spending Bill?",
-        "url": "https://www.trefis.com/stock/amzn/articles/631816/can-amazon-still-afford-its-spending-bill/2026-12-07?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 06:50 ET",
-        "pub_ts": 1796644218.0
-      },
-      {
-        "title": "TD Cowen Names AMZN Stock Its Top 2027 Mega-Cap Internet Pick — Here’s What The Analyst Expects",
-        "url": "https://stocktwits.com/news-articles/markets/equity/td-cowen-names-amzn-stock-its-top-2027-mega-cap-internet-pick-here-s-what-the-analyst-expects/cN5WLtSR9Me?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 06:43 ET",
-        "pub_ts": 1796643837.0
+        "time": "12-07 08:00 ET",
+        "pub_ts": 1796648404.0
       }
     ],
     "PLTR": [
+      {
+        "title": "NinjaTrader Launches Single Stock Perpetual Futures",
+        "url": "https://finance.yahoo.com/markets/options/articles/ninjatrader-launches-single-stock-perpetual-140000087.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 09:00 ET",
+        "pub_ts": 1796652000.0
+      },
       {
         "title": "Palantir vs. IBM: Here's the AI Software Stock I Think Is Better Set Up for 2027",
         "url": "https://www.fool.com/investing/2026/12/07/palantir-vs-ibm-here-s-the-ai-software-stock-i-think-is-better-set-up-for-2027/?.tsrc=rss",
@@ -1419,16 +1427,23 @@
         "source": "Yahoo Finance",
         "time": "12-05 00:12 ET",
         "pub_ts": 1796447540.0
-      },
-      {
-        "title": "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks — But Loads Up On This Biotech Company Working On CRISPR Tech",
-        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-sells-pltr-amzn-shop-net-buys-beam/cN5JpPIR9sY?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 22:59 ET",
-        "pub_ts": 1796443152.0
       }
     ],
     "CRWV": [
+      {
+        "title": "CoreWeave Turns to Equity Investors for $3 Billion as Credit Tightens",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-turns-equity-investors-3-140437542.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 09:04 ET",
+        "pub_ts": 1796652277.0
+      },
+      {
+        "title": "CoreWeave Shares Fall More Than 10% in Premarket Trading Following Mixed Shelf Registration Filing",
+        "url": "https://investorshub.advfn.com/market-news/article/41343/coreweave-shares-fall-more-than-10-in-premarket-trading-following-mixed-shelf-registration-filing?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 08:45 ET",
+        "pub_ts": 1796651118.0
+      },
       {
         "title": "CoreWeave Advances Financing Strategy to Fund Existing Backlog Through 2027",
         "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-advances-financing-strategy-fund-133900203.html?.tsrc=rss",
@@ -1449,20 +1464,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 07:11 ET",
         "pub_ts": 1796645499.0
-      },
-      {
-        "title": "Is CoreWeave Stock Riskier Than It Looks?",
-        "url": "https://www.trefis.com/stock/crwv/articles/631768/is-coreweave-stock-riskier-than-it-looks/2026-12-07?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 06:35 ET",
-        "pub_ts": 1796643328.0
-      },
-      {
-        "title": "Why CoreWeave Stock Falls Harder Than The Market",
-        "url": "https://www.trefis.com/stock/crwv/articles/631754/why-coreweave-stock-falls-harder-than-the-market/2026-12-07?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 06:02 ET",
-        "pub_ts": 1796641364.0
       }
     ],
     "NBIS": [
@@ -1504,6 +1505,13 @@
     ],
     "NOW": [
       {
+        "title": "BayOne Solutions moves to Flow by ServiceNow to replace its service desk in less than a day",
+        "url": "https://finance.yahoo.com/technology/articles/bayone-solutions-moves-flow-servicenow-140000625.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 09:00 ET",
+        "pub_ts": 1796652000.0
+      },
+      {
         "title": "ServiceNow Down 49%: What Would Its CEO Say?",
         "url": "https://www.trefis.com/stock/now/articles/631815/servicenow-down-49-what-would-its-ceo-say/2026-12-07?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1530,13 +1538,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 21:14 ET",
         "pub_ts": 1796350472.0
-      },
-      {
-        "title": "ServiceNow (NOW) Stock Dips While Market Gains: Key Facts",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/servicenow-now-stock-dips-while-214503970.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 16:45 ET",
-        "pub_ts": 1796334303.0
       }
     ],
     "BE": [
@@ -2466,6 +2467,13 @@
     ],
     "OKLO": [
       {
+        "title": "Oklo Signs Multi-Million-Dollar Deals With Zeno Power – A Look At The Key Highlights",
+        "url": "https://stocktwits.com/news-articles/markets/equity/oklo-signs-multi-million-dollar-deals-with-zeno-power-a-look-at-the-key-highlights/cN5WkKjR9ML?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 09:00 ET",
+        "pub_ts": 1796652026.0
+      },
+      {
         "title": "Oklo (OKLO) Dropped, So What Is Driving Attention Now?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/oklo-oklo-dropped-driving-attention-120919394.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2492,13 +2500,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 06:58 ET",
         "pub_ts": 1796471907.0
-      },
-      {
-        "title": "Oklo Inc. (OKLO) Take a Nasty Hit as Traders Retreat",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/oklo-inc-oklo-nasty-hit-015323371.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 20:53 ET",
-        "pub_ts": 1796435603.0
       }
     ],
     "FPS": [
@@ -3427,20 +3428,20 @@
     "NVDA": 1796652560.162073,
     "TSM": 1796652560.162073,
     "AMD": 1796652560.162073,
-    "AVGO": 1796651574.8824513,
-    "AMAT": 1796651574.8824513,
-    "QCOM": 1796651574.8824513,
-    "MSFT": 1796651574.8824513,
-    "GOOGL": 1796651574.8824513,
-    "ASML": 1796651574.8824513,
+    "AVGO": 1796653189.474391,
+    "AMAT": 1796653189.474391,
+    "QCOM": 1796653189.474391,
+    "MSFT": 1796653189.474391,
+    "GOOGL": 1796653189.474391,
+    "ASML": 1796653189.474391,
     "KOSPI": 1796652560.162073,
-    "META": 1796651574.8824513,
-    "AAPL": 1796651574.8824513,
-    "AMZN": 1796651574.8824513,
-    "PLTR": 1796651574.8824513,
-    "CRWV": 1796651574.8824513,
+    "META": 1796653189.474391,
+    "AAPL": 1796653189.474391,
+    "AMZN": 1796653189.474391,
+    "PLTR": 1796653189.474391,
+    "CRWV": 1796653189.474391,
     "NBIS": 1796651912.760576,
-    "NOW": 1796651574.8824513,
+    "NOW": 1796653189.474391,
     "BE": 1796651912.760576,
     "APLD": 1796651912.760576,
     "VST": 1796651912.760576,
@@ -3461,12 +3462,12 @@
     "KO": 1796652560.162073,
     "INTC": 1796652560.162073,
     "AXP": 1796652560.162073,
-    "VRT": 1796651574.8824513,
+    "VRT": 1796653189.474391,
     "DELL": 1796652560.162073,
     "CEG": 1796652560.162073,
     "TSLA": 1796652560.162073,
     "HPE": 1796652560.162073,
-    "OKLO": 1796651574.8824513,
+    "OKLO": 1796653189.474391,
     "FPS": 1796651912.760576,
     "MU": 1796651912.760576,
     "SKHY": 1796651912.760576,
@@ -3511,7 +3512,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (08:52 ET / 21:52 BJ) [纳斯达克] [标普] [美股]：美股三大股指期货延续跌势，纳斯达克100指数期货跌幅达1.3%，标普500指数期货下跌0.5%。",
+    "detail": "⚡ 最新核心快讯 (09:14 ET / 22:14 BJ) [美联储] [加息] [黄金]：12月加息25个基点已被市场充分消化。黄金定价模型中的“恐惧因子”已经由负转正。这一变化可能意味着，黄金正在提前交易美联储加息后的政策逆转。点击查看...",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
