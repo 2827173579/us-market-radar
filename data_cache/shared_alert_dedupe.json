@@ -8978,7 +8978,7 @@
     },
     "2026-12-07:BLUE_BAND:XAUUSD:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796614759.4755206
+      "ts": 1796620259.0263557
     },
     "JIN10_FLASH:20261207101848156800": {
       "device": "PC",
@@ -8986,19 +8986,19 @@
     },
     "2026-12-07:BLUE_BAND:KOSPI:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796619305.4966707
+      "ts": 1796620227.6270492
     },
     "2026-12-07:BLUE_BAND:KOSPI:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796616616.8089807
+      "ts": 1796620211.6947076
     },
     "2026-12-07:BLUE_BAND:SKHYNIX:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796613932.1632354
+      "ts": 1796620212.6076858
     },
     "2026-12-07:BLUE_BAND:SKHYNIX:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796613988.892585
+      "ts": 1796620241.2962315
     },
     "JIN10_FLASH:20261207110128180800": {
       "device": "PC",
@@ -9078,6 +9078,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796620110.8641772,
-  "updated_at": "2026-12-07T05:08:30.864234+00:00"
+  "last_heartbeat_ts": 1796620204.705021,
+  "updated_at": "2026-12-07T05:10:59.026413+00:00"
 }
