@@ -1,9 +1,35 @@
 {
-  "updated_at_ts": 1796649173.493,
-  "updated_at_et": "12-07 08:12 ET",
-  "updated_at_kst": "22:12 KST",
+  "updated_at_ts": 1796649445.491,
+  "updated_at_et": "12-07 08:17 ET",
+  "updated_at_kst": "22:17 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261207211530182800",
+      "title": "特斯拉与SpaceX终止合并谈判，估值分歧未能弥合",
+      "summary": "特斯拉与SpaceX未能就包括估值在内的条款达成一致，合并谈判终止。消息公布后，特斯拉盘前跌约10%，SpaceX涨逾1%。点击查看…",
+      "keywords": [
+        "特斯拉"
+      ],
+      "pub_ts": 1796649330.0,
+      "time_et": "12-07 08:15 ET",
+      "time_bj": "21:15 BJ",
+      "time_kst": "22:15 KST",
+      "time_display": "08:15 ET / 21:15 BJ"
+    },
+    {
+      "id": "20261207211259113800",
+      "title": "涉及1.33亿美元！老牌房企子公司遭银行提出清盘呈请 | 盘后公告精选",
+      "summary": "老牌房企子公司遭银行提出清盘呈请！一大光伏企业即将停牌“戴帽”；翻倍牛股签下AI大单……今日盘后有哪些值得关注的公告？",
+      "keywords": [
+        "AI"
+      ],
+      "pub_ts": 1796649179.0,
+      "time_et": "12-07 08:12 ET",
+      "time_bj": "21:12 BJ",
+      "time_kst": "22:12 KST",
+      "time_display": "08:12 ET / 21:12 BJ"
+    },
     {
       "id": "20261207204817546800",
       "title": "“美联储传声筒”：沃什打破美联储30年铁律，但如今已然失控",
@@ -332,32 +358,6 @@
       "time_bj": "16:16 BJ",
       "time_kst": "17:16 KST",
       "time_display": "03:16 ET / 16:16 BJ"
-    },
-    {
-      "id": "20261207160850968800",
-      "title": "港股收盘，恒生指数收涨0.36%，恒生科技指数收涨0.95%；黄金、内房、港口运输、煤炭…",
-      "summary": "港股收盘，恒生指数收涨0.36%，恒生科技指数收涨0.95%；黄金、内房、港口运输、煤炭等板块涨幅居前；MINIMAX-W(00100.HK)涨超11%。",
-      "keywords": [
-        "黄金"
-      ],
-      "pub_ts": 1796630930.0,
-      "time_et": "12-07 03:08 ET",
-      "time_bj": "16:08 BJ",
-      "time_kst": "17:08 KST",
-      "time_display": "03:08 ET / 16:08 BJ"
-    },
-    {
-      "id": "20261207160306024800",
-      "title": "【中国央行连续第25个月增持黄金】 12月7日讯，中国央行：中国11月末黄金储备报789…",
-      "summary": "【中国央行连续第25个月增持黄金】 12月7日讯，中国央行：中国11月末黄金储备报7894万盎司（约2455.308吨），环比增加64万盎司（约19.91吨），10月末为7830万盎司。中国央行已连续第25个月增持黄金。",
-      "keywords": [
-        "黄金"
-      ],
-      "pub_ts": 1796630586.0,
-      "time_et": "12-07 03:03 ET",
-      "time_bj": "16:03 BJ",
-      "time_kst": "17:03 KST",
-      "time_display": "03:03 ET / 16:03 BJ"
     }
   ],
   "ticker_news": {
@@ -703,6 +703,20 @@
         "pub_ts": 1796387403.0
       },
       {
+        "title": "Trump Blames the Fed for a “Dead” Housing Market and Wants a “Giant” Rate Cut",
+        "url": "https://247wallst.com/investing/2026/12/07/trump-blames-the-fed-for-a-dead-housing-market-and-wants-a-giant-rate-cut/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 07:57 ET",
+        "pub_ts": 1796648264.0
+      },
+      {
+        "title": "Apollo’s Slok Says Inflation Has Peaked and a Fed Rate Hike Would Be a “Big Mistake”",
+        "url": "https://247wallst.com/investing/2026/12/07/apollos-slok-says-inflation-has-peaked-and-a-fed-rate-hike-would-be-a-big-mistake/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 07:38 ET",
+        "pub_ts": 1796647123.0
+      },
+      {
         "title": "Trump Says Fed Chair Kevin Warsh Called Him Days Before an Expected Rate Hike",
         "url": "https://247wallst.com/investing/2026/12/04/trump-says-fed-chair-kevin-warsh-called-him-days-before-an-expected-rate-hike/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -715,20 +729,6 @@
         "source": "Yahoo Finance",
         "time": "12-02 15:42 ET",
         "pub_ts": 1796244134.0
-      },
-      {
-        "title": "How a 67-Year-Old With $400,000 in VGLT Gave Up $117,400 in a Single Year",
-        "url": "https://247wallst.com/investing/etf/2026/12/01/how-a-67-year-old-with-400000-in-vglt-gave-up-117400-in-a-single-year/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 17:07 ET",
-        "pub_ts": 1796162828.0
-      },
-      {
-        "title": "Banks Just Pulled $65 Billion From the Fed’s Standing Repo Facility in 2 Days",
-        "url": "https://247wallst.com/investing/2026/12/01/banks-just-pulled-65-billion-from-the-feds-standing-repo-facility-in-2-days/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 15:17 ET",
-        "pub_ts": 1796156228.0
       }
     ],
     "SQQQ": [
@@ -770,6 +770,20 @@
     ],
     "GLD": [
       {
+        "title": "Your GLD Buy Hinges On Amount, Not Fed Day",
+        "url": "https://www.trefis.com/stock/gld/articles/631907/your-gld-buy-hinges-on-amount-not-fed-day/2026-12-07?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 07:43 ET",
+        "pub_ts": 1796647382.0
+      },
+      {
+        "title": "Holding Agnico Eagle Into The Fed? Mind Your Size",
+        "url": "https://www.trefis.com/stock/aem/articles/631894/holding-agnico-eagle-into-the-fed-mind-your-size/2026-12-07?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 07:38 ET",
+        "pub_ts": 1796647129.0
+      },
+      {
         "title": "Gold and Silver Have Beaten Stocks Over the Past 5 Years. Is It Time to Buy the Dip?",
         "url": "https://www.fool.com/investing/2026/12/06/gold-and-silver-have-beaten-stocks-over-the-past-5-years-is-it-time-to-buy-the-dip/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -789,20 +803,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 20:37 ET",
         "pub_ts": 1796348220.0
-      },
-      {
-        "title": "Gold Miners ETF Climbs 16% in Under Two Weeks as Precious Metals Rebound",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-miners-etf-climbs-16-132500230.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 08:25 ET",
-        "pub_ts": 1796304300.0
-      },
-      {
-        "title": "4 Reasons to Buy Gold ETFs Despite Fed Rate Hike Worries",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/4-reasons-buy-gold-etfs-120000662.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-01 07:00 ET",
-        "pub_ts": 1796126400.0
       }
     ],
     "IGV": [
@@ -918,42 +918,49 @@
     ],
     "NVDA": [
       {
-        "title": "These were the Nvidia dip buyers",
-        "url": "https://www.axios.com/2026/12/07/schwab-retail-investors-november#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
+        "title": "23/5 trading's first night: Nvidia's overnight traders won back nearly $80 billion",
+        "url": "https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 07:31 ET",
-        "pub_ts": 1796646665.0
+        "time": "12-07 07:54 ET",
+        "pub_ts": 1796648088.0
       },
       {
-        "title": "Nvidia Stock Is Historically Cheap, but It Has a Problem That Neither AI Nor Jensen Huang Can Easily Fix",
-        "url": "https://www.fool.com/investing/2026/12/07/nvidia-stock-is-historically-cheap-has-problem-that-neither-ai-nor-jensen-huang-can-easily-fix/?.tsrc=rss",
+        "title": "Premarket movers: Tesla drops; Nvidia, Anthropic slides",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 07:26 ET",
-        "pub_ts": 1796646362.0
+        "time": "12-07 08:04 ET",
+        "pub_ts": 1796648645.0
       },
       {
-        "title": "Nvidia faces fresh uncertainty as Justice Department expands scrutiny",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-faces-fresh-uncertainty-justice-121510994.html?.tsrc=rss",
+        "title": "Rayleus Brings Canadian-Owned AI Compute Online in Calgary as Ottawa Commits $1 Billion to Sovereign Computing",
+        "url": "https://finance.yahoo.com/technology/ai/articles/rayleus-brings-canadian-owned-ai-130000206.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 07:15 ET",
-        "pub_ts": 1796645710.0
+        "time": "12-07 08:00 ET",
+        "pub_ts": 1796648400.0
       },
       {
-        "title": "Futu Stock And Two Brokerages Gaining From Longer US Trading Hours",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/futu-stock-two-brokerages-gaining-120937123.html?.tsrc=rss",
+        "title": "Taiwan Works With the US to Probe AI Servers Bound for China. Who’s Exposed",
+        "url": "https://247wallst.com/investing/2026/12/07/taiwan-works-with-the-us-to-probe-ai-servers-bound-for-china-whos-exposed/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 07:09 ET",
-        "pub_ts": 1796645377.0
+        "time": "12-07 07:48 ET",
+        "pub_ts": 1796647738.0
       },
       {
-        "title": "Nvidia’s 75% Margins Are “Not Going to Last in Perpetuity,” Warns Guy Adami. Here’s What the Stock Prices In",
-        "url": "https://www.tikr.com/blog/nvidias-75-margins-are-not-going-to-last-in-perpetuity-warns-guy-adami-heres-what-the-stock-prices-in?ref=yahoofinance&tlnk=yf-261207-wgc8qxrp&.tsrc=rss",
+        "title": "How Much Would Nvidia Need to Rise for You to Recover a 40% Loss?",
+        "url": "https://247wallst.com/investing/2026/12/07/how-much-would-nvidia-need-to-rise-for-you-to-recover-a-40-loss/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 07:05 ET",
-        "pub_ts": 1796645121.0
+        "time": "12-07 07:47 ET",
+        "pub_ts": 1796647635.0
       }
     ],
     "TSM": [
+      {
+        "title": "23/5 trading's first night: Nvidia's overnight traders won back nearly $80 billion",
+        "url": "https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 07:54 ET",
+        "pub_ts": 1796648088.0
+      },
       {
         "title": "TSMC Breaks Even at Just 25% Utilization and Has an “Enormous Advantage,” per SemiAnalysis. Time to Buy?",
         "url": "https://www.tikr.com/blog/tsmc-breaks-even-at-just-25-utilization-and-has-an-enormous-advantage-per-semianalysis-time-to-buy?ref=yahoofinance&tlnk=yf-261207-7wffjp3r&.tsrc=rss",
@@ -981,16 +988,16 @@
         "source": "Yahoo Finance",
         "time": "12-06 09:17 ET",
         "pub_ts": 1796566629.0
-      },
-      {
-        "title": "TSMC Fell 26% From Its High. Next Week’s November Sales Will Show if China Curbs Hurt",
-        "url": "https://www.tikr.com/blog/tsmc-fell-26-from-its-high-next-weeks-november-sales-will-show-if-china-curbs-hurt?ref=yahoofinance&tlnk=yf-261206-h24cm35v&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 16:32 ET",
-        "pub_ts": 1796506368.0
       }
     ],
     "AMD": [
+      {
+        "title": "What Sent AMD Stock Lower On Friday?",
+        "url": "https://www.trefis.com/stock/amd/articles/631845/what-sent-amd-stock-lower-on-friday/2026-12-07?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 07:28 ET",
+        "pub_ts": 1796646501.0
+      },
       {
         "title": "Opinion: 16x Earnings Would Put Broadcom Stock Back at $482. Its 5-Year Average Is 24x",
         "url": "https://www.tikr.com/blog/opinion-16x-earnings-would-put-broadcom-stock-back-at-482-its-5-year-average-is-24x?ref=yahoofinance&tlnk=yf-261207-phr3f7pp&.tsrc=rss",
@@ -1018,13 +1025,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 22:26 ET",
         "pub_ts": 1796613962.0
-      },
-      {
-        "title": "$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329",
-        "url": "https://www.tikr.com/blog/1000-in-amd-10-years-ago-is-worth-52889-today-1000-in-the-sp-500-just-3329?ref=yahoofinance&tlnk=yf-261206-c3x2vcvm&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 19:50 ET",
-        "pub_ts": 1796604616.0
       }
     ],
     "AVGO": [
@@ -2345,11 +2345,11 @@
         "pub_ts": 1796434250.0
       },
       {
-        "title": "3 Reasons Growth Investors Will Love Dell Technologies (DELL)",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/3-reasons-growth-investors-love-164502003.html?.tsrc=rss",
+        "title": "Musk Says SpaceX’s “Average Rental Price per GPU” Is Rising. That’s the Number Behind Its AI Revenue",
+        "url": "https://www.tikr.com/blog/musk-says-spacexs-average-rental-price-per-gpu-is-rising-thats-the-number-behind-its-ai-revenue?ref=yahoofinance&tlnk=yf-261207-m7prmc52&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 11:45 ET",
-        "pub_ts": 1796402702.0
+        "time": "12-07 03:49 ET",
+        "pub_ts": 1796633375.0
       }
     ],
     "CEG": [
@@ -2398,6 +2398,13 @@
         "pub_ts": 1796645524.0
       },
       {
+        "title": "Premarket movers: Tesla drops; Nvidia, Anthropic slides",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 08:04 ET",
+        "pub_ts": 1796648645.0
+      },
+      {
         "title": "Tesla, SpaceX Call Off Negotiations For Elon Musk's Mega Merger",
         "url": "https://finance.yahoo.com/m/0bb3bc3d-2203-3f1f-bdad-6b63484bcd0f/tesla%2C-spacex-call-off.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2405,25 +2412,18 @@
         "pub_ts": 1796647375.0
       },
       {
-        "title": "Musk’s plans for SpaceX and Tesla mega-merger collapse",
-        "url": "https://uk.finance.yahoo.com/news/musk-plans-spacex-tesla-mega-122716887.html?.tsrc=rss",
+        "title": "Tesla tumbles as Musk’s SpaceX merger plan falls apart",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tumbles-musk-spacex-merger-124132201.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 07:27 ET",
-        "pub_ts": 1796646436.0
+        "time": "12-07 07:41 ET",
+        "pub_ts": 1796647292.0
       },
       {
-        "title": "Tesla, SpaceX call off merger discussions, regulatory filing says",
-        "url": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/?.tsrc=rss",
+        "title": "Tesla and SpaceX call off merger talks after failing to agree a price",
+        "url": "https://www.proactiveinvestors.com/companies/news/1103060/tesla-and-spacex-call-off-merger-talks-after-failing-to-agree-a-price-1103060.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 07:26 ET",
-        "pub_ts": 1796646393.0
-      },
-      {
-        "title": "TSLA Stock Falls, SPCX Shares Rise After Elon Musk’s Companies Scrap Merger Plans Over Valuation",
-        "url": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-falls-spcx-shares-rise-after-elon-musk-companies-scrap-merger-plans-over-valuation/cN5W0y8R9MJ?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 07:26 ET",
-        "pub_ts": 1796646373.0
+        "time": "12-07 07:38 ET",
+        "pub_ts": 1796647080.0
       }
     ],
     "HPE": [
@@ -2909,6 +2909,13 @@
     ],
     "ORCL": [
       {
+        "title": "Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-sets-date-second-quarter-130000818.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 08:00 ET",
+        "pub_ts": 1796648400.0
+      },
+      {
         "title": "Is Oracle Borrowing Too Much To Build AI?",
         "url": "https://www.trefis.com/stock/orcl/articles/631759/is-oracle-borrowing-too-much-to-build-ai/2026-12-07?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2935,13 +2942,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 04:28 ET",
         "pub_ts": 1796635698.0
-      },
-      {
-        "title": "ORCL Dips To Over 3-Year Low: Debt Fears Rise Ahead Of Q2 Results As OpenAI Growth Concerns Rattle Investors",
-        "url": "https://stocktwits.com/news-articles/markets/equity/orcl-dips-to-over-3-year-low-debt-fears-rise-ahead-of-q2-results-as-open-ai-growth-concerns-rattle-investors/cN5WRvSR9ta?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 21:23 ET",
-        "pub_ts": 1796610229.0
       }
     ],
     "MRNA": [
@@ -3412,27 +3412,27 @@
     "IWM": 1796648929.0749395,
     "SOXX": 1796648929.0749395,
     "SPY": 1796648929.0749395,
-    "QQQ": 1796647698.3842275,
+    "QQQ": 1796649445.4908907,
     "KORU": 1796648929.0749395,
     "SOXL": 1796648929.0749395,
     "SMH": 1796648929.0749395,
-    "KSTR": 1796647698.3842275,
-    "TLT": 1796647698.3842275,
-    "SQQQ": 1796647698.3842275,
-    "GLD": 1796647698.3842275,
-    "IGV": 1796647698.3842275,
-    "SOXS": 1796647698.3842275,
-    "VIXY": 1796647698.3842275,
-    "NVDA": 1796647698.3842275,
-    "TSM": 1796647698.3842275,
-    "AMD": 1796647698.3842275,
+    "KSTR": 1796649445.4908907,
+    "TLT": 1796649445.4908907,
+    "SQQQ": 1796649445.4908907,
+    "GLD": 1796649445.4908907,
+    "IGV": 1796649445.4908907,
+    "SOXS": 1796649445.4908907,
+    "VIXY": 1796649445.4908907,
+    "NVDA": 1796649445.4908907,
+    "TSM": 1796649445.4908907,
+    "AMD": 1796649445.4908907,
     "AVGO": 1796648458.7759573,
     "AMAT": 1796648458.7759573,
     "QCOM": 1796648458.7759573,
     "MSFT": 1796648458.7759573,
     "GOOGL": 1796648458.7759573,
     "ASML": 1796648458.7759573,
-    "KOSPI": 1796647698.3842275,
+    "KOSPI": 1796649445.4908907,
     "META": 1796648458.7759573,
     "AAPL": 1796648458.7759573,
     "AMZN": 1796648458.7759573,
@@ -3453,18 +3453,18 @@
     "ASTS": 1796648929.0749395,
     "FN": 1796648814.377462,
     "SPCX": 1796648929.0749395,
-    "RKLB": 1796647698.3842275,
-    "FLY": 1796647698.3842275,
-    "LUNR": 1796647698.3842275,
-    "NASA": 1796647698.3842275,
-    "KO": 1796647698.3842275,
-    "INTC": 1796647698.3842275,
-    "AXP": 1796647698.3842275,
+    "RKLB": 1796649445.4908907,
+    "FLY": 1796649445.4908907,
+    "LUNR": 1796649445.4908907,
+    "NASA": 1796649445.4908907,
+    "KO": 1796649445.4908907,
+    "INTC": 1796649445.4908907,
+    "AXP": 1796649445.4908907,
     "VRT": 1796648458.7759573,
-    "DELL": 1796647698.3842275,
-    "CEG": 1796647698.3842275,
-    "TSLA": 1796647698.3842275,
-    "HPE": 1796647698.3842275,
+    "DELL": 1796649445.4908907,
+    "CEG": 1796649445.4908907,
+    "TSLA": 1796649445.4908907,
+    "HPE": 1796649445.4908907,
     "OKLO": 1796648458.7759573,
     "FPS": 1796648814.377462,
     "MU": 1796648814.377462,
@@ -3477,7 +3477,7 @@
     "BTC-USD": 1796648929.0749395,
     "COIN": 1796648929.0749395,
     "LLY": 1796648929.0749395,
-    "ORCL": 1796647698.3842275,
+    "ORCL": 1796649445.4908907,
     "MRNA": 1796648929.0749395,
     "MCD": 1796648814.377462,
     "NKE": 1796648814.377462,
@@ -3510,7 +3510,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (07:48 ET / 20:48 BJ) [美联储]：据报道，由于沃什习惯保持沉默，闭门会上甚至脱稿发挥，焦虑的同僚们干脆把内部博弈搬上了公开舞台。昔日独揽大权的美联储主席，正面临三十年来最剧烈的旁落危机。点击查看",
+    "detail": "⚡ 最新核心快讯 (08:15 ET / 21:15 BJ) [特斯拉]：特斯拉与SpaceX未能就包括估值在内的条款达成一致，合并谈判终止。消息公布后，特斯拉盘前跌约10%，SpaceX涨逾1%。点击查看…",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
