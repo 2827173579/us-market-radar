@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796621534.261,
-  "updated_at_et": "12-07 00:32 ET",
-  "updated_at_kst": "14:32 KST",
+  "updated_at_ts": 1796621759.061,
+  "updated_at_et": "12-07 00:35 ET",
+  "updated_at_kst": "14:35 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1989,6 +1989,13 @@
     ],
     "SPCX": [
       {
+        "title": "Elon Musk Just Put a One-Week Clock on His SpaceX Giveaway: 'Be Sure to Claim Your Child's Account'",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-just-put-one-040536566.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 23:05 ET",
+        "pub_ts": 1796616336.0
+      },
+      {
         "title": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Rise, Nvidia Stock Slips",
         "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-nyse-shift-23-hour-025352212.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2015,13 +2022,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 18:58 ET",
         "pub_ts": 1796601482.0
-      },
-      {
-        "title": "This Recent IPO Could Soar By 198%, According to Wall Street (Hint: It’s Not SpaceX or Anthropic)",
-        "url": "https://www.fool.com/investing/2026/12/06/this-recent-ipo-could-soar-by-198-according-to-wall-street-hint-it-s-not-spacex-or-anthropic/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 18:05 ET",
-        "pub_ts": 1796598302.0
       }
     ],
     "RKLB": [
@@ -2810,13 +2810,6 @@
         "pub_ts": 1796617680.0
       },
       {
-        "title": "Dow Jones Futures Fall As 23-Hour Stock Trading Begins; Nvidia In Focus",
-        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 23:09 ET",
-        "pub_ts": 1796616557.0
-      },
-      {
         "title": "Harvard Dropped the AI Bomb in November, and Bitcoin Just Paid the Price",
         "url": "https://beincrypto.com/harvard-ai-payment-gap-warning-bitcoin-traders/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2836,6 +2829,13 @@
         "source": "Yahoo Finance",
         "time": "12-06 22:15 ET",
         "pub_ts": 1796613300.0
+      },
+      {
+        "title": "Stocks drop as traders struggle to recover from latest tech-led losses",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-traders-struggle-recover-031250372.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 22:12 ET",
+        "pub_ts": 1796613170.0
       }
     ],
     "COIN": [
@@ -3413,14 +3413,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796620156.2947004,
-    "IWM": 1796620156.2947004,
-    "SOXX": 1796620156.2947004,
-    "SPY": 1796620156.2947004,
+    "DIA": 1796621759.061432,
+    "IWM": 1796621759.061432,
+    "SOXX": 1796621759.061432,
+    "SPY": 1796621759.061432,
     "QQQ": 1796620486.124045,
-    "KORU": 1796620156.2947004,
-    "SOXL": 1796620156.2947004,
-    "SMH": 1796620156.2947004,
+    "KORU": 1796621759.061432,
+    "SOXL": 1796621759.061432,
+    "SMH": 1796621759.061432,
     "KSTR": 1796620486.124045,
     "TLT": 1796620486.124045,
     "SQQQ": 1796620486.124045,
@@ -3455,9 +3455,9 @@
     "AAOI": 1796620881.0953217,
     "LITE": 1796620881.0953217,
     "GLW": 1796620881.0953217,
-    "ASTS": 1796620156.2947004,
+    "ASTS": 1796621759.061432,
     "FN": 1796620881.0953217,
-    "SPCX": 1796620156.2947004,
+    "SPCX": 1796621759.061432,
     "RKLB": 1796620486.124045,
     "FLY": 1796620486.124045,
     "LUNR": 1796620486.124045,
@@ -3478,12 +3478,12 @@
     "STX": 1796621132.7105951,
     "MSTR": 1796621132.7105951,
     "SNDK": 1796621132.7105951,
-    "CRWD": 1796620156.2947004,
-    "BTC-USD": 1796620156.2947004,
-    "COIN": 1796620156.2947004,
-    "LLY": 1796620156.2947004,
+    "CRWD": 1796621759.061432,
+    "BTC-USD": 1796621759.061432,
+    "COIN": 1796621759.061432,
+    "LLY": 1796621759.061432,
     "ORCL": 1796620486.124045,
-    "MRNA": 1796620156.2947004,
+    "MRNA": 1796621759.061432,
     "MCD": 1796620591.370562,
     "NKE": 1796620591.370562,
     "V": 1796620591.370562,
@@ -3494,7 +3494,7 @@
     "CAT": 1796620881.0953217,
     "ANT": 1796621132.7105951,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796620156.2947004,
+    "TQQQ": 1796621759.061432,
     "SKHYNIX": 1796620591.370562,
     "SAMSUNG": 1796620591.370562
   },
