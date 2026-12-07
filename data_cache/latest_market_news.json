@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796643979.37,
-  "updated_at_et": "12-07 06:46 ET",
-  "updated_at_kst": "20:46 KST",
+  "updated_at_ts": 1796644061.179,
+  "updated_at_et": "12-07 06:47 ET",
+  "updated_at_kst": "20:47 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261207194642612800",
+      "title": "美国证券交易委员会（SEC）文件显示，特斯拉(TSLA.O)与SpaceX(SPCX.O…",
+      "summary": "美国证券交易委员会（SEC）文件显示，特斯拉(TSLA.O)与SpaceX(SPCX.O)终止业务合并谈判；特斯拉特别委员会解散。",
+      "keywords": [
+        "特斯拉"
+      ],
+      "pub_ts": 1796644002.0,
+      "time_et": "12-07 06:46 ET",
+      "time_bj": "19:46 BJ",
+      "time_kst": "20:46 KST",
+      "time_display": "06:46 ET / 19:46 BJ"
+    },
     {
       "id": "20261207193003047800",
       "title": "花旗：将英伟达(NVDA.O)目标价从240美元下调至190美元。",
@@ -344,19 +357,6 @@
       "time_bj": "15:07 BJ",
       "time_kst": "16:07 KST",
       "time_display": "02:07 ET / 15:07 BJ"
-    },
-    {
-      "id": "20261207150104394800",
-      "title": "午盘收盘，国内期货主力合约涨跌互现。集运欧线、纯碱、苹果跌近3%，铸造铝、玻璃、鸡蛋、红…",
-      "summary": "午盘收盘，国内期货主力合约涨跌互现。集运欧线、纯碱、苹果跌近3%，铸造铝、玻璃、鸡蛋、红枣、沪铝、生猪、聚氯乙烯（PVC）、氧化铝、工业硅、焦煤跌超2%。涨幅方面，铂涨超4%，钯、合成橡胶、20号胶涨超3%，橡胶涨近3%，烧碱涨超2%，苯乙烯（EB）涨超1%。",
-      "keywords": [
-        "苹果"
-      ],
-      "pub_ts": 1796626864.0,
-      "time_et": "12-07 02:01 ET",
-      "time_bj": "15:01 BJ",
-      "time_kst": "16:01 KST",
-      "time_display": "02:01 ET / 15:01 BJ"
     }
   ],
   "ticker_news": {
@@ -3509,7 +3509,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (06:30 ET / 19:30 BJ) [英伟达]：花旗：将英伟达(NVDA.O)目标价从240美元下调至190美元。",
+    "detail": "⚡ 最新核心快讯 (06:46 ET / 19:46 BJ) [特斯拉]：美国证券交易委员会（SEC）文件显示，特斯拉(TSLA.O)与SpaceX(SPCX.O)终止业务合并谈判；特斯拉特别委员会解散。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
