@@ -9387,9 +9387,13 @@
     "2026-12-07:SR_ANCHOR_PRE:SOXX:S1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796646058.927398
+    },
+    "2026-12-07:FLY:TAKE_PROFIT": {
+      "device": "PC",
+      "ts": 1796646393.8384676
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796646219.8278723,
-  "updated_at": "2026-12-07T12:23:39.827931+00:00"
+  "last_heartbeat_ts": 1796646313.5679634,
+  "updated_at": "2026-12-07T12:26:33.838524+00:00"
 }
