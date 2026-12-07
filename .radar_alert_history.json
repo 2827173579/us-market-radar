@@ -22,8 +22,8 @@
       "last_notified_at": 0.0
     },
     "AXP": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796643349.4938273
     },
     "FLY": {
       "state": "NORMAL",
@@ -142,8 +142,8 @@
       "last_notified_at": 1796259683.1053941
     },
     "SKHYNIX": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796643192.6740956
+      "state": "TAKE_PROFIT",
+      "last_notified_at": 1796643349.4938273
     },
     "KOSPI": {
       "state": "NORMAL",
