@@ -1,9 +1,27 @@
 {
-  "updated_at_ts": 1796677015.168,
-  "updated_at_et": "12-07 15:56 ET",
-  "updated_at_kst": "05:56 KST",
+  "updated_at_ts": 1796677312.392,
+  "updated_at_et": "12-07 16:01 ET",
+  "updated_at_kst": "06:01 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261208050102264800",
+      "title": "【美股收盘：三大股指收跌 特斯拉跌10%】 12月8日讯，美股周一收盘，道指初步收跌0.…",
+      "summary": "【美股收盘：三大股指收跌 特斯拉跌10%】 12月8日讯，美股周一收盘，道指初步收跌0.67%，标普500指数跌1%，纳指跌1.49%。SK海力士(SKHY.O)跌5.7%，特斯拉(TSLA.O)跌10.3%，SpaceX(SPCX.O)跌2.8%，英伟达(NVDA.O)跌5.7%。量子计算概念股分化，Quantum X Labs跌8%，SEALSQ涨10%。纳斯达克中国金龙指数收涨1.16%，京东(JD.O)涨3%。",
+      "keywords": [
+        "英伟达",
+        "纳斯达克",
+        "标普",
+        "特斯拉",
+        "海力士",
+        "纳指"
+      ],
+      "pub_ts": 1796677262.0,
+      "time_et": "12-07 16:01 ET",
+      "time_bj": "05:01 BJ",
+      "time_kst": "06:01 KST",
+      "time_display": "16:01 ET / 05:01 BJ"
+    },
     {
       "id": "20261208042446998800",
       "title": "【伊朗外长：伊核问题仍有外交解决方案】 12月8日讯，伊朗外长阿拉格齐在接受美国保守派媒…",
@@ -342,19 +360,6 @@
       "time_bj": "19:49 BJ",
       "time_kst": "20:49 KST",
       "time_display": "06:49 ET / 19:49 BJ"
-    },
-    {
-      "id": "20261207194757384800",
-      "title": "特斯拉(TSLA.O)：特别委员会未能就估值等条款达成一致。",
-      "summary": "特斯拉(TSLA.O)：特别委员会未能就估值等条款达成一致。",
-      "keywords": [
-        "特斯拉"
-      ],
-      "pub_ts": 1796644077.0,
-      "time_et": "12-07 06:47 ET",
-      "time_bj": "19:47 BJ",
-      "time_kst": "20:47 KST",
-      "time_display": "06:47 ET / 19:47 BJ"
     }
   ],
   "ticker_news": {
@@ -1574,6 +1579,13 @@
     ],
     "APLD": [
       {
+        "title": "AI Data Center Builders Tap Junk Bond Market For Nearly $7B",
+        "url": "https://stocktwits.com/news-articles/markets/equity/ai-data-center-builders-tap-junk-bond-market-for-nearly-7-b/cN5WMIQR9MC?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 15:43 ET",
+        "pub_ts": 1796676189.0
+      },
+      {
         "title": "Applied Digital Announces Proposed Offering of $1.49 Billion of Senior Secured Notes to Fund a data center at Delta Forge 1",
         "url": "https://finance.yahoo.com/technology/ai/articles/applied-digital-announces-proposed-offering-172500897.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1600,13 +1612,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 12:20 ET",
         "pub_ts": 1796577646.0
-      },
-      {
-        "title": "Applied Digital’s $5.4 Billion AI Lease Puts Construction Financing in Focus",
-        "url": "https://finance.yahoo.com/technology/ai/articles/applied-digital-5-4-billion-130103381.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 08:01 ET",
-        "pub_ts": 1796475663.0
       }
     ],
     "VST": [
@@ -1722,6 +1727,13 @@
     ],
     "MRVL": [
       {
+        "title": "Lumentum (LITE) Reports Rapid Sales Growth as Marvell Agrees to Buy It",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-reports-rapid-sales-202736795.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 15:27 ET",
+        "pub_ts": 1796675256.0
+      },
+      {
         "title": "Can Marvell (MRVL) Turn Custom AI Demand Into Sustained Growth?",
         "url": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-turn-custom-ai-202032821.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1748,13 +1760,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 12:03 ET",
         "pub_ts": 1796662997.0
-      },
-      {
-        "title": "3 Reasons Why Growth Investors Shouldn't Overlook Marvell (MRVL)",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/3-reasons-why-growth-investors-164501617.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 11:45 ET",
-        "pub_ts": 1796661901.0
       }
     ],
     "AXTI": [
@@ -1833,6 +1838,13 @@
     ],
     "LITE": [
       {
+        "title": "Lumentum (LITE) Reports Rapid Sales Growth as Marvell Agrees to Buy It",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-reports-rapid-sales-202736795.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 15:27 ET",
+        "pub_ts": 1796675256.0
+      },
+      {
         "title": "Lumentum Holdings (LITE) Dropped, So What Is Driving Attention Now?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-holdings-lite-dropped-driving-201216343.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1859,13 +1871,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 20:16 ET",
         "pub_ts": 1796433390.0
-      },
-      {
-        "title": "What Does Lumentum Holdings (LITE) Mean For Future AI And 6G Infrastructure?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/does-lumentum-holdings-lite-mean-181629882.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 13:16 ET",
-        "pub_ts": 1796408189.0
       }
     ],
     "GLW": [
@@ -3435,20 +3440,20 @@
     "AMZN": 1796676886.3660474,
     "PLTR": 1796676886.3660474,
     "CRWV": 1796676886.3660474,
-    "NBIS": 1796675645.870678,
+    "NBIS": 1796677312.3921294,
     "NOW": 1796676886.3660474,
-    "BE": 1796675645.870678,
-    "APLD": 1796675645.870678,
-    "VST": 1796675645.870678,
-    "COHR": 1796675645.870678,
-    "CRDO": 1796675645.870678,
-    "MRVL": 1796675645.870678,
-    "AXTI": 1796675645.870678,
-    "AAOI": 1796675645.870678,
-    "LITE": 1796675645.870678,
-    "GLW": 1796675645.870678,
+    "BE": 1796677312.3921294,
+    "APLD": 1796677312.3921294,
+    "VST": 1796677312.3921294,
+    "COHR": 1796677312.3921294,
+    "CRDO": 1796677312.3921294,
+    "MRVL": 1796677312.3921294,
+    "AXTI": 1796677312.3921294,
+    "AAOI": 1796677312.3921294,
+    "LITE": 1796677312.3921294,
+    "GLW": 1796677312.3921294,
     "ASTS": 1796675719.7953537,
-    "FN": 1796675645.870678,
+    "FN": 1796677312.3921294,
     "SPCX": 1796675719.7953537,
     "RKLB": 1796676276.9769452,
     "FLY": 1796676276.9769452,
@@ -3463,10 +3468,10 @@
     "TSLA": 1796676276.9769452,
     "HPE": 1796676276.9769452,
     "OKLO": 1796676886.3660474,
-    "FPS": 1796675645.870678,
-    "MU": 1796675645.870678,
-    "SKHY": 1796675645.870678,
-    "WDC": 1796675645.870678,
+    "FPS": 1796677312.3921294,
+    "MU": 1796677312.3921294,
+    "SKHY": 1796677312.3921294,
+    "WDC": 1796677312.3921294,
     "STX": 1796675719.7953537,
     "MSTR": 1796675719.7953537,
     "SNDK": 1796675719.7953537,
@@ -3476,19 +3481,19 @@
     "LLY": 1796675719.7953537,
     "ORCL": 1796676276.9769452,
     "MRNA": 1796675719.7953537,
-    "MCD": 1796675645.870678,
-    "NKE": 1796675645.870678,
-    "V": 1796675645.870678,
-    "JPM": 1796675645.870678,
+    "MCD": 1796677312.3921294,
+    "NKE": 1796677312.3921294,
+    "V": 1796677312.3921294,
+    "JPM": 1796677312.3921294,
     "WMT": 1796675719.7953537,
-    "XOM": 1796675645.870678,
-    "PEP": 1796675645.870678,
+    "XOM": 1796677312.3921294,
+    "PEP": 1796677312.3921294,
     "CAT": 1796675719.7953537,
     "ANT": 1796675719.7953537,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796675719.7953537,
-    "SKHYNIX": 1796675645.870678,
-    "SAMSUNG": 1796675645.870678
+    "SKHYNIX": 1796677312.3921294,
+    "SAMSUNG": 1796677312.3921294
   },
   "opex_shield": {
     "date": "2026-12-07",
@@ -3507,7 +3512,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (15:24 ET / 04:24 BJ) [特朗普]：【伊朗外长：伊核问题仍有外交解决方案】 12月8日讯，伊朗外长阿拉格齐在接受美国保守派媒体人士塔克·卡尔森采访时表示，伊朗已做好战争准备，但外交仍是首选。伊朗与美方有关的谈判方案仍摆在桌面上",
+    "detail": "⚡ 最新核心快讯 (16:01 ET / 05:01 BJ) [英伟达] [纳斯达克] [标普]：【美股收盘：三大股指收跌 特斯拉跌10%】 12月8日讯，美股周一收盘，道指初步收跌0.67%，标普500指数跌1%，纳指跌1.49%。SK海力士(SKHY.O)跌5.7%，特斯拉(TSLA",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {

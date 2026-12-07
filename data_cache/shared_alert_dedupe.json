@@ -9891,9 +9891,21 @@
     "JIN10_FLASH:20261208042446998800": {
       "device": "PC",
       "ts": 1796675157.3967488
+    },
+    "2026-12-07:DEFENSIVE_FLIGHT:blue:-0.2": {
+      "device": "PC",
+      "ts": 1796677344.0566773
+    },
+    "JIN10_FLASH:20261208050102264800": {
+      "device": "PC",
+      "ts": 1796677345.2719467
+    },
+    "2026-12-07:SR_ANCHOR_POST:SPY:S1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796677345.5602446
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796676981.182826,
-  "updated_at": "2026-12-07T20:57:10.604857+00:00"
+  "last_heartbeat_ts": 1796677042.0786283,
+  "updated_at": "2026-12-07T21:02:25.560297+00:00"
 }
