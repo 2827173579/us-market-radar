@@ -9702,7 +9702,7 @@
     },
     "2026-12-07:SPY/IGV:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796655790.71172
+      "ts": 1796682732.6834028
     },
     "KOL_CLOSE:2026-12-07:KOL_COIN_SHORT_2026-12-04_1:SL_HIT": {
       "device": "PC",
@@ -9931,9 +9931,13 @@
     "2026-12-07:AXP/SPY:5M_ENTRY": {
       "device": "PC",
       "ts": 1796682571.1540303
+    },
+    "2026-12-07:SR_ANCHOR_POST:SOXL:S2:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796682698.4584873
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796682582.9869337,
-  "updated_at": "2026-12-07T22:30:58.407799+00:00"
+  "last_heartbeat_ts": 1796682670.587551,
+  "updated_at": "2026-12-07T22:32:12.683451+00:00"
 }
