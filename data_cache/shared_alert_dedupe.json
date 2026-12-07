@@ -9407,9 +9407,25 @@
     "JIN10_FLASH:20261207202749984800": {
       "device": "PC",
       "ts": 1796646548.1793356
+    },
+    "JIN10_FLASH:20261207203845260800": {
+      "device": "PC",
+      "ts": 1796647266.356175
+    },
+    "2026-12-07:SR_ANCHOR_PRE:SOXL:S2:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796647475.0811396
+    },
+    "2026-12-07:DEFENSIVE_FLIGHT:red:+5.0": {
+      "device": "PC",
+      "ts": 1796647555.8913188
+    },
+    "2026-12-07:VIX_REGIME:BACKWARDATION_BRAKE": {
+      "device": "PC",
+      "ts": 1796647558.7396405
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796647184.6937547,
-  "updated_at": "2026-12-07T12:41:01.558286+00:00"
+  "last_heartbeat_ts": 1796647274.2757392,
+  "updated_at": "2026-12-07T12:45:58.739702+00:00"
 }
