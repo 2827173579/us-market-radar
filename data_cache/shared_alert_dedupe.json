@@ -9287,9 +9287,13 @@
     "2026-12-07:MSTR:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
       "ts": 1796638339.7623546
+    },
+    "2026-12-07:DEFENSIVE_FLIGHT:red:+3.2": {
+      "device": "PC",
+      "ts": 1796639328.8934693
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796639019.5301232,
-  "updated_at": "2026-12-07T10:23:39.530179+00:00"
+  "last_heartbeat_ts": 1796639265.0618973,
+  "updated_at": "2026-12-07T10:28:48.893556+00:00"
 }
