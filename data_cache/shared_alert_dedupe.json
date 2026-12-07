@@ -8958,7 +8958,7 @@
     },
     "2026-12-07:BLUE_BAND:BTC-USD:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796652158.2667627
+      "ts": 1796654779.5806272
     },
     "2026-12-06:DEFENSIVE_FLIGHT:red:+11.2": {
       "device": "PC",
@@ -9082,7 +9082,7 @@
     },
     "2026-12-07:XAUUSD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796653359.7267745
+      "ts": 1796654781.7023988
     },
     "2026-12-07:TAKE_PROFIT": {
       "device": "PC",
@@ -9579,9 +9579,45 @@
     "2026-12-07:DIA/GLD:5M_ENTRY": {
       "device": "PC",
       "ts": 1796654616.047003
+    },
+    "2026-12-07:SR_ANCHOR:SPY:S1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796654703.4769676
+    },
+    "2026-12-07:SR_ANCHOR:SQQQ:R1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796654706.1645744
+    },
+    "2026-12-07:BLUE_BAND:QQQ:BREAK_ABOVE_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796654718.7726474
+    },
+    "2026-12-07:BLUE_BAND:TQQQ:BREAK_ABOVE_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796654749.4679987
+    },
+    "2026-12-07:BLUE_BAND:TQQQ:FALL_BELOW_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796654777.8712323
+    },
+    "KOL_OPEN:2026-12-07:KOL_AMAT_SHORT_2026-12-07_1": {
+      "device": "PC",
+      "ts": 1796654779.1189532
+    },
+    "2026-12-07:INTRADAY_CORRIDOR:SPY:BELOW_P25": {
+      "device": "PC",
+      "ts": 1796654784.051002
+    },
+    "2026-12-07:INTRADAY_CORRIDOR:SOXL:ABOVE_P75": {
+      "device": "PC",
+      "ts": 1796654785.0879476
+    },
+    "2026-12-07:SR_ANCHOR:BTC-USD:PML:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796654786.0484533
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796654630.7674708,
-  "updated_at": "2026-12-07T14:44:47.969074+00:00"
+  "last_heartbeat_ts": 1796654700.325671,
+  "updated_at": "2026-12-07T14:46:26.048504+00:00"
 }
