@@ -8818,7 +8818,7 @@
     },
     "2026-12-07:BLUE_BAND:BTC-USD:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796650740.8953195
+      "ts": 1796652490.8259597
     },
     "JIN10_FLASH:20261207080332586800": {
       "device": "PC",
@@ -9082,7 +9082,7 @@
     },
     "2026-12-07:XAUUSD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796651334.509992
+      "ts": 1796652594.3686817
     },
     "2026-12-07:TAKE_PROFIT": {
       "device": "PC",
@@ -9414,7 +9414,7 @@
     },
     "2026-12-07:SR_ANCHOR_PRE:SOXL:S2:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
-      "ts": 1796647475.0811396
+      "ts": 1796652554.6625516
     },
     "2026-12-07:DEFENSIVE_FLIGHT:red:+5.0": {
       "device": "PC",
@@ -9487,9 +9487,25 @@
     "2026-12-07:SR_ANCHOR_PRE:SOXL:S2:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796652055.1648688
+    },
+    "2026-12-07:SR_ANCHOR_PRE:SQQQ:R1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796652338.8691187
+    },
+    "2026-12-07:SR_ANCHOR_PRE:SOXL:S2:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796652414.7110548
+    },
+    "2026-12-07:SR_ANCHOR_PRE:SOXL:S1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796652545.7238424
+    },
+    "2026-12-07:SR_ANCHOR_PRE:SOXL:S1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796652555.9663858
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796652254.2994576,
-  "updated_at": "2026-12-07T14:04:14.299515+00:00"
+  "last_heartbeat_ts": 1796652327.0913045,
+  "updated_at": "2026-12-07T14:09:54.368741+00:00"
 }
