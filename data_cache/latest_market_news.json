@@ -1,9 +1,35 @@
 {
-  "updated_at_ts": 1796654056.591,
-  "updated_at_et": "12-07 09:34 ET",
-  "updated_at_kst": "23:34 KST",
+  "updated_at_ts": 1796654112.466,
+  "updated_at_et": "12-07 09:35 ET",
+  "updated_at_kst": "23:35 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261207223459707800",
+      "title": "纳斯达克中国金龙指数涨超2%，京东(JD.O)、哔哩哔哩(BILI.O)、腾讯音乐(TM…",
+      "summary": "纳斯达克中国金龙指数涨超2%，京东(JD.O)、哔哩哔哩(BILI.O)、腾讯音乐(TME.N)涨近4%，百度(BIDU.O)涨超3%，阿里巴巴(BABA.N)涨2.4%。",
+      "keywords": [
+        "纳斯达克"
+      ],
+      "pub_ts": 1796654099.0,
+      "time_et": "12-07 09:34 ET",
+      "time_bj": "22:34 BJ",
+      "time_kst": "23:34 KST",
+      "time_display": "09:34 ET / 22:34 BJ"
+    },
+    {
+      "id": "20261207223322007800",
+      "title": "Anthropic(ANT.O)跌近9%，上周涨幅超过37%。",
+      "summary": "Anthropic(ANT.O)跌近9%，上周涨幅超过37%。",
+      "keywords": [
+        "Anthropic"
+      ],
+      "pub_ts": 1796654002.0,
+      "time_et": "12-07 09:33 ET",
+      "time_bj": "22:33 BJ",
+      "time_kst": "23:33 KST",
+      "time_display": "09:33 ET / 22:33 BJ"
+    },
     {
       "id": "20261207223218137800",
       "title": "费城半导体指数跌超5%。",
@@ -333,35 +359,6 @@
       "time_bj": "17:42 BJ",
       "time_kst": "18:42 KST",
       "time_display": "04:42 ET / 17:42 BJ"
-    },
-    {
-      "id": "20261207174034201800",
-      "title": "三星盯上数据中心散热生意！拟砸150亿美元收购美国冷却设备商Modexus",
-      "summary": "一笔可能刷新韩国企业海外收购纪录的交易正在酝酿。三星电子拟以约150亿美元估值收购Modexus。消息传出后，标的公司股价一度上涨逾50%，三星股价却承压下跌。",
-      "keywords": [
-        "数据中心",
-        "三星"
-      ],
-      "pub_ts": 1796636434.0,
-      "time_et": "12-07 04:40 ET",
-      "time_bj": "17:40 BJ",
-      "time_kst": "18:40 KST",
-      "time_display": "04:40 ET / 17:40 BJ"
-    },
-    {
-      "id": "20261207171702783800",
-      "title": "非农转负撼动不了12月加息，市场真正担心的仍是AI融资 | 每日市场观察12.07",
-      "summary": "非农转负推动远期加息预期松动，但12月加息仍是基准；系统性卖盘逐步退潮，AI板块却面临收入兑现不及预期、融资成本攀升与信用利差扩大的新一轮考验。",
-      "keywords": [
-        "加息",
-        "非农",
-        "AI"
-      ],
-      "pub_ts": 1796635022.0,
-      "time_et": "12-07 04:17 ET",
-      "time_bj": "17:17 BJ",
-      "time_kst": "18:17 KST",
-      "time_display": "04:17 ET / 17:17 BJ"
     }
   ],
   "ticker_news": {
@@ -515,6 +512,13 @@
     ],
     "QQQ": [
       {
+        "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+        "url": "https://247wallst.com/investing/2026/12/07/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-5/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 09:15 ET",
+        "pub_ts": 1796652945.0
+      },
+      {
         "title": "Is Invesco QQQ a Buy After the Tech Sell-Off?",
         "url": "https://www.fool.com/investing/2026/12/06/is-invesco-qqq-a-buy-after-the-tech-sell-off/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -536,18 +540,11 @@
         "pub_ts": 1796408028.0
       },
       {
-        "title": "Exchange-Traded Funds Lower, Equity Futures Mixed Pre-Bell Friday as OpenAI Revenue Concerns Pressure Tech",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-equity-140931016.html?.tsrc=rss",
+        "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Delayed Nvidia Filing Adds to AI Concerns",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141801128.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-04 09:09 ET",
-        "pub_ts": 1796393371.0
-      },
-      {
-        "title": "Anthropic stock to join Nasdaq-100 on Dec. 21",
-        "url": "https://finance.yahoo.com/markets/article/anthropic-stock-to-join-nasdaq-100-on-dec-21-135413339.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 08:54 ET",
-        "pub_ts": 1796392453.0
+        "time": "12-07 09:18 ET",
+        "pub_ts": 1796653081.0
       }
     ],
     "KORU": [
@@ -922,39 +919,39 @@
     ],
     "NVDA": [
       {
-        "title": "Nvidia leads chip stocks lower as Micron gets a downgrade",
-        "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html?.tsrc=rss",
+        "title": "Retail investors just cut their Nvidia buying in half, Anthropic by 70%",
+        "url": "https://finance.yahoo.com/markets/article/retail-investors-just-cut-their-nvidia-buying-in-half-anthropic-by-70-142704613.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 08:28 ET",
-        "pub_ts": 1796650103.0
+        "time": "12-07 09:27 ET",
+        "pub_ts": 1796653624.0
       },
       {
-        "title": "23/5 trading's first night: Nvidia's overnight traders won back nearly $80 billion",
-        "url": "https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html?.tsrc=rss",
+        "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Delayed Nvidia Filing Adds to AI Concerns",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141801128.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 07:54 ET",
-        "pub_ts": 1796648088.0
+        "time": "12-07 09:18 ET",
+        "pub_ts": 1796653081.0
       },
       {
-        "title": "Nvidia misses filing deadline as investigation widens",
-        "url": "https://www.proactiveinvestors.com/companies/news/1103068/nvidia-misses-filing-deadline-as-investigation-widens-1103068.html?.tsrc=rss",
+        "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+        "url": "https://247wallst.com/investing/2026/12/07/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-5/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 08:53 ET",
-        "pub_ts": 1796651580.0
+        "time": "12-07 09:15 ET",
+        "pub_ts": 1796652945.0
       },
       {
-        "title": "Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Plunges (Live Coverage)",
-        "url": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow-flat%2C.html?.tsrc=rss",
+        "title": "Stock Market Today: Dow Steady, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Slides (Live Coverage)",
+        "url": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 08:50 ET",
-        "pub_ts": 1796651407.0
+        "time": "12-07 09:27 ET",
+        "pub_ts": 1796653633.0
       },
       {
-        "title": "The Stock Market Is Not the Economy, and This Fall Proves It",
-        "url": "https://www.fool.com/investing/2026/12/07/the-stock-market-is-not-the-economy-and-this-fall-proves-it/?.tsrc=rss",
+        "title": "Akamai Stock After AI Cloud Expansion Has The Bull Case Changed?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/akamai-stock-ai-cloud-expansion-141000325.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 08:50 ET",
-        "pub_ts": 1796651402.0
+        "time": "12-07 09:10 ET",
+        "pub_ts": 1796652600.0
       }
     ],
     "TSM": [
@@ -964,6 +961,13 @@
         "source": "Yahoo Finance",
         "time": "12-07 07:54 ET",
         "pub_ts": 1796648088.0
+      },
+      {
+        "title": "5 Stocks to Boost Your Portfolio on Robust Jump in Semiconductor Sales",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-boost-portfolio-robust-131200862.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 08:12 ET",
+        "pub_ts": 1796649120.0
       },
       {
         "title": "TSMC Breaks Even at Just 25% Utilization and Has an “Enormous Advantage,” per SemiAnalysis. Time to Buy?",
@@ -985,13 +989,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 10:51 ET",
         "pub_ts": 1796572281.0
-      },
-      {
-        "title": "Not Good: TSMC’s C.C. Wei Told Broadcom’s Hock Tan He Has “Other Good Friends.” Broadcom Needs More Wafers",
-        "url": "https://www.tikr.com/blog/not-good-tsmcs-c-c-wei-told-broadcoms-hock-tan-he-has-other-good-friends-broadcom-needs-more-wafers?ref=yahoofinance&tlnk=yf-261206-cjv5vcxp&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 09:17 ET",
-        "pub_ts": 1796566629.0
       }
     ],
     "AMD": [
@@ -2395,39 +2392,39 @@
     ],
     "TSLA": [
       {
-        "title": "Winners and losers of the failed Tesla-SpaceX merger",
-        "url": "https://finance.yahoo.com/technology/article/winners-and-losers-of-the-failed-tesla-spacex-merger-133447771.html?.tsrc=rss",
+        "title": "Elon Musk and Jensen Huang are not above corporate governance rules. Investors need to remember that.",
+        "url": "https://finance.yahoo.com/markets/article/elon-musk-and-jensen-huang-are-not-above-corporate-governance-rules-investors-need-to-remember-that-143254991.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 08:34 ET",
-        "pub_ts": 1796650487.0
+        "time": "12-07 09:32 ET",
+        "pub_ts": 1796653974.0
       },
       {
-        "title": "Potential SpaceX and Tesla Merger Is Called Off and It’s Real Bad News for EV Maker",
-        "url": "https://finance.yahoo.com/m/34c63822-193a-3185-93be-44a54d680d05/potential-spacex-and-tesla.html?.tsrc=rss",
+        "title": "Why Elon Musk is calling off Tesla–SpaceX merger talks",
+        "url": "https://finance.yahoo.com/video/why-elon-musk-is-calling-off-teslaspacex-merger-talks-141026507.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 08:51 ET",
-        "pub_ts": 1796651460.0
+        "time": "12-07 09:10 ET",
+        "pub_ts": 1796652626.0
       },
       {
-        "title": "Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Plunges (Live Coverage)",
-        "url": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow-flat%2C.html?.tsrc=rss",
+        "title": "Stock Market Today: Dow Steady, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Slides (Live Coverage)",
+        "url": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 08:50 ET",
-        "pub_ts": 1796651407.0
-      },
-      {
-        "title": "Tesla Shares Fall 8% as Merger Discussions With SpaceX End Without Agreement",
-        "url": "https://investorshub.advfn.com/market-news/article/41347/tesla-shares-fall-8-as-merger-discussions-with-spacex-end-without-agreement?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 08:48 ET",
-        "pub_ts": 1796651309.0
+        "time": "12-07 09:27 ET",
+        "pub_ts": 1796653633.0
       },
       {
         "title": "Tesla, SpaceX Call Off Negotiations For Elon Musk's Mega Merger",
         "url": "https://finance.yahoo.com/m/0bb3bc3d-2203-3f1f-bdad-6b63484bcd0f/tesla%2C-spacex-call-off.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 08:48 ET",
-        "pub_ts": 1796651300.0
+        "time": "12-07 09:18 ET",
+        "pub_ts": 1796653103.0
+      },
+      {
+        "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+        "url": "https://247wallst.com/investing/2026/12/07/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-5/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 09:15 ET",
+        "pub_ts": 1796652945.0
       }
     ],
     "HPE": [
@@ -2913,6 +2910,13 @@
     ],
     "ORCL": [
       {
+        "title": "What Is Oracle (ORCL) Facing As AI Risks Clash With Healthcare Cloud Wins?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/oracle-orcl-facing-ai-risks-141123869.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 09:11 ET",
+        "pub_ts": 1796652683.0
+      },
+      {
         "title": "Lawsuit Accuses Larry Ellison and Safra Catz of Pumping Oracle Stock With AI Hype",
         "url": "https://247wallst.com/investing/2026/12/07/lawsuit-accuses-larry-ellison-and-safra-catz-of-pumping-oracle-stock-with-ai-hype/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2939,13 +2943,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 06:10 ET",
         "pub_ts": 1796641809.0
-      },
-      {
-        "title": "Stock Futures Mixed As Investors Brace For Fed Decision — MSFT, NVDA, ORCL, SOFI In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-as-investors-brace-for-fed-decision-msft-nvda-orcl-sofi-in-focus/cN5WWWKR9MP?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 05:51 ET",
-        "pub_ts": 1796640677.0
       }
     ],
     "MRNA": [
@@ -3416,27 +3413,27 @@
     "IWM": 1796653824.5696342,
     "SOXX": 1796653824.5696342,
     "SPY": 1796653824.5696342,
-    "QQQ": 1796652560.162073,
+    "QQQ": 1796654112.465752,
     "KORU": 1796653824.5696342,
     "SOXL": 1796653824.5696342,
     "SMH": 1796653824.5696342,
-    "KSTR": 1796652560.162073,
-    "TLT": 1796652560.162073,
-    "SQQQ": 1796652560.162073,
-    "GLD": 1796652560.162073,
-    "IGV": 1796652560.162073,
-    "SOXS": 1796652560.162073,
-    "VIXY": 1796652560.162073,
-    "NVDA": 1796652560.162073,
-    "TSM": 1796652560.162073,
-    "AMD": 1796652560.162073,
+    "KSTR": 1796654112.465752,
+    "TLT": 1796654112.465752,
+    "SQQQ": 1796654112.465752,
+    "GLD": 1796654112.465752,
+    "IGV": 1796654112.465752,
+    "SOXS": 1796654112.465752,
+    "VIXY": 1796654112.465752,
+    "NVDA": 1796654112.465752,
+    "TSM": 1796654112.465752,
+    "AMD": 1796654112.465752,
     "AVGO": 1796653189.474391,
     "AMAT": 1796653189.474391,
     "QCOM": 1796653189.474391,
     "MSFT": 1796653189.474391,
     "GOOGL": 1796653189.474391,
     "ASML": 1796653189.474391,
-    "KOSPI": 1796652560.162073,
+    "KOSPI": 1796654112.465752,
     "META": 1796653189.474391,
     "AAPL": 1796653189.474391,
     "AMZN": 1796653189.474391,
@@ -3457,18 +3454,18 @@
     "ASTS": 1796653824.5696342,
     "FN": 1796653490.6605554,
     "SPCX": 1796653824.5696342,
-    "RKLB": 1796652560.162073,
-    "FLY": 1796652560.162073,
-    "LUNR": 1796652560.162073,
-    "NASA": 1796652560.162073,
-    "KO": 1796652560.162073,
-    "INTC": 1796652560.162073,
-    "AXP": 1796652560.162073,
+    "RKLB": 1796654112.465752,
+    "FLY": 1796654112.465752,
+    "LUNR": 1796654112.465752,
+    "NASA": 1796654112.465752,
+    "KO": 1796654112.465752,
+    "INTC": 1796654112.465752,
+    "AXP": 1796654112.465752,
     "VRT": 1796653189.474391,
-    "DELL": 1796652560.162073,
-    "CEG": 1796652560.162073,
-    "TSLA": 1796652560.162073,
-    "HPE": 1796652560.162073,
+    "DELL": 1796654112.465752,
+    "CEG": 1796654112.465752,
+    "TSLA": 1796654112.465752,
+    "HPE": 1796654112.465752,
     "OKLO": 1796653189.474391,
     "FPS": 1796653490.6605554,
     "MU": 1796653490.6605554,
@@ -3481,7 +3478,7 @@
     "BTC-USD": 1796653824.5696342,
     "COIN": 1796653824.5696342,
     "LLY": 1796653824.5696342,
-    "ORCL": 1796652560.162073,
+    "ORCL": 1796654112.465752,
     "MRNA": 1796653824.5696342,
     "MCD": 1796653490.6605554,
     "NKE": 1796653490.6605554,
@@ -3514,7 +3511,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (09:32 ET / 22:32 BJ) [半导体]：费城半导体指数跌超5%。",
+    "detail": "⚡ 最新核心快讯 (09:34 ET / 22:34 BJ) [纳斯达克]：纳斯达克中国金龙指数涨超2%，京东(JD.O)、哔哩哔哩(BILI.O)、腾讯音乐(TME.N)涨近4%，百度(BIDU.O)涨超3%，阿里巴巴(BABA.N)涨2.4%。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
