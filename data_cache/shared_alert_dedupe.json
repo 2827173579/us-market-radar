@@ -9686,11 +9686,11 @@
     },
     "2026-12-07:BLUE_BAND:SMH:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796655307.4794533
+      "ts": 1796655561.253342
     },
     "2026-12-07:BLUE_BAND:SMH:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796655321.1808279
+      "ts": 1796655737.2652612
     },
     "2026-12-07:SPY:5M_ENTRY": {
       "device": "PC",
@@ -9699,9 +9699,13 @@
     "2026-12-07:SR_ANCHOR:SPY:PML:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796655407.5427067
+    },
+    "2026-12-07:SPY/IGV:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796655790.71172
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796655417.6351454,
-  "updated_at": "2026-12-07T14:56:57.635205+00:00"
+  "last_heartbeat_ts": 1796655474.8916044,
+  "updated_at": "2026-12-07T15:03:10.711780+00:00"
 }
