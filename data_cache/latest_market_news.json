@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796640675.304,
-  "updated_at_et": "12-07 05:51 ET",
-  "updated_at_kst": "19:51 KST",
+  "updated_at_ts": 1796640754.867,
+  "updated_at_et": "12-07 05:52 ET",
+  "updated_at_kst": "19:52 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -2012,11 +2012,11 @@
         "pub_ts": 1796616336.0
       },
       {
-        "title": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Rise, Nvidia Stock Slips",
+        "title": "Nasdaq, NYSE Arca Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla, Nvidia Shares Slip (CORRECTED)",
         "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-nyse-shift-23-hour-025352212.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-06 21:53 ET",
-        "pub_ts": 1796612032.0
+        "pub_ts": 1796612028.0
       }
     ],
     "RKLB": [
@@ -2798,6 +2798,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Bitcoin's Rebound Remains Fragile as Traders Assess AI Risks",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rebound-remains-fragile-traders-053427723.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 00:34 ET",
+        "pub_ts": 1796621667.0
+      },
+      {
         "title": "Stock market today: Dow, S&P 500, Nasdaq futures dip ahead of busy week, bitcoin stabilizes",
         "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2824,13 +2831,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 03:33 ET",
         "pub_ts": 1796632411.0
-      },
-      {
-        "title": "SOFI Stock Dips Overnight On Rate Hike Fears, Crypto Jitters: Retail Sees $10 Soon",
-        "url": "https://stocktwits.com/news-articles/markets/equity/sofi-stock-dips-overnight-on-rate-hike-fears-crypto-jitters-retail-sees-10-soon/cN5WaVZR9tH?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 03:29 ET",
-        "pub_ts": 1796632168.0
       }
     ],
     "COIN": [
@@ -2946,6 +2946,13 @@
     ],
     "MRNA": [
       {
+        "title": "Prediction: Here’s What Needs to Happen for Moderna’s Stock to Soar in 2027",
+        "url": "https://www.fool.com/investing/2026/12/07/prediction-here-s-what-needs-to-happen-for-moderna-s-stock-to-soar-in-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 05:30 ET",
+        "pub_ts": 1796639402.0
+      },
+      {
         "title": "Warning for Moderna: Trump’s FDA Launches a Review of mRNA Standards as It Prepares a Melanoma Vaccine Filing",
         "url": "https://www.tikr.com/blog/warning-for-moderna-trumps-fda-launches-a-review-of-mrna-standards-as-it-prepares-a-melanoma-vaccine-filing?ref=yahoofinance&tlnk=yf-261206-qwfcxx7p&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2972,13 +2979,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 16:30 ET",
         "pub_ts": 1796419856.0
-      },
-      {
-        "title": "This Is the Year's Top Stock -- and It's Not Even Close",
-        "url": "https://www.fool.com/investing/2026/12/04/this-is-the-year-s-top-stock-and-it-s-not-even-close/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 16:17 ET",
-        "pub_ts": 1796419037.0
       }
     ],
     "MCD": [
@@ -3408,14 +3408,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796639214.8877196,
-    "IWM": 1796639214.8877196,
-    "SOXX": 1796639214.8877196,
-    "SPY": 1796639214.8877196,
+    "DIA": 1796640754.8673544,
+    "IWM": 1796640754.8673544,
+    "SOXX": 1796640754.8673544,
+    "SPY": 1796640754.8673544,
     "QQQ": 1796639879.5687387,
-    "KORU": 1796639214.8877196,
-    "SOXL": 1796639214.8877196,
-    "SMH": 1796639214.8877196,
+    "KORU": 1796640754.8673544,
+    "SOXL": 1796640754.8673544,
+    "SMH": 1796640754.8673544,
     "KSTR": 1796639879.5687387,
     "TLT": 1796639879.5687387,
     "SQQQ": 1796639879.5687387,
@@ -3450,9 +3450,9 @@
     "AAOI": 1796640213.966229,
     "LITE": 1796640213.966229,
     "GLW": 1796640213.966229,
-    "ASTS": 1796639214.8877196,
+    "ASTS": 1796640754.8673544,
     "FN": 1796640213.966229,
-    "SPCX": 1796639214.8877196,
+    "SPCX": 1796640754.8673544,
     "RKLB": 1796639879.5687387,
     "FLY": 1796639879.5687387,
     "LUNR": 1796639879.5687387,
@@ -3473,12 +3473,12 @@
     "STX": 1796640291.1897655,
     "MSTR": 1796640291.1897655,
     "SNDK": 1796640291.1897655,
-    "CRWD": 1796639214.8877196,
-    "BTC-USD": 1796639214.8877196,
-    "COIN": 1796639214.8877196,
-    "LLY": 1796639214.8877196,
+    "CRWD": 1796640754.8673544,
+    "BTC-USD": 1796640754.8673544,
+    "COIN": 1796640754.8673544,
+    "LLY": 1796640754.8673544,
     "ORCL": 1796639879.5687387,
-    "MRNA": 1796639214.8877196,
+    "MRNA": 1796640754.8673544,
     "MCD": 1796640132.15588,
     "NKE": 1796640132.15588,
     "V": 1796640132.15588,
@@ -3489,7 +3489,7 @@
     "CAT": 1796640213.966229,
     "ANT": 1796640291.1897655,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796639214.8877196,
+    "TQQQ": 1796640754.8673544,
     "SKHYNIX": 1796640132.15588,
     "SAMSUNG": 1796640132.15588
   },
