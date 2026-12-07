@@ -166,8 +166,8 @@
       "last_notified_at": 0.0
     },
     "GLD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796679467.7608619
     },
     "MU": {
       "state": "NORMAL",
@@ -187,7 +187,7 @@
     },
     "COIN": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796650447.9597602
+      "last_notified_at": 1796679467.7608619
     },
     "SOXX": {
       "state": "NORMAL",
