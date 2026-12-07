@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796620084.973,
-  "updated_at_et": "12-07 00:08 ET",
-  "updated_at_kst": "14:08 KST",
+  "updated_at_ts": 1796620156.295,
+  "updated_at_et": "12-07 00:09 ET",
+  "updated_at_kst": "14:09 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -2804,6 +2804,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "Binance Moves 340,525 BTC to Fresh Addresses as Security Measures Ramp Up Fast",
+        "url": "https://beincrypto.com/binance-moves-btc-fresh-addresses-security/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 23:28 ET",
+        "pub_ts": 1796617680.0
+      },
+      {
+        "title": "Dow Jones Futures Fall As 23-Hour Stock Trading Begins; Nvidia In Focus",
+        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 23:09 ET",
+        "pub_ts": 1796616557.0
+      },
+      {
         "title": "Harvard Dropped the AI Bomb in November, and Bitcoin Just Paid the Price",
         "url": "https://beincrypto.com/harvard-ai-payment-gap-warning-bitcoin-traders/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2823,20 +2837,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 22:15 ET",
         "pub_ts": 1796613300.0
-      },
-      {
-        "title": "Stocks drop as traders struggle to recover from latest tech-led losses",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-traders-struggle-recover-031250372.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 22:12 ET",
-        "pub_ts": 1796613170.0
-      },
-      {
-        "title": "Chamath Palihapitiya Bets Against Crypto As AI Advances — Burry Points To NVDA Jitters And Says Bitcoin Isn’t Worth $1K",
-        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/chamath-palihapitiya-bets-against-crypto-burry-nvda-jitters-bitcoin-worth/cN5W25lR9tg?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 22:10 ET",
-        "pub_ts": 1796613032.0
       }
     ],
     "COIN": [
@@ -3414,14 +3414,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796618597.908862,
-    "IWM": 1796618597.908862,
-    "SOXX": 1796618597.908862,
-    "SPY": 1796618597.908862,
+    "DIA": 1796620156.2947004,
+    "IWM": 1796620156.2947004,
+    "SOXX": 1796620156.2947004,
+    "SPY": 1796620156.2947004,
     "QQQ": 1796618910.7037995,
-    "KORU": 1796618597.908862,
-    "SOXL": 1796618597.908862,
-    "SMH": 1796618597.908862,
+    "KORU": 1796620156.2947004,
+    "SOXL": 1796620156.2947004,
+    "SMH": 1796620156.2947004,
     "KSTR": 1796618910.7037995,
     "TLT": 1796618910.7037995,
     "SQQQ": 1796618910.7037995,
@@ -3456,9 +3456,9 @@
     "AAOI": 1796619326.6958468,
     "LITE": 1796619326.6958468,
     "GLW": 1796619326.6958468,
-    "ASTS": 1796618597.908862,
+    "ASTS": 1796620156.2947004,
     "FN": 1796619326.6958468,
-    "SPCX": 1796618597.908862,
+    "SPCX": 1796620156.2947004,
     "RKLB": 1796618910.7037995,
     "FLY": 1796618910.7037995,
     "LUNR": 1796618910.7037995,
@@ -3479,12 +3479,12 @@
     "STX": 1796619539.2587557,
     "MSTR": 1796619539.2587557,
     "SNDK": 1796619539.2587557,
-    "CRWD": 1796618597.908862,
-    "BTC-USD": 1796618597.908862,
-    "COIN": 1796618597.908862,
-    "LLY": 1796618597.908862,
+    "CRWD": 1796620156.2947004,
+    "BTC-USD": 1796620156.2947004,
+    "COIN": 1796620156.2947004,
+    "LLY": 1796620156.2947004,
     "ORCL": 1796618910.7037995,
-    "MRNA": 1796618597.908862,
+    "MRNA": 1796620156.2947004,
     "MCD": 1796618981.7989516,
     "NKE": 1796618981.7989516,
     "V": 1796618981.7989516,
@@ -3495,7 +3495,7 @@
     "CAT": 1796619326.6958468,
     "ANT": 1796619539.2587557,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796618597.908862,
+    "TQQQ": 1796620156.2947004,
     "SKHYNIX": 1796618981.7989516,
     "SAMSUNG": 1796618981.7989516
   },
