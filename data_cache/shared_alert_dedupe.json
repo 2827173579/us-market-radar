@@ -9686,7 +9686,7 @@
     },
     "2026-12-07:BLUE_BAND:SMH:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796676306.6738775
+      "ts": 1796676606.763404
     },
     "2026-12-07:BLUE_BAND:SMH:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
@@ -9826,7 +9826,7 @@
     },
     "2026-12-07:SR_ANCHOR:SPY:S1:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
-      "ts": 1796667299.7651243
+      "ts": 1796676576.8549328
     },
     "2026-12-07:DEFENSIVE_FLIGHT:red:+7.2": {
       "device": "PC",
@@ -9894,6 +9894,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796676380.6625888,
-  "updated_at": "2026-12-07T20:46:21.412319+00:00"
+  "last_heartbeat_ts": 1796676440.313208,
+  "updated_at": "2026-12-07T20:50:06.763463+00:00"
 }
