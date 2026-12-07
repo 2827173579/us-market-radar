@@ -9839,9 +9839,13 @@
     "KOL_CLOSE:2026-12-07:KOL_AMAT_SHORT_2026-12-07_1:SL_HIT": {
       "device": "PC",
       "ts": 1796668041.5364988
+    },
+    "2026-12-07:SR_ANCHOR:SOXL:PML:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796668730.3580205
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796668629.5398302,
-  "updated_at": "2026-12-07T18:37:09.539882+00:00"
+  "last_heartbeat_ts": 1796668685.8808293,
+  "updated_at": "2026-12-07T18:38:50.358094+00:00"
 }
