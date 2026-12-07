@@ -9390,7 +9390,7 @@
     },
     "2026-12-07:FLY:TAKE_PROFIT": {
       "device": "PC",
-      "ts": 1796647261.558221
+      "ts": 1796652138.0119374
     },
     "2026-12-07:SR_ANCHOR_PRE:SOXS:R2:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -9483,9 +9483,13 @@
     "JIN10_FLASH:20261207215234699800": {
       "device": "PC",
       "ts": 1796651689.1945083
+    },
+    "2026-12-07:SR_ANCHOR_PRE:SOXL:S2:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796652055.1648688
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796651697.0736697,
-  "updated_at": "2026-12-07T13:59:11.005177+00:00"
+  "last_heartbeat_ts": 1796651964.4610302,
+  "updated_at": "2026-12-07T14:02:18.011998+00:00"
 }
