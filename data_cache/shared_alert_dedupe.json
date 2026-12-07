@@ -9451,9 +9451,17 @@
     "2026-12-07:META:5M_ENTRY": {
       "device": "PC",
       "ts": 1796649810.951349
+    },
+    "2026-12-07:SR_ANCHOR_PRE:SPY:S1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796650447.8885634
+    },
+    "2026-12-07:IGV/COIN:5M_ENTRY+STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796650451.0999231
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796650279.671769,
-  "updated_at": "2026-12-07T13:31:19.671828+00:00"
+  "last_heartbeat_ts": 1796650355.1960876,
+  "updated_at": "2026-12-07T13:34:11.099982+00:00"
 }
