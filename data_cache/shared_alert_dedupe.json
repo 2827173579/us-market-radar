@@ -8722,7 +8722,7 @@
     },
     "2026-12-06:MSTR:STOP_LOSS": {
       "device": "PC",
-      "ts": 1796601988.2121065
+      "ts": 1796609188.211756
     },
     "JIN10_FLASH:20261206142039934800": {
       "device": "PC",
@@ -8834,7 +8834,7 @@
     },
     "2026-12-07:SR_ANCHOR:SAMSUNG:S1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
-      "ts": 1796602603.2599313
+      "ts": 1796609155.181134
     },
     "2026-12-07:SR_ANCHOR:SAMSUNG:S1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -8971,9 +8971,13 @@
     "2026-12-07:SR_ANCHOR:SAMSUNG:S1:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796609114.3094447
+    },
+    "JIN10_FLASH:20261207100404838800": {
+      "device": "PC",
+      "ts": 1796609115.5772767
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796608901.1676497,
-  "updated_at": "2026-12-07T02:05:14.309512+00:00"
+  "last_heartbeat_ts": 1796609125.0861497,
+  "updated_at": "2026-12-07T02:06:28.211817+00:00"
 }
