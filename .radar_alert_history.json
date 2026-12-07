@@ -142,8 +142,8 @@
       "last_notified_at": 1796259683.1053941
     },
     "SKHYNIX": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796620032.0979075
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "KOSPI": {
       "state": "NORMAL",
@@ -199,7 +199,7 @@
     },
     "ORCL": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796613175.7772427
+      "last_notified_at": 1796620537.7794569
     }
   },
   "position_peaks": {}
