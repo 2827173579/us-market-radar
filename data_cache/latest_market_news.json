@@ -1,9 +1,24 @@
 {
-  "updated_at_ts": 1796650398.46,
-  "updated_at_et": "12-07 08:33 ET",
-  "updated_at_kst": "22:33 KST",
+  "updated_at_ts": 1796650649.601,
+  "updated_at_et": "12-07 08:37 ET",
+  "updated_at_kst": "22:37 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261207213451867800",
+      "title": "高盛前瞻2027年美股：下一批AI大赢家不在科技股",
+      "summary": "高盛预判2027年美股AI主线进入下一阶段，领涨者从科技基建转向实体AI变现受益股与“回购贵族”。回购超1万亿美元或成常态，标普12个月目标看向8700点。",
+      "keywords": [
+        "标普",
+        "AI",
+        "美股"
+      ],
+      "pub_ts": 1796650491.0,
+      "time_et": "12-07 08:34 ET",
+      "time_bj": "21:34 BJ",
+      "time_kst": "22:34 KST",
+      "time_display": "08:34 ET / 21:34 BJ"
+    },
     {
       "id": "20261207211723041800",
       "title": "整理：每日美股市场要闻速递（2026-12-07）",
@@ -346,19 +361,6 @@
       "time_bj": "16:32 BJ",
       "time_kst": "17:32 KST",
       "time_display": "03:32 ET / 16:32 BJ"
-    },
-    {
-      "id": "20261207162801053800",
-      "title": "WTI原油日内涨超2%，现报84.70美元/桶。布伦特原油涨1.9%，现报93.2美元/…",
-      "summary": "WTI原油日内涨超2%，现报84.70美元/桶。布伦特原油涨1.9%，现报93.2美元/桶。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796632081.0,
-      "time_et": "12-07 03:28 ET",
-      "time_bj": "16:28 BJ",
-      "time_kst": "17:28 KST",
-      "time_display": "03:28 ET / 16:28 BJ"
     }
   ],
   "ticker_news": {
@@ -452,11 +454,11 @@
         "pub_ts": 1796233320.0
       },
       {
-        "title": "ETFs Are Net Sellers of ON Semiconductor (ON) on Nov. 25",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/etfs-net-sellers-semiconductor-nov-110313250.html?.tsrc=rss",
+        "title": "Nvidia leads chip stocks lower as Micron gets a downgrade",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "11-27 06:03 ET",
-        "pub_ts": 1795777393.0
+        "time": "12-07 08:28 ET",
+        "pub_ts": 1796650103.0
       },
       {
         "title": "Micron Stocks Drop 5.61% as AI Chip Rout Erases Thursday's Rally",
@@ -1985,39 +1987,39 @@
     ],
     "SPCX": [
       {
-        "title": "Tesla, SpaceX Call Off Negotiations For Elon Musk's Mega Merger",
-        "url": "https://finance.yahoo.com/m/0bb3bc3d-2203-3f1f-bdad-6b63484bcd0f/tesla%2C-spacex-call-off.html?.tsrc=rss",
+        "title": "Winners and losers of the failed Tesla-SpaceX merger",
+        "url": "https://finance.yahoo.com/technology/article/winners-and-losers-of-the-failed-tesla-spacex-merger-133447771.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 07:42 ET",
-        "pub_ts": 1796647375.0
+        "time": "12-07 08:34 ET",
+        "pub_ts": 1796650487.0
       },
       {
-        "title": "Tesla tumbles as Musk’s SpaceX merger plan falls apart",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tumbles-musk-spacex-merger-124132201.html?.tsrc=rss",
+        "title": "Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Plunges (Live Coverage)",
+        "url": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow-flat%2C.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 07:41 ET",
-        "pub_ts": 1796647292.0
-      },
-      {
-        "title": "Tesla and SpaceX call off merger talks after failing to agree a price",
-        "url": "https://www.proactiveinvestors.com/companies/news/1103060/tesla-and-spacex-call-off-merger-talks-after-failing-to-agree-a-price-1103060.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 07:38 ET",
-        "pub_ts": 1796647080.0
-      },
-      {
-        "title": "Musk’s plans for SpaceX and Tesla mega-merger collapse",
-        "url": "https://uk.finance.yahoo.com/news/musk-plans-spacex-tesla-mega-122716887.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 07:27 ET",
-        "pub_ts": 1796646436.0
+        "time": "12-07 08:25 ET",
+        "pub_ts": 1796649927.0
       },
       {
         "title": "Tesla, SpaceX call off merger discussions, regulatory filing says",
         "url": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 07:26 ET",
-        "pub_ts": 1796646393.0
+        "time": "12-07 08:18 ET",
+        "pub_ts": 1796649528.0
+      },
+      {
+        "title": "Tesla and SpaceX Could Merge by Christmas. Should You Buy Either Stock Before Then?",
+        "url": "https://www.fool.com/investing/2026/12/07/tesla-and-spacex-could-merge-by-christmas-should-you-buy-either-stock-before-then/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 08:13 ET",
+        "pub_ts": 1796649182.0
+      },
+      {
+        "title": "Tesla, SpaceX Call Off Negotiations For Elon Musk's Mega Merger",
+        "url": "https://finance.yahoo.com/m/0bb3bc3d-2203-3f1f-bdad-6b63484bcd0f/tesla%2C-spacex-call-off.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 07:42 ET",
+        "pub_ts": 1796647375.0
       }
     ],
     "RKLB": [
@@ -2688,6 +2690,13 @@
     ],
     "MSTR": [
       {
+        "title": "MicroStrategy Buys Bitcoin at Its Lowest Price Since 2024",
+        "url": "https://beincrypto.com/microstrategy-bitcoin-lowest-price-since-2024/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 08:05 ET",
+        "pub_ts": 1796648753.0
+      },
+      {
         "title": "Bitcoin Rebounds, but Its Exposed Wallets Pose a Years-Long Overhang",
         "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rebounds-exposed-wallets-pose-113509470.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2714,13 +2723,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 14:17 ET",
         "pub_ts": 1796584679.0
-      },
-      {
-        "title": "Joe Weisenthal Says Bitcoin’s Decentralization Is Now Its “Biggest Perceived Liability.” Strategy Owns the Risk",
-        "url": "https://www.tikr.com/blog/joe-weisenthal-says-bitcoins-decentralization-is-now-its-biggest-perceived-liability-strategy-owns-the-risk?ref=yahoofinance&tlnk=yf-261206-wfmqvx75&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 13:51 ET",
-        "pub_ts": 1796583081.0
       }
     ],
     "SNDK": [
@@ -2799,6 +2801,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Plunges (Live Coverage)",
+        "url": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow-flat%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 08:25 ET",
+        "pub_ts": 1796649927.0
+      },
+      {
+        "title": "MicroStrategy Buys Bitcoin at Its Lowest Price Since 2024",
+        "url": "https://beincrypto.com/microstrategy-bitcoin-lowest-price-since-2024/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 08:05 ET",
+        "pub_ts": 1796648753.0
+      },
+      {
         "title": "Orion Digital Announces Monetization of Majority of Bitcoin ETF Holdings",
         "url": "https://finance.yahoo.com/markets/crypto/articles/orion-digital-announces-monetization-majority-130400100.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2818,20 +2834,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 07:48 ET",
         "pub_ts": 1796647702.0
-      },
-      {
-        "title": "Lil Pump Sees Path to $200K Bitcoin as AI Fears Fuel Call for Quantum Upgrade",
-        "url": "https://www.ccn.com/news/crypto/bitcoin-200k-lil-pump-quantum-upgrade-bitwise-million/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 07:17 ET",
-        "pub_ts": 1796645836.0
-      },
-      {
-        "title": "Binance Puts $10 Million Into Post-Quantum Grants After OKX’s Call for an Industry Fund",
-        "url": "https://unchainedcrypto.com/binance-puts-10-million-into-post-quantum-grants-after-okxs-call-for-an-industry-fund/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 07:15 ET",
-        "pub_ts": 1796645758.0
       }
     ],
     "COIN": [
@@ -2873,6 +2875,13 @@
     ],
     "LLY": [
       {
+        "title": "Eli Lilly (LLY) Retatrutide Beat Its Lead Obesity Drug In Phase 3",
+        "url": "https://finance.yahoo.com/healthcare/articles/eli-lilly-lly-retatrutide-beat-130736446.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 08:07 ET",
+        "pub_ts": 1796648856.0
+      },
+      {
         "title": "LLY Stock Gets A Wall Street Boost: Why William Blair Sees More Room For Eli Lilly In Obesity And Alzheimer’s",
         "url": "https://stocktwits.com/news-articles/markets/equity/lly-stock-gets-a-wall-street-boost-why-william-blair-sees-more-room-for-eli-lilly-in-obesity-and-alzheimer-s/cN5WKRcR9MB?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2899,13 +2908,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 06:30 ET",
         "pub_ts": 1796643000.0
-      },
-      {
-        "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
-        "url": "https://stocktwits.com/news-articles/markets/equity/biotech-stocks-december-strong-arrowhead-obesity-bet-lilly-cancer-test-vanda-fda-deadline-next/cN5WT0SR9tX?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 21:46 ET",
-        "pub_ts": 1796611603.0
       }
     ],
     "ORCL": [
@@ -3409,14 +3411,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796648929.0749395,
-    "IWM": 1796648929.0749395,
-    "SOXX": 1796648929.0749395,
-    "SPY": 1796648929.0749395,
+    "DIA": 1796650649.601398,
+    "IWM": 1796650649.601398,
+    "SOXX": 1796650649.601398,
+    "SPY": 1796650649.601398,
     "QQQ": 1796649445.4908907,
-    "KORU": 1796648929.0749395,
-    "SOXL": 1796648929.0749395,
-    "SMH": 1796648929.0749395,
+    "KORU": 1796650649.601398,
+    "SOXL": 1796650649.601398,
+    "SMH": 1796650649.601398,
     "KSTR": 1796649445.4908907,
     "TLT": 1796649445.4908907,
     "SQQQ": 1796649445.4908907,
@@ -3451,9 +3453,9 @@
     "AAOI": 1796650398.4601202,
     "LITE": 1796650398.4601202,
     "GLW": 1796650398.4601202,
-    "ASTS": 1796648929.0749395,
+    "ASTS": 1796650649.601398,
     "FN": 1796650398.4601202,
-    "SPCX": 1796648929.0749395,
+    "SPCX": 1796650649.601398,
     "RKLB": 1796649445.4908907,
     "FLY": 1796649445.4908907,
     "LUNR": 1796649445.4908907,
@@ -3471,26 +3473,26 @@
     "MU": 1796650398.4601202,
     "SKHY": 1796650398.4601202,
     "WDC": 1796650398.4601202,
-    "STX": 1796648929.0749395,
-    "MSTR": 1796648929.0749395,
-    "SNDK": 1796648929.0749395,
-    "CRWD": 1796648929.0749395,
-    "BTC-USD": 1796648929.0749395,
-    "COIN": 1796648929.0749395,
-    "LLY": 1796648929.0749395,
+    "STX": 1796650649.601398,
+    "MSTR": 1796650649.601398,
+    "SNDK": 1796650649.601398,
+    "CRWD": 1796650649.601398,
+    "BTC-USD": 1796650649.601398,
+    "COIN": 1796650649.601398,
+    "LLY": 1796650649.601398,
     "ORCL": 1796649445.4908907,
-    "MRNA": 1796648929.0749395,
+    "MRNA": 1796650649.601398,
     "MCD": 1796650398.4601202,
     "NKE": 1796650398.4601202,
     "V": 1796650398.4601202,
     "JPM": 1796650398.4601202,
-    "WMT": 1796648929.0749395,
+    "WMT": 1796650649.601398,
     "XOM": 1796650398.4601202,
     "PEP": 1796650398.4601202,
-    "CAT": 1796648929.0749395,
-    "ANT": 1796648929.0749395,
+    "CAT": 1796650649.601398,
+    "ANT": 1796650649.601398,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796648929.0749395,
+    "TQQQ": 1796650649.601398,
     "SKHYNIX": 1796650398.4601202,
     "SAMSUNG": 1796650398.4601202
   },
@@ -3511,7 +3513,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (08:17 ET / 21:17 BJ) [美联储] [加息] [英伟达]：重要新闻 1. 美东时间6日晚间9点，也就是北京时间7日上午10点，美国纳斯达克交易所将正式启动每周五个交易日、每天23小时的交易机制，也就是通宵交易模式。 2. 据四位知情人士透露，日本央",
+    "detail": "⚡ 最新核心快讯 (08:34 ET / 21:34 BJ) [标普] [AI] [美股]：高盛预判2027年美股AI主线进入下一阶段，领涨者从科技基建转向实体AI变现受益股与“回购贵族”。回购超1万亿美元或成常态，标普12个月目标看向8700点。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
