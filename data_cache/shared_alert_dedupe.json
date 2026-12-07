@@ -9759,9 +9759,13 @@
     "2026-12-07:SR_ANCHOR:QQQ:PML:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796657682.2522993
+    },
+    "2026-12-07:SR_ANCHOR:SMH:PML:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796657878.488294
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796657756.9398253,
-  "updated_at": "2026-12-07T15:35:56.939882+00:00"
+  "last_heartbeat_ts": 1796657825.0843945,
+  "updated_at": "2026-12-07T15:37:58.488346+00:00"
 }
