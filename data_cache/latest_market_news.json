@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796617685.566,
-  "updated_at_et": "12-06 23:28 ET",
-  "updated_at_kst": "13:28 KST",
+  "updated_at_ts": 1796617757.093,
+  "updated_at_et": "12-06 23:29 ET",
+  "updated_at_kst": "13:29 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261207122800571800",
+      "title": "黄金期权释放十年来罕见看跌信号！看跌期权首次比看涨期权更贵",
+      "summary": "黄金期权市场出现十年来罕见的反常信号：三个月期看跌期权隐含波动率比看涨期权高，显示投资者仍在积极防范下行风险。高盛认为，近期金价反弹主要由空头回补推动。点击查看",
+      "keywords": [
+        "黄金"
+      ],
+      "pub_ts": 1796617680.0,
+      "time_et": "12-06 23:28 ET",
+      "time_bj": "12:28 BJ",
+      "time_kst": "13:28 KST",
+      "time_display": "23:28 ET / 12:28 BJ"
+    },
     {
       "id": "20261207115601229800",
       "title": "整理：每日人工智能动态汇总（2026-12-07）",
@@ -346,19 +359,6 @@
       "time_bj": "08:30 BJ",
       "time_kst": "09:30 KST",
       "time_display": "19:30 ET / 08:30 BJ"
-    },
-    {
-      "id": "20261207082455095800",
-      "title": "美股23小时交易即将上线！华尔街泼冷水：流动性、成本和风险成三大隐忧",
-      "summary": "新交易机制落地后，美股原本用于后台结算、系统维护的8小时窗口被压缩到1小时。大型银行和资管机构担忧，交易时间延长可能加剧流动性分散、运营成本和结算风险。点击查看",
-      "keywords": [
-        "美股"
-      ],
-      "pub_ts": 1796603095.0,
-      "time_et": "12-06 19:24 ET",
-      "time_bj": "08:24 BJ",
-      "time_kst": "09:24 KST",
-      "time_display": "19:24 ET / 08:24 BJ"
     }
   ],
   "ticker_news": {
@@ -1178,6 +1178,13 @@
     ],
     "GOOGL": [
       {
+        "title": "Investors hope Broadcom earnings can right markets",
+        "url": "https://www.thestreet.com/investing/broadcom-faces-a-big-ask-from-investors?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 23:07 ET",
+        "pub_ts": 1796616420.0
+      },
+      {
         "title": "‘I Learned Some Bad Lessons From Him,’ Bill Ackman Says of Warren Buffett. Keeping Tech Stocks Out of a $500,000 Portfolio Has Cost About $556,000 Since 2015",
         "url": "https://247wallst.com/investing/2026/12/06/i-learned-some-bad-lessons-from-him-bill-ackman-says-of-warren-buffett-keeping-tech-stocks-out-of-a-500000-portfolio-has-cost-about-556000-since-2015/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1204,13 +1211,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 16:10 ET",
         "pub_ts": 1796591428.0
-      },
-      {
-        "title": "George Soros and 4 Other Big Funds Bought Fervo Energy Last Quarter, While 6 Sold. Who’s Right?",
-        "url": "https://www.tikr.com/blog/george-soros-and-4-other-big-funds-bought-fervo-energy-last-quarter-while-6-sold-whos-right?ref=yahoofinance&tlnk=yf-261206-h8h4c65w&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 15:05 ET",
-        "pub_ts": 1796587520.0
       }
     ],
     "ASML": [
@@ -1430,6 +1430,13 @@
     ],
     "CRWV": [
       {
+        "title": "CoreWeave CFO Defends AI Cloud Financing After $4.3B Raise: ‘We’ve Spent Years Developing And Proving This Model’",
+        "url": "https://stocktwits.com/news-articles/markets/equity/core-weave-cfo-defends-ai-cloud-financing-after-4-3-b-raise-we-ve-spent-years-developing-and-proving-this-model/cN5WPfGR9ti?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 22:56 ET",
+        "pub_ts": 1796615808.0
+      },
+      {
         "title": "Applied Digital Is “Existentially Tied” to CoreWeave, Warns Ed Zitron. It Needs $10 Billion for the Meta Build",
         "url": "https://www.tikr.com/blog/applied-digital-is-existentially-tied-to-coreweave-warns-ed-zitron-it-needs-10-billion-for-the-meta-build?ref=yahoofinance&tlnk=yf-261206-3c9ghxqq&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1456,13 +1463,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 07:12 ET",
         "pub_ts": 1796472729.0
-      },
-      {
-        "title": "CoreWeave (CRWV) Lands Meta Backed Loan As Investors Ask If The Stock Is Already Priced In",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-lands-meta-backed-102055197.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 05:20 ET",
-        "pub_ts": 1796466055.0
       }
     ],
     "NBIS": [
@@ -3430,29 +3430,29 @@
     "AVGO": 1796617460.5908296,
     "AMAT": 1796617460.5908296,
     "QCOM": 1796617460.5908296,
-    "MSFT": 1796616197.6735034,
-    "GOOGL": 1796616197.6735034,
+    "MSFT": 1796617757.0926867,
+    "GOOGL": 1796617757.0926867,
     "ASML": 1796617460.5908296,
     "KOSPI": 1796617379.3905675,
-    "META": 1796616197.6735034,
-    "AAPL": 1796616197.6735034,
-    "AMZN": 1796616197.6735034,
-    "PLTR": 1796616197.6735034,
-    "CRWV": 1796616197.6735034,
-    "NBIS": 1796616197.6735034,
-    "NOW": 1796616197.6735034,
-    "BE": 1796616197.6735034,
-    "APLD": 1796616197.6735034,
-    "VST": 1796616197.6735034,
-    "COHR": 1796616197.6735034,
-    "CRDO": 1796616197.6735034,
-    "MRVL": 1796616197.6735034,
-    "AXTI": 1796616197.6735034,
-    "AAOI": 1796616197.6735034,
-    "LITE": 1796616197.6735034,
-    "GLW": 1796616197.6735034,
+    "META": 1796617757.0926867,
+    "AAPL": 1796617757.0926867,
+    "AMZN": 1796617757.0926867,
+    "PLTR": 1796617757.0926867,
+    "CRWV": 1796617757.0926867,
+    "NBIS": 1796617757.0926867,
+    "NOW": 1796617757.0926867,
+    "BE": 1796617757.0926867,
+    "APLD": 1796617757.0926867,
+    "VST": 1796617757.0926867,
+    "COHR": 1796617757.0926867,
+    "CRDO": 1796617757.0926867,
+    "MRVL": 1796617757.0926867,
+    "AXTI": 1796617757.0926867,
+    "AAOI": 1796617757.0926867,
+    "LITE": 1796617757.0926867,
+    "GLW": 1796617757.0926867,
     "ASTS": 1796616991.2719376,
-    "FN": 1796616197.6735034,
+    "FN": 1796617757.0926867,
     "SPCX": 1796616991.2719376,
     "RKLB": 1796617379.3905675,
     "FLY": 1796617379.3905675,
@@ -3469,7 +3469,7 @@
     "OKLO": 1796617460.5908296,
     "FPS": 1796617460.5908296,
     "MU": 1796617460.5908296,
-    "SKHY": 1796616197.6735034,
+    "SKHY": 1796617757.0926867,
     "WDC": 1796616295.078021,
     "STX": 1796616295.078021,
     "MSTR": 1796616295.078021,
@@ -3484,10 +3484,10 @@
     "NKE": 1796617460.5908296,
     "V": 1796617460.5908296,
     "JPM": 1796617460.5908296,
-    "WMT": 1796616197.6735034,
+    "WMT": 1796617757.0926867,
     "XOM": 1796617460.5908296,
     "PEP": 1796617460.5908296,
-    "CAT": 1796616197.6735034,
+    "CAT": 1796617757.0926867,
     "ANT": 1796616295.078021,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796616991.2719376,
@@ -3511,7 +3511,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (22:56 ET / 11:56 BJ) [芯片] [OpenAI] [Anthropic]：1. 美国国家安全局考虑对AI密码学研究实施广泛限制。 2. NSA限制AI密码学幕后：算力够多或已破解，曾禁用若干模型。 3. 两大AI巨头：测试未发布模型发现部分密码弱点，迁移提前至明年",
+    "detail": "⚡ 最新核心快讯 (23:28 ET / 12:28 BJ) [黄金]：黄金期权市场出现十年来罕见的反常信号：三个月期看跌期权隐含波动率比看涨期权高，显示投资者仍在积极防范下行风险。高盛认为，近期金价反弹主要由空头回补推动。点击查看",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
