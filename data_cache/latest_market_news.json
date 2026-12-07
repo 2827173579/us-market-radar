@@ -1,9 +1,27 @@
 {
-  "updated_at_ts": 1796612399.191,
-  "updated_at_et": "12-06 21:59 ET",
-  "updated_at_kst": "11:59 KST",
+  "updated_at_ts": 1796612535.272,
+  "updated_at_et": "12-06 22:02 ET",
+  "updated_at_kst": "12:02 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261207110128180800",
+      "title": "整理：每日存储市场要闻速递（2026-12-07）",
+      "summary": "1. SK海力士明年将暂停生产24GB LPDDR5X，客户转向12GB至16GB规格。 2. 据悉SK海力士放弃在纽约州投资450亿美元建厂计划。 3. 三星电子、SK海力士再次提高通用DRAM基板采购价格。 4. 野村预计SK海力士HBM均价2026年四季度起超过普通DRAM。 5. 据称三星拟斥资150亿美元收购美国数据中心冷却设备商。 6. 消费级NAND价格下跌，闪存市场进入供需再平衡阶段。 7. SK海力士加速研发高带宽闪存HBF，布局AI推理存储。 8. 三星与SK海力士加码AI服务器NAND，存储业务战略转向。 9. 韩国半导体出口创新高，三星与SK海力士面临竞争压力。 10. 内存涨价冲击笔记本市场，行业复苏或延后至2028年。 11. 英特尔认证三家HBM供应商，启动先进封装生产。",
+      "keywords": [
+        "半导体",
+        "AI",
+        "数据中心",
+        "海力士",
+        "三星",
+        "存储"
+      ],
+      "pub_ts": 1796612488.0,
+      "time_et": "12-06 22:01 ET",
+      "time_bj": "11:01 BJ",
+      "time_kst": "12:01 KST",
+      "time_display": "22:01 ET / 11:01 BJ"
+    },
     {
       "id": "20261207101848156800",
       "title": "港股人工智能股震荡走高，MINIMAX-W(00100.HK)盘中一度涨超18%，脑洞科…",
@@ -355,23 +373,6 @@
       "time_bj": "04:31 BJ",
       "time_kst": "05:31 KST",
       "time_display": "15:31 ET / 04:31 BJ"
-    },
-    {
-      "id": "20261207035624990800",
-      "title": "【据悉美国家安全局考虑对AI行业涉密码学工作实施广泛限制】 12月7日讯，知情人士透露，…",
-      "summary": "【据悉美国家安全局考虑对AI行业涉密码学工作实施广泛限制】 12月7日讯，知情人士透露，美国国家安全局（NSA）要求那些利用人工智能从事敏感密码学研究的研究人员必须持有美国安全许可。在NSA的压力下，Anthropic、OpenAI和谷歌已暂停了相关的敏感密码学研究工作。NSA正考虑对人工智能行业内涉及AI技术的密码学工作实施广泛限制。",
-      "keywords": [
-        "OpenAI",
-        "Anthropic",
-        "人工智能",
-        "AI",
-        "谷歌"
-      ],
-      "pub_ts": 1796586984.0,
-      "time_et": "12-06 14:56 ET",
-      "time_bj": "03:56 BJ",
-      "time_kst": "04:56 KST",
-      "time_display": "14:56 ET / 03:56 BJ"
     }
   ],
   "ticker_news": {
@@ -935,8 +936,8 @@
         "title": "Dow Jones Futures Fall As 23-Hour Stock Market Trading Begins; Nvidia In Focus",
         "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-06 21:25 ET",
-        "pub_ts": 1796610321.0
+        "time": "12-06 21:53 ET",
+        "pub_ts": 1796612022.0
       },
       {
         "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
@@ -2405,6 +2406,13 @@
     ],
     "TSLA": [
       {
+        "title": "Cathie Wood Believes Bitcoin Could Resume Its Rally, But This Tesla Critic Warns Againts Buying The Dip",
+        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/cathie-wood-bitcoin-btc-rebound-gary-black-no-intrinsic-value/cN5WT4oR9tQ?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 21:36 ET",
+        "pub_ts": 1796610960.0
+      },
+      {
         "title": "‘90% safety company’: Flying car CEO touts $1B in pre-orders and weighs in on Tesla’s Roadster",
         "url": "https://www.foxbusiness.com/technology/90-safety-company-flying-car-ceo-touts-1b-pre-orders-weighs-teslas-roadster?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2431,13 +2439,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 13:04 ET",
         "pub_ts": 1796580276.0
-      },
-      {
-        "title": "Jensen Huang Says ‘Physical AI Has Arrived.’ These Are the Top 10 Robotics and Physical AI Stocks Already Making Money From It.",
-        "url": "https://www.barchart.com/story/news/9162016/jensen-huang-says-physical-ai-has-arrived-these-are-the-top-10-robotics-and-physical-ai-stocks-already-making-money-from-it?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 11:48 ET",
-        "pub_ts": 1796575696.0
       }
     ],
     "HPE": [
@@ -3426,27 +3427,27 @@
     "IWM": 1796612297.781304,
     "SOXX": 1796612297.781304,
     "SPY": 1796612297.781304,
-    "QQQ": 1796611024.5845914,
+    "QQQ": 1796612535.2719169,
     "KORU": 1796612297.781304,
     "SOXL": 1796612297.781304,
     "SMH": 1796612297.781304,
-    "KSTR": 1796611024.5845914,
-    "TLT": 1796611024.5845914,
-    "SQQQ": 1796611024.5845914,
-    "GLD": 1796611024.5845914,
-    "IGV": 1796611024.5845914,
-    "SOXS": 1796611024.5845914,
-    "VIXY": 1796611024.5845914,
-    "NVDA": 1796611024.5845914,
-    "TSM": 1796611024.5845914,
-    "AMD": 1796611024.5845914,
+    "KSTR": 1796612535.2719169,
+    "TLT": 1796612535.2719169,
+    "SQQQ": 1796612535.2719169,
+    "GLD": 1796612535.2719169,
+    "IGV": 1796612535.2719169,
+    "SOXS": 1796612535.2719169,
+    "VIXY": 1796612535.2719169,
+    "NVDA": 1796612535.2719169,
+    "TSM": 1796612535.2719169,
+    "AMD": 1796612535.2719169,
     "AVGO": 1796611110.8956864,
     "AMAT": 1796611110.8956864,
     "QCOM": 1796611110.8956864,
     "MSFT": 1796611332.2018018,
     "GOOGL": 1796611332.2018018,
     "ASML": 1796611110.8956864,
-    "KOSPI": 1796611024.5845914,
+    "KOSPI": 1796612535.2719169,
     "META": 1796611332.2018018,
     "AAPL": 1796611332.2018018,
     "AMZN": 1796611332.2018018,
@@ -3467,18 +3468,18 @@
     "ASTS": 1796612297.781304,
     "FN": 1796611332.2018018,
     "SPCX": 1796612297.781304,
-    "RKLB": 1796611024.5845914,
-    "FLY": 1796611024.5845914,
-    "LUNR": 1796611024.5845914,
-    "NASA": 1796611024.5845914,
-    "KO": 1796611024.5845914,
-    "INTC": 1796611024.5845914,
-    "AXP": 1796611024.5845914,
+    "RKLB": 1796612535.2719169,
+    "FLY": 1796612535.2719169,
+    "LUNR": 1796612535.2719169,
+    "NASA": 1796612535.2719169,
+    "KO": 1796612535.2719169,
+    "INTC": 1796612535.2719169,
+    "AXP": 1796612535.2719169,
     "VRT": 1796611110.8956864,
-    "DELL": 1796611024.5845914,
-    "CEG": 1796611024.5845914,
-    "TSLA": 1796611024.5845914,
-    "HPE": 1796611024.5845914,
+    "DELL": 1796612535.2719169,
+    "CEG": 1796612535.2719169,
+    "TSLA": 1796612535.2719169,
+    "HPE": 1796612535.2719169,
     "OKLO": 1796611110.8956864,
     "FPS": 1796611110.8956864,
     "MU": 1796611110.8956864,
@@ -3491,7 +3492,7 @@
     "BTC-USD": 1796612297.781304,
     "COIN": 1796612297.781304,
     "LLY": 1796612297.781304,
-    "ORCL": 1796611024.5845914,
+    "ORCL": 1796612535.2719169,
     "MRNA": 1796612297.781304,
     "MCD": 1796611110.8956864,
     "NKE": 1796611110.8956864,
@@ -3524,7 +3525,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (21:18 ET / 10:18 BJ) [人工智能]：港股人工智能股震荡走高，MINIMAX-W(00100.HK)盘中一度涨超18%，脑洞科技(02203.HK)涨超7%，芯智控股 (02166.HK)涨超4%，智谱(02513.HK)涨超3",
+    "detail": "⚡ 最新核心快讯 (22:01 ET / 11:01 BJ) [半导体] [AI] [数据中心]：1. SK海力士明年将暂停生产24GB LPDDR5X，客户转向12GB至16GB规格。 2. 据悉SK海力士放弃在纽约州投资450亿美元建厂计划。 3. 三星电子、SK海力士再次提高通用D",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
