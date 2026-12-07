@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796653916.777,
-  "updated_at_et": "12-07 09:31 ET",
-  "updated_at_kst": "23:31 KST",
+  "updated_at_ts": 1796653991.591,
+  "updated_at_et": "12-07 09:33 ET",
+  "updated_at_kst": "23:33 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261207223218137800",
+      "title": "费城半导体指数跌超5%。",
+      "summary": "费城半导体指数跌超5%。",
+      "keywords": [
+        "半导体"
+      ],
+      "pub_ts": 1796653938.0,
+      "time_et": "12-07 09:32 ET",
+      "time_bj": "22:32 BJ",
+      "time_kst": "23:32 KST",
+      "time_display": "09:32 ET / 22:32 BJ"
+    },
     {
       "id": "20261207223034384800",
       "title": "【美股三大股指涨跌不一 特斯拉跌10%】 12月7日讯，美股开盘，道指涨0.09%，标普…",
@@ -349,21 +362,6 @@
       "time_bj": "17:17 BJ",
       "time_kst": "18:17 KST",
       "time_display": "04:17 ET / 17:17 BJ"
-    },
-    {
-      "id": "20261207164453435800",
-      "title": "随着美联储会议和CPI报告发布，美元涨势将面临重大考验！",
-      "summary": "美联储本周加息已被市场计入，点阵图和美国通胀数据将检验美元涨势，机构对明年加息时点和次数却看法不一……点击查看…",
-      "keywords": [
-        "美联储",
-        "加息",
-        "CPI"
-      ],
-      "pub_ts": 1796633093.0,
-      "time_et": "12-07 03:44 ET",
-      "time_bj": "16:44 BJ",
-      "time_kst": "17:44 KST",
-      "time_display": "03:44 ET / 16:44 BJ"
     }
   ],
   "ticker_news": {
@@ -3516,7 +3514,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (09:30 ET / 22:30 BJ) [芯片] [英伟达] [标普]：【美股三大股指涨跌不一 特斯拉跌10%】 12月7日讯，美股开盘，道指涨0.09%，标普500指数跌0.48%，纳指跌1.14%。特斯拉(TSLA.O)开跌超10%，SpaceX(SPCX.",
+    "detail": "⚡ 最新核心快讯 (09:32 ET / 22:32 BJ) [半导体]：费城半导体指数跌超5%。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
