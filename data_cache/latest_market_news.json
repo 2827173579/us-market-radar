@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796625428.495,
-  "updated_at_et": "12-07 01:37 ET",
-  "updated_at_kst": "15:37 KST",
+  "updated_at_ts": 1796625676.47,
+  "updated_at_et": "12-07 01:41 ET",
+  "updated_at_kst": "15:41 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261207144056172800",
+      "title": "前AMD研究人士警告：芯片出厂时固化的密码算法，可能成为未来的安全隐患",
+      "summary": "网站可通过软件更新更换密码算法，但汽车、卫星、心脏起搏器可能使用同一密钥十数年。一旦现有算法失效，在芯片流片时固化的安全机制，将成为密码迁移中最棘手的难题。",
+      "keywords": [
+        "芯片",
+        "AMD"
+      ],
+      "pub_ts": 1796625656.0,
+      "time_et": "12-07 01:40 ET",
+      "time_bj": "14:40 BJ",
+      "time_kst": "15:40 KST",
+      "time_display": "01:40 ET / 14:40 BJ"
+    },
     {
       "id": "20261207143422502800",
       "title": "整理：每日全球外汇市场要闻速递（2026-12-07）",
@@ -344,19 +358,6 @@
       "time_bj": "09:46 BJ",
       "time_kst": "10:46 KST",
       "time_display": "20:46 ET / 09:46 BJ"
-    },
-    {
-      "id": "20261207092847759800",
-      "title": "英伟达危机远未结束！黄仁勋本周再接受机密质询，董事会也被要求担责",
-      "summary": "黄仁勋上周接受逾14小时质询后，本周还将出席机密闭门会。调查正延伸至英伟达其他高管和董事会，公司因内部控制“重大缺陷”撤回的季报，也须在周三前重新提交。点击查看",
-      "keywords": [
-        "英伟达"
-      ],
-      "pub_ts": 1796606927.0,
-      "time_et": "12-06 20:28 ET",
-      "time_bj": "09:28 BJ",
-      "time_kst": "10:28 KST",
-      "time_display": "20:28 ET / 09:28 BJ"
     }
   ],
   "ticker_news": {
@@ -1576,6 +1577,13 @@
     ],
     "APLD": [
       {
+        "title": "Applied Digital (APLD) Lands $5.4 Billion AI Lease As Backlog Tops $41 Billion",
+        "url": "https://finance.yahoo.com/technology/ai/articles/applied-digital-apld-lands-5-060914732.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 01:09 ET",
+        "pub_ts": 1796623754.0
+      },
+      {
         "title": "Applied Digital Is “Existentially Tied” to CoreWeave, Warns Ed Zitron. It Needs $10 Billion for the Meta Build",
         "url": "https://www.tikr.com/blog/applied-digital-is-existentially-tied-to-coreweave-warns-ed-zitron-it-needs-10-billion-for-the-meta-build?ref=yahoofinance&tlnk=yf-261206-3c9ghxqq&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1602,13 +1610,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 10:22 ET",
         "pub_ts": 1796397720.0
-      },
-      {
-        "title": "Applied Digital Cratered by 34% in 2026: The Top Active Analyst Prediction Says 335% Gains Await Today’s Buyers",
-        "url": "https://247wallst.com/investing/2026/12/04/applied-digital-cratered-by-34-in-2026-the-top-active-analyst-prediction-says-335-gains-await-todays-buyers/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 08:45 ET",
-        "pub_ts": 1796391915.0
       }
     ],
     "VST": [
@@ -3428,29 +3429,29 @@
     "AVGO": 1796625364.6086051,
     "AMAT": 1796625364.6086051,
     "QCOM": 1796625364.6086051,
-    "MSFT": 1796623996.9820237,
-    "GOOGL": 1796623996.9820237,
+    "MSFT": 1796625676.469828,
+    "GOOGL": 1796625676.469828,
     "ASML": 1796625364.6086051,
     "KOSPI": 1796625270.3023038,
-    "META": 1796623996.9820237,
-    "AAPL": 1796623996.9820237,
-    "AMZN": 1796623996.9820237,
-    "PLTR": 1796623996.9820237,
-    "CRWV": 1796623996.9820237,
-    "NBIS": 1796623996.9820237,
-    "NOW": 1796623996.9820237,
-    "BE": 1796623996.9820237,
-    "APLD": 1796623996.9820237,
-    "VST": 1796623996.9820237,
-    "COHR": 1796623996.9820237,
-    "CRDO": 1796623996.9820237,
-    "MRVL": 1796623996.9820237,
-    "AXTI": 1796623996.9820237,
-    "AAOI": 1796623996.9820237,
-    "LITE": 1796623996.9820237,
-    "GLW": 1796623996.9820237,
+    "META": 1796625676.469828,
+    "AAPL": 1796625676.469828,
+    "AMZN": 1796625676.469828,
+    "PLTR": 1796625676.469828,
+    "CRWV": 1796625676.469828,
+    "NBIS": 1796625676.469828,
+    "NOW": 1796625676.469828,
+    "BE": 1796625676.469828,
+    "APLD": 1796625676.469828,
+    "VST": 1796625676.469828,
+    "COHR": 1796625676.469828,
+    "CRDO": 1796625676.469828,
+    "MRVL": 1796625676.469828,
+    "AXTI": 1796625676.469828,
+    "AAOI": 1796625676.469828,
+    "LITE": 1796625676.469828,
+    "GLW": 1796625676.469828,
     "ASTS": 1796625026.558517,
-    "FN": 1796623996.9820237,
+    "FN": 1796625676.469828,
     "SPCX": 1796625026.558517,
     "RKLB": 1796625270.3023038,
     "FLY": 1796625270.3023038,
@@ -3467,8 +3468,8 @@
     "OKLO": 1796625364.6086051,
     "FPS": 1796625364.6086051,
     "MU": 1796625364.6086051,
-    "SKHY": 1796623996.9820237,
-    "WDC": 1796624155.99148,
+    "SKHY": 1796625676.469828,
+    "WDC": 1796625676.469828,
     "STX": 1796624155.99148,
     "MSTR": 1796624155.99148,
     "SNDK": 1796624155.99148,
@@ -3482,10 +3483,10 @@
     "NKE": 1796625364.6086051,
     "V": 1796625364.6086051,
     "JPM": 1796625364.6086051,
-    "WMT": 1796623996.9820237,
+    "WMT": 1796625676.469828,
     "XOM": 1796625364.6086051,
     "PEP": 1796625364.6086051,
-    "CAT": 1796623996.9820237,
+    "CAT": 1796625676.469828,
     "ANT": 1796624155.99148,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796625026.558517,
@@ -3509,7 +3510,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (01:34 ET / 14:34 BJ) [美联储] [降息] [加息]：美元： 1. 美国11月非农就业意外减少6000个，失业率意外回落。 2. 美国白宫国家经济委员会主任哈塞特：11月非农数据就是充分就业，不存在美联储加息的上行压力。 3. 美国股市正式启动",
+    "detail": "⚡ 最新核心快讯 (01:40 ET / 14:40 BJ) [芯片] [AMD]：网站可通过软件更新更换密码算法，但汽车、卫星、心脏起搏器可能使用同一密钥十数年。一旦现有算法失效，在芯片流片时固化的安全机制，将成为密码迁移中最棘手的难题。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
