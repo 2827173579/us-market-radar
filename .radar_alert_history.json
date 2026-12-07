@@ -142,8 +142,8 @@
       "last_notified_at": 1796259683.1053941
     },
     "SKHYNIX": {
-      "state": "TAKE_PROFIT",
-      "last_notified_at": 1796643056.5746179
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796643192.6740956
     },
     "KOSPI": {
       "state": "NORMAL",
@@ -154,8 +154,8 @@
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796642830.878325
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
@@ -187,7 +187,7 @@
     },
     "COIN": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796635956.6019156
+      "last_notified_at": 1796643192.6740956
     },
     "SOXX": {
       "state": "NORMAL",
