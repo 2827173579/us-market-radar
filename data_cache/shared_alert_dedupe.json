@@ -9674,7 +9674,7 @@
     },
     "2026-12-07:BLUE_BAND:SOXS:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796655918.0006368
+      "ts": 1796657748.4653006
     },
     "2026-12-07:BLUE_BAND:SOXX:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
@@ -9762,6 +9762,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796657693.1506267,
-  "updated_at": "2026-12-07T15:35:45.766425+00:00"
+  "last_heartbeat_ts": 1796657756.9398253,
+  "updated_at": "2026-12-07T15:35:56.939882+00:00"
 }
