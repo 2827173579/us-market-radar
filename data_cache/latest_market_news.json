@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796628015.68,
-  "updated_at_et": "12-07 02:20 ET",
-  "updated_at_kst": "16:20 KST",
+  "updated_at_ts": 1796628278.788,
+  "updated_at_et": "12-07 02:24 ET",
+  "updated_at_kst": "16:24 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -2793,6 +2793,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Stocks drop as traders struggle to recover from latest tech-led losses",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-traders-struggle-recover-031250372.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 02:13 ET",
+        "pub_ts": 1796627638.0
+      },
+      {
         "title": "Gold Prices Retreat After 3 Days Of Gains On Fed Rate Hike Fears: Peter Schiff Says ‘Buy’ Before Prices Climb Higher",
         "url": "https://stocktwits.com/news-articles/markets/equity/gold-prices-retreat-after-3-days-of-gains-on-fed-rate-hike-fears-peter-schiff-says-buy-before-prices-climb-higher/cN5Wey4R9t8?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2807,25 +2814,18 @@
         "pub_ts": 1796626066.0
       },
       {
+        "title": "Ethereum ETFs Outrun Bitcoin in a Record 10-Week Run of Outflows",
+        "url": "https://beincrypto.com/ethereum-etfs-record-outflow-streak-bitcoin/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 01:43 ET",
+        "pub_ts": 1796625821.0
+      },
+      {
         "title": "CleanSpark (CLSK) Stock Looks Fairly Valued After Its 64% Fall",
         "url": "https://finance.yahoo.com/markets/stocks/articles/cleanspark-clsk-stock-looks-fairly-060901400.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-07 01:09 ET",
         "pub_ts": 1796623741.0
-      },
-      {
-        "title": "Michael Saylor Says Bitcoin Is ‘Secure’ From Quantum Threats For Now Even As Coinbase’s Brian Armstrong Says Companies That Upgrade Fastest Will Win",
-        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-quantum-fears-persist-michael-saylor-sees-companies-upgrading-win-says-secure-for-now-brian-armstrong-/cN5W4QRR9tZ?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 00:49 ET",
-        "pub_ts": 1796622572.0
-      },
-      {
-        "title": "Moody's Mark Zandi Warns of a “Serious Mistake” Ahead of an Expected Fed Hike",
-        "url": "https://beincrypto.com/mark-zandi-fed-pause-bitcoin-price/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 00:37 ET",
-        "pub_ts": 1796621875.0
       }
     ],
     "COIN": [
@@ -3403,14 +3403,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796626579.9774206,
-    "IWM": 1796626579.9774206,
-    "SOXX": 1796626579.9774206,
-    "SPY": 1796626579.9774206,
+    "DIA": 1796628278.787649,
+    "IWM": 1796628278.787649,
+    "SOXX": 1796628278.787649,
+    "SPY": 1796628278.787649,
     "QQQ": 1796627014.0673757,
-    "KORU": 1796626579.9774206,
-    "SOXL": 1796626579.9774206,
-    "SMH": 1796626579.9774206,
+    "KORU": 1796628278.787649,
+    "SOXL": 1796628278.787649,
+    "SMH": 1796628278.787649,
     "KSTR": 1796627014.0673757,
     "TLT": 1796627014.0673757,
     "SQQQ": 1796627014.0673757,
@@ -3445,9 +3445,9 @@
     "AAOI": 1796627242.9841511,
     "LITE": 1796627242.9841511,
     "GLW": 1796627242.9841511,
-    "ASTS": 1796626579.9774206,
+    "ASTS": 1796628278.787649,
     "FN": 1796627242.9841511,
-    "SPCX": 1796626579.9774206,
+    "SPCX": 1796628278.787649,
     "RKLB": 1796627014.0673757,
     "FLY": 1796627014.0673757,
     "LUNR": 1796627014.0673757,
@@ -3468,12 +3468,12 @@
     "STX": 1796627334.7702441,
     "MSTR": 1796627334.7702441,
     "SNDK": 1796627334.7702441,
-    "CRWD": 1796626579.9774206,
-    "BTC-USD": 1796626579.9774206,
-    "COIN": 1796626579.9774206,
-    "LLY": 1796626579.9774206,
+    "CRWD": 1796628278.787649,
+    "BTC-USD": 1796628278.787649,
+    "COIN": 1796628278.787649,
+    "LLY": 1796628278.787649,
     "ORCL": 1796627014.0673757,
-    "MRNA": 1796626579.9774206,
+    "MRNA": 1796628278.787649,
     "MCD": 1796627110.4701333,
     "NKE": 1796627110.4701333,
     "V": 1796627110.4701333,
@@ -3484,7 +3484,7 @@
     "CAT": 1796627242.9841511,
     "ANT": 1796627334.7702441,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796626579.9774206,
+    "TQQQ": 1796628278.787649,
     "SKHYNIX": 1796627110.4701333,
     "SAMSUNG": 1796627110.4701333
   },
