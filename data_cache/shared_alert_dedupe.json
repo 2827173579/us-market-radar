@@ -9391,9 +9391,13 @@
     "2026-12-07:FLY:TAKE_PROFIT": {
       "device": "PC",
       "ts": 1796646393.8384676
+    },
+    "2026-12-07:SR_ANCHOR_PRE:SOXS:R2:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796646437.2005827
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796646313.5679634,
-  "updated_at": "2026-12-07T12:26:33.838524+00:00"
+  "last_heartbeat_ts": 1796646405.5794945,
+  "updated_at": "2026-12-07T12:27:17.200647+00:00"
 }
