@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796680191.385,
-  "updated_at_et": "12-07 16:49 ET",
-  "updated_at_kst": "06:49 KST",
+  "updated_at_ts": 1796680424.705,
+  "updated_at_et": "12-07 16:53 ET",
+  "updated_at_kst": "06:53 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1475,6 +1475,13 @@
         "pub_ts": 1796658617.0
       },
       {
+        "title": "Nebius, CoreWeave, and IREN compared: balance sheet, growth, and risk",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-coreweave-iren-compared-balance-212522839.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 16:25 ET",
+        "pub_ts": 1796678722.0
+      },
+      {
         "title": "BigBear.ai vs. Nebius: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
         "url": "https://www.fool.com/coverage/better-buy/2026/12/07/bigbear-ai-vs-nebius-which-artificial-intelligence-stock-is-a-better-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1494,13 +1501,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 10:58 ET",
         "pub_ts": 1796659103.0
-      },
-      {
-        "title": "CoreWeave, Nebius Stocks Slip as Neocloud Forecast Loses $515 Billion",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-nebius-stocks-slip-neocloud-121139078.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 07:11 ET",
-        "pub_ts": 1796645499.0
       }
     ],
     "NOW": [
@@ -3110,6 +3110,13 @@
         "pub_ts": 1796654795.0
       },
       {
+        "title": "JPMorganChase Elects Paul Ryan to its Board of Directors",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorganchase-elects-paul-ryan-board-212300622.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 16:23 ET",
+        "pub_ts": 1796678580.0
+      },
+      {
         "title": "JPMorgan Announces Cash Distributions for the JPMorgan ETFs",
         "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-announces-cash-distributions-jpmorgan-201600192.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3122,13 +3129,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 14:05 ET",
         "pub_ts": 1796670330.0
-      },
-      {
-        "title": "Market Chatter: JPMorgan in Talks With AI Firms on Direct Card Payment Integrations",
-        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-jpmorgan-talks-ai-174023934.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 12:40 ET",
-        "pub_ts": 1796665223.0
       }
     ],
     "WMT": [
@@ -3440,20 +3440,20 @@
     "AMZN": 1796680059.7566044,
     "PLTR": 1796680059.7566044,
     "CRWV": 1796680059.7566044,
-    "NBIS": 1796678860.6842597,
+    "NBIS": 1796680424.7052212,
     "NOW": 1796680059.7566044,
-    "BE": 1796678860.6842597,
-    "APLD": 1796678860.6842597,
-    "VST": 1796678860.6842597,
-    "COHR": 1796678860.6842597,
-    "CRDO": 1796678860.6842597,
-    "MRVL": 1796678860.6842597,
-    "AXTI": 1796678860.6842597,
-    "AAOI": 1796678860.6842597,
-    "LITE": 1796678860.6842597,
-    "GLW": 1796678860.6842597,
+    "BE": 1796680424.7052212,
+    "APLD": 1796680424.7052212,
+    "VST": 1796680424.7052212,
+    "COHR": 1796680424.7052212,
+    "CRDO": 1796680424.7052212,
+    "MRVL": 1796680424.7052212,
+    "AXTI": 1796680424.7052212,
+    "AAOI": 1796680424.7052212,
+    "LITE": 1796680424.7052212,
+    "GLW": 1796680424.7052212,
     "ASTS": 1796678925.3626363,
-    "FN": 1796678860.6842597,
+    "FN": 1796680424.7052212,
     "SPCX": 1796678925.3626363,
     "RKLB": 1796679375.0889287,
     "FLY": 1796679375.0889287,
@@ -3468,10 +3468,10 @@
     "TSLA": 1796679375.0889287,
     "HPE": 1796679375.0889287,
     "OKLO": 1796680059.7566044,
-    "FPS": 1796678860.6842597,
-    "MU": 1796678860.6842597,
-    "SKHY": 1796678860.6842597,
-    "WDC": 1796678860.6842597,
+    "FPS": 1796680424.7052212,
+    "MU": 1796680424.7052212,
+    "SKHY": 1796680424.7052212,
+    "WDC": 1796680424.7052212,
     "STX": 1796678925.3626363,
     "MSTR": 1796678925.3626363,
     "SNDK": 1796678925.3626363,
@@ -3481,19 +3481,19 @@
     "LLY": 1796678925.3626363,
     "ORCL": 1796679375.0889287,
     "MRNA": 1796678925.3626363,
-    "MCD": 1796678860.6842597,
-    "NKE": 1796678860.6842597,
-    "V": 1796678860.6842597,
-    "JPM": 1796678860.6842597,
+    "MCD": 1796680424.7052212,
+    "NKE": 1796680424.7052212,
+    "V": 1796680424.7052212,
+    "JPM": 1796680424.7052212,
     "WMT": 1796678925.3626363,
-    "XOM": 1796678860.6842597,
-    "PEP": 1796678860.6842597,
+    "XOM": 1796680424.7052212,
+    "PEP": 1796680424.7052212,
     "CAT": 1796678925.3626363,
     "ANT": 1796678925.3626363,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796678925.3626363,
-    "SKHYNIX": 1796678860.6842597,
-    "SAMSUNG": 1796678860.6842597
+    "SKHYNIX": 1796680424.7052212,
+    "SAMSUNG": 1796680424.7052212
   },
   "opex_shield": {
     "date": "2026-12-07",
