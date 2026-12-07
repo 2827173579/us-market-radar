@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796616915.177,
-  "updated_at_et": "12-06 23:15 ET",
-  "updated_at_kst": "13:15 KST",
+  "updated_at_ts": 1796616991.272,
+  "updated_at_et": "12-06 23:16 ET",
+  "updated_at_kst": "13:16 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1985,6 +1985,13 @@
     ],
     "SPCX": [
       {
+        "title": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Rise, Nvidia Stock Slips",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-nyse-shift-23-hour-025352212.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 21:53 ET",
+        "pub_ts": 1796612032.0
+      },
+      {
         "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
         "url": "https://stocktwits.com/news-articles/markets/equity/ant-spcx-nvda-gme-dash-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5WRaER9t9?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2011,13 +2018,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 18:05 ET",
         "pub_ts": 1796598302.0
-      },
-      {
-        "title": "Washington Just Approved 1 Million AI Data Centers in Space. Elon Musk's Head Start Could Be Worth Billions.",
-        "url": "https://finance.yahoo.com/technology/ai/articles/washington-just-approved-1-million-212800859.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 16:28 ET",
-        "pub_ts": 1796592480.0
       }
     ],
     "RKLB": [
@@ -2799,13 +2799,6 @@
     ],
     "BTC-USD": [
       {
-        "title": "Dow Jones Futures Fall As 23-Hour Stock Market Trading Begins; Nvidia In Focus",
-        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 22:37 ET",
-        "pub_ts": 1796614661.0
-      },
-      {
         "title": "Harvard Dropped the AI Bomb in November, and Bitcoin Just Paid the Price",
         "url": "https://beincrypto.com/harvard-ai-payment-gap-warning-bitcoin-traders/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2832,6 +2825,13 @@
         "source": "Yahoo Finance",
         "time": "12-06 22:12 ET",
         "pub_ts": 1796613170.0
+      },
+      {
+        "title": "Chamath Palihapitiya Bets Against Crypto As AI Advances — Burry Points To NVDA Jitters And Says Bitcoin Isn’t Worth $1K",
+        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/chamath-palihapitiya-bets-against-crypto-burry-nvda-jitters-bitcoin-worth/cN5W25lR9tg?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 22:10 ET",
+        "pub_ts": 1796613032.0
       }
     ],
     "COIN": [
@@ -3409,14 +3409,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796615482.683447,
-    "IWM": 1796615482.683447,
-    "SOXX": 1796615482.683447,
-    "SPY": 1796615482.683447,
+    "DIA": 1796616991.2719376,
+    "IWM": 1796616991.2719376,
+    "SOXX": 1796616991.2719376,
+    "SPY": 1796616991.2719376,
     "QQQ": 1796615806.7729378,
-    "KORU": 1796615482.683447,
-    "SOXL": 1796615482.683447,
-    "SMH": 1796615482.683447,
+    "KORU": 1796616991.2719376,
+    "SOXL": 1796616991.2719376,
+    "SMH": 1796616991.2719376,
     "KSTR": 1796615806.7729378,
     "TLT": 1796615806.7729378,
     "SQQQ": 1796615806.7729378,
@@ -3451,9 +3451,9 @@
     "AAOI": 1796616197.6735034,
     "LITE": 1796616197.6735034,
     "GLW": 1796616197.6735034,
-    "ASTS": 1796615482.683447,
+    "ASTS": 1796616991.2719376,
     "FN": 1796616197.6735034,
-    "SPCX": 1796615482.683447,
+    "SPCX": 1796616991.2719376,
     "RKLB": 1796615806.7729378,
     "FLY": 1796615806.7729378,
     "LUNR": 1796615806.7729378,
@@ -3474,12 +3474,12 @@
     "STX": 1796616295.078021,
     "MSTR": 1796616295.078021,
     "SNDK": 1796616295.078021,
-    "CRWD": 1796615482.683447,
-    "BTC-USD": 1796615482.683447,
-    "COIN": 1796615482.683447,
-    "LLY": 1796615482.683447,
+    "CRWD": 1796616991.2719376,
+    "BTC-USD": 1796616991.2719376,
+    "COIN": 1796616991.2719376,
+    "LLY": 1796616991.2719376,
     "ORCL": 1796615806.7729378,
-    "MRNA": 1796615482.683447,
+    "MRNA": 1796616991.2719376,
     "MCD": 1796615867.6849494,
     "NKE": 1796615867.6849494,
     "V": 1796615867.6849494,
@@ -3490,7 +3490,7 @@
     "CAT": 1796616197.6735034,
     "ANT": 1796616295.078021,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796615482.683447,
+    "TQQQ": 1796616991.2719376,
     "SKHYNIX": 1796615867.6849494,
     "SAMSUNG": 1796615867.6849494
   },
