@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796675645.871,
-  "updated_at_et": "12-07 15:34 ET",
-  "updated_at_kst": "05:34 KST",
+  "updated_at_ts": 1796675719.795,
+  "updated_at_et": "12-07 15:35 ET",
+  "updated_at_kst": "05:35 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -381,18 +381,18 @@
         "pub_ts": 1796660789.0
       },
       {
-        "title": "Fed Decision, Broadcom Earnings, Bitcoin's Losing Streak: 3 Charts To Watch This Week",
-        "url": "https://stocktwits.com/news-articles/markets/equity/fed-decision-broadcom-earnings-bitcoin-s-losing-streak-3-charts-to-watch-this-week/cN5WL6kR9M7?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 06:51 ET",
-        "pub_ts": 1796644263.0
-      },
-      {
         "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
         "url": "https://stocktwits.com/news-articles/markets/equity/biotech-stocks-december-strong-arrowhead-obesity-bet-lilly-cancer-test-vanda-fda-deadline-next/cN5WT0SR9tX?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-06 21:46 ET",
         "pub_ts": 1796611603.0
+      },
+      {
+        "title": "S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin — NVDA, TSLA, IBM, ANT In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-04 17:58 ET",
+        "pub_ts": 1796425088.0
       }
     ],
     "IWM": [
@@ -2675,11 +2675,11 @@
         "pub_ts": 1796358129.0
       },
       {
-        "title": "Seagate Soars 23% in a Week on Morgan Stanley’s Buy List. It’s Still Nearly Half Off Its High",
-        "url": "https://www.tikr.com/blog/seagate-soars-23-in-a-week-on-morgan-stanleys-buy-list-its-still-nearly-half-off-its-high?ref=yahoofinance&tlnk=yf-261203-p6g6frwp&.tsrc=rss",
+        "title": "Cramer Says Micron Has Business “Locked Up Already for the Next Four Years.” Here’s What the Deals Cover",
+        "url": "https://www.tikr.com/blog/cramer-says-micron-has-business-locked-up-already-for-the-next-four-years-heres-what-the-deals-cover?ref=yahoofinance&tlnk=yf-261207-p85prjg4&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 17:36 ET",
-        "pub_ts": 1796337400.0
+        "time": "12-07 13:35 ET",
+        "pub_ts": 1796668518.0
       }
     ],
     "MSTR": [
@@ -2721,6 +2721,13 @@
     ],
     "SNDK": [
       {
+        "title": "SanDisk (SNDK) Gains From Data Center Demand as Consumer Sales Weaken",
+        "url": "https://finance.yahoo.com/technology/articles/sandisk-sndk-gains-data-center-201944835.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 15:19 ET",
+        "pub_ts": 1796674784.0
+      },
+      {
         "title": "Why Sandisk Stock Just Dropped",
         "url": "https://www.fool.com/investing/2026/12/07/why-sandisk-stock-just-dropped/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2747,13 +2754,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 12:42 ET",
         "pub_ts": 1796665362.0
-      },
-      {
-        "title": "Sandisk Sinks 12% as Bernstein Warns Memory Prices Will “Peak in 6/12 Months”",
-        "url": "https://www.tikr.com/blog/sandisk-sinks-12-as-bernstein-warns-memory-prices-will-peak-in-6-12-months?ref=yahoofinance&tlnk=yf-261207-7h25qfcr&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 09:50 ET",
-        "pub_ts": 1796655030.0
       }
     ],
     "CRWD": [
@@ -2795,8 +2795,29 @@
     ],
     "BTC-USD": [
       {
+        "title": "Why Bitcoin's Quantum Panic Could Be a Historic Buying Opportunity",
+        "url": "https://www.coinage.media/2026/why-bitcoins-quantum-panic-could-be-a-historic-buying-opportunity?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 15:27 ET",
+        "pub_ts": 1796675220.0
+      },
+      {
+        "title": "Trump Media Reportedly Had to Cover a $25 Million Bitcoin Margin Call. The Stock Is Sinking 12% and Has Lost 74% This Year",
+        "url": "https://247wallst.com/investing/2026/12/07/trump-media-reportedly-had-to-cover-a-25-million-bitcoin-margin-call-the-stock-is-sinking-12-and-has-lost-74-this-year/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 15:03 ET",
+        "pub_ts": 1796673808.0
+      },
+      {
         "title": "Kraken takes another step closer to becoming a trust bank",
         "url": "https://finance.yahoo.com/video/kraken-takes-another-step-closer-200000593.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 15:00 ET",
+        "pub_ts": 1796673600.0
+      },
+      {
+        "title": "Binance shifts Bitcoin after AI security warnings",
+        "url": "https://www.thestreet.com/crypto/markets/binance-shifts-bitcoin-after-ai-security-warnings?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-07 15:00 ET",
         "pub_ts": 1796673600.0
@@ -2807,27 +2828,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 14:32 ET",
         "pub_ts": 1796671944.0
-      },
-      {
-        "title": "Orion Digital Monetizes Majority of its Bitcoin ETF Holdings",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/orion-digital-monetizes-majority-bitcoin-192940930.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 14:29 ET",
-        "pub_ts": 1796671780.0
-      },
-      {
-        "title": "Bitcoin Just Had Its Worst Week Since 2022. History Says This Is What Happens Next.",
-        "url": "https://www.fool.com/investing/2026/12/07/bitcoin-just-had-its-worst-week-since-2022-history-says-this-is-what-happens-next/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 14:27 ET",
-        "pub_ts": 1796671622.0
-      },
-      {
-        "title": "Bitcoin Rebounded 7.8% After a Three-Day Crash. Is It a Bull Trap?",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/07/bitcoin-rebounded-7-8-after-a-three-day-crash-is-it-a-bull-trap/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 14:17 ET",
-        "pub_ts": 1796671052.0
       }
     ],
     "COIN": [
@@ -3276,6 +3276,13 @@
     ],
     "ANT": [
       {
+        "title": "Anthropic CEO Dario Amodei Warned Against an AI Pause Without China. The Stock Is Down 8% After a 27% Run Over the Past Week",
+        "url": "https://247wallst.com/investing/2026/12/07/anthropic-ceo-dario-amodei-warned-against-an-ai-pause-without-china-the-stock-is-down-8-after-a-27-run-over-the-past-week/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 14:55 ET",
+        "pub_ts": 1796673338.0
+      },
+      {
         "title": "Anthropic CEO Drops Stark Warning AI Investors Need to Hear",
         "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-drops-stark-warning-191457849.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3302,13 +3309,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 12:38 ET",
         "pub_ts": 1796665108.0
-      },
-      {
-        "title": "Claude Parent Anthropic Survives Post-IPO Crash. Now What?",
-        "url": "https://finance.yahoo.com/m/e770fde5-867b-37c5-a386-d5d3474b826d/claude-parent-anthropic.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 12:28 ET",
-        "pub_ts": 1796664516.0
       }
     ],
     "XAUUSD": [
@@ -3405,14 +3405,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796674176.5845609,
-    "IWM": 1796674176.5845609,
-    "SOXX": 1796674176.5845609,
-    "SPY": 1796674176.5845609,
+    "DIA": 1796675719.7953537,
+    "IWM": 1796675719.7953537,
+    "SOXX": 1796675719.7953537,
+    "SPY": 1796675719.7953537,
     "QQQ": 1796674743.797646,
-    "KORU": 1796674176.5845609,
-    "SOXL": 1796674176.5845609,
-    "SMH": 1796674176.5845609,
+    "KORU": 1796675719.7953537,
+    "SOXL": 1796675719.7953537,
+    "SMH": 1796675719.7953537,
     "KSTR": 1796674743.797646,
     "TLT": 1796674743.797646,
     "SQQQ": 1796674743.797646,
@@ -3447,9 +3447,9 @@
     "AAOI": 1796675645.870678,
     "LITE": 1796675645.870678,
     "GLW": 1796675645.870678,
-    "ASTS": 1796674176.5845609,
+    "ASTS": 1796675719.7953537,
     "FN": 1796675645.870678,
-    "SPCX": 1796674176.5845609,
+    "SPCX": 1796675719.7953537,
     "RKLB": 1796674743.797646,
     "FLY": 1796674743.797646,
     "LUNR": 1796674743.797646,
@@ -3467,26 +3467,26 @@
     "MU": 1796675645.870678,
     "SKHY": 1796675645.870678,
     "WDC": 1796675645.870678,
-    "STX": 1796674176.5845609,
-    "MSTR": 1796674176.5845609,
-    "SNDK": 1796674176.5845609,
-    "CRWD": 1796674176.5845609,
-    "BTC-USD": 1796674176.5845609,
-    "COIN": 1796674176.5845609,
-    "LLY": 1796674176.5845609,
+    "STX": 1796675719.7953537,
+    "MSTR": 1796675719.7953537,
+    "SNDK": 1796675719.7953537,
+    "CRWD": 1796675719.7953537,
+    "BTC-USD": 1796675719.7953537,
+    "COIN": 1796675719.7953537,
+    "LLY": 1796675719.7953537,
     "ORCL": 1796674743.797646,
-    "MRNA": 1796674176.5845609,
+    "MRNA": 1796675719.7953537,
     "MCD": 1796675645.870678,
     "NKE": 1796675645.870678,
     "V": 1796675645.870678,
     "JPM": 1796675645.870678,
-    "WMT": 1796674176.5845609,
+    "WMT": 1796675719.7953537,
     "XOM": 1796675645.870678,
     "PEP": 1796675645.870678,
-    "CAT": 1796674176.5845609,
-    "ANT": 1796674176.5845609,
+    "CAT": 1796675719.7953537,
+    "ANT": 1796675719.7953537,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796674176.5845609,
+    "TQQQ": 1796675719.7953537,
     "SKHYNIX": 1796675645.870678,
     "SAMSUNG": 1796675645.870678
   },
