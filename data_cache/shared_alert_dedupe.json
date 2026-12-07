@@ -8810,7 +8810,7 @@
     },
     "2026-12-06:XAUUSD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796607444.1630602
+      "ts": 1796608589.7489812
     },
     "JIN10_FLASH:20261207080113731800": {
       "device": "PC",
@@ -8818,7 +8818,7 @@
     },
     "2026-12-07:BLUE_BAND:BTC-USD:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796601704.559159
+      "ts": 1796608887.2614079
     },
     "JIN10_FLASH:20261207080332586800": {
       "device": "PC",
@@ -8838,7 +8838,7 @@
     },
     "2026-12-07:SR_ANCHOR:SAMSUNG:S1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
-      "ts": 1796602722.2598372
+      "ts": 1796608859.3631716
     },
     "2026-12-06:5M_ENTRY": {
       "device": "PC",
@@ -8955,9 +8955,13 @@
     "JIN10_FLASH:20261207094659103800": {
       "device": "PC",
       "ts": 1796608065.7390022
+    },
+    "2026-12-07:BLUE_BAND:BTC-USD:BREAK_ABOVE_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796608839.6687372
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796608271.9955938,
-  "updated_at": "2026-12-07T01:51:11.995655+00:00"
+  "last_heartbeat_ts": 1796608794.6962771,
+  "updated_at": "2026-12-07T02:01:27.261480+00:00"
 }
