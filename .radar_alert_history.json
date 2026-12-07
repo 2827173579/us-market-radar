@@ -2,8 +2,8 @@
   "weather": "",
   "targets": {
     "PLTR": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796686429.5582788
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "SPY": {
       "state": "NORMAL",
@@ -187,7 +187,7 @@
     },
     "COIN": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796679467.7608619
+      "last_notified_at": 1796686673.1954226
     },
     "SOXX": {
       "state": "NORMAL",

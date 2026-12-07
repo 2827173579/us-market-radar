@@ -8910,7 +8910,7 @@
     },
     "2026-12-07:SR_ANCHOR:XAUUSD:S1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
-      "ts": 1796636342.5953434
+      "ts": 1796686580.2745626
     },
     "2026-12-06:ORCL:STOP_LOSS+TAKE_PROFIT": {
       "device": "PC",
@@ -9094,7 +9094,7 @@
     },
     "2026-12-07:COIN:STOP_LOSS": {
       "device": "PC",
-      "ts": 1796621485.9685884
+      "ts": 1796686674.2849004
     },
     "2026-12-07:XAUUSD:5M_ENTRY+TAKE_PROFIT": {
       "device": "PC",
@@ -9975,9 +9975,13 @@
     "2026-12-07:IGV/GLD:5M_ENTRY": {
       "device": "PC",
       "ts": 1796686361.8518028
+    },
+    "2026-12-07:DEFENSIVE_FLIGHT:blue:+0.2": {
+      "device": "PC",
+      "ts": 1796686678.0809896
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796686443.3187609,
-  "updated_at": "2026-12-07T23:34:03.318817+00:00"
+  "last_heartbeat_ts": 1796686499.1336842,
+  "updated_at": "2026-12-07T23:37:58.081048+00:00"
 }
