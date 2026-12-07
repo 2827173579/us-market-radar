@@ -9519,9 +9519,25 @@
     "copy_close:2026-12-07:NVDA_SHORT_2026-12-03:TP_HIT": {
       "device": "PC",
       "ts": 1796653846.3678937
+    },
+    "KOL_FASTBE:2026-12-07:KOL_KSTR_SHORT_2026-12-03_1": {
+      "device": "PC",
+      "ts": 1796653931.6603594
+    },
+    "2026-12-07:AXP/FLY:5M_ENTRY+TAKE_PROFIT": {
+      "device": "PC",
+      "ts": 1796653937.0218005
+    },
+    "JIN10_FLASH:20261207223034384800": {
+      "device": "PC",
+      "ts": 1796653941.1033785
+    },
+    "2026-12-07:DEFENSIVE_FLIGHT:red:+7.3": {
+      "device": "PC",
+      "ts": 1796653942.6281612
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796653607.1253633,
-  "updated_at": "2026-12-07T14:30:46.367986+00:00"
+  "last_heartbeat_ts": 1796653861.1909287,
+  "updated_at": "2026-12-07T14:32:22.628311+00:00"
 }
