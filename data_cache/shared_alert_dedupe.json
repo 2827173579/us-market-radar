@@ -9015,9 +9015,13 @@
     "2026-12-07:BLUE_BAND:SAMSUNG:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
       "ts": 1796613029.1583858
+    },
+    "2026-12-07:BLUE_BAND:XAUUSD:RECLAIM_ABOVE_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796613243.0916696
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796613103.9429038,
-  "updated_at": "2026-12-07T03:12:57.589050+00:00"
+  "last_heartbeat_ts": 1796613189.1631324,
+  "updated_at": "2026-12-07T03:14:03.091723+00:00"
 }
