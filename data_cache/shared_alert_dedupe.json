@@ -9658,7 +9658,7 @@
     },
     "2026-12-07:BLUE_BAND:SOXS:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796658047.8061626
+      "ts": 1796659073.986814
     },
     "2026-12-07:BLUE_BAND:SOXL:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
@@ -9674,7 +9674,7 @@
     },
     "2026-12-07:BLUE_BAND:SOXS:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796658063.0927064
+      "ts": 1796659059.655477
     },
     "2026-12-07:BLUE_BAND:SOXX:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
@@ -9682,7 +9682,7 @@
     },
     "2026-12-07:BLUE_BAND:SOXX:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796658831.1233838
+      "ts": 1796659058.4383693
     },
     "2026-12-07:BLUE_BAND:SMH:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
@@ -9782,6 +9782,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796658997.2817612,
-  "updated_at": "2026-12-07T15:57:34.120263+00:00"
+  "last_heartbeat_ts": 1796659064.269602,
+  "updated_at": "2026-12-07T15:57:53.995684+00:00"
 }
