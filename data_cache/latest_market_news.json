@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796634313.856,
-  "updated_at_et": "12-07 04:05 ET",
-  "updated_at_kst": "18:05 KST",
+  "updated_at_ts": 1796634568.19,
+  "updated_at_et": "12-07 04:09 ET",
+  "updated_at_kst": "18:09 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -2766,6 +2766,13 @@
         "pub_ts": 1796630350.0
       },
       {
+        "title": "The Zacks Analyst Blog Highlights CrowdStrike, MongoDB, Quanta, Vertiv, Celestica and Zscaler",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-crowdstrike-075700722.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 02:57 ET",
+        "pub_ts": 1796630220.0
+      },
+      {
         "title": "CRWD Stock Alert: The Cybersecurity Rally Isn’t Over. It’s Just Getting Started.",
         "url": "https://www.barchart.com/story/news/9162352/crwd-stock-alert-the-cybersecurity-rally-isnt-over-its-just-getting-started?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2785,16 +2792,16 @@
         "source": "Yahoo Finance",
         "time": "12-06 10:40 ET",
         "pub_ts": 1796571602.0
-      },
-      {
-        "title": "Don’t Ignore These 2 Numbers if You Own CrowdStrike Stock",
-        "url": "https://www.fool.com/investing/2026/12/06/don-t-ignore-these-2-numbers-if-you-own-crowdstrike-stock/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 07:19 ET",
-        "pub_ts": 1796559542.0
       }
     ],
     "BTC-USD": [
+      {
+        "title": "Upbit Fuels Quick Gains in Two Altcoins With Its Latest Listings",
+        "url": "https://beincrypto.com/upbit-listing-starknet-sapien-price-impact/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 03:33 ET",
+        "pub_ts": 1796632411.0
+      },
       {
         "title": "SOFI Stock Dips Overnight On Rate Hike Fears, Crypto Jitters: Retail Sees $10 Soon",
         "url": "https://stocktwits.com/news-articles/markets/equity/sofi-stock-dips-overnight-on-rate-hike-fears-crypto-jitters-retail-sees-10-soon/cN5WaVZR9tH?.tsrc=rss",
@@ -2822,16 +2829,16 @@
         "source": "Yahoo Finance",
         "time": "12-07 01:49 ET",
         "pub_ts": 1796626163.0
-      },
-      {
-        "title": "BTC, ETH, XRP, DOGE Rebound: Vitalik Buterin Says Cryptography Will Survive AI — Citrini Eyes A Y2K Hardware Play",
-        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/btc-eth-xrp-doge-rebound-vitalik-buterin-cryptography-survive-ai-citrini-y2k-hardware-play/cN5WeDfR9tF?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 01:47 ET",
-        "pub_ts": 1796626066.0
       }
     ],
     "COIN": [
+      {
+        "title": "The Zacks Analyst Blog Highlights Intercontinental Exchange, Nasdaq, Coinbase, CME Group and Robinhood",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-intercontinental-075000335.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 02:50 ET",
+        "pub_ts": 1796629800.0
+      },
       {
         "title": "Michael Saylor Says Bitcoin Is ‘Secure’ From Quantum Threats For Now Even As Coinbase’s Brian Armstrong Says Companies That Upgrade Fastest Will Win",
         "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-quantum-fears-persist-michael-saylor-sees-companies-upgrading-win-says-secure-for-now-brian-armstrong-/cN5W4QRR9tZ?.tsrc=rss",
@@ -2859,13 +2866,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 20:36 ET",
         "pub_ts": 1796521006.0
-      },
-      {
-        "title": "Coinbase Global vs. PayPal: Which Stock Is a Better Buy for 2027?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/05/coinbase-global-vs-paypal-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 16:23 ET",
-        "pub_ts": 1796505796.0
       }
     ],
     "LLY": [
@@ -3406,14 +3406,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796633061.2707603,
-    "IWM": 1796633061.2707603,
-    "SOXX": 1796633061.2707603,
-    "SPY": 1796633061.2707603,
+    "DIA": 1796634568.1898608,
+    "IWM": 1796634568.1898608,
+    "SOXX": 1796634568.1898608,
+    "SPY": 1796634568.1898608,
     "QQQ": 1796633486.0806177,
-    "KORU": 1796633061.2707603,
-    "SOXL": 1796633061.2707603,
-    "SMH": 1796633061.2707603,
+    "KORU": 1796634568.1898608,
+    "SOXL": 1796634568.1898608,
+    "SMH": 1796634568.1898608,
     "KSTR": 1796633486.0806177,
     "TLT": 1796633486.0806177,
     "SQQQ": 1796633486.0806177,
@@ -3448,9 +3448,9 @@
     "AAOI": 1796633632.5824075,
     "LITE": 1796633632.5824075,
     "GLW": 1796633632.5824075,
-    "ASTS": 1796633061.2707603,
+    "ASTS": 1796634568.1898608,
     "FN": 1796633632.5824075,
-    "SPCX": 1796633061.2707603,
+    "SPCX": 1796634568.1898608,
     "RKLB": 1796633486.0806177,
     "FLY": 1796633486.0806177,
     "LUNR": 1796633486.0806177,
@@ -3471,12 +3471,12 @@
     "STX": 1796633930.3670132,
     "MSTR": 1796633930.3670132,
     "SNDK": 1796633930.3670132,
-    "CRWD": 1796633061.2707603,
-    "BTC-USD": 1796633061.2707603,
-    "COIN": 1796633061.2707603,
-    "LLY": 1796633061.2707603,
+    "CRWD": 1796634568.1898608,
+    "BTC-USD": 1796634568.1898608,
+    "COIN": 1796634568.1898608,
+    "LLY": 1796634568.1898608,
     "ORCL": 1796633486.0806177,
-    "MRNA": 1796633061.2707603,
+    "MRNA": 1796634568.1898608,
     "MCD": 1796633568.2631462,
     "NKE": 1796633568.2631462,
     "V": 1796633568.2631462,
@@ -3487,7 +3487,7 @@
     "CAT": 1796633632.5824075,
     "ANT": 1796633930.3670132,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796633061.2707603,
+    "TQQQ": 1796634568.1898608,
     "SKHYNIX": 1796633568.2631462,
     "SAMSUNG": 1796633568.2631462
   },
