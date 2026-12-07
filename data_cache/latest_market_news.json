@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796617146.075,
-  "updated_at_et": "12-06 23:19 ET",
-  "updated_at_kst": "13:19 KST",
+  "updated_at_ts": 1796617379.391,
+  "updated_at_et": "12-06 23:22 ET",
+  "updated_at_kst": "13:22 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -922,8 +922,15 @@
         "title": "Dow Jones Futures Fall As 23-Hour Stock Trading Begins; Nvidia In Focus",
         "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-06 22:49 ET",
-        "pub_ts": 1796615388.0
+        "time": "12-06 23:09 ET",
+        "pub_ts": 1796616557.0
+      },
+      {
+        "title": "Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week’s Agenda: MSTR, GLXY, IONQ, USO In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/dow-nasdaq-sp500-futures-slip-fed-nvidia-23-hour-trading/cN5WPeeR9tL?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 22:52 ET",
+        "pub_ts": 1796615547.0
       },
       {
         "title": "Chamath Palihapitiya Bets Against Crypto As AI Advances — Burry Points To NVDA Jitters And Says Bitcoin Isn’t Worth $1K",
@@ -933,25 +940,18 @@
         "pub_ts": 1796613032.0
       },
       {
+        "title": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Rise, Nvidia Stock Slips",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-nyse-shift-23-hour-025352212.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 21:53 ET",
+        "pub_ts": 1796612032.0
+      },
+      {
         "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
         "url": "https://stocktwits.com/news-articles/markets/equity/ant-spcx-nvda-gme-dash-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5WRaER9t9?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-06 21:01 ET",
         "pub_ts": 1796608918.0
-      },
-      {
-        "title": "The Best 3 ETFs to Buy for 2027 That Don't Lean on AI Stocks",
-        "url": "https://www.fool.com/investing/2026/12/06/the-best-3-etfs-to-buy-for-2027-that-don-t-lean-on-ai-stocks/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 20:33 ET",
-        "pub_ts": 1796607182.0
-      },
-      {
-        "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 20:31 ET",
-        "pub_ts": 1796607068.0
       }
     ],
     "TSM": [
@@ -2392,6 +2392,13 @@
     ],
     "TSLA": [
       {
+        "title": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Rise, Nvidia Stock Slips",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-nyse-shift-23-hour-025352212.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 21:53 ET",
+        "pub_ts": 1796612032.0
+      },
+      {
         "title": "Cathie Wood Believes Bitcoin Could Resume Its Rally, But This Tesla Critic Warns Againts Buying The Dip",
         "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/cathie-wood-bitcoin-btc-rebound-gary-black-no-intrinsic-value/cN5WT4oR9tQ?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2418,13 +2425,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 13:07 ET",
         "pub_ts": 1796580420.0
-      },
-      {
-        "title": "At 67, He’ll Buy One of Tesla’s First Cybercabs and Let It Run Rides While He Golfs. The $40,000 It Nets Him Will Cost $5,652 in Social Security and Medicare Tax, Though He Already Collects His Check",
-        "url": "https://247wallst.com/personal-finance/social-security/2026/12/06/at-67-hell-buy-one-of-teslas-first-cybercabs-and-let-it-run-rides-while-he-golfs-the-40000-it-nets-him-will-cost-5652-in-social-security-and-medicare-tax-though-he-already-collects-his-chec/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 13:04 ET",
-        "pub_ts": 1796580276.0
       }
     ],
     "HPE": [
@@ -3413,27 +3413,27 @@
     "IWM": 1796616991.2719376,
     "SOXX": 1796616991.2719376,
     "SPY": 1796616991.2719376,
-    "QQQ": 1796615806.7729378,
+    "QQQ": 1796617379.3905675,
     "KORU": 1796616991.2719376,
     "SOXL": 1796616991.2719376,
     "SMH": 1796616991.2719376,
-    "KSTR": 1796615806.7729378,
-    "TLT": 1796615806.7729378,
-    "SQQQ": 1796615806.7729378,
-    "GLD": 1796615806.7729378,
-    "IGV": 1796615806.7729378,
-    "SOXS": 1796615806.7729378,
-    "VIXY": 1796615806.7729378,
-    "NVDA": 1796615806.7729378,
-    "TSM": 1796615806.7729378,
-    "AMD": 1796615806.7729378,
+    "KSTR": 1796617379.3905675,
+    "TLT": 1796617379.3905675,
+    "SQQQ": 1796617379.3905675,
+    "GLD": 1796617379.3905675,
+    "IGV": 1796617379.3905675,
+    "SOXS": 1796617379.3905675,
+    "VIXY": 1796617379.3905675,
+    "NVDA": 1796617379.3905675,
+    "TSM": 1796617379.3905675,
+    "AMD": 1796617379.3905675,
     "AVGO": 1796615867.6849494,
     "AMAT": 1796615867.6849494,
     "QCOM": 1796615867.6849494,
     "MSFT": 1796616197.6735034,
     "GOOGL": 1796616197.6735034,
     "ASML": 1796615867.6849494,
-    "KOSPI": 1796615806.7729378,
+    "KOSPI": 1796617379.3905675,
     "META": 1796616197.6735034,
     "AAPL": 1796616197.6735034,
     "AMZN": 1796616197.6735034,
@@ -3454,18 +3454,18 @@
     "ASTS": 1796616991.2719376,
     "FN": 1796616197.6735034,
     "SPCX": 1796616991.2719376,
-    "RKLB": 1796615806.7729378,
-    "FLY": 1796615806.7729378,
-    "LUNR": 1796615806.7729378,
-    "NASA": 1796615806.7729378,
-    "KO": 1796615806.7729378,
-    "INTC": 1796615806.7729378,
-    "AXP": 1796615806.7729378,
+    "RKLB": 1796617379.3905675,
+    "FLY": 1796617379.3905675,
+    "LUNR": 1796617379.3905675,
+    "NASA": 1796617379.3905675,
+    "KO": 1796617379.3905675,
+    "INTC": 1796617379.3905675,
+    "AXP": 1796617379.3905675,
     "VRT": 1796615867.6849494,
-    "DELL": 1796615806.7729378,
-    "CEG": 1796615806.7729378,
-    "TSLA": 1796615806.7729378,
-    "HPE": 1796615806.7729378,
+    "DELL": 1796617379.3905675,
+    "CEG": 1796617379.3905675,
+    "TSLA": 1796617379.3905675,
+    "HPE": 1796617379.3905675,
     "OKLO": 1796615867.6849494,
     "FPS": 1796615867.6849494,
     "MU": 1796615867.6849494,
@@ -3478,7 +3478,7 @@
     "BTC-USD": 1796616991.2719376,
     "COIN": 1796616991.2719376,
     "LLY": 1796616991.2719376,
-    "ORCL": 1796615806.7729378,
+    "ORCL": 1796617379.3905675,
     "MRNA": 1796616991.2719376,
     "MCD": 1796615867.6849494,
     "NKE": 1796615867.6849494,
