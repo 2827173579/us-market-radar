@@ -9855,9 +9855,13 @@
     "2026-12-07:DEFENSIVE_FLIGHT:red:+7.1": {
       "device": "PC",
       "ts": 1796670338.520878
+    },
+    "2026-12-07:SR_ANCHOR:SOXX:PML:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796670475.0878043
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796670348.7241306,
-  "updated_at": "2026-12-07T19:05:48.724196+00:00"
+  "last_heartbeat_ts": 1796670414.390924,
+  "updated_at": "2026-12-07T19:07:55.087860+00:00"
 }
