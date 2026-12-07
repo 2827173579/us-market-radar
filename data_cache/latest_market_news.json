@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796649782.691,
-  "updated_at_et": "12-07 08:23 ET",
-  "updated_at_kst": "22:23 KST",
+  "updated_at_ts": 1796650020.267,
+  "updated_at_et": "12-07 08:27 ET",
+  "updated_at_kst": "22:27 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1030,6 +1030,13 @@
     ],
     "AVGO": [
       {
+        "title": "What Is Driving Broadcom Stock?",
+        "url": "https://www.trefis.com/stock/avgo/articles/631846/what-is-driving-broadcom-stock/2026-12-07?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 08:00 ET",
+        "pub_ts": 1796648449.0
+      },
+      {
         "title": "Rent Cooled To 2.8%. So Why A Fed Hike?",
         "url": "https://www.trefis.com/stock/invh/articles/630338/rent-cooled-to-2-8-so-why-a-fed-hike/2026-12-07?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1056,13 +1063,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 06:50 ET",
         "pub_ts": 1796644221.0
-      },
-      {
-        "title": "Broadcom And 2 More Top Value Stocks To Watch",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-2-more-top-value-081057469.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 03:10 ET",
-        "pub_ts": 1796631057.0
       }
     ],
     "AMAT": [
@@ -1178,6 +1178,20 @@
     ],
     "GOOGL": [
       {
+        "title": "What Is Driving Broadcom Stock?",
+        "url": "https://www.trefis.com/stock/avgo/articles/631846/what-is-driving-broadcom-stock/2026-12-07?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 08:00 ET",
+        "pub_ts": 1796648449.0
+      },
+      {
+        "title": "UiPath Brings Enterprise Agentic AI Across All Self-Hosted Deployment Options with Automation Suite 2.2610",
+        "url": "https://finance.yahoo.com/technology/ai/articles/uipath-brings-enterprise-agentic-ai-130000729.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 08:00 ET",
+        "pub_ts": 1796648400.0
+      },
+      {
         "title": "23/5 trading's first night: Nvidia's overnight traders won back nearly $80 billion",
         "url": "https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1197,23 +1211,16 @@
         "source": "Yahoo Finance",
         "time": "12-07 06:04 ET",
         "pub_ts": 1796641490.0
-      },
-      {
-        "title": "Why John Morgan spends $700M a year on advertising his law firm",
-        "url": "https://finance.yahoo.com/video/why-john-morgan-spends-700m-110000112.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 06:00 ET",
-        "pub_ts": 1796641200.0
-      },
-      {
-        "title": "Google Cut Gemini Neon’s Cost to $445 From $1,129 per Billion Input Tokens, SemiAnalysis Says. Good News for Alphabet’s Margins",
-        "url": "https://www.tikr.com/blog/google-cut-gemini-neons-cost-to-445-from-1129-per-billion-input-tokens-semianalysis-says-good-news-for-alphabets-margins?ref=yahoofinance&tlnk=yf-261207-p8vxhqg3&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 05:35 ET",
-        "pub_ts": 1796639724.0
       }
     ],
     "ASML": [
+      {
+        "title": "ASML reports transactions under its current share buyback program",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/asml-reports-transactions-under-current-130000882.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 08:00 ET",
+        "pub_ts": 1796648400.0
+      },
       {
         "title": "TSMC’s CEO Says Toolmakers “Did Not Give Us Enough Tools.” That’s Good News for ASML",
         "url": "https://www.tikr.com/blog/tsmcs-ceo-says-toolmakers-did-not-give-us-enough-tools-thats-good-news-for-asml?ref=yahoofinance&tlnk=yf-261207-6vr47c93&.tsrc=rss",
@@ -1241,13 +1248,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 08:02 ET",
         "pub_ts": 1796475746.0
-      },
-      {
-        "title": "Musk’s Terafab Could Need 100 EUV Machines. ASML Sees It as “Too Ambitious.” Here’s the Upside if It Isn’t",
-        "url": "https://www.tikr.com/blog/musks-terafab-could-need-100-euv-machines-asml-sees-it-as-too-ambitious-heres-the-upside-if-it-isnt?ref=yahoofinance&tlnk=yf-261205-whp4fx3p&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 00:19 ET",
-        "pub_ts": 1796447984.0
       }
     ],
     "KOSPI": [
@@ -3427,20 +3427,20 @@
     "NVDA": 1796649445.4908907,
     "TSM": 1796649445.4908907,
     "AMD": 1796649445.4908907,
-    "AVGO": 1796648458.7759573,
-    "AMAT": 1796648458.7759573,
-    "QCOM": 1796648458.7759573,
-    "MSFT": 1796648458.7759573,
-    "GOOGL": 1796648458.7759573,
-    "ASML": 1796648458.7759573,
+    "AVGO": 1796650020.2674568,
+    "AMAT": 1796650020.2674568,
+    "QCOM": 1796650020.2674568,
+    "MSFT": 1796650020.2674568,
+    "GOOGL": 1796650020.2674568,
+    "ASML": 1796650020.2674568,
     "KOSPI": 1796649445.4908907,
-    "META": 1796648458.7759573,
-    "AAPL": 1796648458.7759573,
-    "AMZN": 1796648458.7759573,
-    "PLTR": 1796648458.7759573,
-    "CRWV": 1796648458.7759573,
+    "META": 1796650020.2674568,
+    "AAPL": 1796650020.2674568,
+    "AMZN": 1796650020.2674568,
+    "PLTR": 1796650020.2674568,
+    "CRWV": 1796650020.2674568,
     "NBIS": 1796648814.377462,
-    "NOW": 1796648458.7759573,
+    "NOW": 1796650020.2674568,
     "BE": 1796648814.377462,
     "APLD": 1796648814.377462,
     "VST": 1796648814.377462,
@@ -3461,12 +3461,12 @@
     "KO": 1796649445.4908907,
     "INTC": 1796649445.4908907,
     "AXP": 1796649445.4908907,
-    "VRT": 1796648458.7759573,
+    "VRT": 1796650020.2674568,
     "DELL": 1796649445.4908907,
     "CEG": 1796649445.4908907,
     "TSLA": 1796649445.4908907,
     "HPE": 1796649445.4908907,
-    "OKLO": 1796648458.7759573,
+    "OKLO": 1796650020.2674568,
     "FPS": 1796648814.377462,
     "MU": 1796648814.377462,
     "SKHY": 1796648814.377462,
