@@ -66,8 +66,8 @@
       "last_notified_at": 0.0
     },
     "NKE": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796664504.6686664
     },
     "MSFT": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -154,8 +154,8 @@
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796664504.6686664
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
@@ -166,8 +166,8 @@
       "last_notified_at": 0.0
     },
     "GLD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796664263.9019344
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "MU": {
       "state": "NORMAL",

@@ -9658,7 +9658,7 @@
     },
     "2026-12-07:BLUE_BAND:SOXS:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796659073.986814
+      "ts": 1796664322.8425775
     },
     "2026-12-07:BLUE_BAND:SOXL:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
@@ -9674,7 +9674,7 @@
     },
     "2026-12-07:BLUE_BAND:SOXS:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796663405.0017939
+      "ts": 1796664337.7413323
     },
     "2026-12-07:BLUE_BAND:SOXX:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
@@ -9799,9 +9799,13 @@
     "2026-12-07:PLTR:5M_ENTRY": {
       "device": "PC",
       "ts": 1796663574.7663412
+    },
+    "2026-12-07:NKE/XAUUSD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796664505.4850395
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796664205.218793,
-  "updated_at": "2026-12-07T17:23:25.218852+00:00"
+  "last_heartbeat_ts": 1796664275.772937,
+  "updated_at": "2026-12-07T17:28:25.485090+00:00"
 }
