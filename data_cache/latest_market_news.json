@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796638310.094,
-  "updated_at_et": "12-07 05:11 ET",
-  "updated_at_kst": "19:11 KST",
+  "updated_at_ts": 1796638593.704,
+  "updated_at_et": "12-07 05:16 ET",
+  "updated_at_kst": "19:16 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1029,6 +1029,13 @@
     ],
     "AVGO": [
       {
+        "title": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
+        "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 06:08 ET",
+        "pub_ts": 1796555280.0
+      },
+      {
         "title": "Broadcom And 2 More Top Value Stocks To Watch",
         "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-2-more-top-value-081057469.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1055,16 +1062,16 @@
         "source": "Yahoo Finance",
         "time": "12-06 23:07 ET",
         "pub_ts": 1796616420.0
-      },
-      {
-        "title": "Why Are Broadcom (AVGO) Shares Falling On AI Demand And Regulatory Worries?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/why-broadcom-avgo-shares-falling-231315731.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 18:13 ET",
-        "pub_ts": 1796598795.0
       }
     ],
     "AMAT": [
+      {
+        "title": "TSMC’s CEO Says Toolmakers “Did Not Give Us Enough Tools.” That’s Good News for ASML",
+        "url": "https://www.tikr.com/blog/tsmcs-ceo-says-toolmakers-did-not-give-us-enough-tools-thats-good-news-for-asml?ref=yahoofinance&tlnk=yf-261207-6vr47c93&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 22:57 ET",
+        "pub_ts": 1796615851.0
+      },
       {
         "title": "An Extra Week Complicates the Growth Picture for Jim Cramer’s Applied Materials Pick",
         "url": "https://finance.yahoo.com/markets/stocks/articles/extra-week-complicates-growth-picture-155616909.html?.tsrc=rss",
@@ -1092,13 +1099,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 10:08 ET",
         "pub_ts": 1796396934.0
-      },
-      {
-        "title": "Applied Materials (AMAT) Declined Despite Robust Results and AI Momentum",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-amat-declined-despite-145432532.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 09:54 ET",
-        "pub_ts": 1796396072.0
       }
     ],
     "QCOM": [
@@ -1177,6 +1177,13 @@
     ],
     "GOOGL": [
       {
+        "title": "1 Reason Infleqtion Could Be the Best Quantum Computing Stock to Buy Before 2027",
+        "url": "https://www.fool.com/investing/2026/12/07/1-reason-infleqtion-could-be-the-best-quantum-computing-stock-to-buy-before-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 04:45 ET",
+        "pub_ts": 1796636701.0
+      },
+      {
         "title": "Google's Chrome to Stop Trusting Certain Encryption Keys in March 2027",
         "url": "https://finance.yahoo.com/technology/articles/google-apos-chrome-stop-trusting-092019741.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1203,16 +1210,16 @@
         "source": "Yahoo Finance",
         "time": "12-06 20:17 ET",
         "pub_ts": 1796606220.0
-      },
-      {
-        "title": "1 Reason Alphabet Could Be the Best Quantum Computing Stock to Buy Before 2027",
-        "url": "https://www.fool.com/investing/2026/12/06/1-reason-alphabet-could-be-the-best-quantum-computing-stock-to-buy-before-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 16:50 ET",
-        "pub_ts": 1796593802.0
       }
     ],
     "ASML": [
+      {
+        "title": "TSMC’s CEO Says Toolmakers “Did Not Give Us Enough Tools.” That’s Good News for ASML",
+        "url": "https://www.tikr.com/blog/tsmcs-ceo-says-toolmakers-did-not-give-us-enough-tools-thats-good-news-for-asml?ref=yahoofinance&tlnk=yf-261207-6vr47c93&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 22:57 ET",
+        "pub_ts": 1796615851.0
+      },
       {
         "title": "Apple vs. ASML: Which Stock Is a Better Buy for 2027?",
         "url": "https://www.fool.com/coverage/better-buy/2026/12/06/apple-vs-asml-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
@@ -1240,13 +1247,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 00:19 ET",
         "pub_ts": 1796447984.0
-      },
-      {
-        "title": "ASML Can't Build Enough Machines. Is the Stock Still Worth Holding?",
-        "url": "https://www.fool.com/investing/2026/12/04/asml-can-t-build-enough-machines-is-the-stock-still-worth-holding/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 20:02 ET",
-        "pub_ts": 1796432551.0
       }
     ],
     "KOSPI": [
@@ -1400,7 +1400,7 @@
       },
       {
         "title": "British rival to Palantir backed by Schroders in $30m funding deal",
-        "url": "https://uk.finance.yahoo.com/news/british-rival-palantir-backed-schroders-090000442.html?.tsrc=rss",
+        "url": "https://www.telegraph.co.uk/business/2026/12/07/british-rival-palantir-backed-schroders-30m-funding-deal/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-07 04:00 ET",
         "pub_ts": 1796634000.0
@@ -3094,6 +3094,13 @@
     ],
     "JPM": [
       {
+        "title": "OMV jumps as J.P. Morgan backs diesel exposure, strong cash generation",
+        "url": "https://finance.yahoo.com/energy/articles/omv-jumps-j-p-morgan-094643666.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 04:46 ET",
+        "pub_ts": 1796636803.0
+      },
+      {
         "title": "JPMorgan backs five European business services stocks for 2027",
         "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-backs-five-european-business-020631711.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3120,13 +3127,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 16:53 ET",
         "pub_ts": 1796421205.0
-      },
-      {
-        "title": "JPMorgan Has Raised Its Dividend 57% While Keeping Its Payout Ratio Below One-Third",
-        "url": "https://247wallst.com/investing/2026/12/04/jpmorgan-has-raised-its-dividend-57-while-keeping-its-payout-ratio-below-one-third/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 15:47 ET",
-        "pub_ts": 1796417276.0
       }
     ],
     "WMT": [
@@ -3426,20 +3426,20 @@
     "NVDA": 1796638310.0944161,
     "TSM": 1796638310.0944161,
     "AMD": 1796638310.0944161,
-    "AVGO": 1796636818.759126,
-    "AMAT": 1796636818.759126,
-    "QCOM": 1796636818.759126,
-    "MSFT": 1796636818.759126,
-    "GOOGL": 1796636818.759126,
-    "ASML": 1796636818.759126,
+    "AVGO": 1796638593.7035096,
+    "AMAT": 1796638593.7035096,
+    "QCOM": 1796638593.7035096,
+    "MSFT": 1796638593.7035096,
+    "GOOGL": 1796638593.7035096,
+    "ASML": 1796638593.7035096,
     "KOSPI": 1796638310.0944161,
-    "META": 1796636818.759126,
-    "AAPL": 1796636818.759126,
-    "AMZN": 1796636818.759126,
-    "PLTR": 1796636818.759126,
-    "CRWV": 1796636818.759126,
+    "META": 1796638593.7035096,
+    "AAPL": 1796638593.7035096,
+    "AMZN": 1796638593.7035096,
+    "PLTR": 1796638593.7035096,
+    "CRWV": 1796638593.7035096,
     "NBIS": 1796636909.0953772,
-    "NOW": 1796636818.759126,
+    "NOW": 1796638593.7035096,
     "BE": 1796636909.0953772,
     "APLD": 1796636909.0953772,
     "VST": 1796636909.0953772,
@@ -3460,14 +3460,14 @@
     "KO": 1796638310.0944161,
     "INTC": 1796638310.0944161,
     "AXP": 1796638310.0944161,
-    "VRT": 1796636818.759126,
+    "VRT": 1796638593.7035096,
     "DELL": 1796638310.0944161,
     "CEG": 1796638310.0944161,
     "TSLA": 1796638310.0944161,
     "HPE": 1796638310.0944161,
-    "OKLO": 1796636818.759126,
-    "FPS": 1796636818.759126,
-    "MU": 1796636818.759126,
+    "OKLO": 1796638593.7035096,
+    "FPS": 1796638593.7035096,
+    "MU": 1796638593.7035096,
     "SKHY": 1796636909.0953772,
     "WDC": 1796636909.0953772,
     "STX": 1796637193.2663512,
@@ -3479,19 +3479,19 @@
     "LLY": 1796637590.0017073,
     "ORCL": 1796638310.0944161,
     "MRNA": 1796637590.0017073,
-    "MCD": 1796636818.759126,
-    "NKE": 1796636818.759126,
-    "V": 1796636818.759126,
-    "JPM": 1796636818.759126,
+    "MCD": 1796638593.7035096,
+    "NKE": 1796638593.7035096,
+    "V": 1796638593.7035096,
+    "JPM": 1796638593.7035096,
     "WMT": 1796636909.0953772,
-    "XOM": 1796636818.759126,
-    "PEP": 1796636818.759126,
+    "XOM": 1796638593.7035096,
+    "PEP": 1796638593.7035096,
     "CAT": 1796636909.0953772,
     "ANT": 1796637193.2663512,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796637590.0017073,
-    "SKHYNIX": 1796636818.759126,
-    "SAMSUNG": 1796636818.759126
+    "SKHYNIX": 1796638593.7035096,
+    "SAMSUNG": 1796638593.7035096
   },
   "opex_shield": {
     "date": "2026-12-07",
