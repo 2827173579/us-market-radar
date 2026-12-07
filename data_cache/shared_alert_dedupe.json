@@ -9818,7 +9818,7 @@
     },
     "2026-12-07:SR_ANCHOR:QQQ:ORL:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
-      "ts": 1796665952.9004824
+      "ts": 1796674194.862941
     },
     "2026-12-07:DEFENSIVE_FLIGHT:red:+7.9": {
       "device": "PC",
@@ -9879,9 +9879,13 @@
     "2026-12-07:SR_ANCHOR:TQQQ:ORL:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796673793.0647423
+    },
+    "KOL_OPEN:2026-12-07:KOL_ASML_SHORT_2026-12-07_3": {
+      "device": "PC",
+      "ts": 1796674190.6401
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796673874.1989422,
-  "updated_at": "2026-12-07T20:06:47.943048+00:00"
+  "last_heartbeat_ts": 1796674134.510342,
+  "updated_at": "2026-12-07T20:09:54.862998+00:00"
 }
