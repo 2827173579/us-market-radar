@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796636733.165,
-  "updated_at_et": "12-07 04:45 ET",
-  "updated_at_kst": "18:45 KST",
+  "updated_at_ts": 1796636818.759,
+  "updated_at_et": "12-07 04:46 ET",
+  "updated_at_kst": "18:46 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1147,6 +1147,13 @@
         "pub_ts": 1796622213.0
       },
       {
+        "title": "AI Computing Neoclouds Set to Spend 40% Less on Data Center Woes",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ai-computing-neoclouds-set-spend-050400364.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 00:04 ET",
+        "pub_ts": 1796619840.0
+      },
+      {
         "title": "Microsoft And 2 Top Undervalued Stocks To Watch",
         "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-2-top-undervalued-stocks-231517141.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1166,16 +1173,16 @@
         "source": "Yahoo Finance",
         "time": "12-06 12:33 ET",
         "pub_ts": 1796578439.0
-      },
-      {
-        "title": "Satya Nadella Says Copilot Fusion Leads Coding Agents at “Up to 67% Lower Cost per Task.” A Warning for Anthropic’s Claude Code",
-        "url": "https://www.tikr.com/blog/satya-nadella-says-copilot-fusion-leads-coding-agents-at-up-to-67-lower-cost-per-task-a-warning-for-anthropics-claude-code?ref=yahoofinance&tlnk=yf-261206-6784pm6x&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 11:51 ET",
-        "pub_ts": 1796575909.0
       }
     ],
     "GOOGL": [
+      {
+        "title": "Google's Chrome to Stop Trusting Certain Encryption Keys in March 2027",
+        "url": "https://finance.yahoo.com/technology/articles/google-apos-chrome-stop-trusting-092019741.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 04:20 ET",
+        "pub_ts": 1796635219.0
+      },
       {
         "title": "Investors hope Broadcom earnings can right markets",
         "url": "https://www.thestreet.com/investing/broadcom-faces-a-big-ask-from-investors?.tsrc=rss",
@@ -1203,13 +1210,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 16:50 ET",
         "pub_ts": 1796593802.0
-      },
-      {
-        "title": "Broadcom's $115B AI promise faces its biggest test yet",
-        "url": "https://www.thestreet.com/investing/stocks/broadcom-115b-ai-promise-faces-biggest-test-yet?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 16:33 ET",
-        "pub_ts": 1796592780.0
       }
     ],
     "ASML": [
@@ -3426,20 +3426,20 @@
     "NVDA": 1796636733.165148,
     "TSM": 1796636733.165148,
     "AMD": 1796636733.165148,
-    "AVGO": 1796635302.1844492,
-    "AMAT": 1796635302.1844492,
-    "QCOM": 1796635302.1844492,
-    "MSFT": 1796635302.1844492,
-    "GOOGL": 1796635302.1844492,
-    "ASML": 1796635302.1844492,
+    "AVGO": 1796636818.759126,
+    "AMAT": 1796636818.759126,
+    "QCOM": 1796636818.759126,
+    "MSFT": 1796636818.759126,
+    "GOOGL": 1796636818.759126,
+    "ASML": 1796636818.759126,
     "KOSPI": 1796636733.165148,
-    "META": 1796635302.1844492,
-    "AAPL": 1796635302.1844492,
-    "AMZN": 1796635302.1844492,
-    "PLTR": 1796635302.1844492,
-    "CRWV": 1796635302.1844492,
+    "META": 1796636818.759126,
+    "AAPL": 1796636818.759126,
+    "AMZN": 1796636818.759126,
+    "PLTR": 1796636818.759126,
+    "CRWV": 1796636818.759126,
     "NBIS": 1796635374.2926967,
-    "NOW": 1796635302.1844492,
+    "NOW": 1796636818.759126,
     "BE": 1796635374.2926967,
     "APLD": 1796635374.2926967,
     "VST": 1796635374.2926967,
@@ -3460,14 +3460,14 @@
     "KO": 1796636733.165148,
     "INTC": 1796636733.165148,
     "AXP": 1796636733.165148,
-    "VRT": 1796635302.1844492,
+    "VRT": 1796636818.759126,
     "DELL": 1796636733.165148,
     "CEG": 1796636733.165148,
     "TSLA": 1796636733.165148,
     "HPE": 1796636733.165148,
-    "OKLO": 1796635302.1844492,
-    "FPS": 1796635302.1844492,
-    "MU": 1796635302.1844492,
+    "OKLO": 1796636818.759126,
+    "FPS": 1796636818.759126,
+    "MU": 1796636818.759126,
     "SKHY": 1796635374.2926967,
     "WDC": 1796635374.2926967,
     "STX": 1796635449.5914514,
@@ -3479,19 +3479,19 @@
     "LLY": 1796636082.290935,
     "ORCL": 1796636733.165148,
     "MRNA": 1796636082.290935,
-    "MCD": 1796635302.1844492,
-    "NKE": 1796635302.1844492,
-    "V": 1796635302.1844492,
-    "JPM": 1796635302.1844492,
+    "MCD": 1796636818.759126,
+    "NKE": 1796636818.759126,
+    "V": 1796636818.759126,
+    "JPM": 1796636818.759126,
     "WMT": 1796635374.2926967,
-    "XOM": 1796635302.1844492,
-    "PEP": 1796635302.1844492,
+    "XOM": 1796636818.759126,
+    "PEP": 1796636818.759126,
     "CAT": 1796635374.2926967,
     "ANT": 1796635449.5914514,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796636082.290935,
-    "SKHYNIX": 1796635302.1844492,
-    "SAMSUNG": 1796635302.1844492
+    "SKHYNIX": 1796636818.759126,
+    "SAMSUNG": 1796636818.759126
   },
   "opex_shield": {
     "date": "2026-12-07",
