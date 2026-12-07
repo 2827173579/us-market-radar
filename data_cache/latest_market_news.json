@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796672336.378,
-  "updated_at_et": "12-07 14:38 ET",
-  "updated_at_kst": "04:38 KST",
+  "updated_at_ts": 1796672394.086,
+  "updated_at_et": "12-07 14:39 ET",
+  "updated_at_kst": "04:39 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261208033823568800",
+      "title": "WTI原油日内跌幅达2.00%，现报81.37美元/桶；布伦特原油跌近2%，现报89.7…",
+      "summary": "WTI原油日内跌幅达2.00%，现报81.37美元/桶；布伦特原油跌近2%，现报89.75美元/桶。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796672303.0,
+      "time_et": "12-07 14:38 ET",
+      "time_bj": "03:38 BJ",
+      "time_kst": "04:38 KST",
+      "time_display": "14:38 ET / 03:38 BJ"
+    },
     {
       "id": "20261208013005884800",
       "title": "现货黄金回落至3750美元/盎司下方，日内跌1.19%。",
@@ -343,19 +356,6 @@
       "time_bj": "19:47 BJ",
       "time_kst": "20:47 KST",
       "time_display": "06:47 ET / 19:47 BJ"
-    },
-    {
-      "id": "20261207194642612800",
-      "title": "美国证券交易委员会（SEC）文件显示，特斯拉(TSLA.O)与SpaceX(SPCX.O…",
-      "summary": "美国证券交易委员会（SEC）文件显示，特斯拉(TSLA.O)与SpaceX(SPCX.O)终止业务合并谈判；特斯拉特别委员会解散。",
-      "keywords": [
-        "特斯拉"
-      ],
-      "pub_ts": 1796644002.0,
-      "time_et": "12-07 06:46 ET",
-      "time_bj": "19:46 BJ",
-      "time_kst": "20:46 KST",
-      "time_display": "06:46 ET / 19:46 BJ"
     }
   ],
   "ticker_news": {
@@ -2537,6 +2537,27 @@
     ],
     "MU": [
       {
+        "title": "Why Micron Stock Just Dropped",
+        "url": "https://www.fool.com/investing/2026/12/07/why-micron-stock-just-dropped/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 14:29 ET",
+        "pub_ts": 1796671762.0
+      },
+      {
+        "title": "Wall Street Analyst Makes Stunning U-Turn on Micron Stock",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analyst-makes-stunning-192015734.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 14:20 ET",
+        "pub_ts": 1796671215.0
+      },
+      {
+        "title": "Micron Stock Is Waiting on Buybacks. What Happens When They Come.",
+        "url": "https://finance.yahoo.com/m/d844f565-cf59-3013-b5e7-eb1a5e4ce84d/micron-stock-is-waiting-on.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 14:10 ET",
+        "pub_ts": 1796670600.0
+      },
+      {
         "title": "Cramer Says Micron Has Business “Locked Up Already for the Next Four Years.” Here’s What the Deals Cover",
         "url": "https://www.tikr.com/blog/cramer-says-micron-has-business-locked-up-already-for-the-next-four-years-heres-what-the-deals-cover?ref=yahoofinance&tlnk=yf-261207-p85prjg4&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2544,35 +2565,21 @@
         "pub_ts": 1796668518.0
       },
       {
-        "title": "Why Micron Stock Is Falling in Pre-Market After Bernstein Downgrade, December 7",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/why-micron-stock-falling-pre-174553811.html?.tsrc=rss",
+        "title": "Tesla, SpaceX, Nvidia, Oracle, CoreWeave, Coinbase, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/2b11f5a6-2627-3129-a462-e31846d2811d/tesla%2C-spacex%2C-nvidia%2C.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 12:45 ET",
-        "pub_ts": 1796665553.0
-      },
-      {
-        "title": "Micron Stocks Fall 9.11% as Bernstein Downgrade Calls a DRAM Price Peak",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-fall-9-11-174421568.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 12:44 ET",
-        "pub_ts": 1796665461.0
-      },
-      {
-        "title": "Micron Stock Gets Hit as Mizuho Slashes Price Target by $300",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-gets-hit-mizuho-173826881.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 12:38 ET",
-        "pub_ts": 1796665106.0
-      },
-      {
-        "title": "Should You Buy Micron Stock Before Dec. 17?",
-        "url": "https://www.fool.com/investing/2026/12/07/should-you-buy-micron-stock-before-dec-17th/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 11:32 ET",
-        "pub_ts": 1796661171.0
+        "time": "12-07 13:01 ET",
+        "pub_ts": 1796666460.0
       }
     ],
     "SKHY": [
+      {
+        "title": "SK hynix Stocks Fall 1.52% After Scrapping $45 Billion New York Plant",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-fall-1-191537632.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 14:15 ET",
+        "pub_ts": 1796670937.0
+      },
       {
         "title": "SK Hynix Is Ending 24GB Phone Memory Chips in 2027 to Make More for AI",
         "url": "https://247wallst.com/investing/2026/12/07/sk-hynix-is-ending-24gb-phone-memory-chips-in-2027-to-make-more-for-ai/?.tsrc=rss",
@@ -2600,13 +2607,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 03:09 ET",
         "pub_ts": 1796630998.0
-      },
-      {
-        "title": "Samsung And SK Hynix Reportedly Face Pricier Parts — China’s Micron Rival Tops AI Memory Yield Estimates",
-        "url": "https://stocktwits.com/news-articles/markets/equity/samsung-skhynix-pricier-parts-china-micron-rival-tops-ai-memory-yield-estimates/cN5Wab5R9tM?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 03:06 ET",
-        "pub_ts": 1796630765.0
       }
     ],
     "WDC": [
@@ -3099,11 +3099,11 @@
         "pub_ts": 1796654795.0
       },
       {
-        "title": "Why private equity may be eyeing law firms like Morgan & Morgan",
-        "url": "https://finance.yahoo.com/video/why-private-equity-may-eyeing-120000576.html?.tsrc=rss",
+        "title": "GE Vernova Stocks Fall 6.96% as JPMorgan Calls Peak Power Orders",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-stocks-fall-6-190530002.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 07:00 ET",
-        "pub_ts": 1796644800.0
+        "time": "12-07 14:05 ET",
+        "pub_ts": 1796670330.0
       },
       {
         "title": "Market Chatter: JPMorgan in Talks With AI Firms on Direct Card Payment Integrations",
@@ -3436,20 +3436,20 @@
     "AMZN": 1796672207.9953039,
     "PLTR": 1796672207.9953039,
     "CRWV": 1796672207.9953039,
-    "NBIS": 1796670867.7777882,
+    "NBIS": 1796672394.0858376,
     "NOW": 1796672207.9953039,
-    "BE": 1796670867.7777882,
-    "APLD": 1796670867.7777882,
-    "VST": 1796670867.7777882,
-    "COHR": 1796670867.7777882,
-    "CRDO": 1796670867.7777882,
-    "MRVL": 1796670867.7777882,
-    "AXTI": 1796670867.7777882,
-    "AAOI": 1796670867.7777882,
-    "LITE": 1796670867.7777882,
-    "GLW": 1796670867.7777882,
+    "BE": 1796672394.0858376,
+    "APLD": 1796672394.0858376,
+    "VST": 1796672394.0858376,
+    "COHR": 1796672394.0858376,
+    "CRDO": 1796672394.0858376,
+    "MRVL": 1796672394.0858376,
+    "AXTI": 1796672394.0858376,
+    "AAOI": 1796672394.0858376,
+    "LITE": 1796672394.0858376,
+    "GLW": 1796672394.0858376,
     "ASTS": 1796671082.5051076,
-    "FN": 1796670867.7777882,
+    "FN": 1796672394.0858376,
     "SPCX": 1796671082.5051076,
     "RKLB": 1796671544.873727,
     "FLY": 1796671544.873727,
@@ -3464,10 +3464,10 @@
     "TSLA": 1796671544.873727,
     "HPE": 1796671544.873727,
     "OKLO": 1796672207.9953039,
-    "FPS": 1796670867.7777882,
-    "MU": 1796670867.7777882,
-    "SKHY": 1796670867.7777882,
-    "WDC": 1796670867.7777882,
+    "FPS": 1796672394.0858376,
+    "MU": 1796672394.0858376,
+    "SKHY": 1796672394.0858376,
+    "WDC": 1796672394.0858376,
     "STX": 1796671082.5051076,
     "MSTR": 1796671082.5051076,
     "SNDK": 1796671082.5051076,
@@ -3477,19 +3477,19 @@
     "LLY": 1796671082.5051076,
     "ORCL": 1796671544.873727,
     "MRNA": 1796671082.5051076,
-    "MCD": 1796670867.7777882,
-    "NKE": 1796670867.7777882,
-    "V": 1796670867.7777882,
-    "JPM": 1796670867.7777882,
+    "MCD": 1796672394.0858376,
+    "NKE": 1796672394.0858376,
+    "V": 1796672394.0858376,
+    "JPM": 1796672394.0858376,
     "WMT": 1796671082.5051076,
-    "XOM": 1796670867.7777882,
-    "PEP": 1796670867.7777882,
+    "XOM": 1796672394.0858376,
+    "PEP": 1796672394.0858376,
     "CAT": 1796671082.5051076,
     "ANT": 1796671082.5051076,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796671082.5051076,
-    "SKHYNIX": 1796670867.7777882,
-    "SAMSUNG": 1796670867.7777882
+    "SKHYNIX": 1796672394.0858376,
+    "SAMSUNG": 1796672394.0858376
   },
   "opex_shield": {
     "date": "2026-12-07",
@@ -3508,7 +3508,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (12:30 ET / 01:30 BJ) [现货黄金] [黄金]：现货黄金回落至3750美元/盎司下方，日内跌1.19%。",
+    "detail": "⚡ 最新核心快讯 (14:38 ET / 03:38 BJ) [原油]：WTI原油日内跌幅达2.00%，现报81.37美元/桶；布伦特原油跌近2%，现报89.75美元/桶。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
