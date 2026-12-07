@@ -9875,9 +9875,13 @@
     "2026-12-07:afternoon": {
       "device": "PC",
       "ts": 1796672915.7125173
+    },
+    "2026-12-07:SR_ANCHOR:TQQQ:ORL:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796673793.0647423
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796673590.1341772,
-  "updated_at": "2026-12-07T20:00:34.977064+00:00"
+  "last_heartbeat_ts": 1796673721.258473,
+  "updated_at": "2026-12-07T20:03:13.064798+00:00"
 }
