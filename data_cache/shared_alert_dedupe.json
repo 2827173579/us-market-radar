@@ -8959,9 +8959,21 @@
     "2026-12-07:BLUE_BAND:BTC-USD:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
       "ts": 1796608839.6687372
+    },
+    "2026-12-06:DEFENSIVE_FLIGHT:red:+11.2": {
+      "device": "PC",
+      "ts": 1796609113.0798602
+    },
+    "JIN10_FLASH:20261207100114771800": {
+      "device": "PC",
+      "ts": 1796609114.1137176
+    },
+    "2026-12-07:SR_ANCHOR:SAMSUNG:S1:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796609114.3094447
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796608794.6962771,
-  "updated_at": "2026-12-07T02:01:27.261480+00:00"
+  "last_heartbeat_ts": 1796608901.1676497,
+  "updated_at": "2026-12-07T02:05:14.309512+00:00"
 }

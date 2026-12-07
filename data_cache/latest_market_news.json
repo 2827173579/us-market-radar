@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796608825.259,
-  "updated_at_et": "12-06 21:00 ET",
-  "updated_at_kst": "11:00 KST",
+  "updated_at_ts": 1796609075.184,
+  "updated_at_et": "12-06 21:04 ET",
+  "updated_at_kst": "11:04 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261207100114771800",
+      "title": "【美国股市正式启动23小时交易模式】 12月7日讯，美国股市于当地时间2026年12月6…",
+      "summary": "【美国股市正式启动23小时交易模式】 12月7日讯，美国股市于当地时间2026年12月6日（北京时间12月7日10:00）正式启动每周5天、每天23小时交易模式。隔夜交易时段，英伟达(NVDA.O)跌约0.4%，Anthropic(ANT.O)涨0.6%。",
+      "keywords": [
+        "英伟达",
+        "Anthropic"
+      ],
+      "pub_ts": 1796608874.0,
+      "time_et": "12-06 21:01 ET",
+      "time_bj": "10:01 BJ",
+      "time_kst": "11:01 KST",
+      "time_display": "21:01 ET / 10:01 BJ"
+    },
     {
       "id": "20261207094659103800",
       "title": "黄金非农利好受制于流动性挤压，上涨的大方向又被打断？",
@@ -361,19 +375,6 @@
       "time_bj": "23:00 BJ",
       "time_kst": "00:00 KST",
       "time_display": "10:00 ET / 23:00 BJ"
-    },
-    {
-      "id": "20261206222412828800",
-      "title": "英伟达(NVDA.O)暗盘涨超5.5%。此前美国司法部长布兰奇称，司法部没有证据表明英伟…",
-      "summary": "英伟达(NVDA.O)暗盘涨超5.5%。此前美国司法部长布兰奇称，司法部没有证据表明英伟达或黄仁勋犯有罪行。",
-      "keywords": [
-        "英伟达"
-      ],
-      "pub_ts": 1796567052.0,
-      "time_et": "12-06 09:24 ET",
-      "time_bj": "22:24 BJ",
-      "time_kst": "23:24 KST",
-      "time_display": "09:24 ET / 22:24 BJ"
     }
   ],
   "ticker_news": {
@@ -2000,6 +2001,13 @@
     ],
     "SPCX": [
       {
+        "title": "Elon Musk Calls SpaceX’s GPU Rental Offers ‘Eye-Wateringly High’ — Here’s What CRWV And NBIS Are Charging",
+        "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-spacex-gpu-rental-offers-eye-wateringly-high-what-crwv-nbis-charging/cN5WbRqR9tB?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 20:53 ET",
+        "pub_ts": 1796608437.0
+      },
+      {
         "title": "SpaceX's 180-Day IPO Lockup Ends Dec. 8. Here's the Price at Which I Think the Stock Is a Buy.",
         "url": "https://www.fool.com/investing/2026/12/06/spacex-s-180-day-ipo-lockup-ends-dec-8-here-s-the-price-at-which-i-think-the-stock-is-a-buy/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2026,13 +2034,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 16:01 ET",
         "pub_ts": 1796590860.0
-      },
-      {
-        "title": "Could Tesla’s robotaxis become a multibillion-dollar cash machine?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/could-tesla-robotaxis-become-multibillion-203638038.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 15:36 ET",
-        "pub_ts": 1796589398.0
       }
     ],
     "RKLB": [
@@ -2814,6 +2815,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Dow Jones Futures Fall With Nvidia In Focus. 23-Hour Trading About To Start.",
+        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-with.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 20:56 ET",
+        "pub_ts": 1796608561.0
+      },
+      {
         "title": "VARA Kept Its IREN Bet. Can the Bitcoin Miner’s AI Cloud Pivot Pay Off?",
         "url": "https://finance.yahoo.com/technology/ai/articles/vara-kept-iren-bet-bitcoin-010211294.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2840,13 +2848,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 17:00 ET",
         "pub_ts": 1796594400.0
-      },
-      {
-        "title": "Crypto Sentiment Just Hit a Record Low. Why That Could Be Good News for Bitcoin Investors.",
-        "url": "https://www.fool.com/investing/2026/12/06/crypto-sentiment-just-hit-a-record-low-why-that-could-be-good-news-for-bitcoin-investors/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 16:28 ET",
-        "pub_ts": 1796592506.0
       }
     ],
     "COIN": [
@@ -3424,14 +3425,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796607477.3604941,
-    "IWM": 1796607477.3604941,
-    "SOXX": 1796607477.3604941,
-    "SPY": 1796607477.3604941,
+    "DIA": 1796609075.1837323,
+    "IWM": 1796609075.1837323,
+    "SOXX": 1796609075.1837323,
+    "SPY": 1796609075.1837323,
     "QQQ": 1796607801.0073779,
-    "KORU": 1796607477.3604941,
-    "SOXL": 1796607477.3604941,
-    "SMH": 1796607477.3604941,
+    "KORU": 1796609075.1837323,
+    "SOXL": 1796609075.1837323,
+    "SMH": 1796609075.1837323,
     "KSTR": 1796607801.0073779,
     "TLT": 1796607801.0073779,
     "SQQQ": 1796607801.0073779,
@@ -3466,9 +3467,9 @@
     "AAOI": 1796608095.4895554,
     "LITE": 1796608095.4895554,
     "GLW": 1796608095.4895554,
-    "ASTS": 1796607477.3604941,
+    "ASTS": 1796609075.1837323,
     "FN": 1796608095.4895554,
-    "SPCX": 1796607477.3604941,
+    "SPCX": 1796609075.1837323,
     "RKLB": 1796607801.0073779,
     "FLY": 1796607801.0073779,
     "LUNR": 1796607801.0073779,
@@ -3489,12 +3490,12 @@
     "STX": 1796608154.588407,
     "MSTR": 1796608154.588407,
     "SNDK": 1796608154.588407,
-    "CRWD": 1796607477.3604941,
-    "BTC-USD": 1796607477.3604941,
-    "COIN": 1796607477.3604941,
-    "LLY": 1796607477.3604941,
+    "CRWD": 1796609075.1837323,
+    "BTC-USD": 1796609075.1837323,
+    "COIN": 1796609075.1837323,
+    "LLY": 1796609075.1837323,
     "ORCL": 1796607801.0073779,
-    "MRNA": 1796607477.3604941,
+    "MRNA": 1796609075.1837323,
     "MCD": 1796607896.084368,
     "NKE": 1796607896.084368,
     "V": 1796607896.084368,
@@ -3505,7 +3506,7 @@
     "CAT": 1796608095.4895554,
     "ANT": 1796608095.4895554,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796607477.3604941,
+    "TQQQ": 1796609075.1837323,
     "SKHYNIX": 1796607896.084368,
     "SAMSUNG": 1796607896.084368
   },
@@ -3526,7 +3527,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (20:46 ET / 09:46 BJ) [非农] [黄金]：疲软非农送上的涨势，被今日股市普跌的流动性挤压部分回收，黄金在 “提款机” 位置还要待多久？亚盘的下跌是打断了大方向，还是又一次上车的机会？",
+    "detail": "⚡ 最新核心快讯 (21:01 ET / 10:01 BJ) [英伟达] [Anthropic]：【美国股市正式启动23小时交易模式】 12月7日讯，美国股市于当地时间2026年12月6日（北京时间12月7日10:00）正式启动每周5天、每天23小时交易模式。隔夜交易时段，英伟达(NVD",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
