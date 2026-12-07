@@ -9935,9 +9935,17 @@
     "2026-12-07:SR_ANCHOR_POST:SOXL:S2:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796682698.4584873
+    },
+    "JIN10_FLASH:20261208063100647800": {
+      "device": "PC",
+      "ts": 1796682736.0012312
+    },
+    "2026-12-07:SR_ANCHOR_POST:SQQQ:R1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796682877.3809717
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796682670.587551,
-  "updated_at": "2026-12-07T22:32:12.683451+00:00"
+  "last_heartbeat_ts": 1796682744.479168,
+  "updated_at": "2026-12-07T22:34:37.381026+00:00"
 }
