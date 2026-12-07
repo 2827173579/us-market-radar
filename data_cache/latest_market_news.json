@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796646886.459,
-  "updated_at_et": "12-07 07:34 ET",
-  "updated_at_kst": "21:34 KST",
+  "updated_at_ts": 1796646975.377,
+  "updated_at_et": "12-07 07:36 ET",
+  "updated_at_kst": "21:36 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1466,6 +1466,13 @@
     ],
     "NBIS": [
       {
+        "title": "CoreWeave, Nebius Stocks Slip as Neocloud Forecast Loses $515 Billion",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-nebius-stocks-slip-neocloud-121139078.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 07:11 ET",
+        "pub_ts": 1796645499.0
+      },
+      {
         "title": "CRWV And NBIS Could Win In All 3 AI Scenarios, Says Morgan Stanley — Neocloud Spending Forecast Falls 40%",
         "url": "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-win-3-ai-scenarios-morgan-stanley-neocloud-spending-forecast-falls/cN5W9xVR9tt?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1492,13 +1499,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 22:12 ET",
         "pub_ts": 1796440329.0
-      },
-      {
-        "title": "Nebius Group (NBIS) is Losing Big Ahead of This Crucial Event",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-group-nbis-losing-big-012826309.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 20:28 ET",
-        "pub_ts": 1796434106.0
       }
     ],
     "NOW": [
@@ -2678,11 +2678,11 @@
         "pub_ts": 1796337400.0
       },
       {
-        "title": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-shuffles-chip-ratings-micron-135916467.html?.tsrc=rss",
+        "title": "Western Digital Sees No Demand Slowdown, Discusses Supply Deals Through 2031",
+        "url": "https://www.marketbeat.com/instant-alerts/event-western-digital-sees-no-demand-slowdown-discusses-supply-deals-through-2031-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-03 08:59 ET",
-        "pub_ts": 1796306356.0
+        "time": "12-03 18:13 ET",
+        "pub_ts": 1796339610.0
       }
     ],
     "MSTR": [
@@ -2724,6 +2724,13 @@
     ],
     "SNDK": [
       {
+        "title": "Nvidia, Sandisk, Palo Alto, Modexus, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/2b11f5a6-2627-3129-a462-e31846d2811d/nvidia%2C-sandisk%2C-palo-alto%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 06:59 ET",
+        "pub_ts": 1796644740.0
+      },
+      {
         "title": "1 Stock-Split Candidate to Buy Before 2027",
         "url": "https://www.fool.com/investing/2026/12/07/1-stock-split-candidate-to-buy-before-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2750,13 +2757,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 15:35 ET",
         "pub_ts": 1796589302.0
-      },
-      {
-        "title": "Sandisk Sees Robust AI Demand as Hyperscaler Deals Support 80% Gross Margins",
-        "url": "https://www.marketbeat.com/instant-alerts/event-sandisk-sees-robust-ai-demand-as-hyperscaler-deals-support-80-gross-margins-2026-12-06/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 10:12 ET",
-        "pub_ts": 1796569928.0
       }
     ],
     "CRWD": [
@@ -3279,6 +3279,13 @@
     ],
     "ANT": [
       {
+        "title": "Anthropic CEO Sends Blunt Warning on AI Pause",
+        "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-sends-blunt-warning-120712686.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 07:07 ET",
+        "pub_ts": 1796645232.0
+      },
+      {
         "title": "Anthropic and OpenAI advance post-quantum cryptography plans",
         "url": "https://www.verdict.co.uk/anthropic-openai-post-quantum-cryptography-plans/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3305,13 +3312,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 06:21 ET",
         "pub_ts": 1796642507.0
-      },
-      {
-        "title": "Quantum stocks jump after OpenAI and Anthropic’s 2027 encryption pivot",
-        "url": "https://finance.yahoo.com/technology/ai/articles/quantum-stocks-jump-openai-anthropic-110650633.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 06:06 ET",
-        "pub_ts": 1796641610.0
       }
     ],
     "XAUUSD": [
@@ -3438,20 +3438,20 @@
     "AMZN": 1796646886.4588993,
     "PLTR": 1796646886.4588993,
     "CRWV": 1796646886.4588993,
-    "NBIS": 1796645265.5036168,
+    "NBIS": 1796646975.377236,
     "NOW": 1796646886.4588993,
-    "BE": 1796645265.5036168,
-    "APLD": 1796645265.5036168,
-    "VST": 1796645265.5036168,
-    "COHR": 1796645265.5036168,
-    "CRDO": 1796645265.5036168,
-    "MRVL": 1796645265.5036168,
-    "AXTI": 1796645265.5036168,
-    "AAOI": 1796645265.5036168,
-    "LITE": 1796645265.5036168,
-    "GLW": 1796645265.5036168,
+    "BE": 1796646975.377236,
+    "APLD": 1796646975.377236,
+    "VST": 1796646975.377236,
+    "COHR": 1796646975.377236,
+    "CRDO": 1796646975.377236,
+    "MRVL": 1796646975.377236,
+    "AXTI": 1796646975.377236,
+    "AAOI": 1796646975.377236,
+    "LITE": 1796646975.377236,
+    "GLW": 1796646975.377236,
     "ASTS": 1796645586.279017,
-    "FN": 1796645265.5036168,
+    "FN": 1796646975.377236,
     "SPCX": 1796645586.279017,
     "RKLB": 1796646173.9774432,
     "FLY": 1796646173.9774432,
@@ -3468,11 +3468,11 @@
     "OKLO": 1796646886.4588993,
     "FPS": 1796646886.4588993,
     "MU": 1796646886.4588993,
-    "SKHY": 1796645265.5036168,
-    "WDC": 1796645265.5036168,
-    "STX": 1796645265.5036168,
-    "MSTR": 1796645265.5036168,
-    "SNDK": 1796645265.5036168,
+    "SKHY": 1796646975.377236,
+    "WDC": 1796646975.377236,
+    "STX": 1796646975.377236,
+    "MSTR": 1796646975.377236,
+    "SNDK": 1796646975.377236,
     "CRWD": 1796645586.279017,
     "BTC-USD": 1796645586.279017,
     "COIN": 1796645586.279017,
@@ -3483,11 +3483,11 @@
     "NKE": 1796646886.4588993,
     "V": 1796646886.4588993,
     "JPM": 1796646886.4588993,
-    "WMT": 1796645265.5036168,
+    "WMT": 1796646975.377236,
     "XOM": 1796646886.4588993,
     "PEP": 1796646886.4588993,
-    "CAT": 1796645265.5036168,
-    "ANT": 1796645265.5036168,
+    "CAT": 1796646975.377236,
+    "ANT": 1796646975.377236,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796645586.279017,
     "SKHYNIX": 1796646886.4588993,
