@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796621979.376,
-  "updated_at_et": "12-07 00:39 ET",
-  "updated_at_kst": "14:39 KST",
+  "updated_at_ts": 1796622060.975,
+  "updated_at_et": "12-07 00:41 ET",
+  "updated_at_kst": "14:41 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -923,6 +923,20 @@
     ],
     "NVDA": [
       {
+        "title": "3 AI Infrastructure Stocks Retail Investors May Watch as Nvidia China Pressure Grows",
+        "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-retail-051750684.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 00:17 ET",
+        "pub_ts": 1796620670.0
+      },
+      {
+        "title": "NVDA Vs. AMD: Why This Analyst Sees Nvidia Maintaining Its AI Chip Dominance Over AMD",
+        "url": "https://stocktwits.com/news-articles/markets/equity/nvda-vs-amd-nvidia-its-ai-chip-dominance-jensen-huang-demand/cN5WE0KR9t1?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 00:15 ET",
+        "pub_ts": 1796620549.0
+      },
+      {
         "title": "Asian shares trade mixed as caution sets in over AI-related shares",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-trade-mixed-caution-050217810.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -942,20 +956,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 23:09 ET",
         "pub_ts": 1796616557.0
-      },
-      {
-        "title": "Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week’s Agenda: MSTR, GLXY, IONQ, USO In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/dow-nasdaq-sp500-futures-slip-fed-nvidia-23-hour-trading/cN5WPeeR9tL?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 22:52 ET",
-        "pub_ts": 1796615547.0
-      },
-      {
-        "title": "Chamath Palihapitiya Bets Against Crypto As AI Advances — Burry Points To NVDA Jitters And Says Bitcoin Isn’t Worth $1K",
-        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/chamath-palihapitiya-bets-against-crypto-burry-nvda-jitters-bitcoin-worth/cN5W25lR9tg?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 22:10 ET",
-        "pub_ts": 1796613032.0
       }
     ],
     "TSM": [
@@ -997,6 +997,13 @@
     ],
     "AMD": [
       {
+        "title": "NVDA Vs. AMD: Why This Analyst Sees Nvidia Maintaining Its AI Chip Dominance Over AMD",
+        "url": "https://stocktwits.com/news-articles/markets/equity/nvda-vs-amd-nvidia-its-ai-chip-dominance-jensen-huang-demand/cN5WE0KR9t1?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 00:15 ET",
+        "pub_ts": 1796620549.0
+      },
+      {
         "title": "$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329",
         "url": "https://www.tikr.com/blog/1000-in-amd-10-years-ago-is-worth-52889-today-1000-in-the-sp-500-just-3329?ref=yahoofinance&tlnk=yf-261206-c3x2vcvm&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1023,13 +1030,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 17:32 ET",
         "pub_ts": 1796423532.0
-      },
-      {
-        "title": "OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.",
-        "url": "https://www.fool.com/investing/2026/12/04/openai-is-reportedly-20-behind-its-revenue-target-here-s-the-stock-with-the-most-to-lose/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 17:17 ET",
-        "pub_ts": 1796422666.0
       }
     ],
     "AVGO": [
@@ -2396,6 +2396,13 @@
     ],
     "TSLA": [
       {
+        "title": "Elon Musk Says Robots and Robotaxis Could Be 95% of Tesla's Revenue as the Cybertruck Winds Down",
+        "url": "https://finance.yahoo.com/technology/articles/elon-musk-says-robots-robotaxis-043005490.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-06 23:30 ET",
+        "pub_ts": 1796617805.0
+      },
+      {
         "title": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Rise, Nvidia Stock Slips",
         "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-nyse-shift-23-hour-025352212.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2422,13 +2429,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 15:36 ET",
         "pub_ts": 1796589398.0
-      },
-      {
-        "title": "Tesla Owners Have a New Holiday Deal to Consider—From SpaceX",
-        "url": "https://finance.yahoo.com/m/aa4f809f-faac-3ad8-b6a2-40dced3c2dcd/tesla-owners-have-a-new.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 13:07 ET",
-        "pub_ts": 1796580420.0
       }
     ],
     "HPE": [
@@ -3417,27 +3417,27 @@
     "IWM": 1796621759.061432,
     "SOXX": 1796621759.061432,
     "SPY": 1796621759.061432,
-    "QQQ": 1796620486.124045,
+    "QQQ": 1796622060.9751048,
     "KORU": 1796621759.061432,
     "SOXL": 1796621759.061432,
     "SMH": 1796621759.061432,
-    "KSTR": 1796620486.124045,
-    "TLT": 1796620486.124045,
-    "SQQQ": 1796620486.124045,
-    "GLD": 1796620486.124045,
-    "IGV": 1796620486.124045,
-    "SOXS": 1796620486.124045,
-    "VIXY": 1796620486.124045,
-    "NVDA": 1796620486.124045,
-    "TSM": 1796620486.124045,
-    "AMD": 1796620486.124045,
+    "KSTR": 1796622060.9751048,
+    "TLT": 1796622060.9751048,
+    "SQQQ": 1796622060.9751048,
+    "GLD": 1796622060.9751048,
+    "IGV": 1796622060.9751048,
+    "SOXS": 1796622060.9751048,
+    "VIXY": 1796622060.9751048,
+    "NVDA": 1796622060.9751048,
+    "TSM": 1796622060.9751048,
+    "AMD": 1796622060.9751048,
     "AVGO": 1796620591.370562,
     "AMAT": 1796620591.370562,
     "QCOM": 1796620591.370562,
     "MSFT": 1796620881.0953217,
     "GOOGL": 1796620881.0953217,
     "ASML": 1796620591.370562,
-    "KOSPI": 1796620486.124045,
+    "KOSPI": 1796622060.9751048,
     "META": 1796620881.0953217,
     "AAPL": 1796620881.0953217,
     "AMZN": 1796620881.0953217,
@@ -3458,18 +3458,18 @@
     "ASTS": 1796621759.061432,
     "FN": 1796620881.0953217,
     "SPCX": 1796621759.061432,
-    "RKLB": 1796620486.124045,
-    "FLY": 1796620486.124045,
-    "LUNR": 1796620486.124045,
-    "NASA": 1796620486.124045,
-    "KO": 1796620486.124045,
-    "INTC": 1796620486.124045,
-    "AXP": 1796620486.124045,
+    "RKLB": 1796622060.9751048,
+    "FLY": 1796622060.9751048,
+    "LUNR": 1796622060.9751048,
+    "NASA": 1796622060.9751048,
+    "KO": 1796622060.9751048,
+    "INTC": 1796622060.9751048,
+    "AXP": 1796622060.9751048,
     "VRT": 1796620591.370562,
-    "DELL": 1796620486.124045,
-    "CEG": 1796620486.124045,
-    "TSLA": 1796620486.124045,
-    "HPE": 1796620486.124045,
+    "DELL": 1796622060.9751048,
+    "CEG": 1796622060.9751048,
+    "TSLA": 1796622060.9751048,
+    "HPE": 1796622060.9751048,
     "OKLO": 1796620591.370562,
     "FPS": 1796620591.370562,
     "MU": 1796620591.370562,
@@ -3482,7 +3482,7 @@
     "BTC-USD": 1796621759.061432,
     "COIN": 1796621759.061432,
     "LLY": 1796621759.061432,
-    "ORCL": 1796620486.124045,
+    "ORCL": 1796622060.9751048,
     "MRNA": 1796621759.061432,
     "MCD": 1796620591.370562,
     "NKE": 1796620591.370562,
