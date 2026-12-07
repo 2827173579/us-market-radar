@@ -8994,7 +8994,7 @@
     },
     "2026-12-07:BLUE_BAND:SKHYNIX:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796612556.750469
+      "ts": 1796613616.8640943
     },
     "2026-12-07:BLUE_BAND:SKHYNIX:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
@@ -9023,9 +9023,17 @@
     "JIN10_FLASH:20261207111255001800": {
       "device": "PC",
       "ts": 1796613244.1877031
+    },
+    "JIN10_FLASH:20261207111436549800": {
+      "device": "PC",
+      "ts": 1796613563.041121
+    },
+    "JIN10_FLASH:20261207111743279800": {
+      "device": "PC",
+      "ts": 1796613564.3775403
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796613327.4716508,
-  "updated_at": "2026-12-07T03:19:18.009272+00:00"
+  "last_heartbeat_ts": 1796613570.966499,
+  "updated_at": "2026-12-07T03:20:16.864322+00:00"
 }
