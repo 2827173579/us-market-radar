@@ -9634,7 +9634,7 @@
     },
     "2026-12-07:BLUE_BAND:QQQ:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796656177.5858214
+      "ts": 1796656418.7659078
     },
     "2026-12-07:BLUE_BAND:SQQQ:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
@@ -9726,6 +9726,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796656339.0600276,
-  "updated_at": "2026-12-07T15:13:06.652449+00:00"
+  "last_heartbeat_ts": 1796656399.4943097,
+  "updated_at": "2026-12-07T15:13:38.765980+00:00"
 }
