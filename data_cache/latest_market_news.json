@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796630551.078,
-  "updated_at_et": "12-07 03:02 ET",
-  "updated_at_kst": "17:02 KST",
+  "updated_at_ts": 1796630799.066,
+  "updated_at_et": "12-07 03:06 ET",
+  "updated_at_kst": "17:06 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261207160306024800",
+      "title": "【中国央行连续第25个月增持黄金】 12月7日讯，中国央行：中国11月末黄金储备报789…",
+      "summary": "【中国央行连续第25个月增持黄金】 12月7日讯，中国央行：中国11月末黄金储备报7894万盎司（约2455.308吨），环比增加64万盎司（约19.91吨），10月末为7830万盎司。中国央行已连续第25个月增持黄金。",
+      "keywords": [
+        "黄金"
+      ],
+      "pub_ts": 1796630586.0,
+      "time_et": "12-07 03:03 ET",
+      "time_bj": "16:03 BJ",
+      "time_kst": "17:03 KST",
+      "time_display": "03:03 ET / 16:03 BJ"
+    },
     {
       "id": "20261207155814490800",
       "title": "【消息人士：日本央行拟于12月加息，但对连续加息持谨慎态度】 12月7日讯，据四位知情人…",
@@ -341,19 +354,6 @@
       "time_bj": "11:56 BJ",
       "time_kst": "12:56 KST",
       "time_display": "22:56 ET / 11:56 BJ"
-    },
-    {
-      "id": "20261207113951648800",
-      "title": "马斯克：SpaceX首批股票最快一周内发放！“特朗普账户”七天新增认领300万",
-      "summary": "埃隆·马斯克表示，SpaceX首批股票有望在一周左右发放至美国儿童的“特朗普账户”。与此同时，账户认领速度明显加快，过去七天新增认领数量达到300万个。",
-      "keywords": [
-        "特朗普"
-      ],
-      "pub_ts": 1796614791.0,
-      "time_et": "12-06 22:39 ET",
-      "time_bj": "11:39 BJ",
-      "time_kst": "12:39 KST",
-      "time_display": "22:39 ET / 11:39 BJ"
     }
   ],
   "ticker_news": {
@@ -3275,6 +3275,13 @@
     ],
     "ANT": [
       {
+        "title": "Anthropic pays Bloomsbury £7.2 mln in first legal settlement payment",
+        "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-pays-bloomsbury-7-2-073653989.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 02:36 ET",
+        "pub_ts": 1796629013.0
+      },
+      {
         "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
         "url": "https://stocktwits.com/news-articles/markets/equity/ant-spcx-nvda-gme-dash-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5WRaER9t9?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3301,13 +3308,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 17:57 ET",
         "pub_ts": 1796597865.0
-      },
-      {
-        "title": "Why AI Wiz Turned Hedge Fund Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks",
-        "url": "https://www.fool.com/investing/2026/12/06/why-ai-wiz-turned-hedge-fund-manager-leopold-aschenbrenner-is-bearish-on-nvidia-and-bullish-on-these-ai-stocks/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 17:20 ET",
-        "pub_ts": 1796595602.0
       }
     ],
     "XAUUSD": [
@@ -3466,9 +3466,9 @@
     "MU": 1796630259.6559954,
     "SKHY": 1796630551.0780928,
     "WDC": 1796630551.0780928,
-    "STX": 1796629022.1849604,
-    "MSTR": 1796629022.1849604,
-    "SNDK": 1796629022.1849604,
+    "STX": 1796630799.066238,
+    "MSTR": 1796630799.066238,
+    "SNDK": 1796630799.066238,
     "CRWD": 1796629823.4719703,
     "BTC-USD": 1796629823.4719703,
     "COIN": 1796629823.4719703,
@@ -3483,7 +3483,7 @@
     "XOM": 1796630259.6559954,
     "PEP": 1796630259.6559954,
     "CAT": 1796630551.0780928,
-    "ANT": 1796629022.1849604,
+    "ANT": 1796630799.066238,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796629823.4719703,
     "SKHYNIX": 1796630259.6559954,
@@ -3506,7 +3506,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (02:58 ET / 15:58 BJ) [美联储] [加息]：【消息人士：日本央行拟于12月加息，但对连续加息持谨慎态度】 12月7日讯，据四位知情人士透露，日本央行预计将在本月加息，但即便美联储政策立场趋于鹰派、可能再次引发日元走弱，日本央行仍不愿在",
+    "detail": "⚡ 最新核心快讯 (03:03 ET / 16:03 BJ) [黄金]：【中国央行连续第25个月增持黄金】 12月7日讯，中国央行：中国11月末黄金储备报7894万盎司（约2455.308吨），环比增加64万盎司（约19.91吨），10月末为7830万盎司。中国",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
