@@ -8970,7 +8970,7 @@
     },
     "2026-12-07:SR_ANCHOR:SAMSUNG:S1:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
-      "ts": 1796609114.3094447
+      "ts": 1796612724.8612242
     },
     "JIN10_FLASH:20261207100404838800": {
       "device": "PC",
@@ -8998,7 +8998,7 @@
     },
     "2026-12-07:BLUE_BAND:SKHYNIX:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796612527.7832408
+      "ts": 1796612721.1876206
     },
     "JIN10_FLASH:20261207110128180800": {
       "device": "PC",
@@ -9007,9 +9007,17 @@
     "2026-12-07:BLUE_BAND:SAMSUNG:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
       "ts": 1796612710.8051977
+    },
+    "JIN10_FLASH:20261207110410300800": {
+      "device": "PC",
+      "ts": 1796612711.469829
+    },
+    "2026-12-07:BLUE_BAND:SAMSUNG:BREAK_BELOW_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796612722.9623604
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796612652.8310683,
-  "updated_at": "2026-12-07T03:05:10.805261+00:00"
+  "last_heartbeat_ts": 1796612720.16998,
+  "updated_at": "2026-12-07T03:05:24.861274+00:00"
 }
