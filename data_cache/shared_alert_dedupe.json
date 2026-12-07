@@ -9082,7 +9082,7 @@
     },
     "2026-12-07:XAUUSD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796654781.7023988
+      "ts": 1796658163.7864308
     },
     "2026-12-07:TAKE_PROFIT": {
       "device": "PC",
@@ -9658,7 +9658,7 @@
     },
     "2026-12-07:BLUE_BAND:SOXS:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796657745.7663705
+      "ts": 1796658047.8061626
     },
     "2026-12-07:BLUE_BAND:SOXL:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
@@ -9674,7 +9674,7 @@
     },
     "2026-12-07:BLUE_BAND:SOXS:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796657748.4653006
+      "ts": 1796658063.0927064
     },
     "2026-12-07:BLUE_BAND:SOXX:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
@@ -9766,6 +9766,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796657889.078625,
-  "updated_at": "2026-12-07T15:38:09.078799+00:00"
+  "last_heartbeat_ts": 1796657951.4256916,
+  "updated_at": "2026-12-07T15:42:43.786480+00:00"
 }
