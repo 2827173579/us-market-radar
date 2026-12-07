@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796619597.06,
-  "updated_at_et": "12-06 23:59 ET",
-  "updated_at_kst": "13:59 KST",
+  "updated_at_ts": 1796619924.361,
+  "updated_at_et": "12-07 00:05 ET",
+  "updated_at_kst": "14:05 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261207130321203800",
+      "title": "A股智能驾驶板块震荡走低，茂莱光学跌超16%，浙江世宝、北纬科技、豪威集团等多股跌停；消…",
+      "summary": "A股智能驾驶板块震荡走低，茂莱光学跌超16%，浙江世宝、北纬科技、豪威集团等多股跌停；消息面上，特斯拉官方确认，“特斯拉辅助驾驶”已在中国大陆地区正式“开通”。",
+      "keywords": [
+        "特斯拉"
+      ],
+      "pub_ts": 1796619801.0,
+      "time_et": "12-07 00:03 ET",
+      "time_bj": "13:03 BJ",
+      "time_kst": "14:03 KST",
+      "time_display": "00:03 ET / 13:03 BJ"
+    },
     {
       "id": "20261207125702156800",
       "title": "摩根大通戴蒙怒斥大型科技公司：用AI防网络攻击，等于“向纵火犯买灭火器”！",
@@ -351,19 +364,6 @@
       "time_bj": "09:06 BJ",
       "time_kst": "10:06 KST",
       "time_display": "20:06 ET / 09:06 BJ"
-    },
-    {
-      "id": "20261207084548830800",
-      "title": "韩国KOSPI指数跌幅扩大至1%，盘初曾涨近2%。",
-      "summary": "韩国KOSPI指数跌幅扩大至1%，盘初曾涨近2%。",
-      "keywords": [
-        "KOSPI"
-      ],
-      "pub_ts": 1796604348.0,
-      "time_et": "12-06 19:45 ET",
-      "time_bj": "08:45 BJ",
-      "time_kst": "09:45 KST",
-      "time_display": "19:45 ET / 08:45 BJ"
     }
   ],
   "ticker_news": {
@@ -3500,7 +3500,7 @@
     "SAMSUNG": 1796618981.7989516
   },
   "opex_shield": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "active": false,
     "timing": "NONE",
     "kind": "NONE",
@@ -3508,7 +3508,7 @@
     "opex_date": "2026-12-18",
     "next_opex_date": "2026-12-18",
     "next_is_quad_witching": true,
-    "days_to_opex": 12,
+    "days_to_opex": 11,
     "badge": "",
     "headline": "",
     "detail": ""
@@ -3516,11 +3516,11 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (23:57 ET / 12:57 BJ) [AI]：摩根大通CEO戴蒙将银行利用前沿AI模型防御网络攻击，比作“向纵火犯买灭火器”。随着AI暴露大量系统漏洞，银行不得不投入更多资金购买安全工具、升级防御体系。",
+    "detail": "⚡ 最新核心快讯 (00:03 ET / 13:03 BJ) [特斯拉]：A股智能驾驶板块震荡走低，茂莱光学跌超16%，浙江世宝、北纬科技、豪威集团等多股跌停；消息面上，特斯拉官方确认，“特斯拉辅助驾驶”已在中国大陆地区正式“开通”。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "active": false,
       "timing": "NONE",
       "kind": "NONE",
@@ -3528,7 +3528,7 @@
       "opex_date": "2026-12-18",
       "next_opex_date": "2026-12-18",
       "next_is_quad_witching": true,
-      "days_to_opex": 12,
+      "days_to_opex": 11,
       "badge": "",
       "headline": "",
       "detail": ""
