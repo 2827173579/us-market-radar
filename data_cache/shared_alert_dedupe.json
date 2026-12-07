@@ -9134,7 +9134,7 @@
     },
     "2026-12-07:XAUUSD/GLD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796662929.5723386
+      "ts": 1796667075.2234507
     },
     "JIN10_FLASH:20261207144735936800": {
       "device": "PC",
@@ -9658,7 +9658,7 @@
     },
     "2026-12-07:BLUE_BAND:SOXS:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796665592.0618515
+      "ts": 1796667075.8875244
     },
     "2026-12-07:BLUE_BAND:SOXL:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
@@ -9674,7 +9674,7 @@
     },
     "2026-12-07:BLUE_BAND:SOXS:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796665517.7581036
+      "ts": 1796667044.764994
     },
     "2026-12-07:BLUE_BAND:SOXX:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
@@ -9738,7 +9738,7 @@
     },
     "2026-12-07:BLUE_BAND:SPY:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796663208.661036
+      "ts": 1796667078.5889833
     },
     "2026-12-07:BLUE_BAND:SPY:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
@@ -9826,6 +9826,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796666753.9093113,
-  "updated_at": "2026-12-07T18:06:45.702892+00:00"
+  "last_heartbeat_ts": 1796666815.2797189,
+  "updated_at": "2026-12-07T18:11:18.589038+00:00"
 }
