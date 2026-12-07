@@ -9503,9 +9503,13 @@
     "2026-12-07:SR_ANCHOR_PRE:SOXL:S1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796652555.9663858
+    },
+    "2026-12-07:META/XAUUSD/GLD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796652770.437609
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796652608.6173127,
-  "updated_at": "2026-12-07T14:11:29.103588+00:00"
+  "last_heartbeat_ts": 1796652700.0838666,
+  "updated_at": "2026-12-07T14:12:50.437667+00:00"
 }
