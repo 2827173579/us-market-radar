@@ -1,9 +1,35 @@
 {
-  "updated_at_ts": 1796717265.38,
-  "updated_at_et": "12-08 03:07 ET",
-  "updated_at_kst": "17:07 KST",
+  "updated_at_ts": 1796717328.464,
+  "updated_at_et": "12-08 03:08 ET",
+  "updated_at_kst": "17:08 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261208160843310800",
+      "title": "港股收盘，恒指收涨0.9%，科指收涨1.33%。医药外包概念、人工智能股全天走强，智谱(…",
+      "summary": "港股收盘，恒指收涨0.9%，科指收涨1.33%。医药外包概念、人工智能股全天走强，智谱(02513.HK)涨超12%，药明康德(02359.HK)涨超4%。",
+      "keywords": [
+        "人工智能"
+      ],
+      "pub_ts": 1796717323.0,
+      "time_et": "12-08 03:08 ET",
+      "time_bj": "16:08 BJ",
+      "time_kst": "17:08 KST",
+      "time_display": "03:08 ET / 16:08 BJ"
+    },
+    {
+      "id": "20261208160749147800",
+      "title": "几乎腰斩！摩根大通大幅下调韩国股指目标，并转向审慎",
+      "summary": "摩根大通认为，AI投资周期仍是影响韩国股市的主要变量，目前市场波动依然偏高，散户情绪短期内难以恢复。点击查看...",
+      "keywords": [
+        "AI"
+      ],
+      "pub_ts": 1796717269.0,
+      "time_et": "12-08 03:07 ET",
+      "time_bj": "16:07 BJ",
+      "time_kst": "17:07 KST",
+      "time_display": "03:07 ET / 16:07 BJ"
+    },
     {
       "id": "20261208155941630800",
       "title": "美联储12月加息几无悬念，明年1月暂停加息的概率悄然升至...｜市场赔率数据表",
@@ -322,33 +348,6 @@
       "time_bj": "13:34 BJ",
       "time_kst": "14:34 KST",
       "time_display": "00:34 ET / 13:34 BJ"
-    },
-    {
-      "id": "20261208130627282800",
-      "title": "美国想靠限制研究守住加密安全？专家警告：封堵科研自由反而削弱网络防线",
-      "summary": "AI正在加速发现加密算法中的安全漏洞，美国国家安全局却据称考虑收紧相关研究等限制性措施。专家认为，限制独立研究可能适得其反，让美国错失发现和修复漏洞的机会。",
-      "keywords": [
-        "AI"
-      ],
-      "pub_ts": 1796706387.0,
-      "time_et": "12-08 00:06 ET",
-      "time_bj": "13:06 BJ",
-      "time_kst": "14:06 KST",
-      "time_display": "00:06 ET / 13:06 BJ"
-    },
-    {
-      "id": "20261208123653256800",
-      "title": "三路资金蹲守160，美日面临真拐点还是“一日游”？",
-      "summary": "干预警告、加息预期、基金仓位都已上桌，三路资金紧盯美日160！美联储和日本央行即将接连开会，美日一旦往下走，这次等来的会是真拐点，还是又一场“一日游”？",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796704613.0,
-      "time_et": "12-07 23:36 ET",
-      "time_bj": "12:36 BJ",
-      "time_kst": "13:36 KST",
-      "time_display": "23:36 ET / 12:36 BJ"
     }
   ],
   "ticker_news": {
@@ -916,6 +915,13 @@
         "pub_ts": 1796715378.0
       },
       {
+        "title": "China Controls About 90% of Rare-Earth Magnets. 2 American Stocks Trying to Break That Grip Have Been Cut in Half or Worse.",
+        "url": "https://www.fool.com/investing/2026/12/08/china-controls-about-90-of-rare-earth-magnets-2-american-stocks-trying-to-break-that-grip-have-been-cut-in-half-or-worse/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 02:36 ET",
+        "pub_ts": 1796715364.0
+      },
+      {
         "title": "Asian stocks mostly rise after two-day drop but AI worries linger",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -935,13 +941,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 01:20 ET",
         "pub_ts": 1796710802.0
-      },
-      {
-        "title": "Nvidia Faces Wednesday Filing Deadline as Some Directors Push for More Time: Report",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-faces-wednesday-filing-deadline-055118725.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 00:51 ET",
-        "pub_ts": 1796709078.0
       }
     ],
     "TSM": [
@@ -2204,13 +2203,6 @@
         "pub_ts": 1796660429.0
       },
       {
-        "title": "Former Intel CEO Brian Krzanich has a message for Nvidia's Jensen Huang after his own scandal",
-        "url": "https://finance.yahoo.com/markets/article/former-intel-ceo-brian-krzanich-has-a-message-for-nvidias-jensen-huang-after-his-own-scandal-160450371.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 11:04 ET",
-        "pub_ts": 1796659490.0
-      },
-      {
         "title": "Intel Stock Is Up 48% This Year. Is It Too Late to Buy?",
         "url": "https://www.fool.com/investing/2026/12/07/intel-stock-is-up-48-this-year-is-it-too-late-to-buy/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2230,6 +2222,13 @@
         "source": "Yahoo Finance",
         "time": "12-07 11:33 ET",
         "pub_ts": 1796661180.0
+      },
+      {
+        "title": "Former Intel CEO Brian Krzanich has a message for Nvidia's Jensen Huang after his own scandal",
+        "url": "https://finance.yahoo.com/markets/article/former-intel-ceo-brian-krzanich-has-a-message-for-nvidias-jensen-huang-after-his-own-scandal-160450371.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 11:04 ET",
+        "pub_ts": 1796659490.0
       }
     ],
     "AXP": [
@@ -3403,27 +3402,27 @@
     "IWM": 1796717166.568439,
     "SOXX": 1796717166.568439,
     "SPY": 1796717166.568439,
-    "QQQ": 1796715820.3730643,
+    "QQQ": 1796717328.463961,
     "KORU": 1796717166.568439,
     "SOXL": 1796717166.568439,
     "SMH": 1796717166.568439,
-    "KSTR": 1796715820.3730643,
-    "TLT": 1796715820.3730643,
-    "SQQQ": 1796715820.3730643,
-    "GLD": 1796715820.3730643,
-    "IGV": 1796715820.3730643,
-    "SOXS": 1796715820.3730643,
-    "VIXY": 1796715820.3730643,
-    "NVDA": 1796715820.3730643,
-    "TSM": 1796715820.3730643,
-    "AMD": 1796715820.3730643,
+    "KSTR": 1796717328.463961,
+    "TLT": 1796717328.463961,
+    "SQQQ": 1796717328.463961,
+    "GLD": 1796717328.463961,
+    "IGV": 1796717328.463961,
+    "SOXS": 1796717328.463961,
+    "VIXY": 1796717328.463961,
+    "NVDA": 1796717328.463961,
+    "TSM": 1796717328.463961,
+    "AMD": 1796717328.463961,
     "AVGO": 1796716097.4578488,
     "AMAT": 1796716097.4578488,
     "QCOM": 1796716097.4578488,
     "MSFT": 1796716097.4578488,
     "GOOGL": 1796716097.4578488,
     "ASML": 1796716097.4578488,
-    "KOSPI": 1796715820.3730643,
+    "KOSPI": 1796717328.463961,
     "META": 1796716097.4578488,
     "AAPL": 1796716097.4578488,
     "AMZN": 1796716097.4578488,
@@ -3444,18 +3443,18 @@
     "ASTS": 1796717166.568439,
     "FN": 1796716676.3815768,
     "SPCX": 1796717166.568439,
-    "RKLB": 1796715820.3730643,
-    "FLY": 1796715820.3730643,
-    "LUNR": 1796715820.3730643,
-    "NASA": 1796715820.3730643,
-    "KO": 1796715820.3730643,
-    "INTC": 1796715820.3730643,
-    "AXP": 1796715820.3730643,
+    "RKLB": 1796717328.463961,
+    "FLY": 1796717328.463961,
+    "LUNR": 1796717328.463961,
+    "NASA": 1796717328.463961,
+    "KO": 1796717328.463961,
+    "INTC": 1796717328.463961,
+    "AXP": 1796717328.463961,
     "VRT": 1796716097.4578488,
-    "DELL": 1796715820.3730643,
+    "DELL": 1796717328.463961,
     "CEG": 1796716097.4578488,
-    "TSLA": 1796715820.3730643,
-    "HPE": 1796715820.3730643,
+    "TSLA": 1796717328.463961,
+    "HPE": 1796717328.463961,
     "OKLO": 1796716097.4578488,
     "FPS": 1796716676.3815768,
     "MU": 1796716676.3815768,
@@ -3478,7 +3477,7 @@
     "XOM": 1796717166.568439,
     "PEP": 1796716676.3815768,
     "CAT": 1796717166.568439,
-    "ANT": 1796715820.3730643,
+    "ANT": 1796717328.463961,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796716676.3815768,
     "SKHYNIX": 1796716676.3815768,
@@ -3501,7 +3500,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (02:59 ET / 15:59 BJ) [美联储] [加息]：美联储12月加息25基点押注飙至97.85%，市场悬念全面转向明年路径！通胀与工资成关键考题，1月暂停加息的最新概率已升至...",
+    "detail": "⚡ 最新核心快讯 (03:08 ET / 16:08 BJ) [人工智能]：港股收盘，恒指收涨0.9%，科指收涨1.33%。医药外包概念、人工智能股全天走强，智谱(02513.HK)涨超12%，药明康德(02359.HK)涨超4%。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
