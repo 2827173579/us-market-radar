@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796694908.902,
-  "updated_at_et": "12-07 20:55 ET",
-  "updated_at_kst": "10:55 KST",
+  "updated_at_ts": 1796695118.401,
+  "updated_at_et": "12-07 20:58 ET",
+  "updated_at_kst": "10:58 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -920,18 +920,18 @@
     ],
     "NVDA": [
       {
+        "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+        "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 20:33 ET",
+        "pub_ts": 1796693605.0
+      },
+      {
         "title": "Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst",
         "url": "https://www.fool.com/investing/2026/12/07/prediction-a-usd5-000-investment-in-nvidia-stock-today-will-be-worth-this-much-by-2030-according-to-a-wall-street-analyst/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-07 20:20 ET",
         "pub_ts": 1796692802.0
-      },
-      {
-        "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-        "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 20:17 ET",
-        "pub_ts": 1796692639.0
       },
       {
         "title": "Jensen Huang’s Nvidia Stake Has Lost $81 Billion Since October. He Hasn’t Sold a Share on the Market Since March",
@@ -2393,11 +2393,18 @@
     ],
     "TSLA": [
       {
+        "title": "Musk Pitches Tesla Owners Renting Out Their Cars Like “Uber and Airbnb.” Hertz Should Pay Attention",
+        "url": "https://www.tikr.com/blog/musk-pitches-tesla-owners-renting-out-their-cars-like-uber-and-airbnb-hertz-should-pay-attention?ref=yahoofinance&tlnk=yf-261207-mr6qm3jx&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 20:40 ET",
+        "pub_ts": 1796694051.0
+      },
+      {
         "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
         "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 20:17 ET",
-        "pub_ts": 1796692639.0
+        "time": "12-07 20:33 ET",
+        "pub_ts": 1796693605.0
       },
       {
         "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus",
@@ -2419,13 +2426,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 18:39 ET",
         "pub_ts": 1796686791.0
-      },
-      {
-        "title": "Tesla Battery Chief Reportedly Exits As Cell Constraints Persist, SpaceX Merger Talks Collapse",
-        "url": "https://stocktwits.com/news-articles/markets/equity/tesla-battery-chief-reportedly-exits-as-cell-constraints-persist-space-x-merger-talks-collapse/cN5WUsIR9uR?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 18:34 ET",
-        "pub_ts": 1796686480.0
       }
     ],
     "HPE": [
@@ -3414,27 +3414,27 @@
     "IWM": 1796694820.8803048,
     "SOXX": 1796694820.8803048,
     "SPY": 1796694820.8803048,
-    "QQQ": 1796693523.9917343,
+    "QQQ": 1796695118.4008622,
     "KORU": 1796694820.8803048,
     "SOXL": 1796694820.8803048,
     "SMH": 1796694820.8803048,
-    "KSTR": 1796693523.9917343,
-    "TLT": 1796693523.9917343,
-    "SQQQ": 1796693523.9917343,
-    "GLD": 1796693523.9917343,
-    "IGV": 1796693523.9917343,
-    "SOXS": 1796693523.9917343,
-    "VIXY": 1796693523.9917343,
-    "NVDA": 1796693523.9917343,
-    "TSM": 1796693523.9917343,
-    "AMD": 1796693523.9917343,
+    "KSTR": 1796695118.4008622,
+    "TLT": 1796695118.4008622,
+    "SQQQ": 1796695118.4008622,
+    "GLD": 1796695118.4008622,
+    "IGV": 1796695118.4008622,
+    "SOXS": 1796695118.4008622,
+    "VIXY": 1796695118.4008622,
+    "NVDA": 1796695118.4008622,
+    "TSM": 1796695118.4008622,
+    "AMD": 1796695118.4008622,
     "AVGO": 1796694204.8039742,
     "AMAT": 1796694204.8039742,
     "QCOM": 1796694204.8039742,
     "MSFT": 1796694204.8039742,
     "GOOGL": 1796694204.8039742,
     "ASML": 1796694204.8039742,
-    "KOSPI": 1796693523.9917343,
+    "KOSPI": 1796695118.4008622,
     "META": 1796694204.8039742,
     "AAPL": 1796694204.8039742,
     "AMZN": 1796694204.8039742,
@@ -3455,18 +3455,18 @@
     "ASTS": 1796694820.8803048,
     "FN": 1796694645.9867988,
     "SPCX": 1796694820.8803048,
-    "RKLB": 1796693523.9917343,
-    "FLY": 1796693523.9917343,
-    "LUNR": 1796693523.9917343,
-    "NASA": 1796693523.9917343,
-    "KO": 1796693523.9917343,
-    "INTC": 1796693523.9917343,
-    "AXP": 1796693523.9917343,
+    "RKLB": 1796695118.4008622,
+    "FLY": 1796695118.4008622,
+    "LUNR": 1796695118.4008622,
+    "NASA": 1796695118.4008622,
+    "KO": 1796695118.4008622,
+    "INTC": 1796695118.4008622,
+    "AXP": 1796695118.4008622,
     "VRT": 1796694204.8039742,
-    "DELL": 1796693523.9917343,
-    "CEG": 1796693523.9917343,
-    "TSLA": 1796693523.9917343,
-    "HPE": 1796693523.9917343,
+    "DELL": 1796695118.4008622,
+    "CEG": 1796695118.4008622,
+    "TSLA": 1796695118.4008622,
+    "HPE": 1796695118.4008622,
     "OKLO": 1796694204.8039742,
     "FPS": 1796694645.9867988,
     "MU": 1796694645.9867988,
@@ -3479,7 +3479,7 @@
     "BTC-USD": 1796694820.8803048,
     "COIN": 1796694820.8803048,
     "LLY": 1796694820.8803048,
-    "ORCL": 1796693523.9917343,
+    "ORCL": 1796695118.4008622,
     "MRNA": 1796694820.8803048,
     "MCD": 1796694645.9867988,
     "NKE": 1796694645.9867988,
