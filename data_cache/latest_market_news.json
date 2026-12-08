@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796732288.487,
-  "updated_at_et": "12-08 07:18 ET",
-  "updated_at_kst": "21:18 KST",
+  "updated_at_ts": 1796732375.068,
+  "updated_at_et": "12-08 07:19 ET",
+  "updated_at_kst": "21:19 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261208201755709800",
+      "title": "“美联储传声筒”：加息几乎板上钉钉，沃什会否“开金口”和点阵图将是关键",
+      "summary": "美联储即将加息25个基点，但更大的问题是，接下来应该赌一把刺破脆弱市场，还是容忍通胀连续六年超标？点击查看...",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796732275.0,
+      "time_et": "12-08 07:17 ET",
+      "time_bj": "20:17 BJ",
+      "time_kst": "21:17 KST",
+      "time_display": "07:17 ET / 20:17 BJ"
+    },
     {
       "id": "20261208200858885800",
       "title": "挂单报告：国际金关注上行押注 美日留意两处多单密集区",
@@ -338,20 +352,6 @@
       "time_bj": "15:10 BJ",
       "time_kst": "16:10 KST",
       "time_display": "02:10 ET / 15:10 BJ"
-    },
-    {
-      "id": "20261208150710763800",
-      "title": "黄金波动性收敛或在酝酿大行情，空头撤离是“示敌以弱”吗？",
-      "summary": "国际现货黄金波动性开始收敛，可能是在重磅数据接连落地前的蓄力。资金变动显示看跌期权以减持为主，空头资金唱起了“空城计”？",
-      "keywords": [
-        "现货黄金",
-        "黄金"
-      ],
-      "pub_ts": 1796713630.0,
-      "time_et": "12-08 02:07 ET",
-      "time_bj": "15:07 BJ",
-      "time_kst": "16:07 KST",
-      "time_display": "02:07 ET / 15:07 BJ"
     }
   ],
   "ticker_news": {
@@ -915,39 +915,46 @@
         "title": "Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
         "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures-rise-after.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 06:44 ET",
-        "pub_ts": 1796730260.0
+        "time": "12-08 07:05 ET",
+        "pub_ts": 1796731542.0
       },
       {
-        "title": "Nvidia, Microsoft, OpenAI and Notion form AI agent data-sharing group",
-        "url": "https://www.verdict.co.uk/nvidia-microsoft-openai-notion-data-sharing-group/?.tsrc=rss",
+        "title": "Stocks stage modest recovery amid AI angst",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 06:37 ET",
-        "pub_ts": 1796729835.0
+        "time": "12-08 06:57 ET",
+        "pub_ts": 1796731056.0
       },
       {
-        "title": "HSBC Sees Year-End Stock Market Rally After Nvidia, Broadcom and Micron Sell-Off",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-sees-end-stock-market-111902177.html?.tsrc=rss",
+        "title": "Nvidia Board Members Reportedly Consider Further Delay to Quarterly Filing as Internal Controls Review Continues",
+        "url": "https://investorshub.advfn.com/market-news/article/41397/nvidia-board-members-reportedly-consider-further-delay-to-quarterly-filing-as-internal-controls-review-continues?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 06:19 ET",
-        "pub_ts": 1796728742.0
+        "time": "12-08 06:47 ET",
+        "pub_ts": 1796730430.0
       },
       {
-        "title": "Update: Market Chatter: Nvidia, Microsoft, OpenAI Form Consortium to Boost Data Sharing Across AI Agents",
-        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-nvidia-microsoft-openai-110905623.html?.tsrc=rss",
+        "title": "Stock Futures Rebound As Investors Eye Fed Meeting — NVDA, AVGO, MU, TSLA In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-rebound-as-investors-eye-fed-meeting-nvda-avgo-mu-tsla-in-focus/cN50VvZR9H4?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 06:09 ET",
-        "pub_ts": 1796728145.0
+        "time": "12-08 06:40 ET",
+        "pub_ts": 1796730050.0
       },
       {
-        "title": "Nvidia Stock Has a New Problem. Its Delayed Filing Could Raise Bigger Questions",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-problem-delayed-filing-110604896.html?.tsrc=rss",
+        "title": "Nvidia Unlikely to Ship RTX Pro 5500 Chips to China as Supply Constraints Intensify, Financial Times Reports",
+        "url": "https://investorshub.advfn.com/market-news/article/41389/nvidia-unlikely-to-ship-rtx-pro-5500-chips-to-china-as-supply-constraints-intensify-financial-times-reports?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 06:06 ET",
-        "pub_ts": 1796727964.0
+        "time": "12-08 06:38 ET",
+        "pub_ts": 1796729935.0
       }
     ],
     "TSM": [
+      {
+        "title": "Lutnick Says “50% of Our Demand” Will Be Built in America. TSMC Still Says $265 Billion, Not $365 Billion",
+        "url": "https://www.tikr.com/blog/lutnick-says-50-of-our-demand-will-be-built-in-america-tsmc-still-says-265-billion-not-365-billion?ref=yahoofinance&tlnk=yf-261208-v7rcpc8q&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 00:08 ET",
+        "pub_ts": 1796706538.0
+      },
       {
         "title": "TSMC announces $265B investment plan, breaks ground on fifth Arizona fab",
         "url": "https://www.constructiondive.com/news/tsmc-265b-investment-fifth-arizona-fab-plant/876609/?.tsrc=rss",
@@ -975,13 +982,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 12:45 ET",
         "pub_ts": 1796665528.0
-      },
-      {
-        "title": "Why Is Taiwan Semiconductor Manufacturing (TSM) Reconsidering A Longtan Fab In Taiwan?",
-        "url": "https://finance.yahoo.com/technology/articles/why-taiwan-semiconductor-manufacturing-tsm-160933907.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 11:09 ET",
-        "pub_ts": 1796659773.0
       }
     ],
     "AMD": [
@@ -1007,18 +1007,18 @@
         "pub_ts": 1796727660.0
       },
       {
+        "title": "AMD Is Up 100% in 2026: Take Profits, or Buy More?",
+        "url": "https://www.tikr.com/blog/amd-is-up-100-in-2026-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261208-ph3gcc95&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 00:14 ET",
+        "pub_ts": 1796706866.0
+      },
+      {
         "title": "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
         "url": "https://beincrypto.com/amd-stock-china-risk-nvidia/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-08 00:04 ET",
         "pub_ts": 1796706240.0
-      },
-      {
-        "title": "Cathie Wood’s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
-        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-buys-amd-shares-advanced-micro-devices-physical-ai-robotec/cN50fjSR9u1?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 23:35 ET",
-        "pub_ts": 1796704551.0
       }
     ],
     "AVGO": [
@@ -2163,6 +2163,13 @@
     ],
     "KO": [
       {
+        "title": "20 Global Corporations Extend Investment in Closed Loop Partners' Catalytic Capital & Private Credit Strategy and Unlock Additional Capital Focused on Building the Circular Economy",
+        "url": "https://finance.yahoo.com/economy/policy/articles/20-global-corporations-extend-investment-120000161.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 07:00 ET",
+        "pub_ts": 1796731200.0
+      },
+      {
         "title": "In 1919 a Banker in a Florida Tobacco Town Urged Farmers and Widows to Put Their Money in Coca-Cola at $40 a Share. The Families Wrote It Into Their Wills, and by 1996 the Town Held $375 Million of It",
         "url": "https://247wallst.com/investing/2026/12/07/in-1919-a-banker-in-a-florida-tobacco-town-urged-farmers-and-widows-to-put-their-money-in-coca-cola-at-40-a-share-the-families-wrote-it-into-their-wills-and-by-1996-the-town-held-375-million-of-it/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2189,13 +2196,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 13:23 ET",
         "pub_ts": 1796667782.0
-      },
-      {
-        "title": "Coca-Cola Is Up 36%, Making It One of the Best-Performing Dow Jones Stocks This Year. Is There More Room to Run?",
-        "url": "https://www.fool.com/investing/2026/12/07/coca-cola-is-up-36-making-it-one-of-the-best-performing-dow-jones-stocks-this-year-is-there-more-room-to-run/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 10:05 ET",
-        "pub_ts": 1796655902.0
       }
     ],
     "INTC": [
@@ -2866,6 +2866,13 @@
     ],
     "LLY": [
       {
+        "title": "Lilly's New Drug Beat Zepbound. Buy The Stock Now?",
+        "url": "https://www.trefis.com/stock/lly/articles/631973/lilly-s-new-drug-beat-zepbound-buy-the-stock-now/2026-12-08?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 06:59 ET",
+        "pub_ts": 1796731153.0
+      },
+      {
         "title": "Stock Split Watch: Will Eli Lilly, Trading at More Than $1,400, Make the Move in 2027?",
         "url": "https://www.fool.com/investing/2026/12/08/stock-split-watch-will-eli-lilly-trading-at-more-than-usd1-400-make-the-move-in-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2892,13 +2899,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 21:15 ET",
         "pub_ts": 1796696129.0
-      },
-      {
-        "title": "Harbour BioMed Appoints Dr. Philip Just Larsen as Scientific Advisor for Obesity and Metabolic Diseases",
-        "url": "https://finance.yahoo.com/healthcare/articles/harbour-biomed-appoints-dr-philip-020900687.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 21:09 ET",
-        "pub_ts": 1796695740.0
       }
     ],
     "ORCL": [
@@ -3276,8 +3276,22 @@
         "title": "Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
         "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures-rise-after.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 06:44 ET",
-        "pub_ts": 1796730260.0
+        "time": "12-08 07:05 ET",
+        "pub_ts": 1796731542.0
+      },
+      {
+        "title": "Anthropic Just Pulled Off the Largest IPO in History. Here's What Happened to Investors Who Bought the Previous 3.",
+        "url": "https://www.fool.com/investing/2026/12/08/anthropic-just-pulled-off-the-largest-ipo-in-history-here-s-what-happened-to-investors-who-bought-the-previous-3/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 07:05 ET",
+        "pub_ts": 1796731502.0
+      },
+      {
+        "title": "Where Does Your Claude Question Go?",
+        "url": "https://www.trefis.com/stock/d/articles/631685/where-does-your-claude-question-go/2026-12-08?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 06:48 ET",
+        "pub_ts": 1796730526.0
       },
       {
         "title": "Anthropic's Latest Announcement Set Off a Crypto Panic. Here's What to Buy.",
@@ -3292,20 +3306,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 06:00 ET",
         "pub_ts": 1796727600.0
-      },
-      {
-        "title": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
-        "url": "https://www.fool.com/investing/2026/12/08/anthropic-vs-spacex-which-stock-is-the-better-buy/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 05:40 ET",
-        "pub_ts": 1796726402.0
-      },
-      {
-        "title": "Anthropic Will Pay SpaceX “as Much as $3.1 Billion a Month.” That Makes It SpaceX’s Biggest AI Risk",
-        "url": "https://www.tikr.com/blog/anthropic-will-pay-spacex-as-much-as-3-1-billion-a-month-that-makes-it-spacexs-biggest-ai-risk?ref=yahoofinance&tlnk=yf-261208-cvffw96r&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 05:35 ET",
-        "pub_ts": 1796726116.0
       }
     ],
     "XAUUSD": [
@@ -3412,14 +3412,14 @@
     "SMH": 1796732197.9567366,
     "KSTR": 1796732197.9567366,
     "TLT": 1796732197.9567366,
-    "SQQQ": 1796730839.5699532,
+    "SQQQ": 1796732375.068228,
     "GLD": 1796732197.9567366,
     "IGV": 1796732197.9567366,
-    "SOXS": 1796730839.5699532,
+    "SOXS": 1796732375.068228,
     "VIXY": 1796732197.9567366,
-    "NVDA": 1796730839.5699532,
-    "TSM": 1796730839.5699532,
-    "AMD": 1796730839.5699532,
+    "NVDA": 1796732375.068228,
+    "TSM": 1796732375.068228,
+    "AMD": 1796732375.068228,
     "AVGO": 1796731573.7838402,
     "AMAT": 1796731573.7838402,
     "QCOM": 1796731573.7838402,
@@ -3447,13 +3447,13 @@
     "ASTS": 1796732197.9567366,
     "FN": 1796732099.5896852,
     "SPCX": 1796732197.9567366,
-    "RKLB": 1796730839.5699532,
-    "FLY": 1796730839.5699532,
-    "LUNR": 1796730839.5699532,
-    "NASA": 1796730839.5699532,
-    "KO": 1796730839.5699532,
-    "INTC": 1796730839.5699532,
-    "AXP": 1796730839.5699532,
+    "RKLB": 1796732375.068228,
+    "FLY": 1796732375.068228,
+    "LUNR": 1796732375.068228,
+    "NASA": 1796732375.068228,
+    "KO": 1796732375.068228,
+    "INTC": 1796732375.068228,
+    "AXP": 1796732375.068228,
     "VRT": 1796731573.7838402,
     "DELL": 1796731573.7838402,
     "CEG": 1796731573.7838402,
@@ -3470,18 +3470,18 @@
     "CRWD": 1796732197.9567366,
     "BTC-USD": 1796732288.4870546,
     "COIN": 1796732288.4870546,
-    "LLY": 1796730839.5699532,
+    "LLY": 1796732375.068228,
     "ORCL": 1796731573.7838402,
-    "MRNA": 1796730839.5699532,
+    "MRNA": 1796732375.068228,
     "MCD": 1796732099.5896852,
     "NKE": 1796732099.5896852,
     "V": 1796732099.5896852,
     "JPM": 1796732099.5896852,
-    "WMT": 1796730839.5699532,
-    "XOM": 1796730839.5699532,
+    "WMT": 1796732375.068228,
+    "XOM": 1796732375.068228,
     "PEP": 1796732099.5896852,
-    "CAT": 1796730839.5699532,
-    "ANT": 1796730839.5699532,
+    "CAT": 1796732375.068228,
+    "ANT": 1796732375.068228,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796732099.5896852,
     "SKHYNIX": 1796732288.4870546,
@@ -3504,7 +3504,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (07:08 ET / 20:08 BJ) [现货黄金] [黄金]：根据最新经纪商挂单数据，国际现货黄金触及3780大关，现价上方留意一处多单押注；美日关注两大上行动能……点击查看最新报告",
+    "detail": "⚡ 最新核心快讯 (07:17 ET / 20:17 BJ) [美联储] [加息]：美联储即将加息25个基点，但更大的问题是，接下来应该赌一把刺破脆弱市场，还是容忍通胀连续六年超标？点击查看...",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
