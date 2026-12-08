@@ -10379,9 +10379,21 @@
     "2026-12-08:BLUE_BAND:BTC-USD:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
       "ts": 1796719912.0779452
+    },
+    "JIN10_FLASH:20261208165031485800": {
+      "device": "PC",
+      "ts": 1796720052.8742294
+    },
+    "2026-12-08:IWM/IGV:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796721218.962705
+    },
+    "2026-12-08:DEFENSIVE_FLIGHT:green:-3.2": {
+      "device": "PC",
+      "ts": 1796721222.6568599
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796719764.7458367,
-  "updated_at": "2026-12-08T08:51:52.077983+00:00"
+  "last_heartbeat_ts": 1796720080.978494,
+  "updated_at": "2026-12-08T09:13:42.656985+00:00"
 }
