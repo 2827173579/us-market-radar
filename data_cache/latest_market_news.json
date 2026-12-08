@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796770326.387,
-  "updated_at_et": "12-08 17:52 ET",
-  "updated_at_kst": "07:52 KST",
+  "updated_at_ts": 1796770576.077,
+  "updated_at_et": "12-08 17:56 ET",
+  "updated_at_kst": "07:56 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261209065211842800",
+      "title": "据Politico：特朗普AI特别工作组将于当地时间周三下午在白宫举行网络安全与关键基础…",
+      "summary": "据Politico：特朗普AI特别工作组将于当地时间周三下午在白宫举行网络安全与关键基础设施圆桌会议。",
+      "keywords": [
+        "特朗普",
+        "AI"
+      ],
+      "pub_ts": 1796770331.0,
+      "time_et": "12-08 17:52 ET",
+      "time_bj": "06:52 BJ",
+      "time_kst": "07:52 KST",
+      "time_display": "17:52 ET / 06:52 BJ"
+    },
     {
       "id": "20261209065000001800",
       "title": "【今日重点关注的财经数据与事件：2026年12月9日 周三】 ① 09:00 新西兰联储…",
@@ -352,19 +366,6 @@
       "time_bj": "20:45 BJ",
       "time_kst": "21:45 KST",
       "time_display": "07:45 ET / 20:45 BJ"
-    },
-    {
-      "id": "20261208203211307800",
-      "title": "技术刘Pro：黄金在上峰内反复拉锯，白银跌出主峰密集区",
-      "summary": "黄金上下两片密集区之间的筹码明显变薄，若上峰失守，下方主峰附近的表现更值得留意。白银反弹若能站回主峰，才有机会回到此前的横盘区。",
-      "keywords": [
-        "黄金"
-      ],
-      "pub_ts": 1796733131.0,
-      "time_et": "12-08 07:32 ET",
-      "time_bj": "20:32 BJ",
-      "time_kst": "21:32 KST",
-      "time_display": "07:32 ET / 20:32 BJ"
     }
   ],
   "ticker_news": {
@@ -1994,8 +1995,8 @@
         "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
         "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 17:13 ET",
-        "pub_ts": 1796767996.0
+        "time": "12-08 17:45 ET",
+        "pub_ts": 1796769931.0
       },
       {
         "title": "SpaceX’s 180-Day Lockup Ends: $102 Billion of Stock Can Trade Tomorrow, Days After Tesla Merger Talks Died",
@@ -2574,11 +2575,11 @@
         "pub_ts": 1796742384.0
       },
       {
-        "title": "The Pullback Jim Cramer Wanted Before Micron Stock More Than Doubled",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/pullback-jim-cramer-wanted-micron-184150667.html?.tsrc=rss",
+        "title": "Micron (MU) Stock Declines While Market Improves: Some Information for Investors",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-stock-declines-while-214502840.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 13:41 ET",
-        "pub_ts": 1796755310.0
+        "time": "12-08 16:45 ET",
+        "pub_ts": 1796766302.0
       }
     ],
     "SKHY": [
@@ -3027,6 +3028,13 @@
     ],
     "NKE": [
       {
+        "title": "Nike (NKE) Stock Falls Amid Market Uptick: What Investors Need to Know",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nike-nke-stock-falls-amid-214503920.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:45 ET",
+        "pub_ts": 1796766303.0
+      },
+      {
         "title": "Lululemon’s New CEO, A Nike Veteran, Is Scrapping Footwear",
         "url": "https://wwd.com/footwear-news/shoe-industry-news/lululemon-shoes-exit-details-ceo-heidi-oneill-1239486022/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3053,13 +3061,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 09:31 ET",
         "pub_ts": 1796740260.0
-      },
-      {
-        "title": "Zacks Investment Ideas feature highlights: Lululemon and Nike",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-140000828.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 09:00 ET",
-        "pub_ts": 1796738400.0
       }
     ],
     "V": [
@@ -3420,16 +3421,16 @@
     "SOXX": 1796770326.387401,
     "SPY": 1796770326.387401,
     "QQQ": 1796770326.387401,
-    "KORU": 1796769070.3647478,
-    "SOXL": 1796769070.3647478,
+    "KORU": 1796770576.0770419,
+    "SOXL": 1796770576.0770419,
     "SMH": 1796770326.387401,
-    "KSTR": 1796769070.3647478,
-    "TLT": 1796769070.3647478,
-    "SQQQ": 1796769070.3647478,
-    "GLD": 1796769070.3647478,
-    "IGV": 1796769070.3647478,
-    "SOXS": 1796769070.3647478,
-    "VIXY": 1796769070.3647478,
+    "KSTR": 1796770576.0770419,
+    "TLT": 1796770576.0770419,
+    "SQQQ": 1796770576.0770419,
+    "GLD": 1796770576.0770419,
+    "IGV": 1796770576.0770419,
+    "SOXS": 1796770576.0770419,
+    "VIXY": 1796770576.0770419,
     "NVDA": 1796769552.2945044,
     "TSM": 1796769552.2945044,
     "AMD": 1796769552.2945044,
@@ -3439,7 +3440,7 @@
     "MSFT": 1796770000.2633767,
     "GOOGL": 1796770000.2633767,
     "ASML": 1796770000.2633767,
-    "KOSPI": 1796769070.3647478,
+    "KOSPI": 1796770576.0770419,
     "META": 1796770000.2633767,
     "AAPL": 1796770000.2633767,
     "AMZN": 1796770000.2633767,
@@ -3456,10 +3457,10 @@
     "AXTI": 1796770326.387401,
     "AAOI": 1796770326.387401,
     "LITE": 1796770326.387401,
-    "GLW": 1796768908.057336,
-    "ASTS": 1796769070.3647478,
+    "GLW": 1796770576.0770419,
+    "ASTS": 1796770576.0770419,
     "FN": 1796770326.387401,
-    "SPCX": 1796769070.3647478,
+    "SPCX": 1796770576.0770419,
     "RKLB": 1796769552.2945044,
     "FLY": 1796769552.2945044,
     "LUNR": 1796769552.2945044,
@@ -3472,22 +3473,22 @@
     "CEG": 1796770000.2633767,
     "TSLA": 1796770000.2633767,
     "HPE": 1796770000.2633767,
-    "OKLO": 1796768908.057336,
-    "FPS": 1796768908.057336,
-    "MU": 1796768908.057336,
-    "SKHY": 1796768908.057336,
-    "WDC": 1796769070.3647478,
-    "STX": 1796769070.3647478,
+    "OKLO": 1796770576.0770419,
+    "FPS": 1796770576.0770419,
+    "MU": 1796770576.0770419,
+    "SKHY": 1796770576.0770419,
+    "WDC": 1796770576.0770419,
+    "STX": 1796770576.0770419,
     "MSTR": 1796769070.3647478,
-    "SNDK": 1796769070.3647478,
-    "CRWD": 1796769070.3647478,
+    "SNDK": 1796770576.0770419,
+    "CRWD": 1796770576.0770419,
     "BTC-USD": 1796769070.3647478,
     "COIN": 1796769070.3647478,
     "LLY": 1796769552.2945044,
     "ORCL": 1796770000.2633767,
     "MRNA": 1796769552.2945044,
     "MCD": 1796769552.2945044,
-    "NKE": 1796768908.057336,
+    "NKE": 1796770576.0770419,
     "V": 1796769552.2945044,
     "JPM": 1796769552.2945044,
     "WMT": 1796769552.2945044,
@@ -3497,8 +3498,8 @@
     "ANT": 1796769552.2945044,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796770326.387401,
-    "SKHYNIX": 1796769070.3647478,
-    "SAMSUNG": 1796769070.3647478
+    "SKHYNIX": 1796770576.0770419,
+    "SAMSUNG": 1796770576.0770419
   },
   "opex_shield": {
     "date": "2026-12-08",
@@ -3517,7 +3518,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (17:50 ET / 06:50 BJ) [美联储] [CPI] [原油]：【今日重点关注的财经数据与事件：2026年12月9日 周三】 ① 09:00 新西兰联储公布利率决议和货币政策声明 ② 09:30 中国11月CPI年率 ③ 15:00 德国10月季调后贸易",
+    "detail": "⚡ 最新核心快讯 (17:52 ET / 06:52 BJ) [特朗普] [AI]：据Politico：特朗普AI特别工作组将于当地时间周三下午在白宫举行网络安全与关键基础设施圆桌会议。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
