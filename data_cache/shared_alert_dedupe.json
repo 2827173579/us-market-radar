@@ -10915,9 +10915,25 @@
     "2026-12-08:DEFENSIVE_FLIGHT:yellow:+0.0": {
       "device": "PC",
       "ts": 1796744575.5443845
+    },
+    "2026-12-08:BLUE_BAND:TQQQ:BREAK_BELOW_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796744592.9598222
+    },
+    "2026-12-08:BLUE_BAND:SQQQ:BREAK_ABOVE_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796744593.8198934
+    },
+    "2026-12-08:SR_ANCHOR:SOXS:R1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796744594.8095078
+    },
+    "2026-12-08:SR_ANCHOR:SQQQ:R1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796744595.6365836
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796744511.5750332,
-  "updated_at": "2026-12-08T15:42:55.544435+00:00"
+  "last_heartbeat_ts": 1796744587.4619696,
+  "updated_at": "2026-12-08T15:43:15.636642+00:00"
 }
