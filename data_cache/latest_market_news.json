@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796767702.077,
-  "updated_at_et": "12-08 17:08 ET",
-  "updated_at_kst": "07:08 KST",
+  "updated_at_ts": 1796768041.888,
+  "updated_at_et": "12-08 17:14 ET",
+  "updated_at_kst": "07:14 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261209060741067800",
+      "title": "冲突情况： 1. 阿富汗称对巴基斯坦境内目标实施报复性空袭。 2. 沙特主导联军空袭也门…",
+      "summary": "冲突情况： 1. 阿富汗称对巴基斯坦境内目标实施报复性空袭。 2. 沙特主导联军空袭也门首都电站。 3. 贝森特：未来100天将是对伊朗制裁的“清算时刻”。 4. 贝森特：如果伊朗发动攻击，将面临“毁灭性回应”。 5. 沙特领导的联军：防空系统拦截并摧毁了也门胡塞武装向沙特南部发射的两架无人机。 和平谈判： 1. 据伊拉克通讯社：伊朗外长阿拉格齐抵达巴格达。 2. 伊朗外长阿拉格齐与埃及外长通话，讨论了中东局势的发展。 海峡情况： 1. 伊朗称三艘油轮在霍尔木兹海峡触雷起火。 2. 卡塔尔LNG油轮在霍尔木兹海峡遭袭起火。 其他情况： 1. 伊朗原子能组织主席：伊朗的核活动从未停止。 2. 伊朗外长称核武器禁令已不复存在。 3. 以色列组阁谈判接近达成协议 埃森科特最快周四就任总理。 4. 知情人士：沙特阿拉伯将在几天内恢复地中海的石油装船。 5. 美国以涉伊朗关系为由将两艘船只列入制裁名单。 6. 以防长称埃森科特组阁为阻止打伊朗，正直党反驳。 7. 据华盛顿邮报：美国和以色列的安全计划或将从五角大楼政策法案中剔除。 8. 内塔尼亚胡号召支持者抗议 誓言阻止新政府宣誓就职。 9. 油轮因近期袭击事件掉头，富查伊拉石油转运受扰风险上升。 10. 贝森特：截至明年3月的一年内，伊朗经济规模预计将萎缩25%。 11. 美国临时拨款方案出炉 未采纳民主党限制对伊军事行动的要求。 12. 美国商务部发布最终规则，放宽对叙利亚的出口管制。",
+      "keywords": [
+        "中东"
+      ],
+      "pub_ts": 1796767661.0,
+      "time_et": "12-08 17:07 ET",
+      "time_bj": "06:07 BJ",
+      "time_kst": "07:07 KST",
+      "time_display": "17:07 ET / 06:07 BJ"
+    },
     {
       "id": "20261209053819654800",
       "title": "美国至12月4日当周API原油库存 223.1万桶，预期115.6万桶，前值-119.1…",
@@ -349,20 +362,6 @@
       "time_bj": "20:25 BJ",
       "time_kst": "21:25 KST",
       "time_display": "07:25 ET / 20:25 BJ"
-    },
-    {
-      "id": "20261208201755709800",
-      "title": "“美联储传声筒”：加息几乎板上钉钉，沃什会否“开金口”和点阵图将是关键",
-      "summary": "美联储即将加息25个基点，但更大的问题是，接下来应该赌一把刺破脆弱市场，还是容忍通胀连续六年超标？点击查看...",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796732275.0,
-      "time_et": "12-08 07:17 ET",
-      "time_bj": "20:17 BJ",
-      "time_kst": "21:17 KST",
-      "time_display": "07:17 ET / 20:17 BJ"
     }
   ],
   "ticker_news": {
@@ -923,39 +922,39 @@
     ],
     "NVDA": [
       {
+        "title": "Update: US Equity Indexes Rise as Tech Shares Jump Ahead of Nvidia's Quarterly Filing Deadline",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-tech-220543141.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 17:05 ET",
+        "pub_ts": 1796767543.0
+      },
+      {
         "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
         "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 16:36 ET",
-        "pub_ts": 1796765788.0
+        "time": "12-08 17:04 ET",
+        "pub_ts": 1796767481.0
       },
       {
-        "title": "US stocks advance ahead of Fed decision",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html?.tsrc=rss",
+        "title": "United Natural Foods, Inc. Q1 2027 Earnings Call Summary",
+        "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-united-natural-foods-inc-q1-2027-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 16:33 ET",
-        "pub_ts": 1796765633.0
+        "time": "12-08 17:00 ET",
+        "pub_ts": 1796767239.0
       },
       {
-        "title": "US Equity Markets End Higher Amid Gains in Technology Stocks Ahead of Nvidia's Quarterly Result Deadline",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-higher-213300100.html?.tsrc=rss",
+        "title": "John Wiley & Sons, Inc. Q2 2027 Earnings Call Summary",
+        "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-john-wiley-sons-inc-q2-2027-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 16:33 ET",
-        "pub_ts": 1796765580.0
+        "time": "12-08 16:56 ET",
+        "pub_ts": 1796767005.0
       },
       {
-        "title": "Stocks Break Three-Day Losing Streak as Traders Shift Focus to Fed Rate Decision",
-        "url": "https://www.ibtimes.com/stocks-rebound-fed-rate-hike-nvidia-chip-probe-3810662?.tsrc=rss",
+        "title": "Why BKV Stock Bounced Back Today",
+        "url": "https://www.fool.com/investing/2026/12/08/why-bkv-stock-bounced-back-today/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 16:02 ET",
-        "pub_ts": 1796763754.0
-      },
-      {
-        "title": "Sector Update: Tech Stocks Mixed Late Afternoon",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-mixed-afternoon-205727045.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:57 ET",
-        "pub_ts": 1796763447.0
+        "time": "12-08 16:53 ET",
+        "pub_ts": 1796766834.0
       }
     ],
     "TSM": [
@@ -3210,6 +3209,13 @@
     ],
     "PEP": [
       {
+        "title": "A $300,000 Portfolio in KeyCorp, PepsiCo and STAG Industrial Pays $12,806 a Year in Dividends. Here’s What Happens if One Cuts",
+        "url": "https://www.tikr.com/blog/a-300000-portfolio-in-keycorp-pepsico-and-stag-industrial-pays-12847-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261208-5j46x3mg&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:35 ET",
+        "pub_ts": 1796765748.0
+      },
+      {
         "title": "PepsiCo Is Down 30% From Its High, but It Has Raised Its Dividend for 54 Straight Years. Here's Why I'd Buy in December.",
         "url": "https://www.fool.com/investing/2026/12/08/pepsico-is-down-30-from-its-high-but-it-has-raised-its-dividend-54-straight-years-heres-why-id-buy-in-december/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3236,13 +3242,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 08:00 ET",
         "pub_ts": 1796648400.0
-      },
-      {
-        "title": "Is PepsiCo's Dividend Enough To Offset Its Stock?",
-        "url": "https://www.trefis.com/stock/pep/articles/631818/is-pepsico-s-dividend-enough-to-offset-its-stock/2026-12-07?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 07:07 ET",
-        "pub_ts": 1796645232.0
       }
     ],
     "CAT": [
@@ -3284,6 +3283,13 @@
     ],
     "ANT": [
       {
+        "title": "How Meta's Muse Ember 1.1 compares to Anthropic's Haiku & OpenAI's GPT-6",
+        "url": "https://finance.yahoo.com/video/how-metas-muse-ember-11-compares-to-anthropics-haiku--openais-gpt-6-215051870.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:50 ET",
+        "pub_ts": 1796766651.0
+      },
+      {
         "title": "The next big trade may have nothing to do with AI",
         "url": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3301,22 +3307,15 @@
         "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
         "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 16:36 ET",
-        "pub_ts": 1796765788.0
+        "time": "12-08 17:04 ET",
+        "pub_ts": 1796767481.0
       },
       {
-        "title": "Sector Update: Tech Stocks Mixed Late Afternoon",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-mixed-afternoon-205727045.html?.tsrc=rss",
+        "title": "Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High",
+        "url": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-dow%27s.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 15:57 ET",
-        "pub_ts": 1796763447.0
-      },
-      {
-        "title": "Why Intuit Stock Popped Today",
-        "url": "https://www.fool.com/investing/2026/12/08/why-intuit-stock-popped-today/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:47 ET",
-        "pub_ts": 1796762825.0
+        "time": "12-08 16:39 ET",
+        "pub_ts": 1796765976.0
       }
     ],
     "XAUUSD": [
@@ -3428,9 +3427,9 @@
     "IGV": 1796767517.2748377,
     "SOXS": 1796767517.2748377,
     "VIXY": 1796767517.2748377,
-    "NVDA": 1796766223.7710965,
-    "TSM": 1796766223.7710965,
-    "AMD": 1796766223.7710965,
+    "NVDA": 1796768041.8882792,
+    "TSM": 1796768041.8882792,
+    "AMD": 1796768041.8882792,
     "AVGO": 1796766645.0806594,
     "AMAT": 1796766645.0806594,
     "QCOM": 1796766645.0806594,
@@ -3458,13 +3457,13 @@
     "ASTS": 1796767517.2748377,
     "FN": 1796767275.9919012,
     "SPCX": 1796767517.2748377,
-    "RKLB": 1796766223.7710965,
-    "FLY": 1796766223.7710965,
-    "LUNR": 1796766223.7710965,
-    "NASA": 1796766223.7710965,
-    "KO": 1796766223.7710965,
-    "INTC": 1796766223.7710965,
-    "AXP": 1796766223.7710965,
+    "RKLB": 1796768041.8882792,
+    "FLY": 1796768041.8882792,
+    "LUNR": 1796768041.8882792,
+    "NASA": 1796768041.8882792,
+    "KO": 1796768041.8882792,
+    "INTC": 1796768041.8882792,
+    "AXP": 1796768041.8882792,
     "VRT": 1796766645.0806594,
     "DELL": 1796766645.0806594,
     "CEG": 1796766645.0806594,
@@ -3481,18 +3480,18 @@
     "CRWD": 1796767517.2748377,
     "BTC-USD": 1796767517.2748377,
     "COIN": 1796767517.2748377,
-    "LLY": 1796766223.7710965,
+    "LLY": 1796768041.8882792,
     "ORCL": 1796766645.0806594,
-    "MRNA": 1796766223.7710965,
-    "MCD": 1796766223.7710965,
+    "MRNA": 1796768041.8882792,
+    "MCD": 1796768041.8882792,
     "NKE": 1796767275.9919012,
-    "V": 1796766223.7710965,
-    "JPM": 1796766223.7710965,
-    "WMT": 1796766223.7710965,
-    "XOM": 1796766223.7710965,
-    "PEP": 1796766223.7710965,
-    "CAT": 1796766223.7710965,
-    "ANT": 1796766223.7710965,
+    "V": 1796768041.8882792,
+    "JPM": 1796768041.8882792,
+    "WMT": 1796768041.8882792,
+    "XOM": 1796768041.8882792,
+    "PEP": 1796768041.8882792,
+    "CAT": 1796768041.8882792,
+    "ANT": 1796768041.8882792,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796767275.9919012,
     "SKHYNIX": 1796767517.2748377,
@@ -3515,7 +3514,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (16:38 ET / 05:38 BJ) [原油]：美国至12月4日当周API原油库存 223.1万桶，预期115.6万桶，前值-119.1万桶。",
+    "detail": "⚡ 最新核心快讯 (17:07 ET / 06:07 BJ) [中东]：冲突情况： 1. 阿富汗称对巴基斯坦境内目标实施报复性空袭。 2. 沙特主导联军空袭也门首都电站。 3. 贝森特：未来100天将是对伊朗制裁的“清算时刻”。 4. 贝森特：如果伊朗发动攻击，",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
