@@ -10999,9 +10999,13 @@
     "2026-12-08:SR_ANCHOR:SOXS:R1:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796747047.3550239
+    },
+    "2026-12-08:GLD/FLY:5M_ENTRY+TAKE_PROFIT": {
+      "device": "PC",
+      "ts": 1796747611.5127835
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796747454.8613548,
-  "updated_at": "2026-12-08T16:31:51.965732+00:00"
+  "last_heartbeat_ts": 1796747551.6931686,
+  "updated_at": "2026-12-08T16:33:31.512838+00:00"
 }
