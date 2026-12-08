@@ -10878,7 +10878,7 @@
     },
     "2026-12-08:SR_ANCHOR:SQQQ:PDL:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
-      "ts": 1796754495.5617769
+      "ts": 1796758581.6082928
     },
     "2026-12-08:SR_ANCHOR:SOXS:R1:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -11131,9 +11131,17 @@
     "2026-12-08:SR_ANCHOR:SQQQ:ORL:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796758304.1158717
+    },
+    "2026-12-08:SPY/DIA/IWM:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796758579.3091607
+    },
+    "2026-12-08:DEFENSIVE_FLIGHT:yellow:+0.2": {
+      "device": "PC",
+      "ts": 1796758582.302854
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796758454.6009068,
-  "updated_at": "2026-12-08T19:34:22.190078+00:00"
+  "last_heartbeat_ts": 1796758528.7539816,
+  "updated_at": "2026-12-08T19:36:22.302906+00:00"
 }
