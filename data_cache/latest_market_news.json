@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796718651.281,
-  "updated_at_et": "12-08 03:30 ET",
-  "updated_at_kst": "17:30 KST",
+  "updated_at_ts": 1796718709.473,
+  "updated_at_et": "12-08 03:31 ET",
+  "updated_at_kst": "17:31 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261208163015277800",
+      "title": "五年弱势有望终结！欧洲小盘股反超大盘，加息预期成隐忧",
+      "summary": "欧洲小盘股今年约涨11%，小幅跑赢大盘。机构看重估值折价和本土需求，欧洲央行加息预期仍可能推高融资成本。",
+      "keywords": [
+        "加息"
+      ],
+      "pub_ts": 1796718615.0,
+      "time_et": "12-08 03:30 ET",
+      "time_bj": "16:30 BJ",
+      "time_kst": "17:30 KST",
+      "time_display": "03:30 ET / 16:30 BJ"
+    },
     {
       "id": "20261208161239185800",
       "title": "整理：每日投行/机构观点梳理（2026-12-08）",
@@ -334,19 +347,6 @@
       "time_bj": "13:45 BJ",
       "time_kst": "14:45 KST",
       "time_display": "00:45 ET / 13:45 BJ"
-    },
-    {
-      "id": "20261208134000001800",
-      "title": "【今日重点关注的财经数据与事件：2026年12月8日 周二】 ① 15:00 德国10月…",
-      "summary": "【今日重点关注的财经数据与事件：2026年12月8日 周二】 ① 15:00 德国10月季调后工业产出月率 ② 15:45 法国10月贸易帐 ③ 19:00 美国11月NFIB小型企业信心指数 ④ 21:15 美国至11月21日当周ADP就业人数周度变动 ⑤ 21:30 美国10月贸易帐 ⑥ 次日01:00 EIA公布月度短期能源展望报告 ⑦ 次日02:00 美国至12月8日10年期国债竞拍-得标利率 ⑧ 次日02:00 美国至12月8日10年期国债竞拍-投标倍数 ⑨ 次日05:30 美国至12月4日当周API原油库存",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796708400.0,
-      "time_et": "12-08 00:40 ET",
-      "time_bj": "13:40 BJ",
-      "time_kst": "14:40 KST",
-      "time_display": "00:40 ET / 13:40 BJ"
     }
   ],
   "ticker_news": {
@@ -1980,6 +1980,13 @@
         "pub_ts": 1796714056.0
       },
       {
+        "title": "The Zacks Analyst Blog Highlights SpaceX, Salesforce, Eaton and Koil Energy",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-spacex-070700359.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 02:07 ET",
+        "pub_ts": 1796713620.0
+      },
+      {
         "title": "Why SpaceX's stock could get bumpy",
         "url": "https://www.thestreet.com/investing/stocks/spacex-stock-lockup-expiration?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1999,13 +2006,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 23:22 ET",
         "pub_ts": 1796703765.0
-      },
-      {
-        "title": "'Elon Likes to Tweet Everything': Ross Gerber Says Musk Sank Merger as $105 Billion SpaceX Unlock Nears",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-likes-tweet-everything-ross-042238728.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 23:22 ET",
-        "pub_ts": 1796703758.0
       }
     ],
     "RKLB": [
@@ -2750,6 +2750,13 @@
     ],
     "CRWD": [
       {
+        "title": "The Zacks Analyst Blog Highlights CrowdStrike, Similarweb, Cellebrite, monday.com and MongoDB",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-crowdstrike-071300880.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 02:13 ET",
+        "pub_ts": 1796713980.0
+      },
+      {
         "title": "CrowdStrike Stock (CRWD) Looks Too Expensive After Climbing More Than 500%",
         "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-stock-crwd-looks-too-230701422.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2776,16 +2783,23 @@
         "source": "Yahoo Finance",
         "time": "12-07 16:10 ET",
         "pub_ts": 1796677806.0
-      },
-      {
-        "title": "Zscaler Sinks 7% as CrowdStrike Slides 8% and the Cybersecurity Rally Fades",
-        "url": "https://www.tikr.com/blog/zscaler-sinks-7-as-crowdstrike-slides-8-and-the-cybersecurity-rally-fades?ref=yahoofinance&tlnk=yf-261207-mgpjp543&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 14:16 ET",
-        "pub_ts": 1796670975.0
       }
     ],
     "BTC-USD": [
+      {
+        "title": "Bitcoin's $5B Long-Term Holder Sell-Off Coincides With One Of History's Biggest Liquidation Events",
+        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-5b-selloff-record-liquidations-history/cN500DuR9uD?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 02:57 ET",
+        "pub_ts": 1796716669.0
+      },
+      {
+        "title": "Can Crypto Survive the AI and Quantum Computing Threat?",
+        "url": "https://finance.yahoo.com/video/crypto-survive-ai-quantum-computing-072243069.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 02:22 ET",
+        "pub_ts": 1796714563.0
+      },
       {
         "title": "‘The Real Opportunity’ Goes Far Beyond Bitcoin: Kevin O’Leary Forecasts a 2027 Crypto ‘Turning Point’",
         "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63942123/kevin-oleary-forecasts-a-2027-crypto-turning-point-driven-by-blockchain-utility?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
@@ -2806,20 +2820,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 00:01 ET",
         "pub_ts": 1796706072.0
-      },
-      {
-        "title": "Bitcoin rebound stalls at $47k with encryption upgrades, Fed in focus",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rebound-stalls-47k-encryption-034522719.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 22:45 ET",
-        "pub_ts": 1796701522.0
-      },
-      {
-        "title": "Bitcoin Had 3 Major Upgrades Before: Can SHRINCS Tackle Quantum Risk in 2028?",
-        "url": "https://beincrypto.com/bitcoin-shrincs-quantum-upgrade-2028/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 22:00 ET",
-        "pub_ts": 1796698800.0
       }
     ],
     "COIN": [
@@ -3397,14 +3397,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796717166.568439,
-    "IWM": 1796717166.568439,
-    "SOXX": 1796717166.568439,
-    "SPY": 1796717166.568439,
+    "DIA": 1796718709.472672,
+    "IWM": 1796718709.472672,
+    "SOXX": 1796718709.472672,
+    "SPY": 1796718709.472672,
     "QQQ": 1796717328.463961,
-    "KORU": 1796717166.568439,
-    "SOXL": 1796717166.568439,
-    "SMH": 1796717166.568439,
+    "KORU": 1796718709.472672,
+    "SOXL": 1796718709.472672,
+    "SMH": 1796718709.472672,
     "KSTR": 1796717328.463961,
     "TLT": 1796717328.463961,
     "SQQQ": 1796717328.463961,
@@ -3439,9 +3439,9 @@
     "AAOI": 1796718179.1633835,
     "LITE": 1796718179.1633835,
     "GLW": 1796718179.1633835,
-    "ASTS": 1796717166.568439,
+    "ASTS": 1796718709.472672,
     "FN": 1796718179.1633835,
-    "SPCX": 1796717166.568439,
+    "SPCX": 1796718709.472672,
     "RKLB": 1796717328.463961,
     "FLY": 1796717328.463961,
     "LUNR": 1796717328.463961,
@@ -3459,23 +3459,23 @@
     "MU": 1796718179.1633835,
     "SKHY": 1796718179.1633835,
     "WDC": 1796718179.1633835,
-    "STX": 1796717166.568439,
-    "MSTR": 1796717166.568439,
-    "SNDK": 1796717166.568439,
-    "CRWD": 1796717166.568439,
-    "BTC-USD": 1796717166.568439,
-    "COIN": 1796717166.568439,
-    "LLY": 1796717166.568439,
+    "STX": 1796718709.472672,
+    "MSTR": 1796718709.472672,
+    "SNDK": 1796718709.472672,
+    "CRWD": 1796718709.472672,
+    "BTC-USD": 1796718709.472672,
+    "COIN": 1796718709.472672,
+    "LLY": 1796718709.472672,
     "ORCL": 1796717810.0563514,
-    "MRNA": 1796717166.568439,
+    "MRNA": 1796718709.472672,
     "MCD": 1796718179.1633835,
     "NKE": 1796718179.1633835,
     "V": 1796718179.1633835,
     "JPM": 1796718179.1633835,
-    "WMT": 1796717166.568439,
-    "XOM": 1796717166.568439,
+    "WMT": 1796718709.472672,
+    "XOM": 1796718709.472672,
     "PEP": 1796718179.1633835,
-    "CAT": 1796717166.568439,
+    "CAT": 1796718709.472672,
     "ANT": 1796717328.463961,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796718179.1633835,
@@ -3499,7 +3499,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (03:12 ET / 16:12 BJ) [芯片] [AI]：国外 1. 高盛：AI基础设施巨头仍具防御性 削减支出可能冲击整个产业链。 2. 野村：印度股市估值偏高，油价与AI成2027年关键变量。 3. 瑞银：需求面临阻力，锂价前景进一步恶化。 4",
+    "detail": "⚡ 最新核心快讯 (03:30 ET / 16:30 BJ) [加息]：欧洲小盘股今年约涨11%，小幅跑赢大盘。机构看重估值折价和本土需求，欧洲央行加息预期仍可能推高融资成本。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
