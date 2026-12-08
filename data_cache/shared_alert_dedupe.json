@@ -11027,9 +11027,13 @@
     "2026-12-08:SR_ANCHOR:SPY:ORL:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796749589.5495708
+    },
+    "2026-12-08:DIA/IGV:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796749737.1912014
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796749599.9322786,
-  "updated_at": "2026-12-08T17:07:44.996904+00:00"
+  "last_heartbeat_ts": 1796749678.8448782,
+  "updated_at": "2026-12-08T17:08:57.191256+00:00"
 }
