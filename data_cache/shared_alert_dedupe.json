@@ -10263,9 +10263,13 @@
     "2026-12-08:SR_ANCHOR:KOSPI:R1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796707346.262558
+    },
+    "JIN10_FLASH:20261208133441035800": {
+      "device": "PC",
+      "ts": 1796708253.6660154
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796707972.0291815,
-  "updated_at": "2026-12-08T05:32:52.029233+00:00"
+  "last_heartbeat_ts": 1796708264.2723265,
+  "updated_at": "2026-12-08T05:37:44.272385+00:00"
 }
