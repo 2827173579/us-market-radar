@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796693395.884,
-  "updated_at_et": "12-07 20:29 ET",
-  "updated_at_kst": "10:29 KST",
+  "updated_at_ts": 1796693523.992,
+  "updated_at_et": "12-07 20:32 ET",
+  "updated_at_kst": "10:32 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -917,11 +917,25 @@
     ],
     "NVDA": [
       {
+        "title": "Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst",
+        "url": "https://www.fool.com/investing/2026/12/07/prediction-a-usd5-000-investment-in-nvidia-stock-today-will-be-worth-this-much-by-2030-according-to-a-wall-street-analyst/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 20:20 ET",
+        "pub_ts": 1796692802.0
+      },
+      {
         "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
         "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 19:53 ET",
-        "pub_ts": 1796691182.0
+        "time": "12-07 20:17 ET",
+        "pub_ts": 1796692639.0
+      },
+      {
+        "title": "Jensen Huang’s Nvidia Stake Has Lost $81 Billion Since October. He Hasn’t Sold a Share on the Market Since March",
+        "url": "https://www.tikr.com/blog/jensen-huangs-nvidia-stake-has-lost-82-billion-since-october-he-hasnt-sold-a-share-on-the-market-since-march?ref=yahoofinance&tlnk=yf-261207-q3j9jmp9&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 19:50 ET",
+        "pub_ts": 1796691016.0
       },
       {
         "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines.",
@@ -936,20 +950,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 19:33 ET",
         "pub_ts": 1796689993.0
-      },
-      {
-        "title": "Nvidia Asked General Counsel If He Would Quit If Huang Was Reinstated",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-asked-general-counsel-quit-002808963.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 19:28 ET",
-        "pub_ts": 1796689688.0
-      },
-      {
-        "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-pulled-down-by-weakness-in-nvidia-tesla-nvda-tsla-spcx-msft-in-focus/cN503npR9uc?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 19:17 ET",
-        "pub_ts": 1796689034.0
       }
     ],
     "TSM": [
@@ -1005,6 +1005,13 @@
         "pub_ts": 1796674967.0
       },
       {
+        "title": "Why Options Traders Should Bet on a Comeback in AMD Stock",
+        "url": "https://www.barchart.com/story/news/9174071/why-options-traders-should-bet-on-a-comeback-in-amd-stock?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 14:20 ET",
+        "pub_ts": 1796671208.0
+      },
+      {
         "title": "Why Advanced Micro Devices Stock Was Falling Today",
         "url": "https://www.fool.com/investing/2026/12/07/why-advanced-micro-devices-stock-was-falling-today/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1017,13 +1024,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 12:42 ET",
         "pub_ts": 1796665367.0
-      },
-      {
-        "title": "$1,000 in Nvidia Stock vs. $1,000 in AMD: Which Could Be Worth More by 2030?",
-        "url": "https://247wallst.com/investing/2026/12/07/1000-in-nvidia-stock-vs-1000-in-amd-which-could-be-worth-more-by-2030/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 12:33 ET",
-        "pub_ts": 1796664796.0
       }
     ],
     "AVGO": [
@@ -2393,8 +2393,8 @@
         "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
         "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 19:53 ET",
-        "pub_ts": 1796691182.0
+        "time": "12-07 20:17 ET",
+        "pub_ts": 1796692639.0
       },
       {
         "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus",
@@ -2427,6 +2427,13 @@
     ],
     "HPE": [
       {
+        "title": "HPE (HPE) Stock May Be 47% Undervalued As Sovereign Cloud Expands",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/hpe-hpe-stock-may-47-010831581.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 20:08 ET",
+        "pub_ts": 1796692111.0
+      },
+      {
         "title": "Hewlett Packard Enterprise (HPE) Unveils Sovereign Cloud Push And New AI Infrastructure Tie Up",
         "url": "https://finance.yahoo.com/technology/ai/articles/hewlett-packard-enterprise-hpe-unveils-001748568.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2453,13 +2460,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 15:12 ET",
         "pub_ts": 1796674337.0
-      },
-      {
-        "title": "Hewlett Packard Enterprise (HPE) Leads Fund Performance Behind Strong AI Infrastructure Spend",
-        "url": "https://finance.yahoo.com/technology/ai/articles/hewlett-packard-enterprise-hpe-leads-164919025.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 11:49 ET",
-        "pub_ts": 1796662159.0
       }
     ],
     "OKLO": [
@@ -3411,27 +3411,27 @@
     "IWM": 1796693302.97485,
     "SOXX": 1796693302.97485,
     "SPY": 1796693302.97485,
-    "QQQ": 1796691949.5970335,
+    "QQQ": 1796693523.9917343,
     "KORU": 1796693302.97485,
     "SOXL": 1796693302.97485,
     "SMH": 1796693302.97485,
-    "KSTR": 1796691949.5970335,
-    "TLT": 1796691949.5970335,
-    "SQQQ": 1796691949.5970335,
-    "GLD": 1796691949.5970335,
-    "IGV": 1796691949.5970335,
-    "SOXS": 1796691949.5970335,
-    "VIXY": 1796691949.5970335,
-    "NVDA": 1796691949.5970335,
-    "TSM": 1796691949.5970335,
-    "AMD": 1796691949.5970335,
+    "KSTR": 1796693523.9917343,
+    "TLT": 1796693523.9917343,
+    "SQQQ": 1796693523.9917343,
+    "GLD": 1796693523.9917343,
+    "IGV": 1796693523.9917343,
+    "SOXS": 1796693523.9917343,
+    "VIXY": 1796693523.9917343,
+    "NVDA": 1796693523.9917343,
+    "TSM": 1796693523.9917343,
+    "AMD": 1796693523.9917343,
     "AVGO": 1796692703.390645,
     "AMAT": 1796692703.390645,
     "QCOM": 1796692703.390645,
     "MSFT": 1796692703.390645,
     "GOOGL": 1796692703.390645,
     "ASML": 1796692703.390645,
-    "KOSPI": 1796691949.5970335,
+    "KOSPI": 1796693523.9917343,
     "META": 1796692703.390645,
     "AAPL": 1796692703.390645,
     "AMZN": 1796692703.390645,
@@ -3452,18 +3452,18 @@
     "ASTS": 1796693302.97485,
     "FN": 1796693084.7565527,
     "SPCX": 1796693302.97485,
-    "RKLB": 1796691949.5970335,
-    "FLY": 1796691949.5970335,
-    "LUNR": 1796691949.5970335,
-    "NASA": 1796691949.5970335,
-    "KO": 1796691949.5970335,
-    "INTC": 1796691949.5970335,
-    "AXP": 1796691949.5970335,
+    "RKLB": 1796693523.9917343,
+    "FLY": 1796693523.9917343,
+    "LUNR": 1796693523.9917343,
+    "NASA": 1796693523.9917343,
+    "KO": 1796693523.9917343,
+    "INTC": 1796693523.9917343,
+    "AXP": 1796693523.9917343,
     "VRT": 1796692703.390645,
-    "DELL": 1796691949.5970335,
-    "CEG": 1796691949.5970335,
-    "TSLA": 1796691949.5970335,
-    "HPE": 1796691949.5970335,
+    "DELL": 1796693523.9917343,
+    "CEG": 1796693523.9917343,
+    "TSLA": 1796693523.9917343,
+    "HPE": 1796693523.9917343,
     "OKLO": 1796692703.390645,
     "FPS": 1796693084.7565527,
     "MU": 1796693084.7565527,
@@ -3476,7 +3476,7 @@
     "BTC-USD": 1796693302.97485,
     "COIN": 1796693302.97485,
     "LLY": 1796693302.97485,
-    "ORCL": 1796691949.5970335,
+    "ORCL": 1796693523.9917343,
     "MRNA": 1796693302.97485,
     "MCD": 1796693084.7565527,
     "NKE": 1796693084.7565527,
