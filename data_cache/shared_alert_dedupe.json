@@ -11047,9 +11047,17 @@
     "2026-12-08:META/SPY/DIA:5M_ENTRY": {
       "device": "PC",
       "ts": 1796751306.2800906
+    },
+    "KOL_CLOSE:2026-12-08:KOL_MSTR_SHORT_2026-12-08_1:TRAIL_TP": {
+      "device": "PC",
+      "ts": 1796751474.522275
+    },
+    "KOL_OPEN:2026-12-08:KOL_AMAT_SHORT_2026-12-08_2": {
+      "device": "PC",
+      "ts": 1796751475.6136408
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796751038.1781952,
-  "updated_at": "2026-12-08T17:35:21.068566+00:00"
+  "last_heartbeat_ts": 1796751393.6661787,
+  "updated_at": "2026-12-08T17:37:55.613710+00:00"
 }
