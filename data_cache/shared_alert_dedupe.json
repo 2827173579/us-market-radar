@@ -10987,9 +10987,13 @@
     "2026-12-08:DEFENSIVE_FLIGHT:yellow:+1.2": {
       "device": "PC",
       "ts": 1796746482.373777
+    },
+    "2026-12-08:SR_ANCHOR:SOXL:S1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796746552.1417582
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796746492.7954926,
-  "updated_at": "2026-12-08T16:15:23.665859+00:00"
+  "last_heartbeat_ts": 1796746560.133991,
+  "updated_at": "2026-12-08T16:16:00.134051+00:00"
 }
