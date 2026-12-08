@@ -10498,7 +10498,7 @@
     },
     "2026-12-08:SPCX/PLTR:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796731258.6975913
+      "ts": 1796739475.043603
     },
     "2026-12-08:SR_ANCHOR_PRE:SOXL:R1:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -10655,9 +10655,13 @@
     "2026-12-08:DEFENSIVE_FLIGHT:blue:-1.5": {
       "device": "PC",
       "ts": 1796739366.7909253
+    },
+    "2026-12-08:DEFENSIVE_FLIGHT:green:-1.6": {
+      "device": "PC",
+      "ts": 1796739477.5956182
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796739293.6925888,
-  "updated_at": "2026-12-08T14:16:06.790979+00:00"
+  "last_heartbeat_ts": 1796739376.4404318,
+  "updated_at": "2026-12-08T14:17:57.595672+00:00"
 }
