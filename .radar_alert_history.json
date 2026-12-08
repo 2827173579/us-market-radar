@@ -18,8 +18,8 @@
       "last_notified_at": 0.0
     },
     "DIA": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796768244.2737458
     },
     "AXP": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -62,8 +62,8 @@
       "last_notified_at": 0.0
     },
     "IGV": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796768244.2737458
     },
     "NKE": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -142,8 +142,8 @@
       "last_notified_at": 1796259683.1053941
     },
     "SKHYNIX": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796768075.2647116
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "KOSPI": {
       "state": "NORMAL",
@@ -154,8 +154,8 @@
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796768075.2647116
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
