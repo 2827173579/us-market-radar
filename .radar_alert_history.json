@@ -26,8 +26,8 @@
       "last_notified_at": 0.0
     },
     "FLY": {
-      "state": "TAKE_PROFIT",
-      "last_notified_at": 1796744084.8891082
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "IWM": {
       "state": "NORMAL",
@@ -154,8 +154,8 @@
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796744361.2802951
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
