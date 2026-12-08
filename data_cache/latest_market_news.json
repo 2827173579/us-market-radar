@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796773544.278,
-  "updated_at_et": "12-08 18:45 ET",
-  "updated_at_kst": "08:45 KST",
+  "updated_at_ts": 1796773835.578,
+  "updated_at_et": "12-08 18:50 ET",
+  "updated_at_kst": "08:50 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1990,8 +1990,15 @@
         "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
         "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 18:14 ET",
-        "pub_ts": 1796771646.0
+        "time": "12-08 18:38 ET",
+        "pub_ts": 1796773136.0
+      },
+      {
+        "title": "Five State Finance Chiefs Sound Alarm Over Anthropic’s Rapid Stock Index Entry",
+        "url": "https://stocktwits.com/news-articles/markets/equity/five-state-finance-chiefs-sound-alarm-over-anthropic-s-rapid-stock-index-entry/cN5K5XzR9Hz?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 18:13 ET",
+        "pub_ts": 1796771595.0
       },
       {
         "title": "Why Shares in SpaceX Popped Higher Today (Hint: It's Tesla Related)",
@@ -2013,13 +2020,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:31 ET",
         "pub_ts": 1796765460.0
-      },
-      {
-        "title": "Anthropic’s Quick Entry Into Major Indexes Faces State Pushback",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-quick-entry-major-indexes-212606615.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:26 ET",
-        "pub_ts": 1796765166.0
       }
     ],
     "RKLB": [
@@ -2764,6 +2764,13 @@
     ],
     "CRWD": [
       {
+        "title": "'Big Short' Investor Michael Burry Is Betting Against the Year's Hottest Cybersecurity Stocks. Should You Sell?",
+        "url": "https://www.fool.com/investing/2026/12/08/big-short-investor-michael-burry-is-betting-against-the-year-s-hottest-cybersecurity-stocks-should-you-sell/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 18:18 ET",
+        "pub_ts": 1796771930.0
+      },
+      {
         "title": "Michael Burry Follows Through On His Plan To Short PANW, CRWD Amid Cybersecurity Rally, While Going Long On Retail Plays",
         "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-follows-through-on-his-plan-to-short-panw-crwd-amid-cybersecurity-rally-while-going-long-on-retail-plays/cN5KTJ6R9HU?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2790,13 +2797,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 13:11 ET",
         "pub_ts": 1796753460.0
-      },
-      {
-        "title": "Why CrowdStrike Stock Rallied on Tuesday",
-        "url": "https://www.fool.com/investing/2026/12/08/why-crowdstrike-stock-rallied-on-tuesday/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 12:42 ET",
-        "pub_ts": 1796751751.0
       }
     ],
     "BTC-USD": [
@@ -3416,16 +3416,16 @@
     "SOXX": 1796773379.176298,
     "SPY": 1796773379.176298,
     "QQQ": 1796773379.176298,
-    "KORU": 1796772091.0948522,
-    "SOXL": 1796772091.0948522,
+    "KORU": 1796773835.5778177,
+    "SOXL": 1796773835.5778177,
     "SMH": 1796773379.176298,
-    "KSTR": 1796772091.0948522,
-    "TLT": 1796772091.0948522,
-    "SQQQ": 1796772091.0948522,
-    "GLD": 1796772091.0948522,
-    "IGV": 1796772091.0948522,
-    "SOXS": 1796772091.0948522,
-    "VIXY": 1796772091.0948522,
+    "KSTR": 1796773835.5778177,
+    "TLT": 1796773835.5778177,
+    "SQQQ": 1796773835.5778177,
+    "GLD": 1796773835.5778177,
+    "IGV": 1796773835.5778177,
+    "SOXS": 1796773835.5778177,
+    "VIXY": 1796773835.5778177,
     "NVDA": 1796772726.7837508,
     "TSM": 1796772726.7837508,
     "AMD": 1796772726.7837508,
@@ -3435,7 +3435,7 @@
     "MSFT": 1796773139.1729586,
     "GOOGL": 1796773139.1729586,
     "ASML": 1796773139.1729586,
-    "KOSPI": 1796772091.0948522,
+    "KOSPI": 1796773835.5778177,
     "META": 1796773139.1729586,
     "AAPL": 1796773139.1729586,
     "AMZN": 1796773139.1729586,
@@ -3452,10 +3452,10 @@
     "AXTI": 1796773379.176298,
     "AAOI": 1796773379.176298,
     "LITE": 1796773379.176298,
-    "GLW": 1796772091.0948522,
-    "ASTS": 1796772091.0948522,
+    "GLW": 1796773835.5778177,
+    "ASTS": 1796773835.5778177,
     "FN": 1796773379.176298,
-    "SPCX": 1796772091.0948522,
+    "SPCX": 1796773835.5778177,
     "RKLB": 1796772726.7837508,
     "FLY": 1796772726.7837508,
     "LUNR": 1796772726.7837508,
@@ -3468,22 +3468,22 @@
     "CEG": 1796773139.1729586,
     "TSLA": 1796773139.1729586,
     "HPE": 1796773139.1729586,
-    "OKLO": 1796772091.0948522,
-    "FPS": 1796772091.0948522,
-    "MU": 1796772091.0948522,
-    "SKHY": 1796772091.0948522,
-    "WDC": 1796772091.0948522,
-    "STX": 1796772091.0948522,
+    "OKLO": 1796773835.5778177,
+    "FPS": 1796773835.5778177,
+    "MU": 1796773835.5778177,
+    "SKHY": 1796773835.5778177,
+    "WDC": 1796773835.5778177,
+    "STX": 1796773835.5778177,
     "MSTR": 1796772247.7854667,
-    "SNDK": 1796772091.0948522,
-    "CRWD": 1796772091.0948522,
+    "SNDK": 1796773835.5778177,
+    "CRWD": 1796773835.5778177,
     "BTC-USD": 1796772247.7854667,
     "COIN": 1796772247.7854667,
     "LLY": 1796772726.7837508,
     "ORCL": 1796773139.1729586,
     "MRNA": 1796772726.7837508,
     "MCD": 1796772726.7837508,
-    "NKE": 1796772091.0948522,
+    "NKE": 1796773835.5778177,
     "V": 1796772726.7837508,
     "JPM": 1796772726.7837508,
     "WMT": 1796772726.7837508,
@@ -3493,8 +3493,8 @@
     "ANT": 1796772726.7837508,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796773379.176298,
-    "SKHYNIX": 1796772091.0948522,
-    "SAMSUNG": 1796772091.0948522
+    "SKHYNIX": 1796773835.5778177,
+    "SAMSUNG": 1796773835.5778177
   },
   "opex_shield": {
     "date": "2026-12-08",
