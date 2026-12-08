@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796691548.788,
-  "updated_at_et": "12-07 19:59 ET",
-  "updated_at_kst": "09:59 KST",
+  "updated_at_ts": 1796691777.773,
+  "updated_at_et": "12-07 20:02 ET",
+  "updated_at_kst": "10:02 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261208090001675800",
+      "title": "早盘开盘，国内期货主力合约跌多涨少，沥青跌超3%，铸造铝、苹果、沪铝跌超2%，钯、棕榈油…",
+      "summary": "早盘开盘，国内期货主力合约跌多涨少，沥青跌超3%，铸造铝、苹果、沪铝跌超2%，钯、棕榈油、纸浆跌近2%。涨幅方面，合成橡胶、焦炭涨近3%，20号胶、液化石油气（LPG）、聚丙烯月均、甲醇、橡胶涨超2%，丙烯、烧碱涨近2%。",
+      "keywords": [
+        "苹果"
+      ],
+      "pub_ts": 1796691601.0,
+      "time_et": "12-07 20:00 ET",
+      "time_bj": "09:00 BJ",
+      "time_kst": "10:00 KST",
+      "time_display": "20:00 ET / 09:00 BJ"
+    },
     {
       "id": "20261208084852153800",
       "title": "美国总统特朗普：若美联储加息，我将对此表示不满。",
@@ -337,24 +350,6 @@
       "time_bj": "22:32 BJ",
       "time_kst": "23:32 KST",
       "time_display": "09:32 ET / 22:32 BJ"
-    },
-    {
-      "id": "20261207223034384800",
-      "title": "【美股三大股指涨跌不一 特斯拉跌10%】 12月7日讯，美股开盘，道指涨0.09%，标普…",
-      "summary": "【美股三大股指涨跌不一 特斯拉跌10%】 12月7日讯，美股开盘，道指涨0.09%，标普500指数跌0.48%，纳指跌1.14%。特斯拉(TSLA.O)开跌超10%，SpaceX(SPCX.O)跌近2%，消息面上，特斯拉与SpaceX终止合并谈判。AI芯片、存储板块普跌，闪迪(SNDK.O)跌超8%，美光科技(MU.O)、英伟达(NVDA.O)跌超6%，AMD(AMD.O)跌超5%。",
-      "keywords": [
-        "芯片",
-        "英伟达",
-        "标普",
-        "AI",
-        "特斯拉",
-        "AMD"
-      ],
-      "pub_ts": 1796653834.0,
-      "time_et": "12-07 09:30 ET",
-      "time_bj": "22:30 BJ",
-      "time_kst": "23:30 KST",
-      "time_display": "09:30 ET / 22:30 BJ"
     }
   ],
   "ticker_news": {
@@ -626,13 +621,6 @@
         "pub_ts": 1796659082.0
       },
       {
-        "title": "SMH vs. SOXX: Nvidia is the Tiebreaker Right Now",
-        "url": "https://www.fool.com/investing/2026/12/02/smh-vs-soxx-nvidia-is-tiebreaker-right-now/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-02 09:35 ET",
-        "pub_ts": 1796222102.0
-      },
-      {
         "title": "Update: US Equity Indexes Slide as Nvidia's Unravelling Hits Technology While Tesla's Shares Sink",
         "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-slide-nvidia-221125418.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -652,6 +640,13 @@
         "source": "Yahoo Finance",
         "time": "12-03 14:36 ET",
         "pub_ts": 1796326599.0
+      },
+      {
+        "title": "Pending Huang Capitol Show Dents Wall Street Pre-Bell; Asia, Europe Up",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/pending-huang-capitol-show-dents-111313886.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-03 06:13 ET",
+        "pub_ts": 1796296393.0
       }
     ],
     "KSTR": [
@@ -1981,11 +1976,11 @@
     ],
     "SPCX": [
       {
-        "title": "Dow Jones Futures Fall After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-        "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures-fall-after.html?.tsrc=rss",
+        "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+        "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 19:25 ET",
-        "pub_ts": 1796689516.0
+        "time": "12-07 19:53 ET",
+        "pub_ts": 1796691182.0
       },
       {
         "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus",
@@ -2869,6 +2864,13 @@
     ],
     "LLY": [
       {
+        "title": "Eli Lilly’s CEO says it can roll out a new obesity drug every year for 4-5 years — and an experimental one beat Zepbound",
+        "url": "https://finance.yahoo.com/healthcare/articles/eli-lilly-ceo-says-roll-003500856.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 19:35 ET",
+        "pub_ts": 1796690100.0
+      },
+      {
         "title": "Eli Lilly Unveils $30 Billion Buyback as New Obesity Drug Outshines Tirzepatide",
         "url": "https://www.marketbeat.com/instant-alerts/event-eli-lilly-unveils-30-billion-buyback-as-new-obesity-drug-outshines-tirzepatide-2026-12-07/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2895,13 +2897,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 16:31 ET",
         "pub_ts": 1796679063.0
-      },
-      {
-        "title": "Eli Lilly Just Beat Itself In Weight Loss. What's Next For Reta?",
-        "url": "https://finance.yahoo.com/m/e5b4b199-5397-35d6-9d65-c08202ed76d2/eli-lilly-just-beat-itself-in.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 16:14 ET",
-        "pub_ts": 1796678065.0
       }
     ],
     "ORCL": [
@@ -3283,11 +3278,11 @@
         "pub_ts": 1796679057.0
       },
       {
-        "title": "Dow Jones Futures Fall After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-        "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures-fall-after.html?.tsrc=rss",
+        "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+        "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 19:25 ET",
-        "pub_ts": 1796689516.0
+        "time": "12-07 19:53 ET",
+        "pub_ts": 1796691182.0
       },
       {
         "title": "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street",
@@ -3405,14 +3400,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796690183.3623278,
-    "IWM": 1796690183.3623278,
-    "SOXX": 1796690183.3623278,
-    "SPY": 1796690183.3623278,
+    "DIA": 1796691777.7733426,
+    "IWM": 1796691777.7733426,
+    "SOXX": 1796691777.7733426,
+    "SPY": 1796691777.7733426,
     "QQQ": 1796690432.2706695,
-    "KORU": 1796690183.3623278,
-    "SOXL": 1796690183.3623278,
-    "SMH": 1796690183.3623278,
+    "KORU": 1796691777.7733426,
+    "SOXL": 1796691777.7733426,
+    "SMH": 1796691777.7733426,
     "KSTR": 1796690432.2706695,
     "TLT": 1796690432.2706695,
     "SQQQ": 1796690432.2706695,
@@ -3447,9 +3442,9 @@
     "AAOI": 1796691482.885612,
     "LITE": 1796691482.885612,
     "GLW": 1796691482.885612,
-    "ASTS": 1796690183.3623278,
+    "ASTS": 1796691777.7733426,
     "FN": 1796691482.885612,
-    "SPCX": 1796690183.3623278,
+    "SPCX": 1796691777.7733426,
     "RKLB": 1796690432.2706695,
     "FLY": 1796690432.2706695,
     "LUNR": 1796690432.2706695,
@@ -3467,26 +3462,26 @@
     "MU": 1796691482.885612,
     "SKHY": 1796691482.885612,
     "WDC": 1796691482.885612,
-    "STX": 1796690183.3623278,
-    "MSTR": 1796690183.3623278,
-    "SNDK": 1796690183.3623278,
-    "CRWD": 1796690183.3623278,
-    "BTC-USD": 1796690183.3623278,
-    "COIN": 1796690183.3623278,
-    "LLY": 1796690183.3623278,
+    "STX": 1796691777.7733426,
+    "MSTR": 1796691777.7733426,
+    "SNDK": 1796691777.7733426,
+    "CRWD": 1796691777.7733426,
+    "BTC-USD": 1796691777.7733426,
+    "COIN": 1796691777.7733426,
+    "LLY": 1796691777.7733426,
     "ORCL": 1796690432.2706695,
-    "MRNA": 1796690183.3623278,
+    "MRNA": 1796691777.7733426,
     "MCD": 1796691482.885612,
     "NKE": 1796691482.885612,
     "V": 1796691482.885612,
     "JPM": 1796691482.885612,
-    "WMT": 1796690183.3623278,
+    "WMT": 1796691777.7733426,
     "XOM": 1796691482.885612,
     "PEP": 1796691482.885612,
-    "CAT": 1796690183.3623278,
-    "ANT": 1796690183.3623278,
+    "CAT": 1796691777.7733426,
+    "ANT": 1796691777.7733426,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796690183.3623278,
+    "TQQQ": 1796691777.7733426,
     "SKHYNIX": 1796691482.885612,
     "SAMSUNG": 1796691482.885612
   },
@@ -3507,7 +3502,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (19:48 ET / 08:48 BJ) [美联储] [加息] [特朗普]：美国总统特朗普：若美联储加息，我将对此表示不满。",
+    "detail": "⚡ 最新核心快讯 (20:00 ET / 09:00 BJ) [苹果]：早盘开盘，国内期货主力合约跌多涨少，沥青跌超3%，铸造铝、苹果、沪铝跌超2%，钯、棕榈油、纸浆跌近2%。涨幅方面，合成橡胶、焦炭涨近3%，20号胶、液化石油气（LPG）、聚丙烯月均、甲醇、橡",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {

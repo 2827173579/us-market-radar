@@ -9798,7 +9798,7 @@
     },
     "2026-12-07:PLTR:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796686430.733875
+      "ts": 1796691824.720781
     },
     "2026-12-07:NKE/XAUUSD:5M_ENTRY": {
       "device": "PC",
@@ -10067,9 +10067,17 @@
     "2026-12-08:SR_ANCHOR:SKHYNIX:R1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796691561.7645822
+    },
+    "2026-12-08:BLUE_BAND:SKHYNIX:FALL_BELOW_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796691605.4635072
+    },
+    "2026-12-08:BLUE_BAND:SAMSUNG:FALL_BELOW_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796691634.3759198
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796691510.0628433,
-  "updated_at": "2026-12-08T00:59:21.764838+00:00"
+  "last_heartbeat_ts": 1796691573.0277944,
+  "updated_at": "2026-12-08T01:03:44.720839+00:00"
 }
