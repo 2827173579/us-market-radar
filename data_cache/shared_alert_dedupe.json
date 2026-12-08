@@ -10818,7 +10818,7 @@
     },
     "2026-12-08:KSTR:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796769390.8745928
+      "ts": 1796773159.842396
     },
     "2026-12-08:SR_ANCHOR:SOXL:ORL:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
@@ -11303,9 +11303,13 @@
     "2026-12-08:SR_ANCHOR_POST:SOXX:S1:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796772195.4827738
+    },
+    "2026-12-08:DEFENSIVE_FLIGHT:blue:+0.6": {
+      "device": "PC",
+      "ts": 1796773162.2368994
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796772838.0727081,
-  "updated_at": "2026-12-08T23:33:58.072768+00:00"
+  "last_heartbeat_ts": 1796772902.6853652,
+  "updated_at": "2026-12-08T23:39:22.236950+00:00"
 }
