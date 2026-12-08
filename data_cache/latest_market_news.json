@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796702734.868,
-  "updated_at_et": "12-07 23:05 ET",
-  "updated_at_kst": "13:05 KST",
+  "updated_at_ts": 1796702999.863,
+  "updated_at_et": "12-07 23:09 ET",
+  "updated_at_kst": "13:09 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -915,6 +915,13 @@
     ],
     "NVDA": [
       {
+        "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+        "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 23:05 ET",
+        "pub_ts": 1796702706.0
+      },
+      {
         "title": "Some Nvidia directors want more time to submit delayed 10-Q, Semafor reports",
         "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-directors-want-more-time-032745864.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -934,13 +941,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 22:13 ET",
         "pub_ts": 1796699580.0
-      },
-      {
-        "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-        "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 22:11 ET",
-        "pub_ts": 1796699518.0
       },
       {
         "title": "Why CoreWeave, not Microsoft, takes Bloomberg's deepest cut",
@@ -2391,8 +2391,15 @@
         "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
         "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 22:11 ET",
-        "pub_ts": 1796699518.0
+        "time": "12-07 23:05 ET",
+        "pub_ts": 1796702706.0
+      },
+      {
+        "title": "Tesla (TSLA) Shares Just Hit a Speed Bump. Here’s What Went Wrong",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-shares-just-hit-034109640.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 22:41 ET",
+        "pub_ts": 1796701269.0
       },
       {
         "title": "Tesla Stock Plunged After the SpaceX Merger Talks Ended. History Says What Usually Follows a Drop This Steep.",
@@ -2414,13 +2421,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 21:18 ET",
         "pub_ts": 1796696329.0
-      },
-      {
-        "title": "Musk Pitches Tesla Owners Renting Out Their Cars Like “Uber and Airbnb.” Hertz Should Pay Attention",
-        "url": "https://www.tikr.com/blog/musk-pitches-tesla-owners-renting-out-their-cars-like-uber-and-airbnb-hertz-should-pay-attention?ref=yahoofinance&tlnk=yf-261207-mr6qm3jx&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 20:40 ET",
-        "pub_ts": 1796694051.0
       }
     ],
     "HPE": [
@@ -3286,8 +3286,8 @@
         "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
         "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 22:11 ET",
-        "pub_ts": 1796699518.0
+        "time": "12-07 23:05 ET",
+        "pub_ts": 1796702706.0
       },
       {
         "title": "Anthropic pushes AI guardrails as EU readies rogue-agent probe",
@@ -3409,27 +3409,27 @@
     "IWM": 1796702582.685668,
     "SOXX": 1796702582.685668,
     "SPY": 1796702582.685668,
-    "QQQ": 1796701371.803396,
+    "QQQ": 1796702999.8625665,
     "KORU": 1796702582.685668,
     "SOXL": 1796702582.685668,
     "SMH": 1796702582.685668,
-    "KSTR": 1796701371.803396,
-    "TLT": 1796701371.803396,
-    "SQQQ": 1796701371.803396,
-    "GLD": 1796701371.803396,
-    "IGV": 1796701371.803396,
-    "SOXS": 1796701371.803396,
-    "VIXY": 1796701371.803396,
-    "NVDA": 1796701371.803396,
-    "TSM": 1796701371.803396,
-    "AMD": 1796701371.803396,
+    "KSTR": 1796702999.8625665,
+    "TLT": 1796702999.8625665,
+    "SQQQ": 1796702999.8625665,
+    "GLD": 1796702999.8625665,
+    "IGV": 1796702999.8625665,
+    "SOXS": 1796702999.8625665,
+    "VIXY": 1796702999.8625665,
+    "NVDA": 1796702999.8625665,
+    "TSM": 1796702999.8625665,
+    "AMD": 1796702999.8625665,
     "AVGO": 1796701925.8627603,
     "AMAT": 1796701925.8627603,
     "QCOM": 1796701925.8627603,
     "MSFT": 1796701925.8627603,
     "GOOGL": 1796701925.8627603,
     "ASML": 1796701925.8627603,
-    "KOSPI": 1796701371.803396,
+    "KOSPI": 1796702999.8625665,
     "META": 1796701925.8627603,
     "AAPL": 1796701925.8627603,
     "AMZN": 1796701925.8627603,
@@ -3450,18 +3450,18 @@
     "ASTS": 1796702582.685668,
     "FN": 1796702353.8579116,
     "SPCX": 1796702582.685668,
-    "RKLB": 1796701371.803396,
-    "FLY": 1796701371.803396,
-    "LUNR": 1796701371.803396,
-    "NASA": 1796701371.803396,
-    "KO": 1796701371.803396,
-    "INTC": 1796701371.803396,
-    "AXP": 1796701371.803396,
+    "RKLB": 1796702999.8625665,
+    "FLY": 1796702999.8625665,
+    "LUNR": 1796702999.8625665,
+    "NASA": 1796702999.8625665,
+    "KO": 1796702999.8625665,
+    "INTC": 1796702999.8625665,
+    "AXP": 1796702999.8625665,
     "VRT": 1796701925.8627603,
-    "DELL": 1796701371.803396,
+    "DELL": 1796702999.8625665,
     "CEG": 1796701693.9932299,
-    "TSLA": 1796701371.803396,
-    "HPE": 1796701371.803396,
+    "TSLA": 1796702999.8625665,
+    "HPE": 1796702999.8625665,
     "OKLO": 1796701925.8627603,
     "FPS": 1796702353.8579116,
     "MU": 1796702353.8579116,
@@ -3484,7 +3484,7 @@
     "XOM": 1796702582.685668,
     "PEP": 1796702353.8579116,
     "CAT": 1796702582.685668,
-    "ANT": 1796701371.803396,
+    "ANT": 1796702999.8625665,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796702582.685668,
     "SKHYNIX": 1796702353.8579116,
