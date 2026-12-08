@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796729666.266,
-  "updated_at_et": "12-08 06:34 ET",
-  "updated_at_kst": "20:34 KST",
+  "updated_at_ts": 1796729773.469,
+  "updated_at_et": "12-08 06:36 ET",
+  "updated_at_kst": "20:36 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1021,6 +1021,13 @@
     ],
     "AVGO": [
       {
+        "title": "HSBC Sees Year-End Stock Market Rally After Nvidia, Broadcom and Micron Sell-Off",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-sees-end-stock-market-111902177.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 06:19 ET",
+        "pub_ts": 1796728742.0
+      },
+      {
         "title": "Broadcom Q4 Preview: Analysts Expect Nearly Double Sales And Profit — But Will The Stock Shake Off AI Industry Weakness?",
         "url": "https://stocktwits.com/news-articles/markets/equity/broadcom-q4-preview-analysts-expect-nearly-double-sales-and-profit-but-will-the-stock-shake-off-ai-industry-weakness/cN501f5R9ux?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1047,13 +1054,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 14:09 ET",
         "pub_ts": 1796670542.0
-      },
-      {
-        "title": "Broadcom Stocks Fall 3.75% Two Days Before a $21.7 Billion AI Test",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-fall-3-75-174930163.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 12:49 ET",
-        "pub_ts": 1796665770.0
       }
     ],
     "AMAT": [
@@ -1132,11 +1132,18 @@
     ],
     "MSFT": [
       {
-        "title": "Wall Street is sorting the AI trade by who can pay for it",
-        "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html?.tsrc=rss",
+        "title": "Microsoft Has Fallen 18% in a Month, but One Analyst Says Its Customers Aren’t Going Anywhere",
+        "url": "https://247wallst.com/investing/2026/12/08/microsoft-has-fallen-18-in-a-month-but-one-analyst-says-its-customers-arent-going-anywhere/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 17:22 ET",
-        "pub_ts": 1796682130.0
+        "time": "12-08 06:17 ET",
+        "pub_ts": 1796728663.0
+      },
+      {
+        "title": "Update: Market Chatter: Nvidia, Microsoft, OpenAI Form Consortium to Boost Data Sharing Across AI Agents",
+        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-nvidia-microsoft-openai-110905623.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 06:09 ET",
+        "pub_ts": 1796728145.0
       },
       {
         "title": "Update: Amazon.com, Microsoft Cloud Services Placed Under European Commission 'Big Tech' Rules",
@@ -1158,13 +1165,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 02:00 ET",
         "pub_ts": 1796713200.0
-      },
-      {
-        "title": "AppViewX Strengthens Leadership Team Following Year of Growth and Product Expansion",
-        "url": "https://finance.yahoo.com/technology/ai/articles/appviewx-strengthens-leadership-team-following-062900155.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 01:29 ET",
-        "pub_ts": 1796711340.0
       }
     ],
     "GOOGL": [
@@ -1174,6 +1174,20 @@
         "source": "Yahoo Finance",
         "time": "12-07 17:22 ET",
         "pub_ts": 1796682130.0
+      },
+      {
+        "title": "General-Purpose AI Makes Gains in Skin Analysis, but Specialized AI Retains Its Lead, SkinBench Finds",
+        "url": "https://finance.yahoo.com/technology/ai/articles/general-purpose-ai-makes-gains-111000082.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 06:10 ET",
+        "pub_ts": 1796728200.0
+      },
+      {
+        "title": "Anthropic Will Pay SpaceX “as Much as $3.1 Billion a Month.” That Makes It SpaceX’s Biggest AI Risk",
+        "url": "https://www.tikr.com/blog/anthropic-will-pay-spacex-as-much-as-3-1-billion-a-month-that-makes-it-spacexs-biggest-ai-risk?ref=yahoofinance&tlnk=yf-261208-cvffw96r&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 05:35 ET",
+        "pub_ts": 1796726116.0
       },
       {
         "title": "UiPath brings agentic AI to private enterprise deployments",
@@ -1188,20 +1202,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 05:00 ET",
         "pub_ts": 1796724026.0
-      },
-      {
-        "title": "Broadcom Q4 Preview: Analysts Expect Nearly Double Sales And Profit — But Will The Stock Shake Off AI Industry Weakness?",
-        "url": "https://stocktwits.com/news-articles/markets/equity/broadcom-q4-preview-analysts-expect-nearly-double-sales-and-profit-but-will-the-stock-shake-off-ai-industry-weakness/cN501f5R9ux?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 03:12 ET",
-        "pub_ts": 1796717543.0
-      },
-      {
-        "title": "Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains",
-        "url": "https://beincrypto.com/tom-lee-ethereum-bitcoin-quantum-fears/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 00:01 ET",
-        "pub_ts": 1796706072.0
       }
     ],
     "ASML": [
@@ -1435,6 +1435,13 @@
         "pub_ts": 1796679501.0
       },
       {
+        "title": "CoreWeave (CRWV) Prices $3 Billion Equity Offering At A 25% Premium",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-prices-3-billion-111301298.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 06:13 ET",
+        "pub_ts": 1796728381.0
+      },
+      {
         "title": "CoreWeave Secures Parent-Level Funding for $132.5 Billion Backlog Through 2027",
         "url": "https://www.marketbeat.com/instant-alerts/event-coreweave-secures-parent-level-funding-for-1325-billion-backlog-through-2027-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1447,13 +1454,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 22:03 ET",
         "pub_ts": 1796698980.0
-      },
-      {
-        "title": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
-        "url": "https://www.tikr.com/blog/bad-news-for-nvidia-neoclouds-are-now-expected-to-spend-515-billion-less-through-2030?ref=yahoofinance&tlnk=yf-261207-292hh4vx&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 18:35 ET",
-        "pub_ts": 1796686525.0
       }
     ],
     "NBIS": [
@@ -2420,6 +2420,13 @@
     ],
     "HPE": [
       {
+        "title": "How Juniper Integration At HPE Has Changed Its Investment Story",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/juniper-integration-hpe-changed-investment-111227832.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 06:12 ET",
+        "pub_ts": 1796728347.0
+      },
+      {
         "title": "What Hewlett Packard Enterprise Holders Bought Into Before A 88% Run",
         "url": "https://finance.yahoo.com/markets/stocks/articles/hewlett-packard-enterprise-holders-bought-090917151.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2446,13 +2453,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 18:16 ET",
         "pub_ts": 1796685394.0
-      },
-      {
-        "title": "HPE (HPE) Stock Sees Fair Value Cut As Analysts Weigh AI Demand And Margin Pressure",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/hpe-hpe-stock-sees-fair-220746074.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 17:07 ET",
-        "pub_ts": 1796681266.0
       }
     ],
     "OKLO": [
@@ -2908,6 +2908,13 @@
         "pub_ts": 1796682130.0
       },
       {
+        "title": "How Much Further Could Oracle Stock Fall?",
+        "url": "https://www.trefis.com/stock/orcl/articles/632047/how-much-further-could-oracle-stock-fall/2026-12-08?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 06:04 ET",
+        "pub_ts": 1796727856.0
+      },
+      {
         "title": "Oracle Has Lost 62% Since Its June High. Bank of America Still Sees $240",
         "url": "https://www.tikr.com/blog/oracle-has-lost-62-since-its-june-high-bank-of-america-still-sees-240?ref=yahoofinance&tlnk=yf-261208-882c4995&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2927,13 +2934,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 17:30 ET",
         "pub_ts": 1796682600.0
-      },
-      {
-        "title": "Larry Ellison’s Stock Pledges Are Spooking Oracle Investors. What It Means for ORCL Stock.",
-        "url": "https://www.barchart.com/story/news/9173421/larry-ellisons-stock-pledges-are-spooking-oracle-investors-what-it-means-for-orcl-stock?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 13:19 ET",
-        "pub_ts": 1796667552.0
       }
     ],
     "MRNA": [
@@ -3418,20 +3418,20 @@
     "NVDA": 1796729111.6693032,
     "TSM": 1796729111.6693032,
     "AMD": 1796729111.6693032,
-    "AVGO": 1796728168.394134,
-    "AMAT": 1796728168.394134,
-    "QCOM": 1796728168.394134,
-    "MSFT": 1796728168.394134,
-    "GOOGL": 1796728168.394134,
-    "ASML": 1796728168.394134,
+    "AVGO": 1796729773.468951,
+    "AMAT": 1796729773.468951,
+    "QCOM": 1796729773.468951,
+    "MSFT": 1796729773.468951,
+    "GOOGL": 1796729773.468951,
+    "ASML": 1796729773.468951,
     "KOSPI": 1796728917.9926927,
-    "META": 1796728168.394134,
-    "AAPL": 1796728168.394134,
-    "AMZN": 1796728168.394134,
-    "PLTR": 1796728168.394134,
-    "CRWV": 1796728168.394134,
+    "META": 1796729773.468951,
+    "AAPL": 1796729773.468951,
+    "AMZN": 1796729773.468951,
+    "PLTR": 1796729773.468951,
+    "CRWV": 1796729773.468951,
     "NBIS": 1796728827.4846165,
-    "NOW": 1796728168.394134,
+    "NOW": 1796729773.468951,
     "BE": 1796728827.4846165,
     "APLD": 1796728827.4846165,
     "VST": 1796728827.4846165,
@@ -3452,11 +3452,11 @@
     "KO": 1796729111.6693032,
     "INTC": 1796729111.6693032,
     "AXP": 1796729111.6693032,
-    "VRT": 1796728168.394134,
-    "DELL": 1796728168.394134,
-    "CEG": 1796728168.394134,
-    "TSLA": 1796728168.394134,
-    "HPE": 1796728168.394134,
+    "VRT": 1796729773.468951,
+    "DELL": 1796729773.468951,
+    "CEG": 1796729773.468951,
+    "TSLA": 1796729773.468951,
+    "HPE": 1796729773.468951,
     "OKLO": 1796728827.4846165,
     "FPS": 1796728827.4846165,
     "MU": 1796728827.4846165,
@@ -3469,7 +3469,7 @@
     "BTC-USD": 1796728917.9926927,
     "COIN": 1796728917.9926927,
     "LLY": 1796729111.6693032,
-    "ORCL": 1796728168.394134,
+    "ORCL": 1796729773.468951,
     "MRNA": 1796729111.6693032,
     "MCD": 1796728827.4846165,
     "NKE": 1796728827.4846165,
