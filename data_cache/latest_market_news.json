@@ -1,9 +1,24 @@
 {
-  "updated_at_ts": 1796737633.206,
-  "updated_at_et": "12-08 08:47 ET",
-  "updated_at_kst": "22:47 KST",
+  "updated_at_ts": 1796737876.494,
+  "updated_at_et": "12-08 08:51 ET",
+  "updated_at_kst": "22:51 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261208214758001800",
+      "title": "黄金“恐惧因子”由负转正：投资者开始押注美联储加息犯错？",
+      "summary": "12月加息25个基点已被市场充分消化。同时，黄金定价模型中的“恐惧因子”由负转正。这一变化可能意味着，黄金正在提前交易美联储加息后的政策逆转。",
+      "keywords": [
+        "美联储",
+        "加息",
+        "黄金"
+      ],
+      "pub_ts": 1796737678.0,
+      "time_et": "12-08 08:47 ET",
+      "time_bj": "21:47 BJ",
+      "time_kst": "22:47 KST",
+      "time_display": "08:47 ET / 21:47 BJ"
+    },
     {
       "id": "20261208212932979800",
       "title": "美联储本周料再加息，华尔街重提2018年大跌",
@@ -340,20 +355,6 @@
       "time_bj": "16:07 BJ",
       "time_kst": "17:07 KST",
       "time_display": "03:07 ET / 16:07 BJ"
-    },
-    {
-      "id": "20261208155941630800",
-      "title": "美联储12月加息几无悬念，明年1月暂停加息的概率悄然升至...｜市场赔率数据表",
-      "summary": "美联储12月加息25基点押注飙至97.85%，市场悬念全面转向明年路径！通胀与工资成关键考题，1月暂停加息的最新概率已升至...",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796716781.0,
-      "time_et": "12-08 02:59 ET",
-      "time_bj": "15:59 BJ",
-      "time_kst": "16:59 KST",
-      "time_display": "02:59 ET / 15:59 BJ"
     }
   ],
   "ticker_news": {
@@ -1136,6 +1137,20 @@
     ],
     "MSFT": [
       {
+        "title": "Microsoft: Government should be able to block 'dangerous' AI models",
+        "url": "https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 08:24 ET",
+        "pub_ts": 1796736257.0
+      },
+      {
+        "title": "How Hyperlink InfoSystem Helps Enterprises Reduce AWS and Azure Cloud Costs in 2027",
+        "url": "https://finance.yahoo.com/technology/articles/hyperlink-infosystem-helps-enterprises-reduce-133000730.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 08:30 ET",
+        "pub_ts": 1796736600.0
+      },
+      {
         "title": "Amazon, Microsoft Must Loosen Cloud Exit Terms in Europe",
         "url": "https://finance.yahoo.com/technology/articles/amazon-microsoft-must-loosen-cloud-122223814.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1155,20 +1170,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 06:37 ET",
         "pub_ts": 1796729835.0
-      },
-      {
-        "title": "Microsoft Has Fallen 18% in a Month, but One Analyst Says Its Customers Aren’t Going Anywhere",
-        "url": "https://247wallst.com/investing/2026/12/08/microsoft-has-fallen-18-in-a-month-but-one-analyst-says-its-customers-arent-going-anywhere/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 06:17 ET",
-        "pub_ts": 1796728663.0
-      },
-      {
-        "title": "Update: Market Chatter: Nvidia, Microsoft, OpenAI Form Consortium to Boost Data Sharing Across AI Agents",
-        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-nvidia-microsoft-openai-110905623.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 06:09 ET",
-        "pub_ts": 1796728145.0
       }
     ],
     "GOOGL": [
@@ -1178,6 +1179,13 @@
         "source": "Yahoo Finance",
         "time": "12-08 07:00 ET",
         "pub_ts": 1796731200.0
+      },
+      {
+        "title": "How Hyperlink InfoSystem Helps Enterprises Reduce AWS and Azure Cloud Costs in 2027",
+        "url": "https://finance.yahoo.com/technology/articles/hyperlink-infosystem-helps-enterprises-reduce-133000730.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 08:30 ET",
+        "pub_ts": 1796736600.0
       },
       {
         "title": "Booking Targets 15% EPS Growth as AI and Buybacks Fuel Long-Term Plan",
@@ -1199,13 +1207,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 07:54 ET",
         "pub_ts": 1796734494.0
-      },
-      {
-        "title": "This Week In Cloud AI - AIaaS Surge: Transforming Industries with Scalable Solutions",
-        "url": "https://finance.yahoo.com/technology/ai/articles/week-cloud-ai-aiaas-surge-123740290.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 07:37 ET",
-        "pub_ts": 1796733460.0
       }
     ],
     "ASML": [
@@ -1358,6 +1359,13 @@
         "pub_ts": 1796732768.0
       },
       {
+        "title": "Why Anthropic's IPO Hasn't Lifted Amazon Stock",
+        "url": "https://www.trefis.com/stock/amzn/articles/632097/why-anthropic-s-ipo-hasn-t-lifted-amazon-stock/2026-12-08?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 08:30 ET",
+        "pub_ts": 1796736643.0
+      },
+      {
         "title": "Why Amazon Stock Is Analyst's Top Pick For 2027",
         "url": "https://finance.yahoo.com/m/52f4a2ed-6471-3e63-a840-16d025b1c5ec/why-amazon-stock-is-analyst%27s.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1377,13 +1385,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 07:22 ET",
         "pub_ts": 1796732543.0
-      },
-      {
-        "title": "15 internet stocks, $9T market cap: The 4 top picks Stifel says to buy now",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/15-internet-stocks-9t-market-120607988.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 07:06 ET",
-        "pub_ts": 1796731567.0
       }
     ],
     "PLTR": [
@@ -1432,11 +1433,11 @@
         "pub_ts": 1796682130.0
       },
       {
-        "title": "Wall Street is getting pickier about the AI build-out. Here's how.",
-        "url": "https://finance.yahoo.com/video/wall-street-is-getting-pickier-about-the-ai-build-out-heres-how-213821210.html?.tsrc=rss",
+        "title": "Jim Chanos Asks Why Neocloud “Capex Plans” Aren’t Accelerating. CoreWeave Just Raised $3 Billion Anyway",
+        "url": "https://www.tikr.com/blog/jim-chanos-asks-why-neocloud-capex-plans-arent-accelerating-coreweave-just-raised-3-billion-anyway?ref=yahoofinance&tlnk=yf-261208-m957mq72&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 16:38 ET",
-        "pub_ts": 1796679501.0
+        "time": "12-08 07:50 ET",
+        "pub_ts": 1796734223.0
       },
       {
         "title": "Wall Street’s Most Secretive Trading Firm Triples Down on CoreWeave Stock After Failed First Bet",
@@ -2276,6 +2277,13 @@
     ],
     "VRT": [
       {
+        "title": "Vertiv Expands UAE Power Manufacturing Capacity to Support Growing AI and Digital Infrastructure Demand",
+        "url": "https://finance.yahoo.com/technology/ai/articles/vertiv-expands-uae-power-manufacturing-130000678.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 08:00 ET",
+        "pub_ts": 1796734800.0
+      },
+      {
         "title": "Bloom Energy, Quanta, Vertiv: How They Fit Together In The AI Stack",
         "url": "https://finance.yahoo.com/m/d6d45821-12f8-3df4-99be-4bd62dcda3db/bloom-energy%2C-quanta%2C-vertiv%3A.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2302,13 +2310,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 10:47 ET",
         "pub_ts": 1796658445.0
-      },
-      {
-        "title": "Data Center Liquid Cooling Market Forecast to Grow from $6.30 Billion (2026) to $14.95 Billion by 2032, Profiling Vertiv, Schneider Electric, CoolIT Systems & 31 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/articles/data-center-liquid-cooling-market-145000320.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 09:50 ET",
-        "pub_ts": 1796655000.0
       }
     ],
     "DELL": [
@@ -3422,20 +3423,20 @@
     "NVDA": 1796737371.8681855,
     "TSM": 1796737371.8681855,
     "AMD": 1796737371.8681855,
-    "AVGO": 1796736245.6030238,
-    "AMAT": 1796736245.6030238,
-    "QCOM": 1796736245.6030238,
-    "MSFT": 1796736245.6030238,
-    "GOOGL": 1796736245.6030238,
-    "ASML": 1796736245.6030238,
+    "AVGO": 1796737876.4944303,
+    "AMAT": 1796737876.4944303,
+    "QCOM": 1796737876.4944303,
+    "MSFT": 1796737876.4944303,
+    "GOOGL": 1796737876.4944303,
+    "ASML": 1796737876.4944303,
     "KOSPI": 1796737274.370518,
-    "META": 1796736245.6030238,
-    "AAPL": 1796736245.6030238,
-    "AMZN": 1796736245.6030238,
-    "PLTR": 1796736245.6030238,
-    "CRWV": 1796736245.6030238,
+    "META": 1796737876.4944303,
+    "AAPL": 1796737876.4944303,
+    "AMZN": 1796737876.4944303,
+    "PLTR": 1796737876.4944303,
+    "CRWV": 1796737876.4944303,
     "NBIS": 1796736989.2638125,
-    "NOW": 1796736245.6030238,
+    "NOW": 1796737876.4944303,
     "BE": 1796736989.2638125,
     "APLD": 1796736989.2638125,
     "VST": 1796736989.2638125,
@@ -3456,11 +3457,11 @@
     "KO": 1796737371.8681855,
     "INTC": 1796737371.8681855,
     "AXP": 1796737371.8681855,
-    "VRT": 1796736245.6030238,
-    "DELL": 1796736245.6030238,
-    "CEG": 1796736245.6030238,
-    "TSLA": 1796736245.6030238,
-    "HPE": 1796736245.6030238,
+    "VRT": 1796737876.4944303,
+    "DELL": 1796737876.4944303,
+    "CEG": 1796737876.4944303,
+    "TSLA": 1796737876.4944303,
+    "HPE": 1796737876.4944303,
     "OKLO": 1796736989.2638125,
     "FPS": 1796736989.2638125,
     "MU": 1796736989.2638125,
@@ -3473,7 +3474,7 @@
     "BTC-USD": 1796737274.370518,
     "COIN": 1796737274.370518,
     "LLY": 1796737371.8681855,
-    "ORCL": 1796736245.6030238,
+    "ORCL": 1796737876.4944303,
     "MRNA": 1796737371.8681855,
     "MCD": 1796737274.370518,
     "NKE": 1796736989.2638125,
@@ -3506,7 +3507,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (08:29 ET / 21:29 BJ) [美联储] [加息] [AI]：美联储料本周再加息，华尔街重提2018年底抛售。多家机构认为当前增长更强，仍有投资者担心融资收紧和AI支出降温。点击查看…",
+    "detail": "⚡ 最新核心快讯 (08:47 ET / 21:47 BJ) [美联储] [加息] [黄金]：12月加息25个基点已被市场充分消化。同时，黄金定价模型中的“恐惧因子”由负转正。这一变化可能意味着，黄金正在提前交易美联储加息后的政策逆转。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
