@@ -9998,7 +9998,7 @@
     },
     "2026-12-08:BLUE_BAND:BTC-USD:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796734566.8274143
+      "ts": 1796759041.6664586
     },
     "JIN10_FLASH:20261208080959036800": {
       "device": "PC",
@@ -10542,7 +10542,7 @@
     },
     "2026-12-08:IGV/GLD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796732493.4913697
+      "ts": 1796759037.76797
     },
     "JIN10_FLASH:20261208202513386800": {
       "device": "PC",
@@ -11139,9 +11139,13 @@
     "2026-12-08:DEFENSIVE_FLIGHT:yellow:+0.2": {
       "device": "PC",
       "ts": 1796758582.302854
+    },
+    "2026-12-08:DEFENSIVE_FLIGHT:blue:-0.6": {
+      "device": "PC",
+      "ts": 1796759039.8769777
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796758678.856926,
-  "updated_at": "2026-12-08T19:42:45.843333+00:00"
+  "last_heartbeat_ts": 1796758979.8823574,
+  "updated_at": "2026-12-08T19:44:01.666518+00:00"
 }
