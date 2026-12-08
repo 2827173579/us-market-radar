@@ -2,8 +2,8 @@
   "weather": "",
   "targets": {
     "PLTR": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796726275.085223
     },
     "SPY": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -46,12 +46,12 @@
       "last_notified_at": 0.0
     },
     "SPCX": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796725958.4057055
-    },
-    "META": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "META": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796726275.085223
     },
     "QQQ": {
       "state": "NORMAL",
@@ -154,8 +154,8 @@
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796726035.4655573
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
