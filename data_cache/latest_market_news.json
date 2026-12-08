@@ -1,9 +1,38 @@
 {
-  "updated_at_ts": 1796690892.181,
-  "updated_at_et": "12-07 19:48 ET",
-  "updated_at_kst": "09:48 KST",
+  "updated_at_ts": 1796691176.661,
+  "updated_at_et": "12-07 19:52 ET",
+  "updated_at_kst": "09:52 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261208084852153800",
+      "title": "美国总统特朗普：若美联储加息，我将对此表示不满。",
+      "summary": "美国总统特朗普：若美联储加息，我将对此表示不满。",
+      "keywords": [
+        "美联储",
+        "加息",
+        "特朗普"
+      ],
+      "pub_ts": 1796690932.0,
+      "time_et": "12-07 19:48 ET",
+      "time_bj": "08:48 BJ",
+      "time_kst": "09:48 KST",
+      "time_display": "19:48 ET / 08:48 BJ"
+    },
+    {
+      "id": "20261208084758267800",
+      "title": "美联储本周加息稳了？债市却质疑：金融环境已收紧80基点，再加可能“过头”",
+      "summary": "市场已基本消化美联储本周加息25个基点的预期，但股债抛售、美元走强和信用利差扩大，已令金融环境今年收紧约80个基点。进一步加息或让经济承受不必要的压力。点击查看",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796690878.0,
+      "time_et": "12-07 19:47 ET",
+      "time_bj": "08:47 BJ",
+      "time_kst": "09:47 KST",
+      "time_display": "19:47 ET / 08:47 BJ"
+    },
     {
       "id": "20261208083315711800",
       "title": "韩国KOSPI指数转涨，此前跌超2%。",
@@ -326,36 +355,6 @@
       "time_bj": "22:30 BJ",
       "time_kst": "23:30 KST",
       "time_display": "09:30 ET / 22:30 BJ"
-    },
-    {
-      "id": "20261207221435164800",
-      "title": "黄金“恐惧因子”由负转正：投资者开始押注美联储加息犯错？",
-      "summary": "12月加息25个基点已被市场充分消化。黄金定价模型中的“恐惧因子”已经由负转正。这一变化可能意味着，黄金正在提前交易美联储加息后的政策逆转。点击查看...",
-      "keywords": [
-        "美联储",
-        "加息",
-        "黄金"
-      ],
-      "pub_ts": 1796652875.0,
-      "time_et": "12-07 09:14 ET",
-      "time_bj": "22:14 BJ",
-      "time_kst": "23:14 KST",
-      "time_display": "09:14 ET / 22:14 BJ"
-    },
-    {
-      "id": "20261207215234699800",
-      "title": "美股三大股指期货延续跌势，纳斯达克100指数期货跌幅达1.3%，标普500指数期货下跌0…",
-      "summary": "美股三大股指期货延续跌势，纳斯达克100指数期货跌幅达1.3%，标普500指数期货下跌0.5%。",
-      "keywords": [
-        "纳斯达克",
-        "标普",
-        "美股"
-      ],
-      "pub_ts": 1796651554.0,
-      "time_et": "12-07 08:52 ET",
-      "time_bj": "21:52 BJ",
-      "time_kst": "22:52 KST",
-      "time_display": "08:52 ET / 21:52 BJ"
     }
   ],
   "ticker_news": {
@@ -1145,6 +1144,13 @@
         "pub_ts": 1796682130.0
       },
       {
+        "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-pulled-down-by-weakness-in-nvidia-tesla-nvda-tsla-spcx-msft-in-focus/cN503npR9uc?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 19:17 ET",
+        "pub_ts": 1796689034.0
+      },
+      {
         "title": "Accenture vs. Microsoft: Which Stock Is a Better Buy for 2027?",
         "url": "https://www.fool.com/coverage/better-buy/2026/12/07/accenture-vs-microsoft-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1164,13 +1170,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 13:36 ET",
         "pub_ts": 1796668609.0
-      },
-      {
-        "title": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
-        "url": "https://www.tikr.com/blog/bad-news-for-nvidia-neoclouds-are-now-expected-to-spend-515-billion-less-through-2030?ref=yahoofinance&tlnk=yf-261207-292hh4vx&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 18:35 ET",
-        "pub_ts": 1796686525.0
       }
     ],
     "GOOGL": [
@@ -1501,6 +1500,13 @@
     ],
     "NOW": [
       {
+        "title": "ServiceNow (NOW) Stock Sees Modest Fair Value Cut After Mixed Analyst Revisions",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/servicenow-now-stock-sees-modest-001359935.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 19:13 ET",
+        "pub_ts": 1796688839.0
+      },
+      {
         "title": "International Business Machines vs. ServiceNow: Which Tech Stock Is a Better Buy for 2027?",
         "url": "https://www.fool.com/coverage/better-buy/2026/12/07/international-business-machines-vs-servicenow-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1527,13 +1533,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 06:18 ET",
         "pub_ts": 1796642314.0
-      },
-      {
-        "title": "ServiceNow Trades at 19x Forward Earnings, Near Its Lowest Since at Least 2014. Its 5-Year Average Is 51x",
-        "url": "https://www.tikr.com/blog/servicenow-trades-at-19x-forward-earnings-near-its-lowest-since-at-least-2014-its-5-year-average-is-51x?ref=yahoofinance&tlnk=yf-261204-h5jgcgwr&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 12:11 ET",
-        "pub_ts": 1796404303.0
       }
     ],
     "BE": [
@@ -3424,20 +3423,20 @@
     "NVDA": 1796690432.2706695,
     "TSM": 1796690432.2706695,
     "AMD": 1796690432.2706695,
-    "AVGO": 1796689467.7928388,
-    "AMAT": 1796689467.7928388,
-    "QCOM": 1796689467.7928388,
-    "MSFT": 1796689467.7928388,
-    "GOOGL": 1796689467.7928388,
-    "ASML": 1796689467.7928388,
+    "AVGO": 1796691176.66083,
+    "AMAT": 1796691176.66083,
+    "QCOM": 1796691176.66083,
+    "MSFT": 1796691176.66083,
+    "GOOGL": 1796691176.66083,
+    "ASML": 1796691176.66083,
     "KOSPI": 1796690432.2706695,
-    "META": 1796689467.7928388,
-    "AAPL": 1796689467.7928388,
-    "AMZN": 1796689467.7928388,
-    "PLTR": 1796689467.7928388,
-    "CRWV": 1796689467.7928388,
+    "META": 1796691176.66083,
+    "AAPL": 1796691176.66083,
+    "AMZN": 1796691176.66083,
+    "PLTR": 1796691176.66083,
+    "CRWV": 1796691176.66083,
     "NBIS": 1796689907.0593176,
-    "NOW": 1796689467.7928388,
+    "NOW": 1796691176.66083,
     "BE": 1796689907.0593176,
     "APLD": 1796689907.0593176,
     "VST": 1796689907.0593176,
@@ -3458,12 +3457,12 @@
     "KO": 1796690432.2706695,
     "INTC": 1796690432.2706695,
     "AXP": 1796690432.2706695,
-    "VRT": 1796689467.7928388,
+    "VRT": 1796691176.66083,
     "DELL": 1796690432.2706695,
     "CEG": 1796690432.2706695,
     "TSLA": 1796690432.2706695,
     "HPE": 1796690432.2706695,
-    "OKLO": 1796689467.7928388,
+    "OKLO": 1796691176.66083,
     "FPS": 1796689907.0593176,
     "MU": 1796689907.0593176,
     "SKHY": 1796689907.0593176,
@@ -3508,7 +3507,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (19:33 ET / 08:33 BJ) [KOSPI]：韩国KOSPI指数转涨，此前跌超2%。",
+    "detail": "⚡ 最新核心快讯 (19:48 ET / 08:48 BJ) [美联储] [加息] [特朗普]：美国总统特朗普：若美联储加息，我将对此表示不满。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
