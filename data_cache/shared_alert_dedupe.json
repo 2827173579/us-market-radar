@@ -11287,9 +11287,13 @@
     "2026-12-08:VST/SPY:5M_ENTRY": {
       "device": "PC",
       "ts": 1796771882.7280207
+    },
+    "2026-12-08:SR_ANCHOR_POST:SOXS:R1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796771965.2719707
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796771617.44609,
-  "updated_at": "2026-12-08T23:18:02.728080+00:00"
+  "last_heartbeat_ts": 1796771896.9727213,
+  "updated_at": "2026-12-08T23:19:25.272022+00:00"
 }
