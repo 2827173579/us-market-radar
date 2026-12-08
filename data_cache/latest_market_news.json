@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796702100.895,
-  "updated_at_et": "12-07 22:55 ET",
-  "updated_at_kst": "12:55 KST",
+  "updated_at_ts": 1796702353.858,
+  "updated_at_et": "12-07 22:59 ET",
+  "updated_at_kst": "12:59 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261208115547079800",
+      "title": "科技股承压，Meta却逆势上涨！华尔街看好扎克伯格的299美元AI硬件",
+      "summary": "Meta率先将独立AI智能体硬件推向市场。售价299美元的Muse Charm初期销量超预期，背后的AI智能体日均下载量也几乎翻倍。",
+      "keywords": [
+        "AI",
+        "Meta"
+      ],
+      "pub_ts": 1796702147.0,
+      "time_et": "12-07 22:55 ET",
+      "time_bj": "11:55 BJ",
+      "time_kst": "12:55 KST",
+      "time_display": "22:55 ET / 11:55 BJ"
+    },
     {
       "id": "20261208113502803800",
       "title": "【澳洲联储维持利率不变，评估此前激进加息的影响】 12月8日讯，澳洲联储周二将现金利率维…",
@@ -336,21 +350,6 @@
       "time_bj": "09:00 BJ",
       "time_kst": "10:00 KST",
       "time_display": "20:00 ET / 09:00 BJ"
-    },
-    {
-      "id": "20261208084852153800",
-      "title": "美国总统特朗普：若美联储加息，我将对此表示不满。",
-      "summary": "美国总统特朗普：若美联储加息，我将对此表示不满。",
-      "keywords": [
-        "美联储",
-        "加息",
-        "特朗普"
-      ],
-      "pub_ts": 1796690932.0,
-      "time_et": "12-07 19:48 ET",
-      "time_bj": "08:48 BJ",
-      "time_kst": "09:48 KST",
-      "time_display": "19:48 ET / 08:48 BJ"
     }
   ],
   "ticker_news": {
@@ -1644,6 +1643,13 @@
     ],
     "COHR": [
       {
+        "title": "Coherent (COHR) CFO Sherri Luther Takes Over Chief Accounting Duties",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/coherent-cohr-cfo-sherri-luther-031921871.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 22:19 ET",
+        "pub_ts": 1796699961.0
+      },
+      {
         "title": "GCT Soars 82% in a Year: Is It Still a Red-Hot Stock to Bet on?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/gct-soars-82-still-red-171100326.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1670,13 +1676,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 09:00 ET",
         "pub_ts": 1796652000.0
-      },
-      {
-        "title": "Wall Street Analysts See a 49.64% Upside in Coherent (COHR): Can the Stock Really Move This High?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-see-49-135503914.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 08:55 ET",
-        "pub_ts": 1796651703.0
       }
     ],
     "CRDO": [
@@ -2532,6 +2531,13 @@
     ],
     "MU": [
       {
+        "title": "Micron's big run hits a surprising speed bump",
+        "url": "https://www.thestreet.com/investing/stocks/micron-big-run-hits-surprising-speed-bump?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 22:33 ET",
+        "pub_ts": 1796700780.0
+      },
+      {
         "title": "Micron Stock And Korean AI Chip Leaders Linked To Premium Memory Demand",
         "url": "https://finance.yahoo.com/technology/ai/articles/micron-stock-korean-ai-chip-011017050.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2558,13 +2564,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 17:54 ET",
         "pub_ts": 1796684071.0
-      },
-      {
-        "title": "Here's Why Micron Stock Fell Today",
-        "url": "https://www.fool.com/investing/2026/12/07/here-is-why-micron-stock-fell-today/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 17:21 ET",
-        "pub_ts": 1796682098.0
       }
     ],
     "SKHY": [
@@ -3431,20 +3430,20 @@
     "AMZN": 1796701925.8627603,
     "PLTR": 1796701925.8627603,
     "CRWV": 1796701925.8627603,
-    "NBIS": 1796700818.074397,
+    "NBIS": 1796702353.8579116,
     "NOW": 1796701925.8627603,
-    "BE": 1796700818.074397,
-    "APLD": 1796700818.074397,
-    "VST": 1796700818.074397,
-    "COHR": 1796700818.074397,
-    "CRDO": 1796700818.074397,
-    "MRVL": 1796700818.074397,
-    "AXTI": 1796700818.074397,
-    "AAOI": 1796700818.074397,
-    "LITE": 1796700818.074397,
-    "GLW": 1796700818.074397,
+    "BE": 1796702353.8579116,
+    "APLD": 1796702353.8579116,
+    "VST": 1796702353.8579116,
+    "COHR": 1796702353.8579116,
+    "CRDO": 1796702353.8579116,
+    "MRVL": 1796702353.8579116,
+    "AXTI": 1796702353.8579116,
+    "AAOI": 1796702353.8579116,
+    "LITE": 1796702353.8579116,
+    "GLW": 1796702353.8579116,
     "ASTS": 1796701074.170214,
-    "FN": 1796700818.074397,
+    "FN": 1796702353.8579116,
     "SPCX": 1796701074.170214,
     "RKLB": 1796701371.803396,
     "FLY": 1796701371.803396,
@@ -3459,10 +3458,10 @@
     "TSLA": 1796701371.803396,
     "HPE": 1796701371.803396,
     "OKLO": 1796701925.8627603,
-    "FPS": 1796700818.074397,
-    "MU": 1796700818.074397,
-    "SKHY": 1796700818.074397,
-    "WDC": 1796700818.074397,
+    "FPS": 1796702353.8579116,
+    "MU": 1796702353.8579116,
+    "SKHY": 1796702353.8579116,
+    "WDC": 1796702353.8579116,
     "STX": 1796701074.170214,
     "MSTR": 1796701074.170214,
     "SNDK": 1796701074.170214,
@@ -3472,19 +3471,19 @@
     "LLY": 1796701074.170214,
     "ORCL": 1796701693.9932299,
     "MRNA": 1796701074.170214,
-    "MCD": 1796700818.074397,
-    "NKE": 1796700818.074397,
-    "V": 1796700818.074397,
-    "JPM": 1796700818.074397,
+    "MCD": 1796702353.8579116,
+    "NKE": 1796702353.8579116,
+    "V": 1796702353.8579116,
+    "JPM": 1796702353.8579116,
     "WMT": 1796701074.170214,
     "XOM": 1796701074.170214,
-    "PEP": 1796700818.074397,
+    "PEP": 1796702353.8579116,
     "CAT": 1796701074.170214,
     "ANT": 1796701371.803396,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796701074.170214,
-    "SKHYNIX": 1796700818.074397,
-    "SAMSUNG": 1796700818.074397
+    "SKHYNIX": 1796702353.8579116,
+    "SAMSUNG": 1796702353.8579116
   },
   "opex_shield": {
     "date": "2026-12-07",
@@ -3503,7 +3502,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (22:35 ET / 11:35 BJ) [加息]：【澳洲联储维持利率不变，评估此前激进加息的影响】 12月8日讯，澳洲联储周二将现金利率维持在18年来高位4.85%不变，符合市场预期，该行在今年内已累计加息五次。在今年最后一次政策会议上，澳",
+    "detail": "⚡ 最新核心快讯 (22:55 ET / 11:55 BJ) [AI] [Meta]：Meta率先将独立AI智能体硬件推向市场。售价299美元的Muse Charm初期销量超预期，背后的AI智能体日均下载量也几乎翻倍。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {

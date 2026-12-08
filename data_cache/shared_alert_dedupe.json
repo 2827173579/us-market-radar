@@ -9082,7 +9082,7 @@
     },
     "2026-12-07:XAUUSD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796701460.5711198
+      "ts": 1796702399.4312694
     },
     "2026-12-07:TAKE_PROFIT": {
       "device": "PC",
@@ -10070,7 +10070,7 @@
     },
     "2026-12-08:BLUE_BAND:SKHYNIX:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796701806.36617
+      "ts": 1796702133.4623053
     },
     "2026-12-08:BLUE_BAND:SAMSUNG:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
@@ -10218,6 +10218,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796702058.588037,
-  "updated_at": "2026-12-08T03:55:19.527148+00:00"
+  "last_heartbeat_ts": 1796702128.9646344,
+  "updated_at": "2026-12-08T03:59:59.431333+00:00"
 }
