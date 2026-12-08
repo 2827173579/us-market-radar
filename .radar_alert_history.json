@@ -6,8 +6,8 @@
       "last_notified_at": 1796729698.1044755
     },
     "SPY": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796730962.5574503
     },
     "QCOM": {
       "state": "NORMAL",
@@ -46,12 +46,12 @@
       "last_notified_at": 0.0
     },
     "SPCX": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796730962.5574503
     },
     "META": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796730962.5574503
     },
     "QQQ": {
       "state": "NORMAL",
@@ -154,8 +154,8 @@
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796730873.4841173
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
