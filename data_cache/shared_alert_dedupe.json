@@ -10686,7 +10686,7 @@
     },
     "2026-12-08:XAUUSD/FLY:5M_ENTRY+TAKE_PROFIT": {
       "device": "PC",
-      "ts": 1796742095.5673513
+      "ts": 1796746885.4046736
     },
     "2026-12-08:DEFENSIVE_FLIGHT:green:-1.7": {
       "device": "PC",
@@ -10918,11 +10918,11 @@
     },
     "2026-12-08:BLUE_BAND:TQQQ:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796746267.2453187
+      "ts": 1796746808.1667728
     },
     "2026-12-08:BLUE_BAND:SQQQ:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796745608.9813879
+      "ts": 1796746809.2887313
     },
     "2026-12-08:SR_ANCHOR:SOXS:R1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -10994,6 +10994,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796746560.133991,
-  "updated_at": "2026-12-08T16:16:00.134051+00:00"
+  "last_heartbeat_ts": 1796746819.6274724,
+  "updated_at": "2026-12-08T16:21:25.404736+00:00"
 }
