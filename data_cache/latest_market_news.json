@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796697557.89,
-  "updated_at_et": "12-07 21:39 ET",
-  "updated_at_kst": "11:39 KST",
+  "updated_at_ts": 1796697787.164,
+  "updated_at_et": "12-07 21:43 ET",
+  "updated_at_kst": "11:43 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261208104138400800",
+      "title": "AI加速密码学突破，企业如何自救？风投合伙人给出八步迁移指南",
+      "summary": "从HTTPS、SSH到VPN和数据备份，许多企业工具已支持后量子密码算法。这位风投合伙人提出了八个迁移步骤，帮助企业排查安全漏洞并逐步升级基础设施。",
+      "keywords": [
+        "AI"
+      ],
+      "pub_ts": 1796697698.0,
+      "time_et": "12-07 21:41 ET",
+      "time_bj": "10:41 BJ",
+      "time_kst": "11:41 KST",
+      "time_display": "21:41 ET / 10:41 BJ"
+    },
     {
       "id": "20261208103640584800",
       "title": "英伟达董事会遭股东起诉：被指屈从特朗普压力让黄仁勋复职",
@@ -337,21 +350,6 @@
       "time_bj": "07:20 BJ",
       "time_kst": "08:20 KST",
       "time_display": "18:20 ET / 07:20 BJ"
-    },
-    {
-      "id": "20261208070432784800",
-      "title": "全球财经早餐 | 2026年12月8日",
-      "summary": "特朗普喊话民主党别让政府停摆，伊朗称核谈未获授权但仍有外交解决方案，特斯拉与SpaceX合并谈崩，中国央行黄金储备“25连增”。昨日今晨，全球都发生了哪些大事？",
-      "keywords": [
-        "特朗普",
-        "特斯拉",
-        "黄金"
-      ],
-      "pub_ts": 1796684672.0,
-      "time_et": "12-07 18:04 ET",
-      "time_bj": "07:04 BJ",
-      "time_kst": "08:04 KST",
-      "time_display": "18:04 ET / 07:04 BJ"
     }
   ],
   "ticker_news": {
@@ -1534,6 +1532,13 @@
     ],
     "BE": [
       {
+        "title": "Why Bloom Energy Stock Is Gaining Attention Over A SpaceX Data Center Proposal",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-bloom-energy-stock-gaining-020842879.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 21:08 ET",
+        "pub_ts": 1796695722.0
+      },
+      {
         "title": "Here's the Milestone That Would Change My Mind About Bloom Energy Stock",
         "url": "https://www.fool.com/investing/2026/12/07/here-s-the-milestone-that-would-change-my-mind-about-bloom-energy-stock/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1560,13 +1565,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 09:57 ET",
         "pub_ts": 1796655431.0
-      },
-      {
-        "title": "Bloom Energy Sinks 9% as AI Spending Fears Return: Morningstar Calls It “At Best, Priced to Perfection”",
-        "url": "https://www.tikr.com/blog/bloom-energy-sinks-9-as-ai-spending-fears-return-morningstar-calls-it-at-best-priced-to-perfection?ref=yahoofinance&tlnk=yf-261207-c8xq7jmf&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 09:33 ET",
-        "pub_ts": 1796654009.0
       }
     ],
     "APLD": [
@@ -2607,6 +2605,13 @@
     ],
     "WDC": [
       {
+        "title": "Western Digital (WDC) Faces A Valuation Test On Bernstein's Memory Price Warning",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-wdc-faces-valuation-020834878.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 21:08 ET",
+        "pub_ts": 1796695714.0
+      },
+      {
         "title": "Western Digital Corporation (WDC) is Attracting Investor Attention: Here is What You Should Know",
         "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-corporation-wdc-attracting-130003644.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2633,13 +2638,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 09:19 ET",
         "pub_ts": 1796653141.0
-      },
-      {
-        "title": "Goldman Sachs Just Downgraded Seagate With a $700 Target, and It’s Not About Demand",
-        "url": "https://www.tikr.com/blog/goldman-sachs-just-downgraded-seagate-with-a-700-target-and-its-not-about-demand?ref=yahoofinance&tlnk=yf-261204-hgfq3x5c&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 23:22 ET",
-        "pub_ts": 1796358129.0
       }
     ],
     "STX": [
@@ -3432,20 +3430,20 @@
     "AMZN": 1796697275.9661772,
     "PLTR": 1796697275.9661772,
     "CRWV": 1796697275.9661772,
-    "NBIS": 1796696204.6854856,
+    "NBIS": 1796697787.1638277,
     "NOW": 1796697275.9661772,
-    "BE": 1796696204.6854856,
-    "APLD": 1796696204.6854856,
-    "VST": 1796696204.6854856,
-    "COHR": 1796696204.6854856,
-    "CRDO": 1796696204.6854856,
-    "MRVL": 1796696204.6854856,
-    "AXTI": 1796696204.6854856,
-    "AAOI": 1796696204.6854856,
-    "LITE": 1796696204.6854856,
-    "GLW": 1796696204.6854856,
+    "BE": 1796697787.1638277,
+    "APLD": 1796697787.1638277,
+    "VST": 1796697787.1638277,
+    "COHR": 1796697787.1638277,
+    "CRDO": 1796697787.1638277,
+    "MRVL": 1796697787.1638277,
+    "AXTI": 1796697787.1638277,
+    "AAOI": 1796697787.1638277,
+    "LITE": 1796697787.1638277,
+    "GLW": 1796697787.1638277,
     "ASTS": 1796696438.8956285,
-    "FN": 1796696204.6854856,
+    "FN": 1796697787.1638277,
     "SPCX": 1796696438.8956285,
     "RKLB": 1796696670.4613132,
     "FLY": 1796696670.4613132,
@@ -3460,10 +3458,10 @@
     "TSLA": 1796696670.4613132,
     "HPE": 1796696670.4613132,
     "OKLO": 1796697275.9661772,
-    "FPS": 1796696204.6854856,
-    "MU": 1796696204.6854856,
-    "SKHY": 1796696204.6854856,
-    "WDC": 1796696204.6854856,
+    "FPS": 1796697787.1638277,
+    "MU": 1796697787.1638277,
+    "SKHY": 1796697787.1638277,
+    "WDC": 1796697787.1638277,
     "STX": 1796696438.8956285,
     "MSTR": 1796696438.8956285,
     "SNDK": 1796696438.8956285,
@@ -3473,19 +3471,19 @@
     "LLY": 1796696438.8956285,
     "ORCL": 1796696670.4613132,
     "MRNA": 1796696438.8956285,
-    "MCD": 1796696204.6854856,
-    "NKE": 1796696204.6854856,
-    "V": 1796696204.6854856,
-    "JPM": 1796696204.6854856,
+    "MCD": 1796697787.1638277,
+    "NKE": 1796697787.1638277,
+    "V": 1796697787.1638277,
+    "JPM": 1796697787.1638277,
     "WMT": 1796696438.8956285,
     "XOM": 1796696204.6854856,
-    "PEP": 1796696204.6854856,
+    "PEP": 1796697787.1638277,
     "CAT": 1796696438.8956285,
     "ANT": 1796696438.8956285,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796696438.8956285,
-    "SKHYNIX": 1796696204.6854856,
-    "SAMSUNG": 1796696204.6854856
+    "SKHYNIX": 1796697787.1638277,
+    "SAMSUNG": 1796697787.1638277
   },
   "opex_shield": {
     "date": "2026-12-07",
@@ -3504,7 +3502,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (21:36 ET / 10:36 BJ) [英伟达] [特朗普]：黄仁勋复职过程首次成为股东诉讼焦点。原告称，特朗普曾向英伟达董事会施压，要求黄仁勋回归，而董事会在调查尚未完成的情况下便同意复职，未能独立履行监督职责。点击查看",
+    "detail": "⚡ 最新核心快讯 (21:41 ET / 10:41 BJ) [AI]：从HTTPS、SSH到VPN和数据备份，许多企业工具已支持后量子密码算法。这位风投合伙人提出了八个迁移步骤，帮助企业排查安全漏洞并逐步升级基础设施。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
