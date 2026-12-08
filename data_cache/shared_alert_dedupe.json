@@ -10258,7 +10258,7 @@
     },
     "2026-12-08:GLD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796739363.76624
+      "ts": 1796741165.3560123
     },
     "2026-12-08:SR_ANCHOR:KOSPI:R1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -10707,9 +10707,53 @@
     "2026-12-08:DEFENSIVE_FLIGHT:blue:-1.4": {
       "device": "PC",
       "ts": 1796740896.4646337
+    },
+    "2026-12-08:SR_ANCHOR:SPY:R1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796741108.9691966
+    },
+    "2026-12-08:BLUE_BAND:QQQ:BREAK_ABOVE_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796741122.956449
+    },
+    "2026-12-08:SR_ANCHOR:SOXS:S1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796741123.8783808
+    },
+    "2026-12-08:BLUE_BAND:SOXX:BREAK_BELOW_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796741151.875262
+    },
+    "2026-12-08:BLUE_BAND:SOXL:BREAK_BELOW_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796741153.1825688
+    },
+    "KOL_OPEN:2026-12-08:KOL_MSTR_SHORT_2026-12-08_1": {
+      "device": "PC",
+      "ts": 1796741162.126378
+    },
+    "2026-12-08:SR_ANCHOR:SMH:PML:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796741168.3328822
+    },
+    "2026-12-08:SR_ANCHOR:TQQQ:PML:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796741169.4820817
+    },
+    "2026-12-08:SR_ANCHOR:BTC-USD:ORL:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796741172.6546278
+    },
+    "2026-12-08:BLUE_BAND:QQQ:FALL_BELOW_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796741174.1751556
+    },
+    "2026-12-08:BLUE_BAND:SOXX:RECLAIM_ABOVE_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796741175.2889318
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796740837.1672313,
-  "updated_at": "2026-12-08T14:41:36.464695+00:00"
+  "last_heartbeat_ts": 1796740906.585471,
+  "updated_at": "2026-12-08T14:46:15.288984+00:00"
 }
