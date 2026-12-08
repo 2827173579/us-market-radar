@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796705766.703,
-  "updated_at_et": "12-07 23:56 ET",
-  "updated_at_kst": "13:56 KST",
+  "updated_at_ts": 1796705837.77,
+  "updated_at_et": "12-07 23:57 ET",
+  "updated_at_kst": "13:57 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1976,6 +1976,20 @@
     ],
     "SPCX": [
       {
+        "title": "TSLA Stock Turns Green Overnight: Tesla’s Price Tag Reportedly Stalled SpaceX Merger — ARK Sees Talks Resuming After Earnings",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-tesla-price-tag-stalled-spacex-merger-ark-talks-resuming-earnings/cN50flPR9uS?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 23:36 ET",
+        "pub_ts": 1796704610.0
+      },
+      {
+        "title": "CHTR Stock Jumps 6% At Close: Charter CEO Sees No ‘Material Impact’ From SpaceX’s Starlink Yet, Touts $3B In Cox Merger Savings",
+        "url": "https://stocktwits.com/news-articles/markets/equity/chtr-stock-jumps-6-at-close-charter-ceo-sees-no-material-impact-from-space-x-s-starlink-yet-touts-3-b-in-cox-merger-savings/cN50f4iR9ui?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 23:22 ET",
+        "pub_ts": 1796703765.0
+      },
+      {
         "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
         "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1995,20 +2009,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 22:34 ET",
         "pub_ts": 1796700878.0
-      },
-      {
-        "title": "Tesla Stock Plunged After the SpaceX Merger Talks Ended. History Says What Usually Follows a Drop This Steep.",
-        "url": "https://www.fool.com/investing/2026/12/07/tesla-stock-plunged-after-the-spacex-merger-talks-ended-history-says-what-usually-follows-a-drop-this-steep/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 21:57 ET",
-        "pub_ts": 1796698622.0
-      },
-      {
-        "title": "Where Will SpaceX and Anthropic Stock Trade in 2027? Here's What 5 Blockbuster IPOs Can Tell Us.",
-        "url": "https://www.fool.com/investing/2026/12/07/where-will-spacex-and-anthropic-stock-trade-in-2027-here-s-what-5-blockbuster-ipos-can-tell-us/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 21:22 ET",
-        "pub_ts": 1796696522.0
       }
     ],
     "RKLB": [
@@ -2827,6 +2827,13 @@
     ],
     "COIN": [
       {
+        "title": "Coinbase CFO Calls Quantum Threat A 'Y2K Moment' For Banks And Crypto: 'No One Should Lose Sleep'",
+        "url": "https://stocktwits.com/news-articles/markets/equity/coinbase-cfo-calls-quantum-threat-a-y2-k-moment-for-banks-and-crypto-no-one-should-lose-sleep/cN50fEwR9uL?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 23:22 ET",
+        "pub_ts": 1796703730.0
+      },
+      {
         "title": "Tempo Announces Post-Quantum Alliance With Stripe, Coinbase and Uniswap",
         "url": "https://www.cryptoprowl.com/releases/tempo-announces-post-quantum-alliance-with-stripe-coinbase-and-uniswap-8270?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2853,13 +2860,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 14:12 ET",
         "pub_ts": 1796670740.0
-      },
-      {
-        "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
-        "url": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 12:46 ET",
-        "pub_ts": 1796665564.0
       }
     ],
     "LLY": [
@@ -3400,14 +3400,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796704313.7861874,
-    "IWM": 1796704313.7861874,
-    "SOXX": 1796704313.7861874,
-    "SPY": 1796704313.7861874,
+    "DIA": 1796705837.7703393,
+    "IWM": 1796705837.7703393,
+    "SOXX": 1796705837.7703393,
+    "SPY": 1796705837.7703393,
     "QQQ": 1796704562.9902003,
-    "KORU": 1796704313.7861874,
-    "SOXL": 1796704313.7861874,
-    "SMH": 1796704313.7861874,
+    "KORU": 1796705837.7703393,
+    "SOXL": 1796705837.7703393,
+    "SMH": 1796705837.7703393,
     "KSTR": 1796704562.9902003,
     "TLT": 1796704562.9902003,
     "SQQQ": 1796704562.9902003,
@@ -3442,9 +3442,9 @@
     "AAOI": 1796705669.4980102,
     "LITE": 1796705669.4980102,
     "GLW": 1796705669.4980102,
-    "ASTS": 1796704313.7861874,
+    "ASTS": 1796705837.7703393,
     "FN": 1796705669.4980102,
-    "SPCX": 1796704313.7861874,
+    "SPCX": 1796705837.7703393,
     "RKLB": 1796704562.9902003,
     "FLY": 1796704562.9902003,
     "LUNR": 1796704562.9902003,
@@ -3462,26 +3462,26 @@
     "MU": 1796705669.4980102,
     "SKHY": 1796705669.4980102,
     "WDC": 1796705669.4980102,
-    "STX": 1796704313.7861874,
-    "MSTR": 1796704313.7861874,
-    "SNDK": 1796704313.7861874,
-    "CRWD": 1796704313.7861874,
-    "BTC-USD": 1796704313.7861874,
-    "COIN": 1796704313.7861874,
-    "LLY": 1796704313.7861874,
+    "STX": 1796705837.7703393,
+    "MSTR": 1796705837.7703393,
+    "SNDK": 1796705837.7703393,
+    "CRWD": 1796705837.7703393,
+    "BTC-USD": 1796705837.7703393,
+    "COIN": 1796705837.7703393,
+    "LLY": 1796705837.7703393,
     "ORCL": 1796704963.9702613,
-    "MRNA": 1796704313.7861874,
+    "MRNA": 1796705837.7703393,
     "MCD": 1796705669.4980102,
     "NKE": 1796705669.4980102,
     "V": 1796705669.4980102,
     "JPM": 1796705669.4980102,
-    "WMT": 1796704313.7861874,
-    "XOM": 1796704313.7861874,
+    "WMT": 1796705837.7703393,
+    "XOM": 1796705837.7703393,
     "PEP": 1796705669.4980102,
-    "CAT": 1796704313.7861874,
+    "CAT": 1796705837.7703393,
     "ANT": 1796704562.9902003,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796704313.7861874,
+    "TQQQ": 1796705837.7703393,
     "SKHYNIX": 1796705669.4980102,
     "SAMSUNG": 1796705669.4980102
   },
