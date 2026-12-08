@@ -2,12 +2,12 @@
   "weather": "",
   "targets": {
     "PLTR": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796738561.5723374
-    },
-    "SPY": {
       "state": "NORMAL",
       "last_notified_at": 0.0
+    },
+    "SPY": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796739277.8889973
     },
     "QCOM": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -142,8 +142,8 @@
       "last_notified_at": 1796259683.1053941
     },
     "SKHYNIX": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796739277.8889973
     },
     "KOSPI": {
       "state": "NORMAL",
@@ -154,8 +154,8 @@
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796739277.8889973
     },
     "BTC-USD": {
       "state": "STOP_LOSS",

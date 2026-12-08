@@ -10643,9 +10643,17 @@
     "2026-12-08:DEFENSIVE_FLIGHT:blue:-1.3": {
       "device": "PC",
       "ts": 1796739002.8691266
+    },
+    "2026-12-08:XAUUSD/SPY:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796739278.7797186
+    },
+    "2026-12-08:DEFENSIVE_FLIGHT:green:-1.5": {
+      "device": "PC",
+      "ts": 1796739281.5644517
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796738853.9699256,
-  "updated_at": "2026-12-08T14:10:02.869199+00:00"
+  "last_heartbeat_ts": 1796739016.159143,
+  "updated_at": "2026-12-08T14:14:41.564510+00:00"
 }
