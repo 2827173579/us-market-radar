@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796720847.265,
-  "updated_at_et": "12-08 04:07 ET",
-  "updated_at_kst": "18:07 KST",
+  "updated_at_ts": 1796721774.171,
+  "updated_at_et": "12-08 04:22 ET",
+  "updated_at_kst": "18:22 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -909,6 +909,20 @@
     ],
     "NVDA": [
       {
+        "title": "FTSE 100 today: Stocks near record high as miners, industrials defy tech selloff",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-near-085409488.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 03:54 ET",
+        "pub_ts": 1796720049.0
+      },
+      {
+        "title": "The Best 3 Subscription Stocks to Buy and Hold Through 2030",
+        "url": "https://www.fool.com/investing/2026/12/08/the-best-3-subscription-stocks-to-buy-and-hold-through-2030/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 03:33 ET",
+        "pub_ts": 1796718781.0
+      },
+      {
         "title": "Stocks mostly rise after two-day drop but AI worries linger",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -928,20 +942,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 02:36 ET",
         "pub_ts": 1796715364.0
-      },
-      {
-        "title": "Cathie Wood Goes Bargain Hunting: 2 Growth Stocks Ark Bought Last Quarter",
-        "url": "https://www.fool.com/investing/2026/12/08/cathie-wood-goes-bargain-hunting-2-growth-stocks-ark-bought-last-quarter/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 01:55 ET",
-        "pub_ts": 1796712902.0
-      },
-      {
-        "title": "Where Will Nvidia Stock Be in 5 Years?",
-        "url": "https://www.fool.com/investing/2026/12/08/where-will-nvidia-stock-be-in-5-years/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 01:20 ET",
-        "pub_ts": 1796710802.0
       }
     ],
     "TSM": [
@@ -1242,6 +1242,13 @@
     ],
     "KOSPI": [
       {
+        "title": "The Hottest AI Stock Right Now Is Exactly the Problem With the Trade",
+        "url": "https://finance.yahoo.com/m/21348e82-d2b5-3ed8-8fba-66fae9f7e762/the-hottest-ai-stock-right.html",
+        "source": "Barrons.com",
+        "time": "12-07 10:44 ET",
+        "pub_ts": 1796658240.0
+      },
+      {
         "title": "Samsung Electronics Stocks Fall 6.07% as Kospi Reverses on OpenAI Report",
         "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-stocks-fall-6-185644463.html",
         "source": "GuruFocus.com",
@@ -1261,13 +1268,6 @@
         "source": "GuruFocus.com",
         "time": "12-03 11:50 ET",
         "pub_ts": 1796316648.0
-      },
-      {
-        "title": "SK hynix Stocks Rise 3.56% as Foreign Buyers Lead Sixth Straight KOSPI Gain",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-rise-3-161312006.html",
-        "source": "GuruFocus.com",
-        "time": "12-03 11:13 ET",
-        "pub_ts": 1796314392.0
       }
     ],
     "META": [
@@ -3122,6 +3122,13 @@
     ],
     "WMT": [
       {
+        "title": "Opinion: Nvidia Is Up in 12 Months, per Scott Galloway. It Trades at “a Lower Multiple Than McDonald’s or Walmart”",
+        "url": "https://www.tikr.com/blog/opinion-nvidia-is-up-in-12-months-per-scott-galloway-it-trades-at-a-lower-multiple-than-mcdonalds-or-walmart?ref=yahoofinance&tlnk=yf-261208-h4xqh94q&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 17:41 ET",
+        "pub_ts": 1796683279.0
+      },
+      {
         "title": "Can Walmart Sustain Its Strong E-commerce Growth in Fiscal 2028?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-sustain-strong-e-commerce-134600205.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3148,13 +3155,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 20:07 ET",
         "pub_ts": 1796605637.0
-      },
-      {
-        "title": "Dollar General bets big on $1 items",
-        "url": "https://www.thestreet.com/retail/dollar-general-leans-into-something-walmart-doesnt-offer?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 18:06 ET",
-        "pub_ts": 1796598404.0
       }
     ],
     "XOM": [
@@ -3403,18 +3403,18 @@
     "IWM": 1796720847.2648208,
     "SOXX": 1796720847.2648208,
     "SPY": 1796720847.2648208,
-    "QQQ": 1796718840.9759786,
+    "QQQ": 1796721774.1712759,
     "KORU": 1796720847.2648208,
     "SOXL": 1796720847.2648208,
     "SMH": 1796720847.2648208,
-    "KSTR": 1796718840.9759786,
-    "TLT": 1796718840.9759786,
-    "SQQQ": 1796718840.9759786,
-    "GLD": 1796718840.9759786,
-    "IGV": 1796718840.9759786,
-    "SOXS": 1796718840.9759786,
-    "VIXY": 1796718840.9759786,
-    "NVDA": 1796718840.9759786,
+    "KSTR": 1796721774.1712759,
+    "TLT": 1796721774.1712759,
+    "SQQQ": 1796721774.1712759,
+    "GLD": 1796721774.1712759,
+    "IGV": 1796721774.1712759,
+    "SOXS": 1796721774.1712759,
+    "VIXY": 1796721774.1712759,
+    "NVDA": 1796721774.1712759,
     "TSM": 1796718840.9759786,
     "AMD": 1796718840.9759786,
     "AVGO": 1796719326.5728984,
@@ -3423,7 +3423,7 @@
     "MSFT": 1796719326.5728984,
     "GOOGL": 1796719326.5728984,
     "ASML": 1796719326.5728984,
-    "KOSPI": 1796718840.9759786,
+    "KOSPI": 1796721774.1712759,
     "META": 1796719326.5728984,
     "AAPL": 1796719326.5728984,
     "AMZN": 1796719326.5728984,
@@ -3467,17 +3467,17 @@
     "CRWD": 1796720847.2648208,
     "BTC-USD": 1796720847.2648208,
     "COIN": 1796720847.2648208,
-    "LLY": 1796718709.472672,
+    "LLY": 1796721774.1712759,
     "ORCL": 1796719326.5728984,
-    "MRNA": 1796718709.472672,
+    "MRNA": 1796721774.1712759,
     "MCD": 1796719733.765396,
     "NKE": 1796719733.765396,
     "V": 1796719733.765396,
     "JPM": 1796719733.765396,
-    "WMT": 1796718709.472672,
-    "XOM": 1796718709.472672,
+    "WMT": 1796721774.1712759,
+    "XOM": 1796721774.1712759,
     "PEP": 1796719733.765396,
-    "CAT": 1796718709.472672,
+    "CAT": 1796721774.1712759,
     "ANT": 1796718840.9759786,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796719733.765396,
