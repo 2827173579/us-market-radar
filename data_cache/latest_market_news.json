@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796727184.972,
-  "updated_at_et": "12-08 05:53 ET",
-  "updated_at_kst": "19:53 KST",
+  "updated_at_ts": 1796727273.689,
+  "updated_at_et": "12-08 05:54 ET",
+  "updated_at_kst": "19:54 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1976,6 +1976,13 @@
     ],
     "SPCX": [
       {
+        "title": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
+        "url": "https://www.fool.com/investing/2026/12/08/anthropic-vs-spacex-which-stock-is-the-better-buy/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 05:40 ET",
+        "pub_ts": 1796726402.0
+      },
+      {
         "title": "SpaceX Partner T-Mobile Sees ‘Little Or No Demand’ For $10 Starlink Add-On — Verizon Stands By $500B Cost Warning",
         "url": "https://stocktwits.com/news-articles/markets/equity/spacex-partner-tmobile-demand-starlink-add-on-verizon-500b-cost-warning/cN50iryR9uu?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2002,13 +2009,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 23:36 ET",
         "pub_ts": 1796704610.0
-      },
-      {
-        "title": "CHTR Stock Jumps 6% At Close: Charter CEO Sees No ‘Material Impact’ From SpaceX’s Starlink Yet, Touts $3B In Cox Merger Savings",
-        "url": "https://stocktwits.com/news-articles/markets/equity/chtr-stock-jumps-6-at-close-charter-ceo-sees-no-material-impact-from-space-x-s-starlink-yet-touts-3-b-in-cox-merger-savings/cN50f4iR9ui?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 23:22 ET",
-        "pub_ts": 1796703765.0
       }
     ],
     "RKLB": [
@@ -2790,6 +2790,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "‘At $50,000, Miners Would Go Bankrupt and Be Forced to Sell Their BTC Reserves,’ Michael Burry Warned in February. Bitcoin Is Now Below That Price. Here’s What the Fall Has Cost a 62-Year-Old With $80,000 in a Bitcoin ETF",
+        "url": "https://247wallst.com/investing/2026/12/08/at-50000-miners-would-go-bankrupt-and-be-forced-to-sell-their-btc-reserves-michael-burry-warned-in-february-bitcoin-is-now-below-that-price-heres-what-the-fall-has-cost-a-62-year-old-with/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 05:43 ET",
+        "pub_ts": 1796726580.0
+      },
+      {
         "title": "Bitcoin Just Fell to a 35-Month Low on Quantum and AI Security Fears. Here's the Contrarian Case for Buying Now.",
         "url": "https://www.fool.com/investing/2026/12/08/bitcoin-just-fell-to-a-35-month-low-on-quantum-and-ai-security-fears-here-s-the-contrarian-case-for-buying-btc-now/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2816,13 +2823,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 04:14 ET",
         "pub_ts": 1796721271.0
-      },
-      {
-        "title": "OKX Founder Star Xu Slams Proposal to Give Satoshi’s Bitcoin to Miners",
-        "url": "https://www.ccn.com/news/crypto/okx-star-xu-satoshi-bitcoin-mining-rewards/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 04:55 ET",
-        "pub_ts": 1796723747.0
       }
     ],
     "COIN": [
@@ -3400,21 +3400,21 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796725762.2742505,
-    "IWM": 1796725762.2742505,
-    "SOXX": 1796725762.2742505,
-    "SPY": 1796725762.2742505,
+    "DIA": 1796727273.6888888,
+    "IWM": 1796727273.6888888,
+    "SOXX": 1796727273.6888888,
+    "SPY": 1796727273.6888888,
     "QQQ": 1796727184.9719107,
-    "KORU": 1796725762.2742505,
-    "SOXL": 1796725762.2742505,
-    "SMH": 1796725762.2742505,
-    "KSTR": 1796725762.2742505,
-    "TLT": 1796725762.2742505,
+    "KORU": 1796727273.6888888,
+    "SOXL": 1796727273.6888888,
+    "SMH": 1796727273.6888888,
+    "KSTR": 1796727273.6888888,
+    "TLT": 1796727273.6888888,
     "SQQQ": 1796725929.3843482,
-    "GLD": 1796725762.2742505,
-    "IGV": 1796725762.2742505,
+    "GLD": 1796727273.6888888,
+    "IGV": 1796727273.6888888,
     "SOXS": 1796725929.3843482,
-    "VIXY": 1796725762.2742505,
+    "VIXY": 1796727273.6888888,
     "NVDA": 1796725929.3843482,
     "TSM": 1796725929.3843482,
     "AMD": 1796725929.3843482,
@@ -3424,7 +3424,7 @@
     "MSFT": 1796726568.684747,
     "GOOGL": 1796726568.684747,
     "ASML": 1796726568.684747,
-    "KOSPI": 1796725762.2742505,
+    "KOSPI": 1796727273.6888888,
     "META": 1796726568.684747,
     "AAPL": 1796726568.684747,
     "AMZN": 1796726568.684747,
@@ -3442,9 +3442,9 @@
     "AAOI": 1796727184.9719107,
     "LITE": 1796727184.9719107,
     "GLW": 1796727184.9719107,
-    "ASTS": 1796725762.2742505,
+    "ASTS": 1796727273.6888888,
     "FN": 1796727184.9719107,
-    "SPCX": 1796725762.2742505,
+    "SPCX": 1796727273.6888888,
     "RKLB": 1796725929.3843482,
     "FLY": 1796725929.3843482,
     "LUNR": 1796725929.3843482,
@@ -3462,12 +3462,12 @@
     "MU": 1796727184.9719107,
     "SKHY": 1796727184.9719107,
     "WDC": 1796727184.9719107,
-    "STX": 1796725762.2742505,
-    "MSTR": 1796725762.2742505,
-    "SNDK": 1796725762.2742505,
-    "CRWD": 1796725762.2742505,
-    "BTC-USD": 1796725762.2742505,
-    "COIN": 1796725762.2742505,
+    "STX": 1796727273.6888888,
+    "MSTR": 1796727273.6888888,
+    "SNDK": 1796727273.6888888,
+    "CRWD": 1796727273.6888888,
+    "BTC-USD": 1796727273.6888888,
+    "COIN": 1796727273.6888888,
     "LLY": 1796725929.3843482,
     "ORCL": 1796726568.684747,
     "MRNA": 1796725929.3843482,
@@ -3482,8 +3482,8 @@
     "ANT": 1796725929.3843482,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796727184.9719107,
-    "SKHYNIX": 1796725762.2742505,
-    "SAMSUNG": 1796725762.2742505
+    "SKHYNIX": 1796727273.6888888,
+    "SAMSUNG": 1796727273.6888888
   },
   "opex_shield": {
     "date": "2026-12-08",
