@@ -10422,7 +10422,7 @@
     },
     "2026-12-08:XAUUSD/META:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796730506.4110734
+      "ts": 1796741847.7795577
     },
     "2026-12-08:SPCX/PLTR/SPY:5M_ENTRY": {
       "device": "PC",
@@ -10722,11 +10722,11 @@
     },
     "2026-12-08:BLUE_BAND:SOXX:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796741151.875262
+      "ts": 1796741830.6850493
     },
     "2026-12-08:BLUE_BAND:SOXL:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796741153.1825688
+      "ts": 1796741814.4802065
     },
     "KOL_OPEN:2026-12-08:KOL_MSTR_SHORT_2026-12-08_1": {
       "device": "PC",
@@ -10750,15 +10750,15 @@
     },
     "2026-12-08:BLUE_BAND:SOXX:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796741392.204688
+      "ts": 1796741854.016974
     },
     "2026-12-08:BLUE_BAND:SOXL:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796741213.9572327
+      "ts": 1796741855.2874782
     },
     "2026-12-08:BLUE_BAND:SOXS:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796741215.7847352
+      "ts": 1796741844.668712
     },
     "2026-12-08:SR_ANCHOR:SOXS:S1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -10774,11 +10774,11 @@
     },
     "2026-12-08:BLUE_BAND:SOXS:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796741362.6334696
+      "ts": 1796741857.2688267
     },
     "2026-12-08:BLUE_BAND:SPY:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796741409.0692928
+      "ts": 1796741852.463569
     },
     "2026-12-08:BLUE_BAND:TQQQ:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
@@ -10823,9 +10823,17 @@
     "2026-12-08:SR_ANCHOR:SOXL:ORL:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796741767.6584692
+    },
+    "JIN10_FLASH:20261208225129365800": {
+      "device": "PC",
+      "ts": 1796741768.7683988
+    },
+    "2026-12-08:BLUE_BAND:SPY:BREAK_BELOW_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796741843.3809392
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796741556.8701298,
-  "updated_at": "2026-12-08T14:56:07.658522+00:00"
+  "last_heartbeat_ts": 1796741780.0656633,
+  "updated_at": "2026-12-08T14:57:37.268882+00:00"
 }
