@@ -392,30 +392,30 @@
         </div>
         <div class="suite-meta">
             <span>⏱️ 自动刷新: 每3分钟</span>
-            <span>最近更新: 2026-12-08 10:12:42</span>
+            <span>最近更新: 2026-12-08 10:16:05</span>
             
     <span class="live-pill"><span class="live-dot"></span>Finnhub 秒级实时已激活 (Live)</span>
     
             
         <div class="vix-pill-wrap" id="vixPillWrap">
-            <button type="button" id="pVixRegimePill" class="vix-regime-pill level-bottom" onclick="toggleVixPopover(event)" title="恐慌确认见顶回落（高点 28.3 回撤 21.9%），右侧优质标的抄底窗已开启" aria-expanded="false" aria-controls="vixDetailPopover">🟢 VIX 22.1 · 恐慌出清抄底窗</button>
+            <button type="button" id="pVixRegimePill" class="vix-regime-pill level-warn" onclick="toggleVixPopover(event)" title="波动率抬升或期限收窄，避险升温" aria-expanded="false" aria-controls="vixDetailPopover">🟡 VIX 22.7 · 避险升温(0.97)</button>
             <div id="vixDetailPopover" class="vix-detail-popover" role="dialog" aria-label="全局真 VIX 恐慌中枢详情">
                 <div class="vix-pop-head">
                     <span>⚡ 全局真 VIX 恐慌中枢</span>
                     <span style="font-size: 11px; color: var(--text-muted, #94a3b8);">警戒收窄 · 避险升温</span>
                 </div>
                 <div class="vix-pop-grid">
-                    <div class="vix-pop-cell"><span class="vix-pop-lbl">^VIX (标普恐慌)</span><span class="vix-pop-val">22.11</span></div>
-                    <div class="vix-pop-cell"><span class="vix-pop-lbl">^VIX3M (3M远期)</span><span class="vix-pop-val">22.97</span></div>
+                    <div class="vix-pop-cell"><span class="vix-pop-lbl">^VIX (标普恐慌)</span><span class="vix-pop-val">22.68</span></div>
+                    <div class="vix-pop-cell"><span class="vix-pop-lbl">^VIX3M (3M远期)</span><span class="vix-pop-val">23.30</span></div>
                     <div class="vix-pop-cell"><span class="vix-pop-lbl">纳指恐慌 (^VXN)</span><span class="vix-pop-val">32.44</span></div>
-                    <div class="vix-pop-cell"><span class="vix-pop-lbl">科技溢价 (VXN - VIX)</span><span class="vix-pop-val vix-m-danger">+10.33</span></div>
-                    <div class="vix-pop-cell"><span class="vix-pop-lbl">期限比值 (VIX/VIX3M)</span><span class="vix-pop-val vix-m-warn">0.963</span></div>
-                    <div class="vix-pop-cell"><span class="vix-pop-lbl">^VVIX (波动的波动)</span><span class="vix-pop-val">101.65</span></div>
-                    <div class="vix-pop-cell"><span class="vix-pop-lbl">10Y 美债 (^TNX)</span><span class="vix-pop-val">4.99%</span></div>
-                    <div class="vix-pop-cell"><span class="vix-pop-lbl">10日峰值 / 回撤</span><span class="vix-pop-val">28.29 / -21.9%</span></div>
+                    <div class="vix-pop-cell"><span class="vix-pop-lbl">科技溢价 (VXN - VIX)</span><span class="vix-pop-val vix-m-danger">+9.76</span></div>
+                    <div class="vix-pop-cell"><span class="vix-pop-lbl">期限比值 (VIX/VIX3M)</span><span class="vix-pop-val vix-m-warn">0.973</span></div>
+                    <div class="vix-pop-cell"><span class="vix-pop-lbl">^VVIX (波动的波动)</span><span class="vix-pop-val">102.73</span></div>
+                    <div class="vix-pop-cell"><span class="vix-pop-lbl">10Y 美债 (^TNX)</span><span class="vix-pop-val">4.98%</span></div>
+                    <div class="vix-pop-cell"><span class="vix-pop-lbl">10日峰值 / 回撤</span><span class="vix-pop-val">28.29 / -19.8%</span></div>
                 </div>
                 <div class="vix-pop-tech">🟢 科技恐慌回落 · 半导体/AI 压力缓解</div>
-                <div class="vix-pop-advice">近10日极端恐慌已回落 21.9%（≥5%）、比值回落至 0.97 以下（ratio=0.96）且当日 VIX 未反扑（≤+3%），对非暴跌熔断且站稳日内 VWAP 的优质标的放宽多头胜率上限至 58%。</div>
+                <div class="vix-pop-advice">避险情绪升温但期限尚未倒挂，控制单笔仓位、优选站稳均线与日内 VWAP 的龙头标的；比值回落至 0.97 以下、恐慌自 10 日高点回撤 ≥5% 且当日 VIX 未反扑（≤+3%）时开启右侧抄底窗。</div>
             </div>
         </div>
     
@@ -450,7 +450,7 @@
         </div>
         <div class="card card-stop">
             <div class="card-title">🔴 破位止损与风控警戒</div>
-            <div class="card-value" style="color: var(--color-down);">36 <span style="font-size: 14px; color: var(--text-muted);">/ 67 只</span></div>
+            <div class="card-value" style="color: var(--color-down);">38 <span style="font-size: 14px; color: var(--text-muted);">/ 67 只</span></div>
             <div class="card-sub">跌破坑底 3% 或 MA50 偏离 &lt;-12%，坚决风控防守，拒绝逆势抄底</div>
         </div>
     </div>
@@ -458,7 +458,7 @@
     <!-- 黄金坑散点作战矩阵 -->
     <div class="chart-box">
         <div style="height:520px; width:100%;">                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
-        <script charset="utf-8" src="https://cdn.plot.ly/plotly-4.1.1.min.js" integrity="sha256-O24V1F27f8pb0glCkelh3cVHLNiHAJ5gCaVtq2aNch8=" crossorigin="anonymous"></script>                <div id="17b7071b-07c3-427c-9877-44812e7bce8c" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("17b7071b-07c3-427c-9877-44812e7bce8c")) {                    Plotly.newPlot(                        "17b7071b-07c3-427c-9877-44812e7bce8c",                        [{"hoverinfo":"text","hovertext":"\u003cb\u003eAAOI (AOI)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5149\u901a\u4fe1\u003cbr\u003e\u73b0\u4ef7: $34.74 (-2.00%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -50.55%\u003cbr\u003eRSI(14): 33.0\u003cbr\u003e14\u65e5ATR: $5.55\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[17.744036530745838]},"mode":"markers+text","name":"AAOI","text":["\u003cb\u003eAAOI\u003c\u002fb\u003e ($34.74)"],"textposition":"top center","x":[-50.54529487129935],"y":[33.03103080324125],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eMSTR (\u5fae\u7b56\u7565)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u6570\u5b57\u8d44\u4ea7\u003cbr\u003e\u73b0\u4ef7: $63.46 (-2.47%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -38.93%\u003cbr\u003eRSI(14): 25.1\u003cbr\u003e14\u65e5ATR: $7.80\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[24.971050278740773]},"mode":"markers+text","name":"MSTR","text":["\u003cb\u003eMSTR\u003c\u002fb\u003e ($63.46)"],"textposition":"top center","x":[-38.92694316394129],"y":[25.09988539588049],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eCRDO (Credo)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u9ad8\u901f\u4e92\u8054\u003cbr\u003e\u73b0\u4ef7: $91.18 (-4.01%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -36.67%\u003cbr\u003eRSI(14): 34.2\u003cbr\u003e14\u65e5ATR: $12.92\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"CRDO","text":["\u003cb\u003eCRDO\u003c\u002fb\u003e ($91.18)"],"textposition":"top center","x":[-36.66734238063753],"y":[34.15368023163383],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eNBIS (Nebius)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u7b97\u529b\u79df\u8d41\u003cbr\u003e\u73b0\u4ef7: $92.10 (-1.72%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -36.12%\u003cbr\u003eRSI(14): 39.3\u003cbr\u003e14\u65e5ATR: $13.73\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"NBIS","text":["\u003cb\u003eNBIS\u003c\u002fb\u003e ($92.10)"],"textposition":"top center","x":[-36.1166415020235],"y":[39.28612606234387],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eAXTI (AXTI)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5149\u901a\u4fe1\u003cbr\u003e\u73b0\u4ef7: $33.79 (+0.21%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -33.51%\u003cbr\u003eRSI(14): 41.2\u003cbr\u003e14\u65e5ATR: $5.33\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[17.055834766068966]},"mode":"markers+text","name":"AXTI","text":["\u003cb\u003eAXTI\u003c\u002fb\u003e ($33.79)"],"textposition":"top center","x":[-33.50585027667801],"y":[41.17539459404227],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eSNDK (\u95ea\u8fea)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u95ea\u5b58\u5b58\u50a8\u003cbr\u003e\u73b0\u4ef7: $89.00 (-2.02%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -32.88%\u003cbr\u003eRSI(14): 39.7\u003cbr\u003e14\u65e5ATR: $11.55\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"SNDK","text":["\u003cb\u003eSNDK\u003c\u002fb\u003e ($89.00)"],"textposition":"top center","x":[-32.88260438992346],"y":[39.65237650516003],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eASTS (AST SpaceMobile)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u592a\u7a7a\u5546\u4e1a\u003cbr\u003e\u73b0\u4ef7: $26.30 (-2.21%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -32.43%\u003cbr\u003eRSI(14): 38.4\u003cbr\u003e14\u65e5ATR: $3.06\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10]},"mode":"markers+text","name":"ASTS","text":["\u003cb\u003eASTS\u003c\u002fb\u003e ($26.30)"],"textposition":"top center","x":[-32.42885645080232],"y":[38.44606775227567],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eOKLO (Oklo)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u6838\u80fd\u7535\u529b\u003cbr\u003e\u73b0\u4ef7: $18.14 (-2.08%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -31.44%\u003cbr\u003eRSI(14): 34.3\u003cbr\u003e14\u65e5ATR: $1.91\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10]},"mode":"markers+text","name":"OKLO","text":["\u003cb\u003eOKLO\u003c\u002fb\u003e ($18.14)"],"textposition":"top center","x":[-31.441392428563898],"y":[34.27877152403495],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eINTC (Intel)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u82af\u7247\u7b97\u529b\u003cbr\u003e\u73b0\u4ef7: $54.77 (-1.56%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -30.73%\u003cbr\u003eRSI(14): 39.2\u003cbr\u003e14\u65e5ATR: $4.66\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[14.90725817432002]},"mode":"markers+text","name":"INTC","text":["\u003cb\u003eINTC\u003c\u002fb\u003e ($54.77)"],"textposition":"top center","x":[-30.726095482303627],"y":[39.22631088049497],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eCOIN (Coinbase)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u6570\u5b57\u8d44\u4ea7\u003cbr\u003e\u73b0\u4ef7: $96.98 (-1.59%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -28.38%\u003cbr\u003eRSI(14): 33.8\u003cbr\u003e14\u65e5ATR: $8.06\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[25.79351267295081]},"mode":"markers+text","name":"COIN","text":["\u003cb\u003eCOIN\u003c\u002fb\u003e ($96.98)"],"textposition":"top center","x":[-28.375089690596383],"y":[33.83177714962669],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eAPLD (Applied Digital)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u7b97\u529b\u79df\u8d41\u003cbr\u003e\u73b0\u4ef7: $12.82 (-2.69%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -27.86%\u003cbr\u003eRSI(14): 40.3\u003cbr\u003e14\u65e5ATR: $1.66\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10]},"mode":"markers+text","name":"APLD","text":["\u003cb\u003eAPLD\u003c\u002fb\u003e ($12.82)"],"textposition":"top center","x":[-27.859701306274353],"y":[40.30038681749652],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eFPS (Forgent Power)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u80fd\u6e90\u7535\u529b\u003cbr\u003e\u73b0\u4ef7: $20.20 (-0.66%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -23.29%\u003cbr\u003eRSI(14): 43.3\u003cbr\u003e14\u65e5ATR: $2.19\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10]},"mode":"markers+text","name":"FPS","text":["\u003cb\u003eFPS\u003c\u002fb\u003e ($20.20)"],"textposition":"top center","x":[-23.291268996768903],"y":[43.259516830156585],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eNOW (ServiceNow)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4e91\u4e0e\u8f6f\u4ef6\u003cbr\u003e\u73b0\u4ef7: $86.23 (+3.29%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -23.19%\u003cbr\u003eRSI(14): 30.6\u003cbr\u003e14\u65e5ATR: $4.90\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[15.664176078197379]},"mode":"markers+text","name":"NOW","text":["\u003cb\u003eNOW\u003c\u002fb\u003e ($86.23)"],"textposition":"top center","x":[-23.19130221910285],"y":[30.603880923359824],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eNVDA (NVIDIA)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u82af\u7247\u7b97\u529b\u003cbr\u003e\u73b0\u4ef7: $131.03 (+0.13%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -22.76%\u003cbr\u003eRSI(14): 32.0\u003cbr\u003e14\u65e5ATR: $10.95\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"NVDA","text":["\u003cb\u003eNVDA\u003c\u002fb\u003e ($131.03)"],"textposition":"top center","x":[-22.75574570795455],"y":[31.986216226904588],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eCRWV (CoreWeave)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u7b97\u529b\u79df\u8d41\u003cbr\u003e\u73b0\u4ef7: $45.88 (+1.45%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -21.86%\u003cbr\u003eRSI(14): 43.8\u003cbr\u003e14\u65e5ATR: $5.69\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[18.21249386605474]},"mode":"markers+text","name":"CRWV","text":["\u003cb\u003eCRWV\u003c\u002fb\u003e ($45.88)"],"textposition":"top center","x":[-21.857198970274784],"y":[43.764502698947325],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eMRVL (Marvell)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u901a\u4fe1\u82af\u7247\u003cbr\u003e\u73b0\u4ef7: $147.22 (+0.35%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -21.63%\u003cbr\u003eRSI(14): 43.2\u003cbr\u003e14\u65e5ATR: $13.77\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"MRVL","text":["\u003cb\u003eMRVL\u003c\u002fb\u003e ($147.22)"],"textposition":"top center","x":[-21.63063763755519],"y":[43.2356911463517],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eLITE (Lumentum)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5149\u901a\u4fe1\u003cbr\u003e\u73b0\u4ef7: $554.12 (+0.33%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -21.12%\u003cbr\u003eRSI(14): 43.9\u003cbr\u003e14\u65e5ATR: $57.36\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"LITE","text":["\u003cb\u003eLITE\u003c\u002fb\u003e ($554.12)"],"textposition":"top center","x":[-21.124236720181738],"y":[43.85546865944712],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eSTX (\u5e0c\u6377\u79d1\u6280)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u6570\u636e\u5b58\u50a8\u003cbr\u003e\u73b0\u4ef7: $508.56 (-0.21%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -19.08%\u003cbr\u003eRSI(14): 43.1\u003cbr\u003e14\u65e5ATR: $47.02\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"STX","text":["\u003cb\u003eSTX\u003c\u002fb\u003e ($508.56)"],"textposition":"top center","x":[-19.0848505101786],"y":[43.081447338549545],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eBTC-USD (\u6bd4\u7279\u5e01\u73b0\u8d27)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u6570\u5b57\u8d44\u4ea7\u003cbr\u003e\u73b0\u4ef7: $46934.10 (-0.99%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -18.61%\u003cbr\u003eRSI(14): 25.2\u003cbr\u003e14\u65e5ATR: $3635.02\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"BTC-USD","text":["\u003cb\u003eBTC-USD\u003c\u002fb\u003e ($46934.10)"],"textposition":"top center","x":[-18.605936045354525],"y":[25.204572683703987],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eAMAT (\u5e94\u7528\u6750\u6599)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5236\u9020\u8bbe\u5907\u003cbr\u003e\u73b0\u4ef7: $318.44 (+2.04%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -17.85%\u003cbr\u003eRSI(14): 41.9\u003cbr\u003e14\u65e5ATR: $23.45\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"AMAT","text":["\u003cb\u003eAMAT\u003c\u002fb\u003e ($318.44)"],"textposition":"top center","x":[-17.848958532433198],"y":[41.866797578762885],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eORCL (\u7532\u9aa8\u6587)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4e91\u4e0e\u8f6f\u4ef6\u003cbr\u003e\u73b0\u4ef7: $95.91 (+1.17%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -16.95%\u003cbr\u003eRSI(14): 34.9\u003cbr\u003e14\u65e5ATR: $7.14\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[22.83760508885726]},"mode":"markers+text","name":"ORCL","text":["\u003cb\u003eORCL\u003c\u002fb\u003e ($95.91)"],"textposition":"top center","x":[-16.952315512366077],"y":[34.93381353679932],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eCAT (\u5361\u7279\u5f7c\u52d2)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4f20\u7edf\u5de5\u4e1a\u003cbr\u003e\u73b0\u4ef7: $555.25 (-1.50%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -14.34%\u003cbr\u003eRSI(14): 39.7\u003cbr\u003e14\u65e5ATR: $25.06\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"CAT","text":["\u003cb\u003eCAT\u003c\u002fb\u003e ($555.25)"],"textposition":"top center","x":[-14.340530786979746],"y":[39.68624737670521],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eFN (Fabrinet)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5149\u901a\u4fe1\u003cbr\u003e\u73b0\u4ef7: $309.17 (-1.13%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -14.13%\u003cbr\u003eRSI(14): 45.0\u003cbr\u003e14\u65e5ATR: $29.38\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"FN","text":["\u003cb\u003eFN\u003c\u002fb\u003e ($309.17)"],"textposition":"top center","x":[-14.129539643897207],"y":[45.023227361005254],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eDELL (\u6234\u5c14\u79d1\u6280)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u670d\u52a1\u5668ODM\u003cbr\u003e\u73b0\u4ef7: $337.30 (+0.95%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -13.72%\u003cbr\u003eRSI(14): 45.3\u003cbr\u003e14\u65e5ATR: $31.65\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"DELL","text":["\u003cb\u003eDELL\u003c\u002fb\u003e ($337.30)"],"textposition":"top center","x":[-13.720804668338605],"y":[45.343040200100866],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eGLW (\u5eb7\u5b81)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5149\u901a\u4fe1\u003cbr\u003e\u73b0\u4ef7: $106.13 (-0.91%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -13.27%\u003cbr\u003eRSI(14): 43.8\u003cbr\u003e14\u65e5ATR: $7.86\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[25.14035334385165]},"mode":"markers+text","name":"GLW","text":["\u003cb\u003eGLW\u003c\u002fb\u003e ($106.13)"],"textposition":"top center","x":[-13.2683730573781],"y":[43.7993620840122],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eAMD (AMD)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u82af\u7247\u7b97\u529b\u003cbr\u003e\u73b0\u4ef7: $419.64 (-2.11%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -12.66%\u003cbr\u003eRSI(14): 41.8\u003cbr\u003e14\u65e5ATR: $38.81\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"AMD","text":["\u003cb\u003eAMD\u003c\u002fb\u003e ($419.64)"],"textposition":"top center","x":[-12.659037234253073],"y":[41.811466722532614],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eVRT (Vertiv)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u6db2\u51b7\u6563\u70ed\u003cbr\u003e\u73b0\u4ef7: $172.73 (-1.17%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -12.52%\u003cbr\u003eRSI(14): 40.8\u003cbr\u003e14\u65e5ATR: $15.40\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"VRT","text":["\u003cb\u003eVRT\u003c\u002fb\u003e ($172.73)"],"textposition":"top center","x":[-12.515121677883004],"y":[40.82102570639549],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eLUNR (Intuitive Machines)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u592a\u7a7a\u5546\u4e1a\u003cbr\u003e\u73b0\u4ef7: $9.77 (-1.06%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -12.49%\u003cbr\u003eRSI(14): 43.5\u003cbr\u003e14\u65e5ATR: $1.00\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10]},"mode":"markers+text","name":"LUNR","text":["\u003cb\u003eLUNR\u003c\u002fb\u003e ($9.77)"],"textposition":"top center","x":[-12.487533066157246],"y":[43.48274471267153],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eMU (\u7f8e\u5149\u79d1\u6280)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5b58\u50a8\u82af\u7247\u003cbr\u003e\u73b0\u4ef7: $673.10 (-0.74%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -11.69%\u003cbr\u003eRSI(14): 43.5\u003cbr\u003e14\u65e5ATR: $60.86\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"MU","text":["\u003cb\u003eMU\u003c\u002fb\u003e ($673.10)"],"textposition":"top center","x":[-11.691512941422848],"y":[43.50436782899835],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eHPE (\u6167\u4e0e\u79d1\u6280)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u670d\u52a1\u5668ODM\u003cbr\u003e\u73b0\u4ef7: $45.31 (+3.06%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -11.13%\u003cbr\u003eRSI(14): 45.6\u003cbr\u003e14\u65e5ATR: $3.40\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10.888351661283425]},"mode":"markers+text","name":"HPE","text":["\u003cb\u003eHPE\u003c\u002fb\u003e ($45.31)"],"textposition":"top center","x":[-11.130748062798725],"y":[45.64095142123573],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eTSM (\u53f0\u79ef\u7535)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u6676\u5706\u4ee3\u5de5\u003cbr\u003e\u73b0\u4ef7: $341.63 (+0.24%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -10.81%\u003cbr\u003eRSI(14): 40.5\u003cbr\u003e14\u65e5ATR: $19.09\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"TSM","text":["\u003cb\u003eTSM\u003c\u002fb\u003e ($341.63)"],"textposition":"top center","x":[-10.809527878565623],"y":[40.45179821742927],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eWDC (\u897f\u90e8\u6570\u636e)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u6570\u636e\u5b58\u50a8\u003cbr\u003e\u73b0\u4ef7: $299.10 (+0.09%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -10.13%\u003cbr\u003eRSI(14): 45.9\u003cbr\u003e14\u65e5ATR: $24.70\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"WDC","text":["\u003cb\u003eWDC\u003c\u002fb\u003e ($299.10)"],"textposition":"top center","x":[-10.125889705834025],"y":[45.911330067092734],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eASML (\u963f\u65af\u9ea6)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5236\u9020\u8bbe\u5907\u003cbr\u003e\u73b0\u4ef7: $1337.38 (+0.29%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -9.52%\u003cbr\u003eRSI(14): 42.3\u003cbr\u003e14\u65e5ATR: $60.17\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"ASML","text":["\u003cb\u003eASML\u003c\u002fb\u003e ($1337.38)"],"textposition":"top center","x":[-9.515792245192308],"y":[42.30267330088936],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eCEG (\u661f\u5ea7\u80fd\u6e90)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u6838\u80fd\u7535\u529b\u003cbr\u003e\u73b0\u4ef7: $240.07 (-1.30%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -7.89%\u003cbr\u003eRSI(14): 42.6\u003cbr\u003e14\u65e5ATR: $12.02\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"CEG","text":["\u003cb\u003eCEG\u003c\u002fb\u003e ($240.07)"],"textposition":"top center","x":[-7.888855113475057],"y":[42.636236502148066],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eQCOM (\u9ad8\u901a)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u901a\u4fe1\u82af\u7247\u003cbr\u003e\u73b0\u4ef7: $156.81 (+0.57%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -7.38%\u003cbr\u003eRSI(14): 42.5\u003cbr\u003e14\u65e5ATR: $8.33\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[26.648921649105933]},"mode":"markers+text","name":"QCOM","text":["\u003cb\u003eQCOM\u003c\u002fb\u003e ($156.81)"],"textposition":"top center","x":[-7.381614580652844],"y":[42.5277095005725],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eSKHY (SK Hynix)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5b58\u50a8\u82af\u7247\u003cbr\u003e\u73b0\u4ef7: $128.44 (+3.02%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -6.96%\u003cbr\u003eRSI(14): 48.2\u003cbr\u003e14\u65e5ATR: $10.07\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe0 \u6df1\u5ea6\u56de\u8e29(\u89c2\u5bdf\u4f01\u7a33)","marker":{"color":"#ff9100","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[32.231519801513336]},"mode":"markers+text","name":"SKHY","text":["\u003cb\u003eSKHY\u003c\u002fb\u003e ($128.44)"],"textposition":"top center","x":[-6.955257085743625],"y":[48.20268349015748],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eBE (Bloom Energy)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u80fd\u6e90\u7535\u529b\u003cbr\u003e\u73b0\u4ef7: $187.24 (-4.11%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -6.42%\u003cbr\u003eRSI(14): 47.1\u003cbr\u003e14\u65e5ATR: $20.77\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe0 \u6df1\u5ea6\u56de\u8e29(\u89c2\u5bdf\u4f01\u7a33)","marker":{"color":"#ff9100","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"BE","text":["\u003cb\u003eBE\u003c\u002fb\u003e ($187.24)"],"textposition":"top center","x":[-6.422611638077166],"y":[47.09492767710129],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eSAMSUNG (\u4e09\u661f\u7535\u5b50(\u5e01\u5b89))\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5b58\u50a8\u82af\u7247\u003cbr\u003e\u73b0\u4ef7: $139.30 (+0.25%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -6.13%\u003cbr\u003eRSI(14): 46.6\u003cbr\u003e14\u65e5ATR: $9.63\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe0 \u6df1\u5ea6\u56de\u8e29(\u89c2\u5bdf\u4f01\u7a33)","marker":{"color":"#ff9100","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[30.82995727397923]},"mode":"markers+text","name":"SAMSUNG","text":["\u003cb\u003eSAMSUNG\u003c\u002fb\u003e ($139.30)"],"textposition":"top center","x":[-6.130696529099946],"y":[46.608085077043896],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eJPM (\u6469\u6839\u5927\u901a)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4f20\u7edf\u91d1\u878d\u003cbr\u003e\u73b0\u4ef7: $312.33 (-0.78%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -4.93%\u003cbr\u003eRSI(14): 35.6\u003cbr\u003e14\u65e5ATR: $6.86\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe0 \u6df1\u5ea6\u56de\u8e29(\u89c2\u5bdf\u4f01\u7a33)","marker":{"color":"#ff9100","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[21.953274740668558]},"mode":"markers+text","name":"JPM","text":["\u003cb\u003eJPM\u003c\u002fb\u003e ($312.33)"],"textposition":"top center","x":[-4.925723522481816],"y":[35.57368173039342],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eGOOGL (Alphabet)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u751f\u6001\u5e73\u53f0\u003cbr\u003e\u73b0\u4ef7: $286.98 (-0.27%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -4.74%\u003cbr\u003eRSI(14): 46.7\u003cbr\u003e14\u65e5ATR: $10.31\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe0 \u6df1\u5ea6\u56de\u8e29(\u89c2\u5bdf\u4f01\u7a33)","marker":{"color":"#ff9100","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[32.98526570758963]},"mode":"markers+text","name":"GOOGL","text":["\u003cb\u003eGOOGL\u003c\u002fb\u003e ($286.98)"],"textposition":"top center","x":[-4.737862398149693],"y":[46.74080681883455],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eSPCX (SpaceX)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u592a\u7a7a\u5546\u4e1a\u003cbr\u003e\u73b0\u4ef7: $130.69 (+1.94%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -4.74%\u003cbr\u003eRSI(14): 44.1\u003cbr\u003e14\u65e5ATR: $7.52\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe0 \u6df1\u5ea6\u56de\u8e29(\u89c2\u5bdf\u4f01\u7a33)","marker":{"color":"#ff9100","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[24.066583774737023]},"mode":"markers+text","name":"SPCX","text":["\u003cb\u003eSPCX\u003c\u002fb\u003e ($130.69)"],"textposition":"top center","x":[-4.736863158686566],"y":[44.115915532293634],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eMSFT (\u5fae\u8f6f)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4e91\u4e0e\u8f6f\u4ef6\u003cbr\u003e\u73b0\u4ef7: $468.63 (+2.19%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -4.14%\u003cbr\u003eRSI(14): 38.4\u003cbr\u003e14\u65e5ATR: $15.34\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"MSFT","text":["\u003cb\u003eMSFT\u003c\u002fb\u003e ($468.63)"],"textposition":"top center","x":[-4.144441476754047],"y":[38.37220150142968],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eTSLA (\u7279\u65af\u62c9)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u7269\u7406AI\u003cbr\u003e\u73b0\u4ef7: $358.11 (-2.72%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -4.10%\u003cbr\u003eRSI(14): 40.6\u003cbr\u003e14\u65e5ATR: $20.16\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe0 \u6df1\u5ea6\u56de\u8e29(\u89c2\u5bdf\u4f01\u7a33)","marker":{"color":"#ff9100","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"TSLA","text":["\u003cb\u003eTSLA\u003c\u002fb\u003e ($358.11)"],"textposition":"top center","x":[-4.103256502611091],"y":[40.60333651046119],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eNASA (NASA\u592a\u7a7a\u4e3b\u9898ETF)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u592a\u7a7a\u5546\u4e1a\u003cbr\u003e\u73b0\u4ef7: $19.39 (+1.12%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -3.55%\u003cbr\u003eRSI(14): 46.9\u003cbr\u003e14\u65e5ATR: $1.06\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe0 \u6df1\u5ea6\u56de\u8e29(\u89c2\u5bdf\u4f01\u7a33)","marker":{"color":"#ff9100","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10]},"mode":"markers+text","name":"NASA","text":["\u003cb\u003eNASA\u003c\u002fb\u003e ($19.39)"],"textposition":"top center","x":[-3.5453112432556417],"y":[46.917122112230224],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eVST (Vistra Energy)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u80fd\u6e90\u7535\u529b\u003cbr\u003e\u73b0\u4ef7: $128.78 (-0.33%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -3.16%\u003cbr\u003eRSI(14): 48.0\u003cbr\u003e14\u65e5ATR: $6.07\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe0 \u6df1\u5ea6\u56de\u8e29(\u89c2\u5bdf\u4f01\u7a33)","marker":{"color":"#ff9100","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[19.432772200253645]},"mode":"markers+text","name":"VST","text":["\u003cb\u003eVST\u003c\u002fb\u003e ($128.78)"],"textposition":"top center","x":[-3.1631705360268603],"y":[48.012498523053665],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eXOM (\u57c3\u514b\u68ee\u7f8e\u5b5a)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4f20\u7edf\u80fd\u6e90\u003cbr\u003e\u73b0\u4ef7: $162.60 (+0.28%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -2.79%\u003cbr\u003eRSI(14): 46.2\u003cbr\u003e14\u65e5ATR: $3.41\u003cbr\u003e\u4fe1\u53f7: \u26aa \u9707\u8361\u84c4\u52bf","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10.898185783095142]},"mode":"markers+text","name":"XOM","text":["\u003cb\u003eXOM\u003c\u002fb\u003e ($162.60)"],"textposition":"top center","x":[-2.7868859832843977],"y":[46.24370139129865],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eAXP (\u7f8e\u56fd\u8fd0\u901a)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u91d1\u878d\u84dd\u7b79\u003cbr\u003e\u73b0\u4ef7: $306.10 (-0.76%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -2.66%\u003cbr\u003eRSI(14): 41.2\u003cbr\u003e14\u65e5ATR: $6.73\u003cbr\u003e\u4fe1\u53f7: \u26aa \u9707\u8361\u84c4\u52bf","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[21.524786220722987]},"mode":"markers+text","name":"AXP","text":["\u003cb\u003eAXP\u003c\u002fb\u003e ($306.10)"],"textposition":"top center","x":[-2.662985283305117],"y":[41.17729561945689],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eAVGO (\u535a\u901a)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u901a\u4fe1\u82af\u7247\u003cbr\u003e\u73b0\u4ef7: $309.25 (-0.31%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -2.53%\u003cbr\u003eRSI(14): 43.7\u003cbr\u003e14\u65e5ATR: $17.79\u003cbr\u003e\u4fe1\u53f7: \u26aa \u9707\u8361\u84c4\u52bf","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"AVGO","text":["\u003cb\u003eAVGO\u003c\u002fb\u003e ($309.25)"],"textposition":"top center","x":[-2.5308103671622812],"y":[43.70356035347],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eRKLB (Rocket Lab)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u592a\u7a7a\u5546\u4e1a\u003cbr\u003e\u73b0\u4ef7: $54.78 (+0.53%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -2.06%\u003cbr\u003eRSI(14): 49.0\u003cbr\u003e14\u65e5ATR: $4.44\u003cbr\u003e\u4fe1\u53f7: \u26aa \u9707\u8361\u84c4\u52bf","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[14.204643903759852]},"mode":"markers+text","name":"RKLB","text":["\u003cb\u003eRKLB\u003c\u002fb\u003e ($54.78)"],"textposition":"top center","x":[-2.0616030302228214],"y":[48.98269987721824],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eNKE (\u8010\u514b)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u53ef\u9009\u6d88\u8d39\u003cbr\u003e\u73b0\u4ef7: $34.34 (+0.44%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -2.04%\u003cbr\u003eRSI(14): 42.6\u003cbr\u003e14\u65e5ATR: $1.35\u003cbr\u003e\u4fe1\u53f7: \u26aa \u9707\u8361\u84c4\u52bf","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10]},"mode":"markers+text","name":"NKE","text":["\u003cb\u003eNKE\u003c\u002fb\u003e ($34.34)"],"textposition":"top center","x":[-2.0447999673352744],"y":[42.55566297878652],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eXAUUSD (\u4f26\u6566\u91d1\u73b0\u8d27)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5927\u5b97\u5546\u54c1\u003cbr\u003e\u73b0\u4ef7: $3781.06 (+0.00%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -0.02%\u003cbr\u003eRSI(14): 49.7\u003cbr\u003e14\u65e5ATR: $108.92\u003cbr\u003e\u4fe1\u53f7: \u26aa \u9707\u8361\u84c4\u52bf","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"XAUUSD","text":["\u003cb\u003eXAUUSD\u003c\u002fb\u003e ($3781.06)"],"textposition":"top center","x":[-0.017766463126409525],"y":[49.72242240194063],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eMETA (Meta)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u793e\u4ea4AI\u003cbr\u003e\u73b0\u4ef7: $661.25 (+1.64%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +0.00%\u003cbr\u003eRSI(14): 57.5\u003cbr\u003e14\u65e5ATR: $24.60\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe1 \u89c2\u671b\u84c4\u52bf(\u718a\u5e02\u7a7a\u5934\u4e25\u7981\u63a5\u5200)","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"META","text":["\u003cb\u003eMETA\u003c\u002fb\u003e ($661.25)"],"textposition":"top center","x":[0.0],"y":[57.53242553382074],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eCOHR (Coherent)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5149\u901a\u4fe1\u003cbr\u003e\u73b0\u4ef7: $232.85 (-2.55%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +0.00%\u003cbr\u003eRSI(14): 50.1\u003cbr\u003e14\u65e5ATR: $23.89\u003cbr\u003e\u4fe1\u53f7: \u26aa \u9707\u8361\u84c4\u52bf","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"COHR","text":["\u003cb\u003eCOHR\u003c\u002fb\u003e ($232.85)"],"textposition":"top center","x":[0.0],"y":[50.121752205441666],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eSKHYNIX (SK\u6d77\u529b\u58eb(\u5e01\u5b89))\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5b58\u50a8\u82af\u7247\u003cbr\u003e\u73b0\u4ef7: $944.65 (+2.84%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +0.00%\u003cbr\u003eRSI(14): 52.3\u003cbr\u003e14\u65e5ATR: $74.65\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd35 \u591a\u5934\u63a8\u8fdb","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"SKHYNIX","text":["\u003cb\u003eSKHYNIX\u003c\u002fb\u003e ($944.65)"],"textposition":"top center","x":[0.0],"y":[52.303813931654865],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eANT (Anthropic (IPO))\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4e91\u4e0e\u8f6f\u4ef6\u003cbr\u003e\u73b0\u4ef7: $113.81 (-1.62%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +0.00%\u003cbr\u003eRSI(14): 50.0\u003cbr\u003e14\u65e5ATR: $3.41\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe1 \u89c2\u671b\u84c4\u52bf(\u718a\u5e02\u7a7a\u5934\u4e25\u7981\u63a5\u5200)","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10.92528]},"mode":"markers+text","name":"ANT","text":["\u003cb\u003eANT\u003c\u002fb\u003e ($113.81)"],"textposition":"top center","x":[0.0],"y":[50.0],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eFLY (Firefly Aerospace)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u592a\u7a7a\u5546\u4e1a\u003cbr\u003e\u73b0\u4ef7: $21.07 (-0.12%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +1.70%\u003cbr\u003eRSI(14): 51.3\u003cbr\u003e14\u65e5ATR: $1.90\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe3 \u9ad8\u4f4d\u8dcc\u7834EMA10(\u6025\u901f\u9501\u5229)","marker":{"color":"#d946ef","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10]},"mode":"markers+text","name":"FLY","text":["\u003cb\u003eFLY\u003c\u002fb\u003e ($21.07)"],"textposition":"top center","x":[1.7010503326504365],"y":[51.343523567439625],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003ePEP (\u767e\u4e8b\u53ef\u4e50)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4ef7\u503c\u84dd\u7b79\u003cbr\u003e\u73b0\u4ef7: $136.91 (-0.54%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +1.85%\u003cbr\u003eRSI(14): 45.4\u003cbr\u003e14\u65e5ATR: $2.83\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd35 \u591a\u5934\u63a8\u8fdb","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10]},"mode":"markers+text","name":"PEP","text":["\u003cb\u003ePEP\u003c\u002fb\u003e ($136.91)"],"textposition":"top center","x":[1.8533701739082822],"y":[45.39023977738276],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eAMZN (\u4e9a\u9a6c\u900a)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4e91\u4e0e\u7535\u5546\u003cbr\u003e\u73b0\u4ef7: $257.99 (+1.07%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +2.23%\u003cbr\u003eRSI(14): 50.7\u003cbr\u003e14\u65e5ATR: $9.02\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe1 \u89c2\u671b\u84c4\u52bf(\u718a\u5e02\u7a7a\u5934\u4e25\u7981\u63a5\u5200)","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[28.853875967118782]},"mode":"markers+text","name":"AMZN","text":["\u003cb\u003eAMZN\u003c\u002fb\u003e ($257.99)"],"textposition":"top center","x":[2.2330103269078476],"y":[50.72741093614547],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eAAPL (\u82f9\u679c)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u7ec8\u7aef\u786c\u4ef6\u003cbr\u003e\u73b0\u4ef7: $351.82 (+0.68%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +2.58%\u003cbr\u003eRSI(14): 53.4\u003cbr\u003e14\u65e5ATR: $7.31\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd35 \u591a\u5934\u63a8\u8fdb","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[23.38540308396962]},"mode":"markers+text","name":"AAPL","text":["\u003cb\u003eAAPL\u003c\u002fb\u003e ($351.82)"],"textposition":"top center","x":[2.5844419082754886],"y":[53.38460386489457],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003ePLTR (Palantir)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4f01\u4e1aAI\u003cbr\u003e\u73b0\u4ef7: $183.60 (+3.40%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +3.38%\u003cbr\u003eRSI(14): 57.7\u003cbr\u003e14\u65e5ATR: $8.79\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe1 \u89c2\u671b\u84c4\u52bf(\u718a\u5e02\u7a7a\u5934\u4e25\u7981\u63a5\u5200)","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[28.118970043373636]},"mode":"markers+text","name":"PLTR","text":["\u003cb\u003ePLTR\u003c\u002fb\u003e ($183.60)"],"textposition":"top center","x":[3.3753726530301154],"y":[57.68495799092268],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eKO (\u53ef\u53e3\u53ef\u4e50)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4ef7\u503c\u84dd\u7b79\u003cbr\u003e\u73b0\u4ef7: $96.47 (+0.14%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +4.49%\u003cbr\u003eRSI(14): 56.0\u003cbr\u003e14\u65e5ATR: $1.61\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd35 \u591a\u5934\u63a8\u8fdb","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10]},"mode":"markers+text","name":"KO","text":["\u003cb\u003eKO\u003c\u002fb\u003e ($96.47)"],"textposition":"top center","x":[4.48695864276963],"y":[55.96266763048084],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eWMT (\u6c83\u5c14\u739b)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4f20\u7edf\u6d88\u8d39\u003cbr\u003e\u73b0\u4ef7: $126.21 (+0.39%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +6.70%\u003cbr\u003eRSI(14): 50.7\u003cbr\u003e14\u65e5ATR: $2.70\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd35 \u591a\u5934\u63a8\u8fdb","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10]},"mode":"markers+text","name":"WMT","text":["\u003cb\u003eWMT\u003c\u002fb\u003e ($126.21)"],"textposition":"top center","x":[6.6954087608203166],"y":[50.71752021591276],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eCRWD (CrowdStrike)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: AI\u5b89\u5168\u003cbr\u003e\u73b0\u4ef7: $259.23 (+5.60%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +7.63%\u003cbr\u003eRSI(14): 57.7\u003cbr\u003e14\u65e5ATR: $16.97\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd35 \u591a\u5934\u52a0\u901f(\u8bbeEMA20\u79fb\u52a8\u4fdd\u62a4)","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"CRWD","text":["\u003cb\u003eCRWD\u003c\u002fb\u003e ($259.23)"],"textposition":"top center","x":[7.631467083713011],"y":[57.663376712451566],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eV (Visa)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u91d1\u878d\u79d1\u6280\u003cbr\u003e\u73b0\u4ef7: $435.43 (+0.43%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +9.20%\u003cbr\u003eRSI(14): 63.3\u003cbr\u003e14\u65e5ATR: $8.19\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd35 \u591a\u5934\u52a0\u901f(\u8bbeEMA20\u79fb\u52a8\u4fdd\u62a4)","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[26.202747789153406]},"mode":"markers+text","name":"V","text":["\u003cb\u003eV\u003c\u002fb\u003e ($435.43)"],"textposition":"top center","x":[9.196971314184307],"y":[63.34237477399395],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eMCD (\u9ea6\u5f53\u52b3)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4ef7\u503c\u84dd\u7b79\u003cbr\u003e\u73b0\u4ef7: $282.94 (-0.40%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +9.60%\u003cbr\u003eRSI(14): 63.4\u003cbr\u003e14\u65e5ATR: $5.55\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd35 \u591a\u5934\u52a0\u901f(\u8bbeEMA20\u79fb\u52a8\u4fdd\u62a4)","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[17.761330621063546]},"mode":"markers+text","name":"MCD","text":["\u003cb\u003eMCD\u003c\u002fb\u003e ($282.94)"],"textposition":"top center","x":[9.596321273097704],"y":[63.42641049184602],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eLLY (\u793c\u6765)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u751f\u7269\u533b\u836f\u003cbr\u003e\u73b0\u4ef7: $1437.09 (+0.60%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +10.33%\u003cbr\u003eRSI(14): 61.7\u003cbr\u003e14\u65e5ATR: $39.83\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd35 \u591a\u5934\u52a0\u901f(\u8bbeEMA20\u79fb\u52a8\u4fdd\u62a4)","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"LLY","text":["\u003cb\u003eLLY\u003c\u002fb\u003e ($1437.09)"],"textposition":"top center","x":[10.329061813579502],"y":[61.65317351539218],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eMRNA (Moderna)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u751f\u7269\u533b\u836f\u003cbr\u003e\u73b0\u4ef7: $251.74 (-2.57%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +19.32%\u003cbr\u003eRSI(14): 58.4\u003cbr\u003e14\u65e5ATR: $17.23\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd35 \u75af\u725b\u4e3b\u5347(\u8bbeEMA10\u7d27\u5bc6\u4fdd\u62a4)","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"MRNA","text":["\u003cb\u003eMRNA\u003c\u002fb\u003e ($251.74)"],"textposition":"top center","x":[19.31936918090504],"y":[58.394365412108115],"type":"scatter"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"#f2f5fa"},"error_y":{"color":"#f2f5fa"},"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"baxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2d"}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergeo"}],"scattergl":[{"marker":{"line":{"color":"#283442"}},"type":"scattergl"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolar"}],"scatter":[{"marker":{"line":{"color":"#283442"}},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"#506784"},"line":{"color":"rgb(17,17,17)"}},"header":{"fill":{"color":"#2a3f5f"},"line":{"color":"rgb(17,17,17)"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowcolor":"#f2f5fa","arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]],"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]},"colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#f2f5fa"},"geo":{"bgcolor":"rgb(17,17,17)","lakecolor":"rgb(17,17,17)","landcolor":"rgb(17,17,17)","showlakes":true,"showland":true,"subunitcolor":"#506784"},"hoverlabel":{"align":"left"},"hovermode":"closest","paper_bgcolor":"rgb(17,17,17)","plot_bgcolor":"rgb(17,17,17)","polar":{"angularaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","radialaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"scene":{"xaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"yaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"zaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"}},"shapedefaults":{"line":{"color":"#f2f5fa"}},"sliderdefaults":{"bgcolor":"#C8D4E3","bordercolor":"rgb(17,17,17)","borderwidth":1,"tickwidth":0},"ternary":{"aaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"baxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","caxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"title":{"x":0.05},"updatemenudefaults":{"bgcolor":"#506784","borderwidth":0},"xaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2},"yaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2}}},"shapes":[{"line":{"color":"#00e676","dash":"dash"},"type":"line","x0":0,"x1":0,"xref":"x","y0":0,"y1":1,"yref":"y domain"},{"line":{"color":"#d946ef","dash":"dot"},"type":"line","x0":0,"x1":1,"xref":"x domain","y0":70,"y1":70,"yref":"y"},{"line":{"color":"#4fc3f7","dash":"dot"},"type":"line","x0":0,"x1":1,"xref":"x domain","y0":35,"y1":35,"yref":"y"},{"line":{"color":"rgba(255,255,255,0.3)","dash":"dot"},"type":"line","x0":0,"x1":1,"xref":"x domain","y0":50,"y1":50,"yref":"y"}],"annotations":[{"showarrow":false,"text":"\u9ec4\u91d1\u5751\u4e34\u754c\u5e26 (X=0%)","x":0,"xanchor":"right","xref":"x","y":1,"yanchor":"top","yref":"y domain"},{"showarrow":false,"text":"\u8d85\u4e70\u6b62\u76c8\u8b66\u6212\u5e26 (RSI=70)","x":1,"xanchor":"right","xref":"x domain","y":70,"yanchor":"bottom","yref":"y"},{"showarrow":false,"text":"\u8d85\u5356\u5b89\u5168\u533a (RSI=35)","x":1,"xanchor":"right","xref":"x domain","y":35,"yanchor":"top","yref":"y"},{"showarrow":false,"text":"\u5f3a\u5f31\u5206\u6c34\u5cad (RSI=50)","x":0,"xanchor":"left","xref":"x domain","y":50,"yanchor":"top","yref":"y"}],"xaxis":{"title":{"text":"\u8ddd\u9ec4\u91d1\u5751\u8ddd\u79bb (%) [\u8d1f\u503c=\u8dcc\u7834\u5751\u5e95, 0=\u5751\u5185\u5c31\u4f4d, \u6b63\u503c=\u5751\u4e0a\u5f85\u56de\u8c03]"},"range":[-58.9,27.7]},"margin":{"l":50,"r":40,"t":60,"b":50},"plot_bgcolor":"#131722","paper_bgcolor":"#131722","title":{"text":"\u003cb\u003e67 \u53ea\u6709\u6548\u6838\u5fc3\u4e2a\u80a1\u4f5c\u6218\u96f7\u8fbe\u77e9\u9635 (X: \u8ddd\u9ec4\u91d1\u5751\u767e\u5206\u6bd4 vs Y: RSI \u5f3a\u5f31 | \u6c14\u6ce1\u5927\u5c0f: ATR \u6ce2\u52a8\u5ea6)\u003c\u002fb\u003e"},"yaxis":{"title":{"text":"14\u65e5 RSI \u76f8\u5bf9\u5f3a\u5f31"}},"height":520,"showlegend":false},                        {"responsive": true}                    )                };            </script>        </div>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-4.1.1.min.js" integrity="sha256-O24V1F27f8pb0glCkelh3cVHLNiHAJ5gCaVtq2aNch8=" crossorigin="anonymous"></script>                <div id="c1e5ddd1-26fd-462b-a6c5-02b91f4fac67" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("c1e5ddd1-26fd-462b-a6c5-02b91f4fac67")) {                    Plotly.newPlot(                        "c1e5ddd1-26fd-462b-a6c5-02b91f4fac67",                        [{"hoverinfo":"text","hovertext":"\u003cb\u003eAAOI (AOI)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5149\u901a\u4fe1\u003cbr\u003e\u73b0\u4ef7: $34.26 (-3.37%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -51.24%\u003cbr\u003eRSI(14): 32.7\u003cbr\u003e14\u65e5ATR: $5.58\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[17.841179458396287]},"mode":"markers+text","name":"AAOI","text":["\u003cb\u003eAAOI\u003c\u002fb\u003e ($34.26)"],"textposition":"top center","x":[-51.2357246924686],"y":[32.67978865390795],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eMSTR (\u5fae\u7b56\u7565)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u6570\u5b57\u8d44\u4ea7\u003cbr\u003e\u73b0\u4ef7: $62.82 (-3.46%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -39.54%\u003cbr\u003eRSI(14): 24.9\u003cbr\u003e14\u65e5ATR: $7.82\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[25.0121931362026]},"mode":"markers+text","name":"MSTR","text":["\u003cb\u003eMSTR\u003c\u002fb\u003e ($62.82)"],"textposition":"top center","x":[-39.54287062021418],"y":[24.864992880940022],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eCRDO (Credo)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u9ad8\u901f\u4e92\u8054\u003cbr\u003e\u73b0\u4ef7: $89.66 (-5.62%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -37.69%\u003cbr\u003eRSI(14): 33.7\u003cbr\u003e14\u65e5ATR: $12.93\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"CRDO","text":["\u003cb\u003eCRDO\u003c\u002fb\u003e ($89.66)"],"textposition":"top center","x":[-37.68513078355984],"y":[33.685911372429985],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eNBIS (Nebius)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u7b97\u529b\u79df\u8d41\u003cbr\u003e\u73b0\u4ef7: $90.96 (-2.93%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -36.91%\u003cbr\u003eRSI(14): 38.9\u003cbr\u003e14\u65e5ATR: $13.73\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"NBIS","text":["\u003cb\u003eNBIS\u003c\u002fb\u003e ($90.96)"],"textposition":"top center","x":[-36.90738014141214],"y":[38.93184435389658],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eAXTI (AXTI)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5149\u901a\u4fe1\u003cbr\u003e\u73b0\u4ef7: $33.38 (-0.99%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -34.30%\u003cbr\u003eRSI(14): 40.8\u003cbr\u003e14\u65e5ATR: $5.33\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[17.070714753628526]},"mode":"markers+text","name":"AXTI","text":["\u003cb\u003eAXTI\u003c\u002fb\u003e ($33.38)"],"textposition":"top center","x":[-34.30283549828042],"y":[40.78159932454274],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eSNDK (\u95ea\u8fea)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u95ea\u5b58\u5b58\u50a8\u003cbr\u003e\u73b0\u4ef7: $88.49 (-2.58%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -33.26%\u003cbr\u003eRSI(14): 39.5\u003cbr\u003e14\u65e5ATR: $11.55\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"SNDK","text":["\u003cb\u003eSNDK\u003c\u002fb\u003e ($88.49)"],"textposition":"top center","x":[-33.2634604468153],"y":[39.450669307822565],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eASTS (AST SpaceMobile)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u592a\u7a7a\u5546\u4e1a\u003cbr\u003e\u73b0\u4ef7: $26.06 (-3.09%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -33.03%\u003cbr\u003eRSI(14): 38.1\u003cbr\u003e14\u65e5ATR: $3.06\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10]},"mode":"markers+text","name":"ASTS","text":["\u003cb\u003eASTS\u003c\u002fb\u003e ($26.06)"],"textposition":"top center","x":[-33.03274383372917],"y":[38.072536951815636],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eINTC (Intel)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u82af\u7247\u7b97\u529b\u003cbr\u003e\u73b0\u4ef7: $54.48 (-2.08%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -31.09%\u003cbr\u003eRSI(14): 39.0\u003cbr\u003e14\u65e5ATR: $4.66\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[14.90725817432002]},"mode":"markers+text","name":"INTC","text":["\u003cb\u003eINTC\u003c\u002fb\u003e ($54.48)"],"textposition":"top center","x":[-31.086567689489016],"y":[38.96878856896889],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eOKLO (Oklo)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u6838\u80fd\u7535\u529b\u003cbr\u003e\u73b0\u4ef7: $18.23 (-1.57%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -31.08%\u003cbr\u003eRSI(14): 34.5\u003cbr\u003e14\u65e5ATR: $1.91\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10]},"mode":"markers+text","name":"OKLO","text":["\u003cb\u003eOKLO\u003c\u002fb\u003e ($18.23)"],"textposition":"top center","x":[-31.082248909441407],"y":[34.48735705259034],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eCOIN (Coinbase)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u6570\u5b57\u8d44\u4ea7\u003cbr\u003e\u73b0\u4ef7: $96.59 (-1.99%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -28.66%\u003cbr\u003eRSI(14): 33.6\u003cbr\u003e14\u65e5ATR: $8.09\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[25.872050131707024]},"mode":"markers+text","name":"COIN","text":["\u003cb\u003eCOIN\u003c\u002fb\u003e ($96.59)"],"textposition":"top center","x":[-28.66312552293983],"y":[33.64861426583899],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eAPLD (Applied Digital)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u7b97\u529b\u79df\u8d41\u003cbr\u003e\u73b0\u4ef7: $12.82 (-2.69%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -27.86%\u003cbr\u003eRSI(14): 40.3\u003cbr\u003e14\u65e5ATR: $1.66\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10]},"mode":"markers+text","name":"APLD","text":["\u003cb\u003eAPLD\u003c\u002fb\u003e ($12.82)"],"textposition":"top center","x":[-27.859701306274353],"y":[40.30038681749652],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eFPS (Forgent Power)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u80fd\u6e90\u7535\u529b\u003cbr\u003e\u73b0\u4ef7: $19.93 (-1.97%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -24.30%\u003cbr\u003eRSI(14): 42.7\u003cbr\u003e14\u65e5ATR: $2.20\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10]},"mode":"markers+text","name":"FPS","text":["\u003cb\u003eFPS\u003c\u002fb\u003e ($19.93)"],"textposition":"top center","x":[-24.297845561059876],"y":[42.70842000079414],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eNOW (ServiceNow)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4e91\u4e0e\u8f6f\u4ef6\u003cbr\u003e\u73b0\u4ef7: $86.30 (+3.36%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -23.14%\u003cbr\u003eRSI(14): 30.7\u003cbr\u003e14\u65e5ATR: $4.90\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[15.664176078197379]},"mode":"markers+text","name":"NOW","text":["\u003cb\u003eNOW\u003c\u002fb\u003e ($86.30)"],"textposition":"top center","x":[-23.137860787354096],"y":[30.723534706004727],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eNVDA (NVIDIA)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u82af\u7247\u7b97\u529b\u003cbr\u003e\u73b0\u4ef7: $130.88 (+0.01%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -22.84%\u003cbr\u003eRSI(14): 31.9\u003cbr\u003e14\u65e5ATR: $10.95\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"NVDA","text":["\u003cb\u003eNVDA\u003c\u002fb\u003e ($130.88)"],"textposition":"top center","x":[-22.844169702641523],"y":[31.875956699874806],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eCRWV (CoreWeave)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u7b97\u529b\u79df\u8d41\u003cbr\u003e\u73b0\u4ef7: $45.60 (+0.83%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -22.33%\u003cbr\u003eRSI(14): 43.4\u003cbr\u003e14\u65e5ATR: $5.69\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[18.21249386605474]},"mode":"markers+text","name":"CRWV","text":["\u003cb\u003eCRWV\u003c\u002fb\u003e ($45.60)"],"textposition":"top center","x":[-22.33404291248516],"y":[43.42545519828217],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eMRVL (Marvell)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u901a\u4fe1\u82af\u7247\u003cbr\u003e\u73b0\u4ef7: $146.26 (-0.31%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -22.14%\u003cbr\u003eRSI(14): 42.8\u003cbr\u003e14\u65e5ATR: $13.77\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"MRVL","text":["\u003cb\u003eMRVL\u003c\u002fb\u003e ($146.26)"],"textposition":"top center","x":[-22.14431693577057],"y":[42.807487669834],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eLITE (Lumentum)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5149\u901a\u4fe1\u003cbr\u003e\u73b0\u4ef7: $547.33 (-0.90%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -22.09%\u003cbr\u003eRSI(14): 43.2\u003cbr\u003e14\u65e5ATR: $57.55\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"LITE","text":["\u003cb\u003eLITE\u003c\u002fb\u003e ($547.33)"],"textposition":"top center","x":[-22.090050772957],"y":[43.19735580240189],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eSTX (\u5e0c\u6377\u79d1\u6280)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u6570\u636e\u5b58\u50a8\u003cbr\u003e\u73b0\u4ef7: $505.11 (-0.89%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -19.63%\u003cbr\u003eRSI(14): 42.7\u003cbr\u003e14\u65e5ATR: $47.02\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"STX","text":["\u003cb\u003eSTX\u003c\u002fb\u003e ($505.11)"],"textposition":"top center","x":[-19.63376758139907],"y":[42.69909366152357],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eBTC-USD (\u6bd4\u7279\u5e01\u73b0\u8d27)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u6570\u5b57\u8d44\u4ea7\u003cbr\u003e\u73b0\u4ef7: $46687.21 (-1.51%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -19.03%\u003cbr\u003eRSI(14): 25.0\u003cbr\u003e14\u65e5ATR: $3635.02\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"BTC-USD","text":["\u003cb\u003eBTC-USD\u003c\u002fb\u003e ($46687.21)"],"textposition":"top center","x":[-19.03409873840815],"y":[24.953185715857984],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eAMAT (\u5e94\u7528\u6750\u6599)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5236\u9020\u8bbe\u5907\u003cbr\u003e\u73b0\u4ef7: $317.46 (+1.73%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -18.10%\u003cbr\u003eRSI(14): 41.6\u003cbr\u003e14\u65e5ATR: $23.45\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"AMAT","text":["\u003cb\u003eAMAT\u003c\u002fb\u003e ($317.46)"],"textposition":"top center","x":[-18.10177859473133],"y":[41.60085570608068],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eORCL (\u7532\u9aa8\u6587)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4e91\u4e0e\u8f6f\u4ef6\u003cbr\u003e\u73b0\u4ef7: $95.56 (+0.80%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -17.25%\u003cbr\u003eRSI(14): 34.6\u003cbr\u003e14\u65e5ATR: $7.14\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[22.83760508885726]},"mode":"markers+text","name":"ORCL","text":["\u003cb\u003eORCL\u003c\u002fb\u003e ($95.56)"],"textposition":"top center","x":[-17.251063764784966],"y":[34.5546769647589],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eCAT (\u5361\u7279\u5f7c\u52d2)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4f20\u7edf\u5de5\u4e1a\u003cbr\u003e\u73b0\u4ef7: $554.33 (-1.66%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -14.48%\u003cbr\u003eRSI(14): 39.5\u003cbr\u003e14\u65e5ATR: $25.12\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"CAT","text":["\u003cb\u003eCAT\u003c\u002fb\u003e ($554.33)"],"textposition":"top center","x":[-14.483231004036845],"y":[39.51146675822321],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eFN (Fabrinet)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5149\u901a\u4fe1\u003cbr\u003e\u73b0\u4ef7: $308.27 (-1.42%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -14.38%\u003cbr\u003eRSI(14): 44.9\u003cbr\u003e14\u65e5ATR: $29.38\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"FN","text":["\u003cb\u003eFN\u003c\u002fb\u003e ($308.27)"],"textposition":"top center","x":[-14.376736803074136],"y":[44.87392819192402],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eDELL (\u6234\u5c14\u79d1\u6280)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u670d\u52a1\u5668ODM\u003cbr\u003e\u73b0\u4ef7: $335.53 (+0.42%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -14.17%\u003cbr\u003eRSI(14): 45.0\u003cbr\u003e14\u65e5ATR: $31.65\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"DELL","text":["\u003cb\u003eDELL\u003c\u002fb\u003e ($335.53)"],"textposition":"top center","x":[-14.173559414075468],"y":[44.97655634513481],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eGLW (\u5eb7\u5b81)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5149\u901a\u4fe1\u003cbr\u003e\u73b0\u4ef7: $105.53 (-1.47%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -13.76%\u003cbr\u003eRSI(14): 43.4\u003cbr\u003e14\u65e5ATR: $7.89\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[25.240923936149212]},"mode":"markers+text","name":"GLW","text":["\u003cb\u003eGLW\u003c\u002fb\u003e ($105.53)"],"textposition":"top center","x":[-13.76279154696903],"y":[43.42864092215054],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eLUNR (Intuitive Machines)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u592a\u7a7a\u5546\u4e1a\u003cbr\u003e\u73b0\u4ef7: $9.69 (-1.87%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -13.20%\u003cbr\u003eRSI(14): 43.1\u003cbr\u003e14\u65e5ATR: $1.00\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10]},"mode":"markers+text","name":"LUNR","text":["\u003cb\u003eLUNR\u003c\u002fb\u003e ($9.69)"],"textposition":"top center","x":[-13.204481079952169],"y":[43.064446436387065],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eAMD (AMD)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u82af\u7247\u7b97\u529b\u003cbr\u003e\u73b0\u4ef7: $417.19 (-2.68%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -13.17%\u003cbr\u003eRSI(14): 41.5\u003cbr\u003e14\u65e5ATR: $38.81\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"AMD","text":["\u003cb\u003eAMD\u003c\u002fb\u003e ($417.19)"],"textposition":"top center","x":[-13.167922597808147],"y":[41.5316267013803],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eVRT (Vertiv)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u6db2\u51b7\u6563\u70ed\u003cbr\u003e\u73b0\u4ef7: $171.59 (-1.82%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -13.09%\u003cbr\u003eRSI(14): 40.5\u003cbr\u003e14\u65e5ATR: $15.42\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"VRT","text":["\u003cb\u003eVRT\u003c\u002fb\u003e ($171.59)"],"textposition":"top center","x":[-13.092512758107702],"y":[40.468465981864],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eMU (\u7f8e\u5149\u79d1\u6280)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5b58\u50a8\u82af\u7247\u003cbr\u003e\u73b0\u4ef7: $670.96 (-1.06%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -11.97%\u003cbr\u003eRSI(14): 43.3\u003cbr\u003e14\u65e5ATR: $60.86\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"MU","text":["\u003cb\u003eMU\u003c\u002fb\u003e ($670.96)"],"textposition":"top center","x":[-11.971619939498991],"y":[43.33774037042444],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eHPE (\u6167\u4e0e\u79d1\u6280)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u670d\u52a1\u5668ODM\u003cbr\u003e\u73b0\u4ef7: $45.22 (+2.84%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -11.32%\u003cbr\u003eRSI(14): 45.5\u003cbr\u003e14\u65e5ATR: $3.40\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10.888351661283425]},"mode":"markers+text","name":"HPE","text":["\u003cb\u003eHPE\u003c\u002fb\u003e ($45.22)"],"textposition":"top center","x":[-11.317056767069584],"y":[45.470330408503585],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eTSM (\u53f0\u79ef\u7535)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u6676\u5706\u4ee3\u5de5\u003cbr\u003e\u73b0\u4ef7: $341.61 (+0.24%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -10.82%\u003cbr\u003eRSI(14): 40.4\u003cbr\u003e14\u65e5ATR: $19.09\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"TSM","text":["\u003cb\u003eTSM\u003c\u002fb\u003e ($341.61)"],"textposition":"top center","x":[-10.81605471111263],"y":[40.443555287874894],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eWDC (\u897f\u90e8\u6570\u636e)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u6570\u636e\u5b58\u50a8\u003cbr\u003e\u73b0\u4ef7: $297.21 (-0.54%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -10.69%\u003cbr\u003eRSI(14): 45.5\u003cbr\u003e14\u65e5ATR: $24.71\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"WDC","text":["\u003cb\u003eWDC\u003c\u002fb\u003e ($297.21)"],"textposition":"top center","x":[-10.69080495802158],"y":[45.497937320754616],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eASML (\u963f\u65af\u9ea6)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5236\u9020\u8bbe\u5907\u003cbr\u003e\u73b0\u4ef7: $1335.85 (+0.17%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -9.62%\u003cbr\u003eRSI(14): 42.1\u003cbr\u003e14\u65e5ATR: $60.17\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"ASML","text":["\u003cb\u003eASML\u003c\u002fb\u003e ($1335.85)"],"textposition":"top center","x":[-9.619308701147142],"y":[42.131730015994926],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eQCOM (\u9ad8\u901a)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u901a\u4fe1\u82af\u7247\u003cbr\u003e\u73b0\u4ef7: $156.32 (+0.25%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -7.67%\u003cbr\u003eRSI(14): 42.1\u003cbr\u003e14\u65e5ATR: $8.33\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[26.648921649105933]},"mode":"markers+text","name":"QCOM","text":["\u003cb\u003eQCOM\u003c\u002fb\u003e ($156.32)"],"textposition":"top center","x":[-7.67101934968311],"y":[42.13029026701238],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eCEG (\u661f\u5ea7\u80fd\u6e90)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u6838\u80fd\u7535\u529b\u003cbr\u003e\u73b0\u4ef7: $241.03 (-0.91%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -7.52%\u003cbr\u003eRSI(14): 43.0\u003cbr\u003e14\u65e5ATR: $11.98\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"CEG","text":["\u003cb\u003eCEG\u003c\u002fb\u003e ($241.03)"],"textposition":"top center","x":[-7.522436388242282],"y":[43.01983069962278],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eSKHY (SK Hynix)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5b58\u50a8\u82af\u7247\u003cbr\u003e\u73b0\u4ef7: $127.87 (+2.57%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -7.36%\u003cbr\u003eRSI(14): 47.9\u003cbr\u003e14\u65e5ATR: $10.07\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[32.231519801513336]},"mode":"markers+text","name":"SKHY","text":["\u003cb\u003eSKHY\u003c\u002fb\u003e ($127.87)"],"textposition":"top center","x":[-7.364571367259992],"y":[47.906876895147846],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eBE (Bloom Energy)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u80fd\u6e90\u7535\u529b\u003cbr\u003e\u73b0\u4ef7: $185.98 (-4.76%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -7.05%\u003cbr\u003eRSI(14): 46.8\u003cbr\u003e14\u65e5ATR: $20.81\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"BE","text":["\u003cb\u003eBE\u003c\u002fb\u003e ($185.98)"],"textposition":"top center","x":[-7.052324890245637],"y":[46.77711440567729],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eSAMSUNG (\u4e09\u661f\u7535\u5b50(\u5e01\u5b89))\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5b58\u50a8\u82af\u7247\u003cbr\u003e\u73b0\u4ef7: $138.84 (+0.27%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -6.44%\u003cbr\u003eRSI(14): 46.3\u003cbr\u003e14\u65e5ATR: $9.63\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe0 \u6df1\u5ea6\u56de\u8e29(\u89c2\u5bdf\u4f01\u7a33)","marker":{"color":"#ff9100","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[30.82995727397923]},"mode":"markers+text","name":"SAMSUNG","text":["\u003cb\u003eSAMSUNG\u003c\u002fb\u003e ($138.84)"],"textposition":"top center","x":[-6.440674128501343],"y":[46.292478161383094],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eSPCX (SpaceX)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u592a\u7a7a\u5546\u4e1a\u003cbr\u003e\u73b0\u4ef7: $130.16 (+1.53%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -5.12%\u003cbr\u003eRSI(14): 43.6\u003cbr\u003e14\u65e5ATR: $7.52\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe0 \u6df1\u5ea6\u56de\u8e29(\u89c2\u5bdf\u4f01\u7a33)","marker":{"color":"#ff9100","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[24.066583774737023]},"mode":"markers+text","name":"SPCX","text":["\u003cb\u003eSPCX\u003c\u002fb\u003e ($130.16)"],"textposition":"top center","x":[-5.119563138345211],"y":[43.59717606311568],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eGOOGL (Alphabet)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u751f\u6001\u5e73\u53f0\u003cbr\u003e\u73b0\u4ef7: $286.31 (-0.50%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -4.96%\u003cbr\u003eRSI(14): 46.4\u003cbr\u003e14\u65e5ATR: $10.36\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe0 \u6df1\u5ea6\u56de\u8e29(\u89c2\u5bdf\u4f01\u7a33)","marker":{"color":"#ff9100","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[33.136122851616356]},"mode":"markers+text","name":"GOOGL","text":["\u003cb\u003eGOOGL\u003c\u002fb\u003e ($286.31)"],"textposition":"top center","x":[-4.9569512066425006],"y":[46.36173122607056],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eJPM (\u6469\u6839\u5927\u901a)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4f20\u7edf\u91d1\u878d\u003cbr\u003e\u73b0\u4ef7: $312.24 (-0.81%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -4.96%\u003cbr\u003eRSI(14): 35.5\u003cbr\u003e14\u65e5ATR: $6.87\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe0 \u6df1\u5ea6\u56de\u8e29(\u89c2\u5bdf\u4f01\u7a33)","marker":{"color":"#ff9100","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[21.9761318837029]},"mode":"markers+text","name":"JPM","text":["\u003cb\u003eJPM\u003c\u002fb\u003e ($312.24)"],"textposition":"top center","x":[-4.956163363190505],"y":[35.50383282905072],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eMSFT (\u5fae\u8f6f)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4e91\u4e0e\u8f6f\u4ef6\u003cbr\u003e\u73b0\u4ef7: $467.54 (+1.96%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -4.37%\u003cbr\u003eRSI(14): 37.8\u003cbr\u003e14\u65e5ATR: $15.34\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd34 \u7834\u4f4d\u6b62\u635f(\u6781\u9650\u98ce\u63a7)","marker":{"color":"#ff1744","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"MSFT","text":["\u003cb\u003eMSFT\u003c\u002fb\u003e ($467.54)"],"textposition":"top center","x":[-4.367394678192999],"y":[37.79253864781065],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eTSLA (\u7279\u65af\u62c9)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u7269\u7406AI\u003cbr\u003e\u73b0\u4ef7: $358.67 (-2.57%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -3.95%\u003cbr\u003eRSI(14): 40.7\u003cbr\u003e14\u65e5ATR: $20.16\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe0 \u6df1\u5ea6\u56de\u8e29(\u89c2\u5bdf\u4f01\u7a33)","marker":{"color":"#ff9100","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"TSLA","text":["\u003cb\u003eTSLA\u003c\u002fb\u003e ($358.67)"],"textposition":"top center","x":[-3.9519554594086106],"y":[40.73485870709138],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eNASA (NASA\u592a\u7a7a\u4e3b\u9898ETF)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u592a\u7a7a\u5546\u4e1a\u003cbr\u003e\u73b0\u4ef7: $19.32 (+0.76%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -3.89%\u003cbr\u003eRSI(14): 46.5\u003cbr\u003e14\u65e5ATR: $1.06\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe0 \u6df1\u5ea6\u56de\u8e29(\u89c2\u5bdf\u4f01\u7a33)","marker":{"color":"#ff9100","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10]},"mode":"markers+text","name":"NASA","text":["\u003cb\u003eNASA\u003c\u002fb\u003e ($19.32)"],"textposition":"top center","x":[-3.8936129307961176],"y":[46.533312498402616],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eVST (Vistra Energy)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u80fd\u6e90\u7535\u529b\u003cbr\u003e\u73b0\u4ef7: $127.95 (-0.98%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -3.79%\u003cbr\u003eRSI(14): 47.2\u003cbr\u003e14\u65e5ATR: $6.07\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe0 \u6df1\u5ea6\u56de\u8e29(\u89c2\u5bdf\u4f01\u7a33)","marker":{"color":"#ff9100","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[19.432772200253645]},"mode":"markers+text","name":"VST","text":["\u003cb\u003eVST\u003c\u002fb\u003e ($127.95)"],"textposition":"top center","x":[-3.791029002481937],"y":[47.1892057012213],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eRKLB (Rocket Lab)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u592a\u7a7a\u5546\u4e1a\u003cbr\u003e\u73b0\u4ef7: $54.28 (-0.38%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -2.95%\u003cbr\u003eRSI(14): 48.3\u003cbr\u003e14\u65e5ATR: $4.44\u003cbr\u003e\u4fe1\u53f7: \u26aa \u9707\u8361\u84c4\u52bf","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[14.204643903759852]},"mode":"markers+text","name":"RKLB","text":["\u003cb\u003eRKLB\u003c\u002fb\u003e ($54.28)"],"textposition":"top center","x":[-2.9465885450099725],"y":[48.320670019618355],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eAVGO (\u535a\u901a)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u901a\u4fe1\u82af\u7247\u003cbr\u003e\u73b0\u4ef7: $308.21 (-0.65%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -2.86%\u003cbr\u003eRSI(14): 43.4\u003cbr\u003e14\u65e5ATR: $17.87\u003cbr\u003e\u4fe1\u53f7: \u26aa \u9707\u8361\u84c4\u52bf","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"AVGO","text":["\u003cb\u003eAVGO\u003c\u002fb\u003e ($308.21)"],"textposition":"top center","x":[-2.8601673805212147],"y":[43.412929349872734],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eXOM (\u57c3\u514b\u68ee\u7f8e\u5b5a)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4f20\u7edf\u80fd\u6e90\u003cbr\u003e\u73b0\u4ef7: $162.73 (+0.36%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -2.71%\u003cbr\u003eRSI(14): 46.5\u003cbr\u003e14\u65e5ATR: $3.41\u003cbr\u003e\u4fe1\u53f7: \u26aa \u9707\u8361\u84c4\u52bf","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10.898185783095142]},"mode":"markers+text","name":"XOM","text":["\u003cb\u003eXOM\u003c\u002fb\u003e ($162.73)"],"textposition":"top center","x":[-2.712154952552935],"y":[46.533453318737166],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eAXP (\u7f8e\u56fd\u8fd0\u901a)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u91d1\u878d\u84dd\u7b79\u003cbr\u003e\u73b0\u4ef7: $306.17 (-0.73%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -2.64%\u003cbr\u003eRSI(14): 41.2\u003cbr\u003e14\u65e5ATR: $6.73\u003cbr\u003e\u4fe1\u53f7: \u26aa \u9707\u8361\u84c4\u52bf","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[21.524786220722987]},"mode":"markers+text","name":"AXP","text":["\u003cb\u003eAXP\u003c\u002fb\u003e ($306.17)"],"textposition":"top center","x":[-2.6407255566510783],"y":[41.23565675880048],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eNKE (\u8010\u514b)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u53ef\u9009\u6d88\u8d39\u003cbr\u003e\u73b0\u4ef7: $34.42 (+0.67%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -1.82%\u003cbr\u003eRSI(14): 43.0\u003cbr\u003e14\u65e5ATR: $1.35\u003cbr\u003e\u4fe1\u53f7: \u26aa \u9707\u8361\u84c4\u52bf","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10]},"mode":"markers+text","name":"NKE","text":["\u003cb\u003eNKE\u003c\u002fb\u003e ($34.42)"],"textposition":"top center","x":[-1.8165991518835265],"y":[42.96683569879612],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eXAUUSD (\u4f26\u6566\u91d1\u73b0\u8d27)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5927\u5b97\u5546\u54c1\u003cbr\u003e\u73b0\u4ef7: $3775.28 (-0.15%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: -0.03%\u003cbr\u003eRSI(14): 49.7\u003cbr\u003e14\u65e5ATR: $109.18\u003cbr\u003e\u4fe1\u53f7: \u26aa \u9707\u8361\u84c4\u52bf","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"XAUUSD","text":["\u003cb\u003eXAUUSD\u003c\u002fb\u003e ($3775.28)"],"textposition":"top center","x":[-0.02821828580403754],"y":[49.69569871245805],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eMETA (Meta)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u793e\u4ea4AI\u003cbr\u003e\u73b0\u4ef7: $660.72 (+1.55%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +0.00%\u003cbr\u003eRSI(14): 57.4\u003cbr\u003e14\u65e5ATR: $24.60\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe1 \u89c2\u671b\u84c4\u52bf(\u718a\u5e02\u7a7a\u5934\u4e25\u7981\u63a5\u5200)","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"META","text":["\u003cb\u003eMETA\u003c\u002fb\u003e ($660.72)"],"textposition":"top center","x":[0.0],"y":[57.418057729653434],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eCOHR (Coherent)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5149\u901a\u4fe1\u003cbr\u003e\u73b0\u4ef7: $230.21 (-3.66%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +0.00%\u003cbr\u003eRSI(14): 49.4\u003cbr\u003e14\u65e5ATR: $23.93\u003cbr\u003e\u4fe1\u53f7: \u26aa \u9707\u8361\u84c4\u52bf","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"COHR","text":["\u003cb\u003eCOHR\u003c\u002fb\u003e ($230.21)"],"textposition":"top center","x":[0.0],"y":[49.4480926831525],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eSKHYNIX (SK\u6d77\u529b\u58eb(\u5e01\u5b89))\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u5b58\u50a8\u82af\u7247\u003cbr\u003e\u73b0\u4ef7: $941.20 (+2.95%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +0.00%\u003cbr\u003eRSI(14): 52.0\u003cbr\u003e14\u65e5ATR: $74.65\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd35 \u591a\u5934\u63a8\u8fdb","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"SKHYNIX","text":["\u003cb\u003eSKHYNIX\u003c\u002fb\u003e ($941.20)"],"textposition":"top center","x":[0.0],"y":[52.040371623233064],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eANT (Anthropic (IPO))\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4e91\u4e0e\u8f6f\u4ef6\u003cbr\u003e\u73b0\u4ef7: $113.08 (-2.25%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +0.00%\u003cbr\u003eRSI(14): 50.0\u003cbr\u003e14\u65e5ATR: $3.39\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe1 \u89c2\u671b\u84c4\u52bf(\u718a\u5e02\u7a7a\u5934\u4e25\u7981\u63a5\u5200)","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10.85568]},"mode":"markers+text","name":"ANT","text":["\u003cb\u003eANT\u003c\u002fb\u003e ($113.08)"],"textposition":"top center","x":[0.0],"y":[50.0],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eFLY (Firefly Aerospace)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u592a\u7a7a\u5546\u4e1a\u003cbr\u003e\u73b0\u4ef7: $21.04 (-0.31%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +1.51%\u003cbr\u003eRSI(14): 51.2\u003cbr\u003e14\u65e5ATR: $1.90\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe3 \u9ad8\u4f4d\u8dcc\u7834EMA10(\u6025\u901f\u9501\u5229)","marker":{"color":"#d946ef","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10]},"mode":"markers+text","name":"FLY","text":["\u003cb\u003eFLY\u003c\u002fb\u003e ($21.04)"],"textposition":"top center","x":[1.508023428104485],"y":[51.20306990290444],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eAMZN (\u4e9a\u9a6c\u900a)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4e91\u4e0e\u7535\u5546\u003cbr\u003e\u73b0\u4ef7: $256.73 (+0.57%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +1.73%\u003cbr\u003eRSI(14): 49.8\u003cbr\u003e14\u65e5ATR: $9.02\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe1 \u89c2\u671b\u84c4\u52bf(\u718a\u5e02\u7a7a\u5934\u4e25\u7981\u63a5\u5200)","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[28.853875967118782]},"mode":"markers+text","name":"AMZN","text":["\u003cb\u003eAMZN\u003c\u002fb\u003e ($256.73)"],"textposition":"top center","x":[1.7337038051647116],"y":[49.76385161061067],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003ePEP (\u767e\u4e8b\u53ef\u4e50)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4ef7\u503c\u84dd\u7b79\u003cbr\u003e\u73b0\u4ef7: $137.07 (-0.42%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +1.98%\u003cbr\u003eRSI(14): 45.8\u003cbr\u003e14\u65e5ATR: $2.83\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd35 \u591a\u5934\u63a8\u8fdb","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10]},"mode":"markers+text","name":"PEP","text":["\u003cb\u003ePEP\u003c\u002fb\u003e ($137.07)"],"textposition":"top center","x":[1.976120930454145],"y":[45.78956382907983],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eAAPL (\u82f9\u679c)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u7ec8\u7aef\u786c\u4ef6\u003cbr\u003e\u73b0\u4ef7: $351.75 (+0.65%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +2.56%\u003cbr\u003eRSI(14): 53.3\u003cbr\u003e14\u65e5ATR: $7.31\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd35 \u591a\u5934\u63a8\u8fdb","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[23.38540308396962]},"mode":"markers+text","name":"AAPL","text":["\u003cb\u003eAAPL\u003c\u002fb\u003e ($351.75)"],"textposition":"top center","x":[2.5625732449160448],"y":[53.309998452869316],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003ePLTR (Palantir)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4f01\u4e1aAI\u003cbr\u003e\u73b0\u4ef7: $183.00 (+3.06%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +3.03%\u003cbr\u003eRSI(14): 57.3\u003cbr\u003e14\u65e5ATR: $8.79\u003cbr\u003e\u4fe1\u53f7: \ud83d\udfe1 \u89c2\u671b\u84c4\u52bf(\u718a\u5e02\u7a7a\u5934\u4e25\u7981\u63a5\u5200)","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[28.118970043373636]},"mode":"markers+text","name":"PLTR","text":["\u003cb\u003ePLTR\u003c\u002fb\u003e ($183.00)"],"textposition":"top center","x":[3.034738680888386],"y":[57.30690246450719],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eKO (\u53ef\u53e3\u53ef\u4e50)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4ef7\u503c\u84dd\u7b79\u003cbr\u003e\u73b0\u4ef7: $96.34 (+0.00%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +4.34%\u003cbr\u003eRSI(14): 55.4\u003cbr\u003e14\u65e5ATR: $1.60\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd35 \u591a\u5934\u63a8\u8fdb","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10]},"mode":"markers+text","name":"KO","text":["\u003cb\u003eKO\u003c\u002fb\u003e ($96.34)"],"textposition":"top center","x":[4.340747298724302],"y":[55.41817918077085],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eWMT (\u6c83\u5c14\u739b)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4f20\u7edf\u6d88\u8d39\u003cbr\u003e\u73b0\u4ef7: $126.20 (+0.39%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +6.69%\u003cbr\u003eRSI(14): 50.7\u003cbr\u003e14\u65e5ATR: $2.70\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd35 \u591a\u5934\u63a8\u8fdb","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[10]},"mode":"markers+text","name":"WMT","text":["\u003cb\u003eWMT\u003c\u002fb\u003e ($126.20)"],"textposition":"top center","x":[6.691181860861489],"y":[50.703946244013316],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eCRWD (CrowdStrike)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: AI\u5b89\u5168\u003cbr\u003e\u73b0\u4ef7: $259.25 (+5.61%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +7.64%\u003cbr\u003eRSI(14): 57.7\u003cbr\u003e14\u65e5ATR: $16.97\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd35 \u591a\u5934\u52a0\u901f(\u8bbeEMA20\u79fb\u52a8\u4fdd\u62a4)","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"CRWD","text":["\u003cb\u003eCRWD\u003c\u002fb\u003e ($259.25)"],"textposition":"top center","x":[7.641847203983397],"y":[57.670797797444926],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eV (Visa)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u91d1\u878d\u79d1\u6280\u003cbr\u003e\u73b0\u4ef7: $435.75 (+0.50%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +9.28%\u003cbr\u003eRSI(14): 63.5\u003cbr\u003e14\u65e5ATR: $8.19\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd35 \u591a\u5934\u52a0\u901f(\u8bbeEMA20\u79fb\u52a8\u4fdd\u62a4)","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[26.202747789153406]},"mode":"markers+text","name":"V","text":["\u003cb\u003eV\u003c\u002fb\u003e ($435.75)"],"textposition":"top center","x":[9.277221715104185],"y":[63.53186791946431],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eMCD (\u9ea6\u5f53\u52b3)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u4ef7\u503c\u84dd\u7b79\u003cbr\u003e\u73b0\u4ef7: $282.26 (-0.64%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +9.33%\u003cbr\u003eRSI(14): 62.4\u003cbr\u003e14\u65e5ATR: $5.55\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd35 \u591a\u5934\u52a0\u901f(\u8bbeEMA20\u79fb\u52a8\u4fdd\u62a4)","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[17.761330621063546]},"mode":"markers+text","name":"MCD","text":["\u003cb\u003eMCD\u003c\u002fb\u003e ($282.26)"],"textposition":"top center","x":[9.334861186650604],"y":[62.395350678420215],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eLLY (\u793c\u6765)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u751f\u7269\u533b\u836f\u003cbr\u003e\u73b0\u4ef7: $1437.28 (+0.61%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +10.34%\u003cbr\u003eRSI(14): 61.7\u003cbr\u003e14\u65e5ATR: $39.83\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd35 \u591a\u5934\u52a0\u901f(\u8bbeEMA20\u79fb\u52a8\u4fdd\u62a4)","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"LLY","text":["\u003cb\u003eLLY\u003c\u002fb\u003e ($1437.28)"],"textposition":"top center","x":[10.34364864855766],"y":[61.6809879556091],"type":"scatter"},{"hoverinfo":"text","hovertext":"\u003cb\u003eMRNA (Moderna)\u003c\u002fb\u003e\u003cbr\u003e\u8d5b\u9053: \u751f\u7269\u533b\u836f\u003cbr\u003e\u73b0\u4ef7: $251.44 (-2.69%)\u003cbr\u003e\u8ddd\u9ec4\u91d1\u5751: +19.18%\u003cbr\u003eRSI(14): 58.3\u003cbr\u003e14\u65e5ATR: $17.23\u003cbr\u003e\u4fe1\u53f7: \ud83d\udd35 \u75af\u725b\u4e3b\u5347(\u8bbeEMA10\u7d27\u5bc6\u4fdd\u62a4)","marker":{"color":"#29b6f6","line":{"color":"#ffffff","width":1.5},"opacity":0.85,"size":[34]},"mode":"markers+text","name":"MRNA","text":["\u003cb\u003eMRNA\u003c\u002fb\u003e ($251.44)"],"textposition":"top center","x":[19.17954549810386],"y":[58.26334041141247],"type":"scatter"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"#f2f5fa"},"error_y":{"color":"#f2f5fa"},"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"baxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2d"}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergeo"}],"scattergl":[{"marker":{"line":{"color":"#283442"}},"type":"scattergl"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolar"}],"scatter":[{"marker":{"line":{"color":"#283442"}},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"#506784"},"line":{"color":"rgb(17,17,17)"}},"header":{"fill":{"color":"#2a3f5f"},"line":{"color":"rgb(17,17,17)"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowcolor":"#f2f5fa","arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]],"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]},"colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#f2f5fa"},"geo":{"bgcolor":"rgb(17,17,17)","lakecolor":"rgb(17,17,17)","landcolor":"rgb(17,17,17)","showlakes":true,"showland":true,"subunitcolor":"#506784"},"hoverlabel":{"align":"left"},"hovermode":"closest","paper_bgcolor":"rgb(17,17,17)","plot_bgcolor":"rgb(17,17,17)","polar":{"angularaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","radialaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"scene":{"xaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"yaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"zaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"}},"shapedefaults":{"line":{"color":"#f2f5fa"}},"sliderdefaults":{"bgcolor":"#C8D4E3","bordercolor":"rgb(17,17,17)","borderwidth":1,"tickwidth":0},"ternary":{"aaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"baxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","caxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"title":{"x":0.05},"updatemenudefaults":{"bgcolor":"#506784","borderwidth":0},"xaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2},"yaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2}}},"shapes":[{"line":{"color":"#00e676","dash":"dash"},"type":"line","x0":0,"x1":0,"xref":"x","y0":0,"y1":1,"yref":"y domain"},{"line":{"color":"#d946ef","dash":"dot"},"type":"line","x0":0,"x1":1,"xref":"x domain","y0":70,"y1":70,"yref":"y"},{"line":{"color":"#4fc3f7","dash":"dot"},"type":"line","x0":0,"x1":1,"xref":"x domain","y0":35,"y1":35,"yref":"y"},{"line":{"color":"rgba(255,255,255,0.3)","dash":"dot"},"type":"line","x0":0,"x1":1,"xref":"x domain","y0":50,"y1":50,"yref":"y"}],"annotations":[{"showarrow":false,"text":"\u9ec4\u91d1\u5751\u4e34\u754c\u5e26 (X=0%)","x":0,"xanchor":"right","xref":"x","y":1,"yanchor":"top","yref":"y domain"},{"showarrow":false,"text":"\u8d85\u4e70\u6b62\u76c8\u8b66\u6212\u5e26 (RSI=70)","x":1,"xanchor":"right","xref":"x domain","y":70,"yanchor":"bottom","yref":"y"},{"showarrow":false,"text":"\u8d85\u5356\u5b89\u5168\u533a (RSI=35)","x":1,"xanchor":"right","xref":"x domain","y":35,"yanchor":"top","yref":"y"},{"showarrow":false,"text":"\u5f3a\u5f31\u5206\u6c34\u5cad (RSI=50)","x":0,"xanchor":"left","xref":"x domain","y":50,"yanchor":"top","yref":"y"}],"xaxis":{"title":{"text":"\u8ddd\u9ec4\u91d1\u5751\u8ddd\u79bb (%) [\u8d1f\u503c=\u8dcc\u7834\u5751\u5e95, 0=\u5751\u5185\u5c31\u4f4d, \u6b63\u503c=\u5751\u4e0a\u5f85\u56de\u8c03]"},"range":[-59.7,27.6]},"margin":{"l":50,"r":40,"t":60,"b":50},"plot_bgcolor":"#131722","paper_bgcolor":"#131722","title":{"text":"\u003cb\u003e67 \u53ea\u6709\u6548\u6838\u5fc3\u4e2a\u80a1\u4f5c\u6218\u96f7\u8fbe\u77e9\u9635 (X: \u8ddd\u9ec4\u91d1\u5751\u767e\u5206\u6bd4 vs Y: RSI \u5f3a\u5f31 | \u6c14\u6ce1\u5927\u5c0f: ATR \u6ce2\u52a8\u5ea6)\u003c\u002fb\u003e"},"yaxis":{"title":{"text":"14\u65e5 RSI \u76f8\u5bf9\u5f3a\u5f31"}},"height":520,"showlegend":false},                        {"responsive": true}                    )                };            </script>        </div>
         
     </div>
 
@@ -488,13 +488,13 @@
             <td class="tk-cell" style="font-weight: bold;">AAOI</td>
             <td>AOI</td>
             <td><span class="category-tag">光通信</span></td>
-            <td><b>$34.74</b> <span style="font-size: 11px; color: #ff5252;">(-2.00%)</span></td>
-            <td>$67.72</td>
-            <td style="color: #ff5252; font-weight: bold;">-48.70%</td>
-            <td>$5.55</td>
-            <td>33.0</td>
+            <td><b>$34.26</b> <span style="font-size: 11px; color: #ff5252;">(-3.37%)</span></td>
+            <td>$67.71</td>
+            <td style="color: #ff5252; font-weight: bold;">-49.41%</td>
+            <td>$5.58</td>
+            <td>32.7</td>
             <td style="font-size: 12px; color: var(--color-accent);">$70.25 ~ $81.87</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -50.55%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -51.24%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -503,13 +503,13 @@
             <td class="tk-cell" style="font-weight: bold;">MSTR</td>
             <td>微策略</td>
             <td><span class="category-tag">数字资产</span></td>
-            <td><b>$63.46</b> <span style="font-size: 11px; color: #ff5252;">(-2.47%)</span></td>
-            <td>$122.55</td>
-            <td style="color: #ff5252; font-weight: bold;">-48.22%</td>
-            <td>$7.80</td>
-            <td>25.1</td>
+            <td><b>$62.82</b> <span style="font-size: 11px; color: #ff5252;">(-3.46%)</span></td>
+            <td>$122.54</td>
+            <td style="color: #ff5252; font-weight: bold;">-48.73%</td>
+            <td>$7.82</td>
+            <td>24.9</td>
             <td style="font-size: 12px; color: var(--color-accent);">$103.91 ~ $116.76</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -38.93%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -39.54%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -518,13 +518,13 @@
             <td class="tk-cell" style="font-weight: bold;">CRDO</td>
             <td>Credo</td>
             <td><span class="category-tag">高速互联</span></td>
-            <td><b>$91.18</b> <span style="font-size: 11px; color: #ff5252;">(-4.01%)</span></td>
-            <td>$151.88</td>
-            <td style="color: #ff5252; font-weight: bold;">-39.97%</td>
-            <td>$12.92</td>
-            <td>34.2</td>
-            <td style="font-size: 12px; color: var(--color-accent);">$143.97 ~ $160.70</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -36.67%</td>
+            <td><b>$89.66</b> <span style="font-size: 11px; color: #ff5252;">(-5.62%)</span></td>
+            <td>$151.85</td>
+            <td style="color: #ff5252; font-weight: bold;">-40.96%</td>
+            <td>$12.93</td>
+            <td>33.7</td>
+            <td style="font-size: 12px; color: var(--color-accent);">$143.87 ~ $160.62</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -37.69%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -533,13 +533,13 @@
             <td class="tk-cell" style="font-weight: bold;">NBIS</td>
             <td>Nebius</td>
             <td><span class="category-tag">算力租赁</span></td>
-            <td><b>$92.10</b> <span style="font-size: 11px; color: #ff5252;">(-1.72%)</span></td>
-            <td>$152.99</td>
-            <td style="color: #ff5252; font-weight: bold;">-39.80%</td>
+            <td><b>$90.96</b> <span style="font-size: 11px; color: #ff5252;">(-2.93%)</span></td>
+            <td>$152.97</td>
+            <td style="color: #ff5252; font-weight: bold;">-40.54%</td>
             <td>$13.73</td>
-            <td>39.3</td>
+            <td>38.9</td>
             <td style="font-size: 12px; color: var(--color-accent);">$144.17 ~ $165.35</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -36.12%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -36.91%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -548,13 +548,13 @@
             <td class="tk-cell" style="font-weight: bold;">AXTI</td>
             <td>AXTI</td>
             <td><span class="category-tag">光通信</span></td>
-            <td><b>$33.79</b> <span style="font-size: 11px; color: #00e676;">(+0.21%)</span></td>
+            <td><b>$33.38</b> <span style="font-size: 11px; color: #ff5252;">(-0.99%)</span></td>
             <td>$51.92</td>
-            <td style="color: #ff5252; font-weight: bold;">-34.93%</td>
+            <td style="color: #ff5252; font-weight: bold;">-35.70%</td>
             <td>$5.33</td>
-            <td>41.2</td>
+            <td>40.8</td>
             <td style="font-size: 12px; color: var(--color-accent);">$50.82 ~ $57.99</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -33.51%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -34.30%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -563,13 +563,13 @@
             <td class="tk-cell" style="font-weight: bold;">SNDK</td>
             <td>闪迪</td>
             <td><span class="category-tag">闪存存储</span></td>
-            <td><b>$89.00</b> <span style="font-size: 11px; color: #ff5252;">(-2.02%)</span></td>
-            <td>$141.01</td>
-            <td style="color: #ff5252; font-weight: bold;">-36.89%</td>
+            <td><b>$88.49</b> <span style="font-size: 11px; color: #ff5252;">(-2.58%)</span></td>
+            <td>$141.00</td>
+            <td style="color: #ff5252; font-weight: bold;">-37.24%</td>
             <td>$11.55</td>
-            <td>39.7</td>
+            <td>39.5</td>
             <td style="font-size: 12px; color: var(--color-accent);">$132.60 ~ $152.85</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -32.88%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -33.26%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -578,28 +578,13 @@
             <td class="tk-cell" style="font-weight: bold;">ASTS</td>
             <td>AST SpaceMobile</td>
             <td><span class="category-tag">太空商业</span></td>
-            <td><b>$26.30</b> <span style="font-size: 11px; color: #ff5252;">(-2.21%)</span></td>
+            <td><b>$26.06</b> <span style="font-size: 11px; color: #ff5252;">(-3.09%)</span></td>
             <td>$38.76</td>
-            <td style="color: #ff5252; font-weight: bold;">-32.17%</td>
+            <td style="color: #ff5252; font-weight: bold;">-32.76%</td>
             <td>$3.06</td>
-            <td>38.4</td>
+            <td>38.1</td>
             <td style="font-size: 12px; color: var(--color-accent);">$38.91 ~ $43.99</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -32.43%</td>
-            <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
-            <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
-        </tr>
-        
-        <tr>
-            <td class="tk-cell" style="font-weight: bold;">OKLO</td>
-            <td>Oklo</td>
-            <td><span class="category-tag">核能电力</span></td>
-            <td><b>$18.14</b> <span style="font-size: 11px; color: #ff5252;">(-2.08%)</span></td>
-            <td>$26.38</td>
-            <td style="color: #ff5252; font-weight: bold;">-31.24%</td>
-            <td>$1.91</td>
-            <td>34.3</td>
-            <td style="font-size: 12px; color: var(--color-accent);">$26.45 ~ $29.29</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -31.44%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -33.03%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -608,13 +593,28 @@
             <td class="tk-cell" style="font-weight: bold;">INTC</td>
             <td>Intel</td>
             <td><span class="category-tag">芯片算力</span></td>
-            <td><b>$54.77</b> <span style="font-size: 11px; color: #ff5252;">(-1.56%)</span></td>
-            <td>$78.09</td>
-            <td style="color: #ff5252; font-weight: bold;">-29.86%</td>
+            <td><b>$54.48</b> <span style="font-size: 11px; color: #ff5252;">(-2.08%)</span></td>
+            <td>$78.08</td>
+            <td style="color: #ff5252; font-weight: bold;">-30.22%</td>
             <td>$4.66</td>
-            <td>39.2</td>
+            <td>39.0</td>
             <td style="font-size: 12px; color: var(--color-accent);">$79.06 ~ $88.30</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -30.73%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -31.09%</td>
+            <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
+            <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
+        </tr>
+        
+        <tr>
+            <td class="tk-cell" style="font-weight: bold;">OKLO</td>
+            <td>Oklo</td>
+            <td><span class="category-tag">核能电力</span></td>
+            <td><b>$18.23</b> <span style="font-size: 11px; color: #ff5252;">(-1.57%)</span></td>
+            <td>$26.38</td>
+            <td style="color: #ff5252; font-weight: bold;">-30.89%</td>
+            <td>$1.91</td>
+            <td>34.5</td>
+            <td style="font-size: 12px; color: var(--color-accent);">$26.45 ~ $29.29</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -31.08%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -623,13 +623,13 @@
             <td class="tk-cell" style="font-weight: bold;">COIN</td>
             <td>Coinbase</td>
             <td><span class="category-tag">数字资产</span></td>
-            <td><b>$96.98</b> <span style="font-size: 11px; color: #ff5252;">(-1.59%)</span></td>
+            <td><b>$96.59</b> <span style="font-size: 11px; color: #ff5252;">(-1.99%)</span></td>
             <td>$144.69</td>
-            <td style="color: #ff5252; font-weight: bold;">-32.98%</td>
-            <td>$8.06</td>
-            <td>33.8</td>
+            <td style="color: #ff5252; font-weight: bold;">-33.24%</td>
+            <td>$8.09</td>
+            <td>33.6</td>
             <td style="font-size: 12px; color: var(--color-accent);">$135.40 ~ $149.33</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -28.38%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -28.66%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -653,13 +653,13 @@
             <td class="tk-cell" style="font-weight: bold;">FPS</td>
             <td>Forgent Power</td>
             <td><span class="category-tag">能源电力</span></td>
-            <td><b>$20.20</b> <span style="font-size: 11px; color: #ff5252;">(-0.66%)</span></td>
+            <td><b>$19.93</b> <span style="font-size: 11px; color: #ff5252;">(-1.97%)</span></td>
             <td>$27.18</td>
-            <td style="color: #ff5252; font-weight: bold;">-25.70%</td>
-            <td>$2.19</td>
-            <td>43.3</td>
+            <td style="color: #ff5252; font-weight: bold;">-26.66%</td>
+            <td>$2.20</td>
+            <td>42.7</td>
             <td style="font-size: 12px; color: var(--color-accent);">$26.33 ~ $29.24</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -23.29%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -24.30%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -668,13 +668,13 @@
             <td class="tk-cell" style="font-weight: bold;">NOW</td>
             <td>ServiceNow</td>
             <td><span class="category-tag">云与软件</span></td>
-            <td><b>$86.23</b> <span style="font-size: 11px; color: #00e676;">(+3.29%)</span></td>
+            <td><b>$86.30</b> <span style="font-size: 11px; color: #00e676;">(+3.36%)</span></td>
             <td>$117.15</td>
-            <td style="color: #ff5252; font-weight: bold;">-26.39%</td>
+            <td style="color: #ff5252; font-weight: bold;">-26.34%</td>
             <td>$4.90</td>
-            <td>30.6</td>
+            <td>30.7</td>
             <td style="font-size: 12px; color: var(--color-accent);">$112.27 ~ $121.29</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -23.19%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -23.14%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -683,13 +683,13 @@
             <td class="tk-cell" style="font-weight: bold;">NVDA</td>
             <td>NVIDIA</td>
             <td><span class="category-tag">芯片算力</span></td>
-            <td><b>$131.03</b> <span style="font-size: 11px; color: #00e676;">(+0.13%)</span></td>
+            <td><b>$130.88</b> <span style="font-size: 11px; color: #00e676;">(+0.01%)</span></td>
             <td>$190.59</td>
-            <td style="color: #ff5252; font-weight: bold;">-31.25%</td>
+            <td style="color: #ff5252; font-weight: bold;">-31.32%</td>
             <td>$10.95</td>
-            <td>32.0</td>
+            <td>31.9</td>
             <td style="font-size: 12px; color: var(--color-accent);">$169.64 ~ $183.64</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -22.76%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -22.84%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -698,13 +698,13 @@
             <td class="tk-cell" style="font-weight: bold;">CRWV</td>
             <td>CoreWeave</td>
             <td><span class="category-tag">算力租赁</span></td>
-            <td><b>$45.88</b> <span style="font-size: 11px; color: #00e676;">(+1.45%)</span></td>
+            <td><b>$45.60</b> <span style="font-size: 11px; color: #00e676;">(+0.83%)</span></td>
             <td>$59.83</td>
-            <td style="color: #ff5252; font-weight: bold;">-23.31%</td>
+            <td style="color: #ff5252; font-weight: bold;">-23.77%</td>
             <td>$5.69</td>
-            <td>43.8</td>
+            <td>43.4</td>
             <td style="font-size: 12px; color: var(--color-accent);">$58.72 ~ $65.31</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -21.86%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -22.33%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -713,13 +713,13 @@
             <td class="tk-cell" style="font-weight: bold;">MRVL</td>
             <td>Marvell</td>
             <td><span class="category-tag">通信芯片</span></td>
-            <td><b>$147.22</b> <span style="font-size: 11px; color: #00e676;">(+0.35%)</span></td>
-            <td>$198.24</td>
-            <td style="color: #ff5252; font-weight: bold;">-25.73%</td>
+            <td><b>$146.26</b> <span style="font-size: 11px; color: #ff5252;">(-0.31%)</span></td>
+            <td>$198.22</td>
+            <td style="color: #ff5252; font-weight: bold;">-26.21%</td>
             <td>$13.77</td>
-            <td>43.2</td>
+            <td>42.8</td>
             <td style="font-size: 12px; color: var(--color-accent);">$187.86 ~ $209.50</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -21.63%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -22.14%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -728,13 +728,13 @@
             <td class="tk-cell" style="font-weight: bold;">LITE</td>
             <td>Lumentum</td>
             <td><span class="category-tag">光通信</span></td>
-            <td><b>$554.12</b> <span style="font-size: 11px; color: #00e676;">(+0.33%)</span></td>
-            <td>$745.88</td>
-            <td style="color: #ff5252; font-weight: bold;">-25.71%</td>
-            <td>$57.36</td>
-            <td>43.9</td>
+            <td><b>$547.33</b> <span style="font-size: 11px; color: #ff5252;">(-0.90%)</span></td>
+            <td>$745.74</td>
+            <td style="color: #ff5252; font-weight: bold;">-26.61%</td>
+            <td>$57.55</td>
+            <td>43.2</td>
             <td style="font-size: 12px; color: var(--color-accent);">$702.52 ~ $786.62</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -21.12%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -22.09%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -743,13 +743,13 @@
             <td class="tk-cell" style="font-weight: bold;">STX</td>
             <td>希捷科技</td>
             <td><span class="category-tag">数据存储</span></td>
-            <td><b>$508.56</b> <span style="font-size: 11px; color: #ff5252;">(-0.21%)</span></td>
-            <td>$631.41</td>
-            <td style="color: #ff5252; font-weight: bold;">-19.46%</td>
+            <td><b>$505.11</b> <span style="font-size: 11px; color: #ff5252;">(-0.89%)</span></td>
+            <td>$631.34</td>
+            <td style="color: #ff5252; font-weight: bold;">-19.99%</td>
             <td>$47.02</td>
-            <td>43.1</td>
+            <td>42.7</td>
             <td style="font-size: 12px; color: var(--color-accent);">$628.51 ~ $689.20</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -19.08%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -19.63%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -758,13 +758,13 @@
             <td class="tk-cell" style="font-weight: bold;">BTC-USD</td>
             <td>比特币现货</td>
             <td><span class="category-tag">数字资产</span></td>
-            <td><b>$46934.10</b> <span style="font-size: 11px; color: #ff5252;">(-0.99%)</span></td>
-            <td>$67737.08</td>
-            <td style="color: #ff5252; font-weight: bold;">-30.71%</td>
+            <td><b>$46687.21</b> <span style="font-size: 11px; color: #ff5252;">(-1.51%)</span></td>
+            <td>$67732.14</td>
+            <td style="color: #ff5252; font-weight: bold;">-31.07%</td>
             <td>$3635.02</td>
-            <td>25.2</td>
+            <td>25.0</td>
             <td style="font-size: 12px; color: var(--color-accent);">$57662.81 ~ $62851.99</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -18.61%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -19.03%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -773,13 +773,13 @@
             <td class="tk-cell" style="font-weight: bold;">AMAT</td>
             <td>应用材料</td>
             <td><span class="category-tag">制造设备</span></td>
-            <td><b>$318.44</b> <span style="font-size: 11px; color: #00e676;">(+2.04%)</span></td>
-            <td>$397.74</td>
-            <td style="color: #ff5252; font-weight: bold;">-19.94%</td>
+            <td><b>$317.46</b> <span style="font-size: 11px; color: #00e676;">(+1.73%)</span></td>
+            <td>$397.72</td>
+            <td style="color: #ff5252; font-weight: bold;">-20.18%</td>
             <td>$23.45</td>
-            <td>41.9</td>
+            <td>41.6</td>
             <td style="font-size: 12px; color: var(--color-accent);">$387.63 ~ $417.95</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -17.85%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -18.10%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -788,13 +788,13 @@
             <td class="tk-cell" style="font-weight: bold;">ORCL</td>
             <td>甲骨文</td>
             <td><span class="category-tag">云与软件</span></td>
-            <td><b>$95.91</b> <span style="font-size: 11px; color: #00e676;">(+1.17%)</span></td>
+            <td><b>$95.56</b> <span style="font-size: 11px; color: #00e676;">(+0.80%)</span></td>
             <td>$123.63</td>
-            <td style="color: #ff5252; font-weight: bold;">-22.43%</td>
+            <td style="color: #ff5252; font-weight: bold;">-22.70%</td>
             <td>$7.14</td>
-            <td>34.9</td>
+            <td>34.6</td>
             <td style="font-size: 12px; color: var(--color-accent);">$115.48 ~ $122.65</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -16.95%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -17.25%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -803,13 +803,13 @@
             <td class="tk-cell" style="font-weight: bold;">CAT</td>
             <td>卡特彼勒</td>
             <td><span class="category-tag">传统工业</span></td>
-            <td><b>$555.25</b> <span style="font-size: 11px; color: #ff5252;">(-1.50%)</span></td>
-            <td>$661.55</td>
-            <td style="color: #ff5252; font-weight: bold;">-16.07%</td>
-            <td>$25.06</td>
-            <td>39.7</td>
+            <td><b>$554.33</b> <span style="font-size: 11px; color: #ff5252;">(-1.66%)</span></td>
+            <td>$661.53</td>
+            <td style="color: #ff5252; font-weight: bold;">-16.21%</td>
+            <td>$25.12</td>
+            <td>39.5</td>
             <td style="font-size: 12px; color: var(--color-accent);">$648.21 ~ $691.49</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -14.34%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -14.48%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -818,13 +818,13 @@
             <td class="tk-cell" style="font-weight: bold;">FN</td>
             <td>Fabrinet</td>
             <td><span class="category-tag">光通信</span></td>
-            <td><b>$309.17</b> <span style="font-size: 11px; color: #ff5252;">(-1.13%)</span></td>
-            <td>$362.65</td>
-            <td style="color: #ff5252; font-weight: bold;">-14.75%</td>
+            <td><b>$308.27</b> <span style="font-size: 11px; color: #ff5252;">(-1.42%)</span></td>
+            <td>$362.63</td>
+            <td style="color: #ff5252; font-weight: bold;">-14.99%</td>
             <td>$29.38</td>
-            <td>45.0</td>
+            <td>44.9</td>
             <td style="font-size: 12px; color: var(--color-accent);">$360.04 ~ $389.62</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -14.13%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -14.38%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -833,13 +833,13 @@
             <td class="tk-cell" style="font-weight: bold;">DELL</td>
             <td>戴尔科技</td>
             <td><span class="category-tag">服务器ODM</span></td>
-            <td><b>$337.30</b> <span style="font-size: 11px; color: #00e676;">(+0.95%)</span></td>
-            <td>$422.31</td>
-            <td style="color: #ff5252; font-weight: bold;">-20.13%</td>
+            <td><b>$335.53</b> <span style="font-size: 11px; color: #00e676;">(+0.42%)</span></td>
+            <td>$422.27</td>
+            <td style="color: #ff5252; font-weight: bold;">-20.54%</td>
             <td>$31.65</td>
-            <td>45.3</td>
+            <td>45.0</td>
             <td style="font-size: 12px; color: var(--color-accent);">$390.94 ~ $429.84</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -13.72%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -14.17%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -848,43 +848,13 @@
             <td class="tk-cell" style="font-weight: bold;">GLW</td>
             <td>康宁</td>
             <td><span class="category-tag">光通信</span></td>
-            <td><b>$106.13</b> <span style="font-size: 11px; color: #ff5252;">(-0.91%)</span></td>
-            <td>$126.13</td>
-            <td style="color: #ff5252; font-weight: bold;">-15.86%</td>
-            <td>$7.86</td>
-            <td>43.8</td>
+            <td><b>$105.53</b> <span style="font-size: 11px; color: #ff5252;">(-1.47%)</span></td>
+            <td>$126.12</td>
+            <td style="color: #ff5252; font-weight: bold;">-16.33%</td>
+            <td>$7.89</td>
+            <td>43.4</td>
             <td style="font-size: 12px; color: var(--color-accent);">$122.37 ~ $131.51</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -13.27%</td>
-            <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
-            <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
-        </tr>
-        
-        <tr>
-            <td class="tk-cell" style="font-weight: bold;">AMD</td>
-            <td>AMD</td>
-            <td><span class="category-tag">芯片算力</span></td>
-            <td><b>$419.64</b> <span style="font-size: 11px; color: #ff5252;">(-2.11%)</span></td>
-            <td>$523.09</td>
-            <td style="color: #ff5252; font-weight: bold;">-19.78%</td>
-            <td>$38.81</td>
-            <td>41.8</td>
-            <td style="font-size: 12px; color: var(--color-accent);">$480.46 ~ $514.46</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -12.66%</td>
-            <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
-            <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
-        </tr>
-        
-        <tr>
-            <td class="tk-cell" style="font-weight: bold;">VRT</td>
-            <td>Vertiv</td>
-            <td><span class="category-tag">液冷散热</span></td>
-            <td><b>$172.73</b> <span style="font-size: 11px; color: #ff5252;">(-1.17%)</span></td>
-            <td>$209.97</td>
-            <td style="color: #ff5252; font-weight: bold;">-17.73%</td>
-            <td>$15.40</td>
-            <td>40.8</td>
-            <td style="font-size: 12px; color: var(--color-accent);">$197.44 ~ $209.00</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -12.52%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -13.76%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -893,13 +863,43 @@
             <td class="tk-cell" style="font-weight: bold;">LUNR</td>
             <td>Intuitive Machines</td>
             <td><span class="category-tag">太空商业</span></td>
-            <td><b>$9.77</b> <span style="font-size: 11px; color: #ff5252;">(-1.06%)</span></td>
+            <td><b>$9.69</b> <span style="font-size: 11px; color: #ff5252;">(-1.87%)</span></td>
             <td>$11.43</td>
-            <td style="color: #ff5252; font-weight: bold;">-14.56%</td>
+            <td style="color: #ff5252; font-weight: bold;">-15.25%</td>
             <td>$1.00</td>
-            <td>43.5</td>
+            <td>43.1</td>
             <td style="font-size: 12px; color: var(--color-accent);">$11.16 ~ $12.13</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -12.49%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -13.20%</td>
+            <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
+            <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
+        </tr>
+        
+        <tr>
+            <td class="tk-cell" style="font-weight: bold;">AMD</td>
+            <td>AMD</td>
+            <td><span class="category-tag">芯片算力</span></td>
+            <td><b>$417.19</b> <span style="font-size: 11px; color: #ff5252;">(-2.68%)</span></td>
+            <td>$523.04</td>
+            <td style="color: #ff5252; font-weight: bold;">-20.24%</td>
+            <td>$38.81</td>
+            <td>41.5</td>
+            <td style="font-size: 12px; color: var(--color-accent);">$480.46 ~ $514.46</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -13.17%</td>
+            <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
+            <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
+        </tr>
+        
+        <tr>
+            <td class="tk-cell" style="font-weight: bold;">VRT</td>
+            <td>Vertiv</td>
+            <td><span class="category-tag">液冷散热</span></td>
+            <td><b>$171.59</b> <span style="font-size: 11px; color: #ff5252;">(-1.82%)</span></td>
+            <td>$209.94</td>
+            <td style="color: #ff5252; font-weight: bold;">-18.27%</td>
+            <td>$15.42</td>
+            <td>40.5</td>
+            <td style="font-size: 12px; color: var(--color-accent);">$197.44 ~ $209.00</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -13.09%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -908,13 +908,13 @@
             <td class="tk-cell" style="font-weight: bold;">MU</td>
             <td>美光科技</td>
             <td><span class="category-tag">存储芯片</span></td>
-            <td><b>$673.10</b> <span style="font-size: 11px; color: #ff5252;">(-0.74%)</span></td>
-            <td>$839.56</td>
-            <td style="color: #ff5252; font-weight: bold;">-19.83%</td>
+            <td><b>$670.96</b> <span style="font-size: 11px; color: #ff5252;">(-1.06%)</span></td>
+            <td>$839.51</td>
+            <td style="color: #ff5252; font-weight: bold;">-20.08%</td>
             <td>$60.86</td>
-            <td>43.5</td>
+            <td>43.3</td>
             <td style="font-size: 12px; color: var(--color-accent);">$762.21 ~ $828.34</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -11.69%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -11.97%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -923,13 +923,13 @@
             <td class="tk-cell" style="font-weight: bold;">HPE</td>
             <td>慧与科技</td>
             <td><span class="category-tag">服务器ODM</span></td>
-            <td><b>$45.31</b> <span style="font-size: 11px; color: #00e676;">(+3.06%)</span></td>
+            <td><b>$45.22</b> <span style="font-size: 11px; color: #00e676;">(+2.84%)</span></td>
             <td>$54.24</td>
-            <td style="color: #ff5252; font-weight: bold;">-16.45%</td>
+            <td style="color: #ff5252; font-weight: bold;">-16.62%</td>
             <td>$3.40</td>
-            <td>45.6</td>
+            <td>45.5</td>
             <td style="font-size: 12px; color: var(--color-accent);">$50.99 ~ $55.30</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -11.13%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -11.32%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -938,13 +938,13 @@
             <td class="tk-cell" style="font-weight: bold;">TSM</td>
             <td>台积电</td>
             <td><span class="category-tag">晶圆代工</span></td>
-            <td><b>$341.63</b> <span style="font-size: 11px; color: #00e676;">(+0.24%)</span></td>
+            <td><b>$341.61</b> <span style="font-size: 11px; color: #00e676;">(+0.24%)</span></td>
             <td>$404.69</td>
-            <td style="color: #ff5252; font-weight: bold;">-15.58%</td>
+            <td style="color: #ff5252; font-weight: bold;">-15.59%</td>
             <td>$19.09</td>
-            <td>40.5</td>
+            <td>40.4</td>
             <td style="font-size: 12px; color: var(--color-accent);">$383.03 ~ $402.98</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -10.81%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -10.82%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -953,13 +953,13 @@
             <td class="tk-cell" style="font-weight: bold;">WDC</td>
             <td>西部数据</td>
             <td><span class="category-tag">数据存储</span></td>
-            <td><b>$299.10</b> <span style="font-size: 11px; color: #00e676;">(+0.09%)</span></td>
-            <td>$342.91</td>
-            <td style="color: #ff5252; font-weight: bold;">-12.78%</td>
-            <td>$24.70</td>
-            <td>45.9</td>
+            <td><b>$297.21</b> <span style="font-size: 11px; color: #ff5252;">(-0.54%)</span></td>
+            <td>$342.88</td>
+            <td style="color: #ff5252; font-weight: bold;">-13.32%</td>
+            <td>$24.71</td>
+            <td>45.5</td>
             <td style="font-size: 12px; color: var(--color-accent);">$332.79 ~ $360.02</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -10.13%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -10.69%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -968,28 +968,13 @@
             <td class="tk-cell" style="font-weight: bold;">ASML</td>
             <td>阿斯麦</td>
             <td><span class="category-tag">制造设备</span></td>
-            <td><b>$1337.38</b> <span style="font-size: 11px; color: #00e676;">(+0.29%)</span></td>
-            <td>$1546.86</td>
-            <td style="color: #ff5252; font-weight: bold;">-13.54%</td>
+            <td><b>$1335.85</b> <span style="font-size: 11px; color: #00e676;">(+0.17%)</span></td>
+            <td>$1546.83</td>
+            <td style="color: #ff5252; font-weight: bold;">-13.64%</td>
             <td>$60.17</td>
-            <td>42.3</td>
+            <td>42.1</td>
             <td style="font-size: 12px; color: var(--color-accent);">$1478.03 ~ $1553.07</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -9.52%</td>
-            <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
-            <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
-        </tr>
-        
-        <tr>
-            <td class="tk-cell" style="font-weight: bold;">CEG</td>
-            <td>星座能源</td>
-            <td><span class="category-tag">核能电力</span></td>
-            <td><b>$240.07</b> <span style="font-size: 11px; color: #ff5252;">(-1.30%)</span></td>
-            <td>$262.79</td>
-            <td style="color: #ff5252; font-weight: bold;">-8.65%</td>
-            <td>$12.02</td>
-            <td>42.6</td>
-            <td style="font-size: 12px; color: var(--color-accent);">$260.63 ~ $269.93</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -7.89%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -9.62%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -998,13 +983,28 @@
             <td class="tk-cell" style="font-weight: bold;">QCOM</td>
             <td>高通</td>
             <td><span class="category-tag">通信芯片</span></td>
-            <td><b>$156.81</b> <span style="font-size: 11px; color: #00e676;">(+0.57%)</span></td>
-            <td>$171.18</td>
-            <td style="color: #ff5252; font-weight: bold;">-8.39%</td>
+            <td><b>$156.32</b> <span style="font-size: 11px; color: #00e676;">(+0.25%)</span></td>
+            <td>$171.17</td>
+            <td style="color: #ff5252; font-weight: bold;">-8.67%</td>
             <td>$8.33</td>
-            <td>42.5</td>
+            <td>42.1</td>
             <td style="font-size: 12px; color: var(--color-accent);">$169.31 ~ $176.07</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -7.38%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -7.67%</td>
+            <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
+            <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
+        </tr>
+        
+        <tr>
+            <td class="tk-cell" style="font-weight: bold;">CEG</td>
+            <td>星座能源</td>
+            <td><span class="category-tag">核能电力</span></td>
+            <td><b>$241.03</b> <span style="font-size: 11px; color: #ff5252;">(-0.91%)</span></td>
+            <td>$262.81</td>
+            <td style="color: #ff5252; font-weight: bold;">-8.29%</td>
+            <td>$11.98</td>
+            <td>43.0</td>
+            <td style="font-size: 12px; color: var(--color-accent);">$260.63 ~ $269.93</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -7.52%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -1013,73 +1013,43 @@
             <td class="tk-cell" style="font-weight: bold;">SKHY</td>
             <td>SK Hynix</td>
             <td><span class="category-tag">存储芯片</span></td>
-            <td><b>$128.44</b> <span style="font-size: 11px; color: #00e676;">(+3.02%)</span></td>
-            <td>$144.14</td>
-            <td style="color: #ff5252; font-weight: bold;">-10.90%</td>
+            <td><b>$127.87</b> <span style="font-size: 11px; color: #00e676;">(+2.57%)</span></td>
+            <td>$144.13</td>
+            <td style="color: #ff5252; font-weight: bold;">-11.28%</td>
             <td>$10.07</td>
-            <td>48.2</td>
+            <td>47.9</td>
             <td style="font-size: 12px; color: var(--color-accent);">$138.04 ~ $149.19</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -6.96%</td>
-            <td style="color: #90a4ae; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">观望等待</div></td>
-            <td><span class='badge' style='background:#e65100; color:#fff;'>🟠 深度回踩(观察企稳)</span></td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -7.36%</td>
+            <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
+            <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
         
         <tr>
             <td class="tk-cell" style="font-weight: bold;">BE</td>
             <td>Bloom Energy</td>
             <td><span class="category-tag">能源电力</span></td>
-            <td><b>$187.24</b> <span style="font-size: 11px; color: #ff5252;">(-4.11%)</span></td>
-            <td>$216.73</td>
-            <td style="color: #ff5252; font-weight: bold;">-13.61%</td>
-            <td>$20.77</td>
-            <td>47.1</td>
+            <td><b>$185.98</b> <span style="font-size: 11px; color: #ff5252;">(-4.76%)</span></td>
+            <td>$216.71</td>
+            <td style="color: #ff5252; font-weight: bold;">-14.18%</td>
+            <td>$20.81</td>
+            <td>46.8</td>
             <td style="font-size: 12px; color: var(--color-accent);">$200.09 ~ $219.62</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -6.42%</td>
-            <td style="color: #90a4ae; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">观望等待</div></td>
-            <td><span class='badge' style='background:#e65100; color:#fff;'>🟠 深度回踩(观察企稳)</span></td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -7.05%</td>
+            <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
+            <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
         
         <tr>
             <td class="tk-cell" style="font-weight: bold;">SAMSUNG</td>
             <td>三星电子(币安)</td>
             <td><span class="category-tag">存储芯片</span></td>
-            <td><b>$139.30</b> <span style="font-size: 11px; color: #00e676;">(+0.25%)</span></td>
-            <td>$149.62</td>
-            <td style="color: #ff5252; font-weight: bold;">-6.90%</td>
+            <td><b>$138.84</b> <span style="font-size: 11px; color: #00e676;">(+0.27%)</span></td>
+            <td>$149.61</td>
+            <td style="color: #ff5252; font-weight: bold;">-7.20%</td>
             <td>$9.63</td>
-            <td>46.6</td>
+            <td>46.3</td>
             <td style="font-size: 12px; color: var(--color-accent);">$148.40 ~ $157.49</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -6.13%</td>
-            <td style="color: #90a4ae; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">观望等待</div></td>
-            <td><span class='badge' style='background:#e65100; color:#fff;'>🟠 深度回踩(观察企稳)</span></td>
-        </tr>
-        
-        <tr>
-            <td class="tk-cell" style="font-weight: bold;">JPM</td>
-            <td>摩根大通</td>
-            <td><span class="category-tag">传统金融</span></td>
-            <td><b>$312.33</b> <span style="font-size: 11px; color: #ff5252;">(-0.78%)</span></td>
-            <td>$331.44</td>
-            <td style="color: #ff5252; font-weight: bold;">-5.76%</td>
-            <td>$6.86</td>
-            <td>35.6</td>
-            <td style="font-size: 12px; color: var(--color-accent);">$328.52 ~ $334.49</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -4.93%</td>
-            <td style="color: #90a4ae; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">观望等待</div></td>
-            <td><span class='badge' style='background:#e65100; color:#fff;'>🟠 深度回踩(观察企稳)</span></td>
-        </tr>
-        
-        <tr>
-            <td class="tk-cell" style="font-weight: bold;">GOOGL</td>
-            <td>Alphabet</td>
-            <td><span class="category-tag">生态平台</span></td>
-            <td><b>$286.98</b> <span style="font-size: 11px; color: #ff5252;">(-0.27%)</span></td>
-            <td>$308.89</td>
-            <td style="color: #ff5252; font-weight: bold;">-7.09%</td>
-            <td>$10.31</td>
-            <td>46.7</td>
-            <td style="font-size: 12px; color: var(--color-accent);">$301.25 ~ $313.21</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -4.74%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -6.44%</td>
             <td style="color: #90a4ae; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">观望等待</div></td>
             <td><span class='badge' style='background:#e65100; color:#fff;'>🟠 深度回踩(观察企稳)</span></td>
         </tr>
@@ -1088,13 +1058,43 @@
             <td class="tk-cell" style="font-weight: bold;">SPCX</td>
             <td>SpaceX</td>
             <td><span class="category-tag">太空商业</span></td>
-            <td><b>$130.69</b> <span style="font-size: 11px; color: #00e676;">(+1.94%)</span></td>
-            <td>$144.07</td>
-            <td style="color: #ff5252; font-weight: bold;">-9.29%</td>
+            <td><b>$130.16</b> <span style="font-size: 11px; color: #00e676;">(+1.53%)</span></td>
+            <td>$144.06</td>
+            <td style="color: #ff5252; font-weight: bold;">-9.65%</td>
             <td>$7.52</td>
-            <td>44.1</td>
+            <td>43.6</td>
             <td style="font-size: 12px; color: var(--color-accent);">$137.18 ~ $144.67</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -4.74%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -5.12%</td>
+            <td style="color: #90a4ae; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">观望等待</div></td>
+            <td><span class='badge' style='background:#e65100; color:#fff;'>🟠 深度回踩(观察企稳)</span></td>
+        </tr>
+        
+        <tr>
+            <td class="tk-cell" style="font-weight: bold;">GOOGL</td>
+            <td>Alphabet</td>
+            <td><span class="category-tag">生态平台</span></td>
+            <td><b>$286.31</b> <span style="font-size: 11px; color: #ff5252;">(-0.50%)</span></td>
+            <td>$308.87</td>
+            <td style="color: #ff5252; font-weight: bold;">-7.30%</td>
+            <td>$10.36</td>
+            <td>46.4</td>
+            <td style="font-size: 12px; color: var(--color-accent);">$301.25 ~ $313.21</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -4.96%</td>
+            <td style="color: #90a4ae; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">观望等待</div></td>
+            <td><span class='badge' style='background:#e65100; color:#fff;'>🟠 深度回踩(观察企稳)</span></td>
+        </tr>
+        
+        <tr>
+            <td class="tk-cell" style="font-weight: bold;">JPM</td>
+            <td>摩根大通</td>
+            <td><span class="category-tag">传统金融</span></td>
+            <td><b>$312.24</b> <span style="font-size: 11px; color: #ff5252;">(-0.81%)</span></td>
+            <td>$331.43</td>
+            <td style="color: #ff5252; font-weight: bold;">-5.79%</td>
+            <td>$6.87</td>
+            <td>35.5</td>
+            <td style="font-size: 12px; color: var(--color-accent);">$328.52 ~ $334.49</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -4.96%</td>
             <td style="color: #90a4ae; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">观望等待</div></td>
             <td><span class='badge' style='background:#e65100; color:#fff;'>🟠 深度回踩(观察企稳)</span></td>
         </tr>
@@ -1103,13 +1103,13 @@
             <td class="tk-cell" style="font-weight: bold;">MSFT</td>
             <td>微软</td>
             <td><span class="category-tag">云与软件</span></td>
-            <td><b>$468.63</b> <span style="font-size: 11px; color: #00e676;">(+2.19%)</span></td>
-            <td>$514.03</td>
-            <td style="color: #ff5252; font-weight: bold;">-8.83%</td>
+            <td><b>$467.54</b> <span style="font-size: 11px; color: #00e676;">(+1.96%)</span></td>
+            <td>$514.00</td>
+            <td style="color: #ff5252; font-weight: bold;">-9.04%</td>
             <td>$15.34</td>
-            <td>38.4</td>
+            <td>37.8</td>
             <td style="font-size: 12px; color: var(--color-accent);">$488.89 ~ $502.10</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -4.14%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -4.37%</td>
             <td style="color: #ff5252; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">严禁接刀</div></td>
             <td><span class='badge' style='background:#b71c1c;'>🔴 破位止损(极限风控)</span></td>
         </tr>
@@ -1118,13 +1118,13 @@
             <td class="tk-cell" style="font-weight: bold;">TSLA</td>
             <td>特斯拉</td>
             <td><span class="category-tag">物理AI</span></td>
-            <td><b>$358.11</b> <span style="font-size: 11px; color: #ff5252;">(-2.72%)</span></td>
-            <td>$382.21</td>
-            <td style="color: #ff5252; font-weight: bold;">-6.31%</td>
+            <td><b>$358.67</b> <span style="font-size: 11px; color: #ff5252;">(-2.57%)</span></td>
+            <td>$382.22</td>
+            <td style="color: #ff5252; font-weight: bold;">-6.16%</td>
             <td>$20.16</td>
-            <td>40.6</td>
+            <td>40.7</td>
             <td style="font-size: 12px; color: var(--color-accent);">$373.43 ~ $384.32</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -4.10%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -3.95%</td>
             <td style="color: #90a4ae; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">观望等待</div></td>
             <td><span class='badge' style='background:#e65100; color:#fff;'>🟠 深度回踩(观察企稳)</span></td>
         </tr>
@@ -1133,13 +1133,13 @@
             <td class="tk-cell" style="font-weight: bold;">NASA</td>
             <td>NASA太空主题ETF</td>
             <td><span class="category-tag">太空商业</span></td>
-            <td><b>$19.39</b> <span style="font-size: 11px; color: #00e676;">(+1.12%)</span></td>
+            <td><b>$19.32</b> <span style="font-size: 11px; color: #00e676;">(+0.76%)</span></td>
             <td>$21.02</td>
-            <td style="color: #ff5252; font-weight: bold;">-7.77%</td>
+            <td style="color: #ff5252; font-weight: bold;">-8.10%</td>
             <td>$1.06</td>
-            <td>46.9</td>
+            <td>46.5</td>
             <td style="font-size: 12px; color: var(--color-accent);">$20.10 ~ $21.32</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -3.55%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -3.89%</td>
             <td style="color: #90a4ae; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">观望等待</div></td>
             <td><span class='badge' style='background:#e65100; color:#fff;'>🟠 深度回踩(观察企稳)</span></td>
         </tr>
@@ -1148,43 +1148,28 @@
             <td class="tk-cell" style="font-weight: bold;">VST</td>
             <td>Vistra Energy</td>
             <td><span class="category-tag">能源电力</span></td>
-            <td><b>$128.78</b> <span style="font-size: 11px; color: #ff5252;">(-0.33%)</span></td>
-            <td>$137.93</td>
-            <td style="color: #ff5252; font-weight: bold;">-6.63%</td>
+            <td><b>$127.95</b> <span style="font-size: 11px; color: #ff5252;">(-0.98%)</span></td>
+            <td>$137.92</td>
+            <td style="color: #ff5252; font-weight: bold;">-7.23%</td>
             <td>$6.07</td>
-            <td>48.0</td>
+            <td>47.2</td>
             <td style="font-size: 12px; color: var(--color-accent);">$132.99 ~ $139.82</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -3.16%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -3.79%</td>
             <td style="color: #90a4ae; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">观望等待</div></td>
             <td><span class='badge' style='background:#e65100; color:#fff;'>🟠 深度回踩(观察企稳)</span></td>
         </tr>
         
         <tr>
-            <td class="tk-cell" style="font-weight: bold;">XOM</td>
-            <td>埃克森美孚</td>
-            <td><span class="category-tag">传统能源</span></td>
-            <td><b>$162.60</b> <span style="font-size: 11px; color: #00e676;">(+0.28%)</span></td>
-            <td>$168.21</td>
-            <td style="color: #ff5252; font-weight: bold;">-3.33%</td>
-            <td>$3.41</td>
-            <td>46.2</td>
-            <td style="font-size: 12px; color: var(--color-accent);">$167.27 ~ $171.10</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -2.79%</td>
-            <td style="color: #90a4ae; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">观望等待</div></td>
-            <td><span class='badge' style='background:#263238;'>⚪ 震荡蓄势</span></td>
-        </tr>
-        
-        <tr>
-            <td class="tk-cell" style="font-weight: bold;">AXP</td>
-            <td>美国运通</td>
-            <td><span class="category-tag">金融蓝筹</span></td>
-            <td><b>$306.10</b> <span style="font-size: 11px; color: #ff5252;">(-0.76%)</span></td>
-            <td>$314.27</td>
-            <td style="color: #ff5252; font-weight: bold;">-2.60%</td>
-            <td>$6.73</td>
-            <td>41.2</td>
-            <td style="font-size: 12px; color: var(--color-accent);">$314.47 ~ $320.09</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -2.66%</td>
+            <td class="tk-cell" style="font-weight: bold;">RKLB</td>
+            <td>Rocket Lab</td>
+            <td><span class="category-tag">太空商业</span></td>
+            <td><b>$54.28</b> <span style="font-size: 11px; color: #ff5252;">(-0.38%)</span></td>
+            <td>$58.05</td>
+            <td style="color: #ff5252; font-weight: bold;">-6.48%</td>
+            <td>$4.44</td>
+            <td>48.3</td>
+            <td style="font-size: 12px; color: var(--color-accent);">$55.93 ~ $60.20</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -2.95%</td>
             <td style="color: #90a4ae; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">观望等待</div></td>
             <td><span class='badge' style='background:#263238;'>⚪ 震荡蓄势</span></td>
         </tr>
@@ -1193,28 +1178,43 @@
             <td class="tk-cell" style="font-weight: bold;">AVGO</td>
             <td>博通</td>
             <td><span class="category-tag">通信芯片</span></td>
-            <td><b>$309.25</b> <span style="font-size: 11px; color: #ff5252;">(-0.31%)</span></td>
-            <td>$335.75</td>
-            <td style="color: #ff5252; font-weight: bold;">-7.89%</td>
-            <td>$17.79</td>
-            <td>43.7</td>
+            <td><b>$308.21</b> <span style="font-size: 11px; color: #ff5252;">(-0.65%)</span></td>
+            <td>$335.73</td>
+            <td style="color: #ff5252; font-weight: bold;">-8.20%</td>
+            <td>$17.87</td>
+            <td>43.4</td>
             <td style="font-size: 12px; color: var(--color-accent);">$317.28 ~ $329.42</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -2.53%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -2.86%</td>
             <td style="color: #90a4ae; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">观望等待</div></td>
             <td><span class='badge' style='background:#263238;'>⚪ 震荡蓄势</span></td>
         </tr>
         
         <tr>
-            <td class="tk-cell" style="font-weight: bold;">RKLB</td>
-            <td>Rocket Lab</td>
-            <td><span class="category-tag">太空商业</span></td>
-            <td><b>$54.78</b> <span style="font-size: 11px; color: #00e676;">(+0.53%)</span></td>
-            <td>$58.06</td>
-            <td style="color: #ff5252; font-weight: bold;">-5.65%</td>
-            <td>$4.44</td>
-            <td>49.0</td>
-            <td style="font-size: 12px; color: var(--color-accent);">$55.93 ~ $60.20</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -2.06%</td>
+            <td class="tk-cell" style="font-weight: bold;">XOM</td>
+            <td>埃克森美孚</td>
+            <td><span class="category-tag">传统能源</span></td>
+            <td><b>$162.73</b> <span style="font-size: 11px; color: #00e676;">(+0.36%)</span></td>
+            <td>$168.21</td>
+            <td style="color: #ff5252; font-weight: bold;">-3.26%</td>
+            <td>$3.41</td>
+            <td>46.5</td>
+            <td style="font-size: 12px; color: var(--color-accent);">$167.27 ~ $171.10</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -2.71%</td>
+            <td style="color: #90a4ae; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">观望等待</div></td>
+            <td><span class='badge' style='background:#263238;'>⚪ 震荡蓄势</span></td>
+        </tr>
+        
+        <tr>
+            <td class="tk-cell" style="font-weight: bold;">AXP</td>
+            <td>美国运通</td>
+            <td><span class="category-tag">金融蓝筹</span></td>
+            <td><b>$306.17</b> <span style="font-size: 11px; color: #ff5252;">(-0.73%)</span></td>
+            <td>$314.27</td>
+            <td style="color: #ff5252; font-weight: bold;">-2.58%</td>
+            <td>$6.73</td>
+            <td>41.2</td>
+            <td style="font-size: 12px; color: var(--color-accent);">$314.47 ~ $320.09</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -2.64%</td>
             <td style="color: #90a4ae; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">观望等待</div></td>
             <td><span class='badge' style='background:#263238;'>⚪ 震荡蓄势</span></td>
         </tr>
@@ -1223,13 +1223,13 @@
             <td class="tk-cell" style="font-weight: bold;">NKE</td>
             <td>耐克</td>
             <td><span class="category-tag">可选消费</span></td>
-            <td><b>$34.34</b> <span style="font-size: 11px; color: #00e676;">(+0.44%)</span></td>
+            <td><b>$34.42</b> <span style="font-size: 11px; color: #00e676;">(+0.67%)</span></td>
             <td>$36.18</td>
-            <td style="color: #ff5252; font-weight: bold;">-5.09%</td>
+            <td style="color: #ff5252; font-weight: bold;">-4.87%</td>
             <td>$1.35</td>
-            <td>42.6</td>
+            <td>43.0</td>
             <td style="font-size: 12px; color: var(--color-accent);">$35.06 ~ $36.12</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -2.04%</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -1.82%</td>
             <td style="color: #90a4ae; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">观望等待</div></td>
             <td><span class='badge' style='background:#263238;'>⚪ 震荡蓄势</span></td>
         </tr>
@@ -1238,13 +1238,13 @@
             <td class="tk-cell" style="font-weight: bold;">XAUUSD</td>
             <td>伦敦金现货</td>
             <td><span class="category-tag">大宗商品</span></td>
-            <td><b>$3781.06</b> <span style="font-size: 11px; color: #00e676;">(+0.00%)</span></td>
-            <td>$3933.56</td>
-            <td style="color: #ff5252; font-weight: bold;">-3.88%</td>
-            <td>$108.92</td>
+            <td><b>$3775.28</b> <span style="font-size: 11px; color: #ff5252;">(-0.15%)</span></td>
+            <td>$3927.96</td>
+            <td style="color: #ff5252; font-weight: bold;">-3.89%</td>
+            <td>$109.18</td>
             <td>49.7</td>
-            <td style="font-size: 12px; color: var(--color-accent);">$3781.73 ~ $3900.48</td>
-            <td style="color: #00e676; font-weight:bold;">破坑 -0.02%</td>
+            <td style="font-size: 12px; color: var(--color-accent);">$3776.35 ~ $3894.93</td>
+            <td style="color: #00e676; font-weight:bold;">破坑 -0.03%</td>
             <td style="color: #90a4ae; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">观望等待</div></td>
             <td><span class='badge' style='background:#263238;'>⚪ 震荡蓄势</span></td>
         </tr>
@@ -1253,11 +1253,11 @@
             <td class="tk-cell" style="font-weight: bold;">META</td>
             <td>Meta</td>
             <td><span class="category-tag">社交AI</span></td>
-            <td><b>$661.25</b> <span style="font-size: 11px; color: #00e676;">(+1.64%)</span></td>
-            <td>$658.55</td>
-            <td style="color: #00e676; font-weight: bold;">+0.41%</td>
+            <td><b>$660.72</b> <span style="font-size: 11px; color: #00e676;">(+1.55%)</span></td>
+            <td>$658.54</td>
+            <td style="color: #00e676; font-weight: bold;">+0.33%</td>
             <td>$24.60</td>
-            <td>57.5</td>
+            <td>57.4</td>
             <td style="font-size: 12px; color: var(--color-accent);">$643.16 ~ $669.25</td>
             <td style="color: #00e676; font-weight:bold;">🟢 处于坑内</td>
             <td style="color: #90a4ae; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">观望等待</div></td>
@@ -1268,11 +1268,11 @@
             <td class="tk-cell" style="font-weight: bold;">COHR</td>
             <td>Coherent</td>
             <td><span class="category-tag">光通信</span></td>
-            <td><b>$232.85</b> <span style="font-size: 11px; color: #ff5252;">(-2.55%)</span></td>
-            <td>$243.04</td>
-            <td style="color: #ff5252; font-weight: bold;">-4.19%</td>
-            <td>$23.89</td>
-            <td>50.1</td>
+            <td><b>$230.21</b> <span style="font-size: 11px; color: #ff5252;">(-3.66%)</span></td>
+            <td>$242.98</td>
+            <td style="color: #ff5252; font-weight: bold;">-5.26%</td>
+            <td>$23.93</td>
+            <td>49.4</td>
             <td style="font-size: 12px; color: var(--color-accent);">$229.57 ~ $251.00</td>
             <td style="color: #00e676; font-weight:bold;">🟢 处于坑内</td>
             <td style="color: #90a4ae; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">观望等待</div></td>
@@ -1283,11 +1283,11 @@
             <td class="tk-cell" style="font-weight: bold;">SKHYNIX</td>
             <td>SK海力士(币安)</td>
             <td><span class="category-tag">存储芯片</span></td>
-            <td><b>$944.65</b> <span style="font-size: 11px; color: #00e676;">(+2.84%)</span></td>
-            <td>$924.40</td>
-            <td style="color: #00e676; font-weight: bold;">+2.19%</td>
+            <td><b>$941.20</b> <span style="font-size: 11px; color: #00e676;">(+2.95%)</span></td>
+            <td>$924.33</td>
+            <td style="color: #00e676; font-weight: bold;">+1.83%</td>
             <td>$74.65</td>
-            <td>52.3</td>
+            <td>52.0</td>
             <td style="font-size: 12px; color: var(--color-accent);">$921.41 ~ $982.49</td>
             <td style="color: #00e676; font-weight:bold;">🟢 处于坑内</td>
             <td style="color: #64b5f6; font-weight: bold;">10%<div style="font-size:10px; color:#90a4ae;">顺势/等回踩</div></td>
@@ -1298,10 +1298,10 @@
             <td class="tk-cell" style="font-weight: bold;">ANT</td>
             <td>Anthropic (IPO)</td>
             <td><span class="category-tag">云与软件</span></td>
-            <td><b>$113.81</b> <span style="font-size: 11px; color: #ff5252;">(-1.62%)</span></td>
-            <td>$102.76</td>
-            <td style="color: #00e676; font-weight: bold;">+10.75%</td>
-            <td>$3.41</td>
+            <td><b>$113.08</b> <span style="font-size: 11px; color: #ff5252;">(-2.25%)</span></td>
+            <td>$102.70</td>
+            <td style="color: #00e676; font-weight: bold;">+10.11%</td>
+            <td>$3.39</td>
             <td>50.0</td>
             <td style="font-size: 12px; color: var(--color-accent);">$73.85 ~ $128.27</td>
             <td style="color: #00e676; font-weight:bold;">🟢 处于坑内</td>
@@ -1313,58 +1313,58 @@
             <td class="tk-cell" style="font-weight: bold;">FLY</td>
             <td>Firefly Aerospace</td>
             <td><span class="category-tag">太空商业</span></td>
-            <td><b>$21.07</b> <span style="font-size: 11px; color: #ff5252;">(-0.12%)</span></td>
-            <td>$20.21</td>
-            <td style="color: #00e676; font-weight: bold;">+4.30%</td>
+            <td><b>$21.04</b> <span style="font-size: 11px; color: #ff5252;">(-0.31%)</span></td>
+            <td>$20.20</td>
+            <td style="color: #00e676; font-weight: bold;">+4.11%</td>
             <td>$1.90</td>
-            <td>51.3</td>
+            <td>51.2</td>
             <td style="font-size: 12px; color: var(--color-accent);">$19.24 ~ $20.72</td>
-            <td style="color: #90caf9;">坑上 +1.70%</td>
+            <td style="color: #90caf9;">坑上 +1.51%</td>
             <td style="color: #90a4ae; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">观望等待</div></td>
             <td><span class='badge' style='background:#8e24aa;'>🟣 高位跌破EMA10(急速锁利)</span></td>
-        </tr>
-        
-        <tr>
-            <td class="tk-cell" style="font-weight: bold;">PEP</td>
-            <td>百事可乐</td>
-            <td><span class="category-tag">价值蓝筹</span></td>
-            <td><b>$136.91</b> <span style="font-size: 11px; color: #ff5252;">(-0.54%)</span></td>
-            <td>$134.82</td>
-            <td style="color: #00e676; font-weight: bold;">+1.55%</td>
-            <td>$2.83</td>
-            <td>45.4</td>
-            <td style="font-size: 12px; color: var(--color-accent);">$131.53 ~ $134.42</td>
-            <td style="color: #90caf9;">坑上 +1.85%</td>
-            <td style="color: #64b5f6; font-weight: bold;">15%<div style="font-size:10px; color:#90a4ae;">顺势/等回踩</div></td>
-            <td><span class='badge' style='background:#263238;'>🔵 多头推进</span></td>
         </tr>
         
         <tr>
             <td class="tk-cell" style="font-weight: bold;">AMZN</td>
             <td>亚马逊</td>
             <td><span class="category-tag">云与电商</span></td>
-            <td><b>$257.99</b> <span style="font-size: 11px; color: #00e676;">(+1.07%)</span></td>
-            <td>$256.15</td>
-            <td style="color: #00e676; font-weight: bold;">+0.72%</td>
+            <td><b>$256.73</b> <span style="font-size: 11px; color: #00e676;">(+0.57%)</span></td>
+            <td>$256.12</td>
+            <td style="color: #00e676; font-weight: bold;">+0.24%</td>
             <td>$9.02</td>
-            <td>50.7</td>
+            <td>49.8</td>
             <td style="font-size: 12px; color: var(--color-accent);">$246.92 ~ $252.35</td>
-            <td style="color: #90caf9;">坑上 +2.23%</td>
+            <td style="color: #90caf9;">坑上 +1.73%</td>
             <td style="color: #90a4ae; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">观望等待</div></td>
             <td><span class='badge' style='background:#f57f17; color:#000;'>🟡 观望蓄势(熊市空头严禁接刀)</span></td>
+        </tr>
+        
+        <tr>
+            <td class="tk-cell" style="font-weight: bold;">PEP</td>
+            <td>百事可乐</td>
+            <td><span class="category-tag">价值蓝筹</span></td>
+            <td><b>$137.07</b> <span style="font-size: 11px; color: #ff5252;">(-0.42%)</span></td>
+            <td>$134.82</td>
+            <td style="color: #00e676; font-weight: bold;">+1.67%</td>
+            <td>$2.83</td>
+            <td>45.8</td>
+            <td style="font-size: 12px; color: var(--color-accent);">$131.53 ~ $134.42</td>
+            <td style="color: #90caf9;">坑上 +1.98%</td>
+            <td style="color: #64b5f6; font-weight: bold;">15%<div style="font-size:10px; color:#90a4ae;">顺势/等回踩</div></td>
+            <td><span class='badge' style='background:#263238;'>🔵 多头推进</span></td>
         </tr>
         
         <tr>
             <td class="tk-cell" style="font-weight: bold;">AAPL</td>
             <td>苹果</td>
             <td><span class="category-tag">终端硬件</span></td>
-            <td><b>$351.82</b> <span style="font-size: 11px; color: #00e676;">(+0.68%)</span></td>
+            <td><b>$351.75</b> <span style="font-size: 11px; color: #00e676;">(+0.65%)</span></td>
             <td>$344.97</td>
-            <td style="color: #00e676; font-weight: bold;">+1.99%</td>
+            <td style="color: #00e676; font-weight: bold;">+1.97%</td>
             <td>$7.31</td>
-            <td>53.4</td>
+            <td>53.3</td>
             <td style="font-size: 12px; color: var(--color-accent);">$338.74 ~ $342.96</td>
-            <td style="color: #90caf9;">坑上 +2.58%</td>
+            <td style="color: #90caf9;">坑上 +2.56%</td>
             <td style="color: #64b5f6; font-weight: bold;">15%<div style="font-size:10px; color:#90a4ae;">顺势/等回踩</div></td>
             <td><span class='badge' style='background:#263238;'>🔵 多头推进</span></td>
         </tr>
@@ -1373,13 +1373,13 @@
             <td class="tk-cell" style="font-weight: bold;">PLTR</td>
             <td>Palantir</td>
             <td><span class="category-tag">企业AI</span></td>
-            <td><b>$183.60</b> <span style="font-size: 11px; color: #00e676;">(+3.40%)</span></td>
-            <td>$181.38</td>
-            <td style="color: #00e676; font-weight: bold;">+1.22%</td>
+            <td><b>$183.00</b> <span style="font-size: 11px; color: #00e676;">(+3.06%)</span></td>
+            <td>$181.37</td>
+            <td style="color: #00e676; font-weight: bold;">+0.90%</td>
             <td>$8.79</td>
-            <td>57.7</td>
+            <td>57.3</td>
             <td style="font-size: 12px; color: var(--color-accent);">$169.27 ~ $177.61</td>
-            <td style="color: #90caf9;">坑上 +3.38%</td>
+            <td style="color: #90caf9;">坑上 +3.03%</td>
             <td style="color: #90a4ae; font-weight: bold;">0%<div style="font-size:10px; color:#90a4ae;">观望等待</div></td>
             <td><span class='badge' style='background:#f57f17; color:#000;'>🟡 观望蓄势(熊市空头严禁接刀)</span></td>
         </tr>
@@ -1388,13 +1388,13 @@
             <td class="tk-cell" style="font-weight: bold;">KO</td>
             <td>可口可乐</td>
             <td><span class="category-tag">价值蓝筹</span></td>
-            <td><b>$96.47</b> <span style="font-size: 11px; color: #00e676;">(+0.14%)</span></td>
-            <td>$93.10</td>
-            <td style="color: #00e676; font-weight: bold;">+3.63%</td>
-            <td>$1.61</td>
-            <td>56.0</td>
+            <td><b>$96.34</b> <span style="font-size: 11px; color: #00e676;">(+0.00%)</span></td>
+            <td>$93.09</td>
+            <td style="color: #00e676; font-weight: bold;">+3.49%</td>
+            <td>$1.60</td>
+            <td>55.4</td>
             <td style="font-size: 12px; color: var(--color-accent);">$90.52 ~ $92.33</td>
-            <td style="color: #90caf9;">坑上 +4.49%</td>
+            <td style="color: #90caf9;">坑上 +4.34%</td>
             <td style="color: #64b5f6; font-weight: bold;">15%<div style="font-size:10px; color:#90a4ae;">顺势/等回踩</div></td>
             <td><span class='badge' style='background:#263238;'>🔵 多头推进</span></td>
         </tr>
@@ -1403,13 +1403,13 @@
             <td class="tk-cell" style="font-weight: bold;">WMT</td>
             <td>沃尔玛</td>
             <td><span class="category-tag">传统消费</span></td>
-            <td><b>$126.21</b> <span style="font-size: 11px; color: #00e676;">(+0.39%)</span></td>
+            <td><b>$126.20</b> <span style="font-size: 11px; color: #00e676;">(+0.39%)</span></td>
             <td>$121.15</td>
-            <td style="color: #00e676; font-weight: bold;">+4.18%</td>
+            <td style="color: #00e676; font-weight: bold;">+4.17%</td>
             <td>$2.70</td>
             <td>50.7</td>
             <td style="font-size: 12px; color: var(--color-accent);">$114.77 ~ $118.29</td>
-            <td style="color: #90caf9;">坑上 +6.70%</td>
+            <td style="color: #90caf9;">坑上 +6.69%</td>
             <td style="color: #64b5f6; font-weight: bold;">15%<div style="font-size:10px; color:#90a4ae;">顺势/等回踩</div></td>
             <td><span class='badge' style='background:#263238;'>🔵 多头推进</span></td>
         </tr>
@@ -1418,13 +1418,13 @@
             <td class="tk-cell" style="font-weight: bold;">CRWD</td>
             <td>CrowdStrike</td>
             <td><span class="category-tag">AI安全</span></td>
-            <td><b>$259.23</b> <span style="font-size: 11px; color: #00e676;">(+5.60%)</span></td>
+            <td><b>$259.25</b> <span style="font-size: 11px; color: #00e676;">(+5.61%)</span></td>
             <td>$244.28</td>
-            <td style="color: #00e676; font-weight: bold;">+6.12%</td>
+            <td style="color: #00e676; font-weight: bold;">+6.13%</td>
             <td>$16.97</td>
             <td>57.7</td>
             <td style="font-size: 12px; color: var(--color-accent);">$229.95 ~ $240.84</td>
-            <td style="color: #90caf9;">坑上 +7.63%</td>
+            <td style="color: #90caf9;">坑上 +7.64%</td>
             <td style="color: #64b5f6; font-weight: bold;">10%<div style="font-size:10px; color:#90a4ae;">顺势/等回踩</div></td>
             <td><span class='badge' style='background:#263238;'>🔵 多头加速(设EMA20移动保护)</span></td>
         </tr>
@@ -1433,13 +1433,13 @@
             <td class="tk-cell" style="font-weight: bold;">V</td>
             <td>Visa</td>
             <td><span class="category-tag">金融科技</span></td>
-            <td><b>$435.43</b> <span style="font-size: 11px; color: #00e676;">(+0.43%)</span></td>
-            <td>$407.01</td>
-            <td style="color: #00e676; font-weight: bold;">+6.98%</td>
+            <td><b>$435.75</b> <span style="font-size: 11px; color: #00e676;">(+0.50%)</span></td>
+            <td>$407.02</td>
+            <td style="color: #00e676; font-weight: bold;">+7.06%</td>
             <td>$8.19</td>
-            <td>63.3</td>
+            <td>63.5</td>
             <td style="font-size: 12px; color: var(--color-accent);">$388.68 ~ $398.75</td>
-            <td style="color: #90caf9;">坑上 +9.20%</td>
+            <td style="color: #90caf9;">坑上 +9.28%</td>
             <td style="color: #64b5f6; font-weight: bold;">15%<div style="font-size:10px; color:#90a4ae;">顺势/等回踩</div></td>
             <td><span class='badge' style='background:#263238;'>🔵 多头加速(设EMA20移动保护)</span></td>
         </tr>
@@ -1448,13 +1448,13 @@
             <td class="tk-cell" style="font-weight: bold;">MCD</td>
             <td>麦当劳</td>
             <td><span class="category-tag">价值蓝筹</span></td>
-            <td><b>$282.94</b> <span style="font-size: 11px; color: #ff5252;">(-0.40%)</span></td>
-            <td>$258.38</td>
-            <td style="color: #00e676; font-weight: bold;">+9.50%</td>
+            <td><b>$282.26</b> <span style="font-size: 11px; color: #ff5252;">(-0.64%)</span></td>
+            <td>$258.37</td>
+            <td style="color: #00e676; font-weight: bold;">+9.25%</td>
             <td>$5.55</td>
-            <td>63.4</td>
+            <td>62.4</td>
             <td style="font-size: 12px; color: var(--color-accent);">$250.95 ~ $258.17</td>
-            <td style="color: #90caf9;">坑上 +9.60%</td>
+            <td style="color: #90caf9;">坑上 +9.33%</td>
             <td style="color: #64b5f6; font-weight: bold;">15%<div style="font-size:10px; color:#90a4ae;">顺势/等回踩</div></td>
             <td><span class='badge' style='background:#263238;'>🔵 多头加速(设EMA20移动保护)</span></td>
         </tr>
@@ -1463,13 +1463,13 @@
             <td class="tk-cell" style="font-weight: bold;">LLY</td>
             <td>礼来</td>
             <td><span class="category-tag">生物医药</span></td>
-            <td><b>$1437.09</b> <span style="font-size: 11px; color: #00e676;">(+0.60%)</span></td>
+            <td><b>$1437.28</b> <span style="font-size: 11px; color: #00e676;">(+0.61%)</span></td>
             <td>$1319.21</td>
-            <td style="color: #00e676; font-weight: bold;">+8.94%</td>
+            <td style="color: #00e676; font-weight: bold;">+8.95%</td>
             <td>$39.83</td>
             <td>61.7</td>
             <td style="font-size: 12px; color: var(--color-accent);">$1261.79 ~ $1302.54</td>
-            <td style="color: #90caf9;">坑上 +10.33%</td>
+            <td style="color: #90caf9;">坑上 +10.34%</td>
             <td style="color: #64b5f6; font-weight: bold;">13%<div style="font-size:10px; color:#90a4ae;">顺势/等回踩</div></td>
             <td><span class='badge' style='background:#263238;'>🔵 多头加速(设EMA20移动保护)</span></td>
         </tr>
@@ -1478,13 +1478,13 @@
             <td class="tk-cell" style="font-weight: bold;">MRNA</td>
             <td>Moderna</td>
             <td><span class="category-tag">生物医药</span></td>
-            <td><b>$251.74</b> <span style="font-size: 11px; color: #ff5252;">(-2.57%)</span></td>
-            <td>$223.02</td>
-            <td style="color: #00e676; font-weight: bold;">+12.88%</td>
+            <td><b>$251.44</b> <span style="font-size: 11px; color: #ff5252;">(-2.69%)</span></td>
+            <td>$223.01</td>
+            <td style="color: #00e676; font-weight: bold;">+12.75%</td>
             <td>$17.23</td>
-            <td>58.4</td>
+            <td>58.3</td>
             <td style="font-size: 12px; color: var(--color-accent);">$194.50 ~ $210.98</td>
-            <td style="color: #90caf9;">坑上 +19.32%</td>
+            <td style="color: #90caf9;">坑上 +19.18%</td>
             <td style="color: #64b5f6; font-weight: bold;">10%<div style="font-size:10px; color:#90a4ae;">顺势/等回踩</div></td>
             <td><span class='badge' style='background:#263238;'>🔵 疯牛主升(设EMA10紧密保护)</span></td>
         </tr>
