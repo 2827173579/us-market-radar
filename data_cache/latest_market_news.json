@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796759094.097,
-  "updated_at_et": "12-08 14:44 ET",
-  "updated_at_kst": "04:44 KST",
+  "updated_at_ts": 1796759188.06,
+  "updated_at_et": "12-08 14:46 ET",
+  "updated_at_kst": "04:46 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -497,11 +497,11 @@
         "pub_ts": 1796663247.0
       },
       {
-        "title": "Waiting For A Cheaper SPY Usually Lost To Buying",
-        "url": "https://www.trefis.com/stock/spy/articles/631901/waiting-for-a-cheaper-spy-usually-lost-to-buying/2026-12-07?.tsrc=rss",
+        "title": "Norfolk Southern Has Paid Dividends Since 1982. Here’s What $1,000 Invested 10 Years Ago Is Worth Today",
+        "url": "https://247wallst.com/investing/2026/12/08/norfolk-southern-has-paid-dividends-since-1982-heres-what-1000-invested-10-years-ago-is-worth-today/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 08:39 ET",
-        "pub_ts": 1796650743.0
+        "time": "12-08 14:17 ET",
+        "pub_ts": 1796757452.0
       },
       {
         "title": "Warren Buffett Bought Coca-Cola in 1988 and Never Sold—Here’s What $10,000 Invested Over 25 Years Ago Is Worth Today",
@@ -1468,6 +1468,13 @@
     ],
     "NBIS": [
       {
+        "title": "Cloudflare Wins a Seat Inside Nebius's AI Cloud",
+        "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-wins-seat-inside-nebiuss-190649906.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 14:06 ET",
+        "pub_ts": 1796756809.0
+      },
+      {
         "title": "Neocloud Projects “Have Slipped.” Microsoft Has a $17.4 Billion Nebius Contract Riding on Them",
         "url": "https://www.tikr.com/blog/neocloud-projects-have-slipped-microsoft-has-a-17-4-billion-nebius-contract-riding-on-them?ref=yahoofinance&tlnk=yf-261208-h847q7hr&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1494,13 +1501,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 17:22 ET",
         "pub_ts": 1796682130.0
-      },
-      {
-        "title": "Nebius, CoreWeave, and IREN compared: balance sheet, growth, and risk",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-coreweave-iren-compared-balance-212522839.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 16:25 ET",
-        "pub_ts": 1796678722.0
       }
     ],
     "NOW": [
@@ -2578,6 +2578,13 @@
     ],
     "SKHY": [
       {
+        "title": "SK hynix Stocks Rise 2.92% as Seoul Rebounds Despite Bernstein's Memory Peak Call",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-rise-2-190933626.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 14:09 ET",
+        "pub_ts": 1796756973.0
+      },
+      {
         "title": "What Is SK hynix (NasdaqGS:SKHY) Signaling With Its 12 Layer HBM4 Milestone?",
         "url": "https://finance.yahoo.com/technology/articles/sk-hynix-nasdaqgs-skhy-signaling-181415776.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2604,13 +2611,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 14:15 ET",
         "pub_ts": 1796670937.0
-      },
-      {
-        "title": "SK Hynix Is Ending 24GB Phone Memory Chips in 2027 to Make More for AI",
-        "url": "https://247wallst.com/investing/2026/12/07/sk-hynix-is-ending-24gb-phone-memory-chips-in-2027-to-make-more-for-ai/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 12:58 ET",
-        "pub_ts": 1796666329.0
       }
     ],
     "WDC": [
@@ -3410,14 +3410,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796757629.689581,
-    "IWM": 1796757629.689581,
-    "SOXX": 1796757629.689581,
-    "SPY": 1796757629.689581,
-    "QQQ": 1796757629.689581,
+    "DIA": 1796759188.0602386,
+    "IWM": 1796759188.0602386,
+    "SOXX": 1796759188.0602386,
+    "SPY": 1796759188.0602386,
+    "QQQ": 1796759188.0602386,
     "KORU": 1796757831.8590832,
     "SOXL": 1796757831.8590832,
-    "SMH": 1796757629.689581,
+    "SMH": 1796759188.0602386,
     "KSTR": 1796757831.8590832,
     "TLT": 1796757831.8590832,
     "SQQQ": 1796757831.8590832,
@@ -3440,20 +3440,20 @@
     "AMZN": 1796758499.189281,
     "PLTR": 1796758499.189281,
     "CRWV": 1796758499.189281,
-    "NBIS": 1796757629.689581,
+    "NBIS": 1796759188.0602386,
     "NOW": 1796758499.189281,
-    "BE": 1796757629.689581,
-    "APLD": 1796757629.689581,
-    "VST": 1796757629.689581,
-    "COHR": 1796757629.689581,
-    "CRDO": 1796757629.689581,
-    "MRVL": 1796757629.689581,
-    "AXTI": 1796757629.689581,
-    "AAOI": 1796757629.689581,
-    "LITE": 1796757629.689581,
-    "GLW": 1796757629.689581,
+    "BE": 1796759188.0602386,
+    "APLD": 1796759188.0602386,
+    "VST": 1796759188.0602386,
+    "COHR": 1796759188.0602386,
+    "CRDO": 1796759188.0602386,
+    "MRVL": 1796759188.0602386,
+    "AXTI": 1796759188.0602386,
+    "AAOI": 1796759188.0602386,
+    "LITE": 1796759188.0602386,
+    "GLW": 1796759188.0602386,
     "ASTS": 1796757831.8590832,
-    "FN": 1796757629.689581,
+    "FN": 1796759188.0602386,
     "SPCX": 1796757831.8590832,
     "RKLB": 1796758278.9885728,
     "FLY": 1796758278.9885728,
@@ -3467,10 +3467,10 @@
     "CEG": 1796758499.189281,
     "TSLA": 1796758499.189281,
     "HPE": 1796758499.189281,
-    "OKLO": 1796757629.689581,
-    "FPS": 1796757629.689581,
-    "MU": 1796757629.689581,
-    "SKHY": 1796757629.689581,
+    "OKLO": 1796759188.0602386,
+    "FPS": 1796759188.0602386,
+    "MU": 1796759188.0602386,
+    "SKHY": 1796759188.0602386,
     "WDC": 1796757831.8590832,
     "STX": 1796757831.8590832,
     "MSTR": 1796757831.8590832,
@@ -3482,7 +3482,7 @@
     "ORCL": 1796758499.189281,
     "MRNA": 1796758278.9885728,
     "MCD": 1796758278.9885728,
-    "NKE": 1796757629.689581,
+    "NKE": 1796759188.0602386,
     "V": 1796758278.9885728,
     "JPM": 1796758278.9885728,
     "WMT": 1796758278.9885728,
@@ -3491,7 +3491,7 @@
     "CAT": 1796758278.9885728,
     "ANT": 1796758278.9885728,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796757629.689581,
+    "TQQQ": 1796759188.0602386,
     "SKHYNIX": 1796757831.8590832,
     "SAMSUNG": 1796757831.8590832
   },
