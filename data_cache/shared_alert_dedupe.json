@@ -11123,9 +11123,17 @@
     "2026-12-08:META/IGV/GLD:5M_ENTRY": {
       "device": "PC",
       "ts": 1796757365.9640422
+    },
+    "2026-12-08:IWM/KSTR:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796758301.665941
+    },
+    "2026-12-08:SR_ANCHOR:SQQQ:ORL:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796758304.1158717
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796757942.378898,
-  "updated_at": "2026-12-08T19:26:44.588482+00:00"
+  "last_heartbeat_ts": 1796758017.3760934,
+  "updated_at": "2026-12-08T19:31:44.115939+00:00"
 }
