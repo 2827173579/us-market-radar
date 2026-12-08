@@ -10083,9 +10083,13 @@
     "2026-12-07:XAUUSD/MSTR/ORCL:5M_ENTRY+STOP_LOSS": {
       "device": "PC",
       "ts": 1796691905.5225894
+    },
+    "2026-12-07:XAUUSD/IGV:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796692058.8672013
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796691918.2963367,
-  "updated_at": "2026-12-08T01:05:18.296396+00:00"
+  "last_heartbeat_ts": 1796691980.6237206,
+  "updated_at": "2026-12-08T01:07:38.867308+00:00"
 }
