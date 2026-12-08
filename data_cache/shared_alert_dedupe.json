@@ -10738,7 +10738,7 @@
     },
     "2026-12-08:SR_ANCHOR:TQQQ:PML:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
-      "ts": 1796741169.4820817
+      "ts": 1796745050.843523
     },
     "2026-12-08:SR_ANCHOR:BTC-USD:ORL:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
@@ -10947,9 +10947,13 @@
     "2026-12-08:NKE:5M_ENTRY": {
       "device": "PC",
       "ts": 1796744956.0430014
+    },
+    "2026-12-08:DEFENSIVE_FLIGHT:blue:-0.2": {
+      "device": "PC",
+      "ts": 1796745049.7444217
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796744701.2841058,
-  "updated_at": "2026-12-08T15:49:16.043062+00:00"
+  "last_heartbeat_ts": 1796744969.3524933,
+  "updated_at": "2026-12-08T15:50:50.843590+00:00"
 }
