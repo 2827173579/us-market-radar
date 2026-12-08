@@ -10991,9 +10991,17 @@
     "2026-12-08:SR_ANCHOR:SOXL:S1:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796746552.1417582
+    },
+    "JIN10_FLASH:20261209002238077800": {
+      "device": "PC",
+      "ts": 1796747031.1177604
+    },
+    "2026-12-08:SR_ANCHOR:SOXS:R1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796747047.3550239
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796746969.821974,
-  "updated_at": "2026-12-08T16:22:49.822034+00:00"
+  "last_heartbeat_ts": 1796747040.743409,
+  "updated_at": "2026-12-08T16:24:07.355074+00:00"
 }
