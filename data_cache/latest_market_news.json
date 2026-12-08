@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796688787.66,
-  "updated_at_et": "12-07 19:13 ET",
-  "updated_at_kst": "09:13 KST",
+  "updated_at_ts": 1796688853.859,
+  "updated_at_et": "12-07 19:14 ET",
+  "updated_at_kst": "09:14 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -932,8 +932,22 @@
         "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
         "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 18:17 ET",
-        "pub_ts": 1796685448.0
+        "time": "12-07 19:09 ET",
+        "pub_ts": 1796688583.0
+      },
+      {
+        "title": "Warning for Nvidia: “If We Believe” A800 Is a National Security Risk, So Are Its RTX 5090 Gaming Cards",
+        "url": "https://www.tikr.com/blog/warning-for-nvidia-if-we-believe-a800-is-a-national-security-risk-so-are-its-rtx-5090-gaming-cards?ref=yahoofinance&tlnk=yf-261207-7xvg8jpm&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 18:40 ET",
+        "pub_ts": 1796686855.0
+      },
+      {
+        "title": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
+        "url": "https://www.tikr.com/blog/bad-news-for-nvidia-neoclouds-are-now-expected-to-spend-515-billion-less-through-2030?ref=yahoofinance&tlnk=yf-261207-292hh4vx&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 18:35 ET",
+        "pub_ts": 1796686525.0
       },
       {
         "title": "Nvidia CEO Huang's Testimony Was Not Credible, Says Sen. Scott",
@@ -941,20 +955,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 17:56 ET",
         "pub_ts": 1796684176.0
-      },
-      {
-        "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 17:53 ET",
-        "pub_ts": 1796684008.0
-      },
-      {
-        "title": "Citi Just Cut Its Nvidia Target to $190 From $240. It Still Sees 45% Upside",
-        "url": "https://www.tikr.com/blog/citi-just-cut-its-nvidia-target-to-190-from-240-it-still-sees-45-upside?ref=yahoofinance&tlnk=yf-261207-w867vgr4&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 17:45 ET",
-        "pub_ts": 1796683531.0
       }
     ],
     "TSM": [
@@ -2395,11 +2395,25 @@
     ],
     "TSLA": [
       {
-        "title": "Tesla's record $168 billion wipeout erases its entire SpaceX merger run",
-        "url": "https://finance.yahoo.com/markets/article/tesla-stock-sees-record-176b-wipeout-as-spacex-merger-talks-collapse-213853748.html?.tsrc=rss",
+        "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+        "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 16:38 ET",
-        "pub_ts": 1796679533.0
+        "time": "12-07 19:09 ET",
+        "pub_ts": 1796688583.0
+      },
+      {
+        "title": "Elon Musk sends strong signal to Tesla and SpaceX stock investors",
+        "url": "https://www.thestreet.com/investing/stocks/elon-musk-tesla-spacex-stock-signal?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 19:00 ET",
+        "pub_ts": 1796688000.0
+      },
+      {
+        "title": "Tesla’s $29,990 Cybercab “Only Moves With a $299-a-Month Subscription,” per Electrek. Problem for Consumers, Recurring Revenue for Tesla",
+        "url": "https://www.tikr.com/blog/teslas-29990-cybercab-only-moves-with-a-299-a-month-subscription-per-electrek-problem-for-consumers-recurring-revenue-for-tesla?ref=yahoofinance&tlnk=yf-261207-5f8856vq&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 18:39 ET",
+        "pub_ts": 1796686791.0
       },
       {
         "title": "Tesla Battery Chief Reportedly Exits As Cell Constraints Persist, SpaceX Merger Talks Collapse",
@@ -2409,25 +2423,11 @@
         "pub_ts": 1796686480.0
       },
       {
-        "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-        "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 18:17 ET",
-        "pub_ts": 1796685448.0
-      },
-      {
         "title": "SpaceX Dodged the Tesla Deal. Does That Make Its Stock a Buy?",
         "url": "https://www.fool.com/investing/2026/12/07/spacex-dodged-tesla-deal-does-that-make-its-stock-a-buy/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-07 18:05 ET",
         "pub_ts": 1796684755.0
-      },
-      {
-        "title": "Is Baird Wrong to Give Up on Tesla? Wall Street Still Sees $423",
-        "url": "https://www.tikr.com/blog/is-baird-wrong-to-give-up-on-tesla-wall-street-still-sees-423?ref=yahoofinance&tlnk=yf-261207-mmvjjhx4&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 17:50 ET",
-        "pub_ts": 1796683818.0
       }
     ],
     "HPE": [
@@ -2920,6 +2920,13 @@
         "pub_ts": 1796682130.0
       },
       {
+        "title": "Oracle Stock Is Down 55% in a Year, Pushing Its Dividend Yield to 2%",
+        "url": "https://www.tikr.com/blog/oracle-stock-is-down-55-in-a-year-pushing-its-dividend-yield-to-2?ref=yahoofinancedividend&tlnk=yf-261207-q9x4rf86&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 17:57 ET",
+        "pub_ts": 1796684239.0
+      },
+      {
         "title": "Larry Ellison lost about $10B as Oracle stock plunged 9.4% — the same day a $2B investor suit against him went public",
         "url": "https://finance.yahoo.com/markets/stocks/articles/larry-ellison-lost-10b-oracle-223000658.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2939,13 +2946,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 12:39 ET",
         "pub_ts": 1796665160.0
-      },
-      {
-        "title": "Oracle Stock Falls Below $100: Is It Too Cheap to Pass Up?",
-        "url": "https://www.fool.com/investing/2026/12/07/oracle-stock-falls-below-100-is-it-too-cheap-to-pass-up/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 12:22 ET",
-        "pub_ts": 1796664122.0
       }
     ],
     "MRNA": [
@@ -3416,27 +3416,27 @@
     "IWM": 1796688612.7812176,
     "SOXX": 1796688612.7812176,
     "SPY": 1796688612.7812176,
-    "QQQ": 1796687348.1774886,
+    "QQQ": 1796688853.8591273,
     "KORU": 1796688612.7812176,
     "SOXL": 1796688612.7812176,
     "SMH": 1796688612.7812176,
-    "KSTR": 1796687348.1774886,
-    "TLT": 1796687348.1774886,
-    "SQQQ": 1796687348.1774886,
-    "GLD": 1796687348.1774886,
-    "IGV": 1796687348.1774886,
-    "SOXS": 1796687348.1774886,
-    "VIXY": 1796687348.1774886,
-    "NVDA": 1796687348.1774886,
-    "TSM": 1796687348.1774886,
-    "AMD": 1796687348.1774886,
+    "KSTR": 1796688853.8591273,
+    "TLT": 1796688853.8591273,
+    "SQQQ": 1796688853.8591273,
+    "GLD": 1796688853.8591273,
+    "IGV": 1796688853.8591273,
+    "SOXS": 1796688853.8591273,
+    "VIXY": 1796688853.8591273,
+    "NVDA": 1796688853.8591273,
+    "TSM": 1796688853.8591273,
+    "AMD": 1796688853.8591273,
     "AVGO": 1796687939.062596,
     "AMAT": 1796687939.062596,
     "QCOM": 1796687939.062596,
     "MSFT": 1796687939.062596,
     "GOOGL": 1796687939.062596,
     "ASML": 1796687939.062596,
-    "KOSPI": 1796687348.1774886,
+    "KOSPI": 1796688853.8591273,
     "META": 1796687939.062596,
     "AAPL": 1796687939.062596,
     "AMZN": 1796687939.062596,
@@ -3457,18 +3457,18 @@
     "ASTS": 1796688612.7812176,
     "FN": 1796688263.6971817,
     "SPCX": 1796688612.7812176,
-    "RKLB": 1796687348.1774886,
-    "FLY": 1796687348.1774886,
-    "LUNR": 1796687348.1774886,
-    "NASA": 1796687348.1774886,
-    "KO": 1796687348.1774886,
-    "INTC": 1796687348.1774886,
-    "AXP": 1796687348.1774886,
+    "RKLB": 1796688853.8591273,
+    "FLY": 1796688853.8591273,
+    "LUNR": 1796688853.8591273,
+    "NASA": 1796688853.8591273,
+    "KO": 1796688853.8591273,
+    "INTC": 1796688853.8591273,
+    "AXP": 1796688853.8591273,
     "VRT": 1796687939.062596,
-    "DELL": 1796687348.1774886,
-    "CEG": 1796687348.1774886,
-    "TSLA": 1796687348.1774886,
-    "HPE": 1796687348.1774886,
+    "DELL": 1796688853.8591273,
+    "CEG": 1796688853.8591273,
+    "TSLA": 1796688853.8591273,
+    "HPE": 1796688853.8591273,
     "OKLO": 1796687939.062596,
     "FPS": 1796688263.6971817,
     "MU": 1796688263.6971817,
@@ -3481,7 +3481,7 @@
     "BTC-USD": 1796688612.7812176,
     "COIN": 1796688612.7812176,
     "LLY": 1796688612.7812176,
-    "ORCL": 1796687348.1774886,
+    "ORCL": 1796688853.8591273,
     "MRNA": 1796688612.7812176,
     "MCD": 1796688263.6971817,
     "NKE": 1796688263.6971817,
