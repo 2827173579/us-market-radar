@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796699471.498,
-  "updated_at_et": "12-07 22:11 ET",
-  "updated_at_kst": "12:11 KST",
+  "updated_at_ts": 1796699537.986,
+  "updated_at_et": "12-07 22:12 ET",
+  "updated_at_kst": "12:12 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1979,11 +1979,18 @@
     ],
     "SPCX": [
       {
+        "title": "Tesla Stock Plunged After the SpaceX Merger Talks Ended. History Says What Usually Follows a Drop This Steep.",
+        "url": "https://www.fool.com/investing/2026/12/07/tesla-stock-plunged-after-the-spacex-merger-talks-ended-history-says-what-usually-follows-a-drop-this-steep/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 21:57 ET",
+        "pub_ts": 1796698622.0
+      },
+      {
         "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
         "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 21:34 ET",
-        "pub_ts": 1796697261.0
+        "time": "12-07 21:52 ET",
+        "pub_ts": 1796698352.0
       },
       {
         "title": "Where Will SpaceX and Anthropic Stock Trade in 2027? Here's What 5 Blockbuster IPOs Can Tell Us.",
@@ -2005,13 +2012,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 21:08 ET",
         "pub_ts": 1796695722.0
-      },
-      {
-        "title": "What Is SpaceX (SPCX) Signaling With Its Multi Billion Dollar AI Lease?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/spacex-spcx-signaling-multi-billion-010901373.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 20:09 ET",
-        "pub_ts": 1796692141.0
       }
     ],
     "RKLB": [
@@ -2867,6 +2867,13 @@
     ],
     "LLY": [
       {
+        "title": "Eli Lilly Stock Barely Moves on $30 Billion Buyback After 33% Rally",
+        "url": "https://beincrypto.com/eli-lilly-stock-30-billion-buyback/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 21:15 ET",
+        "pub_ts": 1796696129.0
+      },
+      {
         "title": "Harbour BioMed Appoints Dr. Philip Just Larsen as Scientific Advisor for Obesity and Metabolic Diseases",
         "url": "https://finance.yahoo.com/healthcare/articles/harbour-biomed-appoints-dr-philip-020900687.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2893,13 +2900,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 19:12 ET",
         "pub_ts": 1796688731.0
-      },
-      {
-        "title": "Eli Lilly Just Beat Its Own Blockbuster Drug, Raised Its Dividend 15%, and Announced a $30 Billion Buyback. Is the Stock a Buy?",
-        "url": "https://www.fool.com/investing/2026/12/07/eli-lilly-just-beat-its-own-blockbuster-drug-raised-its-dividend-15-and-announced-a-usd30-billion-buyback-is-the-stock-a-buy/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 16:49 ET",
-        "pub_ts": 1796680156.0
       }
     ],
     "ORCL": [
@@ -3403,14 +3403,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796697977.96582,
-    "IWM": 1796697977.96582,
-    "SOXX": 1796697977.96582,
-    "SPY": 1796697977.96582,
+    "DIA": 1796699537.986099,
+    "IWM": 1796699537.986099,
+    "SOXX": 1796699537.986099,
+    "SPY": 1796699537.986099,
     "QQQ": 1796698203.465372,
-    "KORU": 1796697977.96582,
-    "SOXL": 1796697977.96582,
-    "SMH": 1796697977.96582,
+    "KORU": 1796699537.986099,
+    "SOXL": 1796699537.986099,
+    "SMH": 1796699537.986099,
     "KSTR": 1796698203.465372,
     "TLT": 1796698203.465372,
     "SQQQ": 1796698203.465372,
@@ -3445,9 +3445,9 @@
     "AAOI": 1796699311.48475,
     "LITE": 1796699311.48475,
     "GLW": 1796699311.48475,
-    "ASTS": 1796697977.96582,
+    "ASTS": 1796699537.986099,
     "FN": 1796699311.48475,
-    "SPCX": 1796697977.96582,
+    "SPCX": 1796699537.986099,
     "RKLB": 1796698203.465372,
     "FLY": 1796698203.465372,
     "LUNR": 1796698203.465372,
@@ -3465,26 +3465,26 @@
     "MU": 1796699311.48475,
     "SKHY": 1796699311.48475,
     "WDC": 1796699311.48475,
-    "STX": 1796697977.96582,
-    "MSTR": 1796697977.96582,
-    "SNDK": 1796697977.96582,
-    "CRWD": 1796697977.96582,
-    "BTC-USD": 1796697977.96582,
-    "COIN": 1796697977.96582,
-    "LLY": 1796697977.96582,
+    "STX": 1796699537.986099,
+    "MSTR": 1796699537.986099,
+    "SNDK": 1796699537.986099,
+    "CRWD": 1796699537.986099,
+    "BTC-USD": 1796699537.986099,
+    "COIN": 1796699537.986099,
+    "LLY": 1796699537.986099,
     "ORCL": 1796698438.5576062,
-    "MRNA": 1796697977.96582,
+    "MRNA": 1796699537.986099,
     "MCD": 1796699311.48475,
     "NKE": 1796699311.48475,
     "V": 1796699311.48475,
     "JPM": 1796699311.48475,
-    "WMT": 1796697977.96582,
+    "WMT": 1796699537.986099,
     "XOM": 1796699471.4983847,
     "PEP": 1796699311.48475,
-    "CAT": 1796697977.96582,
+    "CAT": 1796699537.986099,
     "ANT": 1796698065.2944348,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796697977.96582,
+    "TQQQ": 1796699537.986099,
     "SKHYNIX": 1796699311.48475,
     "SAMSUNG": 1796699311.48475
   },

@@ -10122,7 +10122,7 @@
     },
     "2026-12-08:BLUE_BAND:SKHYNIX:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796694171.2026265
+      "ts": 1796699521.782767
     },
     "2026-12-08:SR_ANCHOR:SKHYNIX:R1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -10202,6 +10202,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796699430.0753155,
-  "updated_at": "2026-12-08T03:10:46.263693+00:00"
+  "last_heartbeat_ts": 1796699498.8515968,
+  "updated_at": "2026-12-08T03:12:01.782853+00:00"
 }
