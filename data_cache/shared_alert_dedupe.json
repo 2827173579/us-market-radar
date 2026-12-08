@@ -10019,9 +10019,13 @@
     "2026-12-08:SR_ANCHOR:SKHYNIX:R1:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796689287.161238
+    },
+    "JIN10_FLASH:20261208082229557800": {
+      "device": "PC",
+      "ts": 1796689413.1602254
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796689350.9346788,
-  "updated_at": "2026-12-08T00:22:30.934766+00:00"
+  "last_heartbeat_ts": 1796689421.7635598,
+  "updated_at": "2026-12-08T00:23:41.763617+00:00"
 }
