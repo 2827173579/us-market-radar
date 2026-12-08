@@ -10683,9 +10683,21 @@
     "2026-12-08:DEFENSIVE_FLIGHT:blue:-0.3": {
       "device": "PC",
       "ts": 1796740263.7364802
+    },
+    "2026-12-08:XAUUSD/FLY:5M_ENTRY+TAKE_PROFIT": {
+      "device": "PC",
+      "ts": 1796740509.5976484
+    },
+    "2026-12-08:DEFENSIVE_FLIGHT:green:-1.7": {
+      "device": "PC",
+      "ts": 1796740512.4035597
+    },
+    "2026-12-08:VIX_REGIME:WASHOUT_BOTTOM_WINDOW": {
+      "device": "PC",
+      "ts": 1796740513.536255
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796740190.8059084,
-  "updated_at": "2026-12-08T14:31:03.736555+00:00"
+  "last_heartbeat_ts": 1796740274.9614055,
+  "updated_at": "2026-12-08T14:35:13.536312+00:00"
 }

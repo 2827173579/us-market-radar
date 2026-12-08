@@ -1,9 +1,27 @@
 {
-  "updated_at_ts": 1796740232.789,
-  "updated_at_et": "12-08 09:30 ET",
-  "updated_at_kst": "23:30 KST",
+  "updated_at_ts": 1796740480.963,
+  "updated_at_et": "12-08 09:34 ET",
+  "updated_at_kst": "23:34 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261208223033160800",
+      "title": "【美股三大股指高开】 12月8日讯，美股开盘，道指涨0.2%，标普500指数涨0.23%…",
+      "summary": "【美股三大股指高开】 12月8日讯，美股开盘，道指涨0.2%，标普500指数涨0.23%，纳指涨0.25%。存储、AI芯片股普涨，SK海力士(SKHY.O)涨近3%，AMD(AMD.O)、英特尔(INTC.O)、美光科技(MU.O)涨约1%；特斯拉(TSLA.O)续跌近3%。",
+      "keywords": [
+        "芯片",
+        "标普",
+        "AI",
+        "特斯拉",
+        "AMD",
+        "美光"
+      ],
+      "pub_ts": 1796740233.0,
+      "time_et": "12-08 09:30 ET",
+      "time_bj": "22:30 BJ",
+      "time_kst": "23:30 KST",
+      "time_display": "09:30 ET / 22:30 BJ"
+    },
     {
       "id": "20261208221832180800",
       "title": "【期货盯盘神器专属文章】在美联储决议与USDA重磅报告前夕，美豆能否绝处逢生？市场预期1…",
@@ -346,20 +364,6 @@
       "time_bj": "16:30 BJ",
       "time_kst": "17:30 KST",
       "time_display": "03:30 ET / 16:30 BJ"
-    },
-    {
-      "id": "20261208161239185800",
-      "title": "整理：每日投行/机构观点梳理（2026-12-08）",
-      "summary": "国外 1. 高盛：AI基础设施巨头仍具防御性 削减支出可能冲击整个产业链。 2. 野村：印度股市估值偏高，油价与AI成2027年关键变量。 3. 瑞银：需求面临阻力，锂价前景进一步恶化。 4. 德意志银行：沃什面临棘手的政策沟通挑战。 国内 1. 中金：市场具备震荡修复的基础。 2. 华福证券：内需是国内大循环的核心抓手。 3. 中信证券：AI密码学进展引发安全担忧，关注前沿模型监管收紧风险。 4. 中信建投：社保基金境内投资管理新规落地 多元增量资金可期。 5. 嘉实基金：稳市信号更加明确，资本市场平稳健康发展基础进一步夯实。 6. 东方金诚：2027年宏观经济治理仍是“稳”字当头。 7. 民生银行：内需和就业将成为明年经济工作的重中之重。 8. 银河证券：AI芯片架构功率密度提升推动800VDC技术落地。 9. 华泰证券：航空板块股价调整较充分，油价回落有望释放盈利弹性。",
-      "keywords": [
-        "芯片",
-        "AI"
-      ],
-      "pub_ts": 1796717559.0,
-      "time_et": "12-08 03:12 ET",
-      "time_bj": "16:12 BJ",
-      "time_kst": "17:12 KST",
-      "time_display": "03:12 ET / 16:12 BJ"
     }
   ],
   "ticker_news": {
@@ -1986,6 +1990,27 @@
     ],
     "SPCX": [
       {
+        "title": "Market Chatter: SpaceX Plans LNG Supply Pipelines as Rocket Launches Drive Fuel Demand",
+        "url": "https://finance.yahoo.com/energy/articles/market-chatter-spacex-plans-lng-142129852.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 09:21 ET",
+        "pub_ts": 1796739689.0
+      },
+      {
+        "title": "Nvidia, SpaceX, Tesla, AT&T, Toll Brothers, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/2b9f979b-2bbc-3ec9-944e-cd154def57f5/nvidia%2C-spacex%2C-tesla%2C-at%26t%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 09:17 ET",
+        "pub_ts": 1796739420.0
+      },
+      {
+        "title": "Cathie Wood Makes Surprising Move on SpaceX, AMD Stocks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-makes-surprising-move-141047696.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 09:10 ET",
+        "pub_ts": 1796739047.0
+      },
+      {
         "title": "Update: US Equity Futures Rise Pre-Bell as AI Stocks Bounce Back",
         "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-135015827.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1998,27 +2023,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 08:24 ET",
         "pub_ts": 1796736241.0
-      },
-      {
-        "title": "Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-        "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures-rise-after.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 08:05 ET",
-        "pub_ts": 1796735104.0
-      },
-      {
-        "title": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
-        "url": "https://finance.yahoo.com/m/4019a448-3752-308e-b976-c98802e94664/why-tesla-stock-could-drop-to.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 07:36 ET",
-        "pub_ts": 1796733360.0
-      },
-      {
-        "title": "Tesla-SpaceX Merger: Dan Ives Says $430 To $450 Per Share Offer Could Bring Both Sides Back To The Table",
-        "url": "https://stocktwits.com/news-articles/markets/equity/tesla-spacex-merger-dan-ives-says-430-to-450-per-share-offer-could-bring-both-sides-back-to-the-table/cN5089BR9HJ?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 07:33 ET",
-        "pub_ts": 1796733210.0
       }
     ],
     "RKLB": [
@@ -2636,21 +2640,28 @@
         "pub_ts": 1796389203.0
       },
       {
+        "title": "Forget NVIDIA. 3 Reasons This Storage Giant Could Surprise Wall Street",
+        "url": "https://247wallst.com/investing/2026/12/08/forget-nvidia-3-reasons-this-storage-giant-could-surprise-wall-street/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 09:03 ET",
+        "pub_ts": 1796738620.0
+      },
+      {
         "title": "Sandisk Sinks 12% as Bernstein Warns Memory Prices Will “Peak in 6/12 Months”",
         "url": "https://www.tikr.com/blog/sandisk-sinks-12-as-bernstein-warns-memory-prices-will-peak-in-6-12-months?ref=yahoofinance&tlnk=yf-261207-7h25qfcr&.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-07 09:50 ET",
         "pub_ts": 1796655030.0
-      },
-      {
-        "title": "A 65-Year-Old Who Bought 1,000 Micron Shares at $237 a Year Ago Just Saw Bernstein’s Downgrade Knock It Lower. Here’s What’s Left of His $490,000 Gain",
-        "url": "https://247wallst.com/investing/2026/12/07/a-65-year-old-who-bought-1000-micron-shares-at-237-a-year-ago-just-saw-bernsteins-downgrade-knock-it-lower-heres-whats-left-of-his-490000-gain/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 09:19 ET",
-        "pub_ts": 1796653141.0
       }
     ],
     "STX": [
+      {
+        "title": "Forget NVIDIA. 3 Reasons This Storage Giant Could Surprise Wall Street",
+        "url": "https://247wallst.com/investing/2026/12/08/forget-nvidia-3-reasons-this-storage-giant-could-surprise-wall-street/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 09:03 ET",
+        "pub_ts": 1796738620.0
+      },
       {
         "title": "Western Digital, Seagate Up 13% and 11% in a Month. Bernstein Sees “Purchase Orders Out of Four or Five Quarters”",
         "url": "https://www.tikr.com/blog/western-digital-seagate-up-13-and-11-in-a-month-bernstein-sees-purchase-orders-out-of-four-or-five-quarters?ref=yahoofinance&tlnk=yf-261208-7328f7jf&.tsrc=rss",
@@ -2678,13 +2689,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 07:27 ET",
         "pub_ts": 1796387220.0
-      },
-      {
-        "title": "Cramer Says Micron Has Business “Locked Up Already for the Next Four Years.” Here’s What the Deals Cover",
-        "url": "https://www.tikr.com/blog/cramer-says-micron-has-business-locked-up-already-for-the-next-four-years-heres-what-the-deals-cover?ref=yahoofinance&tlnk=yf-261207-p85prjg4&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 13:35 ET",
-        "pub_ts": 1796668518.0
       }
     ],
     "MSTR": [
@@ -2703,6 +2707,13 @@
         "pub_ts": 1796732100.0
       },
       {
+        "title": "Strategy Sinks 18% in a Week to a New 52-Week Low on Bitcoin’s Quantum Scare. Bernstein Still Sees $350",
+        "url": "https://www.tikr.com/blog/strategy-sinks-18-in-a-week-to-a-new-52-week-low-on-bitcoins-quantum-scare-bernstein-still-sees-350?ref=yahoofinance&tlnk=yf-261208-8cm48m62&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 05:47 ET",
+        "pub_ts": 1796726861.0
+      },
+      {
         "title": "Strategy’s new money is going to STRC buybacks, not bitcoin",
         "url": "https://99bitcoins.com/news/strategy-strc-buyback-500-btc/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2715,13 +2726,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 23:37 ET",
         "pub_ts": 1796704628.0
-      },
-      {
-        "title": "Strategy purchases 500 bitcoin, bringing total to 853K",
-        "url": "https://finance.yahoo.com/video/strategy-purchases-500-bitcoin-bringing-total-to-853k-173032323.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 12:30 ET",
-        "pub_ts": 1796664632.0
       }
     ],
     "SNDK": [
@@ -2770,6 +2774,13 @@
         "pub_ts": 1796738010.0
       },
       {
+        "title": "CrowdStrike (CRWD) is Attracting Investor Attention: Here is What You Should Know",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-crwd-attracting-investor-attention-130004447.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 08:00 ET",
+        "pub_ts": 1796734804.0
+      },
+      {
         "title": "Why Wall Street’s New $300 Target for CrowdStrike Might Actually Be Too Conservative",
         "url": "https://247wallst.com/investing/2026/12/08/why-wall-streets-new-300-target-for-crowdstrike-might-actually-be-too-conservative/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2789,50 +2800,43 @@
         "source": "Yahoo Finance",
         "time": "12-07 18:07 ET",
         "pub_ts": 1796684821.0
-      },
-      {
-        "title": "CrowdStrike vs. Palantir: Which Stock Is the Better Buy for 2027?",
-        "url": "https://www.fool.com/investing/2026/12/07/crowdstrike-vs-palantir-which-stock-is-the-better-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 16:30 ET",
-        "pub_ts": 1796679002.0
       }
     ],
     "BTC-USD": [
+      {
+        "title": "Connecting Excellence’s Scott Ellam on Bitcoin volatility and acquisition-led growth",
+        "url": "https://finance.yahoo.com/video/connecting-excellence-scott-ellam-bitcoin-142049707.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 09:20 ET",
+        "pub_ts": 1796739649.0
+      },
+      {
+        "title": "AI Progress Ignited Crypto Security Fears. Binance Moved $15 Billion In Bitcoin To New Wallets.",
+        "url": "https://www.ibtimes.com/binance-moves-bitcoin-quantum-computing-security-3810627?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 09:11 ET",
+        "pub_ts": 1796739067.0
+      },
+      {
+        "title": "Bitcoin Is Now In The Longest Bear Market In Its History",
+        "url": "https://www.cryptoprowl.com/releases/bitcoin-is-now-in-the-longest-bear-market-in-its-history-8280?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 09:05 ET",
+        "pub_ts": 1796738700.0
+      },
+      {
+        "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
+        "url": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 09:01 ET",
+        "pub_ts": 1796738462.0
+      },
       {
         "title": "Stock Market Today: Tech Futures Bounce Ahead Of Fed Meet; Tesla Extends Losses (Live Coverage)",
         "url": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-tech.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-08 08:54 ET",
         "pub_ts": 1796738041.0
-      },
-      {
-        "title": "Why Has the Market Suddenly Turned So Bearish on Bitcoin?",
-        "url": "https://www.fool.com/investing/2026/12/08/why-has-the-market-suddenly-turned-so-bearish-on-bitcoin/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 08:24 ET",
-        "pub_ts": 1796736242.0
-      },
-      {
-        "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
-        "url": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 08:18 ET",
-        "pub_ts": 1796735880.0
-      },
-      {
-        "title": "Jensen Huang's Return to Nvidia Sparked the Crypto Market. Here's Why Bitcoin Is Crashing.",
-        "url": "https://www.fool.com/investing/2026/12/08/jensen-huang-s-return-to-nvidia-sparked-the-crypto-market-here-s-why-bitcoin-is-crashing/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 08:10 ET",
-        "pub_ts": 1796735401.0
-      },
-      {
-        "title": "Can XRP Be Frozen? David Schwartz Explains Who Can Change the Rules",
-        "url": "https://www.ccn.com/news/crypto/could-xrp-frozen-ripples-david-schwartz-would-agree/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 08:07 ET",
-        "pub_ts": 1796735236.0
       }
     ],
     "COIN": [
@@ -3059,6 +3063,13 @@
     ],
     "V": [
       {
+        "title": "Investors Heavily Search Visa Inc. (V): Here is What You Need to Know",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-visa-inc-130005283.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 08:00 ET",
+        "pub_ts": 1796734805.0
+      },
+      {
         "title": "The AI Builder Boom: How 1.2 Million Entrepreneurs Are Turning Ideas into Businesses",
         "url": "https://finance.yahoo.com/small-business/articles/ai-builder-boom-1-2-130000263.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3085,13 +3096,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 10:41 ET",
         "pub_ts": 1796658104.0
-      },
-      {
-        "title": "Introducing Fortune’s Ultimate Slots: A Bold New Look and Brand-New Game Experience",
-        "url": "https://finance.yahoo.com/media-advertising/articles/introducing-fortune-ultimate-slots-bold-130000803.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 08:00 ET",
-        "pub_ts": 1796648400.0
       }
     ],
     "JPM": [
@@ -3415,16 +3419,16 @@
     "SOXX": 1796740030.1579227,
     "SPY": 1796740030.1579227,
     "QQQ": 1796740030.1579227,
-    "KORU": 1796738801.883129,
-    "SOXL": 1796738801.883129,
+    "KORU": 1796740480.9630232,
+    "SOXL": 1796740480.9630232,
     "SMH": 1796740030.1579227,
-    "KSTR": 1796738801.883129,
-    "TLT": 1796738801.883129,
-    "SQQQ": 1796738801.883129,
-    "GLD": 1796738801.883129,
-    "IGV": 1796738801.883129,
+    "KSTR": 1796740480.9630232,
+    "TLT": 1796740480.9630232,
+    "SQQQ": 1796740480.9630232,
+    "GLD": 1796740480.9630232,
+    "IGV": 1796740480.9630232,
     "SOXS": 1796738943.780135,
-    "VIXY": 1796738801.883129,
+    "VIXY": 1796740480.9630232,
     "NVDA": 1796738943.780135,
     "TSM": 1796738943.780135,
     "AMD": 1796738943.780135,
@@ -3434,7 +3438,7 @@
     "MSFT": 1796739437.4684968,
     "GOOGL": 1796739437.4684968,
     "ASML": 1796739437.4684968,
-    "KOSPI": 1796738801.883129,
+    "KOSPI": 1796740480.9630232,
     "META": 1796739437.4684968,
     "AAPL": 1796739437.4684968,
     "AMZN": 1796739437.4684968,
@@ -3452,9 +3456,9 @@
     "AAOI": 1796740030.1579227,
     "LITE": 1796740030.1579227,
     "GLW": 1796740030.1579227,
-    "ASTS": 1796738801.883129,
+    "ASTS": 1796740480.9630232,
     "FN": 1796740030.1579227,
-    "SPCX": 1796738801.883129,
+    "SPCX": 1796740480.9630232,
     "RKLB": 1796738943.780135,
     "FLY": 1796738943.780135,
     "LUNR": 1796738943.780135,
@@ -3471,29 +3475,29 @@
     "FPS": 1796740030.1579227,
     "MU": 1796740030.1579227,
     "SKHY": 1796740030.1579227,
-    "WDC": 1796738801.883129,
-    "STX": 1796738801.883129,
-    "MSTR": 1796738801.883129,
-    "SNDK": 1796738801.883129,
-    "CRWD": 1796738801.883129,
-    "BTC-USD": 1796738801.883129,
-    "COIN": 1796738801.883129,
+    "WDC": 1796740480.9630232,
+    "STX": 1796740480.9630232,
+    "MSTR": 1796740480.9630232,
+    "SNDK": 1796740480.9630232,
+    "CRWD": 1796740480.9630232,
+    "BTC-USD": 1796740480.9630232,
+    "COIN": 1796740480.9630232,
     "LLY": 1796738943.780135,
     "ORCL": 1796739437.4684968,
     "MRNA": 1796738943.780135,
-    "MCD": 1796738801.883129,
+    "MCD": 1796740480.9630232,
     "NKE": 1796740030.1579227,
-    "V": 1796738801.883129,
-    "JPM": 1796738801.883129,
+    "V": 1796740480.9630232,
+    "JPM": 1796740480.9630232,
     "WMT": 1796738943.780135,
     "XOM": 1796738943.780135,
-    "PEP": 1796738801.883129,
+    "PEP": 1796740480.9630232,
     "CAT": 1796738943.780135,
     "ANT": 1796738943.780135,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796740030.1579227,
-    "SKHYNIX": 1796738801.883129,
-    "SAMSUNG": 1796738801.883129
+    "SKHYNIX": 1796740480.9630232,
+    "SAMSUNG": 1796740480.9630232
   },
   "opex_shield": {
     "date": "2026-12-08",
@@ -3512,7 +3516,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (09:18 ET / 22:18 BJ) [美联储]：【期货盯盘神器专属文章】在美联储决议与USDA重磅报告前夕，美豆能否绝处逢生？市场预期12月USDA报告不会对美国供需平衡表做出重大调整，但交易商将紧盯南美产量的调整。",
+    "detail": "⚡ 最新核心快讯 (09:30 ET / 22:30 BJ) [芯片] [标普] [AI]：【美股三大股指高开】 12月8日讯，美股开盘，道指涨0.2%，标普500指数涨0.23%，纳指涨0.25%。存储、AI芯片股普涨，SK海力士(SKHY.O)涨近3%，AMD(AMD.O)、英",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
