@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796764854.781,
-  "updated_at_et": "12-08 16:20 ET",
-  "updated_at_kst": "06:20 KST",
+  "updated_at_ts": 1796764937.197,
+  "updated_at_et": "12-08 16:22 ET",
+  "updated_at_kst": "06:22 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261209052000002800",
+      "title": "美国至12月4日当周API原油库存将于十分钟后公布。",
+      "summary": "美国至12月4日当周API原油库存将于十分钟后公布。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796764800.0,
+      "time_et": "12-08 16:20 ET",
+      "time_bj": "05:20 BJ",
+      "time_kst": "06:20 KST",
+      "time_display": "16:20 ET / 05:20 BJ"
+    },
     {
       "id": "20261209050222766800",
       "title": "【美股收盘：三大股指收涨 SpaceX涨超5%】 12月9日讯，美股周二收盘，道指初步收…",
@@ -351,20 +364,6 @@
       "time_bj": "20:08 BJ",
       "time_kst": "21:08 KST",
       "time_display": "07:08 ET / 20:08 BJ"
-    },
-    {
-      "id": "20261208200607707800",
-      "title": "微软(MSFT.O)呼吁对可能破坏加密技术的私人人工智能设限。",
-      "summary": "微软(MSFT.O)呼吁对可能破坏加密技术的私人人工智能设限。",
-      "keywords": [
-        "微软",
-        "人工智能"
-      ],
-      "pub_ts": 1796731567.0,
-      "time_et": "12-08 07:06 ET",
-      "time_bj": "20:06 BJ",
-      "time_kst": "21:06 KST",
-      "time_display": "07:06 ET / 20:06 BJ"
     }
   ],
   "ticker_news": {
@@ -1036,6 +1035,13 @@
     ],
     "AVGO": [
       {
+        "title": "Industrial Power over Ethernet Market Forecast to Grow from $4.1 Billion (2025) to $8.2 Billion by 2032, Profiling Cisco, Broadcom, Microchip, Texas Instruments & Other Key Players",
+        "url": "https://finance.yahoo.com/technology/articles/industrial-power-over-ethernet-market-210200478.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:02 ET",
+        "pub_ts": 1796763720.0
+      },
+      {
         "title": "Broadcom vs. Marvell Technology: Which Stock Is a Better Buy for 2027?",
         "url": "https://www.fool.com/coverage/better-buy/2026/12/08/broadcom-vs-marvell-technology-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1062,13 +1068,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 12:45 ET",
         "pub_ts": 1796751919.0
-      },
-      {
-        "title": "Broadcom Turned $1,000 Into $18,893 in 10 Years, 5.7x What the S&P 500 Did",
-        "url": "https://www.tikr.com/blog/broadcom-turned-1000-into-18893-in-10-years-5-7x-what-the-sp-500-did?ref=yahoofinance&tlnk=yf-261208-fg79vwcc&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 12:09 ET",
-        "pub_ts": 1796749796.0
       }
     ],
     "AMAT": [
@@ -1154,41 +1153,55 @@
         "pub_ts": 1796755988.0
       },
       {
-        "title": "Microsoft Defends AI Spending as Revenue Climbs 18% and Shareholders Reject Proposals",
-        "url": "https://www.marketbeat.com/instant-alerts/event-microsoft-defends-ai-spending-as-revenue-climbs-18-and-shareholders-reject-proposals-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "title": "Microsoft Pays Its Next Dividend on Dec. 10. Here's What $10,000 in the Stock Pays a Year.",
+        "url": "https://www.fool.com/investing/2026/12/08/microsoft-pays-its-next-dividend-on-dec-10-here-s-what-usd10-000-in-the-stock-pays-a-year/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 14:12 ET",
-        "pub_ts": 1796757161.0
+        "time": "12-08 16:07 ET",
+        "pub_ts": 1796764022.0
       },
       {
-        "title": "Jim Cramer Weighed Selling Microsoft Before Its OpenAI Deal Changed",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-weighed-selling-microsoft-184227578.html?.tsrc=rss",
+        "title": "Optical Character Recognition (OCR) Market Forecast to Grow from $16.8 Billion (2025) to $56.8 Billion by 2032, Profiling ABBYY, Adobe, Google, IBM, Microsoft & Other Key Players",
+        "url": "https://finance.yahoo.com/technology/ai/articles/optical-character-recognition-ocr-market-210100468.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 13:42 ET",
-        "pub_ts": 1796755347.0
+        "time": "12-08 16:01 ET",
+        "pub_ts": 1796763660.0
       },
       {
-        "title": "She Left Microsoft, Made AI Her 'Co-Founder' and Booked About $250K in 7 Months With No Employees",
-        "url": "https://finance.yahoo.com/technology/ai/articles/she-left-microsoft-made-ai-183013083.html?.tsrc=rss",
+        "title": "Microsoft's Expanding AI Ecosystem to Drive Long-Term Growth, Tigress Says",
+        "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-apos-expanding-ai-ecosystem-210054028.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 13:30 ET",
-        "pub_ts": 1796754613.0
+        "time": "12-08 16:00 ET",
+        "pub_ts": 1796763654.0
       },
       {
-        "title": "Microsoft Stocks Rise 1.94% and Retake the World's Third-Largest Company Spot",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-rise-1-94-181624396.html?.tsrc=rss",
+        "title": "Machine Translation Market Forecast to Grow from $1.1 Billion (2025) to $2.5 Billion by 2032, Profiling Google, Microsoft, AWS, DeepL & Other Key Players",
+        "url": "https://finance.yahoo.com/technology/ai/articles/machine-translation-market-forecast-grow-210000642.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 13:16 ET",
-        "pub_ts": 1796753784.0
+        "time": "12-08 16:00 ET",
+        "pub_ts": 1796763600.0
       }
     ],
     "GOOGL": [
       {
-        "title": "Is the Market Overestimating Bitcoin’s Quantum Risk? Claude AI Answers Anthony Pompliano",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/08/is-the-market-overestimating-bitcoins-quantum-risk-claude-ai-answers-anthony-pompliano/?.tsrc=rss",
+        "title": "Intellicheck Appoints Former Google Privacy and Data Protection Executive Rob Leathern to Board of Directors",
+        "url": "https://finance.yahoo.com/technology/ai/articles/intellicheck-appoints-former-google-privacy-210500996.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 15:17 ET",
-        "pub_ts": 1796761032.0
+        "time": "12-08 16:05 ET",
+        "pub_ts": 1796763900.0
+      },
+      {
+        "title": "Optical Character Recognition (OCR) Market Forecast to Grow from $16.8 Billion (2025) to $56.8 Billion by 2032, Profiling ABBYY, Adobe, Google, IBM, Microsoft & Other Key Players",
+        "url": "https://finance.yahoo.com/technology/ai/articles/optical-character-recognition-ocr-market-210100468.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:01 ET",
+        "pub_ts": 1796763660.0
+      },
+      {
+        "title": "Machine Translation Market Forecast to Grow from $1.1 Billion (2025) to $2.5 Billion by 2032, Profiling Google, Microsoft, AWS, DeepL & Other Key Players",
+        "url": "https://finance.yahoo.com/technology/ai/articles/machine-translation-market-forecast-grow-210000642.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:00 ET",
+        "pub_ts": 1796763600.0
       },
       {
         "title": "Google Is “Not Monetizing Those Searches” Like Web Searches, Warns M.G. Siegler. That’s a Problem for Alphabet",
@@ -1203,20 +1216,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:00 ET",
         "pub_ts": 1796760051.0
-      },
-      {
-        "title": "Alphabet Stocks Rise as Stifel Opens Coverage at Hold With a $300 Target",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stocks-rise-stifel-opens-192228292.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 14:22 ET",
-        "pub_ts": 1796757748.0
-      },
-      {
-        "title": "DoorDash and Wing to bring drone delivery to 7 additional cities",
-        "url": "https://finance.yahoo.com/technology/articles/doordash-wing-bring-drone-delivery-184608930.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 13:46 ET",
-        "pub_ts": 1796755568.0
       }
     ],
     "ASML": [
@@ -1295,13 +1294,6 @@
         "pub_ts": 1796749630.0
       },
       {
-        "title": "Fed interest rate looms, Nvidia valuation check-in, and why investors are rethinking AI trade",
-        "url": "https://finance.yahoo.com/video/fed-interest-rate-looms-nvidia-valuation-check-in-and-why-investors-are-rethinking-ai-trade-153032937.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 10:30 ET",
-        "pub_ts": 1796743832.0
-      },
-      {
         "title": "AppLovin Soars 10% on Stifel Top-Pick Call as CEO Touts Model Update: “A New Period of Prosperity”",
         "url": "https://www.tikr.com/blog/applovin-soars-10-on-stifel-top-pick-call-as-ceo-touts-model-update-a-new-period-of-prosperity?ref=yahoofinance&tlnk=yf-261208-c7fpwp95&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1321,6 +1313,13 @@
         "source": "Yahoo Finance",
         "time": "12-08 12:45 ET",
         "pub_ts": 1796751936.0
+      },
+      {
+        "title": "Citi Sees 39% Upside In META Stock As Muse Reaches 36 Markets — Calls AI Agent Key Share Catalyst",
+        "url": "https://stocktwits.com/news-articles/markets/equity/citi-sees-39-upside-in-meta-stock-as-muse-reaches-36-markets-calls-ai-agent-key-share-catalyst/cN50weOR9Hq?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 12:30 ET",
+        "pub_ts": 1796751057.0
       }
     ],
     "AAPL": [
@@ -1369,13 +1368,6 @@
         "pub_ts": 1796760000.0
       },
       {
-        "title": "Is the department store dead? Saks and Neiman Marcus' CEO has a very different bet on holiday shopping.",
-        "url": "https://finance.yahoo.com/markets/article/is-the-department-store-dead-saks-and-neiman-marcus-ceo-has-a-very-different-bet-on-holiday-shopping-165845618.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 11:58 ET",
-        "pub_ts": 1796749125.0
-      },
-      {
         "title": "Manhattan West Announces Investment in Blue Origin’s Landmark Series A",
         "url": "https://finance.yahoo.com/small-business/articles/manhattan-west-announces-investment-blue-201300602.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1395,6 +1387,13 @@
         "source": "Yahoo Finance",
         "time": "12-08 14:28 ET",
         "pub_ts": 1796758101.0
+      },
+      {
+        "title": "Amazon.com vs. Walmart: What Revenue Trends Tell Investors About These Retail Giants",
+        "url": "https://www.fool.com/coverage/charts/2026/12/08/amazon-com-vs-walmart-what-revenue-trends-tell-investors-about-these-retail-giants/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 14:24 ET",
+        "pub_ts": 1796757855.0
       }
     ],
     "PLTR": [
@@ -2405,32 +2404,32 @@
         "pub_ts": 1796759899.0
       },
       {
-        "title": "Elon Musk's $3.4 trillion ambition hits a major roadblock",
-        "url": "https://www.thestreet.com/investing/elon-musks-3-4-trillion-ambition-hits-a-major-roadblock?.tsrc=rss",
+        "title": "Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",
+        "url": "https://finance.yahoo.com/m/484f3a21-4631-32a3-9a8b-23dcd9df5df3/musk-makes-merger-jokes-as.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 15:37 ET",
-        "pub_ts": 1796762220.0
+        "time": "12-08 16:16 ET",
+        "pub_ts": 1796764617.0
       },
       {
-        "title": "Tesla-SpaceX merger collapse catches investors off guard, UBS says",
-        "url": "https://www.proactiveinvestors.com/companies/news/1103184/tesla-spacex-merger-collapse-catches-investors-off-guard-ubs-says-1103184.html?.tsrc=rss",
+        "title": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
+        "url": "https://finance.yahoo.com/m/4019a448-3752-308e-b976-c98802e94664/why-tesla-stock-could-drop-to.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 15:15 ET",
-        "pub_ts": 1796760900.0
+        "time": "12-08 16:10 ET",
+        "pub_ts": 1796764200.0
       },
       {
-        "title": "Tesla Merger Talks With SpaceX Ending May Shift Investor Focus to Automaking, UBS Says",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-merger-talks-spacex-ending-200441160.html?.tsrc=rss",
+        "title": "Tesla-SpaceX Merger Talks Collapse – Dan Ives Still Expects a Deal at Some Point",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-merger-talks-collapse-210820615.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 15:04 ET",
-        "pub_ts": 1796760281.0
+        "time": "12-08 16:08 ET",
+        "pub_ts": 1796764100.0
       },
       {
-        "title": "Stocks Gain as Tesla Continues Slide",
-        "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?.tsrc=rss",
+        "title": "The Tesla-SpaceX Merger Is Delayed, Not Dead. What It Means for Both Stocks.",
+        "url": "https://finance.yahoo.com/m/650d98de-fcd2-3f6e-8f1d-83dccd226d0c/the-tesla-spacex-merger-is.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 14:43 ET",
-        "pub_ts": 1796758980.0
+        "time": "12-08 15:53 ET",
+        "pub_ts": 1796763180.0
       }
     ],
     "HPE": [
@@ -2916,6 +2915,13 @@
     ],
     "ORCL": [
       {
+        "title": "Oracle Stock Has a Massive $300 Price-Target Spread. Why It’s AI’s Biggest Battleground.",
+        "url": "https://finance.yahoo.com/m/f2e8003b-439c-3d91-a810-1dbc3c167476/oracle-stock-has-a-massive.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 15:58 ET",
+        "pub_ts": 1796763480.0
+      },
+      {
         "title": "Oracle CEO on Layoffs and the Roles AI Is Creating",
         "url": "https://finance.yahoo.com/video/oracle-ceo-layoffs-roles-ai-201500899.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2942,13 +2948,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 14:19 ET",
         "pub_ts": 1796757577.0
-      },
-      {
-        "title": "Michael Burry’s Revised Model Now Puts Oracle’s Intrinsic Value Below Zero. Here’s What It Means for a 65-Year-Old With $100,000 in Oracle",
-        "url": "https://247wallst.com/investing/2026/12/08/michael-burrys-revised-model-now-puts-oracles-intrinsic-value-below-zero-heres-what-it-means-for-a-65-year-old-with-100000-in-oracle/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 14:03 ET",
-        "pub_ts": 1796756615.0
       }
     ],
     "MRNA": [
@@ -3433,20 +3432,20 @@
     "NVDA": 1796764679.9653716,
     "TSM": 1796764679.9653716,
     "AMD": 1796764679.9653716,
-    "AVGO": 1796763378.3748374,
-    "AMAT": 1796763378.3748374,
-    "QCOM": 1796763378.3748374,
-    "MSFT": 1796763378.3748374,
-    "GOOGL": 1796763378.3748374,
-    "ASML": 1796763378.3748374,
+    "AVGO": 1796764937.1965995,
+    "AMAT": 1796764937.1965995,
+    "QCOM": 1796764937.1965995,
+    "MSFT": 1796764937.1965995,
+    "GOOGL": 1796764937.1965995,
+    "ASML": 1796764937.1965995,
     "KOSPI": 1796764341.7000494,
-    "META": 1796763378.3748374,
-    "AAPL": 1796763378.3748374,
-    "AMZN": 1796763378.3748374,
-    "PLTR": 1796763378.3748374,
-    "CRWV": 1796763378.3748374,
+    "META": 1796764937.1965995,
+    "AAPL": 1796764937.1965995,
+    "AMZN": 1796764937.1965995,
+    "PLTR": 1796764937.1965995,
+    "CRWV": 1796764937.1965995,
     "NBIS": 1796764043.1800117,
-    "NOW": 1796763378.3748374,
+    "NOW": 1796764937.1965995,
     "BE": 1796764043.1800117,
     "APLD": 1796764043.1800117,
     "VST": 1796764043.1800117,
@@ -3467,11 +3466,11 @@
     "KO": 1796764679.9653716,
     "INTC": 1796764679.9653716,
     "AXP": 1796764679.9653716,
-    "VRT": 1796763378.3748374,
-    "DELL": 1796763378.3748374,
-    "CEG": 1796763378.3748374,
-    "TSLA": 1796763378.3748374,
-    "HPE": 1796763378.3748374,
+    "VRT": 1796764937.1965995,
+    "DELL": 1796764937.1965995,
+    "CEG": 1796764937.1965995,
+    "TSLA": 1796764937.1965995,
+    "HPE": 1796764937.1965995,
     "OKLO": 1796764043.1800117,
     "FPS": 1796764043.1800117,
     "MU": 1796764043.1800117,
@@ -3484,7 +3483,7 @@
     "BTC-USD": 1796764341.7000494,
     "COIN": 1796764341.7000494,
     "LLY": 1796764679.9653716,
-    "ORCL": 1796763378.3748374,
+    "ORCL": 1796764937.1965995,
     "MRNA": 1796764679.9653716,
     "MCD": 1796764679.9653716,
     "NKE": 1796764043.1800117,
@@ -3517,7 +3516,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (16:02 ET / 05:02 BJ) [英伟达] [微软] [纳斯达克]：【美股收盘：三大股指收涨 SpaceX涨超5%】 12月9日讯，美股周二收盘，道指初步收涨0.63%，标普500指数涨0.48%，纳指涨0.84%。SK海力士(SKHY.O)涨2.4%，英伟",
+    "detail": "⚡ 最新核心快讯 (16:20 ET / 05:20 BJ) [原油]：美国至12月4日当周API原油库存将于十分钟后公布。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
