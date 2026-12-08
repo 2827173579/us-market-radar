@@ -10127,9 +10127,13 @@
     "2026-12-08:SR_ANCHOR:SKHYNIX:R1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796694171.9887645
+    },
+    "JIN10_FLASH:20261208094250665800": {
+      "device": "PC",
+      "ts": 1796694256.1602535
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796694156.9427512,
-  "updated_at": "2026-12-08T01:43:24.989173+00:00"
+  "last_heartbeat_ts": 1796694264.8739703,
+  "updated_at": "2026-12-08T01:44:24.874023+00:00"
 }
