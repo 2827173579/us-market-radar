@@ -10023,9 +10023,21 @@
     "JIN10_FLASH:20261208082229557800": {
       "device": "PC",
       "ts": 1796689413.1602254
+    },
+    "2026-12-08:SR_ANCHOR:SAMSUNG:R1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796689813.974189
+    },
+    "2026-12-08:SR_ANCHOR:SAMSUNG:R1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796689857.3852704
+    },
+    "2026-12-07:PLTR/IGV/GLD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796689952.790816
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796689586.8641915,
-  "updated_at": "2026-12-08T00:26:26.864242+00:00"
+  "last_heartbeat_ts": 1796689655.3926175,
+  "updated_at": "2026-12-08T00:32:32.790865+00:00"
 }

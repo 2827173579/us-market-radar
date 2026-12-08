@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796689626.081,
-  "updated_at_et": "12-07 19:27 ET",
-  "updated_at_kst": "09:27 KST",
+  "updated_at_ts": 1796689907.059,
+  "updated_at_et": "12-07 19:31 ET",
+  "updated_at_kst": "09:31 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1577,6 +1577,13 @@
     ],
     "APLD": [
       {
+        "title": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
+        "url": "https://www.tikr.com/blog/bad-news-for-nvidia-neoclouds-are-now-expected-to-spend-515-billion-less-through-2030?ref=yahoofinance&tlnk=yf-261207-292hh4vx&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 18:35 ET",
+        "pub_ts": 1796686525.0
+      },
+      {
         "title": "Bloomberg Intelligence Cut Its Neocloud Forecast 40%. Applied Digital Has $11 Billion Riding on CoreWeave",
         "url": "https://www.tikr.com/blog/bloomberg-intelligence-cut-its-neocloud-forecast-40-applied-digital-has-11-billion-riding-on-coreweave?ref=yahoofinance&tlnk=yf-261207-593ppvjr&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1603,13 +1610,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 06:08 ET",
         "pub_ts": 1796641682.0
-      },
-      {
-        "title": "Applied Digital (APLD) Lands $5.4 Billion AI Lease As Backlog Tops $41 Billion",
-        "url": "https://finance.yahoo.com/technology/ai/articles/applied-digital-apld-lands-5-060914732.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 01:09 ET",
-        "pub_ts": 1796623754.0
       }
     ],
     "VST": [
@@ -1725,6 +1725,13 @@
     ],
     "MRVL": [
       {
+        "title": "2 AI Stocks to Buy After Earnings: MRVL, NTAP",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/2-ai-stocks-buy-earnings-225000309.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 17:50 ET",
+        "pub_ts": 1796683800.0
+      },
+      {
         "title": "Lumentum (LITE) Reports Rapid Sales Growth as Marvell Agrees to Buy It",
         "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-reports-rapid-sales-202736795.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1751,13 +1758,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 14:03 ET",
         "pub_ts": 1796670197.0
-      },
-      {
-        "title": "This Overlooked AI Chipmaker Could Become a Wall Street Favorite by 2028",
-        "url": "https://247wallst.com/investing/2026/12/07/this-overlooked-ai-chipmaker-could-become-a-wall-street-favorite-by-2028/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 12:03 ET",
-        "pub_ts": 1796662997.0
       }
     ],
     "AXTI": [
@@ -2567,11 +2567,11 @@
         "pub_ts": 1796682098.0
       },
       {
-        "title": "These Undervalued Chip Equipment Makers Are a Buy, Analyst Says",
-        "url": "https://finance.yahoo.com/m/98bd27dd-e7c3-3582-83e3-6d0eeb18e1de/these-undervalued-chip.html?.tsrc=rss",
+        "title": "The Nvidia Prices Where George Seay Would Buy Again",
+        "url": "https://cdn.jwplayer.com/previews/gRzAXXuC?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 16:27 ET",
-        "pub_ts": 1796678820.0
+        "time": "12-07 16:47 ET",
+        "pub_ts": 1796680027.0
       }
     ],
     "SKHY": [
@@ -3438,20 +3438,20 @@
     "AMZN": 1796689467.7928388,
     "PLTR": 1796689467.7928388,
     "CRWV": 1796689467.7928388,
-    "NBIS": 1796688263.6971817,
+    "NBIS": 1796689907.0593176,
     "NOW": 1796689467.7928388,
-    "BE": 1796688263.6971817,
-    "APLD": 1796688263.6971817,
-    "VST": 1796688263.6971817,
-    "COHR": 1796688263.6971817,
-    "CRDO": 1796688263.6971817,
-    "MRVL": 1796688263.6971817,
-    "AXTI": 1796688263.6971817,
-    "AAOI": 1796688263.6971817,
-    "LITE": 1796688263.6971817,
-    "GLW": 1796688263.6971817,
+    "BE": 1796689907.0593176,
+    "APLD": 1796689907.0593176,
+    "VST": 1796689907.0593176,
+    "COHR": 1796689907.0593176,
+    "CRDO": 1796689907.0593176,
+    "MRVL": 1796689907.0593176,
+    "AXTI": 1796689907.0593176,
+    "AAOI": 1796689907.0593176,
+    "LITE": 1796689907.0593176,
+    "GLW": 1796689907.0593176,
     "ASTS": 1796688612.7812176,
-    "FN": 1796688263.6971817,
+    "FN": 1796689907.0593176,
     "SPCX": 1796688612.7812176,
     "RKLB": 1796688853.8591273,
     "FLY": 1796688853.8591273,
@@ -3466,10 +3466,10 @@
     "TSLA": 1796688853.8591273,
     "HPE": 1796688853.8591273,
     "OKLO": 1796689467.7928388,
-    "FPS": 1796688263.6971817,
-    "MU": 1796688263.6971817,
-    "SKHY": 1796688263.6971817,
-    "WDC": 1796688263.6971817,
+    "FPS": 1796689907.0593176,
+    "MU": 1796689907.0593176,
+    "SKHY": 1796689907.0593176,
+    "WDC": 1796689907.0593176,
     "STX": 1796688612.7812176,
     "MSTR": 1796688612.7812176,
     "SNDK": 1796688612.7812176,
@@ -3479,19 +3479,19 @@
     "LLY": 1796688612.7812176,
     "ORCL": 1796688853.8591273,
     "MRNA": 1796688612.7812176,
-    "MCD": 1796688263.6971817,
-    "NKE": 1796688263.6971817,
-    "V": 1796688263.6971817,
-    "JPM": 1796688263.6971817,
+    "MCD": 1796689907.0593176,
+    "NKE": 1796689907.0593176,
+    "V": 1796689907.0593176,
+    "JPM": 1796689907.0593176,
     "WMT": 1796688612.7812176,
-    "XOM": 1796688263.6971817,
-    "PEP": 1796688263.6971817,
+    "XOM": 1796689907.0593176,
+    "PEP": 1796689907.0593176,
     "CAT": 1796688612.7812176,
     "ANT": 1796688612.7812176,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796688612.7812176,
-    "SKHYNIX": 1796688263.6971817,
-    "SAMSUNG": 1796688263.6971817
+    "SKHYNIX": 1796689907.0593176,
+    "SAMSUNG": 1796689907.0593176
   },
   "opex_shield": {
     "date": "2026-12-07",
