@@ -10886,7 +10886,7 @@
     },
     "2026-12-08:FLY:TAKE_PROFIT": {
       "device": "PC",
-      "ts": 1796744086.5397
+      "ts": 1796746479.619325
     },
     "2026-12-08:DEFENSIVE_FLIGHT:blue:-0.4": {
       "device": "PC",
@@ -10983,9 +10983,13 @@
     "2026-12-08:SR_ANCHOR:BTC-USD:S1:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796745909.4043448
+    },
+    "2026-12-08:DEFENSIVE_FLIGHT:yellow:+1.2": {
+      "device": "PC",
+      "ts": 1796746482.373777
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796746343.8401403,
-  "updated_at": "2026-12-08T16:12:23.840191+00:00"
+  "last_heartbeat_ts": 1796746417.193811,
+  "updated_at": "2026-12-08T16:14:42.373829+00:00"
 }
