@@ -10063,9 +10063,13 @@
     "2026-12-08:SR_ANCHOR:XAUUSD:S1:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796691318.9618237
+    },
+    "2026-12-08:SR_ANCHOR:SKHYNIX:R1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796691561.7645822
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796691448.425904,
-  "updated_at": "2026-12-08T00:57:28.425966+00:00"
+  "last_heartbeat_ts": 1796691510.0628433,
+  "updated_at": "2026-12-08T00:59:21.764838+00:00"
 }
