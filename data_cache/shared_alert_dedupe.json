@@ -10871,9 +10871,17 @@
     "KOL_FASTBE:2026-12-08:KOL_MSTR_SHORT_2026-12-08_1": {
       "device": "PC",
       "ts": 1796743165.6730762
+    },
+    "2026-12-08:XAUUSD/IWM/KSTR:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796743303.1934555
+    },
+    "2026-12-08:SR_ANCHOR:SQQQ:PDL:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796743305.3947897
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796743182.6685007,
-  "updated_at": "2026-12-08T15:19:42.668561+00:00"
+  "last_heartbeat_ts": 1796743251.257687,
+  "updated_at": "2026-12-08T15:21:45.394847+00:00"
 }
