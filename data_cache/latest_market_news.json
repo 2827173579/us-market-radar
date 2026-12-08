@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796714183.767,
-  "updated_at_et": "12-08 02:16 ET",
-  "updated_at_kst": "16:16 KST",
+  "updated_at_ts": 1796714272.29,
+  "updated_at_et": "12-08 02:17 ET",
+  "updated_at_kst": "16:17 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -910,6 +910,20 @@
     ],
     "NVDA": [
       {
+        "title": "Asian stocks mostly rise after two-day drop but AI worries linger",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 21:56 ET",
+        "pub_ts": 1796698602.0
+      },
+      {
+        "title": "Cathie Wood Goes Bargain Hunting: 2 Growth Stocks Ark Bought Last Quarter",
+        "url": "https://www.fool.com/investing/2026/12/08/cathie-wood-goes-bargain-hunting-2-growth-stocks-ark-bought-last-quarter/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 01:55 ET",
+        "pub_ts": 1796712902.0
+      },
+      {
         "title": "Where Will Nvidia Stock Be in 5 Years?",
         "url": "https://www.fool.com/investing/2026/12/08/where-will-nvidia-stock-be-in-5-years/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -917,32 +931,18 @@
         "pub_ts": 1796710802.0
       },
       {
+        "title": "Nvidia Faces Wednesday Filing Deadline as Some Directors Push for More Time: Report",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-faces-wednesday-filing-deadline-055118725.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 00:51 ET",
+        "pub_ts": 1796709078.0
+      },
+      {
         "title": "Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit",
         "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-10-q-delay-some-board-members-reportedly-seek-more-time-ahead-of-wednesday-deadline-amid-investor-lawsuit/cN50XwSR9uk?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-08 00:26 ET",
         "pub_ts": 1796707563.0
-      },
-      {
-        "title": "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
-        "url": "https://beincrypto.com/amd-stock-china-risk-nvidia/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 00:04 ET",
-        "pub_ts": 1796706240.0
-      },
-      {
-        "title": "Nvidia Board Sued Over Jensen Huang’s Return as Investor Says CEO’s ‘Word Is Now in Question’",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-board-sued-over-jensen-045109515.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 23:51 ET",
-        "pub_ts": 1796705469.0
-      },
-      {
-        "title": "Prediction: Dec. 9 Will Be a Huge Day for Nvidia Investors",
-        "url": "https://www.fool.com/investing/2026/12/07/prediction-dec-9-could-be-a-huge-day-for-nvidia-investors/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 23:35 ET",
-        "pub_ts": 1796704502.0
       }
     ],
     "TSM": [
@@ -2383,6 +2383,13 @@
     ],
     "TSLA": [
       {
+        "title": "Musk Says Some Called Tesla’s Semi “Impossible.” Its Factory Now Aims for 50,000 a Year. Paccar Should Pay Attention",
+        "url": "https://www.tikr.com/blog/musk-says-some-called-teslas-semi-impossible-its-factory-now-aims-for-50000-a-year-paccar-should-pay-attention?ref=yahoofinance&tlnk=yf-261208-qc73hh6r&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 01:51 ET",
+        "pub_ts": 1796712689.0
+      },
+      {
         "title": "TSLA Stock Turns Green Overnight: Tesla’s Price Tag Reportedly Stalled SpaceX Merger — ARK Sees Talks Resuming After Earnings",
         "url": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-tesla-price-tag-stalled-spacex-merger-ark-talks-resuming-earnings/cN50flPR9uS?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2409,13 +2416,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 23:00 ET",
         "pub_ts": 1796702400.0
-      },
-      {
-        "title": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-struggle-to-rebound-after-tech-rout-on-ai-jitters-fed-rate-hike-concerns-tsla-oklo-cogt-soxx-in-focus/cN50ak1R9uW?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 22:59 ET",
-        "pub_ts": 1796702364.0
       }
     ],
     "HPE": [
@@ -3404,27 +3404,27 @@
     "IWM": 1796713990.9890094,
     "SOXX": 1796713990.9890094,
     "SPY": 1796713990.9890094,
-    "QQQ": 1796712735.8848917,
+    "QQQ": 1796714272.2902584,
     "KORU": 1796713990.9890094,
     "SOXL": 1796713990.9890094,
     "SMH": 1796713990.9890094,
-    "KSTR": 1796712735.8848917,
-    "TLT": 1796712735.8848917,
-    "SQQQ": 1796712735.8848917,
-    "GLD": 1796712735.8848917,
-    "IGV": 1796712735.8848917,
-    "SOXS": 1796712735.8848917,
-    "VIXY": 1796712735.8848917,
-    "NVDA": 1796712735.8848917,
-    "TSM": 1796712735.8848917,
-    "AMD": 1796712735.8848917,
+    "KSTR": 1796714272.2902584,
+    "TLT": 1796714272.2902584,
+    "SQQQ": 1796714272.2902584,
+    "GLD": 1796714272.2902584,
+    "IGV": 1796714272.2902584,
+    "SOXS": 1796714272.2902584,
+    "VIXY": 1796714272.2902584,
+    "NVDA": 1796714272.2902584,
+    "TSM": 1796714272.2902584,
+    "AMD": 1796714272.2902584,
     "AVGO": 1796713016.6616826,
     "AMAT": 1796713016.6616826,
     "QCOM": 1796713016.6616826,
     "MSFT": 1796713016.6616826,
     "GOOGL": 1796713016.6616826,
     "ASML": 1796713016.6616826,
-    "KOSPI": 1796712735.8848917,
+    "KOSPI": 1796714272.2902584,
     "META": 1796713016.6616826,
     "AAPL": 1796713016.6616826,
     "AMZN": 1796713016.6616826,
@@ -3445,18 +3445,18 @@
     "ASTS": 1796713990.9890094,
     "FN": 1796713666.7583356,
     "SPCX": 1796713990.9890094,
-    "RKLB": 1796712735.8848917,
-    "FLY": 1796712735.8848917,
-    "LUNR": 1796712735.8848917,
-    "NASA": 1796712735.8848917,
-    "KO": 1796712735.8848917,
-    "INTC": 1796712735.8848917,
-    "AXP": 1796712735.8848917,
+    "RKLB": 1796714272.2902584,
+    "FLY": 1796714272.2902584,
+    "LUNR": 1796714272.2902584,
+    "NASA": 1796714272.2902584,
+    "KO": 1796714272.2902584,
+    "INTC": 1796714272.2902584,
+    "AXP": 1796714272.2902584,
     "VRT": 1796713016.6616826,
-    "DELL": 1796712735.8848917,
+    "DELL": 1796714272.2902584,
     "CEG": 1796713016.6616826,
-    "TSLA": 1796712735.8848917,
-    "HPE": 1796712735.8848917,
+    "TSLA": 1796714272.2902584,
+    "HPE": 1796714272.2902584,
     "OKLO": 1796713016.6616826,
     "FPS": 1796713666.7583356,
     "MU": 1796713666.7583356,
@@ -3479,7 +3479,7 @@
     "XOM": 1796713990.9890094,
     "PEP": 1796713666.7583356,
     "CAT": 1796713990.9890094,
-    "ANT": 1796712735.8848917,
+    "ANT": 1796714272.2902584,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796713666.7583356,
     "SKHYNIX": 1796713666.7583356,
