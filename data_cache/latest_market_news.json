@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796710488.873,
-  "updated_at_et": "12-08 01:14 ET",
-  "updated_at_kst": "15:14 KST",
+  "updated_at_ts": 1796710594.78,
+  "updated_at_et": "12-08 01:16 ET",
+  "updated_at_kst": "15:16 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -496,11 +496,11 @@
         "pub_ts": 1796650743.0
       },
       {
-        "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-pulled-down-by-weakness-in-nvidia-tesla-nvda-tsla-spcx-msft-in-focus/cN503npR9uc?.tsrc=rss",
+        "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63942003/stock-market-will-sp-500-open-up-or-down-today-90?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 19:17 ET",
-        "pub_ts": 1796689034.0
+        "time": "12-08 01:01 ET",
+        "pub_ts": 1796709686.0
       }
     ],
     "QQQ": [
@@ -1978,6 +1978,13 @@
     ],
     "SPCX": [
       {
+        "title": "Why SpaceX's stock could get bumpy",
+        "url": "https://www.thestreet.com/investing/stocks/spacex-stock-lockup-expiration?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 01:07 ET",
+        "pub_ts": 1796710020.0
+      },
+      {
         "title": "TSLA Stock Turns Green Overnight: Tesla’s Price Tag Reportedly Stalled SpaceX Merger — ARK Sees Talks Resuming After Earnings",
         "url": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-tesla-price-tag-stalled-spacex-merger-ark-talks-resuming-earnings/cN50flPR9uS?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2004,13 +2011,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 23:16 ET",
         "pub_ts": 1796703380.0
-      },
-      {
-        "title": "Why the Tesla-SpaceX Merger Failed and What Comes Next for Both",
-        "url": "https://beincrypto.com/why-tesla-spacex-merger-failed/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 23:00 ET",
-        "pub_ts": 1796702400.0
       }
     ],
     "RKLB": [
@@ -2718,6 +2718,13 @@
     ],
     "SNDK": [
       {
+        "title": "Is Sandisk Stock a Buy After Its Dec. 7 Plunge?",
+        "url": "https://www.fool.com/investing/2026/12/08/is-sandisk-stock-a-buy-after-its-dec-7-plunge/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 00:43 ET",
+        "pub_ts": 1796708582.0
+      },
+      {
         "title": "SanDisk (SNDK) Lost its Steam. Here’s What to Expect in The Next Few Months",
         "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-lost-steam-expect-033215433.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2744,13 +2751,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 14:14 ET",
         "pub_ts": 1796670856.0
-      },
-      {
-        "title": "Sandisk Stocks Fall 11.87% as Goldman Cuts Target on NAND Pricing Worries",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-stocks-fall-11-87-190147463.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 14:01 ET",
-        "pub_ts": 1796670107.0
       }
     ],
     "CRWD": [
@@ -3402,14 +3402,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796709033.5635152,
-    "IWM": 1796709033.5635152,
-    "SOXX": 1796709033.5635152,
-    "SPY": 1796709033.5635152,
+    "DIA": 1796710594.7795007,
+    "IWM": 1796710594.7795007,
+    "SOXX": 1796710594.7795007,
+    "SPY": 1796710594.7795007,
     "QQQ": 1796709499.5652003,
-    "KORU": 1796709033.5635152,
-    "SOXL": 1796709033.5635152,
-    "SMH": 1796709033.5635152,
+    "KORU": 1796710594.7795007,
+    "SOXL": 1796710594.7795007,
+    "SMH": 1796710594.7795007,
     "KSTR": 1796709499.5652003,
     "TLT": 1796709499.5652003,
     "SQQQ": 1796709499.5652003,
@@ -3444,9 +3444,9 @@
     "AAOI": 1796710398.2589445,
     "LITE": 1796710398.2589445,
     "GLW": 1796710398.2589445,
-    "ASTS": 1796709033.5635152,
+    "ASTS": 1796710594.7795007,
     "FN": 1796710398.2589445,
-    "SPCX": 1796709033.5635152,
+    "SPCX": 1796710594.7795007,
     "RKLB": 1796709499.5652003,
     "FLY": 1796709499.5652003,
     "LUNR": 1796709499.5652003,
@@ -3464,26 +3464,26 @@
     "MU": 1796710398.2589445,
     "SKHY": 1796710398.2589445,
     "WDC": 1796710398.2589445,
-    "STX": 1796709033.5635152,
-    "MSTR": 1796709033.5635152,
-    "SNDK": 1796709033.5635152,
-    "CRWD": 1796709033.5635152,
-    "BTC-USD": 1796709033.5635152,
-    "COIN": 1796709033.5635152,
-    "LLY": 1796709033.5635152,
+    "STX": 1796710594.7795007,
+    "MSTR": 1796710594.7795007,
+    "SNDK": 1796710594.7795007,
+    "CRWD": 1796710594.7795007,
+    "BTC-USD": 1796710594.7795007,
+    "COIN": 1796710594.7795007,
+    "LLY": 1796710594.7795007,
     "ORCL": 1796709750.0785508,
-    "MRNA": 1796709033.5635152,
+    "MRNA": 1796710594.7795007,
     "MCD": 1796710398.2589445,
     "NKE": 1796710398.2589445,
     "V": 1796710398.2589445,
     "JPM": 1796710398.2589445,
-    "WMT": 1796709033.5635152,
-    "XOM": 1796709033.5635152,
+    "WMT": 1796710594.7795007,
+    "XOM": 1796710594.7795007,
     "PEP": 1796710398.2589445,
-    "CAT": 1796709033.5635152,
+    "CAT": 1796710594.7795007,
     "ANT": 1796709499.5652003,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796709033.5635152,
+    "TQQQ": 1796710594.7795007,
     "SKHYNIX": 1796710398.2589445,
     "SAMSUNG": 1796710398.2589445
   },
