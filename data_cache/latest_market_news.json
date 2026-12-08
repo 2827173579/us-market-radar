@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796751614.974,
-  "updated_at_et": "12-08 12:40 ET",
-  "updated_at_kst": "02:40 KST",
+  "updated_at_ts": 1796751866.674,
+  "updated_at_et": "12-08 12:44 ET",
+  "updated_at_kst": "02:44 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261209014328011800",
+      "title": "【EIA下调今明两年美、布两油价格预期】 12月9日讯，EIA短期能源展望报告：预计20…",
+      "summary": "【EIA下调今明两年美、布两油价格预期】 12月9日讯，EIA短期能源展望报告：预计2026年WTI原油价格为87.00美元/桶，此前预期为88.29美元/桶。预计2027年WTI原油价格为78.85美元/桶，此前预期为80.54美元/桶。预计2026年布伦特原油价格为96.44美元/桶，此前预期为97.44美元/桶。预计2027年布伦特原油价格为85.00美元/桶，此前预期为85.78美元/桶。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796751808.0,
+      "time_et": "12-08 12:43 ET",
+      "time_bj": "01:43 BJ",
+      "time_kst": "02:43 KST",
+      "time_display": "12:43 ET / 01:43 BJ"
+    },
     {
       "id": "20261209002238077800",
       "title": "市场不再完全预期欧洲央行将在2027年底前加息50个基点。",
@@ -350,21 +363,6 @@
       "time_bj": "18:14 BJ",
       "time_kst": "19:14 KST",
       "time_display": "05:14 ET / 18:14 BJ"
-    },
-    {
-      "id": "20261208174304924800",
-      "title": "整理：特朗普过去24小时都忙了什么？（2026-12-08）",
-      "summary": "1. 将对美联储加息表示不满 ——美国总统特朗普：若美联储加息，我将对此表示不满。 2. 重申无需在意伊朗 ——特朗普表示，我认为我们没必要过多关注伊朗，也不再需要与其打交道。伊朗已经走到了穷途末路，他们的国家状况正在急剧恶化，没有人能领到工资。 3. 古巴很可能迎来重大变化 ——在被问及古巴未来时表示，特朗普表示，古巴正在与美国进行谈判，该国很可能迎来重大变化。未来两年内可能发生积极变化，甚至有可能提前实现。 4. 特朗普支持率持平于32% ——路透社/益普索民调显示，美国总统特朗普的支持率连续第五次持平于32%。对美国总统特朗普处理美国经济方式的认可度从11月的25%上升至27%。 5. 拟以暂停援乌施压国会达成预算协议 ——美国国防部长赫格塞思正准备采取措施：如果国会无法就政府支出法案达成协议，美国将暂停对乌克兰的所有支持，并从欧洲撤回数千名美军士兵。 6. 讨论对伊战争胜利标准 ——美国中央司令部司令布拉德·库珀上将上周要求幕僚研究白宫可能认定的对伊战争“胜利”标准及实现途径。多名美国官员透露，特朗普政府至今未明确结束战争的战略目标。",
-      "keywords": [
-        "美联储",
-        "加息",
-        "特朗普"
-      ],
-      "pub_ts": 1796722984.0,
-      "time_et": "12-08 04:43 ET",
-      "time_bj": "17:43 BJ",
-      "time_kst": "18:43 KST",
-      "time_display": "04:43 ET / 17:43 BJ"
     }
   ],
   "ticker_news": {
@@ -932,11 +930,18 @@
         "pub_ts": 1796748200.0
       },
       {
-        "title": "US intelligence is investigating whether Megaspeed is a Chinese government front",
-        "url": "https://finance.yahoo.com/markets/stocks/article/us-intelligence-is-investigating-whether-megaspeed-is-a-chinese-government-front-162122237.html?.tsrc=rss",
+        "title": "Nvidia (NVDA) CEO Testimony And Delayed SEC Filings Put Governance In Focus",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-ceo-testimony-delayed-171259728.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 11:21 ET",
-        "pub_ts": 1796746871.0
+        "time": "12-08 12:12 ET",
+        "pub_ts": 1796749979.0
+      },
+      {
+        "title": "The $7,000 Investment Plan: 3 Stocks With Potential to Double by 2030",
+        "url": "https://247wallst.com/investing/2026/12/08/the-7000-investment-plan-3-stocks-with-potential-to-double-by-2030/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 12:03 ET",
+        "pub_ts": 1796749418.0
       },
       {
         "title": "Top Midday Stories: DOJ Says Megaspeed Facilitated Nvidia Chip Diversions to China; Microsoft Calls for AI Safety Legislation in US",
@@ -946,21 +951,21 @@
         "pub_ts": 1796749376.0
       },
       {
-        "title": "What's Going On With Nvidia Stock Tuesday",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/whats-going-nvidia-stock-tuesday-170233780.html?.tsrc=rss",
+        "title": "DOJ Says Chinese CEO Diverted Nvidia Chips to China",
+        "url": "https://finance.yahoo.com/video/doj-says-chinese-ceo-diverted-170248316.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-08 12:02 ET",
-        "pub_ts": 1796749353.0
-      },
-      {
-        "title": "Stocks give up gains as AI angst persists",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 11:48 ET",
-        "pub_ts": 1796748519.0
+        "pub_ts": 1796749368.0
       }
     ],
     "TSM": [
+      {
+        "title": "Two AI Semiconductor Giants, One Explosive Growth Story: Is SK Hynix or TSMC the Smarter Buy for 2027?",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/08/two-ai-semiconductor-giants-one-explosive-growth-story-is-sk-hynix-or-tsmc-the-smarter-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 12:10 ET",
+        "pub_ts": 1796749801.0
+      },
       {
         "title": "3 Dividend-Paying Tech Stocks to Buy in 2027 and Hold for the Next Decade",
         "url": "https://www.fool.com/investing/2026/12/08/3-dividend-paying-tech-stocks-to-buy-in-2027-and-hold-for-the-next-decade/?.tsrc=rss",
@@ -988,13 +993,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 08:50 ET",
         "pub_ts": 1796737834.0
-      },
-      {
-        "title": "InspireSemi Thunderbird Chip in Production at TSMC as SC26 Launch Doubles Customer Pipeline",
-        "url": "https://finance.yahoo.com/technology/ai/articles/inspiresemi-thunderbird-chip-production-tsmc-130000218.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 08:00 ET",
-        "pub_ts": 1796734800.0
       }
     ],
     "AMD": [
@@ -2028,18 +2026,18 @@
     ],
     "RKLB": [
       {
+        "title": "Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",
+        "url": "https://finance.yahoo.com/m/484f3a21-4631-32a3-9a8b-23dcd9df5df3/musk-makes-merger-jokes-as.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 12:18 ET",
+        "pub_ts": 1796750327.0
+      },
+      {
         "title": "Buy Rocket Lab Stock Before Neutron Flies?",
         "url": "https://www.trefis.com/stock/rklb/articles/632204/buy-rocket-lab-stock-before-neutron-flies/2026-12-08?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-08 10:52 ET",
         "pub_ts": 1796745178.0
-      },
-      {
-        "title": "Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",
-        "url": "https://finance.yahoo.com/m/484f3a21-4631-32a3-9a8b-23dcd9df5df3/musk-makes-merger-jokes-as.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 10:42 ET",
-        "pub_ts": 1796744524.0
       },
       {
         "title": "Rocket Lab Declines 4.9% Over the Past Month: How to Play the Stock?",
@@ -3101,6 +3099,20 @@
     ],
     "JPM": [
       {
+        "title": "JPMorgan Chase (JPM) Explores Direct Card Payments For AI Agents",
+        "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-chase-jpm-explores-direct-171213462.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 12:12 ET",
+        "pub_ts": 1796749933.0
+      },
+      {
+        "title": "Ex-House speaker Paul Ryan joins JPMorgan’s board",
+        "url": "https://www.bankingdive.com/news/former-house-speaker-paul-ryan-joins-jpmorgan-board-risk-committee/876705/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 11:59 ET",
+        "pub_ts": 1796749167.0
+      },
+      {
         "title": "Goldman Sachs vs. JPMorgan Chase: Which Financial Stock Is a Better Buy for 2027?",
         "url": "https://www.fool.com/coverage/better-buy/2026/12/08/goldman-sachs-vs-jpmorgan-chase-which-financial-stock-is-a-better-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3120,20 +3132,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 09:37 ET",
         "pub_ts": 1796740620.0
-      },
-      {
-        "title": "Blue Star Families Celebrates $1 Million Milestone Supporting Thousands of Military-Connected Families",
-        "url": "https://finance.yahoo.com/small-business/articles/blue-star-families-celebrates-1-133800901.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 08:38 ET",
-        "pub_ts": 1796737080.0
-      },
-      {
-        "title": "JPMorgan’s Stock Needs Its Returns “to Last for Good.” Here’s What Happens if They Slip Back to 2022’s Level",
-        "url": "https://www.tikr.com/blog/jpmorgans-stock-needs-its-returns-to-last-for-good-heres-what-happens-if-they-slip-back-to-2022s-level?ref=yahoofinance&tlnk=yf-261208-36h45ggc&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 08:35 ET",
-        "pub_ts": 1796736926.0
       }
     ],
     "WMT": [
@@ -3249,6 +3247,13 @@
     ],
     "CAT": [
       {
+        "title": "Caterpillar (CAT) Could Be 31% Undervalued After Recent Selloff",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-cat-could-31-undervalued-171148516.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 12:11 ET",
+        "pub_ts": 1796749908.0
+      },
+      {
         "title": "Cathie Wood, Ken Fisher and Another Famous Investor Own Caterpillar. Here’s Who Sold Recently",
         "url": "https://www.tikr.com/blog/cathie-wood-ken-fisher-and-another-famous-investor-own-caterpillar-heres-who-sold-recently?ref=yahoofinance&tlnk=yf-261208-hg77r4w6&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3275,13 +3280,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 13:55 ET",
         "pub_ts": 1796496942.0
-      },
-      {
-        "title": "Caterpillar Stock Is Down 45% From Its High. Jefferies Says It’s a Solid Entry Point",
-        "url": "https://247wallst.com/investing/2026/12/05/caterpillar-stock-is-down-45-from-its-high-jefferies-says-its-a-solid-entry-point/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 12:42 ET",
-        "pub_ts": 1796492558.0
       }
     ],
     "ANT": [
@@ -3291,6 +3289,13 @@
         "source": "Yahoo Finance",
         "time": "12-08 12:07 ET",
         "pub_ts": 1796749630.0
+      },
+      {
+        "title": "Could OpenAI's Struggles Be a Sign of Things to Come for Anthropic?",
+        "url": "https://www.fool.com/investing/2026/12/08/could-openai-s-struggles-be-a-sign-of-things-to-come-for-anthropic/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 12:15 ET",
+        "pub_ts": 1796750101.0
       },
       {
         "title": "Stock Market Today: Dow Edges Higher, Anthropic Slips Below Entry; Ulta Rebounds (Live Coverage)",
@@ -3312,13 +3317,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 10:06 ET",
         "pub_ts": 1796742418.0
-      },
-      {
-        "title": "Intuit Expands Anthropic Partnership With Launch of QuickBooks and Accounting Plugins for Claude AI",
-        "url": "https://investorshub.advfn.com/market-news/article/41425/intuit-expands-anthropic-partnership-with-launch-of-quickbooks-and-accounting-plugins-for-claude-ai?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 09:23 ET",
-        "pub_ts": 1796739818.0
       }
     ],
     "XAUUSD": [
@@ -3430,9 +3428,9 @@
     "IGV": 1796751614.9736035,
     "SOXS": 1796751614.9736035,
     "VIXY": 1796751614.9736035,
-    "NVDA": 1796750134.4850564,
-    "TSM": 1796750134.4850564,
-    "AMD": 1796750134.4850564,
+    "NVDA": 1796751866.6736448,
+    "TSM": 1796751866.6736448,
+    "AMD": 1796751866.6736448,
     "AVGO": 1796750652.9646075,
     "AMAT": 1796750652.9646075,
     "QCOM": 1796750652.9646075,
@@ -3460,13 +3458,13 @@
     "ASTS": 1796751614.9736035,
     "FN": 1796751286.2949455,
     "SPCX": 1796751614.9736035,
-    "RKLB": 1796750134.4850564,
-    "FLY": 1796750134.4850564,
-    "LUNR": 1796750134.4850564,
-    "NASA": 1796750134.4850564,
-    "KO": 1796750134.4850564,
-    "INTC": 1796750134.4850564,
-    "AXP": 1796750134.4850564,
+    "RKLB": 1796751866.6736448,
+    "FLY": 1796751866.6736448,
+    "LUNR": 1796751866.6736448,
+    "NASA": 1796751866.6736448,
+    "KO": 1796751866.6736448,
+    "INTC": 1796751866.6736448,
+    "AXP": 1796751866.6736448,
     "VRT": 1796750652.9646075,
     "DELL": 1796750652.9646075,
     "CEG": 1796750652.9646075,
@@ -3483,18 +3481,18 @@
     "CRWD": 1796751614.9736035,
     "BTC-USD": 1796751614.9736035,
     "COIN": 1796751614.9736035,
-    "LLY": 1796750134.4850564,
+    "LLY": 1796751866.6736448,
     "ORCL": 1796750652.9646075,
-    "MRNA": 1796750134.4850564,
+    "MRNA": 1796751866.6736448,
     "MCD": 1796751614.9736035,
     "NKE": 1796751286.2949455,
     "V": 1796751614.9736035,
-    "JPM": 1796750134.4850564,
-    "WMT": 1796750134.4850564,
-    "XOM": 1796750134.4850564,
+    "JPM": 1796751866.6736448,
+    "WMT": 1796751866.6736448,
+    "XOM": 1796751866.6736448,
     "PEP": 1796751614.9736035,
-    "CAT": 1796750134.4850564,
-    "ANT": 1796750134.4850564,
+    "CAT": 1796751866.6736448,
+    "ANT": 1796751866.6736448,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796751286.2949455,
     "SKHYNIX": 1796751614.9736035,
@@ -3517,7 +3515,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (11:22 ET / 00:22 BJ) [加息]：市场不再完全预期欧洲央行将在2027年底前加息50个基点。",
+    "detail": "⚡ 最新核心快讯 (12:43 ET / 01:43 BJ) [原油]：【EIA下调今明两年美、布两油价格预期】 12月9日讯，EIA短期能源展望报告：预计2026年WTI原油价格为87.00美元/桶，此前预期为88.29美元/桶。预计2027年WTI原油价格为",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
