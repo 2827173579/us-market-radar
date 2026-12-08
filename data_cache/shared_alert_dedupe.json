@@ -10587,9 +10587,17 @@
     "2026-12-08:AXP/SPY:5M_ENTRY": {
       "device": "PC",
       "ts": 1796735560.6227963
+    },
+    "2026-12-08:SR_ANCHOR_PRE:SOXL:R1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796735846.1126945
+    },
+    "2026-12-08:XAUUSD/IGV/GLD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796735996.2958105
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796735666.5660996,
-  "updated_at": "2026-12-08T13:15:45.014846+00:00"
+  "last_heartbeat_ts": 1796735756.685741,
+  "updated_at": "2026-12-08T13:19:56.295874+00:00"
 }
