@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796766152.793,
-  "updated_at_et": "12-08 16:42 ET",
-  "updated_at_kst": "06:42 KST",
+  "updated_at_ts": 1796766223.771,
+  "updated_at_et": "12-08 16:43 ET",
+  "updated_at_kst": "06:43 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -923,11 +923,25 @@
     ],
     "NVDA": [
       {
-        "title": "The next big trade may have nothing to do with AI",
-        "url": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html?.tsrc=rss",
+        "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
+        "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 15:00 ET",
-        "pub_ts": 1796760000.0
+        "time": "12-08 16:36 ET",
+        "pub_ts": 1796765788.0
+      },
+      {
+        "title": "US stocks advance ahead of Fed decision",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:33 ET",
+        "pub_ts": 1796765633.0
+      },
+      {
+        "title": "US Equity Markets End Higher Amid Gains in Technology Stocks Ahead of Nvidia's Quarterly Result Deadline",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-higher-213300100.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:33 ET",
+        "pub_ts": 1796765580.0
       },
       {
         "title": "Stocks Break Three-Day Losing Streak as Traders Shift Focus to Fed Rate Decision",
@@ -942,20 +956,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:57 ET",
         "pub_ts": 1796763447.0
-      },
-      {
-        "title": "A Historically Bad Month For Nvidia. It Was The Most Bought Stock.",
-        "url": "https://finance.yahoo.com/m/2e0bb157-3334-3194-9163-8a306820527a/a-historically-bad-month-for.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:54 ET",
-        "pub_ts": 1796763264.0
-      },
-      {
-        "title": "Update: US Equity Indexes Rise as Technology Gains Ahead of Nvidia's Quarterly Filing Deadline",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-technology-205332548.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:53 ET",
-        "pub_ts": 1796763212.0
       }
     ],
     "TSM": [
@@ -2211,6 +2211,27 @@
     ],
     "INTC": [
       {
+        "title": "Intel Sees PC Weakness Into 2027 as Server Demand Outruns Supply",
+        "url": "https://www.marketbeat.com/instant-alerts/event-intel-sees-pc-weakness-into-2027-as-server-demand-outruns-supply-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:12 ET",
+        "pub_ts": 1796764336.0
+      },
+      {
+        "title": "What Is Intel (INTC) Bringing To Sovereign AI For Regulated Cloud Use?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/intel-intc-bringing-sovereign-ai-211133195.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:11 ET",
+        "pub_ts": 1796764293.0
+      },
+      {
+        "title": "‘It’s like Tom Brady calling Raiders games’: The conflict in government stock ownership",
+        "url": "https://www.cnn.com/2026/12/08/business/video/tom-brady-raiders-bid-vod-hrzn?cid=external-feeds_iluminar_yahoo&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 15:55 ET",
+        "pub_ts": 1796763351.0
+      },
+      {
         "title": "Intel Stocks Fall 4.90% in Chip Rout With No Company News Behind It",
         "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-fall-4-90-182215167.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2223,27 +2244,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 11:23 ET",
         "pub_ts": 1796747025.0
-      },
-      {
-        "title": "Is It Too Early To Buy Intel Stock?",
-        "url": "https://www.trefis.com/stock/intc/articles/632202/is-it-too-early-to-buy-intel-stock/2026-12-08?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 10:44 ET",
-        "pub_ts": 1796744671.0
-      },
-      {
-        "title": "Duality Collaborates with Intel and Red Hat to enable Customer-Controlled Sovereign AI Across Hybrid Environments",
-        "url": "https://finance.yahoo.com/technology/ai/articles/duality-collaborates-intel-red-hat-150000535.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 10:00 ET",
-        "pub_ts": 1796742000.0
-      },
-      {
-        "title": "Terminal AI Chip Market Forecast to Grow from $2.5 Billion (2027) to $13.9 Billion by 2035, Profiling Intel, Qualcomm, Advanced Micro Devices, Huawei & 3 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/ai/articles/terminal-ai-chip-market-forecast-144500626.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 09:45 ET",
-        "pub_ts": 1796741100.0
       }
     ],
     "AXP": [
@@ -2877,6 +2877,13 @@
     ],
     "LLY": [
       {
+        "title": "Eli Lilly's 77-pound breakthrough raises big question",
+        "url": "https://www.thestreet.com/health/eli-lillys-77-pound-breakthrough-raises-a-big-question?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:23 ET",
+        "pub_ts": 1796764980.0
+      },
+      {
         "title": "Sector Update: Healthcare Stocks Lower Late Afternoon",
         "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-lower-afternoon-205839081.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2903,13 +2910,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 08:00 ET",
         "pub_ts": 1796734805.0
-      },
-      {
-        "title": "Lilly's New Drug Beat Zepbound. Buy The Stock Now?",
-        "url": "https://www.trefis.com/stock/lly/articles/631973/lilly-s-new-drug-beat-zepbound-buy-the-stock-now/2026-12-08?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 06:59 ET",
-        "pub_ts": 1796731153.0
       }
     ],
     "ORCL": [
@@ -2988,6 +2988,13 @@
     ],
     "MCD": [
       {
+        "title": "Top Analyst Reports for Microsoft, McDonald's & Parker-Hannifin",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-microsoft-mcdonalds-202400043.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 15:24 ET",
+        "pub_ts": 1796761440.0
+      },
+      {
         "title": "Is McDonald's Stock a Good Fit For Your Portfolio Risk?",
         "url": "https://www.trefis.com/stock/mcd/articles/632118/is-mcdonalds-stock-a-good-fit-for-your-portfolio-risk/2026-12-08?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3014,13 +3021,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 17:41 ET",
         "pub_ts": 1796683279.0
-      },
-      {
-        "title": "Can McDonald's ArchIQ Smart Ordering Improve Restaurant Efficiency?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-archiq-smart-ordering-improve-140700562.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 09:07 ET",
-        "pub_ts": 1796652420.0
       }
     ],
     "NKE": [
@@ -3099,6 +3099,20 @@
     ],
     "JPM": [
       {
+        "title": "JPMorganChase Declares Common Stock Dividend",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorganchase-declares-common-stock-dividend-213000582.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:30 ET",
+        "pub_ts": 1796765400.0
+      },
+      {
+        "title": "JPMorgan Says It Found No Evidence of Alleged Data Leak. Jamie Dimon Has Bigger Tech Worries.",
+        "url": "https://finance.yahoo.com/m/b622a60d-f203-3b38-93e1-df1e10da8c97/jpmorgan-says-it-found-no.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 15:22 ET",
+        "pub_ts": 1796761320.0
+      },
+      {
         "title": "JPMorgan’s Top 10 European Capital Goods Stocks to Buy Now",
         "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-top-10-european-capital-184502732.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3118,20 +3132,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 12:48 ET",
         "pub_ts": 1796752112.0
-      },
-      {
-        "title": "JPMorgan Chase (JPM) Explores Direct Card Payments For AI Agents",
-        "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-chase-jpm-explores-direct-171213462.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 12:12 ET",
-        "pub_ts": 1796749933.0
-      },
-      {
-        "title": "Ex-House speaker Paul Ryan joins JPMorgan’s board",
-        "url": "https://www.bankingdive.com/news/former-house-speaker-paul-ryan-joins-jpmorgan-board-risk-committee/876705/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 11:59 ET",
-        "pub_ts": 1796749167.0
       }
     ],
     "WMT": [
@@ -3298,6 +3298,13 @@
         "pub_ts": 1796756636.0
       },
       {
+        "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
+        "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:36 ET",
+        "pub_ts": 1796765788.0
+      },
+      {
         "title": "Sector Update: Tech Stocks Mixed Late Afternoon",
         "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-mixed-afternoon-205727045.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3310,13 +3317,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:47 ET",
         "pub_ts": 1796762825.0
-      },
-      {
-        "title": "Stock Market Today: Dow Up 300 Points, But Toll Brothers Slammed; JPMorgan Falls (Live Coverage)",
-        "url": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-dow-up.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:02 ET",
-        "pub_ts": 1796760124.0
       }
     ],
     "XAUUSD": [
@@ -3428,9 +3428,9 @@
     "IGV": 1796766005.2784517,
     "SOXS": 1796766005.2784517,
     "VIXY": 1796766005.2784517,
-    "NVDA": 1796764679.9653716,
-    "TSM": 1796764679.9653716,
-    "AMD": 1796764679.9653716,
+    "NVDA": 1796766223.7710965,
+    "TSM": 1796766223.7710965,
+    "AMD": 1796766223.7710965,
     "AVGO": 1796764937.1965995,
     "AMAT": 1796764937.1965995,
     "QCOM": 1796764937.1965995,
@@ -3458,13 +3458,13 @@
     "ASTS": 1796766005.2784517,
     "FN": 1796765574.059697,
     "SPCX": 1796766005.2784517,
-    "RKLB": 1796764679.9653716,
-    "FLY": 1796764679.9653716,
-    "LUNR": 1796764679.9653716,
-    "NASA": 1796764679.9653716,
-    "KO": 1796764679.9653716,
-    "INTC": 1796764679.9653716,
-    "AXP": 1796764679.9653716,
+    "RKLB": 1796766223.7710965,
+    "FLY": 1796766223.7710965,
+    "LUNR": 1796766223.7710965,
+    "NASA": 1796766223.7710965,
+    "KO": 1796766223.7710965,
+    "INTC": 1796766223.7710965,
+    "AXP": 1796766223.7710965,
     "VRT": 1796764937.1965995,
     "DELL": 1796764937.1965995,
     "CEG": 1796764937.1965995,
@@ -3481,18 +3481,18 @@
     "CRWD": 1796766005.2784517,
     "BTC-USD": 1796766005.2784517,
     "COIN": 1796766005.2784517,
-    "LLY": 1796764679.9653716,
+    "LLY": 1796766223.7710965,
     "ORCL": 1796764937.1965995,
-    "MRNA": 1796764679.9653716,
-    "MCD": 1796764679.9653716,
+    "MRNA": 1796766223.7710965,
+    "MCD": 1796766223.7710965,
     "NKE": 1796765574.059697,
-    "V": 1796764679.9653716,
-    "JPM": 1796764679.9653716,
-    "WMT": 1796764679.9653716,
-    "XOM": 1796764679.9653716,
-    "PEP": 1796764679.9653716,
-    "CAT": 1796764679.9653716,
-    "ANT": 1796764679.9653716,
+    "V": 1796766223.7710965,
+    "JPM": 1796766223.7710965,
+    "WMT": 1796766223.7710965,
+    "XOM": 1796766223.7710965,
+    "PEP": 1796766223.7710965,
+    "CAT": 1796766223.7710965,
+    "ANT": 1796766223.7710965,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796765574.059697,
     "SKHYNIX": 1796766005.2784517,
