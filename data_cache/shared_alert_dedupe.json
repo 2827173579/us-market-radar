@@ -10803,9 +10803,17 @@
     "2026-12-08:INTRADAY_CORRIDOR:QQQ:ABOVE_P75": {
       "device": "PC",
       "ts": 1796741467.9669724
+    },
+    "2026-12-08:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796741541.9818347
+    },
+    "2026-12-08:DEFENSIVE_FLIGHT:green:-2.3": {
+      "device": "PC",
+      "ts": 1796741545.0073762
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796741391.7769973,
-  "updated_at": "2026-12-08T14:51:07.967024+00:00"
+  "last_heartbeat_ts": 1796741478.5406947,
+  "updated_at": "2026-12-08T14:52:25.007431+00:00"
 }
