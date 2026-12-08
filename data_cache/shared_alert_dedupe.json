@@ -9082,7 +9082,7 @@
     },
     "2026-12-07:XAUUSD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796688338.9015207
+      "ts": 1796689339.3722715
     },
     "2026-12-07:TAKE_PROFIT": {
       "device": "PC",
@@ -10011,9 +10011,17 @@
     "2026-12-08:SR_ANCHOR:SAMSUNG:R1:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796688913.4714258
+    },
+    "JIN10_FLASH:20261208081624534800": {
+      "device": "PC",
+      "ts": 1796689269.2811399
+    },
+    "2026-12-08:SR_ANCHOR:SKHYNIX:R1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796689287.161238
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796689038.0787199,
-  "updated_at": "2026-12-08T00:17:18.078771+00:00"
+  "last_heartbeat_ts": 1796689279.272757,
+  "updated_at": "2026-12-08T00:22:19.372348+00:00"
 }
