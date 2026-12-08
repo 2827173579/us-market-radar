@@ -10879,9 +10879,21 @@
     "2026-12-08:SR_ANCHOR:SQQQ:PDL:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796743305.3947897
+    },
+    "2026-12-08:SR_ANCHOR:SOXS:R1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796743394.7825177
+    },
+    "2026-12-08:FLY:TAKE_PROFIT": {
+      "device": "PC",
+      "ts": 1796743434.8077624
+    },
+    "2026-12-08:DEFENSIVE_FLIGHT:blue:-0.4": {
+      "device": "PC",
+      "ts": 1796743437.268426
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796743316.0220604,
-  "updated_at": "2026-12-08T15:22:46.962042+00:00"
+  "last_heartbeat_ts": 1796743379.2308183,
+  "updated_at": "2026-12-08T15:23:57.268482+00:00"
 }
