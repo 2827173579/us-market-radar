@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796704048.467,
-  "updated_at_et": "12-07 23:27 ET",
-  "updated_at_kst": "13:27 KST",
+  "updated_at_ts": 1796704313.786,
+  "updated_at_et": "12-07 23:31 ET",
+  "updated_at_kst": "13:31 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -428,6 +428,13 @@
     ],
     "SOXX": [
       {
+        "title": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-struggle-to-rebound-after-tech-rout-on-ai-jitters-fed-rate-hike-concerns-tsla-oklo-cogt-soxx-in-focus/cN50ak1R9uW?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 22:59 ET",
+        "pub_ts": 1796702364.0
+      },
+      {
         "title": "Chip Stocks Plunge as the SOX Falls 6.4% a Day After Topping 10,000",
         "url": "https://247wallst.com/investing/2026/12/05/chip-stocks-plunge-as-the-sox-falls-6-4-a-day-after-topping-10000/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -454,13 +461,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 14:04 ET",
         "pub_ts": 1796411071.0
-      },
-      {
-        "title": "ASML Stocks Fall 2.06% as AI Selloff Tests Its Sold-Out 2027 Outlook",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/asml-stocks-fall-2-06-190124517.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 14:01 ET",
-        "pub_ts": 1796410884.0
       }
     ],
     "SPY": [
@@ -1978,8 +1978,15 @@
         "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
         "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 22:54 ET",
-        "pub_ts": 1796702078.0
+        "time": "12-07 23:16 ET",
+        "pub_ts": 1796703380.0
+      },
+      {
+        "title": "Why the Tesla-SpaceX Merger Failed and What Comes Next for Both",
+        "url": "https://beincrypto.com/why-tesla-spacex-merger-failed/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 23:00 ET",
+        "pub_ts": 1796702400.0
       },
       {
         "title": "‘Big Short’ Investor Steve Eisman Won’t Sell ‘Very Expensive’ Apple Stock — Weighs Musk’s ‘Telepocalypse’ And Meta’s Soaring Costs",
@@ -2001,13 +2008,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 21:22 ET",
         "pub_ts": 1796696522.0
-      },
-      {
-        "title": "TSLA Stock ‘Definitely Moving Lower’ Without SpaceX Deal, Analyst Warns — CFO Plans Share Sale, Retail Sees More Long-Term Trouble",
-        "url": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-lower-without-spacex-deal-analyst-cfo-share-sale-retail-trouble/cN507wKR9uI?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 21:18 ET",
-        "pub_ts": 1796696329.0
       }
     ],
     "RKLB": [
@@ -3399,14 +3399,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796702582.685668,
-    "IWM": 1796702582.685668,
-    "SOXX": 1796702582.685668,
-    "SPY": 1796702582.685668,
+    "DIA": 1796704313.7861874,
+    "IWM": 1796704313.7861874,
+    "SOXX": 1796704313.7861874,
+    "SPY": 1796704313.7861874,
     "QQQ": 1796702999.8625665,
-    "KORU": 1796702582.685668,
-    "SOXL": 1796702582.685668,
-    "SMH": 1796702582.685668,
+    "KORU": 1796704313.7861874,
+    "SOXL": 1796704313.7861874,
+    "SMH": 1796704313.7861874,
     "KSTR": 1796702999.8625665,
     "TLT": 1796702999.8625665,
     "SQQQ": 1796702999.8625665,
@@ -3441,9 +3441,9 @@
     "AAOI": 1796703913.870398,
     "LITE": 1796703913.870398,
     "GLW": 1796703913.870398,
-    "ASTS": 1796702582.685668,
+    "ASTS": 1796704313.7861874,
     "FN": 1796703913.870398,
-    "SPCX": 1796702582.685668,
+    "SPCX": 1796704313.7861874,
     "RKLB": 1796702999.8625665,
     "FLY": 1796702999.8625665,
     "LUNR": 1796702999.8625665,
@@ -3461,26 +3461,26 @@
     "MU": 1796703913.870398,
     "SKHY": 1796703913.870398,
     "WDC": 1796703913.870398,
-    "STX": 1796702582.685668,
-    "MSTR": 1796702582.685668,
-    "SNDK": 1796702582.685668,
-    "CRWD": 1796702582.685668,
-    "BTC-USD": 1796702582.685668,
-    "COIN": 1796702582.685668,
-    "LLY": 1796702582.685668,
+    "STX": 1796704313.7861874,
+    "MSTR": 1796704313.7861874,
+    "SNDK": 1796704313.7861874,
+    "CRWD": 1796704313.7861874,
+    "BTC-USD": 1796704313.7861874,
+    "COIN": 1796704313.7861874,
+    "LLY": 1796704313.7861874,
     "ORCL": 1796703221.367254,
-    "MRNA": 1796702582.685668,
+    "MRNA": 1796704313.7861874,
     "MCD": 1796703913.870398,
     "NKE": 1796703913.870398,
     "V": 1796703913.870398,
     "JPM": 1796703913.870398,
-    "WMT": 1796702582.685668,
-    "XOM": 1796702582.685668,
+    "WMT": 1796704313.7861874,
+    "XOM": 1796704313.7861874,
     "PEP": 1796703913.870398,
-    "CAT": 1796702582.685668,
+    "CAT": 1796704313.7861874,
     "ANT": 1796702999.8625665,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796702582.685668,
+    "TQQQ": 1796704313.7861874,
     "SKHYNIX": 1796703913.870398,
     "SAMSUNG": 1796703913.870398
   },
