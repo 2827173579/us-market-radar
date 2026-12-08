@@ -10051,9 +10051,13 @@
     "2026-12-08:BLUE_BAND:BTC-USD:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
       "ts": 1796691123.597574
+    },
+    "JIN10_FLASH:20261208084852153800": {
+      "device": "PC",
+      "ts": 1796691222.4174728
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796690938.557971,
-  "updated_at": "2026-12-08T00:53:33.637352+00:00"
+  "last_heartbeat_ts": 1796691228.291727,
+  "updated_at": "2026-12-08T00:53:48.291785+00:00"
 }
