@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796690029.581,
-  "updated_at_et": "12-07 19:33 ET",
-  "updated_at_kst": "09:33 KST",
+  "updated_at_ts": 1796690097.659,
+  "updated_at_et": "12-07 19:34 ET",
+  "updated_at_kst": "09:34 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261208083315711800",
+      "title": "韩国KOSPI指数转涨，此前跌超2%。",
+      "summary": "韩国KOSPI指数转涨，此前跌超2%。",
+      "keywords": [
+        "KOSPI"
+      ],
+      "pub_ts": 1796689995.0,
+      "time_et": "12-07 19:33 ET",
+      "time_bj": "08:33 BJ",
+      "time_kst": "09:33 KST",
+      "time_display": "19:33 ET / 08:33 BJ"
+    },
     {
       "id": "20261208082229557800",
       "title": "市场消息：特朗普政府采取措施，加强网络威胁信息报告机制。",
@@ -343,21 +356,6 @@
       "time_bj": "21:52 BJ",
       "time_kst": "22:52 KST",
       "time_display": "08:52 ET / 21:52 BJ"
-    },
-    {
-      "id": "20261207213451867800",
-      "title": "高盛前瞻2027年美股：下一批AI大赢家不在科技股",
-      "summary": "高盛预判2027年美股AI主线进入下一阶段，领涨者从科技基建转向实体AI变现受益股与“回购贵族”。回购超1万亿美元或成常态，标普12个月目标看向8700点。",
-      "keywords": [
-        "标普",
-        "AI",
-        "美股"
-      ],
-      "pub_ts": 1796650491.0,
-      "time_et": "12-07 08:34 ET",
-      "time_bj": "21:34 BJ",
-      "time_kst": "22:34 KST",
-      "time_display": "08:34 ET / 21:34 BJ"
     }
   ],
   "ticker_news": {
@@ -3510,7 +3508,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (19:22 ET / 08:22 BJ) [特朗普]：市场消息：特朗普政府采取措施，加强网络威胁信息报告机制。",
+    "detail": "⚡ 最新核心快讯 (19:33 ET / 08:33 BJ) [KOSPI]：韩国KOSPI指数转涨，此前跌超2%。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
