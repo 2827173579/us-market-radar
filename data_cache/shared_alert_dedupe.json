@@ -11091,9 +11091,13 @@
     "2026-12-08:VIX_INTRADAY_REBOUND:SOXL": {
       "device": "PC",
       "ts": 1796753139.3337533
+    },
+    "2026-12-08:SR_ANCHOR:BTC-USD:PML:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796753347.1724656
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796753151.0828278,
-  "updated_at": "2026-12-08T18:05:51.082879+00:00"
+  "last_heartbeat_ts": 1796753222.271414,
+  "updated_at": "2026-12-08T18:09:07.172516+00:00"
 }
