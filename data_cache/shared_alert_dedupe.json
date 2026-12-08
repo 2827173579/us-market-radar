@@ -10238,7 +10238,7 @@
     },
     "2026-12-08:XAUUSD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796762787.8841853
+      "ts": 1796763628.2684195
     },
     "2026-12-08:DEFENSIVE_FLIGHT:red:+7.0": {
       "device": "PC",
@@ -11171,9 +11171,13 @@
     "2026-12-08:SPY/IWM:5M_ENTRY": {
       "device": "PC",
       "ts": 1796763564.0313225
+    },
+    "2026-12-08:SR_ANCHOR_POST:SPY:R1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796763615.4360874
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796763509.4768262,
-  "updated_at": "2026-12-08T20:59:24.031381+00:00"
+  "last_heartbeat_ts": 1796763576.226507,
+  "updated_at": "2026-12-08T21:00:28.268901+00:00"
 }
