@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796724787.456,
-  "updated_at_et": "12-08 05:13 ET",
-  "updated_at_kst": "19:13 KST",
+  "updated_at_ts": 1796725042.688,
+  "updated_at_et": "12-08 05:17 ET",
+  "updated_at_kst": "19:17 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261208181431508800",
+      "title": "【工业和信息化部召开新一代通信网建设推进会】 12月8日讯，12月8日，工业和信息化部在…",
+      "summary": "【工业和信息化部召开新一代通信网建设推进会】 12月8日讯，12月8日，工业和信息化部在四川省成都市召开新一代通信网建设推进会，会议强调，要强化新一代通信网规划建设，体系化推动各项重点任务落实落细。要加快建设全球领先的信息基础设施体系，部署建设超高速骨干网络，推进卫星互联网与地面网络等深度融合，构建海陆空协同的国际通信网络，体系化推进6G技术研发、标准制定、产业发展和应用培育，完善新一代通信网技术产业生态。要主动适应和赋能人工智能发展，全面推进网络智能化升级，推动网络架构向以支持人工智能应用为中心演进，加快构建适配人工智能时代的网络安全防御体系，强化网络安全韧性。要健全协同推进机制，深化跨部门统筹协调，强化政策要素保障，推进新一代通信网与水网、新型电网、算力网、城市地下管网、物流网等协同规划建设，持续深化跨行业基础设施共建共享。",
+      "keywords": [
+        "人工智能",
+        "算力"
+      ],
+      "pub_ts": 1796724871.0,
+      "time_et": "12-08 05:14 ET",
+      "time_bj": "18:14 BJ",
+      "time_kst": "19:14 KST",
+      "time_display": "05:14 ET / 18:14 BJ"
+    },
     {
       "id": "20261208174304924800",
       "title": "整理：特朗普过去24小时都忙了什么？（2026-12-08）",
@@ -333,20 +347,6 @@
       "time_bj": "14:56 BJ",
       "time_kst": "15:56 KST",
       "time_display": "01:56 ET / 14:56 BJ"
-    },
-    {
-      "id": "20261208144403166800",
-      "title": "马斯克抛出六大预言：AI奇点已经到来，美国靠机器人摆脱债务危机",
-      "summary": "马斯克对人工智能、美国债务、未来经济和货币体系作出一系列大胆预测。他宣称人类已进入技术奇点，超级智能和机器人是美国避免破产的唯一出路，传统资本主义可能走向终结。",
-      "keywords": [
-        "人工智能",
-        "AI"
-      ],
-      "pub_ts": 1796712243.0,
-      "time_et": "12-08 01:44 ET",
-      "time_bj": "14:44 BJ",
-      "time_kst": "15:44 KST",
-      "time_display": "01:44 ET / 14:44 BJ"
     }
   ],
   "ticker_news": {
@@ -1136,6 +1136,13 @@
         "pub_ts": 1796682130.0
       },
       {
+        "title": "Update: Amazon.com, Microsoft Cloud Services Placed Under European Commission 'Big Tech' Rules",
+        "url": "https://finance.yahoo.com/technology/articles/amazon-com-microsoft-cloud-services-095111090.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 04:51 ET",
+        "pub_ts": 1796723471.0
+      },
+      {
         "title": "Amazon.com, Microsoft Cloud Services Placed Under European Commission \"Big Tech\" Rules",
         "url": "https://finance.yahoo.com/technology/articles/amazon-com-microsoft-cloud-services-091233652.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1155,13 +1162,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 01:29 ET",
         "pub_ts": 1796711340.0
-      },
-      {
-        "title": "Why CoreWeave, not Microsoft, takes Bloomberg's deepest cut",
-        "url": "https://www.thestreet.com/investing/why-coreweave-not-microsoft-takes-deepest-cut?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 22:03 ET",
-        "pub_ts": 1796698980.0
       }
     ],
     "GOOGL": [
@@ -1171,6 +1171,13 @@
         "source": "Yahoo Finance",
         "time": "12-07 17:22 ET",
         "pub_ts": 1796682130.0
+      },
+      {
+        "title": "‘€1.2 trillion of economic potential’: Meet the most powerful woman in European tech",
+        "url": "https://www.euronews.com/2026/12/07/12-trillion-of-economic-potential-meet-the-most-powerful-woman-in-european-tech?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 05:00 ET",
+        "pub_ts": 1796724026.0
       },
       {
         "title": "Broadcom Q4 Preview: Analysts Expect Nearly Double Sales And Profit — But Will The Stock Shake Off AI Industry Weakness?",
@@ -1192,13 +1199,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 00:01 ET",
         "pub_ts": 1796706060.0
-      },
-      {
-        "title": "The Most Powerful AI Models Are Now Free for Gen Z Jobseekers on dearCC",
-        "url": "https://finance.yahoo.com/technology/ai/articles/most-powerful-ai-models-now-014100527.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 20:41 ET",
-        "pub_ts": 1796694060.0
       }
     ],
     "ASML": [
@@ -1351,6 +1351,20 @@
         "pub_ts": 1796682130.0
       },
       {
+        "title": "Why More Shoppers Are Choosing Refurbished Tech in 2026: Woot! Highlighted for Sustainable Buying by Expert Consumers",
+        "url": "https://finance.yahoo.com/technology/articles/why-more-shoppers-choosing-refurbished-100000564.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 05:00 ET",
+        "pub_ts": 1796724000.0
+      },
+      {
+        "title": "Update: Amazon.com, Microsoft Cloud Services Placed Under European Commission 'Big Tech' Rules",
+        "url": "https://finance.yahoo.com/technology/articles/amazon-com-microsoft-cloud-services-095111090.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 04:51 ET",
+        "pub_ts": 1796723471.0
+      },
+      {
         "title": "Amazon.com, Microsoft Cloud Services Placed Under European Commission \"Big Tech\" Rules",
         "url": "https://finance.yahoo.com/technology/articles/amazon-com-microsoft-cloud-services-091233652.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1363,20 +1377,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 21:33 ET",
         "pub_ts": 1796697199.0
-      },
-      {
-        "title": "Amazon favored to build UK’s biggest data center in Teesside- ITV",
-        "url": "https://finance.yahoo.com/technology/articles/amazon-favored-build-uk-biggest-000209506.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 19:02 ET",
-        "pub_ts": 1796688129.0
-      },
-      {
-        "title": "Amazon's Profit Got An Anthropic Boost. Its Stock Didn't.",
-        "url": "https://www.trefis.com/stock/amzn/articles/631897/amazon-s-profit-got-an-anthropic-boost-its-stock-didn-t/2026-12-07?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 16:46 ET",
-        "pub_ts": 1796679984.0
       }
     ],
     "PLTR": [
@@ -2380,6 +2380,13 @@
     ],
     "TSLA": [
       {
+        "title": "Tesla stock slides again as Elon Musk's SpaceX merger dream falls apart",
+        "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-slides-again-as-elon-musks-spacex-merger-dream-falls-apart-100741499.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 05:07 ET",
+        "pub_ts": 1796724461.0
+      },
+      {
         "title": "Musk Says Some Called Tesla’s Semi “Impossible.” Its Factory Now Aims for 50,000 a Year. Paccar Should Pay Attention",
         "url": "https://www.tikr.com/blog/musk-says-some-called-teslas-semi-impossible-its-factory-now-aims-for-50000-a-year-paccar-should-pay-attention?ref=yahoofinance&tlnk=yf-261208-qc73hh6r&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2406,13 +2413,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 23:16 ET",
         "pub_ts": 1796703380.0
-      },
-      {
-        "title": "Why the Tesla-SpaceX Merger Failed and What Comes Next for Both",
-        "url": "https://beincrypto.com/why-tesla-spacex-merger-failed/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 23:00 ET",
-        "pub_ts": 1796702400.0
       }
     ],
     "HPE": [
@@ -3415,20 +3415,20 @@
     "NVDA": 1796724354.6620378,
     "TSM": 1796724354.6620378,
     "AMD": 1796724354.6620378,
-    "AVGO": 1796723435.762432,
-    "AMAT": 1796723435.762432,
-    "QCOM": 1796723435.762432,
-    "MSFT": 1796723435.762432,
-    "GOOGL": 1796723435.762432,
-    "ASML": 1796723435.762432,
+    "AVGO": 1796725042.6884596,
+    "AMAT": 1796725042.6884596,
+    "QCOM": 1796725042.6884596,
+    "MSFT": 1796725042.6884596,
+    "GOOGL": 1796725042.6884596,
+    "ASML": 1796725042.6884596,
     "KOSPI": 1796724069.959206,
-    "META": 1796723435.762432,
-    "AAPL": 1796723435.762432,
-    "AMZN": 1796723435.762432,
-    "PLTR": 1796723435.762432,
-    "CRWV": 1796723435.762432,
+    "META": 1796725042.6884596,
+    "AAPL": 1796725042.6884596,
+    "AMZN": 1796725042.6884596,
+    "PLTR": 1796725042.6884596,
+    "CRWV": 1796725042.6884596,
     "NBIS": 1796723944.3756137,
-    "NOW": 1796723435.762432,
+    "NOW": 1796725042.6884596,
     "BE": 1796723944.3756137,
     "APLD": 1796723944.3756137,
     "VST": 1796723944.3756137,
@@ -3449,11 +3449,11 @@
     "KO": 1796724354.6620378,
     "INTC": 1796724354.6620378,
     "AXP": 1796724354.6620378,
-    "VRT": 1796723435.762432,
-    "DELL": 1796723435.762432,
-    "CEG": 1796723435.762432,
-    "TSLA": 1796723435.762432,
-    "HPE": 1796723435.762432,
+    "VRT": 1796725042.6884596,
+    "DELL": 1796725042.6884596,
+    "CEG": 1796725042.6884596,
+    "TSLA": 1796725042.6884596,
+    "HPE": 1796725042.6884596,
     "OKLO": 1796723944.3756137,
     "FPS": 1796723944.3756137,
     "MU": 1796723944.3756137,
@@ -3466,7 +3466,7 @@
     "BTC-USD": 1796724069.959206,
     "COIN": 1796724069.959206,
     "LLY": 1796724354.6620378,
-    "ORCL": 1796723435.762432,
+    "ORCL": 1796725042.6884596,
     "MRNA": 1796724354.6620378,
     "MCD": 1796723944.3756137,
     "NKE": 1796723944.3756137,
@@ -3499,7 +3499,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (04:43 ET / 17:43 BJ) [美联储] [加息] [特朗普]：1. 将对美联储加息表示不满 ——美国总统特朗普：若美联储加息，我将对此表示不满。 2. 重申无需在意伊朗 ——特朗普表示，我认为我们没必要过多关注伊朗，也不再需要与其打交道。伊朗已经走到了",
+    "detail": "⚡ 最新核心快讯 (05:14 ET / 18:14 BJ) [人工智能] [算力]：【工业和信息化部召开新一代通信网建设推进会】 12月8日讯，12月8日，工业和信息化部在四川省成都市召开新一代通信网建设推进会，会议强调，要强化新一代通信网规划建设，体系化推动各项重点任务落",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
