@@ -10714,7 +10714,7 @@
     },
     "2026-12-08:BLUE_BAND:QQQ:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796742432.5831108
+      "ts": 1796762110.4602928
     },
     "2026-12-08:SR_ANCHOR:SOXS:S1:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -11166,6 +11166,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796761855.3012643,
-  "updated_at": "2026-12-08T20:35:01.454910+00:00"
+  "last_heartbeat_ts": 1796762116.3865016,
+  "updated_at": "2026-12-08T20:35:16.386576+00:00"
 }
