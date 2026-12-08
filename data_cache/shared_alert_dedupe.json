@@ -11079,9 +11079,21 @@
     "2026-12-08:XAUUSD/IWM:5M_ENTRY": {
       "device": "PC",
       "ts": 1796752613.5763376
+    },
+    "2026-12-08:VIX_INTRADAY_REBOUND:SPY": {
+      "device": "PC",
+      "ts": 1796753137.0733252
+    },
+    "2026-12-08:VIX_INTRADAY_REBOUND:QQQ": {
+      "device": "PC",
+      "ts": 1796753138.4393551
+    },
+    "2026-12-08:VIX_INTRADAY_REBOUND:SOXL": {
+      "device": "PC",
+      "ts": 1796753139.3337533
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796752826.6652234,
-  "updated_at": "2026-12-08T18:01:18.312941+00:00"
+  "last_heartbeat_ts": 1796752892.0773485,
+  "updated_at": "2026-12-08T18:05:39.333842+00:00"
 }
