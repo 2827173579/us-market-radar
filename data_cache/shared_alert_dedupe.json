@@ -9991,9 +9991,17 @@
     "2026-12-08:SR_ANCHOR:XAUUSD:S1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796688107.6742358
+    },
+    "JIN10_FLASH:20261208080048847800": {
+      "device": "PC",
+      "ts": 1796688108.8851666
+    },
+    "2026-12-08:BLUE_BAND:BTC-USD:FALL_BELOW_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796688214.0351589
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796687987.9510646,
-  "updated_at": "2026-12-08T00:01:47.674308+00:00"
+  "last_heartbeat_ts": 1796688119.6245844,
+  "updated_at": "2026-12-08T00:03:34.035209+00:00"
 }
