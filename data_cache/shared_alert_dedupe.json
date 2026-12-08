@@ -9983,9 +9983,17 @@
     "JIN10_FLASH:20261208073510279800": {
       "device": "PC",
       "ts": 1796686678.7704082
+    },
+    "2026-12-08:SR_ANCHOR:XAUUSD:S1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796688006.6878793
+    },
+    "2026-12-08:SR_ANCHOR:XAUUSD:S1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796688107.6742358
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796687757.4777696,
-  "updated_at": "2026-12-07T23:55:57.477822+00:00"
+  "last_heartbeat_ts": 1796687987.9510646,
+  "updated_at": "2026-12-08T00:01:47.674308+00:00"
 }
