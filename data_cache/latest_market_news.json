@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796755829.293,
-  "updated_at_et": "12-08 13:50 ET",
-  "updated_at_kst": "03:50 KST",
+  "updated_at_ts": 1796755911.769,
+  "updated_at_et": "12-08 13:51 ET",
+  "updated_at_kst": "03:51 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1848,6 +1848,13 @@
         "pub_ts": 1796741444.0
       },
       {
+        "title": "Lumentum Stock Is Falling On a Broader AI Selloff, But LITE Shares Are Still a Cautious Buy Here",
+        "url": "https://www.barchart.com/story/news/9184549/lumentum-stock-is-falling-on-a-broader-ai-selloff-but-lite-shares-are-still-a-cautious-buy-here?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 07:37 ET",
+        "pub_ts": 1796733462.0
+      },
+      {
         "title": "Lumentum (LITE) Reports Rapid Sales Growth as Marvell Agrees to Buy It",
         "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-reports-rapid-sales-202736795.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1867,13 +1874,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 10:09 ET",
         "pub_ts": 1796656140.0
-      },
-      {
-        "title": "Lumentum and Marvell Defend Deal, Point to $1 Billion in Cost Synergies and AI Demand",
-        "url": "https://www.marketbeat.com/instant-alerts/event-lumentum-and-marvell-defend-deal-point-to-1-billion-in-cost-synergies-and-ai-demand-2026-12-07/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 08:12 ET",
-        "pub_ts": 1796649148.0
       }
     ],
     "GLW": [
@@ -2572,14 +2572,21 @@
         "pub_ts": 1796738792.0
       },
       {
-        "title": "Micron Stocks Fall 6.73% After Bernstein Cuts Rating and Slashes Target to $760",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-fall-6-73-175412822.html?.tsrc=rss",
+        "title": "Micron Price Target Cut to $1,000 by Stifel",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-price-target-cut-1-183631470.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 12:54 ET",
-        "pub_ts": 1796752452.0
+        "time": "12-08 13:36 ET",
+        "pub_ts": 1796754991.0
       }
     ],
     "SKHY": [
+      {
+        "title": "What Is SK hynix (NasdaqGS:SKHY) Signaling With Its 12 Layer HBM4 Milestone?",
+        "url": "https://finance.yahoo.com/technology/articles/sk-hynix-nasdaqgs-skhy-signaling-181415776.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 13:14 ET",
+        "pub_ts": 1796753655.0
+      },
       {
         "title": "Two AI Semiconductor Giants, One Explosive Growth Story: Is SK Hynix or TSMC the Smarter Buy for 2027?",
         "url": "https://www.fool.com/coverage/better-buy/2026/12/08/two-ai-semiconductor-giants-one-explosive-growth-story-is-sk-hynix-or-tsmc-the-smarter-buy-for-2027/?.tsrc=rss",
@@ -2607,13 +2614,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 12:58 ET",
         "pub_ts": 1796666329.0
-      },
-      {
-        "title": "Through-Silicon Via (TSV) for GPU and AI Accelerators Market Forecast to Grow from USD 14.21 Billion (2026) to USD 32.69 Billion by 2031, Profiling TSMC, Samsung, SK hynix, Micron & 16 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/ai/articles/silicon-via-tsv-gpu-ai-154000567.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 10:40 ET",
-        "pub_ts": 1796658000.0
       }
     ],
     "WDC": [
@@ -3025,6 +3025,13 @@
     ],
     "NKE": [
       {
+        "title": "NIKE (NKE) Faces A Turnaround Test But Is The Reset Already Priced In",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nike-nke-faces-turnaround-test-181443323.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 13:14 ET",
+        "pub_ts": 1796753683.0
+      },
+      {
         "title": "Nike faces China weakness and slowing sales momentum ahead of results",
         "url": "https://www.proactiveinvestors.com/companies/news/1103172/nike-faces-china-weakness-and-slowing-sales-momentum-ahead-of-results-1103172.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3051,13 +3058,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 05:53 ET",
         "pub_ts": 1796727182.0
-      },
-      {
-        "title": "Nike Stock Is Down 80% From Its Record. Is It Time to Buy the Dip?",
-        "url": "https://247wallst.com/investing/2026/12/07/nike-stock-is-down-80-from-its-record-is-it-time-to-buy-the-dip/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 12:07 ET",
-        "pub_ts": 1796663247.0
       }
     ],
     "V": [
@@ -3413,14 +3413,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796754391.4925628,
-    "IWM": 1796754391.4925628,
-    "SOXX": 1796754391.4925628,
-    "SPY": 1796754391.4925628,
-    "QQQ": 1796754391.4925628,
+    "DIA": 1796755911.7691255,
+    "IWM": 1796755911.7691255,
+    "SOXX": 1796755911.7691255,
+    "SPY": 1796755911.7691255,
+    "QQQ": 1796755911.7691255,
     "KORU": 1796754703.4741237,
     "SOXL": 1796754703.4741237,
-    "SMH": 1796754391.4925628,
+    "SMH": 1796755911.7691255,
     "KSTR": 1796754703.4741237,
     "TLT": 1796754703.4741237,
     "SQQQ": 1796754703.4741237,
@@ -3443,20 +3443,20 @@
     "AMZN": 1796755277.368738,
     "PLTR": 1796755277.368738,
     "CRWV": 1796755277.368738,
-    "NBIS": 1796754391.4925628,
+    "NBIS": 1796755911.7691255,
     "NOW": 1796755277.368738,
-    "BE": 1796754391.4925628,
-    "APLD": 1796754391.4925628,
-    "VST": 1796754391.4925628,
-    "COHR": 1796754391.4925628,
-    "CRDO": 1796754391.4925628,
-    "MRVL": 1796754391.4925628,
-    "AXTI": 1796754391.4925628,
-    "AAOI": 1796754391.4925628,
-    "LITE": 1796754391.4925628,
-    "GLW": 1796754391.4925628,
+    "BE": 1796755911.7691255,
+    "APLD": 1796755911.7691255,
+    "VST": 1796755911.7691255,
+    "COHR": 1796755911.7691255,
+    "CRDO": 1796755911.7691255,
+    "MRVL": 1796755911.7691255,
+    "AXTI": 1796755911.7691255,
+    "AAOI": 1796755911.7691255,
+    "LITE": 1796755911.7691255,
+    "GLW": 1796755911.7691255,
     "ASTS": 1796754703.4741237,
-    "FN": 1796754391.4925628,
+    "FN": 1796755911.7691255,
     "SPCX": 1796754703.4741237,
     "RKLB": 1796754998.5620694,
     "FLY": 1796754998.5620694,
@@ -3470,10 +3470,10 @@
     "CEG": 1796755277.368738,
     "TSLA": 1796755277.368738,
     "HPE": 1796755277.368738,
-    "OKLO": 1796754391.4925628,
-    "FPS": 1796754391.4925628,
-    "MU": 1796754391.4925628,
-    "SKHY": 1796754391.4925628,
+    "OKLO": 1796755911.7691255,
+    "FPS": 1796755911.7691255,
+    "MU": 1796755911.7691255,
+    "SKHY": 1796755911.7691255,
     "WDC": 1796754703.4741237,
     "STX": 1796754703.4741237,
     "MSTR": 1796754703.4741237,
@@ -3485,7 +3485,7 @@
     "ORCL": 1796755277.368738,
     "MRNA": 1796754998.5620694,
     "MCD": 1796754998.5620694,
-    "NKE": 1796754391.4925628,
+    "NKE": 1796755911.7691255,
     "V": 1796754998.5620694,
     "JPM": 1796754998.5620694,
     "WMT": 1796754998.5620694,
@@ -3494,7 +3494,7 @@
     "CAT": 1796754998.5620694,
     "ANT": 1796754998.5620694,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796754391.4925628,
+    "TQQQ": 1796755911.7691255,
     "SKHYNIX": 1796754703.4741237,
     "SAMSUNG": 1796754703.4741237
   },
