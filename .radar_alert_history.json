@@ -46,8 +46,8 @@
       "last_notified_at": 0.0
     },
     "SPCX": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796727122.8075187
     },
     "META": {
       "state": "WATCHLIST_ENTRY_READY",
@@ -154,8 +154,8 @@
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796726939.1651897
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
@@ -167,7 +167,7 @@
     },
     "GLD": {
       "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796723501.3756697
+      "last_notified_at": 1796727122.8075187
     },
     "MU": {
       "state": "NORMAL",
