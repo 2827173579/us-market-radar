@@ -10918,11 +10918,11 @@
     },
     "2026-12-08:BLUE_BAND:TQQQ:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796746808.1667728
+      "ts": 1796747511.9656253
     },
     "2026-12-08:BLUE_BAND:SQQQ:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796746809.2887313
+      "ts": 1796747494.0176783
     },
     "2026-12-08:SR_ANCHOR:SOXS:R1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -11002,6 +11002,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796747173.1420987,
-  "updated_at": "2026-12-08T16:30:40.565964+00:00"
+  "last_heartbeat_ts": 1796747454.8613548,
+  "updated_at": "2026-12-08T16:31:51.965732+00:00"
 }
