@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796765732.261,
-  "updated_at_et": "12-08 16:35 ET",
-  "updated_at_kst": "06:35 KST",
+  "updated_at_ts": 1796766005.278,
+  "updated_at_et": "12-08 16:40 ET",
+  "updated_at_kst": "06:40 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261209053819654800",
+      "title": "美国至12月4日当周API原油库存 223.1万桶，预期115.6万桶，前值-119.1…",
+      "summary": "美国至12月4日当周API原油库存 223.1万桶，预期115.6万桶，前值-119.1万桶。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796765899.0,
+      "time_et": "12-08 16:38 ET",
+      "time_bj": "05:38 BJ",
+      "time_kst": "06:38 KST",
+      "time_display": "16:38 ET / 05:38 BJ"
+    },
     {
       "id": "20261209052000002800",
       "title": "美国至12月4日当周API原油库存将于十分钟后公布。",
@@ -350,20 +363,6 @@
       "time_bj": "20:17 BJ",
       "time_kst": "21:17 KST",
       "time_display": "07:17 ET / 20:17 BJ"
-    },
-    {
-      "id": "20261208200858885800",
-      "title": "挂单报告：国际金关注上行押注 美日留意两处多单密集区",
-      "summary": "根据最新经纪商挂单数据，国际现货黄金触及3780大关，现价上方留意一处多单押注；美日关注两大上行动能……点击查看最新报告",
-      "keywords": [
-        "现货黄金",
-        "黄金"
-      ],
-      "pub_ts": 1796731738.0,
-      "time_et": "12-08 07:08 ET",
-      "time_bj": "20:08 BJ",
-      "time_kst": "21:08 KST",
-      "time_display": "07:08 ET / 20:08 BJ"
     }
   ],
   "ticker_news": {
@@ -1997,32 +1996,32 @@
         "pub_ts": 1796759899.0
       },
       {
+        "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
+        "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:20 ET",
+        "pub_ts": 1796764823.0
+      },
+      {
+        "title": "Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",
+        "url": "https://finance.yahoo.com/m/484f3a21-4631-32a3-9a8b-23dcd9df5df3/musk-makes-merger-jokes-as.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:16 ET",
+        "pub_ts": 1796764617.0
+      },
+      {
+        "title": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
+        "url": "https://finance.yahoo.com/m/4019a448-3752-308e-b976-c98802e94664/why-tesla-stock-could-drop-to.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:10 ET",
+        "pub_ts": 1796764200.0
+      },
+      {
         "title": "Tesla-SpaceX Merger Talks Collapse – Dan Ives Still Expects a Deal at Some Point",
         "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-merger-talks-collapse-210820615.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-08 16:08 ET",
         "pub_ts": 1796764100.0
-      },
-      {
-        "title": "Jim Chanos Sizes SpaceX’s Funding Needs: “That’s $1T.” Its 2027 Capex Alone Could Reach $240 Billion",
-        "url": "https://www.tikr.com/blog/jim-chanos-sizes-spacexs-funding-needs-thats-1t-its-2027-capex-alone-could-reach-240-billion?ref=yahoofinance&tlnk=yf-261208-gh2vrhm2&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:54 ET",
-        "pub_ts": 1796763267.0
-      },
-      {
-        "title": "Here's What I Think 10 Shares of SpaceX Will Be Worth in 2030",
-        "url": "https://www.fool.com/investing/2026/12/08/here-s-what-i-think-10-shares-of-spacex-will-be-worth-in-2030/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:50 ET",
-        "pub_ts": 1796763001.0
-      },
-      {
-        "title": "Rocket Lab Will Use “50% of Neutron’s Capacity” for Its Own Satellites: Straight Out of the SpaceX Playbook",
-        "url": "https://www.tikr.com/blog/rocket-lab-will-use-50-of-neutrons-capacity-for-its-own-satellites-straight-out-of-the-spacex-playbook?ref=yahoofinance&tlnk=yf-261208-hqj2gmrx&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:39 ET",
-        "pub_ts": 1796762380.0
       }
     ],
     "RKLB": [
@@ -2767,6 +2766,13 @@
     ],
     "CRWD": [
       {
+        "title": "Zscaler Is Up 75% in 3 Months. Mizuho Sees More Upside",
+        "url": "https://www.tikr.com/blog/zscaler-is-up-75-in-3-months-mizuho-sees-more-upside?ref=yahoofinance&tlnk=yf-261208-794cpvcr&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:23 ET",
+        "pub_ts": 1796764992.0
+      },
+      {
         "title": "Dow Jones Networking Giant Cisco Systems, CrowdStrike Near Buy Points",
         "url": "https://finance.yahoo.com/m/491cf18b-ffd7-34b1-b93e-234819b35bf8/dow-jones-networking-giant.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2793,16 +2799,16 @@
         "source": "Yahoo Finance",
         "time": "12-08 11:38 ET",
         "pub_ts": 1796747882.0
-      },
-      {
-        "title": "3 Agentic AI Stocks for 2027 as Businesses Look for Measurable Returns",
-        "url": "https://finance.yahoo.com/technology/ai/articles/3-agentic-ai-stocks-2027-143300501.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 09:33 ET",
-        "pub_ts": 1796740380.0
       }
     ],
     "BTC-USD": [
+      {
+        "title": "Man behind BitTorrent finds 41% lighter quantum shield for Bitcoin",
+        "url": "https://www.thestreet.com/crypto/markets/man-behind-bittorrent-finds-41-lighter-quantum-shield-for-bitcoin?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:15 ET",
+        "pub_ts": 1796764500.0
+      },
       {
         "title": "Strive becomes the second-largest bitcoin holder",
         "url": "https://finance.yahoo.com/video/strive-becomes-second-largest-bitcoin-210000747.html?.tsrc=rss",
@@ -2830,13 +2836,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:17 ET",
         "pub_ts": 1796761032.0
-      },
-      {
-        "title": "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
-        "url": "https://finance.yahoo.com/markets/article/president-trumps-stocks-are-up-in-2026-but-crypto-and-truth-social-cost-him-3-billion-200051457.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:00 ET",
-        "pub_ts": 1796760051.0
       }
     ],
     "COIN": [
@@ -3419,16 +3418,16 @@
     "SOXX": 1796765574.059697,
     "SPY": 1796765574.059697,
     "QQQ": 1796765574.059697,
-    "KORU": 1796764341.7000494,
-    "SOXL": 1796764341.7000494,
+    "KORU": 1796766005.2784517,
+    "SOXL": 1796766005.2784517,
     "SMH": 1796765574.059697,
-    "KSTR": 1796764341.7000494,
-    "TLT": 1796764341.7000494,
-    "SQQQ": 1796764341.7000494,
-    "GLD": 1796764341.7000494,
-    "IGV": 1796764341.7000494,
-    "SOXS": 1796764341.7000494,
-    "VIXY": 1796764341.7000494,
+    "KSTR": 1796766005.2784517,
+    "TLT": 1796766005.2784517,
+    "SQQQ": 1796766005.2784517,
+    "GLD": 1796766005.2784517,
+    "IGV": 1796766005.2784517,
+    "SOXS": 1796766005.2784517,
+    "VIXY": 1796766005.2784517,
     "NVDA": 1796764679.9653716,
     "TSM": 1796764679.9653716,
     "AMD": 1796764679.9653716,
@@ -3438,7 +3437,7 @@
     "MSFT": 1796764937.1965995,
     "GOOGL": 1796764937.1965995,
     "ASML": 1796764937.1965995,
-    "KOSPI": 1796764341.7000494,
+    "KOSPI": 1796766005.2784517,
     "META": 1796764937.1965995,
     "AAPL": 1796764937.1965995,
     "AMZN": 1796764937.1965995,
@@ -3456,9 +3455,9 @@
     "AAOI": 1796765574.059697,
     "LITE": 1796765574.059697,
     "GLW": 1796765574.059697,
-    "ASTS": 1796764341.7000494,
+    "ASTS": 1796766005.2784517,
     "FN": 1796765574.059697,
-    "SPCX": 1796764341.7000494,
+    "SPCX": 1796766005.2784517,
     "RKLB": 1796764679.9653716,
     "FLY": 1796764679.9653716,
     "LUNR": 1796764679.9653716,
@@ -3475,13 +3474,13 @@
     "FPS": 1796765574.059697,
     "MU": 1796765574.059697,
     "SKHY": 1796765574.059697,
-    "WDC": 1796764341.7000494,
-    "STX": 1796764341.7000494,
-    "MSTR": 1796764341.7000494,
-    "SNDK": 1796764341.7000494,
-    "CRWD": 1796764341.7000494,
-    "BTC-USD": 1796764341.7000494,
-    "COIN": 1796764341.7000494,
+    "WDC": 1796766005.2784517,
+    "STX": 1796766005.2784517,
+    "MSTR": 1796766005.2784517,
+    "SNDK": 1796766005.2784517,
+    "CRWD": 1796766005.2784517,
+    "BTC-USD": 1796766005.2784517,
+    "COIN": 1796766005.2784517,
     "LLY": 1796764679.9653716,
     "ORCL": 1796764937.1965995,
     "MRNA": 1796764679.9653716,
@@ -3496,8 +3495,8 @@
     "ANT": 1796764679.9653716,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796765574.059697,
-    "SKHYNIX": 1796764341.7000494,
-    "SAMSUNG": 1796764341.7000494
+    "SKHYNIX": 1796766005.2784517,
+    "SAMSUNG": 1796766005.2784517
   },
   "opex_shield": {
     "date": "2026-12-08",
@@ -3516,7 +3515,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (16:20 ET / 05:20 BJ) [原油]：美国至12月4日当周API原油库存将于十分钟后公布。",
+    "detail": "⚡ 最新核心快讯 (16:38 ET / 05:38 BJ) [原油]：美国至12月4日当周API原油库存 223.1万桶，预期115.6万桶，前值-119.1万桶。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
