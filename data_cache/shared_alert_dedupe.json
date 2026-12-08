@@ -10623,9 +10623,13 @@
     "2026-12-08:SR_ANCHOR_PRE:SOXL:R1:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796737271.6727412
+    },
+    "2026-12-08:COIN:5M_ENTRY+STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796737406.6786256
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796737041.763755,
-  "updated_at": "2026-12-08T13:41:49.806244+00:00"
+  "last_heartbeat_ts": 1796737323.2740908,
+  "updated_at": "2026-12-08T13:43:26.678683+00:00"
 }
