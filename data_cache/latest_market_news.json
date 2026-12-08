@@ -1,9 +1,25 @@
 {
-  "updated_at_ts": 1796741522.275,
-  "updated_at_et": "12-08 09:52 ET",
-  "updated_at_kst": "23:52 KST",
+  "updated_at_ts": 1796741741.779,
+  "updated_at_et": "12-08 09:55 ET",
+  "updated_at_kst": "23:55 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261208225129365800",
+      "title": "美股三大股指盘初走高，纳指涨超1%，标普500指数涨0.6%，道指涨0.35%。",
+      "summary": "美股三大股指盘初走高，纳指涨超1%，标普500指数涨0.6%，道指涨0.35%。",
+      "keywords": [
+        "标普",
+        "纳指",
+        "美股",
+        "道指"
+      ],
+      "pub_ts": 1796741489.0,
+      "time_et": "12-08 09:51 ET",
+      "time_bj": "22:51 BJ",
+      "time_kst": "23:51 KST",
+      "time_display": "09:51 ET / 22:51 BJ"
+    },
     {
       "id": "20261208223857184800",
       "title": "美股散户“逢跌就买”信仰动摇，多数股单月净卖出创2017年新高",
@@ -352,20 +368,6 @@
       "time_bj": "16:50 BJ",
       "time_kst": "17:50 KST",
       "time_display": "03:50 ET / 16:50 BJ"
-    },
-    {
-      "id": "20261208163631785800",
-      "title": "整理：每日债券市场要闻速递（2026-12-08）",
-      "summary": "1. 财政部等两部门发布全国社会保障基金境内投资管理办法，优化扩大全国社保基金投资范围。 2. 欧洲企业借贷需求重回高位，杠杆水平再度攀升。 3. 资金“结构性”回流，债券型ETF再度逼近万亿元。 4. 招商银行：完成发行230亿元无固定期限资本债券。 5. 工商银行完成200亿元永续资本债发行，前五年票息1.86%。 6. 万科22.18亿元中票拟再开持有人会议，12月21日审议展期。 7. 国海证券拟有条件设立先行赔付基金，田野股份案赔付细节待定。 8. AI融资推动美投资级公司债存量超MBS，摩根大通预计明年高评级发债达2.1万亿美元。 9. IF：今年以来全球股票市场资金净流出1658亿美元，债券市场净流入2669亿美元。 10. 英国东南水务重启债券融资，三个月前谈判曾陷入停滞。 11. 日本投资者买入德国国债规模创20个月新高。 12. 澳债收益率跌至16个月低位，市场加大2027年降息押注。",
-      "keywords": [
-        "降息",
-        "AI"
-      ],
-      "pub_ts": 1796718991.0,
-      "time_et": "12-08 03:36 ET",
-      "time_bj": "16:36 BJ",
-      "time_kst": "17:36 KST",
-      "time_display": "03:36 ET / 16:36 BJ"
     }
   ],
   "ticker_news": {
@@ -466,7 +468,7 @@
         "pub_ts": 1796233320.0
       },
       {
-        "title": "Nvidia stock poised to snap 4-day losing streak as Trump defends company, chip sector rises",
+        "title": "Nvidia stock poised to snap 4-day losing streak as Trump defends company, chip sector stabalizes",
         "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-08 08:38 ET",
@@ -510,11 +512,11 @@
         "pub_ts": 1796650743.0
       },
       {
-        "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-        "url": "https://247wallst.com/investing/2026/12/08/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-6/?.tsrc=rss",
+        "title": "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
+        "url": "https://247wallst.com/investing/2026/12/08/sp-500-today-what-investors-need-to-know-before-the-stock-market-opens-3/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 09:15 ET",
-        "pub_ts": 1796739336.0
+        "time": "12-08 09:21 ET",
+        "pub_ts": 1796739671.0
       }
     ],
     "QQQ": [
@@ -524,6 +526,13 @@
         "source": "Yahoo Finance",
         "time": "12-08 09:10 ET",
         "pub_ts": 1796739030.0
+      },
+      {
+        "title": "QQQ vs. SPY: Which ETF Could Turn $10,000 Into More by 2030?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/qqq-vs-spy-etf-could-133008539.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 08:30 ET",
+        "pub_ts": 1796736608.0
       },
       {
         "title": "A Monthly Paycheck Is Good. QDTE Pays Weekly. Here’s What a $200,000 Position Collected in November",
@@ -545,13 +554,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 09:15 ET",
         "pub_ts": 1796652945.0
-      },
-      {
-        "title": "Is Invesco QQQ a Buy After the Tech Sell-Off?",
-        "url": "https://www.fool.com/investing/2026/12/06/is-invesco-qqq-a-buy-after-the-tech-sell-off/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 22:14 ET",
-        "pub_ts": 1796613242.0
       }
     ],
     "KORU": [
@@ -1548,11 +1550,11 @@
     ],
     "BE": [
       {
-        "title": "Nvidia, AMD, Bloom, SpaceX, GameStop, and More Stocks That Explain Today’s Market",
-        "url": "https://finance.yahoo.com/m/2b9f979b-2bbc-3ec9-944e-cd154def57f5/nvidia%2C-amd%2C-bloom%2C-spacex%2C.html?.tsrc=rss",
+        "title": "Nvidia, SpaceX, Tesla, AT&T, Toll Brothers, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/2b9f979b-2bbc-3ec9-944e-cd154def57f5/nvidia%2C-spacex%2C-tesla%2C-at%26t%2C.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 07:02 ET",
-        "pub_ts": 1796731320.0
+        "time": "12-08 09:17 ET",
+        "pub_ts": 1796739420.0
       },
       {
         "title": "Why Bloom Energy Stock Is Gaining Attention Over A SpaceX Data Center Proposal",
@@ -1659,6 +1661,13 @@
     ],
     "COHR": [
       {
+        "title": "Nvidia, SpaceX, Tesla, AT&T, Toll Brothers, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/2b9f979b-2bbc-3ec9-944e-cd154def57f5/nvidia%2C-spacex%2C-tesla%2C-at%26t%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 09:17 ET",
+        "pub_ts": 1796739420.0
+      },
+      {
         "title": "4 Stocks to Grab as Business Services Activity Makes Solid Rebound",
         "url": "https://finance.yahoo.com/markets/stocks/articles/4-stocks-grab-business-services-123700339.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1678,13 +1687,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 07:31 ET",
         "pub_ts": 1796733062.0
-      },
-      {
-        "title": "Nvidia, AMD, Bloom, SpaceX, GameStop, and More Stocks That Explain Today’s Market",
-        "url": "https://finance.yahoo.com/m/2b9f979b-2bbc-3ec9-944e-cd154def57f5/nvidia%2C-amd%2C-bloom%2C-spacex%2C.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 07:02 ET",
-        "pub_ts": 1796731320.0
       },
       {
         "title": "Coherent (COHR) CFO Sherri Luther Takes Over Chief Accounting Duties",
@@ -1733,6 +1735,13 @@
     ],
     "MRVL": [
       {
+        "title": "This AI Chip Stock Just Laid Out a Path to 8X EPS Growth. Is It a Buy?",
+        "url": "https://www.fool.com/investing/2026/12/08/this-ai-chip-stock-just-laid-out-a-path-to-8x-eps-growth-is-it-a-buy/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 09:27 ET",
+        "pub_ts": 1796740022.0
+      },
+      {
         "title": "Marvell Introduces Industry-leading Active Electrical Cable Product Line to Extend Copper Reach for AI Infrastructure",
         "url": "https://finance.yahoo.com/technology/ai/articles/marvell-introduces-industry-leading-active-140000580.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1759,13 +1768,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 15:27 ET",
         "pub_ts": 1796675256.0
-      },
-      {
-        "title": "Can Marvell (MRVL) Turn Custom AI Demand Into Sustained Growth?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-turn-custom-ai-202032821.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 15:20 ET",
-        "pub_ts": 1796674832.0
       }
     ],
     "AXTI": [
@@ -2561,6 +2563,13 @@
         "pub_ts": 1796727809.0
       },
       {
+        "title": "Where Could Micron Stock Be A Year From Now?",
+        "url": "https://www.trefis.com/stock/mu/articles/632127/where-could-micron-stock-be-a-year-from-now/2026-12-08?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 09:25 ET",
+        "pub_ts": 1796739946.0
+      },
+      {
         "title": "The AI Trade Just Cracked. Here's the Price at Which I'd Start Buying Micron.",
         "url": "https://www.fool.com/investing/2026/12/08/the-ai-trade-just-cracked-heres-the-price-at-which-id-start-buying-micron/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2573,13 +2582,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 07:29 ET",
         "pub_ts": 1796732940.0
-      },
-      {
-        "title": "Nvidia Is Now 2026’s Worst Chip Stock While Micron Races Ahead. Nvidia’s Earnings Don’t Explain Its Fall",
-        "url": "https://www.tikr.com/blog/nvidia-is-now-2026s-worst-chip-stock-while-micron-races-ahead-nvidias-earnings-dont-explain-its-fall?ref=yahoofinance&tlnk=yf-261208-mvf88f32&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 07:17 ET",
-        "pub_ts": 1796732273.0
       }
     ],
     "SKHY": [
@@ -3416,14 +3418,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796740030.1579227,
-    "IWM": 1796740030.1579227,
-    "SOXX": 1796740030.1579227,
-    "SPY": 1796740030.1579227,
-    "QQQ": 1796740030.1579227,
+    "DIA": 1796741741.778963,
+    "IWM": 1796741741.778963,
+    "SOXX": 1796741741.778963,
+    "SPY": 1796741741.778963,
+    "QQQ": 1796741741.778963,
     "KORU": 1796740480.9630232,
     "SOXL": 1796740480.9630232,
-    "SMH": 1796740030.1579227,
+    "SMH": 1796741741.778963,
     "KSTR": 1796740480.9630232,
     "TLT": 1796740480.9630232,
     "SQQQ": 1796740480.9630232,
@@ -3446,20 +3448,20 @@
     "AMZN": 1796741145.7870407,
     "PLTR": 1796741145.7870407,
     "CRWV": 1796741145.7870407,
-    "NBIS": 1796740030.1579227,
+    "NBIS": 1796741741.778963,
     "NOW": 1796741145.7870407,
-    "BE": 1796740030.1579227,
-    "APLD": 1796740030.1579227,
-    "VST": 1796740030.1579227,
-    "COHR": 1796740030.1579227,
-    "CRDO": 1796740030.1579227,
-    "MRVL": 1796740030.1579227,
-    "AXTI": 1796740030.1579227,
-    "AAOI": 1796740030.1579227,
-    "LITE": 1796740030.1579227,
-    "GLW": 1796740030.1579227,
+    "BE": 1796741741.778963,
+    "APLD": 1796741741.778963,
+    "VST": 1796741741.778963,
+    "COHR": 1796741741.778963,
+    "CRDO": 1796741741.778963,
+    "MRVL": 1796741741.778963,
+    "AXTI": 1796741741.778963,
+    "AAOI": 1796741741.778963,
+    "LITE": 1796741741.778963,
+    "GLW": 1796741741.778963,
     "ASTS": 1796740480.9630232,
-    "FN": 1796740030.1579227,
+    "FN": 1796741741.778963,
     "SPCX": 1796740480.9630232,
     "RKLB": 1796740572.086086,
     "FLY": 1796740572.086086,
@@ -3473,10 +3475,10 @@
     "CEG": 1796741145.7870407,
     "TSLA": 1796741145.7870407,
     "HPE": 1796741145.7870407,
-    "OKLO": 1796740030.1579227,
-    "FPS": 1796740030.1579227,
-    "MU": 1796740030.1579227,
-    "SKHY": 1796740030.1579227,
+    "OKLO": 1796741741.778963,
+    "FPS": 1796741741.778963,
+    "MU": 1796741741.778963,
+    "SKHY": 1796741741.778963,
     "WDC": 1796740480.9630232,
     "STX": 1796740480.9630232,
     "MSTR": 1796740480.9630232,
@@ -3488,7 +3490,7 @@
     "ORCL": 1796741145.7870407,
     "MRNA": 1796740572.086086,
     "MCD": 1796740480.9630232,
-    "NKE": 1796740030.1579227,
+    "NKE": 1796741741.778963,
     "V": 1796740480.9630232,
     "JPM": 1796740480.9630232,
     "WMT": 1796740572.086086,
@@ -3497,7 +3499,7 @@
     "CAT": 1796740572.086086,
     "ANT": 1796740572.086086,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796740030.1579227,
+    "TQQQ": 1796741741.778963,
     "SKHYNIX": 1796740480.9630232,
     "SAMSUNG": 1796740480.9630232
   },
@@ -3518,7 +3520,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (09:38 ET / 22:38 BJ) [英伟达] [Anthropic] [美股]：美股散户11月转向减仓，剔除英伟达和Anthropic，个股净卖出约15.3亿美元，创2017年以来单月最高。点击查看…",
+    "detail": "⚡ 最新核心快讯 (09:51 ET / 22:51 BJ) [标普] [纳指] [美股]：美股三大股指盘初走高，纳指涨超1%，标普500指数涨0.6%，道指涨0.35%。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {

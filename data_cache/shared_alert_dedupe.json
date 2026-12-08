@@ -10811,9 +10811,21 @@
     "2026-12-08:DEFENSIVE_FLIGHT:green:-2.3": {
       "device": "PC",
       "ts": 1796741545.0073762
+    },
+    "KOL_ADDON:2026-12-08:KOL_MSTR_SHORT_2026-12-08_1": {
+      "device": "PC",
+      "ts": 1796741758.0674245
+    },
+    "2026-12-08:KSTR:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796741762.4557772
+    },
+    "2026-12-08:SR_ANCHOR:SOXL:ORL:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796741767.6584692
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796741478.5406947,
-  "updated_at": "2026-12-08T14:52:25.007431+00:00"
+  "last_heartbeat_ts": 1796741556.8701298,
+  "updated_at": "2026-12-08T14:56:07.658522+00:00"
 }
