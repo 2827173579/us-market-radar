@@ -10778,7 +10778,7 @@
     },
     "2026-12-08:BLUE_BAND:SPY:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796756875.7141562
+      "ts": 1796760354.210929
     },
     "2026-12-08:BLUE_BAND:TQQQ:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
@@ -11158,6 +11158,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796760231.8844345,
-  "updated_at": "2026-12-08T20:03:51.884490+00:00"
+  "last_heartbeat_ts": 1796760305.0889027,
+  "updated_at": "2026-12-08T20:05:54.210988+00:00"
 }
