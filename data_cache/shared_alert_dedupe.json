@@ -10858,7 +10858,7 @@
     },
     "2026-12-08:BLUE_BAND:SMH:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796748869.7705812
+      "ts": 1796751321.0675895
     },
     "2026-12-08:INTRADAY_CORRIDOR:SPY:BELOW_P25": {
       "device": "PC",
@@ -11051,5 +11051,5 @@
   },
   "device": "PC",
   "last_heartbeat_ts": 1796751038.1781952,
-  "updated_at": "2026-12-08T17:35:06.280165+00:00"
+  "updated_at": "2026-12-08T17:35:21.068566+00:00"
 }
