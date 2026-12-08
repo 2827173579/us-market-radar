@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796770751.086,
-  "updated_at_et": "12-08 17:59 ET",
-  "updated_at_kst": "07:59 KST",
+  "updated_at_ts": 1796770822.266,
+  "updated_at_et": "12-08 18:00 ET",
+  "updated_at_kst": "08:00 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261209065859076800",
+      "title": "市场消息：三星电子将斥资144.6亿美元收购美国数据中心冷却设备企业Modexus。",
+      "summary": "市场消息：三星电子将斥资144.6亿美元收购美国数据中心冷却设备企业Modexus。",
+      "keywords": [
+        "数据中心",
+        "三星"
+      ],
+      "pub_ts": 1796770739.0,
+      "time_et": "12-08 17:58 ET",
+      "time_bj": "06:58 BJ",
+      "time_kst": "07:58 KST",
+      "time_display": "17:58 ET / 06:58 BJ"
+    },
     {
       "id": "20261209065211842800",
       "title": "据Politico：特朗普AI特别工作组将于当地时间周三下午在白宫举行网络安全与关键基础…",
@@ -353,19 +367,6 @@
       "time_bj": "20:52 BJ",
       "time_kst": "21:52 KST",
       "time_display": "07:52 ET / 20:52 BJ"
-    },
-    {
-      "id": "20261208204554018800",
-      "title": "AI安全升级推高支出预期，网络安全股成股市新赢家？",
-      "summary": "网络安全ETF上周单周涨18%，创成立以来纪录。AI安全事件推动加密升级，瑞穗上调十只网络安全股目标价，高估值也抬高了业绩门槛。点击查看…",
-      "keywords": [
-        "AI"
-      ],
-      "pub_ts": 1796733954.0,
-      "time_et": "12-08 07:45 ET",
-      "time_bj": "20:45 BJ",
-      "time_kst": "21:45 KST",
-      "time_display": "07:45 ET / 20:45 BJ"
     }
   ],
   "ticker_news": {
@@ -3518,7 +3519,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (17:52 ET / 06:52 BJ) [特朗普] [AI]：据Politico：特朗普AI特别工作组将于当地时间周三下午在白宫举行网络安全与关键基础设施圆桌会议。",
+    "detail": "⚡ 最新核心快讯 (17:58 ET / 06:58 BJ) [数据中心] [三星]：市场消息：三星电子将斥资144.6亿美元收购美国数据中心冷却设备企业Modexus。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
