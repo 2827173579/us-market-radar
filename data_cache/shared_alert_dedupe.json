@@ -10238,7 +10238,7 @@
     },
     "2026-12-08:XAUUSD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796747440.5658998
+      "ts": 1796748080.0833323
     },
     "2026-12-08:DEFENSIVE_FLIGHT:red:+7.0": {
       "device": "PC",
@@ -11003,9 +11003,13 @@
     "2026-12-08:GLD/FLY:5M_ENTRY+TAKE_PROFIT": {
       "device": "PC",
       "ts": 1796747611.5127835
+    },
+    "2026-12-08:DEFENSIVE_FLIGHT:yellow:+0.5": {
+      "device": "PC",
+      "ts": 1796748082.5770965
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796747742.7858078,
-  "updated_at": "2026-12-08T16:37:12.195925+00:00"
+  "last_heartbeat_ts": 1796747850.0680907,
+  "updated_at": "2026-12-08T16:41:22.578136+00:00"
 }
