@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796714336.874,
-  "updated_at_et": "12-08 02:18 ET",
-  "updated_at_kst": "16:18 KST",
+  "updated_at_ts": 1796714572.197,
+  "updated_at_et": "12-08 02:22 ET",
+  "updated_at_kst": "16:22 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -33,10 +33,9 @@
     },
     {
       "id": "20261208150710763800",
-      "title": "黄金波动性收敛或在酝酿大行情，空头撤离是“示敌以弱”吗？",
-      "summary": "国际现货黄金波动性开始收敛，可能是在重磅数据接连落地前的蓄力。资金变动显示看跌期权以减持为主，空头资金唱起了“空城计”？",
+      "title": "COMEX黄金单日净流出近14.8万盎司，汇丰与摩根大通包揽超99%提货",
+      "summary": "COMEX黄金认可金库录得“零入库”、净提取147991盎司。值得注意的是，汇丰银行与摩根大通金库分别提货82660盎司和64302盎司，合计包揽超99%的实物出库；而布林克斯逆势将3000盎司转为Registered，库存信号出现分化。",
       "keywords": [
-        "现货黄金",
         "黄金"
       ],
       "pub_ts": 1796713630.0,
@@ -1139,6 +1138,13 @@
         "pub_ts": 1796682130.0
       },
       {
+        "title": "IT sure Joins PSG-backed Be-Cloud and QualityHosting Group, Strengthening Microsoft Cloud and AI Capabilities Across Europe",
+        "url": "https://finance.yahoo.com/technology/ai/articles/sure-joins-psg-backed-cloud-070000698.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 02:00 ET",
+        "pub_ts": 1796713200.0
+      },
+      {
         "title": "AppViewX Strengthens Leadership Team Following Year of Growth and Product Expansion",
         "url": "https://finance.yahoo.com/technology/ai/articles/appviewx-strengthens-leadership-team-following-062900155.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1158,13 +1164,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 20:11 ET",
         "pub_ts": 1796692307.0
-      },
-      {
-        "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-pulled-down-by-weakness-in-nvidia-tesla-nvda-tsla-spcx-msft-in-focus/cN503npR9uc?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 19:17 ET",
-        "pub_ts": 1796689034.0
       }
     ],
     "GOOGL": [
@@ -3418,20 +3417,20 @@
     "NVDA": 1796714272.2902584,
     "TSM": 1796714272.2902584,
     "AMD": 1796714272.2902584,
-    "AVGO": 1796713016.6616826,
-    "AMAT": 1796713016.6616826,
-    "QCOM": 1796713016.6616826,
-    "MSFT": 1796713016.6616826,
-    "GOOGL": 1796713016.6616826,
-    "ASML": 1796713016.6616826,
+    "AVGO": 1796714572.1966357,
+    "AMAT": 1796714572.1966357,
+    "QCOM": 1796714572.1966357,
+    "MSFT": 1796714572.1966357,
+    "GOOGL": 1796714572.1966357,
+    "ASML": 1796714572.1966357,
     "KOSPI": 1796714272.2902584,
-    "META": 1796713016.6616826,
-    "AAPL": 1796713016.6616826,
-    "AMZN": 1796713016.6616826,
-    "PLTR": 1796713016.6616826,
-    "CRWV": 1796713016.6616826,
+    "META": 1796714572.1966357,
+    "AAPL": 1796714572.1966357,
+    "AMZN": 1796714572.1966357,
+    "PLTR": 1796714572.1966357,
+    "CRWV": 1796714572.1966357,
     "NBIS": 1796713666.7583356,
-    "NOW": 1796713016.6616826,
+    "NOW": 1796714572.1966357,
     "BE": 1796713666.7583356,
     "APLD": 1796713666.7583356,
     "VST": 1796713666.7583356,
@@ -3452,12 +3451,12 @@
     "KO": 1796714272.2902584,
     "INTC": 1796714272.2902584,
     "AXP": 1796714272.2902584,
-    "VRT": 1796713016.6616826,
+    "VRT": 1796714572.1966357,
     "DELL": 1796714272.2902584,
-    "CEG": 1796713016.6616826,
+    "CEG": 1796714572.1966357,
     "TSLA": 1796714272.2902584,
     "HPE": 1796714272.2902584,
-    "OKLO": 1796713016.6616826,
+    "OKLO": 1796714572.1966357,
     "FPS": 1796713666.7583356,
     "MU": 1796713666.7583356,
     "SKHY": 1796713666.7583356,
@@ -3469,7 +3468,7 @@
     "BTC-USD": 1796713990.9890094,
     "COIN": 1796713990.9890094,
     "LLY": 1796713990.9890094,
-    "ORCL": 1796713016.6616826,
+    "ORCL": 1796714572.1966357,
     "MRNA": 1796713990.9890094,
     "MCD": 1796713666.7583356,
     "NKE": 1796713666.7583356,
