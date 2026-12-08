@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796754125.084,
-  "updated_at_et": "12-08 13:22 ET",
-  "updated_at_kst": "03:22 KST",
+  "updated_at_ts": 1796754391.493,
+  "updated_at_et": "12-08 13:26 ET",
+  "updated_at_kst": "03:26 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -507,14 +507,21 @@
         "pub_ts": 1796650743.0
       },
       {
-        "title": "SPY And The 4% Rule: Your Start Year Decides",
-        "url": "https://www.trefis.com/stock/spy/articles/632217/does-the-4-rule-still-work-1-million-since-2000/2026-12-08?.tsrc=rss",
+        "title": "Warren Buffett Bought Coca-Cola in 1988 and Never Sold—Here’s What $10,000 Invested Over 25 Years Ago Is Worth Today",
+        "url": "https://247wallst.com/investing/2026/12/08/warren-buffett-bought-coca-cola-in-1988-and-never-sold-heres-what-10000-invested-over-25-years-ago-is-worth-today/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 11:11 ET",
-        "pub_ts": 1796746314.0
+        "time": "12-08 13:17 ET",
+        "pub_ts": 1796753837.0
       }
     ],
     "QQQ": [
+      {
+        "title": "Exchange-Traded Funds Mixed as US Equities Rise After Midday",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-mixed-us-181658646.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 13:16 ET",
+        "pub_ts": 1796753818.0
+      },
       {
         "title": "QQQ At $644: Back In Weeks Or 14 Years?",
         "url": "https://www.trefis.com/stock/qqq/articles/632132/qqq-at-644-back-in-weeks-or-14-years/2026-12-08?.tsrc=rss",
@@ -542,13 +549,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 16:33 ET",
         "pub_ts": 1796679211.0
-      },
-      {
-        "title": "Exchange-Traded Funds Lower as US Equities Decline After Midday",
-        "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-181714291.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 13:17 ET",
-        "pub_ts": 1796667434.0
       }
     ],
     "KORU": [
@@ -3413,14 +3413,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796752799.0954013,
-    "IWM": 1796752799.0954013,
-    "SOXX": 1796752799.0954013,
-    "SPY": 1796752799.0954013,
-    "QQQ": 1796752799.0954013,
+    "DIA": 1796754391.4925628,
+    "IWM": 1796754391.4925628,
+    "SOXX": 1796754391.4925628,
+    "SPY": 1796754391.4925628,
+    "QQQ": 1796754391.4925628,
     "KORU": 1796753191.9016778,
     "SOXL": 1796753191.9016778,
-    "SMH": 1796752799.0954013,
+    "SMH": 1796754391.4925628,
     "KSTR": 1796753191.9016778,
     "TLT": 1796753191.9016778,
     "SQQQ": 1796753191.9016778,
@@ -3443,20 +3443,20 @@
     "AMZN": 1796753756.493902,
     "PLTR": 1796753756.493902,
     "CRWV": 1796753756.493902,
-    "NBIS": 1796752799.0954013,
+    "NBIS": 1796754391.4925628,
     "NOW": 1796753756.493902,
-    "BE": 1796752799.0954013,
-    "APLD": 1796752799.0954013,
-    "VST": 1796752799.0954013,
-    "COHR": 1796752799.0954013,
-    "CRDO": 1796752799.0954013,
-    "MRVL": 1796752799.0954013,
-    "AXTI": 1796752799.0954013,
-    "AAOI": 1796752799.0954013,
-    "LITE": 1796752799.0954013,
-    "GLW": 1796752799.0954013,
+    "BE": 1796754391.4925628,
+    "APLD": 1796754391.4925628,
+    "VST": 1796754391.4925628,
+    "COHR": 1796754391.4925628,
+    "CRDO": 1796754391.4925628,
+    "MRVL": 1796754391.4925628,
+    "AXTI": 1796754391.4925628,
+    "AAOI": 1796754391.4925628,
+    "LITE": 1796754391.4925628,
+    "GLW": 1796754391.4925628,
     "ASTS": 1796753191.9016778,
-    "FN": 1796752799.0954013,
+    "FN": 1796754391.4925628,
     "SPCX": 1796753191.9016778,
     "RKLB": 1796753429.7044873,
     "FLY": 1796753429.7044873,
@@ -3470,10 +3470,10 @@
     "CEG": 1796753756.493902,
     "TSLA": 1796753756.493902,
     "HPE": 1796753756.493902,
-    "OKLO": 1796752799.0954013,
-    "FPS": 1796752799.0954013,
-    "MU": 1796752799.0954013,
-    "SKHY": 1796752799.0954013,
+    "OKLO": 1796754391.4925628,
+    "FPS": 1796754391.4925628,
+    "MU": 1796754391.4925628,
+    "SKHY": 1796754391.4925628,
     "WDC": 1796753191.9016778,
     "STX": 1796753191.9016778,
     "MSTR": 1796753191.9016778,
@@ -3485,7 +3485,7 @@
     "ORCL": 1796753756.493902,
     "MRNA": 1796753429.7044873,
     "MCD": 1796753315.2696748,
-    "NKE": 1796752799.0954013,
+    "NKE": 1796754391.4925628,
     "V": 1796753315.2696748,
     "JPM": 1796753429.7044873,
     "WMT": 1796753429.7044873,
@@ -3494,7 +3494,7 @@
     "CAT": 1796753429.7044873,
     "ANT": 1796753429.7044873,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796752799.0954013,
+    "TQQQ": 1796754391.4925628,
     "SKHYNIX": 1796753191.9016778,
     "SAMSUNG": 1796753191.9016778
   },
