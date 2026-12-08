@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796690243.768,
-  "updated_at_et": "12-07 19:37 ET",
-  "updated_at_kst": "09:37 KST",
+  "updated_at_ts": 1796690432.271,
+  "updated_at_et": "12-07 19:40 ET",
+  "updated_at_kst": "09:40 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -916,18 +916,32 @@
     ],
     "NVDA": [
       {
-        "title": "Wall Street is sorting the AI trade by who can pay for it",
-        "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html?.tsrc=rss",
+        "title": "Nvidia Asked General Counsel If He Would Quit If Huang Was Reinstated",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-asked-general-counsel-quit-002808963.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 17:22 ET",
-        "pub_ts": 1796682130.0
+        "time": "12-07 19:28 ET",
+        "pub_ts": 1796689688.0
       },
       {
-        "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-        "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
+        "title": "Dow Jones Futures Fall After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+        "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures-fall-after.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 19:09 ET",
-        "pub_ts": 1796688583.0
+        "time": "12-07 19:25 ET",
+        "pub_ts": 1796689516.0
+      },
+      {
+        "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-pulled-down-by-weakness-in-nvidia-tesla-nvda-tsla-spcx-msft-in-focus/cN503npR9uc?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 19:17 ET",
+        "pub_ts": 1796689034.0
+      },
+      {
+        "title": "Audio Inspection Launch Could Sharpen The Case For Zscaler (ZS) Stock",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/audio-inspection-launch-could-sharpen-001338211.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 19:13 ET",
+        "pub_ts": 1796688818.0
       },
       {
         "title": "Warning for Nvidia: “If We Believe” A800 Is a National Security Risk, So Are Its RTX 5090 Gaming Cards",
@@ -935,20 +949,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 18:40 ET",
         "pub_ts": 1796686855.0
-      },
-      {
-        "title": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
-        "url": "https://www.tikr.com/blog/bad-news-for-nvidia-neoclouds-are-now-expected-to-spend-515-billion-less-through-2030?ref=yahoofinance&tlnk=yf-261207-292hh4vx&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 18:35 ET",
-        "pub_ts": 1796686525.0
-      },
-      {
-        "title": "Nvidia CEO Huang's Testimony Was Not Credible, Says Sen. Scott",
-        "url": "https://finance.yahoo.com/video/nvidia-ceo-huangs-testimony-not-225616206.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 17:56 ET",
-        "pub_ts": 1796684176.0
       }
     ],
     "TSM": [
@@ -2389,11 +2389,18 @@
     ],
     "TSLA": [
       {
-        "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-        "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
+        "title": "Dow Jones Futures Fall After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+        "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures-fall-after.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 19:09 ET",
-        "pub_ts": 1796688583.0
+        "time": "12-07 19:25 ET",
+        "pub_ts": 1796689516.0
+      },
+      {
+        "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-pulled-down-by-weakness-in-nvidia-tesla-nvda-tsla-spcx-msft-in-focus/cN503npR9uc?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 19:17 ET",
+        "pub_ts": 1796689034.0
       },
       {
         "title": "Elon Musk sends strong signal to Tesla and SpaceX stock investors",
@@ -2415,16 +2422,16 @@
         "source": "Yahoo Finance",
         "time": "12-07 18:34 ET",
         "pub_ts": 1796686480.0
-      },
-      {
-        "title": "SpaceX Dodged the Tesla Deal. Does That Make Its Stock a Buy?",
-        "url": "https://www.fool.com/investing/2026/12/07/spacex-dodged-tesla-deal-does-that-make-its-stock-a-buy/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 18:05 ET",
-        "pub_ts": 1796684755.0
       }
     ],
     "HPE": [
+      {
+        "title": "Hewlett Packard Enterprise (HPE) Unveils Sovereign Cloud Push And New AI Infrastructure Tie Up",
+        "url": "https://finance.yahoo.com/technology/ai/articles/hewlett-packard-enterprise-hpe-unveils-001748568.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 19:17 ET",
+        "pub_ts": 1796689068.0
+      },
       {
         "title": "Hewlett Packard Enterprise (HPE) Lifts Outlook On AI Push But Is The Valuation Already Priced In",
         "url": "https://finance.yahoo.com/markets/stocks/articles/hewlett-packard-enterprise-hpe-lifts-231634713.html?.tsrc=rss",
@@ -2452,13 +2459,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 11:49 ET",
         "pub_ts": 1796662159.0
-      },
-      {
-        "title": "Billionaire Paul Singer’s Elliott Sold Every Synopsys Share, Added 3 Million Norwegian Cruise Line Shares, and Trimmed Hewlett Packard Enterprise 16%",
-        "url": "https://247wallst.com/investing/2026/12/04/billionaire-paul-singers-elliott-sold-every-synopsys-share-added-3-million-norwegian-cruise-line-shares-and-trimmed-hewlett-packard-enterprise-16/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 14:40 ET",
-        "pub_ts": 1796413237.0
       }
     ],
     "OKLO": [
@@ -2928,18 +2928,18 @@
         "pub_ts": 1796682600.0
       },
       {
+        "title": "Larry Ellison’s Stock Pledges Are Spooking Oracle Investors. What It Means for ORCL Stock.",
+        "url": "https://www.barchart.com/story/news/9173421/larry-ellisons-stock-pledges-are-spooking-oracle-investors-what-it-means-for-orcl-stock?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 13:19 ET",
+        "pub_ts": 1796667552.0
+      },
+      {
         "title": "Oracle vs. Palo Alto Networks: Which Tech Stock Is a Better Buy?",
         "url": "https://www.fool.com/coverage/better-buy/2026/12/07/oracle-vs-palo-alto-networks-which-tech-stock-is-a-better-buy/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-07 13:08 ET",
         "pub_ts": 1796666921.0
-      },
-      {
-        "title": "Oracle Stocks Fall 3.69% as Record CDS Spreads Shadow December 14 Results",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-fall-3-69-173920565.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 12:39 ET",
-        "pub_ts": 1796665160.0
       }
     ],
     "MRNA": [
@@ -3410,27 +3410,27 @@
     "IWM": 1796690183.3623278,
     "SOXX": 1796690183.3623278,
     "SPY": 1796690183.3623278,
-    "QQQ": 1796688853.8591273,
+    "QQQ": 1796690432.2706695,
     "KORU": 1796690183.3623278,
     "SOXL": 1796690183.3623278,
     "SMH": 1796690183.3623278,
-    "KSTR": 1796688853.8591273,
-    "TLT": 1796688853.8591273,
-    "SQQQ": 1796688853.8591273,
-    "GLD": 1796688853.8591273,
-    "IGV": 1796688853.8591273,
-    "SOXS": 1796688853.8591273,
-    "VIXY": 1796688853.8591273,
-    "NVDA": 1796688853.8591273,
-    "TSM": 1796688853.8591273,
-    "AMD": 1796688853.8591273,
+    "KSTR": 1796690432.2706695,
+    "TLT": 1796690432.2706695,
+    "SQQQ": 1796690432.2706695,
+    "GLD": 1796690432.2706695,
+    "IGV": 1796690432.2706695,
+    "SOXS": 1796690432.2706695,
+    "VIXY": 1796690432.2706695,
+    "NVDA": 1796690432.2706695,
+    "TSM": 1796690432.2706695,
+    "AMD": 1796690432.2706695,
     "AVGO": 1796689467.7928388,
     "AMAT": 1796689467.7928388,
     "QCOM": 1796689467.7928388,
     "MSFT": 1796689467.7928388,
     "GOOGL": 1796689467.7928388,
     "ASML": 1796689467.7928388,
-    "KOSPI": 1796688853.8591273,
+    "KOSPI": 1796690432.2706695,
     "META": 1796689467.7928388,
     "AAPL": 1796689467.7928388,
     "AMZN": 1796689467.7928388,
@@ -3451,18 +3451,18 @@
     "ASTS": 1796690183.3623278,
     "FN": 1796689907.0593176,
     "SPCX": 1796690183.3623278,
-    "RKLB": 1796688853.8591273,
-    "FLY": 1796688853.8591273,
-    "LUNR": 1796688853.8591273,
-    "NASA": 1796688853.8591273,
-    "KO": 1796688853.8591273,
-    "INTC": 1796688853.8591273,
-    "AXP": 1796688853.8591273,
+    "RKLB": 1796690432.2706695,
+    "FLY": 1796690432.2706695,
+    "LUNR": 1796690432.2706695,
+    "NASA": 1796690432.2706695,
+    "KO": 1796690432.2706695,
+    "INTC": 1796690432.2706695,
+    "AXP": 1796690432.2706695,
     "VRT": 1796689467.7928388,
-    "DELL": 1796688853.8591273,
-    "CEG": 1796688853.8591273,
-    "TSLA": 1796688853.8591273,
-    "HPE": 1796688853.8591273,
+    "DELL": 1796690432.2706695,
+    "CEG": 1796690432.2706695,
+    "TSLA": 1796690432.2706695,
+    "HPE": 1796690432.2706695,
     "OKLO": 1796689467.7928388,
     "FPS": 1796689907.0593176,
     "MU": 1796689907.0593176,
@@ -3475,7 +3475,7 @@
     "BTC-USD": 1796690183.3623278,
     "COIN": 1796690183.3623278,
     "LLY": 1796690183.3623278,
-    "ORCL": 1796688853.8591273,
+    "ORCL": 1796690432.2706695,
     "MRNA": 1796690183.3623278,
     "MCD": 1796689907.0593176,
     "NKE": 1796689907.0593176,
