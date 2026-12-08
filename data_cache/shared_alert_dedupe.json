@@ -10763,9 +10763,17 @@
     "2026-12-08:SR_ANCHOR:SOXS:S1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796741227.7804892
+    },
+    "2026-12-08:INTRADAY_CORRIDOR:SOXL:BELOW_P25": {
+      "device": "PC",
+      "ts": 1796741311.124731
+    },
+    "2026-12-08:SR_ANCHOR:SPY:PML:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796741312.2954266
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796741187.309482,
-  "updated_at": "2026-12-08T14:47:22.288678+00:00"
+  "last_heartbeat_ts": 1796741259.141767,
+  "updated_at": "2026-12-08T14:48:32.295478+00:00"
 }
