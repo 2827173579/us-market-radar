@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796702508.878,
-  "updated_at_et": "12-07 23:01 ET",
-  "updated_at_kst": "13:01 KST",
+  "updated_at_ts": 1796702582.686,
+  "updated_at_et": "12-07 23:03 ET",
+  "updated_at_kst": "13:03 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1979,8 +1979,15 @@
         "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
         "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 22:11 ET",
-        "pub_ts": 1796699518.0
+        "time": "12-07 22:54 ET",
+        "pub_ts": 1796702078.0
+      },
+      {
+        "title": "‘Big Short’ Investor Steve Eisman Won’t Sell ‘Very Expensive’ Apple Stock — Weighs Musk’s ‘Telepocalypse’ And Meta’s Soaring Costs",
+        "url": "https://stocktwits.com/news-articles/markets/equity/big-short-steve-eisman-wont-sell-apple-musk-telepocalypse-meta--costs/cN509DWR9ug?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 22:34 ET",
+        "pub_ts": 1796700878.0
       },
       {
         "title": "Tesla Stock Plunged After the SpaceX Merger Talks Ended. History Says What Usually Follows a Drop This Steep.",
@@ -2002,13 +2009,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 21:18 ET",
         "pub_ts": 1796696329.0
-      },
-      {
-        "title": "Why Bloom Energy Stock Is Gaining Attention Over A SpaceX Data Center Proposal",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/why-bloom-energy-stock-gaining-020842879.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 21:08 ET",
-        "pub_ts": 1796695722.0
       }
     ],
     "RKLB": [
@@ -2790,6 +2790,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Bitcoin rebound stalls at $47k with encryption upgrades, Fed in focus",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rebound-stalls-47k-encryption-034522719.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 22:45 ET",
+        "pub_ts": 1796701522.0
+      },
+      {
         "title": "Bitcoin Had 3 Major Upgrades Before: Can SHRINCS Tackle Quantum Risk in 2028?",
         "url": "https://beincrypto.com/bitcoin-shrincs-quantum-upgrade-2028/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2816,16 +2823,16 @@
         "source": "Yahoo Finance",
         "time": "12-07 19:30 ET",
         "pub_ts": 1796689805.0
-      },
-      {
-        "title": "BlackRock and Fidelity line up behind Bitcoin's quantum fix",
-        "url": "https://www.thestreet.com/crypto/markets/blackrock-and-fidelity-line-up-behind-bitcoins-quantum-fix?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 18:27 ET",
-        "pub_ts": 1796686074.0
       }
     ],
     "COIN": [
+      {
+        "title": "Tempo Announces Post-Quantum Alliance With Stripe, Coinbase and Uniswap",
+        "url": "https://www.cryptoprowl.com/releases/tempo-announces-post-quantum-alliance-with-stripe-coinbase-and-uniswap-8270?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 22:44 ET",
+        "pub_ts": 1796701440.0
+      },
       {
         "title": "Publicly listed company trims Bitcoin exposure to repay Coinbase",
         "url": "https://www.thestreet.com/crypto/markets/publicly-listed-company-trims-bitcoin-exposure-to-repay-coinbase?.tsrc=rss",
@@ -2853,13 +2860,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 12:46 ET",
         "pub_ts": 1796665564.0
-      },
-      {
-        "title": "Coinbase vs. Robinhood: Which Crypto Stock Has the Edge Ahead of 2027?",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-vs-robinhood-crypto-stock-162900486.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 11:29 ET",
-        "pub_ts": 1796660940.0
       }
     ],
     "LLY": [
@@ -3400,14 +3400,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796701074.170214,
-    "IWM": 1796701074.170214,
-    "SOXX": 1796701074.170214,
-    "SPY": 1796701074.170214,
+    "DIA": 1796702582.685668,
+    "IWM": 1796702582.685668,
+    "SOXX": 1796702582.685668,
+    "SPY": 1796702582.685668,
     "QQQ": 1796701371.803396,
-    "KORU": 1796701074.170214,
-    "SOXL": 1796701074.170214,
-    "SMH": 1796701074.170214,
+    "KORU": 1796702582.685668,
+    "SOXL": 1796702582.685668,
+    "SMH": 1796702582.685668,
     "KSTR": 1796701371.803396,
     "TLT": 1796701371.803396,
     "SQQQ": 1796701371.803396,
@@ -3442,9 +3442,9 @@
     "AAOI": 1796702353.8579116,
     "LITE": 1796702353.8579116,
     "GLW": 1796702353.8579116,
-    "ASTS": 1796701074.170214,
+    "ASTS": 1796702582.685668,
     "FN": 1796702353.8579116,
-    "SPCX": 1796701074.170214,
+    "SPCX": 1796702582.685668,
     "RKLB": 1796701371.803396,
     "FLY": 1796701371.803396,
     "LUNR": 1796701371.803396,
@@ -3462,26 +3462,26 @@
     "MU": 1796702353.8579116,
     "SKHY": 1796702353.8579116,
     "WDC": 1796702353.8579116,
-    "STX": 1796701074.170214,
-    "MSTR": 1796701074.170214,
-    "SNDK": 1796701074.170214,
-    "CRWD": 1796701074.170214,
-    "BTC-USD": 1796701074.170214,
-    "COIN": 1796701074.170214,
-    "LLY": 1796701074.170214,
+    "STX": 1796702582.685668,
+    "MSTR": 1796702582.685668,
+    "SNDK": 1796702582.685668,
+    "CRWD": 1796702582.685668,
+    "BTC-USD": 1796702582.685668,
+    "COIN": 1796702582.685668,
+    "LLY": 1796702582.685668,
     "ORCL": 1796701693.9932299,
-    "MRNA": 1796701074.170214,
+    "MRNA": 1796702582.685668,
     "MCD": 1796702353.8579116,
     "NKE": 1796702353.8579116,
     "V": 1796702353.8579116,
     "JPM": 1796702353.8579116,
-    "WMT": 1796701074.170214,
-    "XOM": 1796701074.170214,
+    "WMT": 1796702582.685668,
+    "XOM": 1796702582.685668,
     "PEP": 1796702353.8579116,
-    "CAT": 1796701074.170214,
+    "CAT": 1796702582.685668,
     "ANT": 1796701371.803396,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796701074.170214,
+    "TQQQ": 1796702582.685668,
     "SKHYNIX": 1796702353.8579116,
     "SAMSUNG": 1796702353.8579116
   },
