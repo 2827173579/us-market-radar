@@ -11279,9 +11279,13 @@
     "JIN10_FLASH:20261209070636828800": {
       "device": "PC",
       "ts": 1796771303.473135
+    },
+    "2026-12-08:SR_ANCHOR_POST:SOXS:R1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796771443.0364969
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796771315.0500443,
-  "updated_at": "2026-12-08T23:08:35.050101+00:00"
+  "last_heartbeat_ts": 1796771383.2001312,
+  "updated_at": "2026-12-08T23:10:43.036628+00:00"
 }
