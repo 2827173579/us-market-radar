@@ -154,8 +154,8 @@
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796701112.3820817
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
@@ -187,7 +187,7 @@
     },
     "COIN": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796693892.091842
+      "last_notified_at": 1796701112.3820817
     },
     "SOXX": {
       "state": "NORMAL",
