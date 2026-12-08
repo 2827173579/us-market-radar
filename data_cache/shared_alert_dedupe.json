@@ -10423,9 +10423,17 @@
     "2026-12-08:XAUUSD/META:5M_ENTRY": {
       "device": "PC",
       "ts": 1796724132.130338
+    },
+    "2026-12-08:SPCX/PLTR/SPY:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796724388.2086399
+    },
+    "2026-12-08:DEFENSIVE_FLIGHT:green:-2.2": {
+      "device": "PC",
+      "ts": 1796724391.5632164
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796723997.7477417,
-  "updated_at": "2026-12-08T10:02:12.130397+00:00"
+  "last_heartbeat_ts": 1796724144.775132,
+  "updated_at": "2026-12-08T10:06:31.563274+00:00"
 }
