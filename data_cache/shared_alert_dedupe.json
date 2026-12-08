@@ -10499,9 +10499,21 @@
     "2026-12-08:SPCX/PLTR:5M_ENTRY": {
       "device": "PC",
       "ts": 1796731258.6975913
+    },
+    "2026-12-08:SR_ANCHOR_PRE:SOXL:R1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796731265.611066
+    },
+    "2026-12-08:SR_ANCHOR_PRE:TQQQ:R1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796731388.995033
+    },
+    "2026-12-08:QCOM:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796731608.4442196
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796731167.7451286,
-  "updated_at": "2026-12-08T12:00:58.697648+00:00"
+  "last_heartbeat_ts": 1796731271.9677227,
+  "updated_at": "2026-12-08T12:06:48.444274+00:00"
 }

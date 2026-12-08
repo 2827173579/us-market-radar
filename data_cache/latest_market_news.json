@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796731211.272,
-  "updated_at_et": "12-08 07:00 ET",
-  "updated_at_kst": "21:00 KST",
+  "updated_at_ts": 1796731573.784,
+  "updated_at_et": "12-08 07:06 ET",
+  "updated_at_kst": "21:06 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261208200330392800",
+      "title": "微软(MSFT.O)呼吁对前沿模型采纳安全监管。",
+      "summary": "微软(MSFT.O)呼吁对前沿模型采纳安全监管。",
+      "keywords": [
+        "微软"
+      ],
+      "pub_ts": 1796731410.0,
+      "time_et": "12-08 07:03 ET",
+      "time_bj": "20:03 BJ",
+      "time_kst": "21:03 KST",
+      "time_display": "07:03 ET / 20:03 BJ"
+    },
     {
       "id": "20261208182238027800",
       "title": "未来48小时全球市场迎来密集大考，点阵图与英伟达交表决定美股方向 | 每日市场观察12.08",
@@ -337,19 +350,6 @@
       "time_bj": "15:02 BJ",
       "time_kst": "16:02 KST",
       "time_display": "02:02 ET / 15:02 BJ"
-    },
-    {
-      "id": "20261208150050078800",
-      "title": "午盘收盘，国内期货主力合约跌多涨少，沥青、棕榈油、纸浆、钯跌近3%，乙二醇（EG）、苹果…",
-      "summary": "午盘收盘，国内期货主力合约跌多涨少，沥青、棕榈油、纸浆、钯跌近3%，乙二醇（EG）、苹果、多晶硅跌超2%，铸造铝、沪铝、纯碱跌近2%。涨幅方面，合成橡胶涨超4%，沪锡涨超3%，20号胶涨近3%，橡胶、焦炭涨超2%。",
-      "keywords": [
-        "苹果"
-      ],
-      "pub_ts": 1796713250.0,
-      "time_et": "12-08 02:00 ET",
-      "time_bj": "15:00 BJ",
-      "time_kst": "16:00 KST",
-      "time_display": "02:00 ET / 15:00 BJ"
     }
   ],
   "ticker_news": {
@@ -1021,6 +1021,13 @@
     ],
     "AVGO": [
       {
+        "title": "Stock Futures Rebound As Investors Eye Fed Meeting — NVDA, AVGO, MU, TSLA In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-rebound-as-investors-eye-fed-meeting-nvda-avgo-mu-tsla-in-focus/cN50VvZR9H4?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 06:40 ET",
+        "pub_ts": 1796730050.0
+      },
+      {
         "title": "HSBC Sees Year-End Stock Market Rally After Nvidia, Broadcom and Micron Sell-Off",
         "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-sees-end-stock-market-111902177.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1047,13 +1054,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 16:22 ET",
         "pub_ts": 1796678558.0
-      },
-      {
-        "title": "Prediction: Broadcom Will Skyrocket After Dec. 9. Here's Why",
-        "url": "https://www.fool.com/investing/2026/12/07/prediction-broadcom-will-skyrocket-after-dec-9-here-s-why/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 14:09 ET",
-        "pub_ts": 1796670542.0
       }
     ],
     "AMAT": [
@@ -1132,6 +1132,13 @@
     ],
     "MSFT": [
       {
+        "title": "Nvidia, Microsoft, OpenAI and Notion form AI agent data-sharing group",
+        "url": "https://www.verdict.co.uk/nvidia-microsoft-openai-notion-data-sharing-group/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 06:37 ET",
+        "pub_ts": 1796729835.0
+      },
+      {
         "title": "Microsoft Has Fallen 18% in a Month, but One Analyst Says Its Customers Aren’t Going Anywhere",
         "url": "https://247wallst.com/investing/2026/12/08/microsoft-has-fallen-18-in-a-month-but-one-analyst-says-its-customers-arent-going-anywhere/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1158,13 +1165,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 04:12 ET",
         "pub_ts": 1796721153.0
-      },
-      {
-        "title": "IT sure Joins PSG-backed Be-Cloud and QualityHosting Group, Strengthening Microsoft Cloud and AI Capabilities Across Europe",
-        "url": "https://finance.yahoo.com/technology/ai/articles/sure-joins-psg-backed-cloud-070000698.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 02:00 ET",
-        "pub_ts": 1796713200.0
       }
     ],
     "GOOGL": [
@@ -1174,6 +1174,20 @@
         "source": "Yahoo Finance",
         "time": "12-07 17:22 ET",
         "pub_ts": 1796682130.0
+      },
+      {
+        "title": "Is OpenAI cooked? Why ruling it out may look silly",
+        "url": "https://finance.yahoo.com/video/openai-cooked-why-ruling-may-120000014.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 07:00 ET",
+        "pub_ts": 1796731200.0
+      },
+      {
+        "title": "Your Question Is AI's Product. Who Pays Nvidia's $334B?",
+        "url": "https://www.trefis.com/stock/googl/articles/631730/your-question-is-ai-s-product-who-pays-nvidia-s-334b/2026-12-08?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 06:46 ET",
+        "pub_ts": 1796730399.0
       },
       {
         "title": "General-Purpose AI Makes Gains in Skin Analysis, but Specialized AI Retains Its Lead, SkinBench Finds",
@@ -1188,20 +1202,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 05:35 ET",
         "pub_ts": 1796726116.0
-      },
-      {
-        "title": "UiPath brings agentic AI to private enterprise deployments",
-        "url": "https://www.verdict.co.uk/uipath-agentic-ai-enterprise-deployments/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 05:17 ET",
-        "pub_ts": 1796725065.0
-      },
-      {
-        "title": "‘€1.2 trillion of economic potential’: Meet the most powerful woman in European tech",
-        "url": "https://www.euronews.com/2026/12/07/12-trillion-of-economic-potential-meet-the-most-powerful-woman-in-european-tech?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 05:00 ET",
-        "pub_ts": 1796724026.0
       }
     ],
     "ASML": [
@@ -2390,32 +2390,32 @@
         "pub_ts": 1796724461.0
       },
       {
+        "title": "Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+        "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures-rise-after.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 06:44 ET",
+        "pub_ts": 1796730260.0
+      },
+      {
+        "title": "Stock Futures Rebound As Investors Eye Fed Meeting — NVDA, AVGO, MU, TSLA In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-rebound-as-investors-eye-fed-meeting-nvda-avgo-mu-tsla-in-focus/cN50VvZR9H4?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 06:40 ET",
+        "pub_ts": 1796730050.0
+      },
+      {
+        "title": "Tesla–SpaceX Merger Would Have Created Fifth-Largest Public Bitcoin Treasury",
+        "url": "https://www.ccn.com/news/crypto/tesla-spacex-merger-created-fifth-largest-bitcoin-treasury/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 06:19 ET",
+        "pub_ts": 1796728772.0
+      },
+      {
         "title": "Musk Says Some Called Tesla’s Semi “Impossible.” Its Factory Now Aims for 50,000 a Year. Paccar Should Pay Attention",
         "url": "https://www.tikr.com/blog/musk-says-some-called-teslas-semi-impossible-its-factory-now-aims-for-50000-a-year-paccar-should-pay-attention?ref=yahoofinance&tlnk=yf-261208-qc73hh6r&.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-08 01:51 ET",
         "pub_ts": 1796712689.0
-      },
-      {
-        "title": "TSLA Stock Turns Green Overnight: Tesla’s Price Tag Reportedly Stalled SpaceX Merger — ARK Sees Talks Resuming After Earnings",
-        "url": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-tesla-price-tag-stalled-spacex-merger-ark-talks-resuming-earnings/cN50flPR9uS?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 23:36 ET",
-        "pub_ts": 1796704610.0
-      },
-      {
-        "title": "'Elon Likes to Tweet Everything': Ross Gerber Says Musk Sank Merger as $105 Billion SpaceX Unlock Nears",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-likes-tweet-everything-ross-042238728.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 23:22 ET",
-        "pub_ts": 1796703758.0
-      },
-      {
-        "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-        "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 23:16 ET",
-        "pub_ts": 1796703380.0
       }
     ],
     "HPE": [
@@ -3418,20 +3418,20 @@
     "NVDA": 1796730839.5699532,
     "TSM": 1796730839.5699532,
     "AMD": 1796730839.5699532,
-    "AVGO": 1796729773.468951,
-    "AMAT": 1796729773.468951,
-    "QCOM": 1796729773.468951,
-    "MSFT": 1796729773.468951,
-    "GOOGL": 1796729773.468951,
-    "ASML": 1796729773.468951,
+    "AVGO": 1796731573.7838402,
+    "AMAT": 1796731573.7838402,
+    "QCOM": 1796731573.7838402,
+    "MSFT": 1796731573.7838402,
+    "GOOGL": 1796731573.7838402,
+    "ASML": 1796731573.7838402,
     "KOSPI": 1796730473.4725645,
-    "META": 1796729773.468951,
-    "AAPL": 1796729773.468951,
-    "AMZN": 1796729773.468951,
-    "PLTR": 1796729773.468951,
-    "CRWV": 1796729773.468951,
+    "META": 1796731573.7838402,
+    "AAPL": 1796731573.7838402,
+    "AMZN": 1796731573.7838402,
+    "PLTR": 1796731573.7838402,
+    "CRWV": 1796731573.7838402,
     "NBIS": 1796730393.0996337,
-    "NOW": 1796729773.468951,
+    "NOW": 1796731573.7838402,
     "BE": 1796730393.0996337,
     "APLD": 1796730393.0996337,
     "VST": 1796730393.0996337,
@@ -3452,11 +3452,11 @@
     "KO": 1796730839.5699532,
     "INTC": 1796730839.5699532,
     "AXP": 1796730839.5699532,
-    "VRT": 1796729773.468951,
-    "DELL": 1796729773.468951,
-    "CEG": 1796729773.468951,
-    "TSLA": 1796729773.468951,
-    "HPE": 1796729773.468951,
+    "VRT": 1796731573.7838402,
+    "DELL": 1796731573.7838402,
+    "CEG": 1796731573.7838402,
+    "TSLA": 1796731573.7838402,
+    "HPE": 1796731573.7838402,
     "OKLO": 1796730393.0996337,
     "FPS": 1796730393.0996337,
     "MU": 1796730393.0996337,
@@ -3469,7 +3469,7 @@
     "BTC-USD": 1796730473.4725645,
     "COIN": 1796730473.4725645,
     "LLY": 1796730839.5699532,
-    "ORCL": 1796729773.468951,
+    "ORCL": 1796731573.7838402,
     "MRNA": 1796730839.5699532,
     "MCD": 1796730393.0996337,
     "NKE": 1796730393.0996337,
@@ -3502,7 +3502,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (05:22 ET / 18:22 BJ) [美联储] [加息] [英伟达]：美联储加息几无悬念，焦点转向沃什如何评估已明显收紧的金融条件。英伟达季报死线与国会听证撞期年末流动性收紧，科技股承压与非科技板块走强并行，美股博弈迎来关键验证。",
+    "detail": "⚡ 最新核心快讯 (07:03 ET / 20:03 BJ) [微软]：微软(MSFT.O)呼吁对前沿模型采纳安全监管。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
