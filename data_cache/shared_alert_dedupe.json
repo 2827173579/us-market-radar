@@ -10771,9 +10771,13 @@
     "2026-12-08:SR_ANCHOR:SPY:PML:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796741312.2954266
+    },
+    "2026-12-08:BLUE_BAND:SOXS:FALL_BELOW_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796741362.6334696
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796741259.141767,
-  "updated_at": "2026-12-08T14:48:32.295478+00:00"
+  "last_heartbeat_ts": 1796741323.3923683,
+  "updated_at": "2026-12-08T14:49:22.633649+00:00"
 }
