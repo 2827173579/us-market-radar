@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796772022.366,
-  "updated_at_et": "12-08 18:20 ET",
-  "updated_at_kst": "08:20 KST",
+  "updated_at_ts": 1796772091.095,
+  "updated_at_et": "12-08 18:21 ET",
+  "updated_at_kst": "08:21 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261209072021307800",
+      "title": "全球最大黄金ETF--SPDR Gold Trust持仓较上日减少1.424吨，当前持仓…",
+      "summary": "全球最大黄金ETF--SPDR Gold Trust持仓较上日减少1.424吨，当前持仓量为1033.009吨。",
+      "keywords": [
+        "黄金"
+      ],
+      "pub_ts": 1796772021.0,
+      "time_et": "12-08 18:20 ET",
+      "time_bj": "07:20 BJ",
+      "time_kst": "08:20 KST",
+      "time_display": "18:20 ET / 07:20 BJ"
+    },
     {
       "id": "20261209070636828800",
       "title": "全球财经早餐 | 2026年12月9日",
@@ -350,21 +363,6 @@
       "time_bj": "21:47 BJ",
       "time_kst": "22:47 KST",
       "time_display": "08:47 ET / 21:47 BJ"
-    },
-    {
-      "id": "20261208212932979800",
-      "title": "美联储本周料再加息，华尔街重提2018年大跌",
-      "summary": "美联储料本周再加息，华尔街重提2018年底抛售。多家机构认为当前增长更强，仍有投资者担心融资收紧和AI支出降温。点击查看…",
-      "keywords": [
-        "美联储",
-        "加息",
-        "AI"
-      ],
-      "pub_ts": 1796736572.0,
-      "time_et": "12-08 08:29 ET",
-      "time_bj": "21:29 BJ",
-      "time_kst": "22:29 KST",
-      "time_display": "08:29 ET / 21:29 BJ"
     }
   ],
   "ticker_news": {
@@ -1994,8 +1992,15 @@
         "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
         "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 17:45 ET",
-        "pub_ts": 1796769931.0
+        "time": "12-08 18:14 ET",
+        "pub_ts": 1796771646.0
+      },
+      {
+        "title": "Why Shares in SpaceX Popped Higher Today (Hint: It's Tesla Related)",
+        "url": "https://www.fool.com/investing/2026/12/08/why-shares-in-spacex-popped-higher-today-hint-it-s-tesla-related/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 17:51 ET",
+        "pub_ts": 1796770305.0
       },
       {
         "title": "SpaceX’s 180-Day Lockup Ends: $102 Billion of Stock Can Trade Tomorrow, Days After Tesla Merger Talks Died",
@@ -2005,25 +2010,18 @@
         "pub_ts": 1796765735.0
       },
       {
+        "title": "Nvidia, Micron, SpaceX, Tesla, Charter, Toll Brothers, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/2b9f979b-2bbc-3ec9-944e-cd154def57f5/nvidia%2C-micron%2C-spacex%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:31 ET",
+        "pub_ts": 1796765460.0
+      },
+      {
         "title": "Anthropic’s Quick Entry Into Major Indexes Faces State Pushback",
         "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-quick-entry-major-indexes-212606615.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-08 16:26 ET",
         "pub_ts": 1796765166.0
-      },
-      {
-        "title": "Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",
-        "url": "https://finance.yahoo.com/m/484f3a21-4631-32a3-9a8b-23dcd9df5df3/musk-makes-merger-jokes-as.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:16 ET",
-        "pub_ts": 1796764617.0
-      },
-      {
-        "title": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
-        "url": "https://finance.yahoo.com/m/4019a448-3752-308e-b976-c98802e94664/why-tesla-stock-could-drop-to.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:10 ET",
-        "pub_ts": 1796764200.0
       }
     ],
     "RKLB": [
@@ -2567,11 +2565,11 @@
         "pub_ts": 1796742560.0
       },
       {
-        "title": "Is Wall Street starting to lose faith in the memory chip trade?",
-        "url": "https://finance.yahoo.com/video/is-wall-street-starting-to-lose-faith-in-the-memory-chip-trade-150624305.html?.tsrc=rss",
+        "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17",
+        "url": "https://www.fool.com/investing/2026/12/08/prediction-this-artificial-intelligence-ai-memory-stock-will-go-parabolic-after-dec-17/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 10:06 ET",
-        "pub_ts": 1796742384.0
+        "time": "12-08 17:50 ET",
+        "pub_ts": 1796770201.0
       },
       {
         "title": "Micron (MU) Stock Declines While Market Improves: Some Information for Investors",
@@ -3420,16 +3418,16 @@
     "SOXX": 1796771861.7679257,
     "SPY": 1796771861.7679257,
     "QQQ": 1796771861.7679257,
-    "KORU": 1796770576.0770419,
-    "SOXL": 1796770576.0770419,
+    "KORU": 1796772091.0948522,
+    "SOXL": 1796772091.0948522,
     "SMH": 1796771861.7679257,
-    "KSTR": 1796770576.0770419,
-    "TLT": 1796770576.0770419,
-    "SQQQ": 1796770576.0770419,
-    "GLD": 1796770576.0770419,
-    "IGV": 1796770576.0770419,
-    "SOXS": 1796770576.0770419,
-    "VIXY": 1796770576.0770419,
+    "KSTR": 1796772091.0948522,
+    "TLT": 1796772091.0948522,
+    "SQQQ": 1796772091.0948522,
+    "GLD": 1796772091.0948522,
+    "IGV": 1796772091.0948522,
+    "SOXS": 1796772091.0948522,
+    "VIXY": 1796772091.0948522,
     "NVDA": 1796771182.9984584,
     "TSM": 1796771182.9984584,
     "AMD": 1796771182.9984584,
@@ -3439,7 +3437,7 @@
     "MSFT": 1796771580.6694703,
     "GOOGL": 1796771580.6694703,
     "ASML": 1796771580.6694703,
-    "KOSPI": 1796770576.0770419,
+    "KOSPI": 1796772091.0948522,
     "META": 1796771580.6694703,
     "AAPL": 1796771580.6694703,
     "AMZN": 1796771580.6694703,
@@ -3456,10 +3454,10 @@
     "AXTI": 1796771861.7679257,
     "AAOI": 1796771861.7679257,
     "LITE": 1796771861.7679257,
-    "GLW": 1796770576.0770419,
-    "ASTS": 1796770576.0770419,
+    "GLW": 1796772091.0948522,
+    "ASTS": 1796772091.0948522,
     "FN": 1796771861.7679257,
-    "SPCX": 1796770576.0770419,
+    "SPCX": 1796772091.0948522,
     "RKLB": 1796771182.9984584,
     "FLY": 1796771182.9984584,
     "LUNR": 1796771182.9984584,
@@ -3472,22 +3470,22 @@
     "CEG": 1796771580.6694703,
     "TSLA": 1796771580.6694703,
     "HPE": 1796771580.6694703,
-    "OKLO": 1796770576.0770419,
-    "FPS": 1796770576.0770419,
-    "MU": 1796770576.0770419,
-    "SKHY": 1796770576.0770419,
-    "WDC": 1796770576.0770419,
-    "STX": 1796770576.0770419,
+    "OKLO": 1796772091.0948522,
+    "FPS": 1796772091.0948522,
+    "MU": 1796772091.0948522,
+    "SKHY": 1796772091.0948522,
+    "WDC": 1796772091.0948522,
+    "STX": 1796772091.0948522,
     "MSTR": 1796770678.4907475,
-    "SNDK": 1796770576.0770419,
-    "CRWD": 1796770576.0770419,
+    "SNDK": 1796772091.0948522,
+    "CRWD": 1796772091.0948522,
     "BTC-USD": 1796770678.4907475,
     "COIN": 1796770678.4907475,
     "LLY": 1796771182.9984584,
     "ORCL": 1796771580.6694703,
     "MRNA": 1796771182.9984584,
     "MCD": 1796771182.9984584,
-    "NKE": 1796770576.0770419,
+    "NKE": 1796772091.0948522,
     "V": 1796771182.9984584,
     "JPM": 1796771182.9984584,
     "WMT": 1796771182.9984584,
@@ -3497,8 +3495,8 @@
     "ANT": 1796771182.9984584,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796771861.7679257,
-    "SKHYNIX": 1796770576.0770419,
-    "SAMSUNG": 1796770576.0770419
+    "SKHYNIX": 1796772091.0948522,
+    "SAMSUNG": 1796772091.0948522
   },
   "opex_shield": {
     "date": "2026-12-08",
@@ -3517,7 +3515,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (18:06 ET / 07:06 BJ) [黄金]：全球黄金ETF连续净流入势头中断，伊朗据称从未停止核活动，贝森特放话对伊制裁迎来“清算时刻”……昨日今晨，全球都发生了哪些大事？",
+    "detail": "⚡ 最新核心快讯 (18:20 ET / 07:20 BJ) [黄金]：全球最大黄金ETF--SPDR Gold Trust持仓较上日减少1.424吨，当前持仓量为1033.009吨。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
