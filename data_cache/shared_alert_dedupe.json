@@ -9230,7 +9230,7 @@
     },
     "2026-12-07:IGV:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796687689.2781808
+      "ts": 1796692658.0746558
     },
     "2026-12-07:DEFENSIVE_FLIGHT:green:-4.8": {
       "device": "PC",
@@ -10099,9 +10099,13 @@
     "2026-12-08:SR_ANCHOR:SKHYNIX:R1:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796692330.661308
+    },
+    "2026-12-08:SR_ANCHOR:XAUUSD:R1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796692653.7781208
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796692511.8565047,
-  "updated_at": "2026-12-08T01:15:11.856595+00:00"
+  "last_heartbeat_ts": 1796692577.105911,
+  "updated_at": "2026-12-08T01:17:38.074713+00:00"
 }
