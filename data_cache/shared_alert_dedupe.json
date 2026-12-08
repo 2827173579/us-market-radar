@@ -11023,9 +11023,13 @@
     "2026-12-08:DEFENSIVE_FLIGHT:yellow:-0.0": {
       "device": "PC",
       "ts": 1796749387.8911073
+    },
+    "2026-12-08:SR_ANCHOR:SPY:ORL:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796749589.5495708
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796749462.1602979,
-  "updated_at": "2026-12-08T17:04:22.160357+00:00"
+  "last_heartbeat_ts": 1796749522.9654794,
+  "updated_at": "2026-12-08T17:06:29.549630+00:00"
 }
