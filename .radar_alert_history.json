@@ -10,8 +10,8 @@
       "last_notified_at": 1796739277.8889973
     },
     "QCOM": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796735464.5913334
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "AMZN": {
       "state": "NORMAL",
@@ -50,8 +50,8 @@
       "last_notified_at": 0.0
     },
     "META": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796740672.2582984
     },
     "QQQ": {
       "state": "NORMAL",
