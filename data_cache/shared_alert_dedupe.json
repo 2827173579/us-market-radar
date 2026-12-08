@@ -10403,9 +10403,13 @@
     "2026-12-08:QCOM/GLD:5M_ENTRY": {
       "device": "PC",
       "ts": 1796721933.4727402
+    },
+    "2026-12-08:XAUUSD/COIN:5M_ENTRY+STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796722859.6773727
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796721578.0801191,
-  "updated_at": "2026-12-08T09:25:33.472841+00:00"
+  "last_heartbeat_ts": 1796721971.061628,
+  "updated_at": "2026-12-08T09:40:59.677413+00:00"
 }
