@@ -10075,9 +10075,17 @@
     "2026-12-08:BLUE_BAND:SAMSUNG:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
       "ts": 1796691634.3759198
+    },
+    "JIN10_FLASH:20261208090001675800": {
+      "device": "PC",
+      "ts": 1796691829.1286523
+    },
+    "2026-12-07:XAUUSD/MSTR/ORCL:5M_ENTRY+STOP_LOSS": {
+      "device": "PC",
+      "ts": 1796691905.5225894
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796691573.0277944,
-  "updated_at": "2026-12-08T01:03:44.720839+00:00"
+  "last_heartbeat_ts": 1796691838.5628765,
+  "updated_at": "2026-12-08T01:05:05.522646+00:00"
 }

@@ -87,7 +87,7 @@
     },
     "MSTR": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796652852.3097024
+      "last_notified_at": 1796691904.0636718
     },
     "BE": {
       "state": "NORMAL",
@@ -154,8 +154,8 @@
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796691904.0636718
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
@@ -199,7 +199,7 @@
     },
     "ORCL": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796649634.9623652
+      "last_notified_at": 1796691904.0636718
     }
   },
   "position_peaks": {}
