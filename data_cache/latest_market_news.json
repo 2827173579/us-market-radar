@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796700177.661,
-  "updated_at_et": "12-07 22:22 ET",
-  "updated_at_kst": "12:22 KST",
+  "updated_at_ts": 1796700421.264,
+  "updated_at_et": "12-07 22:27 ET",
+  "updated_at_kst": "12:27 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261208112340048800",
+      "title": "美指不冲110，黄金白银难见底？资深策略师警告贵金属熊市或持续数年",
+      "summary": "一位资深策略师认为，美指需从目前约105升至110甚至更高，金银才可能真正见底。在此之前，贵金属调整或持续数年，黄金反弹空间或受限于每盎司4200美元。点击查看",
+      "keywords": [
+        "黄金"
+      ],
+      "pub_ts": 1796700220.0,
+      "time_et": "12-07 22:23 ET",
+      "time_bj": "11:23 BJ",
+      "time_kst": "12:23 KST",
+      "time_display": "22:23 ET / 11:23 BJ"
+    },
     {
       "id": "20261208110741280800",
       "title": "整理：每日存储市场要闻速递（2026-12-08）",
@@ -339,20 +352,6 @@
       "time_bj": "08:22 BJ",
       "time_kst": "09:22 KST",
       "time_display": "19:22 ET / 08:22 BJ"
-    },
-    {
-      "id": "20261208081624534800",
-      "title": "新闻交易员：停摆不是重点，全球风险定价才刚开始",
-      "summary": "美国政府停摆未必发生，海外安全承诺的可信度已经开始折价；美联储本周加息已被完全定价，尚未定价的是就业恶化与资本开支退潮同时发生。点击查看...",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796688984.0,
-      "time_et": "12-07 19:16 ET",
-      "time_bj": "08:16 BJ",
-      "time_kst": "09:16 KST",
-      "time_display": "19:16 ET / 08:16 BJ"
     }
   ],
   "ticker_news": {
@@ -1142,6 +1141,13 @@
         "pub_ts": 1796682130.0
       },
       {
+        "title": "Why CoreWeave, not Microsoft, takes Bloomberg's deepest cut",
+        "url": "https://www.thestreet.com/investing/why-coreweave-not-microsoft-takes-deepest-cut?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 22:03 ET",
+        "pub_ts": 1796698980.0
+      },
+      {
         "title": "How OpenAI Growth Concerns Will Impact Microsoft (MSFT) Investors",
         "url": "https://finance.yahoo.com/markets/stocks/articles/openai-growth-concerns-impact-microsoft-011147040.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1161,13 +1167,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 17:41 ET",
         "pub_ts": 1796683292.0
-      },
-      {
-        "title": "Claude Swapped Microsoft for Zeta Global (ZETA) and It Worked",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/claude-swapped-microsoft-zeta-global-222629590.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 17:26 ET",
-        "pub_ts": 1796682389.0
       }
     ],
     "GOOGL": [
@@ -1438,6 +1437,13 @@
         "pub_ts": 1796679501.0
       },
       {
+        "title": "Why CoreWeave, not Microsoft, takes Bloomberg's deepest cut",
+        "url": "https://www.thestreet.com/investing/why-coreweave-not-microsoft-takes-deepest-cut?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 22:03 ET",
+        "pub_ts": 1796698980.0
+      },
+      {
         "title": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
         "url": "https://www.tikr.com/blog/bad-news-for-nvidia-neoclouds-are-now-expected-to-spend-515-billion-less-through-2030?ref=yahoofinance&tlnk=yf-261207-292hh4vx&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1450,13 +1456,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 18:20 ET",
         "pub_ts": 1796685622.0
-      },
-      {
-        "title": "Tesla, SpaceX, Nvidia, Oracle, CoreWeave, Coinbase, and More Stocks That Explain Today’s Market",
-        "url": "https://finance.yahoo.com/m/2b11f5a6-2627-3129-a462-e31846d2811d/tesla%2C-spacex%2C-nvidia%2C.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 16:26 ET",
-        "pub_ts": 1796678760.0
       }
     ],
     "NBIS": [
@@ -3421,20 +3420,20 @@
     "NVDA": 1796699805.3771527,
     "TSM": 1796699805.3771527,
     "AMD": 1796699805.3771527,
-    "AVGO": 1796698840.1689305,
-    "AMAT": 1796698840.1689305,
-    "QCOM": 1796698840.1689305,
-    "MSFT": 1796698840.1689305,
-    "GOOGL": 1796698840.1689305,
-    "ASML": 1796698840.1689305,
+    "AVGO": 1796700421.2635775,
+    "AMAT": 1796700421.2635775,
+    "QCOM": 1796700421.2635775,
+    "MSFT": 1796700421.2635775,
+    "GOOGL": 1796700421.2635775,
+    "ASML": 1796700421.2635775,
     "KOSPI": 1796699805.3771527,
-    "META": 1796698840.1689305,
-    "AAPL": 1796698840.1689305,
-    "AMZN": 1796698840.1689305,
-    "PLTR": 1796698840.1689305,
-    "CRWV": 1796698840.1689305,
+    "META": 1796700421.2635775,
+    "AAPL": 1796700421.2635775,
+    "AMZN": 1796700421.2635775,
+    "PLTR": 1796700421.2635775,
+    "CRWV": 1796700421.2635775,
     "NBIS": 1796699311.48475,
-    "NOW": 1796698840.1689305,
+    "NOW": 1796700421.2635775,
     "BE": 1796699311.48475,
     "APLD": 1796699311.48475,
     "VST": 1796699311.48475,
@@ -3455,12 +3454,12 @@
     "KO": 1796699805.3771527,
     "INTC": 1796699805.3771527,
     "AXP": 1796699805.3771527,
-    "VRT": 1796698840.1689305,
+    "VRT": 1796700421.2635775,
     "DELL": 1796699805.3771527,
     "CEG": 1796699977.5663424,
     "TSLA": 1796699805.3771527,
     "HPE": 1796699805.3771527,
-    "OKLO": 1796698840.1689305,
+    "OKLO": 1796700421.2635775,
     "FPS": 1796699311.48475,
     "MU": 1796699311.48475,
     "SKHY": 1796699311.48475,
@@ -3505,7 +3504,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (22:07 ET / 11:07 BJ) [半导体] [台积电] [美光]：1. SK海力士探索新一代HBM设计，将部分计算功能移入内存以解决发热问题。 2. 集邦咨询称全球前五大企业级SSD供应商营收环比增48.2%，美光增幅居首。 3. 三星电子、SK海力士再次",
+    "detail": "⚡ 最新核心快讯 (22:23 ET / 11:23 BJ) [黄金]：一位资深策略师认为，美指需从目前约105升至110甚至更高，金银才可能真正见底。在此之前，贵金属调整或持续数年，黄金反弹空间或受限于每盎司4200美元。点击查看",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
