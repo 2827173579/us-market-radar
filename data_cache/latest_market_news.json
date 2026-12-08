@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796697977.966,
-  "updated_at_et": "12-07 21:46 ET",
-  "updated_at_kst": "11:46 KST",
+  "updated_at_ts": 1796698065.294,
+  "updated_at_et": "12-07 21:47 ET",
+  "updated_at_kst": "11:47 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261208104644729800",
+      "title": "澳洲联储预计将被迫按兵不动，美指涨势可能会在本周终结？",
+      "summary": "澳大利亚经济韧性被证伪，前瞻指标与就业双双降温，澳洲联储除了按兵不动别无选择？美联储12月加息的预期已经充分计价，美指连涨势头延续只能靠对手更弱...",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796698004.0,
+      "time_et": "12-07 21:46 ET",
+      "time_bj": "10:46 BJ",
+      "time_kst": "11:46 KST",
+      "time_display": "21:46 ET / 10:46 BJ"
+    },
     {
       "id": "20261208104138400800",
       "title": "AI加速密码学突破，企业如何自救？风投合伙人给出八步迁移指南",
@@ -337,19 +351,6 @@
       "time_bj": "07:35 BJ",
       "time_kst": "08:35 KST",
       "time_display": "18:35 ET / 07:35 BJ"
-    },
-    {
-      "id": "20261208072029896800",
-      "title": "全球最大白银ETF--iShares Silver Trust持仓较上日减少25.25吨…",
-      "summary": "全球最大白银ETF--iShares Silver Trust持仓较上日减少25.25吨，当前持仓量为15519.04吨。欢迎点击查看数据中心…",
-      "keywords": [
-        "数据中心"
-      ],
-      "pub_ts": 1796685629.0,
-      "time_et": "12-07 18:20 ET",
-      "time_bj": "07:20 BJ",
-      "time_kst": "08:20 KST",
-      "time_display": "18:20 ET / 07:20 BJ"
     }
   ],
   "ticker_news": {
@@ -3278,11 +3279,25 @@
         "pub_ts": 1796679057.0
       },
       {
+        "title": "Anthropic pushes AI guardrails as EU readies rogue-agent probe",
+        "url": "https://www.thestreet.com/technology/anthropic-stock-ai-guardrails-eu-investigation?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 21:37 ET",
+        "pub_ts": 1796697420.0
+      },
+      {
         "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
         "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-07 21:10 ET",
-        "pub_ts": 1796695808.0
+        "time": "12-07 21:34 ET",
+        "pub_ts": 1796697261.0
+      },
+      {
+        "title": "Where Will SpaceX and Anthropic Stock Trade in 2027? Here's What 5 Blockbuster IPOs Can Tell Us.",
+        "url": "https://www.fool.com/investing/2026/12/07/where-will-spacex-and-anthropic-stock-trade-in-2027-here-s-what-5-blockbuster-ipos-can-tell-us/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 21:22 ET",
+        "pub_ts": 1796696522.0
       },
       {
         "title": "Anthropic PBC (ANT) Settled A Major Copyright Lawsuit",
@@ -3290,20 +3305,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 20:13 ET",
         "pub_ts": 1796692419.0
-      },
-      {
-        "title": "U.S. stock futures edge lower as AI uncertainty, Fed jitters persist",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-edge-lower-010606065.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 20:06 ET",
-        "pub_ts": 1796691966.0
-      },
-      {
-        "title": "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 17:32 ET",
-        "pub_ts": 1796682733.0
       }
     ],
     "XAUUSD": [
@@ -3479,7 +3480,7 @@
     "XOM": 1796697892.1565154,
     "PEP": 1796697787.1638277,
     "CAT": 1796697977.96582,
-    "ANT": 1796696438.8956285,
+    "ANT": 1796698065.2944348,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796697977.96582,
     "SKHYNIX": 1796697787.1638277,
@@ -3502,7 +3503,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (21:41 ET / 10:41 BJ) [AI]：从HTTPS、SSH到VPN和数据备份，许多企业工具已支持后量子密码算法。这位风投合伙人提出了八个迁移步骤，帮助企业排查安全漏洞并逐步升级基础设施。",
+    "detail": "⚡ 最新核心快讯 (21:46 ET / 10:46 BJ) [美联储] [加息]：澳大利亚经济韧性被证伪，前瞻指标与就业双双降温，澳洲联储除了按兵不动别无选择？美联储12月加息的预期已经充分计价，美指连涨势头延续只能靠对手更弱...",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
