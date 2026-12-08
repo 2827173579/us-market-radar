@@ -10695,9 +10695,21 @@
     "2026-12-08:VIX_REGIME:WASHOUT_BOTTOM_WINDOW": {
       "device": "PC",
       "ts": 1796740513.536255
+    },
+    "JIN10_FLASH:20261208223857184800": {
+      "device": "PC",
+      "ts": 1796740829.4725957
+    },
+    "2026-12-08:DIA:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796740893.489671
+    },
+    "2026-12-08:DEFENSIVE_FLIGHT:blue:-1.4": {
+      "device": "PC",
+      "ts": 1796740896.4646337
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796740773.1169307,
-  "updated_at": "2026-12-08T14:39:33.116986+00:00"
+  "last_heartbeat_ts": 1796740837.1672313,
+  "updated_at": "2026-12-08T14:41:36.464695+00:00"
 }
