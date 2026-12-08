@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796730393.1,
-  "updated_at_et": "12-08 06:46 ET",
-  "updated_at_kst": "20:46 KST",
+  "updated_at_ts": 1796730473.473,
+  "updated_at_et": "12-08 06:47 ET",
+  "updated_at_kst": "20:47 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1976,6 +1976,20 @@
     ],
     "SPCX": [
       {
+        "title": "Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+        "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures-rise-after.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 06:44 ET",
+        "pub_ts": 1796730260.0
+      },
+      {
+        "title": "Tesla–SpaceX Merger Would Have Created Fifth-Largest Public Bitcoin Treasury",
+        "url": "https://www.ccn.com/news/crypto/tesla-spacex-merger-created-fifth-largest-bitcoin-treasury/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 06:19 ET",
+        "pub_ts": 1796728772.0
+      },
+      {
         "title": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
         "url": "https://www.fool.com/investing/2026/12/08/anthropic-vs-spacex-which-stock-is-the-better-buy/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1995,20 +2009,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 02:14 ET",
         "pub_ts": 1796714056.0
-      },
-      {
-        "title": "The Zacks Analyst Blog Highlights SpaceX, Salesforce, Eaton and Koil Energy",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-spacex-070700359.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 02:07 ET",
-        "pub_ts": 1796713620.0
-      },
-      {
-        "title": "Why SpaceX's stock could get bumpy",
-        "url": "https://www.thestreet.com/investing/stocks/spacex-stock-lockup-expiration?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 01:07 ET",
-        "pub_ts": 1796710020.0
       }
     ],
     "RKLB": [
@@ -2693,6 +2693,13 @@
         "pub_ts": 1796717727.0
       },
       {
+        "title": "Bill Gurley Wants AI Labs Held “Accountable for Chaos” From Their Press Releases. That’s a New Risk for Anthropic",
+        "url": "https://www.tikr.com/blog/bill-gurley-wants-ai-labs-held-accountable-for-chaos-from-their-press-releases-thats-a-new-risk-for-anthropic?ref=yahoofinance&tlnk=yf-261208-7m8r33w6&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 23:37 ET",
+        "pub_ts": 1796704628.0
+      },
+      {
         "title": "Strategy purchases 500 bitcoin, bringing total to 853K",
         "url": "https://finance.yahoo.com/video/strategy-purchases-500-bitcoin-bringing-total-to-853k-173032323.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2705,13 +2712,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 12:14 ET",
         "pub_ts": 1796663670.0
-      },
-      {
-        "title": "MicroStrategy buys Bitcoin dip amid AI fears",
-        "url": "https://www.thestreet.com/crypto/markets/microstrategy-buys-bitcoin-dip-amid-ai-fears?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 12:21 ET",
-        "pub_ts": 1796664071.0
       }
     ],
     "SNDK": [
@@ -2790,6 +2790,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Tesla–SpaceX Merger Would Have Created Fifth-Largest Public Bitcoin Treasury",
+        "url": "https://www.ccn.com/news/crypto/tesla-spacex-merger-created-fifth-largest-bitcoin-treasury/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 06:19 ET",
+        "pub_ts": 1796728772.0
+      },
+      {
         "title": "BlackRock, Coinbase and Seven Other Firms Back Bitcoin Developers’ Post-Quantum Signature Plan",
         "url": "https://unchainedcrypto.com/blackrock-coinbase-and-seven-other-firms-back-bitcoin-developers-post-quantum-signature-plan/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2816,13 +2823,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 04:14 ET",
         "pub_ts": 1796721271.0
-      },
-      {
-        "title": "Strategy is more than $20 billion underwater on bitcoin: Chart of the Day",
-        "url": "https://finance.yahoo.com/markets/crypto/article/strategy-is-more-than-20-billion-underwater-on-bitcoin-chart-of-the-day-110000013.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 06:00 ET",
-        "pub_ts": 1796727600.0
       }
     ],
     "COIN": [
@@ -3400,21 +3400,21 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796728917.9926927,
-    "IWM": 1796728917.9926927,
-    "SOXX": 1796728917.9926927,
-    "SPY": 1796728917.9926927,
+    "DIA": 1796730473.4725645,
+    "IWM": 1796730473.4725645,
+    "SOXX": 1796730473.4725645,
+    "SPY": 1796730473.4725645,
     "QQQ": 1796730393.0996337,
-    "KORU": 1796728917.9926927,
-    "SOXL": 1796728917.9926927,
-    "SMH": 1796728917.9926927,
-    "KSTR": 1796728917.9926927,
-    "TLT": 1796728917.9926927,
+    "KORU": 1796730473.4725645,
+    "SOXL": 1796730473.4725645,
+    "SMH": 1796730473.4725645,
+    "KSTR": 1796730473.4725645,
+    "TLT": 1796730473.4725645,
     "SQQQ": 1796729111.6693032,
-    "GLD": 1796728917.9926927,
-    "IGV": 1796728917.9926927,
+    "GLD": 1796730473.4725645,
+    "IGV": 1796730473.4725645,
     "SOXS": 1796729111.6693032,
-    "VIXY": 1796728917.9926927,
+    "VIXY": 1796730473.4725645,
     "NVDA": 1796729111.6693032,
     "TSM": 1796729111.6693032,
     "AMD": 1796729111.6693032,
@@ -3424,7 +3424,7 @@
     "MSFT": 1796729773.468951,
     "GOOGL": 1796729773.468951,
     "ASML": 1796729773.468951,
-    "KOSPI": 1796728917.9926927,
+    "KOSPI": 1796730473.4725645,
     "META": 1796729773.468951,
     "AAPL": 1796729773.468951,
     "AMZN": 1796729773.468951,
@@ -3442,9 +3442,9 @@
     "AAOI": 1796730393.0996337,
     "LITE": 1796730393.0996337,
     "GLW": 1796730393.0996337,
-    "ASTS": 1796728917.9926927,
+    "ASTS": 1796730473.4725645,
     "FN": 1796730393.0996337,
-    "SPCX": 1796728917.9926927,
+    "SPCX": 1796730473.4725645,
     "RKLB": 1796729111.6693032,
     "FLY": 1796729111.6693032,
     "LUNR": 1796729111.6693032,
@@ -3462,12 +3462,12 @@
     "MU": 1796730393.0996337,
     "SKHY": 1796730393.0996337,
     "WDC": 1796730393.0996337,
-    "STX": 1796728917.9926927,
-    "MSTR": 1796728917.9926927,
-    "SNDK": 1796728917.9926927,
-    "CRWD": 1796728917.9926927,
-    "BTC-USD": 1796728917.9926927,
-    "COIN": 1796728917.9926927,
+    "STX": 1796730473.4725645,
+    "MSTR": 1796730473.4725645,
+    "SNDK": 1796730473.4725645,
+    "CRWD": 1796730473.4725645,
+    "BTC-USD": 1796730473.4725645,
+    "COIN": 1796730473.4725645,
     "LLY": 1796729111.6693032,
     "ORCL": 1796729773.468951,
     "MRNA": 1796729111.6693032,
@@ -3482,8 +3482,8 @@
     "ANT": 1796729111.6693032,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796730393.0996337,
-    "SKHYNIX": 1796728917.9926927,
-    "SAMSUNG": 1796728917.9926927
+    "SKHYNIX": 1796730473.4725645,
+    "SAMSUNG": 1796730473.4725645
   },
   "opex_shield": {
     "date": "2026-12-08",
