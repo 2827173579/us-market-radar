@@ -10102,7 +10102,7 @@
     },
     "2026-12-08:SR_ANCHOR:XAUUSD:R1:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
-      "ts": 1796725501.9856718
+      "ts": 1796740219.6553168
     },
     "JIN10_FLASH:20261208091717580800": {
       "device": "PC",
@@ -10671,9 +10671,21 @@
     "2026-12-08:AXP/XAUUSD/PLTR:5M_ENTRY": {
       "device": "PC",
       "ts": 1796739971.0963397
+    },
+    "2026-12-08:META/DIA:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796740258.1728969
+    },
+    "JIN10_FLASH:20261208223033160800": {
+      "device": "PC",
+      "ts": 1796740262.3426032
+    },
+    "2026-12-08:DEFENSIVE_FLIGHT:blue:-0.3": {
+      "device": "PC",
+      "ts": 1796740263.7364802
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796740121.8723953,
-  "updated_at": "2026-12-08T14:29:38.563571+00:00"
+  "last_heartbeat_ts": 1796740190.8059084,
+  "updated_at": "2026-12-08T14:31:03.736555+00:00"
 }
