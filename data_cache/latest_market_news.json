@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796768990.367,
-  "updated_at_et": "12-08 17:29 ET",
-  "updated_at_kst": "07:29 KST",
+  "updated_at_ts": 1796769070.365,
+  "updated_at_et": "12-08 17:31 ET",
+  "updated_at_kst": "07:31 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1991,8 +1991,8 @@
         "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
         "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 16:45 ET",
-        "pub_ts": 1796766315.0
+        "time": "12-08 17:13 ET",
+        "pub_ts": 1796767996.0
       },
       {
         "title": "SpaceX’s 180-Day Lockup Ends: $102 Billion of Stock Can Trade Tomorrow, Days After Tesla Merger Talks Died",
@@ -2000,6 +2000,13 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:35 ET",
         "pub_ts": 1796765735.0
+      },
+      {
+        "title": "Anthropic’s Quick Entry Into Major Indexes Faces State Pushback",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-quick-entry-major-indexes-212606615.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:26 ET",
+        "pub_ts": 1796765166.0
       },
       {
         "title": "Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",
@@ -2014,13 +2021,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:10 ET",
         "pub_ts": 1796764200.0
-      },
-      {
-        "title": "Tesla-SpaceX Merger Talks Collapse – Dan Ives Still Expects a Deal at Some Point",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-merger-talks-collapse-210820615.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:08 ET",
-        "pub_ts": 1796764100.0
       }
     ],
     "RKLB": [
@@ -2765,6 +2765,13 @@
     ],
     "CRWD": [
       {
+        "title": "Michael Burry Follows Through On His Plan To Short PANW, CRWD Amid Cybersecurity Rally, While Going Long On Retail Plays",
+        "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-follows-through-on-his-plan-to-short-panw-crwd-amid-cybersecurity-rally-while-going-long-on-retail-plays/cN5KTJ6R9HU?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:55 ET",
+        "pub_ts": 1796766907.0
+      },
+      {
         "title": "Zscaler Is Up 75% in 3 Months. Mizuho Sees More Upside",
         "url": "https://www.tikr.com/blog/zscaler-is-up-75-in-3-months-mizuho-sees-more-upside?ref=yahoofinance&tlnk=yf-261208-794cpvcr&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2791,16 +2798,23 @@
         "source": "Yahoo Finance",
         "time": "12-08 12:42 ET",
         "pub_ts": 1796751751.0
-      },
-      {
-        "title": "AI Is Coming for Cybersecurity. Here's the 1 Stock I'd Buy Right Now Without Hesitation",
-        "url": "https://www.fool.com/investing/2026/12/08/ai-coming-cybersecurity-1-stock-buy-right-now-no-hesitation-crowdstrike/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 11:38 ET",
-        "pub_ts": 1796747882.0
       }
     ],
     "BTC-USD": [
+      {
+        "title": "Crypto founder warns an AI lab could grab Satoshi's Bitcoin first",
+        "url": "https://www.thestreet.com/crypto/markets/crypto-founder-warns-an-ai-lab-could-grab-satoshis-bitcoin-first?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 17:15 ET",
+        "pub_ts": 1796768100.0
+      },
+      {
+        "title": "Has Bitcoin Ever Lost Money 3 Years After a 65% Crash?",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/08/has-bitcoin-ever-lost-money-3-years-after-a-65-crash/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 17:07 ET",
+        "pub_ts": 1796767621.0
+      },
       {
         "title": "Quantum Fears Are Rattling Bitcoin. Is It a Buying Opportunity or a Warning Sign Heading Into 2027?",
         "url": "https://www.fool.com/investing/2026/12/08/quantum-fears-are-rattling-bitcoin-is-it-a-buying-opportunity-or-a-warning-sign-heading-into-2027/?.tsrc=rss",
@@ -2821,20 +2835,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:33 ET",
         "pub_ts": 1796765580.0
-      },
-      {
-        "title": "Man behind BitTorrent finds 41% lighter quantum shield for Bitcoin",
-        "url": "https://www.thestreet.com/crypto/markets/man-behind-bittorrent-finds-41-lighter-quantum-shield-for-bitcoin?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:15 ET",
-        "pub_ts": 1796764500.0
-      },
-      {
-        "title": "Strive becomes the second-largest bitcoin holder",
-        "url": "https://finance.yahoo.com/video/strive-becomes-second-largest-bitcoin-210000747.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:00 ET",
-        "pub_ts": 1796763600.0
       }
     ],
     "COIN": [
@@ -3417,16 +3417,16 @@
     "SOXX": 1796768807.291275,
     "SPY": 1796768807.291275,
     "QQQ": 1796768807.291275,
-    "KORU": 1796767517.2748377,
-    "SOXL": 1796767517.2748377,
+    "KORU": 1796769070.3647478,
+    "SOXL": 1796769070.3647478,
     "SMH": 1796768807.291275,
-    "KSTR": 1796767517.2748377,
-    "TLT": 1796767517.2748377,
-    "SQQQ": 1796767517.2748377,
-    "GLD": 1796767517.2748377,
-    "IGV": 1796767517.2748377,
-    "SOXS": 1796767517.2748377,
-    "VIXY": 1796767517.2748377,
+    "KSTR": 1796769070.3647478,
+    "TLT": 1796769070.3647478,
+    "SQQQ": 1796769070.3647478,
+    "GLD": 1796769070.3647478,
+    "IGV": 1796769070.3647478,
+    "SOXS": 1796769070.3647478,
+    "VIXY": 1796769070.3647478,
     "NVDA": 1796768041.8882792,
     "TSM": 1796768041.8882792,
     "AMD": 1796768041.8882792,
@@ -3436,7 +3436,7 @@
     "MSFT": 1796768219.9756277,
     "GOOGL": 1796768219.9756277,
     "ASML": 1796768219.9756277,
-    "KOSPI": 1796767517.2748377,
+    "KOSPI": 1796769070.3647478,
     "META": 1796768219.9756277,
     "AAPL": 1796768219.9756277,
     "AMZN": 1796768219.9756277,
@@ -3454,9 +3454,9 @@
     "AAOI": 1796768807.291275,
     "LITE": 1796768807.291275,
     "GLW": 1796768908.057336,
-    "ASTS": 1796767517.2748377,
+    "ASTS": 1796769070.3647478,
     "FN": 1796768807.291275,
-    "SPCX": 1796767517.2748377,
+    "SPCX": 1796769070.3647478,
     "RKLB": 1796768041.8882792,
     "FLY": 1796768041.8882792,
     "LUNR": 1796768041.8882792,
@@ -3473,13 +3473,13 @@
     "FPS": 1796768908.057336,
     "MU": 1796768908.057336,
     "SKHY": 1796768908.057336,
-    "WDC": 1796767517.2748377,
-    "STX": 1796767517.2748377,
-    "MSTR": 1796767517.2748377,
-    "SNDK": 1796767517.2748377,
-    "CRWD": 1796767517.2748377,
-    "BTC-USD": 1796767517.2748377,
-    "COIN": 1796767517.2748377,
+    "WDC": 1796769070.3647478,
+    "STX": 1796769070.3647478,
+    "MSTR": 1796769070.3647478,
+    "SNDK": 1796769070.3647478,
+    "CRWD": 1796769070.3647478,
+    "BTC-USD": 1796769070.3647478,
+    "COIN": 1796769070.3647478,
     "LLY": 1796768041.8882792,
     "ORCL": 1796768219.9756277,
     "MRNA": 1796768041.8882792,
@@ -3494,8 +3494,8 @@
     "ANT": 1796768041.8882792,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796768807.291275,
-    "SKHYNIX": 1796767517.2748377,
-    "SAMSUNG": 1796767517.2748377
+    "SKHYNIX": 1796769070.3647478,
+    "SAMSUNG": 1796769070.3647478
   },
   "opex_shield": {
     "date": "2026-12-08",
