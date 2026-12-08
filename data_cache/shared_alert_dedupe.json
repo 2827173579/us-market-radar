@@ -10607,9 +10607,21 @@
     "2026-12-08:SR_ANCHOR_PRE:SOXX:R1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796736667.3562088
+    },
+    "JIN10_FLASH:20261208212932979800": {
+      "device": "PC",
+      "ts": 1796736678.2678504
+    },
+    "2026-12-08:PLTR/GLD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796736763.864999
+    },
+    "2026-12-08:DEFENSIVE_FLIGHT:green:-2.0": {
+      "device": "PC",
+      "ts": 1796736766.676262
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796736398.8854418,
-  "updated_at": "2026-12-08T13:31:12.864598+00:00"
+  "last_heartbeat_ts": 1796736688.230495,
+  "updated_at": "2026-12-08T13:32:46.676317+00:00"
 }
