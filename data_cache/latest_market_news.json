@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796760568.272,
-  "updated_at_et": "12-08 15:09 ET",
-  "updated_at_kst": "05:09 KST",
+  "updated_at_ts": 1796760861.957,
+  "updated_at_et": "12-08 15:14 ET",
+  "updated_at_kst": "05:14 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -476,6 +476,13 @@
     ],
     "SPY": [
       {
+        "title": "The Stock Market Now Trades Almost Around the Clock. 3 Ways to Prepare Your Portfolio.",
+        "url": "https://www.fool.com/investing/2026/12/08/the-stock-market-now-trades-almost-around-the-clock-3-ways-to-prepare-your-portfolio/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 15:05 ET",
+        "pub_ts": 1796760301.0
+      },
+      {
         "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday as Chip Stocks Rebound",
         "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141030673.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -502,16 +509,16 @@
         "source": "Yahoo Finance",
         "time": "12-08 14:17 ET",
         "pub_ts": 1796757452.0
-      },
-      {
-        "title": "Warren Buffett Bought Coca-Cola in 1988 and Never Sold—Here’s What $10,000 Invested Over 25 Years Ago Is Worth Today",
-        "url": "https://247wallst.com/investing/2026/12/08/warren-buffett-bought-coca-cola-in-1988-and-never-sold-heres-what-10000-invested-over-25-years-ago-is-worth-today/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 13:17 ET",
-        "pub_ts": 1796753837.0
       }
     ],
     "QQQ": [
+      {
+        "title": "The 3 Best Tech ETFs for New Investors",
+        "url": "https://www.fool.com/investing/2026/12/08/the-3-best-tech-etfs-for-new-investors/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 14:44 ET",
+        "pub_ts": 1796759042.0
+      },
       {
         "title": "Exchange-Traded Funds Mixed as US Equities Rise After Midday",
         "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-mixed-us-181658646.html?.tsrc=rss",
@@ -539,13 +546,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 08:30 ET",
         "pub_ts": 1796736608.0
-      },
-      {
-        "title": "A Monthly Paycheck Is Good. QDTE Pays Weekly. Here’s What a $200,000 Position Collected in November",
-        "url": "https://247wallst.com/investing/etf/2026/12/07/a-monthly-paycheck-is-good-qdte-pays-weekly-heres-what-a-200000-position-collected-in-november/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 16:33 ET",
-        "pub_ts": 1796679211.0
       }
     ],
     "KORU": [
@@ -1727,6 +1727,13 @@
     ],
     "MRVL": [
       {
+        "title": "Broadcom vs. Marvell Technology: Which Stock Is a Better Buy for 2027?",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/08/broadcom-vs-marvell-technology-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 14:41 ET",
+        "pub_ts": 1796758861.0
+      },
+      {
         "title": "Marvell Takes Aim at Credo's Cable Business",
         "url": "https://finance.yahoo.com/technology/articles/marvell-takes-aim-credos-cable-173011119.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1753,13 +1760,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 10:50 ET",
         "pub_ts": 1796745051.0
-      },
-      {
-        "title": "Lumentum Is Up 61% in a Year but Half Off Its High. Is It Worth Buying Marvell to Own It?",
-        "url": "https://www.tikr.com/blog/lumentum-is-up-61-in-a-year-but-half-off-its-high-is-it-worth-buying-marvell-to-own-it?ref=yahoofinance&tlnk=yf-261208-phv6ffm7&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 09:50 ET",
-        "pub_ts": 1796741444.0
       }
     ],
     "AXTI": [
@@ -2541,6 +2541,13 @@
     ],
     "MU": [
       {
+        "title": "The next big trade may have nothing to do with AI",
+        "url": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 15:00 ET",
+        "pub_ts": 1796760000.0
+      },
+      {
         "title": "Fed interest rate looms, Nvidia valuation check-in, and why investors are rethinking AI trade",
         "url": "https://finance.yahoo.com/video/fed-interest-rate-looms-nvidia-valuation-check-in-and-why-investors-are-rethinking-ai-trade-153032937.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2567,13 +2574,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 13:41 ET",
         "pub_ts": 1796755310.0
-      },
-      {
-        "title": "Micron Price Target Cut to $1,000 by Stifel",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-price-target-cut-1-183631470.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 13:36 ET",
-        "pub_ts": 1796754991.0
       }
     ],
     "SKHY": [
@@ -3410,14 +3410,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796759188.0602386,
-    "IWM": 1796759188.0602386,
-    "SOXX": 1796759188.0602386,
-    "SPY": 1796759188.0602386,
-    "QQQ": 1796759188.0602386,
+    "DIA": 1796760861.956712,
+    "IWM": 1796760861.956712,
+    "SOXX": 1796760861.956712,
+    "SPY": 1796760861.956712,
+    "QQQ": 1796760861.956712,
     "KORU": 1796759538.2561462,
     "SOXL": 1796759538.2561462,
-    "SMH": 1796759188.0602386,
+    "SMH": 1796760861.956712,
     "KSTR": 1796759538.2561462,
     "TLT": 1796759538.2561462,
     "SQQQ": 1796759538.2561462,
@@ -3440,20 +3440,20 @@
     "AMZN": 1796760182.269955,
     "PLTR": 1796760182.269955,
     "CRWV": 1796760182.269955,
-    "NBIS": 1796759188.0602386,
+    "NBIS": 1796760861.956712,
     "NOW": 1796760182.269955,
-    "BE": 1796759188.0602386,
-    "APLD": 1796759188.0602386,
-    "VST": 1796759188.0602386,
-    "COHR": 1796759188.0602386,
-    "CRDO": 1796759188.0602386,
-    "MRVL": 1796759188.0602386,
-    "AXTI": 1796759188.0602386,
-    "AAOI": 1796759188.0602386,
-    "LITE": 1796759188.0602386,
-    "GLW": 1796759188.0602386,
+    "BE": 1796760861.956712,
+    "APLD": 1796760861.956712,
+    "VST": 1796760861.956712,
+    "COHR": 1796760861.956712,
+    "CRDO": 1796760861.956712,
+    "MRVL": 1796760861.956712,
+    "AXTI": 1796760861.956712,
+    "AAOI": 1796760861.956712,
+    "LITE": 1796760861.956712,
+    "GLW": 1796760861.956712,
     "ASTS": 1796759538.2561462,
-    "FN": 1796759188.0602386,
+    "FN": 1796760861.956712,
     "SPCX": 1796759538.2561462,
     "RKLB": 1796759840.2579014,
     "FLY": 1796759840.2579014,
@@ -3467,10 +3467,10 @@
     "CEG": 1796760182.269955,
     "TSLA": 1796760182.269955,
     "HPE": 1796760182.269955,
-    "OKLO": 1796759188.0602386,
-    "FPS": 1796759188.0602386,
-    "MU": 1796759188.0602386,
-    "SKHY": 1796759188.0602386,
+    "OKLO": 1796760861.956712,
+    "FPS": 1796760861.956712,
+    "MU": 1796760861.956712,
+    "SKHY": 1796760861.956712,
     "WDC": 1796759538.2561462,
     "STX": 1796759538.2561462,
     "MSTR": 1796759538.2561462,
@@ -3482,7 +3482,7 @@
     "ORCL": 1796760182.269955,
     "MRNA": 1796759840.2579014,
     "MCD": 1796759840.2579014,
-    "NKE": 1796759188.0602386,
+    "NKE": 1796760861.956712,
     "V": 1796759840.2579014,
     "JPM": 1796759840.2579014,
     "WMT": 1796759840.2579014,
@@ -3491,7 +3491,7 @@
     "CAT": 1796759840.2579014,
     "ANT": 1796759840.2579014,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796759188.0602386,
+    "TQQQ": 1796760861.956712,
     "SKHYNIX": 1796759538.2561462,
     "SAMSUNG": 1796759538.2561462
   },
