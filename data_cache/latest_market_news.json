@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796756690.166,
-  "updated_at_et": "12-08 14:04 ET",
-  "updated_at_kst": "04:04 KST",
+  "updated_at_ts": 1796756972.387,
+  "updated_at_et": "12-08 14:09 ET",
+  "updated_at_kst": "04:09 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261209030622837800",
+      "title": "【特朗普将赴佛州海湖庄园度过假期 停留23天创纪录】 12月9日讯，据《华尔街日报》报道…",
+      "summary": "【特朗普将赴佛州海湖庄园度过假期 停留23天创纪录】 12月9日讯，据《华尔街日报》报道，特朗普政府官员透露，美国总统特朗普将于当地时间本周六离开白宫，前往佛罗里达州海湖庄园，预计明年1月初才返回华盛顿。此次行程长达23天，将创下特朗普总统任内在该州连续停留时间最长的纪录。特朗普将于下周初在迈阿密地区主持为期两天的二十国集团（G20）领导人峰会，并邀请各国领导人前往海湖庄园共进晚餐。白宫表示，特朗普将在佛罗里达州度过圣诞及新年假期，期间将每天举行政策会议，并与商界领袖展开讨论。此次长时间离开华盛顿之际，民主党正计划对特朗普政府展开一系列调查，共和党内部也面临特朗普卸任后的领导权问题。未来数周，海湖庄园将成为美国总统政治活动的中心。",
+      "keywords": [
+        "特朗普"
+      ],
+      "pub_ts": 1796756782.0,
+      "time_et": "12-08 14:06 ET",
+      "time_bj": "03:06 BJ",
+      "time_kst": "04:06 KST",
+      "time_display": "14:06 ET / 03:06 BJ"
+    },
     {
       "id": "20261209014343559800",
       "title": "【Anthropic正式禁止用户利用Claude开发或改进密码破解方法】 12月9日讯，…",
@@ -347,22 +360,6 @@
       "time_bj": "20:03 BJ",
       "time_kst": "21:03 KST",
       "time_display": "07:03 ET / 20:03 BJ"
-    },
-    {
-      "id": "20261208182238027800",
-      "title": "未来48小时全球市场迎来密集大考，点阵图与英伟达交表决定美股方向 | 每日市场观察12.08",
-      "summary": "美联储加息几无悬念，焦点转向沃什如何评估已明显收紧的金融条件。英伟达季报死线与国会听证撞期年末流动性收紧，科技股承压与非科技板块走强并行，美股博弈迎来关键验证。",
-      "keywords": [
-        "美联储",
-        "加息",
-        "英伟达",
-        "美股"
-      ],
-      "pub_ts": 1796725358.0,
-      "time_et": "12-08 05:22 ET",
-      "time_bj": "18:22 BJ",
-      "time_kst": "19:22 KST",
-      "time_display": "05:22 ET / 18:22 BJ"
     }
   ],
   "ticker_news": {
@@ -1034,6 +1031,13 @@
     ],
     "AVGO": [
       {
+        "title": "Broadcom Stocks Fall 2.19% Two Days Before a $21.7 Billion AI Revenue Test",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-fall-2-19-184401759.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 13:44 ET",
+        "pub_ts": 1796755441.0
+      },
+      {
         "title": "Cantor Eyes $600 for Broadcom—Here’s the Hidden Catalyst Behind That Bold Target",
         "url": "https://247wallst.com/investing/2026/12/08/cantor-eyes-600-for-broadcom-heres-the-hidden-catalyst-behind-that-bold-target/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1060,13 +1064,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 11:21 ET",
         "pub_ts": 1796746892.0
-      },
-      {
-        "title": "AI-Driven Network Operations Market Forecast to Grow from $19.37 Billion (2026) to $42.08 Billion by 2030, Profiling Cisco, Broadcom, IBM, Huawei & 16 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/ai/articles/ai-driven-network-operations-market-142600985.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 09:26 ET",
-        "pub_ts": 1796739960.0
       }
     ],
     "AMAT": [
@@ -1145,6 +1142,13 @@
     ],
     "MSFT": [
       {
+        "title": "Jim Cramer Weighed Selling Microsoft Before Its OpenAI Deal Changed",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-weighed-selling-microsoft-184227578.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 13:42 ET",
+        "pub_ts": 1796755347.0
+      },
+      {
         "title": "Microsoft Stocks Rise 1.94% and Retake the World's Third-Largest Company Spot",
         "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-rise-1-94-181624396.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1171,16 +1175,23 @@
         "source": "Yahoo Finance",
         "time": "12-08 11:53 ET",
         "pub_ts": 1796748794.0
-      },
-      {
-        "title": "Update: Amazon.com, Microsoft Cloud Services Placed Under European Commission 'Big Tech' Rules",
-        "url": "https://finance.yahoo.com/technology/articles/amazon-com-microsoft-cloud-services-163836864.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 11:38 ET",
-        "pub_ts": 1796747916.0
       }
     ],
     "GOOGL": [
+      {
+        "title": "DoorDash and Wing to bring drone delivery to 7 additional cities",
+        "url": "https://finance.yahoo.com/technology/articles/doordash-wing-bring-drone-delivery-184608930.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 13:46 ET",
+        "pub_ts": 1796755568.0
+      },
+      {
+        "title": "Why Jim Cramer Bought Alphabet Back and What Fueled Google Cloud’s Surge",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-jim-cramer-bought-alphabet-184249732.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 13:42 ET",
+        "pub_ts": 1796755369.0
+      },
       {
         "title": "Google Cloud Doubled, the Stock Fell. Is Alphabet (GOOGL) a 2027 Buy-and-Hold?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/google-cloud-doubled-stock-fell-181343218.html?.tsrc=rss",
@@ -1201,20 +1212,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 12:33 ET",
         "pub_ts": 1796751234.0
-      },
-      {
-        "title": "Musk Says Starlink Will Give Cybercab Riders “Super High Bandwidth WiFi.” The Merger Is Dead, but the Tie-Up Isn’t",
-        "url": "https://www.tikr.com/blog/musk-says-starlink-will-give-cybercab-riders-super-high-bandwidth-wifi-the-merger-is-dead-but-the-tie-up-isnt?ref=yahoofinance&tlnk=yf-261208-76gxprfv&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 12:09 ET",
-        "pub_ts": 1796749789.0
-      },
-      {
-        "title": "The $7,000 Investment Plan: 3 Stocks With Potential to Double by 2030",
-        "url": "https://247wallst.com/investing/2026/12/08/the-7000-investment-plan-3-stocks-with-potential-to-double-by-2030/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 12:03 ET",
-        "pub_ts": 1796749418.0
       }
     ],
     "ASML": [
@@ -1314,11 +1311,11 @@
         "pub_ts": 1796742861.0
       },
       {
-        "title": "The reason data center projects keep government NDAs secret",
-        "url": "https://finance.yahoo.com/video/the-reason-data-center-projects-keep-government-ndas-secret-150054869.html?.tsrc=rss",
+        "title": "Meta Stocks Climb 3.98% as Muse AI Agent Launches Across the European Union",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stocks-climb-3-98-183714757.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 10:00 ET",
-        "pub_ts": 1796742054.0
+        "time": "12-08 13:37 ET",
+        "pub_ts": 1796755034.0
       }
     ],
     "AAPL": [
@@ -1367,6 +1364,13 @@
         "pub_ts": 1796749125.0
       },
       {
+        "title": "Dan Ives Says Nvidia Is “Three Years Ahead.” SemiAnalysis Says Amazon’s Trainium3 Beats It on Cost per Performance. Who’s Right?",
+        "url": "https://www.tikr.com/blog/dan-ives-says-nvidia-is-three-years-ahead-semianalysis-says-amazons-trainium3-beats-it-on-cost-per-performance-whos-right?ref=yahoofinance&tlnk=yf-261208-67v777rq&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 13:05 ET",
+        "pub_ts": 1796753122.0
+      },
+      {
         "title": "The $7,000 Investment Plan: 3 Stocks With Potential to Double by 2030",
         "url": "https://247wallst.com/investing/2026/12/08/the-7000-investment-plan-3-stocks-with-potential-to-double-by-2030/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1386,13 +1390,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 11:38 ET",
         "pub_ts": 1796747916.0
-      },
-      {
-        "title": "Bezos’ Blue Origin Is Now Worth Over $140 Billion, and Amazon and Nvidia Just Bought In",
-        "url": "https://247wallst.com/investing/2026/12/08/bezos-blue-origin-is-now-worth-over-140-billion-and-amazon-and-nvidia-just-bought-in/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 11:27 ET",
-        "pub_ts": 1796747234.0
       }
     ],
     "PLTR": [
@@ -2285,6 +2282,13 @@
     ],
     "VRT": [
       {
+        "title": "Vertiv Stocks Drop 8.76% as JPMorgan Trims Target to $233 on AI Capex Doubts",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/vertiv-stocks-drop-8-76-182751772.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 13:27 ET",
+        "pub_ts": 1796754471.0
+      },
+      {
         "title": "GPU Power Infrastructure Market Forecast to Grow from $12.94 Billion (2025) to $37.92 Billion by 2031, Profiling NVIDIA, Vertiv, Schneider Electric, Dell Technologies & 14 Other Key Players",
         "url": "https://finance.yahoo.com/technology/articles/gpu-power-infrastructure-market-forecast-181400654.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2311,13 +2315,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 10:10 ET",
         "pub_ts": 1796742616.0
-      },
-      {
-        "title": "Data Center Infrastructure Management (DCIM) Market Forecast to Grow from $3.62 Billion (2026) to $5.12 Billion by 2032, Profiling ABB, Eaton, Schneider Electric, Vertiv & 25 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/articles/data-center-infrastructure-management-dcim-140500116.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 09:05 ET",
-        "pub_ts": 1796738700.0
       }
     ],
     "DELL": [
@@ -2396,6 +2393,20 @@
     ],
     "TSLA": [
       {
+        "title": "BNP Paribas Sends Brutal Warning on Tesla Stock",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-sends-brutal-warning-184039354.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 13:40 ET",
+        "pub_ts": 1796755239.0
+      },
+      {
+        "title": "Musk Says Tesla Is Aiming for “100 Gigawatts a Year” of US Solar Production. That’s a Threat to First Solar",
+        "url": "https://www.tikr.com/blog/musk-says-tesla-is-aiming-for-100-gigawatts-a-year-of-us-solar-production-thats-a-threat-to-first-solar?ref=yahoofinance&tlnk=yf-261208-9h47xr6q&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 13:20 ET",
+        "pub_ts": 1796754019.0
+      },
+      {
         "title": "Tesla Stock Extends Brutal Selloff as SpaceX Merger Collapse Triggers Fresh Downgrades",
         "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-extends-brutal-selloff-181554325.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2415,20 +2426,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 13:06 ET",
         "pub_ts": 1796753164.0
-      },
-      {
-        "title": "Musk Says People Don’t Understand “Just How Sentient Teslas Are Becoming.” Without SpaceX, FSD Has to Carry the Stock",
-        "url": "https://www.tikr.com/blog/musk-says-people-dont-understand-just-how-sentient-teslas-are-becoming-without-spacex-fsd-has-to-carry-the-stock?ref=yahoofinance&tlnk=yf-261208-c359m83m&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 12:55 ET",
-        "pub_ts": 1796752524.0
-      },
-      {
-        "title": "Tesla Stocks Tumble 10.36% as SpaceX Merger Talks Collapse Over Valuation",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-tumble-10-36-175515785.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 12:55 ET",
-        "pub_ts": 1796752515.0
       }
     ],
     "HPE": [
@@ -2921,6 +2918,20 @@
         "pub_ts": 1796742015.0
       },
       {
+        "title": "Michael Burry’s Revised Model Now Puts Oracle’s Intrinsic Value Below Zero. Here’s What It Means for a 65-Year-Old With $100,000 in Oracle",
+        "url": "https://247wallst.com/investing/2026/12/08/michael-burrys-revised-model-now-puts-oracles-intrinsic-value-below-zero-heres-what-it-means-for-a-65-year-old-with-100000-in-oracle/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 14:03 ET",
+        "pub_ts": 1796756615.0
+      },
+      {
+        "title": "1 Big Cloud Opportunity That Could Transform Oracle’s Future",
+        "url": "https://247wallst.com/investing/2026/12/08/1-big-cloud-opportunity-that-could-transform-oracles-future/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 13:37 ET",
+        "pub_ts": 1796755059.0
+      },
+      {
         "title": "Wall Street analyst sees a $30 billion opportunity for beaten-down Oracle stock",
         "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analyst-sees-30-180221172.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2933,20 +2944,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 13:01 ET",
         "pub_ts": 1796752900.0
-      },
-      {
-        "title": "Bloom Energy Sinks 7% as Some Oracle Lenders Look to Sell Slices of $18 Billion Data Center Loans",
-        "url": "https://www.tikr.com/blog/bloom-energy-sinks-7-as-some-oracle-lenders-look-to-sell-slices-of-18-billion-data-center-loans?ref=yahoofinance&tlnk=yf-261208-m599grp6&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 11:32 ET",
-        "pub_ts": 1796747538.0
-      },
-      {
-        "title": "Oracle Faces Data Center Execution, Regulatory Risks Ahead of Fiscal Q2 Results, RBC Says",
-        "url": "https://finance.yahoo.com/technology/articles/oracle-faces-data-center-execution-155218172.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 10:52 ET",
-        "pub_ts": 1796745138.0
       }
     ],
     "MRNA": [
@@ -3431,20 +3428,20 @@
     "NVDA": 1796756550.6784396,
     "TSM": 1796756550.6784396,
     "AMD": 1796756550.6784396,
-    "AVGO": 1796755277.368738,
-    "AMAT": 1796755277.368738,
-    "QCOM": 1796755277.368738,
-    "MSFT": 1796755277.368738,
-    "GOOGL": 1796755277.368738,
-    "ASML": 1796755277.368738,
+    "AVGO": 1796756972.3869617,
+    "AMAT": 1796756972.3869617,
+    "QCOM": 1796756972.3869617,
+    "MSFT": 1796756972.3869617,
+    "GOOGL": 1796756972.3869617,
+    "ASML": 1796756972.3869617,
     "KOSPI": 1796756330.276169,
-    "META": 1796755277.368738,
-    "AAPL": 1796755277.368738,
-    "AMZN": 1796755277.368738,
-    "PLTR": 1796755277.368738,
-    "CRWV": 1796755277.368738,
+    "META": 1796756972.3869617,
+    "AAPL": 1796756972.3869617,
+    "AMZN": 1796756972.3869617,
+    "PLTR": 1796756972.3869617,
+    "CRWV": 1796756972.3869617,
     "NBIS": 1796755911.7691255,
-    "NOW": 1796755277.368738,
+    "NOW": 1796756972.3869617,
     "BE": 1796755911.7691255,
     "APLD": 1796755911.7691255,
     "VST": 1796755911.7691255,
@@ -3465,11 +3462,11 @@
     "KO": 1796756550.6784396,
     "INTC": 1796756550.6784396,
     "AXP": 1796756550.6784396,
-    "VRT": 1796755277.368738,
-    "DELL": 1796755277.368738,
-    "CEG": 1796755277.368738,
-    "TSLA": 1796755277.368738,
-    "HPE": 1796755277.368738,
+    "VRT": 1796756972.3869617,
+    "DELL": 1796756972.3869617,
+    "CEG": 1796756972.3869617,
+    "TSLA": 1796756972.3869617,
+    "HPE": 1796756972.3869617,
     "OKLO": 1796755911.7691255,
     "FPS": 1796755911.7691255,
     "MU": 1796755911.7691255,
@@ -3482,7 +3479,7 @@
     "BTC-USD": 1796756330.276169,
     "COIN": 1796756330.276169,
     "LLY": 1796756550.6784396,
-    "ORCL": 1796755277.368738,
+    "ORCL": 1796756972.3869617,
     "MRNA": 1796756550.6784396,
     "MCD": 1796756550.6784396,
     "NKE": 1796755911.7691255,
@@ -3515,7 +3512,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (12:43 ET / 01:43 BJ) [Anthropic] [AI]：【Anthropic正式禁止用户利用Claude开发或改进密码破解方法】 12月9日讯，Anthropic(ANT.O)在官网宣布，鉴于先进AI模型的数学能力正在加速提升，公司正式更新使用政",
+    "detail": "⚡ 最新核心快讯 (14:06 ET / 03:06 BJ) [特朗普]：【特朗普将赴佛州海湖庄园度过假期 停留23天创纪录】 12月9日讯，据《华尔街日报》报道，特朗普政府官员透露，美国总统特朗普将于当地时间本周六离开白宫，前往佛罗里达州海湖庄园，预计明年1月初",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
