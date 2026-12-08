@@ -22,8 +22,8 @@
       "last_notified_at": 1796765675.4570854
     },
     "AXP": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796765745.5856204
     },
     "FLY": {
       "state": "NORMAL",
@@ -38,8 +38,8 @@
       "last_notified_at": 0.0
     },
     "KSTR": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796765745.5856204
     },
     "DELL": {
       "state": "NORMAL",
@@ -62,12 +62,12 @@
       "last_notified_at": 0.0
     },
     "IGV": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796765745.5856204
     },
     "NKE": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796765745.5856204
     },
     "MSFT": {
       "state": "NORMAL",
@@ -82,8 +82,8 @@
       "last_notified_at": 0.0
     },
     "RKLB": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796765675.4570854
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "MSTR": {
       "state": "STOP_LOSS",
@@ -154,8 +154,8 @@
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796765745.5856204
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
