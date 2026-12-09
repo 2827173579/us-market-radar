@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796804140.587,
-  "updated_at_et": "12-09 03:15 ET",
-  "updated_at_kst": "17:15 KST",
+  "updated_at_ts": 1796804305.266,
+  "updated_at_et": "12-09 03:18 ET",
+  "updated_at_kst": "17:18 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "15849",
+      "name": "美国美联储FOMC议息会议",
+      "country": "美国",
       "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
+      "pub_time_ts": 1796832000.0,
+      "pub_time_et": "12-09 11:00 ET",
+      "pub_time_bj": "00:00 BJ",
+      "pub_time_kst": "01:00 KST",
+      "previous": "待公布",
+      "forecast": "待公布",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 645,
+      "minutes_left": 462,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -2578,6 +2578,13 @@
         "pub_ts": 1796760000.0
       },
       {
+        "title": "Micron’s $130B Buyback Opportunity: Why This One Analyst Reportedly Sees A Massive Shareholder Return Ahead",
+        "url": "https://stocktwits.com/news-articles/markets/equity/micron-s-130-b-buyback-opportunity-why-this-one-analyst-reportedly-sees-a-massive-shareholder-return-ahead/cN5jFsuR9vt?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 02:47 ET",
+        "pub_ts": 1796802475.0
+      },
+      {
         "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17",
         "url": "https://www.fool.com/investing/2026/12/08/prediction-this-artificial-intelligence-ai-memory-stock-will-go-parabolic-after-dec-17/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2597,13 +2604,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:31 ET",
         "pub_ts": 1796765460.0
-      },
-      {
-        "title": "The Pullback Jim Cramer Wanted Before Micron Stock More Than Doubled",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/pullback-jim-cramer-wanted-micron-184150667.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 13:41 ET",
-        "pub_ts": 1796755310.0
       }
     ],
     "SKHY": [
@@ -2830,6 +2830,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "GameStop Dumps Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price — Retail Investors Ask Why It Sold At A Loss",
+        "url": "https://stocktwits.com/news-articles/markets/equity/gamestop-dumps-entire-bitcoin-treasury-sells-329m-in-btc-retail-investors-ask-why/cN5jF62R9vM?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 02:55 ET",
+        "pub_ts": 1796802915.0
+      },
+      {
+        "title": "Ethena vs Monero: Which Rally Still Has Buyers When the Hype Fades?",
+        "url": "https://beincrypto.com/ethena-monero-rally-falling-crypto-market/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 02:20 ET",
+        "pub_ts": 1796800851.0
+      },
+      {
         "title": "Think Quantum Can Crack Bitcoin? BitGo Is Betting $4.75 Million It Can’t, and Crypto Punters See This Outcome",
         "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63982511/think-quantum-can-crack-bitcoin-bitgo-is-betting-4-75-million-it-cant-and-crypto-punters-see-this-outcome?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2849,20 +2863,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 01:41 ET",
         "pub_ts": 1796798503.0
-      },
-      {
-        "title": "Bitcoin's Oldest Holders Stayed Put While 2024-2025 Buyers Sold the Crash",
-        "url": "https://beincrypto.com/bitcoin-holders-who-sold-the-crash/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 00:12 ET",
-        "pub_ts": 1796793130.0
-      },
-      {
-        "title": "BlackRock Bitcoin ETF Filing Flags Quantum Risk Its CFO Did Not Mention",
-        "url": "https://beincrypto.com/blackrock-bitcoin-etf-quantum-risk/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 00:10 ET",
-        "pub_ts": 1796793000.0
       }
     ],
     "COIN": [
@@ -3458,9 +3458,9 @@
     "NVDA": 1796803028.6912162,
     "TSM": 1796803526.3599598,
     "AMD": 1796803526.3599598,
-    "AVGO": 1796802646.365089,
+    "AVGO": 1796804305.2656095,
     "AMAT": 1796802947.4817107,
-    "QCOM": 1796802646.365089,
+    "QCOM": 1796804305.2656095,
     "MSFT": 1796802947.4817107,
     "GOOGL": 1796802947.4817107,
     "ASML": 1796802947.4817107,
@@ -3487,11 +3487,11 @@
     "SPCX": 1796803526.3599598,
     "RKLB": 1796803526.3599598,
     "FLY": 1796803526.3599598,
-    "LUNR": 1796802646.365089,
+    "LUNR": 1796804305.2656095,
     "NASA": 1796803526.3599598,
     "KO": 1796803526.3599598,
     "INTC": 1796803526.3599598,
-    "AXP": 1796802646.365089,
+    "AXP": 1796804305.2656095,
     "VRT": 1796802947.4817107,
     "DELL": 1796802947.4817107,
     "CEG": 1796802947.4817107,
@@ -3499,31 +3499,31 @@
     "HPE": 1796802947.4817107,
     "OKLO": 1796803526.3599598,
     "FPS": 1796803526.3599598,
-    "MU": 1796802646.365089,
+    "MU": 1796804305.2656095,
     "SKHY": 1796803526.3599598,
-    "WDC": 1796802646.365089,
-    "STX": 1796802646.365089,
-    "MSTR": 1796802646.365089,
-    "SNDK": 1796802646.365089,
-    "CRWD": 1796802646.365089,
-    "BTC-USD": 1796802646.365089,
-    "COIN": 1796802646.365089,
-    "LLY": 1796802646.365089,
+    "WDC": 1796804305.2656095,
+    "STX": 1796804305.2656095,
+    "MSTR": 1796804305.2656095,
+    "SNDK": 1796804305.2656095,
+    "CRWD": 1796804305.2656095,
+    "BTC-USD": 1796804305.2656095,
+    "COIN": 1796804305.2656095,
+    "LLY": 1796804305.2656095,
     "ORCL": 1796802947.4817107,
-    "MRNA": 1796802646.365089,
-    "MCD": 1796802646.365089,
-    "NKE": 1796802646.365089,
-    "V": 1796802646.365089,
-    "JPM": 1796802646.365089,
-    "WMT": 1796802646.365089,
-    "XOM": 1796802646.365089,
-    "PEP": 1796802646.365089,
-    "CAT": 1796802646.365089,
+    "MRNA": 1796804305.2656095,
+    "MCD": 1796804305.2656095,
+    "NKE": 1796804305.2656095,
+    "V": 1796804305.2656095,
+    "JPM": 1796804305.2656095,
+    "WMT": 1796804305.2656095,
+    "XOM": 1796804305.2656095,
+    "PEP": 1796804305.2656095,
+    "CAT": 1796804305.2656095,
     "ANT": 1796802947.4817107,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796802947.4817107,
-    "SKHYNIX": 1796802646.365089,
-    "SAMSUNG": 1796802646.365089
+    "SKHYNIX": 1796804305.2656095,
+    "SAMSUNG": 1796804305.2656095
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3541,10 +3541,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 645 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
-    "minutes_left": 645,
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 462 分钟（12-09 11:00 ET / 01:00 KST）",
+    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国美联储FOMC议息会议",
+    "minutes_left": 462,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
