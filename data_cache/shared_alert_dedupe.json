@@ -12187,9 +12187,13 @@
     "2026-12-09:SR_ANCHOR:XAUUSD:R1:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796830151.6424627
+    },
+    "2026-12-09:SR_ANCHOR:SQQQ:PDL:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796830234.9518888
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796830108.8845482,
-  "updated_at": "2026-12-09T15:29:11.642518+00:00"
+  "last_heartbeat_ts": 1796830174.5675166,
+  "updated_at": "2026-12-09T15:30:34.951944+00:00"
 }

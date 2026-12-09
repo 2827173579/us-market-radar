@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796830149.384,
-  "updated_at_et": "12-09 10:29 ET",
-  "updated_at_kst": "00:29 KST",
+  "updated_at_ts": 1796830214.204,
+  "updated_at_et": "12-09 10:30 ET",
+  "updated_at_kst": "00:30 KST",
   "macro_calendar": [
     {
-      "event_id": "15849",
-      "name": "美国美联储FOMC议息会议",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
-      "pub_time_ts": 1796832000.0,
-      "pub_time_et": "12-09 11:00 ET",
-      "pub_time_bj": "00:00 BJ",
-      "pub_time_kst": "01:00 KST",
-      "previous": "待公布",
-      "forecast": "待公布",
+      "pub_time_ts": 1796842800.0,
+      "pub_time_et": "12-09 14:00 ET",
+      "pub_time_bj": "03:00 BJ",
+      "pub_time_kst": "04:00 KST",
+      "previous": "4.00%",
+      "forecast": "4.25%",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 31,
+      "minutes_left": 210,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -1176,6 +1176,13 @@
         "pub_ts": 1796827440.0
       },
       {
+        "title": "Tigress Financial Raises Its Microsoft Target to $710. Is It Still Too Low?",
+        "url": "https://www.tikr.com/blog/tigress-financial-raises-its-microsoft-target-to-710-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261209-q4x79f8v&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:36 ET",
+        "pub_ts": 1796827019.0
+      },
+      {
         "title": "AI Processors Market Forecast to Grow from $13.5 Billion (2025) to $35.0 Billion by 2032, Profiling AMD, Google, Amazon Web Services, Intel, Microsoft & Other Key Players",
         "url": "https://finance.yahoo.com/technology/ai/articles/ai-processors-market-forecast-grow-143600392.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1188,16 +1195,23 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:35 ET",
         "pub_ts": 1796826900.0
-      },
-      {
-        "title": "Text-to-Speech Market Forecast to Grow from $2.2 Billion (2025) to $5.8 Billion by 2032, Profiling Microsoft, ReadSpeaker, Acapela Group, CereProc & 6 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/ai/articles/text-speech-market-forecast-grow-143300844.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:33 ET",
-        "pub_ts": 1796826780.0
       }
     ],
     "GOOGL": [
+      {
+        "title": "HigherVisibility Publishes Guide to Updated AI Content Guidance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/highervisibility-publishes-guide-updated-ai-150000175.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:00 ET",
+        "pub_ts": 1796828400.0
+      },
+      {
+        "title": "Supermetrics Connects with Google Cloud's Gemini agent",
+        "url": "https://finance.yahoo.com/technology/ai/articles/supermetrics-connects-google-clouds-gemini-150000990.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:00 ET",
+        "pub_ts": 1796828400.0
+      },
       {
         "title": "Inspired Capital Warns of 'Catastrophic Losses' in AI",
         "url": "https://finance.yahoo.com/video/inspired-capital-warns-catastrophic-losses-144601157.html?.tsrc=rss",
@@ -1218,20 +1232,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:36 ET",
         "pub_ts": 1796826960.0
-      },
-      {
-        "title": "Apple Stock Could Be Approaching a Major Turning Point. Here’s My Price Prediction",
-        "url": "https://247wallst.com/investing/2026/12/09/apple-stock-could-be-approaching-a-major-turning-point-heres-my-price-prediction/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:33 ET",
-        "pub_ts": 1796826813.0
-      },
-      {
-        "title": "Low Carbon Infrastructure and I Squared Capital Declare Final Investment Decision and Commit to Build Broadwing Energy, a Landmark Carbon Capture Power Plant in Illinois",
-        "url": "https://finance.yahoo.com/energy/articles/low-carbon-infrastructure-squared-capital-143000204.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:30 ET",
-        "pub_ts": 1796826600.0
       }
     ],
     "ASML": [
@@ -1340,18 +1340,18 @@
     ],
     "AAPL": [
       {
+        "title": "Apple Could Be Synopsys' Unnamed AI Customer, Says Citi: 'IP Issues Weighing On SNPS Are Behind Us'",
+        "url": "https://stocktwits.com/news-articles/markets/equity/apple-could-be-synopsys-unnamed-ai-customer-says-citi-ip-issues-weighing-on-snps-are-behind-us/cN5jCreR9wF?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:15 ET",
+        "pub_ts": 1796829335.0
+      },
+      {
         "title": "Apple pushes back against a massive $2 billion regulatory blow",
         "url": "https://finance.yahoo.com/technology/articles/apple-pushes-back-against-massive-144957149.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 09:49 ET",
         "pub_ts": 1796827797.0
-      },
-      {
-        "title": "Stock Market Today: Dow Ticks Up Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)",
-        "url": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-dow-ticks.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:44 ET",
-        "pub_ts": 1796827477.0
       },
       {
         "title": "Apple Stock Could Be Approaching a Major Turning Point. Here’s My Price Prediction",
@@ -1377,11 +1377,25 @@
     ],
     "AMZN": [
       {
+        "title": "Amazon Stock at $300, $350 or $400: What Would Your Investment Be Worth?",
+        "url": "https://247wallst.com/investing/2026/12/09/amazon-stock-at-300-350-or-400-what-would-your-investment-be-worth/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:03 ET",
+        "pub_ts": 1796828582.0
+      },
+      {
         "title": "Amazon ups bet on creators with multiyear Kai Cenat content, ads deal",
         "url": "https://www.marketingdive.com/news/amazon-ups-bet-on-creators-with-multiyear-kai-cenat-content-ads-deal/876798/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 09:49 ET",
         "pub_ts": 1796827740.0
+      },
+      {
+        "title": "IBM and AWS Establish Joint Transformation Group Focused on Enterprise AI and Post-Quantum Security",
+        "url": "https://investorshub.advfn.com/market-news/article/41568/ibm-and-aws-establish-joint-transformation-group-focused-on-enterprise-ai-and-post-quantum-security?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:37 ET",
+        "pub_ts": 1796827065.0
       },
       {
         "title": "Billionaire Seth Klarman’s Baupost Has Nearly 38% of Its $5 Billion Portfolio Invested in Just 3 Stocks",
@@ -1396,20 +1410,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:02 ET",
         "pub_ts": 1796824920.0
-      },
-      {
-        "title": "Amazon Expands Same-Day Grocery Delivery Service to Over 3,000 U.S. Cities – Free for Some Shoppers",
-        "url": "https://firstformoney.com/amazon-expands-same-day-grocery-delivery-service-to-over-3000-u-s-cities-free-for-some-shoppers/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:21 ET",
-        "pub_ts": 1796822476.0
-      },
-      {
-        "title": "Own Alphabet? Its AI Dollars Beat Amazon's So Far",
-        "url": "https://www.trefis.com/stock/amzn/articles/632334/own-alphabet-its-ai-dollars-beat-amazon-s-so-far/2026-12-09?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:13 ET",
-        "pub_ts": 1796821984.0
       }
     ],
     "PLTR": [
@@ -2413,6 +2413,13 @@
     ],
     "TSLA": [
       {
+        "title": "What Is Tesla (TSLA) Signaling With Megapack Demand Surging And Its Battery Chief Leaving?",
+        "url": "https://finance.yahoo.com/energy/articles/tesla-tsla-signaling-megapack-demand-150930911.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:09 ET",
+        "pub_ts": 1796828970.0
+      },
+      {
         "title": "No Merger, No Problem: SpaceX Will Work With Tesla Even At 'Arm's Length,' CFO Says",
         "url": "https://finance.yahoo.com/m/8c52b46f-3d0d-33f1-a4f3-72eba95462b1/no-merger%2C-no-problem%3A-spacex.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2439,13 +2446,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:04 ET",
         "pub_ts": 1796825042.0
-      },
-      {
-        "title": "Rivian’s answer to Tesla FSD unlocks an investment from Uber",
-        "url": "https://finance.yahoo.com/technology/ai/articles/rivian-answer-tesla-fsd-unlocks-140000914.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:00 ET",
-        "pub_ts": 1796824800.0
       }
     ],
     "HPE": [
@@ -3475,30 +3475,30 @@
     "KORU": 1796829979.4752736,
     "SOXL": 1796829979.4752736,
     "SMH": 1796829979.4752736,
-    "KSTR": 1796828699.9722612,
-    "TLT": 1796828699.9722612,
-    "SQQQ": 1796828699.9722612,
-    "GLD": 1796828699.9722612,
-    "IGV": 1796828699.9722612,
+    "KSTR": 1796830214.2036922,
+    "TLT": 1796830214.2036922,
+    "SQQQ": 1796830214.2036922,
+    "GLD": 1796830214.2036922,
+    "IGV": 1796830214.2036922,
     "SOXS": 1796828785.3738847,
-    "VIXY": 1796828699.9722612,
+    "VIXY": 1796830214.2036922,
     "NVDA": 1796828785.3738847,
     "TSM": 1796828785.3738847,
     "AMD": 1796828785.3738847,
     "AVGO": 1796829613.9841056,
-    "AMAT": 1796828699.9722612,
+    "AMAT": 1796830214.2036922,
     "QCOM": 1796829613.9841056,
-    "MSFT": 1796828699.9722612,
-    "GOOGL": 1796828699.9722612,
-    "ASML": 1796828699.9722612,
-    "KOSPI": 1796828699.9722612,
-    "META": 1796828699.9722612,
-    "AAPL": 1796828699.9722612,
-    "AMZN": 1796828699.9722612,
-    "PLTR": 1796828699.9722612,
-    "CRWV": 1796828699.9722612,
+    "MSFT": 1796830214.2036922,
+    "GOOGL": 1796830214.2036922,
+    "ASML": 1796830214.2036922,
+    "KOSPI": 1796830214.2036922,
+    "META": 1796830214.2036922,
+    "AAPL": 1796830214.2036922,
+    "AMZN": 1796830214.2036922,
+    "PLTR": 1796830214.2036922,
+    "CRWV": 1796830214.2036922,
     "NBIS": 1796828785.3738847,
-    "NOW": 1796828699.9722612,
+    "NOW": 1796830214.2036922,
     "BE": 1796828785.3738847,
     "APLD": 1796828785.3738847,
     "VST": 1796828785.3738847,
@@ -3519,11 +3519,11 @@
     "KO": 1796828876.8616498,
     "INTC": 1796828876.8616498,
     "AXP": 1796829613.9841056,
-    "VRT": 1796828699.9722612,
-    "DELL": 1796828699.9722612,
-    "CEG": 1796828699.9722612,
-    "TSLA": 1796828699.9722612,
-    "HPE": 1796828699.9722612,
+    "VRT": 1796830214.2036922,
+    "DELL": 1796830214.2036922,
+    "CEG": 1796830214.2036922,
+    "TSLA": 1796830214.2036922,
+    "HPE": 1796830214.2036922,
     "OKLO": 1796828876.8616498,
     "FPS": 1796828948.3884592,
     "MU": 1796829613.9841056,
@@ -3536,7 +3536,7 @@
     "BTC-USD": 1796829613.9841056,
     "COIN": 1796829613.9841056,
     "LLY": 1796829613.9841056,
-    "ORCL": 1796828699.9722612,
+    "ORCL": 1796830214.2036922,
     "MRNA": 1796829613.9841056,
     "MCD": 1796829613.9841056,
     "NKE": 1796829613.9841056,
@@ -3546,7 +3546,7 @@
     "XOM": 1796829613.9841056,
     "PEP": 1796829613.9841056,
     "CAT": 1796829979.4752736,
-    "ANT": 1796828699.9722612,
+    "ANT": 1796830214.2036922,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796829613.9841056,
     "SKHYNIX": 1796829613.9841056,
@@ -3569,10 +3569,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 31 分钟（12-09 11:00 ET / 01:00 KST）",
-    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 31,
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 210 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
+    "minutes_left": 210,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
