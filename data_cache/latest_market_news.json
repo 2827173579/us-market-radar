@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796799858.457,
-  "updated_at_et": "12-09 02:04 ET",
-  "updated_at_kst": "16:04 KST",
+  "updated_at_ts": 1796800124.865,
+  "updated_at_et": "12-09 02:08 ET",
+  "updated_at_kst": "16:08 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,13 +17,27 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 536,
+      "minutes_left": 532,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209150642287800",
+      "title": "挂单报告：国际现货黄金此处多空博弈激烈 欧美现价附近多单集中",
+      "summary": "根据最新经纪商挂单数据，国际现货黄金震荡下行，此处多空博弈激烈；欧美现价附近多单挂单集中……点击查看最新报告",
+      "keywords": [
+        "现货黄金",
+        "黄金"
+      ],
+      "pub_ts": 1796800002.0,
+      "time_et": "12-09 02:06 ET",
+      "time_bj": "15:06 BJ",
+      "time_kst": "16:06 KST",
+      "time_display": "02:06 ET / 15:06 BJ"
+    },
     {
       "id": "20261209150012886800",
       "title": "25个基点大致计价 市场紧盯沃什六大政策信号",
@@ -371,21 +385,6 @@
       "time_bj": "11:36 BJ",
       "time_kst": "12:36 KST",
       "time_display": "22:36 ET / 11:36 BJ"
-    },
-    {
-      "id": "20261209112249614800",
-      "title": "今晚加息几无悬念，真正的分歧藏在哪？｜黄金头条",
-      "summary": "美联储今晚加息几成定局，但市场对金价能走多远各有算盘；这场看似一致的押注，究竟从哪里开始分岔？而今晚真正让资金犹豫的地方，又会藏在哪里？",
-      "keywords": [
-        "美联储",
-        "加息",
-        "黄金"
-      ],
-      "pub_ts": 1796786569.0,
-      "time_et": "12-08 22:22 ET",
-      "time_bj": "11:22 BJ",
-      "time_kst": "12:22 KST",
-      "time_display": "22:22 ET / 11:22 BJ"
     }
   ],
   "ticker_news": {
@@ -3544,10 +3543,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 536 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 532 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 536,
+    "minutes_left": 532,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
