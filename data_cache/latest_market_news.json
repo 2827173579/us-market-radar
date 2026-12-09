@@ -1,29 +1,45 @@
 {
-  "updated_at_ts": 1796855725.48,
-  "updated_at_et": "12-09 17:35 ET",
-  "updated_at_kst": "07:35 KST",
+  "updated_at_ts": 1796856012.778,
+  "updated_at_et": "12-09 17:40 ET",
+  "updated_at_kst": "07:40 KST",
   "macro_calendar": [
     {
-      "event_id": "1599955",
-      "name": "美国FOMC利率决策(下限)",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "3.75%",
-      "forecast": "4%",
-      "actual": "4%",
-      "unit": "%",
-      "status": "released",
+      "previous": "4.00%",
+      "forecast": "4.25%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "bearish",
-      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210063651427800",
+      "title": "特朗普怒斥美联储加息“扼杀”经济！借亲信邮件施压，沃什称同僚未当回事",
+      "summary": "美联储再次加息25个基点后，特朗普猛烈批评央行正在“竭尽全力扼杀”美国经济，并要求尽快降息。他此前被指通过助手向理事发邮件施压，沃什称未收到。点击查看...",
+      "keywords": [
+        "美联储",
+        "降息",
+        "加息",
+        "特朗普"
+      ],
+      "pub_ts": 1796855811.0,
+      "time_et": "12-09 17:36 ET",
+      "time_bj": "06:36 BJ",
+      "time_kst": "07:36 KST",
+      "time_display": "17:36 ET / 06:36 BJ"
+    },
     {
       "id": "20261210063203047800",
       "title": "整理：昨日今晨重要新闻汇总（2026-12-10）",
@@ -369,19 +385,6 @@
       "time_bj": "04:45 BJ",
       "time_kst": "05:45 KST",
       "time_display": "15:45 ET / 04:45 BJ"
-    },
-    {
-      "id": "20261210044002120800",
-      "title": "【沃什：最看重的就业市场指标是初请失业金人数】 12月10日讯，美联储主席沃什表示，他估…",
-      "summary": "【沃什：最看重的就业市场指标是初请失业金人数】 12月10日讯，美联储主席沃什表示，他估计就业增长的盈亏平衡点（即就业增长不再导致失业率上升的临界水平）“高于零”，但他“无法确定具体高出多少”。在衡量劳动力市场的内在强度时，沃什表示，他最看重的劳动力市场内在强度指标是初请失业金人数。近几个月来，该指标一直处于历史低位。他再次指出，职位空缺数量有所增加，而裁员人数仍然较低。“情况可能发生变化，但在我看来，劳动力市场目前相当平衡。”",
-      "keywords": [
-        "美联储"
-      ],
-      "pub_ts": 1796848802.0,
-      "time_et": "12-09 15:40 ET",
-      "time_bj": "04:40 BJ",
-      "time_kst": "05:40 KST",
-      "time_display": "15:40 ET / 04:40 BJ"
     }
   ],
   "ticker_news": {
@@ -942,6 +945,20 @@
     ],
     "NVDA": [
       {
+        "title": "Nvidia board cuts CEO Jensen Huang's salary to $1 amid investigations",
+        "url": "https://finance.yahoo.com/video/nvidia-board-cuts-ceo-jensen-huangs-salary-to-1-amid-investigations-221408494.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 17:14 ET",
+        "pub_ts": 1796854448.0
+      },
+      {
+        "title": "The Fed's rate hike puts AI's debt-fueled boom under pressure",
+        "url": "https://finance.yahoo.com/video/the-feds-rate-hike-puts-ais-debt-fueled-boom-under-pressure-220545128.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 17:05 ET",
+        "pub_ts": 1796853945.0
+      },
+      {
         "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1",
         "url": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -956,25 +973,11 @@
         "pub_ts": 1796851443.0
       },
       {
-        "title": "Delayed Nvidia 10-Q Is Finally In: What It Shows and How Stock Reacted",
-        "url": "https://beincrypto.com/nvidia-delayed-10-q-us-probes-fines/?.tsrc=rss",
+        "title": "The Federal Reserve Raises Interest Rates Again, With More Hikes Expected in 2027",
+        "url": "https://www.fool.com/investing/2026/12/09/the-federal-reserve-raises-interest-rates-again-with-more-hikes-expected-in-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 17:00 ET",
-        "pub_ts": 1796853646.0
-      },
-      {
-        "title": "Nvidia Investors Scour Delayed 10-Q Report For Scandal Impact",
-        "url": "https://finance.yahoo.com/m/3d48863e-8202-35cb-af5f-c64ad1af4073/nvidia-investors-scour.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 17:00 ET",
-        "pub_ts": 1796853625.0
-      },
-      {
-        "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
-        "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures%3A-nvidia.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:59 ET",
-        "pub_ts": 1796853589.0
+        "time": "12-09 17:27 ET",
+        "pub_ts": 1796855221.0
       }
     ],
     "TSM": [
@@ -1601,6 +1604,13 @@
     ],
     "APLD": [
       {
+        "title": "Needham sees about 4 GW of neocloud capacity coming online in 2027, keeps ratings unchanged",
+        "url": "https://blockspace.media/insight/needham-neocloud-capacity-forecast/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:59 ET",
+        "pub_ts": 1796842777.0
+      },
+      {
         "title": "Can Applied Digital's Data Center Expansion Sustain Revenue Growth?",
         "url": "https://finance.yahoo.com/technology/articles/applied-digitals-data-center-expansion-150300816.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1627,13 +1637,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 06:49 ET",
         "pub_ts": 1796816976.0
-      },
-      {
-        "title": "APLD Stock Drops Overnight: Applied Digital Prices $1.49B In Debt To Build Louisiana AI Data Center",
-        "url": "https://stocktwits.com/news-articles/markets/equity/apld-stock-drops-overnight-applied-digital-prices-debt-to-build-louisiana-ai-data-center/cN5jYbOR9vx?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 03:33 ET",
-        "pub_ts": 1796805221.0
       }
     ],
     "VST": [
@@ -3482,11 +3485,11 @@
     "SQQQ": 1796855725.4795148,
     "GLD": 1796855725.4795148,
     "IGV": 1796855725.4795148,
-    "SOXS": 1796854377.8790658,
+    "SOXS": 1796856012.7777982,
     "VIXY": 1796855725.4795148,
-    "NVDA": 1796854377.8790658,
-    "TSM": 1796854377.8790658,
-    "AMD": 1796854377.8790658,
+    "NVDA": 1796856012.7777982,
+    "TSM": 1796856012.7777982,
+    "AMD": 1796856012.7777982,
     "AVGO": 1796855021.4910367,
     "AMAT": 1796855725.4795148,
     "QCOM": 1796855021.4910367,
@@ -3499,33 +3502,33 @@
     "AMZN": 1796855725.4795148,
     "PLTR": 1796855725.4795148,
     "CRWV": 1796855725.4795148,
-    "NBIS": 1796854377.8790658,
+    "NBIS": 1796856012.7777982,
     "NOW": 1796855725.4795148,
-    "BE": 1796854377.8790658,
-    "APLD": 1796854377.8790658,
-    "VST": 1796854377.8790658,
-    "COHR": 1796854377.8790658,
-    "CRDO": 1796854377.8790658,
-    "MRVL": 1796854377.8790658,
-    "AXTI": 1796854377.8790658,
-    "AAOI": 1796854377.8790658,
-    "LITE": 1796854377.8790658,
-    "GLW": 1796854377.8790658,
-    "ASTS": 1796854377.8790658,
-    "FN": 1796854377.8790658,
-    "SPCX": 1796854377.8790658,
-    "RKLB": 1796854377.8790658,
-    "FLY": 1796854377.8790658,
+    "BE": 1796856012.7777982,
+    "APLD": 1796856012.7777982,
+    "VST": 1796856012.7777982,
+    "COHR": 1796856012.7777982,
+    "CRDO": 1796856012.7777982,
+    "MRVL": 1796856012.7777982,
+    "AXTI": 1796856012.7777982,
+    "AAOI": 1796856012.7777982,
+    "LITE": 1796856012.7777982,
+    "GLW": 1796856012.7777982,
+    "ASTS": 1796856012.7777982,
+    "FN": 1796856012.7777982,
+    "SPCX": 1796856012.7777982,
+    "RKLB": 1796856012.7777982,
+    "FLY": 1796856012.7777982,
     "LUNR": 1796855021.4910367,
-    "NASA": 1796854377.8790658,
-    "KO": 1796854377.8790658,
+    "NASA": 1796856012.7777982,
+    "KO": 1796856012.7777982,
     "INTC": 1796854472.8984406,
     "AXP": 1796855021.4910367,
     "VRT": 1796855725.4795148,
     "DELL": 1796855725.4795148,
     "CEG": 1796855725.4795148,
     "TSLA": 1796855725.4795148,
-    "HPE": 1796854377.8790658,
+    "HPE": 1796856012.7777982,
     "OKLO": 1796854472.8984406,
     "FPS": 1796854472.8984406,
     "MU": 1796855021.4910367,
@@ -3553,7 +3556,7 @@
     "TQQQ": 1796855021.4910367,
     "SKHYNIX": 1796855021.4910367,
     "SAMSUNG": 1796855021.4910367,
-    "AEHR": 1796854377.8790658
+    "AEHR": 1796856012.7777982
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3570,10 +3573,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
-    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
-    "event_name": "美国FOMC利率决策(下限)",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
