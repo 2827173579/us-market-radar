@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796841074.17,
-  "updated_at_et": "12-09 13:31 ET",
-  "updated_at_kst": "03:31 KST",
+  "updated_at_ts": 1796841322.566,
+  "updated_at_et": "12-09 13:35 ET",
+  "updated_at_kst": "03:35 KST",
   "macro_calendar": [
     {
-      "event_id": "15849",
-      "name": "美国美联储FOMC议息会议",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
-      "pub_time_ts": 1796832000.0,
-      "pub_time_et": "12-09 11:00 ET",
-      "pub_time_bj": "00:00 BJ",
-      "pub_time_kst": "01:00 KST",
-      "previous": "待公布",
-      "forecast": "待公布",
+      "pub_time_ts": 1796842800.0,
+      "pub_time_et": "12-09 14:00 ET",
+      "pub_time_bj": "03:00 BJ",
+      "pub_time_kst": "04:00 KST",
+      "previous": "4.00%",
+      "forecast": "4.25%",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 0,
+      "minutes_left": 25,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -716,6 +716,13 @@
         "pub_ts": 1796387403.0
       },
       {
+        "title": "The Yield Curve Is the Flattest Since 2024. Here’s Why Bank Stocks Should Care",
+        "url": "https://247wallst.com/investing/2026/12/09/the-yield-curve-is-the-flattest-since-2024-heres-why-bank-stocks-should-care/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:02 ET",
+        "pub_ts": 1796839334.0
+      },
+      {
         "title": "Trump Tells the Fed “There Is No Inflation” Before Expected Rate Hike",
         "url": "https://247wallst.com/investing/2026/12/09/trump-tells-the-fed-there-is-no-inflation-before-expected-rate-hike/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -735,13 +742,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 07:57 ET",
         "pub_ts": 1796648264.0
-      },
-      {
-        "title": "Apollo’s Slok Says Inflation Has Peaked and a Fed Rate Hike Would Be a “Big Mistake”",
-        "url": "https://247wallst.com/investing/2026/12/07/apollos-slok-says-inflation-has-peaked-and-a-fed-rate-hike-would-be-a-big-mistake/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 07:38 ET",
-        "pub_ts": 1796647123.0
       }
     ],
     "SQQQ": [
@@ -1190,6 +1190,27 @@
     ],
     "GOOGL": [
       {
+        "title": "What investors are looking for from Broadcom's earnings today",
+        "url": "https://finance.yahoo.com/markets/article/what-investors-are-looking-for-from-broadcoms-earnings-today-183459049.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:34 ET",
+        "pub_ts": 1796841299.0
+      },
+      {
+        "title": "Prediction: This Will Be Alphabet's Stock Price at the End of 2027",
+        "url": "https://www.fool.com/investing/2026/12/09/prediction-this-will-be-alphabets-stock-price-at-the-end-of-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:25 ET",
+        "pub_ts": 1796840701.0
+      },
+      {
+        "title": "Alphabet Stocks Edge Higher as Google Signs First On-Premises Quantum Deal With MIT",
+        "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stocks-edge-higher-google-181105958.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:11 ET",
+        "pub_ts": 1796839865.0
+      },
+      {
         "title": "How bitcoin developers are upgrading their quantum-security plans",
         "url": "https://finance.yahoo.com/video/how-bitcoin-developers-are-upgrading-their-quantum-security-plans-175707674.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1202,27 +1223,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 12:50 ET",
         "pub_ts": 1796838602.0
-      },
-      {
-        "title": "Oracle’s $664 Billion Backlog Isn’t IOUs—$75 Billion Is Already Prepaid or Customer-Supplied",
-        "url": "https://247wallst.com/investing/2026/12/09/oracles-664-billion-backlog-isnt-ious-75-billion-is-already-prepaid-or-customer-supplied/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:45 ET",
-        "pub_ts": 1796838348.0
-      },
-      {
-        "title": "Google DeepMind on Responsible AI",
-        "url": "https://finance.yahoo.com/video/google-deepmind-responsible-ai-172146598.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:21 ET",
-        "pub_ts": 1796836906.0
-      },
-      {
-        "title": "Veteran Economist Drops Surprising Verdict on Nvidia Stock",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/veteran-economist-drops-surprising-verdict-171820466.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:18 ET",
-        "pub_ts": 1796836700.0
       }
     ],
     "ASML": [
@@ -1294,6 +1294,20 @@
     ],
     "META": [
       {
+        "title": "Palantir Billionaire Peter Thiel Just Bought the iShares Semiconductor ETF (SOXX). Is It a Buy for 2027?",
+        "url": "https://www.fool.com/investing/2026/12/09/palantir-billionaire-peter-thiel-just-bought-the-ishares-semiconductor-etf-soxx-is-it-a-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:25 ET",
+        "pub_ts": 1796840701.0
+      },
+      {
+        "title": "Bigged Raises $1M Pre-Seed to Bring Quantitative Trading Methods to E-Commerce Social Media Advertising",
+        "url": "https://finance.yahoo.com/media-advertising/articles/bigged-raises-1m-pre-seed-180600132.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:06 ET",
+        "pub_ts": 1796839560.0
+      },
+      {
         "title": "UK’s Competition Authority Is Investigating Meta For Blocking Rival AI Bots",
         "url": "https://stocktwits.com/news-articles/markets/equity/uk-watchdog-targets-meta-over-blocking-rival-ai-bots/cN5kcgFR9wD?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1313,20 +1327,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 12:04 ET",
         "pub_ts": 1796835888.0
-      },
-      {
-        "title": "Meta draws UK antitrust scrutiny after curbing rival AI tools on WhatsApp",
-        "url": "https://finance.yahoo.com/technology/ai/articles/meta-draws-uk-antitrust-scrutiny-165043002.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 11:50 ET",
-        "pub_ts": 1796835043.0
-      },
-      {
-        "title": "Could Meta Actually Climb 16%? Or Is Stifel Totally Wrong?",
-        "url": "https://www.tikr.com/blog/could-meta-actually-climb-16-or-is-stifel-totally-wrong-2?ref=yahoofinance&tlnk=yf-261209-m9cpp2v8&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:51 ET",
-        "pub_ts": 1796831506.0
       }
     ],
     "AAPL": [
@@ -3466,25 +3466,25 @@
     "KORU": 1796840928.8757331,
     "SOXL": 1796840928.8757331,
     "SMH": 1796840928.8757331,
-    "KSTR": 1796839704.5563586,
-    "TLT": 1796839704.5563586,
-    "SQQQ": 1796839704.5563586,
-    "GLD": 1796839704.5563586,
-    "IGV": 1796839704.5563586,
+    "KSTR": 1796841322.5660322,
+    "TLT": 1796841322.5660322,
+    "SQQQ": 1796841322.5660322,
+    "GLD": 1796841322.5660322,
+    "IGV": 1796841322.5660322,
     "SOXS": 1796840087.1777153,
-    "VIXY": 1796839704.5563586,
+    "VIXY": 1796841322.5660322,
     "NVDA": 1796840087.1777153,
     "TSM": 1796840087.1777153,
     "AMD": 1796840087.1777153,
     "AVGO": 1796840698.1648457,
-    "AMAT": 1796839704.5563586,
+    "AMAT": 1796841322.5660322,
     "QCOM": 1796840698.1648457,
-    "MSFT": 1796839704.5563586,
-    "GOOGL": 1796839704.5563586,
-    "ASML": 1796839704.5563586,
-    "KOSPI": 1796839704.5563586,
-    "META": 1796839704.5563586,
-    "AAPL": 1796839704.5563586,
+    "MSFT": 1796841322.5660322,
+    "GOOGL": 1796841322.5660322,
+    "ASML": 1796841322.5660322,
+    "KOSPI": 1796841322.5660322,
+    "META": 1796841322.5660322,
+    "AAPL": 1796841322.5660322,
     "AMZN": 1796839704.5563586,
     "PLTR": 1796839704.5563586,
     "CRWV": 1796839816.9966738,
@@ -3560,10 +3560,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 0 分钟（12-09 11:00 ET / 01:00 KST）",
-    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 0,
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 25 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
+    "minutes_left": 25,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
