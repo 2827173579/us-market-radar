@@ -12358,7 +12358,7 @@
     },
     "2026-12-09:XAUUSD/SPCX:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796842283.1265612
+      "ts": 1796849346.7654197
     },
     "2026-12-09:SPY:5M_ENTRY": {
       "device": "PC",
@@ -12486,7 +12486,7 @@
     },
     "2026-12-09:SR_ANCHOR:SOXS:S1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
-      "ts": 1796843966.47045
+      "ts": 1796849308.1486378
     },
     "JIN10_FLASH:20261210031420340800": {
       "device": "PC",
@@ -12735,9 +12735,13 @@
     "JIN10_FLASH:20261210044501180800": {
       "device": "PC",
       "ts": 1796849183.6645708
+    },
+    "2026-12-09:DEFENSIVE_FLIGHT:yellow:-1.0": {
+      "device": "PC",
+      "ts": 1796849349.3794918
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796849201.289262,
-  "updated_at": "2026-12-09T20:47:55.564692+00:00"
+  "last_heartbeat_ts": 1796849289.2923813,
+  "updated_at": "2026-12-09T20:49:09.379562+00:00"
 }
