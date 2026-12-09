@@ -13027,9 +13027,13 @@
     "2026-12-09:SR_ANCHOR_POST:TQQQ:R2:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796856533.2723982
+    },
+    "2026-12-09:IGV/FLY:5M_ENTRY+TAKE_PROFIT": {
+      "device": "PC",
+      "ts": 1796856736.920313
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796856375.5639699,
-  "updated_at": "2026-12-09T22:50:54.187193+00:00"
+  "last_heartbeat_ts": 1796856667.5901184,
+  "updated_at": "2026-12-09T22:52:16.920376+00:00"
 }
