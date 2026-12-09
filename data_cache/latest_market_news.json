@@ -1,29 +1,42 @@
 {
-  "updated_at_ts": 1796840379.872,
-  "updated_at_et": "12-09 13:19 ET",
-  "updated_at_kst": "03:19 KST",
+  "updated_at_ts": 1796840445.687,
+  "updated_at_et": "12-09 13:20 ET",
+  "updated_at_kst": "03:20 KST",
   "macro_calendar": [
     {
-      "event_id": "15849",
-      "name": "美国美联储FOMC议息会议",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
-      "pub_time_ts": 1796832000.0,
-      "pub_time_et": "12-09 11:00 ET",
-      "pub_time_bj": "00:00 BJ",
-      "pub_time_kst": "01:00 KST",
-      "previous": "待公布",
-      "forecast": "待公布",
+      "pub_time_ts": 1796842800.0,
+      "pub_time_et": "12-09 14:00 ET",
+      "pub_time_bj": "03:00 BJ",
+      "pub_time_kst": "04:00 KST",
+      "previous": "4.00%",
+      "forecast": "4.25%",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 0,
+      "minutes_left": 40,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210021935296800",
+      "title": "美联储12月利率决议即将公布，关注这七大看点！",
+      "summary": "美联储即将迎来2026年最后一次利率决议，市场关注这七大看点。一图看懂...",
+      "keywords": [
+        "美联储"
+      ],
+      "pub_ts": 1796840375.0,
+      "time_et": "12-09 13:19 ET",
+      "time_bj": "02:19 BJ",
+      "time_kst": "03:19 KST",
+      "time_display": "13:19 ET / 02:19 BJ"
+    },
     {
       "id": "20261210012801621800",
       "title": "【美国共和党参议员拟推动全美暂停AI数据中心建设一年】 12月10日讯，据NBC新闻报道…",
@@ -358,23 +371,6 @@
       "time_bj": "22:08 BJ",
       "time_kst": "23:08 KST",
       "time_display": "09:08 ET / 22:08 BJ"
-    },
-    {
-      "id": "20261209220729817800",
-      "title": "决战美联储！板上钉钉的加息预期催生“尾部风险”，油价回落能否带来鸽派信号？",
-      "summary": "11月非农的内在“疲软”，以及油价近期大幅降温是否会让美联储做出违背市场预期的决定？国际现货黄金确认触底反弹的情景在于......",
-      "keywords": [
-        "美联储",
-        "加息",
-        "非农",
-        "现货黄金",
-        "黄金"
-      ],
-      "pub_ts": 1796825249.0,
-      "time_et": "12-09 09:07 ET",
-      "time_bj": "22:07 BJ",
-      "time_kst": "23:07 KST",
-      "time_display": "09:07 ET / 22:07 BJ"
     }
   ],
   "ticker_news": {
@@ -3564,10 +3560,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 0 分钟（12-09 11:00 ET / 01:00 KST）",
-    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 0,
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 40 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
+    "minutes_left": 40,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
