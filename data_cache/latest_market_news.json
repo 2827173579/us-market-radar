@@ -1,29 +1,60 @@
 {
-  "updated_at_ts": 1796798855.08,
-  "updated_at_et": "12-09 01:47 ET",
-  "updated_at_kst": "15:47 KST",
+  "updated_at_ts": 1796799507.183,
+  "updated_at_et": "12-09 01:58 ET",
+  "updated_at_kst": "15:58 KST",
   "macro_calendar": [
     {
-      "event_id": "15849",
-      "name": "美国美联储FOMC议息会议",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
-      "pub_time_ts": 1796832000.0,
-      "pub_time_et": "12-09 11:00 ET",
-      "pub_time_bj": "00:00 BJ",
-      "pub_time_kst": "01:00 KST",
-      "previous": "待公布",
-      "forecast": "待公布",
+      "pub_time_ts": 1796842800.0,
+      "pub_time_et": "12-09 14:00 ET",
+      "pub_time_bj": "03:00 BJ",
+      "pub_time_kst": "04:00 KST",
+      "previous": "4.00%",
+      "forecast": "4.25%",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 553,
+      "minutes_left": 722,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209145534384800",
+      "title": "【今夜3点！美联储加息几无悬念 沃什如何平衡分歧？】 12月9日讯，北京时间周四凌晨3:…",
+      "summary": "【今夜3点！美联储加息几无悬念 沃什如何平衡分歧？】 12月9日讯，北京时间周四凌晨3:00，美联储将公布年内最后一次利率决议及经济预期摘要，市场已基本定价加息25个基点，而就业市场疲软、AI投资预期降温及家庭债务压力上升，则让激进加息面临更多争议。此次会议真正的看点在于：沃什该如何为后续紧缩定调？他又将如何平衡内部政策分歧与特朗普政府的降息压力？届时行情恐剧烈波动，敬请投资者留意相关风险。 前瞻……",
+      "keywords": [
+        "美联储",
+        "降息",
+        "加息",
+        "特朗普",
+        "AI"
+      ],
+      "pub_ts": 1796799334.0,
+      "time_et": "12-09 01:55 ET",
+      "time_bj": "14:55 BJ",
+      "time_kst": "15:55 KST",
+      "time_display": "01:55 ET / 14:55 BJ"
+    },
+    {
+      "id": "20261209144757992800",
+      "title": "加拿大央行决议前瞻——加息25个基点成共识，2.75%的利率会是终点吗？",
+      "summary": "1. 道明证券：预计本次加息25个基点至2.75%，之后继续紧缩的门槛提高，加拿大央行可能强调视数据而定。 2. 丰业银行：预计本次加息25个基点，最终利率水平指向3.5%或更高，前瞻指引可能释放偏鹰派的信号。 3. 富国银行：预计加拿大央行将加息25个基点，第一季度至少再加息一次，后续紧缩力度主要取决于通胀和增长。 4. 荷兰国际：预计本次加息25个基点，2027年一季度可能再加一次。若能源价格继续回落，二季度起料更谨慎。 5. 加鼎集团：随着成本压力累积、经济闲置产能大部分被消化，预计本次加息25个基点，2027年全年维持不变。 6. 帝商银行：本次加息将是防外部通胀与加元贬值的预防性举措，只要中东局势和油价不恶化，明年无需更激进紧缩。 7. 加皇银行：央行警告通胀粘性与供给冲击，暗示即使加息利率仍不够中性，预计本次加息远非终点，一二季度将继续加息。 8. 路透调查：八成受访者预计加拿大央行将把利率上调至2.75%，逾半数认为将在2027年将隔夜利率上调至至少3.00%。 9. StoneX：本次加息25个基点已基本计价。加元能否进一步走强，取决于加拿大央行释放的信号能否超出市场预期。 10. 豪伊研究所：9名智库成员中，有6人建议本次加息，3人建议维持不变。委员会建议加息后将利率维持至2027年底。 11. 华尔街日报调查：受访者一致预测加拿大将加息至2.75%，逾半数受访经济学家预计央行不会在2027年上半年加息。",
+      "keywords": [
+        "加息",
+        "中东"
+      ],
+      "pub_ts": 1796798877.0,
+      "time_et": "12-09 01:47 ET",
+      "time_bj": "14:47 BJ",
+      "time_kst": "15:47 KST",
+      "time_display": "01:47 ET / 14:47 BJ"
+    },
     {
       "id": "20261209144426773800",
       "title": "美元升至21个月高位，多笔今年最赚钱的外汇套息交易开始逆转",
@@ -350,38 +381,6 @@
       "time_bj": "11:09 BJ",
       "time_kst": "12:09 KST",
       "time_display": "22:09 ET / 11:09 BJ"
-    },
-    {
-      "id": "20261209110623339800",
-      "title": "整理：每日存储市场要闻速递（2026-12-09）",
-      "summary": "1. 伯恩斯坦：市场开始交易存储芯片价格见顶预期。 2. 汇丰下调三星、SK海力士及美光目标价，维持2027年DRAM涨价预测。 3. TrendForce：GPU与ASIC加速竞逐，AI芯片液冷渗透率将逾60%。 4. 三星考虑提前交付平泽P5关键设备，SK海力士加快龙仁首厂下单。 5. 李在明将携三星、SK掌门人赴光州，四座半导体晶圆厂计划提速。 6. 花旗下调韩国股市Kospi指数目标，指盈利增长不确定性加剧。 7. 腾讯云：2027年1月1日起，TDSQL Boundless内存及存储调价。 8. CFM更新存储现货报价，五档NAND晶圆持平、样本下跌数量多于上涨。 9. 集邦发布2027年存储展望，预计HBM4规模导入与近线QLC SSD需求并进。 10. 韩国通商部长称赴美DRAM建厂应由企业自主决定。 11. 西部数据推出TrackFlex，同一硬盘可在CMR与UltraSMR间切换。 12. 群联11月营收302.16亿新台币，预计2027年企业级SSD需求仍强。 13. 天数智芯发布GPU存储直通方案：SSD接KV Cache，长上下文TTFT最高加速21.31倍。",
-      "keywords": [
-        "芯片",
-        "半导体",
-        "AI",
-        "美光",
-        "海力士",
-        "三星"
-      ],
-      "pub_ts": 1796785583.0,
-      "time_et": "12-08 22:06 ET",
-      "time_bj": "11:06 BJ",
-      "time_kst": "12:06 KST",
-      "time_display": "22:06 ET / 11:06 BJ"
-    },
-    {
-      "id": "20261209110508851800",
-      "title": "加息落地后紧缩周期或将触顶？两大市场释放政策转向信号",
-      "summary": "美联储12月加息板上钉钉，重点在于这次落地后还有多少紧缩空间？大宗商品自10月会议后降温明显，债市已开始布局政策转向...",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796785508.0,
-      "time_et": "12-08 22:05 ET",
-      "time_bj": "11:05 BJ",
-      "time_kst": "12:05 KST",
-      "time_display": "22:05 ET / 11:05 BJ"
     }
   ],
   "ticker_news": {
@@ -2822,6 +2821,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "SEC Proposes New Rules That Could Let Brokerages Hold Bitcoin, Ethereum And Crypto Alongside Stocks",
+        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/sec-proposes-crypto-custody-rules-bitcoin-ethereum-brokerages/cN5jVb8R9vn?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 01:41 ET",
+        "pub_ts": 1796798503.0
+      },
+      {
         "title": "Bitcoin's Oldest Holders Stayed Put While 2024-2025 Buyers Sold the Crash",
         "url": "https://beincrypto.com/bitcoin-holders-who-sold-the-crash/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2848,13 +2854,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 22:45 ET",
         "pub_ts": 1796787939.0
-      },
-      {
-        "title": "Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-steadies-47k-fed-rate-034437983.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 22:44 ET",
-        "pub_ts": 1796787877.0
       }
     ],
     "COIN": [
@@ -3007,6 +3006,13 @@
     ],
     "MCD": [
       {
+        "title": "McDonald's (MCD) Tests Value Menus And Digital Push On An Overvalued Narrative",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-mcd-tests-value-menus-061346836.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 01:13 ET",
+        "pub_ts": 1796796826.0
+      },
+      {
         "title": "Top Analyst Reports for Microsoft, McDonald's & Parker-Hannifin",
         "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-microsoft-mcdonalds-202400043.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3033,13 +3039,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 08:03 ET",
         "pub_ts": 1796735028.0
-      },
-      {
-        "title": "Opinion: Nvidia Is Up in 12 Months, per Scott Galloway. It Trades at “a Lower Multiple Than McDonald’s or Walmart”",
-        "url": "https://www.tikr.com/blog/opinion-nvidia-is-up-in-12-months-per-scott-galloway-it-trades-at-a-lower-multiple-than-mcdonalds-or-walmart?ref=yahoofinance&tlnk=yf-261208-h4xqh94q&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 17:41 ET",
-        "pub_ts": 1796683279.0
       }
     ],
     "NKE": [
@@ -3395,39 +3394,39 @@
     ],
     "SAMSUNG": [
       {
-        "title": "SKHY And Samsung Look Cheap To This Analyst — SK Hynix Reportedly Eyes AI Memory That Could Do Some Of A GPU’s Math",
-        "url": "https://finance.yahoo.com/technology/ai/articles/skhy-samsung-look-cheap-analyst-074139264.html",
+        "title": "Modexus Solutions (MOD) Locks In $14.2 Billion Takeover Agreement",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-solutions-mod-locks-14-053934248.html",
+        "source": "Simply Wall St.",
+        "time": "12-09 00:39 ET",
+        "pub_ts": 1796794774.0
+      },
+      {
+        "title": "Modexus Solutions (MOD) Climbs 9% on Possible Multi-Billion-Dollar Deal",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-solutions-mod-climbs-9-053836549.html",
+        "source": "Insider Monkey",
+        "time": "12-09 00:38 ET",
+        "pub_ts": 1796794716.0
+      },
+      {
+        "title": "Modexus Stock Rockets After Samsung’s $14.5B Buyout",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-stock-rockets-samsung-14-051200537.html",
         "source": "Stocktwits",
-        "time": "12-08 02:41 ET",
-        "pub_ts": 1796715699.0
+        "time": "12-09 00:12 ET",
+        "pub_ts": 1796793120.0
       },
       {
-        "title": "Asian stocks advance after Nvidia and other AI stocks drag Wall St lower",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-other-051009080.html",
+        "title": "Asian stocks fall despite a rebound in technology shares on Wall Street",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-despite-rebound-043417214.html",
         "source": "Associated Press",
-        "time": "12-08 00:10 ET",
-        "pub_ts": 1796706609.0
+        "time": "12-08 23:34 ET",
+        "pub_ts": 1796790857.0
       },
       {
-        "title": "Shenzhen Camsense shares surge on securing sensor orders from Samsung",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/shenzhen-camsense-shares-surge-securing-045128816.html",
-        "source": "Investing.com",
-        "time": "12-07 23:51 ET",
-        "pub_ts": 1796705488.0
-      },
-      {
-        "title": "Ross Gerber Says Micron Should ‘Buy Back the Whole Company’ as Repurchase Window Opens Wednesday: ‘Let the Profits Do the Talking’",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/ross-gerber-says-micron-buy-035336197.html",
-        "source": "Benzinga",
-        "time": "12-07 22:53 ET",
-        "pub_ts": 1796702016.0
-      },
-      {
-        "title": "Stocks to Watch Recap: Nvidia, Micron, TSMC",
-        "url": "https://finance.yahoo.com/m/d473677d-d3df-39ec-81a8-1525e78bd50e/stocks-to-watch-recap%3A.html",
-        "source": "The Wall Street Journal",
-        "time": "12-07 16:42 ET",
-        "pub_ts": 1796679747.0
+        "title": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-dip-tech-losses-022918521.html",
+        "source": "Reuters",
+        "time": "12-08 23:04 ET",
+        "pub_ts": 1796789095.0
       }
     ]
   },
@@ -3450,9 +3449,9 @@
     "NVDA": 1796798271.9883854,
     "TSM": 1796798855.07994,
     "AMD": 1796798855.07994,
-    "AVGO": 1796797137.6906483,
+    "AVGO": 1796799507.1828039,
     "AMAT": 1796797137.6906483,
-    "QCOM": 1796797137.6906483,
+    "QCOM": 1796799507.1828039,
     "MSFT": 1796797137.6906483,
     "GOOGL": 1796797137.6906483,
     "ASML": 1796797137.6906483,
@@ -3479,11 +3478,11 @@
     "SPCX": 1796798855.07994,
     "RKLB": 1796798855.07994,
     "FLY": 1796798855.07994,
-    "LUNR": 1796796796.7668884,
+    "LUNR": 1796799507.1828039,
     "NASA": 1796798855.07994,
     "KO": 1796798855.07994,
     "INTC": 1796798855.07994,
-    "AXP": 1796796796.7668884,
+    "AXP": 1796799507.1828039,
     "VRT": 1796797137.6906483,
     "DELL": 1796797137.6906483,
     "CEG": 1796797137.6906483,
@@ -3491,31 +3490,31 @@
     "HPE": 1796797137.6906483,
     "OKLO": 1796798855.07994,
     "FPS": 1796798855.07994,
-    "MU": 1796796485.570913,
+    "MU": 1796799507.1828039,
     "SKHY": 1796798855.07994,
-    "WDC": 1796796796.7668884,
-    "STX": 1796796796.7668884,
-    "MSTR": 1796796796.7668884,
-    "SNDK": 1796796796.7668884,
-    "CRWD": 1796796796.7668884,
-    "BTC-USD": 1796796796.7668884,
-    "COIN": 1796796796.7668884,
-    "LLY": 1796796796.7668884,
+    "WDC": 1796799507.1828039,
+    "STX": 1796799507.1828039,
+    "MSTR": 1796799507.1828039,
+    "SNDK": 1796799507.1828039,
+    "CRWD": 1796799507.1828039,
+    "BTC-USD": 1796799507.1828039,
+    "COIN": 1796799507.1828039,
+    "LLY": 1796799507.1828039,
     "ORCL": 1796797137.6906483,
-    "MRNA": 1796796796.7668884,
-    "MCD": 1796796796.7668884,
-    "NKE": 1796796796.7668884,
-    "V": 1796796796.7668884,
-    "JPM": 1796796796.7668884,
-    "WMT": 1796796796.7668884,
-    "XOM": 1796796796.7668884,
-    "PEP": 1796796796.7668884,
-    "CAT": 1796796796.7668884,
+    "MRNA": 1796799507.1828039,
+    "MCD": 1796799507.1828039,
+    "NKE": 1796799507.1828039,
+    "V": 1796799507.1828039,
+    "JPM": 1796799507.1828039,
+    "WMT": 1796799507.1828039,
+    "XOM": 1796799507.1828039,
+    "PEP": 1796799507.1828039,
+    "CAT": 1796799507.1828039,
     "ANT": 1796797137.6906483,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796797335.6653166,
-    "SKHYNIX": 1796796796.7668884,
-    "SAMSUNG": 1796796796.7668884
+    "SKHYNIX": 1796799507.1828039,
+    "SAMSUNG": 1796799507.1828039
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3533,10 +3532,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 553 分钟（12-09 11:00 ET / 01:00 KST）",
-    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 553,
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 722 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
+    "minutes_left": 722,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
