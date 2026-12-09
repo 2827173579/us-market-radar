@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796777384.078,
-  "updated_at_et": "12-08 19:49 ET",
-  "updated_at_kst": "09:49 KST",
+  "updated_at_ts": 1796777481.371,
+  "updated_at_et": "12-08 19:51 ET",
+  "updated_at_kst": "09:51 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -916,6 +916,20 @@
     ],
     "NVDA": [
       {
+        "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
+        "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 19:42 ET",
+        "pub_ts": 1796776929.0
+      },
+      {
+        "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take",
+        "url": "https://www.fool.com/investing/2026/12/08/is-nvidia-a-buy-at-usd130-with-jensen-huang-back-here-s-my-honest-take/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 19:30 ET",
+        "pub_ts": 1796776202.0
+      },
+      {
         "title": "The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years.",
         "url": "https://www.fool.com/investing/2026/12/08/the-anthropic-ipo-raised-usd81-billion-that-s-more-money-than-spot-bitcoin-etfs-have-accumulated-in-nearly-3-years/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -935,20 +949,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 19:06 ET",
         "pub_ts": 1796774768.0
-      },
-      {
-        "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
-        "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 18:57 ET",
-        "pub_ts": 1796774244.0
-      },
-      {
-        "title": "1 Metric That Makes Nvidia a Screaming Buy for 2027",
-        "url": "https://www.fool.com/investing/2026/12/08/1-metric-that-makes-nvidia-a-screaming-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 18:20 ET",
-        "pub_ts": 1796772002.0
       }
     ],
     "TSM": [
@@ -3287,8 +3287,8 @@
         "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
         "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 18:57 ET",
-        "pub_ts": 1796774244.0
+        "time": "12-08 19:42 ET",
+        "pub_ts": 1796776929.0
       },
       {
         "title": "Five State Finance Chiefs Sound Alarm Over Anthropic’s Rapid Stock Index Entry",
@@ -3421,9 +3421,9 @@
     "IGV": 1796777078.2793047,
     "SOXS": 1796777078.2793047,
     "VIXY": 1796777078.2793047,
-    "NVDA": 1796775915.5894966,
-    "TSM": 1796775915.5894966,
-    "AMD": 1796775915.5894966,
+    "NVDA": 1796777481.3708985,
+    "TSM": 1796777481.3708985,
+    "AMD": 1796777481.3708985,
     "AVGO": 1796776430.9616039,
     "AMAT": 1796776430.9616039,
     "QCOM": 1796776430.9616039,
@@ -3451,13 +3451,13 @@
     "ASTS": 1796777078.2793047,
     "FN": 1796776748.7631168,
     "SPCX": 1796777078.2793047,
-    "RKLB": 1796775915.5894966,
-    "FLY": 1796775915.5894966,
-    "LUNR": 1796775915.5894966,
-    "NASA": 1796775915.5894966,
-    "KO": 1796775915.5894966,
-    "INTC": 1796775915.5894966,
-    "AXP": 1796775915.5894966,
+    "RKLB": 1796777481.3708985,
+    "FLY": 1796777481.3708985,
+    "LUNR": 1796777481.3708985,
+    "NASA": 1796777481.3708985,
+    "KO": 1796777481.3708985,
+    "INTC": 1796777481.3708985,
+    "AXP": 1796777481.3708985,
     "VRT": 1796776430.9616039,
     "DELL": 1796776430.9616039,
     "CEG": 1796776430.9616039,
@@ -3474,18 +3474,18 @@
     "CRWD": 1796777078.2793047,
     "BTC-USD": 1796777078.2793047,
     "COIN": 1796777384.0778415,
-    "LLY": 1796775915.5894966,
+    "LLY": 1796777481.3708985,
     "ORCL": 1796776430.9616039,
-    "MRNA": 1796775915.5894966,
-    "MCD": 1796775915.5894966,
+    "MRNA": 1796777481.3708985,
+    "MCD": 1796777481.3708985,
     "NKE": 1796777183.7656045,
-    "V": 1796775915.5894966,
-    "JPM": 1796775915.5894966,
-    "WMT": 1796775915.5894966,
-    "XOM": 1796775915.5894966,
-    "PEP": 1796775915.5894966,
-    "CAT": 1796775915.5894966,
-    "ANT": 1796775915.5894966,
+    "V": 1796777481.3708985,
+    "JPM": 1796777481.3708985,
+    "WMT": 1796777481.3708985,
+    "XOM": 1796777481.3708985,
+    "PEP": 1796777481.3708985,
+    "CAT": 1796777481.3708985,
+    "ANT": 1796777481.3708985,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796776748.7631168,
     "SKHYNIX": 1796777078.2793047,
