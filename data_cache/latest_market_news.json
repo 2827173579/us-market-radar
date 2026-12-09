@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796810389.258,
-  "updated_at_et": "12-09 04:59 ET",
-  "updated_at_kst": "18:59 KST",
+  "updated_at_ts": 1796811610.676,
+  "updated_at_et": "12-09 05:20 ET",
+  "updated_at_kst": "19:20 KST",
   "macro_calendar": [
     {
-      "event_id": "15849",
-      "name": "美国美联储FOMC议息会议",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
-      "pub_time_ts": 1796832000.0,
-      "pub_time_et": "12-09 11:00 ET",
-      "pub_time_bj": "00:00 BJ",
-      "pub_time_kst": "01:00 KST",
-      "previous": "待公布",
-      "forecast": "待公布",
+      "pub_time_ts": 1796842800.0,
+      "pub_time_et": "12-09 14:00 ET",
+      "pub_time_bj": "03:00 BJ",
+      "pub_time_kst": "04:00 KST",
+      "previous": "4.00%",
+      "forecast": "4.25%",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 361,
+      "minutes_left": 520,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -1126,13 +1126,6 @@
     ],
     "QCOM": [
       {
-        "title": "The smartphone and PC market will continue to collapse in 2027",
-        "url": "https://finance.yahoo.com/technology/article/the-smartphone-and-pc-market-will-continue-to-collapse-in-2027-181346779.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 13:13 ET",
-        "pub_ts": 1796753626.0
-      },
-      {
         "title": "Qualcomm’s Handset Revenue Fell 26%. Now Phones Will “Continue to Collapse in 2027”",
         "url": "https://www.tikr.com/blog/qualcomms-handset-revenue-fell-26-now-phones-will-continue-to-collapse-in-2027?ref=yahoofinance&tlnk=yf-261208-4pf25xq8&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1145,6 +1138,13 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:09 ET",
         "pub_ts": 1796760553.0
+      },
+      {
+        "title": "The smartphone and PC market will continue to collapse in 2027",
+        "url": "https://finance.yahoo.com/technology/article/the-smartphone-and-pc-market-will-continue-to-collapse-in-2027-181346779.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 13:13 ET",
+        "pub_ts": 1796753626.0
       },
       {
         "title": "Terminal AI Chip Market Forecast to Grow from $2.5 Billion (2027) to $13.9 Billion by 2035, Profiling Intel, Qualcomm, Advanced Micro Devices, Huawei & 3 Other Key Players",
@@ -2576,6 +2576,13 @@
         "pub_ts": 1796760000.0
       },
       {
+        "title": "Micron Promises “Strong Shareholder Return Starting December 9.” Can a $250 Billion Builder Afford It?",
+        "url": "https://www.tikr.com/blog/micron-promises-strong-shareholder-return-starting-december-9-can-a-250-billion-builder-afford-it?ref=yahoofinance&tlnk=yf-261209-x2cjj837&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 05:01 ET",
+        "pub_ts": 1796810514.0
+      },
+      {
         "title": "Micron’s $130B Buyback Opportunity: Why This One Analyst Reportedly Sees A Massive Shareholder Return Ahead",
         "url": "https://stocktwits.com/news-articles/markets/equity/micron-s-130-b-buyback-opportunity-why-this-one-analyst-reportedly-sees-a-massive-shareholder-return-ahead/cN5jFsuR9vt?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2595,13 +2602,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:45 ET",
         "pub_ts": 1796766302.0
-      },
-      {
-        "title": "Nvidia, Micron, SpaceX, Tesla, Charter, Toll Brothers, and More Stocks That Explain Today’s Market",
-        "url": "https://finance.yahoo.com/m/2b9f979b-2bbc-3ec9-944e-cd154def57f5/nvidia%2C-micron%2C-spacex%2C.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:31 ET",
-        "pub_ts": 1796765460.0
       }
     ],
     "SKHY": [
@@ -3458,7 +3458,7 @@
     "AMD": 1796809969.2053921,
     "AVGO": 1796808963.3639586,
     "AMAT": 1796809266.8679247,
-    "QCOM": 1796808963.3639586,
+    "QCOM": 1796811610.6758173,
     "MSFT": 1796809266.8679247,
     "GOOGL": 1796809266.8679247,
     "ASML": 1796809266.8679247,
@@ -3497,7 +3497,7 @@
     "HPE": 1796809408.4965923,
     "OKLO": 1796809969.2053921,
     "FPS": 1796809969.2053921,
-    "MU": 1796808963.3639586,
+    "MU": 1796811610.6758173,
     "SKHY": 1796809969.2053921,
     "WDC": 1796808963.3639586,
     "STX": 1796808963.3639586,
@@ -3539,10 +3539,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 361 分钟（12-09 11:00 ET / 01:00 KST）",
-    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 361,
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 520 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
+    "minutes_left": 520,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
