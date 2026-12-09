@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796831544.262,
-  "updated_at_et": "12-09 10:52 ET",
-  "updated_at_kst": "00:52 KST",
+  "updated_at_ts": 1796831608.209,
+  "updated_at_et": "12-09 10:53 ET",
+  "updated_at_kst": "00:53 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "countdown_15m",
-      "minutes_left": 8,
+      "minutes_left": 7,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -3561,10 +3561,10 @@
   },
   "calendar_banner": {
     "level": "countdown_15m",
-    "headline": "⚠️ 宏观防插针预警：距离【美国美联储FOMC议息会议】公布还有 8 分钟，盘口极易上下剧烈插针，暂停左侧盲目挂单！",
+    "headline": "⚠️ 宏观防插针预警：距离【美国美联储FOMC议息会议】公布还有 7 分钟，盘口极易上下剧烈插针，暂停左侧盲目挂单！",
     "detail": "公布时间 12-09 11:00 ET / 01:00 KST ｜ 前值 待公布 · 预期 待公布",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 8,
+    "minutes_left": 7,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
