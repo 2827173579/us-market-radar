@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796816335.464,
-  "updated_at_et": "12-09 06:38 ET",
-  "updated_at_kst": "20:38 KST",
+  "updated_at_ts": 1796816705.972,
+  "updated_at_et": "12-09 06:45 ET",
+  "updated_at_kst": "20:45 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "15849",
+      "name": "美国美联储FOMC议息会议",
+      "country": "美国",
       "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
+      "pub_time_ts": 1796832000.0,
+      "pub_time_et": "12-09 11:00 ET",
+      "pub_time_bj": "00:00 BJ",
+      "pub_time_kst": "01:00 KST",
+      "previous": "待公布",
+      "forecast": "待公布",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 442,
+      "minutes_left": 255,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -2575,6 +2575,13 @@
         "pub_ts": 1796760000.0
       },
       {
+        "title": "Prediction: Micron Stock Will Do This After Its December Earnings Report",
+        "url": "https://www.fool.com/investing/2026/12/09/prediction-micron-stock-do-this-december-earnings-report/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:00 ET",
+        "pub_ts": 1796814002.0
+      },
+      {
         "title": "Sandisk’s CEO: DRAM Is “20 to 40x More Expensive Than NAND.” Good News for Sandisk, Less So for Micron",
         "url": "https://www.tikr.com/blog/sandisks-ceo-dram-is-20-to-40x-more-expensive-than-nand-good-news-for-sandisk-less-so-for-micron?ref=yahoofinance&tlnk=yf-261209-w8qwfvq5&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2594,13 +2601,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 02:47 ET",
         "pub_ts": 1796802475.0
-      },
-      {
-        "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17",
-        "url": "https://www.fool.com/investing/2026/12/08/prediction-this-artificial-intelligence-ai-memory-stock-will-go-parabolic-after-dec-17/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 17:50 ET",
-        "pub_ts": 1796770201.0
       }
     ],
     "SKHY": [
@@ -3457,7 +3457,7 @@
     "AMD": 1796815592.176255,
     "AVGO": 1796815316.476581,
     "AMAT": 1796815508.2909546,
-    "QCOM": 1796814931.8882258,
+    "QCOM": 1796816705.9724517,
     "MSFT": 1796815508.2909546,
     "GOOGL": 1796815508.2909546,
     "ASML": 1796815508.2909546,
@@ -3496,7 +3496,7 @@
     "HPE": 1796815508.2909546,
     "OKLO": 1796815925.1700125,
     "FPS": 1796815925.1700125,
-    "MU": 1796814931.8882258,
+    "MU": 1796816705.9724517,
     "SKHY": 1796815925.1700125,
     "WDC": 1796815316.476581,
     "STX": 1796815316.476581,
@@ -3538,10 +3538,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 442 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
-    "minutes_left": 442,
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 255 分钟（12-09 11:00 ET / 01:00 KST）",
+    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国美联储FOMC议息会议",
+    "minutes_left": 255,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
