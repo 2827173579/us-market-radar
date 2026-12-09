@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796800910.367,
-  "updated_at_et": "12-09 02:21 ET",
-  "updated_at_kst": "16:21 KST",
+  "updated_at_ts": 1796801019.197,
+  "updated_at_et": "12-09 02:23 ET",
+  "updated_at_kst": "16:23 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,13 +17,41 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 519,
+      "minutes_left": 517,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209152211842800",
+      "title": "整理：A股每日市场要闻回顾（2026-12-09）",
+      "summary": "重要新闻 1. 强流重离子加速器装置通过国家验收，正式开放运行。 2. 国家统计局：11月份CPI同比上涨0.6%，环比下降0.2%；PPI同比上涨5.3%，环比下降0.3%。 3. 网传家电以旧换新补贴“额度告急”，记者调查：今年各地补贴额度总体较为充裕。 4. 多家头部量化机构确认 获得阿布扎比主权财富基金投资。 个股新闻 1. 主力资金流向数据显示，海光信息主力资金净流入10.08亿元居首位，中国长城、长鑫科技、平潭发展、神州信息获主力资金净流入居前；新易盛主力资金净流出12.57亿元居首位，华胜天成、四川长虹、拓维信息、常山北明主力资金净流出居前。 2. 沃格光电：湖北通格微今年产品打样需求量同比明显提升。 3. 海博思创签署德国1.4GWh独立储能项目。 4. 双乐股份：面板用颜料正与下游协同研发，已有送样。 5. 龙蟠科技：当前行业供需偏紧，公司在手订单饱满。 6. 四方股份：重点布局固态变压器等关键电力电子设备。 7. 东鹏饮料：不认为特饮品类已触及市场天花板。 8. 峰岹科技：加大对数据中心风冷、分布式液冷散热等产品开发力度。",
+      "keywords": [
+        "CPI",
+        "PPI",
+        "数据中心"
+      ],
+      "pub_ts": 1796800931.0,
+      "time_et": "12-09 02:22 ET",
+      "time_bj": "15:22 BJ",
+      "time_kst": "16:22 KST",
+      "time_display": "02:22 ET / 15:22 BJ"
+    },
+    {
+      "id": "20261209152148074800",
+      "title": "【外交部：美方情报机构窃取别国商业机密 扰乱全球经贸秩序】12月9日，外交部发言人毛宁主…",
+      "summary": "【外交部：美方情报机构窃取别国商业机密 扰乱全球经贸秩序】12月9日，外交部发言人毛宁主持例行记者会。有记者就美情报部门涉人工智能相关问题提问。毛宁表示，中方注意到有关报道，对此表示严重关切，人工智能关乎人类共同福祉，各方应当携手推动人工智能开放普惠发展，而非不择手段，谋求绝对优势和技术垄断。美方情报机构混淆安全与竞争的边界，窃取别国商业机密，是对市场经济和公平竞争的破坏，扰乱全球经贸秩序。中方将坚决维护自身发展权利和中国企业的正当权益。",
+      "keywords": [
+        "人工智能"
+      ],
+      "pub_ts": 1796800908.0,
+      "time_et": "12-09 02:21 ET",
+      "time_bj": "15:21 BJ",
+      "time_kst": "16:21 KST",
+      "time_display": "02:21 ET / 15:21 BJ"
+    },
     {
       "id": "20261209151901500800",
       "title": "COMEX黄金实物净流出7.4万盎司，布林克斯再撤8.6万盎司仓单",
@@ -350,37 +378,6 @@
       "time_bj": "11:49 BJ",
       "time_kst": "12:49 KST",
       "time_display": "22:49 ET / 11:49 BJ"
-    },
-    {
-      "id": "20261209114954500800",
-      "title": "整理：每日人工智能动态汇总（2026-12-09）",
-      "summary": "1. Anthropic正式禁止用户利用Claude开发或改进密码破解方法。 2. 阿里巴巴成立企业AI事业部，整合千问办公、钉钉、Qoder、瓴羊团队。 3. 白宫AI特别工作组召集各重要经济领域企业举行网络安全会议。 4. AI产品领跑出口，我国强出口格局预计延续至年末。 5. 企业加码AI投资见效，美国劳动生产率创六年新高。 6. 中国诚通：混改基金追加投资后摩智能，助力存算一体AI芯片国产替代。 7. OpenAI前COO为新创公司洽谈新融资，估值预计达13亿美元。 8. 苹果公司计划明年推出其人工智能桌面机器人。 9. 李飞飞领导研发的世界模型Atlas计划于2027年初开源。 10. 微软AI CEO：不追求“绝对前沿”模型，未来算力将提升1000倍。 11. 全球AI代码工具市场规模预计2030年达220.6亿美元 年复合增长率为23.6%。 12. 广电视听人工智能创新应用推进会在贵州召开，强调提升模型、数据、算力供给水平。",
-      "keywords": [
-        "芯片",
-        "微软",
-        "苹果",
-        "OpenAI",
-        "Anthropic",
-        "人工智能"
-      ],
-      "pub_ts": 1796788194.0,
-      "time_et": "12-08 22:49 ET",
-      "time_bj": "11:49 BJ",
-      "time_kst": "12:49 KST",
-      "time_display": "22:49 ET / 11:49 BJ"
-    },
-    {
-      "id": "20261209114627486800",
-      "title": "美联储决议前，市场释放危险信号｜MarketTalk",
-      "summary": "美联储决议尚未揭晓，市场已经出现多个令人不安的信号。前CME资深交易员逐一拆解这些变化……点击查看三分钟电报",
-      "keywords": [
-        "美联储"
-      ],
-      "pub_ts": 1796787987.0,
-      "time_et": "12-08 22:46 ET",
-      "time_bj": "11:46 BJ",
-      "time_kst": "12:46 KST",
-      "time_display": "22:46 ET / 11:46 BJ"
     }
   ],
   "ticker_news": {
@@ -2583,13 +2580,6 @@
         "pub_ts": 1796743832.0
       },
       {
-        "title": "Higher rates weigh on housing, analysts sour on Micron, GAP's comeback",
-        "url": "https://finance.yahoo.com/video/higher-rates-weigh-on-housing-analysts-sour-on-micron-gaps-comeback-150920006.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 10:09 ET",
-        "pub_ts": 1796742560.0
-      },
-      {
         "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17",
         "url": "https://www.fool.com/investing/2026/12/08/prediction-this-artificial-intelligence-ai-memory-stock-will-go-parabolic-after-dec-17/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2602,6 +2592,13 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:45 ET",
         "pub_ts": 1796766302.0
+      },
+      {
+        "title": "Nvidia, Micron, SpaceX, Tesla, Charter, Toll Brothers, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/2b9f979b-2bbc-3ec9-944e-cd154def57f5/nvidia%2C-micron%2C-spacex%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:31 ET",
+        "pub_ts": 1796765460.0
       }
     ],
     "SKHY": [
@@ -2761,13 +2758,6 @@
         "pub_ts": 1796760000.0
       },
       {
-        "title": "Is Wall Street starting to lose faith in the memory chip trade?",
-        "url": "https://finance.yahoo.com/video/is-wall-street-starting-to-lose-faith-in-the-memory-chip-trade-150624305.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 10:06 ET",
-        "pub_ts": 1796742384.0
-      },
-      {
         "title": "Why Did Sandisk Stock Drop Today?",
         "url": "https://www.fool.com/investing/2026/12/08/why-did-sandisk-stock-drop-today/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2787,6 +2777,13 @@
         "source": "Yahoo Finance",
         "time": "12-08 12:55 ET",
         "pub_ts": 1796752520.0
+      },
+      {
+        "title": "Is Sandisk (SNDK) Set To Gain From An AI Memory Supercycle?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/sandisk-sndk-set-gain-ai-171650327.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 12:16 ET",
+        "pub_ts": 1796750210.0
       }
     ],
     "CRWD": [
@@ -3020,6 +3017,13 @@
         "pub_ts": 1796796826.0
       },
       {
+        "title": "The Zacks Analyst Blog Highlights Microsoft, McDonald's, Parker-Hannifin and Stratus",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-microsoft-055900959.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 00:59 ET",
+        "pub_ts": 1796795940.0
+      },
+      {
         "title": "Top Analyst Reports for Microsoft, McDonald's & Parker-Hannifin",
         "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-microsoft-mcdonalds-202400043.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3039,13 +3043,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 08:28 ET",
         "pub_ts": 1796736480.0
-      },
-      {
-        "title": "5 Dividend Kings to Buy in December for Lifelong Income",
-        "url": "https://247wallst.com/investing/2026/12/08/5-dividend-kings-to-buy-in-december-for-lifelong-income/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 08:03 ET",
-        "pub_ts": 1796735028.0
       }
     ],
     "NKE": [
@@ -3456,9 +3453,9 @@
     "NVDA": 1796799858.4568493,
     "TSM": 1796800360.4888165,
     "AMD": 1796800360.4888165,
-    "AVGO": 1796799507.1828039,
+    "AVGO": 1796801019.1971948,
     "AMAT": 1796799640.26725,
-    "QCOM": 1796799507.1828039,
+    "QCOM": 1796801019.1971948,
     "MSFT": 1796799640.26725,
     "GOOGL": 1796799640.26725,
     "ASML": 1796799640.26725,
@@ -3485,11 +3482,11 @@
     "SPCX": 1796800360.4888165,
     "RKLB": 1796800360.4888165,
     "FLY": 1796800360.4888165,
-    "LUNR": 1796799507.1828039,
+    "LUNR": 1796801019.1971948,
     "NASA": 1796800360.4888165,
     "KO": 1796800360.4888165,
     "INTC": 1796800360.4888165,
-    "AXP": 1796799507.1828039,
+    "AXP": 1796801019.1971948,
     "VRT": 1796799640.26725,
     "DELL": 1796799640.26725,
     "CEG": 1796799640.26725,
@@ -3497,31 +3494,31 @@
     "HPE": 1796799640.26725,
     "OKLO": 1796800360.4888165,
     "FPS": 1796800360.4888165,
-    "MU": 1796799507.1828039,
+    "MU": 1796801019.1971948,
     "SKHY": 1796800360.4888165,
-    "WDC": 1796799507.1828039,
-    "STX": 1796799507.1828039,
-    "MSTR": 1796799507.1828039,
-    "SNDK": 1796799507.1828039,
-    "CRWD": 1796799507.1828039,
-    "BTC-USD": 1796799507.1828039,
-    "COIN": 1796799507.1828039,
-    "LLY": 1796799507.1828039,
+    "WDC": 1796801019.1971948,
+    "STX": 1796801019.1971948,
+    "MSTR": 1796801019.1971948,
+    "SNDK": 1796801019.1971948,
+    "CRWD": 1796801019.1971948,
+    "BTC-USD": 1796801019.1971948,
+    "COIN": 1796801019.1971948,
+    "LLY": 1796801019.1971948,
     "ORCL": 1796799640.26725,
-    "MRNA": 1796799507.1828039,
-    "MCD": 1796799507.1828039,
-    "NKE": 1796799507.1828039,
-    "V": 1796799507.1828039,
-    "JPM": 1796799507.1828039,
-    "WMT": 1796799507.1828039,
-    "XOM": 1796799507.1828039,
-    "PEP": 1796799507.1828039,
-    "CAT": 1796799507.1828039,
+    "MRNA": 1796801019.1971948,
+    "MCD": 1796801019.1971948,
+    "NKE": 1796801019.1971948,
+    "V": 1796801019.1971948,
+    "JPM": 1796801019.1971948,
+    "WMT": 1796801019.1971948,
+    "XOM": 1796801019.1971948,
+    "PEP": 1796801019.1971948,
+    "CAT": 1796801019.1971948,
     "ANT": 1796799640.26725,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796799640.26725,
-    "SKHYNIX": 1796799507.1828039,
-    "SAMSUNG": 1796799507.1828039
+    "SKHYNIX": 1796801019.1971948,
+    "SAMSUNG": 1796801019.1971948
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3539,10 +3536,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 519 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 517 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 519,
+    "minutes_left": 517,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
