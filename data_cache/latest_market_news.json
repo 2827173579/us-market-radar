@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796823753.709,
-  "updated_at_et": "12-09 08:42 ET",
-  "updated_at_kst": "22:42 KST",
+  "updated_at_ts": 1796823861.985,
+  "updated_at_et": "12-09 08:44 ET",
+  "updated_at_kst": "22:44 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 138,
+      "minutes_left": 136,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -941,11 +941,11 @@
         "pub_ts": 1796821248.0
       },
       {
-        "title": "Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
-        "url": "https://finance.yahoo.com/markets/article/congress-moves-to-tighten-china-chip-export-controls-amid-mounting-scrutiny-of-nvidia-122704445.html?.tsrc=rss",
+        "title": "Stock Market Today: Dow Dips Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)",
+        "url": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-dow-dips.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 07:27 ET",
-        "pub_ts": 1796819224.0
+        "time": "12-09 08:11 ET",
+        "pub_ts": 1796821914.0
       },
       {
         "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
@@ -1008,6 +1008,13 @@
     ],
     "AMD": [
       {
+        "title": "AMD Shakes Up Its Leadership in the Middle of the AI Chip Race",
+        "url": "https://247wallst.com/investing/2026/12/09/amd-shakes-up-its-leadership-in-the-middle-of-the-ai-chip-race/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:13 ET",
+        "pub_ts": 1796822003.0
+      },
+      {
         "title": "NVIDIA Could Be the Deal of the Decade. Here’s Why",
         "url": "https://247wallst.com/investing/2026/12/09/nvidia-could-be-the-deal-of-the-decade-heres-why/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1034,13 +1041,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:05 ET",
         "pub_ts": 1796763900.0
-      },
-      {
-        "title": "Advanced Micro Devices vs. Arm: Which Stock Is the Better Buy for 2027?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/08/advanced-micro-devices-vs-arm-which-stock-is-the-better-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:37 ET",
-        "pub_ts": 1796762222.0
       }
     ],
     "AVGO": [
@@ -1489,6 +1489,13 @@
     ],
     "NBIS": [
       {
+        "title": "Musk Says GPUs Only Count If “Actually Online Right Now.” Nebius Just Pushed Microsoft’s Capacity to 2027",
+        "url": "https://www.tikr.com/blog/musk-says-gpus-only-count-if-actually-online-right-now-nebius-just-pushed-microsofts-capacity-to-2027?ref=yahoofinance&tlnk=yf-261209-5v8j3q2p&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:50 ET",
+        "pub_ts": 1796820644.0
+      },
+      {
         "title": "Cloudflare (NET) On Nebius AI Deal Has Valuation Back In Focus",
         "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-net-nebius-ai-deal-121359907.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1515,13 +1522,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:43 ET",
         "pub_ts": 1796766237.0
-      },
-      {
-        "title": "Cloudflare Wins a Seat Inside Nebius's AI Cloud",
-        "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-wins-seat-inside-nebiuss-190649906.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 14:06 ET",
-        "pub_ts": 1796756809.0
       }
     ],
     "NOW": [
@@ -1563,6 +1563,13 @@
     ],
     "BE": [
       {
+        "title": "Bloom Energy vs. GE Vernova: Which AI Power Stock Has the Better Path From Here?",
+        "url": "https://www.fool.com/investing/2026/12/09/bloom-energy-vs-ge-vernova-which-ai-power-stock-has-the-better-path-from-here/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:28 ET",
+        "pub_ts": 1796822881.0
+      },
+      {
         "title": "Bloom Energy Sinks 7% as Some Oracle Lenders Look to Sell Slices of $18 Billion Data Center Loans",
         "url": "https://www.tikr.com/blog/bloom-energy-sinks-7-as-some-oracle-lenders-look-to-sell-slices-of-18-billion-data-center-loans?ref=yahoofinance&tlnk=yf-261208-m599grp6&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1589,13 +1596,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 17:11 ET",
         "pub_ts": 1796681461.0
-      },
-      {
-        "title": "Bloom Energy, Quanta, Vertiv: How They Fit Together In The AI Stack",
-        "url": "https://finance.yahoo.com/m/d6d45821-12f8-3df4-99be-4bd62dcda3db/bloom-energy%2C-quanta%2C-vertiv%3A.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 16:18 ET",
-        "pub_ts": 1796678326.0
       }
     ],
     "APLD": [
@@ -1644,6 +1644,13 @@
         "pub_ts": 1796814432.0
       },
       {
+        "title": "Vistra Has Lost Its Spark in 2026. Why Jefferies Still Sees 27% Upside",
+        "url": "https://www.tikr.com/blog/vistra-has-lost-its-spark-in-2026-why-jefferies-still-sees-27-upside?ref=yahoofinance&tlnk=yf-261209-hxcw3mrg&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 04:56 ET",
+        "pub_ts": 1796810198.0
+      },
+      {
         "title": "Vistra (VST), What Is Behind The Fresh Attention?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/vistra-vst-behind-fresh-attention-121045579.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1663,13 +1670,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 05:23 ET",
         "pub_ts": 1796552595.0
-      },
-      {
-        "title": "This Power Producer Sells Electricity Straight to AI Data Centers. Here’s the Catch.",
-        "url": "https://www.fool.com/investing/2026/12/05/this-power-producer-sells-electricity-straight-to-ai-data-centers-heres-the-catch/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 08:35 ET",
-        "pub_ts": 1796477702.0
       }
     ],
     "COHR": [
@@ -3439,42 +3439,42 @@
     "KORU": 1796823753.7090526,
     "SOXL": 1796823753.7090526,
     "SMH": 1796823753.7090526,
-    "KSTR": 1796822127.5757985,
-    "TLT": 1796822127.5757985,
-    "SQQQ": 1796822127.5757985,
-    "GLD": 1796822127.5757985,
-    "IGV": 1796822127.5757985,
-    "SOXS": 1796822127.5757985,
-    "VIXY": 1796822127.5757985,
-    "NVDA": 1796822127.5757985,
-    "TSM": 1796822127.5757985,
-    "AMD": 1796822127.5757985,
+    "KSTR": 1796823861.9845026,
+    "TLT": 1796823861.9845026,
+    "SQQQ": 1796823861.9845026,
+    "GLD": 1796823861.9845026,
+    "IGV": 1796823861.9845026,
+    "SOXS": 1796823861.9845026,
+    "VIXY": 1796823861.9845026,
+    "NVDA": 1796823861.9845026,
+    "TSM": 1796823861.9845026,
+    "AMD": 1796823861.9845026,
     "AVGO": 1796823332.2773874,
     "AMAT": 1796823753.7090526,
     "QCOM": 1796823120.9898033,
     "MSFT": 1796823753.7090526,
     "GOOGL": 1796823753.7090526,
     "ASML": 1796823753.7090526,
-    "KOSPI": 1796822127.5757985,
+    "KOSPI": 1796823861.9845026,
     "META": 1796823753.7090526,
     "AAPL": 1796823753.7090526,
     "AMZN": 1796823753.7090526,
     "PLTR": 1796823753.7090526,
     "CRWV": 1796823753.7090526,
-    "NBIS": 1796822127.5757985,
+    "NBIS": 1796823861.9845026,
     "NOW": 1796823753.7090526,
-    "BE": 1796822127.5757985,
-    "APLD": 1796822127.5757985,
-    "VST": 1796822127.5757985,
-    "COHR": 1796822127.5757985,
-    "CRDO": 1796822127.5757985,
-    "MRVL": 1796822127.5757985,
-    "AXTI": 1796822127.5757985,
-    "AAOI": 1796822127.5757985,
-    "LITE": 1796822127.5757985,
+    "BE": 1796823861.9845026,
+    "APLD": 1796823861.9845026,
+    "VST": 1796823861.9845026,
+    "COHR": 1796823861.9845026,
+    "CRDO": 1796823861.9845026,
+    "MRVL": 1796823861.9845026,
+    "AXTI": 1796823861.9845026,
+    "AAOI": 1796823861.9845026,
+    "LITE": 1796823861.9845026,
     "GLW": 1796822431.7613962,
     "ASTS": 1796822431.7613962,
-    "FN": 1796822127.5757985,
+    "FN": 1796823861.9845026,
     "SPCX": 1796822431.7613962,
     "RKLB": 1796822431.7613962,
     "FLY": 1796822431.7613962,
@@ -3532,10 +3532,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 138 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 136 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 138,
+    "minutes_left": 136,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
