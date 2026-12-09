@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796820474.263,
-  "updated_at_et": "12-09 07:47 ET",
-  "updated_at_kst": "21:47 KST",
+  "updated_at_ts": 1796820572.677,
+  "updated_at_et": "12-09 07:49 ET",
+  "updated_at_kst": "21:49 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 193,
+      "minutes_left": 191,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -792,6 +792,13 @@
         "pub_ts": 1796742650.0
       },
       {
+        "title": "Buy Gold Before The Fed Hike Or Wait?",
+        "url": "https://www.trefis.com/stock/gld/articles/632403/buy-gold-before-the-fed-hike-or-wait/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:04 ET",
+        "pub_ts": 1796817882.0
+      },
+      {
         "title": "Gold Is Down This Year and Up More Than 200% Over 10. Which Number Matters More For a Retiree Weighing Gold In Their IRA?",
         "url": "https://247wallst.com/personal-finance/2026/12/08/gold-is-down-this-year-and-up-more-than-200-over-10-which-number-matters-more-for-a-retiree-weighing-gold-in-their-ira/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -811,13 +818,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 07:38 ET",
         "pub_ts": 1796647129.0
-      },
-      {
-        "title": "Gold and Silver Have Beaten Stocks Over the Past 5 Years. Is It Time to Buy the Dip?",
-        "url": "https://www.fool.com/investing/2026/12/06/gold-and-silver-have-beaten-stocks-over-the-past-5-years-is-it-time-to-buy-the-dip/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 13:09 ET",
-        "pub_ts": 1796580582.0
       }
     ],
     "IGV": [
@@ -933,18 +933,32 @@
     ],
     "NVDA": [
       {
-        "title": "Nvidia now has espionage-thriller levels of risk — which is exactly what Wall Street hates most",
-        "url": "https://finance.yahoo.com/technology/article/nvidia-now-has-espionage-thriller-levels-of-risk--which-is-exactly-what-wall-street-hates-most-110000227.html?.tsrc=rss",
+        "title": "Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
+        "url": "https://finance.yahoo.com/markets/article/congress-moves-to-tighten-china-chip-export-controls-amid-mounting-scrutiny-of-nvidia-122704445.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 06:00 ET",
-        "pub_ts": 1796814000.0
+        "time": "12-09 07:27 ET",
+        "pub_ts": 1796819224.0
+      },
+      {
+        "title": "Premarket movers: Lululemon plunges; AeroVironment, Synopsys jump",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-lululemon-plunges-aerovironment-123635883.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:36 ET",
+        "pub_ts": 1796819795.0
+      },
+      {
+        "title": "Will the AI Bubble Burst in 2027? Prediction Markets Say the Odds Are Higher Than You Probably Think.",
+        "url": "https://www.fool.com/investing/2026/12/09/will-ai-bubble-burst-in-2027-prediction-markets-say-odds-higher-than-you-probably-think/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:26 ET",
+        "pub_ts": 1796819162.0
       },
       {
         "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
         "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 07:17 ET",
-        "pub_ts": 1796818655.0
+        "time": "12-09 07:24 ET",
+        "pub_ts": 1796819067.0
       },
       {
         "title": "Harsh: Nvidia “Is Dead Money for Probably the Next Few Quarters,” per Jason Snipe",
@@ -952,20 +966,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 07:03 ET",
         "pub_ts": 1796817780.0
-      },
-      {
-        "title": "Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime?",
-        "url": "https://www.fool.com/investing/2026/12/09/nvidia-has-given-up-nearly-all-of-its-gains-since-jensen-huang-came-back-as-ceo-is-this-the-buying-opportunity-of-a-lifetime/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:50 ET",
-        "pub_ts": 1796817002.0
-      },
-      {
-        "title": "2 Monster AI Stocks to Buy in the Market Sell-Off",
-        "url": "https://www.fool.com/investing/2026/12/09/2-monster-ai-stocks-to-buy-in-the-market-sell-off/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:35 ET",
-        "pub_ts": 1796816101.0
       }
     ],
     "TSM": [
@@ -1007,6 +1007,13 @@
     ],
     "AMD": [
       {
+        "title": "Advanced Micro Devices (AMD): A Data Center Pivot With Weak Gaming and Client Sales",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-data-122239379.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:22 ET",
+        "pub_ts": 1796818959.0
+      },
+      {
         "title": "Cathie Wood Just Bought $11 Million of Advanced Micro Devices Across 3 ARK Funds",
         "url": "https://www.tikr.com/blog/cathie-wood-just-bought-11-million-of-advanced-micro-devices-across-3-ark-funds?ref=yahoofinance&tlnk=yf-261209-462fpvjm&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1033,13 +1040,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:10 ET",
         "pub_ts": 1796760639.0
-      },
-      {
-        "title": "Cathie Wood Just Bought $7.9 Million of This Red-Hot Chip Stock",
-        "url": "https://finance.yahoo.com/technology/articles/cathie-wood-just-bought-7-200946029.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:09 ET",
-        "pub_ts": 1796760586.0
       }
     ],
     "AVGO": [
@@ -1488,6 +1488,13 @@
     ],
     "NBIS": [
       {
+        "title": "Cloudflare (NET) On Nebius AI Deal Has Valuation Back In Focus",
+        "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-net-nebius-ai-deal-121359907.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:13 ET",
+        "pub_ts": 1796818439.0
+      },
+      {
         "title": "Cloudflare and Nebius to integrate security into AI cloud",
         "url": "https://www.verdict.co.uk/cloudflare-nebius-ai-cloud-security/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1514,13 +1521,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 14:06 ET",
         "pub_ts": 1796756809.0
-      },
-      {
-        "title": "Neocloud Projects “Have Slipped.” Microsoft Has a $17.4 Billion Nebius Contract Riding on Them",
-        "url": "https://www.tikr.com/blog/neocloud-projects-have-slipped-microsoft-has-a-17-4-billion-nebius-contract-riding-on-them?ref=yahoofinance&tlnk=yf-261208-h847q7hr&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 10:35 ET",
-        "pub_ts": 1796744140.0
       }
     ],
     "NOW": [
@@ -1710,6 +1710,13 @@
     ],
     "CRDO": [
       {
+        "title": "Credo Technology (CRDO): 101% Revenue Growth, but One Customer Is Half the Business",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-crdo-101-revenue-122154829.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:21 ET",
+        "pub_ts": 1796818914.0
+      },
+      {
         "title": "Credo Sinks 6% as Marvell Launches Rival Cables Claiming “Industry’s Longest AEC Reach”",
         "url": "https://www.tikr.com/blog/credo-sinks-6-as-marvell-launches-rival-cables-claiming-industrys-longest-aec-reach?ref=yahoofinance&tlnk=yf-261208-frcrxffg&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1736,16 +1743,16 @@
         "source": "Yahoo Finance",
         "time": "12-04 13:52 ET",
         "pub_ts": 1796410351.0
-      },
-      {
-        "title": "Downtrodden Credo Technology Stock Could Be Due for a Big Rebound",
-        "url": "https://www.barchart.com/story/news/9142894/downtrodden-credo-technology-stock-could-be-due-for-a-big-rebound?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 10:56 ET",
-        "pub_ts": 1796399792.0
       }
     ],
     "MRVL": [
+      {
+        "title": "Marvell Pushes Scale-Up Optics While Intel Chases a $7.3B Rebound—Wiring Beats Foundry Turnarounds",
+        "url": "https://247wallst.com/investing/2026/12/09/marvell-pushes-scale-up-optics-while-intel-chases-a-7-3b-rebound-wiring-beats-foundry-turnarounds/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:15 ET",
+        "pub_ts": 1796818505.0
+      },
       {
         "title": "What Did Marvell's Quarter Change For MRVL Stock?",
         "url": "https://www.trefis.com/stock/mrvl/articles/632397/what-did-marvell-s-quarter-change-for-mrvl-stock/2026-12-09?.tsrc=rss",
@@ -1773,13 +1780,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 12:30 ET",
         "pub_ts": 1796751011.0
-      },
-      {
-        "title": "Marvell (MRVL) Stock Looks Pricey Following Its Ethernet AI Network Pivot",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-mrvl-stock-looks-pricey-171654404.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 12:16 ET",
-        "pub_ts": 1796750214.0
       }
     ],
     "AXTI": [
@@ -3438,42 +3438,42 @@
     "KORU": 1796820474.2631593,
     "SOXL": 1796820474.2631593,
     "SMH": 1796820474.2631593,
-    "KSTR": 1796818938.1794882,
-    "TLT": 1796818938.1794882,
-    "SQQQ": 1796818938.1794882,
-    "GLD": 1796818938.1794882,
-    "IGV": 1796818938.1794882,
-    "SOXS": 1796818938.1794882,
-    "VIXY": 1796818938.1794882,
-    "NVDA": 1796818938.1794882,
-    "TSM": 1796818938.1794882,
-    "AMD": 1796818938.1794882,
+    "KSTR": 1796820572.6767423,
+    "TLT": 1796820572.6767423,
+    "SQQQ": 1796820572.6767423,
+    "GLD": 1796820572.6767423,
+    "IGV": 1796820572.6767423,
+    "SOXS": 1796820572.6767423,
+    "VIXY": 1796820572.6767423,
+    "NVDA": 1796820572.6767423,
+    "TSM": 1796820572.6767423,
+    "AMD": 1796820572.6767423,
     "AVGO": 1796820208.6818666,
     "AMAT": 1796820474.2631593,
     "QCOM": 1796819880.9745698,
     "MSFT": 1796820474.2631593,
     "GOOGL": 1796820474.2631593,
     "ASML": 1796820474.2631593,
-    "KOSPI": 1796818938.1794882,
+    "KOSPI": 1796820572.6767423,
     "META": 1796820474.2631593,
     "AAPL": 1796820474.2631593,
     "AMZN": 1796820474.2631593,
     "PLTR": 1796820474.2631593,
     "CRWV": 1796820474.2631593,
-    "NBIS": 1796818938.1794882,
+    "NBIS": 1796820572.6767423,
     "NOW": 1796820474.2631593,
-    "BE": 1796818938.1794882,
-    "APLD": 1796818938.1794882,
-    "VST": 1796818938.1794882,
-    "COHR": 1796818938.1794882,
-    "CRDO": 1796818938.1794882,
-    "MRVL": 1796818938.1794882,
-    "AXTI": 1796818938.1794882,
-    "AAOI": 1796818938.1794882,
-    "LITE": 1796818938.1794882,
+    "BE": 1796820572.6767423,
+    "APLD": 1796820572.6767423,
+    "VST": 1796820572.6767423,
+    "COHR": 1796820572.6767423,
+    "CRDO": 1796820572.6767423,
+    "MRVL": 1796820572.6767423,
+    "AXTI": 1796820572.6767423,
+    "AAOI": 1796820572.6767423,
+    "LITE": 1796820572.6767423,
     "GLW": 1796819277.7852273,
     "ASTS": 1796819277.7852273,
-    "FN": 1796818938.1794882,
+    "FN": 1796820572.6767423,
     "SPCX": 1796819277.7852273,
     "RKLB": 1796819277.7852273,
     "FLY": 1796819277.7852273,
@@ -3531,10 +3531,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 193 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 191 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 193,
+    "minutes_left": 191,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
