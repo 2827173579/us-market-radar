@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796849420.574,
-  "updated_at_et": "12-09 15:50 ET",
-  "updated_at_kst": "05:50 KST",
+  "updated_at_ts": 1796849664.589,
+  "updated_at_et": "12-09 15:54 ET",
+  "updated_at_kst": "05:54 KST",
   "macro_calendar": [
     {
       "event_id": "1599955",
@@ -24,6 +24,22 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210045259082800",
+      "title": "特朗普催降息，美联储却全票加息！沃什的抗通胀之战远未结束",
+      "summary": "全票通过加息、上调经济增长预期、推迟通胀达标时间、点阵图上移，美联储释放出更为强硬的政策信号。明年加息两次还是三次？点击查看...",
+      "keywords": [
+        "美联储",
+        "降息",
+        "加息",
+        "特朗普"
+      ],
+      "pub_ts": 1796849579.0,
+      "time_et": "12-09 15:52 ET",
+      "time_bj": "04:52 BJ",
+      "time_kst": "05:52 KST",
+      "time_display": "15:52 ET / 04:52 BJ"
+    },
     {
       "id": "20261210044757106800",
       "title": "FOMC声明： 1. 声明概述：美联储一致通过加息25个基点至4.00%—4.25%区间…",
@@ -349,20 +365,6 @@
       "time_bj": "03:33 BJ",
       "time_kst": "04:33 KST",
       "time_display": "14:33 ET / 03:33 BJ"
-    },
-    {
-      "id": "20261210033145721800",
-      "title": "美联储主席沃什：美联储投票决定加息，以支持双重使命。",
-      "summary": "美联储主席沃什：美联储投票决定加息，以支持双重使命。",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796844705.0,
-      "time_et": "12-09 14:31 ET",
-      "time_bj": "03:31 BJ",
-      "time_kst": "04:31 KST",
-      "time_display": "14:31 ET / 03:31 BJ"
     }
   ],
   "ticker_news": {
@@ -923,6 +925,27 @@
     ],
     "NVDA": [
       {
+        "title": "How Nvidia's chips move across the world",
+        "url": "https://finance.yahoo.com/technology/article/how-nvidias-chips-move-across-the-world-203746274.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:37 ET",
+        "pub_ts": 1796848666.0
+      },
+      {
+        "title": "Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-203553332.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:35 ET",
+        "pub_ts": 1796848553.0
+      },
+      {
+        "title": "Nvidia Has Lost “Over Two Trillion Dollars” and Trades at a Single-Digit Multiple, per Josh Brown. Time to Buy?",
+        "url": "https://www.tikr.com/blog/nvidia-has-lost-over-two-trillion-dollars-and-trades-at-a-single-digit-multiple-per-josh-brown-time-to-buy?ref=yahoofinance&tlnk=yf-261209-h3r2mfp7&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:22 ET",
+        "pub_ts": 1796847776.0
+      },
+      {
         "title": "CNBC’s Jim Cramer Just Issued a Blistering Rebuke of Nvidia CEO Jensen Huang",
         "url": "https://www.fool.com/investing/2026/12/09/cnbc-s-jim-cramer-just-issued-a-blistering-rebuke-of-nvidia-ceo-jensen-huang/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -935,27 +958,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:23 ET",
         "pub_ts": 1796844238.0
-      },
-      {
-        "title": "Tokyo Electron Stocks Slide 8.03% as Nvidia Filing Doubts Hit Asian Chip Equipment Names",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tokyo-electron-stocks-slide-8-192228302.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:22 ET",
-        "pub_ts": 1796844148.0
-      },
-      {
-        "title": "Nvidia News Has Investors Looking At 3 Taiwan AI Infrastructure Stocks",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-news-investors-looking-3-191157319.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:11 ET",
-        "pub_ts": 1796843517.0
-      },
-      {
-        "title": "Own Nvidia At $130? Its Profits Haven't Moved",
-        "url": "https://www.trefis.com/stock/nvda/articles/632373/own-nvidia-at-130-its-profits-haven-t-moved/2026-12-09?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:04 ET",
-        "pub_ts": 1796843066.0
       }
     ],
     "TSM": [
@@ -997,6 +999,13 @@
     ],
     "AMD": [
       {
+        "title": "Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-203553332.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:35 ET",
+        "pub_ts": 1796848553.0
+      },
+      {
         "title": "Advanced Micro Devices Sees 80% Revenue Growth in 2027 Despite Tight Chip Supplies",
         "url": "https://www.marketbeat.com/instant-alerts/event-advanced-micro-devices-sees-80-revenue-growth-in-2027-despite-tight-chip-supplies-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1023,13 +1032,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 13:58 ET",
         "pub_ts": 1796842701.0
-      },
-      {
-        "title": "AMD Forecasts “A Decline” Across Every SKU in Crucial Market. In Other Words: Micron’s Pricing Has a Real Cost",
-        "url": "https://www.tikr.com/blog/amd-forecasts-a-decline-across-every-sku-in-crucial-market-in-other-words-microns-pricing-has-a-real-cost?ref=yahoofinance&tlnk=yf-261209-9g6fcrcr&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 11:43 ET",
-        "pub_ts": 1796834584.0
       }
     ],
     "AVGO": [
@@ -1545,6 +1547,13 @@
     ],
     "BE": [
       {
+        "title": "3 AI Stocks With Revenue Growth Over 20%",
+        "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-201419788.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:14 ET",
+        "pub_ts": 1796847259.0
+      },
+      {
         "title": "Bloom Energy (BE) Stock Could Be Reasonable Given Its Cash Flow Outlook",
         "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stock-could-reasonable-171403852.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1571,13 +1580,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 11:32 ET",
         "pub_ts": 1796747538.0
-      },
-      {
-        "title": "Zacks Market Edge Highlights: Sterling Infrastructure, Vertiv, Bloom Energy, Comfort Systems USA and Everus Construction",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-market-edge-highlights-sterling-140000412.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 09:00 ET",
-        "pub_ts": 1796738400.0
       }
     ],
     "APLD": [
@@ -1730,6 +1732,13 @@
     ],
     "MRVL": [
       {
+        "title": "What Is Marvell Technology (MRVL) Betting On With Its New AI Cable Line?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-mrvl-betting-ai-201128690.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:11 ET",
+        "pub_ts": 1796847088.0
+      },
+      {
         "title": "Marvell Technology Sees AI Growth Through 2028, Defends $11 Billion Lumentum Deal Synergies",
         "url": "https://www.marketbeat.com/instant-alerts/event-marvell-technology-sees-ai-growth-through-2028-defends-11-billion-lumentum-deal-synergies-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1756,13 +1765,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 10:52 ET",
         "pub_ts": 1796831525.0
-      },
-      {
-        "title": "Marvell Rises 3% as CEO Defends Lumentum Deal on Mad Money",
-        "url": "https://www.tikr.com/blog/marvell-rises-3-as-ceo-defends-lumentum-deal-on-mad-money?ref=yahoofinance&tlnk=yf-261209-c8xrx7wc&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:18 ET",
-        "pub_ts": 1796829511.0
       }
     ],
     "AXTI": [
@@ -1989,6 +1991,13 @@
     ],
     "SPCX": [
       {
+        "title": "Tesla (TSLA) Could Be 39% Below Fair Value On Merger Talks Collapse",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-could-39-below-201215296.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:12 ET",
+        "pub_ts": 1796847135.0
+      },
+      {
         "title": "Musk’s Own SpaceX Lockup Ends “In June Next Year.” Tesla’s $2.9 Billion SpaceX Stake Gets Out First",
         "url": "https://www.tikr.com/blog/musks-own-spacex-lockup-ends-in-june-next-year-teslas-2-9-billion-spacex-stake-gets-out-first?ref=yahoofinance&tlnk=yf-261209-42v24jmg&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2015,16 +2024,16 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:00 ET",
         "pub_ts": 1796842839.0
-      },
-      {
-        "title": "Musk Sees GPU Rents “Increase Significantly.” IREN Rented Microsoft Its Biggest Block at $9.7 Million per MW",
-        "url": "https://www.tikr.com/blog/musk-sees-gpu-rents-increase-significantly-iren-rented-microsoft-its-biggest-block-at-9-7-million-per-mw?ref=yahoofinance&tlnk=yf-261209-84m44whp&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:35 ET",
-        "pub_ts": 1796841334.0
       }
     ],
     "RKLB": [
+      {
+        "title": "Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-203553332.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:35 ET",
+        "pub_ts": 1796848553.0
+      },
       {
         "title": "Rocket Lab Is Down More Than 60% and Still Isn't Cheap. Here's the Price Where the Math Starts to Work.",
         "url": "https://www.fool.com/investing/2026/12/09/rocket-lab-is-down-more-than-60-and-still-isnt-cheap-heres-the-price-where-the-math-starts-to-work/?.tsrc=rss",
@@ -2052,13 +2061,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 12:18 ET",
         "pub_ts": 1796836697.0
-      },
-      {
-        "title": "AST SpaceMobile vs Rocket Lab: Which Space Stock Is Ready to Soar?",
-        "url": "https://247wallst.com/investing/2026/12/09/ast-spacemobile-vs-rocket-lab-which-space-stock-is-ready-to-soar/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:48 ET",
-        "pub_ts": 1796831320.0
       }
     ],
     "FLY": [
@@ -3463,11 +3465,11 @@
     "SQQQ": 1796849249.270296,
     "GLD": 1796849249.270296,
     "IGV": 1796849249.270296,
-    "SOXS": 1796848021.3879316,
+    "SOXS": 1796849664.5893617,
     "VIXY": 1796849249.270296,
-    "NVDA": 1796848021.3879316,
-    "TSM": 1796848021.3879316,
-    "AMD": 1796848021.3879316,
+    "NVDA": 1796849664.5893617,
+    "TSM": 1796849664.5893617,
+    "AMD": 1796849664.5893617,
     "AVGO": 1796848746.1041532,
     "AMAT": 1796849249.270296,
     "QCOM": 1796848746.1041532,
@@ -3480,27 +3482,27 @@
     "AMZN": 1796849249.270296,
     "PLTR": 1796849249.270296,
     "CRWV": 1796849249.270296,
-    "NBIS": 1796848021.3879316,
+    "NBIS": 1796849664.5893617,
     "NOW": 1796849249.270296,
-    "BE": 1796848021.3879316,
-    "APLD": 1796848021.3879316,
-    "VST": 1796848021.3879316,
-    "COHR": 1796848021.3879316,
-    "CRDO": 1796848021.3879316,
-    "MRVL": 1796848021.3879316,
-    "AXTI": 1796848021.3879316,
-    "AAOI": 1796848021.3879316,
-    "LITE": 1796848021.3879316,
-    "GLW": 1796848021.3879316,
-    "ASTS": 1796848021.3879316,
-    "FN": 1796848021.3879316,
-    "SPCX": 1796848021.3879316,
-    "RKLB": 1796848021.3879316,
-    "FLY": 1796848021.3879316,
+    "BE": 1796849664.5893617,
+    "APLD": 1796849664.5893617,
+    "VST": 1796849664.5893617,
+    "COHR": 1796849664.5893617,
+    "CRDO": 1796849664.5893617,
+    "MRVL": 1796849664.5893617,
+    "AXTI": 1796849664.5893617,
+    "AAOI": 1796849664.5893617,
+    "LITE": 1796849664.5893617,
+    "GLW": 1796849664.5893617,
+    "ASTS": 1796849664.5893617,
+    "FN": 1796849664.5893617,
+    "SPCX": 1796849664.5893617,
+    "RKLB": 1796849664.5893617,
+    "FLY": 1796849664.5893617,
     "LUNR": 1796848746.1041532,
-    "NASA": 1796848021.3879316,
-    "KO": 1796848021.3879316,
-    "INTC": 1796848021.3879316,
+    "NASA": 1796849664.5893617,
+    "KO": 1796849664.5893617,
+    "INTC": 1796849664.5893617,
     "AXP": 1796848746.1041532,
     "VRT": 1796849249.270296,
     "DELL": 1796849249.270296,
@@ -3534,7 +3536,7 @@
     "TQQQ": 1796848746.1041532,
     "SKHYNIX": 1796848746.1041532,
     "SAMSUNG": 1796848746.1041532,
-    "AEHR": 1796848021.3879316
+    "AEHR": 1796849664.5893617
   },
   "opex_shield": {
     "date": "2026-12-09",
