@@ -1,29 +1,47 @@
 {
-  "updated_at_ts": 1796850086.199,
-  "updated_at_et": "12-09 16:01 ET",
-  "updated_at_kst": "06:01 KST",
+  "updated_at_ts": 1796850406.057,
+  "updated_at_et": "12-09 16:06 ET",
+  "updated_at_kst": "06:06 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "1599955",
+      "name": "美国FOMC利率决策(下限)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "previous": "3.75%",
+      "forecast": "4%",
+      "actual": "4%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "bearish",
+      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210050249146800",
+      "title": "【美股收盘：三大股指涨跌不一 爱奇艺大涨近17%】 12月10日讯，美股周三收盘，三大股…",
+      "summary": "【美股收盘：三大股指涨跌不一 爱奇艺大涨近17%】 12月10日讯，美股周三收盘，三大股指逆转美联储利率决议公布时的跌势，道指初步收跌0.01%，标普500指数涨0.01%、纳指涨0.16%。SK海力士(SKHY.O)涨4.7%，特斯拉和微软(TSLA.O)跌4%，英伟达(NVDA.O)涨2%，美光科技(MU.O)涨超11%。Quantum X Labs跌6%，SEALSQ涨4%。纳斯达克中国金龙指数收涨0.69%，爱奇艺(IQ.O)大涨16.9%。",
+      "keywords": [
+        "美联储",
+        "英伟达",
+        "微软",
+        "纳斯达克",
+        "标普",
+        "特斯拉"
+      ],
+      "pub_ts": 1796850169.0,
+      "time_et": "12-09 16:02 ET",
+      "time_bj": "05:02 BJ",
+      "time_kst": "06:02 KST",
+      "time_display": "16:02 ET / 05:02 BJ"
+    },
     {
       "id": "20261210045259082800",
       "title": "特朗普催降息，美联储却全票加息！沃什的抗通胀之战远未结束",
@@ -352,19 +370,6 @@
       "time_bj": "03:36 BJ",
       "time_kst": "04:36 KST",
       "time_display": "14:36 ET / 03:36 BJ"
-    },
-    {
-      "id": "20261210033340015800",
-      "title": "美联储主席沃什：在确定新的做法之前，将继续公布点阵图，预计明年将确定新方案。",
-      "summary": "美联储主席沃什：在确定新的做法之前，将继续公布点阵图，预计明年将确定新方案。",
-      "keywords": [
-        "美联储"
-      ],
-      "pub_ts": 1796844820.0,
-      "time_et": "12-09 14:33 ET",
-      "time_bj": "03:33 BJ",
-      "time_kst": "04:33 KST",
-      "time_display": "14:33 ET / 03:33 BJ"
     }
   ],
   "ticker_news": {
@@ -1057,18 +1062,18 @@
         "pub_ts": 1796828908.0
       },
       {
-        "title": "Nvidia, AMD or Broadcom: The One AI Chip Stock I’d Own Through 2027",
-        "url": "https://www.tikr.com/blog/nvidia-amd-or-broadcom-the-one-ai-chip-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-f55cm822&.tsrc=rss",
+        "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
+        "url": "https://www.fool.com/investing/2026/12/09/amd-broadcom-or-nvidia-which-ai-chip-stock-is-the-best-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 14:23 ET",
-        "pub_ts": 1796844238.0
+        "time": "12-09 15:50 ET",
+        "pub_ts": 1796849401.0
       },
       {
-        "title": "G Squared’s Victoria Greene Says Broadcom Needs ‘a Beat and a Raise and a Solid Raise’ Ahead of Earnings. Here’s What It Means for a 65-Year-Old With $200,000 in Broadcom",
-        "url": "https://247wallst.com/investing/2026/12/09/g-squareds-victoria-greene-says-broadcom-needs-a-beat-and-a-raise-and-a-solid-raise-ahead-of-earnings-heres-what-it-means-for-a-65-year-old-with-200000-in-broadcom/?.tsrc=rss",
+        "title": "84% Upside for Broadcom? JPMorgan Thinks So, and Here’s How",
+        "url": "https://www.tikr.com/blog/84-upside-for-broadcom-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261209-wpxj5pv3&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 13:52 ET",
-        "pub_ts": 1796842342.0
+        "time": "12-09 15:48 ET",
+        "pub_ts": 1796849315.0
       }
     ],
     "AMAT": [
@@ -2805,39 +2810,39 @@
     ],
     "BTC-USD": [
       {
-        "title": "Stock Market Today: Nasdaq Slumps On Hawkish Warsh Comments; These Software Stocks Tumble (Live Coverage)",
-        "url": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+        "title": "Sector Update: Financial Stocks Fall Late Afternoon",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-fall-afternoon-205856891.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 15:20 ET",
-        "pub_ts": 1796847605.0
+        "time": "12-09 15:58 ET",
+        "pub_ts": 1796849936.0
+      },
+      {
+        "title": "GameStop makes a stunning $328 million U-turn on Bitcoin",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/gamestop-makes-stunning-328-million-204201257.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:42 ET",
+        "pub_ts": 1796848921.0
       },
       {
         "title": "Bitcoin Pares Surge On Fed Decision, ETFs Rebound. GameStop Sells BTC Holdings.",
         "url": "https://finance.yahoo.com/m/f4bc51d6-645c-32fe-bf42-50f0d6660b08/bitcoin-pares-surge-on-fed.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 15:18 ET",
-        "pub_ts": 1796847520.0
+        "time": "12-09 15:41 ET",
+        "pub_ts": 1796848894.0
       },
       {
-        "title": "How Neocloud Capex Cuts At IREN (IREN) Have Changed Its Investment Story",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-capex-cuts-iren-iren-201329128.html?.tsrc=rss",
+        "title": "Sector Update: Financial",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-203512065.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 15:13 ET",
-        "pub_ts": 1796847209.0
+        "time": "12-09 15:35 ET",
+        "pub_ts": 1796848512.0
       },
       {
-        "title": "Fed hikes rates 25 basis points: What it means for bonds",
-        "url": "https://finance.yahoo.com/video/fed-hikes-rates-25-basis-points-what-it-means-for-bonds-200820807.html?.tsrc=rss",
+        "title": "Stock Market Today: Nasdaq Slumps On Hawkish Warsh Comments; These Software Stocks Tumble (Live Coverage)",
+        "url": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 15:08 ET",
-        "pub_ts": 1796846900.0
-      },
-      {
-        "title": "Filing shows GameStop sold all of its bitcoin as of Oct. 31",
-        "url": "https://finance.yahoo.com/video/filing-shows-gamestop-sold-bitcoin-200000191.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:00 ET",
-        "pub_ts": 1796846400.0
+        "time": "12-09 15:20 ET",
+        "pub_ts": 1796847605.0
       }
     ],
     "COIN": [
@@ -2953,6 +2958,13 @@
     ],
     "MRNA": [
       {
+        "title": "Sector Update: Healthcare Stocks Retreat Late Afternoon",
+        "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-retreat-afternoon-204948716.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:49 ET",
+        "pub_ts": 1796849388.0
+      },
+      {
         "title": "Moderna's Stock Surges 88% in Three Months: Time to Invest or Exit?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/modernas-stock-surges-88-three-131200811.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2979,13 +2991,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 07:53 ET",
         "pub_ts": 1796648034.0
-      },
-      {
-        "title": "Prediction: Here’s What Needs to Happen for Moderna’s Stock to Soar in 2027",
-        "url": "https://www.fool.com/investing/2026/12/07/prediction-here-s-what-needs-to-happen-for-moderna-s-stock-to-soar-in-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 05:30 ET",
-        "pub_ts": 1796639402.0
       }
     ],
     "MCD": [
@@ -3027,6 +3032,13 @@
     ],
     "NKE": [
       {
+        "title": "Nike Stock: Why BofA Says to Sell Ahead of Q2 Earnings",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nike-stock-why-bofa-says-205809089.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:58 ET",
+        "pub_ts": 1796849889.0
+      },
+      {
         "title": "“Our Patience May Be Tested”: Why One Dividend Manager Is Buying Nike Stock at $35",
         "url": "https://247wallst.com/investing/2026/12/09/our-patience-may-be-tested-why-one-dividend-manager-is-buying-nike-stock-at-35/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3053,13 +3065,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:08 ET",
         "pub_ts": 1796825298.0
-      },
-      {
-        "title": "Nike Ramps Up Running Initiatives With New ‘World of Race’ Program",
-        "url": "https://wwd.com/footwear-news/shoe-industry-news/nike-world-of-race-program-details-1239486877/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:01 ET",
-        "pub_ts": 1796824875.0
       }
     ],
     "V": [
@@ -3108,6 +3113,13 @@
         "pub_ts": 1796830122.0
       },
       {
+        "title": "84% Upside for Broadcom? JPMorgan Thinks So, and Here’s How",
+        "url": "https://www.tikr.com/blog/84-upside-for-broadcom-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261209-wpxj5pv3&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:48 ET",
+        "pub_ts": 1796849315.0
+      },
+      {
         "title": "214% Upside for Sandisk? JPMorgan Thinks So, and Here’s How",
         "url": "https://www.tikr.com/blog/214-upside-for-sandisk-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261209-v68v8pg2&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3122,18 +3134,11 @@
         "pub_ts": 1796839949.0
       },
       {
-        "title": "JPMorgan Builds AI Lab to Train ‘Foundation Models’ for Markets",
-        "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-builds-ai-lab-train-140939919.html?.tsrc=rss",
+        "title": "Jamie Dimon says JPMorgan’s outage was its own mistake—and warns the AI security rush will bring 10 times more errors",
+        "url": "https://finance.yahoo.com/technology/ai/articles/jamie-dimon-says-jpmorgan-outage-175626324.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 09:09 ET",
-        "pub_ts": 1796825379.0
-      },
-      {
-        "title": "JPMorgan lists best European building materials stocks for 2027",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-lists-best-european-building-123114859.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 07:31 ET",
-        "pub_ts": 1796819474.0
+        "time": "12-09 12:56 ET",
+        "pub_ts": 1796838986.0
       }
     ],
     "WMT": [
@@ -3456,7 +3461,7 @@
     "IWM": 1796849158.8176615,
     "SOXX": 1796849158.8176615,
     "SPY": 1796849158.8176615,
-    "QQQ": 1796848746.1041532,
+    "QQQ": 1796850406.0574152,
     "KORU": 1796849158.8176615,
     "SOXL": 1796849158.8176615,
     "SMH": 1796849158.8176615,
@@ -3470,9 +3475,9 @@
     "NVDA": 1796849664.5893617,
     "TSM": 1796849664.5893617,
     "AMD": 1796849664.5893617,
-    "AVGO": 1796848746.1041532,
+    "AVGO": 1796850406.0574152,
     "AMAT": 1796849249.270296,
-    "QCOM": 1796848746.1041532,
+    "QCOM": 1796850406.0574152,
     "MSFT": 1796849249.270296,
     "GOOGL": 1796849249.270296,
     "ASML": 1796849249.270296,
@@ -3499,11 +3504,11 @@
     "SPCX": 1796849664.5893617,
     "RKLB": 1796849664.5893617,
     "FLY": 1796849664.5893617,
-    "LUNR": 1796848746.1041532,
+    "LUNR": 1796850406.0574152,
     "NASA": 1796849664.5893617,
     "KO": 1796849664.5893617,
     "INTC": 1796849664.5893617,
-    "AXP": 1796848746.1041532,
+    "AXP": 1796850406.0574152,
     "VRT": 1796849249.270296,
     "DELL": 1796849249.270296,
     "CEG": 1796849249.270296,
@@ -3511,31 +3516,31 @@
     "HPE": 1796849249.270296,
     "OKLO": 1796849748.1940646,
     "FPS": 1796849748.1940646,
-    "MU": 1796848746.1041532,
+    "MU": 1796850406.0574152,
     "SKHY": 1796849748.1940646,
-    "WDC": 1796848746.1041532,
-    "STX": 1796848746.1041532,
-    "MSTR": 1796848746.1041532,
-    "SNDK": 1796848746.1041532,
-    "CRWD": 1796848746.1041532,
-    "BTC-USD": 1796848746.1041532,
-    "COIN": 1796848746.1041532,
-    "LLY": 1796848746.1041532,
+    "WDC": 1796850406.0574152,
+    "STX": 1796850406.0574152,
+    "MSTR": 1796850406.0574152,
+    "SNDK": 1796850406.0574152,
+    "CRWD": 1796850406.0574152,
+    "BTC-USD": 1796850406.0574152,
+    "COIN": 1796850406.0574152,
+    "LLY": 1796850406.0574152,
     "ORCL": 1796849249.270296,
-    "MRNA": 1796848746.1041532,
-    "MCD": 1796848746.1041532,
-    "NKE": 1796848746.1041532,
-    "V": 1796848746.1041532,
-    "JPM": 1796848746.1041532,
+    "MRNA": 1796850406.0574152,
+    "MCD": 1796850406.0574152,
+    "NKE": 1796850406.0574152,
+    "V": 1796850406.0574152,
+    "JPM": 1796850406.0574152,
     "WMT": 1796849158.8176615,
-    "XOM": 1796848746.1041532,
-    "PEP": 1796848746.1041532,
+    "XOM": 1796850406.0574152,
+    "PEP": 1796850406.0574152,
     "CAT": 1796849158.8176615,
     "ANT": 1796849249.270296,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796848746.1041532,
-    "SKHYNIX": 1796848746.1041532,
-    "SAMSUNG": 1796848746.1041532,
+    "TQQQ": 1796850406.0574152,
+    "SKHYNIX": 1796850406.0574152,
+    "SAMSUNG": 1796850406.0574152,
     "AEHR": 1796849664.5893617
   },
   "opex_shield": {
@@ -3553,10 +3558,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
+    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
+    "event_name": "美国FOMC利率决策(下限)",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
