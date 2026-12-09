@@ -12299,9 +12299,17 @@
     "2026-12-09:DEFENSIVE_FLIGHT:green:-2.8": {
       "device": "PC",
       "ts": 1796835450.5246503
+    },
+    "2026-12-09:SR_ANCHOR:TQQQ:R1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796835464.3883424
+    },
+    "2026-12-09:NKE/SPCX/GLD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796835686.4329839
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796835398.1903174,
-  "updated_at": "2026-12-09T16:57:30.524703+00:00"
+  "last_heartbeat_ts": 1796835462.0762565,
+  "updated_at": "2026-12-09T17:01:26.433043+00:00"
 }
