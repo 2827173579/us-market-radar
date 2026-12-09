@@ -1,29 +1,56 @@
 {
-  "updated_at_ts": 1796842763.862,
-  "updated_at_et": "12-09 13:59 ET",
-  "updated_at_kst": "03:59 KST",
+  "updated_at_ts": 1796842841.778,
+  "updated_at_et": "12-09 14:00 ET",
+  "updated_at_kst": "04:00 KST",
   "macro_calendar": [
     {
-      "event_id": "15849",
-      "name": "美国美联储FOMC议息会议",
+      "event_id": "1599955",
+      "name": "美国FOMC利率决策(下限)",
       "country": "美国",
       "star": 5,
-      "pub_time_ts": 1796832000.0,
-      "pub_time_et": "12-09 11:00 ET",
-      "pub_time_bj": "00:00 BJ",
-      "pub_time_kst": "01:00 KST",
-      "previous": "待公布",
-      "forecast": "待公布",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "pub_time_ts": 1796842800.0,
+      "pub_time_et": "12-09 14:00 ET",
+      "pub_time_bj": "03:00 BJ",
+      "pub_time_kst": "04:00 KST",
+      "previous": "3.75%",
+      "forecast": "4%",
+      "actual": "4%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "impact_tone": "bearish",
+      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210030005677800",
+      "title": "美联储如期加息25个基点",
+      "summary": "美联储加息25个基点，将基准利率上调至4.00%-4.25%区间，为该行年内第二次加息，符合市场预期。",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796842805.0,
+      "time_et": "12-09 14:00 ET",
+      "time_bj": "03:00 BJ",
+      "time_kst": "04:00 KST",
+      "time_display": "14:00 ET / 03:00 BJ"
+    },
+    {
+      "id": "20261210030003296800",
+      "title": "美国至12月9日美联储利率决定(上限) 4.25%，预期4.25%，前值4.00%。",
+      "summary": "美国至12月9日美联储利率决定(上限) 4.25%，预期4.25%，前值4.00%。",
+      "keywords": [
+        "美联储"
+      ],
+      "pub_ts": 1796842803.0,
+      "time_et": "12-09 14:00 ET",
+      "time_bj": "03:00 BJ",
+      "time_kst": "04:00 KST",
+      "time_display": "14:00 ET / 03:00 BJ"
+    },
     {
       "id": "20261210025000000800",
       "title": "美联储FOMC将于十分钟后公布利率决议和经济预期摘要。",
@@ -344,32 +371,6 @@
       "time_bj": "22:38 BJ",
       "time_kst": "23:38 KST",
       "time_display": "09:38 ET / 22:38 BJ"
-    },
-    {
-      "id": "20261209223823384800",
-      "title": "【英伟达财务团队通宵赶工 季报提交迎来最后冲刺】 12月9日讯，据美媒Semafor报道…",
-      "summary": "【英伟达财务团队通宵赶工 季报提交迎来最后冲刺】 12月9日讯，据美媒Semafor报道，英伟达的财务团队一直在通宵工作以完成本季度财报。目前仍不清楚最终结果如何，但公司仍在努力。消息人士称，英伟达(NVDA.O)正按计划在美东时间周三（12月9日）下午5:30的截止期限前提交其延迟的10-Q季报。",
-      "keywords": [
-        "英伟达"
-      ],
-      "pub_ts": 1796827103.0,
-      "time_et": "12-09 09:38 ET",
-      "time_bj": "22:38 BJ",
-      "time_kst": "23:38 KST",
-      "time_display": "09:38 ET / 22:38 BJ"
-    },
-    {
-      "id": "20261209223336654800",
-      "title": "WTI原油日内涨幅扩大至1.00%，现报83.10美元/桶。",
-      "summary": "WTI原油日内涨幅扩大至1.00%，现报83.10美元/桶。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796826816.0,
-      "time_et": "12-09 09:33 ET",
-      "time_bj": "22:33 BJ",
-      "time_kst": "23:33 KST",
-      "time_display": "09:33 ET / 22:33 BJ"
     }
   ],
   "ticker_news": {
@@ -1078,6 +1079,20 @@
     ],
     "AMAT": [
       {
+        "title": "Semiconductor Wafer Polishing & Grinding Systems Market Forecast to Grow from $5.43 Billion (2026) to $9.21 Billion by 2032, Profiling DISCO, Applied Materials, Ebara, Tokyo Seimitsu & 16 Other Key Players",
+        "url": "https://finance.yahoo.com/technology/articles/semiconductor-wafer-polishing-grinding-systems-184400479.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:44 ET",
+        "pub_ts": 1796841840.0
+      },
+      {
+        "title": "Blocker Plate for Semiconductor Equipment Market Forecast to Grow from $2.84 Billion (2026) to $4.04 Billion by 2032, Profiling Applied Materials, Lam Research, Tokyo Electron & 8 Other Key Players",
+        "url": "https://finance.yahoo.com/technology/articles/blocker-plate-semiconductor-equipment-market-183800172.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:38 ET",
+        "pub_ts": 1796841480.0
+      },
+      {
         "title": "TD Cowen’s $500 Target Says Applied Materials’ Selloff Went Too Far",
         "url": "https://www.tikr.com/blog/td-cowens-500-target-says-applied-materials-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261209-6qv9gh5c&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1097,20 +1112,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 17:19 ET",
         "pub_ts": 1796768340.0
-      },
-      {
-        "title": "46% Upside for Applied Materials? New Street Thinks So, and Here’s How",
-        "url": "https://www.tikr.com/blog/46-upside-for-applied-materials-new-street-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261208-9hgx5f8h&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:40 ET",
-        "pub_ts": 1796766057.0
-      },
-      {
-        "title": "Applied Materials Stocks Fall 2.97% as Export Bills Target China Equipment Sales",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-stocks-fall-2-182919299.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 13:29 ET",
-        "pub_ts": 1796754559.0
       }
     ],
     "QCOM": [
@@ -1152,6 +1153,13 @@
     ],
     "MSFT": [
       {
+        "title": "Hyperscale Data Center Market Forecast to Grow from $234.60 Billion (2026) to $708.83 Billion by 2032, Profiling Amazon Web Services, Microsoft, Google, Equinix, Digital Realty & 25 Other Key Players",
+        "url": "https://finance.yahoo.com/technology/articles/hyperscale-data-center-market-forecast-183500452.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:35 ET",
+        "pub_ts": 1796841300.0
+      },
+      {
         "title": "Microsoft Stocks Fall 2.11% After President Asks Congress to Let Government Halt AI Releases",
         "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-stocks-fall-2-11-175544612.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1178,22 +1186,29 @@
         "source": "Yahoo Finance",
         "time": "12-09 10:44 ET",
         "pub_ts": 1796831040.0
-      },
-      {
-        "title": "Inspired Capital Warns of 'Catastrophic Losses' in AI",
-        "url": "https://finance.yahoo.com/video/inspired-capital-warns-catastrophic-losses-144601157.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:46 ET",
-        "pub_ts": 1796827561.0
       }
     ],
     "GOOGL": [
+      {
+        "title": "Hyperscale Data Center Market Forecast to Grow from $234.60 Billion (2026) to $708.83 Billion by 2032, Profiling Amazon Web Services, Microsoft, Google, Equinix, Digital Realty & 25 Other Key Players",
+        "url": "https://finance.yahoo.com/technology/articles/hyperscale-data-center-market-forecast-183500452.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:35 ET",
+        "pub_ts": 1796841300.0
+      },
       {
         "title": "What investors are looking for from Broadcom's earnings today",
         "url": "https://finance.yahoo.com/markets/article/what-investors-are-looking-for-from-broadcoms-earnings-today-183459049.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 13:34 ET",
         "pub_ts": 1796841299.0
+      },
+      {
+        "title": "AVGO Stock Faces High Earnings Bar, Says Market Strategist Seeking Clarity On Google, Nvidia Impact",
+        "url": "https://stocktwits.com/news-articles/markets/equity/avgo-stock-faces-high-earnings-bar-says-market-strategist-seeking-clarity-on-google-nvidia-impact/cN5k5RcR9D2?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:33 ET",
+        "pub_ts": 1796841212.0
       },
       {
         "title": "Prediction: This Will Be Alphabet's Stock Price at the End of 2027",
@@ -1208,20 +1223,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 13:11 ET",
         "pub_ts": 1796839865.0
-      },
-      {
-        "title": "How bitcoin developers are upgrading their quantum-security plans",
-        "url": "https://finance.yahoo.com/video/how-bitcoin-developers-are-upgrading-their-quantum-security-plans-175707674.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:57 ET",
-        "pub_ts": 1796839027.0
-      },
-      {
-        "title": "Stock Market Today: Nasdaq Turns Red As Fed's Policy Comments Loom; Bitcoin Jumps On Google News (Live Coverage)",
-        "url": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:50 ET",
-        "pub_ts": 1796838602.0
       }
     ],
     "ASML": [
@@ -1330,6 +1331,13 @@
     ],
     "AAPL": [
       {
+        "title": "Apple Stocks Edge Lower as EU Court Hears Its $2 Billion Fine Appeal",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-edge-lower-eu-181736215.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:17 ET",
+        "pub_ts": 1796840256.0
+      },
+      {
         "title": "Apple's iPhone $250M settlement claim deadline is coming up",
         "url": "https://www.usatoday.com/story/money/personal-finance/income/2026/12/09/apple-iphone-siri-settlement-claim-deadline/93158946007/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1356,13 +1364,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:49 ET",
         "pub_ts": 1796827797.0
-      },
-      {
-        "title": "Apple Stock Could Be Approaching a Major Turning Point. Here’s My Price Prediction",
-        "url": "https://247wallst.com/investing/2026/12/09/apple-stock-could-be-approaching-a-major-turning-point-heres-my-price-prediction/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:33 ET",
-        "pub_ts": 1796826813.0
       }
     ],
     "AMZN": [
@@ -3465,25 +3466,25 @@
     "KORU": 1796842602.6671576,
     "SOXL": 1796842602.6671576,
     "SMH": 1796842602.6671576,
-    "KSTR": 1796841322.5660322,
-    "TLT": 1796841322.5660322,
-    "SQQQ": 1796841322.5660322,
-    "GLD": 1796841322.5660322,
-    "IGV": 1796841322.5660322,
+    "KSTR": 1796842841.7778616,
+    "TLT": 1796842841.7778616,
+    "SQQQ": 1796842841.7778616,
+    "GLD": 1796842841.7778616,
+    "IGV": 1796842841.7778616,
     "SOXS": 1796841632.2646377,
-    "VIXY": 1796841322.5660322,
+    "VIXY": 1796842841.7778616,
     "NVDA": 1796841632.2646377,
     "TSM": 1796841632.2646377,
     "AMD": 1796841632.2646377,
     "AVGO": 1796842254.7606106,
-    "AMAT": 1796841322.5660322,
+    "AMAT": 1796842841.7778616,
     "QCOM": 1796842254.7606106,
-    "MSFT": 1796841322.5660322,
-    "GOOGL": 1796841322.5660322,
-    "ASML": 1796841322.5660322,
-    "KOSPI": 1796841322.5660322,
-    "META": 1796841322.5660322,
-    "AAPL": 1796841322.5660322,
+    "MSFT": 1796842841.7778616,
+    "GOOGL": 1796842841.7778616,
+    "ASML": 1796842841.7778616,
+    "KOSPI": 1796842841.7778616,
+    "META": 1796842841.7778616,
+    "AAPL": 1796842841.7778616,
     "AMZN": 1796841418.8622842,
     "PLTR": 1796841418.8622842,
     "CRWV": 1796841418.8622842,
@@ -3558,10 +3559,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 0 分钟（12-09 11:00 ET / 01:00 KST）",
-    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国美联储FOMC议息会议",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
+    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
+    "event_name": "美国FOMC利率决策(下限)",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
