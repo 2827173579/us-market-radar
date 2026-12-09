@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796799754.764,
-  "updated_at_et": "12-09 02:02 ET",
-  "updated_at_kst": "16:02 KST",
+  "updated_at_ts": 1796799858.457,
+  "updated_at_et": "12-09 02:04 ET",
+  "updated_at_kst": "16:04 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 538,
+      "minutes_left": 536,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -946,6 +946,20 @@
     ],
     "NVDA": [
       {
+        "title": "If You'd Invested $10,000 in SpaceX at Its IPO, Here's How Much You'd Have Today",
+        "url": "https://www.fool.com/investing/2026/12/09/if-you-d-invested-10000-in-spacex-at-its-ipo-heres-how-much-youd-have-today/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 01:50 ET",
+        "pub_ts": 1796799002.0
+      },
+      {
+        "title": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners.",
+        "url": "https://www.fool.com/investing/2026/12/09/jensen-huang-is-back-at-nvidia-these-stocks-could-be-surprise-winners/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 01:50 ET",
+        "pub_ts": 1796799002.0
+      },
+      {
         "title": "Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027?",
         "url": "https://www.fool.com/investing/2026/12/09/chip-stocks-plunged-in-november-is-it-time-to-buy-semiconductor-stocks-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -965,20 +979,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 00:58 ET",
         "pub_ts": 1796795900.0
-      },
-      {
-        "title": "GRRR Stock In Focus: Gorilla Technology Reportedly Seeks $1.7B For Nvidia Chips, India AI Rollout",
-        "url": "https://stocktwits.com/news-articles/markets/equity/grrr-stock-gorilla-technology-nvidia-chips-india-ai-rollout-funding/cN5jmqPR9vS?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 00:53 ET",
-        "pub_ts": 1796795584.0
-      },
-      {
-        "title": "Nvidia 10-Q filing risks: delay, disclosure, and governance concerns",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-risks-042559803.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 23:25 ET",
-        "pub_ts": 1796790359.0
       }
     ],
     "TSM": [
@@ -1279,6 +1279,20 @@
     ],
     "KOSPI": [
       {
+        "title": "Citi Lowers Kospi Target to 7500 on 2027 Earnings Uncertainty",
+        "url": "https://finance.yahoo.com/m/cf895954-9cea-3206-a7cb-7b249226c478/citi-lowers-kospi-target-to.html",
+        "source": "The Wall Street Journal",
+        "time": "12-08 21:27 ET",
+        "pub_ts": 1796783220.0
+      },
+      {
+        "title": "After a 40% crash, Citi sees a KOSPI comeback in 2027",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/40-crash-citi-sees-kospi-135727941.html",
+        "source": "Investing.com",
+        "time": "12-08 08:57 ET",
+        "pub_ts": 1796738247.0
+      },
+      {
         "title": "The Hottest AI Stock Right Now Is Exactly the Problem With the Trade",
         "url": "https://finance.yahoo.com/m/21348e82-d2b5-3ed8-8fba-66fae9f7e762/the-hottest-ai-stock-right.html",
         "source": "Barrons.com",
@@ -1298,13 +1312,6 @@
         "source": "MT Newswires",
         "time": "12-04 05:41 ET",
         "pub_ts": 1796380897.0
-      },
-      {
-        "title": "Samsung Electronics Stocks Rise 2.81% as KOSPI Reclaims 5,500",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-stocks-rise-2-165048247.html",
-        "source": "GuruFocus.com",
-        "time": "12-03 11:50 ET",
-        "pub_ts": 1796316648.0
       }
     ],
     "META": [
@@ -3441,17 +3448,17 @@
     "SOXX": 1796799640.26725,
     "SPY": 1796799640.26725,
     "QQQ": 1796799640.26725,
-    "KORU": 1796798271.9883854,
-    "SOXL": 1796798271.9883854,
+    "KORU": 1796799858.4568493,
+    "SOXL": 1796799858.4568493,
     "SMH": 1796799640.26725,
-    "KSTR": 1796798271.9883854,
-    "TLT": 1796798271.9883854,
-    "SQQQ": 1796798271.9883854,
-    "GLD": 1796798271.9883854,
-    "IGV": 1796798271.9883854,
-    "SOXS": 1796798271.9883854,
-    "VIXY": 1796798271.9883854,
-    "NVDA": 1796798271.9883854,
+    "KSTR": 1796799858.4568493,
+    "TLT": 1796799858.4568493,
+    "SQQQ": 1796799858.4568493,
+    "GLD": 1796799858.4568493,
+    "IGV": 1796799858.4568493,
+    "SOXS": 1796799858.4568493,
+    "VIXY": 1796799858.4568493,
+    "NVDA": 1796799858.4568493,
     "TSM": 1796798855.07994,
     "AMD": 1796798855.07994,
     "AVGO": 1796799507.1828039,
@@ -3460,7 +3467,7 @@
     "MSFT": 1796799640.26725,
     "GOOGL": 1796799640.26725,
     "ASML": 1796799640.26725,
-    "KOSPI": 1796798271.9883854,
+    "KOSPI": 1796799858.4568493,
     "META": 1796799640.26725,
     "AAPL": 1796799640.26725,
     "AMZN": 1796799640.26725,
@@ -3537,10 +3544,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 538 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 536 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 538,
+    "minutes_left": 536,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
