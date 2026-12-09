@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796850973.761,
-  "updated_at_et": "12-09 16:16 ET",
-  "updated_at_kst": "06:16 KST",
+  "updated_at_ts": 1796851176.969,
+  "updated_at_et": "12-09 16:19 ET",
+  "updated_at_kst": "06:19 KST",
   "macro_calendar": [
     {
       "event_id": "1599955",
@@ -24,6 +24,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210051606968800",
+      "title": "博通(AVGO.O)预计第一季度营收约387亿美元，市场预期为375.9亿美元。",
+      "summary": "博通(AVGO.O)预计第一季度营收约387亿美元，市场预期为375.9亿美元。",
+      "keywords": [
+        "博通"
+      ],
+      "pub_ts": 1796850966.0,
+      "time_et": "12-09 16:16 ET",
+      "time_bj": "05:16 BJ",
+      "time_kst": "06:16 KST",
+      "time_display": "16:16 ET / 05:16 BJ"
+    },
     {
       "id": "20261210050249146800",
       "title": "【美股收盘：三大股指涨跌不一 爱奇艺大涨近17%】 12月10日讯，美股周三收盘，三大股…",
@@ -356,20 +369,6 @@
       "time_bj": "03:38 BJ",
       "time_kst": "04:38 KST",
       "time_display": "14:38 ET / 03:38 BJ"
-    },
-    {
-      "id": "20261210033635212800",
-      "title": "美联储主席沃什：美联储对人工智能相关风险保持警惕。",
-      "summary": "美联储主席沃什：美联储对人工智能相关风险保持警惕。",
-      "keywords": [
-        "美联储",
-        "人工智能"
-      ],
-      "pub_ts": 1796844995.0,
-      "time_et": "12-09 14:36 ET",
-      "time_bj": "03:36 BJ",
-      "time_kst": "04:36 KST",
-      "time_display": "14:36 ET / 03:36 BJ"
     }
   ],
   "ticker_news": {
@@ -937,32 +936,32 @@
         "pub_ts": 1796848666.0
       },
       {
-        "title": "Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-203553332.html?.tsrc=rss",
+        "title": "Update: US Equity Indexes Drop as Fed Guides to Policy Tightening Next Year, Investors Await Nvidia's Regulatory Filing",
+        "url": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-drop-fed-205610573.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 15:35 ET",
-        "pub_ts": 1796848553.0
+        "time": "12-09 15:56 ET",
+        "pub_ts": 1796849770.0
       },
       {
-        "title": "Nvidia Has Lost “Over Two Trillion Dollars” and Trades at a Single-Digit Multiple, per Josh Brown. Time to Buy?",
-        "url": "https://www.tikr.com/blog/nvidia-has-lost-over-two-trillion-dollars-and-trades-at-a-single-digit-multiple-per-josh-brown-time-to-buy?ref=yahoofinance&tlnk=yf-261209-h3r2mfp7&.tsrc=rss",
+        "title": "Prediction: This Will Be Nvidia's Stock Price by the End of 2027",
+        "url": "https://www.fool.com/investing/2026/12/09/prediction-this-will-be-nvidia-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 15:22 ET",
-        "pub_ts": 1796847776.0
+        "time": "12-09 15:50 ET",
+        "pub_ts": 1796849401.0
       },
       {
-        "title": "CNBC’s Jim Cramer Just Issued a Blistering Rebuke of Nvidia CEO Jensen Huang",
-        "url": "https://www.fool.com/investing/2026/12/09/cnbc-s-jim-cramer-just-issued-a-blistering-rebuke-of-nvidia-ceo-jensen-huang/?.tsrc=rss",
+        "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
+        "url": "https://www.fool.com/investing/2026/12/09/amd-broadcom-or-nvidia-which-ai-chip-stock-is-the-best-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 14:33 ET",
-        "pub_ts": 1796844797.0
+        "time": "12-09 15:50 ET",
+        "pub_ts": 1796849401.0
       },
       {
-        "title": "Nvidia, AMD or Broadcom: The One AI Chip Stock I’d Own Through 2027",
-        "url": "https://www.tikr.com/blog/nvidia-amd-or-broadcom-the-one-ai-chip-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-f55cm822&.tsrc=rss",
+        "title": "Rubio Distances Himself From Nvidia Scandal",
+        "url": "https://finance.yahoo.com/video/rubio-distances-himself-nvidia-scandal-205000491.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 14:23 ET",
-        "pub_ts": 1796844238.0
+        "time": "12-09 15:50 ET",
+        "pub_ts": 1796849400.0
       }
     ],
     "TSM": [
@@ -1004,6 +1003,27 @@
     ],
     "AMD": [
       {
+        "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
+        "url": "https://www.fool.com/investing/2026/12/09/amd-broadcom-or-nvidia-which-ai-chip-stock-is-the-best-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:50 ET",
+        "pub_ts": 1796849401.0
+      },
+      {
+        "title": "Cathie Wood makes a surprising shift from Nvidia to AMD",
+        "url": "https://finance.yahoo.com/technology/articles/cathie-wood-makes-surprising-shift-204239804.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:42 ET",
+        "pub_ts": 1796848959.0
+      },
+      {
+        "title": "Lisa Su Makes Bold Move in AMD's Battle With Nvidia",
+        "url": "https://finance.yahoo.com/technology/articles/lisa-su-makes-bold-move-204221706.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:42 ET",
+        "pub_ts": 1796848941.0
+      },
+      {
         "title": "Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
         "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-203553332.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1016,27 +1036,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 15:12 ET",
         "pub_ts": 1796847140.0
-      },
-      {
-        "title": "Nvidia, AMD or Broadcom: The One AI Chip Stock I’d Own Through 2027",
-        "url": "https://www.tikr.com/blog/nvidia-amd-or-broadcom-the-one-ai-chip-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-f55cm822&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:23 ET",
-        "pub_ts": 1796844238.0
-      },
-      {
-        "title": "AMD Stocks Rise 1.55% After Papermaster Promotion Reshapes AI and Data Center Leadership",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-rise-1-55-192027263.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:20 ET",
-        "pub_ts": 1796844027.0
-      },
-      {
-        "title": "AMD Has More Than Doubled in 2026 and Just Climbed Another 4% on a Strong Day for Chip Stocks. Can the Stock Reach $500 by 2027?",
-        "url": "https://247wallst.com/investing/2026/12/09/amd-has-more-than-doubled-in-2026-and-just-climbed-another-4-on-a-strong-day-for-chip-stocks-can-the-stock-reach-500-by-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:58 ET",
-        "pub_ts": 1796842701.0
       }
     ],
     "AVGO": [
@@ -1737,6 +1736,13 @@
     ],
     "MRVL": [
       {
+        "title": "Marvell CEO Bets on $40 EPS Payday With $115 Billion Lumentum Mega Deal",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-ceo-bets-40-eps-204150853.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:41 ET",
+        "pub_ts": 1796848910.0
+      },
+      {
         "title": "What Is Marvell Technology (MRVL) Betting On With Its New AI Cable Line?",
         "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-mrvl-betting-ai-201128690.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1763,13 +1769,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 10:56 ET",
         "pub_ts": 1796831816.0
-      },
-      {
-        "title": "Credo Sinks 22% in a Week as AI Chips Slide and Marvell Claims “Industry’s Longest Copper Reach.” Time to Buy?",
-        "url": "https://www.tikr.com/blog/credo-sinks-22-in-a-week-as-ai-chips-slide-and-marvell-claims-industrys-longest-copper-reach-time-to-buy?ref=yahoofinance&tlnk=yf-261209-2576ffwh&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:52 ET",
-        "pub_ts": 1796831525.0
       }
     ],
     "AXTI": [
@@ -1848,6 +1847,13 @@
     ],
     "LITE": [
       {
+        "title": "Marvell CEO Bets on $40 EPS Payday With $115 Billion Lumentum Mega Deal",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-ceo-bets-40-eps-204150853.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:41 ET",
+        "pub_ts": 1796848910.0
+      },
+      {
         "title": "Marvell Technology Sees AI Growth Through 2028, Defends $11 Billion Lumentum Deal Synergies",
         "url": "https://www.marketbeat.com/instant-alerts/event-marvell-technology-sees-ai-growth-through-2028-defends-11-billion-lumentum-deal-synergies-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1874,13 +1880,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:12 ET",
         "pub_ts": 1796825547.0
-      },
-      {
-        "title": "Marvell Has a Bigger AI Plan. The Lumentum Deal Is Raising Questions for MRVL Stock.",
-        "url": "https://www.barchart.com/story/news/9206665/marvell-has-a-bigger-ai-plan-the-lumentum-deal-is-raising-questions-for-mrvl-stock?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:00 ET",
-        "pub_ts": 1796824802.0
       }
     ],
     "GLW": [
@@ -3470,11 +3469,11 @@
     "SQQQ": 1796850973.7610402,
     "GLD": 1796850973.7610402,
     "IGV": 1796850973.7610402,
-    "SOXS": 1796849664.5893617,
+    "SOXS": 1796851176.9688766,
     "VIXY": 1796850973.7610402,
-    "NVDA": 1796849664.5893617,
-    "TSM": 1796849664.5893617,
-    "AMD": 1796849664.5893617,
+    "NVDA": 1796851176.9688766,
+    "TSM": 1796851176.9688766,
+    "AMD": 1796851176.9688766,
     "AVGO": 1796850406.0574152,
     "AMAT": 1796850973.7610402,
     "QCOM": 1796850406.0574152,
@@ -3487,33 +3486,33 @@
     "AMZN": 1796850973.7610402,
     "PLTR": 1796850973.7610402,
     "CRWV": 1796850973.7610402,
-    "NBIS": 1796849664.5893617,
+    "NBIS": 1796851176.9688766,
     "NOW": 1796850973.7610402,
-    "BE": 1796849664.5893617,
-    "APLD": 1796849664.5893617,
-    "VST": 1796849664.5893617,
-    "COHR": 1796849664.5893617,
-    "CRDO": 1796849664.5893617,
-    "MRVL": 1796849664.5893617,
-    "AXTI": 1796849664.5893617,
-    "AAOI": 1796849664.5893617,
-    "LITE": 1796849664.5893617,
-    "GLW": 1796849664.5893617,
-    "ASTS": 1796849664.5893617,
-    "FN": 1796849664.5893617,
-    "SPCX": 1796849664.5893617,
-    "RKLB": 1796849664.5893617,
-    "FLY": 1796849664.5893617,
+    "BE": 1796851176.9688766,
+    "APLD": 1796851176.9688766,
+    "VST": 1796851176.9688766,
+    "COHR": 1796851176.9688766,
+    "CRDO": 1796851176.9688766,
+    "MRVL": 1796851176.9688766,
+    "AXTI": 1796851176.9688766,
+    "AAOI": 1796851176.9688766,
+    "LITE": 1796851176.9688766,
+    "GLW": 1796851176.9688766,
+    "ASTS": 1796851176.9688766,
+    "FN": 1796851176.9688766,
+    "SPCX": 1796851176.9688766,
+    "RKLB": 1796851176.9688766,
+    "FLY": 1796851176.9688766,
     "LUNR": 1796850406.0574152,
-    "NASA": 1796849664.5893617,
-    "KO": 1796849664.5893617,
+    "NASA": 1796851176.9688766,
+    "KO": 1796851176.9688766,
     "INTC": 1796849664.5893617,
     "AXP": 1796850406.0574152,
     "VRT": 1796850973.7610402,
     "DELL": 1796850973.7610402,
     "CEG": 1796850973.7610402,
     "TSLA": 1796850973.7610402,
-    "HPE": 1796849249.270296,
+    "HPE": 1796851176.9688766,
     "OKLO": 1796849748.1940646,
     "FPS": 1796849748.1940646,
     "MU": 1796850406.0574152,
@@ -3541,7 +3540,7 @@
     "TQQQ": 1796850406.0574152,
     "SKHYNIX": 1796850406.0574152,
     "SAMSUNG": 1796850406.0574152,
-    "AEHR": 1796849664.5893617
+    "AEHR": 1796851176.9688766
   },
   "opex_shield": {
     "date": "2026-12-09",
