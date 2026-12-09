@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796827808.47,
-  "updated_at_et": "12-09 09:50 ET",
-  "updated_at_kst": "23:50 KST",
+  "updated_at_ts": 1796828091.16,
+  "updated_at_et": "12-09 09:54 ET",
+  "updated_at_kst": "23:54 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 70,
+      "minutes_left": 66,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -39,8 +39,8 @@
     },
     {
       "id": "20261209224738349800",
-      "title": "加拿大央行从10月声明中删除了进一步加息的表述。",
-      "summary": "加拿大央行从10月声明中删除了进一步加息的表述。",
+      "title": "加拿大央行删除了10月声明中有关进一步加息的表述。",
+      "summary": "加拿大央行删除了10月声明中有关进一步加息的表述。",
       "keywords": [
         "加息"
       ],
@@ -1048,6 +1048,20 @@
     ],
     "AVGO": [
       {
+        "title": "AI Audio and Video SoC Market Forecast to Grow from $11.4 Billion (2025) to $160.0 Billion by 2032, Profiling Qualcomm, MediaTek, Ambarella, Broadcom & 16 Other Key Players",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ai-audio-video-soc-market-143800907.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:38 ET",
+        "pub_ts": 1796827080.0
+      },
+      {
+        "title": "GPU for Deep Learning Market Forecast to Grow from $10.01 Billion (2026) to $19.49 Billion by 2030, Profiling NVIDIA, AMD, Intel, Broadcom & 17 Other Key Players",
+        "url": "https://finance.yahoo.com/technology/ai/articles/gpu-deep-learning-market-forecast-142100673.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:21 ET",
+        "pub_ts": 1796826060.0
+      },
+      {
         "title": "Broadcom Earnings Could Swing the Stock by Double Digits",
         "url": "https://247wallst.com/investing/2026/12/09/broadcom-earnings-could-swing-the-stock-by-double-digits/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1067,20 +1081,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 07:59 ET",
         "pub_ts": 1796821158.0
-      },
-      {
-        "title": "Broadcom, Adobe and Chewy face a major Wall Street test",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-adobe-chewy-face-major-123721760.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 07:37 ET",
-        "pub_ts": 1796819841.0
-      },
-      {
-        "title": "Premarket movers: Lululemon plunges; AeroVironment, Synopsys jump",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-lululemon-plunges-aerovironment-123635883.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 07:36 ET",
-        "pub_ts": 1796819795.0
       }
     ],
     "AMAT": [
@@ -1122,6 +1122,20 @@
     ],
     "QCOM": [
       {
+        "title": "AI Audio and Video SoC Market Forecast to Grow from $11.4 Billion (2025) to $160.0 Billion by 2032, Profiling Qualcomm, MediaTek, Ambarella, Broadcom & 16 Other Key Players",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ai-audio-video-soc-market-143800907.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:38 ET",
+        "pub_ts": 1796827080.0
+      },
+      {
+        "title": "TSM vs. Qualcomm: Which Chip Stock Has More Growth Potential?",
+        "url": "https://finance.yahoo.com/technology/articles/tsm-vs-qualcomm-chip-stock-133700304.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:37 ET",
+        "pub_ts": 1796823420.0
+      },
+      {
         "title": "Qualcomm’s Handset Revenue Fell 26%. Now Phones Will “Continue to Collapse in 2027”",
         "url": "https://www.tikr.com/blog/qualcomms-handset-revenue-fell-26-now-phones-will-continue-to-collapse-in-2027?ref=yahoofinance&tlnk=yf-261208-4pf25xq8&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1141,20 +1155,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 13:13 ET",
         "pub_ts": 1796753626.0
-      },
-      {
-        "title": "Terminal AI Chip Market Forecast to Grow from $2.5 Billion (2027) to $13.9 Billion by 2035, Profiling Intel, Qualcomm, Advanced Micro Devices, Huawei & 3 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/ai/articles/terminal-ai-chip-market-forecast-144500626.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 09:45 ET",
-        "pub_ts": 1796741100.0
-      },
-      {
-        "title": "Visual-Inertial Odometry AI Market Forecast to Grow from $1.93 Billion (2026) to $4.12 Billion by 2030, Profiling Apple, Google, Microsoft, NVIDIA, Qualcomm & 19 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/ai/articles/visual-inertial-odometry-ai-market-142200925.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 09:22 ET",
-        "pub_ts": 1796739720.0
       }
     ],
     "MSFT": [
@@ -2558,6 +2558,20 @@
     ],
     "MU": [
       {
+        "title": "Micron’s Buyback Window Opens Today: Why a Wall of Cash Could Put a Floor Under the Stock",
+        "url": "https://www.fool.com/investing/2026/12/09/micron-s-buyback-window-opens-today-why-a-wall-of-cash-could-put-a-floor-under-the-stock/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:27 ET",
+        "pub_ts": 1796826422.0
+      },
+      {
+        "title": "‘Micron Just Needs to Buy Back the Whole Company,’ Says Gerber Kawasaki’s Ross Gerber as Micron’s Buyback Ban Lifts Today. Can the Stock Reach $800 by 2027?",
+        "url": "https://247wallst.com/investing/2026/12/09/micron-just-needs-to-buy-back-the-whole-company-says-gerber-kawasakis-ross-gerber-as-its-buyback-ban-lifts-today-can-the-stock-reach-800-by-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:13 ET",
+        "pub_ts": 1796825603.0
+      },
+      {
         "title": "Which memory stocks have the strongest technical and fundamental setup for 2027?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/memory-stocks-strongest-technical-fundamental-135614034.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2577,20 +2591,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 08:37 ET",
         "pub_ts": 1796823430.0
-      },
-      {
-        "title": "How Micron and AI Stocks Are Trapped In Nvidia Danger Zone",
-        "url": "https://finance.yahoo.com/m/0aaed7c4-365d-3c6b-bb25-679954acd633/how-micron-and-ai-stocks-are.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:26 ET",
-        "pub_ts": 1796822760.0
-      },
-      {
-        "title": "Micron’s CEO: “Micron Is in the Strongest Position It’s Ever Been In.” Its December 17 Report Has to Prove It",
-        "url": "https://www.tikr.com/blog/microns-ceo-micron-is-in-the-strongest-position-its-ever-been-in-its-december-17-report-has-to-prove-it?ref=yahoofinance&tlnk=yf-261209-2p5p4xf7&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 07:50 ET",
-        "pub_ts": 1796820637.0
       }
     ],
     "SKHY": [
@@ -2706,6 +2706,13 @@
     ],
     "MSTR": [
       {
+        "title": "Bitcoin races back toward $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
+        "url": "https://finance.yahoo.com/markets/article/bitcoin-races-back-toward-50000-with-strategy-coinbase-and-robinhood-leading-the-stock-market-144229890.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:42 ET",
+        "pub_ts": 1796827349.0
+      },
+      {
         "title": "MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now.",
         "url": "https://www.fool.com/investing/2026/12/08/msci-just-removed-strategy-stock-from-its-indexes-heres-the-contrarian-case-for-buying-mstr-now/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2732,16 +2739,16 @@
         "source": "Yahoo Finance",
         "time": "12-08 13:24 ET",
         "pub_ts": 1796754260.0
-      },
-      {
-        "title": "Strategy Falls 4% as Bitcoin Slides Before Expected Fed Hike: Saylor Says “Buy What Fear Is Putting on Sale”",
-        "url": "https://www.tikr.com/blog/strategy-falls-4-as-bitcoin-slides-before-expected-fed-hike-saylor-says-buy-what-fear-is-putting-on-sale?ref=yahoofinance&tlnk=yf-261208-3jq8cfqh&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 12:40 ET",
-        "pub_ts": 1796751626.0
       }
     ],
     "SNDK": [
+      {
+        "title": "Sandisk’s CFO: Contract Floors Deliver “At Least 80% Gross Margin for Every Single Year.” The Market Isn’t Buying It",
+        "url": "https://www.tikr.com/blog/sandisks-cfo-contract-floors-deliver-at-least-80-gross-margin-for-every-single-year-the-market-isnt-buying-it?ref=yahoofinance&tlnk=yf-261209-8f3j37rx&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:36 ET",
+        "pub_ts": 1796826993.0
+      },
       {
         "title": "Is Sandisk (SNDK) Undervalued After Warnings Of Peaking NAND And DRAM Prices?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-undervalued-warnings-peaking-141347876.html?.tsrc=rss",
@@ -2769,13 +2776,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 07:47 ET",
         "pub_ts": 1796820445.0
-      },
-      {
-        "title": "Was Sandisk Stock's Run Hiding In Plain Sight?",
-        "url": "https://www.trefis.com/stock/sndk/articles/632442/was-sandisk-stock-s-run-hiding-in-plain-sight/2026-12-09?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 07:40 ET",
-        "pub_ts": 1796820018.0
       }
     ],
     "CRWD": [
@@ -2817,42 +2817,63 @@
     ],
     "BTC-USD": [
       {
+        "title": "Bitcoin races back toward $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
+        "url": "https://finance.yahoo.com/markets/article/bitcoin-races-back-toward-50000-with-strategy-coinbase-and-robinhood-leading-the-stock-market-144229890.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:42 ET",
+        "pub_ts": 1796827349.0
+      },
+      {
+        "title": "Bitcoin ETFs erase total gains since inception amid crypto turbulence",
+        "url": "https://finance.yahoo.com/video/bitcoin-etfs-erase-total-gains-since-inception-amid-crypto-turbulence-143653549.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:36 ET",
+        "pub_ts": 1796827013.0
+      },
+      {
+        "title": "92-year-old burger chain gives away free fries to Bitcoin users",
+        "url": "https://www.thestreet.com/crypto/markets/92-year-old-burger-chain-is-now-giving-free-fries-to-bitcoin-payers?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:30 ET",
+        "pub_ts": 1796826600.0
+      },
+      {
+        "title": "Abu Dhabi Opens Crypto ETF Market to Grayscale, But Investors Face Familiar Trade-Offs",
+        "url": "https://beincrypto.com/abu-dhabi-crypto-etf-grayscale-adx/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:04 ET",
+        "pub_ts": 1796825057.0
+      },
+      {
         "title": "Stock Market Today: Dow Dips Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)",
         "url": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-dow-dips.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 09:01 ET",
         "pub_ts": 1796824906.0
-      },
-      {
-        "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
-        "url": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:40 ET",
-        "pub_ts": 1796823605.0
-      },
-      {
-        "title": "Labor Department finalizes 401(k) safe harbor covering crypto and private assets",
-        "url": "https://cryptonews.com/news/dol-401k-crypto-safe-harbor-rule/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:39 ET",
-        "pub_ts": 1796823562.0
-      },
-      {
-        "title": "Saylor walks back lost-coins post, calls quantum selloff a ‘Quantum Panic’",
-        "url": "https://99bitcoins.com/news/saylor-quantum-walkback-no-specific-proposal/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:35 ET",
-        "pub_ts": 1796823358.0
-      },
-      {
-        "title": "Anthropic's Claude Is Close to Making a Major Cryptography Breakthrough. Here's What Crypto Investors Need to Know.",
-        "url": "https://www.fool.com/investing/2026/12/09/anthropics-claude-is-close-to-making-a-major-cryptography-breakthrough-heres-what-crypto-investors-need-to-know/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:28 ET",
-        "pub_ts": 1796822881.0
       }
     ],
     "COIN": [
+      {
+        "title": "Bitcoin races back toward $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
+        "url": "https://finance.yahoo.com/markets/article/bitcoin-races-back-toward-50000-with-strategy-coinbase-and-robinhood-leading-the-stock-market-144229890.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:42 ET",
+        "pub_ts": 1796827349.0
+      },
+      {
+        "title": "Coinbase Tokenized Stocks Hit $10 Billion In Trading Volumes",
+        "url": "https://www.cryptoprowl.com/releases/coinbase-tokenized-stocks-hit-10-billion-in-trading-volumes-8300?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:36 ET",
+        "pub_ts": 1796826960.0
+      },
+      {
+        "title": "Brian Armstrong’s Coinbase Stake Has Lost $4.6 Billion Since Last December. His Votes Slipped Below Half",
+        "url": "https://www.tikr.com/blog/brian-armstrongs-coinbase-stake-has-lost-4-8-billion-since-last-december-his-votes-slipped-below-half?ref=yahoofinance&tlnk=yf-261209-g9x5qhw4&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:21 ET",
+        "pub_ts": 1796822480.0
+      },
       {
         "title": "Binance Is 0.2 Points From Overtaking Coinbase as Top Crypto Exchange",
         "url": "https://beincrypto.com/binance-coinbase-top-crypto-exchange-live-index/?.tsrc=rss",
@@ -2866,30 +2887,16 @@
         "source": "Yahoo Finance",
         "time": "12-09 00:33 ET",
         "pub_ts": 1796794394.0
-      },
-      {
-        "title": "Coinbase is ‘racing’ to harden systems against cyber attacks, CFO says",
-        "url": "https://www.cfodive.com/news/coinbase-is-racing--harden-systems-against-cyber-attacks-cfo-says-AI/876756/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:28 ET",
-        "pub_ts": 1796765302.0
-      },
-      {
-        "title": "Bitcoin's price is trailing rivals as the crypto industry races to bolster its defenses",
-        "url": "https://finance.yahoo.com/markets/article/bitcoins-price-is-trailing-rivals-as-the-crypto-industry-races-to-bolster-its-defenses-181932020.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 13:19 ET",
-        "pub_ts": 1796753972.0
-      },
-      {
-        "title": "BlackRock, Coinbase, and Strategy rally behind bitcoin's quantum defense",
-        "url": "https://finance.yahoo.com/video/blackrock-coinbase-and-strategy-rally-behind-bitcoins-quantum-defense-170142222.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 12:01 ET",
-        "pub_ts": 1796749302.0
       }
     ],
     "LLY": [
+      {
+        "title": "The GLP-1 Boom Is Bigger Than Weight Loss. These Industries Are Getting Pulled Into the Market.",
+        "url": "https://finance.yahoo.com/healthcare/articles/glp-1-boom-bigger-weight-133006618.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:30 ET",
+        "pub_ts": 1796823006.0
+      },
       {
         "title": "Is Lilly Stock Paying You Enough For The Swings?",
         "url": "https://www.trefis.com/stock/lly/articles/632410/is-lilly-stock-paying-you-enough-for-the-swings/2026-12-09?.tsrc=rss",
@@ -2917,13 +2924,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 05:52 ET",
         "pub_ts": 1796813554.0
-      },
-      {
-        "title": "Eli Lilly Is Up 43% in a Year. JPMorgan Sees Another 23%",
-        "url": "https://www.tikr.com/blog/eli-lilly-is-up-43-in-a-year-jpmorgan-sees-another-23?ref=yahoofinance&tlnk=yf-261209-rmqc98w5&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 05:09 ET",
-        "pub_ts": 1796810997.0
       }
     ],
     "ORCL": [
@@ -3468,7 +3468,7 @@
     "IWM": 1796826841.6882958,
     "SOXX": 1796826841.6882958,
     "SPY": 1796826841.6882958,
-    "QQQ": 1796826524.1874626,
+    "QQQ": 1796828091.1598074,
     "KORU": 1796826841.6882958,
     "SOXL": 1796826841.6882958,
     "SMH": 1796826841.6882958,
@@ -3482,9 +3482,9 @@
     "NVDA": 1796827210.6824474,
     "TSM": 1796827210.6824474,
     "AMD": 1796827210.6824474,
-    "AVGO": 1796826524.1874626,
+    "AVGO": 1796828091.1598074,
     "AMAT": 1796827145.8684123,
-    "QCOM": 1796826330.7763832,
+    "QCOM": 1796828091.1598074,
     "MSFT": 1796827145.8684123,
     "GOOGL": 1796827145.8684123,
     "ASML": 1796827145.8684123,
@@ -3511,11 +3511,11 @@
     "SPCX": 1796827210.6824474,
     "RKLB": 1796827210.6824474,
     "FLY": 1796827210.6824474,
-    "LUNR": 1796826524.1874626,
+    "LUNR": 1796828091.1598074,
     "NASA": 1796827210.6824474,
     "KO": 1796827210.6824474,
     "INTC": 1796827210.6824474,
-    "AXP": 1796826524.1874626,
+    "AXP": 1796828091.1598074,
     "VRT": 1796827145.8684123,
     "DELL": 1796827145.8684123,
     "CEG": 1796827145.8684123,
@@ -3523,31 +3523,31 @@
     "HPE": 1796827145.8684123,
     "OKLO": 1796827210.6824474,
     "FPS": 1796827425.6857045,
-    "MU": 1796826330.7763832,
+    "MU": 1796828091.1598074,
     "SKHY": 1796827425.6857045,
-    "WDC": 1796826524.1874626,
-    "STX": 1796826524.1874626,
-    "MSTR": 1796826524.1874626,
-    "SNDK": 1796826524.1874626,
-    "CRWD": 1796826524.1874626,
-    "BTC-USD": 1796826524.1874626,
-    "COIN": 1796826524.1874626,
-    "LLY": 1796826524.1874626,
+    "WDC": 1796828091.1598074,
+    "STX": 1796828091.1598074,
+    "MSTR": 1796828091.1598074,
+    "SNDK": 1796828091.1598074,
+    "CRWD": 1796828091.1598074,
+    "BTC-USD": 1796828091.1598074,
+    "COIN": 1796828091.1598074,
+    "LLY": 1796828091.1598074,
     "ORCL": 1796827145.8684123,
-    "MRNA": 1796826524.1874626,
-    "MCD": 1796826524.1874626,
-    "NKE": 1796826524.1874626,
-    "V": 1796826524.1874626,
-    "JPM": 1796826524.1874626,
+    "MRNA": 1796828091.1598074,
+    "MCD": 1796828091.1598074,
+    "NKE": 1796828091.1598074,
+    "V": 1796828091.1598074,
+    "JPM": 1796828091.1598074,
     "WMT": 1796826524.1874626,
-    "XOM": 1796826524.1874626,
-    "PEP": 1796826524.1874626,
+    "XOM": 1796828091.1598074,
+    "PEP": 1796828091.1598074,
     "CAT": 1796826524.1874626,
     "ANT": 1796827145.8684123,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796826524.1874626,
-    "SKHYNIX": 1796826524.1874626,
-    "SAMSUNG": 1796826524.1874626,
+    "TQQQ": 1796828091.1598074,
+    "SKHYNIX": 1796828091.1598074,
+    "SAMSUNG": 1796828091.1598074,
     "AEHR": 1796827425.6857045
   },
   "opex_shield": {
@@ -3566,10 +3566,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 70 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 66 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 70,
+    "minutes_left": 66,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,

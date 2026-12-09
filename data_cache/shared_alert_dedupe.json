@@ -12046,11 +12046,11 @@
     },
     "2026-12-09:BLUE_BAND:SOXX:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796827565.766144
+      "ts": 1796828138.1221492
     },
     "2026-12-09:BLUE_BAND:SOXS:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796827580.6578925
+      "ts": 1796828140.6914954
     },
     "2026-12-09:SR_ANCHOR:SOXS:S1:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -12058,7 +12058,7 @@
     },
     "2026-12-09:BLUE_BAND:SOXL:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796827596.166777
+      "ts": 1796828139.8299074
     },
     "2026-12-09:BLUE_BAND:SOXS:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
@@ -12074,7 +12074,7 @@
     },
     "2026-12-09:BLUE_BAND:SQQQ:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796827610.4686394
+      "ts": 1796828141.585874
     },
     "2026-12-09:DEFENSIVE_FLIGHT:blue:-1.3": {
       "device": "PC",
@@ -12098,7 +12098,7 @@
     },
     "2026-12-09:BLUE_BAND:QQQ:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796827807.1630242
+      "ts": 1796828014.6767662
     },
     "2026-12-09:BLUE_BAND:TQQQ:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
@@ -12110,10 +12110,26 @@
     },
     "2026-12-09:BLUE_BAND:QQQ:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796827836.4108543
+      "ts": 1796828112.0597377
+    },
+    "JIN10_FLASH:20261209224909748800": {
+      "device": "PC",
+      "ts": 1796827837.5674887
+    },
+    "2026-12-09:SR_ANCHOR:QQQ:R1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796828059.3848128
+    },
+    "2026-12-09:SR_ANCHOR:SOXX:R1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796828113.2331128
+    },
+    "2026-12-09:DEFENSIVE_FLIGHT:green:-1.8": {
+      "device": "PC",
+      "ts": 1796828137.170571
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796827760.9149883,
-  "updated_at": "2026-12-09T14:50:36.457154+00:00"
+  "last_heartbeat_ts": 1796827849.46805,
+  "updated_at": "2026-12-09T14:55:41.585929+00:00"
 }
