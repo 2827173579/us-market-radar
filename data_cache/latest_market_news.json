@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796781579.966,
-  "updated_at_et": "12-08 20:59 ET",
-  "updated_at_kst": "10:59 KST",
+  "updated_at_ts": 1796781846.766,
+  "updated_at_et": "12-08 21:04 ET",
+  "updated_at_kst": "11:04 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1981,11 +1981,11 @@
     ],
     "SPCX": [
       {
-        "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
-        "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
+        "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
+        "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 20:26 ET",
-        "pub_ts": 1796779579.0
+        "time": "12-08 20:55 ET",
+        "pub_ts": 1796781308.0
       },
       {
         "title": "Amazon Tried to Stop SpaceX's 1 Million AI Satellites. The FCC Said Yes Anyway.",
@@ -2795,6 +2795,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now.",
+        "url": "https://www.fool.com/investing/2026/12/08/msci-just-removed-strategy-stock-from-its-indexes-heres-the-contrarian-case-for-buying-mstr-now/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 20:39 ET",
+        "pub_ts": 1796780395.0
+      },
+      {
+        "title": "Is Cipher Digital (CIFR) Ready For A Tighter AI Infrastructure Funding Cycle?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/cipher-digital-cifr-ready-tighter-013518345.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 20:35 ET",
+        "pub_ts": 1796780118.0
+      },
+      {
         "title": "Trump Demands No Rate Hike as Odds Hit 100% on Decision Day",
         "url": "https://beincrypto.com/trump-no-rate-hike-fed-odds/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2814,20 +2828,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 19:09 ET",
         "pub_ts": 1796774942.0
-      },
-      {
-        "title": "Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin",
-        "url": "https://247wallst.com/investing/2026/12/08/anthony-pompliano-challenges-nvidia-and-microsoft-investors-who-see-no-value-in-bitcoin/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 19:07 ET",
-        "pub_ts": 1796774858.0
-      },
-      {
-        "title": "GameStop exits Bitcoin position with $328.7 mln sale in Q3",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/gamestop-exits-bitcoin-position-328-000452251.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 19:04 ET",
-        "pub_ts": 1796774692.0
       }
     ],
     "COIN": [
@@ -3410,16 +3410,16 @@
     "SOXX": 1796781500.962571,
     "SPY": 1796781500.962571,
     "QQQ": 1796781500.962571,
-    "KORU": 1796780132.1785789,
-    "SOXL": 1796780132.1785789,
+    "KORU": 1796781846.765966,
+    "SOXL": 1796781846.765966,
     "SMH": 1796781500.962571,
-    "KSTR": 1796780132.1785789,
-    "TLT": 1796780132.1785789,
-    "SQQQ": 1796780132.1785789,
-    "GLD": 1796780132.1785789,
-    "IGV": 1796780132.1785789,
-    "SOXS": 1796780132.1785789,
-    "VIXY": 1796780132.1785789,
+    "KSTR": 1796781846.765966,
+    "TLT": 1796781846.765966,
+    "SQQQ": 1796781846.765966,
+    "GLD": 1796781846.765966,
+    "IGV": 1796781846.765966,
+    "SOXS": 1796781846.765966,
+    "VIXY": 1796781846.765966,
     "NVDA": 1796780641.2584376,
     "TSM": 1796780641.2584376,
     "AMD": 1796780641.2584376,
@@ -3429,7 +3429,7 @@
     "MSFT": 1796781167.8727028,
     "GOOGL": 1796781167.8727028,
     "ASML": 1796781167.8727028,
-    "KOSPI": 1796780132.1785789,
+    "KOSPI": 1796781846.765966,
     "META": 1796781167.8727028,
     "AAPL": 1796781167.8727028,
     "AMZN": 1796781167.8727028,
@@ -3446,10 +3446,10 @@
     "AXTI": 1796781579.9659545,
     "AAOI": 1796781579.9659545,
     "LITE": 1796781579.9659545,
-    "GLW": 1796780132.1785789,
-    "ASTS": 1796780132.1785789,
+    "GLW": 1796781846.765966,
+    "ASTS": 1796781846.765966,
     "FN": 1796781579.9659545,
-    "SPCX": 1796780132.1785789,
+    "SPCX": 1796781846.765966,
     "RKLB": 1796780641.2584376,
     "FLY": 1796780641.2584376,
     "LUNR": 1796780641.2584376,
@@ -3462,16 +3462,16 @@
     "CEG": 1796781167.8727028,
     "TSLA": 1796781167.8727028,
     "HPE": 1796781167.8727028,
-    "OKLO": 1796780132.1785789,
-    "FPS": 1796780132.1785789,
-    "MU": 1796780132.1785789,
-    "SKHY": 1796780132.1785789,
-    "WDC": 1796780132.1785789,
-    "STX": 1796780132.1785789,
+    "OKLO": 1796781846.765966,
+    "FPS": 1796781846.765966,
+    "MU": 1796781846.765966,
+    "SKHY": 1796781846.765966,
+    "WDC": 1796781846.765966,
+    "STX": 1796781846.765966,
     "MSTR": 1796780641.2584376,
-    "SNDK": 1796780132.1785789,
-    "CRWD": 1796780132.1785789,
-    "BTC-USD": 1796780132.1785789,
+    "SNDK": 1796781846.765966,
+    "CRWD": 1796781846.765966,
+    "BTC-USD": 1796781846.765966,
     "COIN": 1796780641.2584376,
     "LLY": 1796780641.2584376,
     "ORCL": 1796781167.8727028,
@@ -3487,8 +3487,8 @@
     "ANT": 1796780641.2584376,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796781500.962571,
-    "SKHYNIX": 1796780132.1785789,
-    "SAMSUNG": 1796780132.1785789
+    "SKHYNIX": 1796781846.765966,
+    "SAMSUNG": 1796781846.765966
   },
   "opex_shield": {
     "date": "2026-12-08",
