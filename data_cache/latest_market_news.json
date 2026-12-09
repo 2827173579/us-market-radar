@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796830366.758,
-  "updated_at_et": "12-09 10:32 ET",
-  "updated_at_kst": "00:32 KST",
+  "updated_at_ts": 1796830613.103,
+  "updated_at_et": "12-09 10:36 ET",
+  "updated_at_kst": "00:36 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 28,
+      "minutes_left": 24,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2222,6 +2222,13 @@
     ],
     "INTC": [
       {
+        "title": "AI Engineering Market Forecast to Grow from $18.9 Billion (2025) to $140.1 Billion by 2032, Profiling Amazon Web Services, IBM, NVIDIA, Intel, Accenture & 5 Other Key Players",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ai-engineering-market-forecast-grow-150000005.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:00 ET",
+        "pub_ts": 1796828400.0
+      },
+      {
         "title": "AI Processors Market Forecast to Grow from $13.5 Billion (2025) to $35.0 Billion by 2032, Profiling AMD, Google, Amazon Web Services, Intel, Microsoft & Other Key Players",
         "url": "https://finance.yahoo.com/technology/ai/articles/ai-processors-market-forecast-grow-143600392.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2248,13 +2255,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 08:38 ET",
         "pub_ts": 1796823480.0
-      },
-      {
-        "title": "Can Intel Stock Hit $72?",
-        "url": "https://www.trefis.com/stock/intc/articles/632460/can-intel-stock-hit-72/2026-12-09?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 07:48 ET",
-        "pub_ts": 1796820528.0
       }
     ],
     "AXP": [
@@ -3507,21 +3507,21 @@
     "FN": 1796830288.2736375,
     "SPCX": 1796830288.2736375,
     "RKLB": 1796830288.2736375,
-    "FLY": 1796828876.8616498,
+    "FLY": 1796830613.1029348,
     "LUNR": 1796829613.9841056,
-    "NASA": 1796828876.8616498,
-    "KO": 1796828876.8616498,
-    "INTC": 1796828876.8616498,
+    "NASA": 1796830613.1029348,
+    "KO": 1796830613.1029348,
+    "INTC": 1796830613.1029348,
     "AXP": 1796829613.9841056,
     "VRT": 1796830214.2036922,
     "DELL": 1796830214.2036922,
     "CEG": 1796830214.2036922,
     "TSLA": 1796830214.2036922,
     "HPE": 1796830214.2036922,
-    "OKLO": 1796828876.8616498,
-    "FPS": 1796828948.3884592,
+    "OKLO": 1796830613.1029348,
+    "FPS": 1796830613.1029348,
     "MU": 1796829613.9841056,
-    "SKHY": 1796828948.3884592,
+    "SKHY": 1796830613.1029348,
     "WDC": 1796829613.9841056,
     "STX": 1796829613.9841056,
     "MSTR": 1796829613.9841056,
@@ -3545,7 +3545,7 @@
     "TQQQ": 1796829613.9841056,
     "SKHYNIX": 1796829613.9841056,
     "SAMSUNG": 1796829613.9841056,
-    "AEHR": 1796828948.3884592
+    "AEHR": 1796830613.1029348
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3563,10 +3563,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 28 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 24 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 28,
+    "minutes_left": 24,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
