@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796845224.674,
-  "updated_at_et": "12-09 14:40 ET",
-  "updated_at_kst": "04:40 KST",
+  "updated_at_ts": 1796845297.267,
+  "updated_at_et": "12-09 14:41 ET",
+  "updated_at_kst": "04:41 KST",
   "macro_calendar": [
     {
       "event_id": "1599955",
@@ -24,6 +24,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210034035150800",
+      "title": "美联储主席沃什：难以将整体金融状况定性为紧缩。",
+      "summary": "美联储主席沃什：难以将整体金融状况定性为紧缩。",
+      "keywords": [
+        "美联储"
+      ],
+      "pub_ts": 1796845235.0,
+      "time_et": "12-09 14:40 ET",
+      "time_bj": "03:40 BJ",
+      "time_kst": "04:40 KST",
+      "time_display": "14:40 ET / 03:40 BJ"
+    },
     {
       "id": "20261210033833594800",
       "title": "美联储主席沃什：部分企业和家庭的金融状况已经收紧。",
@@ -358,19 +371,6 @@
       "time_bj": "03:00 BJ",
       "time_kst": "04:00 KST",
       "time_display": "14:00 ET / 03:00 BJ"
-    },
-    {
-      "id": "20261210025000000800",
-      "title": "美联储FOMC将于十分钟后公布利率决议和经济预期摘要。",
-      "summary": "美联储FOMC将于十分钟后公布利率决议和经济预期摘要。",
-      "keywords": [
-        "美联储"
-      ],
-      "pub_ts": 1796842200.0,
-      "time_et": "12-09 13:50 ET",
-      "time_bj": "02:50 BJ",
-      "time_kst": "03:50 KST",
-      "time_display": "13:50 ET / 02:50 BJ"
     }
   ],
   "ticker_news": {
