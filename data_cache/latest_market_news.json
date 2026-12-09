@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796813673.987,
-  "updated_at_et": "12-09 05:54 ET",
-  "updated_at_kst": "19:54 KST",
+  "updated_at_ts": 1796813954.167,
+  "updated_at_et": "12-09 05:59 ET",
+  "updated_at_kst": "19:59 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 306,
+      "minutes_left": 301,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -514,6 +514,13 @@
         "pub_ts": 1796739030.0
       },
       {
+        "title": "This Stock Market Is a Muddle. How to Profit Anyway.",
+        "url": "https://finance.yahoo.com/m/a18b4bba-b46d-3610-b38e-dd464caf61a4/this-stock-market-is-a.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 05:30 ET",
+        "pub_ts": 1796812200.0
+      },
+      {
         "title": "Ramsey: ‘Most News Outlets Are Run by Drama Queens Who Think It’s Their Job to Change Your Heart Rate’",
         "url": "https://247wallst.com/personal-finance/2026/12/09/ramsey-most-news-outlets-are-run-by-drama-queens-who-think-its-their-job-to-change-your-heart-rate/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -526,13 +533,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 00:58 ET",
         "pub_ts": 1796795900.0
-      },
-      {
-        "title": "'Disaster Should Not Be an Option': Trump Presses Fed Board for Lower Rates Even as Markets Price Another Hike",
-        "url": "https://finance.yahoo.com/economy/policy/articles/disaster-not-option-trump-presses-030627723.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 22:06 ET",
-        "pub_ts": 1796785587.0
       }
     ],
     "QQQ": [
@@ -1203,6 +1203,20 @@
     ],
     "GOOGL": [
       {
+        "title": "Synopsys Reports Strong Demand for Its AI Chip Design Tools",
+        "url": "https://finance.yahoo.com/m/c7b02441-fb7c-33ff-9ab9-b32d885760c8/synopsys-reports-strong.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 05:38 ET",
+        "pub_ts": 1796812680.0
+      },
+      {
+        "title": "Prediction: This Will Be Alphabet's Stock Price at the End of 2027",
+        "url": "https://www.fool.com/investing/2026/12/09/prediction-this-will-be-alphabet-s-stock-price-at-the-end-of-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 05:34 ET",
+        "pub_ts": 1796812441.0
+      },
+      {
         "title": "Ranking the \"Magnificent Seven\" for 2027: Here's My No. 1 Pick (Hint: It's Not Nvidia)",
         "url": "https://www.fool.com/investing/2026/12/09/ranking-magnificent-seven-2027-no-1-pick-hint-not-nvidia-alphabet/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1222,20 +1236,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 04:26 ET",
         "pub_ts": 1796808365.0
-      },
-      {
-        "title": "Neo4j Showcases AI Momentum",
-        "url": "https://finance.yahoo.com/technology/ai/articles/neo4j-showcases-ai-momentum-080100030.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 03:01 ET",
-        "pub_ts": 1796803260.0
-      },
-      {
-        "title": "Greg Abel Is Holding On to Warren Buffett's Coca-Cola Stake. New Investors Should Be Patient.",
-        "url": "https://www.fool.com/investing/2026/12/09/greg-abel-is-holding-on-to-warren-buffett-s-coca-cola-stake-new-investors-should-be-patient/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 02:25 ET",
-        "pub_ts": 1796801102.0
       }
     ],
     "ASML": [
@@ -1321,6 +1321,13 @@
         "pub_ts": 1796766651.0
       },
       {
+        "title": "Update: Meta Platforms Loses EU Court Challenge to Ban on Behavioral Advertising",
+        "url": "https://finance.yahoo.com/media-advertising/articles/meta-platforms-loses-eu-court-103012372.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 05:30 ET",
+        "pub_ts": 1796812212.0
+      },
+      {
         "title": "Ranking the \"Magnificent Seven\" for 2027: Here's My No. 1 Pick (Hint: It's Not Nvidia)",
         "url": "https://www.fool.com/investing/2026/12/09/ranking-magnificent-seven-2027-no-1-pick-hint-not-nvidia-alphabet/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1340,13 +1347,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 23:16 ET",
         "pub_ts": 1796789772.0
-      },
-      {
-        "title": "“Do You Really Need an iPhone Anymore?” Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents",
-        "url": "https://www.tikr.com/blog/do-you-really-need-an-iphone-anymore-asks-m-g-siegler-apple-is-weighing-an-app-store-for-ai-agents?ref=yahoofinance&tlnk=yf-261208-mqm64mvg&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:05 ET",
-        "pub_ts": 1796763937.0
       }
     ],
     "AAPL": [
@@ -2942,6 +2942,13 @@
     ],
     "ORCL": [
       {
+        "title": "Top VC: You Can Be Right About AI “and Still Pay the Wrong Price.” Oracle Holders Know It",
+        "url": "https://www.tikr.com/blog/top-vc-you-can-be-right-about-ai-and-still-pay-the-wrong-price-oracle-holders-know-it?ref=yahoofinance&tlnk=yf-261209-5hgq37g9&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 05:20 ET",
+        "pub_ts": 1796811623.0
+      },
+      {
         "title": "RBC Just Cut Its Oracle Target From $165 to $100. Is the Bad News Priced In?",
         "url": "https://www.tikr.com/blog/rbc-just-cut-its-oracle-target-from-165-to-100-is-the-bad-news-priced-in?ref=yahoofinance&tlnk=yf-261209-83vx7v97&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2968,13 +2975,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:15 ET",
         "pub_ts": 1796760900.0
-      },
-      {
-        "title": "Citi Revises Oracle Stock Price Target for 2027",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/citi-revises-oracle-stock-price-200347901.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:03 ET",
-        "pub_ts": 1796760227.0
       }
     ],
     "MRNA": [
@@ -3441,14 +3441,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796812253.4763203,
-    "IWM": 1796812253.4763203,
-    "SOXX": 1796812253.4763203,
-    "SPY": 1796812253.4763203,
+    "DIA": 1796813954.1673062,
+    "IWM": 1796813954.1673062,
+    "SOXX": 1796813954.1673062,
+    "SPY": 1796813954.1673062,
     "QQQ": 1796813673.9870207,
-    "KORU": 1796812253.4763203,
-    "SOXL": 1796812253.4763203,
-    "SMH": 1796812253.4763203,
+    "KORU": 1796813954.1673062,
+    "SOXL": 1796813954.1673062,
+    "SMH": 1796813954.1673062,
     "KSTR": 1796812366.981403,
     "TLT": 1796812366.981403,
     "SQQQ": 1796812366.981403,
@@ -3460,19 +3460,19 @@
     "TSM": 1796812366.981403,
     "AMD": 1796812366.981403,
     "AVGO": 1796813673.9870207,
-    "AMAT": 1796812253.4763203,
+    "AMAT": 1796813954.1673062,
     "QCOM": 1796813338.0557346,
-    "MSFT": 1796812253.4763203,
-    "GOOGL": 1796812253.4763203,
-    "ASML": 1796812253.4763203,
+    "MSFT": 1796813954.1673062,
+    "GOOGL": 1796813954.1673062,
+    "ASML": 1796813954.1673062,
     "KOSPI": 1796812366.981403,
-    "META": 1796812253.4763203,
-    "AAPL": 1796812253.4763203,
-    "AMZN": 1796812253.4763203,
-    "PLTR": 1796812253.4763203,
-    "CRWV": 1796812253.4763203,
+    "META": 1796813954.1673062,
+    "AAPL": 1796813954.1673062,
+    "AMZN": 1796813954.1673062,
+    "PLTR": 1796813954.1673062,
+    "CRWV": 1796813954.1673062,
     "NBIS": 1796812366.981403,
-    "NOW": 1796812253.4763203,
+    "NOW": 1796813954.1673062,
     "BE": 1796812366.981403,
     "APLD": 1796812366.981403,
     "VST": 1796812366.981403,
@@ -3493,11 +3493,11 @@
     "KO": 1796812663.3849177,
     "INTC": 1796812663.3849177,
     "AXP": 1796813673.9870207,
-    "VRT": 1796812253.4763203,
-    "DELL": 1796812253.4763203,
-    "CEG": 1796812253.4763203,
-    "TSLA": 1796812253.4763203,
-    "HPE": 1796812253.4763203,
+    "VRT": 1796813954.1673062,
+    "DELL": 1796813954.1673062,
+    "CEG": 1796813954.1673062,
+    "TSLA": 1796813954.1673062,
+    "HPE": 1796813954.1673062,
     "OKLO": 1796812663.3849177,
     "FPS": 1796812663.3849177,
     "MU": 1796813338.0557346,
@@ -3510,7 +3510,7 @@
     "BTC-USD": 1796813673.9870207,
     "COIN": 1796813673.9870207,
     "LLY": 1796813673.9870207,
-    "ORCL": 1796812253.4763203,
+    "ORCL": 1796813954.1673062,
     "MRNA": 1796813673.9870207,
     "MCD": 1796813673.9870207,
     "NKE": 1796813673.9870207,
@@ -3520,7 +3520,7 @@
     "XOM": 1796813673.9870207,
     "PEP": 1796813673.9870207,
     "CAT": 1796813673.9870207,
-    "ANT": 1796812253.4763203,
+    "ANT": 1796813954.1673062,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796813673.9870207,
     "SKHYNIX": 1796813673.9870207,
@@ -3542,10 +3542,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 306 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 301 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 306,
+    "minutes_left": 301,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
