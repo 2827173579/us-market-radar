@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796801107.492,
-  "updated_at_et": "12-09 02:25 ET",
-  "updated_at_kst": "16:25 KST",
+  "updated_at_ts": 1796801393.386,
+  "updated_at_et": "12-09 02:29 ET",
+  "updated_at_kst": "16:29 KST",
   "macro_calendar": [
     {
       "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
@@ -17,13 +17,27 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 695,
+      "minutes_left": 691,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209152452048800",
+      "title": "决战美联储！黄金多空资金布局谨慎，若大幅回落“缓冲垫”是否够厚？",
+      "summary": "黄金多空资金在多个重磅事件接连落地前保持谨慎，但白银的资金已开始布局大幅上涨。若今晚政策信号释放利空，资金行为提供的“缓冲垫”是否够厚？",
+      "keywords": [
+        "美联储",
+        "黄金"
+      ],
+      "pub_ts": 1796801092.0,
+      "time_et": "12-09 02:24 ET",
+      "time_bj": "15:24 BJ",
+      "time_kst": "16:24 KST",
+      "time_display": "02:24 ET / 15:24 BJ"
+    },
     {
       "id": "20261209152450060800",
       "title": "【外交部：坚决反对美国国会借《国防授权法案》夹带涉华消极内容】 12月9日讯，12月9日…",
@@ -363,19 +377,6 @@
       "time_bj": "12:38 BJ",
       "time_kst": "13:38 KST",
       "time_display": "23:38 ET / 12:38 BJ"
-    },
-    {
-      "id": "20261209121918237800",
-      "title": "摩根士丹利下调2027年油价预测，全球原油供应过剩或达280万桶/日",
-      "summary": "摩根士丹利将2027年一季度布油均价预测下调5美元至每桶95美元，并预计全球原油供应将超过需求280万桶/日。布油价格可能在2027年逐季回落。点击查看...",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796789958.0,
-      "time_et": "12-08 23:19 ET",
-      "time_bj": "12:19 BJ",
-      "time_kst": "13:19 KST",
-      "time_display": "23:19 ET / 12:19 BJ"
     }
   ],
   "ticker_news": {
@@ -1165,11 +1166,11 @@
         "pub_ts": 1796769000.0
       },
       {
-        "title": "Chance of an AI accident 'is growing,' Microsoft president explains",
-        "url": "https://finance.yahoo.com/video/chance-of-an-ai-accident-is-growing-microsoft-president-explains-214550924.html?.tsrc=rss",
+        "title": "The Zacks Analyst Blog Highlights Microsoft, McDonald's, Parker-Hannifin and Stratus",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-microsoft-055900959.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 16:45 ET",
-        "pub_ts": 1796766350.0
+        "time": "12-09 00:59 ET",
+        "pub_ts": 1796795940.0
       },
       {
         "title": "Morningstar (MORN) Could Be 4% Undervalued Following Its AI Push",
@@ -1380,13 +1381,6 @@
     ],
     "AMZN": [
       {
-        "title": "The next big trade may have nothing to do with AI",
-        "url": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:00 ET",
-        "pub_ts": 1796760000.0
-      },
-      {
         "title": "A Four-Legged Delivery Robot Knocks Him Down on His Own Sidewalk, and He Settles for $300,000. Medicare Paid His Hospital Bills, and Takes Its Cut Before He Sees a Dollar",
         "url": "https://247wallst.com/personal-finance/2026/12/08/a-four-legged-delivery-robot-knocks-him-down-on-his-own-sidewalk-and-he-settles-for-300000-medicare-paid-his-hospital-bills-and-takes-its-cut-before-he-sees-a-dollar/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1413,6 +1407,13 @@
         "source": "Yahoo Finance",
         "time": "12-08 19:25 ET",
         "pub_ts": 1796775902.0
+      },
+      {
+        "title": "Deutsche Bank says AWS is reasserting its AI edge",
+        "url": "https://www.thestreet.com/investing/stocks/deutsche-bank-says-aws-is-reasserting-its-ai-edge?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 17:17 ET",
+        "pub_ts": 1796768220.0
       }
     ],
     "PLTR": [
@@ -2416,6 +2417,13 @@
     ],
     "TSLA": [
       {
+        "title": "SpaceX Targets 10-Gigawatt AI Expansion, Cites Valuation Gap in Dropped Tesla Deal",
+        "url": "https://www.marketbeat.com/instant-alerts/event-spacex-targets-10-gigawatt-ai-expansion-cites-valuation-gap-in-dropped-tesla-deal-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 02:12 ET",
+        "pub_ts": 1796800332.0
+      },
+      {
         "title": "The SpaceX and Tesla Merger Is Dead. Here's Why SpaceX Is Better Off by Itself in 2027.",
         "url": "https://www.fool.com/investing/2026/12/08/the-spacex-and-tesla-merger-is-dead-here-s-why-spacex-is-better-off-by-itself-in-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2442,13 +2450,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 19:20 ET",
         "pub_ts": 1796775654.0
-      },
-      {
-        "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-tesla-spacex-mega-235444239.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 18:54 ET",
-        "pub_ts": 1796774084.0
       }
     ],
     "HPE": [
@@ -3433,14 +3434,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796799640.26725,
-    "IWM": 1796799640.26725,
-    "SOXX": 1796799640.26725,
-    "SPY": 1796799640.26725,
-    "QQQ": 1796799640.26725,
+    "DIA": 1796801393.3859916,
+    "IWM": 1796801393.3859916,
+    "SOXX": 1796801393.3859916,
+    "SPY": 1796801393.3859916,
+    "QQQ": 1796801393.3859916,
     "KORU": 1796799858.4568493,
     "SOXL": 1796799858.4568493,
-    "SMH": 1796799640.26725,
+    "SMH": 1796801393.3859916,
     "KSTR": 1796799858.4568493,
     "TLT": 1796799858.4568493,
     "SQQQ": 1796799858.4568493,
@@ -3452,19 +3453,19 @@
     "TSM": 1796800360.4888165,
     "AMD": 1796800360.4888165,
     "AVGO": 1796801019.1971948,
-    "AMAT": 1796799640.26725,
+    "AMAT": 1796801393.3859916,
     "QCOM": 1796801019.1971948,
-    "MSFT": 1796799640.26725,
-    "GOOGL": 1796799640.26725,
-    "ASML": 1796799640.26725,
+    "MSFT": 1796801393.3859916,
+    "GOOGL": 1796801393.3859916,
+    "ASML": 1796801393.3859916,
     "KOSPI": 1796799858.4568493,
-    "META": 1796799640.26725,
-    "AAPL": 1796799640.26725,
-    "AMZN": 1796799640.26725,
-    "PLTR": 1796799640.26725,
-    "CRWV": 1796799640.26725,
+    "META": 1796801393.3859916,
+    "AAPL": 1796801393.3859916,
+    "AMZN": 1796801393.3859916,
+    "PLTR": 1796801393.3859916,
+    "CRWV": 1796801393.3859916,
     "NBIS": 1796799754.7640262,
-    "NOW": 1796799754.7640262,
+    "NOW": 1796801393.3859916,
     "BE": 1796799754.7640262,
     "APLD": 1796799754.7640262,
     "VST": 1796799754.7640262,
@@ -3485,11 +3486,11 @@
     "KO": 1796800360.4888165,
     "INTC": 1796800360.4888165,
     "AXP": 1796801019.1971948,
-    "VRT": 1796799640.26725,
-    "DELL": 1796799640.26725,
-    "CEG": 1796799640.26725,
-    "TSLA": 1796799640.26725,
-    "HPE": 1796799640.26725,
+    "VRT": 1796801393.3859916,
+    "DELL": 1796801393.3859916,
+    "CEG": 1796801393.3859916,
+    "TSLA": 1796801393.3859916,
+    "HPE": 1796801393.3859916,
     "OKLO": 1796800360.4888165,
     "FPS": 1796800360.4888165,
     "MU": 1796801019.1971948,
@@ -3502,7 +3503,7 @@
     "BTC-USD": 1796801019.1971948,
     "COIN": 1796801019.1971948,
     "LLY": 1796801019.1971948,
-    "ORCL": 1796799640.26725,
+    "ORCL": 1796801393.3859916,
     "MRNA": 1796801019.1971948,
     "MCD": 1796801019.1971948,
     "NKE": 1796801019.1971948,
@@ -3512,9 +3513,9 @@
     "XOM": 1796801019.1971948,
     "PEP": 1796801019.1971948,
     "CAT": 1796801019.1971948,
-    "ANT": 1796799640.26725,
+    "ANT": 1796801393.3859916,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796799640.26725,
+    "TQQQ": 1796801393.3859916,
     "SKHYNIX": 1796801019.1971948,
     "SAMSUNG": 1796801019.1971948
   },
@@ -3534,10 +3535,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 695 分钟（12-09 14:00 ET / 04:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 691 分钟（12-09 14:00 ET / 04:00 KST）",
     "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国Federal Funds Rate",
-    "minutes_left": 695,
+    "minutes_left": 691,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
