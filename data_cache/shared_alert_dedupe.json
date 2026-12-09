@@ -12759,9 +12759,17 @@
     "2026-12-09:SPCX/RKLB:5M_ENTRY": {
       "device": "PC",
       "ts": 1796849767.2633014
+    },
+    "KOL_CLOSE:2026-12-09:KOL_AMAT_SHORT_2026-12-09_1:SL_HIT": {
+      "device": "PC",
+      "ts": 1796849934.4458394
+    },
+    "2026-12-09:DEFENSIVE_FLIGHT:green:-3.9": {
+      "device": "PC",
+      "ts": 1796849937.3495896
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796849780.1882868,
-  "updated_at": "2026-12-09T20:57:39.436426+00:00"
+  "last_heartbeat_ts": 1796849874.9770672,
+  "updated_at": "2026-12-09T20:58:57.349645+00:00"
 }
