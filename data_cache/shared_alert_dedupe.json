@@ -12315,9 +12315,13 @@
     "2026-12-09:SPCX:5M_ENTRY": {
       "device": "PC",
       "ts": 1796836441.0469177
+    },
+    "2026-12-09:SR_ANCHOR:SQQQ:R1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796836516.578623
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796836391.9744895,
-  "updated_at": "2026-12-09T17:14:01.046977+00:00"
+  "last_heartbeat_ts": 1796836453.8667536,
+  "updated_at": "2026-12-09T17:15:16.578681+00:00"
 }
