@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796834118.18,
-  "updated_at_et": "12-09 11:35 ET",
-  "updated_at_kst": "01:35 KST",
+  "updated_at_ts": 1796834348.181,
+  "updated_at_et": "12-09 11:39 ET",
+  "updated_at_kst": "01:39 KST",
   "macro_calendar": [
     {
-      "event_id": "15849",
-      "name": "美国美联储FOMC议息会议",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
-      "pub_time_ts": 1796832000.0,
-      "pub_time_et": "12-09 11:00 ET",
-      "pub_time_bj": "00:00 BJ",
-      "pub_time_kst": "01:00 KST",
-      "previous": "待公布",
-      "forecast": "待公布",
+      "pub_time_ts": 1796842800.0,
+      "pub_time_et": "12-09 14:00 ET",
+      "pub_time_bj": "03:00 BJ",
+      "pub_time_kst": "04:00 KST",
+      "previous": "4.00%",
+      "forecast": "4.25%",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 0,
+      "minutes_left": 141,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -2568,6 +2568,13 @@
         "pub_ts": 1796830805.0
       },
       {
+        "title": "Micron's Memory-Chip Upcycle May Continue Through 2027, RBC Says",
+        "url": "https://finance.yahoo.com/technology/articles/micron-apos-memory-chip-upcycle-163246712.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 11:32 ET",
+        "pub_ts": 1796833966.0
+      },
+      {
         "title": "A Retired Couple Can Take Up to $111,400 of Micron Gains in 2026 and Owe $0 Federal Tax",
         "url": "https://www.tikr.com/blog/a-retired-couple-can-take-up-to-111400-of-micron-gains-in-2026-and-owe-0-federal-tax?ref=yahoofinancedividend&tlnk=yf-261209-wxmh885m&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2580,13 +2587,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 10:40 ET",
         "pub_ts": 1796830815.0
-      },
-      {
-        "title": "Micron Soars 9% as RBC Sees DRAM Upcycle Running “Another 4-5 Quarters”",
-        "url": "https://www.tikr.com/blog/micron-soars-9-as-rbc-sees-dram-upcycle-running-another-4-5-quarters?ref=yahoofinance&tlnk=yf-261209-3jwcr5mp&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:31 ET",
-        "pub_ts": 1796830304.0
       }
     ],
     "SKHY": [
@@ -2628,6 +2628,13 @@
     ],
     "WDC": [
       {
+        "title": "Should Western Digital Stock Holders Sell Over One Risk?",
+        "url": "https://www.trefis.com/stock/wdc/articles/632454/should-western-digital-stock-holders-sell-over-one-risk/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:52 ET",
+        "pub_ts": 1796831539.0
+      },
+      {
         "title": "AI Trade Concerns Take Backseat to Western Digital’s Strong Storage Demand",
         "url": "https://finance.yahoo.com/m/db368404-d988-393e-a5e8-588340ba652d/ai-trade-concerns-take.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2654,13 +2661,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 09:00 ET",
         "pub_ts": 1796738400.0
-      },
-      {
-        "title": "Western Digital's Neocloud Opportunity: Can it Fuel HDD Growth?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/western-digitals-neocloud-opportunity-fuel-132500724.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 08:25 ET",
-        "pub_ts": 1796736300.0
       }
     ],
     "STX": [
@@ -2813,39 +2813,39 @@
     ],
     "BTC-USD": [
       {
+        "title": "The Economist thinks bitcoin is dead again after latest crypto drop",
+        "url": "https://finance.yahoo.com/video/the-economist-thinks-bitcoin-is-dead-again-after-latest-crypto-drop-163428371.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 11:34 ET",
+        "pub_ts": 1796834068.0
+      },
+      {
+        "title": "Bitcoin rebounds as Washington shapes its next move",
+        "url": "https://finance.yahoo.com/video/bitcoin-rebounds-as-washington-shapes-its-next-move-162040923.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 11:20 ET",
+        "pub_ts": 1796833240.0
+      },
+      {
+        "title": "Bitcoin vs. Cloudflare: What Investors Need to Know About the Feud",
+        "url": "https://www.fool.com/investing/2026/12/09/bitcoin-vs-cloudflare-what-investors-need-to-know-about-the-feud/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 11:20 ET",
+        "pub_ts": 1796833202.0
+      },
+      {
+        "title": "GameStop (GME) Stock Looks Reasonably Valued On Future Cash Flow",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-gme-stock-looks-reasonably-160842506.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 11:08 ET",
+        "pub_ts": 1796832522.0
+      },
+      {
         "title": "Before the bell: Markets price in Fed’s rate hike",
         "url": "https://www.thestreet.com/crypto/markets/before-the-bell-markets-price-in-feds-rate-hike?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 11:05 ET",
         "pub_ts": 1796832322.0
-      },
-      {
-        "title": "K33 Says Bitcoin May Have Hit Market Bottom After Plunging to $41,000",
-        "url": "https://www.cryptoprowl.com/releases/k33-says-bitcoin-may-have-hit-market-bottom-after-plunging-to-41000-8303?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 11:03 ET",
-        "pub_ts": 1796832180.0
-      },
-      {
-        "title": "Bitcoin Retakes $50,000 as Glassnode Flags a Rare Cycle-Bottom Signal",
-        "url": "https://unchainedcrypto.com/bitcoin-retakes-50000-as-glassnode-flags-a-rare-cycle-bottom-signal/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 11:00 ET",
-        "pub_ts": 1796832031.0
-      },
-      {
-        "title": "Bitcoin Has Bottomed, Says Morgan Creek CEO Mark Yusko",
-        "url": "https://www.coinage.media/2026/bitcoin-has-bottomed-says-morgan-creek-ceo-mark-yusko?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:54 ET",
-        "pub_ts": 1796831640.0
-      },
-      {
-        "title": "Strategy Soars 9% as Bitcoin Races Toward $50,000: Saylor Calls Selloff a “Quantum Panic”",
-        "url": "https://www.tikr.com/blog/strategy-soars-9-as-bitcoin-races-toward-50000-saylor-calls-selloff-a-quantum-panic?ref=yahoofinance&tlnk=yf-261209-ffwjvw2q&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:48 ET",
-        "pub_ts": 1796831290.0
       }
     ],
     "COIN": [
@@ -3072,6 +3072,13 @@
     ],
     "V": [
       {
+        "title": "Visa (V) Powers New AI Agent Payments Layer",
+        "url": "https://finance.yahoo.com/technology/ai/articles/visa-v-powers-ai-agent-161007466.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 11:10 ET",
+        "pub_ts": 1796832607.0
+      },
+      {
         "title": "Visa CEO rips card rate cap idea",
         "url": "https://www.paymentsdive.com/news/visa-ceo-rips-card-rate-cap-idea/876814/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3098,13 +3105,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:11 ET",
         "pub_ts": 1796760669.0
-      },
-      {
-        "title": "Visa vs. Mastercard pairs trade spread: valuation, quality, and momentum compared",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-pairs-trade-201027409.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:10 ET",
-        "pub_ts": 1796760627.0
       }
     ],
     "JPM": [
@@ -3340,39 +3340,11 @@
     ],
     "TQQQ": [
       {
-        "title": "Proshares Trust (TQQQ) Adds Apple and Microsoft on Nov. 25",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/proshares-trust-tqqq-adds-apple-110356101.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-27 06:03 ET",
-        "pub_ts": 1795777436.0
-      },
-      {
-        "title": "Proshares Trust (TQQQ) Sells Apple and Nvidia on Nov. 23",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/proshares-trust-tqqq-sells-apple-110547396.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-25 06:05 ET",
-        "pub_ts": 1795604747.0
-      },
-      {
-        "title": "What ProShares Trust (TQQQ) Bought: Apple Leads on Friday",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/proshares-trust-tqqq-bought-apple-110432486.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-24 06:04 ET",
-        "pub_ts": 1795518272.0
-      },
-      {
-        "title": "ETFs Are Buying Palantir (PLTR) on Wednesday",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/etfs-buying-palantir-pltr-wednesday-110139493.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-27 06:01 ET",
-        "pub_ts": 1795777299.0
-      },
-      {
-        "title": "50 ETFs Add to Cisco (CSCO) Holdings on Nov. 25",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/50-etfs-add-cisco-csco-110123778.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-27 06:01 ET",
-        "pub_ts": 1795777283.0
+        "title": "Retail Traders Buy The Rally And Hedge: What SPY, QQQ Options Activity Reveals",
+        "url": "https://finnhub.io/api/news?id=c994389d6f11cfce7d39ead9e3e700954cba4988347a1a64c06df6457d0654a3",
+        "source": "Benzinga",
+        "time": "12-07 07:00 ET",
+        "pub_ts": 1796644815.0
       }
     ],
     "SKHYNIX": [
@@ -3464,7 +3436,7 @@
     "IWM": 1796833105.9796793,
     "SOXX": 1796833105.9796793,
     "SPY": 1796833105.9796793,
-    "QQQ": 1796832803.0754018,
+    "QQQ": 1796834348.1809325,
     "KORU": 1796833105.9796793,
     "SOXL": 1796833105.9796793,
     "SMH": 1796833105.9796793,
@@ -3478,9 +3450,9 @@
     "NVDA": 1796833730.267288,
     "TSM": 1796833730.267288,
     "AMD": 1796833730.267288,
-    "AVGO": 1796832803.0754018,
+    "AVGO": 1796834348.1809325,
     "AMAT": 1796833398.1900082,
-    "QCOM": 1796832803.0754018,
+    "QCOM": 1796834348.1809325,
     "MSFT": 1796833398.1900082,
     "GOOGL": 1796833398.1900082,
     "ASML": 1796833398.1900082,
@@ -3507,11 +3479,11 @@
     "SPCX": 1796833730.267288,
     "RKLB": 1796833730.267288,
     "FLY": 1796833730.267288,
-    "LUNR": 1796832803.0754018,
+    "LUNR": 1796834348.1809325,
     "NASA": 1796833730.267288,
     "KO": 1796833730.267288,
     "INTC": 1796833730.267288,
-    "AXP": 1796832803.0754018,
+    "AXP": 1796834348.1809325,
     "VRT": 1796833398.1900082,
     "DELL": 1796833398.1900082,
     "CEG": 1796833398.1900082,
@@ -3519,31 +3491,31 @@
     "HPE": 1796833398.1900082,
     "OKLO": 1796833806.9624107,
     "FPS": 1796833806.9624107,
-    "MU": 1796832803.0754018,
+    "MU": 1796834348.1809325,
     "SKHY": 1796833806.9624107,
-    "WDC": 1796832803.0754018,
-    "STX": 1796832803.0754018,
-    "MSTR": 1796832803.0754018,
-    "SNDK": 1796832803.0754018,
-    "CRWD": 1796832803.0754018,
-    "BTC-USD": 1796832803.0754018,
-    "COIN": 1796832803.0754018,
-    "LLY": 1796832803.0754018,
+    "WDC": 1796834348.1809325,
+    "STX": 1796834348.1809325,
+    "MSTR": 1796834348.1809325,
+    "SNDK": 1796834348.1809325,
+    "CRWD": 1796834348.1809325,
+    "BTC-USD": 1796834348.1809325,
+    "COIN": 1796834348.1809325,
+    "LLY": 1796834348.1809325,
     "ORCL": 1796833398.1900082,
-    "MRNA": 1796832803.0754018,
-    "MCD": 1796832803.0754018,
-    "NKE": 1796832803.0754018,
-    "V": 1796832803.0754018,
-    "JPM": 1796832803.0754018,
+    "MRNA": 1796834348.1809325,
+    "MCD": 1796834348.1809325,
+    "NKE": 1796834348.1809325,
+    "V": 1796834348.1809325,
+    "JPM": 1796834348.1809325,
     "WMT": 1796833105.9796793,
-    "XOM": 1796832803.0754018,
-    "PEP": 1796832803.0754018,
+    "XOM": 1796834348.1809325,
+    "PEP": 1796834348.1809325,
     "CAT": 1796833105.9796793,
     "ANT": 1796833398.1900082,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796832803.0754018,
-    "SKHYNIX": 1796832803.0754018,
-    "SAMSUNG": 1796832803.0754018,
+    "TQQQ": 1796834348.1809325,
+    "SKHYNIX": 1796834348.1809325,
+    "SAMSUNG": 1796834348.1809325,
     "AEHR": 1796833730.267288
   },
   "opex_shield": {
@@ -3562,10 +3534,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 0 分钟（12-09 11:00 ET / 01:00 KST）",
-    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 0,
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 141 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
+    "minutes_left": 141,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
