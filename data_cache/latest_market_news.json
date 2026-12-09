@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796831896.685,
-  "updated_at_et": "12-09 10:58 ET",
-  "updated_at_kst": "00:58 KST",
+  "updated_at_ts": 1796831980.857,
+  "updated_at_et": "12-09 10:59 ET",
+  "updated_at_kst": "00:59 KST",
   "macro_calendar": [
     {
-      "event_id": "15849",
-      "name": "美国美联储FOMC议息会议",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
-      "pub_time_ts": 1796832000.0,
-      "pub_time_et": "12-09 11:00 ET",
-      "pub_time_bj": "00:00 BJ",
-      "pub_time_kst": "01:00 KST",
-      "previous": "待公布",
-      "forecast": "待公布",
+      "pub_time_ts": 1796842800.0,
+      "pub_time_et": "12-09 14:00 ET",
+      "pub_time_bj": "03:00 BJ",
+      "pub_time_kst": "04:00 KST",
+      "previous": "4.00%",
+      "forecast": "4.25%",
       "actual": "待公布",
       "unit": "",
-      "status": "countdown_15m",
-      "minutes_left": 2,
+      "status": "upcoming",
+      "minutes_left": 181,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -932,39 +932,39 @@
     ],
     "NVDA": [
       {
-        "title": "Nvidia stock rises 2% amid speculation company will meet 10-Q deadline",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-rises-2-amid-151804073.html?.tsrc=rss",
+        "title": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
+        "url": "https://finance.yahoo.com/video/broadcom-earnings-microns-stock-buyback-the-fed--nvidia-key-stories-to-watch-154005341.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 10:18 ET",
-        "pub_ts": 1796829484.0
+        "time": "12-09 10:40 ET",
+        "pub_ts": 1796830805.0
       },
       {
-        "title": "S&P 500 Today: What Investors Need to Know as Stock Market Awaits NVIDIA Filing",
-        "url": "https://247wallst.com/investing/2026/12/09/sp-500-today-what-investors-need-to-know-as-stock-market-awaits-nvidia-filing/?.tsrc=rss",
+        "title": "Nvidia is not Enron: Why JPMorgan says the comparison goes too far",
+        "url": "https://finance.yahoo.com/video/nvidia-is-not-enron-why-jpmorgan-says-the-comparison-goes-too-far-152842945.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 10:16 ET",
-        "pub_ts": 1796829380.0
+        "time": "12-09 10:28 ET",
+        "pub_ts": 1796830122.0
       },
       {
-        "title": "Here’s How Much Nvidia Stock Will Be Worth by the End of 2027, According to Wall Street Analysts",
-        "url": "https://www.fool.com/investing/2026/12/09/heres-how-much-nvidia-stock-will-be-worth-by-the-end-of-2027-according-to-wall-street-analysts/?.tsrc=rss",
+        "title": "3 Stocks That Can Double in 2027 After Being Cut in Half in 2026",
+        "url": "https://www.fool.com/investing/2026/12/09/3-stocks-that-can-double-in-2027-after-being-cut-in-half-in-2026/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 10:05 ET",
-        "pub_ts": 1796828701.0
+        "time": "12-09 10:50 ET",
+        "pub_ts": 1796831402.0
       },
       {
-        "title": "AI Engineering Market Forecast to Grow from $18.9 Billion (2025) to $140.1 Billion by 2032, Profiling Amazon Web Services, IBM, NVIDIA, Intel, Accenture & 5 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/ai/articles/ai-engineering-market-forecast-grow-150000005.html?.tsrc=rss",
+        "title": "Nvidia Rallies As Investors Brace For 10-Q Report",
+        "url": "https://finance.yahoo.com/m/3d48863e-8202-35cb-af5f-c64ad1af4073/nvidia-rallies-as-investors.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 10:00 ET",
-        "pub_ts": 1796828400.0
+        "time": "12-09 10:48 ET",
+        "pub_ts": 1796831324.0
       },
       {
-        "title": "Below $124, Nvidia Would Erase “One of the Biggest Market Days of All Time.” Here’s Where It Trades Now",
-        "url": "https://www.tikr.com/blog/below-124-nvidia-would-erase-one-of-the-biggest-market-days-of-all-time-heres-where-it-trades-now?ref=yahoofinance&tlnk=yf-261209-5c9p3fw9&.tsrc=rss",
+        "title": "Nvidia’s 10-Q and Huang Baggage Are ‘Distractions,’ Why the Stock Will Still Double",
+        "url": "https://finance.yahoo.com/m/8d1fafe9-0868-36a5-bc6c-1076a9e56b5c/nvidia%E2%80%99s-10-q-and-huang.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 09:52 ET",
-        "pub_ts": 1796827975.0
+        "time": "12-09 10:48 ET",
+        "pub_ts": 1796831280.0
       }
     ],
     "TSM": [
@@ -1006,6 +1006,20 @@
     ],
     "AMD": [
       {
+        "title": "Some Banks Want Out of $18 Billion Oracle Data Center Loans. AMD Has a 50,000-GPU Problem",
+        "url": "https://www.tikr.com/blog/some-banks-want-out-of-18-billion-oracle-data-center-loans-amd-has-a-50000-gpu-problem?ref=yahoofinance&tlnk=yf-261209-m8j68j4h&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:21 ET",
+        "pub_ts": 1796829669.0
+      },
+      {
+        "title": "AMD Is Down 32% From Its Record: Where Is the AI Chip Stock Headed in 2027?",
+        "url": "https://www.fool.com/investing/2026/12/09/amd-is-down-32-from-its-record-where-is-the-ai-chip-stock-headed-in-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:20 ET",
+        "pub_ts": 1796829602.0
+      },
+      {
         "title": "AI Processors Market Forecast to Grow from $13.5 Billion (2025) to $35.0 Billion by 2032, Profiling AMD, Google, Amazon Web Services, Intel, Microsoft & Other Key Players",
         "url": "https://finance.yahoo.com/technology/ai/articles/ai-processors-market-forecast-grow-143600392.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1025,20 +1039,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 08:13 ET",
         "pub_ts": 1796822003.0
-      },
-      {
-        "title": "NVIDIA Could Be the Deal of the Decade. Here’s Why",
-        "url": "https://247wallst.com/investing/2026/12/09/nvidia-could-be-the-deal-of-the-decade-heres-why/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:03 ET",
-        "pub_ts": 1796821417.0
-      },
-      {
-        "title": "Advanced Micro Devices (AMD): A Data Center Pivot With Weak Gaming and Client Sales",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-data-122239379.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 07:22 ET",
-        "pub_ts": 1796818959.0
       }
     ],
     "AVGO": [
@@ -1480,6 +1480,13 @@
     ],
     "NBIS": [
       {
+        "title": "Learn Why The Bull Case For Cloudflare Stock Could Change Following Nebius AI Partnership",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-cloudflare-151252398.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:12 ET",
+        "pub_ts": 1796829172.0
+      },
+      {
         "title": "Musk Says GPUs Only Count If “Actually Online Right Now.” Nebius Just Pushed Microsoft’s Capacity to 2027",
         "url": "https://www.tikr.com/blog/musk-says-gpus-only-count-if-actually-online-right-now-nebius-just-pushed-microsofts-capacity-to-2027?ref=yahoofinance&tlnk=yf-261209-5v8j3q2p&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1506,13 +1513,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 22:16 ET",
         "pub_ts": 1796786190.0
-      },
-      {
-        "title": "Nebius Eyes Q4 2027 Breakeven, Luxor Estimates 25% Haircut to BTC Hashrate, and ERCOT OKs Batch Zero’s First 5 GW",
-        "url": "https://blockspace.media/podcast/nebius-eyes-q4-2027-breakeven-luxor-estimates-25-haircut-to-btc-hashrate-and-ercot-oks-batch-zeros-first-5-gw/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:43 ET",
-        "pub_ts": 1796766237.0
       }
     ],
     "NOW": [
@@ -1628,6 +1628,13 @@
     ],
     "VST": [
       {
+        "title": "Could Vistra Actually Climb 66%? Or Is TD Cowen Totally Wrong?",
+        "url": "https://www.tikr.com/blog/could-vistra-actually-climb-66-or-is-td-cowen-totally-wrong?ref=yahoofinance&tlnk=yf-261209-wr92pfgv&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:27 ET",
+        "pub_ts": 1796830058.0
+      },
+      {
         "title": "Here is What to Know Beyond Why Vistra Corp. (VST) is a Trending Stock",
         "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-vistra-corp-130007744.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1654,13 +1661,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 07:10 ET",
         "pub_ts": 1796731845.0
-      },
-      {
-        "title": "Could Cheap Vistra Stock Belong In Your Portfolio?",
-        "url": "https://www.trefis.com/stock/vst/articles/631751/could-cheap-vistra-stock-belong-in-your-portfolio/2026-12-07?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 08:34 ET",
-        "pub_ts": 1796650493.0
       }
     ],
     "COHR": [
@@ -1924,6 +1924,13 @@
     ],
     "ASTS": [
       {
+        "title": "Does Rocket Push Change The Bull Case For AST SpaceMobile (ASTS)?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/does-rocket-push-change-bull-151021783.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:10 ET",
+        "pub_ts": 1796829021.0
+      },
+      {
         "title": "AST SpaceMobile Has 13 BlueBirds in Orbit, While SpaceX’s Orbital Scale Rewrites the Math",
         "url": "https://247wallst.com/investing/2026/12/09/ast-spacemobile-has-13-bluebirds-in-orbit-while-spacexs-orbital-scale-rewrites-the-math/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1950,13 +1957,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 12:10 ET",
         "pub_ts": 1796749815.0
-      },
-      {
-        "title": "AST SpaceMobile Wins From Blue Origin’s $10 Billion Raise: Its BlueBirds 17 to 19 Are Booked on New Glenn",
-        "url": "https://www.tikr.com/blog/ast-spacemobile-wins-from-blue-origins-10-billion-raise-its-bluebirds-17-to-19-are-booked-on-new-glenn?ref=yahoofinance&tlnk=yf-261208-cx52wj56&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 11:35 ET",
-        "pub_ts": 1796747744.0
       }
     ],
     "FN": [
@@ -1998,39 +1998,39 @@
     ],
     "SPCX": [
       {
-        "title": "Uber downgraded, SpaceX initiated: Wall Street's top analyst calls",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-initiation-apple-downgrade-among-133025602.html?.tsrc=rss",
+        "title": "SpaceX and Anthropic Opened the IPO Floodgates. Here Are 3 Tech IPOs to Watch for Next.",
+        "url": "https://www.fool.com/investing/2026/12/09/spacex-and-anthropic-opened-the-ipo-floodgates-here-are-3-tech-ipos-to-watch-next/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 09:52 ET",
-        "pub_ts": 1796827920.0
+        "time": "12-09 10:51 ET",
+        "pub_ts": 1796831462.0
       },
       {
         "title": "No Merger, No Problem: SpaceX Will Work With Tesla Even At 'Arm's Length,' CFO Says",
         "url": "https://finance.yahoo.com/m/8c52b46f-3d0d-33f1-a4f3-72eba95462b1/no-merger%2C-no-problem%3A-spacex.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 09:42 ET",
-        "pub_ts": 1796827349.0
+        "time": "12-09 10:41 ET",
+        "pub_ts": 1796830908.0
       },
       {
-        "title": "Without A SpaceX Merger, Tesla Faces Pressure From 'Immense Future Cash Burn'",
-        "url": "https://finance.yahoo.com/m/dc2acfa9-aab6-3d82-80ef-b06b84235bb7/without-a-spacex-merger%2C.html?.tsrc=rss",
+        "title": "SpaceX and Anthropic Both Went Public in 2026. Here's What History Says Big IPOs Do in the Year After Debut.",
+        "url": "https://www.fool.com/investing/2026/12/09/spacex-and-anthropic-both-went-public-in-2026-heres-what-history-says-big-ipos-do-in-the-year-after-debut/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 09:41 ET",
-        "pub_ts": 1796827289.0
+        "time": "12-09 10:31 ET",
+        "pub_ts": 1796830273.0
       },
       {
-        "title": "BNP Paribas Initiates SpaceX Coverage With Underperform Rating and $100 Price Target",
-        "url": "https://investorshub.advfn.com/market-news/article/41570/bnp-paribas-initiates-spacex-coverage-with-underperform-rating-and-100-price-target?.tsrc=rss",
+        "title": "SpaceX Just Named This Industrial Stock in Plans for a $24 Billion AI Data Center",
+        "url": "https://www.fool.com/investing/2026/12/09/spacex-just-named-this-industrial-stock-in-plans-for-a-usd24-billion-ai-data-center/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 09:39 ET",
-        "pub_ts": 1796827188.0
+        "time": "12-09 10:20 ET",
+        "pub_ts": 1796829602.0
       },
       {
-        "title": "Elon Musk Must Wait Until June to Sell SpaceX Shares, but Tesla’s $2.9 Billion Stake Unlocks This Month. SpaceX Is Down 2% as BNP Paribas Exane Sees 25% Downside",
-        "url": "https://247wallst.com/investing/2026/12/09/elon-musk-must-wait-until-june-to-sell-spacex-shares-but-teslas-2-9-billion-stake-unlocks-this-month-spacex-is-down-2-as-bnp-paribas-exane-sees-25-downside/?.tsrc=rss",
+        "title": "Sell SpaceX Stock, Says Analyst, as Shares are Headed to $100",
+        "url": "https://finance.yahoo.com/m/d1506fa0-dc9e-312f-ab53-de1c55ace46c/sell-spacex-stock%2C-says.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 09:06 ET",
-        "pub_ts": 1796825215.0
+        "time": "12-09 09:55 ET",
+        "pub_ts": 1796828100.0
       }
     ],
     "RKLB": [
@@ -3472,11 +3472,11 @@
     "SQQQ": 1796831896.6852396,
     "GLD": 1796831896.6852396,
     "IGV": 1796831896.6852396,
-    "SOXS": 1796830288.2736375,
+    "SOXS": 1796831980.8570461,
     "VIXY": 1796831896.6852396,
-    "NVDA": 1796830288.2736375,
-    "TSM": 1796830288.2736375,
-    "AMD": 1796830288.2736375,
+    "NVDA": 1796831980.8570461,
+    "TSM": 1796831980.8570461,
+    "AMD": 1796831980.8570461,
     "AVGO": 1796831215.9906447,
     "AMAT": 1796831896.6852396,
     "QCOM": 1796831215.9906447,
@@ -3489,22 +3489,22 @@
     "AMZN": 1796831896.6852396,
     "PLTR": 1796831896.6852396,
     "CRWV": 1796831896.6852396,
-    "NBIS": 1796830288.2736375,
+    "NBIS": 1796831980.8570461,
     "NOW": 1796831896.6852396,
-    "BE": 1796830288.2736375,
-    "APLD": 1796830288.2736375,
-    "VST": 1796830288.2736375,
-    "COHR": 1796830288.2736375,
-    "CRDO": 1796830288.2736375,
-    "MRVL": 1796830288.2736375,
-    "AXTI": 1796830288.2736375,
-    "AAOI": 1796830288.2736375,
-    "LITE": 1796830288.2736375,
-    "GLW": 1796830288.2736375,
-    "ASTS": 1796830288.2736375,
-    "FN": 1796830288.2736375,
-    "SPCX": 1796830288.2736375,
-    "RKLB": 1796830288.2736375,
+    "BE": 1796831980.8570461,
+    "APLD": 1796831980.8570461,
+    "VST": 1796831980.8570461,
+    "COHR": 1796831980.8570461,
+    "CRDO": 1796831980.8570461,
+    "MRVL": 1796831980.8570461,
+    "AXTI": 1796831980.8570461,
+    "AAOI": 1796831980.8570461,
+    "LITE": 1796831980.8570461,
+    "GLW": 1796831980.8570461,
+    "ASTS": 1796831980.8570461,
+    "FN": 1796831980.8570461,
+    "SPCX": 1796831980.8570461,
+    "RKLB": 1796831980.8570461,
     "FLY": 1796830613.1029348,
     "LUNR": 1796831215.9906447,
     "NASA": 1796830613.1029348,
@@ -3560,11 +3560,11 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "countdown_15m",
-    "headline": "⚠️ 宏观防插针预警：距离【美国美联储FOMC议息会议】公布还有 2 分钟，盘口极易上下剧烈插针，暂停左侧盲目挂单！",
-    "detail": "公布时间 12-09 11:00 ET / 01:00 KST ｜ 前值 待公布 · 预期 待公布",
-    "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 2,
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 181 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
+    "minutes_left": 181,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
