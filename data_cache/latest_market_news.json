@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796824650.483,
-  "updated_at_et": "12-09 08:57 ET",
-  "updated_at_kst": "22:57 KST",
+  "updated_at_ts": 1796824954.56,
+  "updated_at_et": "12-09 09:02 ET",
+  "updated_at_kst": "23:02 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 123,
+      "minutes_left": 118,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -1052,6 +1052,13 @@
         "pub_ts": 1796807861.0
       },
       {
+        "title": "Broadcom (0.8% Yield) vs. Verizon (5.8% Yield): Which Dividend Stock Could Pay You More Over the Long Haul?",
+        "url": "https://www.fool.com/investing/2026/12/09/broadcom-0-8-yield-vs-verizon-5-8-yield-which-dividend-stock-could-pay-you-more-over-the-long-haul/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:38 ET",
+        "pub_ts": 1796823481.0
+      },
+      {
         "title": "Analyst sees semiconductor ’juggling act’ as Broadcom earnings approach",
         "url": "https://finance.yahoo.com/news/analyst-sees-semiconductor-juggling-act-125918264.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1071,13 +1078,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 07:36 ET",
         "pub_ts": 1796819795.0
-      },
-      {
-        "title": "Own Astera Labs? Broadcom's Results May Move Your Shares",
-        "url": "https://www.trefis.com/stock/alab/articles/632366/own-astera-labs-broadcom-s-results-may-move-your-shares/2026-12-09?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:41 ET",
-        "pub_ts": 1796816464.0
       }
     ],
     "AMAT": [
@@ -2673,13 +2673,6 @@
     ],
     "STX": [
       {
-        "title": "Western Digital Sees No Demand Slowdown as Customers Seek Deals Through 2031",
-        "url": "https://www.marketbeat.com/instant-alerts/event-western-digital-sees-no-demand-slowdown-as-customers-seek-deals-through-2031-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:12 ET",
-        "pub_ts": 1796814734.0
-      },
-      {
         "title": "Wall Street Is Losing Confidence in Seagate Stock. How You Should Play It Here",
         "url": "https://www.barchart.com/story/news/9195050/wall-street-is-losing-confidence-in-seagate-stock-how-you-should-play-it-here?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2706,6 +2699,13 @@
         "source": "Yahoo Finance",
         "time": "12-08 05:23 ET",
         "pub_ts": 1796725421.0
+      },
+      {
+        "title": "Seagate (STX) Stock May Be Below Fair Value After HAMR Push",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-stx-stock-may-below-021052868.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-07 21:10 ET",
+        "pub_ts": 1796695852.0
       }
     ],
     "MSTR": [
@@ -2747,6 +2747,20 @@
     ],
     "SNDK": [
       {
+        "title": "Sandisk’s CEO: “I Haven’t Seen Anybody Announce a NAND Project in the Last Year.” Supply Stays Tight",
+        "url": "https://www.tikr.com/blog/sandisks-ceo-i-havent-seen-anybody-announce-a-nand-project-in-the-last-year-supply-stays-tight?ref=yahoofinance&tlnk=yf-261209-r7m9mf86&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:36 ET",
+        "pub_ts": 1796823384.0
+      },
+      {
+        "title": "Sandisk’s CEO Pitches Inference Memory With “10x More Density” Than HBM. A Threat to SK Hynix?",
+        "url": "https://www.tikr.com/blog/sandisks-ceo-pitches-inference-memory-with-10x-more-density-than-hbm-a-threat-to-sk-hynix?ref=yahoofinance&tlnk=yf-261209-mfgmp8pw&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:05 ET",
+        "pub_ts": 1796821558.0
+      },
+      {
         "title": "Wall Street is Sleeping on This AI Storage Opportunity",
         "url": "https://247wallst.com/investing/2026/12/09/wall-street-is-sleeping-on-this-ai-storage-opportunity/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2766,23 +2780,16 @@
         "source": "Yahoo Finance",
         "time": "12-09 07:38 ET",
         "pub_ts": 1796819923.0
-      },
-      {
-        "title": "Sandisk’s CEO: DRAM Is “20 to 40x More Expensive Than NAND.” Good News for Sandisk, Less So for Micron",
-        "url": "https://www.tikr.com/blog/sandisks-ceo-dram-is-20-to-40x-more-expensive-than-nand-good-news-for-sandisk-less-so-for-micron?ref=yahoofinance&tlnk=yf-261209-w8qwfvq5&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 05:24 ET",
-        "pub_ts": 1796811846.0
-      },
-      {
-        "title": "The next big trade may have nothing to do with AI",
-        "url": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:00 ET",
-        "pub_ts": 1796760000.0
       }
     ],
     "CRWD": [
+      {
+        "title": "Cybersecurity: PANW, CRWD, and FTNT compared on platforms, margins, and valuations",
+        "url": "https://finance.yahoo.com/technology/articles/cybersecurity-panw-crwd-ftnt-compared-134720297.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:47 ET",
+        "pub_ts": 1796824040.0
+      },
       {
         "title": "CrowdStrike Named a Market Shaper in the Inaugural Gartner® Emerging Market Quadrant™ for AI Trust, Risk, and Security Management (TRiSM) Services",
         "url": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-named-market-shaper-inaugural-130700293.html?.tsrc=rss",
@@ -2810,16 +2817,23 @@
         "source": "Yahoo Finance",
         "time": "12-09 00:58 ET",
         "pub_ts": 1796795935.0
-      },
-      {
-        "title": "Zscaler (ZS) Stock Sees Fair Value Lift As CrowdStrike Deal Reshapes Analyst Views",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zscaler-zs-stock-sees-fair-020732605.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 21:07 ET",
-        "pub_ts": 1796782052.0
       }
     ],
     "BTC-USD": [
+      {
+        "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
+        "url": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:40 ET",
+        "pub_ts": 1796823605.0
+      },
+      {
+        "title": "Saylor walks back lost-coins post, calls quantum selloff a ‘Quantum Panic’",
+        "url": "https://99bitcoins.com/news/saylor-quantum-walkback-no-specific-proposal/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:35 ET",
+        "pub_ts": 1796823358.0
+      },
       {
         "title": "Anthropic's Claude Is Close to Making a Major Cryptography Breakthrough. Here's What Crypto Investors Need to Know.",
         "url": "https://www.fool.com/investing/2026/12/09/anthropics-claude-is-close-to-making-a-major-cryptography-breakthrough-heres-what-crypto-investors-need-to-know/?.tsrc=rss",
@@ -2828,32 +2842,18 @@
         "pub_ts": 1796822881.0
       },
       {
+        "title": "Bitcoin Regains Ground While Corporate Sales Weigh on Crypto",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-regains-ground-while-corporate-132507829.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:25 ET",
+        "pub_ts": 1796822707.0
+      },
+      {
         "title": "Stock Market Today: Dow Dips Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)",
         "url": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-dow-dips.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 08:11 ET",
         "pub_ts": 1796821914.0
-      },
-      {
-        "title": "Bitcoin Recaptures $48K Ahead Of Fed Rate Decision: Analyst Cautions Kevin Warsh ‘May Not Be Dovish Enough’ To Bring Rate Hike Expectations Down",
-        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-recaptures-48-k-ahead-of-fed-decision-analyst-cautions-kevin-warsh-may-not-be-dovish-enough-to-bring-rate-hike-expectations-down/cN5jDgFR9wX?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:08 ET",
-        "pub_ts": 1796821734.0
-      },
-      {
-        "title": "Olenox Surpasses 110 BTC in Cumulative Reported Production as Mining Operations Sustain Improved Performance",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/olenox-surpasses-110-btc-cumulative-130000702.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:00 ET",
-        "pub_ts": 1796821200.0
-      },
-      {
-        "title": "Was Satoshi Nakamoto Active in Recent Days? The Claims Behind the Speculation",
-        "url": "https://beincrypto.com/satoshi-nakamoto-reappear-bitcoin-quantum-debate/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:00 ET",
-        "pub_ts": 1796821200.0
       }
     ],
     "COIN": [
@@ -3043,6 +3043,13 @@
     ],
     "NKE": [
       {
+        "title": "LULU vs NKE: earnings risks and valuation compared",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/lulu-vs-nke-earnings-risks-134537469.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:45 ET",
+        "pub_ts": 1796823937.0
+      },
+      {
         "title": "One Reason Nike Stock Looks Better Than Its Price",
         "url": "https://www.trefis.com/stock/nke/articles/632525/one-reason-nike-stock-looks-better-than-its-price/2026-12-09?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3069,13 +3076,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 00:41 ET",
         "pub_ts": 1796794873.0
-      },
-      {
-        "title": "Nike (NKE) Stock Falls Amid Market Uptick: What Investors Need to Know",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nike-nke-stock-falls-amid-214503920.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:45 ET",
-        "pub_ts": 1796766303.0
       }
     ],
     "V": [
@@ -3228,6 +3228,13 @@
     ],
     "PEP": [
       {
+        "title": "The Dividend Payers That Kept Paying Through 2008 and 2020: What $500,000 in Them Pays a Month Today",
+        "url": "https://247wallst.com/personal-finance/2026/12/09/the-dividend-payers-that-kept-paying-through-2008-and-2020-what-500000-in-them-pays-a-month-today/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:42 ET",
+        "pub_ts": 1796823761.0
+      },
+      {
         "title": "A $300,000 Portfolio in KeyCorp, PepsiCo and STAG Industrial Pays $12,806 a Year in Dividends. Here’s What Happens if One Cuts",
         "url": "https://www.tikr.com/blog/a-300000-portfolio-in-keycorp-pepsico-and-stag-industrial-pays-12847-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261208-5j46x3mg&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3254,13 +3261,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 15:12 ET",
         "pub_ts": 1796674336.0
-      },
-      {
-        "title": "PepsiCo Announces Timing and Availability of Fourth-Quarter and Full-Year 2026 Financial Results",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/pepsico-announces-timing-availability-fourth-130000345.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 08:00 ET",
-        "pub_ts": 1796648400.0
       }
     ],
     "CAT": [
@@ -3394,39 +3394,39 @@
     ],
     "SAMSUNG": [
       {
-        "title": "Modexus Solutions (MOD) Locks In $14.2 Billion Takeover Agreement",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-solutions-mod-locks-14-053934248.html",
-        "source": "Simply Wall St.",
-        "time": "12-09 00:39 ET",
-        "pub_ts": 1796794774.0
+        "title": "Samsung Is Buying AI Cooling Stock Modexus on an 87% Premium",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-buying-ai-cooling-stock-123800264.html",
+        "source": "24/7 Wall St.",
+        "time": "12-09 07:38 ET",
+        "pub_ts": 1796819880.0
       },
       {
-        "title": "Modexus Solutions (MOD) Climbs 9% on Possible Multi-Billion-Dollar Deal",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-solutions-mod-climbs-9-053836549.html",
-        "source": "Insider Monkey",
-        "time": "12-09 00:38 ET",
-        "pub_ts": 1796794716.0
+        "title": "What Samsung’s Huge Bet on a U.S. Air Con Stock Says About the AI Trade",
+        "url": "https://finance.yahoo.com/m/10cfa4ca-2997-391b-b9cb-bca44dce5143/what-samsung%E2%80%99s-huge-bet-on-a.html",
+        "source": "Barrons.com",
+        "time": "12-09 07:11 ET",
+        "pub_ts": 1796818260.0
       },
       {
-        "title": "Modexus Stock Rockets After Samsung’s $14.5B Buyout",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-stock-rockets-samsung-14-051200537.html",
-        "source": "Stocktwits",
-        "time": "12-09 00:12 ET",
-        "pub_ts": 1796793120.0
+        "title": "Cool Deal: Samsung Buys HVAC Company Modexus",
+        "url": "https://finance.yahoo.com/m/9223a47f-028b-3e2e-8798-c0a431f132f4/cool-deal%3A-samsung-buys-hvac.html",
+        "source": "The Wall Street Journal",
+        "time": "12-09 06:21 ET",
+        "pub_ts": 1796815263.0
       },
       {
-        "title": "Asian stocks fall despite a rebound in technology shares on Wall Street",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-despite-rebound-043417214.html",
-        "source": "Associated Press",
-        "time": "12-08 23:34 ET",
-        "pub_ts": 1796790857.0
+        "title": "Stocks to Watch: Nvidia, ASML, Lululemon",
+        "url": "https://finance.yahoo.com/m/ee34bfca-993c-3bc7-8b46-f4a66dfc89f2/stocks-to-watch%3A-nvidia%2C.html",
+        "source": "The Wall Street Journal",
+        "time": "12-09 05:47 ET",
+        "pub_ts": 1796813252.0
       },
       {
-        "title": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-dip-tech-losses-022918521.html",
-        "source": "Reuters",
-        "time": "12-08 23:04 ET",
-        "pub_ts": 1796789095.0
+        "title": "Samsung pays $14.5 billion for US data centre cooling specialist",
+        "url": "https://finance.yahoo.com/technology/ai/articles/samsung-pays-14-5-billion-102949570.html",
+        "source": "AFP",
+        "time": "12-09 05:29 ET",
+        "pub_ts": 1796812189.0
       }
     ],
     "AEHR": [
@@ -3472,7 +3472,7 @@
     "IWM": 1796823753.7090526,
     "SOXX": 1796823753.7090526,
     "SPY": 1796823753.7090526,
-    "QQQ": 1796823332.2773874,
+    "QQQ": 1796824954.5600781,
     "KORU": 1796823753.7090526,
     "SOXL": 1796823753.7090526,
     "SMH": 1796823753.7090526,
@@ -3486,7 +3486,7 @@
     "NVDA": 1796823861.9845026,
     "TSM": 1796823861.9845026,
     "AMD": 1796823861.9845026,
-    "AVGO": 1796823332.2773874,
+    "AVGO": 1796824954.5600781,
     "AMAT": 1796823753.7090526,
     "QCOM": 1796824650.4832468,
     "MSFT": 1796823753.7090526,
@@ -3515,11 +3515,11 @@
     "SPCX": 1796823956.58795,
     "RKLB": 1796823956.58795,
     "FLY": 1796823956.58795,
-    "LUNR": 1796823332.2773874,
+    "LUNR": 1796824954.5600781,
     "NASA": 1796823956.58795,
     "KO": 1796823956.58795,
     "INTC": 1796823956.58795,
-    "AXP": 1796823332.2773874,
+    "AXP": 1796824954.5600781,
     "VRT": 1796823753.7090526,
     "DELL": 1796823753.7090526,
     "CEG": 1796823753.7090526,
@@ -3529,29 +3529,29 @@
     "FPS": 1796823956.58795,
     "MU": 1796824650.4832468,
     "SKHY": 1796823956.58795,
-    "WDC": 1796823332.2773874,
-    "STX": 1796823332.2773874,
-    "MSTR": 1796823332.2773874,
-    "SNDK": 1796823332.2773874,
-    "CRWD": 1796823332.2773874,
-    "BTC-USD": 1796823332.2773874,
-    "COIN": 1796823332.2773874,
-    "LLY": 1796823332.2773874,
+    "WDC": 1796824954.5600781,
+    "STX": 1796824954.5600781,
+    "MSTR": 1796824954.5600781,
+    "SNDK": 1796824954.5600781,
+    "CRWD": 1796824954.5600781,
+    "BTC-USD": 1796824954.5600781,
+    "COIN": 1796824954.5600781,
+    "LLY": 1796824954.5600781,
     "ORCL": 1796823753.7090526,
-    "MRNA": 1796823332.2773874,
-    "MCD": 1796823332.2773874,
-    "NKE": 1796823332.2773874,
-    "V": 1796823332.2773874,
-    "JPM": 1796823332.2773874,
-    "WMT": 1796823332.2773874,
-    "XOM": 1796823332.2773874,
-    "PEP": 1796823332.2773874,
-    "CAT": 1796823332.2773874,
+    "MRNA": 1796824954.5600781,
+    "MCD": 1796824954.5600781,
+    "NKE": 1796824954.5600781,
+    "V": 1796824954.5600781,
+    "JPM": 1796824954.5600781,
+    "WMT": 1796824954.5600781,
+    "XOM": 1796824954.5600781,
+    "PEP": 1796824954.5600781,
+    "CAT": 1796824954.5600781,
     "ANT": 1796823753.7090526,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796823332.2773874,
-    "SKHYNIX": 1796823332.2773874,
-    "SAMSUNG": 1796823332.2773874,
+    "TQQQ": 1796824954.5600781,
+    "SKHYNIX": 1796824954.5600781,
+    "SAMSUNG": 1796824954.5600781,
     "AEHR": 1796824251.875964
   },
   "opex_shield": {
@@ -3570,10 +3570,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 123 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 118 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 123,
+    "minutes_left": 118,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
