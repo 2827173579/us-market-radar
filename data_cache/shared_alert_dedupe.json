@@ -12295,9 +12295,13 @@
     "2026-12-09:SPCX/KSTR/IGV/GLD:5M_ENTRY": {
       "device": "PC",
       "ts": 1796834789.4945538
+    },
+    "2026-12-09:DEFENSIVE_FLIGHT:green:-2.8": {
+      "device": "PC",
+      "ts": 1796835450.5246503
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796835332.1577883,
-  "updated_at": "2026-12-09T16:56:26.014172+00:00"
+  "last_heartbeat_ts": 1796835398.1903174,
+  "updated_at": "2026-12-09T16:57:30.524703+00:00"
 }
