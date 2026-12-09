@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796797930.163,
-  "updated_at_et": "12-09 01:32 ET",
-  "updated_at_kst": "15:32 KST",
+  "updated_at_ts": 1796798271.988,
+  "updated_at_et": "12-09 01:37 ET",
+  "updated_at_kst": "15:37 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,13 +17,26 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 568,
+      "minutes_left": 563,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209143522592800",
+      "title": "【日本央行行长植田和男：将继续加息，以实现2%通胀目标】 12月9日讯，日本央行行长植田…",
+      "summary": "【日本央行行长植田和男：将继续加息，以实现2%通胀目标】 12月9日讯，日本央行行长植田和男周三表示，通过上调利率并调整货币支持力度，将有助于日本经济稳定实现央行2%的通胀目标。植田和男在国会上指出：“潜在通胀率已达到与2%目标相符的水平，此外，物价仍面临多种上行风险。”",
+      "keywords": [
+        "加息"
+      ],
+      "pub_ts": 1796798122.0,
+      "time_et": "12-09 01:35 ET",
+      "time_bj": "14:35 BJ",
+      "time_kst": "15:35 KST",
+      "time_display": "01:35 ET / 14:35 BJ"
+    },
     {
       "id": "20261209141955934800",
       "title": "日本央行行长植田和男：加息25个基点将使日本央行每年向存放在央行的准备金支付的利息增加1…",
@@ -371,21 +384,6 @@
       "time_bj": "11:03 BJ",
       "time_kst": "12:03 KST",
       "time_display": "22:03 ET / 11:03 BJ"
-    },
-    {
-      "id": "20261209105935507800",
-      "title": "据CNBC：美国总统特朗普的助手娜塔莉·哈普向美联储委员会成员发送电子邮件，要求降息。",
-      "summary": "据CNBC：美国总统特朗普的助手娜塔莉·哈普向美联储委员会成员发送电子邮件，要求降息。",
-      "keywords": [
-        "美联储",
-        "降息",
-        "特朗普"
-      ],
-      "pub_ts": 1796785175.0,
-      "time_et": "12-08 21:59 ET",
-      "time_bj": "10:59 BJ",
-      "time_kst": "11:59 KST",
-      "time_display": "21:59 ET / 10:59 BJ"
     }
   ],
   "ticker_news": {
@@ -946,6 +944,20 @@
     ],
     "NVDA": [
       {
+        "title": "Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027?",
+        "url": "https://www.fool.com/investing/2026/12/09/chip-stocks-plunged-in-november-is-it-time-to-buy-semiconductor-stocks-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 01:27 ET",
+        "pub_ts": 1796797636.0
+      },
+      {
+        "title": "Cathie Wood’s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR",
+        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-this-nuclear-energy-stock-offloads-technology-shares/cN5jmv6R9vj?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 00:58 ET",
+        "pub_ts": 1796795935.0
+      },
+      {
         "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
         "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63982008/stock-market-will-sp-500-open-up-or-down-today-91?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -965,20 +977,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 23:25 ET",
         "pub_ts": 1796790359.0
-      },
-      {
-        "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
-        "url": "https://stocktwits.com/news-articles/markets/equity/intc-stock-intel-nvidia-ai-server-cpu-share-ai-agents-double-opportunity/cN5jjaBR9vO?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 23:21 ET",
-        "pub_ts": 1796790068.0
-      },
-      {
-        "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
-        "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 23:05 ET",
-        "pub_ts": 1796789155.0
       }
     ],
     "TSM": [
@@ -3441,17 +3439,17 @@
     "SOXX": 1796797335.6653166,
     "SPY": 1796797335.6653166,
     "QQQ": 1796797335.6653166,
-    "KORU": 1796796485.570913,
-    "SOXL": 1796796485.570913,
+    "KORU": 1796798271.9883854,
+    "SOXL": 1796798271.9883854,
     "SMH": 1796797335.6653166,
-    "KSTR": 1796796485.570913,
-    "TLT": 1796796485.570913,
-    "SQQQ": 1796796485.570913,
-    "GLD": 1796796485.570913,
-    "IGV": 1796796485.570913,
-    "SOXS": 1796796485.570913,
-    "VIXY": 1796796485.570913,
-    "NVDA": 1796796485.570913,
+    "KSTR": 1796798271.9883854,
+    "TLT": 1796798271.9883854,
+    "SQQQ": 1796798271.9883854,
+    "GLD": 1796798271.9883854,
+    "IGV": 1796798271.9883854,
+    "SOXS": 1796798271.9883854,
+    "VIXY": 1796798271.9883854,
+    "NVDA": 1796798271.9883854,
     "TSM": 1796796485.570913,
     "AMD": 1796796485.570913,
     "AVGO": 1796797137.6906483,
@@ -3460,7 +3458,7 @@
     "MSFT": 1796797137.6906483,
     "GOOGL": 1796797137.6906483,
     "ASML": 1796797137.6906483,
-    "KOSPI": 1796796485.570913,
+    "KOSPI": 1796798271.9883854,
     "META": 1796797137.6906483,
     "AAPL": 1796797137.6906483,
     "AMZN": 1796797137.6906483,
@@ -3537,10 +3535,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 568 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 563 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 568,
+    "minutes_left": 563,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
