@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796778843.78,
-  "updated_at_et": "12-08 20:14 ET",
-  "updated_at_kst": "10:14 KST",
+  "updated_at_ts": 1796779087.4,
+  "updated_at_et": "12-08 20:18 ET",
+  "updated_at_kst": "10:18 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -917,11 +917,18 @@
     ],
     "NVDA": [
       {
+        "title": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-dip-fed-010859861.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 20:08 ET",
+        "pub_ts": 1796778539.0
+      },
+      {
         "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
         "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 19:42 ET",
-        "pub_ts": 1796776929.0
+        "time": "12-08 20:04 ET",
+        "pub_ts": 1796778285.0
       },
       {
         "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take",
@@ -943,13 +950,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 19:07 ET",
         "pub_ts": 1796774858.0
-      },
-      {
-        "title": "A Historically Bad Month For Nvidia. It Was The Most Bought Stock.",
-        "url": "https://finance.yahoo.com/m/2e0bb157-3334-3194-9163-8a306820527a/a-historically-bad-month-for.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 19:06 ET",
-        "pub_ts": 1796774768.0
       }
     ],
     "TSM": [
@@ -2168,6 +2168,13 @@
     ],
     "KO": [
       {
+        "title": "Warren Buffett Said Not Buying or Selling a Share of Coca-Cola or American Express Extended Berkshire’s ‘Rip Van Winkle Slumber.’ Those Two Stocks Now Pay Greg Abel’s Berkshire More Than $1.4 Billion a Year in Dividends",
+        "url": "https://247wallst.com/investing/2026/12/08/warren-buffett-said-not-buying-or-selling-a-share-of-coca-cola-or-american-express-extended-berkshires-rip-van-winkle-slumber-those-two-stocks-now-pay-greg-abels-berkshire-more-than-1-4-bill/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 19:41 ET",
+        "pub_ts": 1796776909.0
+      },
+      {
         "title": "Coca Cola (KO) Stock Looks Fully Priced On Future Cash Flow",
         "url": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-stock-looks-191349529.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2194,13 +2201,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 09:57 ET",
         "pub_ts": 1796741872.0
-      },
-      {
-        "title": "20 Global Corporations Extend Investment in Closed Loop Partners' Catalytic Capital & Private Credit Strategy and Unlock Additional Capital Focused on Building the Circular Economy",
-        "url": "https://finance.yahoo.com/economy/policy/articles/20-global-corporations-extend-investment-120000161.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 07:00 ET",
-        "pub_ts": 1796731200.0
       }
     ],
     "INTC": [
@@ -2242,6 +2242,13 @@
     ],
     "AXP": [
       {
+        "title": "Warren Buffett Said Not Buying or Selling a Share of Coca-Cola or American Express Extended Berkshire’s ‘Rip Van Winkle Slumber.’ Those Two Stocks Now Pay Greg Abel’s Berkshire More Than $1.4 Billion a Year in Dividends",
+        "url": "https://247wallst.com/investing/2026/12/08/warren-buffett-said-not-buying-or-selling-a-share-of-coca-cola-or-american-express-extended-berkshires-rip-van-winkle-slumber-those-two-stocks-now-pay-greg-abels-berkshire-more-than-1-4-bill/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 19:41 ET",
+        "pub_ts": 1796776909.0
+      },
+      {
         "title": "American Express Calls Its Credit Quality \"Excellent.\" Its Stock Is Down 18% in 2026 Anyway.",
         "url": "https://www.fool.com/investing/2026/12/08/american-express-calls-its-credit-quality-excellent-its-stock-is-down-18-in-2026-anyway/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2268,13 +2275,6 @@
         "source": "Yahoo Finance",
         "time": "12-04 17:10 ET",
         "pub_ts": 1796422217.0
-      },
-      {
-        "title": "Should You Buy American Express Stock at About 15 Times the Earnings It Expects This Year?",
-        "url": "https://www.fool.com/investing/2026/12/04/should-you-buy-american-express-stock-at-about-15-times-the-earnings-it-expects-this-year/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 16:10 ET",
-        "pub_ts": 1796418602.0
       }
     ],
     "VRT": [
@@ -3288,8 +3288,8 @@
         "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
         "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 19:42 ET",
-        "pub_ts": 1796776929.0
+        "time": "12-08 20:04 ET",
+        "pub_ts": 1796778285.0
       },
       {
         "title": "Five State Finance Chiefs Sound Alarm Over Anthropic’s Rapid Stock Index Entry",
@@ -3422,9 +3422,9 @@
     "IGV": 1796778629.0580359,
     "SOXS": 1796778629.0580359,
     "VIXY": 1796778629.0580359,
-    "NVDA": 1796777481.3708985,
-    "TSM": 1796777481.3708985,
-    "AMD": 1796777481.3708985,
+    "NVDA": 1796779087.3998857,
+    "TSM": 1796779087.3998857,
+    "AMD": 1796779087.3998857,
     "AVGO": 1796777963.1720102,
     "AMAT": 1796777963.1720102,
     "QCOM": 1796777963.1720102,
@@ -3452,13 +3452,13 @@
     "ASTS": 1796778629.0580359,
     "FN": 1796778536.9731991,
     "SPCX": 1796778629.0580359,
-    "RKLB": 1796777481.3708985,
-    "FLY": 1796777481.3708985,
-    "LUNR": 1796777481.3708985,
-    "NASA": 1796777481.3708985,
-    "KO": 1796777481.3708985,
-    "INTC": 1796777481.3708985,
-    "AXP": 1796777481.3708985,
+    "RKLB": 1796779087.3998857,
+    "FLY": 1796779087.3998857,
+    "LUNR": 1796779087.3998857,
+    "NASA": 1796779087.3998857,
+    "KO": 1796779087.3998857,
+    "INTC": 1796779087.3998857,
+    "AXP": 1796779087.3998857,
     "VRT": 1796777963.1720102,
     "DELL": 1796777963.1720102,
     "CEG": 1796777963.1720102,
@@ -3470,23 +3470,23 @@
     "SKHY": 1796778629.0580359,
     "WDC": 1796778629.0580359,
     "STX": 1796778629.0580359,
-    "MSTR": 1796777384.0778415,
+    "MSTR": 1796779087.3998857,
     "SNDK": 1796778629.0580359,
     "CRWD": 1796778629.0580359,
     "BTC-USD": 1796778629.0580359,
-    "COIN": 1796777384.0778415,
-    "LLY": 1796777481.3708985,
+    "COIN": 1796779087.3998857,
+    "LLY": 1796779087.3998857,
     "ORCL": 1796777963.1720102,
-    "MRNA": 1796777481.3708985,
-    "MCD": 1796777481.3708985,
+    "MRNA": 1796779087.3998857,
+    "MCD": 1796779087.3998857,
     "NKE": 1796778713.5977314,
-    "V": 1796777481.3708985,
-    "JPM": 1796777481.3708985,
-    "WMT": 1796777481.3708985,
-    "XOM": 1796777481.3708985,
-    "PEP": 1796777481.3708985,
-    "CAT": 1796777481.3708985,
-    "ANT": 1796777481.3708985,
+    "V": 1796779087.3998857,
+    "JPM": 1796779087.3998857,
+    "WMT": 1796779087.3998857,
+    "XOM": 1796779087.3998857,
+    "PEP": 1796779087.3998857,
+    "CAT": 1796779087.3998857,
+    "ANT": 1796779087.3998857,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796778426.2642865,
     "SKHYNIX": 1796778629.0580359,
