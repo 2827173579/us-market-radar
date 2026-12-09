@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796827504.091,
-  "updated_at_et": "12-09 09:45 ET",
-  "updated_at_kst": "23:45 KST",
+  "updated_at_ts": 1796827581.358,
+  "updated_at_et": "12-09 09:46 ET",
+  "updated_at_kst": "23:46 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,13 +17,26 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 75,
+      "minutes_left": 74,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209224503329800",
+      "title": "【加拿大央行如期加息25个基点】 12月9日讯，加拿大央行将基准利率从2.50%上调至2…",
+      "summary": "【加拿大央行如期加息25个基点】 12月9日讯，加拿大央行将基准利率从2.50%上调至2.75%，为2025年7月以来最高水平，符合市场预期。",
+      "keywords": [
+        "加息"
+      ],
+      "pub_ts": 1796827503.0,
+      "time_et": "12-09 09:45 ET",
+      "time_bj": "22:45 BJ",
+      "time_kst": "23:45 KST",
+      "time_display": "09:45 ET / 22:45 BJ"
+    },
     {
       "id": "20261209224119920800",
       "title": "美股三大股指悉数转涨。",
@@ -362,19 +375,6 @@
       "time_bj": "17:14 BJ",
       "time_kst": "18:14 KST",
       "time_display": "04:14 ET / 17:14 BJ"
-    },
-    {
-      "id": "20261209165932470800",
-      "title": "英伟达季报补交到期，快速发债会受限吗",
-      "summary": "英伟达季报宽限期倒计时！若本周三未能补交，S-3融资灵活性将受限，存量债券与信用评级又将面临何种考验？",
-      "keywords": [
-        "英伟达"
-      ],
-      "pub_ts": 1796806772.0,
-      "time_et": "12-09 03:59 ET",
-      "time_bj": "16:59 BJ",
-      "time_kst": "17:59 KST",
-      "time_display": "03:59 ET / 16:59 BJ"
     }
   ],
   "ticker_news": {
@@ -3564,10 +3564,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 75 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 74 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 75,
+    "minutes_left": 74,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
