@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796796796.767,
-  "updated_at_et": "12-09 01:13 ET",
-  "updated_at_kst": "15:13 KST",
+  "updated_at_ts": 1796797137.691,
+  "updated_at_et": "12-09 01:18 ET",
+  "updated_at_kst": "15:18 KST",
   "macro_calendar": [
     {
       "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
@@ -17,13 +17,26 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 767,
+      "minutes_left": 762,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209141724796800",
+      "title": "中东“持久战”正改写全球经济剧本：油价、利率和美元或长期高位运行",
+      "summary": "市场押注中东局势将在2027年逐步平息，但智库警告，即使冲突不再升级，长期化也可能推高能源价格、通胀和融资成本。",
+      "keywords": [
+        "中东"
+      ],
+      "pub_ts": 1796797044.0,
+      "time_et": "12-09 01:17 ET",
+      "time_bj": "14:17 BJ",
+      "time_kst": "15:17 KST",
+      "time_display": "01:17 ET / 14:17 BJ"
+    },
     {
       "id": "20261209141134818800",
       "title": "利率可能比想象中更高、更久！市场押注美欧英日紧缩延续至2029年",
@@ -374,20 +387,6 @@
       "time_bj": "10:40 BJ",
       "time_kst": "11:40 KST",
       "time_display": "21:40 ET / 10:40 BJ"
-    },
-    {
-      "id": "20261209101830842800",
-      "title": "【期货盯盘神器专属文章】市场深谈：美联储从不与市场作对，那降息何时来？QI Intell…",
-      "summary": "【期货盯盘神器专属文章】市场深谈：美联储从不与市场作对，那降息何时来？QI Intelligence首席执行官布斯认为，降息会比想象中来得更快。点击阅读。",
-      "keywords": [
-        "美联储",
-        "降息"
-      ],
-      "pub_ts": 1796782710.0,
-      "time_et": "12-08 21:18 ET",
-      "time_bj": "10:18 BJ",
-      "time_kst": "11:18 KST",
-      "time_display": "21:18 ET / 10:18 BJ"
     }
   ],
   "ticker_news": {
@@ -1207,6 +1206,13 @@
     ],
     "GOOGL": [
       {
+        "title": "What Is DoorDash (DASH) Planning With Drone Delivery In 50 U.S. Communities?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/doordash-dash-planning-drone-delivery-054217116.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 00:42 ET",
+        "pub_ts": 1796794937.0
+      },
+      {
         "title": "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
         "url": "https://finance.yahoo.com/markets/article/president-trumps-stocks-are-up-in-2026-but-crypto-and-truth-social-cost-him-3-billion-200051457.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1233,13 +1239,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 18:12 ET",
         "pub_ts": 1796771520.0
-      },
-      {
-        "title": "Gold Gets a Second Look Amid Crypto Jitters",
-        "url": "https://finance.yahoo.com/m/2204836e-7e4a-3ed8-a581-e0162eb9242e/gold-gets-a-second-look-amid.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 18:06 ET",
-        "pub_ts": 1796771160.0
       }
     ],
     "ASML": [
@@ -1318,6 +1317,13 @@
         "pub_ts": 1796766651.0
       },
       {
+        "title": "Cathie Wood’s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR",
+        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-this-nuclear-energy-stock-offloads-technology-shares/cN5jmv6R9vj?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 00:58 ET",
+        "pub_ts": 1796795935.0
+      },
+      {
         "title": "“Do You Really Need an iPhone Anymore?” Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents",
         "url": "https://www.tikr.com/blog/do-you-really-need-an-iphone-anymore-asks-m-g-siegler-apple-is-weighing-an-app-store-for-ai-agents?ref=yahoofinance&tlnk=yf-261208-mqm64mvg&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1337,16 +1343,16 @@
         "source": "Yahoo Finance",
         "time": "12-08 13:46 ET",
         "pub_ts": 1796755584.0
-      },
-      {
-        "title": "Meta Stocks Climb 3.98% as Muse AI Agent Launches Across the European Union",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stocks-climb-3-98-183714757.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 13:37 ET",
-        "pub_ts": 1796755034.0
       }
     ],
     "AAPL": [
+      {
+        "title": "Zacks Value Investor Highlights: Berkshire Hathaway, and Apple",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-value-investor-highlights-berkshire-045400578.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 23:54 ET",
+        "pub_ts": 1796792040.0
+      },
       {
         "title": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027",
         "url": "https://www.fool.com/investing/2026/12/08/prediction-2-stocks-that-will-be-worth-more-than-apple-by-the-end-of-2027/?.tsrc=rss",
@@ -1374,13 +1380,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 18:19 ET",
         "pub_ts": 1796771963.0
-      },
-      {
-        "title": "Apple Stock Holds Tight In Buy Zone During Holiday Shopping Season",
-        "url": "https://finance.yahoo.com/m/462f26e5-0e9c-335c-88a9-d8b26895ca8b/apple-stock-holds-tight-in.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 17:12 ET",
-        "pub_ts": 1796767949.0
       }
     ],
     "AMZN": [
@@ -1422,6 +1421,13 @@
     ],
     "PLTR": [
       {
+        "title": "Cathie Wood’s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR",
+        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-this-nuclear-energy-stock-offloads-technology-shares/cN5jmv6R9vj?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 00:58 ET",
+        "pub_ts": 1796795935.0
+      },
+      {
         "title": "Palantir Stocks Edge Lower as ARK Invest Extends Its Selling Streak",
         "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-stocks-edge-lower-ark-181650820.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1448,13 +1454,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 11:39 ET",
         "pub_ts": 1796747987.0
-      },
-      {
-        "title": "Palantir's U.S. Commercial Revenues Soar 148%: Will the Momentum Last?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/palantirs-u-commercial-revenues-soar-163900899.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 11:39 ET",
-        "pub_ts": 1796747940.0
       }
     ],
     "CRWV": [
@@ -3456,20 +3455,20 @@
     "NVDA": 1796796485.570913,
     "TSM": 1796796485.570913,
     "AMD": 1796796485.570913,
-    "AVGO": 1796795378.1690414,
-    "AMAT": 1796795378.1690414,
-    "QCOM": 1796795378.1690414,
-    "MSFT": 1796795378.1690414,
-    "GOOGL": 1796795378.1690414,
-    "ASML": 1796795378.1690414,
+    "AVGO": 1796797137.6906483,
+    "AMAT": 1796797137.6906483,
+    "QCOM": 1796797137.6906483,
+    "MSFT": 1796797137.6906483,
+    "GOOGL": 1796797137.6906483,
+    "ASML": 1796797137.6906483,
     "KOSPI": 1796796485.570913,
-    "META": 1796795378.1690414,
-    "AAPL": 1796795378.1690414,
-    "AMZN": 1796795378.1690414,
-    "PLTR": 1796795378.1690414,
-    "CRWV": 1796795378.1690414,
+    "META": 1796797137.6906483,
+    "AAPL": 1796797137.6906483,
+    "AMZN": 1796797137.6906483,
+    "PLTR": 1796797137.6906483,
+    "CRWV": 1796797137.6906483,
     "NBIS": 1796795774.1738396,
-    "NOW": 1796795378.1690414,
+    "NOW": 1796797137.6906483,
     "BE": 1796795774.1738396,
     "APLD": 1796795774.1738396,
     "VST": 1796795774.1738396,
@@ -3490,11 +3489,11 @@
     "KO": 1796796796.7668884,
     "INTC": 1796796796.7668884,
     "AXP": 1796796796.7668884,
-    "VRT": 1796795378.1690414,
-    "DELL": 1796795378.1690414,
-    "CEG": 1796795378.1690414,
-    "TSLA": 1796795378.1690414,
-    "HPE": 1796795378.1690414,
+    "VRT": 1796797137.6906483,
+    "DELL": 1796797137.6906483,
+    "CEG": 1796797137.6906483,
+    "TSLA": 1796797137.6906483,
+    "HPE": 1796797137.6906483,
     "OKLO": 1796796485.570913,
     "FPS": 1796796485.570913,
     "MU": 1796796485.570913,
@@ -3507,7 +3506,7 @@
     "BTC-USD": 1796796796.7668884,
     "COIN": 1796796796.7668884,
     "LLY": 1796796796.7668884,
-    "ORCL": 1796795378.1690414,
+    "ORCL": 1796797137.6906483,
     "MRNA": 1796796796.7668884,
     "MCD": 1796796796.7668884,
     "NKE": 1796796796.7668884,
@@ -3517,7 +3516,7 @@
     "XOM": 1796796796.7668884,
     "PEP": 1796796796.7668884,
     "CAT": 1796796796.7668884,
-    "ANT": 1796795142.1772802,
+    "ANT": 1796797137.6906483,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796795774.1738396,
     "SKHYNIX": 1796796796.7668884,
@@ -3539,10 +3538,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 767 分钟（12-09 14:00 ET / 04:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 762 分钟（12-09 14:00 ET / 04:00 KST）",
     "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国Federal Funds Rate",
-    "minutes_left": 767,
+    "minutes_left": 762,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
