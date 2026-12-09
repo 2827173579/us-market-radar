@@ -1,9 +1,87 @@
 {
-  "updated_at_ts": 1796842987.858,
-  "updated_at_et": "12-09 14:03 ET",
-  "updated_at_kst": "04:03 KST",
-  "macro_calendar": [],
+  "updated_at_ts": 1796843281.283,
+  "updated_at_et": "12-09 14:08 ET",
+  "updated_at_kst": "04:08 KST",
+  "macro_calendar": [
+    {
+      "event_id": "1599955",
+      "name": "美国FOMC利率决策(下限)",
+      "country": "美国",
+      "star": 5,
+      "pub_time_ts": 1796842800.0,
+      "pub_time_et": "12-09 14:00 ET",
+      "pub_time_bj": "03:00 BJ",
+      "pub_time_kst": "04:00 KST",
+      "previous": "3.75%",
+      "forecast": "4%",
+      "actual": "4%",
+      "unit": "%",
+      "status": "released",
+      "minutes_left": 0,
+      "impact_tone": "bearish",
+      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
+      "source": "wscn"
+    }
+  ],
   "macro_flashes": [
+    {
+      "id": "20261210030650632800",
+      "title": "【美联储官员预计明年底前再加息50个基点，2028年开始降息】 12月10日讯，美国联邦…",
+      "summary": "【美联储官员预计明年底前再加息50个基点，2028年开始降息】 12月10日讯，美国联邦储备委员会周三公布的预测显示，美联储政策制定者预计，到明年底，短期借贷成本还将累计上升50个基点。预测还显示，随着通胀逐步回落，美联储官员预计将在2028年底前撤销此前的加息举措，转而降息。而在9月的预测中，官员们预计2027年不会加息，并将在2028年开始降息。美联储19名政策制定者中，有18人提交了利率前景预测。这表明，美联储主席凯文·沃什可能再次没有参与这项每季度进行的预测活动。其中，9名官员预计，到2027年底将加息两次，每次25个基点；另有8名官员认为，需要加息三次，每次25个基点。还有一名美联储官员预计，明年将累计降息50个基点。",
+      "keywords": [
+        "美联储",
+        "降息",
+        "加息"
+      ],
+      "pub_ts": 1796843210.0,
+      "time_et": "12-09 14:06 ET",
+      "time_bj": "03:06 BJ",
+      "time_kst": "04:06 KST",
+      "time_display": "14:06 ET / 03:06 BJ"
+    },
+    {
+      "id": "20261210030521394800",
+      "title": "市场维持对美联储2027年再加息两次的押注。",
+      "summary": "市场维持对美联储2027年再加息两次的押注。",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796843121.0,
+      "time_et": "12-09 14:05 ET",
+      "time_bj": "03:05 BJ",
+      "time_kst": "04:05 KST",
+      "time_display": "14:05 ET / 03:05 BJ"
+    },
+    {
+      "id": "20261210030511649800",
+      "title": "【美联储点阵图中值预测2027年将再加息50个基点】 12月10日讯，美联储10日宣布加…",
+      "summary": "【美联储点阵图中值预测2027年将再加息50个基点】 12月10日讯，美联储10日宣布加息25个基点，为今年第二次加息。美联储点阵图预测中值显示，2027年将再加息50个基点，而9月预测中值显示明年维持利率不变。",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796843111.0,
+      "time_et": "12-09 14:05 ET",
+      "time_bj": "03:05 BJ",
+      "time_kst": "04:05 KST",
+      "time_display": "14:05 ET / 03:05 BJ"
+    },
+    {
+      "id": "20261210030456960800",
+      "title": "【美联储点阵图：有至少17位官员认为2027年应继续加息】 12月10日讯，美联储点阵图…",
+      "summary": "【美联储点阵图：有至少17位官员认为2027年应继续加息】 12月10日讯，美联储点阵图显示，以本次会议后的利率水平为基准，18名美联储官员中，有9位认为到2027年底应至少加息两次，有8位认为到2027年底应至少加息三次，有1位认为到2027年底应至少降息两次。",
+      "keywords": [
+        "美联储",
+        "降息",
+        "加息"
+      ],
+      "pub_ts": 1796843096.0,
+      "time_et": "12-09 14:04 ET",
+      "time_bj": "03:04 BJ",
+      "time_kst": "04:04 KST",
+      "time_display": "14:04 ET / 03:04 BJ"
+    },
     {
       "id": "20261210030209124800",
       "title": "美联储FOMC经济预期：2026年至2029年实际GDP增速预期中值分别为2.9%、2.…",
@@ -295,62 +373,6 @@
       "time_bj": "23:30 BJ",
       "time_kst": "00:30 KST",
       "time_display": "10:30 ET / 23:30 BJ"
-    },
-    {
-      "id": "20261209232000001800",
-      "title": "加拿大央行行长麦克勒姆和高级副行长罗杰斯将于十分钟后召开货币政策新闻发布会；美国至12月…",
-      "summary": "加拿大央行行长麦克勒姆和高级副行长罗杰斯将于十分钟后召开货币政策新闻发布会；美国至12月4日当周EIA原油库存、库欣原油库存、战略石油储备库存将于十分钟后公布。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796829600.0,
-      "time_et": "12-09 10:20 ET",
-      "time_bj": "23:20 BJ",
-      "time_kst": "00:20 KST",
-      "time_display": "10:20 ET / 23:20 BJ"
-    },
-    {
-      "id": "20261209231816841800",
-      "title": "整理：欧盘美盘重要新闻汇总（2026-12-09）",
-      "summary": "1. 国内新闻 1. 上交所召开市场专家座谈会：会同有关方面抓紧研究出台更多增量政策，持续完善资本市场稳市机制。 2. 深圳证监局联合多部门推动辖区上市公司稳市值稳预期，引导上市公司用好用足股票回购增持再贷款等各项政策工具。 3. 全国生育保险参保人数达2.6亿人，1—11月，生育保险基金支出1243.67亿元。 国际新闻 1. 加拿大央行将基准利率从2.50%上调至2.75%，为2025年7月以来最高水平，符合市场预期。 2. 消息人士：英伟达正按计划在美东时间周三下午5:30的截止期限前提交其延迟的10-Q季报。 3. 美国民主党参议员沃伦呼吁美联储主席沃什披露与美国总统特朗普的通话内容。 4. 以色列正直党领导人埃森科特与极端正统派圣经犹太教联盟党达成协议。 5. 美国共和党参议员里基茨将提议禁止官员购买股票。 6. 欧洲央行管委内格尔：欧洲央行可能需再次加息。 7. 据伊朗法尔斯通讯社报道，伊朗授权各省省长考虑在12月21日前关闭政府办公机构、学校和大学，以节约燃料，应对美国海上封锁导致的能源供应紧张。",
-      "keywords": [
-        "美联储",
-        "加息",
-        "英伟达",
-        "特朗普"
-      ],
-      "pub_ts": 1796829496.0,
-      "time_et": "12-09 10:18 ET",
-      "time_bj": "23:18 BJ",
-      "time_kst": "00:18 KST",
-      "time_display": "10:18 ET / 23:18 BJ"
-    },
-    {
-      "id": "20261209230829511800",
-      "title": "现货黄金站上3800美元/盎司，日内涨1.17%。",
-      "summary": "现货黄金站上3800美元/盎司，日内涨1.17%。",
-      "keywords": [
-        "现货黄金",
-        "黄金"
-      ],
-      "pub_ts": 1796828909.0,
-      "time_et": "12-09 10:08 ET",
-      "time_bj": "23:08 BJ",
-      "time_kst": "00:08 KST",
-      "time_display": "10:08 ET / 23:08 BJ"
-    },
-    {
-      "id": "20261209224909748800",
-      "title": "【加拿大央行连续第二次加息 暗示后续行动趋于谨慎】 12月9日讯， 加拿大央行周三如市场…",
-      "summary": "【加拿大央行连续第二次加息 暗示后续行动趋于谨慎】 12月9日讯， 加拿大央行周三如市场预期将基准利率上调25个基点至2.75% ，并表示，这一利率水平应能使货币政策处于适当位置，以应对能源价格上涨带来的外溢风险。此次加息是加拿大央行连续第二次加息，使基准利率升至中性利率区间的中点，即既不会刺激经济增长，也不会对经济活动形成限制的水平。 此次声明删除了10月声明中进一步加息的相关表述 ，此前行长曾表示，未来可能有必要进一步加息。全球各国央行担忧能源价格上涨向经济其他领域蔓延，正提前采取加息措施，但部分经济学家认为，在全球经济不确定性加剧之际，这可能对经济增长形成限制。加拿大央行行长表示，当前通胀水平仍然过高。尽管近几周能源价格有所回落，但此前成本压力已经逐步累积。他表示，随着经济基础更加稳固，管理委员会认为货币政策刺激的必要性有所下降。他补充称，减少政策刺激有助于降低能源价格上涨向其他商品和服务价格传导的风险。",
-      "keywords": [
-        "加息"
-      ],
-      "pub_ts": 1796827749.0,
-      "time_et": "12-09 09:49 ET",
-      "time_bj": "22:49 BJ",
-      "time_kst": "23:49 KST",
-      "time_display": "09:49 ET / 22:49 BJ"
     }
   ],
   "ticker_news": {
@@ -918,11 +940,25 @@
         "pub_ts": 1796841219.0
       },
       {
-        "title": "After Nvidia hearing, Sen. Warren says AI executives could face jail time if their models hurt people",
-        "url": "https://finance.yahoo.com/technology/article/after-nvidia-hearing-sen-warren-says-ai-executives-could-face-jail-time-if-their-models-hurt-people-180000638.html?.tsrc=rss",
+        "title": "Update: US Equity Indexes Decline as Investors Await Fed's Policy Projections, Nvidia's Regulatory Filing on Quarterly Results",
+        "url": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-decline-investors-185336391.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 13:00 ET",
-        "pub_ts": 1796839200.0
+        "time": "12-09 13:53 ET",
+        "pub_ts": 1796842416.0
+      },
+      {
+        "title": "Jensen Huang's Nvidia has $48 billion riding on just 3 stocks",
+        "url": "https://www.thestreet.com/investing/nvidia-13f-spacex-intel-coreweave-portfolio?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:47 ET",
+        "pub_ts": 1796842020.0
+      },
+      {
+        "title": "AVGO Stock Faces High Earnings Bar, Says Market Strategist Seeking Clarity On Google, Nvidia Impact",
+        "url": "https://stocktwits.com/news-articles/markets/equity/avgo-stock-faces-high-earnings-bar-says-market-strategist-seeking-clarity-on-google-nvidia-impact/cN5k5RcR9D2?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:33 ET",
+        "pub_ts": 1796841212.0
       },
       {
         "title": "Sector Update: Tech Stocks Rise Wednesday Afternoon",
@@ -930,20 +966,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 13:28 ET",
         "pub_ts": 1796840897.0
-      },
-      {
-        "title": "Prediction: Nvidia Will Be Worth More Than $5 Trillion by 2028. Here's the Math.",
-        "url": "https://www.fool.com/investing/2026/12/09/prediction-nvidia-will-be-worth-more-than-usd5-trillion-by-2028-here-s-the-math/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:25 ET",
-        "pub_ts": 1796840701.0
-      },
-      {
-        "title": "NVIDIA (NVDA) Lands 6G Digital Twin Deal As Bargain Or Risk Debate Deepens",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-lands-6g-digital-181153400.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:11 ET",
-        "pub_ts": 1796839913.0
       }
     ],
     "TSM": [
@@ -1681,6 +1703,13 @@
     ],
     "CRDO": [
       {
+        "title": "This Stock Has a Realistic Path to 100% Upside. Here’s the Case",
+        "url": "https://247wallst.com/investing/2026/12/09/this-stock-has-a-realistic-path-to-100-upside-heres-the-case/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:33 ET",
+        "pub_ts": 1796841227.0
+      },
+      {
         "title": "Credo Sinks 22% in a Week as AI Chips Slide and Marvell Claims “Industry’s Longest Copper Reach.” Time to Buy?",
         "url": "https://www.tikr.com/blog/credo-sinks-22-in-a-week-as-ai-chips-slide-and-marvell-claims-industrys-longest-copper-reach-time-to-buy?ref=yahoofinance&tlnk=yf-261209-2576ffwh&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1707,13 +1736,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 11:29 ET",
         "pub_ts": 1796747395.0
-      },
-      {
-        "title": "Forget Amazon vs. Nvidia: Credo Has More to Gain From Amazon’s Trainium-Only Model",
-        "url": "https://www.tikr.com/blog/forget-amazon-vs-nvidia-credo-has-more-to-gain-from-amazons-trainium-only-model?ref=yahoofinance&tlnk=yf-261207-5x57j5gj&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 23:29 ET",
-        "pub_ts": 1796617784.0
       }
     ],
     "MRVL": [
@@ -1723,13 +1745,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 12:33 ET",
         "pub_ts": 1796837592.0
-      },
-      {
-        "title": "A 60-Year-Old Who Bought 1,000 Marvell Shares at $92 Just Watched It Rise 3% After CEO Matt Murphy Defended the Lumentum Deal to Jim Cramer. Here’s How Much His Gain Has Grown",
-        "url": "https://247wallst.com/investing/2026/12/09/a-60-year-old-who-bought-1000-marvell-shares-at-92-just-watched-it-rise-3-after-ceo-matt-murphy-defended-the-lumentum-deal-to-jim-cramer-heres-how-much-his-gain-has-grown/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:56 ET",
-        "pub_ts": 1796831816.0
       },
       {
         "title": "Credo Sinks 22% in a Week as AI Chips Slide and Marvell Claims “Industry’s Longest Copper Reach.” Time to Buy?",
@@ -1751,6 +1766,13 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:12 ET",
         "pub_ts": 1796825547.0
+      },
+      {
+        "title": "If Marvell Grows at 10% a Year, Here’s What $1,000 Becomes by 2030",
+        "url": "https://247wallst.com/investing/2026/12/09/if-marvell-grows-at-10-a-year-heres-what-1000-becomes-by-2030/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:04 ET",
+        "pub_ts": 1796825071.0
       }
     ],
     "AXTI": [
@@ -3451,11 +3473,11 @@
     "SQQQ": 1796842841.7778616,
     "GLD": 1796842841.7778616,
     "IGV": 1796842841.7778616,
-    "SOXS": 1796841632.2646377,
+    "SOXS": 1796843281.2832513,
     "VIXY": 1796842841.7778616,
-    "NVDA": 1796841632.2646377,
-    "TSM": 1796841632.2646377,
-    "AMD": 1796841632.2646377,
+    "NVDA": 1796843281.2832513,
+    "TSM": 1796843281.2832513,
+    "AMD": 1796843281.2832513,
     "AVGO": 1796842254.7606106,
     "AMAT": 1796842841.7778616,
     "QCOM": 1796842254.7606106,
@@ -3468,27 +3490,27 @@
     "AMZN": 1796842987.8584774,
     "PLTR": 1796842987.8584774,
     "CRWV": 1796842987.8584774,
-    "NBIS": 1796841632.2646377,
+    "NBIS": 1796843281.2832513,
     "NOW": 1796842987.8584774,
-    "BE": 1796841632.2646377,
-    "APLD": 1796841632.2646377,
-    "VST": 1796841632.2646377,
-    "COHR": 1796841632.2646377,
-    "CRDO": 1796841632.2646377,
-    "MRVL": 1796841632.2646377,
-    "AXTI": 1796841632.2646377,
-    "AAOI": 1796841632.2646377,
-    "LITE": 1796841632.2646377,
-    "GLW": 1796841632.2646377,
-    "ASTS": 1796841632.2646377,
-    "FN": 1796841632.2646377,
-    "SPCX": 1796841632.2646377,
-    "RKLB": 1796841632.2646377,
-    "FLY": 1796841632.2646377,
+    "BE": 1796843281.2832513,
+    "APLD": 1796843281.2832513,
+    "VST": 1796843281.2832513,
+    "COHR": 1796843281.2832513,
+    "CRDO": 1796843281.2832513,
+    "MRVL": 1796843281.2832513,
+    "AXTI": 1796843281.2832513,
+    "AAOI": 1796843281.2832513,
+    "LITE": 1796843281.2832513,
+    "GLW": 1796843281.2832513,
+    "ASTS": 1796843281.2832513,
+    "FN": 1796843281.2832513,
+    "SPCX": 1796843281.2832513,
+    "RKLB": 1796843281.2832513,
+    "FLY": 1796843281.2832513,
     "LUNR": 1796842254.7606106,
-    "NASA": 1796841632.2646377,
-    "KO": 1796841632.2646377,
-    "INTC": 1796841632.2646377,
+    "NASA": 1796843281.2832513,
+    "KO": 1796843281.2832513,
+    "INTC": 1796843281.2832513,
     "AXP": 1796842254.7606106,
     "VRT": 1796842987.8584774,
     "DELL": 1796842987.8584774,
@@ -3522,7 +3544,7 @@
     "TQQQ": 1796842254.7606106,
     "SKHYNIX": 1796842254.7606106,
     "SAMSUNG": 1796842254.7606106,
-    "AEHR": 1796841632.2646377
+    "AEHR": 1796843281.2832513
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3539,10 +3561,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "idle_with_flash",
-    "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (14:02 ET / 03:02 BJ) [美联储]：美联储FOMC经济预期：2026年至2029年实际GDP增速预期中值分别为2.9%、2.5%、2.2%、2.3%。（9月预期分别为2.3%、2.4%、2.2%、2.1%）",
-    "event_name": "",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
+    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
+    "event_name": "美国FOMC利率决策(下限)",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
