@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796775432.996,
-  "updated_at_et": "12-08 19:17 ET",
-  "updated_at_kst": "09:17 KST",
+  "updated_at_ts": 1796775525.781,
+  "updated_at_et": "12-08 19:18 ET",
+  "updated_at_kst": "09:18 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -2793,6 +2793,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "GameStop exits Bitcoin position with $328.7 mln sale in Q3",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/gamestop-exits-bitcoin-position-328-000452251.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 19:04 ET",
+        "pub_ts": 1796774692.0
+      },
+      {
+        "title": "Hackers demand millions in Bitcoin from KitKat owner",
+        "url": "https://www.thestreet.com/crypto/retail/hackers-demand-millions-in-bitcoin-from-kitkat-owner?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 18:50 ET",
+        "pub_ts": 1796773800.0
+      },
+      {
         "title": "GameStop Dumps Entire BTC Position",
         "url": "https://www.cryptoprowl.com/releases/gamestop-dumps-entire-btc-position-8295?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2812,20 +2826,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 18:21 ET",
         "pub_ts": 1796772066.0
-      },
-      {
-        "title": "Crypto Market Today, Dec. 8: Bitcoin Holds Near $47,000 as SEC Unveils Major Crypto Proposal",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/crypto-market-today-dec-8-bitcoin-holds-near-usd47-000-as-sec-unveils-major-crypto-proposal/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 18:18 ET",
-        "pub_ts": 1796771929.0
-      },
-      {
-        "title": "Anthropic Limits Claude's Ability to Crack Cryptography",
-        "url": "https://www.cryptoprowl.com/releases/anthropic-limits-claudes-ability-to-crack-cryptography-8294?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 17:18 ET",
-        "pub_ts": 1796768280.0
       }
     ],
     "COIN": [
@@ -3461,21 +3461,21 @@
     "TSLA": 1796774724.984047,
     "HPE": 1796774724.984047,
     "OKLO": 1796775432.9961257,
-    "FPS": 1796773835.5778177,
-    "MU": 1796773835.5778177,
-    "SKHY": 1796773835.5778177,
-    "WDC": 1796773835.5778177,
-    "STX": 1796773835.5778177,
+    "FPS": 1796775525.781095,
+    "MU": 1796775525.781095,
+    "SKHY": 1796775525.781095,
+    "WDC": 1796775525.781095,
+    "STX": 1796775525.781095,
     "MSTR": 1796773949.0925207,
-    "SNDK": 1796773835.5778177,
-    "CRWD": 1796773835.5778177,
-    "BTC-USD": 1796773949.0925207,
+    "SNDK": 1796775525.781095,
+    "CRWD": 1796775525.781095,
+    "BTC-USD": 1796775525.781095,
     "COIN": 1796773949.0925207,
     "LLY": 1796774371.5588245,
     "ORCL": 1796774724.984047,
     "MRNA": 1796774371.5588245,
     "MCD": 1796774371.5588245,
-    "NKE": 1796773835.5778177,
+    "NKE": 1796775525.781095,
     "V": 1796774371.5588245,
     "JPM": 1796774371.5588245,
     "WMT": 1796774371.5588245,
@@ -3485,8 +3485,8 @@
     "ANT": 1796774371.5588245,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796775128.5838876,
-    "SKHYNIX": 1796773835.5778177,
-    "SAMSUNG": 1796773835.5778177
+    "SKHYNIX": 1796775525.781095,
+    "SAMSUNG": 1796775525.781095
   },
   "opex_shield": {
     "date": "2026-12-08",
