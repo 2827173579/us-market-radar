@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796837265.572,
-  "updated_at_et": "12-09 12:27 ET",
-  "updated_at_kst": "02:27 KST",
+  "updated_at_ts": 1796837540.261,
+  "updated_at_et": "12-09 12:32 ET",
+  "updated_at_kst": "02:32 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -24,6 +24,21 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210012801621800",
+      "title": "【美国共和党参议员拟推动全美暂停AI数据中心建设一年】 12月10日讯，据NBC新闻报道…",
+      "summary": "【美国共和党参议员拟推动全美暂停AI数据中心建设一年】 12月10日讯，据NBC新闻报道，美国共和党参议员乔什·霍利拟提出一项法案，要求在全美范围内暂停AI数据中心建设一年。根据该法案，新建或升级现有AI数据中心必须满足五项条件：承担公用事业成本、向土地所有者提供补偿、举行公开论坛听取当地社区意见、公开披露所有财政激励措施，以及禁止签署保密协议。霍利表示，美国各地大规模建设AI数据中心，却让普通家庭承担高昂的水电费，因此有必要暂停相关建设，直至国会通过立法保障民众免受公用事业费率上涨的影响。正在考虑参加2028年总统竞选的霍利，在数据中心问题上采取了共和党内较为罕见的强硬立场，与特朗普支持数据中心建设的立场形成鲜明对比。",
+      "keywords": [
+        "特朗普",
+        "AI",
+        "数据中心"
+      ],
+      "pub_ts": 1796837281.0,
+      "time_et": "12-09 12:28 ET",
+      "time_bj": "01:28 BJ",
+      "time_kst": "02:28 KST",
+      "time_display": "12:28 ET / 01:28 BJ"
+    },
     {
       "id": "20261210011756384800",
       "title": "据NBC新闻：美国参议员霍利将提议禁止新建人工智能数据中心，为期一年。",
@@ -360,20 +375,6 @@
       "time_bj": "22:07 BJ",
       "time_kst": "23:07 KST",
       "time_display": "09:07 ET / 22:07 BJ"
-    },
-    {
-      "id": "20261209205917892800",
-      "title": "美联储加息落子在即，点阵图存废成市场焦点",
-      "summary": "美联储即将布今年最后一次利率决议及新版《经济预测摘要》。市场不仅关注明年加息路径，更聚焦沃什的改革会否让2012年启用的点阵图就此落幕。点击查看...",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796821157.0,
-      "time_et": "12-09 07:59 ET",
-      "time_bj": "20:59 BJ",
-      "time_kst": "21:59 KST",
-      "time_display": "07:59 ET / 20:59 BJ"
     }
   ],
   "ticker_news": {
@@ -2569,6 +2570,13 @@
         "pub_ts": 1796830805.0
       },
       {
+        "title": "Jim Cramer: Micron Is “Much Higher Quality” Than SK Hynix. Nope, I Don’t Buy It.",
+        "url": "https://www.tikr.com/blog/jim-cramer-micron-is-much-higher-quality-than-sk-hynix-nope-i-dont-buy-it?ref=yahoofinance&tlnk=yf-261209-34c7fjcw&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 11:56 ET",
+        "pub_ts": 1796835375.0
+      },
+      {
         "title": "AMD Forecasts “A Decline” Across Every SKU in Crucial Market. In Other Words: Micron’s Pricing Has a Real Cost",
         "url": "https://www.tikr.com/blog/amd-forecasts-a-decline-across-every-sku-in-crucial-market-in-other-words-microns-pricing-has-a-real-cost?ref=yahoofinance&tlnk=yf-261209-9g6fcrcr&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2581,13 +2589,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 11:40 ET",
         "pub_ts": 1796834400.0
-      },
-      {
-        "title": "Stock Market Today: Nasdaq Rises Ahead Of Fed Decision; Micron Bounces As Software Leaders Lag (Live Coverage)",
-        "url": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 11:35 ET",
-        "pub_ts": 1796834109.0
       }
     ],
     "SKHY": [
@@ -2629,6 +2630,13 @@
     ],
     "WDC": [
       {
+        "title": "Western Digital (WDC) Stock May Still Be A Bargain As AI Storage Demand Builds",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-wdc-stock-may-171037138.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 12:10 ET",
+        "pub_ts": 1796836237.0
+      },
+      {
         "title": "Morgan Stanley’s $620 Target Says Western Digital’s Selloff Went Too Far",
         "url": "https://www.tikr.com/blog/western-digital-stock-morgan-stanley-price-target?ref=yahoofinance&tlnk=yf-261209-qqrcq49v&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2655,13 +2663,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 06:12 ET",
         "pub_ts": 1796814734.0
-      },
-      {
-        "title": "What Is Western Digital (WDC) Revealing With Its New TrackFlex Technology?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/western-digital-wdc-revealing-trackflex-042703149.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 23:27 ET",
-        "pub_ts": 1796790423.0
       }
     ],
     "STX": [
@@ -2703,8 +2704,8 @@
     ],
     "MSTR": [
       {
-        "title": "Bitcoin races back toward $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
-        "url": "https://finance.yahoo.com/markets/article/bitcoin-races-back-toward-50000-with-strategy-coinbase-and-robinhood-leading-the-stock-market-144229890.html?.tsrc=rss",
+        "title": "Bitcoin races back above $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
+        "url": "https://finance.yahoo.com/markets/article/bitcoin-races-back-above-50000-with-strategy-coinbase-and-robinhood-leading-the-stock-market-170744417.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 09:42 ET",
         "pub_ts": 1796827349.0
@@ -2777,6 +2778,13 @@
     ],
     "CRWD": [
       {
+        "title": "Michael Burry Takes Aim at 2 of Wall Street's Hottest Stocks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-takes-aim-2-164024989.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 11:40 ET",
+        "pub_ts": 1796834424.0
+      },
+      {
         "title": "Michael Burry Revealed a CrowdStrike Short on Tuesday. A 60-Year-Old Who Bought 1,000 Shares at $129 Just Watched It Fall 3%. Here’s What’s Left of His $122,000 Gain",
         "url": "https://247wallst.com/investing/2026/12/09/michael-burry-revealed-a-crowdstrike-short-on-tuesday-a-60-year-old-who-bought-1000-shares-at-129-just-watched-it-fall-3-heres-whats-left-of-his-122000-gain/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2803,16 +2811,30 @@
         "source": "Yahoo Finance",
         "time": "12-09 08:07 ET",
         "pub_ts": 1796821620.0
-      },
-      {
-        "title": "Was CrowdStrike Stock's Rise The Company Or Its Industry?",
-        "url": "https://www.trefis.com/stock/crwd/articles/632508/was-crowdstrike-stock-s-rise-the-company-or-its-industry/2026-12-09?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:01 ET",
-        "pub_ts": 1796821287.0
       }
     ],
     "BTC-USD": [
+      {
+        "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
+        "url": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 12:19 ET",
+        "pub_ts": 1796836744.0
+      },
+      {
+        "title": "GameStop retreats on bitcoin portfolio, video games sales drop",
+        "url": "https://www.retaildive.com/news/gamestop-retreats-bitcoin-video-games-sales-drop/876829/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 12:15 ET",
+        "pub_ts": 1796836500.0
+      },
+      {
+        "title": "Google’s 21-second Bitcoin hack warning comes with a catch",
+        "url": "https://www.thestreet.com/crypto/markets/googles-21-second-bitcoin-hack-warning-comes-with-a-catch?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 12:01 ET",
+        "pub_ts": 1796835691.0
+      },
       {
         "title": "Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist",
         "url": "https://finance.yahoo.com/technology/article/google-says-13-quantum-computers-could-break-a-bitcoin-key-in-21-seconds--the-trick-is-when-those-machines-will-exist-165904910.html?.tsrc=rss",
@@ -2821,32 +2843,11 @@
         "pub_ts": 1796835544.0
       },
       {
-        "title": "Washington opens the door to crypto in retirement plans and brokerages",
-        "url": "https://finance.yahoo.com/video/washington-opens-the-door-to-crypto-in-retirement-plans-and-brokerages-164221074.html?.tsrc=rss",
+        "title": "Ryan Cohen’s Bitcoin Bet Is Over: GameStop Sold Every Coin",
+        "url": "https://247wallst.com/investing/2026/12/09/ryan-cohens-bitcoin-bet-is-over-gamestop-sold-every-coin/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 11:42 ET",
-        "pub_ts": 1796834541.0
-      },
-      {
-        "title": "Bitcoin Reclaims $50,000 Ahead of Fed Decision",
-        "url": "https://www.cryptoprowl.com/releases/bitcoin-reclaims-50000-ahead-of-fed-decision-8305?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 11:35 ET",
-        "pub_ts": 1796834100.0
-      },
-      {
-        "title": "The Economist thinks bitcoin is dead again after latest crypto drop",
-        "url": "https://finance.yahoo.com/video/the-economist-thinks-bitcoin-is-dead-again-after-latest-crypto-drop-163428371.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 11:34 ET",
-        "pub_ts": 1796834068.0
-      },
-      {
-        "title": "Bitcoin rebounds as Washington shapes its next move",
-        "url": "https://finance.yahoo.com/video/bitcoin-rebounds-as-washington-shapes-its-next-move-162040923.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 11:20 ET",
-        "pub_ts": 1796833240.0
+        "time": "12-09 11:43 ET",
+        "pub_ts": 1796834598.0
       }
     ],
     "COIN": [
@@ -2858,8 +2859,8 @@
         "pub_ts": 1796835544.0
       },
       {
-        "title": "Bitcoin races back toward $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
-        "url": "https://finance.yahoo.com/markets/article/bitcoin-races-back-toward-50000-with-strategy-coinbase-and-robinhood-leading-the-stock-market-144229890.html?.tsrc=rss",
+        "title": "Bitcoin races back above $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
+        "url": "https://finance.yahoo.com/markets/article/bitcoin-races-back-above-50000-with-strategy-coinbase-and-robinhood-leading-the-stock-market-170744417.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 09:42 ET",
         "pub_ts": 1796827349.0
@@ -3073,6 +3074,13 @@
     ],
     "V": [
       {
+        "title": "Visa (V) Stock Looks Near Fair Value Today",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/visa-v-stock-looks-near-171128552.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 12:11 ET",
+        "pub_ts": 1796836288.0
+      },
+      {
         "title": "Visa (V) Powers New AI Agent Payments Layer",
         "url": "https://finance.yahoo.com/technology/ai/articles/visa-v-powers-ai-agent-161007466.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3099,13 +3107,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:15 ET",
         "pub_ts": 1796760954.0
-      },
-      {
-        "title": "Fintech stock picks: Intuit, Visa and Mastercard compared on fundamentals",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/fintech-stock-picks-intuit-visa-201109346.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:11 ET",
-        "pub_ts": 1796760669.0
       }
     ],
     "JPM": [
@@ -3115,6 +3116,13 @@
         "source": "Yahoo Finance",
         "time": "12-09 10:28 ET",
         "pub_ts": 1796830122.0
+      },
+      {
+        "title": "JPMorgan Builds AI Lab to Train ‘Foundation Models’ for Markets",
+        "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-builds-ai-lab-train-140939919.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:09 ET",
+        "pub_ts": 1796825379.0
       },
       {
         "title": "JPMorgan lists best European building materials stocks for 2027",
@@ -3133,13 +3141,6 @@
       {
         "title": "Is JPMorgan Diversified Return International Equity ETF (JPIN) a Strong ETF Right Now?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-diversified-return-international-equity-102002656.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 05:20 ET",
-        "pub_ts": 1796811602.0
-      },
-      {
-        "title": "Should JPMorgan Diversified Return U.S. Equity ETF (JPUS) Be on Your Investing Radar?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-diversified-return-u-equity-102002911.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 05:20 ET",
         "pub_ts": 1796811602.0
@@ -3465,7 +3466,7 @@
     "IWM": 1796836275.655825,
     "SOXX": 1796836275.655825,
     "SPY": 1796836275.655825,
-    "QQQ": 1796835858.0622354,
+    "QQQ": 1796837540.2614548,
     "KORU": 1796836275.655825,
     "SOXL": 1796836275.655825,
     "SMH": 1796836275.655825,
@@ -3479,9 +3480,9 @@
     "NVDA": 1796836888.5620081,
     "TSM": 1796836888.5620081,
     "AMD": 1796836888.5620081,
-    "AVGO": 1796835858.0622354,
+    "AVGO": 1796837540.2614548,
     "AMAT": 1796836569.6863062,
-    "QCOM": 1796835858.0622354,
+    "QCOM": 1796837540.2614548,
     "MSFT": 1796836569.6863062,
     "GOOGL": 1796836569.6863062,
     "ASML": 1796836569.6863062,
@@ -3508,11 +3509,11 @@
     "SPCX": 1796836888.5620081,
     "RKLB": 1796836888.5620081,
     "FLY": 1796836888.5620081,
-    "LUNR": 1796835858.0622354,
+    "LUNR": 1796837540.2614548,
     "NASA": 1796836888.5620081,
     "KO": 1796836888.5620081,
     "INTC": 1796836888.5620081,
-    "AXP": 1796835858.0622354,
+    "AXP": 1796837540.2614548,
     "VRT": 1796836569.6863062,
     "DELL": 1796836569.6863062,
     "CEG": 1796836569.6863062,
@@ -3520,31 +3521,31 @@
     "HPE": 1796836569.6863062,
     "OKLO": 1796836988.8916745,
     "FPS": 1796836988.8916745,
-    "MU": 1796835858.0622354,
+    "MU": 1796837540.2614548,
     "SKHY": 1796836988.8916745,
-    "WDC": 1796835858.0622354,
-    "STX": 1796835858.0622354,
-    "MSTR": 1796835858.0622354,
-    "SNDK": 1796835858.0622354,
-    "CRWD": 1796835858.0622354,
-    "BTC-USD": 1796835858.0622354,
-    "COIN": 1796835858.0622354,
-    "LLY": 1796835858.0622354,
+    "WDC": 1796837540.2614548,
+    "STX": 1796837540.2614548,
+    "MSTR": 1796837540.2614548,
+    "SNDK": 1796837540.2614548,
+    "CRWD": 1796837540.2614548,
+    "BTC-USD": 1796837540.2614548,
+    "COIN": 1796837540.2614548,
+    "LLY": 1796837540.2614548,
     "ORCL": 1796836569.6863062,
-    "MRNA": 1796835858.0622354,
-    "MCD": 1796835858.0622354,
-    "NKE": 1796835858.0622354,
-    "V": 1796835858.0622354,
-    "JPM": 1796835858.0622354,
+    "MRNA": 1796837540.2614548,
+    "MCD": 1796837540.2614548,
+    "NKE": 1796837540.2614548,
+    "V": 1796837540.2614548,
+    "JPM": 1796837540.2614548,
     "WMT": 1796836275.655825,
-    "XOM": 1796835858.0622354,
-    "PEP": 1796835858.0622354,
+    "XOM": 1796837540.2614548,
+    "PEP": 1796837540.2614548,
     "CAT": 1796836275.655825,
     "ANT": 1796836569.6863062,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796835858.0622354,
-    "SKHYNIX": 1796835858.0622354,
-    "SAMSUNG": 1796835858.0622354,
+    "TQQQ": 1796837540.2614548,
+    "SKHYNIX": 1796837540.2614548,
+    "SAMSUNG": 1796837540.2614548,
     "AEHR": 1796836888.5620081
   },
   "opex_shield": {
