@@ -11234,7 +11234,7 @@
     },
     "2026-12-08:AXP/NKE/IWM:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796766670.222237
+      "ts": 1796774557.2045598
     },
     "2026-12-08:AXP/NKE/XAUUSD/RKLB/SPY:5M_ENTRY": {
       "device": "PC",
@@ -11315,9 +11315,13 @@
     "2026-12-09:SR_ANCHOR:XAUUSD:S1:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796774407.2734752
+    },
+    "JIN10_FLASH:20261209075907795800": {
+      "device": "PC",
+      "ts": 1796774420.1769989
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796774171.1259859,
-  "updated_at": "2026-12-09T00:00:07.280064+00:00"
+  "last_heartbeat_ts": 1796774429.9528465,
+  "updated_at": "2026-12-09T00:02:37.204630+00:00"
 }
