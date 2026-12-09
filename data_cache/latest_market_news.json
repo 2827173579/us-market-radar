@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796816921.281,
-  "updated_at_et": "12-09 06:48 ET",
-  "updated_at_kst": "20:48 KST",
+  "updated_at_ts": 1796817034.578,
+  "updated_at_et": "12-09 06:50 ET",
+  "updated_at_kst": "20:50 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 252,
+      "minutes_left": 250,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -510,6 +510,13 @@
         "pub_ts": 1796739030.0
       },
       {
+        "title": "One of Wall Street’s Best-Known Bears Says a New Bull Market Started in November",
+        "url": "https://247wallst.com/investing/2026/12/09/one-of-wall-streets-best-known-bears-says-a-new-bull-market-started-in-november/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:17 ET",
+        "pub_ts": 1796815054.0
+      },
+      {
         "title": "This Stock Market Is a Muddle. How to Profit Anyway.",
         "url": "https://finance.yahoo.com/m/a18b4bba-b46d-3610-b38e-dd464caf61a4/this-stock-market-is-a.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -522,13 +529,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 04:31 ET",
         "pub_ts": 1796808694.0
-      },
-      {
-        "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63982008/stock-market-will-sp-500-open-up-or-down-today-91?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 00:58 ET",
-        "pub_ts": 1796795900.0
       }
     ],
     "QQQ": [
@@ -1169,6 +1169,13 @@
         "pub_ts": 1796814000.0
       },
       {
+        "title": "EU designates AWS and Azure gatekeepers under Digital Markets Act",
+        "url": "https://www.verdict.co.uk/eu-aws-azure-gatekeepers-digital-markets-act/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:32 ET",
+        "pub_ts": 1796815972.0
+      },
+      {
         "title": "Assofranchising with Audiencerate and Prezzo.it to Implement AI Data Software for Franchise Networks",
         "url": "https://finance.yahoo.com/small-business/articles/assofranchising-audiencerate-prezzo-implement-ai-073600929.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1188,13 +1195,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 22:14 ET",
         "pub_ts": 1796786078.0
-      },
-      {
-        "title": "Microsoft Security Chief Warns AI Attacks Demand AI Defenses",
-        "url": "https://www.marketbeat.com/instant-alerts/event-microsoft-security-chief-warns-ai-attacks-demand-ai-defenses-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 21:12 ET",
-        "pub_ts": 1796782330.0
       }
     ],
     "GOOGL": [
@@ -2420,6 +2420,13 @@
     ],
     "TSLA": [
       {
+        "title": "Are You Underestimating Tesla Stock's Risk?",
+        "url": "https://www.trefis.com/stock/tsla/articles/632318/are-you-underestimating-tesla-stock-s-risk/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:13 ET",
+        "pub_ts": 1796814822.0
+      },
+      {
         "title": "TSLA Stock Slips Overnight: Retail Debates A SpaceX Selloff As The Lockup On Tesla’s Stake Ends This Month",
         "url": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-retail-spacex-selloff-lockup-tesla-stake-ends-this-month/cN5jpsQR9vC?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2446,16 +2453,16 @@
         "source": "Yahoo Finance",
         "time": "12-08 22:41 ET",
         "pub_ts": 1796787662.0
-      },
-      {
-        "title": "SpaceX CFO Sees A Future With Tesla Even Without A ‘Marriage’ — One Investor Says 30% Premium Is Still Possible",
-        "url": "https://stocktwits.com/news-articles/markets/equity/spacex-cfo-future-tesla-without-marriage-investor-premium-still-possible/cN5jLD4R9vP?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 21:13 ET",
-        "pub_ts": 1796782413.0
       }
     ],
     "HPE": [
+      {
+        "title": "Tech Mahindra Partners with HPE to Take Agentic AI From Pilot to Production Across Industries",
+        "url": "https://finance.yahoo.com/technology/ai/articles/tech-mahindra-partners-hpe-agentic-112400642.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:24 ET",
+        "pub_ts": 1796815440.0
+      },
       {
         "title": "Composable Infrastructure Market Forecast to Grow from $18.57 Billion (2026) to $104.01 Billion by 2032, Profiling Cisco Systems, Dell Technologies, Hewlett Packard Enterprise & 28 Other Key Players",
         "url": "https://finance.yahoo.com/technology/articles/composable-infrastructure-market-forecast-grow-140700740.html?.tsrc=rss",
@@ -2483,13 +2490,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 20:08 ET",
         "pub_ts": 1796692111.0
-      },
-      {
-        "title": "Hewlett Packard Enterprise (HPE) Unveils Sovereign Cloud Push And New AI Infrastructure Tie Up",
-        "url": "https://finance.yahoo.com/technology/ai/articles/hewlett-packard-enterprise-hpe-unveils-001748568.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 19:17 ET",
-        "pub_ts": 1796689068.0
       }
     ],
     "OKLO": [
@@ -2945,6 +2945,13 @@
         "pub_ts": 1796814000.0
       },
       {
+        "title": "Is Oracle Stock Worth More Than Its Rivals?",
+        "url": "https://www.trefis.com/stock/orcl/articles/632330/is-oracle-stock-worth-more-than-its-rivals/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:15 ET",
+        "pub_ts": 1796814948.0
+      },
+      {
         "title": "Top VC: You Can Be Right About AI “and Still Pay the Wrong Price.” Oracle Holders Know It",
         "url": "https://www.tikr.com/blog/top-vc-you-can-be-right-about-ai-and-still-pay-the-wrong-price-oracle-holders-know-it?ref=yahoofinance&tlnk=yf-261209-5hgq37g9&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2964,13 +2971,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 19:16 ET",
         "pub_ts": 1796775395.0
-      },
-      {
-        "title": "Oracle Stock Has a Massive $300 Price-Target Spread. Why It’s AI’s Biggest Battleground.",
-        "url": "https://finance.yahoo.com/m/f2e8003b-439c-3d91-a810-1dbc3c167476/oracle-stock-has-a-massive.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:58 ET",
-        "pub_ts": 1796763480.0
       }
     ],
     "MRNA": [
@@ -3308,6 +3308,13 @@
     ],
     "ANT": [
       {
+        "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
+        "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:34 ET",
+        "pub_ts": 1796816054.0
+      },
+      {
         "title": "Be Greedy When Others Are Fearful? The Crypto Fear & Greed Index Is Now Flashing Extreme Fear.",
         "url": "https://www.fool.com/investing/2026/12/09/be-greedy-when-others-are-fearful-the-crypto-fear-greed-index-is-now-flashing-extreme-fear/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3334,13 +3341,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 04:42 ET",
         "pub_ts": 1796809338.0
-      },
-      {
-        "title": "Anthropic CEO Welcomes New State AI Safety Bills, Sees Promising Safeguards But Reserves Position",
-        "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-ceo-welcomes-new-state-ai-safety-bills-sees-promising-safeguards-but-reserves-position/cN5jYP3R9vU?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 03:36 ET",
-        "pub_ts": 1796805401.0
       }
     ],
     "XAUUSD": [
@@ -3437,14 +3437,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796815508.2909546,
-    "IWM": 1796815508.2909546,
-    "SOXX": 1796815508.2909546,
-    "SPY": 1796815508.2909546,
+    "DIA": 1796817034.5777636,
+    "IWM": 1796817034.5777636,
+    "SOXX": 1796817034.5777636,
+    "SPY": 1796817034.5777636,
     "QQQ": 1796816921.2806973,
-    "KORU": 1796815508.2909546,
-    "SOXL": 1796815508.2909546,
-    "SMH": 1796815508.2909546,
+    "KORU": 1796817034.5777636,
+    "SOXL": 1796817034.5777636,
+    "SMH": 1796817034.5777636,
     "KSTR": 1796815592.176255,
     "TLT": 1796815592.176255,
     "SQQQ": 1796815592.176255,
@@ -3456,19 +3456,19 @@
     "TSM": 1796815592.176255,
     "AMD": 1796815592.176255,
     "AVGO": 1796816921.2806973,
-    "AMAT": 1796815508.2909546,
+    "AMAT": 1796817034.5777636,
     "QCOM": 1796816705.9724517,
-    "MSFT": 1796815508.2909546,
-    "GOOGL": 1796815508.2909546,
-    "ASML": 1796815508.2909546,
+    "MSFT": 1796817034.5777636,
+    "GOOGL": 1796817034.5777636,
+    "ASML": 1796817034.5777636,
     "KOSPI": 1796815592.176255,
-    "META": 1796815508.2909546,
-    "AAPL": 1796815508.2909546,
-    "AMZN": 1796815508.2909546,
-    "PLTR": 1796815508.2909546,
-    "CRWV": 1796815508.2909546,
+    "META": 1796817034.5777636,
+    "AAPL": 1796817034.5777636,
+    "AMZN": 1796817034.5777636,
+    "PLTR": 1796817034.5777636,
+    "CRWV": 1796817034.5777636,
     "NBIS": 1796815592.176255,
-    "NOW": 1796815508.2909546,
+    "NOW": 1796817034.5777636,
     "BE": 1796815592.176255,
     "APLD": 1796815592.176255,
     "VST": 1796815592.176255,
@@ -3489,11 +3489,11 @@
     "KO": 1796815925.1700125,
     "INTC": 1796815925.1700125,
     "AXP": 1796816921.2806973,
-    "VRT": 1796815508.2909546,
-    "DELL": 1796815508.2909546,
-    "CEG": 1796815508.2909546,
-    "TSLA": 1796815508.2909546,
-    "HPE": 1796815508.2909546,
+    "VRT": 1796817034.5777636,
+    "DELL": 1796817034.5777636,
+    "CEG": 1796817034.5777636,
+    "TSLA": 1796817034.5777636,
+    "HPE": 1796817034.5777636,
     "OKLO": 1796815925.1700125,
     "FPS": 1796815925.1700125,
     "MU": 1796816705.9724517,
@@ -3506,7 +3506,7 @@
     "BTC-USD": 1796816921.2806973,
     "COIN": 1796816921.2806973,
     "LLY": 1796816921.2806973,
-    "ORCL": 1796815508.2909546,
+    "ORCL": 1796817034.5777636,
     "MRNA": 1796816921.2806973,
     "MCD": 1796816921.2806973,
     "NKE": 1796816921.2806973,
@@ -3516,7 +3516,7 @@
     "XOM": 1796816921.2806973,
     "PEP": 1796816921.2806973,
     "CAT": 1796816921.2806973,
-    "ANT": 1796815508.2909546,
+    "ANT": 1796817034.5777636,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796816921.2806973,
     "SKHYNIX": 1796816921.2806973,
@@ -3538,10 +3538,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 252 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 250 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 252,
+    "minutes_left": 250,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
