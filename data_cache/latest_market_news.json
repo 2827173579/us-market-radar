@@ -1,9 +1,23 @@
 {
-  "updated_at_ts": 1796776181.796,
-  "updated_at_et": "12-08 19:29 ET",
-  "updated_at_kst": "09:29 KST",
+  "updated_at_ts": 1796776430.962,
+  "updated_at_et": "12-08 19:33 ET",
+  "updated_at_kst": "09:33 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261209083052127800",
+      "title": "特朗普在美联储公布利率决议前夕发长文向美联储理事会发出呼吁：利率理应下降，而不是上升。美…",
+      "summary": "特朗普在美联储公布利率决议前夕发长文向美联储理事会发出呼吁：利率理应下降，而不是上升。美国并不存在通胀，即使存在，我们也不应该因此扼杀经济增长。",
+      "keywords": [
+        "美联储",
+        "特朗普"
+      ],
+      "pub_ts": 1796776252.0,
+      "time_et": "12-08 19:30 ET",
+      "time_bj": "08:30 BJ",
+      "time_kst": "09:30 KST",
+      "time_display": "19:30 ET / 08:30 BJ"
+    },
     {
       "id": "20261209080942657800",
       "title": "新闻交易员：特朗普只是去度假？市场可能低估了政策突袭",
@@ -338,21 +352,6 @@
       "time_bj": "22:51 BJ",
       "time_kst": "23:51 KST",
       "time_display": "09:51 ET / 22:51 BJ"
-    },
-    {
-      "id": "20261208223857184800",
-      "title": "美股散户“逢跌就买”信仰动摇，多数股单月净卖出创2017年新高",
-      "summary": "美股散户11月转向减仓，剔除英伟达和Anthropic，个股净卖出约15.3亿美元，创2017年以来单月最高。点击查看…",
-      "keywords": [
-        "英伟达",
-        "Anthropic",
-        "美股"
-      ],
-      "pub_ts": 1796740737.0,
-      "time_et": "12-08 09:38 ET",
-      "time_bj": "22:38 BJ",
-      "time_kst": "23:38 KST",
-      "time_display": "09:38 ET / 22:38 BJ"
     }
   ],
   "ticker_news": {
@@ -1149,6 +1148,13 @@
         "pub_ts": 1796766350.0
       },
       {
+        "title": "Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin",
+        "url": "https://247wallst.com/investing/2026/12/08/anthony-pompliano-challenges-nvidia-and-microsoft-investors-who-see-no-value-in-bitcoin/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 19:07 ET",
+        "pub_ts": 1796774858.0
+      },
+      {
         "title": "Satya Nadella Says “AI Safety Can’t Wait.” Microsoft Can Afford Rules That Slow OpenAI and Anthropic",
         "url": "https://www.tikr.com/blog/satya-nadella-says-ai-safety-cant-wait-microsoft-can-afford-rules-that-slow-openai-and-anthropic?ref=yahoofinance&tlnk=yf-261208-vpmmj5rx&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1161,16 +1167,16 @@
         "source": "Yahoo Finance",
         "time": "12-08 17:30 ET",
         "pub_ts": 1796769006.0
-      },
-      {
-        "title": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 17:11 ET",
-        "pub_ts": 1796767863.0
       }
     ],
     "GOOGL": [
+      {
+        "title": "5 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027",
+        "url": "https://finance.yahoo.com/technology/ai/articles/5-most-popular-robotics-automation-002213988.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 19:22 ET",
+        "pub_ts": 1796775733.0
+      },
       {
         "title": "Satya Nadella Says “AI Safety Can’t Wait.” Microsoft Can Afford Rules That Slow OpenAI and Anthropic",
         "url": "https://www.tikr.com/blog/satya-nadella-says-ai-safety-cant-wait-microsoft-can-afford-rules-that-slow-openai-and-anthropic?ref=yahoofinance&tlnk=yf-261208-vpmmj5rx&.tsrc=rss",
@@ -1198,13 +1204,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:05 ET",
         "pub_ts": 1796763900.0
-      },
-      {
-        "title": "Optical Character Recognition (OCR) Market Forecast to Grow from $16.8 Billion (2025) to $56.8 Billion by 2032, Profiling ABBYY, Adobe, Google, IBM, Microsoft & Other Key Players",
-        "url": "https://finance.yahoo.com/technology/ai/articles/optical-character-recognition-ocr-market-210100468.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:01 ET",
-        "pub_ts": 1796763660.0
       }
     ],
     "ASML": [
@@ -1357,6 +1356,13 @@
         "pub_ts": 1796760000.0
       },
       {
+        "title": "Amazon Tried to Stop SpaceX's 1 Million AI Satellites. The FCC Said Yes Anyway.",
+        "url": "https://www.fool.com/investing/2026/12/08/amazon-tried-to-stop-spacexs-1-million-ai-satellites-the-fcc-said-yes-anyway/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 19:25 ET",
+        "pub_ts": 1796775902.0
+      },
+      {
         "title": "Deutsche Bank says AWS is reasserting its AI edge",
         "url": "https://www.thestreet.com/investing/stocks/deutsche-bank-says-aws-is-reasserting-its-ai-edge?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1376,13 +1382,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:11 ET",
         "pub_ts": 1796764304.0
-      },
-      {
-        "title": "Manhattan West Announces Investment in Blue Origin’s Landmark Series A",
-        "url": "https://finance.yahoo.com/small-business/articles/manhattan-west-announces-investment-blue-201300602.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:13 ET",
-        "pub_ts": 1796760780.0
       }
     ],
     "PLTR": [
@@ -2312,6 +2311,13 @@
     ],
     "DELL": [
       {
+        "title": "Find Top AI Stocks With This Zacks Tool",
+        "url": "https://finance.yahoo.com/technology/ai/articles/top-ai-stocks-zacks-tool-230400821.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 18:04 ET",
+        "pub_ts": 1796771040.0
+      },
+      {
         "title": "Super Micro Computer vs. Dell: Which AI Server Stock Is the Better Buy?",
         "url": "https://www.fool.com/investing/2026/12/08/super-micro-computer-vs-dell-which-ai-server-stock-is-the-better-buy/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2338,13 +2344,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 13:14 ET",
         "pub_ts": 1796753640.0
-      },
-      {
-        "title": "Josh Brown: The Market Has Figured Out the Best of the AI Buildout Is Behind Us",
-        "url": "https://247wallst.com/investing/2026/12/08/josh-brown-the-market-has-figured-out-the-best-of-the-ai-buildout-is-behind-us/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 09:47 ET",
-        "pub_ts": 1796741244.0
       }
     ],
     "CEG": [
@@ -2386,6 +2385,20 @@
     ],
     "TSLA": [
       {
+        "title": "Here’s Why You Should Buy Tesla (TSLA) Heading into 2027",
+        "url": "https://finance.yahoo.com/technology/ai/articles/why-buy-tesla-tsla-heading-002054328.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 19:20 ET",
+        "pub_ts": 1796775654.0
+      },
+      {
+        "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-tesla-spacex-mega-235444239.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 18:54 ET",
+        "pub_ts": 1796774084.0
+      },
+      {
         "title": "Why Shares in SpaceX Popped Higher Today (Hint: It's Tesla Related)",
         "url": "https://www.fool.com/investing/2026/12/08/why-shares-in-spacex-popped-higher-today-hint-it-s-tesla-related/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2405,20 +2418,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 17:11 ET",
         "pub_ts": 1796767861.0
-      },
-      {
-        "title": "Tesla Is Selling a $29,990 Robotaxi With a $299 Monthly Fee. Here's the Math That Matters for Shareholders.",
-        "url": "https://www.fool.com/investing/2026/12/08/tesla-is-selling-a-29990-robotaxi-with-a-299-monthly-fee-heres-the-math-that-matters-for-shareholders/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:50 ET",
-        "pub_ts": 1796766601.0
-      },
-      {
-        "title": "Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High",
-        "url": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-dow%27s.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:39 ET",
-        "pub_ts": 1796765976.0
       }
     ],
     "HPE": [
@@ -2904,6 +2903,13 @@
     ],
     "ORCL": [
       {
+        "title": "Does Debt Funded AI Buildout Change The Bull Case For Oracle Stock (ORCL)?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/does-debt-funded-ai-buildout-001635173.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 19:16 ET",
+        "pub_ts": 1796775395.0
+      },
+      {
         "title": "Oracle Stock Has a Massive $300 Price-Target Spread. Why It’s AI’s Biggest Battleground.",
         "url": "https://finance.yahoo.com/m/f2e8003b-439c-3d91-a810-1dbc3c167476/oracle-stock-has-a-massive.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2930,13 +2936,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 14:39 ET",
         "pub_ts": 1796758740.0
-      },
-      {
-        "title": "Oracle Stocks Fall 2.79% to a Three-Year Low on a $120 Billion Capex Warning",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-fall-2-79-191937362.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 14:19 ET",
-        "pub_ts": 1796757577.0
       }
     ],
     "MRNA": [
@@ -3421,20 +3420,20 @@
     "NVDA": 1796775915.5894966,
     "TSM": 1796775915.5894966,
     "AMD": 1796775915.5894966,
-    "AVGO": 1796774724.984047,
-    "AMAT": 1796774724.984047,
-    "QCOM": 1796774724.984047,
-    "MSFT": 1796774724.984047,
-    "GOOGL": 1796774724.984047,
-    "ASML": 1796774724.984047,
+    "AVGO": 1796776430.9616039,
+    "AMAT": 1796776430.9616039,
+    "QCOM": 1796776430.9616039,
+    "MSFT": 1796776430.9616039,
+    "GOOGL": 1796776430.9616039,
+    "ASML": 1796776430.9616039,
     "KOSPI": 1796775432.9961257,
-    "META": 1796774724.984047,
-    "AAPL": 1796774724.984047,
-    "AMZN": 1796774724.984047,
-    "PLTR": 1796774724.984047,
-    "CRWV": 1796774724.984047,
+    "META": 1796776430.9616039,
+    "AAPL": 1796776430.9616039,
+    "AMZN": 1796776430.9616039,
+    "PLTR": 1796776430.9616039,
+    "CRWV": 1796776430.9616039,
     "NBIS": 1796775128.5838876,
-    "NOW": 1796774724.984047,
+    "NOW": 1796776430.9616039,
     "BE": 1796775128.5838876,
     "APLD": 1796775128.5838876,
     "VST": 1796775128.5838876,
@@ -3455,11 +3454,11 @@
     "KO": 1796775915.5894966,
     "INTC": 1796775915.5894966,
     "AXP": 1796775915.5894966,
-    "VRT": 1796774724.984047,
-    "DELL": 1796774724.984047,
-    "CEG": 1796774724.984047,
-    "TSLA": 1796774724.984047,
-    "HPE": 1796774724.984047,
+    "VRT": 1796776430.9616039,
+    "DELL": 1796776430.9616039,
+    "CEG": 1796776430.9616039,
+    "TSLA": 1796776430.9616039,
+    "HPE": 1796776430.9616039,
     "OKLO": 1796775432.9961257,
     "FPS": 1796775525.781095,
     "MU": 1796775525.781095,
@@ -3472,7 +3471,7 @@
     "BTC-USD": 1796775525.781095,
     "COIN": 1796775799.2799916,
     "LLY": 1796775915.5894966,
-    "ORCL": 1796774724.984047,
+    "ORCL": 1796776430.9616039,
     "MRNA": 1796775915.5894966,
     "MCD": 1796775915.5894966,
     "NKE": 1796775525.781095,
@@ -3505,7 +3504,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (19:09 ET / 08:09 BJ) [特朗普]：权力中心转移至佛州，节日流动性偏弱，一句话就可能放大市场波动。市场争论还要加几次息，收益率曲线已经在交易更复杂的政策错误。点击查看...",
+    "detail": "⚡ 最新核心快讯 (19:30 ET / 08:30 BJ) [美联储] [特朗普]：特朗普在美联储公布利率决议前夕发长文向美联储理事会发出呼吁：利率理应下降，而不是上升。美国并不存在通胀，即使存在，我们也不应该因此扼杀经济增长。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
