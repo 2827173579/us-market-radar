@@ -12071,9 +12071,21 @@
     "2026-12-09:BLUE_BAND:SOXL:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
       "ts": 1796827605.3595653
+    },
+    "2026-12-09:BLUE_BAND:SQQQ:RECLAIM_ABOVE_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796827610.4686394
+    },
+    "2026-12-09:DEFENSIVE_FLIGHT:blue:-1.3": {
+      "device": "PC",
+      "ts": 1796827682.3688507
+    },
+    "JIN10_FLASH:20261209224723731800": {
+      "device": "PC",
+      "ts": 1796827682.7979615
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796827535.440224,
-  "updated_at": "2026-12-09T14:46:45.359631+00:00"
+  "last_heartbeat_ts": 1796827620.9356039,
+  "updated_at": "2026-12-09T14:48:02.798117+00:00"
 }

@@ -1,29 +1,46 @@
 {
-  "updated_at_ts": 1796827581.358,
-  "updated_at_et": "12-09 09:46 ET",
-  "updated_at_kst": "23:46 KST",
+  "updated_at_ts": 1796827665.296,
+  "updated_at_et": "12-09 09:47 ET",
+  "updated_at_kst": "23:47 KST",
   "macro_calendar": [
     {
-      "event_id": "15849",
-      "name": "美国美联储FOMC议息会议",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
-      "pub_time_ts": 1796832000.0,
-      "pub_time_et": "12-09 11:00 ET",
-      "pub_time_bj": "00:00 BJ",
-      "pub_time_kst": "01:00 KST",
-      "previous": "待公布",
-      "forecast": "待公布",
+      "pub_time_ts": 1796842800.0,
+      "pub_time_et": "12-09 14:00 ET",
+      "pub_time_bj": "03:00 BJ",
+      "pub_time_kst": "04:00 KST",
+      "previous": "4.00%",
+      "forecast": "4.25%",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 74,
+      "minutes_left": 253,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209224723731800",
+      "title": "美股交易员转向通胀数据，CPI日预期波动或高于美联储议息日！",
+      "summary": "市场已大体消化美联储加息25个基点的预期。期权定价显示，周四美国CPI公布后，标普500指数的波动可能超过议息日。",
+      "keywords": [
+        "美联储",
+        "加息",
+        "CPI",
+        "标普",
+        "美股"
+      ],
+      "pub_ts": 1796827643.0,
+      "time_et": "12-09 09:47 ET",
+      "time_bj": "22:47 BJ",
+      "time_kst": "23:47 KST",
+      "time_display": "09:47 ET / 22:47 BJ"
+    },
     {
       "id": "20261209224503329800",
       "title": "【加拿大央行如期加息25个基点】 12月9日讯，加拿大央行将基准利率从2.50%上调至2…",
@@ -360,21 +377,6 @@
       "time_bj": "17:24 BJ",
       "time_kst": "18:24 KST",
       "time_display": "04:24 ET / 17:24 BJ"
-    },
-    {
-      "id": "20261209171443341800",
-      "title": "降息押注已起！市场激辩美联储会否重演欧央行2011年误判",
-      "summary": "面对高企的通胀、坚挺的GDP与突现收缩的就业报告，华尔街正激烈争论：美联储究竟是在给过热经济降温，还是正在步欧洲央行2011年“后视镜式加息”的后尘？点击查看…",
-      "keywords": [
-        "美联储",
-        "降息",
-        "加息"
-      ],
-      "pub_ts": 1796807683.0,
-      "time_et": "12-09 04:14 ET",
-      "time_bj": "17:14 BJ",
-      "time_kst": "18:14 KST",
-      "time_display": "04:14 ET / 17:14 BJ"
     }
   ],
   "ticker_news": {
@@ -3564,10 +3566,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 74 分钟（12-09 11:00 ET / 01:00 KST）",
-    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 74,
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 253 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
+    "minutes_left": 253,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
