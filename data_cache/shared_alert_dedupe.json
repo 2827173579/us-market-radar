@@ -12811,9 +12811,17 @@
     "JIN10_FLASH:20261210050249146800": {
       "device": "PC",
       "ts": 1796850467.4714868
+    },
+    "2026-12-09:SR_ANCHOR_POST:TQQQ:R1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796850562.2629442
+    },
+    "2026-12-09:post_close": {
+      "device": "PC",
+      "ts": 1796850583.8700783
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796850121.1463168,
-  "updated_at": "2026-12-09T21:07:47.478053+00:00"
+  "last_heartbeat_ts": 1796850481.8701358,
+  "updated_at": "2026-12-09T21:09:43.870154+00:00"
 }
