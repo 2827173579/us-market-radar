@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796821531.596,
-  "updated_at_et": "12-09 08:05 ET",
-  "updated_at_kst": "22:05 KST",
+  "updated_at_ts": 1796821815.057,
+  "updated_at_et": "12-09 08:10 ET",
+  "updated_at_kst": "22:10 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "15849",
+      "name": "美国美联储FOMC议息会议",
+      "country": "美国",
       "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
+      "pub_time_ts": 1796832000.0,
+      "pub_time_et": "12-09 11:00 ET",
+      "pub_time_bj": "00:00 BJ",
+      "pub_time_kst": "01:00 KST",
+      "previous": "待公布",
+      "forecast": "待公布",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 355,
+      "minutes_left": 170,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -1052,32 +1052,32 @@
         "pub_ts": 1796807861.0
       },
       {
+        "title": "Analyst sees semiconductor ’juggling act’ as Broadcom earnings approach",
+        "url": "https://finance.yahoo.com/news/analyst-sees-semiconductor-juggling-act-125918264.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:59 ET",
+        "pub_ts": 1796821158.0
+      },
+      {
+        "title": "Broadcom, Adobe and Chewy face a major Wall Street test",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-adobe-chewy-face-major-123721760.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:37 ET",
+        "pub_ts": 1796819841.0
+      },
+      {
+        "title": "Premarket movers: Lululemon plunges; AeroVironment, Synopsys jump",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-lululemon-plunges-aerovironment-123635883.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:36 ET",
+        "pub_ts": 1796819795.0
+      },
+      {
         "title": "Own Astera Labs? Broadcom's Results May Move Your Shares",
         "url": "https://www.trefis.com/stock/alab/articles/632366/own-astera-labs-broadcom-s-results-may-move-your-shares/2026-12-09?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 06:41 ET",
         "pub_ts": 1796816464.0
-      },
-      {
-        "title": "Nvidia, Broadcom, ASML, AeroVironment, GameStop, and More Stocks That Explain Today’s Market",
-        "url": "https://finance.yahoo.com/m/f94f232b-66ef-3d10-96f5-61c2492c1c29/nvidia%2C-broadcom%2C-asml%2C.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:35 ET",
-        "pub_ts": 1796816100.0
-      },
-      {
-        "title": "Broadcom Earnings Are Wednesday. How It Could Win From Nvidia’s Turmoil.",
-        "url": "https://finance.yahoo.com/m/04658eda-d738-36b0-8727-41d5b77cc32d/broadcom-earnings-are.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:16 ET",
-        "pub_ts": 1796814960.0
-      },
-      {
-        "title": "US Stock Futures Decline Ahead of Nvidia Filing Deadline, Broadcom Earnings and Federal Reserve Decision: Dow Jones, S&P, Nasdaq, Wall Street",
-        "url": "https://investorshub.advfn.com/market-news/article/41505/us-stock-futures-decline-ahead-of-nvidia-filing-deadline-broadcom-earnings-and-federal-reserve-decision-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 05:17 ET",
-        "pub_ts": 1796811474.0
       }
     ],
     "AMAT": [
@@ -2710,13 +2710,6 @@
     ],
     "MSTR": [
       {
-        "title": "Strive becomes the second-largest bitcoin holder",
-        "url": "https://finance.yahoo.com/video/strive-becomes-second-largest-bitcoin-210000747.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:00 ET",
-        "pub_ts": 1796763600.0
-      },
-      {
         "title": "MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now.",
         "url": "https://www.fool.com/investing/2026/12/08/msci-just-removed-strategy-stock-from-its-indexes-heres-the-contrarian-case-for-buying-mstr-now/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2729,6 +2722,13 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:33 ET",
         "pub_ts": 1796765580.0
+      },
+      {
+        "title": "Strive becomes the second-largest bitcoin holder",
+        "url": "https://finance.yahoo.com/video/strive-becomes-second-largest-bitcoin-210000747.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:00 ET",
+        "pub_ts": 1796763600.0
       },
       {
         "title": "Wall Street Joins Race to Save Crypto From Existential AI Threat",
@@ -2746,6 +2746,20 @@
       }
     ],
     "SNDK": [
+      {
+        "title": "Wall Street is Sleeping on This AI Storage Opportunity",
+        "url": "https://247wallst.com/investing/2026/12/09/wall-street-is-sleeping-on-this-ai-storage-opportunity/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:47 ET",
+        "pub_ts": 1796820445.0
+      },
+      {
+        "title": "Was Sandisk Stock's Run Hiding In Plain Sight?",
+        "url": "https://www.trefis.com/stock/sndk/articles/632442/was-sandisk-stock-s-run-hiding-in-plain-sight/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:40 ET",
+        "pub_ts": 1796820018.0
+      },
       {
         "title": "Analysts Pick Their Top 10 Stocks For 2027 — And They're All Tech",
         "url": "https://finance.yahoo.com/m/080f32f5-0194-34d9-9dd6-4683761f881d/analysts-pick-their-top-10.html?.tsrc=rss",
@@ -2766,23 +2780,16 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:00 ET",
         "pub_ts": 1796760000.0
-      },
-      {
-        "title": "Why Did Sandisk Stock Drop Today?",
-        "url": "https://www.fool.com/investing/2026/12/08/why-did-sandisk-stock-drop-today/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 14:19 ET",
-        "pub_ts": 1796757554.0
-      },
-      {
-        "title": "Veteran Analyst Drops Major Reality Check on AI Stocks",
-        "url": "https://finance.yahoo.com/technology/ai/articles/veteran-analyst-drops-major-reality-181326737.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 13:13 ET",
-        "pub_ts": 1796753606.0
       }
     ],
     "CRWD": [
+      {
+        "title": "Cybersecurity to Outperform in 2027: 6 Stocks Have Dan Ives ‘Doubling Down’",
+        "url": "https://finance.yahoo.com/technology/articles/cybersecurity-outperform-2027-6-stocks-114507764.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:45 ET",
+        "pub_ts": 1796816707.0
+      },
       {
         "title": "Cathie Wood’s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR",
         "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-this-nuclear-energy-stock-offloads-technology-shares/cN5jmv6R9vj?.tsrc=rss",
@@ -2810,13 +2817,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 18:18 ET",
         "pub_ts": 1796771930.0
-      },
-      {
-        "title": "Michael Burry Follows Through On His Plan To Short PANW, CRWD Amid Cybersecurity Rally, While Going Long On Retail Plays",
-        "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-follows-through-on-his-plan-to-short-panw-crwd-amid-cybersecurity-rally-while-going-long-on-retail-plays/cN5KTJ6R9HU?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:55 ET",
-        "pub_ts": 1796766907.0
       }
     ],
     "BTC-USD": [
@@ -2902,6 +2902,13 @@
         "pub_ts": 1796818135.0
       },
       {
+        "title": "LLY Targets 4 New Obesity Drug Launches by 2030 to Extend Its Lead",
+        "url": "https://finance.yahoo.com/healthcare/articles/lly-targets-4-obesity-drug-115500368.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:55 ET",
+        "pub_ts": 1796817300.0
+      },
+      {
         "title": "LLY vs. JNJ: Which Healthcare Giant is Worth Buying in 2027?",
         "url": "https://finance.yahoo.com/healthcare/articles/lly-vs-jnj-healthcare-giant-111700827.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2921,13 +2928,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:23 ET",
         "pub_ts": 1796764980.0
-      },
-      {
-        "title": "Sector Update: Healthcare Stocks Lower Late Afternoon",
-        "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-lower-afternoon-205839081.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:58 ET",
-        "pub_ts": 1796763519.0
       }
     ],
     "ORCL": [
@@ -3043,6 +3043,13 @@
     ],
     "NKE": [
       {
+        "title": "Nike Expects to Earn as Little as $1.15 per Share in 2027 but Pays $1.64 in Dividends",
+        "url": "https://247wallst.com/investing/2026/12/09/nike-expects-to-earn-as-little-as-1-15-per-share-in-2027-but-pays-1-64-in-dividends/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:47 ET",
+        "pub_ts": 1796820463.0
+      },
+      {
         "title": "Nike or H&R Block: Only One Gets My Dividend Dollars for the Next 10 Years",
         "url": "https://www.tikr.com/blog/nike-or-hr-block-only-one-gets-my-dividend-dollars-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261209-4rmmc477&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3069,13 +3076,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:24 ET",
         "pub_ts": 1796761448.0
-      },
-      {
-        "title": "NIKE (NKE) Faces A Turnaround Test But Is The Reset Already Priced In",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nike-nke-faces-turnaround-test-181443323.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 13:14 ET",
-        "pub_ts": 1796753683.0
       }
     ],
     "V": [
@@ -3131,15 +3131,15 @@
         "pub_ts": 1796814257.0
       },
       {
-        "title": "Should JPMorgan Diversified Return U.S. Equity ETF (JPUS) Be on Your Investing Radar?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-diversified-return-u-equity-102002911.html?.tsrc=rss",
+        "title": "Is JPMorgan Diversified Return International Equity ETF (JPIN) a Strong ETF Right Now?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-diversified-return-international-equity-102002656.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 05:20 ET",
         "pub_ts": 1796811602.0
       },
       {
-        "title": "Is JPMorgan Diversified Return International Equity ETF (JPIN) a Strong ETF Right Now?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-diversified-return-international-equity-102002656.html?.tsrc=rss",
+        "title": "Should JPMorgan Diversified Return U.S. Equity ETF (JPUS) Be on Your Investing Radar?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-diversified-return-u-equity-102002911.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 05:20 ET",
         "pub_ts": 1796811602.0
@@ -3435,7 +3435,7 @@
     "IWM": 1796820474.2631593,
     "SOXX": 1796820474.2631593,
     "SPY": 1796820474.2631593,
-    "QQQ": 1796820208.6818666,
+    "QQQ": 1796821815.056976,
     "KORU": 1796820474.2631593,
     "SOXL": 1796820474.2631593,
     "SMH": 1796820474.2631593,
@@ -3449,7 +3449,7 @@
     "NVDA": 1796820572.6767423,
     "TSM": 1796820572.6767423,
     "AMD": 1796820572.6767423,
-    "AVGO": 1796820208.6818666,
+    "AVGO": 1796821815.056976,
     "AMAT": 1796820474.2631593,
     "QCOM": 1796821433.680106,
     "MSFT": 1796820474.2631593,
@@ -3478,11 +3478,11 @@
     "SPCX": 1796820801.0891733,
     "RKLB": 1796820801.0891733,
     "FLY": 1796820801.0891733,
-    "LUNR": 1796820208.6818666,
+    "LUNR": 1796821815.056976,
     "NASA": 1796820801.0891733,
     "KO": 1796820801.0891733,
     "INTC": 1796820801.0891733,
-    "AXP": 1796820208.6818666,
+    "AXP": 1796821815.056976,
     "VRT": 1796820474.2631593,
     "DELL": 1796820474.2631593,
     "CEG": 1796820474.2631593,
@@ -3492,29 +3492,29 @@
     "FPS": 1796820801.0891733,
     "MU": 1796821433.680106,
     "SKHY": 1796820801.0891733,
-    "WDC": 1796820208.6818666,
-    "STX": 1796820208.6818666,
-    "MSTR": 1796820208.6818666,
-    "SNDK": 1796820208.6818666,
-    "CRWD": 1796820208.6818666,
-    "BTC-USD": 1796820208.6818666,
-    "COIN": 1796820208.6818666,
-    "LLY": 1796820208.6818666,
+    "WDC": 1796821815.056976,
+    "STX": 1796821815.056976,
+    "MSTR": 1796821815.056976,
+    "SNDK": 1796821815.056976,
+    "CRWD": 1796821815.056976,
+    "BTC-USD": 1796821815.056976,
+    "COIN": 1796821815.056976,
+    "LLY": 1796821815.056976,
     "ORCL": 1796820474.2631593,
-    "MRNA": 1796820208.6818666,
-    "MCD": 1796820208.6818666,
-    "NKE": 1796820208.6818666,
-    "V": 1796820208.6818666,
-    "JPM": 1796820208.6818666,
-    "WMT": 1796820208.6818666,
-    "XOM": 1796820208.6818666,
-    "PEP": 1796820208.6818666,
-    "CAT": 1796820208.6818666,
+    "MRNA": 1796821815.056976,
+    "MCD": 1796821815.056976,
+    "NKE": 1796821815.056976,
+    "V": 1796821815.056976,
+    "JPM": 1796821815.056976,
+    "WMT": 1796821815.056976,
+    "XOM": 1796821815.056976,
+    "PEP": 1796821815.056976,
+    "CAT": 1796821815.056976,
     "ANT": 1796820474.2631593,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796820208.6818666,
-    "SKHYNIX": 1796820208.6818666,
-    "SAMSUNG": 1796820208.6818666
+    "TQQQ": 1796821815.056976,
+    "SKHYNIX": 1796821815.056976,
+    "SAMSUNG": 1796821815.056976
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3532,10 +3532,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 355 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
-    "minutes_left": 355,
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 170 分钟（12-09 11:00 ET / 01:00 KST）",
+    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国美联储FOMC议息会议",
+    "minutes_left": 170,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
