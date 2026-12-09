@@ -1,9 +1,36 @@
 {
-  "updated_at_ts": 1796782619.076,
-  "updated_at_et": "12-08 21:16 ET",
-  "updated_at_kst": "11:16 KST",
+  "updated_at_ts": 1796782718.57,
+  "updated_at_et": "12-08 21:18 ET",
+  "updated_at_kst": "11:18 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261209101830842800",
+      "title": "【期货盯盘神器专属文章】市场深谈：美联储从不与市场作对，那降息何时来？QI Intell…",
+      "summary": "【期货盯盘神器专属文章】市场深谈：美联储从不与市场作对，那降息何时来？QI Intelligence首席执行官布斯认为，降息会比想象中来得更快。点击阅读。",
+      "keywords": [
+        "美联储",
+        "降息"
+      ],
+      "pub_ts": 1796782710.0,
+      "time_et": "12-08 21:18 ET",
+      "time_bj": "10:18 BJ",
+      "time_kst": "11:18 KST",
+      "time_display": "21:18 ET / 10:18 BJ"
+    },
+    {
+      "id": "20261209101727108800",
+      "title": "原油OVX跌回战前水平，“过剩交易”的预演已经开始了？",
+      "summary": "近期原油波动性大幅收敛，整个油市似乎进入了“了无生气”的状态；交易主线正从“地缘溢价”转移至“过剩交易”，而SPR的补库需求能否带来坚实支撑？",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796782647.0,
+      "time_et": "12-08 21:17 ET",
+      "time_bj": "10:17 BJ",
+      "time_kst": "11:17 KST",
+      "time_display": "21:17 ET / 10:17 BJ"
+    },
     {
       "id": "20261209100700119800",
       "title": "特朗普施压美联储：美国利率应全球最低！要求GDP增速冲向20%甚至25%",
@@ -331,32 +358,6 @@
       "time_bj": "07:59 BJ",
       "time_kst": "08:59 KST",
       "time_display": "18:59 ET / 07:59 BJ"
-    },
-    {
-      "id": "20261209074255067800",
-      "title": "【期货热点追踪】油粕冰火两重天！美豆累计装船突破2000万吨强势走高，豆油却遭原油与马棕…",
-      "summary": "【期货热点追踪】油粕冰火两重天！美豆累计装船突破2000万吨强势走高，豆油却遭原油与马棕暴跌拖累，南美“南涝北旱”将引爆大豆行情？",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796773375.0,
-      "time_et": "12-08 18:42 ET",
-      "time_bj": "07:42 BJ",
-      "time_kst": "08:42 KST",
-      "time_display": "18:42 ET / 07:42 BJ"
-    },
-    {
-      "id": "20261209072021307800",
-      "title": "全球最大黄金ETF--SPDR Gold Trust持仓较上日减少1.424吨，当前持仓…",
-      "summary": "全球最大黄金ETF--SPDR Gold Trust持仓较上日减少1.424吨，当前持仓量为1033.009吨。",
-      "keywords": [
-        "黄金"
-      ],
-      "pub_ts": 1796772021.0,
-      "time_et": "12-08 18:20 ET",
-      "time_bj": "07:20 BJ",
-      "time_kst": "08:20 KST",
-      "time_display": "18:20 ET / 07:20 BJ"
     }
   ],
   "ticker_news": {
@@ -1153,6 +1154,13 @@
         "pub_ts": 1796766350.0
       },
       {
+        "title": "Top 3 AI Stocks With Revenue Growth Up To 21%",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/top-3-ai-stocks-revenue-014138525.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 20:41 ET",
+        "pub_ts": 1796780498.0
+      },
+      {
         "title": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
         "url": "https://247wallst.com/investing/etf/2026/12/08/your-300000-in-vgt-holds-140505-in-apple-microsoft-and-nvidia/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1165,13 +1173,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 19:07 ET",
         "pub_ts": 1796774858.0
-      },
-      {
-        "title": "Satya Nadella Says “AI Safety Can’t Wait.” Microsoft Can Afford Rules That Slow OpenAI and Anthropic",
-        "url": "https://www.tikr.com/blog/satya-nadella-says-ai-safety-cant-wait-microsoft-can-afford-rules-that-slow-openai-and-anthropic?ref=yahoofinance&tlnk=yf-261208-vpmmj5rx&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 17:35 ET",
-        "pub_ts": 1796769326.0
       }
     ],
     "GOOGL": [
@@ -1361,6 +1362,13 @@
         "pub_ts": 1796760000.0
       },
       {
+        "title": "Stagwell CEO on How Trust in Companies Has Changed Since the Pandemic",
+        "url": "https://finance.yahoo.com/video/stagwell-ceo-trust-companies-changed-015600586.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 20:56 ET",
+        "pub_ts": 1796781360.0
+      },
+      {
         "title": "Amazon Tried to Stop SpaceX's 1 Million AI Satellites. The FCC Said Yes Anyway.",
         "url": "https://www.fool.com/investing/2026/12/08/amazon-tried-to-stop-spacexs-1-million-ai-satellites-the-fcc-said-yes-anyway/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1380,13 +1388,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:35 ET",
         "pub_ts": 1796765744.0
-      },
-      {
-        "title": "Amazon.com (AMZN), What Is Behind The Fresh Attention?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-behind-fresh-211144023.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:11 ET",
-        "pub_ts": 1796764304.0
       }
     ],
     "PLTR": [
@@ -3425,20 +3426,20 @@
     "NVDA": 1796782257.3840604,
     "TSM": 1796782257.3840604,
     "AMD": 1796782257.3840604,
-    "AVGO": 1796781167.8727028,
-    "AMAT": 1796781167.8727028,
-    "QCOM": 1796781167.8727028,
-    "MSFT": 1796781167.8727028,
-    "GOOGL": 1796781167.8727028,
-    "ASML": 1796781167.8727028,
+    "AVGO": 1796782718.5701,
+    "AMAT": 1796782718.5701,
+    "QCOM": 1796782718.5701,
+    "MSFT": 1796782718.5701,
+    "GOOGL": 1796782718.5701,
+    "ASML": 1796782718.5701,
     "KOSPI": 1796781846.765966,
-    "META": 1796781167.8727028,
-    "AAPL": 1796781167.8727028,
-    "AMZN": 1796781167.8727028,
-    "PLTR": 1796781167.8727028,
-    "CRWV": 1796781167.8727028,
+    "META": 1796782718.5701,
+    "AAPL": 1796782718.5701,
+    "AMZN": 1796782718.5701,
+    "PLTR": 1796782718.5701,
+    "CRWV": 1796782718.5701,
     "NBIS": 1796781500.962571,
-    "NOW": 1796781167.8727028,
+    "NOW": 1796782718.5701,
     "BE": 1796781500.962571,
     "APLD": 1796781500.962571,
     "VST": 1796781500.962571,
@@ -3459,11 +3460,11 @@
     "KO": 1796782257.3840604,
     "INTC": 1796782257.3840604,
     "AXP": 1796782257.3840604,
-    "VRT": 1796781167.8727028,
-    "DELL": 1796781167.8727028,
-    "CEG": 1796781167.8727028,
-    "TSLA": 1796781167.8727028,
-    "HPE": 1796781167.8727028,
+    "VRT": 1796782718.5701,
+    "DELL": 1796782718.5701,
+    "CEG": 1796782718.5701,
+    "TSLA": 1796782718.5701,
+    "HPE": 1796782718.5701,
     "OKLO": 1796781846.765966,
     "FPS": 1796781846.765966,
     "MU": 1796781846.765966,
@@ -3476,7 +3477,7 @@
     "BTC-USD": 1796781846.765966,
     "COIN": 1796782257.3840604,
     "LLY": 1796782257.3840604,
-    "ORCL": 1796781167.8727028,
+    "ORCL": 1796782718.5701,
     "MRNA": 1796782257.3840604,
     "MCD": 1796782257.3840604,
     "NKE": 1796781972.768649,
@@ -3509,7 +3510,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (21:07 ET / 10:07 BJ) [美联储] [加息] [特朗普]：美联储预计周三加息，特朗普却在加息前夜再施压，称美国应拥有全球最低利率、根本不存在通胀。他认为高利率抵消了经济增长成果。随着特朗普怒火升级，沃什陷两难。点击查看",
+    "detail": "⚡ 最新核心快讯 (21:18 ET / 10:18 BJ) [美联储] [降息]：【期货盯盘神器专属文章】市场深谈：美联储从不与市场作对，那降息何时来？QI Intelligence首席执行官布斯认为，降息会比想象中来得更快。点击阅读。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
