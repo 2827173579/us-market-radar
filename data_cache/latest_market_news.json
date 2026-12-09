@@ -1,29 +1,42 @@
 {
-  "updated_at_ts": 1796792809.28,
-  "updated_at_et": "12-09 00:06 ET",
-  "updated_at_kst": "14:06 KST",
+  "updated_at_ts": 1796792946.39,
+  "updated_at_et": "12-09 00:09 ET",
+  "updated_at_kst": "14:09 KST",
   "macro_calendar": [
     {
-      "event_id": "15849",
-      "name": "美国美联储FOMC议息会议",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
-      "pub_time_ts": 1796832000.0,
-      "pub_time_et": "12-09 11:00 ET",
-      "pub_time_bj": "00:00 BJ",
-      "pub_time_kst": "01:00 KST",
-      "previous": "待公布",
-      "forecast": "待公布",
+      "pub_time_ts": 1796842800.0,
+      "pub_time_et": "12-09 14:00 ET",
+      "pub_time_bj": "03:00 BJ",
+      "pub_time_kst": "04:00 KST",
+      "previous": "4.00%",
+      "forecast": "4.25%",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 654,
+      "minutes_left": 831,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209130642452800",
+      "title": "印尼高级经济部长：正着手拟定文件，将美国对印尼商品关税修订为18%。",
+      "summary": "印尼高级经济部长：正着手拟定文件，将美国对印尼商品关税修订为18%。",
+      "keywords": [
+        "关税"
+      ],
+      "pub_ts": 1796792802.0,
+      "time_et": "12-09 00:06 ET",
+      "time_bj": "13:06 BJ",
+      "time_kst": "14:06 KST",
+      "time_display": "00:06 ET / 13:06 BJ"
+    },
     {
       "id": "20261209125055206800",
       "title": "又逢年底加息，2018年那场暴跌会重演吗？",
@@ -371,24 +384,6 @@
       "time_bj": "09:20 BJ",
       "time_kst": "10:20 KST",
       "time_display": "20:20 ET / 09:20 BJ"
-    },
-    {
-      "id": "20261209091217314800",
-      "title": "整理：每日热门ETF要闻汇总（2026-12-09）",
-      "summary": "1. 11月全球黄金ETF流出16亿美元，结束连续净流入势头。 2. Anthropic正式禁止用户利用Claude开发或改进密码破解方法。 3. 首批主动ETF上市满两周，机构测算显示增配可选消费和周期板块。 4. 纳指科技ETF景顺溢价约40.65%，12月9日开盘停牌一小时。 5. 全球芯片LOF公告9日早盘临停，较12月4日净值溢价约24.75%。 6. 多只纳斯达克100ETF集中临停，易方达产品溢价约21.36%。 7. 美国50ETF易方达收盘溢价达9.95%，管理人提示可能盘中临停。 8. 中韩半导体ETF华泰柏瑞早盘临停，午间高溢价或触发二次停牌。 9. 标普500ETF博时因大幅溢价临停，12月9日10:30复牌。 10. 纳指生物科技ETF汇添富发布溢价公告，9日开盘停牌至10:30。",
-      "keywords": [
-        "芯片",
-        "半导体",
-        "纳斯达克",
-        "标普",
-        "Anthropic",
-        "纳指"
-      ],
-      "pub_ts": 1796778737.0,
-      "time_et": "12-08 20:12 ET",
-      "time_bj": "09:12 BJ",
-      "time_kst": "10:12 KST",
-      "time_display": "20:12 ET / 09:12 BJ"
     }
   ],
   "ticker_news": {
@@ -3540,10 +3535,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 654 分钟（12-09 11:00 ET / 01:00 KST）",
-    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 654,
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 831 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
+    "minutes_left": 831,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
