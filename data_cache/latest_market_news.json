@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796858116.094,
-  "updated_at_et": "12-09 18:15 ET",
-  "updated_at_kst": "08:15 KST",
+  "updated_at_ts": 1796858199.083,
+  "updated_at_et": "12-09 18:16 ET",
+  "updated_at_kst": "08:16 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "1599955",
+      "name": "美国FOMC利率决策(下限)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "previous": "3.75%",
+      "forecast": "4%",
+      "actual": "4%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "bearish",
+      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -1064,8 +1064,8 @@
         "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
         "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures%3A-nvidia.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 17:37 ET",
-        "pub_ts": 1796855876.0
+        "time": "12-09 17:56 ET",
+        "pub_ts": 1796856976.0
       },
       {
         "title": "Broadcom surges as AI chip growth drives stronger-than-expected outlook",
@@ -2823,6 +2823,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "1. Crypto Market Today, Dec. 9: Bitcoin Climbs Past $50,000 as Fed Raises Rates and Wall Street Gets a Major Crypto Policy Boost",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/1-crypto-market-today-dec-9-bitcoin-climbs-past-usd50-000-as-fed-raises-rates-and-wall-street-gets-a-major-crypto-policy-boost/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 17:53 ET",
+        "pub_ts": 1796856786.0
+      },
+      {
+        "title": "Can XRP Still Reach $10 After Falling More Than 75% From Its Peak?",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/09/can-xrp-still-reach-10-after-falling-more-than-75-from-its-peak/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 17:49 ET",
+        "pub_ts": 1796856584.0
+      },
+      {
         "title": "Bitcoin Is Down More Than 40% This Year. Is This a Good Time to Start Dollar-Cost Averaging?",
         "url": "https://247wallst.com/investing/cryptocurrency/2026/12/09/bitcoin-is-down-more-than-40-this-year-is-this-a-good-time-to-start-dollar-cost-averaging/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2842,20 +2856,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 17:27 ET",
         "pub_ts": 1796855220.0
-      },
-      {
-        "title": "Interactive Brokers Group vs. Upstart: Which Stock Is a Better Buy?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/09/interactive-brokers-group-vs-upstart-which-stock-is-a-better-buy/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 17:23 ET",
-        "pub_ts": 1796855033.0
-      },
-      {
-        "title": "Wall Street Just Got 3x Bitcoin ETFs After a Regulatory Loophole",
-        "url": "https://beincrypto.com/3x-bitcoin-etfs-1933-act-loophole/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 17:00 ET",
-        "pub_ts": 1796853600.0
       }
     ],
     "COIN": [
@@ -3045,6 +3045,13 @@
     ],
     "NKE": [
       {
+        "title": "Nike vs. Sonoco Products: Which Dividend Stock Pays You More in 10 Years?",
+        "url": "https://www.tikr.com/blog/nike-vs-sonoco-products-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261209-rqgqxmqx&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:51 ET",
+        "pub_ts": 1796853069.0
+      },
+      {
         "title": "Nike Stock: Why BofA Says to Sell Ahead of Q2 Earnings",
         "url": "https://finance.yahoo.com/markets/stocks/articles/nike-stock-why-bofa-says-205809089.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3071,16 +3078,16 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:03 ET",
         "pub_ts": 1796842980.0
-      },
-      {
-        "title": "Lululemon Bails On Footwear, Braces For Double-Digit Declines",
-        "url": "https://www.mediapost.com/publications/article/419978/lululemon-bails-on-footwear-braces-for-double-dig.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:08 ET",
-        "pub_ts": 1796825298.0
       }
     ],
     "V": [
+      {
+        "title": "Here’s Why Visa is Among the Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-visa-among-stocks-billionaire-230123255.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 18:01 ET",
+        "pub_ts": 1796857283.0
+      },
       {
         "title": "Visa (V) Stock Looks Near Fair Value Today",
         "url": "https://finance.yahoo.com/markets/stocks/articles/visa-v-stock-looks-near-171128552.html?.tsrc=rss",
@@ -3108,13 +3115,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 18:12 ET",
         "pub_ts": 1796771530.0
-      },
-      {
-        "title": "Visa's Dan Roesbery on Stablecoins, Open USD and the Future of Money Movement",
-        "url": "https://finance.yahoo.com/video/visas-dan-roesbery-stablecoins-open-201554026.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:15 ET",
-        "pub_ts": 1796760954.0
       }
     ],
     "JPM": [
@@ -3474,7 +3474,7 @@
     "IWM": 1796856898.9870796,
     "SOXX": 1796856898.9870796,
     "SPY": 1796856898.9870796,
-    "QQQ": 1796856627.3011422,
+    "QQQ": 1796858199.0828397,
     "KORU": 1796856898.9870796,
     "SOXL": 1796856898.9870796,
     "SMH": 1796856898.9870796,
@@ -3488,9 +3488,9 @@
     "NVDA": 1796857581.4872663,
     "TSM": 1796857581.4872663,
     "AMD": 1796857581.4872663,
-    "AVGO": 1796856627.3011422,
+    "AVGO": 1796858199.0828397,
     "AMAT": 1796857245.1746652,
-    "QCOM": 1796856627.3011422,
+    "QCOM": 1796858199.0828397,
     "MSFT": 1796857245.1746652,
     "GOOGL": 1796857245.1746652,
     "ASML": 1796857245.1746652,
@@ -3517,11 +3517,11 @@
     "SPCX": 1796857581.4872663,
     "RKLB": 1796857581.4872663,
     "FLY": 1796857581.4872663,
-    "LUNR": 1796856627.3011422,
+    "LUNR": 1796858199.0828397,
     "NASA": 1796857581.4872663,
     "KO": 1796857581.4872663,
     "INTC": 1796857848.683865,
-    "AXP": 1796856627.3011422,
+    "AXP": 1796858199.0828397,
     "VRT": 1796857245.1746652,
     "DELL": 1796857245.1746652,
     "CEG": 1796857245.1746652,
@@ -3529,31 +3529,31 @@
     "HPE": 1796857581.4872663,
     "OKLO": 1796857848.683865,
     "FPS": 1796857848.683865,
-    "MU": 1796856627.3011422,
+    "MU": 1796858199.0828397,
     "SKHY": 1796857848.683865,
-    "WDC": 1796856627.3011422,
-    "STX": 1796856627.3011422,
-    "MSTR": 1796856627.3011422,
-    "SNDK": 1796856627.3011422,
-    "CRWD": 1796856627.3011422,
-    "BTC-USD": 1796856627.3011422,
-    "COIN": 1796856627.3011422,
-    "LLY": 1796856627.3011422,
+    "WDC": 1796858199.0828397,
+    "STX": 1796858199.0828397,
+    "MSTR": 1796858199.0828397,
+    "SNDK": 1796858199.0828397,
+    "CRWD": 1796858199.0828397,
+    "BTC-USD": 1796858199.0828397,
+    "COIN": 1796858199.0828397,
+    "LLY": 1796858199.0828397,
     "ORCL": 1796857245.1746652,
-    "MRNA": 1796856627.3011422,
-    "MCD": 1796856627.3011422,
-    "NKE": 1796856627.3011422,
-    "V": 1796856627.3011422,
-    "JPM": 1796856627.3011422,
+    "MRNA": 1796858199.0828397,
+    "MCD": 1796858199.0828397,
+    "NKE": 1796858199.0828397,
+    "V": 1796858199.0828397,
+    "JPM": 1796858199.0828397,
     "WMT": 1796856898.9870796,
-    "XOM": 1796856627.3011422,
-    "PEP": 1796856627.3011422,
+    "XOM": 1796858199.0828397,
+    "PEP": 1796858199.0828397,
     "CAT": 1796856898.9870796,
     "ANT": 1796857245.1746652,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796856627.3011422,
-    "SKHYNIX": 1796856627.3011422,
-    "SAMSUNG": 1796856627.3011422,
+    "TQQQ": 1796858199.0828397,
+    "SKHYNIX": 1796858199.0828397,
+    "SAMSUNG": 1796858199.0828397,
     "AEHR": 1796857581.4872663
   },
   "opex_shield": {
@@ -3571,10 +3571,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
+    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
+    "event_name": "美国FOMC利率决策(下限)",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
