@@ -11358,11 +11358,11 @@
     },
     "2026-12-09:BLUE_BAND:KOSPI:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796776174.8747804
+      "ts": 1796776612.414523
     },
     "2026-12-09:BLUE_BAND:KOSPI:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796776201.6099193
+      "ts": 1796776677.3550222
     },
     "JIN10_FLASH:20261209083052127800": {
       "device": "PC",
@@ -11370,6 +11370,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796776488.5758495,
-  "updated_at": "2026-12-09T00:35:04.163961+00:00"
+  "last_heartbeat_ts": 1796776565.919373,
+  "updated_at": "2026-12-09T00:37:57.355077+00:00"
 }
