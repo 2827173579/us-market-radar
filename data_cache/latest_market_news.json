@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796790018.372,
-  "updated_at_et": "12-08 23:20 ET",
-  "updated_at_kst": "13:20 KST",
+  "updated_at_ts": 1796790120.875,
+  "updated_at_et": "12-08 23:22 ET",
+  "updated_at_kst": "13:22 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -2807,6 +2807,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000",
+        "url": "https://beincrypto.com/bitcoin-accumulation-phase-whales-48000/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 23:03 ET",
+        "pub_ts": 1796788980.0
+      },
+      {
+        "title": "Robinhood Brings Crypto Perpetual Futures To US Users With Up To 10X Bitcoin And Ethereum Leverage Limit",
+        "url": "https://stocktwits.com/news-articles/markets/equity/hood-stock-robinhood-crypto-perpetual-futures-us-launch-bitcoin/cN5j1f4R9vB?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 22:45 ET",
+        "pub_ts": 1796787939.0
+      },
+      {
         "title": "Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins",
         "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-steadies-47k-fed-rate-034437983.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2814,32 +2828,18 @@
         "pub_ts": 1796787877.0
       },
       {
+        "title": "Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout",
+        "url": "https://beincrypto.com/arthur-hayes-bitcoin-ai-fed-bailout/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 22:30 ET",
+        "pub_ts": 1796787000.0
+      },
+      {
         "title": "Stop Trying to Call the Bitcoin Bottom, Benjamin Cowen Says: Here Is His Plan",
         "url": "https://beincrypto.com/benjamin-cowen-bitcoin-bottom-dca/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-08 21:30 ET",
         "pub_ts": 1796783400.0
-      },
-      {
-        "title": "Michael Burry Calls Bitcoin 'Rat Poison' as He Shorts Palo Alto and CrowdStrike Lifted By Post-Quantum Fears",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-calls-bitcoin-rat-014654048.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 20:46 ET",
-        "pub_ts": 1796780814.0
-      },
-      {
-        "title": "GameStop Is Out of Bitcoin as Ryan Cohen-Led Retailer Cashes Out at $85,200",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/gamestop-bitcoin-ryan-cohen-led-014623800.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 20:46 ET",
-        "pub_ts": 1796780783.0
-      },
-      {
-        "title": "MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now.",
-        "url": "https://www.fool.com/investing/2026/12/08/msci-just-removed-strategy-stock-from-its-indexes-heres-the-contrarian-case-for-buying-mstr-now/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 20:39 ET",
-        "pub_ts": 1796780395.0
       }
     ],
     "COIN": [
@@ -3478,18 +3478,18 @@
     "FPS": 1796790018.3715074,
     "MU": 1796790018.3715074,
     "SKHY": 1796790018.3715074,
-    "WDC": 1796788568.3586907,
-    "STX": 1796788568.3586907,
+    "WDC": 1796790120.8753436,
+    "STX": 1796790120.8753436,
     "MSTR": 1796788660.5958898,
-    "SNDK": 1796788568.3586907,
-    "CRWD": 1796788568.3586907,
-    "BTC-USD": 1796788568.3586907,
+    "SNDK": 1796790120.8753436,
+    "CRWD": 1796790120.8753436,
+    "BTC-USD": 1796790120.8753436,
     "COIN": 1796788660.5958898,
     "LLY": 1796788660.5958898,
     "ORCL": 1796789154.958517,
     "MRNA": 1796788660.5958898,
     "MCD": 1796788660.5958898,
-    "NKE": 1796788568.3586907,
+    "NKE": 1796790120.8753436,
     "V": 1796788660.5958898,
     "JPM": 1796788660.5958898,
     "WMT": 1796788660.5958898,
@@ -3499,8 +3499,8 @@
     "ANT": 1796788660.5958898,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796789575.3775551,
-    "SKHYNIX": 1796788568.3586907,
-    "SAMSUNG": 1796788568.3586907
+    "SKHYNIX": 1796790120.8753436,
+    "SAMSUNG": 1796790120.8753436
   },
   "opex_shield": {
     "date": "2026-12-08",
