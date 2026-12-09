@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796853694.302,
-  "updated_at_et": "12-09 17:01 ET",
-  "updated_at_kst": "07:01 KST",
+  "updated_at_ts": 1796853776.262,
+  "updated_at_et": "12-09 17:02 ET",
+  "updated_at_kst": "07:02 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "1599955",
+      "name": "美国FOMC利率决策(下限)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "previous": "3.75%",
+      "forecast": "4%",
+      "actual": "4%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "bearish",
+      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -507,6 +507,13 @@
         "pub_ts": 1796817731.0
       },
       {
+        "title": "Was JEPI's Calm 2022 Worth About $242,000?",
+        "url": "https://www.trefis.com/stock/jepi/articles/632339/was-jepi-s-calm-2022-worth-about-242-000/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:15 ET",
+        "pub_ts": 1796850913.0
+      },
+      {
         "title": "S&P 500 Today: What Investors Need to Know as Stock Market Awaits NVIDIA Filing",
         "url": "https://247wallst.com/investing/2026/12/09/sp-500-today-what-investors-need-to-know-as-stock-market-awaits-nvidia-filing/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -519,13 +526,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:20 ET",
         "pub_ts": 1796826048.0
-      },
-      {
-        "title": "Michael Platt’s BlueCrest Reported More Than 300 Positions Worth About $2.8 Billion. Here’s Why Options Make That Number Misleading.",
-        "url": "https://247wallst.com/investing/2026/12/09/michael-platts-bluecrest-reported-more-than-300-positions-worth-about-2-8-billion-heres-why-options-make-that-number-misleading/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:27 ET",
-        "pub_ts": 1796844436.0
       }
     ],
     "QQQ": [
@@ -3157,6 +3157,13 @@
         "pub_ts": 1796763457.0
       },
       {
+        "title": "Base Power Announces $500 Million Tax Equity Investment With Walmart to Bring Affordable, Reliable Power to More Homes",
+        "url": "https://finance.yahoo.com/energy/articles/power-announces-500-million-tax-213000258.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:30 ET",
+        "pub_ts": 1796851800.0
+      },
+      {
         "title": "JSAIY or WMT: Which Is the Better Value Stock Right Now?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/jsaiy-wmt-better-value-stock-154004346.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3176,13 +3183,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 06:56 ET",
         "pub_ts": 1796817367.0
-      },
-      {
-        "title": "Is Fiserv (FISV) A Bargain On Walmart Pay By Bank Launch?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/fiserv-fisv-bargain-walmart-pay-031301464.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 22:13 ET",
-        "pub_ts": 1796785981.0
       }
     ],
     "XOM": [
@@ -3464,14 +3464,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796852259.2084498,
-    "IWM": 1796852259.2084498,
-    "SOXX": 1796852259.2084498,
-    "SPY": 1796852259.2084498,
+    "DIA": 1796853776.2619226,
+    "IWM": 1796853776.2619226,
+    "SOXX": 1796853776.2619226,
+    "SPY": 1796853776.2619226,
     "QQQ": 1796853450.6869226,
-    "KORU": 1796852259.2084498,
-    "SOXL": 1796852259.2084498,
-    "SMH": 1796852259.2084498,
+    "KORU": 1796853776.2619226,
+    "SOXL": 1796853776.2619226,
+    "SMH": 1796853776.2619226,
     "KSTR": 1796852502.3558702,
     "TLT": 1796852502.3558702,
     "SQQQ": 1796852502.3558702,
@@ -3539,10 +3539,10 @@
     "NKE": 1796853450.6869226,
     "V": 1796853450.6869226,
     "JPM": 1796853450.6869226,
-    "WMT": 1796852259.2084498,
+    "WMT": 1796853776.2619226,
     "XOM": 1796853450.6869226,
     "PEP": 1796853450.6869226,
-    "CAT": 1796852259.2084498,
+    "CAT": 1796853776.2619226,
     "ANT": 1796852502.3558702,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796853450.6869226,
@@ -3565,10 +3565,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
+    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
+    "event_name": "美国FOMC利率决策(下限)",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
