@@ -11911,9 +11911,17 @@
     "2026-12-09:DEFENSIVE_FLIGHT:blue:-0.1": {
       "device": "PC",
       "ts": 1796822069.8812232
+    },
+    "2026-12-09:SR_ANCHOR_PRE:SOXL:R1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796824054.2677286
+    },
+    "2026-12-09:DIA:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796824093.94222
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796823907.1842713,
-  "updated_at": "2026-12-09T13:46:36.043219+00:00"
+  "last_heartbeat_ts": 1796824008.4197664,
+  "updated_at": "2026-12-09T13:48:13.942282+00:00"
 }
