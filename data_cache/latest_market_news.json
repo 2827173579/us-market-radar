@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796793360.673,
-  "updated_at_et": "12-09 00:16 ET",
-  "updated_at_kst": "14:16 KST",
+  "updated_at_ts": 1796793452.276,
+  "updated_at_et": "12-09 00:17 ET",
+  "updated_at_kst": "14:17 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "15849",
+      "name": "美国美联储FOMC议息会议",
+      "country": "美国",
       "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
+      "pub_time_ts": 1796832000.0,
+      "pub_time_et": "12-09 11:00 ET",
+      "pub_time_bj": "00:00 BJ",
+      "pub_time_kst": "01:00 KST",
+      "previous": "待公布",
+      "forecast": "待公布",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 824,
+      "minutes_left": 643,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -3164,13 +3164,6 @@
         "pub_ts": 1796763457.0
       },
       {
-        "title": "How P. Terry’s Burger Stand is giving employees ownership",
-        "url": "https://finance.yahoo.com/video/p-terry-burger-stand-giving-130000972.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 08:00 ET",
-        "pub_ts": 1796734800.0
-      },
-      {
         "title": "Is Fiserv (FISV) A Bargain On Walmart Pay By Bank Launch?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/fiserv-fisv-bargain-walmart-pay-031301464.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3190,6 +3183,13 @@
         "source": "Yahoo Finance",
         "time": "12-08 17:19 ET",
         "pub_ts": 1796768384.0
+      },
+      {
+        "title": "Amazon.com vs. Walmart: What Revenue Trends Tell Investors About These Retail Giants",
+        "url": "https://www.fool.com/coverage/charts/2026/12/08/amazon-com-vs-walmart-what-revenue-trends-tell-investors-about-these-retail-giants/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 14:24 ET",
+        "pub_ts": 1796757855.0
       }
     ],
     "XOM": [
@@ -3508,12 +3508,12 @@
     "MCD": 1796793360.6733637,
     "NKE": 1796793360.6733637,
     "V": 1796793360.6733637,
-    "JPM": 1796791949.1018388,
-    "WMT": 1796791949.1018388,
-    "XOM": 1796791949.1018388,
-    "PEP": 1796791949.1018388,
-    "CAT": 1796791949.1018388,
-    "ANT": 1796791949.1018388,
+    "JPM": 1796793452.2761405,
+    "WMT": 1796793452.2761405,
+    "XOM": 1796793452.2761405,
+    "PEP": 1796793452.2761405,
+    "CAT": 1796793452.2761405,
+    "ANT": 1796793452.2761405,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796792724.6908371,
     "SKHYNIX": 1796793360.6733637,
@@ -3535,10 +3535,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 824 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
-    "minutes_left": 824,
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 643 分钟（12-09 11:00 ET / 01:00 KST）",
+    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国美联储FOMC议息会议",
+    "minutes_left": 643,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
