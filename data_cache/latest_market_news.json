@@ -1,29 +1,43 @@
 {
-  "updated_at_ts": 1796854472.898,
-  "updated_at_et": "12-09 17:14 ET",
-  "updated_at_kst": "07:14 KST",
+  "updated_at_ts": 1796854747.871,
+  "updated_at_et": "12-09 17:19 ET",
+  "updated_at_kst": "07:19 KST",
   "macro_calendar": [
     {
-      "event_id": "1599955",
-      "name": "美国FOMC利率决策(下限)",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "3.75%",
-      "forecast": "4%",
-      "actual": "4%",
-      "unit": "%",
-      "status": "released",
+      "previous": "4.00%",
+      "forecast": "4.25%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "bearish",
-      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210061522112800",
+      "title": "【美联储明年1月加息25个基点的概率为73.5%】 12月10日讯，据CME“美联储观察…",
+      "summary": "【美联储明年1月加息25个基点的概率为73.5%】 12月10日讯，据CME“美联储观察”：美联储明年1月维持利率不变的概率为26.5%，加息25个基点的概率为73.5%。美联储到明年3月维持利率不变的概率为7%，累计加息25个基点的概率为38.9%，累计加息50个基点的概率为54.2%。",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796854522.0,
+      "time_et": "12-09 17:15 ET",
+      "time_bj": "06:15 BJ",
+      "time_kst": "07:15 KST",
+      "time_display": "17:15 ET / 06:15 BJ"
+    },
     {
       "id": "20261210060756865800",
       "title": "【英伟达提交10-Q文件：警告可能面临重大罚款】 12月10日讯，英伟达(NVDA.O)…",
@@ -364,20 +378,6 @@
       "time_bj": "04:30 BJ",
       "time_kst": "05:30 KST",
       "time_display": "15:30 ET / 04:30 BJ"
-    },
-    {
-      "id": "20261210042252925800",
-      "title": "【沃什承认部分行业金融状况明显收紧，但整体难言“紧”】 12月10日讯，华尔街一直关注的…",
-      "summary": "【沃什承认部分行业金融状况明显收紧，但整体难言“紧”】 12月10日讯，华尔街一直关注的一个重大问题是：沃什在多大程度上会将近期金融环境收紧视为一种潜在的抵消因素，以减少央行为抑制通胀而可能需要采取的加息措施。从他的表态来看，他对近期金融环境的变化相对认可，尽管他将这一变化描述为“明显”。他表示，美联储9月份开始加息后，某些行业的金融状况“明显收紧”，评级最低的公司债券利差已扩大，但他承认整体状况并不紧张。这是一个重要信号，意味着美联储仍有更多工作要做。沃什在新闻发布会上再次强调需要“收紧金融环境”来抑制通胀。他并不认为近期的转变可以抵消未来加息的必要性，而是认为这种转变值得欢迎。",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796847772.0,
-      "time_et": "12-09 15:22 ET",
-      "time_bj": "04:22 BJ",
-      "time_kst": "05:22 KST",
-      "time_display": "15:22 ET / 04:22 BJ"
     }
   ],
   "ticker_news": {
@@ -3566,10 +3566,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
-    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
-    "event_name": "美国FOMC利率决策(下限)",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
