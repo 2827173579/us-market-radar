@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796791550.367,
-  "updated_at_et": "12-08 23:45 ET",
-  "updated_at_kst": "13:45 KST",
+  "updated_at_ts": 1796791829.575,
+  "updated_at_et": "12-08 23:50 ET",
+  "updated_at_kst": "13:50 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -928,6 +928,20 @@
     ],
     "NVDA": [
       {
+        "title": "Nvidia 10-Q filing risks: delay, disclosure, and governance concerns",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-risks-042559803.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 23:25 ET",
+        "pub_ts": 1796790359.0
+      },
+      {
+        "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
+        "url": "https://stocktwits.com/news-articles/markets/equity/intc-stock-intel-nvidia-ai-server-cpu-share-ai-agents-double-opportunity/cN5jjaBR9vO?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 23:21 ET",
+        "pub_ts": 1796790068.0
+      },
+      {
         "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
         "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -947,20 +961,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 22:25 ET",
         "pub_ts": 1796786745.0
-      },
-      {
-        "title": "S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision — NVDA, ANT, TSLA, LULU In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-dow-stage-mild-comeback-as-investors-brace-for-fed-decision-nvda-ant-tsla-lulu-in-focus/cN5jWvGR9vT?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 20:35 ET",
-        "pub_ts": 1796780110.0
-      },
-      {
-        "title": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need to Earn $1,000 a Year in Dividends.",
-        "url": "https://www.fool.com/investing/2026/12/08/apple-is-still-hovering-within-3-of-an-all-time-high-despite-the-nasdaq-correction-heres-how-many-shares-youd-need-to-earn-1000-a-year-in-dividends/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 20:25 ET",
-        "pub_ts": 1796779502.0
       }
     ],
     "TSM": [
@@ -2216,6 +2216,13 @@
     ],
     "INTC": [
       {
+        "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
+        "url": "https://stocktwits.com/news-articles/markets/equity/intc-stock-intel-nvidia-ai-server-cpu-share-ai-agents-double-opportunity/cN5jjaBR9vO?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 23:21 ET",
+        "pub_ts": 1796790068.0
+      },
+      {
         "title": "Intel Sees PC Weakness Into 2027 as Server Demand Outruns Supply",
         "url": "https://www.marketbeat.com/instant-alerts/event-intel-sees-pc-weakness-into-2027-as-server-demand-outruns-supply-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2242,13 +2249,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 13:22 ET",
         "pub_ts": 1796754135.0
-      },
-      {
-        "title": "A Trump Admin Stake in Nvidia Would Cost Far More Than Intel’s. But There Is a Cheaper Route",
-        "url": "https://www.tikr.com/blog/a-trump-admin-stake-in-nvidia-would-cost-far-more-than-intels-but-there-is-a-cheaper-route?ref=yahoofinance&tlnk=yf-261208-63p344xp&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 11:23 ET",
-        "pub_ts": 1796747025.0
       }
     ],
     "AXP": [
@@ -2623,6 +2623,13 @@
     ],
     "WDC": [
       {
+        "title": "What Is Western Digital (WDC) Revealing With Its New TrackFlex Technology?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/western-digital-wdc-revealing-trackflex-042703149.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 23:27 ET",
+        "pub_ts": 1796790423.0
+      },
+      {
         "title": "WD Introduces TrackFlex™ Technology to Make UltraSMR Easier to Adopt, Giving Cloud and AI Providers More Economically Scalable Capacity",
         "url": "https://finance.yahoo.com/technology/articles/wd-introduces-trackflex-technology-ultrasmr-140000007.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2649,13 +2656,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 05:23 ET",
         "pub_ts": 1796725421.0
-      },
-      {
-        "title": "Western Digital (WDC) Faces A Valuation Test On Bernstein's Memory Price Warning",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-wdc-faces-valuation-020834878.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 21:08 ET",
-        "pub_ts": 1796695714.0
       }
     ],
     "STX": [
@@ -3433,9 +3433,9 @@
     "IGV": 1796791550.3672116,
     "SOXS": 1796791550.3672116,
     "VIXY": 1796791550.3672116,
-    "NVDA": 1796790201.96409,
-    "TSM": 1796790201.96409,
-    "AMD": 1796790201.96409,
+    "NVDA": 1796791829.5751169,
+    "TSM": 1796791829.5751169,
+    "AMD": 1796791829.5751169,
     "AVGO": 1796790697.2723837,
     "AMAT": 1796790697.2723837,
     "QCOM": 1796790697.2723837,
@@ -3463,13 +3463,13 @@
     "ASTS": 1796791550.3672116,
     "FN": 1796791123.2958605,
     "SPCX": 1796791550.3672116,
-    "RKLB": 1796790201.96409,
-    "FLY": 1796790201.96409,
-    "LUNR": 1796790201.96409,
-    "NASA": 1796790201.96409,
-    "KO": 1796790201.96409,
-    "INTC": 1796790201.96409,
-    "AXP": 1796790201.96409,
+    "RKLB": 1796791829.5751169,
+    "FLY": 1796791829.5751169,
+    "LUNR": 1796791829.5751169,
+    "NASA": 1796791829.5751169,
+    "KO": 1796791829.5751169,
+    "INTC": 1796791829.5751169,
+    "AXP": 1796791829.5751169,
     "VRT": 1796790697.2723837,
     "DELL": 1796790697.2723837,
     "CEG": 1796790697.2723837,
@@ -3479,19 +3479,19 @@
     "FPS": 1796791550.3672116,
     "MU": 1796791550.3672116,
     "SKHY": 1796791550.3672116,
-    "WDC": 1796790120.8753436,
-    "STX": 1796790120.8753436,
-    "MSTR": 1796790201.96409,
-    "SNDK": 1796790120.8753436,
-    "CRWD": 1796790120.8753436,
-    "BTC-USD": 1796790120.8753436,
-    "COIN": 1796790201.96409,
-    "LLY": 1796790201.96409,
+    "WDC": 1796791829.5751169,
+    "STX": 1796791829.5751169,
+    "MSTR": 1796791829.5751169,
+    "SNDK": 1796791829.5751169,
+    "CRWD": 1796791829.5751169,
+    "BTC-USD": 1796791829.5751169,
+    "COIN": 1796791829.5751169,
+    "LLY": 1796791829.5751169,
     "ORCL": 1796790697.2723837,
-    "MRNA": 1796790201.96409,
-    "MCD": 1796790201.96409,
-    "NKE": 1796790120.8753436,
-    "V": 1796790201.96409,
+    "MRNA": 1796791829.5751169,
+    "MCD": 1796791829.5751169,
+    "NKE": 1796791829.5751169,
+    "V": 1796791829.5751169,
     "JPM": 1796790201.96409,
     "WMT": 1796790201.96409,
     "XOM": 1796790201.96409,
@@ -3500,8 +3500,8 @@
     "ANT": 1796790201.96409,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796791123.2958605,
-    "SKHYNIX": 1796790120.8753436,
-    "SAMSUNG": 1796790120.8753436
+    "SKHYNIX": 1796791829.5751169,
+    "SAMSUNG": 1796791829.5751169
   },
   "opex_shield": {
     "date": "2026-12-08",
