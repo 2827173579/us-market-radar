@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796858621.775,
-  "updated_at_et": "12-09 18:23 ET",
-  "updated_at_kst": "08:23 KST",
+  "updated_at_ts": 1796858702.775,
+  "updated_at_et": "12-09 18:25 ET",
+  "updated_at_kst": "08:25 KST",
   "macro_calendar": [
     {
       "event_id": "1599955",
@@ -24,6 +24,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210072308986800",
+      "title": "全球最大黄金ETF--SPDR Gold Trust持仓较上日增加1.424吨，当前持仓…",
+      "summary": "全球最大黄金ETF--SPDR Gold Trust持仓较上日增加1.424吨，当前持仓量为1034.433吨。",
+      "keywords": [
+        "黄金"
+      ],
+      "pub_ts": 1796858588.0,
+      "time_et": "12-09 18:23 ET",
+      "time_bj": "07:23 BJ",
+      "time_kst": "08:23 KST",
+      "time_display": "18:23 ET / 07:23 BJ"
+    },
     {
       "id": "20261210071918313800",
       "title": "英伟达补交财报：潜在罚款“金额可能重大”，黄仁勋薪酬降至1美元",
@@ -362,19 +375,6 @@
       "time_bj": "05:22 BJ",
       "time_kst": "06:22 KST",
       "time_display": "16:22 ET / 05:22 BJ"
-    },
-    {
-      "id": "20261210051606968800",
-      "title": "博通(AVGO.O)预计第一季度营收约387亿美元，市场预期为375.9亿美元。",
-      "summary": "博通(AVGO.O)预计第一季度营收约387亿美元，市场预期为375.9亿美元。",
-      "keywords": [
-        "博通"
-      ],
-      "pub_ts": 1796850966.0,
-      "time_et": "12-09 16:16 ET",
-      "time_bj": "05:16 BJ",
-      "time_kst": "06:16 KST",
-      "time_display": "16:16 ET / 05:16 BJ"
     }
   ],
   "ticker_news": {
