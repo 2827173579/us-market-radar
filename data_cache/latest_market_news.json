@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796805620.473,
-  "updated_at_et": "12-09 03:40 ET",
-  "updated_at_kst": "17:40 KST",
+  "updated_at_ts": 1796805858.486,
+  "updated_at_et": "12-09 03:44 ET",
+  "updated_at_kst": "17:44 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "15849",
+      "name": "美国美联储FOMC议息会议",
+      "country": "美国",
       "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
+      "pub_time_ts": 1796832000.0,
+      "pub_time_et": "12-09 11:00 ET",
+      "pub_time_bj": "00:00 BJ",
+      "pub_time_kst": "01:00 KST",
+      "previous": "待公布",
+      "forecast": "待公布",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 620,
+      "minutes_left": 436,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -2831,7 +2831,21 @@
     ],
     "BTC-USD": [
       {
-        "title": "GameStop Dumps Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price — Retail Investors Ask Why It Sold At A Loss",
+        "title": "Metaplanet (TSE:3350) Makes Bitcoin Its Top Reserve Asset, Is The Premium Already Too High?",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/metaplanet-tse-3350-makes-bitcoin-081443574.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 03:14 ET",
+        "pub_ts": 1796804083.0
+      },
+      {
+        "title": "Is BlackRock (BLK) Worth More After Its Recent Expansion Moves?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/blackrock-blk-worth-more-recent-081407935.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 03:14 ET",
+        "pub_ts": 1796804047.0
+      },
+      {
+        "title": "GameStop Dumps Its Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price — Retail Investors Ask Why It Sold At A Loss",
         "url": "https://stocktwits.com/news-articles/markets/equity/gamestop-dumps-entire-bitcoin-treasury-sells-329m-in-btc-retail-investors-ask-why/cN5jF62R9vM?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 02:55 ET",
@@ -2850,20 +2864,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 02:20 ET",
         "pub_ts": 1796800826.0
-      },
-      {
-        "title": "American Bitcoin (ABTC) Stock Sees Fair Value Cut As Analysts Rework Revenue Outlook",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/american-bitcoin-abtc-stock-sees-071148165.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 02:11 ET",
-        "pub_ts": 1796800308.0
-      },
-      {
-        "title": "SEC Proposes New Rules That Could Let Brokerages Hold Bitcoin, Ethereum And Crypto Alongside Stocks",
-        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/sec-proposes-crypto-custody-rules-bitcoin-ethereum-brokerages/cN5jVb8R9vn?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 01:41 ET",
-        "pub_ts": 1796798503.0
       }
     ],
     "COIN": [
@@ -2882,13 +2882,6 @@
         "pub_ts": 1796749302.0
       },
       {
-        "title": "Avengers of bitcoin assemble to tackle Quantum and AI Threat",
-        "url": "https://finance.yahoo.com/video/avengers-of-bitcoin-assemble-to-tackle-quantum-and-ai-threat-164316297.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 11:43 ET",
-        "pub_ts": 1796748196.0
-      },
-      {
         "title": "Cathie Wood's Ark Keeps Buying Crypto Stocks — Adds Coinbase, Robinhood, Circle Again",
         "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-keeps-buying-crypto-stocks-adds-coinbase-robinhood-circle-again/cN5jmeGR9v1?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2901,6 +2894,13 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:28 ET",
         "pub_ts": 1796765302.0
+      },
+      {
+        "title": "Avengers of bitcoin assemble to tackle Quantum and AI Threat",
+        "url": "https://finance.yahoo.com/video/avengers-of-bitcoin-assemble-to-tackle-quantum-and-ai-threat-164316297.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 11:43 ET",
+        "pub_ts": 1796748196.0
       }
     ],
     "LLY": [
@@ -3459,9 +3459,9 @@
     "NVDA": 1796804664.1756237,
     "TSM": 1796805243.5925972,
     "AMD": 1796805243.5925972,
-    "AVGO": 1796804305.2656095,
+    "AVGO": 1796805858.4858682,
     "AMAT": 1796804581.9624283,
-    "QCOM": 1796804305.2656095,
+    "QCOM": 1796805858.4858682,
     "MSFT": 1796804581.9624283,
     "GOOGL": 1796804581.9624283,
     "ASML": 1796804581.9624283,
@@ -3488,11 +3488,11 @@
     "SPCX": 1796805243.5925972,
     "RKLB": 1796805243.5925972,
     "FLY": 1796805243.5925972,
-    "LUNR": 1796804305.2656095,
+    "LUNR": 1796805858.4858682,
     "NASA": 1796805243.5925972,
     "KO": 1796805243.5925972,
     "INTC": 1796805243.5925972,
-    "AXP": 1796804305.2656095,
+    "AXP": 1796805858.4858682,
     "VRT": 1796804581.9624283,
     "DELL": 1796804581.9624283,
     "CEG": 1796804581.9624283,
@@ -3500,31 +3500,31 @@
     "HPE": 1796804581.9624283,
     "OKLO": 1796805243.5925972,
     "FPS": 1796805243.5925972,
-    "MU": 1796804305.2656095,
+    "MU": 1796805858.4858682,
     "SKHY": 1796805243.5925972,
-    "WDC": 1796804305.2656095,
-    "STX": 1796804305.2656095,
-    "MSTR": 1796804305.2656095,
-    "SNDK": 1796804305.2656095,
-    "CRWD": 1796804305.2656095,
-    "BTC-USD": 1796804305.2656095,
-    "COIN": 1796804305.2656095,
-    "LLY": 1796804305.2656095,
+    "WDC": 1796805858.4858682,
+    "STX": 1796805858.4858682,
+    "MSTR": 1796805858.4858682,
+    "SNDK": 1796805858.4858682,
+    "CRWD": 1796805858.4858682,
+    "BTC-USD": 1796805858.4858682,
+    "COIN": 1796805858.4858682,
+    "LLY": 1796805858.4858682,
     "ORCL": 1796804581.9624283,
-    "MRNA": 1796804305.2656095,
-    "MCD": 1796804305.2656095,
-    "NKE": 1796804305.2656095,
-    "V": 1796804305.2656095,
-    "JPM": 1796804305.2656095,
-    "WMT": 1796804305.2656095,
-    "XOM": 1796804305.2656095,
-    "PEP": 1796804305.2656095,
-    "CAT": 1796804305.2656095,
+    "MRNA": 1796805858.4858682,
+    "MCD": 1796805858.4858682,
+    "NKE": 1796805858.4858682,
+    "V": 1796805858.4858682,
+    "JPM": 1796805858.4858682,
+    "WMT": 1796805858.4858682,
+    "XOM": 1796805858.4858682,
+    "PEP": 1796805858.4858682,
+    "CAT": 1796805858.4858682,
     "ANT": 1796804581.9624283,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796804581.9624283,
-    "SKHYNIX": 1796804305.2656095,
-    "SAMSUNG": 1796804305.2656095
+    "SKHYNIX": 1796805858.4858682,
+    "SAMSUNG": 1796805858.4858682
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3542,10 +3542,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 620 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
-    "minutes_left": 620,
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 436 分钟（12-09 11:00 ET / 01:00 KST）",
+    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国美联储FOMC议息会议",
+    "minutes_left": 436,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
