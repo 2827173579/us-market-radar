@@ -11766,7 +11766,7 @@
     },
     "2026-12-09:SR_ANCHOR:XAUUSD:R1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
-      "ts": 1796811233.265411
+      "ts": 1796827040.2747667
     },
     "2026-12-09:AXP/GLD:5M_ENTRY": {
       "device": "PC",
@@ -11987,9 +11987,13 @@
     "2026-12-09:VIX_REGIME:WASHOUT_BOTTOM_WINDOW": {
       "device": "PC",
       "ts": 1796826865.762943
+    },
+    "2026-12-09:DEFENSIVE_FLIGHT:green:-2.6": {
+      "device": "PC",
+      "ts": 1796827098.8305976
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796826952.2779326,
-  "updated_at": "2026-12-09T14:36:49.026723+00:00"
+  "last_heartbeat_ts": 1796827021.3166764,
+  "updated_at": "2026-12-09T14:38:18.830697+00:00"
 }
