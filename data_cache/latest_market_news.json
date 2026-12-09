@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796818938.179,
-  "updated_at_et": "12-09 07:22 ET",
-  "updated_at_kst": "21:22 KST",
+  "updated_at_ts": 1796819277.785,
+  "updated_at_et": "12-09 07:27 ET",
+  "updated_at_kst": "21:27 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,13 +17,26 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 218,
+      "minutes_left": 213,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209202527763800",
+      "title": "国际金逢高做空风险仍高，美元涨势或延续至2027年 | Live分析更新中",
+      "summary": "美联储即将公布利率决议，会否重蹈过度紧缩的覆辙？点阵图变化将是国际金后市关键，外汇市场正提高短期波动风险定价……",
+      "keywords": [
+        "美联储"
+      ],
+      "pub_ts": 1796819127.0,
+      "time_et": "12-09 07:25 ET",
+      "time_bj": "20:25 BJ",
+      "time_kst": "21:25 KST",
+      "time_display": "07:25 ET / 20:25 BJ"
+    },
     {
       "id": "20261209200847546800",
       "title": "技术刘Pro：黄金两度从低位反弹，成交仍集中在上方主峰",
@@ -362,19 +375,6 @@
       "time_bj": "15:22 BJ",
       "time_kst": "16:22 KST",
       "time_display": "02:22 ET / 15:22 BJ"
-    },
-    {
-      "id": "20261209152148074800",
-      "title": "【外交部：美方情报机构窃取别国商业机密 扰乱全球经贸秩序】12月9日，外交部发言人毛宁主…",
-      "summary": "【外交部：美方情报机构窃取别国商业机密 扰乱全球经贸秩序】12月9日，外交部发言人毛宁主持例行记者会。有记者就美情报部门涉人工智能相关问题提问。毛宁表示，中方注意到有关报道，对此表示严重关切，人工智能关乎人类共同福祉，各方应当携手推动人工智能开放普惠发展，而非不择手段，谋求绝对优势和技术垄断。美方情报机构混淆安全与竞争的边界，窃取别国商业机密，是对市场经济和公平竞争的破坏，扰乱全球经贸秩序。中方将坚决维护自身发展权利和中国企业的正当权益。",
-      "keywords": [
-        "人工智能"
-      ],
-      "pub_ts": 1796800908.0,
-      "time_et": "12-09 02:21 ET",
-      "time_bj": "15:21 BJ",
-      "time_kst": "16:21 KST",
-      "time_display": "02:21 ET / 15:21 BJ"
     }
   ],
   "ticker_news": {
@@ -2015,6 +2015,13 @@
         "pub_ts": 1796813001.0
       },
       {
+        "title": "Without A SpaceX Merger, Tesla Faces Pressure From 'Immense Future Cash Burn'",
+        "url": "https://finance.yahoo.com/m/dc2acfa9-aab6-3d82-80ef-b06b84235bb7/without-a-spacex-merger%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:16 ET",
+        "pub_ts": 1796818604.0
+      },
+      {
         "title": "Pentagon to Buy $13 Billion Worth of Satellite Services -- And SpaceX Could Take 96% of It",
         "url": "https://www.fool.com/investing/2026/12/09/pentagon-buy-usd13-billion-worth-satellite-services-spacex-take-96-percent/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2034,16 +2041,16 @@
         "source": "Yahoo Finance",
         "time": "12-09 02:50 ET",
         "pub_ts": 1796802616.0
-      },
-      {
-        "title": "SpaceX Targets 10-Gigawatt AI Expansion, Cites Valuation Gap in Dropped Tesla Deal",
-        "url": "https://www.marketbeat.com/instant-alerts/event-spacex-targets-10-gigawatt-ai-expansion-cites-valuation-gap-in-dropped-tesla-deal-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 02:12 ET",
-        "pub_ts": 1796800332.0
       }
     ],
     "RKLB": [
+      {
+        "title": "This Company’s Backlog Could Be the Biggest Clue About Its Future",
+        "url": "https://247wallst.com/investing/2026/12/09/this-companys-backlog-could-be-the-biggest-clue-about-its-future/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:17 ET",
+        "pub_ts": 1796818661.0
+      },
       {
         "title": "RKLB Stock Slips Overnight Despite NASA Contract Win — Retail Bulls See More To The Deal Than Its $37M Price Tag",
         "url": "https://stocktwits.com/news-articles/markets/equity/rklb-stock-nasa-contract-win-retail-bulls-more-to-deal-than-37m-price-tag/cN5jKY1R9ve?.tsrc=rss",
@@ -2071,13 +2078,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:39 ET",
         "pub_ts": 1796762380.0
-      },
-      {
-        "title": "Elon Musk’s SpaceX Will Launch Rocket Lab’s Satellites for the Space Force. Rocket Lab Just Rose 4%. Here’s What It Means for a 65-Year-Old With $100,000 in Rocket Lab",
-        "url": "https://247wallst.com/investing/2026/12/08/elon-musks-spacex-will-launch-rocket-labs-satellites-for-the-space-force-rocket-lab-just-rose-4-heres-what-it-means-for-a-65-year-old-with-100000-in-rocket-lab/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:08 ET",
-        "pub_ts": 1796760524.0
       }
     ],
     "FLY": [
@@ -2230,6 +2230,13 @@
     ],
     "INTC": [
       {
+        "title": "Marvell Pushes Scale-Up Optics While Intel Chases a $7.3B Rebound—Wiring Beats Foundry Turnarounds",
+        "url": "https://247wallst.com/investing/2026/12/09/marvell-pushes-scale-up-optics-while-intel-chases-a-7-3b-rebound-wiring-beats-foundry-turnarounds/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:15 ET",
+        "pub_ts": 1796818505.0
+      },
+      {
         "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
         "url": "https://stocktwits.com/news-articles/markets/equity/intc-stock-intel-nvidia-ai-server-cpu-share-ai-agents-double-opportunity/cN5jjaBR9vO?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2256,13 +2263,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:55 ET",
         "pub_ts": 1796763351.0
-      },
-      {
-        "title": "Intel Stocks Fall 4.90% in Chip Rout With No Company News Behind It",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-fall-4-90-182215167.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 13:22 ET",
-        "pub_ts": 1796754135.0
       }
     ],
     "AXP": [
@@ -2600,6 +2600,13 @@
     ],
     "SKHY": [
       {
+        "title": "SK Hynix (SKHY): A New SRS Position, and the ADRs Are Down 40%",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-skhy-srs-position-122228156.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:22 ET",
+        "pub_ts": 1796818948.0
+      },
+      {
         "title": "Why Did SK hynix (NasdaqGS:SKHY) Move Today?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/why-did-sk-hynix-nasdaqgs-081227505.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2626,13 +2633,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 14:09 ET",
         "pub_ts": 1796756973.0
-      },
-      {
-        "title": "What Is SK hynix (NasdaqGS:SKHY) Signaling With Its 12 Layer HBM4 Milestone?",
-        "url": "https://finance.yahoo.com/technology/articles/sk-hynix-nasdaqgs-skhy-signaling-181415776.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 13:14 ET",
-        "pub_ts": 1796753655.0
       }
     ],
     "WDC": [
@@ -3473,26 +3473,26 @@
     "AXTI": 1796818938.1794882,
     "AAOI": 1796818938.1794882,
     "LITE": 1796818938.1794882,
-    "GLW": 1796817397.5759442,
-    "ASTS": 1796817502.8621826,
+    "GLW": 1796819277.7852273,
+    "ASTS": 1796819277.7852273,
     "FN": 1796818938.1794882,
-    "SPCX": 1796817397.5759442,
-    "RKLB": 1796817502.8621826,
-    "FLY": 1796817502.8621826,
+    "SPCX": 1796819277.7852273,
+    "RKLB": 1796819277.7852273,
+    "FLY": 1796819277.7852273,
     "LUNR": 1796818624.9040785,
-    "NASA": 1796817502.8621826,
-    "KO": 1796817502.8621826,
-    "INTC": 1796817502.8621826,
+    "NASA": 1796819277.7852273,
+    "KO": 1796819277.7852273,
+    "INTC": 1796819277.7852273,
     "AXP": 1796818624.9040785,
     "VRT": 1796818733.5607207,
     "DELL": 1796818733.5607207,
     "CEG": 1796818733.5607207,
     "TSLA": 1796818733.5607207,
     "HPE": 1796818733.5607207,
-    "OKLO": 1796817502.8621826,
-    "FPS": 1796817502.8621826,
+    "OKLO": 1796819277.7852273,
+    "FPS": 1796819277.7852273,
     "MU": 1796818232.3718615,
-    "SKHY": 1796817502.8621826,
+    "SKHY": 1796819277.7852273,
     "WDC": 1796818624.9040785,
     "STX": 1796818624.9040785,
     "MSTR": 1796818624.9040785,
@@ -3533,10 +3533,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 218 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 213 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 218,
+    "minutes_left": 213,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
