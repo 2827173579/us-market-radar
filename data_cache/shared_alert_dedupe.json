@@ -11935,9 +11935,13 @@
     "2026-12-09:BLUE_BAND:XAUUSD:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
       "ts": 1796824997.338039
+    },
+    "2026-12-09:XAUUSD/DIA:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796825194.9816182
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796825010.2395098,
-  "updated_at": "2026-12-09T14:03:30.239594+00:00"
+  "last_heartbeat_ts": 1796825102.9705071,
+  "updated_at": "2026-12-09T14:06:34.981677+00:00"
 }
