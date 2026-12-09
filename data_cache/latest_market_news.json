@@ -1,29 +1,42 @@
 {
-  "updated_at_ts": 1796846815.001,
-  "updated_at_et": "12-09 15:06 ET",
-  "updated_at_kst": "05:06 KST",
+  "updated_at_ts": 1796847205.865,
+  "updated_at_et": "12-09 15:13 ET",
+  "updated_at_kst": "05:13 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "1599955",
+      "name": "美国FOMC利率决策(下限)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "previous": "3.75%",
+      "forecast": "4%",
+      "actual": "4%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "bearish",
+      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210040827005800",
+      "title": "【沃什认为，抑制通胀不必以股市下跌为代价】 12月10日讯，综合外媒报道，美联储主席沃什…",
+      "summary": "【沃什认为，抑制通胀不必以股市下跌为代价】 12月10日讯，综合外媒报道，美联储主席沃什回应了一个问题：美联储是否需要刺破高企的股价，才能抑制消费经济的热度。沃什表示，他对此采取更广泛的视角。金融市场的其他领域更为重要。他说：“当我考虑金融环境时，我首先关注的并不是股市的表现。我还会考察债券、外汇和大宗商品市场。”",
+      "keywords": [
+        "美联储"
+      ],
+      "pub_ts": 1796846907.0,
+      "time_et": "12-09 15:08 ET",
+      "time_bj": "04:08 BJ",
+      "time_kst": "05:08 KST",
+      "time_display": "15:08 ET / 04:08 BJ"
+    },
     {
       "id": "20261210040522178800",
       "title": "美联储主席沃什：失业金申领人数是劳动力市场的最佳指标。",
@@ -347,20 +360,6 @@
       "time_bj": "03:14 BJ",
       "time_kst": "04:14 KST",
       "time_display": "14:14 ET / 03:14 BJ"
-    },
-    {
-      "id": "20261210031356926800",
-      "title": "美联储FOMC经济预期：2026年至2029年核心PCE通胀预期中值分别为3.3%、2.…",
-      "summary": "美联储FOMC经济预期：2026年至2029年核心PCE通胀预期中值分别为3.3%、2.7%、2.3%、2.0%。（9月预期分别为3.4%、2.5%、2.2%、2.0%）",
-      "keywords": [
-        "美联储",
-        "PCE"
-      ],
-      "pub_ts": 1796843636.0,
-      "time_et": "12-09 14:13 ET",
-      "time_bj": "03:13 BJ",
-      "time_kst": "04:13 KST",
-      "time_display": "14:13 ET / 03:13 BJ"
     }
   ],
   "ticker_news": {
@@ -1106,6 +1105,13 @@
     ],
     "QCOM": [
       {
+        "title": "Applied Materials vs. Qualcomm: Which Stock Is a Better Buy for 2027?",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/09/applied-materials-vs-qualcomm-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:48 ET",
+        "pub_ts": 1796845739.0
+      },
+      {
         "title": "Should You Buy Qualcomm Stock Now Or Wait?",
         "url": "https://www.trefis.com/stock/qcom/articles/632470/should-you-buy-qualcomm-stock-now-or-wait-2/2026-12-09?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1132,13 +1138,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 17:50 ET",
         "pub_ts": 1796770235.0
-      },
-      {
-        "title": "QUALCOMM (QCOM) Could Be 16% Undervalued As AI Data Center Hopes Build",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-qcom-could-16-undervalued-200913359.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:09 ET",
-        "pub_ts": 1796760553.0
       }
     ],
     "MSFT": [
@@ -2563,18 +2562,18 @@
         "pub_ts": 1796843359.0
       },
       {
+        "title": "Micron Could Soar in 2027 - But This AI Stock Might Be Even Bigger!",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-could-soar-2027-ai-190000352.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:00 ET",
+        "pub_ts": 1796842800.0
+      },
+      {
         "title": "Micron jumps 10% as $35 billion buyback authorization becomes available",
         "url": "https://finance.yahoo.com/markets/stocks/articles/micron-jumps-10-35-billion-184716562.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 13:47 ET",
         "pub_ts": 1796842036.0
-      },
-      {
-        "title": "Why Did Sandisk Stock Pop Today?",
-        "url": "https://www.fool.com/investing/2026/12/09/why-did-sandisk-stock-pop-today/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:38 ET",
-        "pub_ts": 1796841511.0
       }
     ],
     "SKHY": [
@@ -2727,6 +2726,13 @@
     ],
     "SNDK": [
       {
+        "title": "SanDisk Corporation (SNDK) Is Betting on an AI Memory Boom: Could NAND Demand Drive Higher Earnings?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/sandisk-corporation-sndk-betting-ai-194427911.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:44 ET",
+        "pub_ts": 1796845467.0
+      },
+      {
         "title": "Sandisk Is the Second-Best Performing S&P 500 Stock This Year. It Could Be the Best in 2027.",
         "url": "https://www.fool.com/investing/2026/12/09/sandisk-is-the-second-best-performing-s-and-p-500-stock-this-year-it-could-be-the-best-in-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2753,13 +2759,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 13:38 ET",
         "pub_ts": 1796841511.0
-      },
-      {
-        "title": "Sandisk Up 3% as RBC Says Memory Oversupply Risk Is “Limited”",
-        "url": "https://www.tikr.com/blog/sandisk-up-3-as-rbc-says-memory-oversupply-risk-is-limited?ref=yahoofinance&tlnk=yf-261209-vjgf2mxm&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 11:40 ET",
-        "pub_ts": 1796834451.0
       }
     ],
     "CRWD": [
@@ -2801,42 +2800,49 @@
     ],
     "BTC-USD": [
       {
-        "title": "Outage reports hit Cloudflare as bitcoin fans troll the company",
-        "url": "https://finance.yahoo.com/video/outage-reports-hit-cloudflare-bitcoin-193000315.html?.tsrc=rss",
+        "title": "Filing shows GameStop sold all of its bitcoin as of Oct. 31",
+        "url": "https://finance.yahoo.com/video/filing-shows-gamestop-sold-bitcoin-200000191.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 14:30 ET",
-        "pub_ts": 1796844600.0
+        "time": "12-09 15:00 ET",
+        "pub_ts": 1796846400.0
       },
       {
-        "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
-        "url": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price?.tsrc=rss",
+        "title": "The 401(k) Crypto Rule Is Now Final. When Could Bitcoin Appear in Your Retirement Plan?",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/09/the-401k-crypto-rule-is-now-final-when-could-bitcoin-appear-in-your-retirement-plan/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 14:10 ET",
-        "pub_ts": 1796843407.0
+        "time": "12-09 14:49 ET",
+        "pub_ts": 1796845747.0
       },
       {
-        "title": "Bitcoin developers unveil 'Plan B' amid AI, Quantum fears",
-        "url": "https://www.thestreet.com/crypto/markets/bitcoin-developers-unveil-plan-b-amid-ai-quantum-fears?.tsrc=rss",
+        "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
+        "url": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 14:00 ET",
-        "pub_ts": 1796842800.0
+        "time": "12-09 14:46 ET",
+        "pub_ts": 1796845563.0
       },
       {
-        "title": "Binance Says 14 AI Stock Perps Topped Its BTC/USDT Volume for the First Time",
-        "url": "https://unchainedcrypto.com/binance-says-14-ai-stock-perps-topped-its-btc-usdt-volume-for-the-first-time/?.tsrc=rss",
+        "title": "Bitcoin's Quantum Crash Hit Capitulation Levels Last Seen Near the 2021 and 2022 Lows",
+        "url": "https://beincrypto.com/bitcoin-quantum-crash-capitulation-levels/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 13:55 ET",
-        "pub_ts": 1796842500.0
+        "time": "12-09 14:42 ET",
+        "pub_ts": 1796845328.0
       },
       {
-        "title": "Here's the 1 Crypto I'd Buy if I Could Pick Only One",
-        "url": "https://www.fool.com/investing/2026/12/09/heres-the-1-crypto-id-buy-if-i-could-pick-only-one/?.tsrc=rss",
+        "title": "Cloudflare Sinks 7% as Crypto Backlash Spreads Breach Rumors: Company Says They Have “Zero Merit”",
+        "url": "https://www.tikr.com/blog/cloudflare-sinks-7-as-crypto-backlash-spreads-breach-rumors-company-says-they-have-zero-merit?ref=yahoofinance&tlnk=yf-261209-873rrf6h&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 13:50 ET",
-        "pub_ts": 1796842202.0
+        "time": "12-09 14:36 ET",
+        "pub_ts": 1796844968.0
       }
     ],
     "COIN": [
+      {
+        "title": "Bitcoin races back above $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
+        "url": "https://finance.yahoo.com/markets/article/bitcoin-races-back-above-50000-with-strategy-coinbase-and-robinhood-leading-the-stock-market-170744417.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:42 ET",
+        "pub_ts": 1796827349.0
+      },
       {
         "title": "Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist",
         "url": "https://finance.yahoo.com/technology/article/google-says-13-quantum-computers-could-break-a-bitcoin-key-in-21-seconds--the-trick-is-when-those-machines-will-exist-165904910.html?.tsrc=rss",
@@ -2845,11 +2851,11 @@
         "pub_ts": 1796835544.0
       },
       {
-        "title": "Bitcoin races back above $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
-        "url": "https://finance.yahoo.com/markets/article/bitcoin-races-back-above-50000-with-strategy-coinbase-and-robinhood-leading-the-stock-market-170744417.html?.tsrc=rss",
+        "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
+        "url": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 09:42 ET",
-        "pub_ts": 1796827349.0
+        "time": "12-09 14:46 ET",
+        "pub_ts": 1796845563.0
       },
       {
         "title": "Coinbase sees growth opportunities in stablecoins and prediction markets, says Wedbush",
@@ -2864,13 +2870,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 12:09 ET",
         "pub_ts": 1796836140.0
-      },
-      {
-        "title": "Could Coinbase Actually Climb 29%? Or Is Needham Totally Wrong?",
-        "url": "https://www.tikr.com/blog/could-coinbase-actually-climb-29-or-is-needham-totally-wrong?ref=yahoofinance&tlnk=yf-261209-36jq5wr4&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:28 ET",
-        "pub_ts": 1796830100.0
       }
     ],
     "LLY": [
@@ -3452,7 +3451,7 @@
     "IWM": 1796845808.8586178,
     "SOXX": 1796845808.8586178,
     "SPY": 1796845808.8586178,
-    "QQQ": 1796845454.2624848,
+    "QQQ": 1796847205.8649619,
     "KORU": 1796845808.8586178,
     "SOXL": 1796845808.8586178,
     "SMH": 1796845808.8586178,
@@ -3466,9 +3465,9 @@
     "NVDA": 1796846463.758151,
     "TSM": 1796846463.758151,
     "AMD": 1796846463.758151,
-    "AVGO": 1796845454.2624848,
+    "AVGO": 1796847205.8649619,
     "AMAT": 1796846049.5742154,
-    "QCOM": 1796845454.2624848,
+    "QCOM": 1796847205.8649619,
     "MSFT": 1796846049.5742154,
     "GOOGL": 1796846049.5742154,
     "ASML": 1796846049.5742154,
@@ -3495,11 +3494,11 @@
     "SPCX": 1796846463.758151,
     "RKLB": 1796846463.758151,
     "FLY": 1796846463.758151,
-    "LUNR": 1796845454.2624848,
+    "LUNR": 1796847205.8649619,
     "NASA": 1796846463.758151,
     "KO": 1796846463.758151,
     "INTC": 1796846463.758151,
-    "AXP": 1796845454.2624848,
+    "AXP": 1796847205.8649619,
     "VRT": 1796846119.9804485,
     "DELL": 1796846119.9804485,
     "CEG": 1796846119.9804485,
@@ -3507,31 +3506,31 @@
     "HPE": 1796846119.9804485,
     "OKLO": 1796846544.1696618,
     "FPS": 1796846544.1696618,
-    "MU": 1796845454.2624848,
+    "MU": 1796847205.8649619,
     "SKHY": 1796846544.1696618,
-    "WDC": 1796845454.2624848,
-    "STX": 1796845454.2624848,
-    "MSTR": 1796845454.2624848,
-    "SNDK": 1796845454.2624848,
-    "CRWD": 1796845454.2624848,
-    "BTC-USD": 1796845454.2624848,
-    "COIN": 1796845454.2624848,
-    "LLY": 1796845454.2624848,
+    "WDC": 1796847205.8649619,
+    "STX": 1796847205.8649619,
+    "MSTR": 1796847205.8649619,
+    "SNDK": 1796847205.8649619,
+    "CRWD": 1796847205.8649619,
+    "BTC-USD": 1796847205.8649619,
+    "COIN": 1796847205.8649619,
+    "LLY": 1796847205.8649619,
     "ORCL": 1796846119.9804485,
-    "MRNA": 1796845454.2624848,
-    "MCD": 1796845454.2624848,
-    "NKE": 1796845454.2624848,
-    "V": 1796845454.2624848,
-    "JPM": 1796845454.2624848,
+    "MRNA": 1796847205.8649619,
+    "MCD": 1796847205.8649619,
+    "NKE": 1796847205.8649619,
+    "V": 1796847205.8649619,
+    "JPM": 1796847205.8649619,
     "WMT": 1796845808.8586178,
-    "XOM": 1796845454.2624848,
-    "PEP": 1796845454.2624848,
+    "XOM": 1796847205.8649619,
+    "PEP": 1796847205.8649619,
     "CAT": 1796845808.8586178,
     "ANT": 1796846119.9804485,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796845454.2624848,
-    "SKHYNIX": 1796845454.2624848,
-    "SAMSUNG": 1796845454.2624848,
+    "TQQQ": 1796847205.8649619,
+    "SKHYNIX": 1796847205.8649619,
+    "SAMSUNG": 1796847205.8649619,
     "AEHR": 1796846463.758151
   },
   "opex_shield": {
@@ -3549,10 +3548,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
+    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
+    "event_name": "美国FOMC利率决策(下限)",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
