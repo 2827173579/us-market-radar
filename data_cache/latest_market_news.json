@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796852413.481,
-  "updated_at_et": "12-09 16:40 ET",
-  "updated_at_kst": "06:40 KST",
+  "updated_at_ts": 1796852502.356,
+  "updated_at_et": "12-09 16:41 ET",
+  "updated_at_kst": "06:41 KST",
   "macro_calendar": [
     {
       "event_id": "1599955",
@@ -24,6 +24,20 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210054056533800",
+      "title": "英伟达(NVDA.O)美股盘后跌5%。",
+      "summary": "英伟达(NVDA.O)美股盘后跌5%。",
+      "keywords": [
+        "英伟达",
+        "美股"
+      ],
+      "pub_ts": 1796852456.0,
+      "time_et": "12-09 16:40 ET",
+      "time_bj": "05:40 BJ",
+      "time_kst": "06:40 KST",
+      "time_display": "16:40 ET / 05:40 BJ"
+    },
     {
       "id": "20261210053541465800",
       "title": "白宫声明：美国总统特朗普当地时间周三参加白宫人工智能工作组会议，讨论网络安全和人工智能问…",
@@ -358,19 +372,6 @@
         "美联储"
       ],
       "pub_ts": 1796845537.0,
-      "time_et": "12-09 14:45 ET",
-      "time_bj": "03:45 BJ",
-      "time_kst": "04:45 KST",
-      "time_display": "14:45 ET / 03:45 BJ"
-    },
-    {
-      "id": "20261210034534069800",
-      "title": "美联储主席沃什：我没有收到来自白宫的其中一封邮件。",
-      "summary": "美联储主席沃什：我没有收到来自白宫的其中一封邮件。",
-      "keywords": [
-        "美联储"
-      ],
-      "pub_ts": 1796845534.0,
       "time_et": "12-09 14:45 ET",
       "time_bj": "03:45 BJ",
       "time_kst": "04:45 KST",
@@ -1194,42 +1195,49 @@
     ],
     "GOOGL": [
       {
+        "title": "Broadcom gives upbeat outlook, tops revenue and earnings estimates",
+        "url": "https://finance.yahoo.com/markets/article/broadcom-gives-upbeat-outlook-tops-revenue-and-earnings-estimates-213922487.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:34 ET",
+        "pub_ts": 1796841299.0
+      },
+      {
+        "title": "Strategy, Coinbase stocks rally on Google's new research",
+        "url": "https://www.thestreet.com/crypto/markets/strategy-coinbase-stocks-rally-on-googles-new-research?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:29 ET",
+        "pub_ts": 1796851740.0
+      },
+      {
+        "title": "Deirdre Bosa on what the Fed's 25 bps hike means for AI stocks",
+        "url": "https://finance.yahoo.com/video/deirdre-bosa-on-what-the-feds-25-bps-hike-means-for-ai-stocks-212403622.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:24 ET",
+        "pub_ts": 1796851443.0
+      },
+      {
+        "title": "$1,000 in Amazon 10 Years Ago Is Worth $6,984 Today. $1,000 in the S&P 500? Just $3,324",
+        "url": "https://www.tikr.com/blog/1000-in-amazon-10-years-ago-is-worth-6859-today-1000-in-the-sp-500-just-3324?ref=yahoofinance&tlnk=yf-261209-5wv2wpfg&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:50 ET",
+        "pub_ts": 1796849427.0
+      },
+      {
         "title": "Cathie Wood makes a surprising shift from Nvidia to AMD",
         "url": "https://finance.yahoo.com/technology/articles/cathie-wood-makes-surprising-shift-204239804.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 15:42 ET",
         "pub_ts": 1796848959.0
-      },
-      {
-        "title": "Google makes a bold move in the quantum computing race",
-        "url": "https://finance.yahoo.com/technology/ai/articles/google-makes-bold-move-quantum-204206028.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:42 ET",
-        "pub_ts": 1796848926.0
-      },
-      {
-        "title": "Bitcoin Pares Surge On Fed Decision, ETFs Rebound. GameStop Sells BTC Holdings.",
-        "url": "https://finance.yahoo.com/m/f4bc51d6-645c-32fe-bf42-50f0d6660b08/bitcoin-pares-surge-on-fed.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:41 ET",
-        "pub_ts": 1796848894.0
-      },
-      {
-        "title": "Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-203553332.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:35 ET",
-        "pub_ts": 1796848553.0
-      },
-      {
-        "title": "Jim Cramer sounds alarm on cryptography threats",
-        "url": "https://www.thestreet.com/crypto/markets/jim-cramer-sounds-alarm-on-cryptography-threats?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:30 ET",
-        "pub_ts": 1796848200.0
       }
     ],
     "ASML": [
+      {
+        "title": "ASML “Can’t Make the Machines Fast Enough,” Says Top Investor. Good News for the AI Trade, and Great News for Pricing Power",
+        "url": "https://www.tikr.com/blog/asml-cant-make-the-machines-fast-enough-says-top-investor-good-news-for-the-ai-trade-and-great-news-for-pricing-power?ref=yahoofinance&tlnk=yf-261209-hwp4577h&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:21 ET",
+        "pub_ts": 1796847696.0
+      },
       {
         "title": "ASML Drops Sobering Warning for Semiconductor Investors",
         "url": "https://finance.yahoo.com/technology/articles/asml-drops-sobering-warning-semiconductor-173844735.html?.tsrc=rss",
@@ -1257,13 +1265,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:34 ET",
         "pub_ts": 1796826840.0
-      },
-      {
-        "title": "Major Chip Stock Sounds Alarm on Looming U.S. Export Controls",
-        "url": "https://finance.yahoo.com/m/edb8ffb4-5f99-3c65-8c44-984e01afc118/major-chip-stock-sounds-alarm.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:56 ET",
-        "pub_ts": 1796824560.0
       }
     ],
     "KOSPI": [
@@ -1298,6 +1299,13 @@
     ],
     "META": [
       {
+        "title": "Meta Platforms (META) Moves Deeper Into AI Coding Tools",
+        "url": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-moves-deeper-211330219.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:13 ET",
+        "pub_ts": 1796850810.0
+      },
+      {
         "title": "The Market Still Doesn’t Give Meta Credit for Muse, Says Morgan Stanley. Bank of America Estimates 5.85 Million Daily Users",
         "url": "https://www.tikr.com/blog/the-market-still-doesnt-give-meta-credit-for-muse-says-morgan-stanley-bank-of-america-estimates-5-85-million-daily-users?ref=yahoofinance&tlnk=yf-261209-vvmr5hvc&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1324,13 +1332,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 13:06 ET",
         "pub_ts": 1796839560.0
-      },
-      {
-        "title": "UK’s Competition Authority Is Investigating Meta For Blocking Rival AI Bots",
-        "url": "https://stocktwits.com/news-articles/markets/equity/uk-watchdog-targets-meta-over-blocking-rival-ai-bots/cN5kcgFR9wD?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:31 ET",
-        "pub_ts": 1796837498.0
       }
     ],
     "AAPL": [
@@ -1372,6 +1373,13 @@
     ],
     "AMZN": [
       {
+        "title": "$1,000 in Amazon 10 Years Ago Is Worth $6,984 Today. $1,000 in the S&P 500? Just $3,324",
+        "url": "https://www.tikr.com/blog/1000-in-amazon-10-years-ago-is-worth-6859-today-1000-in-the-sp-500-just-3324?ref=yahoofinance&tlnk=yf-261209-5wv2wpfg&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:50 ET",
+        "pub_ts": 1796849427.0
+      },
+      {
         "title": "Microsoft, Alphabet or Amazon: The One Cloud Stock I’d Own Through 2027",
         "url": "https://www.tikr.com/blog/microsoft-alphabet-or-amazon-the-one-cloud-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-mq5qchq6&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1398,13 +1406,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 12:09 ET",
         "pub_ts": 1796836174.0
-      },
-      {
-        "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-        "url": "https://finance.yahoo.com/technology/articles/founder-sold-fig-amazon-raises-170000329.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:00 ET",
-        "pub_ts": 1796835600.0
       }
     ],
     "PLTR": [
@@ -2408,11 +2409,25 @@
     ],
     "TSLA": [
       {
+        "title": "Rivian’s D2 Robotaxi Tackles Forgotten Phones — A Pain Point Uber CEO Dara Khosrowshahi Raised On Tesla Robotaxi Plans",
+        "url": "https://stocktwits.com/news-articles/markets/equity/rivian-s-d2-robotaxi-tackles-forgotten-phones-a-pain-point-uber-ceo-dara-khosrowshahi-raised-on-tesla-robotaxi-plans/cN5k748R9D3?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:08 ET",
+        "pub_ts": 1796850515.0
+      },
+      {
         "title": "Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
         "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-203553332.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 15:35 ET",
         "pub_ts": 1796848553.0
+      },
+      {
+        "title": "As $105 Billion in SpaceX Shares Near Unlock, Elon Musk Defends His $856 Billion Fortune: 'I Don't Have a Trillion Actual Dollars'",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/105-billion-spacex-shares-near-203009629.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:30 ET",
+        "pub_ts": 1796848209.0
       },
       {
         "title": "Tesla (TSLA) Could Be 39% Below Fair Value On Merger Talks Collapse",
@@ -2427,20 +2442,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 15:09 ET",
         "pub_ts": 1796846954.0
-      },
-      {
-        "title": "A 60-Year-Old Who Bought 1,000 Tesla Shares at $335 Just Watched It Fall 3% Despite Germany Signaling EU Approval for Musk’s Self-Driving Tech. Here’s What’s Left of His $30,000 Gain",
-        "url": "https://247wallst.com/investing/2026/12/09/a-60-year-old-who-bought-1000-tesla-shares-at-335-just-watched-it-fall-3-despite-germany-signaling-eu-approval-for-musks-self-driving-tech-heres-whats-left-of-his-30000-gain/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:52 ET",
-        "pub_ts": 1796845966.0
-      },
-      {
-        "title": "Musk’s Own SpaceX Lockup Ends “In June Next Year.” Tesla’s $2.9 Billion SpaceX Stake Gets Out First",
-        "url": "https://www.tikr.com/blog/musks-own-spacex-lockup-ends-in-june-next-year-teslas-2-9-billion-spacex-stake-gets-out-first?ref=yahoofinance&tlnk=yf-261209-42v24jmg&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:46 ET",
-        "pub_ts": 1796845584.0
       }
     ],
     "HPE": [
@@ -3470,30 +3471,30 @@
     "KORU": 1796852259.2084498,
     "SOXL": 1796852259.2084498,
     "SMH": 1796852259.2084498,
-    "KSTR": 1796850973.7610402,
-    "TLT": 1796850973.7610402,
-    "SQQQ": 1796850973.7610402,
-    "GLD": 1796850973.7610402,
-    "IGV": 1796850973.7610402,
+    "KSTR": 1796852502.3558702,
+    "TLT": 1796852502.3558702,
+    "SQQQ": 1796852502.3558702,
+    "GLD": 1796852502.3558702,
+    "IGV": 1796852502.3558702,
     "SOXS": 1796851176.9688766,
-    "VIXY": 1796850973.7610402,
+    "VIXY": 1796852502.3558702,
     "NVDA": 1796851176.9688766,
     "TSM": 1796851176.9688766,
     "AMD": 1796851176.9688766,
     "AVGO": 1796851920.0586267,
-    "AMAT": 1796850973.7610402,
+    "AMAT": 1796852502.3558702,
     "QCOM": 1796851920.0586267,
-    "MSFT": 1796850973.7610402,
-    "GOOGL": 1796850973.7610402,
-    "ASML": 1796850973.7610402,
-    "KOSPI": 1796850973.7610402,
-    "META": 1796850973.7610402,
-    "AAPL": 1796850973.7610402,
-    "AMZN": 1796850973.7610402,
-    "PLTR": 1796850973.7610402,
-    "CRWV": 1796850973.7610402,
+    "MSFT": 1796852502.3558702,
+    "GOOGL": 1796852502.3558702,
+    "ASML": 1796852502.3558702,
+    "KOSPI": 1796852502.3558702,
+    "META": 1796852502.3558702,
+    "AAPL": 1796852502.3558702,
+    "AMZN": 1796852502.3558702,
+    "PLTR": 1796852502.3558702,
+    "CRWV": 1796852502.3558702,
     "NBIS": 1796851176.9688766,
-    "NOW": 1796850973.7610402,
+    "NOW": 1796852502.3558702,
     "BE": 1796851176.9688766,
     "APLD": 1796851176.9688766,
     "VST": 1796851176.9688766,
@@ -3514,10 +3515,10 @@
     "KO": 1796851176.9688766,
     "INTC": 1796851264.5003216,
     "AXP": 1796851920.0586267,
-    "VRT": 1796850973.7610402,
-    "DELL": 1796850973.7610402,
-    "CEG": 1796850973.7610402,
-    "TSLA": 1796850973.7610402,
+    "VRT": 1796852502.3558702,
+    "DELL": 1796852502.3558702,
+    "CEG": 1796852502.3558702,
+    "TSLA": 1796852502.3558702,
     "HPE": 1796851176.9688766,
     "OKLO": 1796851264.5003216,
     "FPS": 1796851264.5003216,
@@ -3531,7 +3532,7 @@
     "BTC-USD": 1796851920.0586267,
     "COIN": 1796851920.0586267,
     "LLY": 1796851920.0586267,
-    "ORCL": 1796850973.7610402,
+    "ORCL": 1796852502.3558702,
     "MRNA": 1796851920.0586267,
     "MCD": 1796851920.0586267,
     "NKE": 1796851920.0586267,
@@ -3541,7 +3542,7 @@
     "XOM": 1796851920.0586267,
     "PEP": 1796851920.0586267,
     "CAT": 1796852259.2084498,
-    "ANT": 1796850973.7610402,
+    "ANT": 1796852502.3558702,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796851920.0586267,
     "SKHYNIX": 1796851920.0586267,
