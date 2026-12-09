@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796828876.862,
-  "updated_at_et": "12-09 10:07 ET",
-  "updated_at_kst": "00:07 KST",
+  "updated_at_ts": 1796828948.388,
+  "updated_at_et": "12-09 10:09 ET",
+  "updated_at_kst": "00:09 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 53,
+      "minutes_left": 51,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -3522,9 +3522,9 @@
     "TSLA": 1796828699.9722612,
     "HPE": 1796828699.9722612,
     "OKLO": 1796828876.8616498,
-    "FPS": 1796827425.6857045,
+    "FPS": 1796828948.3884592,
     "MU": 1796828091.1598074,
-    "SKHY": 1796827425.6857045,
+    "SKHY": 1796828948.3884592,
     "WDC": 1796828091.1598074,
     "STX": 1796828091.1598074,
     "MSTR": 1796828091.1598074,
@@ -3548,7 +3548,7 @@
     "TQQQ": 1796828091.1598074,
     "SKHYNIX": 1796828091.1598074,
     "SAMSUNG": 1796828091.1598074,
-    "AEHR": 1796827425.6857045
+    "AEHR": 1796828948.3884592
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3566,10 +3566,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 53 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 51 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 53,
+    "minutes_left": 51,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
