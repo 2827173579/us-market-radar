@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796812253.476,
-  "updated_at_et": "12-09 05:30 ET",
-  "updated_at_kst": "19:30 KST",
+  "updated_at_ts": 1796812366.981,
+  "updated_at_et": "12-09 05:32 ET",
+  "updated_at_kst": "19:32 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 330,
+      "minutes_left": 328,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -941,42 +941,49 @@
     ],
     "NVDA": [
       {
+        "title": "Nvidia's Enron problem: Why JPMorgan says the comparison goes too far",
+        "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-enron-problem-why-jpmorgan-says-the-comparison-goes-too-far-101624681.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 05:16 ET",
+        "pub_ts": 1796811384.0
+      },
+      {
+        "title": "President Donald Trump's Investment Team Is Piling Into 2 of Wall Street's Hottest Stock-Split Stocks",
+        "url": "https://www.fool.com/investing/2026/12/09/president-donald-trump-investment-team-is-piling-into-2-wall-street-hottest-stock-split-stocks/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 05:26 ET",
+        "pub_ts": 1796811962.0
+      },
+      {
+        "title": "Gold vs Silver: What's the Better Buy for 2027?",
+        "url": "https://www.fool.com/investing/2026/12/09/gold-vs-silver-what-s-the-better-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 05:25 ET",
+        "pub_ts": 1796811901.0
+      },
+      {
+        "title": "Ranking the \"Magnificent Seven\" for 2027: Here's My No. 1 Pick (Hint: It's Not Nvidia)",
+        "url": "https://www.fool.com/investing/2026/12/09/ranking-magnificent-seven-2027-no-1-pick-hint-not-nvidia-alphabet/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 05:15 ET",
+        "pub_ts": 1796811301.0
+      },
+      {
         "title": "Nvidia 10-Q filing deadline; Fed decision ahead - what’s moving markets",
         "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-deadline-093155871.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 04:31 ET",
         "pub_ts": 1796808715.0
-      },
-      {
-        "title": "Ramsey: ‘Most News Outlets Are Run by Drama Queens Who Think It’s Their Job to Change Your Heart Rate’",
-        "url": "https://247wallst.com/personal-finance/2026/12/09/ramsey-most-news-outlets-are-run-by-drama-queens-who-think-its-their-job-to-change-your-heart-rate/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 04:31 ET",
-        "pub_ts": 1796808694.0
-      },
-      {
-        "title": "Market Chatter: Gorilla Technology Seeks $1.7 Billion Loan to Finance Nvidia AI Infrastructure in India",
-        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-gorilla-technology-seeks-092258308.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 04:22 ET",
-        "pub_ts": 1796808178.0
-      },
-      {
-        "title": "NOK Stock Eyes Third Straight Annual Gain: Nokia Connects The Dots On AI-Native Networks With Nvidia, SK Telecom",
-        "url": "https://stocktwits.com/news-articles/markets/equity/nok-stock-eyes-third-straight-annual-gain-nokia-connects-the-dots-on-ai-native-networks-with-nvidia-sk-telecom/cN5jqBGR9v6?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 04:19 ET",
-        "pub_ts": 1796807980.0
-      },
-      {
-        "title": "3 US Chip Stocks to Watch as China Export Controls Shift Fab Spending",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/3-us-chip-stocks-watch-091244711.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 04:12 ET",
-        "pub_ts": 1796807564.0
       }
     ],
     "TSM": [
+      {
+        "title": "Apple Stock And AI Infrastructure Leaders Worth A Closer Look",
+        "url": "https://finance.yahoo.com/technology/articles/apple-stock-ai-infrastructure-leaders-100802924.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 05:08 ET",
+        "pub_ts": 1796810882.0
+      },
       {
         "title": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Like a Modest Bargain on Cash Flow",
         "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-stock-232418222.html?.tsrc=rss",
@@ -1004,13 +1011,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 12:33 ET",
         "pub_ts": 1796751204.0
-      },
-      {
-        "title": "Two AI Semiconductor Giants, One Explosive Growth Story: Is SK Hynix or TSMC the Smarter Buy for 2027?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/08/two-ai-semiconductor-giants-one-explosive-growth-story-is-sk-hynix-or-tsmc-the-smarter-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 12:10 ET",
-        "pub_ts": 1796749801.0
       }
     ],
     "AMD": [
@@ -3446,43 +3446,43 @@
     "KORU": 1796812253.4763203,
     "SOXL": 1796812253.4763203,
     "SMH": 1796812253.4763203,
-    "KSTR": 1796809523.5874703,
-    "TLT": 1796809523.5874703,
-    "SQQQ": 1796809523.5874703,
-    "GLD": 1796809523.5874703,
-    "IGV": 1796809523.5874703,
-    "SOXS": 1796809523.5874703,
-    "VIXY": 1796809523.5874703,
-    "NVDA": 1796809523.5874703,
-    "TSM": 1796809969.2053921,
-    "AMD": 1796809969.2053921,
+    "KSTR": 1796812366.981403,
+    "TLT": 1796812366.981403,
+    "SQQQ": 1796812366.981403,
+    "GLD": 1796812366.981403,
+    "IGV": 1796812366.981403,
+    "SOXS": 1796812366.981403,
+    "VIXY": 1796812366.981403,
+    "NVDA": 1796812366.981403,
+    "TSM": 1796812366.981403,
+    "AMD": 1796812366.981403,
     "AVGO": 1796812144.9570742,
     "AMAT": 1796812253.4763203,
     "QCOM": 1796811610.6758173,
     "MSFT": 1796812253.4763203,
     "GOOGL": 1796812253.4763203,
     "ASML": 1796812253.4763203,
-    "KOSPI": 1796809523.5874703,
+    "KOSPI": 1796812366.981403,
     "META": 1796812253.4763203,
     "AAPL": 1796812253.4763203,
     "AMZN": 1796812253.4763203,
     "PLTR": 1796812253.4763203,
     "CRWV": 1796812253.4763203,
-    "NBIS": 1796809523.5874703,
+    "NBIS": 1796812366.981403,
     "NOW": 1796812253.4763203,
-    "BE": 1796809523.5874703,
-    "APLD": 1796809523.5874703,
-    "VST": 1796809523.5874703,
-    "COHR": 1796809523.5874703,
-    "CRDO": 1796809523.5874703,
-    "MRVL": 1796809523.5874703,
-    "AXTI": 1796809644.583988,
-    "AAOI": 1796809523.5874703,
-    "LITE": 1796809644.583988,
-    "GLW": 1796809969.2053921,
+    "BE": 1796812366.981403,
+    "APLD": 1796812366.981403,
+    "VST": 1796812366.981403,
+    "COHR": 1796812366.981403,
+    "CRDO": 1796812366.981403,
+    "MRVL": 1796812366.981403,
+    "AXTI": 1796812366.981403,
+    "AAOI": 1796812366.981403,
+    "LITE": 1796812366.981403,
+    "GLW": 1796812366.981403,
     "ASTS": 1796809969.2053921,
-    "FN": 1796809644.583988,
-    "SPCX": 1796809969.2053921,
+    "FN": 1796812366.981403,
+    "SPCX": 1796812366.981403,
     "RKLB": 1796809969.2053921,
     "FLY": 1796809969.2053921,
     "LUNR": 1796812144.9570742,
@@ -3539,10 +3539,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 330 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 328 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 330,
+    "minutes_left": 328,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
