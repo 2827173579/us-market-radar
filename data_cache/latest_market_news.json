@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796799507.183,
-  "updated_at_et": "12-09 01:58 ET",
-  "updated_at_kst": "15:58 KST",
+  "updated_at_ts": 1796799640.267,
+  "updated_at_et": "12-09 02:00 ET",
+  "updated_at_kst": "16:00 KST",
   "macro_calendar": [
     {
       "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 722,
+      "minutes_left": 720,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -1237,6 +1237,13 @@
     ],
     "ASML": [
       {
+        "title": "ASML Stock And 2 Chip Equipment Picks As US Export Rules Tighten",
+        "url": "https://finance.yahoo.com/technology/articles/asml-stock-2-chip-equipment-061649786.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 01:16 ET",
+        "pub_ts": 1796797009.0
+      },
+      {
         "title": "46% Upside for Applied Materials? New Street Thinks So, and Here’s How",
         "url": "https://www.tikr.com/blog/46-upside-for-applied-materials-new-street-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261208-9hgx5f8h&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1263,13 +1270,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 14:13 ET",
         "pub_ts": 1796757200.0
-      },
-      {
-        "title": "ASML (ENXTAM:ASML) Stock Could Be 21% Overvalued After Export Curbs Threaten China Sales",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/asml-enxtam-asml-stock-could-121505984.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 07:15 ET",
-        "pub_ts": 1796732105.0
       }
     ],
     "KOSPI": [
@@ -1362,18 +1362,18 @@
         "pub_ts": 1796779502.0
       },
       {
+        "title": "U.S. futures fall, Nasdaq down 1% with Fed rate hike, Nvidia filing in focus",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-dip-fed-010859861.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 20:08 ET",
+        "pub_ts": 1796778539.0
+      },
+      {
         "title": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
         "url": "https://247wallst.com/investing/etf/2026/12/08/your-300000-in-vgt-holds-140505-in-apple-microsoft-and-nvidia/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-08 20:03 ET",
         "pub_ts": 1796778193.0
-      },
-      {
-        "title": "Apple (AAPL), What Is Behind The Fresh Attention On This Stock?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-behind-fresh-attention-231923640.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 18:19 ET",
-        "pub_ts": 1796771963.0
       }
     ],
     "AMZN": [
@@ -3431,14 +3431,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796797335.6653166,
-    "IWM": 1796797335.6653166,
-    "SOXX": 1796797335.6653166,
-    "SPY": 1796797335.6653166,
-    "QQQ": 1796797335.6653166,
+    "DIA": 1796799640.26725,
+    "IWM": 1796799640.26725,
+    "SOXX": 1796799640.26725,
+    "SPY": 1796799640.26725,
+    "QQQ": 1796799640.26725,
     "KORU": 1796798271.9883854,
     "SOXL": 1796798271.9883854,
-    "SMH": 1796797335.6653166,
+    "SMH": 1796799640.26725,
     "KSTR": 1796798271.9883854,
     "TLT": 1796798271.9883854,
     "SQQQ": 1796798271.9883854,
@@ -3450,17 +3450,17 @@
     "TSM": 1796798855.07994,
     "AMD": 1796798855.07994,
     "AVGO": 1796799507.1828039,
-    "AMAT": 1796797137.6906483,
+    "AMAT": 1796799640.26725,
     "QCOM": 1796799507.1828039,
-    "MSFT": 1796797137.6906483,
-    "GOOGL": 1796797137.6906483,
-    "ASML": 1796797137.6906483,
+    "MSFT": 1796799640.26725,
+    "GOOGL": 1796799640.26725,
+    "ASML": 1796799640.26725,
     "KOSPI": 1796798271.9883854,
-    "META": 1796797137.6906483,
-    "AAPL": 1796797137.6906483,
-    "AMZN": 1796797137.6906483,
-    "PLTR": 1796797137.6906483,
-    "CRWV": 1796797137.6906483,
+    "META": 1796799640.26725,
+    "AAPL": 1796799640.26725,
+    "AMZN": 1796799640.26725,
+    "PLTR": 1796799640.26725,
+    "CRWV": 1796799640.26725,
     "NBIS": 1796797335.6653166,
     "NOW": 1796797137.6906483,
     "BE": 1796797335.6653166,
@@ -3483,11 +3483,11 @@
     "KO": 1796798855.07994,
     "INTC": 1796798855.07994,
     "AXP": 1796799507.1828039,
-    "VRT": 1796797137.6906483,
-    "DELL": 1796797137.6906483,
-    "CEG": 1796797137.6906483,
-    "TSLA": 1796797137.6906483,
-    "HPE": 1796797137.6906483,
+    "VRT": 1796799640.26725,
+    "DELL": 1796799640.26725,
+    "CEG": 1796799640.26725,
+    "TSLA": 1796799640.26725,
+    "HPE": 1796799640.26725,
     "OKLO": 1796798855.07994,
     "FPS": 1796798855.07994,
     "MU": 1796799507.1828039,
@@ -3500,7 +3500,7 @@
     "BTC-USD": 1796799507.1828039,
     "COIN": 1796799507.1828039,
     "LLY": 1796799507.1828039,
-    "ORCL": 1796797137.6906483,
+    "ORCL": 1796799640.26725,
     "MRNA": 1796799507.1828039,
     "MCD": 1796799507.1828039,
     "NKE": 1796799507.1828039,
@@ -3510,9 +3510,9 @@
     "XOM": 1796799507.1828039,
     "PEP": 1796799507.1828039,
     "CAT": 1796799507.1828039,
-    "ANT": 1796797137.6906483,
+    "ANT": 1796799640.26725,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796797335.6653166,
+    "TQQQ": 1796799640.26725,
     "SKHYNIX": 1796799507.1828039,
     "SAMSUNG": 1796799507.1828039
   },
@@ -3532,10 +3532,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 722 分钟（12-09 14:00 ET / 04:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 720 分钟（12-09 14:00 ET / 04:00 KST）",
     "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国Federal Funds Rate",
-    "minutes_left": 722,
+    "minutes_left": 720,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
