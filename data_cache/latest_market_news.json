@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796813577.79,
-  "updated_at_et": "12-09 05:52 ET",
-  "updated_at_kst": "19:52 KST",
+  "updated_at_ts": 1796813673.987,
+  "updated_at_et": "12-09 05:54 ET",
+  "updated_at_kst": "19:54 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "15849",
+      "name": "美国美联储FOMC议息会议",
+      "country": "美国",
       "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
+      "pub_time_ts": 1796832000.0,
+      "pub_time_et": "12-09 11:00 ET",
+      "pub_time_bj": "00:00 BJ",
+      "pub_time_kst": "01:00 KST",
+      "previous": "待公布",
+      "forecast": "待公布",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 488,
+      "minutes_left": 306,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -1062,6 +1062,13 @@
         "pub_ts": 1796807861.0
       },
       {
+        "title": "US Stock Futures Decline Ahead of Nvidia Filing Deadline, Broadcom Earnings and Federal Reserve Decision: Dow Jones, S&P, Nasdaq, Wall Street",
+        "url": "https://investorshub.advfn.com/market-news/article/41505/us-stock-futures-decline-ahead-of-nvidia-filing-deadline-broadcom-earnings-and-federal-reserve-decision-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 05:17 ET",
+        "pub_ts": 1796811474.0
+      },
+      {
         "title": "Broadcom Is Down Around 30% From Its High. Is It a Buy for 2027?",
         "url": "https://www.fool.com/investing/2026/12/09/broadcom-is-down-around-30-from-its-high-is-it-a-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1081,13 +1088,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:30 ET",
         "pub_ts": 1796765400.0
-      },
-      {
-        "title": "Industrial Power over Ethernet Market Forecast to Grow from $4.1 Billion (2025) to $8.2 Billion by 2032, Profiling Cisco, Broadcom, Microchip, Texas Instruments & Other Key Players",
-        "url": "https://finance.yahoo.com/technology/articles/industrial-power-over-ethernet-market-210200478.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:02 ET",
-        "pub_ts": 1796763720.0
       }
     ],
     "AMAT": [
@@ -2764,6 +2764,13 @@
         "pub_ts": 1796760000.0
       },
       {
+        "title": "Sandisk’s CEO: DRAM Is “20 to 40x More Expensive Than NAND.” Good News for Sandisk, Less So for Micron",
+        "url": "https://www.tikr.com/blog/sandisks-ceo-dram-is-20-to-40x-more-expensive-than-nand-good-news-for-sandisk-less-so-for-micron?ref=yahoofinance&tlnk=yf-261209-w8qwfvq5&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 05:24 ET",
+        "pub_ts": 1796811846.0
+      },
+      {
         "title": "Why Did Sandisk Stock Drop Today?",
         "url": "https://www.fool.com/investing/2026/12/08/why-did-sandisk-stock-drop-today/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2783,13 +2790,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 12:55 ET",
         "pub_ts": 1796752520.0
-      },
-      {
-        "title": "Is Sandisk (SNDK) Set To Gain From An AI Memory Supercycle?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/sandisk-sndk-set-gain-ai-171650327.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 12:16 ET",
-        "pub_ts": 1796750210.0
       }
     ],
     "CRWD": [
@@ -2831,6 +2831,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "GameStop Reveals Complete Bitcoin Exit as Famed 'Bottom Predictor' Eyes Further Downside",
+        "url": "https://www.ccn.com/news/crypto/bitcoin-gamestop-reveals-exit-clem-chambers-further-downside/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 05:38 ET",
+        "pub_ts": 1796812685.0
+      },
+      {
+        "title": "US Stock Futures Decline Ahead of Nvidia Filing Deadline, Broadcom Earnings and Federal Reserve Decision: Dow Jones, S&P, Nasdaq, Wall Street",
+        "url": "https://investorshub.advfn.com/market-news/article/41505/us-stock-futures-decline-ahead-of-nvidia-filing-deadline-broadcom-earnings-and-federal-reserve-decision-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 05:17 ET",
+        "pub_ts": 1796811474.0
+      },
+      {
         "title": "GameStop Sold Off Its Bitcoin Last Quarter, 10-Q Shows",
         "url": "https://unchainedcrypto.com/gamestop-sold-off-its-bitcoin-last-quarter-10-q-shows/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2838,32 +2852,18 @@
         "pub_ts": 1796811333.0
       },
       {
+        "title": "Suze Orman Just Called Bitcoin ‘a Big Gamble’ and Told Holders Who Can’t Stomach It, ‘Maybe This Is Where You Take Your Loss.’ A 67-Year-Old Who Put In $50,000 in January Has Lost Almost Half",
+        "url": "https://247wallst.com/investing/2026/12/09/suze-orman-just-called-bitcoin-a-big-gamble-and-told-holders-who-cant-stomach-it-maybe-this-is-where-you-take-your-loss-a-67-year-old-who-put-in-50000-in-january-has-lost-almost-half/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 05:12 ET",
+        "pub_ts": 1796811120.0
+      },
+      {
         "title": "Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
         "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 04:17 ET",
         "pub_ts": 1796807861.0
-      },
-      {
-        "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
-        "url": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 04:49 ET",
-        "pub_ts": 1796809742.0
-      },
-      {
-        "title": "Robert Kiyosaki, Once A Big Bitcoin Bull, Says Dollar Is ‘Fake Money’ Again — But Cash Is ‘King’ For Now",
-        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/robert-kiyosaki-once-a-big-bitcoin-bull-says-dollar-is-fake-money-again-but-cash-is-king-for-now/cN5jqAUR9wT?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 04:38 ET",
-        "pub_ts": 1796809137.0
-      },
-      {
-        "title": "Nvidia 10-Q filing deadline; Fed decision ahead - what’s moving markets",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-deadline-093155871.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 04:31 ET",
-        "pub_ts": 1796808715.0
       }
     ],
     "COIN": [
@@ -3445,7 +3445,7 @@
     "IWM": 1796812253.4763203,
     "SOXX": 1796812253.4763203,
     "SPY": 1796812253.4763203,
-    "QQQ": 1796812144.9570742,
+    "QQQ": 1796813673.9870207,
     "KORU": 1796812253.4763203,
     "SOXL": 1796812253.4763203,
     "SMH": 1796812253.4763203,
@@ -3459,7 +3459,7 @@
     "NVDA": 1796812366.981403,
     "TSM": 1796812366.981403,
     "AMD": 1796812366.981403,
-    "AVGO": 1796812144.9570742,
+    "AVGO": 1796813673.9870207,
     "AMAT": 1796812253.4763203,
     "QCOM": 1796813338.0557346,
     "MSFT": 1796812253.4763203,
@@ -3488,11 +3488,11 @@
     "SPCX": 1796812366.981403,
     "RKLB": 1796812663.3849177,
     "FLY": 1796812663.3849177,
-    "LUNR": 1796812144.9570742,
+    "LUNR": 1796813673.9870207,
     "NASA": 1796812663.3849177,
     "KO": 1796812663.3849177,
     "INTC": 1796812663.3849177,
-    "AXP": 1796812144.9570742,
+    "AXP": 1796813673.9870207,
     "VRT": 1796812253.4763203,
     "DELL": 1796812253.4763203,
     "CEG": 1796812253.4763203,
@@ -3502,29 +3502,29 @@
     "FPS": 1796812663.3849177,
     "MU": 1796813338.0557346,
     "SKHY": 1796812663.3849177,
-    "WDC": 1796812144.9570742,
-    "STX": 1796812144.9570742,
-    "MSTR": 1796812144.9570742,
-    "SNDK": 1796812144.9570742,
-    "CRWD": 1796812144.9570742,
-    "BTC-USD": 1796812144.9570742,
-    "COIN": 1796812144.9570742,
-    "LLY": 1796812144.9570742,
+    "WDC": 1796813673.9870207,
+    "STX": 1796813673.9870207,
+    "MSTR": 1796813673.9870207,
+    "SNDK": 1796813673.9870207,
+    "CRWD": 1796813673.9870207,
+    "BTC-USD": 1796813673.9870207,
+    "COIN": 1796813673.9870207,
+    "LLY": 1796813673.9870207,
     "ORCL": 1796812253.4763203,
-    "MRNA": 1796812144.9570742,
-    "MCD": 1796812144.9570742,
-    "NKE": 1796812144.9570742,
-    "V": 1796812144.9570742,
-    "JPM": 1796812144.9570742,
-    "WMT": 1796812144.9570742,
-    "XOM": 1796812144.9570742,
-    "PEP": 1796812144.9570742,
-    "CAT": 1796812144.9570742,
+    "MRNA": 1796813673.9870207,
+    "MCD": 1796813673.9870207,
+    "NKE": 1796813673.9870207,
+    "V": 1796813673.9870207,
+    "JPM": 1796813673.9870207,
+    "WMT": 1796813673.9870207,
+    "XOM": 1796813673.9870207,
+    "PEP": 1796813673.9870207,
+    "CAT": 1796813673.9870207,
     "ANT": 1796812253.4763203,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796812144.9570742,
-    "SKHYNIX": 1796812144.9570742,
-    "SAMSUNG": 1796812144.9570742
+    "TQQQ": 1796813673.9870207,
+    "SKHYNIX": 1796813673.9870207,
+    "SAMSUNG": 1796813673.9870207
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3542,10 +3542,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 488 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
-    "minutes_left": 488,
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 306 分钟（12-09 11:00 ET / 01:00 KST）",
+    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国美联储FOMC议息会议",
+    "minutes_left": 306,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
