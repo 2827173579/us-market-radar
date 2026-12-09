@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796800249.083,
-  "updated_at_et": "12-09 02:10 ET",
-  "updated_at_kst": "16:10 KST",
+  "updated_at_ts": 1796800360.489,
+  "updated_at_et": "12-09 02:12 ET",
+  "updated_at_kst": "16:12 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 530,
+      "minutes_left": 528,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2018,6 +2018,13 @@
     ],
     "SPCX": [
       {
+        "title": "If You'd Invested $10,000 in SpaceX at Its IPO, Here's How Much You'd Have Today",
+        "url": "https://www.fool.com/investing/2026/12/09/if-you-d-invested-10000-in-spacex-at-its-ipo-heres-how-much-youd-have-today/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 01:50 ET",
+        "pub_ts": 1796799002.0
+      },
+      {
         "title": "SpaceX's Gwynne Shotwell Says Skilled Workers Earn More Than Engineers as Jamie Dimon Warns of Labor Shortage",
         "url": "https://finance.yahoo.com/economy/policy/articles/spacexs-gwynne-shotwell-says-skilled-043007642.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2044,13 +2051,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 22:41 ET",
         "pub_ts": 1796787662.0
-      },
-      {
-        "title": "Elon Musk Said ‘I’m Not Selling Any Shares’ Before SpaceX’s Record-Breaking IPO — But Anthropic’s Cofounders Cashed Out $1.96 Billion in Theirs",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-said-m-not-023006124.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 21:30 ET",
-        "pub_ts": 1796783406.0
       }
     ],
     "RKLB": [
@@ -3458,8 +3458,8 @@
     "SOXS": 1796799858.4568493,
     "VIXY": 1796799858.4568493,
     "NVDA": 1796799858.4568493,
-    "TSM": 1796798855.07994,
-    "AMD": 1796798855.07994,
+    "TSM": 1796800360.4888165,
+    "AMD": 1796800360.4888165,
     "AVGO": 1796799507.1828039,
     "AMAT": 1796799640.26725,
     "QCOM": 1796799507.1828039,
@@ -3483,26 +3483,26 @@
     "AXTI": 1796799754.7640262,
     "AAOI": 1796799754.7640262,
     "LITE": 1796799754.7640262,
-    "GLW": 1796798855.07994,
-    "ASTS": 1796798855.07994,
+    "GLW": 1796800360.4888165,
+    "ASTS": 1796800360.4888165,
     "FN": 1796799754.7640262,
-    "SPCX": 1796798855.07994,
-    "RKLB": 1796798855.07994,
-    "FLY": 1796798855.07994,
+    "SPCX": 1796800360.4888165,
+    "RKLB": 1796800360.4888165,
+    "FLY": 1796800360.4888165,
     "LUNR": 1796799507.1828039,
-    "NASA": 1796798855.07994,
-    "KO": 1796798855.07994,
-    "INTC": 1796798855.07994,
+    "NASA": 1796800360.4888165,
+    "KO": 1796800360.4888165,
+    "INTC": 1796800360.4888165,
     "AXP": 1796799507.1828039,
     "VRT": 1796799640.26725,
     "DELL": 1796799640.26725,
     "CEG": 1796799640.26725,
     "TSLA": 1796799640.26725,
     "HPE": 1796799640.26725,
-    "OKLO": 1796798855.07994,
-    "FPS": 1796798855.07994,
+    "OKLO": 1796800360.4888165,
+    "FPS": 1796800360.4888165,
     "MU": 1796799507.1828039,
-    "SKHY": 1796798855.07994,
+    "SKHY": 1796800360.4888165,
     "WDC": 1796799507.1828039,
     "STX": 1796799507.1828039,
     "MSTR": 1796799507.1828039,
@@ -3543,10 +3543,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 530 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 528 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 530,
+    "minutes_left": 528,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
