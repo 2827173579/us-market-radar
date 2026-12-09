@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796825979.493,
-  "updated_at_et": "12-09 09:19 ET",
-  "updated_at_kst": "23:19 KST",
+  "updated_at_ts": 1796826330.776,
+  "updated_at_et": "12-09 09:25 ET",
+  "updated_at_kst": "23:25 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 101,
+      "minutes_left": 95,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2563,6 +2563,20 @@
     ],
     "MU": [
       {
+        "title": "Which memory stocks have the strongest technical and fundamental setup for 2027?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/memory-stocks-strongest-technical-fundamental-135614034.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:56 ET",
+        "pub_ts": 1796824574.0
+      },
+      {
+        "title": "Micron’s CEO: “75% of Our 2027 Is Sold Out.” So Why Is the Stock Off Its High?",
+        "url": "https://www.tikr.com/blog/microns-ceo-75-of-our-2027-is-sold-out-so-why-is-the-stock-off-its-high?ref=yahoofinance&tlnk=yf-261209-jwr58r3c&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:55 ET",
+        "pub_ts": 1796824501.0
+      },
+      {
         "title": "Jim Cramer’s Club Bought Micron a Day Before Its $35 Billion Buyback Could Start",
         "url": "https://247wallst.com/investing/2026/12/09/jim-cramers-club-bought-micron-a-day-before-its-35-billion-buyback-could-start/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2570,32 +2584,18 @@
         "pub_ts": 1796823430.0
       },
       {
+        "title": "How Micron and AI Stocks Are Trapped In Nvidia Danger Zone",
+        "url": "https://finance.yahoo.com/m/0aaed7c4-365d-3c6b-bb25-679954acd633/how-micron-and-ai-stocks-are.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:26 ET",
+        "pub_ts": 1796822760.0
+      },
+      {
         "title": "Micron’s CEO: “Micron Is in the Strongest Position It’s Ever Been In.” Its December 17 Report Has to Prove It",
         "url": "https://www.tikr.com/blog/microns-ceo-micron-is-in-the-strongest-position-its-ever-been-in-its-december-17-report-has-to-prove-it?ref=yahoofinance&tlnk=yf-261209-2p5p4xf7&.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 07:50 ET",
         "pub_ts": 1796820637.0
-      },
-      {
-        "title": "Prediction: Micron Stock Will Soar After Dec. 17.",
-        "url": "https://www.fool.com/investing/2026/12/09/prediction-micron-stock-will-soar-after-dec-17/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 07:40 ET",
-        "pub_ts": 1796820002.0
-      },
-      {
-        "title": "Analysts Pick Their Top 10 Stocks For 2027 — And They're All Tech",
-        "url": "https://finance.yahoo.com/m/080f32f5-0194-34d9-9dd6-4683761f881d/analysts-pick-their-top-10.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 07:38 ET",
-        "pub_ts": 1796819923.0
-      },
-      {
-        "title": "Micron’s CFO: Construction Will Be “Approaching Around Half of Our Spend” in 2027. Not Great for Lam Research",
-        "url": "https://www.tikr.com/blog/microns-cfo-construction-will-be-approaching-around-half-of-our-spend-in-2027-not-great-for-lam-research?ref=yahoofinance&tlnk=yf-261209-2xpgcqc7&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 07:05 ET",
-        "pub_ts": 1796817935.0
       }
     ],
     "SKHY": [
@@ -3489,7 +3489,7 @@
     "AMD": 1796825693.7977996,
     "AVGO": 1796824954.5600781,
     "AMAT": 1796825590.3728962,
-    "QCOM": 1796824650.4832468,
+    "QCOM": 1796826330.7763832,
     "MSFT": 1796825590.3728962,
     "GOOGL": 1796825590.3728962,
     "ASML": 1796825590.3728962,
@@ -3528,7 +3528,7 @@
     "HPE": 1796825590.3728962,
     "OKLO": 1796825693.7977996,
     "FPS": 1796825788.777109,
-    "MU": 1796824650.4832468,
+    "MU": 1796826330.7763832,
     "SKHY": 1796825788.777109,
     "WDC": 1796824954.5600781,
     "STX": 1796824954.5600781,
@@ -3571,10 +3571,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 101 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 95 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 101,
+    "minutes_left": 95,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
