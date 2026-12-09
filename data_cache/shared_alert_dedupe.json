@@ -11338,7 +11338,7 @@
     },
     "2026-12-09:BLUE_BAND:SAMSUNG:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796776202.767613
+      "ts": 1796776804.0828822
     },
     "2026-12-09:SR_ANCHOR:KOSPI:R1:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -11374,6 +11374,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796776688.4524179,
-  "updated_at": "2026-12-09T00:39:31.028644+00:00"
+  "last_heartbeat_ts": 1796776784.080401,
+  "updated_at": "2026-12-09T00:40:04.082940+00:00"
 }
