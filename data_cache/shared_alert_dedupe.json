@@ -12523,9 +12523,13 @@
     "2026-12-09:SR_ANCHOR:BTC-USD:ORL:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796844511.399914
+    },
+    "2026-12-09:SR_ANCHOR:SOXS:S1:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796844588.4544055
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796844289.365103,
-  "updated_at": "2026-12-09T19:28:31.399970+00:00"
+  "last_heartbeat_ts": 1796844526.9474397,
+  "updated_at": "2026-12-09T19:29:48.454474+00:00"
 }
