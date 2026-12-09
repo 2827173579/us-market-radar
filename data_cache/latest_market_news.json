@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796808854.884,
-  "updated_at_et": "12-09 04:34 ET",
-  "updated_at_kst": "18:34 KST",
+  "updated_at_ts": 1796808963.364,
+  "updated_at_et": "12-09 04:36 ET",
+  "updated_at_kst": "18:36 KST",
   "macro_calendar": [
     {
       "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
@@ -17,13 +17,26 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 566,
+      "minutes_left": 564,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209173428234800",
+      "title": "【阿布扎比主权财富基金向多家头部量化机构配置资金？多家机构回应】 12月9日讯，今日，有…",
+      "summary": "【阿布扎比主权财富基金向多家头部量化机构配置资金？多家机构回应】 12月9日讯，今日，有市场消息称，管理资产规模超过1万亿美元的阿布扎比主权财富基金已向多家头部量化机构配置资金。 据了解，确有部分量化机构拿到相关资金，其受托管理资金均通过海外主体进行，但并非所有头部机构均有此事。另外，部分头部量化机构表示并未拿到该资金，亦有量化公司明确表示不愿就此置评，还有机构称相关事项仍在尽调之中。 据悉，今年以来，市场持续传出量化机构获外资机构认可的消息，中东、欧洲资金均有进入，其看重的是量化机构的投研与投资能力。",
+      "keywords": [
+        "中东"
+      ],
+      "pub_ts": 1796808868.0,
+      "time_et": "12-09 04:34 ET",
+      "time_bj": "17:34 BJ",
+      "time_kst": "18:34 KST",
+      "time_display": "04:34 ET / 17:34 BJ"
+    },
     {
       "id": "20261209172649492800",
       "title": "高盛称海湾出口回升至2520万桶，油价溢价转负但难急跌｜原油头条",
@@ -364,19 +377,6 @@
       "time_bj": "14:17 BJ",
       "time_kst": "15:17 KST",
       "time_display": "01:17 ET / 14:17 BJ"
-    },
-    {
-      "id": "20261209141134818800",
-      "title": "利率可能比想象中更高、更久！市场押注美欧英日紧缩延续至2029年",
-      "summary": "市场正在押注，美欧英日四大央行的政策利率到2029年仍将高于当前水平。不过，经济学家认为能源价格回落和价格冲击消退，可能推动央行明年重新降息。点击查看...",
-      "keywords": [
-        "降息"
-      ],
-      "pub_ts": 1796796694.0,
-      "time_et": "12-09 01:11 ET",
-      "time_bj": "14:11 BJ",
-      "time_kst": "15:11 KST",
-      "time_display": "01:11 ET / 14:11 BJ"
     }
   ],
   "ticker_news": {
@@ -1048,6 +1048,13 @@
     ],
     "AVGO": [
       {
+        "title": "Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 04:17 ET",
+        "pub_ts": 1796807861.0
+      },
+      {
         "title": "Can Adobe or Broadcom Stock Rebound as Q4 Earnings Approach?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-broadcom-stock-rebound-q4-213000861.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1074,13 +1081,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 14:12 ET",
         "pub_ts": 1796757163.0
-      },
-      {
-        "title": "Broadcom Stocks Fall 2.19% Two Days Before a $21.7 Billion AI Revenue Test",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-fall-2-19-184401759.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 13:44 ET",
-        "pub_ts": 1796755441.0
       }
     ],
     "AMAT": [
@@ -2269,6 +2269,13 @@
     ],
     "AXP": [
       {
+        "title": "American Express CEO Targets Mid-Teens EPS Growth in 2027 Despite Headwinds",
+        "url": "https://www.marketbeat.com/instant-alerts/event-american-express-ceo-targets-mid-teens-eps-growth-in-2027-despite-headwinds-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 04:12 ET",
+        "pub_ts": 1796807538.0
+      },
+      {
         "title": "American Express (AXP) Added Kathryn A Mikells To Its Board On December 2",
         "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-axp-added-kathryn-021350822.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2295,13 +2302,6 @@
         "source": "Yahoo Finance",
         "time": "12-06 08:34 ET",
         "pub_ts": 1796564096.0
-      },
-      {
-        "title": "Mastercard Lifted Its Quarterly Dividend 15%. Visa and American Express Have Raised Theirs at Double-Digit Rates Too",
-        "url": "https://www.tikr.com/blog/mastercard-lifted-its-quarterly-dividend-15-visa-and-american-express-have-raised-theirs-at-double-digit-rates-too?ref=yahoofinancedividend&tlnk=yf-261206-226348w7&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 17:39 ET",
-        "pub_ts": 1796423986.0
       }
     ],
     "VRT": [
@@ -2824,6 +2824,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "GameStop Quietly Sold Its Bitcoin Before the Crash, Filing Reveals",
+        "url": "https://beincrypto.com/gamestop-exits-bitcoin-q3/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 04:26 ET",
+        "pub_ts": 1796808416.0
+      },
+      {
+        "title": "Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 04:17 ET",
+        "pub_ts": 1796807861.0
+      },
+      {
         "title": "Arthur Hayes Is Quietly Buying Zcash, Calls It ‘High Beta Bitcoin’ And Plans To ‘Fire The Bazooka’ After Fed Signal",
         "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/arthur-hayes-is-quietly-buying-zcash-calls-it-high-beta-bitcoin-and-plans-to-fire-the-bazooka-after-fed-signal/cN5jYfxR9vy?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2843,20 +2857,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 03:14 ET",
         "pub_ts": 1796804047.0
-      },
-      {
-        "title": "GameStop Dumps Its Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price — Retail Investors Ask Why It Sold At A Loss",
-        "url": "https://stocktwits.com/news-articles/markets/equity/gamestop-dumps-entire-bitcoin-treasury-sells-329m-in-btc-retail-investors-ask-why/cN5jF62R9vM?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 02:55 ET",
-        "pub_ts": 1796802915.0
-      },
-      {
-        "title": "Ethena vs Monero: Which Rally Still Has Buyers When the Hype Fades?",
-        "url": "https://beincrypto.com/ethena-monero-rally-falling-crypto-market/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 02:20 ET",
-        "pub_ts": 1796800851.0
       }
     ],
     "COIN": [
@@ -2866,6 +2866,13 @@
         "source": "Yahoo Finance",
         "time": "12-08 13:19 ET",
         "pub_ts": 1796753972.0
+      },
+      {
+        "title": "Binance Is 0.2 Points From Overtaking Coinbase as Top Crypto Exchange",
+        "url": "https://beincrypto.com/binance-coinbase-top-crypto-exchange-live-index/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 04:05 ET",
+        "pub_ts": 1796807124.0
       },
       {
         "title": "Cathie Wood's Ark Keeps Buying Crypto Stocks — Adds Coinbase, Robinhood, Circle Again",
@@ -2887,13 +2894,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 12:01 ET",
         "pub_ts": 1796749302.0
-      },
-      {
-        "title": "Avengers of bitcoin assemble to tackle Quantum and AI Threat",
-        "url": "https://finance.yahoo.com/video/avengers-of-bitcoin-assemble-to-tackle-quantum-and-ai-threat-164316297.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 11:43 ET",
-        "pub_ts": 1796748196.0
       }
     ],
     "LLY": [
@@ -3268,6 +3268,13 @@
     ],
     "CAT": [
       {
+        "title": "Warning for GE Vernova: Power Orders Could “Start to Decline in 2027,” per Julian Mitchell",
+        "url": "https://www.tikr.com/blog/warning-for-ge-vernova-power-orders-could-start-to-decline-in-2027-per-julian-mitchell?ref=yahoofinance&tlnk=yf-261209-gf9h7762&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 23:00 ET",
+        "pub_ts": 1796788807.0
+      },
+      {
         "title": "Caterpillar (CAT) Could Be 31% Undervalued After Recent Selloff",
         "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-cat-could-31-undervalued-171148516.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3294,13 +3301,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 08:51 ET",
         "pub_ts": 1796737882.0
-      },
-      {
-        "title": "The Gates Foundation Trust Has Nearly 59% of Its $29.9 Billion Stock Portfolio in 3 Stocks",
-        "url": "https://247wallst.com/investing/2026/12/05/the-gates-foundation-trust-has-nearly-59-of-its-29-9-billion-stock-portfolio-in-3-stocks/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-05 13:55 ET",
-        "pub_ts": 1796496942.0
       }
     ],
     "ANT": [
@@ -3452,9 +3452,9 @@
     "NVDA": 1796807909.384728,
     "TSM": 1796808301.3093321,
     "AMD": 1796808301.3093321,
-    "AVGO": 1796807374.4824407,
+    "AVGO": 1796808963.3639586,
     "AMAT": 1796807663.5767841,
-    "QCOM": 1796807374.4824407,
+    "QCOM": 1796808963.3639586,
     "MSFT": 1796807663.5767841,
     "GOOGL": 1796807663.5767841,
     "ASML": 1796807663.5767841,
@@ -3481,11 +3481,11 @@
     "SPCX": 1796808301.3093321,
     "RKLB": 1796808301.3093321,
     "FLY": 1796808301.3093321,
-    "LUNR": 1796807374.4824407,
+    "LUNR": 1796808963.3639586,
     "NASA": 1796808301.3093321,
     "KO": 1796808301.3093321,
     "INTC": 1796808301.3093321,
-    "AXP": 1796807374.4824407,
+    "AXP": 1796808963.3639586,
     "VRT": 1796807663.5767841,
     "DELL": 1796807663.5767841,
     "CEG": 1796807663.5767841,
@@ -3493,31 +3493,31 @@
     "HPE": 1796807663.5767841,
     "OKLO": 1796808301.3093321,
     "FPS": 1796808301.3093321,
-    "MU": 1796807374.4824407,
+    "MU": 1796808963.3639586,
     "SKHY": 1796808301.3093321,
-    "WDC": 1796807374.4824407,
-    "STX": 1796807374.4824407,
-    "MSTR": 1796807374.4824407,
-    "SNDK": 1796807374.4824407,
-    "CRWD": 1796807374.4824407,
-    "BTC-USD": 1796807374.4824407,
-    "COIN": 1796807374.4824407,
-    "LLY": 1796807374.4824407,
+    "WDC": 1796808963.3639586,
+    "STX": 1796808963.3639586,
+    "MSTR": 1796808963.3639586,
+    "SNDK": 1796808963.3639586,
+    "CRWD": 1796808963.3639586,
+    "BTC-USD": 1796808963.3639586,
+    "COIN": 1796808963.3639586,
+    "LLY": 1796808963.3639586,
     "ORCL": 1796807663.5767841,
-    "MRNA": 1796807374.4824407,
-    "MCD": 1796807374.4824407,
-    "NKE": 1796807374.4824407,
-    "V": 1796807374.4824407,
-    "JPM": 1796807374.4824407,
-    "WMT": 1796807374.4824407,
-    "XOM": 1796807374.4824407,
-    "PEP": 1796807374.4824407,
-    "CAT": 1796807374.4824407,
+    "MRNA": 1796808963.3639586,
+    "MCD": 1796808963.3639586,
+    "NKE": 1796808963.3639586,
+    "V": 1796808963.3639586,
+    "JPM": 1796808963.3639586,
+    "WMT": 1796808963.3639586,
+    "XOM": 1796808963.3639586,
+    "PEP": 1796808963.3639586,
+    "CAT": 1796808963.3639586,
     "ANT": 1796807663.5767841,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796807663.5767841,
-    "SKHYNIX": 1796807374.4824407,
-    "SAMSUNG": 1796807374.4824407
+    "SKHYNIX": 1796808963.3639586,
+    "SAMSUNG": 1796808963.3639586
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3535,10 +3535,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 566 分钟（12-09 14:00 ET / 04:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 564 分钟（12-09 14:00 ET / 04:00 KST）",
     "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国Federal Funds Rate",
-    "minutes_left": 566,
+    "minutes_left": 564,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
