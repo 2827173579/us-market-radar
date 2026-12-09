@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796809408.497,
-  "updated_at_et": "12-09 04:43 ET",
-  "updated_at_kst": "18:43 KST",
+  "updated_at_ts": 1796809523.587,
+  "updated_at_et": "12-09 04:45 ET",
+  "updated_at_kst": "18:45 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 377,
+      "minutes_left": 375,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -937,39 +937,39 @@
     ],
     "NVDA": [
       {
-        "title": "London’s FTSE 100 edges up near record territory ahead of Fed",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/london-ftse-100-edges-near-085624215.html?.tsrc=rss",
+        "title": "Nvidia 10-Q filing deadline; Fed decision ahead - what’s moving markets",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-deadline-093155871.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 03:56 ET",
-        "pub_ts": 1796806584.0
+        "time": "12-09 04:31 ET",
+        "pub_ts": 1796808715.0
       },
       {
-        "title": "The Stock Market Is Doing Something For Only the 2nd Time in Over 150 Years, and History Is Clear on What Comes Next",
-        "url": "https://www.fool.com/investing/2026/12/09/the-stock-market-is-doing-something-for-only-the-2nd-time-in-over-150-years-and-history-is-clear-on-what-comes-next/?.tsrc=rss",
+        "title": "Ramsey: ‘Most News Outlets Are Run by Drama Queens Who Think It’s Their Job to Change Your Heart Rate’",
+        "url": "https://247wallst.com/personal-finance/2026/12/09/ramsey-most-news-outlets-are-run-by-drama-queens-who-think-its-their-job-to-change-your-heart-rate/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 03:20 ET",
-        "pub_ts": 1796804402.0
+        "time": "12-09 04:31 ET",
+        "pub_ts": 1796808694.0
       },
       {
-        "title": "Nvidia Fears Overshadow the FOMC: Market Analysis",
-        "url": "https://finance.yahoo.com/video/nvidia-fears-overshadow-fomc-market-081624026.html?.tsrc=rss",
+        "title": "Market Chatter: Gorilla Technology Seeks $1.7 Billion Loan to Finance Nvidia AI Infrastructure in India",
+        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-gorilla-technology-seeks-092258308.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 03:16 ET",
-        "pub_ts": 1796804184.0
+        "time": "12-09 04:22 ET",
+        "pub_ts": 1796808178.0
       },
       {
-        "title": "Nokia and SK Telecom collaborate on RAN Digital Twin using NVIDIA technology to advance AI-native networks",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nokia-sk-telecom-collaborate-ran-080000942.html?.tsrc=rss",
+        "title": "NOK Stock Eyes Third Straight Annual Gain: Nokia Connects The Dots On AI-Native Networks With Nvidia, SK Telecom",
+        "url": "https://stocktwits.com/news-articles/markets/equity/nok-stock-eyes-third-straight-annual-gain-nokia-connects-the-dots-on-ai-native-networks-with-nvidia-sk-telecom/cN5jqBGR9v6?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 03:00 ET",
-        "pub_ts": 1796803200.0
+        "time": "12-09 04:19 ET",
+        "pub_ts": 1796807980.0
       },
       {
-        "title": "NVDA Stock Could Follow Apple’s Playbook, Gene Munster Says — Even 85% Sales Growth May Not Ease 2028 Fears",
-        "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-apple-playbook-gene-munster-2028-fears/cN5jF7vR9vY?.tsrc=rss",
+        "title": "3 US Chip Stocks to Watch as China Export Controls Shift Fab Spending",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-us-chip-stocks-watch-091244711.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 02:26 ET",
-        "pub_ts": 1796801209.0
+        "time": "12-09 04:12 ET",
+        "pub_ts": 1796807564.0
       }
     ],
     "TSM": [
@@ -1492,6 +1492,13 @@
     ],
     "NBIS": [
       {
+        "title": "Cloudflare and Nebius to integrate security into AI cloud",
+        "url": "https://www.verdict.co.uk/cloudflare-nebius-ai-cloud-security/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 04:01 ET",
+        "pub_ts": 1796806905.0
+      },
+      {
         "title": "Cloudflare (NET) Opens Native AI Deployment Access For Enterprise Customers",
         "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-net-opens-native-ai-031630680.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1518,13 +1525,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 10:35 ET",
         "pub_ts": 1796744140.0
-      },
-      {
-        "title": "Nebius Stock Dips 61% in the Past 3 Months: Buy, Hold or Offload?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-stock-dips-61-past-141700182.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 09:17 ET",
-        "pub_ts": 1796739420.0
       }
     ],
     "NOW": [
@@ -3439,17 +3439,17 @@
     "SOXX": 1796809266.8679247,
     "SPY": 1796809266.8679247,
     "QQQ": 1796809266.8679247,
-    "KORU": 1796807909.384728,
-    "SOXL": 1796807909.384728,
+    "KORU": 1796809523.5874703,
+    "SOXL": 1796809523.5874703,
     "SMH": 1796809266.8679247,
-    "KSTR": 1796807909.384728,
-    "TLT": 1796807909.384728,
-    "SQQQ": 1796807909.384728,
-    "GLD": 1796807909.384728,
-    "IGV": 1796807909.384728,
-    "SOXS": 1796807909.384728,
-    "VIXY": 1796807909.384728,
-    "NVDA": 1796807909.384728,
+    "KSTR": 1796809523.5874703,
+    "TLT": 1796809523.5874703,
+    "SQQQ": 1796809523.5874703,
+    "GLD": 1796809523.5874703,
+    "IGV": 1796809523.5874703,
+    "SOXS": 1796809523.5874703,
+    "VIXY": 1796809523.5874703,
+    "NVDA": 1796809523.5874703,
     "TSM": 1796808301.3093321,
     "AMD": 1796808301.3093321,
     "AVGO": 1796808963.3639586,
@@ -3458,22 +3458,22 @@
     "MSFT": 1796809266.8679247,
     "GOOGL": 1796809266.8679247,
     "ASML": 1796809266.8679247,
-    "KOSPI": 1796807909.384728,
+    "KOSPI": 1796809523.5874703,
     "META": 1796809266.8679247,
     "AAPL": 1796809266.8679247,
     "AMZN": 1796809266.8679247,
     "PLTR": 1796809266.8679247,
     "CRWV": 1796809408.4965923,
-    "NBIS": 1796807909.384728,
+    "NBIS": 1796809523.5874703,
     "NOW": 1796809266.8679247,
-    "BE": 1796807909.384728,
-    "APLD": 1796807909.384728,
-    "VST": 1796807909.384728,
-    "COHR": 1796807909.384728,
-    "CRDO": 1796807909.384728,
-    "MRVL": 1796807909.384728,
+    "BE": 1796809523.5874703,
+    "APLD": 1796809523.5874703,
+    "VST": 1796809523.5874703,
+    "COHR": 1796809523.5874703,
+    "CRDO": 1796809523.5874703,
+    "MRVL": 1796809523.5874703,
     "AXTI": 1796807909.384728,
-    "AAOI": 1796807909.384728,
+    "AAOI": 1796809523.5874703,
     "LITE": 1796807909.384728,
     "GLW": 1796808301.3093321,
     "ASTS": 1796808301.3093321,
@@ -3535,10 +3535,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 377 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 375 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 377,
+    "minutes_left": 375,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
