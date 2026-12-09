@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796844711.562,
-  "updated_at_et": "12-09 14:31 ET",
-  "updated_at_kst": "04:31 KST",
+  "updated_at_ts": 1796844806.47,
+  "updated_at_et": "12-09 14:33 ET",
+  "updated_at_kst": "04:33 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "1599955",
+      "name": "美国FOMC利率决策(下限)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "previous": "3.75%",
+      "forecast": "4%",
+      "actual": "4%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "bearish",
+      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -940,11 +940,32 @@
     ],
     "NVDA": [
       {
-        "title": "Nvidia and PwC are Wall Street's 'will they, won't they' story right now",
-        "url": "https://finance.yahoo.com/video/nvidia-and-pwc-are-wall-streets-will-they-wont-they-story-right-now-183339563.html?.tsrc=rss",
+        "title": "Nvidia, AMD or Broadcom: The One AI Chip Stock I’d Own Through 2027",
+        "url": "https://www.tikr.com/blog/nvidia-amd-or-broadcom-the-one-ai-chip-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-f55cm822&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 13:33 ET",
-        "pub_ts": 1796841219.0
+        "time": "12-09 14:23 ET",
+        "pub_ts": 1796844238.0
+      },
+      {
+        "title": "Tokyo Electron Stocks Slide 8.03% as Nvidia Filing Doubts Hit Asian Chip Equipment Names",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tokyo-electron-stocks-slide-8-192228302.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:22 ET",
+        "pub_ts": 1796844148.0
+      },
+      {
+        "title": "Nvidia News Has Investors Looking At 3 Taiwan AI Infrastructure Stocks",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-news-investors-looking-3-191157319.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:11 ET",
+        "pub_ts": 1796843517.0
+      },
+      {
+        "title": "Own Nvidia At $130? Its Profits Haven't Moved",
+        "url": "https://www.trefis.com/stock/nvda/articles/632373/own-nvidia-at-130-its-profits-haven-t-moved/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:04 ET",
+        "pub_ts": 1796843066.0
       },
       {
         "title": "Update: US Equity Indexes Decline as Investors Await Fed's Policy Projections, Nvidia's Regulatory Filing on Quarterly Results",
@@ -952,27 +973,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 13:53 ET",
         "pub_ts": 1796842416.0
-      },
-      {
-        "title": "Jensen Huang's Nvidia has $48 billion riding on just 3 stocks",
-        "url": "https://www.thestreet.com/investing/nvidia-13f-spacex-intel-coreweave-portfolio?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:47 ET",
-        "pub_ts": 1796842020.0
-      },
-      {
-        "title": "AVGO Stock Faces High Earnings Bar, Says Market Strategist Seeking Clarity On Google, Nvidia Impact",
-        "url": "https://stocktwits.com/news-articles/markets/equity/avgo-stock-faces-high-earnings-bar-says-market-strategist-seeking-clarity-on-google-nvidia-impact/cN5k5RcR9D2?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:33 ET",
-        "pub_ts": 1796841212.0
-      },
-      {
-        "title": "Sector Update: Tech Stocks Rise Wednesday Afternoon",
-        "url": "https://finance.yahoo.com/technology/ai/articles/sector-tech-stocks-rise-wednesday-182817820.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:28 ET",
-        "pub_ts": 1796840897.0
       }
     ],
     "TSM": [
@@ -1014,6 +1014,27 @@
     ],
     "AMD": [
       {
+        "title": "Nvidia, AMD or Broadcom: The One AI Chip Stock I’d Own Through 2027",
+        "url": "https://www.tikr.com/blog/nvidia-amd-or-broadcom-the-one-ai-chip-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-f55cm822&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:23 ET",
+        "pub_ts": 1796844238.0
+      },
+      {
+        "title": "AMD Stocks Rise 1.55% After Papermaster Promotion Reshapes AI and Data Center Leadership",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-rise-1-55-192027263.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:20 ET",
+        "pub_ts": 1796844027.0
+      },
+      {
+        "title": "AMD Has More Than Doubled in 2026 and Just Climbed Another 4% on a Strong Day for Chip Stocks. Can the Stock Reach $500 by 2027?",
+        "url": "https://247wallst.com/investing/2026/12/09/amd-has-more-than-doubled-in-2026-and-just-climbed-another-4-on-a-strong-day-for-chip-stocks-can-the-stock-reach-500-by-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:58 ET",
+        "pub_ts": 1796842701.0
+      },
+      {
         "title": "AMD Forecasts “A Decline” Across Every SKU in Crucial Market. In Other Words: Micron’s Pricing Has a Real Cost",
         "url": "https://www.tikr.com/blog/amd-forecasts-a-decline-across-every-sku-in-crucial-market-in-other-words-microns-pricing-has-a-real-cost?ref=yahoofinance&tlnk=yf-261209-9g6fcrcr&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1026,27 +1047,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 10:21 ET",
         "pub_ts": 1796829669.0
-      },
-      {
-        "title": "AMD Is Down 32% From Its Record: Where Is the AI Chip Stock Headed in 2027?",
-        "url": "https://www.fool.com/investing/2026/12/09/amd-is-down-32-from-its-record-where-is-the-ai-chip-stock-headed-in-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:20 ET",
-        "pub_ts": 1796829602.0
-      },
-      {
-        "title": "AI Processors Market Forecast to Grow from $13.5 Billion (2025) to $35.0 Billion by 2032, Profiling AMD, Google, Amazon Web Services, Intel, Microsoft & Other Key Players",
-        "url": "https://finance.yahoo.com/technology/ai/articles/ai-processors-market-forecast-grow-143600392.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:36 ET",
-        "pub_ts": 1796826960.0
-      },
-      {
-        "title": "GPU for Deep Learning Market Forecast to Grow from $10.01 Billion (2026) to $19.49 Billion by 2030, Profiling NVIDIA, AMD, Intel, Broadcom & 17 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/ai/articles/gpu-deep-learning-market-forecast-142100673.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:21 ET",
-        "pub_ts": 1796826060.0
       }
     ],
     "AVGO": [
@@ -1747,11 +1747,25 @@
     ],
     "MRVL": [
       {
+        "title": "Marvell Technology Sees AI Growth Through 2028, Defends $11 Billion Lumentum Deal Synergies",
+        "url": "https://www.marketbeat.com/instant-alerts/event-marvell-technology-sees-ai-growth-through-2028-defends-11-billion-lumentum-deal-synergies-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:12 ET",
+        "pub_ts": 1796843547.0
+      },
+      {
         "title": "Prediction: This Stock Could Be the Next Broadcom",
         "url": "https://247wallst.com/investing/2026/12/09/prediction-this-stock-could-be-the-next-broadcom/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 12:33 ET",
         "pub_ts": 1796837592.0
+      },
+      {
+        "title": "A 60-Year-Old Who Bought 1,000 Marvell Shares at $92 Just Watched It Rise 3% After CEO Matt Murphy Defended the Lumentum Deal to Jim Cramer. Here’s How Much His Gain Has Grown",
+        "url": "https://247wallst.com/investing/2026/12/09/a-60-year-old-who-bought-1000-marvell-shares-at-92-just-watched-it-rise-3-after-ceo-matt-murphy-defended-the-lumentum-deal-to-jim-cramer-heres-how-much-his-gain-has-grown/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:56 ET",
+        "pub_ts": 1796831816.0
       },
       {
         "title": "Credo Sinks 22% in a Week as AI Chips Slide and Marvell Claims “Industry’s Longest Copper Reach.” Time to Buy?",
@@ -1766,20 +1780,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 10:18 ET",
         "pub_ts": 1796829511.0
-      },
-      {
-        "title": "Lumentum (LITE) Stock May Be A Bargain As All Stock Deal Nears",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-stock-may-bargain-141227474.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:12 ET",
-        "pub_ts": 1796825547.0
-      },
-      {
-        "title": "If Marvell Grows at 10% a Year, Here’s What $1,000 Becomes by 2030",
-        "url": "https://247wallst.com/investing/2026/12/09/if-marvell-grows-at-10-a-year-heres-what-1000-becomes-by-2030/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:04 ET",
-        "pub_ts": 1796825071.0
       }
     ],
     "AXTI": [
@@ -1858,6 +1858,13 @@
     ],
     "LITE": [
       {
+        "title": "Marvell Technology Sees AI Growth Through 2028, Defends $11 Billion Lumentum Deal Synergies",
+        "url": "https://www.marketbeat.com/instant-alerts/event-marvell-technology-sees-ai-growth-through-2028-defends-11-billion-lumentum-deal-synergies-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:12 ET",
+        "pub_ts": 1796843547.0
+      },
+      {
         "title": "A 60-Year-Old Who Bought 1,000 Marvell Shares at $92 Just Watched It Rise 3% After CEO Matt Murphy Defended the Lumentum Deal to Jim Cramer. Here’s How Much His Gain Has Grown",
         "url": "https://247wallst.com/investing/2026/12/09/a-60-year-old-who-bought-1000-marvell-shares-at-92-just-watched-it-rise-3-after-ceo-matt-murphy-defended-the-lumentum-deal-to-jim-cramer-heres-how-much-his-gain-has-grown/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1884,13 +1891,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 02:21 ET",
         "pub_ts": 1796800909.0
-      },
-      {
-        "title": "Lumentum Is Up 61% in a Year but Half Off Its High. Is It Worth Buying Marvell to Own It?",
-        "url": "https://www.tikr.com/blog/lumentum-is-up-61-in-a-year-but-half-off-its-high-is-it-worth-buying-marvell-to-own-it?ref=yahoofinance&tlnk=yf-261208-phv6ffm7&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 09:50 ET",
-        "pub_ts": 1796741444.0
       }
     ],
     "GLW": [
@@ -2006,6 +2006,27 @@
     ],
     "SPCX": [
       {
+        "title": "Tesla Is Down 14% in a Week and Now Flat Over Five Years. Could a $450 Offer Revive the SpaceX Deal?",
+        "url": "https://247wallst.com/investing/2026/12/09/tesla-is-down-14-in-a-week-and-now-flat-over-five-years-could-a-450-offer-revive-the-spacex-deal/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:03 ET",
+        "pub_ts": 1796843039.0
+      },
+      {
+        "title": "SpaceX Stocks Move Lower 0.24% After BNP Paribas Starts Coverage at Underperform With $100 Target",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-stocks-move-lower-0-190039497.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:00 ET",
+        "pub_ts": 1796842839.0
+      },
+      {
+        "title": "Musk Sees GPU Rents “Increase Significantly.” IREN Rented Microsoft Its Biggest Block at $9.7 Million per MW",
+        "url": "https://www.tikr.com/blog/musk-sees-gpu-rents-increase-significantly-iren-rented-microsoft-its-biggest-block-at-9-7-million-per-mw?ref=yahoofinance&tlnk=yf-261209-84m44whp&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:35 ET",
+        "pub_ts": 1796841334.0
+      },
+      {
         "title": "Tesla Stocks Fall 1.28% After SpaceX Merger Talks End and Share-Sale Limits Expire",
         "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-fall-1-28-181208745.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2018,30 +2039,16 @@
         "source": "Yahoo Finance",
         "time": "12-09 12:55 ET",
         "pub_ts": 1796838915.0
-      },
-      {
-        "title": "Rocket Lab, OHB Named Berenberg’s Top Space Picks For 2027 Amid Tightening Launch Capacity",
-        "url": "https://stocktwits.com/news-articles/markets/equity/rocket-lab-ohb-named-berenberg-s-top-space-picks-for-2027-amid-tightening-launch-capacity/cN5kcmER9wy?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:38 ET",
-        "pub_ts": 1796837932.0
-      },
-      {
-        "title": "SpaceX Wins Its “36th Mission” Under the Space Force’s Lane 1 Contract. Rocket Lab Builds the Satellites; SpaceX Flies Them",
-        "url": "https://www.tikr.com/blog/spacex-wins-its-36th-mission-under-the-space-forces-lane-1-contract-rocket-lab-builds-the-satellites-spacex-flies-them?ref=yahoofinance&tlnk=yf-261209-7qq34c89&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:18 ET",
-        "pub_ts": 1796836697.0
-      },
-      {
-        "title": "Tesla Stock Slides Again. The SpaceX Merger Dream Is Dead",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-slides-again-spacex-163425015.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 11:34 ET",
-        "pub_ts": 1796834065.0
       }
     ],
     "RKLB": [
+      {
+        "title": "Rocket Lab Is Down More Than 60% and Still Isn't Cheap. Here's the Price Where the Math Starts to Work.",
+        "url": "https://www.fool.com/investing/2026/12/09/rocket-lab-is-down-more-than-60-and-still-isnt-cheap-heres-the-price-where-the-math-starts-to-work/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:20 ET",
+        "pub_ts": 1796844002.0
+      },
       {
         "title": "Berenberg Just Named Rocket Lab ‘the Best-Placed Public Play on Launch’ as SpaceX’s Falcon 9 Is Booked Through 2028. Here’s What It Means for a 65-Year-Old With $150,000 in Rocket Lab",
         "url": "https://247wallst.com/investing/2026/12/09/berenberg-just-named-rocket-lab-the-best-placed-public-play-on-launch-as-spacexs-falcon-9-is-booked-through-2028-heres-what-it-means-for-a-65-year-old-with-150000-in-rocket-lab/?.tsrc=rss",
@@ -2069,13 +2076,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 10:48 ET",
         "pub_ts": 1796831320.0
-      },
-      {
-        "title": "Why Is Rocket Lab Corporation (RKLB) Down 8.9% Since Last Earnings Report?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/why-rocket-lab-corporation-rklb-153013603.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:30 ET",
-        "pub_ts": 1796830213.0
       }
     ],
     "FLY": [
@@ -2191,6 +2191,13 @@
     ],
     "KO": [
       {
+        "title": "Howard G. Buffett to Rejoin Board of Directors of The Coca-Cola Company",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/howard-g-buffett-rejoin-board-191500379.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:15 ET",
+        "pub_ts": 1796843700.0
+      },
+      {
         "title": "Coca-Cola Has Quietly Outrun AI Chip Stocks. Buy, Sell or Hold Now?",
         "url": "https://247wallst.com/investing/2026/12/09/coca-cola-has-quietly-outrun-ai-chip-stocks-buy-sell-or-hold-now/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2217,13 +2224,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 19:41 ET",
         "pub_ts": 1796776909.0
-      },
-      {
-        "title": "Coca Cola (KO) Stock Looks Fully Priced On Future Cash Flow",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-stock-looks-191349529.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 14:13 ET",
-        "pub_ts": 1796757229.0
       }
     ],
     "INTC": [
@@ -3480,11 +3480,11 @@
     "SQQQ": 1796844486.0036519,
     "GLD": 1796844486.0036519,
     "IGV": 1796844486.0036519,
-    "SOXS": 1796843281.2832513,
+    "SOXS": 1796844806.4703748,
     "VIXY": 1796844486.0036519,
-    "NVDA": 1796843281.2832513,
-    "TSM": 1796843281.2832513,
-    "AMD": 1796843281.2832513,
+    "NVDA": 1796844806.4703748,
+    "TSM": 1796844806.4703748,
+    "AMD": 1796844806.4703748,
     "AVGO": 1796843873.104379,
     "AMAT": 1796844486.0036519,
     "QCOM": 1796843873.104379,
@@ -3497,27 +3497,27 @@
     "AMZN": 1796844571.7575479,
     "PLTR": 1796844571.7575479,
     "CRWV": 1796844571.7575479,
-    "NBIS": 1796843281.2832513,
+    "NBIS": 1796844806.4703748,
     "NOW": 1796844571.7575479,
-    "BE": 1796843281.2832513,
-    "APLD": 1796843281.2832513,
-    "VST": 1796843281.2832513,
-    "COHR": 1796843281.2832513,
-    "CRDO": 1796843281.2832513,
-    "MRVL": 1796843281.2832513,
-    "AXTI": 1796843281.2832513,
-    "AAOI": 1796843281.2832513,
-    "LITE": 1796843281.2832513,
-    "GLW": 1796843281.2832513,
-    "ASTS": 1796843281.2832513,
-    "FN": 1796843281.2832513,
-    "SPCX": 1796843281.2832513,
-    "RKLB": 1796843281.2832513,
-    "FLY": 1796843281.2832513,
+    "BE": 1796844806.4703748,
+    "APLD": 1796844806.4703748,
+    "VST": 1796844806.4703748,
+    "COHR": 1796844806.4703748,
+    "CRDO": 1796844806.4703748,
+    "MRVL": 1796844806.4703748,
+    "AXTI": 1796844806.4703748,
+    "AAOI": 1796844806.4703748,
+    "LITE": 1796844806.4703748,
+    "GLW": 1796844806.4703748,
+    "ASTS": 1796844806.4703748,
+    "FN": 1796844806.4703748,
+    "SPCX": 1796844806.4703748,
+    "RKLB": 1796844806.4703748,
+    "FLY": 1796844806.4703748,
     "LUNR": 1796843873.104379,
-    "NASA": 1796843281.2832513,
-    "KO": 1796843281.2832513,
-    "INTC": 1796843281.2832513,
+    "NASA": 1796844806.4703748,
+    "KO": 1796844806.4703748,
+    "INTC": 1796844806.4703748,
     "AXP": 1796843873.104379,
     "VRT": 1796844571.7575479,
     "DELL": 1796844571.7575479,
@@ -3551,7 +3551,7 @@
     "TQQQ": 1796843873.104379,
     "SKHYNIX": 1796843873.104379,
     "SAMSUNG": 1796843873.104379,
-    "AEHR": 1796843281.2832513
+    "AEHR": 1796844806.4703748
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3568,10 +3568,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
+    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
+    "event_name": "美国FOMC利率决策(下限)",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
