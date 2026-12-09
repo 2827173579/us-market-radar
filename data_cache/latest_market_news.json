@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796822127.576,
-  "updated_at_et": "12-09 08:15 ET",
-  "updated_at_kst": "22:15 KST",
+  "updated_at_ts": 1796822431.761,
+  "updated_at_et": "12-09 08:20 ET",
+  "updated_at_kst": "22:20 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "15849",
+      "name": "美国美联储FOMC议息会议",
+      "country": "美国",
       "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
+      "pub_time_ts": 1796832000.0,
+      "pub_time_et": "12-09 11:00 ET",
+      "pub_time_bj": "00:00 BJ",
+      "pub_time_kst": "01:00 KST",
+      "previous": "待公布",
+      "forecast": "待公布",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 345,
+      "minutes_left": 160,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -2014,6 +2014,13 @@
         "pub_ts": 1796813001.0
       },
       {
+        "title": "BNP Paribas starts SpaceX at Underperform, sees 22% downside",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-starts-spacex-underperform-125556338.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:55 ET",
+        "pub_ts": 1796820956.0
+      },
+      {
         "title": "BNP Paribas Says Wall Street Is Too Optimistic About SpaceX’s Launch Capacity From 2029 — Firm Sees Around 25% Downside In SPCX Stock",
         "url": "https://stocktwits.com/news-articles/markets/equity/bnp-paribas-says-wall-street-is-too-optimistic-about-space-x-s-launch-capacity-from-2029-firm-sees-around-25-downside-in-spcx-stock/cN5jvi6R9wO?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2033,13 +2040,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 07:22 ET",
         "pub_ts": 1796818978.0
-      },
-      {
-        "title": "Without A SpaceX Merger, Tesla Faces Pressure From 'Immense Future Cash Burn'",
-        "url": "https://finance.yahoo.com/m/dc2acfa9-aab6-3d82-80ef-b06b84235bb7/without-a-spacex-merger%2C.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 07:16 ET",
-        "pub_ts": 1796818604.0
       }
     ],
     "RKLB": [
@@ -2192,6 +2192,13 @@
     ],
     "KO": [
       {
+        "title": "Berkshire Hathaway Held These Consumer Dividend Stocks. Here’s What Each One Pays",
+        "url": "https://247wallst.com/investing/2026/12/09/berkshire-hathaway-held-these-consumer-dividend-stocks-heres-what-each-one-pays/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:00 ET",
+        "pub_ts": 1796821249.0
+      },
+      {
         "title": "Greg Abel Is Holding On to Warren Buffett's Coca-Cola Stake. New Investors Should Be Patient.",
         "url": "https://www.fool.com/investing/2026/12/09/greg-abel-is-holding-on-to-warren-buffett-s-coca-cola-stake-new-investors-should-be-patient/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2218,16 +2225,16 @@
         "source": "Yahoo Finance",
         "time": "12-08 13:17 ET",
         "pub_ts": 1796753837.0
-      },
-      {
-        "title": "Multiple Straight Quarters of Share Gains. Is Coca-Cola (KO) the Ultimate 2027 Hold?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/multiple-straight-quarters-share-gains-181226457.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 13:12 ET",
-        "pub_ts": 1796753546.0
       }
     ],
     "INTC": [
+      {
+        "title": "Can Intel Stock Hit $72?",
+        "url": "https://www.trefis.com/stock/intc/articles/632460/can-intel-stock-hit-72/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:48 ET",
+        "pub_ts": 1796820528.0
+      },
       {
         "title": "Marvell Pushes Scale-Up Optics While Intel Chases a $7.3B Rebound—Wiring Beats Foundry Turnarounds",
         "url": "https://247wallst.com/investing/2026/12/09/marvell-pushes-scale-up-optics-while-intel-chases-a-7-3b-rebound-wiring-beats-foundry-turnarounds/?.tsrc=rss",
@@ -2255,13 +2262,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:11 ET",
         "pub_ts": 1796764293.0
-      },
-      {
-        "title": "‘It’s like Tom Brady calling Raiders games’: The conflict in government stock ownership",
-        "url": "https://www.cnn.com/2026/12/08/business/video/tom-brady-raiders-bid-vod-hrzn?cid=external-feeds_iluminar_yahoo&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:55 ET",
-        "pub_ts": 1796763351.0
       }
     ],
     "AXP": [
@@ -3472,26 +3472,26 @@
     "AXTI": 1796822127.5757985,
     "AAOI": 1796822127.5757985,
     "LITE": 1796822127.5757985,
-    "GLW": 1796820801.0891733,
-    "ASTS": 1796820801.0891733,
+    "GLW": 1796822431.7613962,
+    "ASTS": 1796822431.7613962,
     "FN": 1796822127.5757985,
-    "SPCX": 1796820801.0891733,
-    "RKLB": 1796820801.0891733,
-    "FLY": 1796820801.0891733,
+    "SPCX": 1796822431.7613962,
+    "RKLB": 1796822431.7613962,
+    "FLY": 1796822431.7613962,
     "LUNR": 1796821815.056976,
-    "NASA": 1796820801.0891733,
-    "KO": 1796820801.0891733,
-    "INTC": 1796820801.0891733,
+    "NASA": 1796822431.7613962,
+    "KO": 1796822431.7613962,
+    "INTC": 1796822431.7613962,
     "AXP": 1796821815.056976,
     "VRT": 1796822026.8850005,
     "DELL": 1796822026.8850005,
     "CEG": 1796822026.8850005,
     "TSLA": 1796822026.8850005,
     "HPE": 1796822026.8850005,
-    "OKLO": 1796820801.0891733,
-    "FPS": 1796820801.0891733,
+    "OKLO": 1796822431.7613962,
+    "FPS": 1796822431.7613962,
     "MU": 1796821433.680106,
-    "SKHY": 1796820801.0891733,
+    "SKHY": 1796822431.7613962,
     "WDC": 1796821815.056976,
     "STX": 1796821815.056976,
     "MSTR": 1796821815.056976,
@@ -3532,10 +3532,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 345 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
-    "minutes_left": 345,
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 160 分钟（12-09 11:00 ET / 01:00 KST）",
+    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国美联储FOMC议息会议",
+    "minutes_left": 160,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
