@@ -1,29 +1,71 @@
 {
-  "updated_at_ts": 1796843661.479,
-  "updated_at_et": "12-09 14:14 ET",
-  "updated_at_kst": "04:14 KST",
+  "updated_at_ts": 1796843873.104,
+  "updated_at_et": "12-09 14:17 ET",
+  "updated_at_kst": "04:17 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "1599955",
+      "name": "美国FOMC利率决策(下限)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "previous": "3.75%",
+      "forecast": "4%",
+      "actual": "4%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "bearish",
+      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210031727829800",
+      "title": "美联储决议全文：全票赞成加息25个基点，点阵图显示明年还加2次",
+      "summary": "美联储一致同意加息25个基点。最新点阵图释放出更为强硬的鹰派信号：9名官员预计明年加息两次，8名预计加息三次。点击查看...",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796843847.0,
+      "time_et": "12-09 14:17 ET",
+      "time_bj": "03:17 BJ",
+      "time_kst": "04:17 KST",
+      "time_display": "14:17 ET / 03:17 BJ"
+    },
+    {
+      "id": "20261210031420340800",
+      "title": "美联储2027年点阵图大幅上移，现货黄金自美联储利率决议公布以来累跌超60美元，美元指数…",
+      "summary": "美联储2027年点阵图大幅上移，现货黄金自美联储利率决议公布以来累跌超60美元，美元指数DXY上扬50点，三大股指跳水均跌约0.8%。",
+      "keywords": [
+        "美联储",
+        "现货黄金",
+        "黄金"
+      ],
+      "pub_ts": 1796843660.0,
+      "time_et": "12-09 14:14 ET",
+      "time_bj": "03:14 BJ",
+      "time_kst": "04:14 KST",
+      "time_display": "14:14 ET / 03:14 BJ"
+    },
+    {
+      "id": "20261210031405095800",
+      "title": "美联储FOMC经济预期：2026年至2029年底和长期联邦基金利率预期中值分别为4.1%…",
+      "summary": "美联储FOMC经济预期：2026年至2029年底和长期联邦基金利率预期中值分别为4.1%、4.6%、4.1%、3.6%、3.4%。（9月预期分别为4.1%、4.1%、3.9%、3.6%、3.2%）",
+      "keywords": [
+        "美联储"
+      ],
+      "pub_ts": 1796843645.0,
+      "time_et": "12-09 14:14 ET",
+      "time_bj": "03:14 BJ",
+      "time_kst": "04:14 KST",
+      "time_display": "14:14 ET / 03:14 BJ"
+    },
     {
       "id": "20261210031356926800",
       "title": "美联储FOMC经济预期：2026年至2029年核心PCE通胀预期中值分别为3.3%、2.…",
@@ -338,45 +380,6 @@
       "time_bj": "23:44 BJ",
       "time_kst": "00:44 KST",
       "time_display": "10:44 ET / 23:44 BJ"
-    },
-    {
-      "id": "20261209234410570800",
-      "title": "EIA报告：美国原油产品四周平均供应量为2071万桶/日。",
-      "summary": "EIA报告：美国原油产品四周平均供应量为2071万桶/日。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796831050.0,
-      "time_et": "12-09 10:44 ET",
-      "time_bj": "23:44 BJ",
-      "time_kst": "00:44 KST",
-      "time_display": "10:44 ET / 23:44 BJ"
-    },
-    {
-      "id": "20261209234305795800",
-      "title": "EIA报告：12月4日当周美国原油出口减少18.4万桶/日至353.8万桶/日。",
-      "summary": "EIA报告：12月4日当周美国原油出口减少18.4万桶/日至353.8万桶/日。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796830985.0,
-      "time_et": "12-09 10:43 ET",
-      "time_bj": "23:43 BJ",
-      "time_kst": "00:43 KST",
-      "time_display": "10:43 ET / 23:43 BJ"
-    },
-    {
-      "id": "20261209234216795800",
-      "title": "EIA报告：12月4日当周美国国内原油产量增加12.7万桶至1421.5万桶/日。",
-      "summary": "EIA报告：12月4日当周美国国内原油产量增加12.7万桶至1421.5万桶/日。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796830936.0,
-      "time_et": "12-09 10:42 ET",
-      "time_bj": "23:42 BJ",
-      "time_kst": "00:42 KST",
-      "time_display": "10:42 ET / 23:42 BJ"
     }
   ],
   "ticker_news": {
@@ -1069,18 +1072,18 @@
         "pub_ts": 1796828908.0
       },
       {
-        "title": "Prediction: This Stock Could Be the Next Broadcom",
-        "url": "https://247wallst.com/investing/2026/12/09/prediction-this-stock-could-be-the-next-broadcom/?.tsrc=rss",
+        "title": "G Squared’s Victoria Greene Says Broadcom Needs ‘a Beat and a Raise and a Solid Raise’ Ahead of Earnings. Here’s What It Means for a 65-Year-Old With $200,000 in Broadcom",
+        "url": "https://247wallst.com/investing/2026/12/09/g-squareds-victoria-greene-says-broadcom-needs-a-beat-and-a-raise-and-a-solid-raise-ahead-of-earnings-heres-what-it-means-for-a-65-year-old-with-200000-in-broadcom/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 12:33 ET",
-        "pub_ts": 1796837592.0
+        "time": "12-09 13:52 ET",
+        "pub_ts": 1796842342.0
       },
       {
-        "title": "Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More Stocks That Explain Today’s Market",
-        "url": "https://finance.yahoo.com/m/f94f232b-66ef-3d10-96f5-61c2492c1c29/nvidia%2C-micron%2C-broadcom%2C.html?.tsrc=rss",
+        "title": "AVGO Stock Faces High Earnings Bar, Says Market Strategist Seeking Clarity On Google, Nvidia Impact",
+        "url": "https://stocktwits.com/news-articles/markets/equity/avgo-stock-faces-high-earnings-bar-says-market-strategist-seeking-clarity-on-google-nvidia-impact/cN5k5RcR9D2?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 12:09 ET",
-        "pub_ts": 1796836140.0
+        "time": "12-09 13:33 ET",
+        "pub_ts": 1796841212.0
       }
     ],
     "AMAT": [
@@ -2262,6 +2265,20 @@
     ],
     "AXP": [
       {
+        "title": "NUBURU Advances Orbit Software Platform, Targeting Q1 2027 Launch as Dual-Use Defense Opportunity Expands",
+        "url": "https://investorshub.advfn.com/market-news/article/41590/nuburu-advances-orbit-software-platform-targeting-q1-2027-launch-as-dual-use-defense-opportunity-expands?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:57 ET",
+        "pub_ts": 1796842624.0
+      },
+      {
+        "title": "Warren Buffett Never Touched His American Express Stock Since 1995—Here’s What $10,000 Invested 25 Years Ago Is Worth Today",
+        "url": "https://247wallst.com/investing/2026/12/09/warren-buffett-never-touched-his-american-express-stock-since-1995-heres-what-10000-invested-25-years-ago-is-worth-today/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:56 ET",
+        "pub_ts": 1796842561.0
+      },
+      {
         "title": "American Express Introduces AI-Powered Experiences that Make Travel and Dining Discovery More Personal",
         "url": "https://finance.yahoo.com/technology/ai/articles/american-express-introduces-ai-powered-140000815.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2281,20 +2298,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 21:13 ET",
         "pub_ts": 1796782430.0
-      },
-      {
-        "title": "Warren Buffett Said Not Buying or Selling a Share of Coca-Cola or American Express Extended Berkshire’s ‘Rip Van Winkle Slumber.’ Those Two Stocks Now Pay Greg Abel’s Berkshire More Than $1.4 Billion a Year in Dividends",
-        "url": "https://247wallst.com/investing/2026/12/08/warren-buffett-said-not-buying-or-selling-a-share-of-coca-cola-or-american-express-extended-berkshires-rip-van-winkle-slumber-those-two-stocks-now-pay-greg-abels-berkshire-more-than-1-4-bill/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 19:41 ET",
-        "pub_ts": 1796776909.0
-      },
-      {
-        "title": "American Express Calls Its Credit Quality \"Excellent.\" Its Stock Is Down 18% in 2026 Anyway.",
-        "url": "https://www.fool.com/investing/2026/12/08/american-express-calls-its-credit-quality-excellent-its-stock-is-down-18-in-2026-anyway/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:39 ET",
-        "pub_ts": 1796762341.0
       }
     ],
     "VRT": [
@@ -2743,6 +2746,20 @@
     ],
     "SNDK": [
       {
+        "title": "Sandisk Is the Second-Best Performing S&P 500 Stock This Year. It Could Be the Best in 2027.",
+        "url": "https://www.fool.com/investing/2026/12/09/sandisk-is-the-second-best-performing-s-and-p-500-stock-this-year-it-could-be-the-best-in-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:05 ET",
+        "pub_ts": 1796843101.0
+      },
+      {
+        "title": "214% Upside for Sandisk? JPMorgan Thinks So, and Here’s How",
+        "url": "https://www.tikr.com/blog/214-upside-for-sandisk-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261209-v68v8pg2&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:51 ET",
+        "pub_ts": 1796842282.0
+      },
+      {
         "title": "Why Did Sandisk Stock Pop Today?",
         "url": "https://www.fool.com/investing/2026/12/09/why-did-sandisk-stock-pop-today/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2762,20 +2779,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:36 ET",
         "pub_ts": 1796826993.0
-      },
-      {
-        "title": "Is Sandisk (SNDK) Undervalued After Warnings Of Peaking NAND And DRAM Prices?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-undervalued-warnings-peaking-141347876.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:13 ET",
-        "pub_ts": 1796825627.0
-      },
-      {
-        "title": "Sandisk’s CEO: “I Haven’t Seen Anybody Announce a NAND Project in the Last Year.” Supply Stays Tight",
-        "url": "https://www.tikr.com/blog/sandisks-ceo-i-havent-seen-anybody-announce-a-nand-project-in-the-last-year-supply-stays-tight?ref=yahoofinance&tlnk=yf-261209-r7m9mf86&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:36 ET",
-        "pub_ts": 1796823384.0
       }
     ],
     "CRWD": [
@@ -2817,39 +2820,39 @@
     ],
     "BTC-USD": [
       {
+        "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+        "url": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:10 ET",
+        "pub_ts": 1796843407.0
+      },
+      {
+        "title": "Bitcoin developers unveil 'Plan B' amid AI, Quantum fears",
+        "url": "https://www.thestreet.com/crypto/markets/bitcoin-developers-unveil-plan-b-amid-ai-quantum-fears?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:00 ET",
+        "pub_ts": 1796842800.0
+      },
+      {
+        "title": "Binance Says 14 AI Stock Perps Topped Its BTC/USDT Volume for the First Time",
+        "url": "https://unchainedcrypto.com/binance-says-14-ai-stock-perps-topped-its-btc-usdt-volume-for-the-first-time/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:55 ET",
+        "pub_ts": 1796842500.0
+      },
+      {
+        "title": "Here's the 1 Crypto I'd Buy if I Could Pick Only One",
+        "url": "https://www.fool.com/investing/2026/12/09/heres-the-1-crypto-id-buy-if-i-could-pick-only-one/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:50 ET",
+        "pub_ts": 1796842202.0
+      },
+      {
         "title": "Stock Market Today: Nasdaq Skids Ahead Of Warsh Comments; Cisco Extending Win Streak (Live Coverage)",
         "url": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 13:43 ET",
         "pub_ts": 1796841813.0
-      },
-      {
-        "title": "AI XRP Price Prediction: ChatGPT Predicts XRP’s Price for the Next 6 Months",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/09/ai-xrp-price-prediction-chatgpt-predicts-xrps-price-for-the-next-6-months/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:37 ET",
-        "pub_ts": 1796841423.0
-      },
-      {
-        "title": "Sector Update: Financial Stocks Decline Wednesday Afternoon",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-decline-wednesday-183129690.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:31 ET",
-        "pub_ts": 1796841089.0
-      },
-      {
-        "title": "Why 90% of Bitcoin’s Value Could Move to Quantum-Safe Addresses in Just Days",
-        "url": "https://unchainedcrypto.com/why-90-of-bitcoins-value-could-move-to-quantum-safe-addresses-in-just-days/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:30 ET",
-        "pub_ts": 1796841000.0
-      },
-      {
-        "title": "‘Godfather of Crypto’ Michael Terpin Predicted This Bitcoin Crash. Here’s Where He Sees BTC Going Next.",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/09/godfather-of-crypto-michael-terpin-predicted-this-bitcoin-crash-heres-where-he-sees-btc-going-next/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:22 ET",
-        "pub_ts": 1796840555.0
       }
     ],
     "COIN": [
@@ -3002,6 +3005,13 @@
     ],
     "MCD": [
       {
+        "title": "Hershey vs. McDonald's: Which Stock Is a Better Buy for 2027?",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/09/hershey-vs-mcdonalds-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:53 ET",
+        "pub_ts": 1796842415.0
+      },
+      {
         "title": "Where Does Your Big Mac Money Go?",
         "url": "https://www.trefis.com/stock/mcd/articles/631688/where-does-your-big-mac-money-go/2026-12-09?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3028,16 +3038,16 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:24 ET",
         "pub_ts": 1796761440.0
-      },
-      {
-        "title": "Is McDonald's Stock a Good Fit For Your Portfolio Risk?",
-        "url": "https://www.trefis.com/stock/mcd/articles/632118/is-mcdonalds-stock-a-good-fit-for-your-portfolio-risk/2026-12-08?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 09:19 ET",
-        "pub_ts": 1796739547.0
       }
     ],
     "NKE": [
+      {
+        "title": "Lululemon's ex-Nike CEO just did the one thing Nike wouldn't",
+        "url": "https://www.thestreet.com/retail/lululemon-ex-nike-ceo-quits-shoes?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:03 ET",
+        "pub_ts": 1796842980.0
+      },
       {
         "title": "Lululemon Bails On Footwear, Braces For Double-Digit Declines",
         "url": "https://www.mediapost.com/publications/article/419978/lululemon-bails-on-footwear-braces-for-double-dig.html?.tsrc=rss",
@@ -3065,13 +3075,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 08:09 ET",
         "pub_ts": 1796821796.0
-      },
-      {
-        "title": "Nike Expects to Earn as Little as $1.15 per Share in 2027 but Pays $1.64 in Dividends",
-        "url": "https://247wallst.com/investing/2026/12/09/nike-expects-to-earn-as-little-as-1-15-per-share-in-2027-but-pays-1-64-in-dividends/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 07:47 ET",
-        "pub_ts": 1796820463.0
       }
     ],
     "V": [
@@ -3120,6 +3123,13 @@
         "pub_ts": 1796830122.0
       },
       {
+        "title": "214% Upside for Sandisk? JPMorgan Thinks So, and Here’s How",
+        "url": "https://www.tikr.com/blog/214-upside-for-sandisk-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261209-v68v8pg2&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:51 ET",
+        "pub_ts": 1796842282.0
+      },
+      {
         "title": "JPMorgan Chase & Co. Raises 2027 Expense Outlook to $117 Billion as Investment Plans Grow",
         "url": "https://www.marketbeat.com/instant-alerts/event-jpmorgan-chase-co-raises-2027-expense-outlook-to-117-billion-as-investment-plans-grow-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3139,13 +3149,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 07:31 ET",
         "pub_ts": 1796819474.0
-      },
-      {
-        "title": "Could JPMorgan Actually Climb 24%? Or Is Wells Fargo’s Mike Mayo Asking Too Much?",
-        "url": "https://www.tikr.com/blog/could-jpmorgan-actually-climb-24-or-is-wells-fargos-mike-mayo-asking-too-much?ref=yahoofinance&tlnk=yf-261209-65864c55&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:04 ET",
-        "pub_ts": 1796814257.0
       }
     ],
     "WMT": [
@@ -3468,7 +3471,7 @@
     "IWM": 1796842602.6671576,
     "SOXX": 1796842602.6671576,
     "SPY": 1796842602.6671576,
-    "QQQ": 1796842254.7606106,
+    "QQQ": 1796843873.104379,
     "KORU": 1796842602.6671576,
     "SOXL": 1796842602.6671576,
     "SMH": 1796842602.6671576,
@@ -3482,9 +3485,9 @@
     "NVDA": 1796843281.2832513,
     "TSM": 1796843281.2832513,
     "AMD": 1796843281.2832513,
-    "AVGO": 1796842254.7606106,
+    "AVGO": 1796843873.104379,
     "AMAT": 1796842841.7778616,
-    "QCOM": 1796842254.7606106,
+    "QCOM": 1796843873.104379,
     "MSFT": 1796842841.7778616,
     "GOOGL": 1796842841.7778616,
     "ASML": 1796842841.7778616,
@@ -3511,11 +3514,11 @@
     "SPCX": 1796843281.2832513,
     "RKLB": 1796843281.2832513,
     "FLY": 1796843281.2832513,
-    "LUNR": 1796842254.7606106,
+    "LUNR": 1796843873.104379,
     "NASA": 1796843281.2832513,
     "KO": 1796843281.2832513,
     "INTC": 1796843281.2832513,
-    "AXP": 1796842254.7606106,
+    "AXP": 1796843873.104379,
     "VRT": 1796842987.8584774,
     "DELL": 1796842987.8584774,
     "CEG": 1796842987.8584774,
@@ -3523,31 +3526,31 @@
     "HPE": 1796842987.8584774,
     "OKLO": 1796843361.0925057,
     "FPS": 1796843361.0925057,
-    "MU": 1796842254.7606106,
+    "MU": 1796843873.104379,
     "SKHY": 1796843361.0925057,
-    "WDC": 1796842254.7606106,
-    "STX": 1796842254.7606106,
-    "MSTR": 1796842254.7606106,
-    "SNDK": 1796842254.7606106,
-    "CRWD": 1796842254.7606106,
-    "BTC-USD": 1796842254.7606106,
-    "COIN": 1796842254.7606106,
-    "LLY": 1796842254.7606106,
+    "WDC": 1796843873.104379,
+    "STX": 1796843873.104379,
+    "MSTR": 1796843873.104379,
+    "SNDK": 1796843873.104379,
+    "CRWD": 1796843873.104379,
+    "BTC-USD": 1796843873.104379,
+    "COIN": 1796843873.104379,
+    "LLY": 1796843873.104379,
     "ORCL": 1796842987.8584774,
-    "MRNA": 1796842254.7606106,
-    "MCD": 1796842254.7606106,
-    "NKE": 1796842254.7606106,
-    "V": 1796842254.7606106,
-    "JPM": 1796842254.7606106,
+    "MRNA": 1796843873.104379,
+    "MCD": 1796843873.104379,
+    "NKE": 1796843873.104379,
+    "V": 1796843873.104379,
+    "JPM": 1796843873.104379,
     "WMT": 1796842602.6671576,
-    "XOM": 1796842254.7606106,
-    "PEP": 1796842254.7606106,
+    "XOM": 1796843873.104379,
+    "PEP": 1796843873.104379,
     "CAT": 1796842602.6671576,
     "ANT": 1796842987.8584774,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796842254.7606106,
-    "SKHYNIX": 1796842254.7606106,
-    "SAMSUNG": 1796842254.7606106,
+    "TQQQ": 1796843873.104379,
+    "SKHYNIX": 1796843873.104379,
+    "SAMSUNG": 1796843873.104379,
     "AEHR": 1796843281.2832513
   },
   "opex_shield": {
@@ -3565,10 +3568,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
+    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
+    "event_name": "美国FOMC利率决策(下限)",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
