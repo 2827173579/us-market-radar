@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796798271.988,
-  "updated_at_et": "12-09 01:37 ET",
-  "updated_at_kst": "15:37 KST",
+  "updated_at_ts": 1796798855.08,
+  "updated_at_et": "12-09 01:47 ET",
+  "updated_at_kst": "15:47 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,13 +17,26 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 563,
+      "minutes_left": 553,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209144426773800",
+      "title": "美元升至21个月高位，多笔今年最赚钱的外汇套息交易开始逆转",
+      "summary": "美联储即将公布利率决议之际，美元对一篮子主要货币本月升至21个月高位。从墨西哥比索到挪威克朗，多笔靠借美元赚利差的交易正在回吐收益。",
+      "keywords": [
+        "美联储"
+      ],
+      "pub_ts": 1796798666.0,
+      "time_et": "12-09 01:44 ET",
+      "time_bj": "14:44 BJ",
+      "time_kst": "15:44 KST",
+      "time_display": "01:44 ET / 14:44 BJ"
+    },
     {
       "id": "20261209143522592800",
       "title": "【日本央行行长植田和男：将继续加息，以实现2%通胀目标】 12月9日讯，日本央行行长植田…",
@@ -369,21 +382,6 @@
       "time_bj": "11:05 BJ",
       "time_kst": "12:05 KST",
       "time_display": "22:05 ET / 11:05 BJ"
-    },
-    {
-      "id": "20261209110330650800",
-      "title": "【特朗普助手直接向美联储理事发邮件，传达其要求降息的指令】 12月9日讯，据CNBC报道…",
-      "summary": "【特朗普助手直接向美联储理事发邮件，传达其要求降息的指令】 12月9日讯，据CNBC报道，两名知情人士表示，美国总统特朗普的助手娜塔莉·哈普周末向美联储理事会成员发送电子邮件，转达特朗普要求美联储下调利率的信息。这封直接发给美联储最高决策机构成员的不同寻常的电子邮件，发送时间距离美联储议息会议仅数日，标志着特朗普施压美联储降息的行动进一步升级，尽管当前通胀率仍远高于美联储2%的目标。市场普遍预计，美联储主席沃什将宣布将联邦基金利率上调25个基点。一名白宫官员表示：“美联储完全政治化了，他们应该了解事实。”消息人士透露，特朗普此前已多次敦促沃什和美联储降息。这也是特朗普在白宫任职期间反复强调的一个主张。知情人士称，邮件内容与特朗普周二晚间在社交平台发布的一则帖子类似，他表示，美国应当拥有全球最低的利率。",
-      "keywords": [
-        "美联储",
-        "降息",
-        "特朗普"
-      ],
-      "pub_ts": 1796785410.0,
-      "time_et": "12-08 22:03 ET",
-      "time_bj": "11:03 BJ",
-      "time_kst": "12:03 KST",
-      "time_display": "22:03 ET / 11:03 BJ"
     }
   ],
   "ticker_news": {
@@ -2602,6 +2600,13 @@
     ],
     "SKHY": [
       {
+        "title": "Has SK Hynix (NasdaqGS:SKHY) Fallen Far Enough on Earnings?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-nasdaqgs-skhy-fallen-061430104.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 01:14 ET",
+        "pub_ts": 1796796870.0
+      },
+      {
         "title": "Asia stocks slip on tech losses ahead of Fed decision; RBNZ raises rates",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-slip-tech-losses-032545401.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2628,13 +2633,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 12:10 ET",
         "pub_ts": 1796749801.0
-      },
-      {
-        "title": "SKHY And Samsung Look Cheap To This Analyst — SK Hynix Reportedly Eyes AI Memory That Could Do Some Of A GPU’s Math",
-        "url": "https://stocktwits.com/news-articles/markets/equity/skhy-samsung-cheap-analyst-skhynix-reportedly-ai-memory-gpu-math/cN500KvR9uw?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 02:41 ET",
-        "pub_ts": 1796715699.0
       }
     ],
     "WDC": [
@@ -3450,8 +3448,8 @@
     "SOXS": 1796798271.9883854,
     "VIXY": 1796798271.9883854,
     "NVDA": 1796798271.9883854,
-    "TSM": 1796796485.570913,
-    "AMD": 1796796485.570913,
+    "TSM": 1796798855.07994,
+    "AMD": 1796798855.07994,
     "AVGO": 1796797137.6906483,
     "AMAT": 1796797137.6906483,
     "QCOM": 1796797137.6906483,
@@ -3475,26 +3473,26 @@
     "AXTI": 1796797335.6653166,
     "AAOI": 1796797335.6653166,
     "LITE": 1796797335.6653166,
-    "GLW": 1796796485.570913,
-    "ASTS": 1796796485.570913,
+    "GLW": 1796798855.07994,
+    "ASTS": 1796798855.07994,
     "FN": 1796797335.6653166,
-    "SPCX": 1796796485.570913,
-    "RKLB": 1796796485.570913,
-    "FLY": 1796796485.570913,
+    "SPCX": 1796798855.07994,
+    "RKLB": 1796798855.07994,
+    "FLY": 1796798855.07994,
     "LUNR": 1796796796.7668884,
-    "NASA": 1796796796.7668884,
-    "KO": 1796796796.7668884,
-    "INTC": 1796796796.7668884,
+    "NASA": 1796798855.07994,
+    "KO": 1796798855.07994,
+    "INTC": 1796798855.07994,
     "AXP": 1796796796.7668884,
     "VRT": 1796797137.6906483,
     "DELL": 1796797137.6906483,
     "CEG": 1796797137.6906483,
     "TSLA": 1796797137.6906483,
     "HPE": 1796797137.6906483,
-    "OKLO": 1796796485.570913,
-    "FPS": 1796796485.570913,
+    "OKLO": 1796798855.07994,
+    "FPS": 1796798855.07994,
     "MU": 1796796485.570913,
-    "SKHY": 1796796485.570913,
+    "SKHY": 1796798855.07994,
     "WDC": 1796796796.7668884,
     "STX": 1796796796.7668884,
     "MSTR": 1796796796.7668884,
@@ -3535,10 +3533,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 563 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 553 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 563,
+    "minutes_left": 553,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
