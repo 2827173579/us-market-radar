@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796822026.885,
-  "updated_at_et": "12-09 08:13 ET",
-  "updated_at_kst": "22:13 KST",
+  "updated_at_ts": 1796822127.576,
+  "updated_at_et": "12-09 08:15 ET",
+  "updated_at_kst": "22:15 KST",
   "macro_calendar": [
     {
-      "event_id": "15849",
-      "name": "美国美联储FOMC议息会议",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
-      "pub_time_ts": 1796832000.0,
-      "pub_time_et": "12-09 11:00 ET",
-      "pub_time_bj": "00:00 BJ",
-      "pub_time_kst": "01:00 KST",
-      "previous": "待公布",
-      "forecast": "待公布",
+      "pub_time_ts": 1796842800.0,
+      "pub_time_et": "12-09 14:00 ET",
+      "pub_time_bj": "03:00 BJ",
+      "pub_time_kst": "04:00 KST",
+      "previous": "4.00%",
+      "forecast": "4.25%",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 167,
+      "minutes_left": 345,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -934,6 +934,13 @@
     ],
     "NVDA": [
       {
+        "title": "Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-5-day-losing-streak-as-investors-await-financial-10-q-report-130215904.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:00 ET",
+        "pub_ts": 1796821248.0
+      },
+      {
         "title": "Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
         "url": "https://finance.yahoo.com/markets/article/congress-moves-to-tighten-china-chip-export-controls-amid-mounting-scrutiny-of-nvidia-122704445.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -941,32 +948,25 @@
         "pub_ts": 1796819224.0
       },
       {
-        "title": "Premarket movers: Lululemon plunges; AeroVironment, Synopsys jump",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-lululemon-plunges-aerovironment-123635883.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 07:36 ET",
-        "pub_ts": 1796819795.0
-      },
-      {
-        "title": "Will the AI Bubble Burst in 2027? Prediction Markets Say the Odds Are Higher Than You Probably Think.",
-        "url": "https://www.fool.com/investing/2026/12/09/will-ai-bubble-burst-in-2027-prediction-markets-say-odds-higher-than-you-probably-think/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 07:26 ET",
-        "pub_ts": 1796819162.0
-      },
-      {
         "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
         "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 07:24 ET",
-        "pub_ts": 1796819067.0
+        "time": "12-09 08:09 ET",
+        "pub_ts": 1796821753.0
       },
       {
-        "title": "Harsh: Nvidia “Is Dead Money for Probably the Next Few Quarters,” per Jason Snipe",
-        "url": "https://www.tikr.com/blog/harsh-nvidia-is-dead-money-for-probably-the-next-few-quarters-per-jason-snipe?ref=yahoofinance&tlnk=yf-261209-462rrc54&.tsrc=rss",
+        "title": "NVIDIA Could Be the Deal of the Decade. Here’s Why",
+        "url": "https://247wallst.com/investing/2026/12/09/nvidia-could-be-the-deal-of-the-decade-heres-why/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 07:03 ET",
-        "pub_ts": 1796817780.0
+        "time": "12-09 08:03 ET",
+        "pub_ts": 1796821417.0
+      },
+      {
+        "title": "Speeding Quantum Computing Through Application of Reinforcement Learning-Enhanced AI",
+        "url": "https://finance.yahoo.com/technology/ai/articles/speeding-quantum-computing-application-reinforcement-130100419.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:01 ET",
+        "pub_ts": 1796821260.0
       }
     ],
     "TSM": [
@@ -1008,6 +1008,13 @@
     ],
     "AMD": [
       {
+        "title": "NVIDIA Could Be the Deal of the Decade. Here’s Why",
+        "url": "https://247wallst.com/investing/2026/12/09/nvidia-could-be-the-deal-of-the-decade-heres-why/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:03 ET",
+        "pub_ts": 1796821417.0
+      },
+      {
         "title": "Advanced Micro Devices (AMD): A Data Center Pivot With Weak Gaming and Client Sales",
         "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-data-122239379.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1034,13 +1041,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:37 ET",
         "pub_ts": 1796762222.0
-      },
-      {
-        "title": "The Call Advanced Micro Devices Bulls Got Right Before A 94% Rally",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/call-advanced-micro-devices-bulls-201039357.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:10 ET",
-        "pub_ts": 1796760639.0
       }
     ],
     "AVGO": [
@@ -1711,6 +1711,13 @@
     ],
     "CRDO": [
       {
+        "title": "Marvell Is Going After Credo’s Biggest Business",
+        "url": "https://247wallst.com/investing/2026/12/09/marvell-is-going-after-credos-biggest-business/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:57 ET",
+        "pub_ts": 1796821037.0
+      },
+      {
         "title": "Credo Technology (CRDO): 101% Revenue Growth, but One Customer Is Half the Business",
         "url": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-crdo-101-revenue-122154829.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1737,16 +1744,16 @@
         "source": "Yahoo Finance",
         "time": "12-05 19:05 ET",
         "pub_ts": 1796515517.0
-      },
-      {
-        "title": "Credo Technology Stock Gets Hammered as AI Chip Selloff Deepens",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-stock-gets-hammered-185231907.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 13:52 ET",
-        "pub_ts": 1796410351.0
       }
     ],
     "MRVL": [
+      {
+        "title": "Marvell Is Going After Credo’s Biggest Business",
+        "url": "https://247wallst.com/investing/2026/12/09/marvell-is-going-after-credos-biggest-business/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:57 ET",
+        "pub_ts": 1796821037.0
+      },
       {
         "title": "Marvell Pushes Scale-Up Optics While Intel Chases a $7.3B Rebound—Wiring Beats Foundry Turnarounds",
         "url": "https://247wallst.com/investing/2026/12/09/marvell-pushes-scale-up-optics-while-intel-chases-a-7-3b-rebound-wiring-beats-foundry-turnarounds/?.tsrc=rss",
@@ -1774,13 +1781,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 14:41 ET",
         "pub_ts": 1796758861.0
-      },
-      {
-        "title": "Marvell Takes Aim at Credo's Cable Business",
-        "url": "https://finance.yahoo.com/technology/articles/marvell-takes-aim-credos-cable-173011119.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 12:30 ET",
-        "pub_ts": 1796751011.0
       }
     ],
     "AXTI": [
@@ -3439,42 +3439,42 @@
     "KORU": 1796822026.8850005,
     "SOXL": 1796822026.8850005,
     "SMH": 1796822026.8850005,
-    "KSTR": 1796820572.6767423,
-    "TLT": 1796820572.6767423,
-    "SQQQ": 1796820572.6767423,
-    "GLD": 1796820572.6767423,
-    "IGV": 1796820572.6767423,
-    "SOXS": 1796820572.6767423,
-    "VIXY": 1796820572.6767423,
-    "NVDA": 1796820572.6767423,
-    "TSM": 1796820572.6767423,
-    "AMD": 1796820572.6767423,
+    "KSTR": 1796822127.5757985,
+    "TLT": 1796822127.5757985,
+    "SQQQ": 1796822127.5757985,
+    "GLD": 1796822127.5757985,
+    "IGV": 1796822127.5757985,
+    "SOXS": 1796822127.5757985,
+    "VIXY": 1796822127.5757985,
+    "NVDA": 1796822127.5757985,
+    "TSM": 1796822127.5757985,
+    "AMD": 1796822127.5757985,
     "AVGO": 1796821815.056976,
     "AMAT": 1796822026.8850005,
     "QCOM": 1796821433.680106,
     "MSFT": 1796822026.8850005,
     "GOOGL": 1796822026.8850005,
     "ASML": 1796822026.8850005,
-    "KOSPI": 1796820572.6767423,
+    "KOSPI": 1796822127.5757985,
     "META": 1796822026.8850005,
     "AAPL": 1796822026.8850005,
     "AMZN": 1796822026.8850005,
     "PLTR": 1796822026.8850005,
     "CRWV": 1796822026.8850005,
-    "NBIS": 1796820572.6767423,
+    "NBIS": 1796822127.5757985,
     "NOW": 1796822026.8850005,
-    "BE": 1796820572.6767423,
-    "APLD": 1796820572.6767423,
-    "VST": 1796820572.6767423,
-    "COHR": 1796820572.6767423,
-    "CRDO": 1796820572.6767423,
-    "MRVL": 1796820572.6767423,
-    "AXTI": 1796820572.6767423,
-    "AAOI": 1796820572.6767423,
-    "LITE": 1796820572.6767423,
+    "BE": 1796822127.5757985,
+    "APLD": 1796822127.5757985,
+    "VST": 1796822127.5757985,
+    "COHR": 1796822127.5757985,
+    "CRDO": 1796822127.5757985,
+    "MRVL": 1796822127.5757985,
+    "AXTI": 1796822127.5757985,
+    "AAOI": 1796822127.5757985,
+    "LITE": 1796822127.5757985,
     "GLW": 1796820801.0891733,
     "ASTS": 1796820801.0891733,
-    "FN": 1796820572.6767423,
+    "FN": 1796822127.5757985,
     "SPCX": 1796820801.0891733,
     "RKLB": 1796820801.0891733,
     "FLY": 1796820801.0891733,
@@ -3532,10 +3532,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 167 分钟（12-09 11:00 ET / 01:00 KST）",
-    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 167,
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 345 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
+    "minutes_left": 345,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
