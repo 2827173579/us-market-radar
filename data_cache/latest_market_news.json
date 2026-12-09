@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796818835.074,
-  "updated_at_et": "12-09 07:20 ET",
-  "updated_at_kst": "21:20 KST",
+  "updated_at_ts": 1796818938.179,
+  "updated_at_et": "12-09 07:22 ET",
+  "updated_at_kst": "21:22 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 220,
+      "minutes_left": 218,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -942,32 +942,32 @@
         "pub_ts": 1796814000.0
       },
       {
+        "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
+        "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:17 ET",
+        "pub_ts": 1796818655.0
+      },
+      {
+        "title": "Harsh: Nvidia “Is Dead Money for Probably the Next Few Quarters,” per Jason Snipe",
+        "url": "https://www.tikr.com/blog/harsh-nvidia-is-dead-money-for-probably-the-next-few-quarters-per-jason-snipe?ref=yahoofinance&tlnk=yf-261209-462rrc54&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:03 ET",
+        "pub_ts": 1796817780.0
+      },
+      {
+        "title": "Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime?",
+        "url": "https://www.fool.com/investing/2026/12/09/nvidia-has-given-up-nearly-all-of-its-gains-since-jensen-huang-came-back-as-ceo-is-this-the-buying-opportunity-of-a-lifetime/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:50 ET",
+        "pub_ts": 1796817002.0
+      },
+      {
         "title": "2 Monster AI Stocks to Buy in the Market Sell-Off",
         "url": "https://www.fool.com/investing/2026/12/09/2-monster-ai-stocks-to-buy-in-the-market-sell-off/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 06:35 ET",
         "pub_ts": 1796816101.0
-      },
-      {
-        "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
-        "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:47 ET",
-        "pub_ts": 1796816858.0
-      },
-      {
-        "title": "Stocks diverge, dollar edges up before Fed rate call",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-diverge-dollar-edges-fed-113057879.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:30 ET",
-        "pub_ts": 1796815857.0
-      },
-      {
-        "title": "Nvidia Stock Slips as DOJ Expands $2.5 Billion Chip Diversion Case",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-slips-doj-expands-112930425.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:29 ET",
-        "pub_ts": 1796815770.0
       }
     ],
     "TSM": [
@@ -1009,6 +1009,13 @@
     ],
     "AMD": [
       {
+        "title": "Cathie Wood Just Bought $11 Million of Advanced Micro Devices Across 3 ARK Funds",
+        "url": "https://www.tikr.com/blog/cathie-wood-just-bought-11-million-of-advanced-micro-devices-across-3-ark-funds?ref=yahoofinance&tlnk=yf-261209-462fpvjm&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:04 ET",
+        "pub_ts": 1796817875.0
+      },
+      {
         "title": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
         "url": "https://finance.yahoo.com/technology/articles/amd-announces-executive-appointments-leadership-210500799.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1035,13 +1042,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:09 ET",
         "pub_ts": 1796760586.0
-      },
-      {
-        "title": "Long-Term Signal Flashing For Struggling AMD Stock",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/long-term-signal-flashing-struggling-200308326.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:03 ET",
-        "pub_ts": 1796760188.0
       }
     ],
     "AVGO": [
@@ -1601,6 +1601,13 @@
     ],
     "APLD": [
       {
+        "title": "What Sent Applied Digital Stock Lower Since May?",
+        "url": "https://www.trefis.com/stock/apld/articles/632376/what-sent-applied-digital-stock-lower-since-may/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:49 ET",
+        "pub_ts": 1796816976.0
+      },
+      {
         "title": "APLD Stock Drops Overnight: Applied Digital Prices $1.49B In Debt To Build Louisiana AI Data Center",
         "url": "https://stocktwits.com/news-articles/markets/equity/apld-stock-drops-overnight-applied-digital-prices-debt-to-build-louisiana-ai-data-center/cN5jYbOR9vx?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1627,13 +1634,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 10:12 ET",
         "pub_ts": 1796742773.0
-      },
-      {
-        "title": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
-        "url": "https://www.tikr.com/blog/bad-news-for-nvidia-neoclouds-are-now-expected-to-spend-515-billion-less-through-2030?ref=yahoofinance&tlnk=yf-261207-292hh4vx&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 18:35 ET",
-        "pub_ts": 1796686525.0
       }
     ],
     "VST": [
@@ -1749,6 +1749,13 @@
     ],
     "MRVL": [
       {
+        "title": "What Did Marvell's Quarter Change For MRVL Stock?",
+        "url": "https://www.trefis.com/stock/mrvl/articles/632397/what-did-marvell-s-quarter-change-for-mrvl-stock/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:00 ET",
+        "pub_ts": 1796817620.0
+      },
+      {
         "title": "Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In Earnings Per Share From The Combined Business",
         "url": "https://stocktwits.com/news-articles/markets/equity/marvell-ceo-matt-murphy-lumentum-deal-over-5-earnings-per-share-combined-business/cN5jFPtR9vo?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1775,13 +1782,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 12:16 ET",
         "pub_ts": 1796750214.0
-      },
-      {
-        "title": "Credo Sinks 6% as Marvell Launches Rival Cables Claiming “Industry’s Longest AEC Reach”",
-        "url": "https://www.tikr.com/blog/credo-sinks-6-as-marvell-launches-rival-cables-claiming-industrys-longest-aec-reach?ref=yahoofinance&tlnk=yf-261208-frcrxffg&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 11:29 ET",
-        "pub_ts": 1796747395.0
       }
     ],
     "AXTI": [
@@ -3440,42 +3440,42 @@
     "KORU": 1796818733.5607207,
     "SOXL": 1796818733.5607207,
     "SMH": 1796818733.5607207,
-    "KSTR": 1796817397.5759442,
-    "TLT": 1796817397.5759442,
-    "SQQQ": 1796817397.5759442,
-    "GLD": 1796817397.5759442,
-    "IGV": 1796817397.5759442,
-    "SOXS": 1796817397.5759442,
-    "VIXY": 1796817397.5759442,
-    "NVDA": 1796817397.5759442,
-    "TSM": 1796817397.5759442,
-    "AMD": 1796817397.5759442,
+    "KSTR": 1796818938.1794882,
+    "TLT": 1796818938.1794882,
+    "SQQQ": 1796818938.1794882,
+    "GLD": 1796818938.1794882,
+    "IGV": 1796818938.1794882,
+    "SOXS": 1796818938.1794882,
+    "VIXY": 1796818938.1794882,
+    "NVDA": 1796818938.1794882,
+    "TSM": 1796818938.1794882,
+    "AMD": 1796818938.1794882,
     "AVGO": 1796818624.9040785,
     "AMAT": 1796818733.5607207,
     "QCOM": 1796818232.3718615,
     "MSFT": 1796818733.5607207,
     "GOOGL": 1796818733.5607207,
     "ASML": 1796818733.5607207,
-    "KOSPI": 1796817397.5759442,
+    "KOSPI": 1796818938.1794882,
     "META": 1796818733.5607207,
     "AAPL": 1796818733.5607207,
     "AMZN": 1796818733.5607207,
     "PLTR": 1796818733.5607207,
     "CRWV": 1796818733.5607207,
-    "NBIS": 1796817397.5759442,
+    "NBIS": 1796818938.1794882,
     "NOW": 1796818733.5607207,
-    "BE": 1796817397.5759442,
-    "APLD": 1796817397.5759442,
-    "VST": 1796817397.5759442,
-    "COHR": 1796817397.5759442,
-    "CRDO": 1796817397.5759442,
-    "MRVL": 1796817397.5759442,
-    "AXTI": 1796817397.5759442,
-    "AAOI": 1796817397.5759442,
-    "LITE": 1796817397.5759442,
+    "BE": 1796818938.1794882,
+    "APLD": 1796818938.1794882,
+    "VST": 1796818938.1794882,
+    "COHR": 1796818938.1794882,
+    "CRDO": 1796818938.1794882,
+    "MRVL": 1796818938.1794882,
+    "AXTI": 1796818938.1794882,
+    "AAOI": 1796818938.1794882,
+    "LITE": 1796818938.1794882,
     "GLW": 1796817397.5759442,
     "ASTS": 1796817502.8621826,
-    "FN": 1796817397.5759442,
+    "FN": 1796818938.1794882,
     "SPCX": 1796817397.5759442,
     "RKLB": 1796817502.8621826,
     "FLY": 1796817502.8621826,
@@ -3533,10 +3533,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 220 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 218 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 220,
+    "minutes_left": 218,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
