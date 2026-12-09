@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796813954.167,
-  "updated_at_et": "12-09 05:59 ET",
-  "updated_at_kst": "19:59 KST",
+  "updated_at_ts": 1796814055.861,
+  "updated_at_et": "12-09 06:00 ET",
+  "updated_at_kst": "20:00 KST",
   "macro_calendar": [
     {
-      "event_id": "15849",
-      "name": "美国美联储FOMC议息会议",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
-      "pub_time_ts": 1796832000.0,
-      "pub_time_et": "12-09 11:00 ET",
-      "pub_time_bj": "00:00 BJ",
-      "pub_time_kst": "01:00 KST",
-      "previous": "待公布",
-      "forecast": "待公布",
+      "pub_time_ts": 1796842800.0,
+      "pub_time_et": "12-09 14:00 ET",
+      "pub_time_bj": "03:00 BJ",
+      "pub_time_kst": "04:00 KST",
+      "previous": "4.00%",
+      "forecast": "4.25%",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 301,
+      "minutes_left": 480,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -951,6 +951,13 @@
         "pub_ts": 1796811384.0
       },
       {
+        "title": "Nvidia Outlook Damps Asian Stock Markets",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/nvidia-outlook-damps-asian-stock-103524654.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 05:35 ET",
+        "pub_ts": 1796812524.0
+      },
+      {
         "title": "President Donald Trump's Investment Team Is Piling Into 2 of Wall Street's Hottest Stock-Split Stocks",
         "url": "https://www.fool.com/investing/2026/12/09/president-donald-trump-investment-team-is-piling-into-2-wall-street-hottest-stock-split-stocks/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -965,18 +972,11 @@
         "pub_ts": 1796811901.0
       },
       {
-        "title": "Ranking the \"Magnificent Seven\" for 2027: Here's My No. 1 Pick (Hint: It's Not Nvidia)",
-        "url": "https://www.fool.com/investing/2026/12/09/ranking-magnificent-seven-2027-no-1-pick-hint-not-nvidia-alphabet/?.tsrc=rss",
+        "title": "US Stock Futures Decline Ahead of Nvidia Filing Deadline, Broadcom Earnings and Federal Reserve Decision: Dow Jones, S&P, Nasdaq, Wall Street",
+        "url": "https://investorshub.advfn.com/market-news/article/41505/us-stock-futures-decline-ahead-of-nvidia-filing-deadline-broadcom-earnings-and-federal-reserve-decision-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 05:15 ET",
-        "pub_ts": 1796811301.0
-      },
-      {
-        "title": "Nvidia 10-Q filing deadline; Fed decision ahead - what’s moving markets",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-deadline-093155871.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 04:31 ET",
-        "pub_ts": 1796808715.0
+        "time": "12-09 05:17 ET",
+        "pub_ts": 1796811474.0
       }
     ],
     "TSM": [
@@ -2017,6 +2017,20 @@
     ],
     "SPCX": [
       {
+        "title": "SpaceX says AT&T, Verizon and T-Mobile are 'freaked out' by Starlink Mobile",
+        "url": "https://finance.yahoo.com/markets/article/spacex-says-att-verizon-and-t-mobile-are-freaked-out-by-starlink-mobile-104321167.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 05:43 ET",
+        "pub_ts": 1796813001.0
+      },
+      {
+        "title": "Pentagon to Buy $13 Billion Worth of Satellite Services -- And SpaceX Could Take 96% of It",
+        "url": "https://www.fool.com/investing/2026/12/09/pentagon-buy-usd13-billion-worth-satellite-services-spacex-take-96-percent/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 05:50 ET",
+        "pub_ts": 1796813402.0
+      },
+      {
         "title": "TSLA Stock Slips Overnight: Retail Debates A SpaceX Selloff As The Lockup On Tesla’s Stake Ends This Month",
         "url": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-retail-spacex-selloff-lockup-tesla-stake-ends-this-month/cN5jpsQR9vC?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2036,20 +2050,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 02:12 ET",
         "pub_ts": 1796800332.0
-      },
-      {
-        "title": "If You'd Invested $10,000 in SpaceX at Its IPO, Here's How Much You'd Have Today",
-        "url": "https://www.fool.com/investing/2026/12/09/if-you-d-invested-10000-in-spacex-at-its-ipo-heres-how-much-youd-have-today/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 01:50 ET",
-        "pub_ts": 1796799002.0
-      },
-      {
-        "title": "SpaceX's Gwynne Shotwell Says Skilled Workers Earn More Than Engineers as Jamie Dimon Warns of Labor Shortage",
-        "url": "https://finance.yahoo.com/economy/policy/articles/spacexs-gwynne-shotwell-says-skilled-043007642.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 23:30 ET",
-        "pub_ts": 1796790607.0
       }
     ],
     "RKLB": [
@@ -3449,43 +3449,43 @@
     "KORU": 1796813954.1673062,
     "SOXL": 1796813954.1673062,
     "SMH": 1796813954.1673062,
-    "KSTR": 1796812366.981403,
-    "TLT": 1796812366.981403,
-    "SQQQ": 1796812366.981403,
-    "GLD": 1796812366.981403,
-    "IGV": 1796812366.981403,
-    "SOXS": 1796812366.981403,
-    "VIXY": 1796812366.981403,
-    "NVDA": 1796812366.981403,
-    "TSM": 1796812366.981403,
-    "AMD": 1796812366.981403,
+    "KSTR": 1796814055.8614285,
+    "TLT": 1796814055.8614285,
+    "SQQQ": 1796814055.8614285,
+    "GLD": 1796814055.8614285,
+    "IGV": 1796814055.8614285,
+    "SOXS": 1796814055.8614285,
+    "VIXY": 1796814055.8614285,
+    "NVDA": 1796814055.8614285,
+    "TSM": 1796814055.8614285,
+    "AMD": 1796814055.8614285,
     "AVGO": 1796813673.9870207,
     "AMAT": 1796813954.1673062,
     "QCOM": 1796813338.0557346,
     "MSFT": 1796813954.1673062,
     "GOOGL": 1796813954.1673062,
     "ASML": 1796813954.1673062,
-    "KOSPI": 1796812366.981403,
+    "KOSPI": 1796814055.8614285,
     "META": 1796813954.1673062,
     "AAPL": 1796813954.1673062,
     "AMZN": 1796813954.1673062,
     "PLTR": 1796813954.1673062,
     "CRWV": 1796813954.1673062,
-    "NBIS": 1796812366.981403,
+    "NBIS": 1796814055.8614285,
     "NOW": 1796813954.1673062,
-    "BE": 1796812366.981403,
-    "APLD": 1796812366.981403,
-    "VST": 1796812366.981403,
-    "COHR": 1796812366.981403,
-    "CRDO": 1796812366.981403,
-    "MRVL": 1796812366.981403,
-    "AXTI": 1796812366.981403,
-    "AAOI": 1796812366.981403,
-    "LITE": 1796812366.981403,
-    "GLW": 1796812366.981403,
+    "BE": 1796814055.8614285,
+    "APLD": 1796814055.8614285,
+    "VST": 1796814055.8614285,
+    "COHR": 1796814055.8614285,
+    "CRDO": 1796814055.8614285,
+    "MRVL": 1796814055.8614285,
+    "AXTI": 1796814055.8614285,
+    "AAOI": 1796814055.8614285,
+    "LITE": 1796814055.8614285,
+    "GLW": 1796814055.8614285,
     "ASTS": 1796812663.3849177,
-    "FN": 1796812366.981403,
-    "SPCX": 1796812366.981403,
+    "FN": 1796814055.8614285,
+    "SPCX": 1796814055.8614285,
     "RKLB": 1796812663.3849177,
     "FLY": 1796812663.3849177,
     "LUNR": 1796813673.9870207,
@@ -3542,10 +3542,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 301 分钟（12-09 11:00 ET / 01:00 KST）",
-    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 301,
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 480 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
+    "minutes_left": 480,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
