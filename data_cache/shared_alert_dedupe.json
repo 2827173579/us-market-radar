@@ -12375,9 +12375,13 @@
     "2026-12-09:SR_ANCHOR:SOXS:PDL:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796841954.1459346
+    },
+    "JIN10_FLASH:20261210024621068800": {
+      "device": "PC",
+      "ts": 1796842034.0927668
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796841971.05732,
-  "updated_at": "2026-12-09T18:46:11.057388+00:00"
+  "last_heartbeat_ts": 1796842045.4713778,
+  "updated_at": "2026-12-09T18:47:25.471436+00:00"
 }
