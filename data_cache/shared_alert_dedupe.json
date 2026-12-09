@@ -12627,9 +12627,17 @@
     "JIN10_FLASH:20261210035413337800": {
       "device": "PC",
       "ts": 1796846137.8361762
+    },
+    "2026-12-09:XAUUSD/NKE:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796846702.367261
+    },
+    "2026-12-09:SR_ANCHOR:XAUUSD:PML:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796846706.0211496
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796846497.8615928,
-  "updated_at": "2026-12-09T20:01:37.861646+00:00"
+  "last_heartbeat_ts": 1796846602.1651573,
+  "updated_at": "2026-12-09T20:05:06.021209+00:00"
 }
