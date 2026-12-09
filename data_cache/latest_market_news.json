@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796845976.473,
-  "updated_at_et": "12-09 14:52 ET",
-  "updated_at_kst": "04:52 KST",
+  "updated_at_ts": 1796846049.574,
+  "updated_at_et": "12-09 14:54 ET",
+  "updated_at_kst": "04:54 KST",
   "macro_calendar": [
     {
       "event_id": "1599955",
@@ -24,6 +24,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210035250114800",
+      "title": "【沃什暗示点阵图或被取消】 12月10日讯，美联储主席沃什表示，他预计美联储将在“新的一…",
+      "summary": "【沃什暗示点阵图或被取消】 12月10日讯，美联储主席沃什表示，他预计美联储将在“新的一年”调整季度经济预测。沃什倾向于尽可能少提供前瞻指引，甚至不提供前瞻指引。他本人尚未以美联储主席身份参与过点阵图预测。在谈及同事们在美联储点阵图中给出的经济预测时，沃什表示：“我们确定另一种做法之前，我会尽职介绍他们的点阵图。我预计我们会在新的一年作出决定。”",
+      "keywords": [
+        "美联储"
+      ],
+      "pub_ts": 1796845970.0,
+      "time_et": "12-09 14:52 ET",
+      "time_bj": "03:52 BJ",
+      "time_kst": "04:52 KST",
+      "time_display": "14:52 ET / 03:52 BJ"
+    },
     {
       "id": "20261210035106512800",
       "title": "【沃什称多项通胀指标显示价格压力】 12月10日讯，据外媒报道，令美联储主席沃什担忧的，…",
@@ -346,20 +359,6 @@
         "加息"
       ],
       "pub_ts": 1796843121.0,
-      "time_et": "12-09 14:05 ET",
-      "time_bj": "03:05 BJ",
-      "time_kst": "04:05 KST",
-      "time_display": "14:05 ET / 03:05 BJ"
-    },
-    {
-      "id": "20261210030511649800",
-      "title": "【美联储点阵图中值预测2027年将再加息50个基点】 12月10日讯，美联储10日宣布加…",
-      "summary": "【美联储点阵图中值预测2027年将再加息50个基点】 12月10日讯，美联储10日宣布加息25个基点，为今年第二次加息。美联储点阵图预测中值显示，2027年将再加息50个基点，而9月预测中值显示明年维持利率不变。",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796843111.0,
       "time_et": "12-09 14:05 ET",
       "time_bj": "03:05 BJ",
       "time_kst": "04:05 KST",
@@ -1146,6 +1145,13 @@
     ],
     "MSFT": [
       {
+        "title": "Microsoft, Alphabet or Amazon: The One Cloud Stock I’d Own Through 2027",
+        "url": "https://www.tikr.com/blog/microsoft-alphabet-or-amazon-the-one-cloud-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-mq5qchq6&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:23 ET",
+        "pub_ts": 1796844188.0
+      },
+      {
         "title": "Musk Sees GPU Rents “Increase Significantly.” IREN Rented Microsoft Its Biggest Block at $9.7 Million per MW",
         "url": "https://www.tikr.com/blog/musk-sees-gpu-rents-increase-significantly-iren-rented-microsoft-its-biggest-block-at-9-7-million-per-mw?ref=yahoofinance&tlnk=yf-261209-84m44whp&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1172,16 +1178,23 @@
         "source": "Yahoo Finance",
         "time": "12-09 12:06 ET",
         "pub_ts": 1796836009.0
-      },
-      {
-        "title": "Generative AI in Education Curriculum Design and Adaptive Learning Systems Market 2026-2031 Featuring Profiles of Microsoft, Google, Pearson, Anthropic, Coursera & 14 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/ai/articles/generative-ai-education-curriculum-design-160200976.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 11:02 ET",
-        "pub_ts": 1796832120.0
       }
     ],
     "GOOGL": [
+      {
+        "title": "Google Confirms Strategy To Reinvent Search Ad Experience For AI Era",
+        "url": "https://www.mediapost.com/publications/article/419984/google-sets-out-to-reinvent-search-ad-experience.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:30 ET",
+        "pub_ts": 1796844602.0
+      },
+      {
+        "title": "Microsoft, Alphabet or Amazon: The One Cloud Stock I’d Own Through 2027",
+        "url": "https://www.tikr.com/blog/microsoft-alphabet-or-amazon-the-one-cloud-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-mq5qchq6&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:23 ET",
+        "pub_ts": 1796844188.0
+      },
       {
         "title": "Not Tesla. Not Alphabet. This Is the Robotaxi Stock I'd Buy for 2030.",
         "url": "https://www.fool.com/investing/2026/12/09/not-tesla-not-alphabet-this-is-the-robotaxi-stock-id-buy-for-2030/?.tsrc=rss",
@@ -1202,20 +1215,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 13:52 ET",
         "pub_ts": 1796842342.0
-      },
-      {
-        "title": "Hyperscale Data Center Market Forecast to Grow from $234.60 Billion (2026) to $708.83 Billion by 2032, Profiling Amazon Web Services, Microsoft, Google, Equinix, Digital Realty & 25 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/articles/hyperscale-data-center-market-forecast-183500452.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:35 ET",
-        "pub_ts": 1796841300.0
-      },
-      {
-        "title": "What investors are looking for from Broadcom's earnings today",
-        "url": "https://finance.yahoo.com/markets/article/what-investors-are-looking-for-from-broadcoms-earnings-today-183459049.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:34 ET",
-        "pub_ts": 1796841299.0
       }
     ],
     "ASML": [
@@ -3459,25 +3458,25 @@
     "KORU": 1796845808.8586178,
     "SOXL": 1796845808.8586178,
     "SMH": 1796845808.8586178,
-    "KSTR": 1796844486.0036519,
-    "TLT": 1796844486.0036519,
-    "SQQQ": 1796844486.0036519,
-    "GLD": 1796844486.0036519,
-    "IGV": 1796844486.0036519,
+    "KSTR": 1796846049.5742154,
+    "TLT": 1796846049.5742154,
+    "SQQQ": 1796846049.5742154,
+    "GLD": 1796846049.5742154,
+    "IGV": 1796846049.5742154,
     "SOXS": 1796844806.4703748,
-    "VIXY": 1796844486.0036519,
+    "VIXY": 1796846049.5742154,
     "NVDA": 1796844806.4703748,
     "TSM": 1796844806.4703748,
     "AMD": 1796844806.4703748,
     "AVGO": 1796845454.2624848,
-    "AMAT": 1796844486.0036519,
+    "AMAT": 1796846049.5742154,
     "QCOM": 1796845454.2624848,
-    "MSFT": 1796844486.0036519,
-    "GOOGL": 1796844486.0036519,
-    "ASML": 1796844486.0036519,
-    "KOSPI": 1796844486.0036519,
-    "META": 1796844486.0036519,
-    "AAPL": 1796844486.0036519,
+    "MSFT": 1796846049.5742154,
+    "GOOGL": 1796846049.5742154,
+    "ASML": 1796846049.5742154,
+    "KOSPI": 1796846049.5742154,
+    "META": 1796846049.5742154,
+    "AAPL": 1796846049.5742154,
     "AMZN": 1796844571.7575479,
     "PLTR": 1796844571.7575479,
     "CRWV": 1796844571.7575479,
