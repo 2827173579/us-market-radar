@@ -1,29 +1,46 @@
 {
-  "updated_at_ts": 1796825153.764,
-  "updated_at_et": "12-09 09:05 ET",
-  "updated_at_kst": "23:05 KST",
+  "updated_at_ts": 1796825287.38,
+  "updated_at_et": "12-09 09:08 ET",
+  "updated_at_kst": "23:08 KST",
   "macro_calendar": [
     {
-      "event_id": "15849",
-      "name": "美国美联储FOMC议息会议",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
-      "pub_time_ts": 1796832000.0,
-      "pub_time_et": "12-09 11:00 ET",
-      "pub_time_bj": "00:00 BJ",
-      "pub_time_kst": "01:00 KST",
-      "previous": "待公布",
-      "forecast": "待公布",
+      "pub_time_ts": 1796842800.0,
+      "pub_time_et": "12-09 14:00 ET",
+      "pub_time_bj": "03:00 BJ",
+      "pub_time_kst": "04:00 KST",
+      "previous": "4.00%",
+      "forecast": "4.25%",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 115,
+      "minutes_left": 292,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209220729817800",
+      "title": "决战美联储！板上钉钉的加息预期催生“尾部风险”，油价回落能否带来鸽派信号？",
+      "summary": "11月非农的内在“疲软”，以及油价近期大幅降温是否会让美联储做出违背市场预期的决定？国际现货黄金确认触底反弹的情景在于......",
+      "keywords": [
+        "美联储",
+        "加息",
+        "非农",
+        "现货黄金",
+        "黄金"
+      ],
+      "pub_ts": 1796825249.0,
+      "time_et": "12-09 09:07 ET",
+      "time_bj": "22:07 BJ",
+      "time_kst": "23:07 KST",
+      "time_display": "09:07 ET / 22:07 BJ"
+    },
     {
       "id": "20261209205917892800",
       "title": "美联储加息落子在即，点阵图存废成市场焦点",
@@ -360,20 +377,6 @@
       "time_bj": "15:29 BJ",
       "time_kst": "16:29 KST",
       "time_display": "02:29 ET / 15:29 BJ"
-    },
-    {
-      "id": "20261209152452048800",
-      "title": "决战美联储！黄金多空资金布局谨慎，若大幅回落“缓冲垫”是否够厚？",
-      "summary": "黄金多空资金在多个重磅事件接连落地前保持谨慎，但白银的资金已开始布局大幅上涨。若今晚政策信号释放利空，资金行为提供的“缓冲垫”是否够厚？",
-      "keywords": [
-        "美联储",
-        "黄金"
-      ],
-      "pub_ts": 1796801092.0,
-      "time_et": "12-09 02:24 ET",
-      "time_bj": "15:24 BJ",
-      "time_kst": "16:24 KST",
-      "time_display": "02:24 ET / 15:24 BJ"
     }
   ],
   "ticker_news": {
@@ -511,18 +514,18 @@
         "pub_ts": 1796739030.0
       },
       {
+        "title": "Coca-Cola Has Quietly Outrun AI Chip Stocks. Buy, Sell or Hold Now?",
+        "url": "https://247wallst.com/investing/2026/12/09/coca-cola-has-quietly-outrun-ai-chip-stocks-buy-sell-or-hold-now/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:48 ET",
+        "pub_ts": 1796824110.0
+      },
+      {
         "title": "Fed Hike, Shutdown Risk: Last Time, Stocks Fell 8%",
         "url": "https://www.trefis.com/stock/spy/articles/632281/fed-hike-shutdown-risk-last-time-stocks-fell-8/2026-12-09?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 07:33 ET",
         "pub_ts": 1796819636.0
-      },
-      {
-        "title": "One of Wall Street’s Best-Known Bears Says a New Bull Market Started in November",
-        "url": "https://247wallst.com/investing/2026/12/09/one-of-wall-streets-best-known-bears-says-a-new-bull-market-started-in-november/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:17 ET",
-        "pub_ts": 1796815054.0
       }
     ],
     "QQQ": [
@@ -3468,14 +3471,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796823753.7090526,
-    "IWM": 1796823753.7090526,
-    "SOXX": 1796823753.7090526,
-    "SPY": 1796823753.7090526,
+    "DIA": 1796825287.380397,
+    "IWM": 1796825287.380397,
+    "SOXX": 1796825287.380397,
+    "SPY": 1796825287.380397,
     "QQQ": 1796824954.5600781,
-    "KORU": 1796823753.7090526,
-    "SOXL": 1796823753.7090526,
-    "SMH": 1796823753.7090526,
+    "KORU": 1796825287.380397,
+    "SOXL": 1796825287.380397,
+    "SMH": 1796825287.380397,
     "KSTR": 1796823861.9845026,
     "TLT": 1796823861.9845026,
     "SQQQ": 1796823861.9845026,
@@ -3570,10 +3573,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 115 分钟（12-09 11:00 ET / 01:00 KST）",
-    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 115,
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 292 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
+    "minutes_left": 292,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
