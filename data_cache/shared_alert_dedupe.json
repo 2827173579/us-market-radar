@@ -11923,9 +11923,13 @@
     "2026-12-09:DIA/GLD:5M_ENTRY": {
       "device": "PC",
       "ts": 1796824489.2670138
+    },
+    "2026-12-09:SR_ANCHOR_PRE:SOXX:S1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796824675.3728628
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796824505.0668519,
-  "updated_at": "2026-12-09T13:55:05.066931+00:00"
+  "last_heartbeat_ts": 1796824597.5933995,
+  "updated_at": "2026-12-09T13:57:55.372914+00:00"
 }

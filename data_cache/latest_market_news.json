@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796824554.869,
-  "updated_at_et": "12-09 08:55 ET",
-  "updated_at_kst": "22:55 KST",
+  "updated_at_ts": 1796824650.483,
+  "updated_at_et": "12-09 08:57 ET",
+  "updated_at_kst": "22:57 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "15849",
+      "name": "美国美联储FOMC议息会议",
+      "country": "美国",
       "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
+      "pub_time_ts": 1796832000.0,
+      "pub_time_et": "12-09 11:00 ET",
+      "pub_time_bj": "00:00 BJ",
+      "pub_time_kst": "01:00 KST",
+      "previous": "待公布",
+      "forecast": "待公布",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 305,
+      "minutes_left": 123,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -2562,6 +2562,13 @@
     ],
     "MU": [
       {
+        "title": "Jim Cramer’s Club Bought Micron a Day Before Its $35 Billion Buyback Could Start",
+        "url": "https://247wallst.com/investing/2026/12/09/jim-cramers-club-bought-micron-a-day-before-its-35-billion-buyback-could-start/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:37 ET",
+        "pub_ts": 1796823430.0
+      },
+      {
         "title": "Micron’s CEO: “Micron Is in the Strongest Position It’s Ever Been In.” Its December 17 Report Has to Prove It",
         "url": "https://www.tikr.com/blog/microns-ceo-micron-is-in-the-strongest-position-its-ever-been-in-its-december-17-report-has-to-prove-it?ref=yahoofinance&tlnk=yf-261209-2p5p4xf7&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2588,13 +2595,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 07:05 ET",
         "pub_ts": 1796817935.0
-      },
-      {
-        "title": "Micron Stock Joins AI Rivals Trapped In the Nvidia Danger Zone",
-        "url": "https://finance.yahoo.com/m/0aaed7c4-365d-3c6b-bb25-679954acd633/micron-stock-joins-ai-rivals.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:42 ET",
-        "pub_ts": 1796816520.0
       }
     ],
     "SKHY": [
@@ -3488,7 +3488,7 @@
     "AMD": 1796823861.9845026,
     "AVGO": 1796823332.2773874,
     "AMAT": 1796823753.7090526,
-    "QCOM": 1796823120.9898033,
+    "QCOM": 1796824650.4832468,
     "MSFT": 1796823753.7090526,
     "GOOGL": 1796823753.7090526,
     "ASML": 1796823753.7090526,
@@ -3527,7 +3527,7 @@
     "HPE": 1796823753.7090526,
     "OKLO": 1796823956.58795,
     "FPS": 1796823956.58795,
-    "MU": 1796823120.9898033,
+    "MU": 1796824650.4832468,
     "SKHY": 1796823956.58795,
     "WDC": 1796823332.2773874,
     "STX": 1796823332.2773874,
@@ -3570,10 +3570,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 305 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
-    "minutes_left": 305,
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 123 分钟（12-09 11:00 ET / 01:00 KST）",
+    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国美联储FOMC议息会议",
+    "minutes_left": 123,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
