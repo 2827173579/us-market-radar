@@ -11811,9 +11811,21 @@
     "2026-12-09:XAUUSD/GLD:5M_ENTRY": {
       "device": "PC",
       "ts": 1796816853.4923506
+    },
+    "2026-12-09:SR_ANCHOR_PRE:QQQ:S1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796817606.9242642
+    },
+    "2026-12-09:SR_ANCHOR_PRE:TQQQ:S1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796817610.8301773
+    },
+    "2026-12-09:SR_ANCHOR_PRE:TQQQ:S1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796817641.5029428
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796817441.6707687,
-  "updated_at": "2026-12-09T11:58:52.906845+00:00"
+  "last_heartbeat_ts": 1796817546.377609,
+  "updated_at": "2026-12-09T12:00:41.503003+00:00"
 }
