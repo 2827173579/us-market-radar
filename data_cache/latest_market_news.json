@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796851833.58,
-  "updated_at_et": "12-09 16:30 ET",
-  "updated_at_kst": "06:30 KST",
+  "updated_at_ts": 1796851920.059,
+  "updated_at_et": "12-09 16:32 ET",
+  "updated_at_kst": "06:32 KST",
   "macro_calendar": [
     {
-      "event_id": "1599955",
-      "name": "美国FOMC利率决策(下限)",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "3.75%",
-      "forecast": "4%",
-      "actual": "4%",
-      "unit": "%",
-      "status": "released",
+      "previous": "4.00%",
+      "forecast": "4.25%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "bearish",
-      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -1066,18 +1066,18 @@
         "pub_ts": 1796828908.0
       },
       {
+        "title": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-announces-fourth-quarter-211500261.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:15 ET",
+        "pub_ts": 1796850900.0
+      },
+      {
         "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
         "url": "https://www.fool.com/investing/2026/12/09/amd-broadcom-or-nvidia-which-ai-chip-stock-is-the-best-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 15:50 ET",
         "pub_ts": 1796849401.0
-      },
-      {
-        "title": "84% Upside for Broadcom? JPMorgan Thinks So, and Here’s How",
-        "url": "https://www.tikr.com/blog/84-upside-for-broadcom-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261209-wpxj5pv3&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:48 ET",
-        "pub_ts": 1796849315.0
       }
     ],
     "AMAT": [
@@ -2740,6 +2740,13 @@
     ],
     "SNDK": [
       {
+        "title": "Is Sandisk a Millionaire-Maker Stock for 2027?",
+        "url": "https://www.fool.com/investing/2026/12/09/is-sandisk-a-millionaire-maker-stock-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:20 ET",
+        "pub_ts": 1796851202.0
+      },
+      {
         "title": "Opinion: Sandisk Is “Already Baking in Pretty Close to the Worst Case,” per Mark Newman. It’s at 2.9x Earnings",
         "url": "https://www.tikr.com/blog/sandisk-stock-bernstein-worst-case-forward-earnings?ref=yahoofinance&tlnk=yf-261209-2vjg6wp7&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2766,16 +2773,16 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:04 ET",
         "pub_ts": 1796843048.0
-      },
-      {
-        "title": "214% Upside for Sandisk? JPMorgan Thinks So, and Here’s How",
-        "url": "https://www.tikr.com/blog/214-upside-for-sandisk-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261209-v68v8pg2&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:51 ET",
-        "pub_ts": 1796842282.0
       }
     ],
     "CRWD": [
+      {
+        "title": "CrowdStrike (CRWD) Lands 2026 AI TRiSM Market Shaper Recognition",
+        "url": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-crwd-lands-2026-ai-211541139.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:15 ET",
+        "pub_ts": 1796850941.0
+      },
       {
         "title": "Michael Burry Takes Aim at 2 of Wall Street's Hottest Stocks",
         "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-takes-aim-2-164024989.html?.tsrc=rss",
@@ -2803,22 +2810,29 @@
         "source": "Yahoo Finance",
         "time": "12-09 08:47 ET",
         "pub_ts": 1796824040.0
-      },
-      {
-        "title": "CrowdStrike Named a Market Shaper in the Inaugural Gartner® Emerging Market Quadrant™ for AI Trust, Risk, and Security Management (TRiSM) Services",
-        "url": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-named-market-shaper-inaugural-130700293.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:07 ET",
-        "pub_ts": 1796821620.0
       }
     ],
     "BTC-USD": [
+      {
+        "title": "Bitcoin Just Dropped Again. Is It Going To Zero?",
+        "url": "https://247wallst.com/videos/bitcoin-just-dropped-again-is-it-going-to-zero/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:05 ET",
+        "pub_ts": 1796850334.0
+      },
       {
         "title": "Sector Update: Financial Stocks Fall Late Afternoon",
         "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-fall-afternoon-205856891.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 15:58 ET",
         "pub_ts": 1796849936.0
+      },
+      {
+        "title": "Bitcoin faces perfect storm as gold benefits from AI fears: Sprott",
+        "url": "https://www.proactiveinvestors.com/companies/news/1103274/bitcoin-faces-perfect-storm-as-gold-benefits-from-ai-fears-sprott-1103274.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:58 ET",
+        "pub_ts": 1796849880.0
       },
       {
         "title": "GameStop makes a stunning $328 million U-turn on Bitcoin",
@@ -2833,20 +2847,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 15:41 ET",
         "pub_ts": 1796848894.0
-      },
-      {
-        "title": "Sector Update: Financial",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-203512065.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:35 ET",
-        "pub_ts": 1796848512.0
-      },
-      {
-        "title": "Stock Market Today: Nasdaq Slumps On Hawkish Warsh Comments; These Software Stocks Tumble (Live Coverage)",
-        "url": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:20 ET",
-        "pub_ts": 1796847605.0
       }
     ],
     "COIN": [
@@ -2999,6 +2999,13 @@
     ],
     "MCD": [
       {
+        "title": "MCD Stock’s Recovery Still Has Room to Run",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/mcd-stock-recovery-still-room-210700043.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:07 ET",
+        "pub_ts": 1796850420.0
+      },
+      {
         "title": "Hershey vs. McDonald's: Which Stock Is a Better Buy for 2027?",
         "url": "https://www.fool.com/coverage/better-buy/2026/12/09/hershey-vs-mcdonalds-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3025,13 +3032,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 00:59 ET",
         "pub_ts": 1796795940.0
-      },
-      {
-        "title": "Top Analyst Reports for Microsoft, McDonald's & Parker-Hannifin",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-microsoft-mcdonalds-202400043.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:24 ET",
-        "pub_ts": 1796761440.0
       }
     ],
     "NKE": [
@@ -3221,6 +3221,13 @@
     ],
     "PEP": [
       {
+        "title": "PepsiCo Stock And 2 Consumer Staples Picks For Higher Rates",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/pepsico-stock-2-consumer-staples-211204728.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:12 ET",
+        "pub_ts": 1796850724.0
+      },
+      {
         "title": "PepsiCo overhauls U.S. leadership and halts supply chain integration - CNBC",
         "url": "https://finance.yahoo.com/markets/stocks/articles/pepsico-overhauls-u-leadership-halts-184441680.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3247,13 +3254,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 08:42 ET",
         "pub_ts": 1796823761.0
-      },
-      {
-        "title": "A $300,000 Portfolio in KeyCorp, PepsiCo and STAG Industrial Pays $12,806 a Year in Dividends. Here’s What Happens if One Cuts",
-        "url": "https://www.tikr.com/blog/a-300000-portfolio-in-keycorp-pepsico-and-stag-industrial-pays-12847-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261208-5j46x3mg&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:35 ET",
-        "pub_ts": 1796765748.0
       }
     ],
     "CAT": [
@@ -3465,7 +3465,7 @@
     "IWM": 1796850690.4044476,
     "SOXX": 1796850690.4044476,
     "SPY": 1796850690.4044476,
-    "QQQ": 1796850406.0574152,
+    "QQQ": 1796851920.0586267,
     "KORU": 1796850690.4044476,
     "SOXL": 1796850690.4044476,
     "SMH": 1796850690.4044476,
@@ -3479,9 +3479,9 @@
     "NVDA": 1796851176.9688766,
     "TSM": 1796851176.9688766,
     "AMD": 1796851176.9688766,
-    "AVGO": 1796850406.0574152,
+    "AVGO": 1796851920.0586267,
     "AMAT": 1796850973.7610402,
-    "QCOM": 1796850406.0574152,
+    "QCOM": 1796851920.0586267,
     "MSFT": 1796850973.7610402,
     "GOOGL": 1796850973.7610402,
     "ASML": 1796850973.7610402,
@@ -3508,11 +3508,11 @@
     "SPCX": 1796851176.9688766,
     "RKLB": 1796851176.9688766,
     "FLY": 1796851176.9688766,
-    "LUNR": 1796850406.0574152,
+    "LUNR": 1796851920.0586267,
     "NASA": 1796851176.9688766,
     "KO": 1796851176.9688766,
     "INTC": 1796851264.5003216,
-    "AXP": 1796850406.0574152,
+    "AXP": 1796851920.0586267,
     "VRT": 1796850973.7610402,
     "DELL": 1796850973.7610402,
     "CEG": 1796850973.7610402,
@@ -3520,31 +3520,31 @@
     "HPE": 1796851176.9688766,
     "OKLO": 1796851264.5003216,
     "FPS": 1796851264.5003216,
-    "MU": 1796850406.0574152,
+    "MU": 1796851920.0586267,
     "SKHY": 1796851264.5003216,
-    "WDC": 1796850406.0574152,
-    "STX": 1796850406.0574152,
-    "MSTR": 1796850406.0574152,
-    "SNDK": 1796850406.0574152,
-    "CRWD": 1796850406.0574152,
-    "BTC-USD": 1796850406.0574152,
-    "COIN": 1796850406.0574152,
-    "LLY": 1796850406.0574152,
+    "WDC": 1796851920.0586267,
+    "STX": 1796851920.0586267,
+    "MSTR": 1796851920.0586267,
+    "SNDK": 1796851920.0586267,
+    "CRWD": 1796851920.0586267,
+    "BTC-USD": 1796851920.0586267,
+    "COIN": 1796851920.0586267,
+    "LLY": 1796851920.0586267,
     "ORCL": 1796850973.7610402,
-    "MRNA": 1796850406.0574152,
-    "MCD": 1796850406.0574152,
-    "NKE": 1796850406.0574152,
-    "V": 1796850406.0574152,
-    "JPM": 1796850406.0574152,
+    "MRNA": 1796851920.0586267,
+    "MCD": 1796851920.0586267,
+    "NKE": 1796851920.0586267,
+    "V": 1796851920.0586267,
+    "JPM": 1796851920.0586267,
     "WMT": 1796850690.4044476,
-    "XOM": 1796850406.0574152,
-    "PEP": 1796850406.0574152,
+    "XOM": 1796851920.0586267,
+    "PEP": 1796851920.0586267,
     "CAT": 1796850690.4044476,
     "ANT": 1796850973.7610402,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796850406.0574152,
-    "SKHYNIX": 1796850406.0574152,
-    "SAMSUNG": 1796850406.0574152,
+    "TQQQ": 1796851920.0586267,
+    "SKHYNIX": 1796851920.0586267,
+    "SAMSUNG": 1796851920.0586267,
     "AEHR": 1796851176.9688766
   },
   "opex_shield": {
@@ -3562,10 +3562,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
-    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
-    "event_name": "美国FOMC利率决策(下限)",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
