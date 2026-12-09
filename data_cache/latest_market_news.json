@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796787880.177,
-  "updated_at_et": "12-08 22:44 ET",
-  "updated_at_kst": "12:44 KST",
+  "updated_at_ts": 1796787965.7,
+  "updated_at_et": "12-08 22:46 ET",
+  "updated_at_kst": "12:46 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1473,6 +1473,13 @@
     ],
     "NBIS": [
       {
+        "title": "Cloudflare (NET) Opens Native AI Deployment Access For Enterprise Customers",
+        "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-net-opens-native-ai-031630680.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 22:16 ET",
+        "pub_ts": 1796786190.0
+      },
+      {
         "title": "Nebius Eyes Q4 2027 Breakeven, Luxor Estimates 25% Haircut to BTC Hashrate, and ERCOT OKs Batch Zero’s First 5 GW",
         "url": "https://blockspace.media/podcast/nebius-eyes-q4-2027-breakeven-luxor-estimates-25-haircut-to-btc-hashrate-and-ercot-oks-batch-zeros-first-5-gw/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1499,13 +1506,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 09:17 ET",
         "pub_ts": 1796739420.0
-      },
-      {
-        "title": "Cloudflare and Nebius Partner to Simplify and Secure AI Production for Enterprises",
-        "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-nebius-partner-simplify-secure-140000553.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 09:00 ET",
-        "pub_ts": 1796738400.0
       }
     ],
     "NOW": [
@@ -3415,14 +3415,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796786418.3775208,
-    "IWM": 1796786418.3775208,
-    "SOXX": 1796786418.3775208,
-    "SPY": 1796786418.3775208,
-    "QQQ": 1796786418.3775208,
+    "DIA": 1796787965.7003577,
+    "IWM": 1796787965.7003577,
+    "SOXX": 1796787965.7003577,
+    "SPY": 1796787965.7003577,
+    "QQQ": 1796787965.7003577,
     "KORU": 1796786726.4955485,
     "SOXL": 1796786726.4955485,
-    "SMH": 1796786418.3775208,
+    "SMH": 1796787965.7003577,
     "KSTR": 1796786726.4955485,
     "TLT": 1796786726.4955485,
     "SQQQ": 1796786726.4955485,
@@ -3445,20 +3445,20 @@
     "AMZN": 1796787380.2009778,
     "PLTR": 1796787380.2009778,
     "CRWV": 1796787380.2009778,
-    "NBIS": 1796786418.3775208,
+    "NBIS": 1796787965.7003577,
     "NOW": 1796787380.2009778,
-    "BE": 1796786418.3775208,
-    "APLD": 1796786418.3775208,
-    "VST": 1796786418.3775208,
-    "COHR": 1796786418.3775208,
-    "CRDO": 1796786418.3775208,
-    "MRVL": 1796786418.3775208,
-    "AXTI": 1796786418.3775208,
-    "AAOI": 1796786418.3775208,
-    "LITE": 1796786418.3775208,
+    "BE": 1796787965.7003577,
+    "APLD": 1796787965.7003577,
+    "VST": 1796787965.7003577,
+    "COHR": 1796787965.7003577,
+    "CRDO": 1796787965.7003577,
+    "MRVL": 1796787965.7003577,
+    "AXTI": 1796787965.7003577,
+    "AAOI": 1796787965.7003577,
+    "LITE": 1796787965.7003577,
     "GLW": 1796786726.4955485,
     "ASTS": 1796786726.4955485,
-    "FN": 1796786418.3775208,
+    "FN": 1796787965.7003577,
     "SPCX": 1796786726.4955485,
     "RKLB": 1796787069.1023428,
     "FLY": 1796787069.1023428,
@@ -3496,7 +3496,7 @@
     "CAT": 1796787069.1023428,
     "ANT": 1796787069.1023428,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796786418.3775208,
+    "TQQQ": 1796787965.7003577,
     "SKHYNIX": 1796786808.3774858,
     "SAMSUNG": 1796786808.3774858
   },
