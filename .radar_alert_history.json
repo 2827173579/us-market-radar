@@ -22,8 +22,8 @@
       "last_notified_at": 1796778095.1651511
     },
     "AXP": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796778197.4760628
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "FLY": {
       "state": "NORMAL",
@@ -187,7 +187,7 @@
     },
     "COIN": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796737405.5683134
+      "last_notified_at": 1796778475.1940908
     },
     "SOXX": {
       "state": "NORMAL",
