@@ -12135,9 +12135,13 @@
     "2026-12-09:DEFENSIVE_FLIGHT:green:-2.9": {
       "device": "PC",
       "ts": 1796828729.4750016
+    },
+    "2026-12-09:SR_ANCHOR:SQQQ:S1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796828840.7156208
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796828744.5650864,
-  "updated_at": "2026-12-09T15:06:49.846279+00:00"
+  "last_heartbeat_ts": 1796828825.6777794,
+  "updated_at": "2026-12-09T15:07:20.715689+00:00"
 }

@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796828785.374,
-  "updated_at_et": "12-09 10:06 ET",
-  "updated_at_kst": "00:06 KST",
+  "updated_at_ts": 1796828876.862,
+  "updated_at_et": "12-09 10:07 ET",
+  "updated_at_kst": "00:07 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 54,
+      "minutes_left": 53,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2225,6 +2225,20 @@
     ],
     "INTC": [
       {
+        "title": "AI Processors Market Forecast to Grow from $13.5 Billion (2025) to $35.0 Billion by 2032, Profiling AMD, Google, Amazon Web Services, Intel, Microsoft & Other Key Players",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ai-processors-market-forecast-grow-143600392.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:36 ET",
+        "pub_ts": 1796826960.0
+      },
+      {
+        "title": "Intel Warns PC Industry Faces Its Worst 2 Years Ever as AI Drives Up Memory Prices",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63990886/intel-pc-slump-ai-memory-prices?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:33 ET",
+        "pub_ts": 1796826819.0
+      },
+      {
         "title": "GPU for Deep Learning Market Forecast to Grow from $10.01 Billion (2026) to $19.49 Billion by 2030, Profiling NVIDIA, AMD, Intel, Broadcom & 17 Other Key Players",
         "url": "https://finance.yahoo.com/technology/ai/articles/gpu-deep-learning-market-forecast-142100673.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2232,32 +2246,18 @@
         "pub_ts": 1796826060.0
       },
       {
+        "title": "ASML vs. INTC: Which Semiconductor Stock Holds More Promise?",
+        "url": "https://finance.yahoo.com/technology/articles/asml-vs-intc-semiconductor-stock-133800306.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:38 ET",
+        "pub_ts": 1796823480.0
+      },
+      {
         "title": "Can Intel Stock Hit $72?",
         "url": "https://www.trefis.com/stock/intc/articles/632460/can-intel-stock-hit-72/2026-12-09?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 07:48 ET",
         "pub_ts": 1796820528.0
-      },
-      {
-        "title": "Marvell Pushes Scale-Up Optics While Intel Chases a $7.3B Rebound—Wiring Beats Foundry Turnarounds",
-        "url": "https://247wallst.com/investing/2026/12/09/marvell-pushes-scale-up-optics-while-intel-chases-a-7-3b-rebound-wiring-beats-foundry-turnarounds/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 07:15 ET",
-        "pub_ts": 1796818505.0
-      },
-      {
-        "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
-        "url": "https://stocktwits.com/news-articles/markets/equity/intc-stock-intel-nvidia-ai-server-cpu-share-ai-agents-double-opportunity/cN5jjaBR9vO?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 23:21 ET",
-        "pub_ts": 1796790068.0
-      },
-      {
-        "title": "Intel Sees PC Weakness Into 2027 as Server Demand Outruns Supply",
-        "url": "https://www.marketbeat.com/instant-alerts/event-intel-sees-pc-weakness-into-2027-as-server-demand-outruns-supply-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:12 ET",
-        "pub_ts": 1796764336.0
       }
     ],
     "AXP": [
@@ -3510,18 +3510,18 @@
     "FN": 1796828785.3738847,
     "SPCX": 1796828785.3738847,
     "RKLB": 1796828785.3738847,
-    "FLY": 1796827210.6824474,
+    "FLY": 1796828876.8616498,
     "LUNR": 1796828091.1598074,
-    "NASA": 1796827210.6824474,
-    "KO": 1796827210.6824474,
-    "INTC": 1796827210.6824474,
+    "NASA": 1796828876.8616498,
+    "KO": 1796828876.8616498,
+    "INTC": 1796828876.8616498,
     "AXP": 1796828091.1598074,
     "VRT": 1796828699.9722612,
     "DELL": 1796828699.9722612,
     "CEG": 1796828699.9722612,
     "TSLA": 1796828699.9722612,
     "HPE": 1796828699.9722612,
-    "OKLO": 1796827210.6824474,
+    "OKLO": 1796828876.8616498,
     "FPS": 1796827425.6857045,
     "MU": 1796828091.1598074,
     "SKHY": 1796827425.6857045,
@@ -3566,10 +3566,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 54 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 53 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 54,
+    "minutes_left": 53,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
