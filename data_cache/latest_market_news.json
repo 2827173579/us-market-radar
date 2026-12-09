@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796780041.874,
-  "updated_at_et": "12-08 20:34 ET",
-  "updated_at_kst": "10:34 KST",
+  "updated_at_ts": 1796780132.179,
+  "updated_at_et": "12-08 20:35 ET",
+  "updated_at_kst": "10:35 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1980,8 +1980,8 @@
         "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
         "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 19:54 ET",
-        "pub_ts": 1796777663.0
+        "time": "12-08 20:26 ET",
+        "pub_ts": 1796779579.0
       },
       {
         "title": "Amazon Tried to Stop SpaceX's 1 Million AI Satellites. The FCC Said Yes Anyway.",
@@ -2791,6 +2791,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "Trump Demands No Rate Hike as Odds Hit 100% on Decision Day",
+        "url": "https://beincrypto.com/trump-no-rate-hike-fed-odds/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 19:54 ET",
+        "pub_ts": 1796777670.0
+      },
+      {
+        "title": "Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns",
+        "url": "https://beincrypto.com/bloomberg-mcglone-gold-bitcoin-peak-fed/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 19:49 ET",
+        "pub_ts": 1796777382.0
+      },
+      {
         "title": "The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years.",
         "url": "https://www.fool.com/investing/2026/12/08/the-anthropic-ipo-raised-usd81-billion-that-s-more-money-than-spot-bitcoin-etfs-have-accumulated-in-nearly-3-years/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2810,20 +2824,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 19:04 ET",
         "pub_ts": 1796774692.0
-      },
-      {
-        "title": "Hackers demand millions in Bitcoin from KitKat owner",
-        "url": "https://www.thestreet.com/crypto/retail/hackers-demand-millions-in-bitcoin-from-kitkat-owner?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 18:50 ET",
-        "pub_ts": 1796773800.0
-      },
-      {
-        "title": "GameStop Dumps Entire BTC Position",
-        "url": "https://www.cryptoprowl.com/releases/gamestop-dumps-entire-btc-position-8295?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 18:37 ET",
-        "pub_ts": 1796773020.0
       }
     ],
     "COIN": [
@@ -3406,16 +3406,16 @@
     "SOXX": 1796779969.4702733,
     "SPY": 1796779969.4702733,
     "QQQ": 1796779969.4702733,
-    "KORU": 1796778629.0580359,
-    "SOXL": 1796778629.0580359,
+    "KORU": 1796780132.1785789,
+    "SOXL": 1796780132.1785789,
     "SMH": 1796779969.4702733,
-    "KSTR": 1796778629.0580359,
-    "TLT": 1796778629.0580359,
-    "SQQQ": 1796778629.0580359,
-    "GLD": 1796778629.0580359,
-    "IGV": 1796778629.0580359,
-    "SOXS": 1796778629.0580359,
-    "VIXY": 1796778629.0580359,
+    "KSTR": 1796780132.1785789,
+    "TLT": 1796780132.1785789,
+    "SQQQ": 1796780132.1785789,
+    "GLD": 1796780132.1785789,
+    "IGV": 1796780132.1785789,
+    "SOXS": 1796780132.1785789,
+    "VIXY": 1796780132.1785789,
     "NVDA": 1796779087.3998857,
     "TSM": 1796779087.3998857,
     "AMD": 1796779087.3998857,
@@ -3425,7 +3425,7 @@
     "MSFT": 1796779533.56077,
     "GOOGL": 1796779533.56077,
     "ASML": 1796779533.56077,
-    "KOSPI": 1796778629.0580359,
+    "KOSPI": 1796780132.1785789,
     "META": 1796779533.56077,
     "AAPL": 1796779533.56077,
     "AMZN": 1796779533.56077,
@@ -3442,10 +3442,10 @@
     "AXTI": 1796780041.8737717,
     "AAOI": 1796780041.8737717,
     "LITE": 1796780041.8737717,
-    "GLW": 1796778629.0580359,
-    "ASTS": 1796778629.0580359,
+    "GLW": 1796780132.1785789,
+    "ASTS": 1796780132.1785789,
     "FN": 1796780041.8737717,
-    "SPCX": 1796778629.0580359,
+    "SPCX": 1796780132.1785789,
     "RKLB": 1796779087.3998857,
     "FLY": 1796779087.3998857,
     "LUNR": 1796779087.3998857,
@@ -3458,16 +3458,16 @@
     "CEG": 1796779533.56077,
     "TSLA": 1796779533.56077,
     "HPE": 1796779533.56077,
-    "OKLO": 1796778629.0580359,
-    "FPS": 1796778629.0580359,
-    "MU": 1796778629.0580359,
-    "SKHY": 1796778629.0580359,
-    "WDC": 1796778629.0580359,
-    "STX": 1796778629.0580359,
+    "OKLO": 1796780132.1785789,
+    "FPS": 1796780132.1785789,
+    "MU": 1796780132.1785789,
+    "SKHY": 1796780132.1785789,
+    "WDC": 1796780132.1785789,
+    "STX": 1796780132.1785789,
     "MSTR": 1796779087.3998857,
-    "SNDK": 1796778629.0580359,
-    "CRWD": 1796778629.0580359,
-    "BTC-USD": 1796778629.0580359,
+    "SNDK": 1796780132.1785789,
+    "CRWD": 1796780132.1785789,
+    "BTC-USD": 1796780132.1785789,
     "COIN": 1796779087.3998857,
     "LLY": 1796779087.3998857,
     "ORCL": 1796779533.56077,
@@ -3483,8 +3483,8 @@
     "ANT": 1796779087.3998857,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796779969.4702733,
-    "SKHYNIX": 1796778629.0580359,
-    "SAMSUNG": 1796778629.0580359
+    "SKHYNIX": 1796780132.1785789,
+    "SAMSUNG": 1796780132.1785789
   },
   "opex_shield": {
     "date": "2026-12-08",
