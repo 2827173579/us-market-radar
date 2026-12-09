@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796823448.363,
-  "updated_at_et": "12-09 08:37 ET",
-  "updated_at_kst": "22:37 KST",
+  "updated_at_ts": 1796823753.709,
+  "updated_at_et": "12-09 08:42 ET",
+  "updated_at_kst": "22:42 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 143,
+      "minutes_left": 138,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -1170,25 +1170,25 @@
         "pub_ts": 1796814000.0
       },
       {
+        "title": "Leaked texts between Bill Gates and Elon Musk show Gates holds a $500M short position against Tesla — Musk confirms it",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/leaked-texts-between-bill-gates-133000433.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:30 ET",
+        "pub_ts": 1796823000.0
+      },
+      {
+        "title": "British AI company scraps £1.3bn takeover",
+        "url": "https://uk.finance.yahoo.com/news/british-ai-company-scraps-1-131006624.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:10 ET",
+        "pub_ts": 1796821806.0
+      },
+      {
         "title": "CData and DBeaver Expand Partnership, Bringing CData Drivers to DBeaver PRO",
         "url": "https://finance.yahoo.com/technology/ai/articles/cdata-dbeaver-expand-partnership-bringing-130000712.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 08:00 ET",
         "pub_ts": 1796821200.0
-      },
-      {
-        "title": "Intellistake's NanoAi Names Former Microsoft Senior Director and Novell VP of Engineering as Chief Technology Officer",
-        "url": "https://finance.yahoo.com/technology/ai/articles/intellistakes-nanoai-names-former-microsoft-130000719.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:00 ET",
-        "pub_ts": 1796821200.0
-      },
-      {
-        "title": "EU designates AWS and Azure gatekeepers under Digital Markets Act",
-        "url": "https://www.verdict.co.uk/eu-aws-azure-gatekeepers-digital-markets-act/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:32 ET",
-        "pub_ts": 1796815972.0
       }
     ],
     "GOOGL": [
@@ -1200,32 +1200,32 @@
         "pub_ts": 1796817600.0
       },
       {
-        "title": "Google lands MIT as its first on-site quantum computing customer",
-        "url": "https://finance.yahoo.com/technology/article/google-lands-mit-as-its-first-on-site-quantum-computing-customer-125504447.html?.tsrc=rss",
+        "title": "Etsy vs. Five Below: Which Stock Is a Better Buy for 2027?",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/09/etsy-vs-five-below-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 07:55 ET",
-        "pub_ts": 1796820904.0
+        "time": "12-09 08:33 ET",
+        "pub_ts": 1796823191.0
       },
       {
-        "title": "Alphabet Lost A Third: Is Your Stake Too Big?",
-        "url": "https://www.trefis.com/stock/googl/articles/632447/how-much-alphabet-stock-is-too-much-after-its-fall/2026-12-09?.tsrc=rss",
+        "title": "Google Signs First Commercial Quantum Computing Deal With MIT, Installation To Begin In 2027",
+        "url": "https://stocktwits.com/news-articles/markets/equity/google-signs-first-commercial-quantum-computing-deal-with-mit-installation-to-begin-in-2027/cN5jDyLR9wK?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 07:38 ET",
-        "pub_ts": 1796819892.0
+        "time": "12-09 08:30 ET",
+        "pub_ts": 1796823010.0
       },
       {
-        "title": "Apple Fights the EU’s $2 Billion Fine, but Its Track Record in Courts There Isn’t Great",
-        "url": "https://247wallst.com/investing/2026/12/09/apple-fights-the-eus-2-billion-fine-but-its-track-record-in-courts-there-isnt-great/?.tsrc=rss",
+        "title": "Quantum Computing Stocks: MIT To Install First Google On-Premise System",
+        "url": "https://finance.yahoo.com/m/79c852c7-05ce-3f77-948b-56db08fce258/quantum-computing-stocks%3A-mit.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 07:33 ET",
-        "pub_ts": 1796819606.0
+        "time": "12-09 08:21 ET",
+        "pub_ts": 1796822490.0
       },
       {
-        "title": "New setback for Google as Belgium data centre permit rejected",
-        "url": "https://finance.yahoo.com/technology/articles/setback-google-belgium-data-centre-121928149.html?.tsrc=rss",
+        "title": "Own Alphabet? Its AI Dollars Beat Amazon's So Far",
+        "url": "https://www.trefis.com/stock/amzn/articles/632334/own-alphabet-its-ai-dollars-beat-amazon-s-so-far/2026-12-09?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 07:19 ET",
-        "pub_ts": 1796818768.0
+        "time": "12-09 08:13 ET",
+        "pub_ts": 1796821984.0
       }
     ],
     "ASML": [
@@ -1385,6 +1385,20 @@
         "pub_ts": 1796814000.0
       },
       {
+        "title": "Amazon Expands Same-Day Grocery Delivery Service to Over 3,000 U.S. Cities – Free for Some Shoppers",
+        "url": "https://firstformoney.com/amazon-expands-same-day-grocery-delivery-service-to-over-3000-u-s-cities-free-for-some-shoppers/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:21 ET",
+        "pub_ts": 1796822476.0
+      },
+      {
+        "title": "Own Alphabet? Its AI Dollars Beat Amazon's So Far",
+        "url": "https://www.trefis.com/stock/amzn/articles/632334/own-alphabet-its-ai-dollars-beat-amazon-s-so-far/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:13 ET",
+        "pub_ts": 1796821984.0
+      },
+      {
         "title": "$10,000 In Amazon Became $4.9 Million. Could You Hold?",
         "url": "https://www.trefis.com/stock/amzn/articles/631210/10-000-in-amazon-became-4-9-million-could-you-hold/2026-12-09?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1397,20 +1411,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 07:00 ET",
         "pub_ts": 1796817600.0
-      },
-      {
-        "title": "YieldMax® ETFs Announces Weekly Distributions for Group 2 ETFs",
-        "url": "https://finance.yahoo.com/news/yieldmax-etfs-announces-weekly-distributions-115500610.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:55 ET",
-        "pub_ts": 1796817300.0
-      },
-      {
-        "title": "Why 1 Wall Street Analyst Sees Amazon as a Top Stock Pick With Over 40% Upside",
-        "url": "https://www.fool.com/investing/2026/12/09/why-wall-street-analyst-amazon-top-stock-pick-over-40-upside/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:10 ET",
-        "pub_ts": 1796814602.0
       }
     ],
     "PLTR": [
@@ -2414,6 +2414,13 @@
     ],
     "TSLA": [
       {
+        "title": "Leaked texts between Bill Gates and Elon Musk show Gates holds a $500M short position against Tesla — Musk confirms it",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/leaked-texts-between-bill-gates-133000433.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:30 ET",
+        "pub_ts": 1796823000.0
+      },
+      {
         "title": "Without A SpaceX Merger, Tesla Faces Pressure From 'Immense Future Cash Burn'",
         "url": "https://finance.yahoo.com/m/dc2acfa9-aab6-3d82-80ef-b06b84235bb7/without-a-spacex-merger%2C.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2440,13 +2447,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 06:47 ET",
         "pub_ts": 1796816856.0
-      },
-      {
-        "title": "Two Firms Downgraded Tesla in Two Days, and BNP Paribas Exane Sees $268. Is the Selloff Overdone?",
-        "url": "https://www.tikr.com/blog/two-firms-downgraded-tesla-in-two-days-and-bnp-paribas-exane-sees-268-is-the-selloff-overdone?ref=yahoofinance&tlnk=yf-261209-wq4c9cqc&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:35 ET",
-        "pub_ts": 1796816148.0
       }
     ],
     "HPE": [
@@ -3302,6 +3302,13 @@
     ],
     "ANT": [
       {
+        "title": "Anthropic's Claude Is Close to Making a Major Cryptography Breakthrough. Here's What Crypto Investors Need to Know.",
+        "url": "https://www.fool.com/investing/2026/12/09/anthropics-claude-is-close-to-making-a-major-cryptography-breakthrough-heres-what-crypto-investors-need-to-know/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:28 ET",
+        "pub_ts": 1796822881.0
+      },
+      {
         "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
         "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3328,13 +3335,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 06:03 ET",
         "pub_ts": 1796814181.0
-      },
-      {
-        "title": "Exclusive: Anthropic, Lightspeed back startup to tackle AI usage",
-        "url": "https://www.axios.com/2026/12/09/anthropic-lightspeed-punctua-ai-startup#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 05:00 ET",
-        "pub_ts": 1796810405.0
       }
     ],
     "XAUUSD": [
@@ -3431,14 +3431,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796822026.8850005,
-    "IWM": 1796822026.8850005,
-    "SOXX": 1796822026.8850005,
-    "SPY": 1796822026.8850005,
+    "DIA": 1796823753.7090526,
+    "IWM": 1796823753.7090526,
+    "SOXX": 1796823753.7090526,
+    "SPY": 1796823753.7090526,
     "QQQ": 1796823332.2773874,
-    "KORU": 1796822026.8850005,
-    "SOXL": 1796822026.8850005,
-    "SMH": 1796822026.8850005,
+    "KORU": 1796823753.7090526,
+    "SOXL": 1796823753.7090526,
+    "SMH": 1796823753.7090526,
     "KSTR": 1796822127.5757985,
     "TLT": 1796822127.5757985,
     "SQQQ": 1796822127.5757985,
@@ -3450,19 +3450,19 @@
     "TSM": 1796822127.5757985,
     "AMD": 1796822127.5757985,
     "AVGO": 1796823332.2773874,
-    "AMAT": 1796822026.8850005,
+    "AMAT": 1796823753.7090526,
     "QCOM": 1796823120.9898033,
-    "MSFT": 1796822026.8850005,
-    "GOOGL": 1796822026.8850005,
-    "ASML": 1796822026.8850005,
+    "MSFT": 1796823753.7090526,
+    "GOOGL": 1796823753.7090526,
+    "ASML": 1796823753.7090526,
     "KOSPI": 1796822127.5757985,
-    "META": 1796822026.8850005,
-    "AAPL": 1796822026.8850005,
-    "AMZN": 1796822026.8850005,
-    "PLTR": 1796822026.8850005,
-    "CRWV": 1796822026.8850005,
+    "META": 1796823753.7090526,
+    "AAPL": 1796823753.7090526,
+    "AMZN": 1796823753.7090526,
+    "PLTR": 1796823753.7090526,
+    "CRWV": 1796823753.7090526,
     "NBIS": 1796822127.5757985,
-    "NOW": 1796822026.8850005,
+    "NOW": 1796823753.7090526,
     "BE": 1796822127.5757985,
     "APLD": 1796822127.5757985,
     "VST": 1796822127.5757985,
@@ -3483,11 +3483,11 @@
     "KO": 1796822431.7613962,
     "INTC": 1796822431.7613962,
     "AXP": 1796823332.2773874,
-    "VRT": 1796822026.8850005,
-    "DELL": 1796822026.8850005,
-    "CEG": 1796822026.8850005,
-    "TSLA": 1796822026.8850005,
-    "HPE": 1796822026.8850005,
+    "VRT": 1796823753.7090526,
+    "DELL": 1796823753.7090526,
+    "CEG": 1796823753.7090526,
+    "TSLA": 1796823753.7090526,
+    "HPE": 1796823753.7090526,
     "OKLO": 1796822431.7613962,
     "FPS": 1796822431.7613962,
     "MU": 1796823120.9898033,
@@ -3500,7 +3500,7 @@
     "BTC-USD": 1796823332.2773874,
     "COIN": 1796823332.2773874,
     "LLY": 1796823332.2773874,
-    "ORCL": 1796822026.8850005,
+    "ORCL": 1796823753.7090526,
     "MRNA": 1796823332.2773874,
     "MCD": 1796823332.2773874,
     "NKE": 1796823332.2773874,
@@ -3510,7 +3510,7 @@
     "XOM": 1796823332.2773874,
     "PEP": 1796823332.2773874,
     "CAT": 1796823332.2773874,
-    "ANT": 1796822026.8850005,
+    "ANT": 1796823753.7090526,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796823332.2773874,
     "SKHYNIX": 1796823332.2773874,
@@ -3532,10 +3532,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 143 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 138 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 143,
+    "minutes_left": 138,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
