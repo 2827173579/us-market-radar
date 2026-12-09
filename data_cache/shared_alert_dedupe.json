@@ -11558,7 +11558,7 @@
     },
     "2026-12-09:VST:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796842782.466761
+      "ts": 1796848523.3286479
     },
     "2026-12-09:XAUUSD:5M_ENTRY": {
       "device": "PC",
@@ -12707,9 +12707,13 @@
     "2026-12-09:SR_ANCHOR:TQQQ:S1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796848346.864653
+    },
+    "JIN10_FLASH:20261210043041080800": {
+      "device": "PC",
+      "ts": 1796848452.8878329
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796848186.4526088,
-  "updated_at": "2026-12-09T20:34:07.813238+00:00"
+  "last_heartbeat_ts": 1796848463.7237737,
+  "updated_at": "2026-12-09T20:35:23.328701+00:00"
 }
