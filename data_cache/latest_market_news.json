@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796842163.568,
-  "updated_at_et": "12-09 13:49 ET",
-  "updated_at_kst": "03:49 KST",
+  "updated_at_ts": 1796842254.761,
+  "updated_at_et": "12-09 13:50 ET",
+  "updated_at_kst": "03:50 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -24,6 +24,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210025000000800",
+      "title": "美联储FOMC将于十分钟后公布利率决议和经济预期摘要。",
+      "summary": "美联储FOMC将于十分钟后公布利率决议和经济预期摘要。",
+      "keywords": [
+        "美联储"
+      ],
+      "pub_ts": 1796842200.0,
+      "time_et": "12-09 13:50 ET",
+      "time_bj": "02:50 BJ",
+      "time_kst": "03:50 KST",
+      "time_display": "13:50 ET / 02:50 BJ"
+    },
     {
       "id": "20261210024802184800",
       "title": "美联储主席沃什新闻发布会看点前瞻",
@@ -357,24 +370,6 @@
       "time_bj": "22:33 BJ",
       "time_kst": "23:33 KST",
       "time_display": "09:33 ET / 22:33 BJ"
-    },
-    {
-      "id": "20261209223024395800",
-      "title": "美股开盘，道指跌0.21%，标普500指数跌0.26%，纳指跌0.44%。明星科技股多数…",
-      "summary": "美股开盘，道指跌0.21%，标普500指数跌0.26%，纳指跌0.44%。明星科技股多数低开，SpaceX(SPCX.O)、微软(MSFT.O)、阿斯麦(ASML.O)跌超2%，特斯拉(TSLA.O)跌超1%；台积电(TSM.N)、英伟达(NVDA.O)微涨。",
-      "keywords": [
-        "英伟达",
-        "台积电",
-        "微软",
-        "标普",
-        "特斯拉",
-        "纳指"
-      ],
-      "pub_ts": 1796826624.0,
-      "time_et": "12-09 09:30 ET",
-      "time_bj": "22:30 BJ",
-      "time_kst": "23:30 KST",
-      "time_display": "09:30 ET / 22:30 BJ"
     }
   ],
   "ticker_news": {
@@ -1046,6 +1041,13 @@
     ],
     "AVGO": [
       {
+        "title": "What investors are looking for from Broadcom's earnings today",
+        "url": "https://finance.yahoo.com/markets/article/what-investors-are-looking-for-from-broadcoms-earnings-today-183459049.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:34 ET",
+        "pub_ts": 1796841299.0
+      },
+      {
         "title": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
         "url": "https://finance.yahoo.com/video/broadcom-earnings-microns-stock-buyback-the-fed--nvidia-key-stories-to-watch-154005341.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1072,13 +1074,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 12:09 ET",
         "pub_ts": 1796836140.0
-      },
-      {
-        "title": "Big Tech Can’t Quit Broadcom—It’s Paying $100 Billion to Stay Locked In",
-        "url": "https://247wallst.com/investing/2026/12/09/big-tech-cant-quit-broadcom-its-paying-100-billion-to-stay-locked-in/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:45 ET",
-        "pub_ts": 1796831111.0
       }
     ],
     "AMAT": [
@@ -2563,32 +2558,32 @@
         "pub_ts": 1796832411.0
       },
       {
-        "title": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
-        "url": "https://finance.yahoo.com/video/broadcom-earnings-microns-stock-buyback-the-fed--nvidia-key-stories-to-watch-154005341.html?.tsrc=rss",
+        "title": "Micron jumps 10% as $35 billion buyback authorization becomes available",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-jumps-10-35-billion-184716562.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 10:40 ET",
-        "pub_ts": 1796830805.0
+        "time": "12-09 13:47 ET",
+        "pub_ts": 1796842036.0
       },
       {
-        "title": "Micron's Expanded Buyback Can Start on Dec. 9. Here's What I Think of the Stock Now.",
-        "url": "https://www.fool.com/investing/2026/12/09/micron-s-expanded-buyback-can-start-on-dec-9-here-s-what-i-think-of-the-stock-now/?.tsrc=rss",
+        "title": "Why Did Sandisk Stock Pop Today?",
+        "url": "https://www.fool.com/investing/2026/12/09/why-did-sandisk-stock-pop-today/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 13:05 ET",
-        "pub_ts": 1796839501.0
+        "time": "12-09 13:38 ET",
+        "pub_ts": 1796841511.0
       },
       {
-        "title": "Micron Stocks Rise 3.9% as CHIPS Act Limits Lift on $35.16 Billion Buyback",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-rise-3-9-180029160.html?.tsrc=rss",
+        "title": "Micron Keeps Sliding: Why Stifel Still Sees 50% Upside",
+        "url": "https://www.tikr.com/blog/micron-keeps-sliding-why-stifel-still-sees-50-upside?ref=yahoofinance&tlnk=yf-261209-7vj4cqf7&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 13:00 ET",
-        "pub_ts": 1796839229.0
+        "time": "12-09 13:36 ET",
+        "pub_ts": 1796841383.0
       },
       {
-        "title": "Micron Is Up ~130% While Nvidia Is Down ~31%—Memory Bottlenecks Flipped the Chip Trade",
-        "url": "https://247wallst.com/investing/2026/12/09/micron-is-up-130-while-nvidia-is-down-31-memory-bottlenecks-flipped-the-chip-trade/?.tsrc=rss",
+        "title": "Micron Technology (MU) Can Restart $35 Billion Repurchases Before Earnings",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-restart-35-181207460.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 12:45 ET",
-        "pub_ts": 1796838302.0
+        "time": "12-09 13:12 ET",
+        "pub_ts": 1796839927.0
       }
     ],
     "SKHY": [
@@ -2741,6 +2736,13 @@
     ],
     "SNDK": [
       {
+        "title": "Why Did Sandisk Stock Pop Today?",
+        "url": "https://www.fool.com/investing/2026/12/09/why-did-sandisk-stock-pop-today/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:38 ET",
+        "pub_ts": 1796841511.0
+      },
+      {
         "title": "Sandisk Up 3% as RBC Says Memory Oversupply Risk Is “Limited”",
         "url": "https://www.tikr.com/blog/sandisk-up-3-as-rbc-says-memory-oversupply-risk-is-limited?ref=yahoofinance&tlnk=yf-261209-vjgf2mxm&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2767,13 +2769,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 08:36 ET",
         "pub_ts": 1796823384.0
-      },
-      {
-        "title": "Sandisk’s CEO Pitches Inference Memory With “10x More Density” Than HBM. A Threat to SK Hynix?",
-        "url": "https://www.tikr.com/blog/sandisks-ceo-pitches-inference-memory-with-10x-more-density-than-hbm-a-threat-to-sk-hynix?ref=yahoofinance&tlnk=yf-261209-mfgmp8pw&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:05 ET",
-        "pub_ts": 1796821558.0
       }
     ],
     "CRWD": [
@@ -2815,39 +2810,39 @@
     ],
     "BTC-USD": [
       {
-        "title": "Sector Update: Financial",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-181340381.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:13 ET",
-        "pub_ts": 1796840020.0
-      },
-      {
-        "title": "Michael Burry Called Bitcoin ‘Rat Poison.’ A 60-Year-Old Who Bought 1,000 Strategy Shares at $59 Just Watched It Jump 8% Anyway. Here’s How Much His Gain Has Grown",
-        "url": "https://247wallst.com/investing/2026/12/09/michael-burry-called-bitcoin-rat-poison-a-60-year-old-who-bought-1000-strategy-shares-at-59-just-watched-it-jump-8-anyway-heres-how-much-his-gain-has-grown/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:58 ET",
-        "pub_ts": 1796839087.0
-      },
-      {
-        "title": "How bitcoin developers are upgrading their quantum-security plans",
-        "url": "https://finance.yahoo.com/video/how-bitcoin-developers-are-upgrading-their-quantum-security-plans-175707674.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:57 ET",
-        "pub_ts": 1796839027.0
-      },
-      {
-        "title": "Riot Platforms Dropped 11% in a Week: Northland Says It Could Double in the Next 12 Months",
-        "url": "https://www.tikr.com/blog/riot-platforms-dropped-14-in-a-week-northland-says-it-could-double-in-the-next-12-months?ref=yahoofinance&tlnk=yf-261209-chfq8frj&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:50 ET",
-        "pub_ts": 1796838656.0
-      },
-      {
-        "title": "Stock Market Today: Nasdaq Turns Red As Fed's Policy Comments Loom; Bitcoin Jumps On Google News (Live Coverage)",
+        "title": "Stock Market Today: Nasdaq Skids Ahead Of Warsh Comments; Cisco Extending Win Streak (Live Coverage)",
         "url": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 12:50 ET",
-        "pub_ts": 1796838602.0
+        "time": "12-09 13:43 ET",
+        "pub_ts": 1796841813.0
+      },
+      {
+        "title": "AI XRP Price Prediction: ChatGPT Predicts XRP’s Price for the Next 6 Months",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/09/ai-xrp-price-prediction-chatgpt-predicts-xrps-price-for-the-next-6-months/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:37 ET",
+        "pub_ts": 1796841423.0
+      },
+      {
+        "title": "Sector Update: Financial Stocks Decline Wednesday Afternoon",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-decline-wednesday-183129690.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:31 ET",
+        "pub_ts": 1796841089.0
+      },
+      {
+        "title": "Why 90% of Bitcoin’s Value Could Move to Quantum-Safe Addresses in Just Days",
+        "url": "https://unchainedcrypto.com/why-90-of-bitcoins-value-could-move-to-quantum-safe-addresses-in-just-days/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:30 ET",
+        "pub_ts": 1796841000.0
+      },
+      {
+        "title": "‘Godfather of Crypto’ Michael Terpin Predicted This Bitcoin Crash. Here’s Where He Sees BTC Going Next.",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/09/godfather-of-crypto-michael-terpin-predicted-this-bitcoin-crash-heres-where-he-sees-btc-going-next/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:22 ET",
+        "pub_ts": 1796840555.0
       }
     ],
     "COIN": [
@@ -3222,6 +3217,13 @@
     ],
     "PEP": [
       {
+        "title": "PepsiCo overhauls U.S. leadership and halts supply chain integration - CNBC",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/pepsico-overhauls-u-leadership-halts-184441680.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:44 ET",
+        "pub_ts": 1796841881.0
+      },
+      {
         "title": "Leading Belgian Non-Alcoholic Elixir Company Opius Announces $3.3 Million Equity Financing Round Led by Albert Baladi",
         "url": "https://finance.yahoo.com/small-business/articles/leading-belgian-non-alcoholic-elixir-160100699.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3248,13 +3250,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:35 ET",
         "pub_ts": 1796765748.0
-      },
-      {
-        "title": "PepsiCo Is Down 30% From Its High, but It Has Raised Its Dividend for 54 Straight Years. Here's Why I'd Buy in December.",
-        "url": "https://www.fool.com/investing/2026/12/08/pepsico-is-down-30-from-its-high-but-it-has-raised-its-dividend-54-straight-years-heres-why-id-buy-in-december/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 10:05 ET",
-        "pub_ts": 1796742302.0
       }
     ],
     "CAT": [
@@ -3466,7 +3461,7 @@
     "IWM": 1796840928.8757331,
     "SOXX": 1796840928.8757331,
     "SPY": 1796840928.8757331,
-    "QQQ": 1796840698.1648457,
+    "QQQ": 1796842254.7606106,
     "KORU": 1796840928.8757331,
     "SOXL": 1796840928.8757331,
     "SMH": 1796840928.8757331,
@@ -3480,9 +3475,9 @@
     "NVDA": 1796841632.2646377,
     "TSM": 1796841632.2646377,
     "AMD": 1796841632.2646377,
-    "AVGO": 1796840698.1648457,
+    "AVGO": 1796842254.7606106,
     "AMAT": 1796841322.5660322,
-    "QCOM": 1796840698.1648457,
+    "QCOM": 1796842254.7606106,
     "MSFT": 1796841322.5660322,
     "GOOGL": 1796841322.5660322,
     "ASML": 1796841322.5660322,
@@ -3509,11 +3504,11 @@
     "SPCX": 1796841632.2646377,
     "RKLB": 1796841632.2646377,
     "FLY": 1796841632.2646377,
-    "LUNR": 1796840698.1648457,
+    "LUNR": 1796842254.7606106,
     "NASA": 1796841632.2646377,
     "KO": 1796841632.2646377,
     "INTC": 1796841632.2646377,
-    "AXP": 1796840698.1648457,
+    "AXP": 1796842254.7606106,
     "VRT": 1796841418.8622842,
     "DELL": 1796841418.8622842,
     "CEG": 1796841418.8622842,
@@ -3521,31 +3516,31 @@
     "HPE": 1796841418.8622842,
     "OKLO": 1796841698.4935496,
     "FPS": 1796841698.4935496,
-    "MU": 1796840698.1648457,
+    "MU": 1796842254.7606106,
     "SKHY": 1796841698.4935496,
-    "WDC": 1796840698.1648457,
-    "STX": 1796840698.1648457,
-    "MSTR": 1796840698.1648457,
-    "SNDK": 1796840698.1648457,
-    "CRWD": 1796840698.1648457,
-    "BTC-USD": 1796840698.1648457,
-    "COIN": 1796840698.1648457,
-    "LLY": 1796840698.1648457,
+    "WDC": 1796842254.7606106,
+    "STX": 1796842254.7606106,
+    "MSTR": 1796842254.7606106,
+    "SNDK": 1796842254.7606106,
+    "CRWD": 1796842254.7606106,
+    "BTC-USD": 1796842254.7606106,
+    "COIN": 1796842254.7606106,
+    "LLY": 1796842254.7606106,
     "ORCL": 1796841418.8622842,
-    "MRNA": 1796840698.1648457,
-    "MCD": 1796840698.1648457,
-    "NKE": 1796840698.1648457,
-    "V": 1796840698.1648457,
-    "JPM": 1796840698.1648457,
+    "MRNA": 1796842254.7606106,
+    "MCD": 1796842254.7606106,
+    "NKE": 1796842254.7606106,
+    "V": 1796842254.7606106,
+    "JPM": 1796842254.7606106,
     "WMT": 1796840928.8757331,
-    "XOM": 1796840698.1648457,
-    "PEP": 1796840698.1648457,
+    "XOM": 1796842254.7606106,
+    "PEP": 1796842254.7606106,
     "CAT": 1796840928.8757331,
     "ANT": 1796841418.8622842,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796840698.1648457,
-    "SKHYNIX": 1796840698.1648457,
-    "SAMSUNG": 1796840698.1648457,
+    "TQQQ": 1796842254.7606106,
+    "SKHYNIX": 1796842254.7606106,
+    "SAMSUNG": 1796842254.7606106,
     "AEHR": 1796841632.2646377
   },
   "opex_shield": {
