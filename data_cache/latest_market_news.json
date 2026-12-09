@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796796183.07,
-  "updated_at_et": "12-09 01:03 ET",
-  "updated_at_kst": "15:03 KST",
+  "updated_at_ts": 1796796485.571,
+  "updated_at_et": "12-09 01:08 ET",
+  "updated_at_kst": "15:08 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 597,
+      "minutes_left": 592,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -950,6 +950,20 @@
     ],
     "NVDA": [
       {
+        "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63982008/stock-market-will-sp-500-open-up-or-down-today-91?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 00:58 ET",
+        "pub_ts": 1796795900.0
+      },
+      {
+        "title": "GRRR Stock In Focus: Gorilla Technology Reportedly Seeks $1.7B For Nvidia Chips, India AI Rollout",
+        "url": "https://stocktwits.com/news-articles/markets/equity/grrr-stock-gorilla-technology-nvidia-chips-india-ai-rollout-funding/cN5jmqPR9vS?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 00:53 ET",
+        "pub_ts": 1796795584.0
+      },
+      {
         "title": "Nvidia 10-Q filing risks: delay, disclosure, and governance concerns",
         "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-risks-042559803.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -969,20 +983,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 23:05 ET",
         "pub_ts": 1796789155.0
-      },
-      {
-        "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’",
-        "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-slip-ahead-of-fed-rate-decision-trump-demands-lowest-interest-rate-of-any-country/cN5j1SYR9va?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 22:52 ET",
-        "pub_ts": 1796788373.0
-      },
-      {
-        "title": "Asia stocks slip on tech losses ahead of Fed decision; RBNZ raises rates",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-slip-tech-losses-032545401.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 22:25 ET",
-        "pub_ts": 1796786745.0
       }
     ],
     "TSM": [
@@ -2016,6 +2016,13 @@
     ],
     "SPCX": [
       {
+        "title": "SpaceX's Gwynne Shotwell Says Skilled Workers Earn More Than Engineers as Jamie Dimon Warns of Labor Shortage",
+        "url": "https://finance.yahoo.com/economy/policy/articles/spacexs-gwynne-shotwell-says-skilled-043007642.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 23:30 ET",
+        "pub_ts": 1796790607.0
+      },
+      {
         "title": "Verizon CEO sends strong signal to SpaceX stock investors",
         "url": "https://www.thestreet.com/investing/stocks/verizon-ceo-sends-strong-signal-to-spacex-stock-investors?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2042,13 +2049,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 21:30 ET",
         "pub_ts": 1796783406.0
-      },
-      {
-        "title": "SpaceX CFO Sees A Future With Tesla Even Without A ‘Marriage’ — One Investor Says 30% Premium Is Still Possible",
-        "url": "https://stocktwits.com/news-articles/markets/equity/spacex-cfo-future-tesla-without-marriage-investor-premium-still-possible/cN5jLD4R9vP?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 21:13 ET",
-        "pub_ts": 1796782413.0
       }
     ],
     "RKLB": [
@@ -3445,26 +3445,26 @@
     "SOXX": 1796795774.1738396,
     "SPY": 1796795774.1738396,
     "QQQ": 1796795774.1738396,
-    "KORU": 1796794757.7706513,
-    "SOXL": 1796794757.7706513,
+    "KORU": 1796796485.570913,
+    "SOXL": 1796796485.570913,
     "SMH": 1796795774.1738396,
-    "KSTR": 1796794757.7706513,
-    "TLT": 1796794757.7706513,
-    "SQQQ": 1796794757.7706513,
-    "GLD": 1796794757.7706513,
-    "IGV": 1796794757.7706513,
-    "SOXS": 1796794757.7706513,
-    "VIXY": 1796794757.7706513,
-    "NVDA": 1796794876.8677208,
-    "TSM": 1796794876.8677208,
-    "AMD": 1796794876.8677208,
+    "KSTR": 1796796485.570913,
+    "TLT": 1796796485.570913,
+    "SQQQ": 1796796485.570913,
+    "GLD": 1796796485.570913,
+    "IGV": 1796796485.570913,
+    "SOXS": 1796796485.570913,
+    "VIXY": 1796796485.570913,
+    "NVDA": 1796796485.570913,
+    "TSM": 1796796485.570913,
+    "AMD": 1796796485.570913,
     "AVGO": 1796795378.1690414,
     "AMAT": 1796795378.1690414,
     "QCOM": 1796795378.1690414,
     "MSFT": 1796795378.1690414,
     "GOOGL": 1796795378.1690414,
     "ASML": 1796795378.1690414,
-    "KOSPI": 1796794757.7706513,
+    "KOSPI": 1796796485.570913,
     "META": 1796795378.1690414,
     "AAPL": 1796795378.1690414,
     "AMZN": 1796795378.1690414,
@@ -3481,12 +3481,12 @@
     "AXTI": 1796795774.1738396,
     "AAOI": 1796795774.1738396,
     "LITE": 1796795774.1738396,
-    "GLW": 1796794757.7706513,
-    "ASTS": 1796794757.7706513,
+    "GLW": 1796796485.570913,
+    "ASTS": 1796796485.570913,
     "FN": 1796795774.1738396,
-    "SPCX": 1796794757.7706513,
-    "RKLB": 1796794876.8677208,
-    "FLY": 1796794876.8677208,
+    "SPCX": 1796796485.570913,
+    "RKLB": 1796796485.570913,
+    "FLY": 1796796485.570913,
     "LUNR": 1796794876.8677208,
     "NASA": 1796794876.8677208,
     "KO": 1796794876.8677208,
@@ -3497,10 +3497,10 @@
     "CEG": 1796795378.1690414,
     "TSLA": 1796795378.1690414,
     "HPE": 1796795378.1690414,
-    "OKLO": 1796794757.7706513,
-    "FPS": 1796794757.7706513,
-    "MU": 1796794757.7706513,
-    "SKHY": 1796794757.7706513,
+    "OKLO": 1796796485.570913,
+    "FPS": 1796796485.570913,
+    "MU": 1796796485.570913,
+    "SKHY": 1796796485.570913,
     "WDC": 1796794876.8677208,
     "STX": 1796794876.8677208,
     "MSTR": 1796794876.8677208,
@@ -3541,10 +3541,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 597 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 592 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 597,
+    "minutes_left": 592,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
