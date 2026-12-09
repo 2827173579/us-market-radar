@@ -12190,7 +12190,7 @@
     },
     "2026-12-09:SR_ANCHOR:SQQQ:PDL:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
-      "ts": 1796830234.9518888
+      "ts": 1796835242.0602372
     },
     "2026-12-09:BLUE_BAND:SPY:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
@@ -12298,6 +12298,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796835097.1773717,
-  "updated_at": "2026-12-09T16:51:37.177425+00:00"
+  "last_heartbeat_ts": 1796835177.0664678,
+  "updated_at": "2026-12-09T16:54:02.060293+00:00"
 }
