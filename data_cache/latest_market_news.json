@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796824063.589,
-  "updated_at_et": "12-09 08:47 ET",
-  "updated_at_kst": "22:47 KST",
+  "updated_at_ts": 1796824251.876,
+  "updated_at_et": "12-09 08:50 ET",
+  "updated_at_kst": "22:50 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 133,
+      "minutes_left": 130,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -3428,6 +3428,43 @@
         "time": "12-08 23:04 ET",
         "pub_ts": 1796789095.0
       }
+    ],
+    "AEHR": [
+      {
+        "title": "Aehr Test Systems Just Fell 7% and Is Down 20% in a Month, but Still Up 112% This Year. Here’s Why the Chip-Testing Stock Has Been So Volatile",
+        "url": "https://247wallst.com/investing/2026/12/08/aehr-test-systems-just-fell-7-and-is-down-20-in-a-month-but-still-up-112-this-year-heres-why-the-chip-testing-stock-has-been-so-volatile/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 11:39 ET",
+        "pub_ts": 1796747962.0
+      },
+      {
+        "title": "OpenLight Order Could Shift The Case For Aehr Test Systems Stock",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/openlight-order-could-shift-case-232049761.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 18:20 ET",
+        "pub_ts": 1796167249.0
+      },
+      {
+        "title": "Aehr Test Systems surges premarket on first OpenLight Photonics order",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/aehr-test-systems-surges-premarket-143927449.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 09:39 ET",
+        "pub_ts": 1796135967.0
+      },
+      {
+        "title": "Aehr Test Systems Receives First FOX-XP Production Wafer-Level Burn-In Order from OpenLight Photonics",
+        "url": "https://finance.yahoo.com/technology/ai/articles/aehr-test-systems-receives-first-123000375.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-01 07:30 ET",
+        "pub_ts": 1796128200.0
+      },
+      {
+        "title": "AI Chips Can’t Afford to Fail. Is Aehr (AEHR) the Fix?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ai-chips-t-afford-fail-144607746.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "11-26 09:46 ET",
+        "pub_ts": 1795704367.0
+      }
     ]
   },
   "ticker_news_ts": {
@@ -3514,7 +3551,8 @@
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796823332.2773874,
     "SKHYNIX": 1796823332.2773874,
-    "SAMSUNG": 1796823332.2773874
+    "SAMSUNG": 1796823332.2773874,
+    "AEHR": 1796824251.875964
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3532,10 +3570,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 133 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 130 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 133,
+    "minutes_left": 130,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,

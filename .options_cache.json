@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "updated_at": 1796823088.0604029,
+  "updated_at": 1796824238.5920277,
   "data": {
     "IWM": {
       "has_options": true,
@@ -1818,6 +1818,29 @@
       "exp_low": 108.99,
       "exp_high": 123.89,
       "exp_move_str": "±6.4% ($108.99~$123.89)"
+    },
+    "AEHR": {
+      "has_options": true,
+      "options_exp": "2026-12-11",
+      "call_vol": 857,
+      "put_vol": 1293,
+      "call_dollar": 61173.0,
+      "put_dollar": 37690.0,
+      "pcr": 1.51,
+      "dollar_pcr": 0.62,
+      "pcr_sentiment": "⚪ 资金多空均衡",
+      "pcr_color": "#9ca3af",
+      "top_call_info": "$49.5 Call (35张 · $18k)",
+      "top_call_val": 18445.0,
+      "call_wall": 49.5,
+      "top_put_info": "$43 Put (42张 · $9k)",
+      "top_put_val": 9492.0,
+      "put_wall": 43.0,
+      "iv_atm": 6.3,
+      "exp_move_pct": 9.1,
+      "exp_low": 38.61,
+      "exp_high": 46.35,
+      "exp_move_str": "±9.1% ($38.61~$46.35)"
     }
   }
 }
