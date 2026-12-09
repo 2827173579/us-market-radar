@@ -1,29 +1,42 @@
 {
-  "updated_at_ts": 1796815022.792,
-  "updated_at_et": "12-09 06:17 ET",
-  "updated_at_kst": "20:17 KST",
+  "updated_at_ts": 1796815316.477,
+  "updated_at_et": "12-09 06:21 ET",
+  "updated_at_kst": "20:21 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "15849",
+      "name": "美国美联储FOMC议息会议",
+      "country": "美国",
       "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
+      "pub_time_ts": 1796832000.0,
+      "pub_time_et": "12-09 11:00 ET",
+      "pub_time_bj": "00:00 BJ",
+      "pub_time_kst": "01:00 KST",
+      "previous": "待公布",
+      "forecast": "待公布",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 463,
+      "minutes_left": 279,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209191609486800",
+      "title": "欧洲央行管委内格尔：欧洲央行可能需再次加息。",
+      "summary": "欧洲央行管委内格尔：欧洲央行可能需再次加息。",
+      "keywords": [
+        "加息"
+      ],
+      "pub_ts": 1796814969.0,
+      "time_et": "12-09 06:16 ET",
+      "time_bj": "19:16 BJ",
+      "time_kst": "20:16 KST",
+      "time_display": "06:16 ET / 19:16 BJ"
+    },
     {
       "id": "20261209190747964800",
       "title": "【美国中央司令部召开航行自由论坛 100余名行业代表参与】 12月9日讯，美国中央司令部…",
@@ -367,23 +380,6 @@
       "time_bj": "15:00 BJ",
       "time_kst": "16:00 KST",
       "time_display": "02:00 ET / 15:00 BJ"
-    },
-    {
-      "id": "20261209145534384800",
-      "title": "【今夜3点！美联储加息几无悬念 沃什如何平衡分歧？】 12月9日讯，北京时间周四凌晨3:…",
-      "summary": "【今夜3点！美联储加息几无悬念 沃什如何平衡分歧？】 12月9日讯，北京时间周四凌晨3:00，美联储将公布年内最后一次利率决议及经济预期摘要，市场已基本定价加息25个基点，而就业市场疲软、AI投资预期降温及家庭债务压力上升，则让激进加息面临更多争议。此次会议真正的看点在于：沃什该如何为后续紧缩定调？他又将如何平衡内部政策分歧与特朗普政府的降息压力？届时行情恐剧烈波动，敬请投资者留意相关风险。 前瞻……",
-      "keywords": [
-        "美联储",
-        "降息",
-        "加息",
-        "特朗普",
-        "AI"
-      ],
-      "pub_ts": 1796799334.0,
-      "time_et": "12-09 01:55 ET",
-      "time_bj": "14:55 BJ",
-      "time_kst": "15:55 KST",
-      "time_display": "01:55 ET / 14:55 BJ"
     }
   ],
   "ticker_news": {
@@ -2646,6 +2642,13 @@
     ],
     "WDC": [
       {
+        "title": "Western Digital Sees No Demand Slowdown as Customers Seek Deals Through 2031",
+        "url": "https://www.marketbeat.com/instant-alerts/event-western-digital-sees-no-demand-slowdown-as-customers-seek-deals-through-2031-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:12 ET",
+        "pub_ts": 1796814734.0
+      },
+      {
         "title": "What Is Western Digital (WDC) Revealing With Its New TrackFlex Technology?",
         "url": "https://finance.yahoo.com/technology/ai/articles/western-digital-wdc-revealing-trackflex-042703149.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2672,16 +2675,16 @@
         "source": "Yahoo Finance",
         "time": "12-08 05:26 ET",
         "pub_ts": 1796725598.0
-      },
-      {
-        "title": "Seagate vs. Western Digital: After Goldman's Downgrade, Which AI Storage Dividend Stock Is the Better Buy?",
-        "url": "https://www.barchart.com/story/news/9182107/seagate-vs-western-digital-after-goldman-s-downgrade-which-ai-storage-dividend-stock-is-the-better-buy?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 05:23 ET",
-        "pub_ts": 1796725421.0
       }
     ],
     "STX": [
+      {
+        "title": "Western Digital Sees No Demand Slowdown as Customers Seek Deals Through 2031",
+        "url": "https://www.marketbeat.com/instant-alerts/event-western-digital-sees-no-demand-slowdown-as-customers-seek-deals-through-2031-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:12 ET",
+        "pub_ts": 1796814734.0
+      },
       {
         "title": "Wall Street Is Losing Confidence in Seagate Stock. How You Should Play It Here",
         "url": "https://www.barchart.com/story/news/9195050/wall-street-is-losing-confidence-in-seagate-stock-how-you-should-play-it-here?.tsrc=rss",
@@ -2709,13 +2712,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 05:23 ET",
         "pub_ts": 1796725421.0
-      },
-      {
-        "title": "Seagate (STX) Stock May Be Below Fair Value After HAMR Push",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-stx-stock-may-below-021052868.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 21:10 ET",
-        "pub_ts": 1796695852.0
       }
     ],
     "MSTR": [
@@ -2831,6 +2827,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "Be Greedy When Others Are Fearful? The Crypto Fear & Greed Index Is Now Flashing Extreme Fear.",
+        "url": "https://www.fool.com/investing/2026/12/09/be-greedy-when-others-are-fearful-the-crypto-fear-greed-index-is-now-flashing-extreme-fear/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:05 ET",
+        "pub_ts": 1796814302.0
+      },
+      {
+        "title": "Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 04:17 ET",
+        "pub_ts": 1796807861.0
+      },
+      {
         "title": "GameStop Reveals Complete Bitcoin Exit as Famed 'Bottom Predictor' Eyes Further Downside",
         "url": "https://www.ccn.com/news/crypto/bitcoin-gamestop-reveals-exit-clem-chambers-further-downside/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2850,20 +2860,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 05:15 ET",
         "pub_ts": 1796811333.0
-      },
-      {
-        "title": "Suze Orman Just Called Bitcoin ‘a Big Gamble’ and Told Holders Who Can’t Stomach It, ‘Maybe This Is Where You Take Your Loss.’ A 67-Year-Old Who Put In $50,000 in January Has Lost Almost Half",
-        "url": "https://247wallst.com/investing/2026/12/09/suze-orman-just-called-bitcoin-a-big-gamble-and-told-holders-who-cant-stomach-it-maybe-this-is-where-you-take-your-loss-a-67-year-old-who-put-in-50000-in-january-has-lost-almost-half/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 05:12 ET",
-        "pub_ts": 1796811120.0
-      },
-      {
-        "title": "Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 04:17 ET",
-        "pub_ts": 1796807861.0
       }
     ],
     "COIN": [
@@ -2905,6 +2901,13 @@
     ],
     "LLY": [
       {
+        "title": "Lilly-backed Epana raises $118m to develop autoimmune disease therapies",
+        "url": "https://www.hospitalmanagement.net/news/epana-118m-develop-autoimmune-disease/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 05:52 ET",
+        "pub_ts": 1796813554.0
+      },
+      {
         "title": "Eli Lilly's 77-pound breakthrough raises big question",
         "url": "https://www.thestreet.com/health/eli-lillys-77-pound-breakthrough-raises-a-big-question?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2931,13 +2934,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 08:47 ET",
         "pub_ts": 1796737627.0
-      },
-      {
-        "title": "Is Trending Stock Eli Lilly and Company (LLY) a Buy Now?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-eli-lilly-company-130005073.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 08:00 ET",
-        "pub_ts": 1796734805.0
       }
     ],
     "ORCL": [
@@ -3127,6 +3123,13 @@
     ],
     "JPM": [
       {
+        "title": "Could JPMorgan Actually Climb 24%? Or Is Wells Fargo’s Mike Mayo Asking Too Much?",
+        "url": "https://www.tikr.com/blog/could-jpmorgan-actually-climb-24-or-is-wells-fargos-mike-mayo-asking-too-much?ref=yahoofinance&tlnk=yf-261209-65864c55&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:04 ET",
+        "pub_ts": 1796814257.0
+      },
+      {
         "title": "JPMorganChase Declares Common Stock Dividend",
         "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorganchase-declares-common-stock-dividend-213000582.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3153,13 +3156,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 13:27 ET",
         "pub_ts": 1796754471.0
-      },
-      {
-        "title": "JPMorgan denies dark web data leak claims after stock declines",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-denies-dark-data-leak-174832199.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 12:48 ET",
-        "pub_ts": 1796752112.0
       }
     ],
     "WMT": [
@@ -3445,7 +3441,7 @@
     "IWM": 1796813954.1673062,
     "SOXX": 1796813954.1673062,
     "SPY": 1796813954.1673062,
-    "QQQ": 1796813673.9870207,
+    "QQQ": 1796815316.476581,
     "KORU": 1796813954.1673062,
     "SOXL": 1796813954.1673062,
     "SMH": 1796813954.1673062,
@@ -3459,7 +3455,7 @@
     "NVDA": 1796814055.8614285,
     "TSM": 1796814055.8614285,
     "AMD": 1796814055.8614285,
-    "AVGO": 1796813673.9870207,
+    "AVGO": 1796815316.476581,
     "AMAT": 1796813954.1673062,
     "QCOM": 1796814931.8882258,
     "MSFT": 1796813954.1673062,
@@ -3488,11 +3484,11 @@
     "SPCX": 1796814055.8614285,
     "RKLB": 1796814246.0070329,
     "FLY": 1796814246.0070329,
-    "LUNR": 1796813673.9870207,
+    "LUNR": 1796815316.476581,
     "NASA": 1796814246.0070329,
     "KO": 1796814246.0070329,
     "INTC": 1796814246.0070329,
-    "AXP": 1796813673.9870207,
+    "AXP": 1796815316.476581,
     "VRT": 1796813954.1673062,
     "DELL": 1796813954.1673062,
     "CEG": 1796813954.1673062,
@@ -3502,29 +3498,29 @@
     "FPS": 1796814246.0070329,
     "MU": 1796814931.8882258,
     "SKHY": 1796814246.0070329,
-    "WDC": 1796813673.9870207,
-    "STX": 1796813673.9870207,
-    "MSTR": 1796813673.9870207,
-    "SNDK": 1796813673.9870207,
-    "CRWD": 1796813673.9870207,
-    "BTC-USD": 1796813673.9870207,
-    "COIN": 1796813673.9870207,
-    "LLY": 1796813673.9870207,
+    "WDC": 1796815316.476581,
+    "STX": 1796815316.476581,
+    "MSTR": 1796815316.476581,
+    "SNDK": 1796815316.476581,
+    "CRWD": 1796815316.476581,
+    "BTC-USD": 1796815316.476581,
+    "COIN": 1796815316.476581,
+    "LLY": 1796815316.476581,
     "ORCL": 1796813954.1673062,
-    "MRNA": 1796813673.9870207,
-    "MCD": 1796813673.9870207,
-    "NKE": 1796813673.9870207,
-    "V": 1796813673.9870207,
-    "JPM": 1796813673.9870207,
-    "WMT": 1796813673.9870207,
-    "XOM": 1796813673.9870207,
-    "PEP": 1796813673.9870207,
-    "CAT": 1796813673.9870207,
+    "MRNA": 1796815316.476581,
+    "MCD": 1796815316.476581,
+    "NKE": 1796815316.476581,
+    "V": 1796815316.476581,
+    "JPM": 1796815316.476581,
+    "WMT": 1796815316.476581,
+    "XOM": 1796815316.476581,
+    "PEP": 1796815316.476581,
+    "CAT": 1796815316.476581,
     "ANT": 1796813954.1673062,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796813673.9870207,
-    "SKHYNIX": 1796813673.9870207,
-    "SAMSUNG": 1796813673.9870207
+    "TQQQ": 1796815316.476581,
+    "SKHYNIX": 1796815316.476581,
+    "SAMSUNG": 1796815316.476581
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3542,10 +3538,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 463 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
-    "minutes_left": 463,
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 279 分钟（12-09 11:00 ET / 01:00 KST）",
+    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国美联储FOMC议息会议",
+    "minutes_left": 279,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
