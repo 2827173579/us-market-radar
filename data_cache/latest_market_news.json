@@ -1,8 +1,28 @@
 {
-  "updated_at_ts": 1796792252.47,
-  "updated_at_et": "12-08 23:57 ET",
-  "updated_at_kst": "13:57 KST",
-  "macro_calendar": [],
+  "updated_at_ts": 1796792578.267,
+  "updated_at_et": "12-09 00:02 ET",
+  "updated_at_kst": "14:02 KST",
+  "macro_calendar": [
+    {
+      "event_id": "15849",
+      "name": "美国美联储FOMC议息会议",
+      "country": "美国",
+      "star": 5,
+      "pub_time_ts": 1796832000.0,
+      "pub_time_et": "12-09 11:00 ET",
+      "pub_time_bj": "00:00 BJ",
+      "pub_time_kst": "01:00 KST",
+      "previous": "待公布",
+      "forecast": "待公布",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 658,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "wscn"
+    }
+  ],
   "macro_flashes": [
     {
       "id": "20261209125055206800",
@@ -3505,7 +3525,7 @@
     "SAMSUNG": 1796791829.5751169
   },
   "opex_shield": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "active": false,
     "timing": "NONE",
     "kind": "NONE",
@@ -3513,19 +3533,19 @@
     "opex_date": "2026-12-18",
     "next_opex_date": "2026-12-18",
     "next_is_quad_witching": true,
-    "days_to_opex": 10,
+    "days_to_opex": 9,
     "badge": "",
     "headline": "",
     "detail": ""
   },
   "calendar_banner": {
-    "level": "idle_with_flash",
-    "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (23:50 ET / 12:50 BJ) [美联储] [加息]：又到年底，又要加息，市场开始纷纷翻起2018年的旧账！目前看着相似的盘面，究竟走到了当年的哪一步？如果砸盘的钱已经提前撤过一轮，美联储加息还能点燃什么？这篇帮你提前做好准备！",
-    "event_name": "",
-    "minutes_left": 0,
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 658 分钟（12-09 11:00 ET / 01:00 KST）",
+    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国美联储FOMC议息会议",
+    "minutes_left": 658,
     "opex_shield": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "active": false,
       "timing": "NONE",
       "kind": "NONE",
@@ -3533,7 +3553,7 @@
       "opex_date": "2026-12-18",
       "next_opex_date": "2026-12-18",
       "next_is_quad_witching": true,
-      "days_to_opex": 10,
+      "days_to_opex": 9,
       "badge": "",
       "headline": "",
       "detail": ""

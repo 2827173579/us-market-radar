@@ -11334,11 +11334,11 @@
     },
     "2026-12-09:BLUE_BAND:SAMSUNG:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796792022.8607855
+      "ts": 1796792626.5629563
     },
     "2026-12-09:BLUE_BAND:SAMSUNG:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796791596.9624574
+      "ts": 1796792477.9587598
     },
     "2026-12-09:SR_ANCHOR:KOSPI:R1:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -11539,9 +11539,13 @@
     "JIN10_FLASH:20261209125055206800": {
       "device": "PC",
       "ts": 1796791973.5627081
+    },
+    "2026-12-09:DEFENSIVE_FLIGHT:blue:-0.2": {
+      "device": "PC",
+      "ts": 1796792645.8519962
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796792195.9150877,
-  "updated_at": "2026-12-09T04:56:35.915143+00:00"
+  "last_heartbeat_ts": 1796792309.8893018,
+  "updated_at": "2026-12-09T05:04:05.852053+00:00"
 }
