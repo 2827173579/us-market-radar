@@ -1,29 +1,43 @@
 {
-  "updated_at_ts": 1796806263.263,
-  "updated_at_et": "12-09 03:51 ET",
-  "updated_at_kst": "17:51 KST",
+  "updated_at_ts": 1796806554.172,
+  "updated_at_et": "12-09 03:55 ET",
+  "updated_at_kst": "17:55 KST",
   "macro_calendar": [
     {
-      "event_id": "15849",
-      "name": "美国美联储FOMC议息会议",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
-      "pub_time_ts": 1796832000.0,
-      "pub_time_et": "12-09 11:00 ET",
-      "pub_time_bj": "00:00 BJ",
-      "pub_time_kst": "01:00 KST",
-      "previous": "待公布",
-      "forecast": "待公布",
+      "pub_time_ts": 1796842800.0,
+      "pub_time_et": "12-09 14:00 ET",
+      "pub_time_bj": "03:00 BJ",
+      "pub_time_kst": "04:00 KST",
+      "previous": "4.00%",
+      "forecast": "4.25%",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 429,
+      "minutes_left": 605,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209165411371800",
+      "title": "美联储激进加息50基点悬念消退，明年1月加息与暂停赔率拉锯至...",
+      "summary": "尽管美国通胀押注正向较高读数移动，但预测市场对美联储大码加息几乎无望。真正的博弈在2027年开年，明年1月“继续加息25基点”与“维持不变”的赔率正胶着在...",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796806451.0,
+      "time_et": "12-09 03:54 ET",
+      "time_bj": "16:54 BJ",
+      "time_kst": "17:54 KST",
+      "time_display": "03:54 ET / 16:54 BJ"
+    },
     {
       "id": "20261209162738273800",
       "title": "整理：每日债券市场要闻速递（2026-12-09）",
@@ -370,20 +384,6 @@
       "time_bj": "13:47 BJ",
       "time_kst": "14:47 KST",
       "time_display": "00:47 ET / 13:47 BJ"
-    },
-    {
-      "id": "20261209134000000800",
-      "title": "【今日重点关注的财经数据与事件：2026年12月9日 周三】 ① 15:00 德国10月…",
-      "summary": "【今日重点关注的财经数据与事件：2026年12月9日 周三】 ① 15:00 德国10月季调后贸易帐 ② 17:10 欧洲央行行长拉加德发表讲话 ③ 22:45 加拿大央行公布利率决议 ④ 23:00 美国11月成屋销售总数年化 ⑤ 23:00 美国10月批发销售月率 ⑥ 23:30 美国至12月4日当周EIA原油库存 ⑦ 23:30 美国至12月4日当周EIA库欣原油库存 ⑧ 23:30 美国至12月4日当周EIA战略石油储备库存 ⑨ 23:30 加拿大央行行长麦克勒姆召开新闻发布会 ⑩ 次日03:00 美联储FOMC公布利率决议和经济预期摘要 ⑪ 次日03:30 美联储主席沃什召开货币政策新闻发布会",
-      "keywords": [
-        "美联储",
-        "原油"
-      ],
-      "pub_ts": 1796794800.0,
-      "time_et": "12-09 00:40 ET",
-      "time_bj": "13:40 BJ",
-      "time_kst": "14:40 KST",
-      "time_display": "00:40 ET / 13:40 BJ"
     }
   ],
   "ticker_news": {
@@ -3542,10 +3542,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 429 分钟（12-09 11:00 ET / 01:00 KST）",
-    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 429,
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 605 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
+    "minutes_left": 605,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
