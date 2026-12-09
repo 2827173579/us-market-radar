@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796858865.882,
-  "updated_at_et": "12-09 18:27 ET",
-  "updated_at_kst": "08:27 KST",
+  "updated_at_ts": 1796859128.882,
+  "updated_at_et": "12-09 18:32 ET",
+  "updated_at_kst": "08:32 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "1599955",
+      "name": "美国FOMC利率决策(下限)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "previous": "3.75%",
+      "forecast": "4%",
+      "actual": "4%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "bearish",
+      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -942,32 +942,32 @@
         "pub_ts": 1796856499.0
       },
       {
-        "title": "Nvidia board cuts CEO Jensen Huang's salary to $1 amid investigations",
-        "url": "https://finance.yahoo.com/video/nvidia-board-cuts-ceo-jensen-huangs-salary-to-1-amid-investigations-221408494.html?.tsrc=rss",
+        "title": "Broadcom Inc. Q4 2026 Earnings Call: Live Updates of $AVGO Earnings, Stock Forecast",
+        "url": "https://www.thestreet.com/latest-news/broadcom-inc-avgo-q4-2026-earnings-call-stock-updates?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 17:14 ET",
-        "pub_ts": 1796854448.0
+        "time": "12-09 18:29 ET",
+        "pub_ts": 1796858980.0
       },
       {
         "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
         "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures%3A-nvidia.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 17:56 ET",
-        "pub_ts": 1796856976.0
+        "time": "12-09 18:20 ET",
+        "pub_ts": 1796858402.0
       },
       {
-        "title": "Update: Nvidia Files Delayed 10-Q Quarterly Report",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-224956561.html?.tsrc=rss",
+        "title": "Jensen Huang to be paid $1 a year, Nvidia says in delayed filing",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-paid-1-nvidia-231414073.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 17:49 ET",
-        "pub_ts": 1796856596.0
+        "time": "12-09 18:14 ET",
+        "pub_ts": 1796858054.0
       },
       {
-        "title": "Here Are My Top ETFs to Buy in 2027 and Hold for Decades",
-        "url": "https://www.fool.com/investing/2026/12/09/top-etfs-to-buy-in-2027-and-hold-for-decades/?.tsrc=rss",
+        "title": "Nvidia Investors Scour Delayed 10-Q Report For Scandal Impact",
+        "url": "https://finance.yahoo.com/m/3d48863e-8202-35cb-af5f-c64ad1af4073/nvidia-investors-scour.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 17:43 ET",
-        "pub_ts": 1796856181.0
+        "time": "12-09 18:11 ET",
+        "pub_ts": 1796857887.0
       }
     ],
     "TSM": [
@@ -1890,6 +1890,13 @@
     ],
     "GLW": [
       {
+        "title": "Here is Why Investors Should Not Ignore Corning’s (GLW) Hidden Semiconductor Supply Chain Role",
+        "url": "https://finance.yahoo.com/technology/ai/articles/why-investors-not-ignore-corning-231343503.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 18:13 ET",
+        "pub_ts": 1796858023.0
+      },
+      {
         "title": "Corning CEO on How the Dot-Com Bust Nearly Sank the Company",
         "url": "https://finance.yahoo.com/video/corning-ceo-dot-com-bust-190300887.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1916,13 +1923,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 11:00 ET",
         "pub_ts": 1796832006.0
-      },
-      {
-        "title": "Viavi vs. Corning: Which Optical Networking Stock is a Better Buy?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/viavi-vs-corning-optical-networking-151000347.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:10 ET",
-        "pub_ts": 1796829000.0
       }
     ],
     "ASTS": [
@@ -3475,11 +3475,11 @@
     "SQQQ": 1796858782.1830137,
     "GLD": 1796858782.1830137,
     "IGV": 1796858782.1830137,
-    "SOXS": 1796857581.4872663,
+    "SOXS": 1796859128.881725,
     "VIXY": 1796858782.1830137,
-    "NVDA": 1796857581.4872663,
-    "TSM": 1796857581.4872663,
-    "AMD": 1796857581.4872663,
+    "NVDA": 1796859128.881725,
+    "TSM": 1796859128.881725,
+    "AMD": 1796859128.881725,
     "AVGO": 1796858199.0828397,
     "AMAT": 1796858782.1830137,
     "QCOM": 1796858199.0828397,
@@ -3492,33 +3492,33 @@
     "AMZN": 1796858782.1830137,
     "PLTR": 1796858782.1830137,
     "CRWV": 1796858782.1830137,
-    "NBIS": 1796857581.4872663,
+    "NBIS": 1796859128.881725,
     "NOW": 1796858782.1830137,
-    "BE": 1796857581.4872663,
-    "APLD": 1796857581.4872663,
-    "VST": 1796857581.4872663,
-    "COHR": 1796857581.4872663,
-    "CRDO": 1796857581.4872663,
-    "MRVL": 1796857581.4872663,
-    "AXTI": 1796857581.4872663,
-    "AAOI": 1796857581.4872663,
-    "LITE": 1796857581.4872663,
-    "GLW": 1796857581.4872663,
-    "ASTS": 1796857581.4872663,
-    "FN": 1796857581.4872663,
-    "SPCX": 1796857581.4872663,
-    "RKLB": 1796857581.4872663,
-    "FLY": 1796857581.4872663,
+    "BE": 1796859128.881725,
+    "APLD": 1796859128.881725,
+    "VST": 1796859128.881725,
+    "COHR": 1796859128.881725,
+    "CRDO": 1796859128.881725,
+    "MRVL": 1796859128.881725,
+    "AXTI": 1796859128.881725,
+    "AAOI": 1796859128.881725,
+    "LITE": 1796859128.881725,
+    "GLW": 1796859128.881725,
+    "ASTS": 1796859128.881725,
+    "FN": 1796859128.881725,
+    "SPCX": 1796859128.881725,
+    "RKLB": 1796859128.881725,
+    "FLY": 1796859128.881725,
     "LUNR": 1796858199.0828397,
-    "NASA": 1796857581.4872663,
-    "KO": 1796857581.4872663,
+    "NASA": 1796859128.881725,
+    "KO": 1796859128.881725,
     "INTC": 1796857848.683865,
     "AXP": 1796858199.0828397,
     "VRT": 1796858782.1830137,
     "DELL": 1796858782.1830137,
     "CEG": 1796858782.1830137,
     "TSLA": 1796858782.1830137,
-    "HPE": 1796857581.4872663,
+    "HPE": 1796859128.881725,
     "OKLO": 1796857848.683865,
     "FPS": 1796857848.683865,
     "MU": 1796858199.0828397,
@@ -3546,7 +3546,7 @@
     "TQQQ": 1796858199.0828397,
     "SKHYNIX": 1796858199.0828397,
     "SAMSUNG": 1796858199.0828397,
-    "AEHR": 1796857581.4872663
+    "AEHR": 1796859128.881725
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3563,10 +3563,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
+    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
+    "event_name": "美国FOMC利率决策(下限)",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
