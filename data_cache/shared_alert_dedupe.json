@@ -11863,9 +11863,33 @@
     "2026-12-09:SR_ANCHOR:BTC-USD:R1:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796819930.0043085
+    },
+    "2026-12-09:SR_ANCHOR_PRE:SOXS:R1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796819955.499737
+    },
+    "2026-12-09:SR_ANCHOR_PRE:SOXX:S1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796819970.9076052
+    },
+    "2026-12-09:SR_ANCHOR_PRE:SOXL:S1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796819972.1787863
+    },
+    "2026-12-09:SR_ANCHOR_PRE:SOXL:S1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796820001.1912708
+    },
+    "2026-12-09:DEFENSIVE_FLIGHT:blue:+0.6": {
+      "device": "PC",
+      "ts": 1796820027.5250533
+    },
+    "2026-12-09:SR_ANCHOR_PRE:SOXS:R1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796820028.7633739
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796819624.8598204,
-  "updated_at": "2026-12-09T12:38:50.004371+00:00"
+  "last_heartbeat_ts": 1796819942.165787,
+  "updated_at": "2026-12-09T12:40:28.763431+00:00"
 }
