@@ -12050,7 +12050,7 @@
     },
     "2026-12-09:BLUE_BAND:SOXS:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796831897.8059113
+      "ts": 1796832230.9649673
     },
     "2026-12-09:SR_ANCHOR:SOXS:S1:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -12266,6 +12266,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796832096.9838896,
-  "updated_at": "2026-12-09T16:02:56.743571+00:00"
+  "last_heartbeat_ts": 1796832187.1854894,
+  "updated_at": "2026-12-09T16:03:50.973153+00:00"
 }
