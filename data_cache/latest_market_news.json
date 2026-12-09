@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796829613.984,
-  "updated_at_et": "12-09 10:20 ET",
-  "updated_at_kst": "00:20 KST",
+  "updated_at_ts": 1796829710.376,
+  "updated_at_et": "12-09 10:21 ET",
+  "updated_at_kst": "00:21 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,13 +17,26 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 40,
+      "minutes_left": 39,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209232000001800",
+      "title": "加拿大央行行长麦克勒姆和高级副行长罗杰斯将于十分钟后召开货币政策新闻发布会；美国至12月…",
+      "summary": "加拿大央行行长麦克勒姆和高级副行长罗杰斯将于十分钟后召开货币政策新闻发布会；美国至12月4日当周EIA原油库存、库欣原油库存、战略石油储备库存将于十分钟后公布。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796829600.0,
+      "time_et": "12-09 10:20 ET",
+      "time_bj": "23:20 BJ",
+      "time_kst": "00:20 KST",
+      "time_display": "10:20 ET / 23:20 BJ"
+    },
     {
       "id": "20261209231816841800",
       "title": "整理：欧盘美盘重要新闻汇总（2026-12-09）",
@@ -367,19 +380,6 @@
       "time_bj": "17:55 BJ",
       "time_kst": "18:55 KST",
       "time_display": "04:55 ET / 17:55 BJ"
-    },
-    {
-      "id": "20261209175225971800",
-      "title": "【中国信通院全球大模型测试结果公布 MiniMax M4是前10中唯一的国产大模型】 1…",
-      "summary": "【中国信通院全球大模型测试结果公布 MiniMax M4是前10中唯一的国产大模型】 12月9日讯，中国信通院12月9日发布的2026年12月“方升”大模型基准测试结果显示：在针对国内外30余个大模型或智能体进行了132次系统评估后，Anthropic的Claude Fable 5.2位居综合能力榜单首位；而在前10排名中，不久前刚刚发布的MiniMax M4成为唯一一款上榜的国产大模型。",
-      "keywords": [
-        "Anthropic"
-      ],
-      "pub_ts": 1796809945.0,
-      "time_et": "12-09 04:52 ET",
-      "time_bj": "17:52 BJ",
-      "time_kst": "18:52 KST",
-      "time_display": "04:52 ET / 17:52 BJ"
     }
   ],
   "ticker_news": {
@@ -3569,10 +3569,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 40 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 39 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 40,
+    "minutes_left": 39,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
