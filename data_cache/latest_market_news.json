@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796831462.203,
-  "updated_at_et": "12-09 10:51 ET",
-  "updated_at_kst": "00:51 KST",
+  "updated_at_ts": 1796831544.262,
+  "updated_at_et": "12-09 10:52 ET",
+  "updated_at_kst": "00:52 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "countdown_15m",
-      "minutes_left": 9,
+      "minutes_left": 8,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -384,6 +384,20 @@
         "pub_ts": 1796123477.0
       },
       {
+        "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+        "url": "https://247wallst.com/investing/2026/12/09/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-7/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:18 ET",
+        "pub_ts": 1796829527.0
+      },
+      {
+        "title": "Fed Expected to Hike Rates +25bps Today",
+        "url": "https://finance.yahoo.com/economy/policy/articles/fed-expected-hike-rates-25bps-142200963.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:22 ET",
+        "pub_ts": 1796826120.0
+      },
+      {
         "title": "Is DIA's Smaller Fall Worth $120,000 Of Gains?",
         "url": "https://www.trefis.com/stock/dia/articles/631924/is-dia-s-smaller-fall-worth-120-000-of-gains/2026-12-07?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -396,20 +410,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 11:26 ET",
         "pub_ts": 1796660789.0
-      },
-      {
-        "title": "Fed Decision, Broadcom Earnings, Bitcoin's Losing Streak: 3 Charts To Watch This Week",
-        "url": "https://stocktwits.com/news-articles/markets/equity/fed-decision-broadcom-earnings-bitcoin-s-losing-streak-3-charts-to-watch-this-week/cN5WL6kR9M7?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 06:51 ET",
-        "pub_ts": 1796644263.0
-      },
-      {
-        "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
-        "url": "https://stocktwits.com/news-articles/markets/equity/biotech-stocks-december-strong-arrowhead-obesity-bet-lilly-cancer-test-vanda-fda-deadline-next/cN5WT0SR9tX?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-06 21:46 ET",
-        "pub_ts": 1796611603.0
       }
     ],
     "IWM": [
@@ -516,11 +516,11 @@
         "pub_ts": 1796826048.0
       },
       {
-        "title": "Clorox Is One of the Highest-Yielding Dividend Aristocrats: Here’s How Much $5,000 Has Grown in 10 Years",
-        "url": "https://247wallst.com/investing/2026/12/09/clorox-is-one-of-the-highest-yielding-dividend-aristocrats-heres-how-much-5000-has-grown-in-10-years/?.tsrc=rss",
+        "title": "Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next",
+        "url": "https://247wallst.com/investing/2026/12/09/bitcoin-btc-usd-today-whats-driving-the-cryptocurrencys-price-and-what-investors-should-watch-next/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 10:03 ET",
-        "pub_ts": 1796828595.0
+        "time": "12-09 10:20 ET",
+        "pub_ts": 1796829637.0
       }
     ],
     "QQQ": [
@@ -3459,14 +3459,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796829979.4752736,
-    "IWM": 1796829979.4752736,
-    "SOXX": 1796829979.4752736,
-    "SPY": 1796829979.4752736,
+    "DIA": 1796831544.2617927,
+    "IWM": 1796831544.2617927,
+    "SOXX": 1796831544.2617927,
+    "SPY": 1796831544.2617927,
     "QQQ": 1796831215.9906447,
-    "KORU": 1796829979.4752736,
-    "SOXL": 1796829979.4752736,
-    "SMH": 1796829979.4752736,
+    "KORU": 1796831544.2617927,
+    "SOXL": 1796831544.2617927,
+    "SMH": 1796831544.2617927,
     "KSTR": 1796830214.2036922,
     "TLT": 1796830214.2036922,
     "SQQQ": 1796830214.2036922,
@@ -3534,10 +3534,10 @@
     "NKE": 1796831215.9906447,
     "V": 1796831215.9906447,
     "JPM": 1796831215.9906447,
-    "WMT": 1796829979.4752736,
+    "WMT": 1796831544.2617927,
     "XOM": 1796831215.9906447,
     "PEP": 1796831215.9906447,
-    "CAT": 1796829979.4752736,
+    "CAT": 1796831544.2617927,
     "ANT": 1796830214.2036922,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796831215.9906447,
@@ -3561,10 +3561,10 @@
   },
   "calendar_banner": {
     "level": "countdown_15m",
-    "headline": "⚠️ 宏观防插针预警：距离【美国美联储FOMC议息会议】公布还有 9 分钟，盘口极易上下剧烈插针，暂停左侧盲目挂单！",
+    "headline": "⚠️ 宏观防插针预警：距离【美国美联储FOMC议息会议】公布还有 8 分钟，盘口极易上下剧烈插针，暂停左侧盲目挂单！",
     "detail": "公布时间 12-09 11:00 ET / 01:00 KST ｜ 前值 待公布 · 预期 待公布",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 9,
+    "minutes_left": 8,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
