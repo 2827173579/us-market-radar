@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796813056.978,
-  "updated_at_et": "12-09 05:44 ET",
-  "updated_at_kst": "19:44 KST",
+  "updated_at_ts": 1796813338.056,
+  "updated_at_et": "12-09 05:48 ET",
+  "updated_at_kst": "19:48 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,13 +17,29 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 316,
+      "minutes_left": 312,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209184639907800",
+      "title": "点阵图或暗藏CPI线索，美债静待明年加息路径揭晓 | 每日市场观察12.09",
+      "summary": "美联储官员或已提前掌握11月通胀数据，债市正试图从点阵图中窥探物价冷暖。若2027年点阵图未再加码紧缩，温和通胀预期有望提振债市。",
+      "keywords": [
+        "美联储",
+        "加息",
+        "CPI",
+        "美债"
+      ],
+      "pub_ts": 1796813199.0,
+      "time_et": "12-09 05:46 ET",
+      "time_bj": "18:46 BJ",
+      "time_kst": "19:46 KST",
+      "time_display": "05:46 ET / 18:46 BJ"
+    },
     {
       "id": "20261209175517361800",
       "title": "整理：特朗普过去24小时都忙了什么？（2026-12-09）",
@@ -368,19 +384,6 @@
       "time_bj": "14:47 BJ",
       "time_kst": "15:47 KST",
       "time_display": "01:47 ET / 14:47 BJ"
-    },
-    {
-      "id": "20261209144426773800",
-      "title": "美元升至21个月高位，多笔今年最赚钱的外汇套息交易开始逆转",
-      "summary": "美联储即将公布利率决议之际，美元对一篮子主要货币本月升至21个月高位。从墨西哥比索到挪威克朗，多笔靠借美元赚利差的交易正在回吐收益。",
-      "keywords": [
-        "美联储"
-      ],
-      "pub_ts": 1796798666.0,
-      "time_et": "12-09 01:44 ET",
-      "time_bj": "14:44 BJ",
-      "time_kst": "15:44 KST",
-      "time_display": "01:44 ET / 14:44 BJ"
     }
   ],
   "ticker_news": {
@@ -2576,6 +2579,13 @@
         "pub_ts": 1796760000.0
       },
       {
+        "title": "Sandisk’s CEO: DRAM Is “20 to 40x More Expensive Than NAND.” Good News for Sandisk, Less So for Micron",
+        "url": "https://www.tikr.com/blog/sandisks-ceo-dram-is-20-to-40x-more-expensive-than-nand-good-news-for-sandisk-less-so-for-micron?ref=yahoofinance&tlnk=yf-261209-w8qwfvq5&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 05:24 ET",
+        "pub_ts": 1796811846.0
+      },
+      {
         "title": "Micron Promises “Strong Shareholder Return Starting December 9.” Can a $250 Billion Builder Afford It?",
         "url": "https://www.tikr.com/blog/micron-promises-strong-shareholder-return-starting-december-9-can-a-250-billion-builder-afford-it?ref=yahoofinance&tlnk=yf-261209-x2cjj837&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2595,13 +2605,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 17:50 ET",
         "pub_ts": 1796770201.0
-      },
-      {
-        "title": "Micron (MU) Stock Declines While Market Improves: Some Information for Investors",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-stock-declines-while-214502840.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:45 ET",
-        "pub_ts": 1796766302.0
       }
     ],
     "SKHY": [
@@ -3458,7 +3461,7 @@
     "AMD": 1796812366.981403,
     "AVGO": 1796812144.9570742,
     "AMAT": 1796812253.4763203,
-    "QCOM": 1796811610.6758173,
+    "QCOM": 1796813338.0557346,
     "MSFT": 1796812253.4763203,
     "GOOGL": 1796812253.4763203,
     "ASML": 1796812253.4763203,
@@ -3497,7 +3500,7 @@
     "HPE": 1796812253.4763203,
     "OKLO": 1796812663.3849177,
     "FPS": 1796812663.3849177,
-    "MU": 1796811610.6758173,
+    "MU": 1796813338.0557346,
     "SKHY": 1796812663.3849177,
     "WDC": 1796812144.9570742,
     "STX": 1796812144.9570742,
@@ -3539,10 +3542,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 316 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 312 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 316,
+    "minutes_left": 312,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
