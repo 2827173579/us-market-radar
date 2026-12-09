@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796852502.356,
-  "updated_at_et": "12-09 16:41 ET",
-  "updated_at_kst": "06:41 KST",
+  "updated_at_ts": 1796852607.28,
+  "updated_at_et": "12-09 16:43 ET",
+  "updated_at_kst": "06:43 KST",
   "macro_calendar": [
     {
       "event_id": "1599955",
@@ -24,6 +24,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210054118939800",
+      "title": "英伟达(NVDA.O)：英伟达CEO黄仁勋薪酬降至1美元。",
+      "summary": "英伟达(NVDA.O)：英伟达CEO黄仁勋薪酬降至1美元。",
+      "keywords": [
+        "英伟达"
+      ],
+      "pub_ts": 1796852478.0,
+      "time_et": "12-09 16:41 ET",
+      "time_bj": "05:41 BJ",
+      "time_kst": "06:41 KST",
+      "time_display": "16:41 ET / 05:41 BJ"
+    },
     {
       "id": "20261210054056533800",
       "title": "英伟达(NVDA.O)美股盘后跌5%。",
@@ -363,19 +376,6 @@
       "time_bj": "03:47 BJ",
       "time_kst": "04:47 KST",
       "time_display": "14:47 ET / 03:47 BJ"
-    },
-    {
-      "id": "20261210034537403800",
-      "title": "美联储主席沃什：我定期与总统进行讨论。",
-      "summary": "美联储主席沃什：我定期与总统进行讨论。",
-      "keywords": [
-        "美联储"
-      ],
-      "pub_ts": 1796845537.0,
-      "time_et": "12-09 14:45 ET",
-      "time_bj": "03:45 BJ",
-      "time_kst": "04:45 KST",
-      "time_display": "14:45 ET / 03:45 BJ"
     }
   ],
   "ticker_news": {

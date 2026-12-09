@@ -12899,9 +12899,21 @@
     "2026-12-09:SR_ANCHOR_POST:TQQQ:R1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796852537.4759586
+    },
+    "2026-12-09:SR_ANCHOR_POST:TQQQ:R1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796852565.0371168
+    },
+    "2026-12-09:META/SPCX:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796852623.5428898
+    },
+    "2026-12-09:DEFENSIVE_FLIGHT:blue:-0.3": {
+      "device": "PC",
+      "ts": 1796852627.0104504
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796852443.1088245,
-  "updated_at": "2026-12-09T21:42:17.476021+00:00"
+  "last_heartbeat_ts": 1796852549.4003985,
+  "updated_at": "2026-12-09T21:43:47.010505+00:00"
 }
