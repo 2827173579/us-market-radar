@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796827145.868,
-  "updated_at_et": "12-09 09:39 ET",
-  "updated_at_kst": "23:39 KST",
+  "updated_at_ts": 1796827210.682,
+  "updated_at_et": "12-09 09:40 ET",
+  "updated_at_kst": "23:40 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,13 +17,26 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 81,
+      "minutes_left": 80,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209223855384800",
+      "title": "英伟达(NVDA.O)短线拉升，涨幅扩大至3%。",
+      "summary": "英伟达(NVDA.O)短线拉升，涨幅扩大至3%。",
+      "keywords": [
+        "英伟达"
+      ],
+      "pub_ts": 1796827135.0,
+      "time_et": "12-09 09:38 ET",
+      "time_bj": "22:38 BJ",
+      "time_kst": "23:38 KST",
+      "time_display": "09:38 ET / 22:38 BJ"
+    },
     {
       "id": "20261209223823384800",
       "title": "据美国财经媒体Semafor：英伟达(NVDA.O)正按计划在美东时间周三（12月9日）…",
@@ -363,22 +376,6 @@
       "time_bj": "16:54 BJ",
       "time_kst": "17:54 KST",
       "time_display": "03:54 ET / 16:54 BJ"
-    },
-    {
-      "id": "20261209162738273800",
-      "title": "整理：每日债券市场要闻速递（2026-12-09）",
-      "summary": "1. 特朗普助手直接向美联储理事发邮件，传达其要求降息的指令。 2. 场外科创债指数基金热销，两家公募宣布提前结募。 3. 美国预算监督机构负责人警告：债务持续膨胀或引发财政危机。 4. 全球债务升至创纪录的372万亿美元，IIF称2027年AI融资或达1万亿美元。 5. 法国国债今年在主要债券市场中跌幅最大。 6. 高市早苗瞄准370万亿日元投资目标，拟振兴日本企业债券市场。 7. 印度拟向外国企业债投资者提供税收优惠，吸引海外资本回流。 8. 民生银行完成9800万元不良ABS发行，优先档利率2.05%。 9. 财政部在香港成功发行2026年第六期90亿元人民币国债。 10. 华夏幸福重整草案拟设86亿元专项信托，为相关偿付安排提供补充。 11. BOSS直聘为4.95亿美元可换股优先票据定价，票据不付定期利息。 12. 河南发行702.91亿元地方债收官，全年发行5592.86亿元。",
-      "keywords": [
-        "美联储",
-        "降息",
-        "特朗普",
-        "AI"
-      ],
-      "pub_ts": 1796804858.0,
-      "time_et": "12-09 03:27 ET",
-      "time_bj": "16:27 BJ",
-      "time_kst": "17:27 KST",
-      "time_display": "03:27 ET / 16:27 BJ"
     }
   ],
   "ticker_news": {
@@ -946,32 +943,32 @@
         "pub_ts": 1796825380.0
       },
       {
-        "title": "Stock Market Today: Dow Dips Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)",
-        "url": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-dow-dips.html?.tsrc=rss",
+        "title": "2 \"Magnificent Seven\" Stocks to Buy Hand Over Fist Heading Into 2027",
+        "url": "https://www.fool.com/investing/2026/12/09/2-magnificent-seven-stocks-buy-hand-over-fist-heading-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 09:01 ET",
-        "pub_ts": 1796824906.0
+        "time": "12-09 09:27 ET",
+        "pub_ts": 1796826422.0
       },
       {
-        "title": "Update: US Equity Futures Fall Pre-Bell as Traders Await Fed Rate Decision, Nvidia's Delayed Quarterly Report",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-fall-pre-140017516.html?.tsrc=rss",
+        "title": "GPU for Deep Learning Market Forecast to Grow from $10.01 Billion (2026) to $19.49 Billion by 2030, Profiling NVIDIA, AMD, Intel, Broadcom & 17 Other Key Players",
+        "url": "https://finance.yahoo.com/technology/ai/articles/gpu-deep-learning-market-forecast-142100673.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 09:00 ET",
-        "pub_ts": 1796824817.0
+        "time": "12-09 09:21 ET",
+        "pub_ts": 1796826060.0
       },
       {
-        "title": "The DOJ Widens Nvidia Case By Charging Ex Super Micro Employees",
-        "url": "https://247wallst.com/investing/2026/12/09/the-doj-widens-nvidia-case-by-charging-ex-super-micro-employees/?.tsrc=rss",
+        "title": "‘They’re Going to Come Back to NVIDIA,’ Says Deepwater’s Gene Munster. The Stock Is Up 2% on Its 10-Q Deadline Day. Here’s What It Means for a 65-Year-Old With $150,000 in NVIDIA",
+        "url": "https://247wallst.com/investing/2026/12/09/theyre-going-to-come-back-to-nvidia-says-deepwaters-gene-munster-the-stock-is-up-2-on-its-10-q-deadline-day-heres-what-it-means-for-a-65-year-old-with-150000-in-nvidia/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 08:53 ET",
-        "pub_ts": 1796824384.0
+        "time": "12-09 09:10 ET",
+        "pub_ts": 1796825451.0
       },
       {
-        "title": "Coca-Cola Has Quietly Outrun AI Chip Stocks. Buy, Sell or Hold Now?",
-        "url": "https://247wallst.com/investing/2026/12/09/coca-cola-has-quietly-outrun-ai-chip-stocks-buy-sell-or-hold-now/?.tsrc=rss",
+        "title": "Nvidia faces a critical deadline as Wall Street grows uneasy",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-faces-critical-deadline-wall-140929230.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 08:48 ET",
-        "pub_ts": 1796824110.0
+        "time": "12-09 09:09 ET",
+        "pub_ts": 1796825369.0
       }
     ],
     "TSM": [
@@ -1013,6 +1010,13 @@
     ],
     "AMD": [
       {
+        "title": "GPU for Deep Learning Market Forecast to Grow from $10.01 Billion (2026) to $19.49 Billion by 2030, Profiling NVIDIA, AMD, Intel, Broadcom & 17 Other Key Players",
+        "url": "https://finance.yahoo.com/technology/ai/articles/gpu-deep-learning-market-forecast-142100673.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:21 ET",
+        "pub_ts": 1796826060.0
+      },
+      {
         "title": "AMD Shakes Up Its Leadership in the Middle of the AI Chip Race",
         "url": "https://247wallst.com/investing/2026/12/09/amd-shakes-up-its-leadership-in-the-middle-of-the-ai-chip-race/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1039,13 +1043,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 07:04 ET",
         "pub_ts": 1796817875.0
-      },
-      {
-        "title": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
-        "url": "https://finance.yahoo.com/technology/articles/amd-announces-executive-appointments-leadership-210500799.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:05 ET",
-        "pub_ts": 1796763900.0
       }
     ],
     "AVGO": [
@@ -1746,6 +1743,20 @@
     ],
     "MRVL": [
       {
+        "title": "Lumentum (LITE) Stock May Be A Bargain As All Stock Deal Nears",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-stock-may-bargain-141227474.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:12 ET",
+        "pub_ts": 1796825547.0
+      },
+      {
+        "title": "If Marvell Grows at 10% a Year, Here’s What $1,000 Becomes by 2030",
+        "url": "https://247wallst.com/investing/2026/12/09/if-marvell-grows-at-10-a-year-heres-what-1000-becomes-by-2030/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:04 ET",
+        "pub_ts": 1796825071.0
+      },
+      {
         "title": "Marvell Is Going After Credo’s Biggest Business",
         "url": "https://247wallst.com/investing/2026/12/09/marvell-is-going-after-credos-biggest-business/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1765,20 +1776,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 07:00 ET",
         "pub_ts": 1796817620.0
-      },
-      {
-        "title": "Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In Earnings Per Share From The Combined Business",
-        "url": "https://stocktwits.com/news-articles/markets/equity/marvell-ceo-matt-murphy-lumentum-deal-over-5-earnings-per-share-combined-business/cN5jFPtR9vo?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 02:21 ET",
-        "pub_ts": 1796800909.0
-      },
-      {
-        "title": "Broadcom vs. Marvell Technology: Which Stock Is a Better Buy for 2027?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/08/broadcom-vs-marvell-technology-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 14:41 ET",
-        "pub_ts": 1796758861.0
       }
     ],
     "AXTI": [
@@ -1857,6 +1854,13 @@
     ],
     "LITE": [
       {
+        "title": "Lumentum (LITE) Stock May Be A Bargain As All Stock Deal Nears",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-stock-may-bargain-141227474.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:12 ET",
+        "pub_ts": 1796825547.0
+      },
+      {
         "title": "Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In Earnings Per Share From The Combined Business",
         "url": "https://stocktwits.com/news-articles/markets/equity/marvell-ceo-matt-murphy-lumentum-deal-over-5-earnings-per-share-combined-business/cN5jFPtR9vo?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1883,13 +1887,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 15:27 ET",
         "pub_ts": 1796675256.0
-      },
-      {
-        "title": "Lumentum Holdings (LITE) Dropped, So What Is Driving Attention Now?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-holdings-lite-dropped-driving-201216343.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 15:12 ET",
-        "pub_ts": 1796674336.0
       }
     ],
     "GLW": [
@@ -2005,6 +2002,20 @@
     ],
     "SPCX": [
       {
+        "title": "Elon Musk Must Wait Until June to Sell SpaceX Shares, but Tesla’s $2.9 Billion Stake Unlocks This Month. SpaceX Is Down 2% as BNP Paribas Exane Sees 25% Downside",
+        "url": "https://247wallst.com/investing/2026/12/09/elon-musk-must-wait-until-june-to-sell-spacex-shares-but-teslas-2-9-billion-stake-unlocks-this-month-spacex-is-down-2-as-bnp-paribas-exane-sees-25-downside/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:06 ET",
+        "pub_ts": 1796825215.0
+      },
+      {
+        "title": "The SpaceX-Tesla Merger Is Off. Is That Good or Bad News for Tesla Investors?",
+        "url": "https://www.fool.com/investing/2026/12/09/the-spacex-tesla-merger-is-off-is-that-good-or-bad-news-for-tesla-investors/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:04 ET",
+        "pub_ts": 1796825042.0
+      },
+      {
         "title": "Is “Elon Musk Negotiating Against Himself”? Tesla and SpaceX Couldn’t Agree on a Price",
         "url": "https://www.tikr.com/blog/is-elon-musk-negotiating-against-himself-tesla-and-spacex-couldnt-agree-on-a-price?ref=yahoofinance&tlnk=yf-261209-whr32c98&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2019,25 +2030,11 @@
         "pub_ts": 1796823914.0
       },
       {
-        "title": "BNP Paribas starts SpaceX at Underperform, sees 22% downside",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-starts-spacex-underperform-125556338.html?.tsrc=rss",
+        "title": "Tesla Stock’s SpaceX Premium Is Fading Fast",
+        "url": "https://finance.yahoo.com/m/1c5bd7c3-1239-398e-ba96-40a9d283f8e3/tesla-stock%E2%80%99s-spacex-premium.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 07:55 ET",
-        "pub_ts": 1796820956.0
-      },
-      {
-        "title": "Musk Says GPUs Only Count If “Actually Online Right Now.” Nebius Just Pushed Microsoft’s Capacity to 2027",
-        "url": "https://www.tikr.com/blog/musk-says-gpus-only-count-if-actually-online-right-now-nebius-just-pushed-microsofts-capacity-to-2027?ref=yahoofinance&tlnk=yf-261209-5v8j3q2p&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 07:50 ET",
-        "pub_ts": 1796820644.0
-      },
-      {
-        "title": "BNP Paribas Says Wall Street Is Too Optimistic About SpaceX’s Launch Capacity From 2029 — Firm Sees Around 25% Downside In SPCX Stock",
-        "url": "https://stocktwits.com/news-articles/markets/equity/bnp-paribas-says-wall-street-is-too-optimistic-about-space-x-s-launch-capacity-from-2029-firm-sees-around-25-downside-in-spcx-stock/cN5jvi6R9wO?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 07:34 ET",
-        "pub_ts": 1796819675.0
+        "time": "12-09 08:01 ET",
+        "pub_ts": 1796821260.0
       }
     ],
     "RKLB": [
@@ -2227,6 +2224,13 @@
     ],
     "INTC": [
       {
+        "title": "GPU for Deep Learning Market Forecast to Grow from $10.01 Billion (2026) to $19.49 Billion by 2030, Profiling NVIDIA, AMD, Intel, Broadcom & 17 Other Key Players",
+        "url": "https://finance.yahoo.com/technology/ai/articles/gpu-deep-learning-market-forecast-142100673.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:21 ET",
+        "pub_ts": 1796826060.0
+      },
+      {
         "title": "Can Intel Stock Hit $72?",
         "url": "https://www.trefis.com/stock/intc/articles/632460/can-intel-stock-hit-72/2026-12-09?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2253,13 +2257,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:12 ET",
         "pub_ts": 1796764336.0
-      },
-      {
-        "title": "What Is Intel (INTC) Bringing To Sovereign AI For Regulated Cloud Use?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/intel-intc-bringing-sovereign-ai-211133195.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:11 ET",
-        "pub_ts": 1796764293.0
       }
     ],
     "AXP": [
@@ -3479,11 +3476,11 @@
     "SQQQ": 1796827145.8684123,
     "GLD": 1796827145.8684123,
     "IGV": 1796827145.8684123,
-    "SOXS": 1796825693.7977996,
+    "SOXS": 1796827210.6824474,
     "VIXY": 1796827145.8684123,
-    "NVDA": 1796825693.7977996,
-    "TSM": 1796825693.7977996,
-    "AMD": 1796825693.7977996,
+    "NVDA": 1796827210.6824474,
+    "TSM": 1796827210.6824474,
+    "AMD": 1796827210.6824474,
     "AVGO": 1796826524.1874626,
     "AMAT": 1796827145.8684123,
     "QCOM": 1796826330.7763832,
@@ -3496,34 +3493,34 @@
     "AMZN": 1796827145.8684123,
     "PLTR": 1796827145.8684123,
     "CRWV": 1796827145.8684123,
-    "NBIS": 1796825693.7977996,
+    "NBIS": 1796827210.6824474,
     "NOW": 1796827145.8684123,
-    "BE": 1796825693.7977996,
-    "APLD": 1796825693.7977996,
-    "VST": 1796825693.7977996,
-    "COHR": 1796825693.7977996,
-    "CRDO": 1796825693.7977996,
-    "MRVL": 1796825693.7977996,
-    "AXTI": 1796825693.7977996,
-    "AAOI": 1796825693.7977996,
-    "LITE": 1796825693.7977996,
-    "GLW": 1796825693.7977996,
-    "ASTS": 1796825693.7977996,
-    "FN": 1796825693.7977996,
-    "SPCX": 1796825693.7977996,
-    "RKLB": 1796825693.7977996,
-    "FLY": 1796825693.7977996,
+    "BE": 1796827210.6824474,
+    "APLD": 1796827210.6824474,
+    "VST": 1796827210.6824474,
+    "COHR": 1796827210.6824474,
+    "CRDO": 1796827210.6824474,
+    "MRVL": 1796827210.6824474,
+    "AXTI": 1796827210.6824474,
+    "AAOI": 1796827210.6824474,
+    "LITE": 1796827210.6824474,
+    "GLW": 1796827210.6824474,
+    "ASTS": 1796827210.6824474,
+    "FN": 1796827210.6824474,
+    "SPCX": 1796827210.6824474,
+    "RKLB": 1796827210.6824474,
+    "FLY": 1796827210.6824474,
     "LUNR": 1796826524.1874626,
-    "NASA": 1796825693.7977996,
-    "KO": 1796825693.7977996,
-    "INTC": 1796825693.7977996,
+    "NASA": 1796827210.6824474,
+    "KO": 1796827210.6824474,
+    "INTC": 1796827210.6824474,
     "AXP": 1796826524.1874626,
     "VRT": 1796827145.8684123,
     "DELL": 1796827145.8684123,
     "CEG": 1796827145.8684123,
     "TSLA": 1796827145.8684123,
     "HPE": 1796827145.8684123,
-    "OKLO": 1796825693.7977996,
+    "OKLO": 1796827210.6824474,
     "FPS": 1796825788.777109,
     "MU": 1796826330.7763832,
     "SKHY": 1796825788.777109,
@@ -3568,10 +3565,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 81 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 80 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 81,
+    "minutes_left": 80,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
