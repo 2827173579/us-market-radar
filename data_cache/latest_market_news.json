@@ -1,29 +1,43 @@
 {
-  "updated_at_ts": 1796844641.002,
-  "updated_at_et": "12-09 14:30 ET",
-  "updated_at_kst": "04:30 KST",
+  "updated_at_ts": 1796844711.562,
+  "updated_at_et": "12-09 14:31 ET",
+  "updated_at_kst": "04:31 KST",
   "macro_calendar": [
     {
-      "event_id": "1599955",
-      "name": "美国FOMC利率决策(下限)",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "3.75%",
-      "forecast": "4%",
-      "actual": "4%",
-      "unit": "%",
-      "status": "released",
+      "previous": "4.00%",
+      "forecast": "4.25%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "bearish",
-      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210033145721800",
+      "title": "美联储主席沃什：美联储投票决定加息，以支持双重使命。",
+      "summary": "美联储主席沃什：美联储投票决定加息，以支持双重使命。",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796844705.0,
+      "time_et": "12-09 14:31 ET",
+      "time_bj": "03:31 BJ",
+      "time_kst": "04:31 KST",
+      "time_display": "14:31 ET / 03:31 BJ"
+    },
     {
       "id": "20261210032336321800",
       "title": "【美联储经济预期图示：上调明年利率预期，长期利率预期升至3.4%】 12月10日讯，美联…",
@@ -366,21 +380,6 @@
       "time_bj": "02:19 BJ",
       "time_kst": "03:19 KST",
       "time_display": "13:19 ET / 02:19 BJ"
-    },
-    {
-      "id": "20261210012801621800",
-      "title": "【美国共和党参议员拟推动全美暂停AI数据中心建设一年】 12月10日讯，据NBC新闻报道…",
-      "summary": "【美国共和党参议员拟推动全美暂停AI数据中心建设一年】 12月10日讯，据NBC新闻报道，美国共和党参议员乔什·霍利拟提出一项法案，要求在全美范围内暂停AI数据中心建设一年。根据该法案，新建或升级现有AI数据中心必须满足五项条件：承担公用事业成本、向土地所有者提供补偿、举行公开论坛听取当地社区意见、公开披露所有财政激励措施，以及禁止签署保密协议。霍利表示，美国各地大规模建设AI数据中心，却让普通家庭承担高昂的水电费，因此有必要暂停相关建设，直至国会通过立法保障民众免受公用事业费率上涨的影响。正在考虑参加2028年总统竞选的霍利，在数据中心问题上采取了共和党内较为罕见的强硬立场，与特朗普支持数据中心建设的立场形成鲜明对比。",
-      "keywords": [
-        "特朗普",
-        "AI",
-        "数据中心"
-      ],
-      "pub_ts": 1796837281.0,
-      "time_et": "12-09 12:28 ET",
-      "time_bj": "01:28 BJ",
-      "time_kst": "02:28 KST",
-      "time_display": "12:28 ET / 01:28 BJ"
     }
   ],
   "ticker_news": {
@@ -3569,10 +3568,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
-    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
-    "event_name": "美国FOMC利率决策(下限)",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
