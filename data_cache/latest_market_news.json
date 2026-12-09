@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796816814.371,
-  "updated_at_et": "12-09 06:46 ET",
-  "updated_at_kst": "20:46 KST",
+  "updated_at_ts": 1796816921.281,
+  "updated_at_et": "12-09 06:48 ET",
+  "updated_at_kst": "20:48 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 254,
+      "minutes_left": 252,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2827,6 +2827,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "Betting markets see little chance of bitcoin recovery this month",
+        "url": "https://www.proactiveinvestors.com/companies/news/1103222/betting-markets-see-little-chance-of-bitcoin-recovery-this-month-1103222.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:36 ET",
+        "pub_ts": 1796816160.0
+      },
+      {
+        "title": "80-year-old Kansas woman lost nearly $700K in 19 days — appeals court rules her banks may share the blame",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/80-old-kansas-woman-lost-113000792.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:30 ET",
+        "pub_ts": 1796815800.0
+      },
+      {
         "title": "Be Greedy When Others Are Fearful? The Crypto Fear & Greed Index Is Now Flashing Extreme Fear.",
         "url": "https://www.fool.com/investing/2026/12/09/be-greedy-when-others-are-fearful-the-crypto-fear-greed-index-is-now-flashing-extreme-fear/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2846,20 +2860,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 05:38 ET",
         "pub_ts": 1796812685.0
-      },
-      {
-        "title": "US Stock Futures Decline Ahead of Nvidia Filing Deadline, Broadcom Earnings and Federal Reserve Decision: Dow Jones, S&P, Nasdaq, Wall Street",
-        "url": "https://investorshub.advfn.com/market-news/article/41505/us-stock-futures-decline-ahead-of-nvidia-filing-deadline-broadcom-earnings-and-federal-reserve-decision-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 05:17 ET",
-        "pub_ts": 1796811474.0
-      },
-      {
-        "title": "GameStop Sold Off Its Bitcoin Last Quarter, 10-Q Shows",
-        "url": "https://unchainedcrypto.com/gamestop-sold-off-its-bitcoin-last-quarter-10-q-shows/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 05:15 ET",
-        "pub_ts": 1796811333.0
       }
     ],
     "COIN": [
@@ -3130,6 +3130,20 @@
         "pub_ts": 1796814257.0
       },
       {
+        "title": "Should JPMorgan Diversified Return U.S. Equity ETF (JPUS) Be on Your Investing Radar?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-diversified-return-u-equity-102002911.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 05:20 ET",
+        "pub_ts": 1796811602.0
+      },
+      {
+        "title": "Is JPMorgan Diversified Return International Equity ETF (JPIN) a Strong ETF Right Now?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-diversified-return-international-equity-102002656.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 05:20 ET",
+        "pub_ts": 1796811602.0
+      },
+      {
         "title": "JPMorganChase Declares Common Stock Dividend",
         "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorganchase-declares-common-stock-dividend-213000582.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3142,20 +3156,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:22 ET",
         "pub_ts": 1796761320.0
-      },
-      {
-        "title": "JPMorgan’s Top 10 European Capital Goods Stocks to Buy Now",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-top-10-european-capital-184502732.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 13:45 ET",
-        "pub_ts": 1796755502.0
-      },
-      {
-        "title": "Vertiv Stocks Drop 8.76% as JPMorgan Trims Target to $233 on AI Capex Doubts",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/vertiv-stocks-drop-8-76-182751772.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 13:27 ET",
-        "pub_ts": 1796754471.0
       }
     ],
     "WMT": [
@@ -3441,7 +3441,7 @@
     "IWM": 1796815508.2909546,
     "SOXX": 1796815508.2909546,
     "SPY": 1796815508.2909546,
-    "QQQ": 1796815316.476581,
+    "QQQ": 1796816921.2806973,
     "KORU": 1796815508.2909546,
     "SOXL": 1796815508.2909546,
     "SMH": 1796815508.2909546,
@@ -3455,7 +3455,7 @@
     "NVDA": 1796815592.176255,
     "TSM": 1796815592.176255,
     "AMD": 1796815592.176255,
-    "AVGO": 1796815316.476581,
+    "AVGO": 1796816921.2806973,
     "AMAT": 1796815508.2909546,
     "QCOM": 1796816705.9724517,
     "MSFT": 1796815508.2909546,
@@ -3484,11 +3484,11 @@
     "SPCX": 1796815592.176255,
     "RKLB": 1796815925.1700125,
     "FLY": 1796815925.1700125,
-    "LUNR": 1796815316.476581,
+    "LUNR": 1796816921.2806973,
     "NASA": 1796815925.1700125,
     "KO": 1796815925.1700125,
     "INTC": 1796815925.1700125,
-    "AXP": 1796815316.476581,
+    "AXP": 1796816921.2806973,
     "VRT": 1796815508.2909546,
     "DELL": 1796815508.2909546,
     "CEG": 1796815508.2909546,
@@ -3498,29 +3498,29 @@
     "FPS": 1796815925.1700125,
     "MU": 1796816705.9724517,
     "SKHY": 1796815925.1700125,
-    "WDC": 1796815316.476581,
-    "STX": 1796815316.476581,
-    "MSTR": 1796815316.476581,
-    "SNDK": 1796815316.476581,
-    "CRWD": 1796815316.476581,
-    "BTC-USD": 1796815316.476581,
-    "COIN": 1796815316.476581,
-    "LLY": 1796815316.476581,
+    "WDC": 1796816921.2806973,
+    "STX": 1796816921.2806973,
+    "MSTR": 1796816921.2806973,
+    "SNDK": 1796816921.2806973,
+    "CRWD": 1796816921.2806973,
+    "BTC-USD": 1796816921.2806973,
+    "COIN": 1796816921.2806973,
+    "LLY": 1796816921.2806973,
     "ORCL": 1796815508.2909546,
-    "MRNA": 1796815316.476581,
-    "MCD": 1796815316.476581,
-    "NKE": 1796815316.476581,
-    "V": 1796815316.476581,
-    "JPM": 1796815316.476581,
-    "WMT": 1796815316.476581,
-    "XOM": 1796815316.476581,
-    "PEP": 1796815316.476581,
-    "CAT": 1796815316.476581,
+    "MRNA": 1796816921.2806973,
+    "MCD": 1796816921.2806973,
+    "NKE": 1796816921.2806973,
+    "V": 1796816921.2806973,
+    "JPM": 1796816921.2806973,
+    "WMT": 1796816921.2806973,
+    "XOM": 1796816921.2806973,
+    "PEP": 1796816921.2806973,
+    "CAT": 1796816921.2806973,
     "ANT": 1796815508.2909546,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796815316.476581,
-    "SKHYNIX": 1796815316.476581,
-    "SAMSUNG": 1796815316.476581
+    "TQQQ": 1796816921.2806973,
+    "SKHYNIX": 1796816921.2806973,
+    "SAMSUNG": 1796816921.2806973
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3538,10 +3538,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 254 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 252 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 254,
+    "minutes_left": 252,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
