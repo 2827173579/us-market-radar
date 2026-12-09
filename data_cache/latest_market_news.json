@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796829710.376,
-  "updated_at_et": "12-09 10:21 ET",
-  "updated_at_kst": "00:21 KST",
+  "updated_at_ts": 1796829979.475,
+  "updated_at_et": "12-09 10:26 ET",
+  "updated_at_kst": "00:26 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 39,
+      "minutes_left": 34,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -487,11 +487,11 @@
         "pub_ts": 1796233320.0
       },
       {
-        "title": "Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades",
-        "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html?.tsrc=rss",
+        "title": "Stock market today: Dow, S&P 500, Nasdaq hold steady ahead of Fed interest rate decision",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 08:38 ET",
-        "pub_ts": 1796737114.0
+        "time": "12-09 04:17 ET",
+        "pub_ts": 1796807861.0
       }
     ],
     "SPY": [
@@ -510,11 +510,11 @@
         "pub_ts": 1796760301.0
       },
       {
-        "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday as Chip Stocks Rebound",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141030673.html?.tsrc=rss",
+        "title": "S&P 500 Today: What Investors Need to Know as Stock Market Awaits NVIDIA Filing",
+        "url": "https://247wallst.com/investing/2026/12/09/sp-500-today-what-investors-need-to-know-as-stock-market-awaits-nvidia-filing/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 09:10 ET",
-        "pub_ts": 1796739030.0
+        "time": "12-09 10:16 ET",
+        "pub_ts": 1796829380.0
       },
       {
         "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Wednesday Ahead of Fed Policy Decision",
@@ -524,11 +524,11 @@
         "pub_ts": 1796826048.0
       },
       {
-        "title": "Coca-Cola Has Quietly Outrun AI Chip Stocks. Buy, Sell or Hold Now?",
-        "url": "https://247wallst.com/investing/2026/12/09/coca-cola-has-quietly-outrun-ai-chip-stocks-buy-sell-or-hold-now/?.tsrc=rss",
+        "title": "Clorox Is One of the Highest-Yielding Dividend Aristocrats: Here’s How Much $5,000 Has Grown in 10 Years",
+        "url": "https://247wallst.com/investing/2026/12/09/clorox-is-one-of-the-highest-yielding-dividend-aristocrats-heres-how-much-5000-has-grown-in-10-years/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 08:48 ET",
-        "pub_ts": 1796824110.0
+        "time": "12-09 10:03 ET",
+        "pub_ts": 1796828595.0
       }
     ],
     "QQQ": [
@@ -3467,14 +3467,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796828368.5921714,
-    "IWM": 1796828368.5921714,
-    "SOXX": 1796828368.5921714,
-    "SPY": 1796828368.5921714,
+    "DIA": 1796829979.4752736,
+    "IWM": 1796829979.4752736,
+    "SOXX": 1796829979.4752736,
+    "SPY": 1796829979.4752736,
     "QQQ": 1796829613.9841056,
-    "KORU": 1796828368.5921714,
-    "SOXL": 1796828368.5921714,
-    "SMH": 1796828368.5921714,
+    "KORU": 1796829979.4752736,
+    "SOXL": 1796829979.4752736,
+    "SMH": 1796829979.4752736,
     "KSTR": 1796828699.9722612,
     "TLT": 1796828699.9722612,
     "SQQQ": 1796828699.9722612,
@@ -3542,10 +3542,10 @@
     "NKE": 1796829613.9841056,
     "V": 1796829613.9841056,
     "JPM": 1796829613.9841056,
-    "WMT": 1796828210.667574,
+    "WMT": 1796829979.4752736,
     "XOM": 1796829613.9841056,
     "PEP": 1796829613.9841056,
-    "CAT": 1796828210.667574,
+    "CAT": 1796829979.4752736,
     "ANT": 1796828699.9722612,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796829613.9841056,
@@ -3569,10 +3569,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 39 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 34 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 39,
+    "minutes_left": 34,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
