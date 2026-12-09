@@ -12687,9 +12687,17 @@
     "2026-12-09:SR_ANCHOR:SOXS:R1:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796847776.667207
+    },
+    "JIN10_FLASH:20261210042252925800": {
+      "device": "PC",
+      "ts": 1796847831.7609305
+    },
+    "2026-12-09:SR_ANCHOR:SOXL:R1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796847852.5768075
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796847767.2597187,
-  "updated_at": "2026-12-09T20:23:50.889286+00:00"
+  "last_heartbeat_ts": 1796847842.9602544,
+  "updated_at": "2026-12-09T20:24:12.576864+00:00"
 }
