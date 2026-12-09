@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796846049.574,
-  "updated_at_et": "12-09 14:54 ET",
-  "updated_at_kst": "04:54 KST",
+  "updated_at_ts": 1796846119.98,
+  "updated_at_et": "12-09 14:55 ET",
+  "updated_at_kst": "04:55 KST",
   "macro_calendar": [
     {
       "event_id": "1599955",
@@ -24,6 +24,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210035413337800",
+      "title": "美联储主席沃什：对于网络安全风险，“我们正在着手应对”。",
+      "summary": "美联储主席沃什：对于网络安全风险，“我们正在着手应对”。",
+      "keywords": [
+        "美联储"
+      ],
+      "pub_ts": 1796846053.0,
+      "time_et": "12-09 14:54 ET",
+      "time_bj": "03:54 BJ",
+      "time_kst": "04:54 KST",
+      "time_display": "14:54 ET / 03:54 BJ"
+    },
     {
       "id": "20261210035250114800",
       "title": "【沃什暗示点阵图或被取消】 12月10日讯，美联储主席沃什表示，他预计美联储将在“新的一…",
@@ -349,20 +362,6 @@
       "time_bj": "03:06 BJ",
       "time_kst": "04:06 KST",
       "time_display": "14:06 ET / 03:06 BJ"
-    },
-    {
-      "id": "20261210030521394800",
-      "title": "市场维持对美联储2027年再加息两次的押注。",
-      "summary": "市场维持对美联储2027年再加息两次的押注。",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796843121.0,
-      "time_et": "12-09 14:05 ET",
-      "time_bj": "03:05 BJ",
-      "time_kst": "04:05 KST",
-      "time_display": "14:05 ET / 03:05 BJ"
     }
   ],
   "ticker_news": {
@@ -1360,6 +1359,13 @@
     ],
     "AMZN": [
       {
+        "title": "Microsoft, Alphabet or Amazon: The One Cloud Stock I’d Own Through 2027",
+        "url": "https://www.tikr.com/blog/microsoft-alphabet-or-amazon-the-one-cloud-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-mq5qchq6&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:23 ET",
+        "pub_ts": 1796844188.0
+      },
+      {
         "title": "Amazon Stock Is Down 9% From Its High. Here's the Price at Which I'd Buy.",
         "url": "https://www.fool.com/investing/2026/12/09/amazon-stock-is-down-9-from-its-high-here-s-the-price-at-which-i-d-buy/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1386,13 +1392,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 12:00 ET",
         "pub_ts": 1796835600.0
-      },
-      {
-        "title": "25% Upside for Amazon? Stifel Thinks So, and Here’s How",
-        "url": "https://www.tikr.com/blog/25-upside-for-amazon-stifel-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261209-6ch2vfrx&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 11:50 ET",
-        "pub_ts": 1796835042.0
       }
     ],
     "PLTR": [
@@ -1434,6 +1433,13 @@
     ],
     "CRWV": [
       {
+        "title": "CoreWeave Rises 3% as Canaccord Starts at Buy, Says “Lean Into the Discounts Fear Has Created”",
+        "url": "https://www.tikr.com/blog/coreweave-rises-3-as-canaccord-starts-at-buy-says-lean-into-the-discounts-fear-has-created?ref=yahoofinance&tlnk=yf-261209-mvmw55rj&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:35 ET",
+        "pub_ts": 1796844934.0
+      },
+      {
         "title": "Is Jane Street the new Buffett for the neocloud crisis?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/jane-street-buffett-neocloud-crisis-190615403.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1460,13 +1466,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 11:53 ET",
         "pub_ts": 1796835212.0
-      },
-      {
-        "title": "Applied Digital Just Dropped 16% in a Week on AI Spending Fears. Is It Time to Sell, or Load Up?",
-        "url": "https://www.tikr.com/blog/applied-digital-just-dropped-16-in-a-week-on-ai-spending-fears-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261209-492wfxq3&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:37 ET",
-        "pub_ts": 1796823459.0
       }
     ],
     "NBIS": [
@@ -2403,6 +2402,13 @@
         "pub_ts": 1796830759.0
       },
       {
+        "title": "Musk’s Own SpaceX Lockup Ends “In June Next Year.” Tesla’s $2.9 Billion SpaceX Stake Gets Out First",
+        "url": "https://www.tikr.com/blog/musks-own-spacex-lockup-ends-in-june-next-year-teslas-2-9-billion-spacex-stake-gets-out-first?ref=yahoofinance&tlnk=yf-261209-42v24jmg&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:46 ET",
+        "pub_ts": 1796845584.0
+      },
+      {
         "title": "Tesla Is Down 14% in a Week and Now Flat Over Five Years. Could a $450 Offer Revive the SpaceX Deal?",
         "url": "https://247wallst.com/investing/2026/12/09/tesla-is-down-14-in-a-week-and-now-flat-over-five-years-could-a-450-offer-revive-the-spacex-deal/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2410,25 +2416,18 @@
         "pub_ts": 1796843039.0
       },
       {
+        "title": "'Elon Likes to Tweet Everything': Ross Gerber Says Musk Sank Merger as $105 Billion SpaceX Unlock Nears",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-likes-tweet-everything-ross-183009316.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:30 ET",
+        "pub_ts": 1796841009.0
+      },
+      {
         "title": "Tesla Stocks Fall 1.28% After SpaceX Merger Talks End and Share-Sale Limits Expire",
         "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-fall-1-28-181208745.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 13:12 ET",
         "pub_ts": 1796839928.0
-      },
-      {
-        "title": "Tesla looks to build AI lab inside Austin’s historic Seaholm Power Plant",
-        "url": "https://finance.yahoo.com/technology/ai/articles/tesla-looks-build-ai-lab-175942643.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:59 ET",
-        "pub_ts": 1796839182.0
-      },
-      {
-        "title": "Tesla Says Its Lithium Refinery Is Now Making “Battery-Grade Lithium.” That’s a Problem for Albemarle",
-        "url": "https://www.tikr.com/blog/tesla-says-its-lithium-refinery-is-now-making-battery-grade-lithium-thats-a-problem-for-albemarle?ref=yahoofinance&tlnk=yf-261209-379prw8g&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:50 ET",
-        "pub_ts": 1796838636.0
       }
     ],
     "HPE": [
@@ -3284,6 +3283,13 @@
     ],
     "ANT": [
       {
+        "title": "Anthropic Imposes Major New Restrictions on Claude Users",
+        "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-imposes-major-restrictions-claude-193145508.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:31 ET",
+        "pub_ts": 1796844705.0
+      },
+      {
         "title": "Bitcoin developers unveil 'Plan B' amid AI, Quantum fears",
         "url": "https://www.thestreet.com/crypto/markets/bitcoin-developers-unveil-plan-b-amid-ai-quantum-fears?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3310,13 +3316,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 11:56 ET",
         "pub_ts": 1796835374.0
-      },
-      {
-        "title": "‘Very Glad to See’ New AI Safety Bills, Says Anthropic CEO Dario Amodei. Anthropic Is Up 3%. Here’s What It Means for a 65-Year-Old With $150,000 in the Stock",
-        "url": "https://247wallst.com/investing/2026/12/09/very-glad-to-see-new-ai-safety-bills-says-anthropic-ceo-dario-amodei-anthropic-is-up-3-heres-what-it-means-for-a-65-year-old-with-150000-in-the-stock/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 11:53 ET",
-        "pub_ts": 1796835238.0
       }
     ],
     "XAUUSD": [
@@ -3477,11 +3476,11 @@
     "KOSPI": 1796846049.5742154,
     "META": 1796846049.5742154,
     "AAPL": 1796846049.5742154,
-    "AMZN": 1796844571.7575479,
-    "PLTR": 1796844571.7575479,
-    "CRWV": 1796844571.7575479,
+    "AMZN": 1796846119.9804485,
+    "PLTR": 1796846119.9804485,
+    "CRWV": 1796846119.9804485,
     "NBIS": 1796844806.4703748,
-    "NOW": 1796844571.7575479,
+    "NOW": 1796846119.9804485,
     "BE": 1796844806.4703748,
     "APLD": 1796844806.4703748,
     "VST": 1796844806.4703748,
@@ -3502,11 +3501,11 @@
     "KO": 1796844806.4703748,
     "INTC": 1796844806.4703748,
     "AXP": 1796845454.2624848,
-    "VRT": 1796844571.7575479,
-    "DELL": 1796844571.7575479,
-    "CEG": 1796844571.7575479,
-    "TSLA": 1796844571.7575479,
-    "HPE": 1796844571.7575479,
+    "VRT": 1796846119.9804485,
+    "DELL": 1796846119.9804485,
+    "CEG": 1796846119.9804485,
+    "TSLA": 1796846119.9804485,
+    "HPE": 1796846119.9804485,
     "OKLO": 1796844878.4635525,
     "FPS": 1796844878.4635525,
     "MU": 1796845454.2624848,
@@ -3519,7 +3518,7 @@
     "BTC-USD": 1796845454.2624848,
     "COIN": 1796845454.2624848,
     "LLY": 1796845454.2624848,
-    "ORCL": 1796844571.7575479,
+    "ORCL": 1796846119.9804485,
     "MRNA": 1796845454.2624848,
     "MCD": 1796845454.2624848,
     "NKE": 1796845454.2624848,
@@ -3529,7 +3528,7 @@
     "XOM": 1796845454.2624848,
     "PEP": 1796845454.2624848,
     "CAT": 1796845808.8586178,
-    "ANT": 1796844571.7575479,
+    "ANT": 1796846119.9804485,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796845454.2624848,
     "SKHYNIX": 1796845454.2624848,

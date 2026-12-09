@@ -12615,9 +12615,17 @@
     "2026-12-09:DEFENSIVE_FLIGHT:green:-2.1": {
       "device": "PC",
       "ts": 1796846068.9149966
+    },
+    "JIN10_FLASH:20261210035250114800": {
+      "device": "PC",
+      "ts": 1796846070.531983
+    },
+    "2026-12-09:SR_ANCHOR:XAUUSD:PDL:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796846135.6765947
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796846005.6113338,
-  "updated_at": "2026-12-09T19:54:28.915051+00:00"
+  "last_heartbeat_ts": 1796846079.1824358,
+  "updated_at": "2026-12-09T19:55:35.676649+00:00"
 }
