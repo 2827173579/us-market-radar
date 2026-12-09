@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796787280.273,
-  "updated_at_et": "12-08 22:34 ET",
-  "updated_at_kst": "12:34 KST",
+  "updated_at_ts": 1796787380.201,
+  "updated_at_et": "12-08 22:36 ET",
+  "updated_at_kst": "12:36 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1069,6 +1069,13 @@
     ],
     "AMAT": [
       {
+        "title": "Applied Materials Sees Chip Equipment Demand Through 2027, Hires 1,000 Workers a Quarter",
+        "url": "https://www.marketbeat.com/instant-alerts/event-applied-materials-sees-chip-equipment-demand-through-2027-hires-1000-workers-a-quarter-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 22:12 ET",
+        "pub_ts": 1796785933.0
+      },
+      {
         "title": "Applied Materials CEO Addresses $250 Million Export-Control Fine",
         "url": "https://finance.yahoo.com/video/applied-materials-ceo-addresses-250-221900958.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1095,13 +1102,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 11:01 ET",
         "pub_ts": 1796745705.0
-      },
-      {
-        "title": "Semiconductor Parts Cleaning and PM Services Market Forecast to Grow from $4.07 Billion (2026) to $7.21 Billion by 2032, Profiling Applied Materials, Entegris, Lam Research & 18 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/articles/semiconductor-parts-cleaning-pm-services-141300023.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 09:13 ET",
-        "pub_ts": 1796739180.0
       }
     ],
     "QCOM": [
@@ -1157,6 +1157,13 @@
         "pub_ts": 1796766350.0
       },
       {
+        "title": "Morningstar (MORN) Could Be 4% Undervalued Following Its AI Push",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/morningstar-morn-could-4-undervalued-031438604.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 22:14 ET",
+        "pub_ts": 1796786078.0
+      },
+      {
         "title": "Microsoft Security Chief Warns AI Attacks Demand AI Defenses",
         "url": "https://www.marketbeat.com/instant-alerts/event-microsoft-security-chief-warns-ai-attacks-demand-ai-defenses-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1169,13 +1176,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 20:41 ET",
         "pub_ts": 1796780498.0
-      },
-      {
-        "title": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
-        "url": "https://247wallst.com/investing/etf/2026/12/08/your-300000-in-vgt-holds-140505-in-apple-microsoft-and-nvidia/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 20:03 ET",
-        "pub_ts": 1796778193.0
       }
     ],
     "GOOGL": [
@@ -3429,20 +3429,20 @@
     "NVDA": 1796787069.1023428,
     "TSM": 1796787069.1023428,
     "AMD": 1796787069.1023428,
-    "AVGO": 1796785801.781149,
-    "AMAT": 1796785801.781149,
-    "QCOM": 1796785801.781149,
-    "MSFT": 1796785801.781149,
-    "GOOGL": 1796785801.781149,
-    "ASML": 1796785801.781149,
+    "AVGO": 1796787380.2009778,
+    "AMAT": 1796787380.2009778,
+    "QCOM": 1796787380.2009778,
+    "MSFT": 1796787380.2009778,
+    "GOOGL": 1796787380.2009778,
+    "ASML": 1796787380.2009778,
     "KOSPI": 1796786726.4955485,
-    "META": 1796785801.781149,
-    "AAPL": 1796785801.781149,
-    "AMZN": 1796785801.781149,
-    "PLTR": 1796785801.781149,
-    "CRWV": 1796785801.781149,
+    "META": 1796787380.2009778,
+    "AAPL": 1796787380.2009778,
+    "AMZN": 1796787380.2009778,
+    "PLTR": 1796787380.2009778,
+    "CRWV": 1796787380.2009778,
     "NBIS": 1796786418.3775208,
-    "NOW": 1796785801.781149,
+    "NOW": 1796787380.2009778,
     "BE": 1796786418.3775208,
     "APLD": 1796786418.3775208,
     "VST": 1796786418.3775208,
@@ -3463,11 +3463,11 @@
     "KO": 1796787069.1023428,
     "INTC": 1796787069.1023428,
     "AXP": 1796787069.1023428,
-    "VRT": 1796785801.781149,
-    "DELL": 1796785801.781149,
-    "CEG": 1796785801.781149,
-    "TSLA": 1796785801.781149,
-    "HPE": 1796785801.781149,
+    "VRT": 1796787380.2009778,
+    "DELL": 1796787380.2009778,
+    "CEG": 1796787380.2009778,
+    "TSLA": 1796787380.2009778,
+    "HPE": 1796787380.2009778,
     "OKLO": 1796786808.3774858,
     "FPS": 1796786808.3774858,
     "MU": 1796786808.3774858,
@@ -3480,7 +3480,7 @@
     "BTC-USD": 1796786808.3774858,
     "COIN": 1796787069.1023428,
     "LLY": 1796787069.1023428,
-    "ORCL": 1796785801.781149,
+    "ORCL": 1796787380.2009778,
     "MRNA": 1796787069.1023428,
     "MCD": 1796787069.1023428,
     "NKE": 1796786808.3774858,
