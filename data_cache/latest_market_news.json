@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796818332.657,
-  "updated_at_et": "12-09 07:12 ET",
-  "updated_at_kst": "21:12 KST",
+  "updated_at_ts": 1796818624.904,
+  "updated_at_et": "12-09 07:17 ET",
+  "updated_at_kst": "21:17 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "15849",
+      "name": "美国美联储FOMC议息会议",
+      "country": "美国",
       "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
+      "pub_time_ts": 1796832000.0,
+      "pub_time_et": "12-09 11:00 ET",
+      "pub_time_bj": "00:00 BJ",
+      "pub_time_kst": "01:00 KST",
+      "previous": "待公布",
+      "forecast": "待公布",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 408,
+      "minutes_left": 223,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -1053,6 +1053,13 @@
         "pub_ts": 1796807861.0
       },
       {
+        "title": "Own Astera Labs? Broadcom's Results May Move Your Shares",
+        "url": "https://www.trefis.com/stock/alab/articles/632366/own-astera-labs-broadcom-s-results-may-move-your-shares/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:41 ET",
+        "pub_ts": 1796816464.0
+      },
+      {
         "title": "US Stock Futures Decline Ahead of Nvidia Filing Deadline, Broadcom Earnings and Federal Reserve Decision: Dow Jones, S&P, Nasdaq, Wall Street",
         "url": "https://investorshub.advfn.com/market-news/article/41505/us-stock-futures-decline-ahead-of-nvidia-filing-deadline-broadcom-earnings-and-federal-reserve-decision-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1072,13 +1079,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 04:31 ET",
         "pub_ts": 1796808715.0
-      },
-      {
-        "title": "Can Adobe or Broadcom Stock Rebound as Q4 Earnings Approach?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-broadcom-stock-rebound-q4-213000861.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:30 ET",
-        "pub_ts": 1796765400.0
       }
     ],
     "AMAT": [
@@ -2748,18 +2748,18 @@
     ],
     "SNDK": [
       {
-        "title": "The next big trade may have nothing to do with AI",
-        "url": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:00 ET",
-        "pub_ts": 1796760000.0
-      },
-      {
         "title": "Sandisk’s CEO: DRAM Is “20 to 40x More Expensive Than NAND.” Good News for Sandisk, Less So for Micron",
         "url": "https://www.tikr.com/blog/sandisks-ceo-dram-is-20-to-40x-more-expensive-than-nand-good-news-for-sandisk-less-so-for-micron?ref=yahoofinance&tlnk=yf-261209-w8qwfvq5&.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 05:24 ET",
         "pub_ts": 1796811846.0
+      },
+      {
+        "title": "The next big trade may have nothing to do with AI",
+        "url": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 15:00 ET",
+        "pub_ts": 1796760000.0
       },
       {
         "title": "Why Did Sandisk Stock Drop Today?",
@@ -2829,6 +2829,13 @@
         "pub_ts": 1796816160.0
       },
       {
+        "title": "Debasement Hedges See Worst Volatility-Adjusted Year Since Bitcoin’s Launch, Analyst Says",
+        "url": "https://www.ccn.com/news/crypto/debasement-hedges-worst-year-bitcoin-volatility/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:32 ET",
+        "pub_ts": 1796815936.0
+      },
+      {
         "title": "80-year-old Kansas woman lost nearly $700K in 19 days — appeals court rules her banks may share the blame",
         "url": "https://finance.yahoo.com/markets/crypto/articles/80-old-kansas-woman-lost-113000792.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2848,13 +2855,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 04:17 ET",
         "pub_ts": 1796807861.0
-      },
-      {
-        "title": "GameStop Reveals Complete Bitcoin Exit as Famed 'Bottom Predictor' Eyes Further Downside",
-        "url": "https://www.ccn.com/news/crypto/bitcoin-gamestop-reveals-exit-clem-chambers-further-downside/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 05:38 ET",
-        "pub_ts": 1796812685.0
       }
     ],
     "COIN": [
@@ -3007,6 +3007,13 @@
     ],
     "MCD": [
       {
+        "title": "Where Does Your Big Mac Money Go?",
+        "url": "https://www.trefis.com/stock/mcd/articles/631688/where-does-your-big-mac-money-go/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:32 ET",
+        "pub_ts": 1796815959.0
+      },
+      {
         "title": "McDonald's (MCD) Tests Value Menus And Digital Push On An Overvalued Narrative",
         "url": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-mcd-tests-value-menus-061346836.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3033,13 +3040,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 09:19 ET",
         "pub_ts": 1796739547.0
-      },
-      {
-        "title": "McDonald's Rallies 12% in 3 Months: Does Valuation Offer Upside?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-rallies-12-3-months-132800717.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 08:28 ET",
-        "pub_ts": 1796736480.0
       }
     ],
     "NKE": [
@@ -3162,6 +3162,13 @@
         "pub_ts": 1796763457.0
       },
       {
+        "title": "Should You Be Worried About Walmart Stock?",
+        "url": "https://www.trefis.com/stock/wmt/articles/632382/should-you-be-worried-about-walmart-stock/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:56 ET",
+        "pub_ts": 1796817367.0
+      },
+      {
         "title": "Is Fiserv (FISV) A Bargain On Walmart Pay By Bank Launch?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/fiserv-fisv-bargain-walmart-pay-031301464.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3181,13 +3188,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 17:19 ET",
         "pub_ts": 1796768384.0
-      },
-      {
-        "title": "Amazon.com vs. Walmart: What Revenue Trends Tell Investors About These Retail Giants",
-        "url": "https://www.fool.com/coverage/charts/2026/12/08/amazon-com-vs-walmart-what-revenue-trends-tell-investors-about-these-retail-giants/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 14:24 ET",
-        "pub_ts": 1796757855.0
       }
     ],
     "XOM": [
@@ -3436,7 +3436,7 @@
     "IWM": 1796817034.5777636,
     "SOXX": 1796817034.5777636,
     "SPY": 1796817034.5777636,
-    "QQQ": 1796816921.2806973,
+    "QQQ": 1796818624.9040785,
     "KORU": 1796817034.5777636,
     "SOXL": 1796817034.5777636,
     "SMH": 1796817034.5777636,
@@ -3450,7 +3450,7 @@
     "NVDA": 1796817397.5759442,
     "TSM": 1796817397.5759442,
     "AMD": 1796817397.5759442,
-    "AVGO": 1796816921.2806973,
+    "AVGO": 1796818624.9040785,
     "AMAT": 1796817034.5777636,
     "QCOM": 1796818232.3718615,
     "MSFT": 1796817034.5777636,
@@ -3479,11 +3479,11 @@
     "SPCX": 1796817397.5759442,
     "RKLB": 1796817502.8621826,
     "FLY": 1796817502.8621826,
-    "LUNR": 1796816921.2806973,
+    "LUNR": 1796818624.9040785,
     "NASA": 1796817502.8621826,
     "KO": 1796817502.8621826,
     "INTC": 1796817502.8621826,
-    "AXP": 1796816921.2806973,
+    "AXP": 1796818624.9040785,
     "VRT": 1796817034.5777636,
     "DELL": 1796817034.5777636,
     "CEG": 1796817034.5777636,
@@ -3493,29 +3493,29 @@
     "FPS": 1796817502.8621826,
     "MU": 1796818232.3718615,
     "SKHY": 1796817502.8621826,
-    "WDC": 1796816921.2806973,
-    "STX": 1796816921.2806973,
-    "MSTR": 1796816921.2806973,
-    "SNDK": 1796816921.2806973,
-    "CRWD": 1796816921.2806973,
-    "BTC-USD": 1796816921.2806973,
-    "COIN": 1796816921.2806973,
-    "LLY": 1796816921.2806973,
+    "WDC": 1796818624.9040785,
+    "STX": 1796818624.9040785,
+    "MSTR": 1796818624.9040785,
+    "SNDK": 1796818624.9040785,
+    "CRWD": 1796818624.9040785,
+    "BTC-USD": 1796818624.9040785,
+    "COIN": 1796818624.9040785,
+    "LLY": 1796818624.9040785,
     "ORCL": 1796817034.5777636,
-    "MRNA": 1796816921.2806973,
-    "MCD": 1796816921.2806973,
-    "NKE": 1796816921.2806973,
-    "V": 1796816921.2806973,
-    "JPM": 1796816921.2806973,
-    "WMT": 1796816921.2806973,
-    "XOM": 1796816921.2806973,
-    "PEP": 1796816921.2806973,
-    "CAT": 1796816921.2806973,
+    "MRNA": 1796818624.9040785,
+    "MCD": 1796818624.9040785,
+    "NKE": 1796818624.9040785,
+    "V": 1796818624.9040785,
+    "JPM": 1796818624.9040785,
+    "WMT": 1796818624.9040785,
+    "XOM": 1796818624.9040785,
+    "PEP": 1796818624.9040785,
+    "CAT": 1796818624.9040785,
     "ANT": 1796817034.5777636,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796816921.2806973,
-    "SKHYNIX": 1796816921.2806973,
-    "SAMSUNG": 1796816921.2806973
+    "TQQQ": 1796818624.9040785,
+    "SKHYNIX": 1796818624.9040785,
+    "SAMSUNG": 1796818624.9040785
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3533,10 +3533,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 408 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
-    "minutes_left": 408,
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 223 分钟（12-09 11:00 ET / 01:00 KST）",
+    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国美联储FOMC议息会议",
+    "minutes_left": 223,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
