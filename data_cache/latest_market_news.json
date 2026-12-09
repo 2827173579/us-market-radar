@@ -1,29 +1,43 @@
 {
-  "updated_at_ts": 1796849158.818,
-  "updated_at_et": "12-09 15:45 ET",
-  "updated_at_kst": "05:45 KST",
+  "updated_at_ts": 1796849249.27,
+  "updated_at_et": "12-09 15:47 ET",
+  "updated_at_kst": "05:47 KST",
   "macro_calendar": [
     {
-      "event_id": "1599955",
-      "name": "美国FOMC利率决策(下限)",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "3.75%",
-      "forecast": "4%",
-      "actual": "4%",
-      "unit": "%",
-      "status": "released",
+      "previous": "4.00%",
+      "forecast": "4.25%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "bearish",
-      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210044557661800",
+      "title": "现货黄金短线拉升超40美元，现报3833美元/盎司，日内涨幅扩大至2%。",
+      "summary": "现货黄金短线拉升超40美元，现报3833美元/盎司，日内涨幅扩大至2%。",
+      "keywords": [
+        "现货黄金",
+        "黄金"
+      ],
+      "pub_ts": 1796849157.0,
+      "time_et": "12-09 15:45 ET",
+      "time_bj": "04:45 BJ",
+      "time_kst": "05:45 KST",
+      "time_display": "15:45 ET / 04:45 BJ"
+    },
     {
       "id": "20261210044501180800",
       "title": "【分析师：周三的发布会或是沃什迄今为止最具实质内容的演讲】 12月10日讯，分析师And…",
@@ -345,19 +359,6 @@
       "time_bj": "03:23 BJ",
       "time_kst": "04:23 KST",
       "time_display": "14:23 ET / 03:23 BJ"
-    },
-    {
-      "id": "20261210032000000800",
-      "title": "美联储主席沃什将于十分钟后召开货币政策新闻发布会。",
-      "summary": "美联储主席沃什将于十分钟后召开货币政策新闻发布会。",
-      "keywords": [
-        "美联储"
-      ],
-      "pub_ts": 1796844000.0,
-      "time_et": "12-09 14:20 ET",
-      "time_bj": "03:20 BJ",
-      "time_kst": "04:20 KST",
-      "time_display": "14:20 ET / 03:20 BJ"
     }
   ],
   "ticker_news": {
@@ -1066,6 +1067,13 @@
     ],
     "AMAT": [
       {
+        "title": "Applied Materials (AMAT) Agreed To A $252.5 Million Export Control Penalty",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-amat-agreed-252-201401694.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:14 ET",
+        "pub_ts": 1796847241.0
+      },
+      {
         "title": "Applied Materials, Inc. (AMAT) Fell Despite Record Results: Is the AI Growth Story Still Intact?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-inc-amat-fell-195155785.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1092,13 +1100,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 13:38 ET",
         "pub_ts": 1796841480.0
-      },
-      {
-        "title": "TD Cowen’s $500 Target Says Applied Materials’ Selloff Went Too Far",
-        "url": "https://www.tikr.com/blog/td-cowens-500-target-says-applied-materials-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261209-6qv9gh5c&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:05 ET",
-        "pub_ts": 1796825151.0
       }
     ],
     "QCOM": [
@@ -1140,6 +1141,13 @@
     ],
     "MSFT": [
       {
+        "title": "Correction: Power Apps for Manufacturers: Custom Shop-Floor Apps Built Inside Microsoft 365",
+        "url": "https://finance.yahoo.com/technology/articles/correction-power-apps-manufacturers-custom-203000494.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:30 ET",
+        "pub_ts": 1796848200.0
+      },
+      {
         "title": "Microsoft, Alphabet or Amazon: The One Cloud Stock I’d Own Through 2027",
         "url": "https://www.tikr.com/blog/microsoft-alphabet-or-amazon-the-one-cloud-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-mq5qchq6&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1166,16 +1174,30 @@
         "source": "Yahoo Finance",
         "time": "12-09 12:55 ET",
         "pub_ts": 1796838944.0
-      },
-      {
-        "title": "Microsoft President Issues Stark AI Warning for 2027",
-        "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-president-issues-stark-ai-170649381.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:06 ET",
-        "pub_ts": 1796836009.0
       }
     ],
     "GOOGL": [
+      {
+        "title": "Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-203553332.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:35 ET",
+        "pub_ts": 1796848553.0
+      },
+      {
+        "title": "Jim Cramer sounds alarm on cryptography threats",
+        "url": "https://www.thestreet.com/crypto/markets/jim-cramer-sounds-alarm-on-cryptography-threats?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:30 ET",
+        "pub_ts": 1796848200.0
+      },
+      {
+        "title": "Bitcoin Pares Surge On Fed Decision, ETFs Rebound. GameStop Sells BTC Holdings.",
+        "url": "https://finance.yahoo.com/m/f4bc51d6-645c-32fe-bf42-50f0d6660b08/bitcoin-pares-surge-on-fed.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:18 ET",
+        "pub_ts": 1796847520.0
+      },
       {
         "title": "Prediction: This Will Be Alphabet's Stock Price by the End of 2027",
         "url": "https://www.fool.com/investing/2026/12/09/prediction-this-will-be-alphabet-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
@@ -1189,27 +1211,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:48 ET",
         "pub_ts": 1796845725.0
-      },
-      {
-        "title": "Google Confirms Strategy To Reinvent Search Ad Experience For AI Era",
-        "url": "https://www.mediapost.com/publications/article/419984/google-sets-out-to-reinvent-search-ad-experience.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:30 ET",
-        "pub_ts": 1796844602.0
-      },
-      {
-        "title": "Microsoft, Alphabet or Amazon: The One Cloud Stock I’d Own Through 2027",
-        "url": "https://www.tikr.com/blog/microsoft-alphabet-or-amazon-the-one-cloud-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-mq5qchq6&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:23 ET",
-        "pub_ts": 1796844188.0
-      },
-      {
-        "title": "Not Tesla. Not Alphabet. This Is the Robotaxi Stock I'd Buy for 2030.",
-        "url": "https://www.fool.com/investing/2026/12/09/not-tesla-not-alphabet-this-is-the-robotaxi-stock-id-buy-for-2030/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:20 ET",
-        "pub_ts": 1796844002.0
       }
     ],
     "ASML": [
@@ -1281,6 +1282,13 @@
     ],
     "META": [
       {
+        "title": "The Market Still Doesn’t Give Meta Credit for Muse, Says Morgan Stanley. Bank of America Estimates 5.85 Million Daily Users",
+        "url": "https://www.tikr.com/blog/the-market-still-doesnt-give-meta-credit-for-muse-says-morgan-stanley-bank-of-america-estimates-5-85-million-daily-users?ref=yahoofinance&tlnk=yf-261209-vvmr5hvc&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:05 ET",
+        "pub_ts": 1796846746.0
+      },
+      {
         "title": "Meta Stock in Spotlight as EU Court Upholds Restrictions on User Data",
         "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-spotlight-eu-court-185939492.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1307,13 +1315,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 12:31 ET",
         "pub_ts": 1796837498.0
-      },
-      {
-        "title": "Meta Gets Unwelcome Legal Verdict From European Court",
-        "url": "https://finance.yahoo.com/media-advertising/articles/meta-gets-unwelcome-legal-verdict-172203569.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:22 ET",
-        "pub_ts": 1796836923.0
       }
     ],
     "AAPL": [
@@ -2280,6 +2281,13 @@
     ],
     "VRT": [
       {
+        "title": "Vertiv Holdings Co (VRT) Opens Second UAE Plant, Is The Pullback A Valuation Opportunity?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/vertiv-holdings-co-vrt-opens-201247431.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:12 ET",
+        "pub_ts": 1796847167.0
+      },
+      {
         "title": "Data Center Cooling Market Forecast to Grow from $19.78 Billion (2026) to $38.83 Billion by 2032, Profiling Schneider Electric, Vertiv, Johnson Controls, STULZ, Rittal & 38 Other Key Players",
         "url": "https://finance.yahoo.com/technology/articles/data-center-cooling-market-forecast-183600418.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2306,13 +2314,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 13:27 ET",
         "pub_ts": 1796754471.0
-      },
-      {
-        "title": "GPU Power Infrastructure Market Forecast to Grow from $12.94 Billion (2025) to $37.92 Billion by 2031, Profiling NVIDIA, Vertiv, Schneider Electric, Dell Technologies & 14 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/articles/gpu-power-infrastructure-market-forecast-181400654.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 13:14 ET",
-        "pub_ts": 1796753640.0
       }
     ],
     "DELL": [
@@ -2391,11 +2392,25 @@
     ],
     "TSLA": [
       {
-        "title": "Rivian takes aim at Tesla FSD with new 'Point-to-Point' self-driving",
-        "url": "https://finance.yahoo.com/markets/stocks/article/rivian-takes-aim-at-tesla-fsd-with-new-point-to-point-self-driving-153919339.html?.tsrc=rss",
+        "title": "Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-203553332.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 10:39 ET",
-        "pub_ts": 1796830759.0
+        "time": "12-09 15:35 ET",
+        "pub_ts": 1796848553.0
+      },
+      {
+        "title": "Tesla (TSLA) Could Be 39% Below Fair Value On Merger Talks Collapse",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-could-39-below-201215296.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:12 ET",
+        "pub_ts": 1796847135.0
+      },
+      {
+        "title": "Opinion: Musk Sees “Universal Epic Income in 5 to 10 Years.” Grok and Optimus Have to Deliver It First",
+        "url": "https://www.tikr.com/blog/opinion-musk-sees-universal-epic-income-in-5-to-10-years-grok-and-optimus-have-to-deliver-it-first?ref=yahoofinance&tlnk=yf-261209-5jmf7x5j&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:09 ET",
+        "pub_ts": 1796846954.0
       },
       {
         "title": "A 60-Year-Old Who Bought 1,000 Tesla Shares at $335 Just Watched It Fall 3% Despite Germany Signaling EU Approval for Musk’s Self-Driving Tech. Here’s What’s Left of His $30,000 Gain",
@@ -2410,20 +2425,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:46 ET",
         "pub_ts": 1796845584.0
-      },
-      {
-        "title": "Tesla Is Down 14% in a Week and Now Flat Over Five Years. Could a $450 Offer Revive the SpaceX Deal?",
-        "url": "https://247wallst.com/investing/2026/12/09/tesla-is-down-14-in-a-week-and-now-flat-over-five-years-could-a-450-offer-revive-the-spacex-deal/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:03 ET",
-        "pub_ts": 1796843039.0
-      },
-      {
-        "title": "'Elon Likes to Tweet Everything': Ross Gerber Says Musk Sank Merger as $105 Billion SpaceX Unlock Nears",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-likes-tweet-everything-ross-183009316.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:30 ET",
-        "pub_ts": 1796841009.0
       }
     ],
     "HPE": [
@@ -2909,6 +2910,13 @@
     ],
     "ORCL": [
       {
+        "title": "Not Database Software. Not Cloud Computing. This Is the Real Reason Oracle Stock Could Soar.",
+        "url": "https://www.fool.com/investing/2026/12/09/not-database-software-not-cloud-computing-this-is-the-real-reason-oracle-stock-could-soar/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:20 ET",
+        "pub_ts": 1796847602.0
+      },
+      {
         "title": "Connected Logistics Market Forecast to Grow from $47.88 Billion (2026) to $93.92 Billion by 2032, Profiling SAP, Oracle, Descartes, project44, FourKites & 15 Other Key Players",
         "url": "https://finance.yahoo.com/technology/articles/connected-logistics-market-forecast-grow-185200136.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2935,13 +2943,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 12:45 ET",
         "pub_ts": 1796838348.0
-      },
-      {
-        "title": "Oracle May Top Second-Quarter Estimates Amid Healthy Cloud Demand, Oppenheimer Says",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-may-top-second-quarter-170456829.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:04 ET",
-        "pub_ts": 1796835896.0
       }
     ],
     "MRNA": [
@@ -3453,30 +3454,30 @@
     "KORU": 1796849158.8176615,
     "SOXL": 1796849158.8176615,
     "SMH": 1796849158.8176615,
-    "KSTR": 1796847730.6849144,
-    "TLT": 1796847730.6849144,
-    "SQQQ": 1796847730.6849144,
-    "GLD": 1796847730.6849144,
-    "IGV": 1796847730.6849144,
+    "KSTR": 1796849249.270296,
+    "TLT": 1796849249.270296,
+    "SQQQ": 1796849249.270296,
+    "GLD": 1796849249.270296,
+    "IGV": 1796849249.270296,
     "SOXS": 1796848021.3879316,
-    "VIXY": 1796847730.6849144,
+    "VIXY": 1796849249.270296,
     "NVDA": 1796848021.3879316,
     "TSM": 1796848021.3879316,
     "AMD": 1796848021.3879316,
     "AVGO": 1796848746.1041532,
-    "AMAT": 1796847730.6849144,
+    "AMAT": 1796849249.270296,
     "QCOM": 1796848746.1041532,
-    "MSFT": 1796847730.6849144,
-    "GOOGL": 1796847730.6849144,
-    "ASML": 1796847730.6849144,
-    "KOSPI": 1796847730.6849144,
-    "META": 1796847730.6849144,
-    "AAPL": 1796847730.6849144,
-    "AMZN": 1796847730.6849144,
-    "PLTR": 1796847730.6849144,
-    "CRWV": 1796847730.6849144,
+    "MSFT": 1796849249.270296,
+    "GOOGL": 1796849249.270296,
+    "ASML": 1796849249.270296,
+    "KOSPI": 1796849249.270296,
+    "META": 1796849249.270296,
+    "AAPL": 1796849249.270296,
+    "AMZN": 1796849249.270296,
+    "PLTR": 1796849249.270296,
+    "CRWV": 1796849249.270296,
     "NBIS": 1796848021.3879316,
-    "NOW": 1796847730.6849144,
+    "NOW": 1796849249.270296,
     "BE": 1796848021.3879316,
     "APLD": 1796848021.3879316,
     "VST": 1796848021.3879316,
@@ -3497,11 +3498,11 @@
     "KO": 1796848021.3879316,
     "INTC": 1796848021.3879316,
     "AXP": 1796848746.1041532,
-    "VRT": 1796847730.6849144,
-    "DELL": 1796847730.6849144,
-    "CEG": 1796847730.6849144,
-    "TSLA": 1796847730.6849144,
-    "HPE": 1796847730.6849144,
+    "VRT": 1796849249.270296,
+    "DELL": 1796849249.270296,
+    "CEG": 1796849249.270296,
+    "TSLA": 1796849249.270296,
+    "HPE": 1796849249.270296,
     "OKLO": 1796848087.494805,
     "FPS": 1796848087.494805,
     "MU": 1796848746.1041532,
@@ -3514,7 +3515,7 @@
     "BTC-USD": 1796848746.1041532,
     "COIN": 1796848746.1041532,
     "LLY": 1796848746.1041532,
-    "ORCL": 1796847730.6849144,
+    "ORCL": 1796849249.270296,
     "MRNA": 1796848746.1041532,
     "MCD": 1796848746.1041532,
     "NKE": 1796848746.1041532,
@@ -3524,7 +3525,7 @@
     "XOM": 1796848746.1041532,
     "PEP": 1796848746.1041532,
     "CAT": 1796849158.8176615,
-    "ANT": 1796847730.6849144,
+    "ANT": 1796849249.270296,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796848746.1041532,
     "SKHYNIX": 1796848746.1041532,
@@ -3546,10 +3547,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
-    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
-    "event_name": "美国FOMC利率决策(下限)",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
