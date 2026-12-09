@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796788447.993,
-  "updated_at_et": "12-08 22:54 ET",
-  "updated_at_kst": "12:54 KST",
+  "updated_at_ts": 1796788568.359,
+  "updated_at_et": "12-08 22:56 ET",
+  "updated_at_kst": "12:56 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -2659,6 +2659,13 @@
     ],
     "STX": [
       {
+        "title": "Wall Street Is Losing Confidence in Seagate Stock. How You Should Play It Here",
+        "url": "https://www.barchart.com/story/news/9195050/wall-street-is-losing-confidence-in-seagate-stock-how-you-should-play-it-here?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:40 ET",
+        "pub_ts": 1796766024.0
+      },
+      {
         "title": "Forget NVIDIA. 3 Reasons This Storage Giant Could Surprise Wall Street",
         "url": "https://247wallst.com/investing/2026/12/08/forget-nvidia-3-reasons-this-storage-giant-could-surprise-wall-street/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2685,13 +2692,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 21:10 ET",
         "pub_ts": 1796695852.0
-      },
-      {
-        "title": "SanDisk vs. Seagate: It Looks Like Sandisk Will Hit $150 Before Seagate Reclaims $650",
-        "url": "https://247wallst.com/investing/2026/12/07/sandisk-vs-seagate-it-looks-like-sandisk-will-hit-150-before-seagate-reclaims-650/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 08:45 ET",
-        "pub_ts": 1796651103.0
       }
     ],
     "MSTR": [
@@ -2807,6 +2807,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-steadies-47k-fed-rate-034437983.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 22:44 ET",
+        "pub_ts": 1796787877.0
+      },
+      {
         "title": "Stop Trying to Call the Bitcoin Bottom, Benjamin Cowen Says: Here Is His Plan",
         "url": "https://beincrypto.com/benjamin-cowen-bitcoin-bottom-dca/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2833,13 +2840,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 20:39 ET",
         "pub_ts": 1796780395.0
-      },
-      {
-        "title": "Is Cipher Digital (CIFR) Ready For A Tighter AI Infrastructure Funding Cycle?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/cipher-digital-cifr-ready-tighter-013518345.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 20:35 ET",
-        "pub_ts": 1796780118.0
       }
     ],
     "COIN": [
@@ -3478,18 +3478,18 @@
     "FPS": 1796788447.9925008,
     "MU": 1796788447.9925008,
     "SKHY": 1796788447.9925008,
-    "WDC": 1796786808.3774858,
-    "STX": 1796786808.3774858,
+    "WDC": 1796788568.3586907,
+    "STX": 1796788568.3586907,
     "MSTR": 1796787069.1023428,
-    "SNDK": 1796786808.3774858,
-    "CRWD": 1796786808.3774858,
-    "BTC-USD": 1796786808.3774858,
+    "SNDK": 1796788568.3586907,
+    "CRWD": 1796788568.3586907,
+    "BTC-USD": 1796788568.3586907,
     "COIN": 1796787069.1023428,
     "LLY": 1796787069.1023428,
     "ORCL": 1796787380.2009778,
     "MRNA": 1796787069.1023428,
     "MCD": 1796787069.1023428,
-    "NKE": 1796786808.3774858,
+    "NKE": 1796788568.3586907,
     "V": 1796787069.1023428,
     "JPM": 1796787069.1023428,
     "WMT": 1796787069.1023428,
@@ -3499,8 +3499,8 @@
     "ANT": 1796787069.1023428,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796787965.7003577,
-    "SKHYNIX": 1796786808.3774858,
-    "SAMSUNG": 1796786808.3774858
+    "SKHYNIX": 1796788568.3586907,
+    "SAMSUNG": 1796788568.3586907
   },
   "opex_shield": {
     "date": "2026-12-08",
