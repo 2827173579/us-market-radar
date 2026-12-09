@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796820097.576,
-  "updated_at_et": "12-09 07:41 ET",
-  "updated_at_kst": "21:41 KST",
+  "updated_at_ts": 1796820208.682,
+  "updated_at_et": "12-09 07:43 ET",
+  "updated_at_kst": "21:43 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "15849",
+      "name": "美国美联储FOMC议息会议",
+      "country": "美国",
       "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
+      "pub_time_ts": 1796832000.0,
+      "pub_time_et": "12-09 11:00 ET",
+      "pub_time_bj": "00:00 BJ",
+      "pub_time_kst": "01:00 KST",
+      "previous": "待公布",
+      "forecast": "待公布",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 379,
+      "minutes_left": 197,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -1058,25 +1058,25 @@
         "pub_ts": 1796816464.0
       },
       {
+        "title": "Nvidia, Broadcom, ASML, AeroVironment, GameStop, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/f94f232b-66ef-3d10-96f5-61c2492c1c29/nvidia%2C-broadcom%2C-asml%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:35 ET",
+        "pub_ts": 1796816100.0
+      },
+      {
+        "title": "Broadcom Earnings Are Wednesday. How It Could Win From Nvidia’s Turmoil.",
+        "url": "https://finance.yahoo.com/m/04658eda-d738-36b0-8727-41d5b77cc32d/broadcom-earnings-are.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:16 ET",
+        "pub_ts": 1796814960.0
+      },
+      {
         "title": "US Stock Futures Decline Ahead of Nvidia Filing Deadline, Broadcom Earnings and Federal Reserve Decision: Dow Jones, S&P, Nasdaq, Wall Street",
         "url": "https://investorshub.advfn.com/market-news/article/41505/us-stock-futures-decline-ahead-of-nvidia-filing-deadline-broadcom-earnings-and-federal-reserve-decision-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 05:17 ET",
         "pub_ts": 1796811474.0
-      },
-      {
-        "title": "Broadcom Is Down Around 30% From Its High. Is It a Buy for 2027?",
-        "url": "https://www.fool.com/investing/2026/12/09/broadcom-is-down-around-30-from-its-high-is-it-a-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 05:05 ET",
-        "pub_ts": 1796810702.0
-      },
-      {
-        "title": "Nvidia 10-Q filing deadline; Fed decision ahead - what’s moving markets",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-deadline-093155871.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 04:31 ET",
-        "pub_ts": 1796808715.0
       }
     ],
     "AMAT": [
@@ -2746,6 +2746,13 @@
     ],
     "SNDK": [
       {
+        "title": "Analysts Pick Their Top 10 Stocks For 2027 — And They're All Tech",
+        "url": "https://finance.yahoo.com/m/080f32f5-0194-34d9-9dd6-4683761f881d/analysts-pick-their-top-10.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:38 ET",
+        "pub_ts": 1796819923.0
+      },
+      {
         "title": "Sandisk’s CEO: DRAM Is “20 to 40x More Expensive Than NAND.” Good News for Sandisk, Less So for Micron",
         "url": "https://www.tikr.com/blog/sandisks-ceo-dram-is-20-to-40x-more-expensive-than-nand-good-news-for-sandisk-less-so-for-micron?ref=yahoofinance&tlnk=yf-261209-w8qwfvq5&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2772,13 +2779,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 13:13 ET",
         "pub_ts": 1796753606.0
-      },
-      {
-        "title": "A 65-Year-Old Who Bought 1,000 SanDisk Shares at $29 a Year Ago Watched a Two-Day Selloff Sink It 15%. Here’s What’s Left of His $74,000 Gain",
-        "url": "https://247wallst.com/investing/2026/12/08/a-65-year-old-who-bought-1000-sandisk-shares-at-29-a-year-ago-watched-a-two-day-selloff-sink-it-15-heres-whats-left-of-his-74000-gain/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 12:55 ET",
-        "pub_ts": 1796752520.0
       }
     ],
     "CRWD": [
@@ -2820,39 +2820,39 @@
     ],
     "BTC-USD": [
       {
-        "title": "Betting markets see little chance of bitcoin recovery this month",
-        "url": "https://www.proactiveinvestors.com/companies/news/1103222/betting-markets-see-little-chance-of-bitcoin-recovery-this-month-1103222.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:36 ET",
-        "pub_ts": 1796816160.0
-      },
-      {
-        "title": "Debasement Hedges See Worst Volatility-Adjusted Year Since Bitcoin’s Launch, Analyst Says",
-        "url": "https://www.ccn.com/news/crypto/debasement-hedges-worst-year-bitcoin-volatility/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:32 ET",
-        "pub_ts": 1796815936.0
-      },
-      {
-        "title": "80-year-old Kansas woman lost nearly $700K in 19 days — appeals court rules her banks may share the blame",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/80-old-kansas-woman-lost-113000792.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:30 ET",
-        "pub_ts": 1796815800.0
-      },
-      {
-        "title": "Be Greedy When Others Are Fearful? The Crypto Fear & Greed Index Is Now Flashing Extreme Fear.",
-        "url": "https://www.fool.com/investing/2026/12/09/be-greedy-when-others-are-fearful-the-crypto-fear-greed-index-is-now-flashing-extreme-fear/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:05 ET",
-        "pub_ts": 1796814302.0
-      },
-      {
         "title": "Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
         "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 04:17 ET",
         "pub_ts": 1796807861.0
+      },
+      {
+        "title": "GameStop Stock Sinks After Dumping Its Entire Bitcoin Stash",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/gamestop-stock-sinks-dumping-entire-122815495.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:28 ET",
+        "pub_ts": 1796819295.0
+      },
+      {
+        "title": "Bitcoin ETFs Win Back $632M, but the Tax Calendar May Explain the Comeback",
+        "url": "https://beincrypto.com/bitcoin-etf-comeback-tax-calendar/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:06 ET",
+        "pub_ts": 1796818004.0
+      },
+      {
+        "title": "The SEC Wants to Let Your Stockbroker Hold Actual Bitcoin",
+        "url": "https://thewolfden.substack.com/p/the-sec-wants-to-let-your-stockbroker?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:02 ET",
+        "pub_ts": 1796817744.0
+      },
+      {
+        "title": "Betting markets see little chance of bitcoin recovery this month",
+        "url": "https://www.proactiveinvestors.com/companies/news/1103222/betting-markets-see-little-chance-of-bitcoin-recovery-this-month-1103222.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:36 ET",
+        "pub_ts": 1796816160.0
       }
     ],
     "COIN": [
@@ -2894,8 +2894,22 @@
     ],
     "LLY": [
       {
+        "title": "Is Lilly Stock Paying You Enough For The Swings?",
+        "url": "https://www.trefis.com/stock/lly/articles/632410/is-lilly-stock-paying-you-enough-for-the-swings/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:08 ET",
+        "pub_ts": 1796818135.0
+      },
+      {
+        "title": "LLY vs. JNJ: Which Healthcare Giant is Worth Buying in 2027?",
+        "url": "https://finance.yahoo.com/healthcare/articles/lly-vs-jnj-healthcare-giant-111700827.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:17 ET",
+        "pub_ts": 1796815020.0
+      },
+      {
         "title": "Lilly-backed Epana raises $118m to develop autoimmune disease therapies",
-        "url": "https://www.hospitalmanagement.net/news/epana-118m-develop-autoimmune-disease/?.tsrc=rss",
+        "url": "https://www.pharmaceutical-technology.com/news/epana-118m-develop-autoimmune-disease/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 05:52 ET",
         "pub_ts": 1796813554.0
@@ -2913,20 +2927,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:58 ET",
         "pub_ts": 1796763519.0
-      },
-      {
-        "title": "Lilly’s Next Weight-Loss Drug Beat Zepbound, and Eli Lilly Is Buying Back $30 Billion of Stock",
-        "url": "https://247wallst.com/investing/2026/12/08/lillys-next-weight-loss-drug-beat-zepbound-and-eli-lilly-is-buying-back-30-billion-of-stock/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 09:52 ET",
-        "pub_ts": 1796741550.0
-      },
-      {
-        "title": "Eli Lilly Stock: The $100 Billion Question Every Investor Should Be Asking",
-        "url": "https://247wallst.com/investing/2026/12/08/eli-lilly-stock-the-100-billion-question-every-investor-should-be-asking/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 08:47 ET",
-        "pub_ts": 1796737627.0
       }
     ],
     "ORCL": [
@@ -3116,6 +3116,13 @@
     ],
     "JPM": [
       {
+        "title": "JPMorgan lists best European building materials stocks for 2027",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-lists-best-european-building-123114859.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:31 ET",
+        "pub_ts": 1796819474.0
+      },
+      {
         "title": "Could JPMorgan Actually Climb 24%? Or Is Wells Fargo’s Mike Mayo Asking Too Much?",
         "url": "https://www.tikr.com/blog/could-jpmorgan-actually-climb-24-or-is-wells-fargos-mike-mayo-asking-too-much?ref=yahoofinance&tlnk=yf-261209-65864c55&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3142,13 +3149,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:30 ET",
         "pub_ts": 1796765400.0
-      },
-      {
-        "title": "JPMorgan Says It Found No Evidence of Alleged Data Leak. Jamie Dimon Has Bigger Tech Worries.",
-        "url": "https://finance.yahoo.com/m/b622a60d-f203-3b38-93e1-df1e10da8c97/jpmorgan-says-it-found-no.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:22 ET",
-        "pub_ts": 1796761320.0
       }
     ],
     "WMT": [
@@ -3434,7 +3434,7 @@
     "IWM": 1796818733.5607207,
     "SOXX": 1796818733.5607207,
     "SPY": 1796818733.5607207,
-    "QQQ": 1796818624.9040785,
+    "QQQ": 1796820208.6818666,
     "KORU": 1796818733.5607207,
     "SOXL": 1796818733.5607207,
     "SMH": 1796818733.5607207,
@@ -3448,7 +3448,7 @@
     "NVDA": 1796818938.1794882,
     "TSM": 1796818938.1794882,
     "AMD": 1796818938.1794882,
-    "AVGO": 1796818624.9040785,
+    "AVGO": 1796820208.6818666,
     "AMAT": 1796818733.5607207,
     "QCOM": 1796819880.9745698,
     "MSFT": 1796818733.5607207,
@@ -3477,11 +3477,11 @@
     "SPCX": 1796819277.7852273,
     "RKLB": 1796819277.7852273,
     "FLY": 1796819277.7852273,
-    "LUNR": 1796818624.9040785,
+    "LUNR": 1796820208.6818666,
     "NASA": 1796819277.7852273,
     "KO": 1796819277.7852273,
     "INTC": 1796819277.7852273,
-    "AXP": 1796818624.9040785,
+    "AXP": 1796820208.6818666,
     "VRT": 1796818733.5607207,
     "DELL": 1796818733.5607207,
     "CEG": 1796818733.5607207,
@@ -3491,29 +3491,29 @@
     "FPS": 1796819277.7852273,
     "MU": 1796819880.9745698,
     "SKHY": 1796819277.7852273,
-    "WDC": 1796818624.9040785,
-    "STX": 1796818624.9040785,
-    "MSTR": 1796818624.9040785,
-    "SNDK": 1796818624.9040785,
-    "CRWD": 1796818624.9040785,
-    "BTC-USD": 1796818624.9040785,
-    "COIN": 1796818624.9040785,
-    "LLY": 1796818624.9040785,
+    "WDC": 1796820208.6818666,
+    "STX": 1796820208.6818666,
+    "MSTR": 1796820208.6818666,
+    "SNDK": 1796820208.6818666,
+    "CRWD": 1796820208.6818666,
+    "BTC-USD": 1796820208.6818666,
+    "COIN": 1796820208.6818666,
+    "LLY": 1796820208.6818666,
     "ORCL": 1796818733.5607207,
-    "MRNA": 1796818624.9040785,
-    "MCD": 1796818624.9040785,
-    "NKE": 1796818624.9040785,
-    "V": 1796818624.9040785,
-    "JPM": 1796818624.9040785,
-    "WMT": 1796818624.9040785,
-    "XOM": 1796818624.9040785,
-    "PEP": 1796818624.9040785,
-    "CAT": 1796818624.9040785,
+    "MRNA": 1796820208.6818666,
+    "MCD": 1796820208.6818666,
+    "NKE": 1796820208.6818666,
+    "V": 1796820208.6818666,
+    "JPM": 1796820208.6818666,
+    "WMT": 1796820208.6818666,
+    "XOM": 1796820208.6818666,
+    "PEP": 1796820208.6818666,
+    "CAT": 1796820208.6818666,
     "ANT": 1796818835.074067,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796818624.9040785,
-    "SKHYNIX": 1796818624.9040785,
-    "SAMSUNG": 1796818624.9040785
+    "TQQQ": 1796820208.6818666,
+    "SKHYNIX": 1796820208.6818666,
+    "SAMSUNG": 1796820208.6818666
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3531,10 +3531,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 379 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
-    "minutes_left": 379,
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 197 分钟（12-09 11:00 ET / 01:00 KST）",
+    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国美联储FOMC议息会议",
+    "minutes_left": 197,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
