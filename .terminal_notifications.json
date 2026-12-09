@@ -1,23 +1,8 @@
 [
   {
-    "id": "TP_FLY_2026-12-09",
-    "date_et": "2026-12-09",
-    "time": "12-09 17:12",
-    "category": "take_profit",
-    "cat_label": "🟣 冲顶减仓",
-    "level": "purple",
-    "ticker": "FLY",
-    "name": "Firefly Aerospace",
-    "cat": "太空商业",
-    "price": 21.0,
-    "pct_change": -2.0979,
-    "title": "🟣 FLY (Firefly Aerospace) 极度超买，触发高位减仓指令",
-    "desc": "偏离 MA50 +4.1%，RSI 50.9，进入极端冲顶兑现区，建议分批减半锁定利润！"
-  },
-  {
     "id": "TP_VIXY_2026-12-09",
     "date_et": "2026-12-09",
-    "time": "12-09 17:12",
+    "time": "12-09 17:13",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
@@ -32,7 +17,7 @@
   {
     "id": "TP_SQQQ_2026-12-09",
     "date_et": "2026-12-09",
-    "time": "12-09 17:12",
+    "time": "12-09 17:13",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
@@ -47,22 +32,22 @@
   {
     "id": "TP_SOXS_2026-12-09",
     "date_et": "2026-12-09",
-    "time": "12-09 17:12",
+    "time": "12-09 17:13",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
     "ticker": "SOXS",
     "name": "3倍做空半导体",
     "cat": "反向对冲",
-    "price": 46.545,
+    "price": 46.195,
     "pct_change": -11.007287561954971,
     "title": "🟣 SOXS (3倍做空半导体) 极度超买，触发高位减仓指令",
-    "desc": "偏离 MA50 -4.1%，RSI 47.7，进入极端冲顶兑现区，建议分批减半锁定利润！"
+    "desc": "偏离 MA50 -4.8%，RSI 47.7，进入极端冲顶兑现区，建议分批减半锁定利润！"
   },
   {
     "id": "WEATHER_暴雨空仓_2026-12-09",
     "date_et": "2026-12-09",
-    "time": "12-09 17:12",
+    "time": "12-09 17:13",
     "category": "macro_weather",
     "cat_label": "⛅ 宏观气象",
     "level": "info",
@@ -73,6 +58,21 @@
     "pct_change": 0.05384265507822184,
     "title": "⛅ 宏观大盘司令塔：【暴雨空仓】",
     "desc": "科技基准与半导体共振破位下行，系统性流动性挤压，严禁盲目抄底。 ｜ 操盘军规：严格执行个股硬止损，碎股进攻全面暂停，保留充沛现金与防守底仓。 ｜ 🔄 风格主线：硬件休整、软件应用占优（严禁追高芯片，关注软件与高低切）"
+  },
+  {
+    "id": "TP_FLY_2026-12-09",
+    "date_et": "2026-12-09",
+    "time": "12-09 17:12",
+    "category": "take_profit",
+    "cat_label": "🟣 冲顶减仓",
+    "level": "purple",
+    "ticker": "FLY",
+    "name": "Firefly Aerospace",
+    "cat": "太空商业",
+    "price": 21.0,
+    "pct_change": -2.0979,
+    "title": "🟣 FLY (Firefly Aerospace) 极度超买，触发高位减仓指令",
+    "desc": "偏离 MA50 +4.1%，RSI 50.9，进入极端冲顶兑现区，建议分批减半锁定利润！"
   },
   {
     "id": "DEF_FLIGHT_2026-12-09",

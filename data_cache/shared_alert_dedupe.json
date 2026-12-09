@@ -12975,9 +12975,17 @@
     "2026-12-09:SR_ANCHOR_POST:SOXL:R2:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796854288.166465
+    },
+    "2026-12-09:SPCX/SPY:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796854492.5957398
+    },
+    "2026-12-09:DEFENSIVE_FLIGHT:green:-1.5": {
+      "device": "PC",
+      "ts": 1796854497.3636415
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796854324.5633137,
-  "updated_at": "2026-12-09T22:13:22.663902+00:00"
+  "last_heartbeat_ts": 1796854416.5304518,
+  "updated_at": "2026-12-09T22:14:57.363709+00:00"
 }
