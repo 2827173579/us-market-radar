@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796806028.181,
-  "updated_at_et": "12-09 03:47 ET",
-  "updated_at_kst": "17:47 KST",
+  "updated_at_ts": 1796806109.203,
+  "updated_at_et": "12-09 03:48 ET",
+  "updated_at_kst": "17:48 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 433,
+      "minutes_left": 432,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -1425,6 +1425,13 @@
     ],
     "PLTR": [
       {
+        "title": "Palantir (PLTR) Stock Looks Expensive Even With Strong Cash Flow Hopes",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-pltr-stock-looks-expensive-081139485.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 03:11 ET",
+        "pub_ts": 1796803899.0
+      },
+      {
         "title": "Cathie Wood’s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR",
         "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-this-nuclear-energy-stock-offloads-technology-shares/cN5jmv6R9vj?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1451,13 +1458,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 11:42 ET",
         "pub_ts": 1796748127.0
-      },
-      {
-        "title": "DocuSign vs. Palantir Technologies: If I Could Only Buy One Stock, It Would Be This.",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/08/docusign-vs-palantir-technologies-if-i-could-only-buy-one-stock-it-would-be-this/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 11:39 ET",
-        "pub_ts": 1796747987.0
       }
     ],
     "CRWV": [
@@ -2424,6 +2424,13 @@
     ],
     "TSLA": [
       {
+        "title": "Kalshi Trader Made Nearly $1 Million Betting on Jensen Huang’s Return — Now He Sees Tesla-SpaceX Merger Talks Resuming",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63982904/kalshi-trader-made-nearly-1-million-betting-on-jensen-huangs-return-now-he-sees-tesla-spacex-merger-talks-resuming?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 03:30 ET",
+        "pub_ts": 1796805008.0
+      },
+      {
         "title": "SpaceX Targets 10-Gigawatt AI Expansion, Cites Valuation Gap in Dropped Tesla Deal",
         "url": "https://www.marketbeat.com/instant-alerts/event-spacex-targets-10-gigawatt-ai-expansion-cites-valuation-gap-in-dropped-tesla-deal-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2450,13 +2457,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 20:35 ET",
         "pub_ts": 1796780110.0
-      },
-      {
-        "title": "Here’s Why You Should Buy Tesla (TSLA) Heading into 2027",
-        "url": "https://finance.yahoo.com/technology/ai/articles/why-buy-tesla-tsla-heading-002054328.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 19:20 ET",
-        "pub_ts": 1796775654.0
       }
     ],
     "HPE": [
@@ -3312,11 +3312,11 @@
     ],
     "ANT": [
       {
-        "title": "How Meta's Muse Ember 1.1 compares to Anthropic's Haiku & OpenAI's GPT-6",
-        "url": "https://finance.yahoo.com/video/how-metas-muse-ember-11-compares-to-anthropics-haiku--openais-gpt-6-215051870.html?.tsrc=rss",
+        "title": "Anthropic CEO Welcomes New State AI Safety Bills, Sees Promising Safeguards But Reserves Position",
+        "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-ceo-welcomes-new-state-ai-safety-bills-sees-promising-safeguards-but-reserves-position/cN5jYP3R9vU?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 16:50 ET",
-        "pub_ts": 1796766651.0
+        "time": "12-09 03:36 ET",
+        "pub_ts": 1796805401.0
       },
       {
         "title": "AI Token Use Skyrocketed This Year. Here's What It Means for Anthropic in 2027",
@@ -3441,14 +3441,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796804581.9624283,
-    "IWM": 1796804581.9624283,
-    "SOXX": 1796804581.9624283,
-    "SPY": 1796804581.9624283,
-    "QQQ": 1796804581.9624283,
+    "DIA": 1796806109.2032492,
+    "IWM": 1796806109.2032492,
+    "SOXX": 1796806109.2032492,
+    "SPY": 1796806109.2032492,
+    "QQQ": 1796806109.2032492,
     "KORU": 1796804664.1756237,
     "SOXL": 1796804664.1756237,
-    "SMH": 1796804581.9624283,
+    "SMH": 1796806109.2032492,
     "KSTR": 1796804664.1756237,
     "TLT": 1796804664.1756237,
     "SQQQ": 1796804664.1756237,
@@ -3460,19 +3460,19 @@
     "TSM": 1796805243.5925972,
     "AMD": 1796805243.5925972,
     "AVGO": 1796805858.4858682,
-    "AMAT": 1796804581.9624283,
+    "AMAT": 1796806109.2032492,
     "QCOM": 1796805858.4858682,
-    "MSFT": 1796804581.9624283,
-    "GOOGL": 1796804581.9624283,
-    "ASML": 1796804581.9624283,
+    "MSFT": 1796806109.2032492,
+    "GOOGL": 1796806109.2032492,
+    "ASML": 1796806109.2032492,
     "KOSPI": 1796804664.1756237,
-    "META": 1796804581.9624283,
-    "AAPL": 1796804581.9624283,
-    "AMZN": 1796804581.9624283,
-    "PLTR": 1796804581.9624283,
-    "CRWV": 1796804581.9624283,
+    "META": 1796806109.2032492,
+    "AAPL": 1796806109.2032492,
+    "AMZN": 1796806109.2032492,
+    "PLTR": 1796806109.2032492,
+    "CRWV": 1796806109.2032492,
     "NBIS": 1796804664.1756237,
-    "NOW": 1796804581.9624283,
+    "NOW": 1796806109.2032492,
     "BE": 1796804664.1756237,
     "APLD": 1796804664.1756237,
     "VST": 1796804664.1756237,
@@ -3493,11 +3493,11 @@
     "KO": 1796805243.5925972,
     "INTC": 1796805243.5925972,
     "AXP": 1796805858.4858682,
-    "VRT": 1796804581.9624283,
-    "DELL": 1796804581.9624283,
-    "CEG": 1796804581.9624283,
-    "TSLA": 1796804581.9624283,
-    "HPE": 1796804581.9624283,
+    "VRT": 1796806109.2032492,
+    "DELL": 1796806109.2032492,
+    "CEG": 1796806109.2032492,
+    "TSLA": 1796806109.2032492,
+    "HPE": 1796806109.2032492,
     "OKLO": 1796805243.5925972,
     "FPS": 1796805243.5925972,
     "MU": 1796805858.4858682,
@@ -3510,7 +3510,7 @@
     "BTC-USD": 1796805858.4858682,
     "COIN": 1796805858.4858682,
     "LLY": 1796805858.4858682,
-    "ORCL": 1796804581.9624283,
+    "ORCL": 1796806109.2032492,
     "MRNA": 1796805858.4858682,
     "MCD": 1796805858.4858682,
     "NKE": 1796805858.4858682,
@@ -3520,9 +3520,9 @@
     "XOM": 1796805858.4858682,
     "PEP": 1796805858.4858682,
     "CAT": 1796805858.4858682,
-    "ANT": 1796804581.9624283,
+    "ANT": 1796806109.2032492,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796804581.9624283,
+    "TQQQ": 1796806109.2032492,
     "SKHYNIX": 1796805858.4858682,
     "SAMSUNG": 1796805858.4858682
   },
@@ -3542,10 +3542,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 433 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 432 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 433,
+    "minutes_left": 432,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
