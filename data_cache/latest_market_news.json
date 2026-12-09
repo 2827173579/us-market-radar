@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796815419.092,
-  "updated_at_et": "12-09 06:23 ET",
-  "updated_at_kst": "20:23 KST",
+  "updated_at_ts": 1796815508.291,
+  "updated_at_et": "12-09 06:25 ET",
+  "updated_at_kst": "20:25 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 277,
+      "minutes_left": 275,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -1162,11 +1162,11 @@
     ],
     "MSFT": [
       {
-        "title": "Big Tech needs to distribute responsibility of AI safety: Microsoft president",
-        "url": "https://finance.yahoo.com/video/big-tech-needs-distribute-responsibility-223000193.html?.tsrc=rss",
+        "title": "Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day",
+        "url": "https://finance.yahoo.com/markets/article/big-tech-ai-spending-on-track-to-top-1-trillion-rivaling-dot-com-telecom-boom-chart-of-the-day-110000293.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 17:30 ET",
-        "pub_ts": 1796769000.0
+        "time": "12-09 06:00 ET",
+        "pub_ts": 1796814000.0
       },
       {
         "title": "Assofranchising with Audiencerate and Prezzo.it to Implement AI Data Software for Franchise Networks",
@@ -1199,6 +1199,13 @@
     ],
     "GOOGL": [
       {
+        "title": "Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day",
+        "url": "https://finance.yahoo.com/markets/article/big-tech-ai-spending-on-track-to-top-1-trillion-rivaling-dot-com-telecom-boom-chart-of-the-day-110000293.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:00 ET",
+        "pub_ts": 1796814000.0
+      },
+      {
         "title": "Synopsys Reports Strong Demand for Its AI Chip Design Tools",
         "url": "https://finance.yahoo.com/m/c7b02441-fb7c-33ff-9ab9-b32d885760c8/synopsys-reports-strong.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1225,13 +1232,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 05:05 ET",
         "pub_ts": 1796810702.0
-      },
-      {
-        "title": "Google releases Nano Banana 3 for enterprise creative workflows",
-        "url": "https://www.verdict.co.uk/google-nano-banana-3-enterprise/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 04:26 ET",
-        "pub_ts": 1796808365.0
       }
     ],
     "ASML": [
@@ -1384,6 +1384,27 @@
     ],
     "AMZN": [
       {
+        "title": "Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day",
+        "url": "https://finance.yahoo.com/markets/article/big-tech-ai-spending-on-track-to-top-1-trillion-rivaling-dot-com-telecom-boom-chart-of-the-day-110000293.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:00 ET",
+        "pub_ts": 1796814000.0
+      },
+      {
+        "title": "Why 1 Wall Street Analyst Sees Amazon as a Top Stock Pick With Over 40% Upside",
+        "url": "https://www.fool.com/investing/2026/12/09/why-wall-street-analyst-amazon-top-stock-pick-over-40-upside/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:10 ET",
+        "pub_ts": 1796814602.0
+      },
+      {
+        "title": "Meet Hercules, Proteus and Robin, the robots powering Amazon's holiday rush",
+        "url": "https://www.tennessean.com/story/money/tech/2026/12/09/amazon-middle-tennessee-robots-holiday-shopping/93036813007/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:03 ET",
+        "pub_ts": 1796814212.0
+      },
+      {
         "title": "A Four-Legged Delivery Robot Knocks Him Down on His Own Sidewalk, and He Settles for $300,000. Medicare Paid His Hospital Bills, and Takes Its Cut Before He Sees a Dollar",
         "url": "https://247wallst.com/personal-finance/2026/12/08/a-four-legged-delivery-robot-knocks-him-down-on-his-own-sidewalk-and-he-settles-for-300000-medicare-paid-his-hospital-bills-and-takes-its-cut-before-he-sees-a-dollar/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1396,27 +1417,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 22:33 ET",
         "pub_ts": 1796787180.0
-      },
-      {
-        "title": "Stagwell CEO on How Trust in Companies Has Changed Since the Pandemic",
-        "url": "https://finance.yahoo.com/video/stagwell-ceo-trust-companies-changed-015600586.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 20:56 ET",
-        "pub_ts": 1796781360.0
-      },
-      {
-        "title": "Amazon Tried to Stop SpaceX's 1 Million AI Satellites. The FCC Said Yes Anyway.",
-        "url": "https://www.fool.com/investing/2026/12/08/amazon-tried-to-stop-spacexs-1-million-ai-satellites-the-fcc-said-yes-anyway/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 19:25 ET",
-        "pub_ts": 1796775902.0
-      },
-      {
-        "title": "Deutsche Bank says AWS is reasserting its AI edge",
-        "url": "https://www.thestreet.com/investing/stocks/deutsche-bank-says-aws-is-reasserting-its-ai-edge?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 17:17 ET",
-        "pub_ts": 1796768220.0
       }
     ],
     "PLTR": [
@@ -2938,6 +2938,13 @@
     ],
     "ORCL": [
       {
+        "title": "Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day",
+        "url": "https://finance.yahoo.com/markets/article/big-tech-ai-spending-on-track-to-top-1-trillion-rivaling-dot-com-telecom-boom-chart-of-the-day-110000293.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:00 ET",
+        "pub_ts": 1796814000.0
+      },
+      {
         "title": "Top VC: You Can Be Right About AI “and Still Pay the Wrong Price.” Oracle Holders Know It",
         "url": "https://www.tikr.com/blog/top-vc-you-can-be-right-about-ai-and-still-pay-the-wrong-price-oracle-holders-know-it?ref=yahoofinance&tlnk=yf-261209-5hgq37g9&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2964,13 +2971,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:58 ET",
         "pub_ts": 1796763480.0
-      },
-      {
-        "title": "Oracle CEO on Layoffs and the Roles AI Is Creating",
-        "url": "https://finance.yahoo.com/video/oracle-ceo-layoffs-roles-ai-201500899.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:15 ET",
-        "pub_ts": 1796760900.0
       }
     ],
     "MRNA": [
@@ -3308,6 +3308,20 @@
     ],
     "ANT": [
       {
+        "title": "Be Greedy When Others Are Fearful? The Crypto Fear & Greed Index Is Now Flashing Extreme Fear.",
+        "url": "https://www.fool.com/investing/2026/12/09/be-greedy-when-others-are-fearful-the-crypto-fear-greed-index-is-now-flashing-extreme-fear/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:05 ET",
+        "pub_ts": 1796814302.0
+      },
+      {
+        "title": "AI Is Looking To Supercharge America's Productivity. But An Economic Fear From The Y2K Era Is Resurfacing Too.",
+        "url": "https://www.ibtimes.com/ai-security-risks-business-investment-productivity-3810642?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:03 ET",
+        "pub_ts": 1796814181.0
+      },
+      {
         "title": "Exclusive: Anthropic, Lightspeed back startup to tackle AI usage",
         "url": "https://www.axios.com/2026/12/09/anthropic-lightspeed-punctua-ai-startup#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3327,20 +3341,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 03:36 ET",
         "pub_ts": 1796805401.0
-      },
-      {
-        "title": "AI Token Use Skyrocketed This Year. Here's What It Means for Anthropic in 2027",
-        "url": "https://www.fool.com/investing/2026/12/09/ai-token-use-skyrocketed-this-year-here-s-what-it-means-for-anthropic-in-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 00:27 ET",
-        "pub_ts": 1796794065.0
-      },
-      {
-        "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
-        "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 23:05 ET",
-        "pub_ts": 1796789155.0
       }
     ],
     "XAUUSD": [
@@ -3437,14 +3437,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796813954.1673062,
-    "IWM": 1796813954.1673062,
-    "SOXX": 1796813954.1673062,
-    "SPY": 1796813954.1673062,
+    "DIA": 1796815508.2909546,
+    "IWM": 1796815508.2909546,
+    "SOXX": 1796815508.2909546,
+    "SPY": 1796815508.2909546,
     "QQQ": 1796815316.476581,
-    "KORU": 1796813954.1673062,
-    "SOXL": 1796813954.1673062,
-    "SMH": 1796813954.1673062,
+    "KORU": 1796815508.2909546,
+    "SOXL": 1796815508.2909546,
+    "SMH": 1796815508.2909546,
     "KSTR": 1796814055.8614285,
     "TLT": 1796814055.8614285,
     "SQQQ": 1796814055.8614285,
@@ -3456,19 +3456,19 @@
     "TSM": 1796814055.8614285,
     "AMD": 1796814055.8614285,
     "AVGO": 1796815316.476581,
-    "AMAT": 1796813954.1673062,
+    "AMAT": 1796815508.2909546,
     "QCOM": 1796814931.8882258,
-    "MSFT": 1796813954.1673062,
-    "GOOGL": 1796813954.1673062,
-    "ASML": 1796813954.1673062,
+    "MSFT": 1796815508.2909546,
+    "GOOGL": 1796815508.2909546,
+    "ASML": 1796815508.2909546,
     "KOSPI": 1796814055.8614285,
-    "META": 1796813954.1673062,
-    "AAPL": 1796813954.1673062,
-    "AMZN": 1796813954.1673062,
-    "PLTR": 1796813954.1673062,
-    "CRWV": 1796813954.1673062,
+    "META": 1796815508.2909546,
+    "AAPL": 1796815508.2909546,
+    "AMZN": 1796815508.2909546,
+    "PLTR": 1796815508.2909546,
+    "CRWV": 1796815508.2909546,
     "NBIS": 1796814055.8614285,
-    "NOW": 1796813954.1673062,
+    "NOW": 1796815508.2909546,
     "BE": 1796814055.8614285,
     "APLD": 1796814055.8614285,
     "VST": 1796814055.8614285,
@@ -3489,11 +3489,11 @@
     "KO": 1796814246.0070329,
     "INTC": 1796814246.0070329,
     "AXP": 1796815316.476581,
-    "VRT": 1796813954.1673062,
-    "DELL": 1796813954.1673062,
-    "CEG": 1796813954.1673062,
-    "TSLA": 1796813954.1673062,
-    "HPE": 1796813954.1673062,
+    "VRT": 1796815508.2909546,
+    "DELL": 1796815508.2909546,
+    "CEG": 1796815508.2909546,
+    "TSLA": 1796815508.2909546,
+    "HPE": 1796815508.2909546,
     "OKLO": 1796814246.0070329,
     "FPS": 1796814246.0070329,
     "MU": 1796814931.8882258,
@@ -3506,7 +3506,7 @@
     "BTC-USD": 1796815316.476581,
     "COIN": 1796815316.476581,
     "LLY": 1796815316.476581,
-    "ORCL": 1796813954.1673062,
+    "ORCL": 1796815508.2909546,
     "MRNA": 1796815316.476581,
     "MCD": 1796815316.476581,
     "NKE": 1796815316.476581,
@@ -3516,7 +3516,7 @@
     "XOM": 1796815316.476581,
     "PEP": 1796815316.476581,
     "CAT": 1796815316.476581,
-    "ANT": 1796813954.1673062,
+    "ANT": 1796815508.2909546,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796815316.476581,
     "SKHYNIX": 1796815316.476581,
@@ -3538,10 +3538,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 277 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 275 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 277,
+    "minutes_left": 275,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
