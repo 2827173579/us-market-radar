@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796821347.312,
-  "updated_at_et": "12-09 08:02 ET",
-  "updated_at_kst": "22:02 KST",
+  "updated_at_ts": 1796821433.68,
+  "updated_at_et": "12-09 08:03 ET",
+  "updated_at_kst": "22:03 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 178,
+      "minutes_left": 177,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2562,6 +2562,20 @@
     ],
     "MU": [
       {
+        "title": "Prediction: Micron Stock Will Soar After Dec. 17.",
+        "url": "https://www.fool.com/investing/2026/12/09/prediction-micron-stock-will-soar-after-dec-17/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:40 ET",
+        "pub_ts": 1796820002.0
+      },
+      {
+        "title": "Analysts Pick Their Top 10 Stocks For 2027 — And They're All Tech",
+        "url": "https://finance.yahoo.com/m/080f32f5-0194-34d9-9dd6-4683761f881d/analysts-pick-their-top-10.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:38 ET",
+        "pub_ts": 1796819923.0
+      },
+      {
         "title": "Micron’s CFO: Construction Will Be “Approaching Around Half of Our Spend” in 2027. Not Great for Lam Research",
         "url": "https://www.tikr.com/blog/microns-cfo-construction-will-be-approaching-around-half-of-our-spend-in-2027-not-great-for-lam-research?ref=yahoofinance&tlnk=yf-261209-2xpgcqc7&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2581,20 +2595,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 06:00 ET",
         "pub_ts": 1796814002.0
-      },
-      {
-        "title": "Sandisk’s CEO: DRAM Is “20 to 40x More Expensive Than NAND.” Good News for Sandisk, Less So for Micron",
-        "url": "https://www.tikr.com/blog/sandisks-ceo-dram-is-20-to-40x-more-expensive-than-nand-good-news-for-sandisk-less-so-for-micron?ref=yahoofinance&tlnk=yf-261209-w8qwfvq5&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 05:24 ET",
-        "pub_ts": 1796811846.0
-      },
-      {
-        "title": "Micron Promises “Strong Shareholder Return Starting December 9.” Can a $250 Billion Builder Afford It?",
-        "url": "https://www.tikr.com/blog/micron-promises-strong-shareholder-return-starting-december-9-can-a-250-billion-builder-afford-it?ref=yahoofinance&tlnk=yf-261209-x2cjj837&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 05:01 ET",
-        "pub_ts": 1796810514.0
       }
     ],
     "SKHY": [
@@ -3451,7 +3451,7 @@
     "AMD": 1796820572.6767423,
     "AVGO": 1796820208.6818666,
     "AMAT": 1796820474.2631593,
-    "QCOM": 1796819880.9745698,
+    "QCOM": 1796821433.680106,
     "MSFT": 1796820474.2631593,
     "GOOGL": 1796820474.2631593,
     "ASML": 1796820474.2631593,
@@ -3490,7 +3490,7 @@
     "HPE": 1796820474.2631593,
     "OKLO": 1796820801.0891733,
     "FPS": 1796820801.0891733,
-    "MU": 1796819880.9745698,
+    "MU": 1796821433.680106,
     "SKHY": 1796820801.0891733,
     "WDC": 1796820208.6818666,
     "STX": 1796820208.6818666,
@@ -3532,10 +3532,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 178 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 177 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 178,
+    "minutes_left": 177,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
