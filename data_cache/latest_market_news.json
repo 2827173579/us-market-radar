@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796795982.472,
-  "updated_at_et": "12-09 00:59 ET",
-  "updated_at_kst": "14:59 KST",
+  "updated_at_ts": 1796796097.977,
+  "updated_at_et": "12-09 01:01 ET",
+  "updated_at_kst": "15:01 KST",
   "macro_calendar": [
     {
       "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 781,
+      "minutes_left": 779,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -3541,10 +3541,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 781 分钟（12-09 14:00 ET / 04:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 779 分钟（12-09 14:00 ET / 04:00 KST）",
     "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国Federal Funds Rate",
-    "minutes_left": 781,
+    "minutes_left": 779,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
