@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796788568.359,
-  "updated_at_et": "12-08 22:56 ET",
-  "updated_at_kst": "12:56 KST",
+  "updated_at_ts": 1796788660.596,
+  "updated_at_et": "12-08 22:57 ET",
+  "updated_at_kst": "12:57 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -927,18 +927,18 @@
     ],
     "NVDA": [
       {
+        "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
+        "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 22:37 ET",
+        "pub_ts": 1796787422.0
+      },
+      {
         "title": "Asia stocks slip on tech losses ahead of Fed decision; RBNZ raises rates",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-slip-tech-losses-032545401.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-08 22:25 ET",
         "pub_ts": 1796786745.0
-      },
-      {
-        "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
-        "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 22:20 ET",
-        "pub_ts": 1796786426.0
       },
       {
         "title": "S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision — NVDA, ANT, TSLA, LULU In Focus",
@@ -2030,6 +2030,13 @@
     ],
     "RKLB": [
       {
+        "title": "RKLB Stock Slips Overnight Despite NASA Contract Win — Retail Bulls See More To The Deal Than Its $37M Price Tag",
+        "url": "https://stocktwits.com/news-articles/markets/equity/rklb-stock-nasa-contract-win-retail-bulls-more-to-deal-than-37m-price-tag/cN5jKY1R9ve?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 22:21 ET",
+        "pub_ts": 1796786500.0
+      },
+      {
         "title": "NASA Selects Rocket Lab to Build, Launch and Operate GDC Spacecraft, First Step Toward Pioneering Heliophysics Constellation",
         "url": "https://finance.yahoo.com/technology/articles/nasa-selects-rocket-lab-build-221600171.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2056,13 +2063,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:08 ET",
         "pub_ts": 1796760524.0
-      },
-      {
-        "title": "Why Fools Keep Buying \"Overvalued\" Rocket Lab",
-        "url": "https://www.fool.com/investing/2026/12/08/why-fools-keep-buying-overvalued-rocket-lab/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 13:00 ET",
-        "pub_ts": 1796752804.0
       }
     ],
     "FLY": [
@@ -3154,6 +3154,13 @@
         "pub_ts": 1796734800.0
       },
       {
+        "title": "Is Fiserv (FISV) A Bargain On Walmart Pay By Bank Launch?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/fiserv-fisv-bargain-walmart-pay-031301464.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 22:13 ET",
+        "pub_ts": 1796785981.0
+      },
+      {
         "title": "Analyst Upgrades Might Change The Case For Investing In Disney (DIS)",
         "url": "https://finance.yahoo.com/markets/stocks/articles/analyst-upgrades-might-change-case-020700634.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3166,13 +3173,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 17:19 ET",
         "pub_ts": 1796768384.0
-      },
-      {
-        "title": "Amazon.com vs. Walmart: What Revenue Trends Tell Investors About These Retail Giants",
-        "url": "https://www.fool.com/coverage/charts/2026/12/08/amazon-com-vs-walmart-what-revenue-trends-tell-investors-about-these-retail-giants/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 14:24 ET",
-        "pub_ts": 1796757855.0
       }
     ],
     "XOM": [
@@ -3298,8 +3298,15 @@
         "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
         "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 22:20 ET",
-        "pub_ts": 1796786426.0
+        "time": "12-08 22:37 ET",
+        "pub_ts": 1796787422.0
+      },
+      {
+        "title": "Elon Musk Said ‘I’m Not Selling Any Shares’ Before SpaceX’s Record-Breaking IPO — But Anthropic’s Cofounders Cashed Out $1.96 Billion in Theirs",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-said-m-not-023006124.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 21:30 ET",
+        "pub_ts": 1796783406.0
       },
       {
         "title": "Should You Buy Anthropic Stock Before Dec. 14? Here's What History Suggests.",
@@ -3314,13 +3321,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 18:13 ET",
         "pub_ts": 1796771595.0
-      },
-      {
-        "title": "Why Anthropic Stock Could Hit Some Trouble Above $120",
-        "url": "https://finance.yahoo.com/m/dca05ebb-143b-3ca9-a192-74e3aba453b6/why-anthropic-stock-could-hit.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 17:38 ET",
-        "pub_ts": 1796769480.0
       }
     ],
     "XAUUSD": [
@@ -3432,9 +3432,9 @@
     "IGV": 1796788447.9925008,
     "SOXS": 1796788447.9925008,
     "VIXY": 1796788447.9925008,
-    "NVDA": 1796787069.1023428,
-    "TSM": 1796787069.1023428,
-    "AMD": 1796787069.1023428,
+    "NVDA": 1796788660.5958898,
+    "TSM": 1796788660.5958898,
+    "AMD": 1796788660.5958898,
     "AVGO": 1796787380.2009778,
     "AMAT": 1796787380.2009778,
     "QCOM": 1796787380.2009778,
@@ -3462,13 +3462,13 @@
     "ASTS": 1796788447.9925008,
     "FN": 1796787965.7003577,
     "SPCX": 1796788447.9925008,
-    "RKLB": 1796787069.1023428,
-    "FLY": 1796787069.1023428,
-    "LUNR": 1796787069.1023428,
-    "NASA": 1796787069.1023428,
-    "KO": 1796787069.1023428,
-    "INTC": 1796787069.1023428,
-    "AXP": 1796787069.1023428,
+    "RKLB": 1796788660.5958898,
+    "FLY": 1796788660.5958898,
+    "LUNR": 1796788660.5958898,
+    "NASA": 1796788660.5958898,
+    "KO": 1796788660.5958898,
+    "INTC": 1796788660.5958898,
+    "AXP": 1796788660.5958898,
     "VRT": 1796787380.2009778,
     "DELL": 1796787380.2009778,
     "CEG": 1796787380.2009778,
@@ -3480,23 +3480,23 @@
     "SKHY": 1796788447.9925008,
     "WDC": 1796788568.3586907,
     "STX": 1796788568.3586907,
-    "MSTR": 1796787069.1023428,
+    "MSTR": 1796788660.5958898,
     "SNDK": 1796788568.3586907,
     "CRWD": 1796788568.3586907,
     "BTC-USD": 1796788568.3586907,
-    "COIN": 1796787069.1023428,
-    "LLY": 1796787069.1023428,
+    "COIN": 1796788660.5958898,
+    "LLY": 1796788660.5958898,
     "ORCL": 1796787380.2009778,
-    "MRNA": 1796787069.1023428,
-    "MCD": 1796787069.1023428,
+    "MRNA": 1796788660.5958898,
+    "MCD": 1796788660.5958898,
     "NKE": 1796788568.3586907,
-    "V": 1796787069.1023428,
-    "JPM": 1796787069.1023428,
-    "WMT": 1796787069.1023428,
-    "XOM": 1796787069.1023428,
-    "PEP": 1796787069.1023428,
-    "CAT": 1796787069.1023428,
-    "ANT": 1796787069.1023428,
+    "V": 1796788660.5958898,
+    "JPM": 1796788660.5958898,
+    "WMT": 1796788660.5958898,
+    "XOM": 1796788660.5958898,
+    "PEP": 1796788660.5958898,
+    "CAT": 1796788660.5958898,
+    "ANT": 1796788660.5958898,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796787965.7003577,
     "SKHYNIX": 1796788568.3586907,
