@@ -1,29 +1,43 @@
 {
-  "updated_at_ts": 1796820907.576,
-  "updated_at_et": "12-09 07:55 ET",
-  "updated_at_kst": "21:55 KST",
+  "updated_at_ts": 1796821239.402,
+  "updated_at_et": "12-09 08:00 ET",
+  "updated_at_kst": "22:00 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "15849",
+      "name": "美国美联储FOMC议息会议",
+      "country": "美国",
       "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
+      "pub_time_ts": 1796832000.0,
+      "pub_time_et": "12-09 11:00 ET",
+      "pub_time_bj": "00:00 BJ",
+      "pub_time_kst": "01:00 KST",
+      "previous": "待公布",
+      "forecast": "待公布",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 365,
+      "minutes_left": 180,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209205917892800",
+      "title": "美联储加息落子在即，点阵图存废成市场焦点",
+      "summary": "美联储即将布今年最后一次利率决议及新版《经济预测摘要》。市场不仅关注明年加息路径，更聚焦沃什的改革会否让2012年启用的点阵图就此落幕。点击查看...",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796821157.0,
+      "time_et": "12-09 07:59 ET",
+      "time_bj": "20:59 BJ",
+      "time_kst": "21:59 KST",
+      "time_display": "07:59 ET / 20:59 BJ"
+    },
     {
       "id": "20261209202815220800",
       "title": "库克该出席白宫听证吗？美联储独立性面临检验",
@@ -356,19 +370,6 @@
         "黄金"
       ],
       "pub_ts": 1796801092.0,
-      "time_et": "12-09 02:24 ET",
-      "time_bj": "15:24 BJ",
-      "time_kst": "16:24 KST",
-      "time_display": "02:24 ET / 15:24 BJ"
-    },
-    {
-      "id": "20261209152450060800",
-      "title": "【外交部：坚决反对美国国会借《国防授权法案》夹带涉华消极内容】 12月9日讯，12月9日…",
-      "summary": "【外交部：坚决反对美国国会借《国防授权法案》夹带涉华消极内容】 12月9日讯，12月9日，外交部发言人毛宁主持例行记者会。在回答有关人工智能相关问题时，毛宁表示，我们坚决反对美国国会借《国防授权法案》夹带涉华消极内容，将经贸科技问题政治化、工具化、武器化，干扰破坏正常的科技交流合作，不符合任何一方的利益。",
-      "keywords": [
-        "人工智能"
-      ],
-      "pub_ts": 1796801090.0,
       "time_et": "12-09 02:24 ET",
       "time_bj": "15:24 BJ",
       "time_kst": "16:24 KST",
@@ -3531,10 +3532,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 365 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
-    "minutes_left": 365,
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 180 分钟（12-09 11:00 ET / 01:00 KST）",
+    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国美联储FOMC议息会议",
+    "minutes_left": 180,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,

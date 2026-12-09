@@ -11891,9 +11891,17 @@
     "2026-12-09:SR_ANCHOR_PRE:SOXS:R1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796820391.8643165
+    },
+    "2026-12-09:SR_ANCHOR_PRE:SOXX:S1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796821059.707798
+    },
+    "2026-12-09:SR_ANCHOR_PRE:SOXL:S1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796821060.613612
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796820849.3537185,
-  "updated_at": "2026-12-09T12:55:43.564268+00:00"
+  "last_heartbeat_ts": 1796820955.8379023,
+  "updated_at": "2026-12-09T12:57:40.613672+00:00"
 }
