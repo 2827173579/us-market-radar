@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796841322.566,
-  "updated_at_et": "12-09 13:35 ET",
-  "updated_at_kst": "03:35 KST",
+  "updated_at_ts": 1796841418.862,
+  "updated_at_et": "12-09 13:36 ET",
+  "updated_at_kst": "03:36 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "15849",
+      "name": "美国美联储FOMC议息会议",
+      "country": "美国",
       "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
+      "pub_time_ts": 1796832000.0,
+      "pub_time_et": "12-09 11:00 ET",
+      "pub_time_bj": "00:00 BJ",
+      "pub_time_kst": "01:00 KST",
+      "previous": "待公布",
+      "forecast": "待公布",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 25,
+      "minutes_left": 0,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -1405,6 +1405,13 @@
     ],
     "PLTR": [
       {
+        "title": "Palantir Billionaire Peter Thiel Just Bought the iShares Semiconductor ETF (SOXX). Is It a Buy for 2027?",
+        "url": "https://www.fool.com/investing/2026/12/09/palantir-billionaire-peter-thiel-just-bought-the-ishares-semiconductor-etf-soxx-is-it-a-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:25 ET",
+        "pub_ts": 1796840701.0
+      },
+      {
         "title": "Palantir Stock Has Another 50% Rally Potential",
         "url": "https://247wallst.com/investing/2026/12/09/palantir-stock-has-another-50-rally-potential/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1431,16 +1438,16 @@
         "source": "Yahoo Finance",
         "time": "12-09 07:13 ET",
         "pub_ts": 1796818387.0
-      },
-      {
-        "title": "Palantir (PLTR) Stock Looks Expensive Even With Strong Cash Flow Hopes",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-pltr-stock-looks-expensive-081139485.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 03:11 ET",
-        "pub_ts": 1796803899.0
       }
     ],
     "CRWV": [
+      {
+        "title": "CoreWeave Stocks Rise 4.5% as $3 Billion Jane Street Deal Closes and Canaccord Starts at Buy",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-stocks-rise-4-5-182722477.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:27 ET",
+        "pub_ts": 1796840842.0
+      },
       {
         "title": "Nebius Sinks 7% in a Week as Bloomberg Intelligence Warns “Nearly Every Enabling Condition Has Since Weakened.” Time to Buy?",
         "url": "https://www.tikr.com/blog/nebius-sinks-11-in-a-week-as-bloomberg-intelligence-warns-nearly-every-enabling-condition-has-since-weakened-time-to-buy?ref=yahoofinance&tlnk=yf-261209-59842hc3&.tsrc=rss",
@@ -1468,13 +1475,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:40 ET",
         "pub_ts": 1796762400.0
-      },
-      {
-        "title": "Applied Digital vs. IREN: Which AI Stock Comes Out Ahead?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/09/applied-digital-vs-iren-which-ai-stock-comes-out-ahead/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:01 ET",
-        "pub_ts": 1796828489.0
       }
     ],
     "NBIS": [
@@ -2293,6 +2293,13 @@
     ],
     "VRT": [
       {
+        "title": "Is Vertiv Holdings Stock Underperforming the Dow?",
+        "url": "https://www.barchart.com/story/news/9203523/is-vertiv-holdings-stock-underperforming-the-dow?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:04 ET",
+        "pub_ts": 1796817871.0
+      },
+      {
         "title": "Vertiv Stocks Drop 8.76% as JPMorgan Trims Target to $233 on AI Capex Doubts",
         "url": "https://finance.yahoo.com/markets/stocks/articles/vertiv-stocks-drop-8-76-182751772.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2319,13 +2326,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 12:17 ET",
         "pub_ts": 1796750249.0
-      },
-      {
-        "title": "Vertiv Opens Second UAE Manufacturing Facility, Expects 120% Increase In Regional PowerBar Capacity",
-        "url": "https://stocktwits.com/news-articles/markets/equity/vertiv-opens-second-uae-manufacturing-facility-expects-120-increase-in-regional-power-bar-capacity/cN50sKMR9HK?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 10:10 ET",
-        "pub_ts": 1796742616.0
       }
     ],
     "DELL": [
@@ -2411,6 +2411,13 @@
         "pub_ts": 1796830759.0
       },
       {
+        "title": "Tesla Stocks Fall 1.28% After SpaceX Merger Talks End and Share-Sale Limits Expire",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-fall-1-28-181208745.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:12 ET",
+        "pub_ts": 1796839928.0
+      },
+      {
         "title": "Tesla looks to build AI lab inside Austin’s historic Seaholm Power Plant",
         "url": "https://finance.yahoo.com/technology/ai/articles/tesla-looks-build-ai-lab-175942643.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2418,25 +2425,18 @@
         "pub_ts": 1796839182.0
       },
       {
+        "title": "Tesla Says Its Lithium Refinery Is Now Making “Battery-Grade Lithium.” That’s a Problem for Albemarle",
+        "url": "https://www.tikr.com/blog/tesla-says-its-lithium-refinery-is-now-making-battery-grade-lithium-thats-a-problem-for-albemarle?ref=yahoofinance&tlnk=yf-261209-379prw8g&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 12:50 ET",
+        "pub_ts": 1796838636.0
+      },
+      {
         "title": "Germany Sees ‘Good Chance’ Of EU Greenlight On Tesla Assisted Driving In ‘Few Days’, Ahead Of Musk’s Timeline Before Q1 2027",
         "url": "https://stocktwits.com/news-articles/markets/equity/germany-sees-good-chance-of-eu-greenlight-on-tesla-assisted-driving-in-few-days-ahead-of-musk-s-timeline-before-q1-2027/cN5kckfR9wU?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 12:37 ET",
         "pub_ts": 1796837858.0
-      },
-      {
-        "title": "Musk Says FSD “Truly Shines” at Its “Third Significant Point Release.” So Should FSD 15 Buyers Wait?",
-        "url": "https://www.tikr.com/blog/musk-says-fsd-truly-shines-at-its-third-significant-point-release-so-should-fsd-15-buyers-wait?ref=yahoofinance&tlnk=yf-261209-rjp6f8q7&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:07 ET",
-        "pub_ts": 1796836069.0
-      },
-      {
-        "title": "Tesla Stock Slides Again. The SpaceX Merger Dream Is Dead",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-slides-again-spacex-163425015.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 11:34 ET",
-        "pub_ts": 1796834065.0
       }
     ],
     "HPE": [
@@ -3292,13 +3292,6 @@
     ],
     "ANT": [
       {
-        "title": "Fed decision nears, Nvidia delay keeps Wall Street waiting, Anthropic pauses encryption work",
-        "url": "https://finance.yahoo.com/video/fed-decision-nears-nvidia-delay-keeps-wall-street-waiting-anthropic-pauses-encryption-work-144637659.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:46 ET",
-        "pub_ts": 1796827597.0
-      },
-      {
         "title": "Anthropic Stock Plunged 12.9% on Day One — What History Says About Mega-IPOs",
         "url": "https://moneylion.com/trending/money/anthropic-stock-what-history-says-buying-mega-ipos-first-year?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3325,6 +3318,13 @@
         "source": "Yahoo Finance",
         "time": "12-09 11:20 ET",
         "pub_ts": 1796833202.0
+      },
+      {
+        "title": "Why Amazon Stock Hinges On A $578 Billion Backlog",
+        "url": "https://www.trefis.com/stock/amzn/articles/632324/why-amazon-stock-hinges-on-a-578-billion-backlog/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 11:05 ET",
+        "pub_ts": 1796832304.0
       }
     ],
     "XAUUSD": [
@@ -3485,11 +3485,11 @@
     "KOSPI": 1796841322.5660322,
     "META": 1796841322.5660322,
     "AAPL": 1796841322.5660322,
-    "AMZN": 1796839704.5563586,
-    "PLTR": 1796839704.5563586,
-    "CRWV": 1796839816.9966738,
+    "AMZN": 1796841418.8622842,
+    "PLTR": 1796841418.8622842,
+    "CRWV": 1796841418.8622842,
     "NBIS": 1796840087.1777153,
-    "NOW": 1796839816.9966738,
+    "NOW": 1796841418.8622842,
     "BE": 1796840087.1777153,
     "APLD": 1796840087.1777153,
     "VST": 1796840087.1777153,
@@ -3510,11 +3510,11 @@
     "KO": 1796840087.1777153,
     "INTC": 1796840087.1777153,
     "AXP": 1796840698.1648457,
-    "VRT": 1796839816.9966738,
-    "DELL": 1796839816.9966738,
-    "CEG": 1796839816.9966738,
-    "TSLA": 1796839816.9966738,
-    "HPE": 1796839816.9966738,
+    "VRT": 1796841418.8622842,
+    "DELL": 1796841418.8622842,
+    "CEG": 1796841418.8622842,
+    "TSLA": 1796841418.8622842,
+    "HPE": 1796841418.8622842,
     "OKLO": 1796840163.3566835,
     "FPS": 1796840163.3566835,
     "MU": 1796840698.1648457,
@@ -3527,7 +3527,7 @@
     "BTC-USD": 1796840698.1648457,
     "COIN": 1796840698.1648457,
     "LLY": 1796840698.1648457,
-    "ORCL": 1796839816.9966738,
+    "ORCL": 1796841418.8622842,
     "MRNA": 1796840698.1648457,
     "MCD": 1796840698.1648457,
     "NKE": 1796840698.1648457,
@@ -3537,7 +3537,7 @@
     "XOM": 1796840698.1648457,
     "PEP": 1796840698.1648457,
     "CAT": 1796840928.8757331,
-    "ANT": 1796839816.9966738,
+    "ANT": 1796841418.8622842,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796840698.1648457,
     "SKHYNIX": 1796840698.1648457,
@@ -3560,10 +3560,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 25 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
-    "minutes_left": 25,
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 0 分钟（12-09 11:00 ET / 01:00 KST）",
+    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国美联储FOMC议息会议",
+    "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
