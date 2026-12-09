@@ -12151,9 +12151,13 @@
     "2026-12-09:INTRADAY_CORRIDOR:QQQ:ABOVE_P75": {
       "device": "PC",
       "ts": 1796829380.1738381
+    },
+    "2026-12-09:morning_settle": {
+      "device": "PC",
+      "ts": 1796829433.9767294
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796829108.113868,
-  "updated_at": "2026-12-09T15:16:20.174476+00:00"
+  "last_heartbeat_ts": 1796829399.4606714,
+  "updated_at": "2026-12-09T15:17:13.976786+00:00"
 }
