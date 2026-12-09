@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796840445.687,
-  "updated_at_et": "12-09 13:20 ET",
-  "updated_at_kst": "03:20 KST",
+  "updated_at_ts": 1796840698.165,
+  "updated_at_et": "12-09 13:24 ET",
+  "updated_at_kst": "03:24 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "15849",
+      "name": "美国美联储FOMC议息会议",
+      "country": "美国",
       "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
+      "pub_time_ts": 1796832000.0,
+      "pub_time_et": "12-09 11:00 ET",
+      "pub_time_bj": "00:00 BJ",
+      "pub_time_kst": "01:00 KST",
+      "previous": "待公布",
+      "forecast": "待公布",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 40,
+      "minutes_left": 0,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -524,6 +524,13 @@
     ],
     "QQQ": [
       {
+        "title": "Exchange-Traded Funds Mixed as US Equities Fall After Midday",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-mixed-us-180918769.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:09 ET",
+        "pub_ts": 1796839758.0
+      },
+      {
         "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Wednesday Ahead of Fed Policy Decision",
         "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-142048229.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -550,13 +557,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 09:49 ET",
         "pub_ts": 1796741376.0
-      },
-      {
-        "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday as Chip Stocks Rebound",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141030673.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 09:10 ET",
-        "pub_ts": 1796739030.0
       }
     ],
     "KORU": [
@@ -2566,25 +2566,25 @@
         "pub_ts": 1796830805.0
       },
       {
-        "title": "Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More Stocks That Explain Today’s Market",
-        "url": "https://finance.yahoo.com/m/f94f232b-66ef-3d10-96f5-61c2492c1c29/nvidia%2C-micron%2C-broadcom%2C.html?.tsrc=rss",
+        "title": "Micron's Expanded Buyback Can Start on Dec. 9. Here's What I Think of the Stock Now.",
+        "url": "https://www.fool.com/investing/2026/12/09/micron-s-expanded-buyback-can-start-on-dec-9-here-s-what-i-think-of-the-stock-now/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 12:09 ET",
-        "pub_ts": 1796836140.0
+        "time": "12-09 13:05 ET",
+        "pub_ts": 1796839501.0
       },
       {
-        "title": "Jim Cramer: Micron Is “Much Higher Quality” Than SK Hynix. Nope, I Don’t Buy It.",
-        "url": "https://www.tikr.com/blog/jim-cramer-micron-is-much-higher-quality-than-sk-hynix-nope-i-dont-buy-it?ref=yahoofinance&tlnk=yf-261209-34c7fjcw&.tsrc=rss",
+        "title": "Micron Stocks Rise 3.9% as CHIPS Act Limits Lift on $35.16 Billion Buyback",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-rise-3-9-180029160.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 11:56 ET",
-        "pub_ts": 1796835375.0
+        "time": "12-09 13:00 ET",
+        "pub_ts": 1796839229.0
       },
       {
-        "title": "Micron Stock Is Soaring but the Buyback Party Hasn’t Even Begun",
-        "url": "https://finance.yahoo.com/m/0aaed7c4-365d-3c6b-bb25-679954acd633/micron-stock-is-soaring-but.html?.tsrc=rss",
+        "title": "Micron Is Up ~130% While Nvidia Is Down ~31%—Memory Bottlenecks Flipped the Chip Trade",
+        "url": "https://247wallst.com/investing/2026/12/09/micron-is-up-130-while-nvidia-is-down-31-memory-bottlenecks-flipped-the-chip-trade/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 11:47 ET",
-        "pub_ts": 1796834820.0
+        "time": "12-09 12:45 ET",
+        "pub_ts": 1796838302.0
       }
     ],
     "SKHY": [
@@ -2707,6 +2707,13 @@
         "pub_ts": 1796827349.0
       },
       {
+        "title": "Michael Burry Called Bitcoin ‘Rat Poison.’ A 60-Year-Old Who Bought 1,000 Strategy Shares at $59 Just Watched It Jump 8% Anyway. Here’s How Much His Gain Has Grown",
+        "url": "https://247wallst.com/investing/2026/12/09/michael-burry-called-bitcoin-rat-poison-a-60-year-old-who-bought-1000-strategy-shares-at-59-just-watched-it-jump-8-anyway-heres-how-much-his-gain-has-grown/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 12:58 ET",
+        "pub_ts": 1796839087.0
+      },
+      {
         "title": "Strategy Soars 9% as Bitcoin Races Toward $50,000: Saylor Calls Selloff a “Quantum Panic”",
         "url": "https://www.tikr.com/blog/strategy-soars-9-as-bitcoin-races-toward-50000-saylor-calls-selloff-a-quantum-panic?ref=yahoofinance&tlnk=yf-261209-ffwjvw2q&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2726,13 +2733,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:33 ET",
         "pub_ts": 1796765580.0
-      },
-      {
-        "title": "Strive becomes the second-largest bitcoin holder",
-        "url": "https://finance.yahoo.com/video/strive-becomes-second-largest-bitcoin-210000747.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:00 ET",
-        "pub_ts": 1796763600.0
       }
     ],
     "SNDK": [
@@ -2811,6 +2811,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "Sector Update: Financial",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-181340381.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:13 ET",
+        "pub_ts": 1796840020.0
+      },
+      {
+        "title": "Michael Burry Called Bitcoin ‘Rat Poison.’ A 60-Year-Old Who Bought 1,000 Strategy Shares at $59 Just Watched It Jump 8% Anyway. Here’s How Much His Gain Has Grown",
+        "url": "https://247wallst.com/investing/2026/12/09/michael-burry-called-bitcoin-rat-poison-a-60-year-old-who-bought-1000-strategy-shares-at-59-just-watched-it-jump-8-anyway-heres-how-much-his-gain-has-grown/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 12:58 ET",
+        "pub_ts": 1796839087.0
+      },
+      {
         "title": "How bitcoin developers are upgrading their quantum-security plans",
         "url": "https://finance.yahoo.com/video/how-bitcoin-developers-are-upgrading-their-quantum-security-plans-175707674.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2818,32 +2832,18 @@
         "pub_ts": 1796839027.0
       },
       {
+        "title": "Riot Platforms Dropped 11% in a Week: Northland Says It Could Double in the Next 12 Months",
+        "url": "https://www.tikr.com/blog/riot-platforms-dropped-14-in-a-week-northland-says-it-could-double-in-the-next-12-months?ref=yahoofinance&tlnk=yf-261209-chfq8frj&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 12:50 ET",
+        "pub_ts": 1796838656.0
+      },
+      {
         "title": "Stock Market Today: Nasdaq Turns Red As Fed's Policy Comments Loom; Bitcoin Jumps On Google News (Live Coverage)",
         "url": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 12:50 ET",
         "pub_ts": 1796838602.0
-      },
-      {
-        "title": "Crypto cleared for $11 trillion in 401(k) plans",
-        "url": "http://videos.coindesk.com/previews/vTkDGH7s?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:40 ET",
-        "pub_ts": 1796838057.0
-      },
-      {
-        "title": "Coinbase sees growth opportunities in stablecoins and prediction markets, says Wedbush",
-        "url": "https://www.proactiveinvestors.com/companies/news/1103260/coinbase-sees-growth-opportunities-in-stablecoins-and-prediction-markets-says-wedbush-1103260.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:30 ET",
-        "pub_ts": 1796837400.0
-      },
-      {
-        "title": "Musk’s favorite coin must crash for Bitcoin’s bottom, analyst warns",
-        "url": "https://www.thestreet.com/crypto/markets/musks-favorite-coin-must-crash-for-bitcoins-bottom-analyst-warns?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:30 ET",
-        "pub_ts": 1796837400.0
       }
     ],
     "COIN": [
@@ -3114,6 +3114,13 @@
         "pub_ts": 1796830122.0
       },
       {
+        "title": "JPMorgan Chase & Co. Raises 2027 Expense Outlook to $117 Billion as Investment Plans Grow",
+        "url": "https://www.marketbeat.com/instant-alerts/event-jpmorgan-chase-co-raises-2027-expense-outlook-to-117-billion-as-investment-plans-grow-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:12 ET",
+        "pub_ts": 1796839949.0
+      },
+      {
         "title": "JPMorgan Builds AI Lab to Train ‘Foundation Models’ for Markets",
         "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-builds-ai-lab-train-140939919.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3133,13 +3140,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 06:04 ET",
         "pub_ts": 1796814257.0
-      },
-      {
-        "title": "Is JPMorgan Diversified Return International Equity ETF (JPIN) a Strong ETF Right Now?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-diversified-return-international-equity-102002656.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 05:20 ET",
-        "pub_ts": 1796811602.0
       }
     ],
     "WMT": [
@@ -3462,7 +3462,7 @@
     "IWM": 1796839423.0616987,
     "SOXX": 1796839423.0616987,
     "SPY": 1796839423.0616987,
-    "QQQ": 1796839095.6706388,
+    "QQQ": 1796840698.1648457,
     "KORU": 1796839423.0616987,
     "SOXL": 1796839423.0616987,
     "SMH": 1796839423.0616987,
@@ -3476,9 +3476,9 @@
     "NVDA": 1796840087.1777153,
     "TSM": 1796840087.1777153,
     "AMD": 1796840087.1777153,
-    "AVGO": 1796839095.6706388,
+    "AVGO": 1796840698.1648457,
     "AMAT": 1796839704.5563586,
-    "QCOM": 1796839095.6706388,
+    "QCOM": 1796840698.1648457,
     "MSFT": 1796839704.5563586,
     "GOOGL": 1796839704.5563586,
     "ASML": 1796839704.5563586,
@@ -3505,11 +3505,11 @@
     "SPCX": 1796840087.1777153,
     "RKLB": 1796840087.1777153,
     "FLY": 1796840087.1777153,
-    "LUNR": 1796839095.6706388,
+    "LUNR": 1796840698.1648457,
     "NASA": 1796840087.1777153,
     "KO": 1796840087.1777153,
     "INTC": 1796840087.1777153,
-    "AXP": 1796839095.6706388,
+    "AXP": 1796840698.1648457,
     "VRT": 1796839816.9966738,
     "DELL": 1796839816.9966738,
     "CEG": 1796839816.9966738,
@@ -3517,31 +3517,31 @@
     "HPE": 1796839816.9966738,
     "OKLO": 1796840163.3566835,
     "FPS": 1796840163.3566835,
-    "MU": 1796839095.6706388,
+    "MU": 1796840698.1648457,
     "SKHY": 1796840163.3566835,
-    "WDC": 1796839095.6706388,
-    "STX": 1796839095.6706388,
-    "MSTR": 1796839095.6706388,
-    "SNDK": 1796839095.6706388,
-    "CRWD": 1796839095.6706388,
-    "BTC-USD": 1796839095.6706388,
-    "COIN": 1796839095.6706388,
-    "LLY": 1796839095.6706388,
+    "WDC": 1796840698.1648457,
+    "STX": 1796840698.1648457,
+    "MSTR": 1796840698.1648457,
+    "SNDK": 1796840698.1648457,
+    "CRWD": 1796840698.1648457,
+    "BTC-USD": 1796840698.1648457,
+    "COIN": 1796840698.1648457,
+    "LLY": 1796840698.1648457,
     "ORCL": 1796839816.9966738,
-    "MRNA": 1796839095.6706388,
-    "MCD": 1796839095.6706388,
-    "NKE": 1796839095.6706388,
-    "V": 1796839095.6706388,
-    "JPM": 1796839095.6706388,
+    "MRNA": 1796840698.1648457,
+    "MCD": 1796840698.1648457,
+    "NKE": 1796840698.1648457,
+    "V": 1796840698.1648457,
+    "JPM": 1796840698.1648457,
     "WMT": 1796839423.0616987,
-    "XOM": 1796839095.6706388,
-    "PEP": 1796839095.6706388,
+    "XOM": 1796840698.1648457,
+    "PEP": 1796840698.1648457,
     "CAT": 1796839423.0616987,
     "ANT": 1796839816.9966738,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796839095.6706388,
-    "SKHYNIX": 1796839095.6706388,
-    "SAMSUNG": 1796839095.6706388,
+    "TQQQ": 1796840698.1648457,
+    "SKHYNIX": 1796840698.1648457,
+    "SAMSUNG": 1796840698.1648457,
     "AEHR": 1796840087.1777153
   },
   "opex_shield": {
@@ -3560,10 +3560,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 40 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
-    "minutes_left": 40,
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 0 分钟（12-09 11:00 ET / 01:00 KST）",
+    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国美联储FOMC议息会议",
+    "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
