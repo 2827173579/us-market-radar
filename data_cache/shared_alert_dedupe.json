@@ -11823,9 +11823,13 @@
     "2026-12-09:SR_ANCHOR_PRE:TQQQ:S1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796817641.5029428
+    },
+    "JIN10_FLASH:20261209195841110800": {
+      "device": "PC",
+      "ts": 1796817672.9560733
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796817546.377609,
-  "updated_at": "2026-12-09T12:00:41.503003+00:00"
+  "last_heartbeat_ts": 1796817682.7992432,
+  "updated_at": "2026-12-09T12:01:22.799305+00:00"
 }

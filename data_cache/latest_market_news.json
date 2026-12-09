@@ -1,29 +1,42 @@
 {
-  "updated_at_ts": 1796817632.66,
-  "updated_at_et": "12-09 07:00 ET",
-  "updated_at_kst": "21:00 KST",
+  "updated_at_ts": 1796817966.363,
+  "updated_at_et": "12-09 07:06 ET",
+  "updated_at_kst": "21:06 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "15849",
+      "name": "美国美联储FOMC议息会议",
+      "country": "美国",
       "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
+      "pub_time_ts": 1796832000.0,
+      "pub_time_et": "12-09 11:00 ET",
+      "pub_time_bj": "00:00 BJ",
+      "pub_time_kst": "01:00 KST",
+      "previous": "待公布",
+      "forecast": "待公布",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 420,
+      "minutes_left": 234,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209195940493800",
+      "title": "【“美联储传声筒”：12月点阵图将是美联储最后一份点阵图吗？】 12月9日讯，“美联储传…",
+      "summary": "【“美联储传声筒”：12月点阵图将是美联储最后一份点阵图吗？】 12月9日讯，“美联储传声筒”Nick Timiraos撰文称， 法国巴黎银行的经济学家认为，沃什今天宣布本周公布的经济预测将成为最后一次的可能性很大 。沃什长期以来一直对这套经济预测机制持怀疑态度，自今年5月出任美联储主席以来，他尚未参与这项工作。他成立的美联储沟通机制审查工作组预计很快提交报告。此外，与往年不同的是， 美联储公布的2027年议息会议日程并未注明哪些会议将发布经济预测 。经济学家表示， 如果美联储在没有替代方案的情况下取消经济预测，将使其更难管理公众的通胀预期，并导致投资者对每一项新经济数据作出更加剧烈的反应 。包括高盛经济学家在内的其他分析人士则表示，如果美联储立即或彻底取消这套预测机制，他们会感到意外。沃什曾表示，工作组提出的任何改革建议，最终都将由联邦公开市场委员会全体成员决定。",
+      "keywords": [
+        "美联储"
+      ],
+      "pub_ts": 1796817580.0,
+      "time_et": "12-09 06:59 ET",
+      "time_bj": "19:59 BJ",
+      "time_kst": "20:59 KST",
+      "time_display": "06:59 ET / 19:59 BJ"
+    },
     {
       "id": "20261209195841110800",
       "title": "挂单报告：国际金关注两大上行押注 美日留意多单密集区",
@@ -362,20 +375,6 @@
       "time_bj": "15:19 BJ",
       "time_kst": "16:19 KST",
       "time_display": "02:19 ET / 15:19 BJ"
-    },
-    {
-      "id": "20261209150642287800",
-      "title": "挂单报告：国际现货黄金此处多空博弈激烈 欧美现价附近多单集中",
-      "summary": "根据最新经纪商挂单数据，国际现货黄金震荡下行，此处多空博弈激烈；欧美现价附近多单挂单集中……点击查看最新报告",
-      "keywords": [
-        "现货黄金",
-        "黄金"
-      ],
-      "pub_ts": 1796800002.0,
-      "time_et": "12-09 02:06 ET",
-      "time_bj": "15:06 BJ",
-      "time_kst": "16:06 KST",
-      "time_display": "02:06 ET / 15:06 BJ"
     }
   ],
   "ticker_news": {
@@ -3534,10 +3533,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 420 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
-    "minutes_left": 420,
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 234 分钟（12-09 11:00 ET / 01:00 KST）",
+    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国美联储FOMC议息会议",
+    "minutes_left": 234,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
