@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796825693.798,
-  "updated_at_et": "12-09 09:14 ET",
-  "updated_at_kst": "23:14 KST",
+  "updated_at_ts": 1796825788.777,
+  "updated_at_et": "12-09 09:16 ET",
+  "updated_at_kst": "23:16 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 106,
+      "minutes_left": 104,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2595,6 +2595,13 @@
     ],
     "SKHY": [
       {
+        "title": "Which memory stocks have the strongest technical and fundamental setup for 2027?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/memory-stocks-strongest-technical-fundamental-135614034.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:56 ET",
+        "pub_ts": 1796824574.0
+      },
+      {
         "title": "Sandisk’s CEO Pitches Inference Memory With “10x More Density” Than HBM. A Threat to SK Hynix?",
         "url": "https://www.tikr.com/blog/sandisks-ceo-pitches-inference-memory-with-10x-more-density-than-hbm-a-threat-to-sk-hynix?ref=yahoofinance&tlnk=yf-261209-mfgmp8pw&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2621,13 +2628,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 01:14 ET",
         "pub_ts": 1796796870.0
-      },
-      {
-        "title": "Asia stocks slip on tech losses ahead of Fed decision; RBNZ raises rates",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-slip-tech-losses-032545401.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 22:25 ET",
-        "pub_ts": 1796786745.0
       }
     ],
     "WDC": [
@@ -3522,9 +3522,9 @@
     "TSLA": 1796825590.3728962,
     "HPE": 1796825590.3728962,
     "OKLO": 1796825693.7977996,
-    "FPS": 1796823956.58795,
+    "FPS": 1796825788.777109,
     "MU": 1796824650.4832468,
-    "SKHY": 1796823956.58795,
+    "SKHY": 1796825788.777109,
     "WDC": 1796824954.5600781,
     "STX": 1796824954.5600781,
     "MSTR": 1796824954.5600781,
@@ -3548,7 +3548,7 @@
     "TQQQ": 1796824954.5600781,
     "SKHYNIX": 1796824954.5600781,
     "SAMSUNG": 1796824954.5600781,
-    "AEHR": 1796824251.875964
+    "AEHR": 1796825788.777109
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3566,10 +3566,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 106 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 104 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 106,
+    "minutes_left": 104,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
