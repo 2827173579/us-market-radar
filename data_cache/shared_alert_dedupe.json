@@ -12314,7 +12314,7 @@
     },
     "2026-12-09:SPCX:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796848447.8111377
+      "ts": 1796852430.2176247
     },
     "2026-12-09:SR_ANCHOR:SQQQ:R1:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -12863,9 +12863,13 @@
     "2026-12-09:QQQ/SPY:5M_ENTRY": {
       "device": "PC",
       "ts": 1796852351.7687442
+    },
+    "2026-12-09:SR_ANCHOR_POST:QQQ:S1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796852430.7529278
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796852294.2011292,
-  "updated_at": "2026-12-09T21:39:11.768815+00:00"
+  "last_heartbeat_ts": 1796852364.8716984,
+  "updated_at": "2026-12-09T21:40:30.752982+00:00"
 }
