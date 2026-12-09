@@ -1,29 +1,22 @@
 {
-  "updated_at_ts": 1796842916.465,
-  "updated_at_et": "12-09 14:01 ET",
-  "updated_at_kst": "04:01 KST",
-  "macro_calendar": [
-    {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    }
-  ],
+  "updated_at_ts": 1796842987.858,
+  "updated_at_et": "12-09 14:03 ET",
+  "updated_at_kst": "04:03 KST",
+  "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261210030209124800",
+      "title": "美联储FOMC经济预期：2026年至2029年实际GDP增速预期中值分别为2.9%、2.…",
+      "summary": "美联储FOMC经济预期：2026年至2029年实际GDP增速预期中值分别为2.9%、2.5%、2.2%、2.3%。（9月预期分别为2.3%、2.4%、2.2%、2.1%）",
+      "keywords": [
+        "美联储"
+      ],
+      "pub_ts": 1796842929.0,
+      "time_et": "12-09 14:02 ET",
+      "time_bj": "03:02 BJ",
+      "time_kst": "04:02 KST",
+      "time_display": "14:02 ET / 03:02 BJ"
+    },
     {
       "id": "20261210030112957800",
       "title": "美联储预测中值显示，2027年将加息50个基点。",
@@ -358,19 +351,6 @@
       "time_bj": "22:49 BJ",
       "time_kst": "23:49 KST",
       "time_display": "09:49 ET / 22:49 BJ"
-    },
-    {
-      "id": "20261209224738349800",
-      "title": "加拿大央行删除了10月声明中有关进一步加息的表述。",
-      "summary": "加拿大央行删除了10月声明中有关进一步加息的表述。",
-      "keywords": [
-        "加息"
-      ],
-      "pub_ts": 1796827658.0,
-      "time_et": "12-09 09:47 ET",
-      "time_bj": "22:47 BJ",
-      "time_kst": "23:47 KST",
-      "time_display": "09:47 ET / 22:47 BJ"
     }
   ],
   "ticker_news": {
@@ -1368,6 +1348,13 @@
     ],
     "AMZN": [
       {
+        "title": "Autonomous Last-Mile Delivery Market Forecast to Grow from $2.01 Billion (2026) to $6.82 Billion by 2032, Profiling Amazon, Starship Technologies, Nuro, Zipline, Wing & 27 Other Key Players",
+        "url": "https://finance.yahoo.com/technology/articles/autonomous-last-mile-delivery-market-184600166.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:46 ET",
+        "pub_ts": 1796841960.0
+      },
+      {
         "title": "Bullish Trade Offers Upside Exposure To Rising Amazon Stock",
         "url": "https://finance.yahoo.com/m/43299ef1-fd93-3601-851c-9467b867ad20/bullish-trade-offers-upside.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1394,13 +1381,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 11:33 ET",
         "pub_ts": 1796834030.0
-      },
-      {
-        "title": "FINTECH.TV Expands Global Financial News Distribution with Launch on Amazon Fire TV",
-        "url": "https://finance.yahoo.com/media-advertising/articles/fintech-tv-expands-global-financial-161500612.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 11:15 ET",
-        "pub_ts": 1796832900.0
       }
     ],
     "PLTR": [
@@ -2293,6 +2273,20 @@
     ],
     "VRT": [
       {
+        "title": "Data Center Cooling Market Forecast to Grow from $19.78 Billion (2026) to $38.83 Billion by 2032, Profiling Schneider Electric, Vertiv, Johnson Controls, STULZ, Rittal & 38 Other Key Players",
+        "url": "https://finance.yahoo.com/technology/articles/data-center-cooling-market-forecast-183600418.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:36 ET",
+        "pub_ts": 1796841360.0
+      },
+      {
+        "title": "Vertiv Sinks 12% in a Week on AI Spending Fears. Is a Capex “Plateau” Already in the Price?",
+        "url": "https://www.tikr.com/blog/vertiv-sinks-12-in-a-week-on-ai-spending-fears-is-a-capex-plateau-already-in-the-price?ref=yahoofinance&tlnk=yf-261209-x8r63vfr&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:20 ET",
+        "pub_ts": 1796840442.0
+      },
+      {
         "title": "Is Vertiv Holdings Stock Underperforming the Dow?",
         "url": "https://www.barchart.com/story/news/9203523/is-vertiv-holdings-stock-underperforming-the-dow?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2312,20 +2306,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 13:14 ET",
         "pub_ts": 1796753640.0
-      },
-      {
-        "title": "Can Vertiv Stock Double From Here?",
-        "url": "https://www.trefis.com/stock/vrt/articles/632053/can-vertiv-stock-double-from-here/2026-12-08?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 12:26 ET",
-        "pub_ts": 1796750795.0
-      },
-      {
-        "title": "Vertiv Holdings Co (VRT) Opens UAE Facility That Lifts Regional Capacity 120%",
-        "url": "https://finance.yahoo.com/technology/articles/vertiv-holdings-co-vrt-opens-171729722.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 12:17 ET",
-        "pub_ts": 1796750249.0
       }
     ],
     "DELL": [
@@ -2922,6 +2902,20 @@
     ],
     "ORCL": [
       {
+        "title": "Connected Logistics Market Forecast to Grow from $47.88 Billion (2026) to $93.92 Billion by 2032, Profiling SAP, Oracle, Descartes, project44, FourKites & 15 Other Key Players",
+        "url": "https://finance.yahoo.com/technology/articles/connected-logistics-market-forecast-grow-185200136.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:52 ET",
+        "pub_ts": 1796842320.0
+      },
+      {
+        "title": "Oracle sentiment near maximum negative as asymmetry favours bulls, Jefferies says",
+        "url": "https://www.proactiveinvestors.com/companies/news/1103265/oracle-sentiment-near-maximum-negative-as-asymmetry-favours-bulls-jefferies-says-1103265.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:15 ET",
+        "pub_ts": 1796840100.0
+      },
+      {
         "title": "Oracle Stocks Rise 1.4% After Truist Starts Coverage at Buy With $150 Target",
         "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-rise-1-4-174742037.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2941,20 +2935,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 12:04 ET",
         "pub_ts": 1796835896.0
-      },
-      {
-        "title": "Oracle Stock Seen Facing 'Max Negative' Sentiment As Earnings Test Awaits",
-        "url": "https://finance.yahoo.com/m/9de42d4b-4389-37ca-8df4-23d20537870f/oracle-stock-seen-facing-%27max.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 11:15 ET",
-        "pub_ts": 1796832958.0
-      },
-      {
-        "title": "AI in Construction Market Forecast to Grow from $12.94 Billion (2026) to $27.92 Billion by 2031, Profiling Autodesk, Trimble, Oracle, Procore Technologies & 16 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/ai/articles/ai-construction-market-forecast-grow-153900600.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:39 ET",
-        "pub_ts": 1796830740.0
       }
     ],
     "MRNA": [
@@ -3292,6 +3272,13 @@
     ],
     "ANT": [
       {
+        "title": "Should You Buy Anthropic Stock Now, Or Wait?",
+        "url": "https://www.trefis.com/stock/ant/articles/632321/should-you-buy-anthropic-stock-now-or-wait/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:34 ET",
+        "pub_ts": 1796841263.0
+      },
+      {
         "title": "Anthropic Stock Plunged 12.9% on Day One — What History Says About Mega-IPOs",
         "url": "https://moneylion.com/trending/money/anthropic-stock-what-history-says-buying-mega-ipos-first-year?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3318,13 +3305,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 11:20 ET",
         "pub_ts": 1796833202.0
-      },
-      {
-        "title": "Why Amazon Stock Hinges On A $578 Billion Backlog",
-        "url": "https://www.trefis.com/stock/amzn/articles/632324/why-amazon-stock-hinges-on-a-578-billion-backlog/2026-12-09?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 11:05 ET",
-        "pub_ts": 1796832304.0
       }
     ],
     "XAUUSD": [
@@ -3485,11 +3465,11 @@
     "KOSPI": 1796842841.7778616,
     "META": 1796842841.7778616,
     "AAPL": 1796842841.7778616,
-    "AMZN": 1796841418.8622842,
-    "PLTR": 1796841418.8622842,
-    "CRWV": 1796841418.8622842,
+    "AMZN": 1796842987.8584774,
+    "PLTR": 1796842987.8584774,
+    "CRWV": 1796842987.8584774,
     "NBIS": 1796841632.2646377,
-    "NOW": 1796841418.8622842,
+    "NOW": 1796842987.8584774,
     "BE": 1796841632.2646377,
     "APLD": 1796841632.2646377,
     "VST": 1796841632.2646377,
@@ -3510,11 +3490,11 @@
     "KO": 1796841632.2646377,
     "INTC": 1796841632.2646377,
     "AXP": 1796842254.7606106,
-    "VRT": 1796841418.8622842,
-    "DELL": 1796841418.8622842,
-    "CEG": 1796841418.8622842,
-    "TSLA": 1796841418.8622842,
-    "HPE": 1796841418.8622842,
+    "VRT": 1796842987.8584774,
+    "DELL": 1796842987.8584774,
+    "CEG": 1796842987.8584774,
+    "TSLA": 1796842987.8584774,
+    "HPE": 1796842987.8584774,
     "OKLO": 1796841698.4935496,
     "FPS": 1796841698.4935496,
     "MU": 1796842254.7606106,
@@ -3527,7 +3507,7 @@
     "BTC-USD": 1796842254.7606106,
     "COIN": 1796842254.7606106,
     "LLY": 1796842254.7606106,
-    "ORCL": 1796841418.8622842,
+    "ORCL": 1796842987.8584774,
     "MRNA": 1796842254.7606106,
     "MCD": 1796842254.7606106,
     "NKE": 1796842254.7606106,
@@ -3537,7 +3517,7 @@
     "XOM": 1796842254.7606106,
     "PEP": 1796842254.7606106,
     "CAT": 1796842602.6671576,
-    "ANT": 1796841418.8622842,
+    "ANT": 1796842987.8584774,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796842254.7606106,
     "SKHYNIX": 1796842254.7606106,
@@ -3559,10 +3539,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
+    "level": "idle_with_flash",
+    "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
+    "detail": "⚡ 最新核心快讯 (14:02 ET / 03:02 BJ) [美联储]：美联储FOMC经济预期：2026年至2029年实际GDP增速预期中值分别为2.9%、2.5%、2.2%、2.3%。（9月预期分别为2.3%、2.4%、2.2%、2.1%）",
+    "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
