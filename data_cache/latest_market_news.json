@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796774140.868,
-  "updated_at_et": "12-08 18:55 ET",
-  "updated_at_kst": "08:55 KST",
+  "updated_at_ts": 1796774371.559,
+  "updated_at_et": "12-08 18:59 ET",
+  "updated_at_kst": "08:59 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -924,8 +924,15 @@
         "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
         "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 18:26 ET",
-        "pub_ts": 1796772370.0
+        "time": "12-08 18:38 ET",
+        "pub_ts": 1796773136.0
+      },
+      {
+        "title": "1 Metric That Makes Nvidia a Screaming Buy for 2027",
+        "url": "https://www.fool.com/investing/2026/12/08/1-metric-that-makes-nvidia-a-screaming-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 18:20 ET",
+        "pub_ts": 1796772002.0
       },
       {
         "title": "Cracks Emerge in Memory Supercycle After Threats to AI Demand",
@@ -947,16 +954,16 @@
         "source": "Yahoo Finance",
         "time": "12-08 17:14 ET",
         "pub_ts": 1796768058.0
-      },
-      {
-        "title": "Update: US Equity Indexes Rise as Tech Shares Jump Ahead of Nvidia's Quarterly Filing Deadline",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-tech-220543141.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 17:05 ET",
-        "pub_ts": 1796767543.0
       }
     ],
     "TSM": [
+      {
+        "title": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Like a Modest Bargain on Cash Flow",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-stock-232418222.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 18:24 ET",
+        "pub_ts": 1796772258.0
+      },
       {
         "title": "Citi sees 77% upside in TSMC after Arizona milestone",
         "url": "https://www.thestreet.com/investing/stocks/citi-sees-77-upside-in-tsmc-after-arizona-milestone?.tsrc=rss",
@@ -984,13 +991,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 12:10 ET",
         "pub_ts": 1796749801.0
-      },
-      {
-        "title": "3 Dividend-Paying Tech Stocks to Buy in 2027 and Hold for the Next Decade",
-        "url": "https://www.fool.com/investing/2026/12/08/3-dividend-paying-tech-stocks-to-buy-in-2027-and-hold-for-the-next-decade/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 11:51 ET",
-        "pub_ts": 1796748661.0
       }
     ],
     "AMD": [
@@ -3292,8 +3292,8 @@
         "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
         "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 18:26 ET",
-        "pub_ts": 1796772370.0
+        "time": "12-08 18:38 ET",
+        "pub_ts": 1796773136.0
       },
       {
         "title": "Five State Finance Chiefs Sound Alarm Over Anthropic’s Rapid Stock Index Entry",
@@ -3426,9 +3426,9 @@
     "IGV": 1796773835.5778177,
     "SOXS": 1796773835.5778177,
     "VIXY": 1796773835.5778177,
-    "NVDA": 1796772726.7837508,
-    "TSM": 1796772726.7837508,
-    "AMD": 1796772726.7837508,
+    "NVDA": 1796774371.5588245,
+    "TSM": 1796774371.5588245,
+    "AMD": 1796774371.5588245,
     "AVGO": 1796773139.1729586,
     "AMAT": 1796773139.1729586,
     "QCOM": 1796773139.1729586,
@@ -3456,13 +3456,13 @@
     "ASTS": 1796773835.5778177,
     "FN": 1796773379.176298,
     "SPCX": 1796773835.5778177,
-    "RKLB": 1796772726.7837508,
-    "FLY": 1796772726.7837508,
-    "LUNR": 1796772726.7837508,
-    "NASA": 1796772726.7837508,
-    "KO": 1796772726.7837508,
-    "INTC": 1796772726.7837508,
-    "AXP": 1796772726.7837508,
+    "RKLB": 1796774371.5588245,
+    "FLY": 1796774371.5588245,
+    "LUNR": 1796774371.5588245,
+    "NASA": 1796774371.5588245,
+    "KO": 1796774371.5588245,
+    "INTC": 1796774371.5588245,
+    "AXP": 1796774371.5588245,
     "VRT": 1796773139.1729586,
     "DELL": 1796773139.1729586,
     "CEG": 1796773139.1729586,
@@ -3479,18 +3479,18 @@
     "CRWD": 1796773835.5778177,
     "BTC-USD": 1796773949.0925207,
     "COIN": 1796773949.0925207,
-    "LLY": 1796772726.7837508,
+    "LLY": 1796774371.5588245,
     "ORCL": 1796773139.1729586,
-    "MRNA": 1796772726.7837508,
-    "MCD": 1796772726.7837508,
+    "MRNA": 1796774371.5588245,
+    "MCD": 1796774371.5588245,
     "NKE": 1796773835.5778177,
-    "V": 1796772726.7837508,
-    "JPM": 1796772726.7837508,
-    "WMT": 1796772726.7837508,
-    "XOM": 1796772726.7837508,
-    "PEP": 1796772726.7837508,
-    "CAT": 1796772726.7837508,
-    "ANT": 1796772726.7837508,
+    "V": 1796774371.5588245,
+    "JPM": 1796774371.5588245,
+    "WMT": 1796774371.5588245,
+    "XOM": 1796774371.5588245,
+    "PEP": 1796774371.5588245,
+    "CAT": 1796774371.5588245,
+    "ANT": 1796774371.5588245,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796773379.176298,
     "SKHYNIX": 1796773835.5778177,
