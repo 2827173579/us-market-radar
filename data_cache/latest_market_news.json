@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796823241.698,
-  "updated_at_et": "12-09 08:34 ET",
-  "updated_at_kst": "22:34 KST",
+  "updated_at_ts": 1796823332.277,
+  "updated_at_et": "12-09 08:35 ET",
+  "updated_at_kst": "22:35 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 146,
+      "minutes_left": 145,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2784,6 +2784,20 @@
     ],
     "CRWD": [
       {
+        "title": "CrowdStrike Named a Market Shaper in the Inaugural Gartner® Emerging Market Quadrant™ for AI Trust, Risk, and Security Management (TRiSM) Services",
+        "url": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-named-market-shaper-inaugural-130700293.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:07 ET",
+        "pub_ts": 1796821620.0
+      },
+      {
+        "title": "Was CrowdStrike Stock's Rise The Company Or Its Industry?",
+        "url": "https://www.trefis.com/stock/crwd/articles/632508/was-crowdstrike-stock-s-rise-the-company-or-its-industry/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:01 ET",
+        "pub_ts": 1796821287.0
+      },
+      {
         "title": "Cybersecurity to Outperform in 2027: 6 Stocks Have Dan Ives ‘Doubling Down’",
         "url": "https://finance.yahoo.com/technology/articles/cybersecurity-outperform-2027-6-stocks-114507764.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2803,57 +2817,43 @@
         "source": "Yahoo Finance",
         "time": "12-08 21:07 ET",
         "pub_ts": 1796782052.0
-      },
-      {
-        "title": "Michael Burry Calls Bitcoin 'Rat Poison' as He Shorts Palo Alto and CrowdStrike Lifted By Post-Quantum Fears",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-calls-bitcoin-rat-014654048.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 20:46 ET",
-        "pub_ts": 1796780808.0
-      },
-      {
-        "title": "'Big Short' Investor Michael Burry Is Betting Against the Year's Hottest Cybersecurity Stocks. Should You Sell?",
-        "url": "https://www.fool.com/investing/2026/12/08/big-short-investor-michael-burry-is-betting-against-the-year-s-hottest-cybersecurity-stocks-should-you-sell/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 18:18 ET",
-        "pub_ts": 1796771930.0
       }
     ],
     "BTC-USD": [
       {
-        "title": "Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html?.tsrc=rss",
+        "title": "Anthropic's Claude Is Close to Making a Major Cryptography Breakthrough. Here's What Crypto Investors Need to Know.",
+        "url": "https://www.fool.com/investing/2026/12/09/anthropics-claude-is-close-to-making-a-major-cryptography-breakthrough-heres-what-crypto-investors-need-to-know/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 04:17 ET",
-        "pub_ts": 1796807861.0
+        "time": "12-09 08:28 ET",
+        "pub_ts": 1796822881.0
       },
       {
-        "title": "GameStop Stock Sinks After Dumping Its Entire Bitcoin Stash",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/gamestop-stock-sinks-dumping-entire-122815495.html?.tsrc=rss",
+        "title": "Stock Market Today: Dow Dips Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)",
+        "url": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-dow-dips.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 07:28 ET",
-        "pub_ts": 1796819295.0
+        "time": "12-09 08:11 ET",
+        "pub_ts": 1796821914.0
       },
       {
-        "title": "Bitcoin ETFs Win Back $632M, but the Tax Calendar May Explain the Comeback",
-        "url": "https://beincrypto.com/bitcoin-etf-comeback-tax-calendar/?.tsrc=rss",
+        "title": "Bitcoin Recaptures $48K Ahead Of Fed Rate Decision: Analyst Cautions Kevin Warsh ‘May Not Be Dovish Enough’ To Bring Rate Hike Expectations Down",
+        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-recaptures-48-k-ahead-of-fed-decision-analyst-cautions-kevin-warsh-may-not-be-dovish-enough-to-bring-rate-hike-expectations-down/cN5jDgFR9wX?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 07:06 ET",
-        "pub_ts": 1796818004.0
+        "time": "12-09 08:08 ET",
+        "pub_ts": 1796821734.0
       },
       {
-        "title": "The SEC Wants to Let Your Stockbroker Hold Actual Bitcoin",
-        "url": "https://thewolfden.substack.com/p/the-sec-wants-to-let-your-stockbroker?.tsrc=rss",
+        "title": "Olenox Surpasses 110 BTC in Cumulative Reported Production as Mining Operations Sustain Improved Performance",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/olenox-surpasses-110-btc-cumulative-130000702.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 07:02 ET",
-        "pub_ts": 1796817744.0
+        "time": "12-09 08:00 ET",
+        "pub_ts": 1796821200.0
       },
       {
-        "title": "Betting markets see little chance of bitcoin recovery this month",
-        "url": "https://www.proactiveinvestors.com/companies/news/1103222/betting-markets-see-little-chance-of-bitcoin-recovery-this-month-1103222.html?.tsrc=rss",
+        "title": "Was Satoshi Nakamoto Active in Recent Days? The Claims Behind the Speculation",
+        "url": "https://beincrypto.com/satoshi-nakamoto-reappear-bitcoin-quantum-debate/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 06:36 ET",
-        "pub_ts": 1796816160.0
+        "time": "12-09 08:00 ET",
+        "pub_ts": 1796821200.0
       }
     ],
     "COIN": [
@@ -2917,7 +2917,7 @@
       },
       {
         "title": "Lilly-backed Epana raises $118m to develop autoimmune disease therapies",
-        "url": "https://www.pharmaceutical-technology.com/news/epana-118m-develop-autoimmune-disease/?.tsrc=rss",
+        "url": "https://www.hospitalmanagement.net/news/epana-118m-develop-autoimmune-disease/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 05:52 ET",
         "pub_ts": 1796813554.0
@@ -3043,6 +3043,13 @@
     ],
     "NKE": [
       {
+        "title": "One Reason Nike Stock Looks Better Than Its Price",
+        "url": "https://www.trefis.com/stock/nke/articles/632525/one-reason-nike-stock-looks-better-than-its-price/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:09 ET",
+        "pub_ts": 1796821796.0
+      },
+      {
         "title": "Nike Expects to Earn as Little as $1.15 per Share in 2027 but Pays $1.64 in Dividends",
         "url": "https://247wallst.com/investing/2026/12/09/nike-expects-to-earn-as-little-as-1-15-per-share-in-2027-but-pays-1-64-in-dividends/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3069,13 +3076,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:45 ET",
         "pub_ts": 1796766303.0
-      },
-      {
-        "title": "Lululemon’s New CEO, A Nike Veteran, Is Scrapping Footwear",
-        "url": "https://wwd.com/footwear-news/shoe-industry-news/lululemon-shoes-exit-details-ceo-heidi-oneill-1239486022/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:24 ET",
-        "pub_ts": 1796761448.0
       }
     ],
     "V": [
@@ -3131,15 +3131,15 @@
         "pub_ts": 1796814257.0
       },
       {
-        "title": "Is JPMorgan Diversified Return International Equity ETF (JPIN) a Strong ETF Right Now?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-diversified-return-international-equity-102002656.html?.tsrc=rss",
+        "title": "Should JPMorgan Diversified Return U.S. Equity ETF (JPUS) Be on Your Investing Radar?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-diversified-return-u-equity-102002911.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 05:20 ET",
         "pub_ts": 1796811602.0
       },
       {
-        "title": "Should JPMorgan Diversified Return U.S. Equity ETF (JPUS) Be on Your Investing Radar?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-diversified-return-u-equity-102002911.html?.tsrc=rss",
+        "title": "Is JPMorgan Diversified Return International Equity ETF (JPIN) a Strong ETF Right Now?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-diversified-return-international-equity-102002656.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 05:20 ET",
         "pub_ts": 1796811602.0
@@ -3435,7 +3435,7 @@
     "IWM": 1796822026.8850005,
     "SOXX": 1796822026.8850005,
     "SPY": 1796822026.8850005,
-    "QQQ": 1796821815.056976,
+    "QQQ": 1796823332.2773874,
     "KORU": 1796822026.8850005,
     "SOXL": 1796822026.8850005,
     "SMH": 1796822026.8850005,
@@ -3449,7 +3449,7 @@
     "NVDA": 1796822127.5757985,
     "TSM": 1796822127.5757985,
     "AMD": 1796822127.5757985,
-    "AVGO": 1796821815.056976,
+    "AVGO": 1796823332.2773874,
     "AMAT": 1796822026.8850005,
     "QCOM": 1796823120.9898033,
     "MSFT": 1796822026.8850005,
@@ -3478,11 +3478,11 @@
     "SPCX": 1796822431.7613962,
     "RKLB": 1796822431.7613962,
     "FLY": 1796822431.7613962,
-    "LUNR": 1796821815.056976,
+    "LUNR": 1796823332.2773874,
     "NASA": 1796822431.7613962,
     "KO": 1796822431.7613962,
     "INTC": 1796822431.7613962,
-    "AXP": 1796821815.056976,
+    "AXP": 1796823332.2773874,
     "VRT": 1796822026.8850005,
     "DELL": 1796822026.8850005,
     "CEG": 1796822026.8850005,
@@ -3492,29 +3492,29 @@
     "FPS": 1796822431.7613962,
     "MU": 1796823120.9898033,
     "SKHY": 1796822431.7613962,
-    "WDC": 1796821815.056976,
-    "STX": 1796821815.056976,
-    "MSTR": 1796821815.056976,
-    "SNDK": 1796821815.056976,
-    "CRWD": 1796821815.056976,
-    "BTC-USD": 1796821815.056976,
-    "COIN": 1796821815.056976,
-    "LLY": 1796821815.056976,
+    "WDC": 1796823332.2773874,
+    "STX": 1796823332.2773874,
+    "MSTR": 1796823332.2773874,
+    "SNDK": 1796823332.2773874,
+    "CRWD": 1796823332.2773874,
+    "BTC-USD": 1796823332.2773874,
+    "COIN": 1796823332.2773874,
+    "LLY": 1796823332.2773874,
     "ORCL": 1796822026.8850005,
-    "MRNA": 1796821815.056976,
-    "MCD": 1796821815.056976,
-    "NKE": 1796821815.056976,
-    "V": 1796821815.056976,
-    "JPM": 1796821815.056976,
-    "WMT": 1796821815.056976,
-    "XOM": 1796821815.056976,
-    "PEP": 1796821815.056976,
-    "CAT": 1796821815.056976,
+    "MRNA": 1796823332.2773874,
+    "MCD": 1796823332.2773874,
+    "NKE": 1796823332.2773874,
+    "V": 1796823332.2773874,
+    "JPM": 1796823332.2773874,
+    "WMT": 1796823332.2773874,
+    "XOM": 1796823332.2773874,
+    "PEP": 1796823332.2773874,
+    "CAT": 1796823332.2773874,
     "ANT": 1796822026.8850005,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796821815.056976,
-    "SKHYNIX": 1796821815.056976,
-    "SAMSUNG": 1796821815.056976
+    "TQQQ": 1796823332.2773874,
+    "SKHYNIX": 1796823332.2773874,
+    "SAMSUNG": 1796823332.2773874
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3532,10 +3532,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 146 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 145 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 146,
+    "minutes_left": 145,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
