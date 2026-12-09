@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796859522.992,
-  "updated_at_et": "12-09 18:38 ET",
-  "updated_at_kst": "08:38 KST",
+  "updated_at_ts": 1796859788.799,
+  "updated_at_et": "12-09 18:43 ET",
+  "updated_at_kst": "08:43 KST",
   "macro_calendar": [
     {
       "event_id": "1599955",
@@ -1056,8 +1056,22 @@
         "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
         "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures%3A-nvidia.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 17:56 ET",
-        "pub_ts": 1796856976.0
+        "time": "12-09 18:36 ET",
+        "pub_ts": 1796859386.0
+      },
+      {
+        "title": "Broadcom Inc. Q4 2026 Earnings Call: Recap of $AVGO Earnings, Stock Forecast",
+        "url": "https://www.thestreet.com/latest-news/broadcom-inc-avgo-q4-2026-earnings-call-stock-updates?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 18:29 ET",
+        "pub_ts": 1796858980.0
+      },
+      {
+        "title": "Why Broadcom's Record Quarter Leaves Its $115 Billion AI Target in Question",
+        "url": "https://beincrypto.com/broadcom-record-quarter-ai-target-question/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 18:00 ET",
+        "pub_ts": 1796857200.0
       },
       {
         "title": "Broadcom surges as AI chip growth drives stronger-than-expected outlook",
@@ -1065,20 +1079,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 16:52 ET",
         "pub_ts": 1796853140.0
-      },
-      {
-        "title": "Broadcom Tops Q4 Targets, Continues Quickening Growth Streak",
-        "url": "https://finance.yahoo.com/m/7ca70605-0568-3fdb-9ac8-861a7068a394/broadcom-tops-q4-targets%2C.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:50 ET",
-        "pub_ts": 1796853056.0
-      },
-      {
-        "title": "Broadcom Fourth-Quarter Results Beat Estimates on Surging AI Chip Sales",
-        "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-fourth-quarter-results-beat-214737454.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:47 ET",
-        "pub_ts": 1796852857.0
       }
     ],
     "AMAT": [
@@ -2815,6 +2815,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Why Bitcoin Is Gaining Again",
+        "url": "https://www.fool.com/investing/2026/12/09/why-bitcoin-is-gaining-again/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 18:28 ET",
+        "pub_ts": 1796858882.0
+      },
+      {
         "title": "1. Crypto Market Today, Dec. 9: Bitcoin Climbs Past $50,000 as Fed Raises Rates and Wall Street Gets a Major Crypto Policy Boost",
         "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/1-crypto-market-today-dec-9-bitcoin-climbs-past-usd50-000-as-fed-raises-rates-and-wall-street-gets-a-major-crypto-policy-boost/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2841,13 +2848,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 17:30 ET",
         "pub_ts": 1796855400.0
-      },
-      {
-        "title": "Bitcoin Slips Below $50,000 After Fed Raises Rates by a Quarter Point",
-        "url": "https://www.cryptoprowl.com/releases/bitcoin-slips-below-50000-after-fed-raises-rates-by-a-quarter-point-8319?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 17:27 ET",
-        "pub_ts": 1796855220.0
       }
     ],
     "COIN": [
@@ -3466,7 +3466,7 @@
     "IWM": 1796858455.991478,
     "SOXX": 1796858455.991478,
     "SPY": 1796858455.991478,
-    "QQQ": 1796858199.0828397,
+    "QQQ": 1796859788.7989626,
     "KORU": 1796858455.991478,
     "SOXL": 1796858455.991478,
     "SMH": 1796858455.991478,
@@ -3480,9 +3480,9 @@
     "NVDA": 1796859128.881725,
     "TSM": 1796859128.881725,
     "AMD": 1796859128.881725,
-    "AVGO": 1796858199.0828397,
+    "AVGO": 1796859788.7989626,
     "AMAT": 1796858782.1830137,
-    "QCOM": 1796858199.0828397,
+    "QCOM": 1796859788.7989626,
     "MSFT": 1796858782.1830137,
     "GOOGL": 1796858782.1830137,
     "ASML": 1796858782.1830137,
@@ -3509,11 +3509,11 @@
     "SPCX": 1796859128.881725,
     "RKLB": 1796859128.881725,
     "FLY": 1796859128.881725,
-    "LUNR": 1796858199.0828397,
+    "LUNR": 1796859788.7989626,
     "NASA": 1796859128.881725,
     "KO": 1796859128.881725,
     "INTC": 1796859373.9858148,
-    "AXP": 1796858199.0828397,
+    "AXP": 1796859788.7989626,
     "VRT": 1796858782.1830137,
     "DELL": 1796858782.1830137,
     "CEG": 1796858782.1830137,
@@ -3521,31 +3521,31 @@
     "HPE": 1796859128.881725,
     "OKLO": 1796859373.9858148,
     "FPS": 1796859373.9858148,
-    "MU": 1796858199.0828397,
+    "MU": 1796859788.7989626,
     "SKHY": 1796859373.9858148,
-    "WDC": 1796858199.0828397,
-    "STX": 1796858199.0828397,
-    "MSTR": 1796858199.0828397,
-    "SNDK": 1796858199.0828397,
-    "CRWD": 1796858199.0828397,
-    "BTC-USD": 1796858199.0828397,
-    "COIN": 1796858199.0828397,
-    "LLY": 1796858199.0828397,
+    "WDC": 1796859788.7989626,
+    "STX": 1796859788.7989626,
+    "MSTR": 1796859788.7989626,
+    "SNDK": 1796859788.7989626,
+    "CRWD": 1796859788.7989626,
+    "BTC-USD": 1796859788.7989626,
+    "COIN": 1796859788.7989626,
+    "LLY": 1796859788.7989626,
     "ORCL": 1796858782.1830137,
-    "MRNA": 1796858199.0828397,
-    "MCD": 1796858199.0828397,
-    "NKE": 1796858199.0828397,
-    "V": 1796858199.0828397,
-    "JPM": 1796858199.0828397,
+    "MRNA": 1796859788.7989626,
+    "MCD": 1796859788.7989626,
+    "NKE": 1796859788.7989626,
+    "V": 1796859788.7989626,
+    "JPM": 1796859788.7989626,
     "WMT": 1796858455.991478,
-    "XOM": 1796858199.0828397,
-    "PEP": 1796858199.0828397,
+    "XOM": 1796859788.7989626,
+    "PEP": 1796859788.7989626,
     "CAT": 1796858455.991478,
     "ANT": 1796858782.1830137,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796858199.0828397,
-    "SKHYNIX": 1796858199.0828397,
-    "SAMSUNG": 1796858199.0828397,
+    "TQQQ": 1796859788.7989626,
+    "SKHYNIX": 1796859788.7989626,
+    "SAMSUNG": 1796859788.7989626,
     "AEHR": 1796859128.881725
   },
   "opex_shield": {
