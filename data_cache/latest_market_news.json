@@ -1,29 +1,42 @@
 {
-  "updated_at_ts": 1796818111.266,
-  "updated_at_et": "12-09 07:08 ET",
-  "updated_at_kst": "21:08 KST",
+  "updated_at_ts": 1796818232.372,
+  "updated_at_et": "12-09 07:10 ET",
+  "updated_at_kst": "21:10 KST",
   "macro_calendar": [
     {
-      "event_id": "15849",
-      "name": "美国美联储FOMC议息会议",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
-      "pub_time_ts": 1796832000.0,
-      "pub_time_et": "12-09 11:00 ET",
-      "pub_time_bj": "00:00 BJ",
-      "pub_time_kst": "01:00 KST",
-      "previous": "待公布",
-      "forecast": "待公布",
+      "pub_time_ts": 1796842800.0,
+      "pub_time_et": "12-09 14:00 ET",
+      "pub_time_bj": "03:00 BJ",
+      "pub_time_kst": "04:00 KST",
+      "previous": "4.00%",
+      "forecast": "4.25%",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 232,
+      "minutes_left": 410,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209200847546800",
+      "title": "技术刘Pro：黄金两度从低位反弹，成交仍集中在上方主峰",
+      "summary": "金价两次反弹都回到同一片密集区，眼下又落到峰体下沿，再度走低时可留意下方较小的筹码峰。白银近期围绕下峰横盘，反弹时先看能否穿过两峰之间的稀疏区。",
+      "keywords": [
+        "黄金"
+      ],
+      "pub_ts": 1796818127.0,
+      "time_et": "12-09 07:08 ET",
+      "time_bj": "20:08 BJ",
+      "time_kst": "21:08 KST",
+      "time_display": "07:08 ET / 20:08 BJ"
+    },
     {
       "id": "20261209195940493800",
       "title": "【“美联储传声筒”：12月点阵图将是美联储最后一份点阵图吗？】 12月9日讯，“美联储传…",
@@ -362,19 +375,6 @@
       "time_bj": "15:21 BJ",
       "time_kst": "16:21 KST",
       "time_display": "02:21 ET / 15:21 BJ"
-    },
-    {
-      "id": "20261209151901500800",
-      "title": "COMEX黄金实物净流出7.4万盎司，布林克斯再撤8.6万盎司仓单",
-      "summary": "黄金仅流出7.4万盎司，Registered却因布林克斯转仓减少8.59万盎司。汇丰提走7.23万盎司占当日流出98%，前三大金库集中70.6%。",
-      "keywords": [
-        "黄金"
-      ],
-      "pub_ts": 1796800741.0,
-      "time_et": "12-09 02:19 ET",
-      "time_bj": "15:19 BJ",
-      "time_kst": "16:19 KST",
-      "time_display": "02:19 ET / 15:19 BJ"
     }
   ],
   "ticker_news": {
@@ -2563,13 +2563,6 @@
     ],
     "MU": [
       {
-        "title": "The next big trade may have nothing to do with AI",
-        "url": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:00 ET",
-        "pub_ts": 1796760000.0
-      },
-      {
         "title": "Prediction: Micron Stock Will Do This After Its December Earnings Report",
         "url": "https://www.fool.com/investing/2026/12/09/prediction-micron-stock-do-this-december-earnings-report/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2596,6 +2589,13 @@
         "source": "Yahoo Finance",
         "time": "12-09 02:47 ET",
         "pub_ts": 1796802475.0
+      },
+      {
+        "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17",
+        "url": "https://www.fool.com/investing/2026/12/08/prediction-this-artificial-intelligence-ai-memory-stock-will-go-parabolic-after-dec-17/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 17:50 ET",
+        "pub_ts": 1796770201.0
       }
     ],
     "SKHY": [
@@ -3452,7 +3452,7 @@
     "AMD": 1796817397.5759442,
     "AVGO": 1796816921.2806973,
     "AMAT": 1796817034.5777636,
-    "QCOM": 1796816705.9724517,
+    "QCOM": 1796818232.3718615,
     "MSFT": 1796817034.5777636,
     "GOOGL": 1796817034.5777636,
     "ASML": 1796817034.5777636,
@@ -3491,7 +3491,7 @@
     "HPE": 1796817034.5777636,
     "OKLO": 1796817502.8621826,
     "FPS": 1796817502.8621826,
-    "MU": 1796816705.9724517,
+    "MU": 1796818232.3718615,
     "SKHY": 1796817502.8621826,
     "WDC": 1796816921.2806973,
     "STX": 1796816921.2806973,
@@ -3533,10 +3533,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 232 分钟（12-09 11:00 ET / 01:00 KST）",
-    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 232,
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 410 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
+    "minutes_left": 410,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
