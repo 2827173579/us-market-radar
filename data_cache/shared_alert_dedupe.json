@@ -12010,7 +12010,7 @@
     },
     "2026-12-09:BLUE_BAND:SOXX:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796829779.475095
+      "ts": 1796831191.1993506
     },
     "KOL_CLOSE:2026-12-09:KOL_AMAT_SHORT_2026-12-08_2:SL_HIT": {
       "device": "PC",
@@ -12038,7 +12038,7 @@
     },
     "2026-12-09:BLUE_BAND:SQQQ:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796829780.766135
+      "ts": 1796831119.7198372
     },
     "2026-12-09:SR_ANCHOR:SQQQ:S1:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -12062,7 +12062,7 @@
     },
     "2026-12-09:BLUE_BAND:SOXS:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796829987.2718325
+      "ts": 1796831116.5771334
     },
     "2026-12-09:META:5M_ENTRY": {
       "device": "PC",
@@ -12070,7 +12070,7 @@
     },
     "2026-12-09:BLUE_BAND:SOXL:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796830062.1732867
+      "ts": 1796831253.0686305
     },
     "2026-12-09:BLUE_BAND:SQQQ:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
@@ -12098,19 +12098,19 @@
     },
     "2026-12-09:BLUE_BAND:QQQ:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796829778.169075
+      "ts": 1796831251.4895017
     },
     "2026-12-09:BLUE_BAND:TQQQ:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796829643.4819765
+      "ts": 1796831255.4619482
     },
     "2026-12-09:BLUE_BAND:TQQQ:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796829625.9840102
+      "ts": 1796831267.4387708
     },
     "2026-12-09:BLUE_BAND:QQQ:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796829731.5723734
+      "ts": 1796831264.6024802
     },
     "JIN10_FLASH:20261209224909748800": {
       "device": "PC",
@@ -12223,9 +12223,21 @@
     "2026-12-09:XAUUSD/QQQ/SPY:5M_ENTRY": {
       "device": "PC",
       "ts": 1796830997.983282
+    },
+    "JIN10_FLASH:20261209234216795800": {
+      "device": "PC",
+      "ts": 1796831002.1563835
+    },
+    "JIN10_FLASH:20261209234305795800": {
+      "device": "PC",
+      "ts": 1796831265.7425413
+    },
+    "JIN10_FLASH:20261209234410570800": {
+      "device": "PC",
+      "ts": 1796831266.8314908
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796830937.5701122,
-  "updated_at": "2026-12-09T15:43:17.983333+00:00"
+  "last_heartbeat_ts": 1796831012.9917192,
+  "updated_at": "2026-12-09T15:47:47.438832+00:00"
 }

@@ -1,29 +1,81 @@
 {
-  "updated_at_ts": 1796830984.368,
-  "updated_at_et": "12-09 10:43 ET",
-  "updated_at_kst": "00:43 KST",
+  "updated_at_ts": 1796831215.991,
+  "updated_at_et": "12-09 10:46 ET",
+  "updated_at_kst": "00:46 KST",
   "macro_calendar": [
     {
-      "event_id": "15849",
-      "name": "美国美联储FOMC议息会议",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
-      "pub_time_ts": 1796832000.0,
-      "pub_time_et": "12-09 11:00 ET",
-      "pub_time_bj": "00:00 BJ",
-      "pub_time_kst": "01:00 KST",
-      "previous": "待公布",
-      "forecast": "待公布",
+      "pub_time_ts": 1796842800.0,
+      "pub_time_et": "12-09 14:00 ET",
+      "pub_time_bj": "03:00 BJ",
+      "pub_time_kst": "04:00 KST",
+      "previous": "4.00%",
+      "forecast": "4.25%",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 17,
+      "minutes_left": 194,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209234442224800",
+      "title": "EIA报告：12月4日当周美国除却战略储备的商业原油进口644.4万桶/日，较前一周增加…",
+      "summary": "EIA报告：12月4日当周美国除却战略储备的商业原油进口644.4万桶/日，较前一周增加74万桶/日。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796831082.0,
+      "time_et": "12-09 10:44 ET",
+      "time_bj": "23:44 BJ",
+      "time_kst": "00:44 KST",
+      "time_display": "10:44 ET / 23:44 BJ"
+    },
+    {
+      "id": "20261209234410570800",
+      "title": "EIA报告：美国原油产品四周平均供应量为2071万桶/日。",
+      "summary": "EIA报告：美国原油产品四周平均供应量为2071万桶/日。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796831050.0,
+      "time_et": "12-09 10:44 ET",
+      "time_bj": "23:44 BJ",
+      "time_kst": "00:44 KST",
+      "time_display": "10:44 ET / 23:44 BJ"
+    },
+    {
+      "id": "20261209234305795800",
+      "title": "EIA报告：12月4日当周美国原油出口减少18.4万桶/日至353.8万桶/日。",
+      "summary": "EIA报告：12月4日当周美国原油出口减少18.4万桶/日至353.8万桶/日。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796830985.0,
+      "time_et": "12-09 10:43 ET",
+      "time_bj": "23:43 BJ",
+      "time_kst": "00:43 KST",
+      "time_display": "10:43 ET / 23:43 BJ"
+    },
+    {
+      "id": "20261209234216795800",
+      "title": "EIA报告：12月4日当周美国国内原油产量增加12.7万桶至1421.5万桶/日。",
+      "summary": "EIA报告：12月4日当周美国国内原油产量增加12.7万桶至1421.5万桶/日。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796830936.0,
+      "time_et": "12-09 10:42 ET",
+      "time_bj": "23:42 BJ",
+      "time_kst": "00:42 KST",
+      "time_display": "10:42 ET / 23:42 BJ"
+    },
     {
       "id": "20261209234130600800",
       "title": "EIA报告：12月4日当周美国除却战略储备的商业原油库增加240万桶至4.25亿桶，降幅…",
@@ -320,59 +372,6 @@
       "time_bj": "20:25 BJ",
       "time_kst": "21:25 KST",
       "time_display": "07:25 ET / 20:25 BJ"
-    },
-    {
-      "id": "20261209200847546800",
-      "title": "技术刘Pro：黄金两度从低位反弹，成交仍集中在上方主峰",
-      "summary": "金价两次反弹都回到同一片密集区，眼下又落到峰体下沿，再度走低时可留意下方较小的筹码峰。白银近期围绕下峰横盘，反弹时先看能否穿过两峰之间的稀疏区。",
-      "keywords": [
-        "黄金"
-      ],
-      "pub_ts": 1796818127.0,
-      "time_et": "12-09 07:08 ET",
-      "time_bj": "20:08 BJ",
-      "time_kst": "21:08 KST",
-      "time_display": "07:08 ET / 20:08 BJ"
-    },
-    {
-      "id": "20261209195940493800",
-      "title": "【“美联储传声筒”：12月点阵图将是美联储最后一份点阵图吗？】 12月9日讯，“美联储传…",
-      "summary": "【“美联储传声筒”：12月点阵图将是美联储最后一份点阵图吗？】 12月9日讯，“美联储传声筒”Nick Timiraos撰文称， 法国巴黎银行的经济学家认为，沃什今天宣布本周公布的经济预测将成为最后一次的可能性很大 。沃什长期以来一直对这套经济预测机制持怀疑态度，自今年5月出任美联储主席以来，他尚未参与这项工作。他成立的美联储沟通机制审查工作组预计很快提交报告。此外，与往年不同的是， 美联储公布的2027年议息会议日程并未注明哪些会议将发布经济预测 。经济学家表示， 如果美联储在没有替代方案的情况下取消经济预测，将使其更难管理公众的通胀预期，并导致投资者对每一项新经济数据作出更加剧烈的反应 。包括高盛经济学家在内的其他分析人士则表示，如果美联储立即或彻底取消这套预测机制，他们会感到意外。沃什曾表示，工作组提出的任何改革建议，最终都将由联邦公开市场委员会全体成员决定。",
-      "keywords": [
-        "美联储"
-      ],
-      "pub_ts": 1796817580.0,
-      "time_et": "12-09 06:59 ET",
-      "time_bj": "19:59 BJ",
-      "time_kst": "20:59 KST",
-      "time_display": "06:59 ET / 19:59 BJ"
-    },
-    {
-      "id": "20261209195841110800",
-      "title": "挂单报告：国际金关注两大上行押注 美日留意多单密集区",
-      "summary": "根据最新经纪商挂单数据，国际现货黄金逼近3780大关，现价上方留意两大多单区间；美日关注两大上行动能……点击查看最新报告",
-      "keywords": [
-        "现货黄金",
-        "黄金"
-      ],
-      "pub_ts": 1796817521.0,
-      "time_et": "12-09 06:58 ET",
-      "time_bj": "19:58 BJ",
-      "time_kst": "20:58 KST",
-      "time_display": "06:58 ET / 19:58 BJ"
-    },
-    {
-      "id": "20261209191609486800",
-      "title": "欧洲央行管委内格尔：欧洲央行可能需再次加息。",
-      "summary": "欧洲央行管委内格尔：欧洲央行可能需再次加息。",
-      "keywords": [
-        "加息"
-      ],
-      "pub_ts": 1796814969.0,
-      "time_et": "12-09 06:16 ET",
-      "time_bj": "19:16 BJ",
-      "time_kst": "20:16 KST",
-      "time_display": "06:16 ET / 19:16 BJ"
     }
   ],
   "ticker_news": {
@@ -1044,6 +1043,13 @@
     ],
     "AVGO": [
       {
+        "title": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
+        "url": "https://finance.yahoo.com/video/broadcom-earnings-microns-stock-buyback-the-fed--nvidia-key-stories-to-watch-154005341.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:40 ET",
+        "pub_ts": 1796830805.0
+      },
+      {
         "title": "Broadcom At $312: Can Its 66% Margin Hold?",
         "url": "https://www.trefis.com/stock/avgo/articles/632357/broadcom-at-312-can-its-66-margin-hold/2026-12-09?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1070,13 +1076,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:38 ET",
         "pub_ts": 1796827080.0
-      },
-      {
-        "title": "GPU for Deep Learning Market Forecast to Grow from $10.01 Billion (2026) to $19.49 Billion by 2030, Profiling NVIDIA, AMD, Intel, Broadcom & 17 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/ai/articles/gpu-deep-learning-market-forecast-142100673.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:21 ET",
-        "pub_ts": 1796826060.0
       }
     ],
     "AMAT": [
@@ -1118,6 +1117,13 @@
     ],
     "QCOM": [
       {
+        "title": "Should You Buy Qualcomm Stock Now Or Wait?",
+        "url": "https://www.trefis.com/stock/qcom/articles/632470/should-you-buy-qualcomm-stock-now-or-wait-2/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:22 ET",
+        "pub_ts": 1796829739.0
+      },
+      {
         "title": "AI Audio and Video SoC Market Forecast to Grow from $11.4 Billion (2025) to $160.0 Billion by 2032, Profiling Qualcomm, MediaTek, Ambarella, Broadcom & 16 Other Key Players",
         "url": "https://finance.yahoo.com/technology/ai/articles/ai-audio-video-soc-market-143800907.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1144,13 +1150,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:09 ET",
         "pub_ts": 1796760553.0
-      },
-      {
-        "title": "The smartphone and PC market will continue to collapse in 2027",
-        "url": "https://finance.yahoo.com/technology/article/the-smartphone-and-pc-market-will-continue-to-collapse-in-2027-181346779.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 13:13 ET",
-        "pub_ts": 1796753626.0
       }
     ],
     "MSFT": [
@@ -2554,6 +2553,27 @@
     ],
     "MU": [
       {
+        "title": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
+        "url": "https://finance.yahoo.com/video/broadcom-earnings-microns-stock-buyback-the-fed--nvidia-key-stories-to-watch-154005341.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:40 ET",
+        "pub_ts": 1796830805.0
+      },
+      {
+        "title": "Why Micron Stock Suddenly Popped Today",
+        "url": "https://www.fool.com/investing/2026/12/09/why-micron-stock-suddenly-popped-today/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:40 ET",
+        "pub_ts": 1796830815.0
+      },
+      {
+        "title": "Micron Soars 9% as RBC Sees DRAM Upcycle Running “Another 4-5 Quarters”",
+        "url": "https://www.tikr.com/blog/micron-soars-9-as-rbc-sees-dram-upcycle-running-another-4-5-quarters?ref=yahoofinance&tlnk=yf-261209-3jwcr5mp&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:31 ET",
+        "pub_ts": 1796830304.0
+      },
+      {
         "title": "Micron investors could be in for a massive $130 billion surprise",
         "url": "https://finance.yahoo.com/markets/stocks/articles/micron-investors-could-massive-130-144240309.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2566,27 +2586,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:38 ET",
         "pub_ts": 1796827108.0
-      },
-      {
-        "title": "Micron’s Buyback Window Opens Today: Why a Wall of Cash Could Put a Floor Under the Stock",
-        "url": "https://www.fool.com/investing/2026/12/09/micron-s-buyback-window-opens-today-why-a-wall-of-cash-could-put-a-floor-under-the-stock/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:27 ET",
-        "pub_ts": 1796826422.0
-      },
-      {
-        "title": "‘Micron Just Needs to Buy Back the Whole Company,’ Says Gerber Kawasaki’s Ross Gerber as Micron’s Buyback Ban Lifts Today. Can the Stock Reach $800 by 2027?",
-        "url": "https://247wallst.com/investing/2026/12/09/micron-just-needs-to-buy-back-the-whole-company-says-gerber-kawasakis-ross-gerber-as-its-buyback-ban-lifts-today-can-the-stock-reach-800-by-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:13 ET",
-        "pub_ts": 1796825603.0
-      },
-      {
-        "title": "Which memory stocks have the strongest technical and fundamental setup for 2027?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/memory-stocks-strongest-technical-fundamental-135614034.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:56 ET",
-        "pub_ts": 1796824574.0
       }
     ],
     "SKHY": [
@@ -2665,6 +2664,13 @@
     ],
     "STX": [
       {
+        "title": "Will Seagate's Edge IoT Business Maintain Its Growth Trajectory?",
+        "url": "https://finance.yahoo.com/technology/articles/seagates-edge-iot-business-maintain-142600176.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:26 ET",
+        "pub_ts": 1796826360.0
+      },
+      {
         "title": "Morgan Stanley Cut Its Seagate Target to $1,073. It Still Sees 109% Upside",
         "url": "https://www.tikr.com/blog/seagate-stock-morgan-stanley-price-target-upside?ref=yahoofinance&tlnk=yf-261209-vqm9hrw2&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2691,13 +2697,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 05:26 ET",
         "pub_ts": 1796725598.0
-      },
-      {
-        "title": "Seagate vs. Western Digital: After Goldman's Downgrade, Which AI Storage Dividend Stock Is the Better Buy?",
-        "url": "https://www.barchart.com/story/news/9182107/seagate-vs-western-digital-after-goldman-s-downgrade-which-ai-storage-dividend-stock-is-the-better-buy?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 05:23 ET",
-        "pub_ts": 1796725421.0
       }
     ],
     "MSTR": [
@@ -2813,39 +2812,39 @@
     ],
     "BTC-USD": [
       {
-        "title": "GameStop stock rises as collectibles shine in Q3, video game sales soften",
-        "url": "https://finance.yahoo.com/markets/article/gamestop-stock-rises-as-collectibles-shine-in-q3-video-game-sales-soften-150305373.html?.tsrc=rss",
+        "title": "Burry Says “Charlie Munger Was Right. In The End, Bitcoin Is Rat Poison,” After Crypto Stocks Crashed On AI And Quantum Fears. If You Think The Answer Is Betting On Cybersecurity Stocks Instead, Burry Has A Different Idea",
+        "url": "https://247wallst.com/investing/2026/12/09/burry-says-charlie-munger-was-right-in-the-end-bitcoin-is-rat-poison-after-crypto-stocks-crashed-on-ai-and-quantum-fears-if-you-think-the-answer-is-betting-on-cybersecurity-stocks-instead-bur/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 10:03 ET",
-        "pub_ts": 1796828585.0
+        "time": "12-09 10:30 ET",
+        "pub_ts": 1796830250.0
       },
       {
-        "title": "Trump Media Says It Could Sell Bitcoin to Pay Loan Interest — How Much Would It Need To Sell?",
-        "url": "https://www.ccn.com/news/crypto/trump-media-sell-btc-pay-loan-interest-would-need-sell/?.tsrc=rss",
+        "title": "Could Coinbase Actually Climb 29%? Or Is Needham Totally Wrong?",
+        "url": "https://www.tikr.com/blog/could-coinbase-actually-climb-29-or-is-needham-totally-wrong?ref=yahoofinance&tlnk=yf-261209-36jq5wr4&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 09:49 ET",
-        "pub_ts": 1796827752.0
+        "time": "12-09 10:28 ET",
+        "pub_ts": 1796830100.0
       },
       {
-        "title": "Stock Market Today: Dow Ticks Up Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)",
-        "url": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-dow-ticks.html?.tsrc=rss",
+        "title": "Stock Market Today: Nasdaq Leads Charge As Fed Decision, Warsh Comments Loom; AI Stock Surges (Live Coverage)",
+        "url": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 09:44 ET",
-        "pub_ts": 1796827477.0
+        "time": "12-09 10:21 ET",
+        "pub_ts": 1796829719.0
       },
       {
-        "title": "Bitcoin races back toward $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
-        "url": "https://finance.yahoo.com/markets/article/bitcoin-races-back-toward-50000-with-strategy-coinbase-and-robinhood-leading-the-stock-market-144229890.html?.tsrc=rss",
+        "title": "Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next",
+        "url": "https://247wallst.com/investing/2026/12/09/bitcoin-btc-usd-today-whats-driving-the-cryptocurrencys-price-and-what-investors-should-watch-next/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 09:42 ET",
-        "pub_ts": 1796827349.0
+        "time": "12-09 10:20 ET",
+        "pub_ts": 1796829637.0
       },
       {
-        "title": "Bitcoin ETFs erase total gains since inception amid crypto turbulence",
-        "url": "https://finance.yahoo.com/video/bitcoin-etfs-erase-total-gains-since-inception-amid-crypto-turbulence-143653549.html?.tsrc=rss",
+        "title": "Is this really the end for bitcoin?",
+        "url": "https://www.independent.co.uk/tech/is-this-the-end-for-bitcoin-b3098898.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 09:36 ET",
-        "pub_ts": 1796827013.0
+        "time": "12-09 10:17 ET",
+        "pub_ts": 1796829447.0
       }
     ],
     "COIN": [
@@ -2855,6 +2854,13 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:42 ET",
         "pub_ts": 1796827349.0
+      },
+      {
+        "title": "Could Coinbase Actually Climb 29%? Or Is Needham Totally Wrong?",
+        "url": "https://www.tikr.com/blog/could-coinbase-actually-climb-29-or-is-needham-totally-wrong?ref=yahoofinance&tlnk=yf-261209-36jq5wr4&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:28 ET",
+        "pub_ts": 1796830100.0
       },
       {
         "title": "Coinbase Tokenized Stocks Hit $10 Billion In Trading Volumes",
@@ -2876,16 +2882,16 @@
         "source": "Yahoo Finance",
         "time": "12-09 04:05 ET",
         "pub_ts": 1796807124.0
-      },
-      {
-        "title": "Cathie Wood's Ark Keeps Buying Crypto Stocks — Adds Coinbase, Robinhood, Circle Again",
-        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-keeps-buying-crypto-stocks-adds-coinbase-robinhood-circle-again/cN5jmeGR9v1?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 00:33 ET",
-        "pub_ts": 1796794394.0
       }
     ],
     "LLY": [
+      {
+        "title": "Missed Eli Lilly's Run? Here's What Holders Had To Believe",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/missed-eli-lillys-run-heres-151120441.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:11 ET",
+        "pub_ts": 1796829080.0
+      },
       {
         "title": "The GLP-1 Boom Is Bigger Than Weight Loss. These Industries Are Getting Pulled Into the Market.",
         "url": "https://finance.yahoo.com/healthcare/articles/glp-1-boom-bigger-weight-133006618.html?.tsrc=rss",
@@ -2913,13 +2919,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 06:17 ET",
         "pub_ts": 1796815020.0
-      },
-      {
-        "title": "Lilly-backed Epana raises $118m to develop autoimmune disease therapies",
-        "url": "https://www.hospitalmanagement.net/news/epana-118m-develop-autoimmune-disease/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 05:52 ET",
-        "pub_ts": 1796813554.0
       }
     ],
     "ORCL": [
@@ -3072,11 +3071,25 @@
     ],
     "V": [
       {
+        "title": "Visa CEO rips card rate cap idea",
+        "url": "https://www.paymentsdive.com/news/visa-ceo-rips-card-rate-cap-idea/876814/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:36 ET",
+        "pub_ts": 1796826960.0
+      },
+      {
         "title": "Visa CEO: U.S. Payment Volume Up 10% as Consumer Spending Holds Firm",
         "url": "https://www.marketbeat.com/instant-alerts/event-visa-ceo-us-payment-volume-up-10-as-consumer-spending-holds-firm-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-08 18:12 ET",
         "pub_ts": 1796771530.0
+      },
+      {
+        "title": "Visa's Dan Roesbery on Stablecoins, Open USD and the Future of Money Movement",
+        "url": "https://finance.yahoo.com/video/visas-dan-roesbery-stablecoins-open-201554026.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 15:15 ET",
+        "pub_ts": 1796760954.0
       },
       {
         "title": "Fintech stock picks: Intuit, Visa and Mastercard compared on fundamentals",
@@ -3091,23 +3104,16 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:10 ET",
         "pub_ts": 1796760627.0
-      },
-      {
-        "title": "Latin America and the Caribbean Home to Six of the World's 15 Fastest-Growing AI Builder Markets, Visa Research Finds",
-        "url": "https://finance.yahoo.com/small-business/articles/latin-america-caribbean-concentrate-six-130000803.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 13:30 ET",
-        "pub_ts": 1796754600.0
-      },
-      {
-        "title": "This ETF Keeps About 100 of the S&P 500’s Highest-Quality Companies. Mastercard and Visa, Not Nvidia, Are Its Biggest Holdings",
-        "url": "https://247wallst.com/investing/etf/2026/12/08/this-etf-keeps-about-100-of-the-sp-500s-highest-quality-companies-mastercard-and-visa-not-nvidia-are-its-biggest-holdings/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 10:33 ET",
-        "pub_ts": 1796743988.0
       }
     ],
     "JPM": [
+      {
+        "title": "Nvidia is not Enron: Why JPMorgan says the comparison goes too far",
+        "url": "https://finance.yahoo.com/video/nvidia-is-not-enron-why-jpmorgan-says-the-comparison-goes-too-far-152842945.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:28 ET",
+        "pub_ts": 1796830122.0
+      },
       {
         "title": "JPMorgan lists best European building materials stocks for 2027",
         "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-lists-best-european-building-123114859.html?.tsrc=rss",
@@ -3135,13 +3141,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 05:20 ET",
         "pub_ts": 1796811602.0
-      },
-      {
-        "title": "Eli Lilly Is Up 43% in a Year. JPMorgan Sees Another 23%",
-        "url": "https://www.tikr.com/blog/eli-lilly-is-up-43-in-a-year-jpmorgan-sees-another-23?ref=yahoofinance&tlnk=yf-261209-rmqc98w5&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 05:09 ET",
-        "pub_ts": 1796810997.0
       }
     ],
     "WMT": [
@@ -3183,18 +3182,25 @@
     ],
     "XOM": [
       {
+        "title": "ExxonMobil Weighs Cepu Block Exit as Pertamina Eyes its Stake",
+        "url": "https://finance.yahoo.com/energy/articles/exxonmobil-weighs-cepu-block-exit-141500670.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:15 ET",
+        "pub_ts": 1796825700.0
+      },
+      {
+        "title": "ConocoPhillips Stock Rallies 41% in a Year: Is It Time to Buy?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/conocophillips-stock-rallies-41-time-141400782.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:14 ET",
+        "pub_ts": 1796825640.0
+      },
+      {
         "title": "ExxonMobil Holdings Corporation (XOM) Is a Trending Stock: Facts to Know Before Betting on It",
         "url": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-holdings-corporation-xom-trending-130003823.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-08 08:00 ET",
         "pub_ts": 1796734803.0
-      },
-      {
-        "title": "ExxonMobil (XOM) Targets Data Center Power With Carbon Capture",
-        "url": "https://finance.yahoo.com/energy/articles/exxonmobil-xom-targets-data-center-221336344.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 17:13 ET",
-        "pub_ts": 1796336016.0
       },
       {
         "title": "How Many Shares of Chevron, Exxon or National Fuel Gas Pay $1,000 a Month in Dividends?",
@@ -3209,13 +3215,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 06:51 ET",
         "pub_ts": 1796471462.0
-      },
-      {
-        "title": "XOM's Strong Balance Sheet Offers a Cushion Against Oil Volatility",
-        "url": "https://finance.yahoo.com/energy/articles/xoms-strong-balance-sheet-offers-141300422.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-04 09:13 ET",
-        "pub_ts": 1796393580.0
       }
     ],
     "PEP": [
@@ -3464,7 +3463,7 @@
     "IWM": 1796829979.4752736,
     "SOXX": 1796829979.4752736,
     "SPY": 1796829979.4752736,
-    "QQQ": 1796829613.9841056,
+    "QQQ": 1796831215.9906447,
     "KORU": 1796829979.4752736,
     "SOXL": 1796829979.4752736,
     "SMH": 1796829979.4752736,
@@ -3478,9 +3477,9 @@
     "NVDA": 1796830288.2736375,
     "TSM": 1796830288.2736375,
     "AMD": 1796830288.2736375,
-    "AVGO": 1796829613.9841056,
+    "AVGO": 1796831215.9906447,
     "AMAT": 1796830214.2036922,
-    "QCOM": 1796829613.9841056,
+    "QCOM": 1796831215.9906447,
     "MSFT": 1796830214.2036922,
     "GOOGL": 1796830214.2036922,
     "ASML": 1796830214.2036922,
@@ -3507,11 +3506,11 @@
     "SPCX": 1796830288.2736375,
     "RKLB": 1796830288.2736375,
     "FLY": 1796830613.1029348,
-    "LUNR": 1796829613.9841056,
+    "LUNR": 1796831215.9906447,
     "NASA": 1796830613.1029348,
     "KO": 1796830613.1029348,
     "INTC": 1796830613.1029348,
-    "AXP": 1796829613.9841056,
+    "AXP": 1796831215.9906447,
     "VRT": 1796830214.2036922,
     "DELL": 1796830214.2036922,
     "CEG": 1796830214.2036922,
@@ -3519,31 +3518,31 @@
     "HPE": 1796830214.2036922,
     "OKLO": 1796830613.1029348,
     "FPS": 1796830613.1029348,
-    "MU": 1796829613.9841056,
+    "MU": 1796831215.9906447,
     "SKHY": 1796830613.1029348,
-    "WDC": 1796829613.9841056,
-    "STX": 1796829613.9841056,
-    "MSTR": 1796829613.9841056,
-    "SNDK": 1796829613.9841056,
-    "CRWD": 1796829613.9841056,
-    "BTC-USD": 1796829613.9841056,
-    "COIN": 1796829613.9841056,
-    "LLY": 1796829613.9841056,
+    "WDC": 1796831215.9906447,
+    "STX": 1796831215.9906447,
+    "MSTR": 1796831215.9906447,
+    "SNDK": 1796831215.9906447,
+    "CRWD": 1796831215.9906447,
+    "BTC-USD": 1796831215.9906447,
+    "COIN": 1796831215.9906447,
+    "LLY": 1796831215.9906447,
     "ORCL": 1796830214.2036922,
-    "MRNA": 1796829613.9841056,
-    "MCD": 1796829613.9841056,
-    "NKE": 1796829613.9841056,
-    "V": 1796829613.9841056,
-    "JPM": 1796829613.9841056,
+    "MRNA": 1796831215.9906447,
+    "MCD": 1796831215.9906447,
+    "NKE": 1796831215.9906447,
+    "V": 1796831215.9906447,
+    "JPM": 1796831215.9906447,
     "WMT": 1796829979.4752736,
-    "XOM": 1796829613.9841056,
-    "PEP": 1796829613.9841056,
+    "XOM": 1796831215.9906447,
+    "PEP": 1796831215.9906447,
     "CAT": 1796829979.4752736,
     "ANT": 1796830214.2036922,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796829613.9841056,
-    "SKHYNIX": 1796829613.9841056,
-    "SAMSUNG": 1796829613.9841056,
+    "TQQQ": 1796831215.9906447,
+    "SKHYNIX": 1796831215.9906447,
+    "SAMSUNG": 1796831215.9906447,
     "AEHR": 1796830613.1029348
   },
   "opex_shield": {
@@ -3562,10 +3561,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 17 分钟（12-09 11:00 ET / 01:00 KST）",
-    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 17,
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 194 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
+    "minutes_left": 194,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
