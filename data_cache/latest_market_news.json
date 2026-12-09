@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796807273.489,
-  "updated_at_et": "12-09 04:07 ET",
-  "updated_at_kst": "18:07 KST",
+  "updated_at_ts": 1796807374.482,
+  "updated_at_et": "12-09 04:09 ET",
+  "updated_at_kst": "18:09 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "15849",
+      "name": "美国美联储FOMC议息会议",
+      "country": "美国",
       "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
+      "pub_time_ts": 1796832000.0,
+      "pub_time_et": "12-09 11:00 ET",
+      "pub_time_bj": "00:00 BJ",
+      "pub_time_kst": "01:00 KST",
+      "previous": "待公布",
+      "forecast": "待公布",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 593,
+      "minutes_left": 411,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -2726,13 +2726,6 @@
         "pub_ts": 1796763600.0
       },
       {
-        "title": "BlackRock, Coinbase, and Strategy rally behind bitcoin's quantum defense",
-        "url": "https://finance.yahoo.com/video/blackrock-coinbase-and-strategy-rally-behind-bitcoins-quantum-defense-170142222.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 12:01 ET",
-        "pub_ts": 1796749302.0
-      },
-      {
         "title": "MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now.",
         "url": "https://www.fool.com/investing/2026/12/08/msci-just-removed-strategy-stock-from-its-indexes-heres-the-contrarian-case-for-buying-mstr-now/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2752,6 +2745,13 @@
         "source": "Yahoo Finance",
         "time": "12-08 13:24 ET",
         "pub_ts": 1796754260.0
+      },
+      {
+        "title": "Strategy Falls 4% as Bitcoin Slides Before Expected Fed Hike: Saylor Says “Buy What Fear Is Putting on Sale”",
+        "url": "https://www.tikr.com/blog/strategy-falls-4-as-bitcoin-slides-before-expected-fed-hike-saylor-says-buy-what-fear-is-putting-on-sale?ref=yahoofinance&tlnk=yf-261208-3jq8cfqh&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 12:40 ET",
+        "pub_ts": 1796751626.0
       }
     ],
     "SNDK": [
@@ -2830,6 +2830,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Arthur Hayes Is Quietly Buying Zcash, Calls It ‘High Beta Bitcoin’ And Plans To ‘Fire The Bazooka’ After Fed Signal",
+        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/arthur-hayes-is-quietly-buying-zcash-calls-it-high-beta-bitcoin-and-plans-to-fire-the-bazooka-after-fed-signal/cN5jYfxR9vy?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 03:45 ET",
+        "pub_ts": 1796805956.0
+      },
+      {
         "title": "Metaplanet (TSE:3350) Makes Bitcoin Its Top Reserve Asset, Is The Premium Already Too High?",
         "url": "https://finance.yahoo.com/markets/crypto/articles/metaplanet-tse-3350-makes-bitcoin-081443574.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2856,13 +2863,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 02:20 ET",
         "pub_ts": 1796800851.0
-      },
-      {
-        "title": "Think Quantum Can Crack Bitcoin? BitGo Is Betting $4.75 Million It Can’t, and Crypto Punters See This Outcome",
-        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63982511/think-quantum-can-crack-bitcoin-bitgo-is-betting-4-75-million-it-cant-and-crypto-punters-see-this-outcome?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 02:20 ET",
-        "pub_ts": 1796800826.0
       }
     ],
     "COIN": [
@@ -2872,13 +2872,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 13:19 ET",
         "pub_ts": 1796753972.0
-      },
-      {
-        "title": "BlackRock, Coinbase, and Strategy rally behind bitcoin's quantum defense",
-        "url": "https://finance.yahoo.com/video/blackrock-coinbase-and-strategy-rally-behind-bitcoins-quantum-defense-170142222.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 12:01 ET",
-        "pub_ts": 1796749302.0
       },
       {
         "title": "Cathie Wood's Ark Keeps Buying Crypto Stocks — Adds Coinbase, Robinhood, Circle Again",
@@ -2893,6 +2886,13 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:28 ET",
         "pub_ts": 1796765302.0
+      },
+      {
+        "title": "BlackRock, Coinbase, and Strategy rally behind bitcoin's quantum defense",
+        "url": "https://finance.yahoo.com/video/blackrock-coinbase-and-strategy-rally-behind-bitcoins-quantum-defense-170142222.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 12:01 ET",
+        "pub_ts": 1796749302.0
       },
       {
         "title": "Avengers of bitcoin assemble to tackle Quantum and AI Threat",
@@ -3052,6 +3052,13 @@
     ],
     "NKE": [
       {
+        "title": "Nike or H&R Block: Only One Gets My Dividend Dollars for the Next 10 Years",
+        "url": "https://www.tikr.com/blog/nike-or-hr-block-only-one-gets-my-dividend-dollars-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261209-4rmmc477&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 03:49 ET",
+        "pub_ts": 1796806163.0
+      },
+      {
         "title": "Did Topsports International's 63% Drop Catch You Out? What Investors Missed",
         "url": "https://finance.yahoo.com/markets/stocks/articles/did-topsports-internationals-63-drop-054113249.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3078,13 +3085,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 13:14 ET",
         "pub_ts": 1796753683.0
-      },
-      {
-        "title": "Nike faces China weakness and slowing sales momentum ahead of results",
-        "url": "https://www.proactiveinvestors.com/companies/news/1103172/nike-faces-china-weakness-and-slowing-sales-momentum-ahead-of-results-1103172.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 12:30 ET",
-        "pub_ts": 1796751000.0
       }
     ],
     "V": [
@@ -3458,9 +3458,9 @@
     "NVDA": 1796806179.957076,
     "TSM": 1796806787.6837227,
     "AMD": 1796806787.6837227,
-    "AVGO": 1796805858.4858682,
+    "AVGO": 1796807374.4824407,
     "AMAT": 1796806109.2032492,
-    "QCOM": 1796805858.4858682,
+    "QCOM": 1796807374.4824407,
     "MSFT": 1796806109.2032492,
     "GOOGL": 1796806109.2032492,
     "ASML": 1796806109.2032492,
@@ -3487,11 +3487,11 @@
     "SPCX": 1796806787.6837227,
     "RKLB": 1796806787.6837227,
     "FLY": 1796806787.6837227,
-    "LUNR": 1796805858.4858682,
+    "LUNR": 1796807374.4824407,
     "NASA": 1796806787.6837227,
     "KO": 1796806787.6837227,
     "INTC": 1796806787.6837227,
-    "AXP": 1796805858.4858682,
+    "AXP": 1796807374.4824407,
     "VRT": 1796806109.2032492,
     "DELL": 1796806109.2032492,
     "CEG": 1796806109.2032492,
@@ -3499,31 +3499,31 @@
     "HPE": 1796806109.2032492,
     "OKLO": 1796806787.6837227,
     "FPS": 1796806787.6837227,
-    "MU": 1796805858.4858682,
+    "MU": 1796807374.4824407,
     "SKHY": 1796806787.6837227,
-    "WDC": 1796805858.4858682,
-    "STX": 1796805858.4858682,
-    "MSTR": 1796805858.4858682,
-    "SNDK": 1796805858.4858682,
-    "CRWD": 1796805858.4858682,
-    "BTC-USD": 1796805858.4858682,
-    "COIN": 1796805858.4858682,
-    "LLY": 1796805858.4858682,
+    "WDC": 1796807374.4824407,
+    "STX": 1796807374.4824407,
+    "MSTR": 1796807374.4824407,
+    "SNDK": 1796807374.4824407,
+    "CRWD": 1796807374.4824407,
+    "BTC-USD": 1796807374.4824407,
+    "COIN": 1796807374.4824407,
+    "LLY": 1796807374.4824407,
     "ORCL": 1796806109.2032492,
-    "MRNA": 1796805858.4858682,
-    "MCD": 1796805858.4858682,
-    "NKE": 1796805858.4858682,
-    "V": 1796805858.4858682,
-    "JPM": 1796805858.4858682,
-    "WMT": 1796805858.4858682,
-    "XOM": 1796805858.4858682,
-    "PEP": 1796805858.4858682,
-    "CAT": 1796805858.4858682,
+    "MRNA": 1796807374.4824407,
+    "MCD": 1796807374.4824407,
+    "NKE": 1796807374.4824407,
+    "V": 1796807374.4824407,
+    "JPM": 1796807374.4824407,
+    "WMT": 1796807374.4824407,
+    "XOM": 1796807374.4824407,
+    "PEP": 1796807374.4824407,
+    "CAT": 1796807374.4824407,
     "ANT": 1796806109.2032492,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796806109.2032492,
-    "SKHYNIX": 1796805858.4858682,
-    "SAMSUNG": 1796805858.4858682
+    "SKHYNIX": 1796807374.4824407,
+    "SAMSUNG": 1796807374.4824407
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3541,10 +3541,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 593 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
-    "minutes_left": 593,
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 411 分钟（12-09 11:00 ET / 01:00 KST）",
+    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国美联储FOMC议息会议",
+    "minutes_left": 411,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
