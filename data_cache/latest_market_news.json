@@ -1,29 +1,43 @@
 {
-  "updated_at_ts": 1796795142.177,
-  "updated_at_et": "12-09 00:45 ET",
-  "updated_at_kst": "14:45 KST",
+  "updated_at_ts": 1796795287.89,
+  "updated_at_et": "12-09 00:48 ET",
+  "updated_at_kst": "14:48 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "15849",
+      "name": "美国美联储FOMC议息会议",
+      "country": "美国",
       "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
+      "pub_time_ts": 1796832000.0,
+      "pub_time_et": "12-09 11:00 ET",
+      "pub_time_bj": "00:00 BJ",
+      "pub_time_kst": "01:00 KST",
+      "previous": "待公布",
+      "forecast": "待公布",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 795,
+      "minutes_left": 612,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209134706848800",
+      "title": "美联储再度加息几成定局，分歧留给明年！沃什该如何为后续紧缩定调？",
+      "summary": "通胀顽固势将迫使美联储重新加息，但政策制定者对紧缩幅度和持续时间仍有分歧。市场调整能否替代政策紧缩，也成为政策辩论的焦点。沃什如何平衡不同立场备受关注。点击查看",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796795226.0,
+      "time_et": "12-09 00:47 ET",
+      "time_bj": "13:47 BJ",
+      "time_kst": "14:47 KST",
+      "time_display": "00:47 ET / 13:47 BJ"
+    },
     {
       "id": "20261209134000000800",
       "title": "【今日重点关注的财经数据与事件：2026年12月9日 周三】 ① 15:00 德国10月…",
@@ -372,20 +386,6 @@
       "time_bj": "09:41 BJ",
       "time_kst": "10:41 KST",
       "time_display": "20:41 ET / 09:41 BJ"
-    },
-    {
-      "id": "20261209093628307800",
-      "title": "A股网络安全板块盘初拉升，电科网安、大唐电信、中安科涨停，任子行涨超10%，云鼎科技、吉…",
-      "summary": "A股网络安全板块盘初拉升，电科网安、大唐电信、中安科涨停，任子行涨超10%，云鼎科技、吉大正元、飞天诚信、奇安信、岩山科技跟涨。消息面上，Anthropic紧急宣布，即日起禁止旗下AI工具Claude被用于破解现实世界系统中的加密算法。",
-      "keywords": [
-        "Anthropic",
-        "AI"
-      ],
-      "pub_ts": 1796780188.0,
-      "time_et": "12-08 20:36 ET",
-      "time_bj": "09:36 BJ",
-      "time_kst": "10:36 KST",
-      "time_display": "20:36 ET / 09:36 BJ"
     }
   ],
   "ticker_news": {
@@ -3537,10 +3537,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 795 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
-    "minutes_left": 795,
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 612 分钟（12-09 11:00 ET / 01:00 KST）",
+    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国美联储FOMC议息会议",
+    "minutes_left": 612,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
