@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796852607.28,
-  "updated_at_et": "12-09 16:43 ET",
-  "updated_at_kst": "06:43 KST",
+  "updated_at_ts": 1796852864.286,
+  "updated_at_et": "12-09 16:47 ET",
+  "updated_at_kst": "06:47 KST",
   "macro_calendar": [
     {
       "event_id": "1599955",
@@ -24,6 +24,32 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210054413569800",
+      "title": "美国总统特朗普：（谈及对伊朗的打击行动）或许还需要再进行一次打击。重申对伊朗镐山的威胁。",
+      "summary": "美国总统特朗普：（谈及对伊朗的打击行动）或许还需要再进行一次打击。重申对伊朗镐山的威胁。",
+      "keywords": [
+        "特朗普"
+      ],
+      "pub_ts": 1796852653.0,
+      "time_et": "12-09 16:44 ET",
+      "time_bj": "05:44 BJ",
+      "time_kst": "06:44 KST",
+      "time_display": "16:44 ET / 05:44 BJ"
+    },
+    {
+      "id": "20261210054322031800",
+      "title": "英伟达(NVDA.O)提交10-Q表格。",
+      "summary": "英伟达(NVDA.O)提交10-Q表格。",
+      "keywords": [
+        "英伟达"
+      ],
+      "pub_ts": 1796852602.0,
+      "time_et": "12-09 16:43 ET",
+      "time_bj": "05:43 BJ",
+      "time_kst": "06:43 KST",
+      "time_display": "16:43 ET / 05:43 BJ"
+    },
     {
       "id": "20261210054118939800",
       "title": "英伟达(NVDA.O)：英伟达CEO黄仁勋薪酬降至1美元。",
@@ -350,32 +376,6 @@
       "time_bj": "03:51 BJ",
       "time_kst": "04:51 KST",
       "time_display": "14:51 ET / 03:51 BJ"
-    },
-    {
-      "id": "20261210034833751800",
-      "title": "美联储主席沃什：股市并非无关紧要，它会影响财富信心和消费。但要用比股市广泛得多的指标来衡…",
-      "summary": "美联储主席沃什：股市并非无关紧要，它会影响财富信心和消费。但要用比股市广泛得多的指标来衡量金融状况。",
-      "keywords": [
-        "美联储"
-      ],
-      "pub_ts": 1796845713.0,
-      "time_et": "12-09 14:48 ET",
-      "time_bj": "03:48 BJ",
-      "time_kst": "04:48 KST",
-      "time_display": "14:48 ET / 03:48 BJ"
-    },
-    {
-      "id": "20261210034745042800",
-      "title": "美联储主席沃什：货币政策操作是独立的。",
-      "summary": "美联储主席沃什：货币政策操作是独立的。",
-      "keywords": [
-        "美联储"
-      ],
-      "pub_ts": 1796845665.0,
-      "time_et": "12-09 14:47 ET",
-      "time_bj": "03:47 BJ",
-      "time_kst": "04:47 KST",
-      "time_display": "14:47 ET / 03:47 BJ"
     }
   ],
   "ticker_news": {
@@ -943,6 +943,20 @@
         "pub_ts": 1796848666.0
       },
       {
+        "title": "Deirdre Bosa on what the Fed's 25 bps hike means for AI stocks",
+        "url": "https://finance.yahoo.com/video/deirdre-bosa-on-what-the-feds-25-bps-hike-means-for-ai-stocks-212403622.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:24 ET",
+        "pub_ts": 1796851443.0
+      },
+      {
+        "title": "Dow Jones Futures: Nvidia 10-Q Filing, Broadcom Earnings In Focus After Stocks Rally Off Fed Lows",
+        "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures%3A-nvidia.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:36 ET",
+        "pub_ts": 1796852203.0
+      },
+      {
         "title": "Update: US Equity Indexes Drop as Fed Guides to Policy Tightening Next Year, Investors Await Nvidia's Regulatory Filing",
         "url": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-drop-fed-205610573.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -955,23 +969,23 @@
         "source": "Yahoo Finance",
         "time": "12-09 15:50 ET",
         "pub_ts": 1796849401.0
-      },
-      {
-        "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
-        "url": "https://www.fool.com/investing/2026/12/09/amd-broadcom-or-nvidia-which-ai-chip-stock-is-the-best-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:50 ET",
-        "pub_ts": 1796849401.0
-      },
-      {
-        "title": "Rubio Distances Himself From Nvidia Scandal",
-        "url": "https://finance.yahoo.com/video/rubio-distances-himself-nvidia-scandal-205000491.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:50 ET",
-        "pub_ts": 1796849400.0
       }
     ],
     "TSM": [
+      {
+        "title": "Opinion: Taiwan Semiconductor Stock Can Retake Its $486 High at 16x Earnings. Its 5-Year Average Is 20x",
+        "url": "https://www.tikr.com/blog/opinion-taiwan-semiconductor-stock-can-retake-its-486-high-at-16x-earnings-its-5-year-average-is-20x?ref=yahoofinance&tlnk=yf-261209-6jj32hcr&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:22 ET",
+        "pub_ts": 1796847754.0
+      },
+      {
+        "title": "ASML “Can’t Make the Machines Fast Enough,” Says Top Investor. Good News for the AI Trade, and Great News for Pricing Power",
+        "url": "https://www.tikr.com/blog/asml-cant-make-the-machines-fast-enough-says-top-investor-good-news-for-the-ai-trade-and-great-news-for-pricing-power?ref=yahoofinance&tlnk=yf-261209-hwp4577h&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:21 ET",
+        "pub_ts": 1796847696.0
+      },
       {
         "title": "TSM vs. Qualcomm: Which Chip Stock Has More Growth Potential?",
         "url": "https://finance.yahoo.com/technology/articles/tsm-vs-qualcomm-chip-stock-133700304.html?.tsrc=rss",
@@ -992,20 +1006,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 18:24 ET",
         "pub_ts": 1796772258.0
-      },
-      {
-        "title": "Citi sees 77% upside in TSMC after Arizona milestone",
-        "url": "https://www.thestreet.com/investing/stocks/citi-sees-77-upside-in-tsmc-after-arizona-milestone?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 14:05 ET",
-        "pub_ts": 1796756703.0
-      },
-      {
-        "title": "TSMC Stocks Fall 4.91% as Nvidia's Taiwan Shipment Review Sinks the Taiex 5.07%",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-4-91-184553424.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 13:45 ET",
-        "pub_ts": 1796755553.0
       }
     ],
     "AMD": [
@@ -2002,6 +2002,13 @@
     ],
     "SPCX": [
       {
+        "title": "As $105 Billion in SpaceX Shares Near Unlock, Elon Musk Defends His $856 Billion Fortune: 'I Don't Have a Trillion Actual Dollars'",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/105-billion-spacex-shares-near-203009629.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:30 ET",
+        "pub_ts": 1796848209.0
+      },
+      {
         "title": "Tesla (TSLA) Could Be 39% Below Fair Value On Merger Talks Collapse",
         "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-could-39-below-201215296.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2028,13 +2035,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:03 ET",
         "pub_ts": 1796843039.0
-      },
-      {
-        "title": "SpaceX Stocks Move Lower 0.24% After BNP Paribas Starts Coverage at Underperform With $100 Target",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-stocks-move-lower-0-190039497.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:00 ET",
-        "pub_ts": 1796842839.0
       }
     ],
     "RKLB": [
@@ -3476,11 +3476,11 @@
     "SQQQ": 1796852502.3558702,
     "GLD": 1796852502.3558702,
     "IGV": 1796852502.3558702,
-    "SOXS": 1796851176.9688766,
+    "SOXS": 1796852864.2859275,
     "VIXY": 1796852502.3558702,
-    "NVDA": 1796851176.9688766,
-    "TSM": 1796851176.9688766,
-    "AMD": 1796851176.9688766,
+    "NVDA": 1796852864.2859275,
+    "TSM": 1796852864.2859275,
+    "AMD": 1796852864.2859275,
     "AVGO": 1796851920.0586267,
     "AMAT": 1796852502.3558702,
     "QCOM": 1796851920.0586267,
@@ -3493,33 +3493,33 @@
     "AMZN": 1796852502.3558702,
     "PLTR": 1796852502.3558702,
     "CRWV": 1796852502.3558702,
-    "NBIS": 1796851176.9688766,
+    "NBIS": 1796852864.2859275,
     "NOW": 1796852502.3558702,
-    "BE": 1796851176.9688766,
-    "APLD": 1796851176.9688766,
-    "VST": 1796851176.9688766,
-    "COHR": 1796851176.9688766,
-    "CRDO": 1796851176.9688766,
-    "MRVL": 1796851176.9688766,
-    "AXTI": 1796851176.9688766,
-    "AAOI": 1796851176.9688766,
-    "LITE": 1796851176.9688766,
-    "GLW": 1796851176.9688766,
-    "ASTS": 1796851176.9688766,
-    "FN": 1796851176.9688766,
-    "SPCX": 1796851176.9688766,
-    "RKLB": 1796851176.9688766,
-    "FLY": 1796851176.9688766,
+    "BE": 1796852864.2859275,
+    "APLD": 1796852864.2859275,
+    "VST": 1796852864.2859275,
+    "COHR": 1796852864.2859275,
+    "CRDO": 1796852864.2859275,
+    "MRVL": 1796852864.2859275,
+    "AXTI": 1796852864.2859275,
+    "AAOI": 1796852864.2859275,
+    "LITE": 1796852864.2859275,
+    "GLW": 1796852864.2859275,
+    "ASTS": 1796852864.2859275,
+    "FN": 1796852864.2859275,
+    "SPCX": 1796852864.2859275,
+    "RKLB": 1796852864.2859275,
+    "FLY": 1796852864.2859275,
     "LUNR": 1796851920.0586267,
-    "NASA": 1796851176.9688766,
-    "KO": 1796851176.9688766,
+    "NASA": 1796852864.2859275,
+    "KO": 1796852864.2859275,
     "INTC": 1796851264.5003216,
     "AXP": 1796851920.0586267,
     "VRT": 1796852502.3558702,
     "DELL": 1796852502.3558702,
     "CEG": 1796852502.3558702,
     "TSLA": 1796852502.3558702,
-    "HPE": 1796851176.9688766,
+    "HPE": 1796852864.2859275,
     "OKLO": 1796851264.5003216,
     "FPS": 1796851264.5003216,
     "MU": 1796851920.0586267,
@@ -3547,7 +3547,7 @@
     "TQQQ": 1796851920.0586267,
     "SKHYNIX": 1796851920.0586267,
     "SAMSUNG": 1796851920.0586267,
-    "AEHR": 1796851176.9688766
+    "AEHR": 1796852864.2859275
   },
   "opex_shield": {
     "date": "2026-12-09",
