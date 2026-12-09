@@ -1,29 +1,55 @@
 {
-  "updated_at_ts": 1796796485.571,
-  "updated_at_et": "12-09 01:08 ET",
-  "updated_at_kst": "15:08 KST",
+  "updated_at_ts": 1796796796.767,
+  "updated_at_et": "12-09 01:13 ET",
+  "updated_at_kst": "15:13 KST",
   "macro_calendar": [
     {
-      "event_id": "15849",
-      "name": "美国美联储FOMC议息会议",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
-      "pub_time_ts": 1796832000.0,
-      "pub_time_et": "12-09 11:00 ET",
-      "pub_time_bj": "00:00 BJ",
-      "pub_time_kst": "01:00 KST",
-      "previous": "待公布",
-      "forecast": "待公布",
+      "pub_time_ts": 1796842800.0,
+      "pub_time_et": "12-09 14:00 ET",
+      "pub_time_bj": "03:00 BJ",
+      "pub_time_kst": "04:00 KST",
+      "previous": "4.00%",
+      "forecast": "4.25%",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 592,
+      "minutes_left": 767,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209141134818800",
+      "title": "利率可能比想象中更高、更久！市场押注美欧英日紧缩延续至2029年",
+      "summary": "市场正在押注，美欧英日四大央行的政策利率到2029年仍将高于当前水平。不过，经济学家认为能源价格回落和价格冲击消退，可能推动央行明年重新降息。点击查看...",
+      "keywords": [
+        "降息"
+      ],
+      "pub_ts": 1796796694.0,
+      "time_et": "12-09 01:11 ET",
+      "time_bj": "14:11 BJ",
+      "time_kst": "15:11 KST",
+      "time_display": "01:11 ET / 14:11 BJ"
+    },
+    {
+      "id": "20261209140713025800",
+      "title": "美国国会预算办公室主任警告：持续膨胀的美债迟早迎来“清算”！",
+      "summary": "即将离任的美国国会预算监督机构负责人警告称当前的财政状况不可持续，若不加以改善，美国将重演2022年发生在英国的“特拉斯时刻”。点击查看...",
+      "keywords": [
+        "美债"
+      ],
+      "pub_ts": 1796796433.0,
+      "time_et": "12-09 01:07 ET",
+      "time_bj": "14:07 BJ",
+      "time_kst": "15:07 KST",
+      "time_display": "01:07 ET / 14:07 BJ"
+    },
     {
       "id": "20261209135716816800",
       "title": "整理：每日全球外汇市场要闻速递（2026-12-09）",
@@ -362,34 +388,6 @@
       "time_bj": "10:18 BJ",
       "time_kst": "11:18 KST",
       "time_display": "21:18 ET / 10:18 BJ"
-    },
-    {
-      "id": "20261209101727108800",
-      "title": "原油OVX跌回战前水平，“过剩交易”的预演已经开始了？",
-      "summary": "近期原油波动性大幅收敛，整个油市似乎进入了“了无生气”的状态；交易主线正从“地缘溢价”转移至“过剩交易”，而SPR的补库需求能否带来坚实支撑？",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796782647.0,
-      "time_et": "12-08 21:17 ET",
-      "time_bj": "10:17 BJ",
-      "time_kst": "11:17 KST",
-      "time_display": "21:17 ET / 10:17 BJ"
-    },
-    {
-      "id": "20261209100700119800",
-      "title": "特朗普施压美联储：美国利率应全球最低！要求GDP增速冲向20%甚至25%",
-      "summary": "美联储预计周三加息，特朗普却在加息前夜再施压，称美国应拥有全球最低利率、根本不存在通胀。他认为高利率抵消了经济增长成果。随着特朗普怒火升级，沃什陷两难。点击查看",
-      "keywords": [
-        "美联储",
-        "加息",
-        "特朗普"
-      ],
-      "pub_ts": 1796782020.0,
-      "time_et": "12-08 21:07 ET",
-      "time_bj": "10:07 BJ",
-      "time_kst": "11:07 KST",
-      "time_display": "21:07 ET / 10:07 BJ"
     }
   ],
   "ticker_news": {
@@ -2793,6 +2791,13 @@
     ],
     "CRWD": [
       {
+        "title": "Cathie Wood’s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR",
+        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-this-nuclear-energy-stock-offloads-technology-shares/cN5jmv6R9vj?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 00:58 ET",
+        "pub_ts": 1796795935.0
+      },
+      {
         "title": "Zscaler (ZS) Stock Sees Fair Value Lift As CrowdStrike Deal Reshapes Analyst Views",
         "url": "https://finance.yahoo.com/markets/stocks/articles/zscaler-zs-stock-sees-fair-020732605.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2804,7 +2809,7 @@
         "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-calls-bitcoin-rat-014654048.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-08 20:46 ET",
-        "pub_ts": 1796780814.0
+        "pub_ts": 1796780808.0
       },
       {
         "title": "'Big Short' Investor Michael Burry Is Betting Against the Year's Hottest Cybersecurity Stocks. Should You Sell?",
@@ -2819,16 +2824,23 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:55 ET",
         "pub_ts": 1796766907.0
-      },
-      {
-        "title": "Zscaler Is Up 75% in 3 Months. Mizuho Sees More Upside",
-        "url": "https://www.tikr.com/blog/zscaler-is-up-75-in-3-months-mizuho-sees-more-upside?ref=yahoofinance&tlnk=yf-261208-794cpvcr&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:23 ET",
-        "pub_ts": 1796764992.0
       }
     ],
     "BTC-USD": [
+      {
+        "title": "Bitcoin's Oldest Holders Stayed Put While 2024-2025 Buyers Sold the Crash",
+        "url": "https://beincrypto.com/bitcoin-holders-who-sold-the-crash/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 00:12 ET",
+        "pub_ts": 1796793130.0
+      },
+      {
+        "title": "BlackRock Bitcoin ETF Filing Flags Quantum Risk Its CFO Did Not Mention",
+        "url": "https://beincrypto.com/blackrock-bitcoin-etf-quantum-risk/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 00:10 ET",
+        "pub_ts": 1796793000.0
+      },
       {
         "title": "Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000",
         "url": "https://beincrypto.com/bitcoin-accumulation-phase-whales-48000/?.tsrc=rss",
@@ -2849,20 +2861,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 22:44 ET",
         "pub_ts": 1796787877.0
-      },
-      {
-        "title": "Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout",
-        "url": "https://beincrypto.com/arthur-hayes-bitcoin-ai-fed-bailout/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 22:30 ET",
-        "pub_ts": 1796787000.0
-      },
-      {
-        "title": "Stop Trying to Call the Bitcoin Bottom, Benjamin Cowen Says: Here Is His Plan",
-        "url": "https://beincrypto.com/benjamin-cowen-bitcoin-bottom-dca/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 21:30 ET",
-        "pub_ts": 1796783400.0
       }
     ],
     "COIN": [
@@ -2888,18 +2886,18 @@
         "pub_ts": 1796748196.0
       },
       {
+        "title": "Cathie Wood's Ark Keeps Buying Crypto Stocks — Adds Coinbase, Robinhood, Circle Again",
+        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-keeps-buying-crypto-stocks-adds-coinbase-robinhood-circle-again/cN5jmeGR9v1?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 00:33 ET",
+        "pub_ts": 1796794394.0
+      },
+      {
         "title": "Coinbase is ‘racing’ to harden systems against cyber attacks, CFO says",
         "url": "https://www.cfodive.com/news/coinbase-is-racing--harden-systems-against-cyber-attacks-cfo-says-AI/876756/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-08 16:28 ET",
         "pub_ts": 1796765302.0
-      },
-      {
-        "title": "Ken Fisher, Cathie Wood and Another Famous Investor Own Robinhood Markets. Here’s Who Sold Recently",
-        "url": "https://www.tikr.com/blog/ken-fisher-cathie-wood-and-another-famous-investor-own-robinhood-markets-heres-who-sold-recently?ref=yahoofinance&tlnk=yf-261208-6wx87jp6&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 11:28 ET",
-        "pub_ts": 1796747282.0
       }
     ],
     "LLY": [
@@ -3052,6 +3050,13 @@
     ],
     "NKE": [
       {
+        "title": "Did Topsports International's 63% Drop Catch You Out? What Investors Missed",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/did-topsports-internationals-63-drop-054113249.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 00:41 ET",
+        "pub_ts": 1796794873.0
+      },
+      {
         "title": "Nike (NKE) Stock Falls Amid Market Uptick: What Investors Need to Know",
         "url": "https://finance.yahoo.com/markets/stocks/articles/nike-nke-stock-falls-amid-214503920.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3078,13 +3083,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 12:30 ET",
         "pub_ts": 1796751000.0
-      },
-      {
-        "title": "Can NIKE's Wholesale Revival Counter Weakness in Digital Sales?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nikes-wholesale-revival-counter-weakness-143100499.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 09:31 ET",
-        "pub_ts": 1796740260.0
       }
     ],
     "V": [
@@ -3487,11 +3485,11 @@
     "SPCX": 1796796485.570913,
     "RKLB": 1796796485.570913,
     "FLY": 1796796485.570913,
-    "LUNR": 1796794876.8677208,
-    "NASA": 1796794876.8677208,
-    "KO": 1796794876.8677208,
-    "INTC": 1796794876.8677208,
-    "AXP": 1796794876.8677208,
+    "LUNR": 1796796796.7668884,
+    "NASA": 1796796796.7668884,
+    "KO": 1796796796.7668884,
+    "INTC": 1796796796.7668884,
+    "AXP": 1796796796.7668884,
     "VRT": 1796795378.1690414,
     "DELL": 1796795378.1690414,
     "CEG": 1796795378.1690414,
@@ -3501,29 +3499,29 @@
     "FPS": 1796796485.570913,
     "MU": 1796796485.570913,
     "SKHY": 1796796485.570913,
-    "WDC": 1796794876.8677208,
-    "STX": 1796794876.8677208,
-    "MSTR": 1796794876.8677208,
-    "SNDK": 1796794876.8677208,
-    "CRWD": 1796794876.8677208,
-    "BTC-USD": 1796795142.1772802,
-    "COIN": 1796795142.1772802,
-    "LLY": 1796795142.1772802,
+    "WDC": 1796796796.7668884,
+    "STX": 1796796796.7668884,
+    "MSTR": 1796796796.7668884,
+    "SNDK": 1796796796.7668884,
+    "CRWD": 1796796796.7668884,
+    "BTC-USD": 1796796796.7668884,
+    "COIN": 1796796796.7668884,
+    "LLY": 1796796796.7668884,
     "ORCL": 1796795378.1690414,
-    "MRNA": 1796795142.1772802,
-    "MCD": 1796795142.1772802,
-    "NKE": 1796795142.1772802,
-    "V": 1796795142.1772802,
-    "JPM": 1796795142.1772802,
-    "WMT": 1796795142.1772802,
-    "XOM": 1796795142.1772802,
-    "PEP": 1796795142.1772802,
-    "CAT": 1796795142.1772802,
+    "MRNA": 1796796796.7668884,
+    "MCD": 1796796796.7668884,
+    "NKE": 1796796796.7668884,
+    "V": 1796796796.7668884,
+    "JPM": 1796796796.7668884,
+    "WMT": 1796796796.7668884,
+    "XOM": 1796796796.7668884,
+    "PEP": 1796796796.7668884,
+    "CAT": 1796796796.7668884,
     "ANT": 1796795142.1772802,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796795774.1738396,
-    "SKHYNIX": 1796794876.8677208,
-    "SAMSUNG": 1796794876.8677208
+    "SKHYNIX": 1796796796.7668884,
+    "SAMSUNG": 1796796796.7668884
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3541,10 +3539,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 592 分钟（12-09 11:00 ET / 01:00 KST）",
-    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 592,
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 767 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
+    "minutes_left": 767,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
