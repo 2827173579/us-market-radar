@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796806109.203,
-  "updated_at_et": "12-09 03:48 ET",
-  "updated_at_kst": "17:48 KST",
+  "updated_at_ts": 1796806179.957,
+  "updated_at_et": "12-09 03:49 ET",
+  "updated_at_kst": "17:49 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 432,
+      "minutes_left": 431,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -944,6 +944,13 @@
     ],
     "NVDA": [
       {
+        "title": "The Stock Market Is Doing Something For Only the 2nd Time in Over 150 Years, and History Is Clear on What Comes Next",
+        "url": "https://www.fool.com/investing/2026/12/09/the-stock-market-is-doing-something-for-only-the-2nd-time-in-over-150-years-and-history-is-clear-on-what-comes-next/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 03:20 ET",
+        "pub_ts": 1796804402.0
+      },
+      {
         "title": "Nokia and SK Telecom collaborate on RAN Digital Twin using NVIDIA technology to advance AI-native networks",
         "url": "https://finance.yahoo.com/technology/ai/articles/nokia-sk-telecom-collaborate-ran-080000942.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -967,13 +974,6 @@
       {
         "title": "If You'd Invested $10,000 in SpaceX at Its IPO, Here's How Much You'd Have Today",
         "url": "https://www.fool.com/investing/2026/12/09/if-you-d-invested-10000-in-spacex-at-its-ipo-heres-how-much-youd-have-today/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 01:50 ET",
-        "pub_ts": 1796799002.0
-      },
-      {
-        "title": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners.",
-        "url": "https://www.fool.com/investing/2026/12/09/jensen-huang-is-back-at-nvidia-these-stocks-could-be-surprise-winners/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 01:50 ET",
         "pub_ts": 1796799002.0
@@ -1610,6 +1610,13 @@
     ],
     "APLD": [
       {
+        "title": "APLD Stock Drops Overnight: Applied Digital Prices $1.49B In Debt To Build Louisiana AI Data Center",
+        "url": "https://stocktwits.com/news-articles/markets/equity/apld-stock-drops-overnight-applied-digital-prices-debt-to-build-louisiana-ai-data-center/cN5jYbOR9vx?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 03:33 ET",
+        "pub_ts": 1796805221.0
+      },
+      {
         "title": "Applied Digital Announces Pricing of $1.49 Billion of Senior Secured Notes to Fund a data center at Delta Forge 1",
         "url": "https://finance.yahoo.com/technology/ai/articles/applied-digital-announces-pricing-1-214000127.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1636,13 +1643,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 18:35 ET",
         "pub_ts": 1796686525.0
-      },
-      {
-        "title": "Bloomberg Intelligence Cut Its Neocloud Forecast 40%. Applied Digital Has $11 Billion Riding on CoreWeave",
-        "url": "https://www.tikr.com/blog/bloomberg-intelligence-cut-its-neocloud-forecast-40-applied-digital-has-11-billion-riding-on-coreweave?ref=yahoofinance&tlnk=yf-261207-593ppvjr&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 18:20 ET",
-        "pub_ts": 1796685622.0
       }
     ],
     "VST": [
@@ -3446,17 +3446,17 @@
     "SOXX": 1796806109.2032492,
     "SPY": 1796806109.2032492,
     "QQQ": 1796806109.2032492,
-    "KORU": 1796804664.1756237,
-    "SOXL": 1796804664.1756237,
+    "KORU": 1796806179.957076,
+    "SOXL": 1796806179.957076,
     "SMH": 1796806109.2032492,
-    "KSTR": 1796804664.1756237,
-    "TLT": 1796804664.1756237,
-    "SQQQ": 1796804664.1756237,
-    "GLD": 1796804664.1756237,
-    "IGV": 1796804664.1756237,
-    "SOXS": 1796804664.1756237,
-    "VIXY": 1796804664.1756237,
-    "NVDA": 1796804664.1756237,
+    "KSTR": 1796806179.957076,
+    "TLT": 1796806179.957076,
+    "SQQQ": 1796806179.957076,
+    "GLD": 1796806179.957076,
+    "IGV": 1796806179.957076,
+    "SOXS": 1796806179.957076,
+    "VIXY": 1796806179.957076,
+    "NVDA": 1796806179.957076,
     "TSM": 1796805243.5925972,
     "AMD": 1796805243.5925972,
     "AVGO": 1796805858.4858682,
@@ -3465,26 +3465,26 @@
     "MSFT": 1796806109.2032492,
     "GOOGL": 1796806109.2032492,
     "ASML": 1796806109.2032492,
-    "KOSPI": 1796804664.1756237,
+    "KOSPI": 1796806179.957076,
     "META": 1796806109.2032492,
     "AAPL": 1796806109.2032492,
     "AMZN": 1796806109.2032492,
     "PLTR": 1796806109.2032492,
     "CRWV": 1796806109.2032492,
-    "NBIS": 1796804664.1756237,
+    "NBIS": 1796806179.957076,
     "NOW": 1796806109.2032492,
-    "BE": 1796804664.1756237,
-    "APLD": 1796804664.1756237,
-    "VST": 1796804664.1756237,
-    "COHR": 1796804664.1756237,
-    "CRDO": 1796804664.1756237,
-    "MRVL": 1796804664.1756237,
-    "AXTI": 1796804664.1756237,
-    "AAOI": 1796804664.1756237,
-    "LITE": 1796804664.1756237,
+    "BE": 1796806179.957076,
+    "APLD": 1796806179.957076,
+    "VST": 1796806179.957076,
+    "COHR": 1796806179.957076,
+    "CRDO": 1796806179.957076,
+    "MRVL": 1796806179.957076,
+    "AXTI": 1796806179.957076,
+    "AAOI": 1796806179.957076,
+    "LITE": 1796806179.957076,
     "GLW": 1796805243.5925972,
     "ASTS": 1796805243.5925972,
-    "FN": 1796804664.1756237,
+    "FN": 1796806179.957076,
     "SPCX": 1796805243.5925972,
     "RKLB": 1796805243.5925972,
     "FLY": 1796805243.5925972,
@@ -3542,10 +3542,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 432 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 431 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 432,
+    "minutes_left": 431,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
