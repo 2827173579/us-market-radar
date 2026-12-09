@@ -12475,9 +12475,21 @@
     "2026-12-09:SR_ANCHOR:SQQQ:PML:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796843916.9275725
+    },
+    "JIN10_FLASH:20261210031727829800": {
+      "device": "PC",
+      "ts": 1796843921.677128
+    },
+    "2026-12-09:SR_ANCHOR:TQQQ:S1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796843951.0177312
+    },
+    "2026-12-09:SR_ANCHOR:SOXS:S1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796843966.47045
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796843689.137368,
-  "updated_at": "2026-12-09T19:18:36.927639+00:00"
+  "last_heartbeat_ts": 1796843931.5916188,
+  "updated_at": "2026-12-09T19:19:26.470493+00:00"
 }
