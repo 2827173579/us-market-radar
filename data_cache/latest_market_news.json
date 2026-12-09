@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796811610.676,
-  "updated_at_et": "12-09 05:20 ET",
-  "updated_at_kst": "19:20 KST",
+  "updated_at_ts": 1796812144.957,
+  "updated_at_et": "12-09 05:29 ET",
+  "updated_at_kst": "19:29 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "15849",
+      "name": "美国美联储FOMC议息会议",
+      "country": "美国",
       "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
+      "pub_time_ts": 1796832000.0,
+      "pub_time_et": "12-09 11:00 ET",
+      "pub_time_bj": "00:00 BJ",
+      "pub_time_kst": "01:00 KST",
+      "previous": "待公布",
+      "forecast": "待公布",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 520,
+      "minutes_left": 331,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -1059,6 +1059,20 @@
         "pub_ts": 1796807861.0
       },
       {
+        "title": "Broadcom Is Down Around 30% From Its High. Is It a Buy for 2027?",
+        "url": "https://www.fool.com/investing/2026/12/09/broadcom-is-down-around-30-from-its-high-is-it-a-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 05:05 ET",
+        "pub_ts": 1796810702.0
+      },
+      {
+        "title": "Nvidia 10-Q filing deadline; Fed decision ahead - what’s moving markets",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-deadline-093155871.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 04:31 ET",
+        "pub_ts": 1796808715.0
+      },
+      {
         "title": "Can Adobe or Broadcom Stock Rebound as Q4 Earnings Approach?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-broadcom-stock-rebound-q4-213000861.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1071,20 +1085,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:02 ET",
         "pub_ts": 1796763720.0
-      },
-      {
-        "title": "Broadcom vs. Marvell Technology: Which Stock Is a Better Buy for 2027?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/08/broadcom-vs-marvell-technology-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 14:41 ET",
-        "pub_ts": 1796758861.0
-      },
-      {
-        "title": "Broadcom Price Target Cut to $425 From $545 Amid AI Funding Concerns",
-        "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-price-target-cut-425-191243217.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 14:12 ET",
-        "pub_ts": 1796757163.0
       }
     ],
     "AMAT": [
@@ -2828,11 +2828,11 @@
     ],
     "BTC-USD": [
       {
-        "title": "GameStop Quietly Sold Its Bitcoin Before the Crash, Filing Reveals",
-        "url": "https://beincrypto.com/gamestop-exits-bitcoin-q3/?.tsrc=rss",
+        "title": "GameStop Sold Off Its Bitcoin Last Quarter, 10-Q Shows",
+        "url": "https://unchainedcrypto.com/gamestop-sold-off-its-bitcoin-last-quarter-10-q-shows/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 04:26 ET",
-        "pub_ts": 1796808416.0
+        "time": "12-09 05:15 ET",
+        "pub_ts": 1796811333.0
       },
       {
         "title": "Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
@@ -2842,35 +2842,28 @@
         "pub_ts": 1796807861.0
       },
       {
-        "title": "Arthur Hayes Is Quietly Buying Zcash, Calls It ‘High Beta Bitcoin’ And Plans To ‘Fire The Bazooka’ After Fed Signal",
-        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/arthur-hayes-is-quietly-buying-zcash-calls-it-high-beta-bitcoin-and-plans-to-fire-the-bazooka-after-fed-signal/cN5jYfxR9vy?.tsrc=rss",
+        "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
+        "url": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 03:45 ET",
-        "pub_ts": 1796805956.0
+        "time": "12-09 04:49 ET",
+        "pub_ts": 1796809742.0
       },
       {
-        "title": "Metaplanet (TSE:3350) Makes Bitcoin Its Top Reserve Asset, Is The Premium Already Too High?",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/metaplanet-tse-3350-makes-bitcoin-081443574.html?.tsrc=rss",
+        "title": "Robert Kiyosaki, Once A Big Bitcoin Bull, Says Dollar Is ‘Fake Money’ Again — But Cash Is ‘King’ For Now",
+        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/robert-kiyosaki-once-a-big-bitcoin-bull-says-dollar-is-fake-money-again-but-cash-is-king-for-now/cN5jqAUR9wT?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 03:14 ET",
-        "pub_ts": 1796804083.0
+        "time": "12-09 04:38 ET",
+        "pub_ts": 1796809137.0
       },
       {
-        "title": "Is BlackRock (BLK) Worth More After Its Recent Expansion Moves?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/blackrock-blk-worth-more-recent-081407935.html?.tsrc=rss",
+        "title": "Nvidia 10-Q filing deadline; Fed decision ahead - what’s moving markets",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-deadline-093155871.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 03:14 ET",
-        "pub_ts": 1796804047.0
+        "time": "12-09 04:31 ET",
+        "pub_ts": 1796808715.0
       }
     ],
     "COIN": [
-      {
-        "title": "Bitcoin's price is trailing rivals as the crypto industry races to bolster its defenses",
-        "url": "https://finance.yahoo.com/markets/article/bitcoins-price-is-trailing-rivals-as-the-crypto-industry-races-to-bolster-its-defenses-181932020.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 13:19 ET",
-        "pub_ts": 1796753972.0
-      },
       {
         "title": "Binance Is 0.2 Points From Overtaking Coinbase as Top Crypto Exchange",
         "url": "https://beincrypto.com/binance-coinbase-top-crypto-exchange-live-index/?.tsrc=rss",
@@ -2891,6 +2884,13 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:28 ET",
         "pub_ts": 1796765302.0
+      },
+      {
+        "title": "Bitcoin's price is trailing rivals as the crypto industry races to bolster its defenses",
+        "url": "https://finance.yahoo.com/markets/article/bitcoins-price-is-trailing-rivals-as-the-crypto-industry-races-to-bolster-its-defenses-181932020.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 13:19 ET",
+        "pub_ts": 1796753972.0
       },
       {
         "title": "BlackRock, Coinbase, and Strategy rally behind bitcoin's quantum defense",
@@ -3442,7 +3442,7 @@
     "IWM": 1796809266.8679247,
     "SOXX": 1796809266.8679247,
     "SPY": 1796809266.8679247,
-    "QQQ": 1796809266.8679247,
+    "QQQ": 1796812144.9570742,
     "KORU": 1796809523.5874703,
     "SOXL": 1796809523.5874703,
     "SMH": 1796809266.8679247,
@@ -3456,7 +3456,7 @@
     "NVDA": 1796809523.5874703,
     "TSM": 1796809969.2053921,
     "AMD": 1796809969.2053921,
-    "AVGO": 1796808963.3639586,
+    "AVGO": 1796812144.9570742,
     "AMAT": 1796809266.8679247,
     "QCOM": 1796811610.6758173,
     "MSFT": 1796809266.8679247,
@@ -3485,11 +3485,11 @@
     "SPCX": 1796809969.2053921,
     "RKLB": 1796809969.2053921,
     "FLY": 1796809969.2053921,
-    "LUNR": 1796808963.3639586,
+    "LUNR": 1796812144.9570742,
     "NASA": 1796809969.2053921,
     "KO": 1796809969.2053921,
     "INTC": 1796809969.2053921,
-    "AXP": 1796808963.3639586,
+    "AXP": 1796812144.9570742,
     "VRT": 1796809408.4965923,
     "DELL": 1796809408.4965923,
     "CEG": 1796809408.4965923,
@@ -3499,29 +3499,29 @@
     "FPS": 1796809969.2053921,
     "MU": 1796811610.6758173,
     "SKHY": 1796809969.2053921,
-    "WDC": 1796808963.3639586,
-    "STX": 1796808963.3639586,
-    "MSTR": 1796808963.3639586,
-    "SNDK": 1796808963.3639586,
-    "CRWD": 1796808963.3639586,
-    "BTC-USD": 1796808963.3639586,
-    "COIN": 1796808963.3639586,
-    "LLY": 1796808963.3639586,
+    "WDC": 1796812144.9570742,
+    "STX": 1796812144.9570742,
+    "MSTR": 1796812144.9570742,
+    "SNDK": 1796812144.9570742,
+    "CRWD": 1796812144.9570742,
+    "BTC-USD": 1796812144.9570742,
+    "COIN": 1796812144.9570742,
+    "LLY": 1796812144.9570742,
     "ORCL": 1796809408.4965923,
-    "MRNA": 1796808963.3639586,
-    "MCD": 1796808963.3639586,
-    "NKE": 1796808963.3639586,
-    "V": 1796808963.3639586,
-    "JPM": 1796808963.3639586,
-    "WMT": 1796808963.3639586,
-    "XOM": 1796808963.3639586,
-    "PEP": 1796808963.3639586,
-    "CAT": 1796808963.3639586,
+    "MRNA": 1796812144.9570742,
+    "MCD": 1796812144.9570742,
+    "NKE": 1796812144.9570742,
+    "V": 1796812144.9570742,
+    "JPM": 1796812144.9570742,
+    "WMT": 1796812144.9570742,
+    "XOM": 1796812144.9570742,
+    "PEP": 1796812144.9570742,
+    "CAT": 1796812144.9570742,
     "ANT": 1796809408.4965923,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796809266.8679247,
-    "SKHYNIX": 1796808963.3639586,
-    "SAMSUNG": 1796808963.3639586
+    "TQQQ": 1796812144.9570742,
+    "SKHYNIX": 1796812144.9570742,
+    "SAMSUNG": 1796812144.9570742
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3539,10 +3539,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 520 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
-    "minutes_left": 520,
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 331 分钟（12-09 11:00 ET / 01:00 KST）",
+    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国美联储FOMC议息会议",
+    "minutes_left": 331,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
