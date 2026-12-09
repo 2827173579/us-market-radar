@@ -1,29 +1,22 @@
 {
-  "updated_at_ts": 1796827665.296,
-  "updated_at_et": "12-09 09:47 ET",
-  "updated_at_kst": "23:47 KST",
-  "macro_calendar": [
-    {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 253,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    }
-  ],
+  "updated_at_ts": 1796827734.976,
+  "updated_at_et": "12-09 09:48 ET",
+  "updated_at_kst": "23:48 KST",
+  "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261209224738349800",
+      "title": "加拿大央行从10月声明中删除了进一步加息的表述。",
+      "summary": "加拿大央行从10月声明中删除了进一步加息的表述。",
+      "keywords": [
+        "加息"
+      ],
+      "pub_ts": 1796827658.0,
+      "time_et": "12-09 09:47 ET",
+      "time_bj": "22:47 BJ",
+      "time_kst": "23:47 KST",
+      "time_display": "09:47 ET / 22:47 BJ"
+    },
     {
       "id": "20261209224723731800",
       "title": "美股交易员转向通胀数据，CPI日预期波动或高于美联储议息日！",
@@ -364,19 +357,6 @@
       "time_bj": "17:26 BJ",
       "time_kst": "18:26 KST",
       "time_display": "04:26 ET / 17:26 BJ"
-    },
-    {
-      "id": "20261209172449214800",
-      "title": "【黄金重回800元上方，水贝商家：涨二三十块，顾客就观望】 12月9日讯，本周一大涨以来…",
-      "summary": "【黄金重回800元上方，水贝商家：涨二三十块，顾客就观望】 12月9日讯，本周一大涨以来，金价已连续三日稳定在800元每克上方。12月8日下午，走访水贝金座、水贝壹号、水贝万山等各大卖场注意到，整体人流量适中，不及上周盛况。但各大铺面、岛柜仍有顾客驻足询价，亦有外籍人士前来购金。“只要稍微涨二三十块钱，就明显没有前几天那么好卖。”水贝万山的商家骏烨珠宝表示，虽然前段时间金价跌到750元以下，下跌时周末顾客确实会变多，但金价不稳定，只要稍微涨一点，大家就又开始观望了。整体而言，经历了年初的历史高位，以及长达10个月的震荡回落后，当前行情捉摸不定。许多水贝购金者对金价波动变得越来越敏感，800元每克似乎成为了一条心理分界线。",
-      "keywords": [
-        "黄金"
-      ],
-      "pub_ts": 1796808289.0,
-      "time_et": "12-09 04:24 ET",
-      "time_bj": "17:24 BJ",
-      "time_kst": "18:24 KST",
-      "time_display": "04:24 ET / 17:24 BJ"
     }
   ],
   "ticker_news": {
@@ -3565,11 +3545,11 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 253 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
-    "minutes_left": 253,
+    "level": "idle_with_flash",
+    "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
+    "detail": "⚡ 最新核心快讯 (09:47 ET / 22:47 BJ) [加息]：加拿大央行从10月声明中删除了进一步加息的表述。",
+    "event_name": "",
+    "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
