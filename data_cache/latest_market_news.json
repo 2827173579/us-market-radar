@@ -1,29 +1,47 @@
 {
-  "updated_at_ts": 1796803526.36,
-  "updated_at_et": "12-09 03:05 ET",
-  "updated_at_kst": "17:05 KST",
+  "updated_at_ts": 1796803650.958,
+  "updated_at_et": "12-09 03:07 ET",
+  "updated_at_kst": "17:07 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "15849",
+      "name": "美国美联储FOMC议息会议",
+      "country": "美国",
       "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
+      "pub_time_ts": 1796832000.0,
+      "pub_time_et": "12-09 11:00 ET",
+      "pub_time_bj": "00:00 BJ",
+      "pub_time_kst": "01:00 KST",
+      "previous": "待公布",
+      "forecast": "待公布",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 655,
+      "minutes_left": 473,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209160456862800",
+      "title": "整理：每日投行/机构观点梳理（2026-12-09）",
+      "summary": "国外 1. 大摩：下调布伦特原油价格预测，预计2027年市场将出现过剩。 2. 罗素投资：美国CPI数据或为美联储加息周期画上句号。 3. COMEX委员会主席：2027年金价可能跌到3300美元。 4. Vanda Research：散户抄底意愿降温，美股逢低买入时代或将结束。 5. 荷兰国际：德国工业数据疲软，经济复苏势头面临考验。 国内 1. 中金2027年美元展望：强美元或逐步退坡。 2. 中信证券：量子纠错迎关键突破，量子计算工程化有望加速。 3. 国海证券：明年“春季躁动”值得期待，后AI时代关注三条主线。 4. 广发证券：当前经济工作着力点正从结构优化向总量巩固延伸。 5. 平安证券：债券市场正从规模扩容迈向提质增效。 6. 华泰证券：AI资产反弹中分化关注国产算力与网络安全。 7. 华泰证券：金价或正接近阶段底部，中期趋势上行仍待美联储利率转向。 8. 华泰证券：2027年乘用车内需处于恢复期，出口仍然是主要增量来源。 9. 华泰证券：后量子密码后续催化包括国内标准正式落地、金融政务试点启动、海外订单释放。",
+      "keywords": [
+        "美联储",
+        "加息",
+        "CPI",
+        "原油",
+        "AI",
+        "算力"
+      ],
+      "pub_ts": 1796803496.0,
+      "time_et": "12-09 03:04 ET",
+      "time_bj": "16:04 BJ",
+      "time_kst": "17:04 KST",
+      "time_display": "03:04 ET / 16:04 BJ"
+    },
     {
       "id": "20261209155142741800",
       "title": "美联储12月声明料重申抗通胀 沃什发布会能否释放1月加息信号？",
@@ -365,19 +383,6 @@
       "time_bj": "13:34 BJ",
       "time_kst": "14:34 KST",
       "time_display": "00:34 ET / 13:34 BJ"
-    },
-    {
-      "id": "20261209131429213800",
-      "title": "三大机构评黄金后市：年末买点下周开启、未来数月仍承压、2027目标最高4500",
-      "summary": "黄金正面临复杂局面。法兴看好12月中旬季节性买点；Metals Focus警告未来3至6个月仍可能承压；富国银行则将黄金列为2027年最看好的稀缺资产。点击查看",
-      "keywords": [
-        "黄金"
-      ],
-      "pub_ts": 1796793269.0,
-      "time_et": "12-09 00:14 ET",
-      "time_bj": "13:14 BJ",
-      "time_kst": "14:14 KST",
-      "time_display": "00:14 ET / 13:14 BJ"
     }
   ],
   "ticker_news": {
@@ -3536,10 +3541,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 655 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
-    "minutes_left": 655,
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 473 分钟（12-09 11:00 ET / 01:00 KST）",
+    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国美联储FOMC议息会议",
+    "minutes_left": 473,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
