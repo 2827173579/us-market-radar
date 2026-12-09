@@ -12139,9 +12139,13 @@
     "2026-12-09:SR_ANCHOR:SQQQ:S1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796828840.7156208
+    },
+    "2026-12-09:META/RKLB:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796829029.762908
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796828900.9750113,
-  "updated_at": "2026-12-09T15:08:20.975068+00:00"
+  "last_heartbeat_ts": 1796828974.670828,
+  "updated_at": "2026-12-09T15:10:29.762961+00:00"
 }
