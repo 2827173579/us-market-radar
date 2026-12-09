@@ -1,29 +1,42 @@
 {
-  "updated_at_ts": 1796801019.197,
-  "updated_at_et": "12-09 02:23 ET",
-  "updated_at_kst": "16:23 KST",
+  "updated_at_ts": 1796801107.492,
+  "updated_at_et": "12-09 02:25 ET",
+  "updated_at_kst": "16:25 KST",
   "macro_calendar": [
     {
-      "event_id": "15849",
-      "name": "美国美联储FOMC议息会议",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
-      "pub_time_ts": 1796832000.0,
-      "pub_time_et": "12-09 11:00 ET",
-      "pub_time_bj": "00:00 BJ",
-      "pub_time_kst": "01:00 KST",
-      "previous": "待公布",
-      "forecast": "待公布",
+      "pub_time_ts": 1796842800.0,
+      "pub_time_et": "12-09 14:00 ET",
+      "pub_time_bj": "03:00 BJ",
+      "pub_time_kst": "04:00 KST",
+      "previous": "4.00%",
+      "forecast": "4.25%",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 517,
+      "minutes_left": 695,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209152450060800",
+      "title": "【外交部：坚决反对美国国会借《国防授权法案》夹带涉华消极内容】 12月9日讯，12月9日…",
+      "summary": "【外交部：坚决反对美国国会借《国防授权法案》夹带涉华消极内容】 12月9日讯，12月9日，外交部发言人毛宁主持例行记者会。在回答有关人工智能相关问题时，毛宁表示，我们坚决反对美国国会借《国防授权法案》夹带涉华消极内容，将经贸科技问题政治化、工具化、武器化，干扰破坏正常的科技交流合作，不符合任何一方的利益。",
+      "keywords": [
+        "人工智能"
+      ],
+      "pub_ts": 1796801090.0,
+      "time_et": "12-09 02:24 ET",
+      "time_bj": "15:24 BJ",
+      "time_kst": "16:24 KST",
+      "time_display": "02:24 ET / 15:24 BJ"
+    },
     {
       "id": "20261209152211842800",
       "title": "整理：A股每日市场要闻回顾（2026-12-09）",
@@ -363,21 +376,6 @@
       "time_bj": "12:19 BJ",
       "time_kst": "13:19 KST",
       "time_display": "23:19 ET / 12:19 BJ"
-    },
-    {
-      "id": "20261209114955689800",
-      "title": "特朗普助手直接致信美联储理事！降息施压正触及央行决策中枢",
-      "summary": "美联储议息会议前一周至会后两天本属政策沟通静默期，特朗普助手却在此期间向理事会成员发邮件转达降息诉求，白宫官员回应称“美联储完全政治化了”。点击查看...",
-      "keywords": [
-        "美联储",
-        "降息",
-        "特朗普"
-      ],
-      "pub_ts": 1796788195.0,
-      "time_et": "12-08 22:49 ET",
-      "time_bj": "11:49 BJ",
-      "time_kst": "12:49 KST",
-      "time_display": "22:49 ET / 11:49 BJ"
     }
   ],
   "ticker_news": {
@@ -3536,10 +3534,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 517 分钟（12-09 11:00 ET / 01:00 KST）",
-    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 517,
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 695 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
+    "minutes_left": 695,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
