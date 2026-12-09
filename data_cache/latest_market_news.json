@@ -1,29 +1,42 @@
 {
-  "updated_at_ts": 1796844806.47,
-  "updated_at_et": "12-09 14:33 ET",
-  "updated_at_kst": "04:33 KST",
+  "updated_at_ts": 1796844878.464,
+  "updated_at_et": "12-09 14:34 ET",
+  "updated_at_kst": "04:34 KST",
   "macro_calendar": [
     {
-      "event_id": "1599955",
-      "name": "美国FOMC利率决策(下限)",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "3.75%",
-      "forecast": "4%",
-      "actual": "4%",
-      "unit": "%",
-      "status": "released",
+      "previous": "4.00%",
+      "forecast": "4.25%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "bearish",
-      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210033340015800",
+      "title": "美联储主席沃什：在确定新的做法之前，将继续公布点阵图，预计明年将确定新方案。",
+      "summary": "美联储主席沃什：在确定新的做法之前，将继续公布点阵图，预计明年将确定新方案。",
+      "keywords": [
+        "美联储"
+      ],
+      "pub_ts": 1796844820.0,
+      "time_et": "12-09 14:33 ET",
+      "time_bj": "03:33 BJ",
+      "time_kst": "04:33 KST",
+      "time_display": "14:33 ET / 03:33 BJ"
+    },
     {
       "id": "20261210033145721800",
       "title": "美联储主席沃什：美联储投票决定加息，以支持双重使命。",
@@ -367,19 +380,6 @@
       "time_bj": "02:46 BJ",
       "time_kst": "03:46 KST",
       "time_display": "13:46 ET / 02:46 BJ"
-    },
-    {
-      "id": "20261210021935296800",
-      "title": "美联储12月利率决议即将公布，关注这七大看点！",
-      "summary": "美联储即将迎来2026年最后一次利率决议，市场关注这七大看点。一图看懂...",
-      "keywords": [
-        "美联储"
-      ],
-      "pub_ts": 1796840375.0,
-      "time_et": "12-09 13:19 ET",
-      "time_bj": "02:19 BJ",
-      "time_kst": "03:19 KST",
-      "time_display": "13:19 ET / 02:19 BJ"
     }
   ],
   "ticker_news": {
@@ -2598,6 +2598,13 @@
     ],
     "SKHY": [
       {
+        "title": "SK hynix Stocks Fall 3.23% as Memory Names Sell Off on AI Spending Doubts",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-fall-3-191926042.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:19 ET",
+        "pub_ts": 1796843966.0
+      },
+      {
         "title": "Jim Cramer: Micron Is “Much Higher Quality” Than SK Hynix. Nope, I Don’t Buy It.",
         "url": "https://www.tikr.com/blog/jim-cramer-micron-is-much-higher-quality-than-sk-hynix-nope-i-dont-buy-it?ref=yahoofinance&tlnk=yf-261209-34c7fjcw&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2624,13 +2631,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 08:05 ET",
         "pub_ts": 1796821558.0
-      },
-      {
-        "title": "SK Hynix (SKHY): A New SRS Position, and the ADRs Are Down 40%",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-skhy-srs-position-122228156.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 07:22 ET",
-        "pub_ts": 1796818948.0
       }
     ],
     "WDC": [
@@ -3524,10 +3524,10 @@
     "CEG": 1796844571.7575479,
     "TSLA": 1796844571.7575479,
     "HPE": 1796844571.7575479,
-    "OKLO": 1796843361.0925057,
-    "FPS": 1796843361.0925057,
+    "OKLO": 1796844878.4635525,
+    "FPS": 1796844878.4635525,
     "MU": 1796843873.104379,
-    "SKHY": 1796843361.0925057,
+    "SKHY": 1796844878.4635525,
     "WDC": 1796843873.104379,
     "STX": 1796843873.104379,
     "MSTR": 1796843873.104379,
@@ -3568,10 +3568,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
-    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
-    "event_name": "美国FOMC利率决策(下限)",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
