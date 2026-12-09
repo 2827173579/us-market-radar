@@ -1,29 +1,45 @@
 {
-  "updated_at_ts": 1796829541.569,
-  "updated_at_et": "12-09 10:19 ET",
-  "updated_at_kst": "00:19 KST",
+  "updated_at_ts": 1796829613.984,
+  "updated_at_et": "12-09 10:20 ET",
+  "updated_at_kst": "00:20 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "15849",
+      "name": "美国美联储FOMC议息会议",
+      "country": "美国",
       "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
+      "pub_time_ts": 1796832000.0,
+      "pub_time_et": "12-09 11:00 ET",
+      "pub_time_bj": "00:00 BJ",
+      "pub_time_kst": "01:00 KST",
+      "previous": "待公布",
+      "forecast": "待公布",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 221,
+      "minutes_left": 40,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209231816841800",
+      "title": "整理：欧盘美盘重要新闻汇总（2026-12-09）",
+      "summary": "1. 国内新闻 1. 上交所召开市场专家座谈会：会同有关方面抓紧研究出台更多增量政策，持续完善资本市场稳市机制。 2. 深圳证监局联合多部门推动辖区上市公司稳市值稳预期，引导上市公司用好用足股票回购增持再贷款等各项政策工具。 3. 全国生育保险参保人数达2.6亿人，1—11月，生育保险基金支出1243.67亿元。 国际新闻 1. 加拿大央行将基准利率从2.50%上调至2.75%，为2025年7月以来最高水平，符合市场预期。 2. 消息人士：英伟达正按计划在美东时间周三下午5:30的截止期限前提交其延迟的10-Q季报。 3. 美国民主党参议员沃伦呼吁美联储主席沃什披露与美国总统特朗普的通话内容。 4. 以色列正直党领导人埃森科特与极端正统派圣经犹太教联盟党达成协议。 5. 美国共和党参议员里基茨将提议禁止官员购买股票。 6. 欧洲央行管委内格尔：欧洲央行可能需再次加息。 7. 据伊朗法尔斯通讯社报道，伊朗授权各省省长考虑在12月21日前关闭政府办公机构、学校和大学，以节约燃料，应对美国海上封锁导致的能源供应紧张。",
+      "keywords": [
+        "美联储",
+        "加息",
+        "英伟达",
+        "特朗普"
+      ],
+      "pub_ts": 1796829496.0,
+      "time_et": "12-09 10:18 ET",
+      "time_bj": "23:18 BJ",
+      "time_kst": "00:18 KST",
+      "time_display": "10:18 ET / 23:18 BJ"
+    },
     {
       "id": "20261209230829511800",
       "title": "现货黄金站上3800美元/盎司，日内涨1.17%。",
@@ -364,20 +380,6 @@
       "time_bj": "17:52 BJ",
       "time_kst": "18:52 KST",
       "time_display": "04:52 ET / 17:52 BJ"
-    },
-    {
-      "id": "20261209174918471800",
-      "title": "SpaceX的合并计划告吹，特斯拉股价可能还会再跌26%？",
-      "summary": "法巴银行将特斯拉评级下调至卖出，目标价较周二收盘价低约26.5%。合并预期退潮，市场转向汽车盈利与AI投入回报。点击查看…",
-      "keywords": [
-        "AI",
-        "特斯拉"
-      ],
-      "pub_ts": 1796809758.0,
-      "time_et": "12-09 04:49 ET",
-      "time_bj": "17:49 BJ",
-      "time_kst": "18:49 KST",
-      "time_display": "04:49 ET / 17:49 BJ"
     }
   ],
   "ticker_news": {
@@ -1049,6 +1051,27 @@
     ],
     "AVGO": [
       {
+        "title": "Broadcom At $312: Can Its 66% Margin Hold?",
+        "url": "https://www.trefis.com/stock/avgo/articles/632357/broadcom-at-312-can-its-66-margin-hold/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:06 ET",
+        "pub_ts": 1796828776.0
+      },
+      {
+        "title": "Is Broadcom stock a buy near its 52-week low ahead of earnings today?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stock-buy-near-52-150144522.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:01 ET",
+        "pub_ts": 1796828504.0
+      },
+      {
+        "title": "Wall Street Now Discounts Broadcom’s AI Pipeline. Its December 9 Report Has to Show the Cash",
+        "url": "https://www.tikr.com/blog/broadcom-earnings-free-cash-flow-ai-demand-openai?ref=yahoofinance&tlnk=yf-261209-w4j3hxhq&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:50 ET",
+        "pub_ts": 1796827844.0
+      },
+      {
         "title": "AI Audio and Video SoC Market Forecast to Grow from $11.4 Billion (2025) to $160.0 Billion by 2032, Profiling Qualcomm, MediaTek, Ambarella, Broadcom & 16 Other Key Players",
         "url": "https://finance.yahoo.com/technology/ai/articles/ai-audio-video-soc-market-143800907.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1061,27 +1084,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:21 ET",
         "pub_ts": 1796826060.0
-      },
-      {
-        "title": "Broadcom Earnings Could Swing the Stock by Double Digits",
-        "url": "https://247wallst.com/investing/2026/12/09/broadcom-earnings-could-swing-the-stock-by-double-digits/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:13 ET",
-        "pub_ts": 1796825590.0
-      },
-      {
-        "title": "Broadcom (0.8% Yield) vs. Verizon (5.8% Yield): Which Dividend Stock Could Pay You More Over the Long Haul?",
-        "url": "https://www.fool.com/investing/2026/12/09/broadcom-0-8-yield-vs-verizon-5-8-yield-which-dividend-stock-could-pay-you-more-over-the-long-haul/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:38 ET",
-        "pub_ts": 1796823481.0
-      },
-      {
-        "title": "Analyst sees semiconductor ’juggling act’ as Broadcom earnings approach",
-        "url": "https://finance.yahoo.com/news/analyst-sees-semiconductor-juggling-act-125918264.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 07:59 ET",
-        "pub_ts": 1796821158.0
       }
     ],
     "AMAT": [
@@ -2559,6 +2561,20 @@
     ],
     "MU": [
       {
+        "title": "Micron investors could be in for a massive $130 billion surprise",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-investors-could-massive-130-144240309.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:42 ET",
+        "pub_ts": 1796827360.0
+      },
+      {
+        "title": "Micron Faces ‘Limited’ Memory Oversupply Risk Amid Strong AI Demand, Says RBC — Firm Cuts MU Stock Price Target By 33%",
+        "url": "https://stocktwits.com/news-articles/markets/equity/micron-faces-limited-memory-oversupply-risk-amid-strong-ai-demand-says-rbc-firm-cuts-mu-stock-price-target-by-33/cN5jyAxR9wV?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:38 ET",
+        "pub_ts": 1796827108.0
+      },
+      {
         "title": "Micron’s Buyback Window Opens Today: Why a Wall of Cash Could Put a Floor Under the Stock",
         "url": "https://www.fool.com/investing/2026/12/09/micron-s-buyback-window-opens-today-why-a-wall-of-cash-could-put-a-floor-under-the-stock/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2578,20 +2594,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 08:56 ET",
         "pub_ts": 1796824574.0
-      },
-      {
-        "title": "Micron’s CEO: “75% of Our 2027 Is Sold Out.” So Why Is the Stock Off Its High?",
-        "url": "https://www.tikr.com/blog/microns-ceo-75-of-our-2027-is-sold-out-so-why-is-the-stock-off-its-high?ref=yahoofinance&tlnk=yf-261209-jwr58r3c&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:55 ET",
-        "pub_ts": 1796824501.0
-      },
-      {
-        "title": "Jim Cramer’s Club Bought Micron a Day Before Its $35 Billion Buyback Could Start",
-        "url": "https://247wallst.com/investing/2026/12/09/jim-cramers-club-bought-micron-a-day-before-its-35-billion-buyback-could-start/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:37 ET",
-        "pub_ts": 1796823430.0
       }
     ],
     "SKHY": [
@@ -2781,6 +2783,20 @@
     ],
     "CRWD": [
       {
+        "title": "Michael Burry Revealed a CrowdStrike Short on Tuesday. A 60-Year-Old Who Bought 1,000 Shares at $129 Just Watched It Fall 3%. Here’s What’s Left of His $122,000 Gain",
+        "url": "https://247wallst.com/investing/2026/12/09/michael-burry-revealed-a-crowdstrike-short-on-tuesday-a-60-year-old-who-bought-1000-shares-at-129-just-watched-it-fall-3-heres-whats-left-of-his-122000-gain/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:56 ET",
+        "pub_ts": 1796828211.0
+      },
+      {
+        "title": "AttackIQ Introduces Policy Validation, Aligning Security Validation to Each Organization's Intent",
+        "url": "https://finance.yahoo.com/technology/ai/articles/attackiq-introduces-policy-validation-aligning-140000760.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:00 ET",
+        "pub_ts": 1796824800.0
+      },
+      {
         "title": "Cybersecurity: PANW, CRWD, and FTNT compared on platforms, margins, and valuations",
         "url": "https://finance.yahoo.com/technology/articles/cybersecurity-panw-crwd-ftnt-compared-134720297.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2800,23 +2816,30 @@
         "source": "Yahoo Finance",
         "time": "12-09 08:01 ET",
         "pub_ts": 1796821287.0
-      },
-      {
-        "title": "Cybersecurity to Outperform in 2027: 6 Stocks Have Dan Ives ‘Doubling Down’",
-        "url": "https://finance.yahoo.com/technology/articles/cybersecurity-outperform-2027-6-stocks-114507764.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:45 ET",
-        "pub_ts": 1796816707.0
-      },
-      {
-        "title": "Cathie Wood’s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR",
-        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-this-nuclear-energy-stock-offloads-technology-shares/cN5jmv6R9vj?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 00:58 ET",
-        "pub_ts": 1796795935.0
       }
     ],
     "BTC-USD": [
+      {
+        "title": "GameStop stock rises as collectibles shine in Q3, video game sales soften",
+        "url": "https://finance.yahoo.com/markets/article/gamestop-stock-rises-as-collectibles-shine-in-q3-video-game-sales-soften-150305373.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 10:03 ET",
+        "pub_ts": 1796828585.0
+      },
+      {
+        "title": "Trump Media Says It Could Sell Bitcoin to Pay Loan Interest — How Much Would It Need To Sell?",
+        "url": "https://www.ccn.com/news/crypto/trump-media-sell-btc-pay-loan-interest-would-need-sell/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:49 ET",
+        "pub_ts": 1796827752.0
+      },
+      {
+        "title": "Stock Market Today: Dow Ticks Up Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)",
+        "url": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-dow-ticks.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:44 ET",
+        "pub_ts": 1796827477.0
+      },
       {
         "title": "Bitcoin races back toward $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
         "url": "https://finance.yahoo.com/markets/article/bitcoin-races-back-toward-50000-with-strategy-coinbase-and-robinhood-leading-the-stock-market-144229890.html?.tsrc=rss",
@@ -2830,27 +2853,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:36 ET",
         "pub_ts": 1796827013.0
-      },
-      {
-        "title": "92-year-old burger chain gives away free fries to Bitcoin users",
-        "url": "https://www.thestreet.com/crypto/markets/92-year-old-burger-chain-is-now-giving-free-fries-to-bitcoin-payers?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:30 ET",
-        "pub_ts": 1796826600.0
-      },
-      {
-        "title": "Abu Dhabi Opens Crypto ETF Market to Grayscale, But Investors Face Familiar Trade-Offs",
-        "url": "https://beincrypto.com/abu-dhabi-crypto-etf-grayscale-adx/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:04 ET",
-        "pub_ts": 1796825057.0
-      },
-      {
-        "title": "Stock Market Today: Dow Dips Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)",
-        "url": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-dow-dips.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:01 ET",
-        "pub_ts": 1796824906.0
       }
     ],
     "COIN": [
@@ -3047,6 +3049,13 @@
         "pub_ts": 1796825298.0
       },
       {
+        "title": "Nike Ramps Up Running Initiatives With New ‘World of Race’ Program",
+        "url": "https://wwd.com/footwear-news/shoe-industry-news/nike-world-of-race-program-details-1239486877/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:01 ET",
+        "pub_ts": 1796824875.0
+      },
+      {
         "title": "LULU vs NKE: earnings risks and valuation compared",
         "url": "https://finance.yahoo.com/markets/stocks/articles/lulu-vs-nke-earnings-risks-134537469.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3066,13 +3075,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 07:47 ET",
         "pub_ts": 1796820463.0
-      },
-      {
-        "title": "Nike or H&R Block: Only One Gets My Dividend Dollars for the Next 10 Years",
-        "url": "https://www.tikr.com/blog/nike-or-hr-block-only-one-gets-my-dividend-dollars-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261209-4rmmc477&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 03:49 ET",
-        "pub_ts": 1796806163.0
       }
     ],
     "V": [
@@ -3225,6 +3227,13 @@
     ],
     "PEP": [
       {
+        "title": "Is PepsiCo's Premium Snack Strategy Losing Its Growth Momentum?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/pepsicos-premium-snack-strategy-losing-140500646.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:05 ET",
+        "pub_ts": 1796825100.0
+      },
+      {
         "title": "The Dividend Payers That Kept Paying Through 2008 and 2020: What $500,000 in Them Pays a Month Today",
         "url": "https://247wallst.com/personal-finance/2026/12/09/the-dividend-payers-that-kept-paying-through-2008-and-2020-what-500000-in-them-pays-a-month-today/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3251,13 +3260,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 09:57 ET",
         "pub_ts": 1796741872.0
-      },
-      {
-        "title": "PepsiCo (PEP) Stock May Look Reasonable On Its Lost Cinema Deal",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/pepsico-pep-stock-may-look-201216877.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 15:12 ET",
-        "pub_ts": 1796674336.0
       }
     ],
     "CAT": [
@@ -3469,7 +3471,7 @@
     "IWM": 1796828368.5921714,
     "SOXX": 1796828368.5921714,
     "SPY": 1796828368.5921714,
-    "QQQ": 1796828091.1598074,
+    "QQQ": 1796829613.9841056,
     "KORU": 1796828368.5921714,
     "SOXL": 1796828368.5921714,
     "SMH": 1796828368.5921714,
@@ -3483,9 +3485,9 @@
     "NVDA": 1796828785.3738847,
     "TSM": 1796828785.3738847,
     "AMD": 1796828785.3738847,
-    "AVGO": 1796828091.1598074,
+    "AVGO": 1796829613.9841056,
     "AMAT": 1796828699.9722612,
-    "QCOM": 1796828091.1598074,
+    "QCOM": 1796829613.9841056,
     "MSFT": 1796828699.9722612,
     "GOOGL": 1796828699.9722612,
     "ASML": 1796828699.9722612,
@@ -3512,11 +3514,11 @@
     "SPCX": 1796828785.3738847,
     "RKLB": 1796828785.3738847,
     "FLY": 1796828876.8616498,
-    "LUNR": 1796828091.1598074,
+    "LUNR": 1796829613.9841056,
     "NASA": 1796828876.8616498,
     "KO": 1796828876.8616498,
     "INTC": 1796828876.8616498,
-    "AXP": 1796828091.1598074,
+    "AXP": 1796829613.9841056,
     "VRT": 1796828699.9722612,
     "DELL": 1796828699.9722612,
     "CEG": 1796828699.9722612,
@@ -3524,31 +3526,31 @@
     "HPE": 1796828699.9722612,
     "OKLO": 1796828876.8616498,
     "FPS": 1796828948.3884592,
-    "MU": 1796828091.1598074,
+    "MU": 1796829613.9841056,
     "SKHY": 1796828948.3884592,
-    "WDC": 1796828091.1598074,
-    "STX": 1796828091.1598074,
-    "MSTR": 1796828091.1598074,
-    "SNDK": 1796828091.1598074,
-    "CRWD": 1796828091.1598074,
-    "BTC-USD": 1796828091.1598074,
-    "COIN": 1796828091.1598074,
-    "LLY": 1796828091.1598074,
+    "WDC": 1796829613.9841056,
+    "STX": 1796829613.9841056,
+    "MSTR": 1796829613.9841056,
+    "SNDK": 1796829613.9841056,
+    "CRWD": 1796829613.9841056,
+    "BTC-USD": 1796829613.9841056,
+    "COIN": 1796829613.9841056,
+    "LLY": 1796829613.9841056,
     "ORCL": 1796828699.9722612,
-    "MRNA": 1796828091.1598074,
-    "MCD": 1796828091.1598074,
-    "NKE": 1796828091.1598074,
-    "V": 1796828091.1598074,
-    "JPM": 1796828091.1598074,
+    "MRNA": 1796829613.9841056,
+    "MCD": 1796829613.9841056,
+    "NKE": 1796829613.9841056,
+    "V": 1796829613.9841056,
+    "JPM": 1796829613.9841056,
     "WMT": 1796828210.667574,
-    "XOM": 1796828091.1598074,
-    "PEP": 1796828091.1598074,
+    "XOM": 1796829613.9841056,
+    "PEP": 1796829613.9841056,
     "CAT": 1796828210.667574,
     "ANT": 1796828699.9722612,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796828091.1598074,
-    "SKHYNIX": 1796828091.1598074,
-    "SAMSUNG": 1796828091.1598074,
+    "TQQQ": 1796829613.9841056,
+    "SKHYNIX": 1796829613.9841056,
+    "SAMSUNG": 1796829613.9841056,
     "AEHR": 1796828948.3884592
   },
   "opex_shield": {
@@ -3567,10 +3569,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 221 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
-    "minutes_left": 221,
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 40 分钟（12-09 11:00 ET / 01:00 KST）",
+    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国美联储FOMC议息会议",
+    "minutes_left": 40,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
