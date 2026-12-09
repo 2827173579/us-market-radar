@@ -12715,9 +12715,13 @@
     "2026-12-09:SR_ANCHOR:SOXS:PML:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796848692.8902647
+    },
+    "2026-12-09:SR_ANCHOR:SMH:ORL:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796848830.0791109
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796848704.253781,
-  "updated_at": "2026-12-09T20:38:24.253839+00:00"
+  "last_heartbeat_ts": 1796848777.673156,
+  "updated_at": "2026-12-09T20:40:30.079155+00:00"
 }
