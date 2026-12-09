@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796828699.972,
-  "updated_at_et": "12-09 10:04 ET",
-  "updated_at_kst": "00:04 KST",
+  "updated_at_ts": 1796828785.374,
+  "updated_at_et": "12-09 10:06 ET",
+  "updated_at_kst": "00:06 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 56,
+      "minutes_left": 54,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -944,6 +944,20 @@
         "pub_ts": 1796825380.0
       },
       {
+        "title": "Stock Market Today: Dow Ticks Up Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)",
+        "url": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-dow-ticks.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:44 ET",
+        "pub_ts": 1796827477.0
+      },
+      {
+        "title": "AI in Tourism - Global Strategic Business Report 2026: Capitalize on a 5.5X Surge to US$19.7 Billion by 2032 as Amazon Web Services, Microsoft, NVIDIA and IBM Battle for Share",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ai-tourism-global-strategic-business-144400855.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:44 ET",
+        "pub_ts": 1796827440.0
+      },
+      {
         "title": "2 \"Magnificent Seven\" Stocks to Buy Hand Over Fist Heading Into 2027",
         "url": "https://www.fool.com/investing/2026/12/09/2-magnificent-seven-stocks-buy-hand-over-fist-heading-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -956,23 +970,16 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:21 ET",
         "pub_ts": 1796826060.0
-      },
-      {
-        "title": "‘They’re Going to Come Back to NVIDIA,’ Says Deepwater’s Gene Munster. The Stock Is Up 2% on Its 10-Q Deadline Day. Here’s What It Means for a 65-Year-Old With $150,000 in NVIDIA",
-        "url": "https://247wallst.com/investing/2026/12/09/theyre-going-to-come-back-to-nvidia-says-deepwaters-gene-munster-the-stock-is-up-2-on-its-10-q-deadline-day-heres-what-it-means-for-a-65-year-old-with-150000-in-nvidia/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:10 ET",
-        "pub_ts": 1796825451.0
-      },
-      {
-        "title": "Nvidia faces a critical deadline as Wall Street grows uneasy",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-faces-critical-deadline-wall-140929230.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:09 ET",
-        "pub_ts": 1796825369.0
       }
     ],
     "TSM": [
+      {
+        "title": "TSM vs. Qualcomm: Which Chip Stock Has More Growth Potential?",
+        "url": "https://finance.yahoo.com/technology/articles/tsm-vs-qualcomm-chip-stock-133700304.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:37 ET",
+        "pub_ts": 1796823420.0
+      },
       {
         "title": "Apple Stock And AI Infrastructure Leaders Worth A Closer Look",
         "url": "https://finance.yahoo.com/technology/articles/apple-stock-ai-infrastructure-leaders-100802924.html?.tsrc=rss",
@@ -1000,16 +1007,16 @@
         "source": "Yahoo Finance",
         "time": "12-08 13:45 ET",
         "pub_ts": 1796755553.0
-      },
-      {
-        "title": "The AI Boom Has a Billion-Dollar Backbone: Taiwan Semiconductor",
-        "url": "https://247wallst.com/investing/2026/12/08/the-ai-boom-has-a-billion-dollar-backbone-taiwan-semiconductor/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 12:33 ET",
-        "pub_ts": 1796751204.0
       }
     ],
     "AMD": [
+      {
+        "title": "AI Processors Market Forecast to Grow from $13.5 Billion (2025) to $35.0 Billion by 2032, Profiling AMD, Google, Amazon Web Services, Intel, Microsoft & Other Key Players",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ai-processors-market-forecast-grow-143600392.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:36 ET",
+        "pub_ts": 1796826960.0
+      },
       {
         "title": "GPU for Deep Learning Market Forecast to Grow from $10.01 Billion (2026) to $19.49 Billion by 2030, Profiling NVIDIA, AMD, Intel, Broadcom & 17 Other Key Players",
         "url": "https://finance.yahoo.com/technology/ai/articles/gpu-deep-learning-market-forecast-142100673.html?.tsrc=rss",
@@ -1037,13 +1044,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 07:22 ET",
         "pub_ts": 1796818959.0
-      },
-      {
-        "title": "Cathie Wood Just Bought $11 Million of Advanced Micro Devices Across 3 ARK Funds",
-        "url": "https://www.tikr.com/blog/cathie-wood-just-bought-11-million-of-advanced-micro-devices-across-3-ark-funds?ref=yahoofinance&tlnk=yf-261209-462fpvjm&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 07:04 ET",
-        "pub_ts": 1796817875.0
       }
     ],
     "AVGO": [
@@ -1596,6 +1596,13 @@
     ],
     "APLD": [
       {
+        "title": "Applied Digital Just Dropped 16% in a Week on AI Spending Fears. Is It Time to Sell, or Load Up?",
+        "url": "https://www.tikr.com/blog/applied-digital-just-dropped-16-in-a-week-on-ai-spending-fears-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261209-492wfxq3&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:37 ET",
+        "pub_ts": 1796823459.0
+      },
+      {
         "title": "What Sent Applied Digital Stock Lower Since May?",
         "url": "https://www.trefis.com/stock/apld/articles/632376/what-sent-applied-digital-stock-lower-since-may/2026-12-09?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1622,13 +1629,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 10:45 ET",
         "pub_ts": 1796744721.0
-      },
-      {
-        "title": "Bond Funding Could Be A Game Changer For Applied Digital Stock (APLD)",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/bond-funding-could-game-changer-151253103.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 10:12 ET",
-        "pub_ts": 1796742773.0
       }
     ],
     "VST": [
@@ -2003,6 +2003,27 @@
     ],
     "SPCX": [
       {
+        "title": "Uber downgraded, SpaceX initiated: Wall Street's top analyst calls",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-initiation-apple-downgrade-among-133025602.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:52 ET",
+        "pub_ts": 1796827920.0
+      },
+      {
+        "title": "No Merger, No Problem: SpaceX Will Work With Tesla Even At 'Arm's Length,' CFO Says",
+        "url": "https://finance.yahoo.com/m/8c52b46f-3d0d-33f1-a4f3-72eba95462b1/no-merger%2C-no-problem%3A-spacex.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:42 ET",
+        "pub_ts": 1796827349.0
+      },
+      {
+        "title": "Without A SpaceX Merger, Tesla Faces Pressure From 'Immense Future Cash Burn'",
+        "url": "https://finance.yahoo.com/m/dc2acfa9-aab6-3d82-80ef-b06b84235bb7/without-a-spacex-merger%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:41 ET",
+        "pub_ts": 1796827289.0
+      },
+      {
         "title": "Elon Musk Must Wait Until June to Sell SpaceX Shares, but Tesla’s $2.9 Billion Stake Unlocks This Month. SpaceX Is Down 2% as BNP Paribas Exane Sees 25% Downside",
         "url": "https://247wallst.com/investing/2026/12/09/elon-musk-must-wait-until-june-to-sell-spacex-shares-but-teslas-2-9-billion-stake-unlocks-this-month-spacex-is-down-2-as-bnp-paribas-exane-sees-25-downside/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2015,27 +2036,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:04 ET",
         "pub_ts": 1796825042.0
-      },
-      {
-        "title": "Is “Elon Musk Negotiating Against Himself”? Tesla and SpaceX Couldn’t Agree on a Price",
-        "url": "https://www.tikr.com/blog/is-elon-musk-negotiating-against-himself-tesla-and-spacex-couldnt-agree-on-a-price?ref=yahoofinance&tlnk=yf-261209-whr32c98&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:58 ET",
-        "pub_ts": 1796824734.0
-      },
-      {
-        "title": "AST SpaceMobile Has 13 BlueBirds in Orbit, While SpaceX’s Orbital Scale Rewrites the Math",
-        "url": "https://247wallst.com/investing/2026/12/09/ast-spacemobile-has-13-bluebirds-in-orbit-while-spacexs-orbital-scale-rewrites-the-math/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:45 ET",
-        "pub_ts": 1796823914.0
-      },
-      {
-        "title": "Tesla Stock’s SpaceX Premium Is Fading Fast",
-        "url": "https://finance.yahoo.com/m/1c5bd7c3-1239-398e-ba96-40a9d283f8e3/tesla-stock%E2%80%99s-spacex-premium.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:01 ET",
-        "pub_ts": 1796821260.0
       }
     ],
     "RKLB": [
@@ -3477,11 +3477,11 @@
     "SQQQ": 1796828699.9722612,
     "GLD": 1796828699.9722612,
     "IGV": 1796828699.9722612,
-    "SOXS": 1796827210.6824474,
+    "SOXS": 1796828785.3738847,
     "VIXY": 1796828699.9722612,
-    "NVDA": 1796827210.6824474,
-    "TSM": 1796827210.6824474,
-    "AMD": 1796827210.6824474,
+    "NVDA": 1796828785.3738847,
+    "TSM": 1796828785.3738847,
+    "AMD": 1796828785.3738847,
     "AVGO": 1796828091.1598074,
     "AMAT": 1796828699.9722612,
     "QCOM": 1796828091.1598074,
@@ -3494,22 +3494,22 @@
     "AMZN": 1796828699.9722612,
     "PLTR": 1796828699.9722612,
     "CRWV": 1796828699.9722612,
-    "NBIS": 1796827210.6824474,
+    "NBIS": 1796828785.3738847,
     "NOW": 1796828699.9722612,
-    "BE": 1796827210.6824474,
-    "APLD": 1796827210.6824474,
-    "VST": 1796827210.6824474,
-    "COHR": 1796827210.6824474,
-    "CRDO": 1796827210.6824474,
-    "MRVL": 1796827210.6824474,
-    "AXTI": 1796827210.6824474,
-    "AAOI": 1796827210.6824474,
-    "LITE": 1796827210.6824474,
-    "GLW": 1796827210.6824474,
-    "ASTS": 1796827210.6824474,
-    "FN": 1796827210.6824474,
-    "SPCX": 1796827210.6824474,
-    "RKLB": 1796827210.6824474,
+    "BE": 1796828785.3738847,
+    "APLD": 1796828785.3738847,
+    "VST": 1796828785.3738847,
+    "COHR": 1796828785.3738847,
+    "CRDO": 1796828785.3738847,
+    "MRVL": 1796828785.3738847,
+    "AXTI": 1796828785.3738847,
+    "AAOI": 1796828785.3738847,
+    "LITE": 1796828785.3738847,
+    "GLW": 1796828785.3738847,
+    "ASTS": 1796828785.3738847,
+    "FN": 1796828785.3738847,
+    "SPCX": 1796828785.3738847,
+    "RKLB": 1796828785.3738847,
     "FLY": 1796827210.6824474,
     "LUNR": 1796828091.1598074,
     "NASA": 1796827210.6824474,
@@ -3566,10 +3566,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 56 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 54 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 56,
+    "minutes_left": 54,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
