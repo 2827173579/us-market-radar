@@ -10418,7 +10418,7 @@
     },
     "2026-12-08:SPY:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796769637.9307618
+      "ts": 1796775840.1208894
     },
     "2026-12-08:XAUUSD/META:5M_ENTRY": {
       "device": "PC",
@@ -11338,10 +11338,14 @@
     },
     "2026-12-09:BLUE_BAND:SAMSUNG:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796775475.2629476
+      "ts": 1796775715.63285
+    },
+    "2026-12-09:SR_ANCHOR:KOSPI:R1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796775579.8673158
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796775472.74405,
-  "updated_at": "2026-12-09T00:19:33.222523+00:00"
+  "last_heartbeat_ts": 1796775585.2619014,
+  "updated_at": "2026-12-09T00:24:00.120944+00:00"
 }
