@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796776831.069,
-  "updated_at_et": "12-08 19:40 ET",
-  "updated_at_kst": "09:40 KST",
+  "updated_at_ts": 1796777078.279,
+  "updated_at_et": "12-08 19:44 ET",
+  "updated_at_kst": "09:44 KST",
   "macro_calendar": [],
   "macro_flashes": [
     {
@@ -1981,8 +1981,15 @@
         "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
         "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 18:57 ET",
-        "pub_ts": 1796774244.0
+        "time": "12-08 19:33 ET",
+        "pub_ts": 1796776436.0
+      },
+      {
+        "title": "Amazon Tried to Stop SpaceX's 1 Million AI Satellites. The FCC Said Yes Anyway.",
+        "url": "https://www.fool.com/investing/2026/12/08/amazon-tried-to-stop-spacexs-1-million-ai-satellites-the-fcc-said-yes-anyway/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 19:25 ET",
+        "pub_ts": 1796775902.0
       },
       {
         "title": "Five State Finance Chiefs Sound Alarm Over Anthropic’s Rapid Stock Index Entry",
@@ -2004,13 +2011,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:35 ET",
         "pub_ts": 1796765735.0
-      },
-      {
-        "title": "Nvidia, Micron, SpaceX, Tesla, Charter, Toll Brothers, and More Stocks That Explain Today’s Market",
-        "url": "https://finance.yahoo.com/m/2b9f979b-2bbc-3ec9-944e-cd154def57f5/nvidia%2C-micron%2C-spacex%2C.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:31 ET",
-        "pub_ts": 1796765460.0
       }
     ],
     "RKLB": [
@@ -2792,6 +2792,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years.",
+        "url": "https://www.fool.com/investing/2026/12/08/the-anthropic-ipo-raised-usd81-billion-that-s-more-money-than-spot-bitcoin-etfs-have-accumulated-in-nearly-3-years/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 19:09 ET",
+        "pub_ts": 1796774942.0
+      },
+      {
+        "title": "Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin",
+        "url": "https://247wallst.com/investing/2026/12/08/anthony-pompliano-challenges-nvidia-and-microsoft-investors-who-see-no-value-in-bitcoin/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 19:07 ET",
+        "pub_ts": 1796774858.0
+      },
+      {
         "title": "GameStop exits Bitcoin position with $328.7 mln sale in Q3",
         "url": "https://finance.yahoo.com/markets/crypto/articles/gamestop-exits-bitcoin-position-328-000452251.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2811,20 +2825,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 18:37 ET",
         "pub_ts": 1796773020.0
-      },
-      {
-        "title": "Roundtable 100 analyst downgrades HIVE's safety score",
-        "url": "https://www.thestreet.com/crypto/markets/roundtable-100-analyst-downgrades-hives-safety-score?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 18:25 ET",
-        "pub_ts": 1796772345.0
-      },
-      {
-        "title": "Top 3 AI Cloud Stocks To Watch In December 2026",
-        "url": "https://finance.yahoo.com/technology/ai/articles/top-3-ai-cloud-stocks-232106031.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 18:21 ET",
-        "pub_ts": 1796772066.0
       }
     ],
     "COIN": [
@@ -3407,16 +3407,16 @@
     "SOXX": 1796776748.7631168,
     "SPY": 1796776748.7631168,
     "QQQ": 1796776748.7631168,
-    "KORU": 1796775432.9961257,
-    "SOXL": 1796775432.9961257,
+    "KORU": 1796777078.2793047,
+    "SOXL": 1796777078.2793047,
     "SMH": 1796776748.7631168,
-    "KSTR": 1796775432.9961257,
-    "TLT": 1796775432.9961257,
-    "SQQQ": 1796775432.9961257,
-    "GLD": 1796775432.9961257,
-    "IGV": 1796775432.9961257,
-    "SOXS": 1796775432.9961257,
-    "VIXY": 1796775432.9961257,
+    "KSTR": 1796777078.2793047,
+    "TLT": 1796777078.2793047,
+    "SQQQ": 1796777078.2793047,
+    "GLD": 1796777078.2793047,
+    "IGV": 1796777078.2793047,
+    "SOXS": 1796777078.2793047,
+    "VIXY": 1796777078.2793047,
     "NVDA": 1796775915.5894966,
     "TSM": 1796775915.5894966,
     "AMD": 1796775915.5894966,
@@ -3426,7 +3426,7 @@
     "MSFT": 1796776430.9616039,
     "GOOGL": 1796776430.9616039,
     "ASML": 1796776430.9616039,
-    "KOSPI": 1796775432.9961257,
+    "KOSPI": 1796777078.2793047,
     "META": 1796776430.9616039,
     "AAPL": 1796776430.9616039,
     "AMZN": 1796776430.9616039,
@@ -3443,10 +3443,10 @@
     "AXTI": 1796776748.7631168,
     "AAOI": 1796776748.7631168,
     "LITE": 1796776748.7631168,
-    "GLW": 1796775432.9961257,
-    "ASTS": 1796775432.9961257,
+    "GLW": 1796777078.2793047,
+    "ASTS": 1796777078.2793047,
     "FN": 1796776748.7631168,
-    "SPCX": 1796775432.9961257,
+    "SPCX": 1796777078.2793047,
     "RKLB": 1796775915.5894966,
     "FLY": 1796775915.5894966,
     "LUNR": 1796775915.5894966,
@@ -3459,16 +3459,16 @@
     "CEG": 1796776430.9616039,
     "TSLA": 1796776430.9616039,
     "HPE": 1796776430.9616039,
-    "OKLO": 1796775432.9961257,
-    "FPS": 1796775525.781095,
-    "MU": 1796775525.781095,
-    "SKHY": 1796775525.781095,
-    "WDC": 1796775525.781095,
-    "STX": 1796775525.781095,
+    "OKLO": 1796777078.2793047,
+    "FPS": 1796777078.2793047,
+    "MU": 1796777078.2793047,
+    "SKHY": 1796777078.2793047,
+    "WDC": 1796777078.2793047,
+    "STX": 1796777078.2793047,
     "MSTR": 1796775799.2799916,
-    "SNDK": 1796775525.781095,
-    "CRWD": 1796775525.781095,
-    "BTC-USD": 1796775525.781095,
+    "SNDK": 1796777078.2793047,
+    "CRWD": 1796777078.2793047,
+    "BTC-USD": 1796777078.2793047,
     "COIN": 1796775799.2799916,
     "LLY": 1796775915.5894966,
     "ORCL": 1796776430.9616039,
@@ -3484,8 +3484,8 @@
     "ANT": 1796775915.5894966,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796776748.7631168,
-    "SKHYNIX": 1796775525.781095,
-    "SAMSUNG": 1796775525.781095
+    "SKHYNIX": 1796777078.2793047,
+    "SAMSUNG": 1796777078.2793047
   },
   "opex_shield": {
     "date": "2026-12-08",
