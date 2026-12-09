@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796858702.775,
-  "updated_at_et": "12-09 18:25 ET",
-  "updated_at_kst": "08:25 KST",
+  "updated_at_ts": 1796858782.183,
+  "updated_at_et": "12-09 18:26 ET",
+  "updated_at_kst": "08:26 KST",
   "macro_calendar": [
     {
       "event_id": "1599955",
@@ -1194,6 +1194,20 @@
     ],
     "GOOGL": [
       {
+        "title": "Billionaire Seth Klarman Trusts This Stock: Should You Buy?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-seth-klarman-trusts-stock-225843558.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 17:58 ET",
+        "pub_ts": 1796857123.0
+      },
+      {
+        "title": "Is Alphabet Inc. (GOOGL) One of the Best AI Investments to Buy for 2027?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-inc-googl-one-best-224852642.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 17:48 ET",
+        "pub_ts": 1796856532.0
+      },
+      {
         "title": "ADBE Stock Drops 8% After-Hours As Sales Outlook Lags Expectations Amid Rising AI Rivals; Customers Want ‘Best Of Both Worlds,’ CEO Says",
         "url": "https://stocktwits.com/news-articles/markets/equity/adbe-stock-drops-8-after-hours-as-2027-sales-outlook-lags-expectations-amid-rising-ai-rivals-customers-want-best-of-both-worlds-ceo-says/cN5k9jWR9D4?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1213,23 +1227,16 @@
         "source": "Yahoo Finance",
         "time": "12-09 17:08 ET",
         "pub_ts": 1796854107.0
-      },
-      {
-        "title": "The Fed's rate hike puts AI's debt-fueled boom under pressure",
-        "url": "https://finance.yahoo.com/video/the-feds-rate-hike-puts-ais-debt-fueled-boom-under-pressure-220545128.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 17:05 ET",
-        "pub_ts": 1796853945.0
-      },
-      {
-        "title": "Google's new quantum research looks very bad for bitcoin. Here's why.",
-        "url": "https://finance.yahoo.com/video/googles-new-quantum-research-looks-very-bad-for-bitcoin-heres-why-215439309.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:54 ET",
-        "pub_ts": 1796853279.0
       }
     ],
     "ASML": [
+      {
+        "title": "Top Research Reports for ASML, AbbVie & Tencent",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-asml-abbvie-215500107.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:55 ET",
+        "pub_ts": 1796853300.0
+      },
       {
         "title": "ASML “Can’t Make the Machines Fast Enough,” Says Top Investor. Good News for the AI Trade, and Great News for Pricing Power",
         "url": "https://www.tikr.com/blog/asml-cant-make-the-machines-fast-enough-says-top-investor-good-news-for-the-ai-trade-and-great-news-for-pricing-power?ref=yahoofinance&tlnk=yf-261209-hwp4577h&.tsrc=rss",
@@ -1257,13 +1264,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 11:35 ET",
         "pub_ts": 1796834155.0
-      },
-      {
-        "title": "Can ASML Capitalize on Growing Demand in the Global Smartphone Market?",
-        "url": "https://finance.yahoo.com/technology/articles/asml-capitalize-growing-demand-global-143400345.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:34 ET",
-        "pub_ts": 1796826840.0
       }
     ],
     "KOSPI": [
@@ -3310,6 +3310,13 @@
         "pub_ts": 1796852622.0
       },
       {
+        "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+        "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures%3A-nvidia.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 18:20 ET",
+        "pub_ts": 1796858402.0
+      },
+      {
         "title": "Prediction: This Will Be Anthropic's Stock Price by the End of 2027",
         "url": "https://www.fool.com/investing/2026/12/09/prediction-this-will-be-anthropic-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3322,13 +3329,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:31 ET",
         "pub_ts": 1796844705.0
-      },
-      {
-        "title": "Bitcoin developers unveil 'Plan B' amid AI, Quantum fears",
-        "url": "https://www.thestreet.com/crypto/markets/bitcoin-developers-unveil-plan-b-amid-ai-quantum-fears?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:00 ET",
-        "pub_ts": 1796842800.0
       }
     ],
     "XAUUSD": [
@@ -3470,30 +3470,30 @@
     "KORU": 1796858455.991478,
     "SOXL": 1796858455.991478,
     "SMH": 1796858455.991478,
-    "KSTR": 1796857245.1746652,
-    "TLT": 1796857245.1746652,
-    "SQQQ": 1796857245.1746652,
-    "GLD": 1796857245.1746652,
-    "IGV": 1796857245.1746652,
+    "KSTR": 1796858782.1830137,
+    "TLT": 1796858782.1830137,
+    "SQQQ": 1796858782.1830137,
+    "GLD": 1796858782.1830137,
+    "IGV": 1796858782.1830137,
     "SOXS": 1796857581.4872663,
-    "VIXY": 1796857245.1746652,
+    "VIXY": 1796858782.1830137,
     "NVDA": 1796857581.4872663,
     "TSM": 1796857581.4872663,
     "AMD": 1796857581.4872663,
     "AVGO": 1796858199.0828397,
-    "AMAT": 1796857245.1746652,
+    "AMAT": 1796858782.1830137,
     "QCOM": 1796858199.0828397,
-    "MSFT": 1796857245.1746652,
-    "GOOGL": 1796857245.1746652,
-    "ASML": 1796857245.1746652,
-    "KOSPI": 1796857245.1746652,
-    "META": 1796857245.1746652,
-    "AAPL": 1796857245.1746652,
-    "AMZN": 1796857245.1746652,
-    "PLTR": 1796857245.1746652,
-    "CRWV": 1796857245.1746652,
+    "MSFT": 1796858782.1830137,
+    "GOOGL": 1796858782.1830137,
+    "ASML": 1796858782.1830137,
+    "KOSPI": 1796858782.1830137,
+    "META": 1796858782.1830137,
+    "AAPL": 1796858782.1830137,
+    "AMZN": 1796858782.1830137,
+    "PLTR": 1796858782.1830137,
+    "CRWV": 1796858782.1830137,
     "NBIS": 1796857581.4872663,
-    "NOW": 1796857245.1746652,
+    "NOW": 1796858782.1830137,
     "BE": 1796857581.4872663,
     "APLD": 1796857581.4872663,
     "VST": 1796857581.4872663,
@@ -3514,10 +3514,10 @@
     "KO": 1796857581.4872663,
     "INTC": 1796857848.683865,
     "AXP": 1796858199.0828397,
-    "VRT": 1796857245.1746652,
-    "DELL": 1796857245.1746652,
-    "CEG": 1796857245.1746652,
-    "TSLA": 1796857245.1746652,
+    "VRT": 1796858782.1830137,
+    "DELL": 1796858782.1830137,
+    "CEG": 1796858782.1830137,
+    "TSLA": 1796858782.1830137,
     "HPE": 1796857581.4872663,
     "OKLO": 1796857848.683865,
     "FPS": 1796857848.683865,
@@ -3531,7 +3531,7 @@
     "BTC-USD": 1796858199.0828397,
     "COIN": 1796858199.0828397,
     "LLY": 1796858199.0828397,
-    "ORCL": 1796857245.1746652,
+    "ORCL": 1796858782.1830137,
     "MRNA": 1796858199.0828397,
     "MCD": 1796858199.0828397,
     "NKE": 1796858199.0828397,
@@ -3541,7 +3541,7 @@
     "XOM": 1796858199.0828397,
     "PEP": 1796858199.0828397,
     "CAT": 1796858455.991478,
-    "ANT": 1796857245.1746652,
+    "ANT": 1796858782.1830137,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796858199.0828397,
     "SKHYNIX": 1796858199.0828397,
