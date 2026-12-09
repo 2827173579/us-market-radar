@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796807578.41,
-  "updated_at_et": "12-09 04:12 ET",
-  "updated_at_kst": "18:12 KST",
+  "updated_at_ts": 1796807663.577,
+  "updated_at_et": "12-09 04:14 ET",
+  "updated_at_kst": "18:14 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 408,
+      "minutes_left": 406,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2423,6 +2423,13 @@
     ],
     "TSLA": [
       {
+        "title": "TSLA Stock Slips Overnight: Retail Debates A SpaceX Selloff As The Lockup On Tesla’s Stake Ends This Month",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-retail-spacex-selloff-lockup-tesla-stake-ends-this-month/cN5jpsQR9vC?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 04:01 ET",
+        "pub_ts": 1796806861.0
+      },
+      {
         "title": "Kalshi Trader Made Nearly $1 Million Betting on Jensen Huang’s Return — Now He Sees Tesla-SpaceX Merger Talks Resuming",
         "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63982904/kalshi-trader-made-nearly-1-million-betting-on-jensen-huangs-return-now-he-sees-tesla-spacex-merger-talks-resuming?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2449,13 +2456,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 21:13 ET",
         "pub_ts": 1796782413.0
-      },
-      {
-        "title": "S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision — NVDA, ANT, TSLA, LULU In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-dow-stage-mild-comeback-as-investors-brace-for-fed-decision-nvda-ant-tsla-lulu-in-focus/cN5jWvGR9vT?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 20:35 ET",
-        "pub_ts": 1796780110.0
       }
     ],
     "HPE": [
@@ -2941,6 +2941,13 @@
     ],
     "ORCL": [
       {
+        "title": "RBC Just Cut Its Oracle Target From $165 to $100. Is the Bad News Priced In?",
+        "url": "https://www.tikr.com/blog/rbc-just-cut-its-oracle-target-from-165-to-100-is-the-bad-news-priced-in?ref=yahoofinance&tlnk=yf-261209-83vx7v97&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 22:52 ET",
+        "pub_ts": 1796788340.0
+      },
+      {
         "title": "Does Debt Funded AI Buildout Change The Bull Case For Oracle Stock (ORCL)?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/does-debt-funded-ai-buildout-001635173.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2967,13 +2974,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:03 ET",
         "pub_ts": 1796760227.0
-      },
-      {
-        "title": "Oracle CEO on Community Opposition to Data Centers",
-        "url": "https://finance.yahoo.com/video/oracle-ceo-community-opposition-data-193900270.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 14:39 ET",
-        "pub_ts": 1796758740.0
       }
     ],
     "MRNA": [
@@ -3440,14 +3440,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796806109.2032492,
-    "IWM": 1796806109.2032492,
-    "SOXX": 1796806109.2032492,
-    "SPY": 1796806109.2032492,
-    "QQQ": 1796806109.2032492,
+    "DIA": 1796807663.5767841,
+    "IWM": 1796807663.5767841,
+    "SOXX": 1796807663.5767841,
+    "SPY": 1796807663.5767841,
+    "QQQ": 1796807663.5767841,
     "KORU": 1796806179.957076,
     "SOXL": 1796806179.957076,
-    "SMH": 1796806109.2032492,
+    "SMH": 1796807663.5767841,
     "KSTR": 1796806179.957076,
     "TLT": 1796806179.957076,
     "SQQQ": 1796806179.957076,
@@ -3459,19 +3459,19 @@
     "TSM": 1796806787.6837227,
     "AMD": 1796806787.6837227,
     "AVGO": 1796807374.4824407,
-    "AMAT": 1796806109.2032492,
+    "AMAT": 1796807663.5767841,
     "QCOM": 1796807374.4824407,
-    "MSFT": 1796806109.2032492,
-    "GOOGL": 1796806109.2032492,
-    "ASML": 1796806109.2032492,
+    "MSFT": 1796807663.5767841,
+    "GOOGL": 1796807663.5767841,
+    "ASML": 1796807663.5767841,
     "KOSPI": 1796806179.957076,
-    "META": 1796806109.2032492,
-    "AAPL": 1796806109.2032492,
-    "AMZN": 1796806109.2032492,
-    "PLTR": 1796806109.2032492,
-    "CRWV": 1796806109.2032492,
+    "META": 1796807663.5767841,
+    "AAPL": 1796807663.5767841,
+    "AMZN": 1796807663.5767841,
+    "PLTR": 1796807663.5767841,
+    "CRWV": 1796807663.5767841,
     "NBIS": 1796806179.957076,
-    "NOW": 1796806109.2032492,
+    "NOW": 1796807663.5767841,
     "BE": 1796806179.957076,
     "APLD": 1796806179.957076,
     "VST": 1796806179.957076,
@@ -3492,11 +3492,11 @@
     "KO": 1796806787.6837227,
     "INTC": 1796806787.6837227,
     "AXP": 1796807374.4824407,
-    "VRT": 1796806109.2032492,
-    "DELL": 1796806109.2032492,
-    "CEG": 1796806109.2032492,
-    "TSLA": 1796806109.2032492,
-    "HPE": 1796806109.2032492,
+    "VRT": 1796807663.5767841,
+    "DELL": 1796807663.5767841,
+    "CEG": 1796807663.5767841,
+    "TSLA": 1796807663.5767841,
+    "HPE": 1796807663.5767841,
     "OKLO": 1796806787.6837227,
     "FPS": 1796806787.6837227,
     "MU": 1796807374.4824407,
@@ -3509,7 +3509,7 @@
     "BTC-USD": 1796807374.4824407,
     "COIN": 1796807374.4824407,
     "LLY": 1796807374.4824407,
-    "ORCL": 1796806109.2032492,
+    "ORCL": 1796807663.5767841,
     "MRNA": 1796807374.4824407,
     "MCD": 1796807374.4824407,
     "NKE": 1796807374.4824407,
@@ -3519,9 +3519,9 @@
     "XOM": 1796807374.4824407,
     "PEP": 1796807374.4824407,
     "CAT": 1796807374.4824407,
-    "ANT": 1796806109.2032492,
+    "ANT": 1796807663.5767841,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796806109.2032492,
+    "TQQQ": 1796807663.5767841,
     "SKHYNIX": 1796807374.4824407,
     "SAMSUNG": 1796807374.4824407
   },
@@ -3541,10 +3541,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 408 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 406 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 408,
+    "minutes_left": 406,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
