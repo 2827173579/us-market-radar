@@ -11887,9 +11887,13 @@
     "2026-12-09:SR_ANCHOR_PRE:SOXS:R1:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796820028.7633739
+    },
+    "2026-12-09:SR_ANCHOR_PRE:SOXS:R1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796820391.8643165
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796820154.9616923,
-  "updated_at": "2026-12-09T12:44:04.567919+00:00"
+  "last_heartbeat_ts": 1796820257.3873506,
+  "updated_at": "2026-12-09T12:46:31.865570+00:00"
 }
