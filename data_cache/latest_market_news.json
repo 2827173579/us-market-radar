@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796822821.59,
-  "updated_at_et": "12-09 08:27 ET",
-  "updated_at_kst": "22:27 KST",
+  "updated_at_ts": 1796823120.99,
+  "updated_at_et": "12-09 08:32 ET",
+  "updated_at_kst": "22:32 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 153,
+      "minutes_left": 148,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2562,6 +2562,13 @@
     ],
     "MU": [
       {
+        "title": "Micron’s CEO: “Micron Is in the Strongest Position It’s Ever Been In.” Its December 17 Report Has to Prove It",
+        "url": "https://www.tikr.com/blog/microns-ceo-micron-is-in-the-strongest-position-its-ever-been-in-its-december-17-report-has-to-prove-it?ref=yahoofinance&tlnk=yf-261209-2p5p4xf7&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:50 ET",
+        "pub_ts": 1796820637.0
+      },
+      {
         "title": "Prediction: Micron Stock Will Soar After Dec. 17.",
         "url": "https://www.fool.com/investing/2026/12/09/prediction-micron-stock-will-soar-after-dec-17/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2588,13 +2595,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 06:42 ET",
         "pub_ts": 1796816520.0
-      },
-      {
-        "title": "Prediction: Micron Stock Will Do This After Its December Earnings Report",
-        "url": "https://www.fool.com/investing/2026/12/09/prediction-micron-stock-do-this-december-earnings-report/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:00 ET",
-        "pub_ts": 1796814002.0
       }
     ],
     "SKHY": [
@@ -3451,7 +3451,7 @@
     "AMD": 1796822127.5757985,
     "AVGO": 1796821815.056976,
     "AMAT": 1796822026.8850005,
-    "QCOM": 1796821433.680106,
+    "QCOM": 1796823120.9898033,
     "MSFT": 1796822026.8850005,
     "GOOGL": 1796822026.8850005,
     "ASML": 1796822026.8850005,
@@ -3490,7 +3490,7 @@
     "HPE": 1796822026.8850005,
     "OKLO": 1796822431.7613962,
     "FPS": 1796822431.7613962,
-    "MU": 1796821433.680106,
+    "MU": 1796823120.9898033,
     "SKHY": 1796822431.7613962,
     "WDC": 1796821815.056976,
     "STX": 1796821815.056976,
@@ -3532,10 +3532,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 153 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 148 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 153,
+    "minutes_left": 148,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
