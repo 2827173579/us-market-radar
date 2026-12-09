@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796801393.386,
-  "updated_at_et": "12-09 02:29 ET",
-  "updated_at_kst": "16:29 KST",
+  "updated_at_ts": 1796801510.104,
+  "updated_at_et": "12-09 02:31 ET",
+  "updated_at_kst": "16:31 KST",
   "macro_calendar": [
     {
       "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
@@ -17,13 +17,27 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 691,
+      "minutes_left": 689,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209152900247800",
+      "title": "国际金逢高做空风险仍高，美元涨势或延续至2027年 | Live分析更新中",
+      "summary": "点阵图存在较高跳变风险，但追上市场预期仍需更多官员转鹰！黄金重新与两年期美债收益率反向变动，高盛怎么看？",
+      "keywords": [
+        "美债",
+        "黄金"
+      ],
+      "pub_ts": 1796801340.0,
+      "time_et": "12-09 02:29 ET",
+      "time_bj": "15:29 BJ",
+      "time_kst": "16:29 KST",
+      "time_display": "02:29 ET / 15:29 BJ"
+    },
     {
       "id": "20261209152452048800",
       "title": "决战美联储！黄金多空资金布局谨慎，若大幅回落“缓冲垫”是否够厚？",
@@ -363,20 +377,6 @@
       "time_bj": "12:50 BJ",
       "time_kst": "13:50 KST",
       "time_display": "23:50 ET / 12:50 BJ"
-    },
-    {
-      "id": "20261209123845774800",
-      "title": "美联储12月SEP前瞻——增长、通胀和失业率将如何修正？",
-      "summary": "1. 美国合众银行：预计上调增长预测，并在SEP中反映通胀持续性增强。 2. 华泰证券：预计SEP下调增长预测、上调通胀预测，并小幅上调失业率预测。 3. 美国银行：预计上调2026年经济增长预测，小幅上调2027年整体及核心PCE通胀预测。 4. 巴克莱：预计显著上调2026年GDP增长预测，小幅上调2027年通胀预测，并下调失业率预测。 5. 高盛：预计2026年实际GDP增长预测可能大幅上调，2027年核心PCE通胀预测中值上调0.1个百分点至2.6%。预计2026年之后的其他主要增长、失业率及通胀预测调整有限。 6. 富国银行：9月SEP对2026年核心PCE通胀的预测中值为3.4%，该行当前跟踪值为3.2%—3.3%。据此，该行认为近几个月通胀前景未发生显著变化。",
-      "keywords": [
-        "美联储",
-        "PCE"
-      ],
-      "pub_ts": 1796791125.0,
-      "time_et": "12-08 23:38 ET",
-      "time_bj": "12:38 BJ",
-      "time_kst": "13:38 KST",
-      "time_display": "23:38 ET / 12:38 BJ"
     }
   ],
   "ticker_news": {
@@ -937,6 +937,13 @@
     ],
     "NVDA": [
       {
+        "title": "‘Months Of Scrutiny And Headline Risks’: JPMorgan Reportedly Maintains Underweight On NVDA Stock — Analyst Flags Financial Risks Building",
+        "url": "https://stocktwits.com/news-articles/markets/equity/months-of-scrutiny-and-headline-risks-jp-morgan-reportedly-maintains-underweight-on-nvda-stock-analyst-flags-financial-risks-building/cN5jVJyR9vF?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 01:50 ET",
+        "pub_ts": 1796799028.0
+      },
+      {
         "title": "If You'd Invested $10,000 in SpaceX at Its IPO, Here's How Much You'd Have Today",
         "url": "https://www.fool.com/investing/2026/12/09/if-you-d-invested-10000-in-spacex-at-its-ipo-heres-how-much-youd-have-today/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -963,13 +970,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 00:58 ET",
         "pub_ts": 1796795935.0
-      },
-      {
-        "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63982008/stock-market-will-sp-500-open-up-or-down-today-91?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 00:58 ET",
-        "pub_ts": 1796795900.0
       }
     ],
     "TSM": [
@@ -1751,6 +1751,13 @@
     ],
     "MRVL": [
       {
+        "title": "Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In Earnings Per Share From The Combined Business",
+        "url": "https://stocktwits.com/news-articles/markets/equity/marvell-ceo-matt-murphy-lumentum-deal-over-5-earnings-per-share-combined-business/cN5jFPtR9vo?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 02:21 ET",
+        "pub_ts": 1796800909.0
+      },
+      {
         "title": "Broadcom vs. Marvell Technology: Which Stock Is a Better Buy for 2027?",
         "url": "https://www.fool.com/coverage/better-buy/2026/12/08/broadcom-vs-marvell-technology-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1777,13 +1784,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 11:29 ET",
         "pub_ts": 1796747395.0
-      },
-      {
-        "title": "Does The Move In Marvell Stock Change Anything?",
-        "url": "https://www.trefis.com/stock/mrvl/articles/632200/does-the-move-in-marvell-stock-change-anything/2026-12-08?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 10:50 ET",
-        "pub_ts": 1796745051.0
       }
     ],
     "AXTI": [
@@ -1862,6 +1862,13 @@
     ],
     "LITE": [
       {
+        "title": "Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In Earnings Per Share From The Combined Business",
+        "url": "https://stocktwits.com/news-articles/markets/equity/marvell-ceo-matt-murphy-lumentum-deal-over-5-earnings-per-share-combined-business/cN5jFPtR9vo?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 02:21 ET",
+        "pub_ts": 1796800909.0
+      },
+      {
         "title": "Lumentum Is Up 61% in a Year but Half Off Its High. Is It Worth Buying Marvell to Own It?",
         "url": "https://www.tikr.com/blog/lumentum-is-up-61-in-a-year-but-half-off-its-high-is-it-worth-buying-marvell-to-own-it?ref=yahoofinance&tlnk=yf-261208-phv6ffm7&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1888,13 +1895,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 15:12 ET",
         "pub_ts": 1796674336.0
-      },
-      {
-        "title": "Fiber Optic Components Market Forecast to Grow from $53.49 Billion (2025) to $119.33 Billion by 2035, Profiling Corning, Coherent, Lumentum, Broadcom & Other Key Players",
-        "url": "https://finance.yahoo.com/technology/articles/fiber-optic-components-market-forecast-150900936.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 10:09 ET",
-        "pub_ts": 1796656140.0
       }
     ],
     "GLW": [
@@ -3439,17 +3439,17 @@
     "SOXX": 1796801393.3859916,
     "SPY": 1796801393.3859916,
     "QQQ": 1796801393.3859916,
-    "KORU": 1796799858.4568493,
-    "SOXL": 1796799858.4568493,
+    "KORU": 1796801510.1042519,
+    "SOXL": 1796801510.1042519,
     "SMH": 1796801393.3859916,
-    "KSTR": 1796799858.4568493,
-    "TLT": 1796799858.4568493,
-    "SQQQ": 1796799858.4568493,
-    "GLD": 1796799858.4568493,
-    "IGV": 1796799858.4568493,
-    "SOXS": 1796799858.4568493,
-    "VIXY": 1796799858.4568493,
-    "NVDA": 1796799858.4568493,
+    "KSTR": 1796801510.1042519,
+    "TLT": 1796801510.1042519,
+    "SQQQ": 1796801510.1042519,
+    "GLD": 1796801510.1042519,
+    "IGV": 1796801510.1042519,
+    "SOXS": 1796801510.1042519,
+    "VIXY": 1796801510.1042519,
+    "NVDA": 1796801510.1042519,
     "TSM": 1796800360.4888165,
     "AMD": 1796800360.4888165,
     "AVGO": 1796801019.1971948,
@@ -3458,26 +3458,26 @@
     "MSFT": 1796801393.3859916,
     "GOOGL": 1796801393.3859916,
     "ASML": 1796801393.3859916,
-    "KOSPI": 1796799858.4568493,
+    "KOSPI": 1796801510.1042519,
     "META": 1796801393.3859916,
     "AAPL": 1796801393.3859916,
     "AMZN": 1796801393.3859916,
     "PLTR": 1796801393.3859916,
     "CRWV": 1796801393.3859916,
-    "NBIS": 1796799754.7640262,
+    "NBIS": 1796801510.1042519,
     "NOW": 1796801393.3859916,
-    "BE": 1796799754.7640262,
-    "APLD": 1796799754.7640262,
-    "VST": 1796799754.7640262,
-    "COHR": 1796799754.7640262,
-    "CRDO": 1796799754.7640262,
-    "MRVL": 1796799754.7640262,
-    "AXTI": 1796799754.7640262,
-    "AAOI": 1796799754.7640262,
-    "LITE": 1796799754.7640262,
+    "BE": 1796801510.1042519,
+    "APLD": 1796801510.1042519,
+    "VST": 1796801510.1042519,
+    "COHR": 1796801510.1042519,
+    "CRDO": 1796801510.1042519,
+    "MRVL": 1796801510.1042519,
+    "AXTI": 1796801510.1042519,
+    "AAOI": 1796801510.1042519,
+    "LITE": 1796801510.1042519,
     "GLW": 1796800360.4888165,
     "ASTS": 1796800360.4888165,
-    "FN": 1796799754.7640262,
+    "FN": 1796801510.1042519,
     "SPCX": 1796800360.4888165,
     "RKLB": 1796800360.4888165,
     "FLY": 1796800360.4888165,
@@ -3535,10 +3535,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 691 分钟（12-09 14:00 ET / 04:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 689 分钟（12-09 14:00 ET / 04:00 KST）",
     "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国Federal Funds Rate",
-    "minutes_left": 691,
+    "minutes_left": 689,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
