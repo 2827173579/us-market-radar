@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796818624.904,
-  "updated_at_et": "12-09 07:17 ET",
-  "updated_at_kst": "21:17 KST",
+  "updated_at_ts": 1796818733.561,
+  "updated_at_et": "12-09 07:18 ET",
+  "updated_at_kst": "21:18 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 223,
+      "minutes_left": 222,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -491,6 +491,13 @@
     ],
     "SPY": [
       {
+        "title": "Congress Could Ban Trump From Buying Stocks This Week",
+        "url": "https://247wallst.com/investing/2026/12/09/congress-could-ban-trump-from-buying-stocks-this-week/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:02 ET",
+        "pub_ts": 1796817731.0
+      },
+      {
         "title": "The Stock Market Now Trades Almost Around the Clock. 3 Ways to Prepare Your Portfolio.",
         "url": "https://www.fool.com/investing/2026/12/08/the-stock-market-now-trades-almost-around-the-clock-3-ways-to-prepare-your-portfolio/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -517,13 +524,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 05:30 ET",
         "pub_ts": 1796812200.0
-      },
-      {
-        "title": "Ramsey: ‘Most News Outlets Are Run by Drama Queens Who Think It’s Their Job to Change Your Heart Rate’",
-        "url": "https://247wallst.com/personal-finance/2026/12/09/ramsey-most-news-outlets-are-run-by-drama-queens-who-think-its-their-job-to-change-your-heart-rate/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 04:31 ET",
-        "pub_ts": 1796808694.0
       }
     ],
     "QQQ": [
@@ -1171,6 +1171,13 @@
         "pub_ts": 1796815972.0
       },
       {
+        "title": "Axios Co-Founder: “97% of the Country Right Now Doesn’t Pay a Penny for AI.” That’s Microsoft’s Real Problem",
+        "url": "https://www.tikr.com/blog/axios-co-founder-97-of-the-country-right-now-doesnt-pay-a-penny-for-ai-thats-microsofts-real-problem?ref=yahoofinance&tlnk=yf-261209-jrmv9prc&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:20 ET",
+        "pub_ts": 1796815224.0
+      },
+      {
         "title": "Assofranchising with Audiencerate and Prezzo.it to Implement AI Data Software for Franchise Networks",
         "url": "https://finance.yahoo.com/small-business/articles/assofranchising-audiencerate-prezzo-implement-ai-073600929.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1183,50 +1190,43 @@
         "source": "Yahoo Finance",
         "time": "12-09 00:59 ET",
         "pub_ts": 1796795940.0
-      },
-      {
-        "title": "Morningstar (MORN) Could Be 4% Undervalued Following Its AI Push",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/morningstar-morn-could-4-undervalued-031438604.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 22:14 ET",
-        "pub_ts": 1796786078.0
       }
     ],
     "GOOGL": [
+      {
+        "title": "AI found one answer to eight of math's hardest problems",
+        "url": "https://finance.yahoo.com/video/ai-found-one-answer-eight-120000324.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:00 ET",
+        "pub_ts": 1796817600.0
+      },
+      {
+        "title": "Where Does Your Gemini Question Go?",
+        "url": "https://www.trefis.com/stock/googl/articles/631696/where-does-your-gemini-question-go/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:36 ET",
+        "pub_ts": 1796816214.0
+      },
+      {
+        "title": "Meta Up 6%, Chipmakers Down 4%. AI Spending Slowing?",
+        "url": "https://www.trefis.com/stock/meta/articles/632283/meta-up-6-chipmakers-down-4-ai-spending-slowing/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:34 ET",
+        "pub_ts": 1796816088.0
+      },
+      {
+        "title": "Axios Co-Founder: “97% of the Country Right Now Doesn’t Pay a Penny for AI.” That’s Microsoft’s Real Problem",
+        "url": "https://www.tikr.com/blog/axios-co-founder-97-of-the-country-right-now-doesnt-pay-a-penny-for-ai-thats-microsofts-real-problem?ref=yahoofinance&tlnk=yf-261209-jrmv9prc&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:20 ET",
+        "pub_ts": 1796815224.0
+      },
       {
         "title": "Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day",
         "url": "https://finance.yahoo.com/markets/article/big-tech-ai-spending-on-track-to-top-1-trillion-rivaling-dot-com-telecom-boom-chart-of-the-day-110000293.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 06:00 ET",
         "pub_ts": 1796814000.0
-      },
-      {
-        "title": "Synopsys Reports Strong Demand for Its AI Chip Design Tools",
-        "url": "https://finance.yahoo.com/m/c7b02441-fb7c-33ff-9ab9-b32d885760c8/synopsys-reports-strong.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 05:38 ET",
-        "pub_ts": 1796812680.0
-      },
-      {
-        "title": "Prediction: This Will Be Alphabet's Stock Price at the End of 2027",
-        "url": "https://www.fool.com/investing/2026/12/09/prediction-this-will-be-alphabet-s-stock-price-at-the-end-of-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 05:34 ET",
-        "pub_ts": 1796812441.0
-      },
-      {
-        "title": "Ranking the \"Magnificent Seven\" for 2027: Here's My No. 1 Pick (Hint: It's Not Nvidia)",
-        "url": "https://www.fool.com/investing/2026/12/09/ranking-magnificent-seven-2027-no-1-pick-hint-not-nvidia-alphabet/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 05:15 ET",
-        "pub_ts": 1796811301.0
-      },
-      {
-        "title": "Warren Buffett Admitted He Missed Out on Investing in Google Early. Alphabet Is Now Berkshire Hathaway's Fourth-Biggest Stock Holding.",
-        "url": "https://www.fool.com/investing/2026/12/09/warren-buffett-admitted-he-missed-google-alphabet-is-now-berkshire-hathaway-s-4th-biggest-stock-holding/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 05:05 ET",
-        "pub_ts": 1796810702.0
       }
     ],
     "ASML": [
@@ -1312,6 +1312,13 @@
         "pub_ts": 1796766651.0
       },
       {
+        "title": "Meta Up 6%, Chipmakers Down 4%. AI Spending Slowing?",
+        "url": "https://www.trefis.com/stock/meta/articles/632283/meta-up-6-chipmakers-down-4-ai-spending-slowing/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:34 ET",
+        "pub_ts": 1796816088.0
+      },
+      {
         "title": "Update: Meta Platforms Loses EU Court Challenge to Ban on Behavioral Advertising",
         "url": "https://finance.yahoo.com/media-advertising/articles/meta-platforms-loses-eu-court-103012372.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1331,16 +1338,23 @@
         "source": "Yahoo Finance",
         "time": "12-09 00:58 ET",
         "pub_ts": 1796795935.0
-      },
-      {
-        "title": "Could Meta Actually Climb 16%? Or Is Stifel Totally Wrong?",
-        "url": "https://www.tikr.com/blog/could-meta-actually-climb-16-or-is-stifel-totally-wrong?ref=yahoofinance&tlnk=yf-261209-42pvc3rw&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 23:16 ET",
-        "pub_ts": 1796789772.0
       }
     ],
     "AAPL": [
+      {
+        "title": "Railtown AI Announces the Agent Continuity Kit(TM) to Enable Cross-Device and Distributed AI Agent Execution Across Apple's Ecosystem",
+        "url": "https://finance.yahoo.com/technology/ai/articles/railtown-ai-announces-agent-continuity-120000895.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:00 ET",
+        "pub_ts": 1796817600.0
+      },
+      {
+        "title": "Apple's Next Big AI Device Could Have a Robotic Arm by 2027",
+        "url": "https://finance.yahoo.com/technology/ai/articles/apples-next-big-ai-device-114759610.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:47 ET",
+        "pub_ts": 1796816879.0
+      },
       {
         "title": "Apple Stock And AI Infrastructure Leaders Worth A Closer Look",
         "url": "https://finance.yahoo.com/technology/articles/apple-stock-ai-infrastructure-leaders-100802924.html?.tsrc=rss",
@@ -1356,25 +1370,11 @@
         "pub_ts": 1796801209.0
       },
       {
-        "title": "Zacks Value Investor Highlights: Berkshire Hathaway, and Apple",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-value-investor-highlights-berkshire-045400578.html?.tsrc=rss",
+        "title": "Apple’s First Foldable Is “Outselling Samsung’s Two New Models Combined.” That’s Upside to Its 4.8% EPS Growth Forecast",
+        "url": "https://www.tikr.com/blog/apples-first-foldable-is-outselling-samsungs-two-new-models-combined-thats-upside-to-its-4-8-eps-growth-forecast?ref=yahoofinance&tlnk=yf-261209-327phf4j&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 23:54 ET",
-        "pub_ts": 1796792040.0
-      },
-      {
-        "title": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027",
-        "url": "https://www.fool.com/investing/2026/12/08/prediction-2-stocks-that-will-be-worth-more-than-apple-by-the-end-of-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 22:41 ET",
-        "pub_ts": 1796787662.0
-      },
-      {
-        "title": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need to Earn $1,000 a Year in Dividends.",
-        "url": "https://www.fool.com/investing/2026/12/08/apple-is-still-hovering-within-3-of-an-all-time-high-despite-the-nasdaq-correction-heres-how-many-shares-youd-need-to-earn-1000-a-year-in-dividends/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 20:25 ET",
-        "pub_ts": 1796779502.0
+        "time": "12-09 00:33 ET",
+        "pub_ts": 1796794429.0
       }
     ],
     "AMZN": [
@@ -1384,6 +1384,20 @@
         "source": "Yahoo Finance",
         "time": "12-09 06:00 ET",
         "pub_ts": 1796814000.0
+      },
+      {
+        "title": "Jeff Bezos, in 2018, predicted Amazon will eventually 'go bankrupt' — and he gave a date",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/jeff-bezos-2018-predicted-amazon-120000126.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:00 ET",
+        "pub_ts": 1796817600.0
+      },
+      {
+        "title": "YieldMax® ETFs Announces Weekly Distributions for Group 2 ETFs",
+        "url": "https://finance.yahoo.com/news/yieldmax-etfs-announces-weekly-distributions-115500610.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:55 ET",
+        "pub_ts": 1796817300.0
       },
       {
         "title": "Why 1 Wall Street Analyst Sees Amazon as a Top Stock Pick With Over 40% Upside",
@@ -1398,20 +1412,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 06:03 ET",
         "pub_ts": 1796814212.0
-      },
-      {
-        "title": "A Four-Legged Delivery Robot Knocks Him Down on His Own Sidewalk, and He Settles for $300,000. Medicare Paid His Hospital Bills, and Takes Its Cut Before He Sees a Dollar",
-        "url": "https://247wallst.com/personal-finance/2026/12/08/a-four-legged-delivery-robot-knocks-him-down-on-his-own-sidewalk-and-he-settles-for-300000-medicare-paid-his-hospital-bills-and-takes-its-cut-before-he-sees-a-dollar/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 23:03 ET",
-        "pub_ts": 1796788988.0
-      },
-      {
-        "title": "Amazon joins a $10 billion bet on Elon Musk's biggest rival",
-        "url": "https://www.thestreet.com/investing/amazon-joins-a-10-billion-bet-on-elon-musks-biggest-rival?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 22:33 ET",
-        "pub_ts": 1796787180.0
       }
     ],
     "PLTR": [
@@ -2378,6 +2378,13 @@
     ],
     "CEG": [
       {
+        "title": "Constellation Appoints Daniel L. Eggers as President and Chief Operating Officer",
+        "url": "https://finance.yahoo.com/energy/articles/constellation-appoints-daniel-l-eggers-120000574.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:00 ET",
+        "pub_ts": 1796817600.0
+      },
+      {
         "title": "Constellation Energy Is Down 40% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028.",
         "url": "https://www.fool.com/investing/2026/12/08/constellation-energy-is-down-40-from-its-high-history-suggests-a-usd5-000-investment-now-will-be-worth-this-much-by-2028/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2404,16 +2411,30 @@
         "source": "Yahoo Finance",
         "time": "12-07 11:07 ET",
         "pub_ts": 1796659620.0
-      },
-      {
-        "title": "U.S. Hyperscaler Nuclear Offtake Market Forecast to Grow from $7.9 Billion (2026) to $19.8 Billion by 2036 as Constellation Energy and PSEG Hold Most Remaining Saleable Supply",
-        "url": "https://finance.yahoo.com/energy/articles/u-hyperscaler-nuclear-offtake-market-153500102.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 10:35 ET",
-        "pub_ts": 1796657700.0
       }
     ],
     "TSLA": [
+      {
+        "title": "YieldMax® ETFs Announces Weekly Distributions for Group 2 ETFs",
+        "url": "https://finance.yahoo.com/news/yieldmax-etfs-announces-weekly-distributions-115500610.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:55 ET",
+        "pub_ts": 1796817300.0
+      },
+      {
+        "title": "Elon Musk Predicts Humanoid Robots Will Probably Account For 80% Of Tesla’s Long-Term Revenue. Asked When Friends Can Have One, He Said “Probably In About A Year”",
+        "url": "https://247wallst.com/investing/2026/12/09/elon-musk-predicts-humanoid-robots-will-probably-account-for-80-of-teslas-long-term-revenue-asked-when-friends-can-have-one-he-said-probably-in-about-a-year/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:47 ET",
+        "pub_ts": 1796816856.0
+      },
+      {
+        "title": "Two Firms Downgraded Tesla in Two Days, and BNP Paribas Exane Sees $268. Is the Selloff Overdone?",
+        "url": "https://www.tikr.com/blog/two-firms-downgraded-tesla-in-two-days-and-bnp-paribas-exane-sees-268-is-the-selloff-overdone?ref=yahoofinance&tlnk=yf-261209-wq4c9cqc&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:35 ET",
+        "pub_ts": 1796816148.0
+      },
       {
         "title": "Are You Underestimating Tesla Stock's Risk?",
         "url": "https://www.trefis.com/stock/tsla/articles/632318/are-you-underestimating-tesla-stock-s-risk/2026-12-09?.tsrc=rss",
@@ -2427,27 +2448,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 04:01 ET",
         "pub_ts": 1796806861.0
-      },
-      {
-        "title": "Kalshi Trader Made Nearly $1 Million Betting on Jensen Huang’s Return — Now He Sees Tesla-SpaceX Merger Talks Resuming",
-        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63982904/kalshi-trader-made-nearly-1-million-betting-on-jensen-huangs-return-now-he-sees-tesla-spacex-merger-talks-resuming?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 03:30 ET",
-        "pub_ts": 1796805008.0
-      },
-      {
-        "title": "SpaceX Targets 10-Gigawatt AI Expansion, Cites Valuation Gap in Dropped Tesla Deal",
-        "url": "https://www.marketbeat.com/instant-alerts/event-spacex-targets-10-gigawatt-ai-expansion-cites-valuation-gap-in-dropped-tesla-deal-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 02:12 ET",
-        "pub_ts": 1796800332.0
-      },
-      {
-        "title": "The SpaceX and Tesla Merger Is Dead. Here's Why SpaceX Is Better Off by Itself in 2027.",
-        "url": "https://www.fool.com/investing/2026/12/08/the-spacex-and-tesla-merger-is-dead-here-s-why-spacex-is-better-off-by-itself-in-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 22:41 ET",
-        "pub_ts": 1796787662.0
       }
     ],
     "HPE": [
@@ -2940,6 +2940,13 @@
         "pub_ts": 1796814000.0
       },
       {
+        "title": "Axios Co-Founder: “97% of the Country Right Now Doesn’t Pay a Penny for AI.” That’s Microsoft’s Real Problem",
+        "url": "https://www.tikr.com/blog/axios-co-founder-97-of-the-country-right-now-doesnt-pay-a-penny-for-ai-thats-microsofts-real-problem?ref=yahoofinance&tlnk=yf-261209-jrmv9prc&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:20 ET",
+        "pub_ts": 1796815224.0
+      },
+      {
         "title": "Is Oracle Stock Worth More Than Its Rivals?",
         "url": "https://www.trefis.com/stock/orcl/articles/632330/is-oracle-stock-worth-more-than-its-rivals/2026-12-09?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2959,13 +2966,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 22:52 ET",
         "pub_ts": 1796788340.0
-      },
-      {
-        "title": "Does Debt Funded AI Buildout Change The Bull Case For Oracle Stock (ORCL)?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/does-debt-funded-ai-buildout-001635173.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 19:16 ET",
-        "pub_ts": 1796775395.0
       }
     ],
     "MRNA": [
@@ -3432,14 +3432,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796817034.5777636,
-    "IWM": 1796817034.5777636,
-    "SOXX": 1796817034.5777636,
-    "SPY": 1796817034.5777636,
+    "DIA": 1796818733.5607207,
+    "IWM": 1796818733.5607207,
+    "SOXX": 1796818733.5607207,
+    "SPY": 1796818733.5607207,
     "QQQ": 1796818624.9040785,
-    "KORU": 1796817034.5777636,
-    "SOXL": 1796817034.5777636,
-    "SMH": 1796817034.5777636,
+    "KORU": 1796818733.5607207,
+    "SOXL": 1796818733.5607207,
+    "SMH": 1796818733.5607207,
     "KSTR": 1796817397.5759442,
     "TLT": 1796817397.5759442,
     "SQQQ": 1796817397.5759442,
@@ -3451,19 +3451,19 @@
     "TSM": 1796817397.5759442,
     "AMD": 1796817397.5759442,
     "AVGO": 1796818624.9040785,
-    "AMAT": 1796817034.5777636,
+    "AMAT": 1796818733.5607207,
     "QCOM": 1796818232.3718615,
-    "MSFT": 1796817034.5777636,
-    "GOOGL": 1796817034.5777636,
-    "ASML": 1796817034.5777636,
+    "MSFT": 1796818733.5607207,
+    "GOOGL": 1796818733.5607207,
+    "ASML": 1796818733.5607207,
     "KOSPI": 1796817397.5759442,
-    "META": 1796817034.5777636,
-    "AAPL": 1796817034.5777636,
-    "AMZN": 1796817034.5777636,
-    "PLTR": 1796817034.5777636,
-    "CRWV": 1796817034.5777636,
+    "META": 1796818733.5607207,
+    "AAPL": 1796818733.5607207,
+    "AMZN": 1796818733.5607207,
+    "PLTR": 1796818733.5607207,
+    "CRWV": 1796818733.5607207,
     "NBIS": 1796817397.5759442,
-    "NOW": 1796817034.5777636,
+    "NOW": 1796818733.5607207,
     "BE": 1796817397.5759442,
     "APLD": 1796817397.5759442,
     "VST": 1796817397.5759442,
@@ -3484,11 +3484,11 @@
     "KO": 1796817502.8621826,
     "INTC": 1796817502.8621826,
     "AXP": 1796818624.9040785,
-    "VRT": 1796817034.5777636,
-    "DELL": 1796817034.5777636,
-    "CEG": 1796817034.5777636,
-    "TSLA": 1796817034.5777636,
-    "HPE": 1796817034.5777636,
+    "VRT": 1796818733.5607207,
+    "DELL": 1796818733.5607207,
+    "CEG": 1796818733.5607207,
+    "TSLA": 1796818733.5607207,
+    "HPE": 1796818733.5607207,
     "OKLO": 1796817502.8621826,
     "FPS": 1796817502.8621826,
     "MU": 1796818232.3718615,
@@ -3501,7 +3501,7 @@
     "BTC-USD": 1796818624.9040785,
     "COIN": 1796818624.9040785,
     "LLY": 1796818624.9040785,
-    "ORCL": 1796817034.5777636,
+    "ORCL": 1796818733.5607207,
     "MRNA": 1796818624.9040785,
     "MCD": 1796818624.9040785,
     "NKE": 1796818624.9040785,
@@ -3533,10 +3533,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 223 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 222 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 223,
+    "minutes_left": 222,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
