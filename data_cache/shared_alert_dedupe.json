@@ -12527,9 +12527,17 @@
     "2026-12-09:SR_ANCHOR:SOXS:S1:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796844588.4544055
+    },
+    "KOL_ADDON:2026-12-09:KOL_AMAT_SHORT_2026-12-09_1": {
+      "device": "PC",
+      "ts": 1796844652.734016
+    },
+    "2026-12-09:DEFENSIVE_FLIGHT:yellow:-1.2": {
+      "device": "PC",
+      "ts": 1796844657.9588041
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796844526.9474397,
-  "updated_at": "2026-12-09T19:29:48.454474+00:00"
+  "last_heartbeat_ts": 1796844599.2562866,
+  "updated_at": "2026-12-09T19:30:57.958859+00:00"
 }
