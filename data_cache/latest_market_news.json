@@ -1,29 +1,58 @@
 {
-  "updated_at_ts": 1796846677.586,
-  "updated_at_et": "12-09 15:04 ET",
-  "updated_at_kst": "05:04 KST",
+  "updated_at_ts": 1796846815.001,
+  "updated_at_et": "12-09 15:06 ET",
+  "updated_at_kst": "05:06 KST",
   "macro_calendar": [
     {
-      "event_id": "1599955",
-      "name": "美国FOMC利率决策(下限)",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "3.75%",
-      "forecast": "4%",
-      "actual": "4%",
-      "unit": "%",
-      "status": "released",
+      "previous": "4.00%",
+      "forecast": "4.25%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "bearish",
-      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210040522178800",
+      "title": "美联储主席沃什：失业金申领人数是劳动力市场的最佳指标。",
+      "summary": "美联储主席沃什：失业金申领人数是劳动力市场的最佳指标。",
+      "keywords": [
+        "美联储"
+      ],
+      "pub_ts": 1796846722.0,
+      "time_et": "12-09 15:05 ET",
+      "time_bj": "04:05 BJ",
+      "time_kst": "05:05 KST",
+      "time_display": "15:05 ET / 04:05 BJ"
+    },
+    {
+      "id": "20261210040500032800",
+      "title": "【市场走势逆转：金银收复全部跌幅，美债2Y、美元回吐涨幅】 12月10日讯，现货金银完全…",
+      "summary": "【市场走势逆转：金银收复全部跌幅，美债2Y、美元回吐涨幅】 12月10日讯，现货金银完全收复美联储利率决议公布以来的全部跌幅，美债2Y、美元指数DXY完全回吐涨幅。国际现货黄金报3787美元/盎司，白银报46.07美元/盎司，美元指数DXY报104.69，美债2Y报4.784%。",
+      "keywords": [
+        "美联储",
+        "美债",
+        "现货黄金",
+        "黄金"
+      ],
+      "pub_ts": 1796846700.0,
+      "time_et": "12-09 15:05 ET",
+      "time_bj": "04:05 BJ",
+      "time_kst": "05:05 KST",
+      "time_display": "15:05 ET / 04:05 BJ"
+    },
     {
       "id": "20261210040305175800",
       "title": "美联储主席沃什：（当被问及为何特朗普的通话未列入其公开日程时表示）这反映了我的日程安排，…",
@@ -332,35 +361,6 @@
       "time_bj": "03:13 BJ",
       "time_kst": "04:13 KST",
       "time_display": "14:13 ET / 03:13 BJ"
-    },
-    {
-      "id": "20261210031140057800",
-      "title": "市场已完全消化美联储在明年4月前再加息两次的预期。",
-      "summary": "市场已完全消化美联储在明年4月前再加息两次的预期。",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796843500.0,
-      "time_et": "12-09 14:11 ET",
-      "time_bj": "03:11 BJ",
-      "time_kst": "04:11 KST",
-      "time_display": "14:11 ET / 03:11 BJ"
-    },
-    {
-      "id": "20261210030938681800",
-      "title": "【美联储传声筒：点阵图比市场预期更偏鹰派 美联储官员准备打一场更持久的抗通胀之战】 12…",
-      "summary": "【美联储传声筒：点阵图比市场预期更偏鹰派 美联储官员准备打一场更持久的抗通胀之战】 12月10日讯，“美联储传声筒”Nick Timiraos：美联储官员周三加息，并暗示明年可能进一步加息，释放出准备打一场更持久抗通胀之战的信号。就在几天前，特朗普曾私下向美联储理事施压，要求降低利率。此次决议将利率上调25个基点，至4%至4.25%的区间，这是美联储三个月内第二次加息。FOMC全票通过了这一决定。点阵图比市场预期更偏鹰派：多数官员预计，2027年还将进一步加息2至3次。",
-      "keywords": [
-        "美联储",
-        "加息",
-        "特朗普"
-      ],
-      "pub_ts": 1796843378.0,
-      "time_et": "12-09 14:09 ET",
-      "time_bj": "03:09 BJ",
-      "time_kst": "04:09 KST",
-      "time_display": "14:09 ET / 03:09 BJ"
     }
   ],
   "ticker_news": {
@@ -3549,10 +3549,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
-    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
-    "event_name": "美国FOMC利率决策(下限)",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
