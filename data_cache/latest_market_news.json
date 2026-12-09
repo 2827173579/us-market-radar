@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796836650.586,
-  "updated_at_et": "12-09 12:17 ET",
-  "updated_at_kst": "02:17 KST",
+  "updated_at_ts": 1796836888.562,
+  "updated_at_et": "12-09 12:21 ET",
+  "updated_at_kst": "02:21 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -24,6 +24,20 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210011756384800",
+      "title": "据NBC新闻：美国参议员霍利将提议禁止新建人工智能数据中心，为期一年。",
+      "summary": "据NBC新闻：美国参议员霍利将提议禁止新建人工智能数据中心，为期一年。",
+      "keywords": [
+        "人工智能",
+        "数据中心"
+      ],
+      "pub_ts": 1796836676.0,
+      "time_et": "12-09 12:17 ET",
+      "time_bj": "01:17 BJ",
+      "time_kst": "02:17 KST",
+      "time_display": "12:17 ET / 01:17 BJ"
+    },
     {
       "id": "20261210000000002800",
       "title": "【今日重点关注的财经数据与事件：2026年12月10日 周四】 ① 待定 国内成品油开启…",
@@ -360,19 +374,6 @@
       "time_bj": "20:59 BJ",
       "time_kst": "21:59 KST",
       "time_display": "07:59 ET / 20:59 BJ"
-    },
-    {
-      "id": "20261209202815220800",
-      "title": "库克该出席白宫听证吗？美联储独立性面临检验",
-      "summary": "美联储理事库克质疑程序不公，拟缺席白宫12月14日解职听证。分析指出，库克若缺席易令日后诉讼失焦，到场留痕才利于法庭审查。点击查看…",
-      "keywords": [
-        "美联储"
-      ],
-      "pub_ts": 1796819295.0,
-      "time_et": "12-09 07:28 ET",
-      "time_bj": "20:28 BJ",
-      "time_kst": "21:28 KST",
-      "time_display": "07:28 ET / 20:28 BJ"
     }
   ],
   "ticker_news": {
@@ -933,6 +934,27 @@
     ],
     "NVDA": [
       {
+        "title": "Top Midday Stories: Nvidia Reportedly on Track to File 10-Q by Wednesday Deadline; Apollo Shuffles Asset Management Leadership",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-nvidia-reportedly-170342937.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 12:03 ET",
+        "pub_ts": 1796835822.0
+      },
+      {
+        "title": "The Best 3 Consumer Stocks to Buy Before the End of the Year",
+        "url": "https://www.fool.com/investing/2026/12/09/the-best-3-consumer-stocks-to-buy-before-the-end-of-the-year/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 12:02 ET",
+        "pub_ts": 1796835771.0
+      },
+      {
+        "title": "Jensen Huang’s Net Worth: Where It Stands After Dramatic Exit and Return to Nvidia",
+        "url": "https://moneylion.com/trending/money/jensen-huang-net-worth-dramatic-exit-nvidia-return?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 12:00 ET",
+        "pub_ts": 1796835645.0
+      },
+      {
         "title": "Is Nvidia a Millionaire-Maker Stock After Its 43% Pullback?",
         "url": "https://www.fool.com/investing/2026/12/09/is-nvidia-a-millionaire-maker-stock-after-its-43-pullback/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -945,27 +967,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 11:31 ET",
         "pub_ts": 1796833917.0
-      },
-      {
-        "title": "President Trump Made a Big Demand of the Federal Reserve. Wall Street Expects the Exact Opposite.",
-        "url": "https://www.fool.com/investing/2026/12/09/president-trump-demand-federal-reserve-wall-street-expects-opposite/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 11:30 ET",
-        "pub_ts": 1796833802.0
-      },
-      {
-        "title": "Argus Cut Its NVIDIA Target to $175. It Still Sees 31% Upside",
-        "url": "https://www.tikr.com/blog/argus-cut-its-nvidia-target-to-175-it-still-sees-35-upside?ref=yahoofinance&tlnk=yf-261209-cmgh462q&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:53 ET",
-        "pub_ts": 1796831592.0
-      },
-      {
-        "title": "Dan Ives: Nvidia Is “Two to Three Years Ahead of Any Other Chip.” The Stock Says Otherwise",
-        "url": "https://www.tikr.com/blog/dan-ives-nvidia-is-two-to-three-years-ahead-of-any-other-chip-the-stock-says-otherwise?ref=yahoofinance&tlnk=yf-261209-hpc7g489&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:51 ET",
-        "pub_ts": 1796831514.0
       }
     ],
     "TSM": [
@@ -1007,6 +1008,13 @@
     ],
     "AMD": [
       {
+        "title": "AMD Forecasts “A Decline” Across Every SKU in Crucial Market. In Other Words: Micron’s Pricing Has a Real Cost",
+        "url": "https://www.tikr.com/blog/amd-forecasts-a-decline-across-every-sku-in-crucial-market-in-other-words-microns-pricing-has-a-real-cost?ref=yahoofinance&tlnk=yf-261209-9g6fcrcr&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 11:43 ET",
+        "pub_ts": 1796834584.0
+      },
+      {
         "title": "Some Banks Want Out of $18 Billion Oracle Data Center Loans. AMD Has a 50,000-GPU Problem",
         "url": "https://www.tikr.com/blog/some-banks-want-out-of-18-billion-oracle-data-center-loans-amd-has-a-50000-gpu-problem?ref=yahoofinance&tlnk=yf-261209-m8j68j4h&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1033,13 +1041,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:21 ET",
         "pub_ts": 1796826060.0
-      },
-      {
-        "title": "AMD Shakes Up Its Leadership in the Middle of the AI Chip Race",
-        "url": "https://247wallst.com/investing/2026/12/09/amd-shakes-up-its-leadership-in-the-middle-of-the-ai-chip-race/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:13 ET",
-        "pub_ts": 1796822003.0
       }
     ],
     "AVGO": [
@@ -1481,6 +1482,13 @@
     ],
     "NBIS": [
       {
+        "title": "NBIS Stock Could Double On AI Demand Being 'Real And Still Compounding,' Canaccord Says",
+        "url": "https://stocktwits.com/news-articles/markets/equity/nbis-stock-could-double-on-ai-demand-being-real-and-still-compounding-canaccord-says/cN5kRQAR9wt?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 11:53 ET",
+        "pub_ts": 1796835212.0
+      },
+      {
         "title": "Learn Why The Bull Case For Cloudflare Stock Could Change Following Nebius AI Partnership",
         "url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-cloudflare-151252398.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1507,13 +1515,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 04:01 ET",
         "pub_ts": 1796806905.0
-      },
-      {
-        "title": "Cloudflare (NET) Opens Native AI Deployment Access For Enterprise Customers",
-        "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-net-opens-native-ai-031630680.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 22:16 ET",
-        "pub_ts": 1796786190.0
       }
     ],
     "NOW": [
@@ -1888,6 +1889,13 @@
     ],
     "GLW": [
       {
+        "title": "Corning (GLW) Upgraded to Strong Buy: Here's Why",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/corning-glw-upgraded-strong-buy-160006951.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 11:00 ET",
+        "pub_ts": 1796832006.0
+      },
+      {
         "title": "Viavi vs. Corning: Which Optical Networking Stock is a Better Buy?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/viavi-vs-corning-optical-networking-151000347.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1914,13 +1922,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 10:10 ET",
         "pub_ts": 1796656200.0
-      },
-      {
-        "title": "Fiber Optic Components Market Forecast to Grow from $53.49 Billion (2025) to $119.33 Billion by 2035, Profiling Corning, Coherent, Lumentum, Broadcom & Other Key Players",
-        "url": "https://finance.yahoo.com/technology/articles/fiber-optic-components-market-forecast-150900936.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 10:09 ET",
-        "pub_ts": 1796656140.0
       }
     ],
     "ASTS": [
@@ -3473,11 +3474,11 @@
     "SQQQ": 1796836569.6863062,
     "GLD": 1796836569.6863062,
     "IGV": 1796836569.6863062,
-    "SOXS": 1796835296.0863216,
+    "SOXS": 1796836888.5620081,
     "VIXY": 1796836569.6863062,
-    "NVDA": 1796835296.0863216,
-    "TSM": 1796835296.0863216,
-    "AMD": 1796835296.0863216,
+    "NVDA": 1796836888.5620081,
+    "TSM": 1796836888.5620081,
+    "AMD": 1796836888.5620081,
     "AVGO": 1796835858.0622354,
     "AMAT": 1796836569.6863062,
     "QCOM": 1796835858.0622354,
@@ -3490,27 +3491,27 @@
     "AMZN": 1796836569.6863062,
     "PLTR": 1796836569.6863062,
     "CRWV": 1796836569.6863062,
-    "NBIS": 1796835296.0863216,
+    "NBIS": 1796836888.5620081,
     "NOW": 1796836569.6863062,
-    "BE": 1796835296.0863216,
-    "APLD": 1796835296.0863216,
-    "VST": 1796835296.0863216,
-    "COHR": 1796835296.0863216,
-    "CRDO": 1796835296.0863216,
-    "MRVL": 1796835296.0863216,
-    "AXTI": 1796835296.0863216,
-    "AAOI": 1796835296.0863216,
-    "LITE": 1796835296.0863216,
-    "GLW": 1796835296.0863216,
-    "ASTS": 1796835296.0863216,
-    "FN": 1796835296.0863216,
-    "SPCX": 1796835296.0863216,
-    "RKLB": 1796835296.0863216,
-    "FLY": 1796835296.0863216,
+    "BE": 1796836888.5620081,
+    "APLD": 1796836888.5620081,
+    "VST": 1796836888.5620081,
+    "COHR": 1796836888.5620081,
+    "CRDO": 1796836888.5620081,
+    "MRVL": 1796836888.5620081,
+    "AXTI": 1796836888.5620081,
+    "AAOI": 1796836888.5620081,
+    "LITE": 1796836888.5620081,
+    "GLW": 1796836888.5620081,
+    "ASTS": 1796836888.5620081,
+    "FN": 1796836888.5620081,
+    "SPCX": 1796836888.5620081,
+    "RKLB": 1796836888.5620081,
+    "FLY": 1796836888.5620081,
     "LUNR": 1796835858.0622354,
-    "NASA": 1796835370.5684636,
-    "KO": 1796835370.5684636,
-    "INTC": 1796835370.5684636,
+    "NASA": 1796836888.5620081,
+    "KO": 1796836888.5620081,
+    "INTC": 1796836888.5620081,
     "AXP": 1796835858.0622354,
     "VRT": 1796836569.6863062,
     "DELL": 1796836569.6863062,
@@ -3544,7 +3545,7 @@
     "TQQQ": 1796835858.0622354,
     "SKHYNIX": 1796835858.0622354,
     "SAMSUNG": 1796835858.0622354,
-    "AEHR": 1796835296.0863216
+    "AEHR": 1796836888.5620081
   },
   "opex_shield": {
     "date": "2026-12-09",
