@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796802387.079,
-  "updated_at_et": "12-09 02:46 ET",
-  "updated_at_kst": "16:46 KST",
+  "updated_at_ts": 1796802646.365,
+  "updated_at_et": "12-09 02:50 ET",
+  "updated_at_kst": "16:50 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 494,
+      "minutes_left": 490,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2571,13 +2571,6 @@
         "pub_ts": 1796760000.0
       },
       {
-        "title": "Fed interest rate looms, Nvidia valuation check-in, and why investors are rethinking AI trade",
-        "url": "https://finance.yahoo.com/video/fed-interest-rate-looms-nvidia-valuation-check-in-and-why-investors-are-rethinking-ai-trade-153032937.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 10:30 ET",
-        "pub_ts": 1796743832.0
-      },
-      {
         "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17",
         "url": "https://www.fool.com/investing/2026/12/08/prediction-this-artificial-intelligence-ai-memory-stock-will-go-parabolic-after-dec-17/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2597,6 +2590,13 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:31 ET",
         "pub_ts": 1796765460.0
+      },
+      {
+        "title": "The Pullback Jim Cramer Wanted Before Micron Stock More Than Doubled",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/pullback-jim-cramer-wanted-micron-184150667.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 13:41 ET",
+        "pub_ts": 1796755310.0
       }
     ],
     "SKHY": [
@@ -2823,6 +2823,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "Think Quantum Can Crack Bitcoin? BitGo Is Betting $4.75 Million It Can’t, and Crypto Punters See This Outcome",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63982511/think-quantum-can-crack-bitcoin-bitgo-is-betting-4-75-million-it-cant-and-crypto-punters-see-this-outcome?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 02:20 ET",
+        "pub_ts": 1796800826.0
+      },
+      {
+        "title": "American Bitcoin (ABTC) Stock Sees Fair Value Cut As Analysts Rework Revenue Outlook",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/american-bitcoin-abtc-stock-sees-071148165.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 02:11 ET",
+        "pub_ts": 1796800308.0
+      },
+      {
         "title": "SEC Proposes New Rules That Could Let Brokerages Hold Bitcoin, Ethereum And Crypto Alongside Stocks",
         "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/sec-proposes-crypto-custody-rules-bitcoin-ethereum-brokerages/cN5jVb8R9vn?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2842,20 +2856,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 00:10 ET",
         "pub_ts": 1796793000.0
-      },
-      {
-        "title": "Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000",
-        "url": "https://beincrypto.com/bitcoin-accumulation-phase-whales-48000/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 23:03 ET",
-        "pub_ts": 1796788980.0
-      },
-      {
-        "title": "Robinhood Brings Crypto Perpetual Futures To US Users With Up To 10X Bitcoin And Ethereum Leverage Limit",
-        "url": "https://stocktwits.com/news-articles/markets/equity/hood-stock-robinhood-crypto-perpetual-futures-us-launch-bitcoin/cN5j1f4R9vB?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 22:45 ET",
-        "pub_ts": 1796787939.0
       }
     ],
     "COIN": [
@@ -3451,9 +3451,9 @@
     "NVDA": 1796801510.1042519,
     "TSM": 1796802023.8764465,
     "AMD": 1796802023.8764465,
-    "AVGO": 1796801019.1971948,
+    "AVGO": 1796802646.365089,
     "AMAT": 1796801393.3859916,
-    "QCOM": 1796801019.1971948,
+    "QCOM": 1796802646.365089,
     "MSFT": 1796801393.3859916,
     "GOOGL": 1796801393.3859916,
     "ASML": 1796801393.3859916,
@@ -3480,11 +3480,11 @@
     "SPCX": 1796802023.8764465,
     "RKLB": 1796802023.8764465,
     "FLY": 1796802023.8764465,
-    "LUNR": 1796801019.1971948,
+    "LUNR": 1796802646.365089,
     "NASA": 1796802023.8764465,
     "KO": 1796802023.8764465,
     "INTC": 1796802023.8764465,
-    "AXP": 1796801019.1971948,
+    "AXP": 1796802646.365089,
     "VRT": 1796801393.3859916,
     "DELL": 1796801393.3859916,
     "CEG": 1796801393.3859916,
@@ -3492,31 +3492,31 @@
     "HPE": 1796801393.3859916,
     "OKLO": 1796802023.8764465,
     "FPS": 1796802023.8764465,
-    "MU": 1796801019.1971948,
+    "MU": 1796802646.365089,
     "SKHY": 1796802023.8764465,
-    "WDC": 1796801019.1971948,
-    "STX": 1796801019.1971948,
-    "MSTR": 1796801019.1971948,
-    "SNDK": 1796801019.1971948,
-    "CRWD": 1796801019.1971948,
-    "BTC-USD": 1796801019.1971948,
-    "COIN": 1796801019.1971948,
-    "LLY": 1796801019.1971948,
+    "WDC": 1796802646.365089,
+    "STX": 1796802646.365089,
+    "MSTR": 1796802646.365089,
+    "SNDK": 1796802646.365089,
+    "CRWD": 1796802646.365089,
+    "BTC-USD": 1796802646.365089,
+    "COIN": 1796802646.365089,
+    "LLY": 1796802646.365089,
     "ORCL": 1796801393.3859916,
-    "MRNA": 1796801019.1971948,
-    "MCD": 1796801019.1971948,
-    "NKE": 1796801019.1971948,
-    "V": 1796801019.1971948,
-    "JPM": 1796801019.1971948,
-    "WMT": 1796801019.1971948,
-    "XOM": 1796801019.1971948,
-    "PEP": 1796801019.1971948,
-    "CAT": 1796801019.1971948,
+    "MRNA": 1796802646.365089,
+    "MCD": 1796802646.365089,
+    "NKE": 1796802646.365089,
+    "V": 1796802646.365089,
+    "JPM": 1796802646.365089,
+    "WMT": 1796802646.365089,
+    "XOM": 1796802646.365089,
+    "PEP": 1796802646.365089,
+    "CAT": 1796802646.365089,
     "ANT": 1796801393.3859916,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796801393.3859916,
-    "SKHYNIX": 1796801019.1971948,
-    "SAMSUNG": 1796801019.1971948
+    "SKHYNIX": 1796802646.365089,
+    "SAMSUNG": 1796802646.365089
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3534,10 +3534,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 494 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 490 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 494,
+    "minutes_left": 490,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
