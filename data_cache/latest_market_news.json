@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796856012.778,
-  "updated_at_et": "12-09 17:40 ET",
-  "updated_at_kst": "07:40 KST",
+  "updated_at_ts": 1796856111.889,
+  "updated_at_et": "12-09 17:41 ET",
+  "updated_at_kst": "07:41 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "1599955",
+      "name": "美国FOMC利率决策(下限)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "previous": "3.75%",
+      "forecast": "4%",
+      "actual": "4%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "bearish",
+      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -2233,6 +2233,20 @@
     ],
     "INTC": [
       {
+        "title": "The Fed's rate hike puts AI's debt-fueled boom under pressure",
+        "url": "https://finance.yahoo.com/video/the-feds-rate-hike-puts-ais-debt-fueled-boom-under-pressure-220545128.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 17:05 ET",
+        "pub_ts": 1796853945.0
+      },
+      {
+        "title": "Intel Sees AI CPU Demand Surge, but Supply Constraints Threaten 2027 Growth",
+        "url": "https://www.marketbeat.com/instant-alerts/event-intel-sees-ai-cpu-demand-surge-but-supply-constraints-threaten-2027-growth-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 17:12 ET",
+        "pub_ts": 1796854355.0
+      },
+      {
         "title": "BC-Most Active Stocks",
         "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153314832.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2252,20 +2266,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:36 ET",
         "pub_ts": 1796826960.0
-      },
-      {
-        "title": "Intel Warns PC Industry Faces Its Worst 2 Years Ever as AI Drives Up Memory Prices",
-        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63990886/intel-pc-slump-ai-memory-prices?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:33 ET",
-        "pub_ts": 1796826819.0
-      },
-      {
-        "title": "GPU for Deep Learning Market Forecast to Grow from $10.01 Billion (2026) to $19.49 Billion by 2030, Profiling NVIDIA, AMD, Intel, Broadcom & 17 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/ai/articles/gpu-deep-learning-market-forecast-142100673.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:21 ET",
-        "pub_ts": 1796826060.0
       }
     ],
     "AXP": [
@@ -3522,17 +3522,17 @@
     "LUNR": 1796855021.4910367,
     "NASA": 1796856012.7777982,
     "KO": 1796856012.7777982,
-    "INTC": 1796854472.8984406,
+    "INTC": 1796856111.8885846,
     "AXP": 1796855021.4910367,
     "VRT": 1796855725.4795148,
     "DELL": 1796855725.4795148,
     "CEG": 1796855725.4795148,
     "TSLA": 1796855725.4795148,
     "HPE": 1796856012.7777982,
-    "OKLO": 1796854472.8984406,
-    "FPS": 1796854472.8984406,
+    "OKLO": 1796856111.8885846,
+    "FPS": 1796856111.8885846,
     "MU": 1796855021.4910367,
-    "SKHY": 1796854472.8984406,
+    "SKHY": 1796856111.8885846,
     "WDC": 1796855021.4910367,
     "STX": 1796855021.4910367,
     "MSTR": 1796855021.4910367,
@@ -3573,10 +3573,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
+    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
+    "event_name": "美国FOMC利率决策(下限)",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
