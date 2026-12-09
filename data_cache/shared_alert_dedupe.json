@@ -12090,7 +12090,7 @@
     },
     "2026-12-09:BLUE_BAND:SMH:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796841823.4578493
+      "ts": 1796842423.5617433
     },
     "JIN10_FLASH:20261209224738349800": {
       "device": "PC",
@@ -12387,9 +12387,13 @@
     "JIN10_FLASH:20261210025000000800": {
       "device": "PC",
       "ts": 1796842291.762178
+    },
+    "2026-12-09:GLD/FLY:5M_ENTRY+TAKE_PROFIT": {
+      "device": "PC",
+      "ts": 1796842620.984644
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796842302.8758533,
-  "updated_at": "2026-12-09T18:51:42.875911+00:00"
+  "last_heartbeat_ts": 1796842359.147434,
+  "updated_at": "2026-12-09T18:57:00.984703+00:00"
 }
