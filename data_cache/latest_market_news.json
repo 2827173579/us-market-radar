@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796831980.857,
-  "updated_at_et": "12-09 10:59 ET",
-  "updated_at_kst": "00:59 KST",
+  "updated_at_ts": 1796832063.587,
+  "updated_at_et": "12-09 11:01 ET",
+  "updated_at_kst": "01:01 KST",
   "macro_calendar": [
     {
       "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
@@ -17,13 +17,27 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 181,
+      "minutes_left": 179,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210000000002800",
+      "title": "【今日重点关注的财经数据与事件：2026年12月10日 周四】 ① 待定 国内成品油开启…",
+      "summary": "【今日重点关注的财经数据与事件：2026年12月10日 周四】 ① 待定 国内成品油开启新一轮调价窗口 ② 03:00 美联储FOMC公布利率决议和经济预期摘要 ③ 03:30 美联储主席沃什召开货币政策新闻发布会 ④ 15:00 德国11月CPI月率终值 ⑤ 16:30 瑞士央行公布利率决议 ⑥ 21:30 美国11月未季调CPI年率 ⑦ 21:30 美国11月季调后CPI月率 ⑧ 21:30 美国至12月5日当周初请失业金人数 ⑨ 21:30 美国11月季调后核心CPI月率 ⑩ 21:30 美国11月未季调核心CPI年率 ⑪ 23:00 美联储讨论修订大型银行风险加权资本要求 ⑫ 23:30 美国至12月4日当周EIA天然气库存",
+      "keywords": [
+        "美联储",
+        "CPI"
+      ],
+      "pub_ts": 1796832000.0,
+      "time_et": "12-09 11:00 ET",
+      "time_bj": "00:00 BJ",
+      "time_kst": "01:00 KST",
+      "time_display": "11:00 ET / 00:00 BJ"
+    },
     {
       "id": "20261209234442224800",
       "title": "EIA报告：12月4日当周美国除却战略储备的商业原油进口644.4万桶/日，较前一周增加…",
@@ -359,19 +373,6 @@
       "time_bj": "20:28 BJ",
       "time_kst": "21:28 KST",
       "time_display": "07:28 ET / 20:28 BJ"
-    },
-    {
-      "id": "20261209202527763800",
-      "title": "国际金逢高做空风险仍高，美元涨势或延续至2027年 | Live分析更新中",
-      "summary": "美联储即将公布利率决议，会否重蹈过度紧缩的覆辙？点阵图变化将是国际金后市关键，外汇市场正提高短期波动风险定价……",
-      "keywords": [
-        "美联储"
-      ],
-      "pub_ts": 1796819127.0,
-      "time_et": "12-09 07:25 ET",
-      "time_bj": "20:25 BJ",
-      "time_kst": "21:25 KST",
-      "time_display": "07:25 ET / 20:25 BJ"
     }
   ],
   "ticker_news": {
@@ -3561,10 +3562,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 181 分钟（12-09 14:00 ET / 04:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 179 分钟（12-09 14:00 ET / 04:00 KST）",
     "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国Federal Funds Rate",
-    "minutes_left": 181,
+    "minutes_left": 179,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
