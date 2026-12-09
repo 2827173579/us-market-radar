@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796801770.973,
-  "updated_at_et": "12-09 02:36 ET",
-  "updated_at_kst": "16:36 KST",
+  "updated_at_ts": 1796802023.876,
+  "updated_at_et": "12-09 02:40 ET",
+  "updated_at_kst": "16:40 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,13 +17,26 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 504,
+      "minutes_left": 500,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209153807810800",
+      "title": "权力威慑不再，白宫内讧四起，2028接班人正陷入“背书悖论”",
+      "summary": "随着特朗普在白宫与国会山的掌控力不断流失，副总统万斯与国务卿鲁比奥已悄然打响2028接班人之战。两人一边离不开特朗普的政治背书，一边又暗中试图与他拉开距离。",
+      "keywords": [
+        "特朗普"
+      ],
+      "pub_ts": 1796801887.0,
+      "time_et": "12-09 02:38 ET",
+      "time_bj": "15:38 BJ",
+      "time_kst": "16:38 KST",
+      "time_display": "02:38 ET / 15:38 BJ"
+    },
     {
       "id": "20261209152900247800",
       "title": "国际金逢高做空风险仍高，美元涨势或延续至2027年 | Live分析更新中",
@@ -363,20 +376,6 @@
       "time_bj": "13:06 BJ",
       "time_kst": "14:06 KST",
       "time_display": "00:06 ET / 13:06 BJ"
-    },
-    {
-      "id": "20261209125055206800",
-      "title": "又逢年底加息，2018年那场暴跌会重演吗？",
-      "summary": "又到年底，又要加息，市场开始纷纷翻起2018年的旧账！目前看着相似的盘面，究竟走到了当年的哪一步？如果砸盘的钱已经提前撤过一轮，美联储加息还能点燃什么？这篇帮你提前做好准备！",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796791855.0,
-      "time_et": "12-08 23:50 ET",
-      "time_bj": "12:50 BJ",
-      "time_kst": "13:50 KST",
-      "time_display": "23:50 ET / 12:50 BJ"
     }
   ],
   "ticker_news": {
@@ -2010,6 +2009,13 @@
     ],
     "SPCX": [
       {
+        "title": "SpaceX Targets 10-Gigawatt AI Expansion, Cites Valuation Gap in Dropped Tesla Deal",
+        "url": "https://www.marketbeat.com/instant-alerts/event-spacex-targets-10-gigawatt-ai-expansion-cites-valuation-gap-in-dropped-tesla-deal-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 02:12 ET",
+        "pub_ts": 1796800332.0
+      },
+      {
         "title": "If You'd Invested $10,000 in SpaceX at Its IPO, Here's How Much You'd Have Today",
         "url": "https://www.fool.com/investing/2026/12/09/if-you-d-invested-10000-in-spacex-at-its-ipo-heres-how-much-youd-have-today/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2036,13 +2042,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 23:05 ET",
         "pub_ts": 1796789155.0
-      },
-      {
-        "title": "The SpaceX and Tesla Merger Is Dead. Here's Why SpaceX Is Better Off by Itself in 2027.",
-        "url": "https://www.fool.com/investing/2026/12/08/the-spacex-and-tesla-merger-is-dead-here-s-why-spacex-is-better-off-by-itself-in-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 22:41 ET",
-        "pub_ts": 1796787662.0
       }
     ],
     "RKLB": [
@@ -2195,6 +2194,13 @@
     ],
     "KO": [
       {
+        "title": "Greg Abel Is Holding On to Warren Buffett's Coca-Cola Stake. New Investors Should Be Patient.",
+        "url": "https://www.fool.com/investing/2026/12/09/greg-abel-is-holding-on-to-warren-buffett-s-coca-cola-stake-new-investors-should-be-patient/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 02:25 ET",
+        "pub_ts": 1796801102.0
+      },
+      {
         "title": "Warren Buffett Said Not Buying or Selling a Share of Coca-Cola or American Express Extended Berkshire’s ‘Rip Van Winkle Slumber.’ Those Two Stocks Now Pay Greg Abel’s Berkshire More Than $1.4 Billion a Year in Dividends",
         "url": "https://247wallst.com/investing/2026/12/08/warren-buffett-said-not-buying-or-selling-a-share-of-coca-cola-or-american-express-extended-berkshires-rip-van-winkle-slumber-those-two-stocks-now-pay-greg-abels-berkshire-more-than-1-4-bill/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2221,13 +2227,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 13:12 ET",
         "pub_ts": 1796753546.0
-      },
-      {
-        "title": "Pepsi-Cola Went Bankrupt in 1923 and Again in 1931. Its New Owner Offered the Company to Coca-Cola, Which Passed. Today PepsiCo Is Worth About $190 Billion, Has Raised Its Dividend 54 Years in a Row and Yields Nearly Twice What Coke Pays",
-        "url": "https://247wallst.com/investing/2026/12/08/pepsi-cola-went-bankrupt-in-1923-and-again-in-1931-its-new-owner-offered-the-company-to-coca-cola-which-passed-today-pepsico-is-worth-about-190-billion-has-raised-its-dividend-54-years-in-a-row-a/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 09:57 ET",
-        "pub_ts": 1796741872.0
       }
     ],
     "INTC": [
@@ -3450,8 +3449,8 @@
     "SOXS": 1796801510.1042519,
     "VIXY": 1796801510.1042519,
     "NVDA": 1796801510.1042519,
-    "TSM": 1796800360.4888165,
-    "AMD": 1796800360.4888165,
+    "TSM": 1796802023.8764465,
+    "AMD": 1796802023.8764465,
     "AVGO": 1796801019.1971948,
     "AMAT": 1796801393.3859916,
     "QCOM": 1796801019.1971948,
@@ -3475,26 +3474,26 @@
     "AXTI": 1796801510.1042519,
     "AAOI": 1796801510.1042519,
     "LITE": 1796801510.1042519,
-    "GLW": 1796800360.4888165,
-    "ASTS": 1796800360.4888165,
+    "GLW": 1796802023.8764465,
+    "ASTS": 1796802023.8764465,
     "FN": 1796801510.1042519,
-    "SPCX": 1796800360.4888165,
-    "RKLB": 1796800360.4888165,
-    "FLY": 1796800360.4888165,
+    "SPCX": 1796802023.8764465,
+    "RKLB": 1796802023.8764465,
+    "FLY": 1796802023.8764465,
     "LUNR": 1796801019.1971948,
-    "NASA": 1796800360.4888165,
-    "KO": 1796800360.4888165,
-    "INTC": 1796800360.4888165,
+    "NASA": 1796802023.8764465,
+    "KO": 1796802023.8764465,
+    "INTC": 1796802023.8764465,
     "AXP": 1796801019.1971948,
     "VRT": 1796801393.3859916,
     "DELL": 1796801393.3859916,
     "CEG": 1796801393.3859916,
     "TSLA": 1796801393.3859916,
     "HPE": 1796801393.3859916,
-    "OKLO": 1796800360.4888165,
-    "FPS": 1796800360.4888165,
+    "OKLO": 1796802023.8764465,
+    "FPS": 1796802023.8764465,
     "MU": 1796801019.1971948,
-    "SKHY": 1796800360.4888165,
+    "SKHY": 1796802023.8764465,
     "WDC": 1796801019.1971948,
     "STX": 1796801019.1971948,
     "MSTR": 1796801019.1971948,
@@ -3535,10 +3534,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 504 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 500 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 504,
+    "minutes_left": 500,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
