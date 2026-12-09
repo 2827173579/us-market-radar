@@ -1,9 +1,22 @@
 {
-  "updated_at_ts": 1796789931.572,
-  "updated_at_et": "12-08 23:18 ET",
-  "updated_at_kst": "13:18 KST",
+  "updated_at_ts": 1796790018.372,
+  "updated_at_et": "12-08 23:20 ET",
+  "updated_at_kst": "13:20 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261209121918237800",
+      "title": "摩根士丹利下调2027年油价预测，全球原油供应过剩或达280万桶/日",
+      "summary": "摩根士丹利将2027年一季度布油均价预测下调5美元至每桶95美元，并预计全球原油供应将超过需求280万桶/日。布油价格可能在2027年逐季回落。点击查看...",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796789958.0,
+      "time_et": "12-08 23:19 ET",
+      "time_bj": "12:19 BJ",
+      "time_kst": "13:19 KST",
+      "time_display": "23:19 ET / 12:19 BJ"
+    },
     {
       "id": "20261209114955689800",
       "title": "特朗普助手直接致信美联储理事！降息施压正触及央行决策中枢",
@@ -354,19 +367,6 @@
       "time_bj": "09:07 BJ",
       "time_kst": "10:07 KST",
       "time_display": "20:07 ET / 09:07 BJ"
-    },
-    {
-      "id": "20261209090624659800",
-      "title": "新西兰联储：委员们一致认为，如果通胀压力大体如预期演变，很可能需要进一步加息。",
-      "summary": "新西兰联储：委员们一致认为，如果通胀压力大体如预期演变，很可能需要进一步加息。",
-      "keywords": [
-        "加息"
-      ],
-      "pub_ts": 1796778384.0,
-      "time_et": "12-08 20:06 ET",
-      "time_bj": "09:06 BJ",
-      "time_kst": "10:06 KST",
-      "time_display": "20:06 ET / 09:06 BJ"
     }
   ],
   "ticker_news": {
@@ -1993,18 +1993,25 @@
     ],
     "SPCX": [
       {
-        "title": "The SpaceX and Tesla Merger Is Dead. Here's Why SpaceX Is Better Off by Itself in 2027.",
-        "url": "https://www.fool.com/investing/2026/12/08/the-spacex-and-tesla-merger-is-dead-here-s-why-spacex-is-better-off-by-itself-in-2027/?.tsrc=rss",
+        "title": "Verizon CEO sends strong signal to SpaceX stock investors",
+        "url": "https://www.thestreet.com/investing/stocks/verizon-ceo-sends-strong-signal-to-spacex-stock-investors?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 22:41 ET",
-        "pub_ts": 1796787662.0
+        "time": "12-08 23:07 ET",
+        "pub_ts": 1796789220.0
       },
       {
         "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
         "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 22:37 ET",
-        "pub_ts": 1796787422.0
+        "time": "12-08 23:05 ET",
+        "pub_ts": 1796789155.0
+      },
+      {
+        "title": "The SpaceX and Tesla Merger Is Dead. Here's Why SpaceX Is Better Off by Itself in 2027.",
+        "url": "https://www.fool.com/investing/2026/12/08/the-spacex-and-tesla-merger-is-dead-here-s-why-spacex-is-better-off-by-itself-in-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 22:41 ET",
+        "pub_ts": 1796787662.0
       },
       {
         "title": "Elon Musk Said ‘I’m Not Selling Any Shares’ Before SpaceX’s Record-Breaking IPO — But Anthropic’s Cofounders Cashed Out $1.96 Billion in Theirs",
@@ -2019,13 +2026,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 21:13 ET",
         "pub_ts": 1796782413.0
-      },
-      {
-        "title": "Amazon Tried to Stop SpaceX's 1 Million AI Satellites. The FCC Said Yes Anyway.",
-        "url": "https://www.fool.com/investing/2026/12/08/amazon-tried-to-stop-spacexs-1-million-ai-satellites-the-fcc-said-yes-anyway/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 19:25 ET",
-        "pub_ts": 1796775902.0
       }
     ],
     "RKLB": [
@@ -3422,16 +3422,16 @@
     "SOXX": 1796789575.3775551,
     "SPY": 1796789575.3775551,
     "QQQ": 1796789575.3775551,
-    "KORU": 1796788447.9925008,
-    "SOXL": 1796788447.9925008,
+    "KORU": 1796790018.3715074,
+    "SOXL": 1796790018.3715074,
     "SMH": 1796789575.3775551,
-    "KSTR": 1796788447.9925008,
-    "TLT": 1796788447.9925008,
-    "SQQQ": 1796788447.9925008,
-    "GLD": 1796788447.9925008,
-    "IGV": 1796788447.9925008,
-    "SOXS": 1796788447.9925008,
-    "VIXY": 1796788447.9925008,
+    "KSTR": 1796790018.3715074,
+    "TLT": 1796790018.3715074,
+    "SQQQ": 1796790018.3715074,
+    "GLD": 1796790018.3715074,
+    "IGV": 1796790018.3715074,
+    "SOXS": 1796790018.3715074,
+    "VIXY": 1796790018.3715074,
     "NVDA": 1796788660.5958898,
     "TSM": 1796788660.5958898,
     "AMD": 1796788660.5958898,
@@ -3441,7 +3441,7 @@
     "MSFT": 1796789154.958517,
     "GOOGL": 1796789154.958517,
     "ASML": 1796789154.958517,
-    "KOSPI": 1796788447.9925008,
+    "KOSPI": 1796790018.3715074,
     "META": 1796789154.958517,
     "AAPL": 1796789154.958517,
     "AMZN": 1796789154.958517,
@@ -3458,10 +3458,10 @@
     "AXTI": 1796789575.3775551,
     "AAOI": 1796789575.3775551,
     "LITE": 1796789575.3775551,
-    "GLW": 1796788447.9925008,
-    "ASTS": 1796788447.9925008,
+    "GLW": 1796790018.3715074,
+    "ASTS": 1796790018.3715074,
     "FN": 1796789575.3775551,
-    "SPCX": 1796788447.9925008,
+    "SPCX": 1796790018.3715074,
     "RKLB": 1796788660.5958898,
     "FLY": 1796788660.5958898,
     "LUNR": 1796788660.5958898,
@@ -3474,10 +3474,10 @@
     "CEG": 1796789154.958517,
     "TSLA": 1796789154.958517,
     "HPE": 1796789154.958517,
-    "OKLO": 1796788447.9925008,
-    "FPS": 1796788447.9925008,
-    "MU": 1796788447.9925008,
-    "SKHY": 1796788447.9925008,
+    "OKLO": 1796790018.3715074,
+    "FPS": 1796790018.3715074,
+    "MU": 1796790018.3715074,
+    "SKHY": 1796790018.3715074,
     "WDC": 1796788568.3586907,
     "STX": 1796788568.3586907,
     "MSTR": 1796788660.5958898,
@@ -3519,7 +3519,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (22:49 ET / 11:49 BJ) [美联储] [降息] [特朗普]：美联储议息会议前一周至会后两天本属政策沟通静默期，特朗普助手却在此期间向理事会成员发邮件转达降息诉求，白宫官员回应称“美联储完全政治化了”。点击查看...",
+    "detail": "⚡ 最新核心快讯 (23:19 ET / 12:19 BJ) [原油]：摩根士丹利将2027年一季度布油均价预测下调5美元至每桶95美元，并预计全球原油供应将超过需求280万桶/日。布油价格可能在2027年逐季回落。点击查看...",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
