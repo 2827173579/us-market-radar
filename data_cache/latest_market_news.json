@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796804305.266,
-  "updated_at_et": "12-09 03:18 ET",
-  "updated_at_kst": "17:18 KST",
+  "updated_at_ts": 1796804581.962,
+  "updated_at_et": "12-09 03:23 ET",
+  "updated_at_kst": "17:23 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 462,
+      "minutes_left": 457,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -1202,6 +1202,13 @@
     ],
     "GOOGL": [
       {
+        "title": "Neo4j Showcases AI Momentum",
+        "url": "https://finance.yahoo.com/technology/ai/articles/neo4j-showcases-ai-momentum-080100030.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 03:01 ET",
+        "pub_ts": 1796803260.0
+      },
+      {
         "title": "Greg Abel Is Holding On to Warren Buffett's Coca-Cola Stake. New Investors Should Be Patient.",
         "url": "https://www.fool.com/investing/2026/12/09/greg-abel-is-holding-on-to-warren-buffett-s-coca-cola-stake-new-investors-should-be-patient/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1228,13 +1235,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 22:41 ET",
         "pub_ts": 1796787662.0
-      },
-      {
-        "title": "5 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027",
-        "url": "https://finance.yahoo.com/technology/ai/articles/5-most-popular-robotics-automation-002213988.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 19:22 ET",
-        "pub_ts": 1796775733.0
       }
     ],
     "ASML": [
@@ -1387,13 +1387,6 @@
     ],
     "AMZN": [
       {
-        "title": "The next big trade may have nothing to do with AI",
-        "url": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:00 ET",
-        "pub_ts": 1796760000.0
-      },
-      {
         "title": "A Four-Legged Delivery Robot Knocks Him Down on His Own Sidewalk, and He Settles for $300,000. Medicare Paid His Hospital Bills, and Takes Its Cut Before He Sees a Dollar",
         "url": "https://247wallst.com/personal-finance/2026/12/08/a-four-legged-delivery-robot-knocks-him-down-on-his-own-sidewalk-and-he-settles-for-300000-medicare-paid-his-hospital-bills-and-takes-its-cut-before-he-sees-a-dollar/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1420,6 +1413,13 @@
         "source": "Yahoo Finance",
         "time": "12-08 19:25 ET",
         "pub_ts": 1796775902.0
+      },
+      {
+        "title": "Deutsche Bank says AWS is reasserting its AI edge",
+        "url": "https://www.thestreet.com/investing/stocks/deutsche-bank-says-aws-is-reasserting-its-ai-edge?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 17:17 ET",
+        "pub_ts": 1796768220.0
       }
     ],
     "PLTR": [
@@ -3440,14 +3440,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796802947.4817107,
-    "IWM": 1796802947.4817107,
-    "SOXX": 1796802947.4817107,
-    "SPY": 1796802947.4817107,
-    "QQQ": 1796802947.4817107,
+    "DIA": 1796804581.9624283,
+    "IWM": 1796804581.9624283,
+    "SOXX": 1796804581.9624283,
+    "SPY": 1796804581.9624283,
+    "QQQ": 1796804581.9624283,
     "KORU": 1796803028.6912162,
     "SOXL": 1796803028.6912162,
-    "SMH": 1796802947.4817107,
+    "SMH": 1796804581.9624283,
     "KSTR": 1796803028.6912162,
     "TLT": 1796803028.6912162,
     "SQQQ": 1796803028.6912162,
@@ -3459,19 +3459,19 @@
     "TSM": 1796803526.3599598,
     "AMD": 1796803526.3599598,
     "AVGO": 1796804305.2656095,
-    "AMAT": 1796802947.4817107,
+    "AMAT": 1796804581.9624283,
     "QCOM": 1796804305.2656095,
-    "MSFT": 1796802947.4817107,
-    "GOOGL": 1796802947.4817107,
-    "ASML": 1796802947.4817107,
+    "MSFT": 1796804581.9624283,
+    "GOOGL": 1796804581.9624283,
+    "ASML": 1796804581.9624283,
     "KOSPI": 1796803028.6912162,
-    "META": 1796802947.4817107,
-    "AAPL": 1796802947.4817107,
-    "AMZN": 1796802947.4817107,
-    "PLTR": 1796802947.4817107,
-    "CRWV": 1796802947.4817107,
+    "META": 1796804581.9624283,
+    "AAPL": 1796804581.9624283,
+    "AMZN": 1796804581.9624283,
+    "PLTR": 1796804581.9624283,
+    "CRWV": 1796804581.9624283,
     "NBIS": 1796803028.6912162,
-    "NOW": 1796802947.4817107,
+    "NOW": 1796804581.9624283,
     "BE": 1796803028.6912162,
     "APLD": 1796803028.6912162,
     "VST": 1796803028.6912162,
@@ -3492,11 +3492,11 @@
     "KO": 1796803526.3599598,
     "INTC": 1796803526.3599598,
     "AXP": 1796804305.2656095,
-    "VRT": 1796802947.4817107,
-    "DELL": 1796802947.4817107,
-    "CEG": 1796802947.4817107,
-    "TSLA": 1796802947.4817107,
-    "HPE": 1796802947.4817107,
+    "VRT": 1796804581.9624283,
+    "DELL": 1796804581.9624283,
+    "CEG": 1796804581.9624283,
+    "TSLA": 1796804581.9624283,
+    "HPE": 1796804581.9624283,
     "OKLO": 1796803526.3599598,
     "FPS": 1796803526.3599598,
     "MU": 1796804305.2656095,
@@ -3509,7 +3509,7 @@
     "BTC-USD": 1796804305.2656095,
     "COIN": 1796804305.2656095,
     "LLY": 1796804305.2656095,
-    "ORCL": 1796802947.4817107,
+    "ORCL": 1796804581.9624283,
     "MRNA": 1796804305.2656095,
     "MCD": 1796804305.2656095,
     "NKE": 1796804305.2656095,
@@ -3519,9 +3519,9 @@
     "XOM": 1796804305.2656095,
     "PEP": 1796804305.2656095,
     "CAT": 1796804305.2656095,
-    "ANT": 1796802947.4817107,
+    "ANT": 1796804581.9624283,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796802947.4817107,
+    "TQQQ": 1796804581.9624283,
     "SKHYNIX": 1796804305.2656095,
     "SAMSUNG": 1796804305.2656095
   },
@@ -3541,10 +3541,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 462 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 457 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 462,
+    "minutes_left": 457,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
