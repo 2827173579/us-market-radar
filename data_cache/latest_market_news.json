@@ -1,29 +1,43 @@
 {
-  "updated_at_ts": 1796853863.097,
-  "updated_at_et": "12-09 17:04 ET",
-  "updated_at_kst": "07:04 KST",
+  "updated_at_ts": 1796854210.584,
+  "updated_at_et": "12-09 17:10 ET",
+  "updated_at_kst": "07:10 KST",
   "macro_calendar": [
     {
-      "event_id": "1599955",
-      "name": "美国FOMC利率决策(下限)",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "3.75%",
-      "forecast": "4%",
-      "actual": "4%",
-      "unit": "%",
-      "status": "released",
+      "previous": "4.00%",
+      "forecast": "4.25%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "bearish",
-      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210060756865800",
+      "title": "【英伟达提交10-Q文件：警告可能面临重大罚款】 12月10日讯，英伟达(NVDA.O)…",
+      "summary": "【英伟达提交10-Q文件：警告可能面临重大罚款】 12月10日讯，英伟达(NVDA.O)当地时间周三在截止日期前向美国证交会提交了此前推迟提交的10-Q季度报告，英伟达在报告中警告投资者称，如果公司被认定违反美国出口管制规定，可能面临金额重大的罚款。公司仍在审查向某一特定客户交付受出口管制芯片的情况，如果发现相关交付违反出口管制规定，将主动向美国监管机构报告。英伟达在文件中表示：“我们认为，与这项出口管制合规事项相关的潜在罚款和处罚具有合理发生的可能性，而且金额可能重大。鉴于目前调查仍处于早期阶段，且存在诸多不确定性，我们无法合理估计可能产生的损失金额或损失范围。”",
+      "keywords": [
+        "芯片",
+        "英伟达"
+      ],
+      "pub_ts": 1796854076.0,
+      "time_et": "12-09 17:07 ET",
+      "time_bj": "06:07 BJ",
+      "time_kst": "07:07 KST",
+      "time_display": "17:07 ET / 06:07 BJ"
+    },
     {
       "id": "20261210055914167800",
       "title": "【黄仁勋年薪降至1美元】 12月10日讯，英伟达(NVDA.O)在提交给美国证交会的文件…",
@@ -364,19 +378,6 @@
       "time_bj": "04:22 BJ",
       "time_kst": "05:22 KST",
       "time_display": "15:22 ET / 04:22 BJ"
-    },
-    {
-      "id": "20261210040827005800",
-      "title": "【沃什认为，抑制通胀不必以股市下跌为代价】 12月10日讯，综合外媒报道，美联储主席沃什…",
-      "summary": "【沃什认为，抑制通胀不必以股市下跌为代价】 12月10日讯，综合外媒报道，美联储主席沃什回应了一个问题：美联储是否需要刺破高企的股价，才能抑制消费经济的热度。沃什表示，他对此采取更广泛的视角。金融市场的其他领域更为重要。他说：“当我考虑金融环境时，我首先关注的并不是股市的表现。我还会考察债券、外汇和大宗商品市场。”",
-      "keywords": [
-        "美联储"
-      ],
-      "pub_ts": 1796846907.0,
-      "time_et": "12-09 15:08 ET",
-      "time_bj": "04:08 BJ",
-      "time_kst": "05:08 KST",
-      "time_display": "15:08 ET / 04:08 BJ"
     }
   ],
   "ticker_news": {
@@ -1085,6 +1086,13 @@
     ],
     "AMAT": [
       {
+        "title": "Applied Materials vs. SK Hynix: Which Tech Stock Is a Better Buy for 2027?",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/09/applied-materials-vs-sk-hynix-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:50 ET",
+        "pub_ts": 1796853002.0
+      },
+      {
         "title": "Applied Materials (AMAT) Agreed To A $252.5 Million Export Control Penalty",
         "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-amat-agreed-252-201401694.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1111,13 +1119,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 13:44 ET",
         "pub_ts": 1796841840.0
-      },
-      {
-        "title": "Blocker Plate for Semiconductor Equipment Market Forecast to Grow from $2.84 Billion (2026) to $4.04 Billion by 2032, Profiling Applied Materials, Lam Research, Tokyo Electron & 8 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/articles/blocker-plate-semiconductor-equipment-market-183800172.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:38 ET",
-        "pub_ts": 1796841480.0
       }
     ],
     "QCOM": [
@@ -1203,32 +1204,32 @@
         "pub_ts": 1796841299.0
       },
       {
+        "title": "Google's new quantum research looks very bad for bitcoin. Here's why.",
+        "url": "https://finance.yahoo.com/video/googles-new-quantum-research-looks-very-bad-for-bitcoin-heres-why-215439309.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:54 ET",
+        "pub_ts": 1796853279.0
+      },
+      {
+        "title": "OpenAI's growth may be stalling, but AI chip rental prices keep climbing",
+        "url": "https://finance.yahoo.com/video/openais-growth-may-be-stalling-but-ai-chip-rental-prices-keep-climbing-214342929.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:43 ET",
+        "pub_ts": 1796852622.0
+      },
+      {
+        "title": "Bitcoin Pares Surge On Fed Decision, ETFs Rebound. GameStop Sells BTC Holdings.",
+        "url": "https://finance.yahoo.com/m/f4bc51d6-645c-32fe-bf42-50f0d6660b08/bitcoin-pares-surge-on-fed.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:33 ET",
+        "pub_ts": 1796852003.0
+      },
+      {
         "title": "Strategy, Coinbase stocks rally on Google's new research",
         "url": "https://www.thestreet.com/crypto/markets/strategy-coinbase-stocks-rally-on-googles-new-research?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 16:29 ET",
         "pub_ts": 1796851740.0
-      },
-      {
-        "title": "Deirdre Bosa on what the Fed's 25 bps hike means for AI stocks",
-        "url": "https://finance.yahoo.com/video/deirdre-bosa-on-what-the-feds-25-bps-hike-means-for-ai-stocks-212403622.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:24 ET",
-        "pub_ts": 1796851443.0
-      },
-      {
-        "title": "$1,000 in Amazon 10 Years Ago Is Worth $6,984 Today. $1,000 in the S&P 500? Just $3,324",
-        "url": "https://www.tikr.com/blog/1000-in-amazon-10-years-ago-is-worth-6859-today-1000-in-the-sp-500-just-3324?ref=yahoofinance&tlnk=yf-261209-5wv2wpfg&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:50 ET",
-        "pub_ts": 1796849427.0
-      },
-      {
-        "title": "Cathie Wood makes a surprising shift from Nvidia to AMD",
-        "url": "https://finance.yahoo.com/technology/articles/cathie-wood-makes-surprising-shift-204239804.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:42 ET",
-        "pub_ts": 1796848959.0
       }
     ],
     "ASML": [
@@ -2410,6 +2411,20 @@
     ],
     "TSLA": [
       {
+        "title": "Tesla Stock (TSLA) May Have Become Too Expensive Even for Elon Musk",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-tsla-may-become-214100762.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:41 ET",
+        "pub_ts": 1796852460.0
+      },
+      {
+        "title": "Musk Calls Chinese Carmakers “Super Good.” BYD Is the Proof in Tesla’s Own Market",
+        "url": "https://www.tikr.com/blog/musk-calls-chinese-carmakers-super-good-byd-is-the-proof-in-teslas-own-market?ref=yahoofinance&tlnk=yf-261209-3hhx79qq&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:35 ET",
+        "pub_ts": 1796852123.0
+      },
+      {
         "title": "Rivian’s D2 Robotaxi Tackles Forgotten Phones — A Pain Point Uber CEO Dara Khosrowshahi Raised On Tesla Robotaxi Plans",
         "url": "https://stocktwits.com/news-articles/markets/equity/rivian-s-d2-robotaxi-tackles-forgotten-phones-a-pain-point-uber-ceo-dara-khosrowshahi-raised-on-tesla-robotaxi-plans/cN5k748R9D3?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2429,20 +2444,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 15:30 ET",
         "pub_ts": 1796848209.0
-      },
-      {
-        "title": "Tesla (TSLA) Could Be 39% Below Fair Value On Merger Talks Collapse",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-could-39-below-201215296.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:12 ET",
-        "pub_ts": 1796847135.0
-      },
-      {
-        "title": "Opinion: Musk Sees “Universal Epic Income in 5 to 10 Years.” Grok and Optimus Have to Deliver It First",
-        "url": "https://www.tikr.com/blog/opinion-musk-sees-universal-epic-income-in-5-to-10-years-grok-and-optimus-have-to-deliver-it-first?ref=yahoofinance&tlnk=yf-261209-5jmf7x5j&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:09 ET",
-        "pub_ts": 1796846954.0
       }
     ],
     "HPE": [
@@ -3298,6 +3299,20 @@
     ],
     "ANT": [
       {
+        "title": "OpenAI's growth may be stalling, but AI chip rental prices keep climbing",
+        "url": "https://finance.yahoo.com/video/openais-growth-may-be-stalling-but-ai-chip-rental-prices-keep-climbing-214342929.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:43 ET",
+        "pub_ts": 1796852622.0
+      },
+      {
+        "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+        "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures%3A-nvidia.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:59 ET",
+        "pub_ts": 1796853589.0
+      },
+      {
         "title": "Prediction: This Will Be Anthropic's Stock Price by the End of 2027",
         "url": "https://www.fool.com/investing/2026/12/09/prediction-this-will-be-anthropic-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3317,20 +3332,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:00 ET",
         "pub_ts": 1796842800.0
-      },
-      {
-        "title": "Should You Buy Anthropic Stock Now, Or Wait?",
-        "url": "https://www.trefis.com/stock/ant/articles/632321/should-you-buy-anthropic-stock-now-or-wait/2026-12-09?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:34 ET",
-        "pub_ts": 1796841263.0
-      },
-      {
-        "title": "Anthropic Stock Plunged 12.9% on Day One — What History Says About Mega-IPOs",
-        "url": "https://moneylion.com/trending/money/anthropic-stock-what-history-says-buying-mega-ipos-first-year?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:00 ET",
-        "pub_ts": 1796835643.0
       }
     ],
     "XAUUSD": [
@@ -3472,30 +3473,30 @@
     "KORU": 1796853776.2619226,
     "SOXL": 1796853776.2619226,
     "SMH": 1796853776.2619226,
-    "KSTR": 1796852502.3558702,
-    "TLT": 1796852502.3558702,
-    "SQQQ": 1796852502.3558702,
-    "GLD": 1796852502.3558702,
-    "IGV": 1796852502.3558702,
+    "KSTR": 1796854210.5843601,
+    "TLT": 1796854210.5843601,
+    "SQQQ": 1796854210.5843601,
+    "GLD": 1796854210.5843601,
+    "IGV": 1796854210.5843601,
     "SOXS": 1796852864.2859275,
-    "VIXY": 1796852502.3558702,
+    "VIXY": 1796854210.5843601,
     "NVDA": 1796852864.2859275,
     "TSM": 1796852864.2859275,
     "AMD": 1796852864.2859275,
     "AVGO": 1796853450.6869226,
-    "AMAT": 1796852502.3558702,
+    "AMAT": 1796854210.5843601,
     "QCOM": 1796853450.6869226,
-    "MSFT": 1796852502.3558702,
-    "GOOGL": 1796852502.3558702,
-    "ASML": 1796852502.3558702,
-    "KOSPI": 1796852502.3558702,
-    "META": 1796852502.3558702,
-    "AAPL": 1796852502.3558702,
-    "AMZN": 1796852502.3558702,
-    "PLTR": 1796852502.3558702,
-    "CRWV": 1796852502.3558702,
+    "MSFT": 1796854210.5843601,
+    "GOOGL": 1796854210.5843601,
+    "ASML": 1796854210.5843601,
+    "KOSPI": 1796854210.5843601,
+    "META": 1796854210.5843601,
+    "AAPL": 1796854210.5843601,
+    "AMZN": 1796854210.5843601,
+    "PLTR": 1796854210.5843601,
+    "CRWV": 1796854210.5843601,
     "NBIS": 1796852864.2859275,
-    "NOW": 1796852502.3558702,
+    "NOW": 1796854210.5843601,
     "BE": 1796852864.2859275,
     "APLD": 1796852864.2859275,
     "VST": 1796852864.2859275,
@@ -3516,10 +3517,10 @@
     "KO": 1796852864.2859275,
     "INTC": 1796852956.9799526,
     "AXP": 1796853450.6869226,
-    "VRT": 1796852502.3558702,
-    "DELL": 1796852502.3558702,
-    "CEG": 1796852502.3558702,
-    "TSLA": 1796852502.3558702,
+    "VRT": 1796854210.5843601,
+    "DELL": 1796854210.5843601,
+    "CEG": 1796854210.5843601,
+    "TSLA": 1796854210.5843601,
     "HPE": 1796852864.2859275,
     "OKLO": 1796852956.9799526,
     "FPS": 1796852956.9799526,
@@ -3533,7 +3534,7 @@
     "BTC-USD": 1796853450.6869226,
     "COIN": 1796853450.6869226,
     "LLY": 1796853450.6869226,
-    "ORCL": 1796852502.3558702,
+    "ORCL": 1796854210.5843601,
     "MRNA": 1796853450.6869226,
     "MCD": 1796853450.6869226,
     "NKE": 1796853450.6869226,
@@ -3543,7 +3544,7 @@
     "XOM": 1796853450.6869226,
     "PEP": 1796853450.6869226,
     "CAT": 1796853776.2619226,
-    "ANT": 1796852502.3558702,
+    "ANT": 1796854210.5843601,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796853450.6869226,
     "SKHYNIX": 1796853450.6869226,
@@ -3565,10 +3566,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
-    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
-    "event_name": "美国FOMC利率决策(下限)",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
