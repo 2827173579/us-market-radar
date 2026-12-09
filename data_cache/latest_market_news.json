@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796794876.868,
-  "updated_at_et": "12-09 00:41 ET",
-  "updated_at_kst": "14:41 KST",
+  "updated_at_ts": 1796795142.177,
+  "updated_at_et": "12-09 00:45 ET",
+  "updated_at_kst": "14:45 KST",
   "macro_calendar": [
     {
-      "event_id": "15849",
-      "name": "美国美联储FOMC议息会议",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
-      "pub_time_ts": 1796832000.0,
-      "pub_time_et": "12-09 11:00 ET",
-      "pub_time_bj": "00:00 BJ",
-      "pub_time_kst": "01:00 KST",
-      "previous": "待公布",
-      "forecast": "待公布",
+      "pub_time_ts": 1796842800.0,
+      "pub_time_et": "12-09 14:00 ET",
+      "pub_time_bj": "03:00 BJ",
+      "pub_time_kst": "04:00 KST",
+      "previous": "4.00%",
+      "forecast": "4.25%",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 619,
+      "minutes_left": 795,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -3314,6 +3314,13 @@
         "pub_ts": 1796766651.0
       },
       {
+        "title": "AI Token Use Skyrocketed This Year. Here's What It Means for Anthropic in 2027",
+        "url": "https://www.fool.com/investing/2026/12/09/ai-token-use-skyrocketed-this-year-here-s-what-it-means-for-anthropic-in-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 00:27 ET",
+        "pub_ts": 1796794065.0
+      },
+      {
         "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
         "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3333,13 +3340,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 20:25 ET",
         "pub_ts": 1796779502.0
-      },
-      {
-        "title": "Five State Finance Chiefs Sound Alarm Over Anthropic’s Rapid Stock Index Entry",
-        "url": "https://stocktwits.com/news-articles/markets/equity/five-state-finance-chiefs-sound-alarm-over-anthropic-s-rapid-stock-index-entry/cN5K5XzR9Hz?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 18:13 ET",
-        "pub_ts": 1796771595.0
       }
     ],
     "XAUUSD": [
@@ -3502,20 +3502,20 @@
     "MSTR": 1796794876.8677208,
     "SNDK": 1796794876.8677208,
     "CRWD": 1796794876.8677208,
-    "BTC-USD": 1796793360.6733637,
-    "COIN": 1796793360.6733637,
-    "LLY": 1796793360.6733637,
+    "BTC-USD": 1796795142.1772802,
+    "COIN": 1796795142.1772802,
+    "LLY": 1796795142.1772802,
     "ORCL": 1796793843.8649015,
-    "MRNA": 1796793360.6733637,
-    "MCD": 1796793360.6733637,
-    "NKE": 1796793360.6733637,
-    "V": 1796793360.6733637,
-    "JPM": 1796793452.2761405,
-    "WMT": 1796793452.2761405,
-    "XOM": 1796793452.2761405,
-    "PEP": 1796793452.2761405,
-    "CAT": 1796793452.2761405,
-    "ANT": 1796793452.2761405,
+    "MRNA": 1796795142.1772802,
+    "MCD": 1796795142.1772802,
+    "NKE": 1796795142.1772802,
+    "V": 1796795142.1772802,
+    "JPM": 1796795142.1772802,
+    "WMT": 1796795142.1772802,
+    "XOM": 1796795142.1772802,
+    "PEP": 1796795142.1772802,
+    "CAT": 1796795142.1772802,
+    "ANT": 1796795142.1772802,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796794244.679095,
     "SKHYNIX": 1796794876.8677208,
@@ -3537,10 +3537,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 619 分钟（12-09 11:00 ET / 01:00 KST）",
-    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 619,
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 795 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
+    "minutes_left": 795,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
