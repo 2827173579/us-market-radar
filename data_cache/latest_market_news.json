@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796818733.561,
-  "updated_at_et": "12-09 07:18 ET",
-  "updated_at_kst": "21:18 KST",
+  "updated_at_ts": 1796818835.074,
+  "updated_at_et": "12-09 07:20 ET",
+  "updated_at_kst": "21:20 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 222,
+      "minutes_left": 220,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -3306,8 +3306,8 @@
         "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
         "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 06:34 ET",
-        "pub_ts": 1796816054.0
+        "time": "12-09 07:17 ET",
+        "pub_ts": 1796818655.0
       },
       {
         "title": "Be Greedy When Others Are Fearful? The Crypto Fear & Greed Index Is Now Flashing Extreme Fear.",
@@ -3511,7 +3511,7 @@
     "XOM": 1796818624.9040785,
     "PEP": 1796818624.9040785,
     "CAT": 1796818624.9040785,
-    "ANT": 1796817034.5777636,
+    "ANT": 1796818835.074067,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796818624.9040785,
     "SKHYNIX": 1796818624.9040785,
@@ -3533,10 +3533,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 222 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 220 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 222,
+    "minutes_left": 220,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
