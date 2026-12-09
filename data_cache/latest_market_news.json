@@ -1,29 +1,44 @@
 {
-  "updated_at_ts": 1796807663.577,
-  "updated_at_et": "12-09 04:14 ET",
-  "updated_at_kst": "18:14 KST",
+  "updated_at_ts": 1796807909.385,
+  "updated_at_et": "12-09 04:18 ET",
+  "updated_at_kst": "18:18 KST",
   "macro_calendar": [
     {
-      "event_id": "15849",
-      "name": "美国美联储FOMC议息会议",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
-      "pub_time_ts": 1796832000.0,
-      "pub_time_et": "12-09 11:00 ET",
-      "pub_time_bj": "00:00 BJ",
-      "pub_time_kst": "01:00 KST",
-      "previous": "待公布",
-      "forecast": "待公布",
+      "pub_time_ts": 1796842800.0,
+      "pub_time_et": "12-09 14:00 ET",
+      "pub_time_bj": "03:00 BJ",
+      "pub_time_kst": "04:00 KST",
+      "previous": "4.00%",
+      "forecast": "4.25%",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 406,
+      "minutes_left": 582,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261209171443341800",
+      "title": "降息押注已起！市场激辩美联储会否重演欧央行2011年误判",
+      "summary": "面对高企的通胀、坚挺的GDP与突现收缩的就业报告，华尔街正激烈争论：美联储究竟是在给过热经济降温，还是正在步欧洲央行2011年“后视镜式加息”的后尘？点击查看…",
+      "keywords": [
+        "美联储",
+        "降息",
+        "加息"
+      ],
+      "pub_ts": 1796807683.0,
+      "time_et": "12-09 04:14 ET",
+      "time_bj": "17:14 BJ",
+      "time_kst": "18:14 KST",
+      "time_display": "04:14 ET / 17:14 BJ"
+    },
     {
       "id": "20261209165932470800",
       "title": "英伟达季报补交到期，快速发债会受限吗",
@@ -367,22 +382,6 @@
       "time_bj": "13:57 BJ",
       "time_kst": "14:57 KST",
       "time_display": "00:57 ET / 13:57 BJ"
-    },
-    {
-      "id": "20261209135353311800",
-      "title": "【期货盯盘神器专属文章】超级72小时来袭！今晚美联储加息几无悬念，明晚CPI或才是真正的…",
-      "summary": "【期货盯盘神器专属文章】超级72小时来袭！今晚美联储加息几无悬念，明晚CPI或才是真正的重头戏。点阵图暗藏鹰鸽博弈，美股负伽马或放大市场波动，加息与重启短债购买或接踵而至。五大华尔街投行最新前瞻，点击解锁四大核心博弈。",
-      "keywords": [
-        "美联储",
-        "加息",
-        "CPI",
-        "美股"
-      ],
-      "pub_ts": 1796795633.0,
-      "time_et": "12-09 00:53 ET",
-      "time_bj": "13:53 BJ",
-      "time_kst": "14:53 KST",
-      "time_display": "00:53 ET / 13:53 BJ"
     }
   ],
   "ticker_news": {
@@ -943,11 +942,25 @@
     ],
     "NVDA": [
       {
+        "title": "London’s FTSE 100 edges up near record territory ahead of Fed",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/london-ftse-100-edges-near-085624215.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 03:56 ET",
+        "pub_ts": 1796806584.0
+      },
+      {
         "title": "The Stock Market Is Doing Something For Only the 2nd Time in Over 150 Years, and History Is Clear on What Comes Next",
         "url": "https://www.fool.com/investing/2026/12/09/the-stock-market-is-doing-something-for-only-the-2nd-time-in-over-150-years-and-history-is-clear-on-what-comes-next/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 03:20 ET",
         "pub_ts": 1796804402.0
+      },
+      {
+        "title": "Nvidia Fears Overshadow the FOMC: Market Analysis",
+        "url": "https://finance.yahoo.com/video/nvidia-fears-overshadow-fomc-market-081624026.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 03:16 ET",
+        "pub_ts": 1796804184.0
       },
       {
         "title": "Nokia and SK Telecom collaborate on RAN Digital Twin using NVIDIA technology to advance AI-native networks",
@@ -962,20 +975,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 02:26 ET",
         "pub_ts": 1796801209.0
-      },
-      {
-        "title": "‘Months Of Scrutiny And Headline Risks’: JPMorgan Reportedly Maintains Underweight On NVDA Stock — Analyst Flags Financial Risks Building",
-        "url": "https://stocktwits.com/news-articles/markets/equity/months-of-scrutiny-and-headline-risks-jp-morgan-reportedly-maintains-underweight-on-nvda-stock-analyst-flags-financial-risks-building/cN5jVJyR9vF?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 01:50 ET",
-        "pub_ts": 1796799028.0
-      },
-      {
-        "title": "If You'd Invested $10,000 in SpaceX at Its IPO, Here's How Much You'd Have Today",
-        "url": "https://www.fool.com/investing/2026/12/09/if-you-d-invested-10000-in-spacex-at-its-ipo-heres-how-much-youd-have-today/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 01:50 ET",
-        "pub_ts": 1796799002.0
       }
     ],
     "TSM": [
@@ -3445,17 +3444,17 @@
     "SOXX": 1796807663.5767841,
     "SPY": 1796807663.5767841,
     "QQQ": 1796807663.5767841,
-    "KORU": 1796806179.957076,
-    "SOXL": 1796806179.957076,
+    "KORU": 1796807909.384728,
+    "SOXL": 1796807909.384728,
     "SMH": 1796807663.5767841,
-    "KSTR": 1796806179.957076,
-    "TLT": 1796806179.957076,
-    "SQQQ": 1796806179.957076,
-    "GLD": 1796806179.957076,
-    "IGV": 1796806179.957076,
-    "SOXS": 1796806179.957076,
-    "VIXY": 1796806179.957076,
-    "NVDA": 1796806179.957076,
+    "KSTR": 1796807909.384728,
+    "TLT": 1796807909.384728,
+    "SQQQ": 1796807909.384728,
+    "GLD": 1796807909.384728,
+    "IGV": 1796807909.384728,
+    "SOXS": 1796807909.384728,
+    "VIXY": 1796807909.384728,
+    "NVDA": 1796807909.384728,
     "TSM": 1796806787.6837227,
     "AMD": 1796806787.6837227,
     "AVGO": 1796807374.4824407,
@@ -3464,26 +3463,26 @@
     "MSFT": 1796807663.5767841,
     "GOOGL": 1796807663.5767841,
     "ASML": 1796807663.5767841,
-    "KOSPI": 1796806179.957076,
+    "KOSPI": 1796807909.384728,
     "META": 1796807663.5767841,
     "AAPL": 1796807663.5767841,
     "AMZN": 1796807663.5767841,
     "PLTR": 1796807663.5767841,
     "CRWV": 1796807663.5767841,
-    "NBIS": 1796806179.957076,
+    "NBIS": 1796807909.384728,
     "NOW": 1796807663.5767841,
-    "BE": 1796806179.957076,
-    "APLD": 1796806179.957076,
-    "VST": 1796806179.957076,
-    "COHR": 1796806179.957076,
-    "CRDO": 1796806179.957076,
-    "MRVL": 1796806179.957076,
-    "AXTI": 1796806179.957076,
-    "AAOI": 1796806179.957076,
-    "LITE": 1796806179.957076,
+    "BE": 1796807909.384728,
+    "APLD": 1796807909.384728,
+    "VST": 1796807909.384728,
+    "COHR": 1796807909.384728,
+    "CRDO": 1796807909.384728,
+    "MRVL": 1796807909.384728,
+    "AXTI": 1796807909.384728,
+    "AAOI": 1796807909.384728,
+    "LITE": 1796807909.384728,
     "GLW": 1796806787.6837227,
     "ASTS": 1796806787.6837227,
-    "FN": 1796806179.957076,
+    "FN": 1796807909.384728,
     "SPCX": 1796806787.6837227,
     "RKLB": 1796806787.6837227,
     "FLY": 1796806787.6837227,
@@ -3541,10 +3540,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 406 分钟（12-09 11:00 ET / 01:00 KST）",
-    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 406,
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 582 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
+    "minutes_left": 582,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
