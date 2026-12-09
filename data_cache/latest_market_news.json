@@ -1,9 +1,24 @@
 {
-  "updated_at_ts": 1796785172.676,
-  "updated_at_et": "12-08 21:59 ET",
-  "updated_at_kst": "11:59 KST",
+  "updated_at_ts": 1796785288.585,
+  "updated_at_et": "12-08 22:01 ET",
+  "updated_at_kst": "12:01 KST",
   "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261209105935507800",
+      "title": "据CNBC：美国总统特朗普的助手娜塔莉·哈普向美联储委员会成员发送电子邮件，要求降息。",
+      "summary": "据CNBC：美国总统特朗普的助手娜塔莉·哈普向美联储委员会成员发送电子邮件，要求降息。",
+      "keywords": [
+        "美联储",
+        "降息",
+        "特朗普"
+      ],
+      "pub_ts": 1796785175.0,
+      "time_et": "12-08 21:59 ET",
+      "time_bj": "10:59 BJ",
+      "time_kst": "11:59 KST",
+      "time_display": "21:59 ET / 10:59 BJ"
+    },
     {
       "id": "20261209104038831800",
       "title": "Anthropic快速入选纳指100引发质疑声浪，五州财政官员联名反对",
@@ -344,21 +359,6 @@
       "time_bj": "08:09 BJ",
       "time_kst": "09:09 KST",
       "time_display": "19:09 ET / 08:09 BJ"
-    },
-    {
-      "id": "20261209080149884800",
-      "title": "韩国KOSPI指数12月9日（周三）开盘下跌86.27点，跌幅1.62%，报5242.1…",
-      "summary": "韩国KOSPI指数12月9日（周三）开盘下跌86.27点，跌幅1.62%，报5242.14点。三星电子和SK海力士跌超2%。",
-      "keywords": [
-        "海力士",
-        "三星",
-        "KOSPI"
-      ],
-      "pub_ts": 1796774509.0,
-      "time_et": "12-08 19:01 ET",
-      "time_bj": "08:01 BJ",
-      "time_kst": "09:01 KST",
-      "time_display": "19:01 ET / 08:01 BJ"
     }
   ],
   "ticker_news": {
@@ -2769,6 +2769,13 @@
         "pub_ts": 1796782052.0
       },
       {
+        "title": "Michael Burry Calls Bitcoin 'Rat Poison' as He Shorts Palo Alto and CrowdStrike Lifted By Post-Quantum Fears",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-calls-bitcoin-rat-014654048.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 20:46 ET",
+        "pub_ts": 1796780814.0
+      },
+      {
         "title": "'Big Short' Investor Michael Burry Is Betting Against the Year's Hottest Cybersecurity Stocks. Should You Sell?",
         "url": "https://www.fool.com/investing/2026/12/08/big-short-investor-michael-burry-is-betting-against-the-year-s-hottest-cybersecurity-stocks-should-you-sell/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2788,16 +2795,30 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:23 ET",
         "pub_ts": 1796764992.0
-      },
-      {
-        "title": "Dow Jones Networking Giant Cisco Systems, CrowdStrike Near Buy Points",
-        "url": "https://finance.yahoo.com/m/491cf18b-ffd7-34b1-b93e-234819b35bf8/dow-jones-networking-giant.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 13:26 ET",
-        "pub_ts": 1796754383.0
       }
     ],
     "BTC-USD": [
+      {
+        "title": "Stop Trying to Call the Bitcoin Bottom, Benjamin Cowen Says: Here Is His Plan",
+        "url": "https://beincrypto.com/benjamin-cowen-bitcoin-bottom-dca/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 21:30 ET",
+        "pub_ts": 1796783400.0
+      },
+      {
+        "title": "Michael Burry Calls Bitcoin 'Rat Poison' as He Shorts Palo Alto and CrowdStrike Lifted By Post-Quantum Fears",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-calls-bitcoin-rat-014654048.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 20:46 ET",
+        "pub_ts": 1796780814.0
+      },
+      {
+        "title": "GameStop Is Out of Bitcoin as Ryan Cohen-Led Retailer Cashes Out at $85,200",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/gamestop-bitcoin-ryan-cohen-led-014623800.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 20:46 ET",
+        "pub_ts": 1796780783.0
+      },
       {
         "title": "MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now.",
         "url": "https://www.fool.com/investing/2026/12/08/msci-just-removed-strategy-stock-from-its-indexes-heres-the-contrarian-case-for-buying-mstr-now/?.tsrc=rss",
@@ -2811,27 +2832,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 20:35 ET",
         "pub_ts": 1796780118.0
-      },
-      {
-        "title": "Trump Demands No Rate Hike as Odds Hit 100% on Decision Day",
-        "url": "https://beincrypto.com/trump-no-rate-hike-fed-odds/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 19:54 ET",
-        "pub_ts": 1796777670.0
-      },
-      {
-        "title": "Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns",
-        "url": "https://beincrypto.com/bloomberg-mcglone-gold-bitcoin-peak-fed/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 19:49 ET",
-        "pub_ts": 1796777382.0
-      },
-      {
-        "title": "The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years.",
-        "url": "https://www.fool.com/investing/2026/12/08/the-anthropic-ipo-raised-usd81-billion-that-s-more-money-than-spot-bitcoin-etfs-have-accumulated-in-nearly-3-years/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 19:09 ET",
-        "pub_ts": 1796774942.0
       }
     ],
     "COIN": [
@@ -3466,22 +3466,22 @@
     "CEG": 1796784234.787029,
     "TSLA": 1796784234.787029,
     "HPE": 1796784234.787029,
-    "OKLO": 1796783394.5556087,
-    "FPS": 1796783394.5556087,
-    "MU": 1796783394.5556087,
-    "SKHY": 1796783489.1975508,
-    "WDC": 1796783489.1975508,
-    "STX": 1796783489.1975508,
+    "OKLO": 1796785288.5849953,
+    "FPS": 1796785288.5849953,
+    "MU": 1796785288.5849953,
+    "SKHY": 1796785288.5849953,
+    "WDC": 1796785288.5849953,
+    "STX": 1796785288.5849953,
     "MSTR": 1796783855.0680904,
-    "SNDK": 1796783489.1975508,
-    "CRWD": 1796783489.1975508,
-    "BTC-USD": 1796783489.1975508,
+    "SNDK": 1796785288.5849953,
+    "CRWD": 1796785288.5849953,
+    "BTC-USD": 1796785288.5849953,
     "COIN": 1796783855.0680904,
     "LLY": 1796783855.0680904,
     "ORCL": 1796784234.787029,
     "MRNA": 1796783855.0680904,
     "MCD": 1796783855.0680904,
-    "NKE": 1796783489.1975508,
+    "NKE": 1796785288.5849953,
     "V": 1796783855.0680904,
     "JPM": 1796783855.0680904,
     "WMT": 1796783855.0680904,
@@ -3491,8 +3491,8 @@
     "ANT": 1796783855.0680904,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796784791.8731806,
-    "SKHYNIX": 1796783489.1975508,
-    "SAMSUNG": 1796783489.1975508
+    "SKHYNIX": 1796785288.5849953,
+    "SAMSUNG": 1796785288.5849953
   },
   "opex_shield": {
     "date": "2026-12-08",
@@ -3511,7 +3511,7 @@
   "calendar_banner": {
     "level": "idle_with_flash",
     "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (21:40 ET / 10:40 BJ) [Anthropic] [纳指]：美国五州财政官员要求重新审视大型IPO快速纳入指数的规则，担忧指数基金和公共养老金在缺乏充分市场定价的情况下被迫买入高波动股票。点击查看...",
+    "detail": "⚡ 最新核心快讯 (21:59 ET / 10:59 BJ) [美联储] [降息] [特朗普]：据CNBC：美国总统特朗普的助手娜塔莉·哈普向美联储委员会成员发送电子邮件，要求降息。",
     "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
