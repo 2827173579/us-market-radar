@@ -11930,7 +11930,7 @@
     },
     "2026-12-09:BLUE_BAND:XAUUSD:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796824936.11669
+      "ts": 1796826630.5175107
     },
     "2026-12-09:BLUE_BAND:XAUUSD:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
@@ -11963,9 +11963,13 @@
     "2026-12-09:DEFENSIVE_FLIGHT:blue:+0.8": {
       "device": "PC",
       "ts": 1796826552.261435
+    },
+    "2026-12-09:IGV/GLD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796826628.9248123
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796826478.382656,
-  "updated_at": "2026-12-09T14:29:12.264157+00:00"
+  "last_heartbeat_ts": 1796826563.3384612,
+  "updated_at": "2026-12-09T14:30:30.517586+00:00"
 }
