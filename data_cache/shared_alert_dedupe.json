@@ -12342,7 +12342,7 @@
     },
     "2026-12-09:SPCX/GLD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796837926.7400453
+      "ts": 1796843447.333659
     },
     "2026-12-09:VST/SPCX/GLD:5M_ENTRY": {
       "device": "PC",
@@ -12447,9 +12447,13 @@
     "JIN10_FLASH:20261210030650632800": {
       "device": "PC",
       "ts": 1796843311.175841
+    },
+    "2026-12-09:SR_ANCHOR:SPY:PML:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796843450.1065607
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796843319.1683705,
-  "updated_at": "2026-12-09T19:09:31.871329+00:00"
+  "last_heartbeat_ts": 1796843386.1563084,
+  "updated_at": "2026-12-09T19:10:50.106624+00:00"
 }
