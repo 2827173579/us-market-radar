@@ -12275,9 +12275,13 @@
     "2026-12-09:VST/KSTR:5M_ENTRY": {
       "device": "PC",
       "ts": 1796833123.826351
+    },
+    "2026-12-09:SR_ANCHOR:SQQQ:ORL:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796833421.2292829
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796833267.864355,
-  "updated_at": "2026-12-09T16:22:16.170396+00:00"
+  "last_heartbeat_ts": 1796833354.4556608,
+  "updated_at": "2026-12-09T16:23:41.229332+00:00"
 }
