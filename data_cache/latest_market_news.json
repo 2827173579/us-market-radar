@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796828437.777,
-  "updated_at_et": "12-09 10:00 ET",
-  "updated_at_kst": "00:00 KST",
+  "updated_at_ts": 1796828699.972,
+  "updated_at_et": "12-09 10:04 ET",
+  "updated_at_kst": "00:04 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "15849",
+      "name": "美国美联储FOMC议息会议",
+      "country": "美国",
       "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
+      "pub_time_ts": 1796832000.0,
+      "pub_time_et": "12-09 11:00 ET",
+      "pub_time_bj": "00:00 BJ",
+      "pub_time_kst": "01:00 KST",
+      "previous": "待公布",
+      "forecast": "待公布",
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 240,
+      "minutes_left": 56,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -1159,11 +1159,32 @@
     ],
     "MSFT": [
       {
-        "title": "Microsoft's new workplace reality: Give 1,000% or take a buyout",
-        "url": "https://finance.yahoo.com/markets/article/microsofts-new-workplace-reality-give-1000-or-take-a-buyout-124944770.html?.tsrc=rss",
+        "title": "Inspired Capital Warns of 'Catastrophic Losses' in AI",
+        "url": "https://finance.yahoo.com/video/inspired-capital-warns-catastrophic-losses-144601157.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 07:49 ET",
-        "pub_ts": 1796820584.0
+        "time": "12-09 09:46 ET",
+        "pub_ts": 1796827561.0
+      },
+      {
+        "title": "AI in Tourism - Global Strategic Business Report 2026: Capitalize on a 5.5X Surge to US$19.7 Billion by 2032 as Amazon Web Services, Microsoft, NVIDIA and IBM Battle for Share",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ai-tourism-global-strategic-business-144400855.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:44 ET",
+        "pub_ts": 1796827440.0
+      },
+      {
+        "title": "AI Processors Market Forecast to Grow from $13.5 Billion (2025) to $35.0 Billion by 2032, Profiling AMD, Google, Amazon Web Services, Intel, Microsoft & Other Key Players",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ai-processors-market-forecast-grow-143600392.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:36 ET",
+        "pub_ts": 1796826960.0
+      },
+      {
+        "title": "Healthcare Smart Contracts Market Forecast to Grow from $2.8 Billion (2025) to $11.3 Billion by 2032, Profiling IBM, Microsoft, burstIQ, Medicalchain, Hedera Hashgraph & 5 Other Key Players",
+        "url": "https://finance.yahoo.com/healthcare/articles/healthcare-smart-contracts-market-forecast-143500744.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:35 ET",
+        "pub_ts": 1796826900.0
       },
       {
         "title": "Text-to-Speech Market Forecast to Grow from $2.2 Billion (2025) to $5.8 Billion by 2032, Profiling Microsoft, ReadSpeaker, Acapela Group, CereProc & 6 Other Key Players",
@@ -1171,30 +1192,30 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:33 ET",
         "pub_ts": 1796826780.0
-      },
-      {
-        "title": "Generative AI in Software Development Market Forecast to Grow from $66.29 Billion (2025) to $403.73 Billion by 2035, Profiling Microsoft, Google, AWS, IBM & Other Key Players",
-        "url": "https://finance.yahoo.com/technology/ai/articles/generative-ai-software-development-market-142800641.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:28 ET",
-        "pub_ts": 1796826480.0
-      },
-      {
-        "title": "Microsoft Jumps On AI Cloud Safety Roadmap; Is Microsoft A Buy Now?",
-        "url": "https://finance.yahoo.com/m/b1f8301f-cdaa-3d91-ad33-a366b3626d68/microsoft-jumps-on-ai-cloud.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:20 ET",
-        "pub_ts": 1796826018.0
-      },
-      {
-        "title": "Microsoft Turned $1,000 Into $8,049 in 10 Years, Even After Falling 14% Since November",
-        "url": "https://www.tikr.com/blog/microsoft-turned-1000-into-7563-in-10-years-even-after-falling-19-since-november?ref=yahoofinance&tlnk=yf-261209-756xjc9x&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:56 ET",
-        "pub_ts": 1796824602.0
       }
     ],
     "GOOGL": [
+      {
+        "title": "Inspired Capital Warns of 'Catastrophic Losses' in AI",
+        "url": "https://finance.yahoo.com/video/inspired-capital-warns-catastrophic-losses-144601157.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:46 ET",
+        "pub_ts": 1796827561.0
+      },
+      {
+        "title": "AI in Telemedicine Market Forecast to Grow from $24.9 Billion (2025) to $109.4 Billion by 2032, Profiling Amazon Web Services, Google, IBM, Philips & 6 Other Key Players",
+        "url": "https://finance.yahoo.com/healthcare/articles/ai-telemedicine-market-forecast-grow-144000768.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:40 ET",
+        "pub_ts": 1796827200.0
+      },
+      {
+        "title": "AI Processors Market Forecast to Grow from $13.5 Billion (2025) to $35.0 Billion by 2032, Profiling AMD, Google, Amazon Web Services, Intel, Microsoft & Other Key Players",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ai-processors-market-forecast-grow-143600392.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:36 ET",
+        "pub_ts": 1796826960.0
+      },
       {
         "title": "Apple Stock Could Be Approaching a Major Turning Point. Here’s My Price Prediction",
         "url": "https://247wallst.com/investing/2026/12/09/apple-stock-could-be-approaching-a-major-turning-point-heres-my-price-prediction/?.tsrc=rss",
@@ -1208,27 +1229,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:30 ET",
         "pub_ts": 1796826600.0
-      },
-      {
-        "title": "Generative AI in Software Development Market Forecast to Grow from $66.29 Billion (2025) to $403.73 Billion by 2035, Profiling Microsoft, Google, AWS, IBM & Other Key Players",
-        "url": "https://finance.yahoo.com/technology/ai/articles/generative-ai-software-development-market-142800641.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:28 ET",
-        "pub_ts": 1796826480.0
-      },
-      {
-        "title": "AI Smart Glasses Market Forecast to Grow from $2.34 Billion (2026) to $3.64 Billion by 2030, Profiling Meta Platforms, Google, Apple, Samsung & 19 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/ai/articles/ai-smart-glasses-market-forecast-141800903.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:18 ET",
-        "pub_ts": 1796825880.0
-      },
-      {
-        "title": "AI-Powered Consumer Wellness Wearable Market Forecast to Grow from $74.52 Billion (2026) to $132.04 Billion by 2030, Profiling Apple, Google, Samsung, Oura & 20 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/ai/articles/ai-powered-consumer-wellness-wearable-141700280.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:17 ET",
-        "pub_ts": 1796825820.0
       }
     ],
     "ASML": [
@@ -1247,6 +1247,13 @@
         "pub_ts": 1796823941.0
       },
       {
+        "title": "ASML vs. INTC: Which Semiconductor Stock Holds More Promise?",
+        "url": "https://finance.yahoo.com/technology/articles/asml-vs-intc-semiconductor-stock-133800306.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:38 ET",
+        "pub_ts": 1796823480.0
+      },
+      {
         "title": "Update: Market Chatter: ASML Says MATCH Act to Have Broader Impact for Semiconductor Ecosystem",
         "url": "https://finance.yahoo.com/technology/articles/market-chatter-asml-says-match-125932341.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1259,13 +1266,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 07:12 ET",
         "pub_ts": 1796818369.0
-      },
-      {
-        "title": "Nvidia, Broadcom, ASML, AeroVironment, GameStop, and More Stocks That Explain Today’s Market",
-        "url": "https://finance.yahoo.com/m/f94f232b-66ef-3d10-96f5-61c2492c1c29/nvidia%2C-broadcom%2C-asml%2C.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:35 ET",
-        "pub_ts": 1796816100.0
       }
     ],
     "KOSPI": [
@@ -1337,6 +1337,20 @@
     ],
     "AAPL": [
       {
+        "title": "Apple pushes back against a massive $2 billion regulatory blow",
+        "url": "https://finance.yahoo.com/technology/articles/apple-pushes-back-against-massive-144957149.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:49 ET",
+        "pub_ts": 1796827797.0
+      },
+      {
+        "title": "Stock Market Today: Dow Ticks Up Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)",
+        "url": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-dow-ticks.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:44 ET",
+        "pub_ts": 1796827477.0
+      },
+      {
         "title": "Apple Stock Could Be Approaching a Major Turning Point. Here’s My Price Prediction",
         "url": "https://247wallst.com/investing/2026/12/09/apple-stock-could-be-approaching-a-major-turning-point-heres-my-price-prediction/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1356,23 +1370,23 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:18 ET",
         "pub_ts": 1796825880.0
-      },
-      {
-        "title": "AI-Powered Consumer Wellness Wearable Market Forecast to Grow from $74.52 Billion (2026) to $132.04 Billion by 2030, Profiling Apple, Google, Samsung, Oura & 20 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/ai/articles/ai-powered-consumer-wellness-wearable-141700280.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:17 ET",
-        "pub_ts": 1796825820.0
-      },
-      {
-        "title": "AI Sleep Tech and Predictive Health Wearables Market Forecast to Grow from $3.92 Billion (2026) to $7.73 Billion by 2030, Profiling Apple, Samsung, Oura, ResMed & 22 Other Key Players",
-        "url": "https://finance.yahoo.com/healthcare/articles/ai-sleep-tech-predictive-health-141600280.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:16 ET",
-        "pub_ts": 1796825760.0
       }
     ],
     "AMZN": [
+      {
+        "title": "Amazon ups bet on creators with multiyear Kai Cenat content, ads deal",
+        "url": "https://www.marketingdive.com/news/amazon-ups-bet-on-creators-with-multiyear-kai-cenat-content-ads-deal/876798/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:49 ET",
+        "pub_ts": 1796827740.0
+      },
+      {
+        "title": "Billionaire Seth Klarman’s Baupost Has Nearly 38% of Its $5 Billion Portfolio Invested in Just 3 Stocks",
+        "url": "https://247wallst.com/investing/2026/12/09/billionaire-seth-klarmans-baupost-has-nearly-38-of-its-5-billion-portfolio-invested-in-just-3-stocks/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:36 ET",
+        "pub_ts": 1796827007.0
+      },
       {
         "title": "Last Mile Delivery Market Forecast to Grow from $190.14 Billion (2026) to $331.26 Billion by 2032, Profiling Amazon, DHL Group, FedEx, UPS & 21 Other Key Players",
         "url": "https://finance.yahoo.com/small-business/articles/last-mile-delivery-market-forecast-140200598.html?.tsrc=rss",
@@ -1393,20 +1407,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 08:13 ET",
         "pub_ts": 1796821984.0
-      },
-      {
-        "title": "$10,000 In Amazon Became $4.9 Million. Could You Hold?",
-        "url": "https://www.trefis.com/stock/amzn/articles/631210/10-000-in-amazon-became-4-9-million-could-you-hold/2026-12-09?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 07:55 ET",
-        "pub_ts": 1796820905.0
-      },
-      {
-        "title": "Jeff Bezos, in 2018, predicted Amazon will eventually 'go bankrupt' — and he gave a date",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jeff-bezos-2018-predicted-amazon-120000126.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 07:00 ET",
-        "pub_ts": 1796817600.0
       }
     ],
     "PLTR": [
@@ -1448,6 +1448,13 @@
     ],
     "CRWV": [
       {
+        "title": "Applied Digital Just Dropped 16% in a Week on AI Spending Fears. Is It Time to Sell, or Load Up?",
+        "url": "https://www.tikr.com/blog/applied-digital-just-dropped-16-in-a-week-on-ai-spending-fears-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261209-492wfxq3&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:37 ET",
+        "pub_ts": 1796823459.0
+      },
+      {
         "title": "Jane Street makes $3 billion investment in beaten-down stock",
         "url": "https://www.thestreet.com/crypto/markets/jane-street-makes-3-billion-investment-in-beaten-down-stock?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1474,13 +1481,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 11:14 ET",
         "pub_ts": 1796746464.0
-      },
-      {
-        "title": "Cathie Wood Added CoreWeave as It Priced a $3 Billion Stock Sale. The Stock Is Up 2% Today but Down 36% This Year. Here’s What It Means for a 65-Year-Old With $100,000 in CoreWeave",
-        "url": "https://247wallst.com/investing/2026/12/08/cathie-wood-added-coreweave-as-it-priced-a-3-billion-stock-sale-the-stock-is-up-2-today-but-down-36-this-year-heres-what-it-means-for-a-65-year-old-with-100000-in-coreweave/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 10:53 ET",
-        "pub_ts": 1796745204.0
       }
     ],
     "NBIS": [
@@ -2350,6 +2350,13 @@
         "pub_ts": 1796824353.0
       },
       {
+        "title": "Dell Is the Real Winner as Nvidia Says It Was Able to “Block Several Super Micro Opportunities”",
+        "url": "https://www.tikr.com/blog/dell-is-the-real-winner-as-nvidia-says-it-was-able-to-block-several-super-micro-opportunities?ref=yahoofinance&tlnk=yf-261209-268wf5x5&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:26 ET",
+        "pub_ts": 1796819206.0
+      },
+      {
         "title": "Find Top AI Stocks With This Zacks Tool",
         "url": "https://finance.yahoo.com/technology/ai/articles/top-ai-stocks-zacks-tool-230400821.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2362,13 +2369,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:20 ET",
         "pub_ts": 1796764802.0
-      },
-      {
-        "title": "Dell (DELL) Stock Looks Like A Bargain On Cash Flow",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/dell-dell-stock-looks-bargain-191110230.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 14:11 ET",
-        "pub_ts": 1796757070.0
       }
     ],
     "CEG": [
@@ -2410,6 +2410,20 @@
     ],
     "TSLA": [
       {
+        "title": "No Merger, No Problem: SpaceX Will Work With Tesla Even At 'Arm's Length,' CFO Says",
+        "url": "https://finance.yahoo.com/m/8c52b46f-3d0d-33f1-a4f3-72eba95462b1/no-merger%2C-no-problem%3A-spacex.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:42 ET",
+        "pub_ts": 1796827349.0
+      },
+      {
+        "title": "Without A SpaceX Merger, Tesla Faces Pressure From 'Immense Future Cash Burn'",
+        "url": "https://finance.yahoo.com/m/dc2acfa9-aab6-3d82-80ef-b06b84235bb7/without-a-spacex-merger%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:41 ET",
+        "pub_ts": 1796827289.0
+      },
+      {
         "title": "Elon Musk Must Wait Until June to Sell SpaceX Shares, but Tesla’s $2.9 Billion Stake Unlocks This Month. SpaceX Is Down 2% as BNP Paribas Exane Sees 25% Downside",
         "url": "https://247wallst.com/investing/2026/12/09/elon-musk-must-wait-until-june-to-sell-spacex-shares-but-teslas-2-9-billion-stake-unlocks-this-month-spacex-is-down-2-as-bnp-paribas-exane-sees-25-downside/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2429,20 +2443,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:00 ET",
         "pub_ts": 1796824800.0
-      },
-      {
-        "title": "LatentWorlds Raises $31M Seed to Build the Modern Data Infrastructure Stack for Physical AI",
-        "url": "https://finance.yahoo.com/technology/ai/articles/latentworlds-raises-31m-seed-build-140000260.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:00 ET",
-        "pub_ts": 1796824800.0
-      },
-      {
-        "title": "Is “Elon Musk Negotiating Against Himself”? Tesla and SpaceX Couldn’t Agree on a Price",
-        "url": "https://www.tikr.com/blog/is-elon-musk-negotiating-against-himself-tesla-and-spacex-couldnt-agree-on-a-price?ref=yahoofinance&tlnk=yf-261209-whr32c98&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:58 ET",
-        "pub_ts": 1796824734.0
       }
     ],
     "HPE": [
@@ -2935,6 +2935,13 @@
         "pub_ts": 1796814000.0
       },
       {
+        "title": "Wall Street analyst makes a fresh $150 call on Oracle stock",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analyst-makes-fresh-145008773.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:50 ET",
+        "pub_ts": 1796827808.0
+      },
+      {
         "title": "Orbit Analytics Launches Fusion AI Thinkboxes, Bringing AI-Powered Analytics That Already Understands Oracle Fusion and Oracle E-Business Suite",
         "url": "https://finance.yahoo.com/technology/ai/articles/orbit-analytics-launches-fusion-ai-143000551.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2942,25 +2949,18 @@
         "pub_ts": 1796826600.0
       },
       {
-        "title": "Microsoft Turned $1,000 Into $8,049 in 10 Years, Even After Falling 14% Since November",
-        "url": "https://www.tikr.com/blog/microsoft-turned-1000-into-7563-in-10-years-even-after-falling-19-since-november?ref=yahoofinance&tlnk=yf-261209-756xjc9x&.tsrc=rss",
+        "title": "Citi Cut Its Oracle Target to $270 From $330. It Still Sees 178% Upside",
+        "url": "https://www.tikr.com/blog/citi-cut-its-oracle-target-to-270-from-330-it-still-sees-178-upside?ref=yahoofinance&tlnk=yf-261209-gm6crjpr&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 08:56 ET",
-        "pub_ts": 1796824602.0
+        "time": "12-09 09:21 ET",
+        "pub_ts": 1796826062.0
       },
       {
-        "title": "Gear Up for Oracle (ORCL) Q2 Earnings: Wall Street Estimates for Key Metrics",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/gear-oracle-orcl-q2-earnings-131506028.html?.tsrc=rss",
+        "title": "Seismic Names Veteran Finance Leader Victor Rago Chief Financial Officer",
+        "url": "https://finance.yahoo.com/technology/ai/articles/seismic-names-veteran-finance-leader-140000004.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 08:15 ET",
-        "pub_ts": 1796822106.0
-      },
-      {
-        "title": "Oracle Corporation (ORCL) is Attracting Investor Attention: Here is What You Should Know",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-corporation-orcl-attracting-investor-130007817.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:00 ET",
-        "pub_ts": 1796821207.0
+        "time": "12-09 09:00 ET",
+        "pub_ts": 1796824800.0
       }
     ],
     "MRNA": [
@@ -3319,18 +3319,18 @@
         "pub_ts": 1796825656.0
       },
       {
+        "title": "Horizon3 Puts Autonomous Pentesting Inside Claude, Connecting AI Security Agents to Proven Attacks",
+        "url": "https://finance.yahoo.com/technology/ai/articles/horizon3-puts-autonomous-pentesting-inside-140000483.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:00 ET",
+        "pub_ts": 1796824800.0
+      },
+      {
         "title": "Prediction: Quantum Computing Stocks Will Do This in 2027",
         "url": "https://www.fool.com/investing/2026/12/09/prediction-quantum-computing-stocks-will-do-this-in-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 08:50 ET",
         "pub_ts": 1796824202.0
-      },
-      {
-        "title": "Nvidia’s Stumble Created an AI Leadership Void—Anthropic Just Raised $107 Billion to Fill It",
-        "url": "https://247wallst.com/investing/2026/12/09/nvidias-stumble-created-an-ai-leadership-void-anthropic-just-raised-107-billion-to-fill-it/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:45 ET",
-        "pub_ts": 1796823921.0
       }
     ],
     "XAUUSD": [
@@ -3472,30 +3472,30 @@
     "KORU": 1796828368.5921714,
     "SOXL": 1796828368.5921714,
     "SMH": 1796828368.5921714,
-    "KSTR": 1796827145.8684123,
-    "TLT": 1796827145.8684123,
-    "SQQQ": 1796827145.8684123,
-    "GLD": 1796827145.8684123,
-    "IGV": 1796827145.8684123,
+    "KSTR": 1796828699.9722612,
+    "TLT": 1796828699.9722612,
+    "SQQQ": 1796828699.9722612,
+    "GLD": 1796828699.9722612,
+    "IGV": 1796828699.9722612,
     "SOXS": 1796827210.6824474,
-    "VIXY": 1796827145.8684123,
+    "VIXY": 1796828699.9722612,
     "NVDA": 1796827210.6824474,
     "TSM": 1796827210.6824474,
     "AMD": 1796827210.6824474,
     "AVGO": 1796828091.1598074,
-    "AMAT": 1796827145.8684123,
+    "AMAT": 1796828699.9722612,
     "QCOM": 1796828091.1598074,
-    "MSFT": 1796827145.8684123,
-    "GOOGL": 1796827145.8684123,
-    "ASML": 1796827145.8684123,
-    "KOSPI": 1796827145.8684123,
-    "META": 1796827145.8684123,
-    "AAPL": 1796827145.8684123,
-    "AMZN": 1796827145.8684123,
-    "PLTR": 1796827145.8684123,
-    "CRWV": 1796827145.8684123,
+    "MSFT": 1796828699.9722612,
+    "GOOGL": 1796828699.9722612,
+    "ASML": 1796828699.9722612,
+    "KOSPI": 1796828699.9722612,
+    "META": 1796828699.9722612,
+    "AAPL": 1796828699.9722612,
+    "AMZN": 1796828699.9722612,
+    "PLTR": 1796828699.9722612,
+    "CRWV": 1796828699.9722612,
     "NBIS": 1796827210.6824474,
-    "NOW": 1796827145.8684123,
+    "NOW": 1796828699.9722612,
     "BE": 1796827210.6824474,
     "APLD": 1796827210.6824474,
     "VST": 1796827210.6824474,
@@ -3516,11 +3516,11 @@
     "KO": 1796827210.6824474,
     "INTC": 1796827210.6824474,
     "AXP": 1796828091.1598074,
-    "VRT": 1796827145.8684123,
-    "DELL": 1796827145.8684123,
-    "CEG": 1796827145.8684123,
-    "TSLA": 1796827145.8684123,
-    "HPE": 1796827145.8684123,
+    "VRT": 1796828699.9722612,
+    "DELL": 1796828699.9722612,
+    "CEG": 1796828699.9722612,
+    "TSLA": 1796828699.9722612,
+    "HPE": 1796828699.9722612,
     "OKLO": 1796827210.6824474,
     "FPS": 1796827425.6857045,
     "MU": 1796828091.1598074,
@@ -3533,7 +3533,7 @@
     "BTC-USD": 1796828091.1598074,
     "COIN": 1796828091.1598074,
     "LLY": 1796828091.1598074,
-    "ORCL": 1796827145.8684123,
+    "ORCL": 1796828699.9722612,
     "MRNA": 1796828091.1598074,
     "MCD": 1796828091.1598074,
     "NKE": 1796828091.1598074,
@@ -3543,7 +3543,7 @@
     "XOM": 1796828091.1598074,
     "PEP": 1796828091.1598074,
     "CAT": 1796828210.667574,
-    "ANT": 1796827145.8684123,
+    "ANT": 1796828699.9722612,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796828091.1598074,
     "SKHYNIX": 1796828091.1598074,
@@ -3566,10 +3566,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 240 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
-    "minutes_left": 240,
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 56 分钟（12-09 11:00 ET / 01:00 KST）",
+    "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国美联储FOMC议息会议",
+    "minutes_left": 56,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,
