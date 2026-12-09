@@ -12451,9 +12451,13 @@
     "2026-12-09:SR_ANCHOR:SPY:PML:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796843450.1065607
+    },
+    "JIN10_FLASH:20261210030938681800": {
+      "device": "PC",
+      "ts": 1796843451.6697717
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796843386.1563084,
-  "updated_at": "2026-12-09T19:10:50.106624+00:00"
+  "last_heartbeat_ts": 1796843460.5767844,
+  "updated_at": "2026-12-09T19:11:00.576841+00:00"
 }
