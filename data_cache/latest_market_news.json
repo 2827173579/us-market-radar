@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796819583.402,
-  "updated_at_et": "12-09 07:33 ET",
-  "updated_at_kst": "21:33 KST",
+  "updated_at_ts": 1796819880.975,
+  "updated_at_et": "12-09 07:38 ET",
+  "updated_at_kst": "21:38 KST",
   "macro_calendar": [
     {
       "event_id": "15849",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 207,
+      "minutes_left": 202,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2561,6 +2561,20 @@
     ],
     "MU": [
       {
+        "title": "Micron’s CFO: Construction Will Be “Approaching Around Half of Our Spend” in 2027. Not Great for Lam Research",
+        "url": "https://www.tikr.com/blog/microns-cfo-construction-will-be-approaching-around-half-of-our-spend-in-2027-not-great-for-lam-research?ref=yahoofinance&tlnk=yf-261209-2xpgcqc7&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 07:05 ET",
+        "pub_ts": 1796817935.0
+      },
+      {
+        "title": "Micron Stock Joins AI Rivals Trapped In the Nvidia Danger Zone",
+        "url": "https://finance.yahoo.com/m/0aaed7c4-365d-3c6b-bb25-679954acd633/micron-stock-joins-ai-rivals.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 06:42 ET",
+        "pub_ts": 1796816520.0
+      },
+      {
         "title": "Prediction: Micron Stock Will Do This After Its December Earnings Report",
         "url": "https://www.fool.com/investing/2026/12/09/prediction-micron-stock-do-this-december-earnings-report/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2580,20 +2594,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 05:01 ET",
         "pub_ts": 1796810514.0
-      },
-      {
-        "title": "Micron’s $130B Buyback Opportunity: Why This One Analyst Reportedly Sees A Massive Shareholder Return Ahead",
-        "url": "https://stocktwits.com/news-articles/markets/equity/micron-s-130-b-buyback-opportunity-why-this-one-analyst-reportedly-sees-a-massive-shareholder-return-ahead/cN5jFsuR9vt?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 02:47 ET",
-        "pub_ts": 1796802475.0
-      },
-      {
-        "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17",
-        "url": "https://www.fool.com/investing/2026/12/08/prediction-this-artificial-intelligence-ai-memory-stock-will-go-parabolic-after-dec-17/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 17:50 ET",
-        "pub_ts": 1796770201.0
       }
     ],
     "SKHY": [
@@ -3450,7 +3450,7 @@
     "AMD": 1796818938.1794882,
     "AVGO": 1796818624.9040785,
     "AMAT": 1796818733.5607207,
-    "QCOM": 1796818232.3718615,
+    "QCOM": 1796819880.9745698,
     "MSFT": 1796818733.5607207,
     "GOOGL": 1796818733.5607207,
     "ASML": 1796818733.5607207,
@@ -3489,7 +3489,7 @@
     "HPE": 1796818733.5607207,
     "OKLO": 1796819277.7852273,
     "FPS": 1796819277.7852273,
-    "MU": 1796818232.3718615,
+    "MU": 1796819880.9745698,
     "SKHY": 1796819277.7852273,
     "WDC": 1796818624.9040785,
     "STX": 1796818624.9040785,
@@ -3531,10 +3531,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 207 分钟（12-09 11:00 ET / 01:00 KST）",
+    "headline": "📅 今日美股重磅预告【美国美联储FOMC议息会议】· 距公布约 202 分钟（12-09 11:00 ET / 01:00 KST）",
     "detail": "前值 待公布 ｜ 预期 待公布 ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国美联储FOMC议息会议",
-    "minutes_left": 207,
+    "minutes_left": 202,
     "opex_shield": {
       "date": "2026-12-09",
       "active": false,

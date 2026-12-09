@@ -11843,9 +11843,29 @@
     "JIN10_FLASH:20261209202815220800": {
       "device": "PC",
       "ts": 1796819410.8625782
+    },
+    "2026-12-09:SR_ANCHOR_PRE:SOXX:S1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796819791.4284987
+    },
+    "2026-12-09:SR_ANCHOR_PRE:TQQQ:S1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796819817.9269598
+    },
+    "2026-12-09:SR_ANCHOR_PRE:SOXS:R1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796819867.5906496
+    },
+    "2026-12-09:DEFENSIVE_FLIGHT:yellow:+1.7": {
+      "device": "PC",
+      "ts": 1796819927.6873605
+    },
+    "2026-12-09:SR_ANCHOR:BTC-USD:R1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796819930.0043085
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796819528.3649077,
-  "updated_at": "2026-12-09T12:33:32.499192+00:00"
+  "last_heartbeat_ts": 1796819624.8598204,
+  "updated_at": "2026-12-09T12:38:50.004371+00:00"
 }
