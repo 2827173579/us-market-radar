@@ -12507,9 +12507,17 @@
     "JIN10_FLASH:20261210032000000800": {
       "device": "PC",
       "ts": 1796844069.5720856
+    },
+    "2026-12-09:SR_ANCHOR:QQQ:ORL:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796844210.974241
+    },
+    "2026-12-09:SR_ANCHOR:TQQQ:ORL:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796844212.6689708
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796844077.960908,
-  "updated_at": "2026-12-09T19:22:15.465440+00:00"
+  "last_heartbeat_ts": 1796844147.175724,
+  "updated_at": "2026-12-09T19:23:32.669033+00:00"
 }
