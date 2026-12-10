@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796903827.889,
-  "updated_at_et": "12-10 06:57 ET",
-  "updated_at_kst": "20:57 KST",
+  "updated_at_ts": 1796903940.287,
+  "updated_at_et": "12-10 06:59 ET",
+  "updated_at_kst": "20:59 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 93,
+      "minutes_left": 91,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,13 +36,26 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 93,
+      "minutes_left": 91,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210195834331800",
+      "title": "美国核心CPI即将揭晓：同比预期集中在2.9%，环比放缓至0.2%能否兑现？",
+      "summary": "美国核心CPI环比增速能否从前值0.3%回落，成为本次数据前瞻的一大看点。目前，多数机构给出了0.2%的预测，路透预期也与之吻合。",
+      "keywords": [
+        "CPI"
+      ],
+      "pub_ts": 1796903914.0,
+      "time_et": "12-10 06:58 ET",
+      "time_bj": "19:58 BJ",
+      "time_kst": "20:58 KST",
+      "time_display": "06:58 ET / 19:58 BJ"
+    },
     {
       "id": "20261210195221522800",
       "title": "【芯片元器件，迎来新一轮涨价】 12月10日讯，近日，Power Integration…",
@@ -388,22 +401,6 @@
       "time_bj": "16:09 BJ",
       "time_kst": "17:09 KST",
       "time_display": "03:09 ET / 16:09 BJ"
-    },
-    {
-      "id": "20261210154211679800",
-      "title": "【期货盯盘神器专属文章】欧美盘中关注：美联储如期加息25个基点，点阵图却暗示明年还要再加…",
-      "summary": "【期货盯盘神器专属文章】欧美盘中关注：美联储如期加息25个基点，点阵图却暗示明年还要再加两次，主席沃什更直言别指望央行救市。Saxo Bank指出，金价决议夜先跌近100美元再强力反弹，美元回落、美债曲线创2024年底以来最平。今晚美国11月CPI出炉，加息路径会就此改写吗？点击了解。",
-      "keywords": [
-        "美联储",
-        "加息",
-        "CPI",
-        "美债"
-      ],
-      "pub_ts": 1796888531.0,
-      "time_et": "12-10 02:42 ET",
-      "time_bj": "15:42 BJ",
-      "time_kst": "16:42 KST",
-      "time_display": "02:42 ET / 15:42 BJ"
     }
   ],
   "ticker_news": {
@@ -974,8 +971,8 @@
         "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
         "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 06:24 ET",
-        "pub_ts": 1796901880.0
+        "time": "12-10 06:39 ET",
+        "pub_ts": 1796902749.0
       },
       {
         "title": "Nvidia Shares in Spotlight as Jensen Huang Agrees to $1 Annual Salary",
@@ -3251,6 +3248,13 @@
     ],
     "PEP": [
       {
+        "title": "PepsiCo Reshuffles its U.S. Leadership and Halts Supply Chain Overhaul. Its Shares Edged Down.",
+        "url": "https://www.ibtimes.com/pepsico-us-leadership-distribution-integration-halted-3810718?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:26 ET",
+        "pub_ts": 1796901999.0
+      },
+      {
         "title": "A 70-Year-Old With $1,000,000 in PepsiCo, STAG Industrial and McCormick Collects $3,566 a Month in Dividends. How Safe Is Each Check?",
         "url": "https://www.tikr.com/blog/a-70-year-old-with-1000000-in-pepsico-stag-industrial-and-mccormick-collects-3513-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261209-g56xpc66&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3277,13 +3281,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 11:01 ET",
         "pub_ts": 1796832060.0
-      },
-      {
-        "title": "Is PepsiCo's Premium Snack Strategy Losing Its Growth Momentum?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/pepsicos-premium-snack-strategy-losing-140500646.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:05 ET",
-        "pub_ts": 1796825100.0
       }
     ],
     "CAT": [
@@ -3504,11 +3501,11 @@
     "SQQQ": 1796903827.8893747,
     "GLD": 1796903827.8893747,
     "IGV": 1796903231.8844666,
-    "SOXS": 1796902379.591845,
+    "SOXS": 1796903940.2865229,
     "VIXY": 1796903827.8893747,
-    "NVDA": 1796902379.591845,
-    "TSM": 1796902379.591845,
-    "AMD": 1796902379.591845,
+    "NVDA": 1796903940.2865229,
+    "TSM": 1796903940.2865229,
+    "AMD": 1796903940.2865229,
     "AVGO": 1796902587.081518,
     "AMAT": 1796903827.8893747,
     "QCOM": 1796902587.081518,
@@ -3521,21 +3518,21 @@
     "AMZN": 1796903827.8893747,
     "PLTR": 1796903827.8893747,
     "CRWV": 1796903827.8893747,
-    "NBIS": 1796902379.591845,
+    "NBIS": 1796903940.2865229,
     "NOW": 1796903827.8893747,
-    "BE": 1796902379.591845,
-    "APLD": 1796902379.591845,
-    "VST": 1796902379.591845,
-    "COHR": 1796902379.591845,
-    "CRDO": 1796902379.591845,
-    "MRVL": 1796902379.591845,
-    "AXTI": 1796902379.591845,
-    "AAOI": 1796902379.591845,
-    "LITE": 1796902379.591845,
-    "GLW": 1796902379.591845,
+    "BE": 1796903940.2865229,
+    "APLD": 1796903940.2865229,
+    "VST": 1796903940.2865229,
+    "COHR": 1796903940.2865229,
+    "CRDO": 1796903940.2865229,
+    "MRVL": 1796903940.2865229,
+    "AXTI": 1796903940.2865229,
+    "AAOI": 1796903940.2865229,
+    "LITE": 1796903940.2865229,
+    "GLW": 1796903940.2865229,
     "ASTS": 1796902587.081518,
-    "FN": 1796902379.591845,
-    "SPCX": 1796902379.591845,
+    "FN": 1796903940.2865229,
+    "SPCX": 1796903940.2865229,
     "RKLB": 1796902587.081518,
     "FLY": 1796902587.081518,
     "LUNR": 1796903231.8844666,
@@ -3565,17 +3562,17 @@
     "MCD": 1796903827.8893747,
     "NKE": 1796903827.8893747,
     "V": 1796903827.8893747,
-    "JPM": 1796902379.591845,
-    "WMT": 1796902379.591845,
-    "XOM": 1796902379.591845,
-    "PEP": 1796902379.591845,
-    "CAT": 1796902379.591845,
-    "ANT": 1796902379.591845,
+    "JPM": 1796903940.2865229,
+    "WMT": 1796903940.2865229,
+    "XOM": 1796903940.2865229,
+    "PEP": 1796903940.2865229,
+    "CAT": 1796903940.2865229,
+    "ANT": 1796903940.2865229,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796902587.081518,
     "SKHYNIX": 1796903231.8844666,
     "SAMSUNG": 1796903595.1669734,
-    "AEHR": 1796902379.591845
+    "AEHR": 1796903940.2865229
   },
   "opex_shield": {
     "date": "2026-12-10",
@@ -3593,10 +3590,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 93 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 91 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 93,
+    "minutes_left": 91,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
