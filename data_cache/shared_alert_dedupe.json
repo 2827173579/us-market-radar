@@ -13215,9 +13215,13 @@
     "2026-12-09:XAUUSD/KSTR:5M_ENTRY": {
       "device": "PC",
       "ts": 1796864277.226042
+    },
+    "2026-12-10:BLUE_BAND:SAMSUNG:BREAK_BELOW_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796864403.4794428
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796864291.1403475,
-  "updated_at": "2026-12-10T00:59:27.936628+00:00"
+  "last_heartbeat_ts": 1796864380.1670213,
+  "updated_at": "2026-12-10T01:00:03.482335+00:00"
 }

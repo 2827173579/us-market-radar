@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796864349.661,
-  "updated_at_et": "12-09 19:59 ET",
-  "updated_at_kst": "09:59 KST",
+  "updated_at_ts": 1796864435.565,
+  "updated_at_et": "12-09 20:00 ET",
+  "updated_at_kst": "10:00 KST",
   "macro_calendar": [
     {
       "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
@@ -24,6 +24,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210090005302800",
+      "title": "早盘开盘，国内期货主力合约涨多跌少，铂涨超3%，沪银、对二甲苯涨超2%，瓶片、20号胶、…",
+      "summary": "早盘开盘，国内期货主力合约涨多跌少，铂涨超3%，沪银、对二甲苯涨超2%，瓶片、20号胶、PTA涨近2%。跌幅方面，燃料油、生猪跌超1%，苹果、纸浆跌近1%。",
+      "keywords": [
+        "苹果"
+      ],
+      "pub_ts": 1796864405.0,
+      "time_et": "12-09 20:00 ET",
+      "time_bj": "09:00 BJ",
+      "time_kst": "10:00 KST",
+      "time_display": "20:00 ET / 09:00 BJ"
+    },
     {
       "id": "20261210081958011800",
       "title": "美联储一边谋划缩表，一边准备重启购债！报税季前或注入2000亿美元流动性",
@@ -360,20 +373,6 @@
       "time_bj": "05:41 BJ",
       "time_kst": "06:41 KST",
       "time_display": "16:41 ET / 05:41 BJ"
-    },
-    {
-      "id": "20261210054056533800",
-      "title": "英伟达(NVDA.O)美股盘后跌5%。",
-      "summary": "英伟达(NVDA.O)美股盘后跌5%。",
-      "keywords": [
-        "英伟达",
-        "美股"
-      ],
-      "pub_ts": 1796852456.0,
-      "time_et": "12-09 16:40 ET",
-      "time_bj": "05:40 BJ",
-      "time_kst": "06:40 KST",
-      "time_display": "16:40 ET / 05:40 BJ"
     }
   ],
   "ticker_news": {
@@ -1045,6 +1044,13 @@
     ],
     "AVGO": [
       {
+        "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+        "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures%3A-nvidia.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 19:49 ET",
+        "pub_ts": 1796863798.0
+      },
+      {
         "title": "Broadcom Inc (AVGO) Q4 2026 Earnings Call Highlights: Record $35. ...",
         "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-avgo-q4-2026-002025492.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1052,11 +1058,11 @@
         "pub_ts": 1796862025.0
       },
       {
-        "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
-        "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures%3A-nvidia.html?.tsrc=rss",
+        "title": "What Is Broadcom (AVGO) Telling Investors With Its AI Infrastructure Push?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-telling-investors-ai-001558709.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 19:19 ET",
-        "pub_ts": 1796861958.0
+        "time": "12-09 19:15 ET",
+        "pub_ts": 1796861758.0
       },
       {
         "title": "AVGO Stock Gains After-Hours: Broadcom Tops Q4 Estimates As AI Silicon Surge Fuels Record Quarter",
@@ -1071,13 +1077,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 18:29 ET",
         "pub_ts": 1796858980.0
-      },
-      {
-        "title": "Why Broadcom's Record Quarter Leaves Its $115 Billion AI Target in Question",
-        "url": "https://beincrypto.com/broadcom-record-quarter-ai-target-question/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 18:00 ET",
-        "pub_ts": 1796857200.0
       }
     ],
     "AMAT": [
@@ -2555,6 +2554,13 @@
     ],
     "MU": [
       {
+        "title": "Micron Technology (MU) Soars Ahead of This Multi-Billion-Dollar Move",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-soars-ahead-003331084.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 19:33 ET",
+        "pub_ts": 1796862811.0
+      },
+      {
         "title": "Micron, Sandisk or Western Digital? Only One Memory Stock Gets My Money Through 2027",
         "url": "https://www.tikr.com/blog/micron-sandisk-or-western-digital-only-one-memory-stock-gets-my-money-through-2027?ref=yahoofinance&tlnk=yf-261209-37mg9h6q&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2581,13 +2587,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 17:09 ET",
         "pub_ts": 1796854181.0
-      },
-      {
-        "title": "Stock Market Today, Dec. 9: Nasdaq Gains as Micron Soars 11% Despite Fed's Warning of More Rate Hikes",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 17:01 ET",
-        "pub_ts": 1796853662.0
       }
     ],
     "SKHY": [
@@ -2666,6 +2665,13 @@
     ],
     "STX": [
       {
+        "title": "Seagate Technology Stock Is Down Nearly 55% from Its Highs. Here’s How You Should Play STX Now.",
+        "url": "https://www.barchart.com/story/news/9211854/seagate-technology-stock-is-down-nearly-55-from-its-highs-heres-how-you-should-play-stx-now?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:35 ET",
+        "pub_ts": 1796841306.0
+      },
+      {
         "title": "Seagate Sinks 13%, Western Digital Down 11% in a Week. Is There “Much, Much Less Risk” in Hard Drives?",
         "url": "https://www.tikr.com/blog/seagate-sinks-13-western-digital-down-11-in-a-week-is-there-much-much-less-risk-in-hard-drives?ref=yahoofinance&tlnk=yf-261209-mj3rm279&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2692,13 +2698,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 16:40 ET",
         "pub_ts": 1796766024.0
-      },
-      {
-        "title": "Forget NVIDIA. 3 Reasons This Storage Giant Could Surprise Wall Street",
-        "url": "https://247wallst.com/investing/2026/12/08/forget-nvidia-3-reasons-this-storage-giant-could-surprise-wall-street/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 09:03 ET",
-        "pub_ts": 1796738620.0
       }
     ],
     "MSTR": [
@@ -2814,6 +2813,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "Bitdeer (BTDR) Skyrockets 22%. Here’s What Boosted Investor Confidence",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bitdeer-btdr-skyrockets-22-boosted-003706964.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 19:37 ET",
+        "pub_ts": 1796863026.0
+      },
+      {
+        "title": "Hyperliquid (PURR) Roars Back. Here’s What Fueled Optimism",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/hyperliquid-purr-roars-back-fueled-003234312.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 19:32 ET",
+        "pub_ts": 1796862754.0
+      },
+      {
         "title": "Bitcoin holds No. 53 spot on the Roundtable 100",
         "url": "https://www.thestreet.com/crypto/markets/bitcoin-holds-no-53-spot-on-the-roundtable-100?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2833,20 +2846,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 17:53 ET",
         "pub_ts": 1796856786.0
-      },
-      {
-        "title": "Can XRP Still Reach $10 After Falling More Than 75% From Its Peak?",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/09/can-xrp-still-reach-10-after-falling-more-than-75-from-its-peak/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 17:49 ET",
-        "pub_ts": 1796856584.0
-      },
-      {
-        "title": "Bitcoin Is Down More Than 40% This Year. Is This a Good Time to Start Dollar-Cost Averaging?",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/09/bitcoin-is-down-more-than-40-this-year-is-this-a-good-time-to-start-dollar-cost-averaging/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 17:31 ET",
-        "pub_ts": 1796855465.0
       }
     ],
     "COIN": [
@@ -2865,6 +2864,13 @@
         "pub_ts": 1796835544.0
       },
       {
+        "title": "Coinbase (COIN) is Winning Big. Here’s What Propelled the Rally",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/coinbase-coin-winning-big-propelled-003119665.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 19:31 ET",
+        "pub_ts": 1796862679.0
+      },
+      {
         "title": "Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More Stocks That Explain Today’s Market",
         "url": "https://finance.yahoo.com/m/f94f232b-66ef-3d10-96f5-61c2492c1c29/nvidia%2C-micron%2C-broadcom%2C.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2877,13 +2883,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 16:29 ET",
         "pub_ts": 1796851740.0
-      },
-      {
-        "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
-        "url": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:46 ET",
-        "pub_ts": 1796845563.0
       }
     ],
     "LLY": [
@@ -3465,7 +3464,7 @@
     "IWM": 1796863138.380443,
     "SOXX": 1796863138.380443,
     "SPY": 1796863138.380443,
-    "QQQ": 1796862922.0865889,
+    "QQQ": 1796864435.564594,
     "KORU": 1796863138.380443,
     "SOXL": 1796863138.380443,
     "SMH": 1796863138.380443,
@@ -3479,9 +3478,9 @@
     "NVDA": 1796863845.7750375,
     "TSM": 1796863845.7750375,
     "AMD": 1796863845.7750375,
-    "AVGO": 1796862922.0865889,
+    "AVGO": 1796864435.564594,
     "AMAT": 1796863560.5051086,
-    "QCOM": 1796862922.0865889,
+    "QCOM": 1796864435.564594,
     "MSFT": 1796863560.5051086,
     "GOOGL": 1796863560.5051086,
     "ASML": 1796863560.5051086,
@@ -3508,11 +3507,11 @@
     "SPCX": 1796863845.7750375,
     "RKLB": 1796863845.7750375,
     "FLY": 1796863845.7750375,
-    "LUNR": 1796862922.0865889,
+    "LUNR": 1796864435.564594,
     "NASA": 1796863845.7750375,
     "KO": 1796863845.7750375,
     "INTC": 1796864233.1620395,
-    "AXP": 1796862922.0865889,
+    "AXP": 1796864435.564594,
     "VRT": 1796863560.5051086,
     "DELL": 1796863560.5051086,
     "CEG": 1796863560.5051086,
@@ -3520,19 +3519,19 @@
     "HPE": 1796863930.3775918,
     "OKLO": 1796864233.1620395,
     "FPS": 1796864233.1620395,
-    "MU": 1796862922.0865889,
+    "MU": 1796864435.564594,
     "SKHY": 1796864233.1620395,
-    "WDC": 1796862922.0865889,
-    "STX": 1796862922.0865889,
-    "MSTR": 1796862922.0865889,
-    "SNDK": 1796862922.0865889,
-    "CRWD": 1796862922.0865889,
-    "BTC-USD": 1796862922.0865889,
-    "COIN": 1796862922.0865889,
-    "LLY": 1796862922.0865889,
+    "WDC": 1796864435.564594,
+    "STX": 1796864435.564594,
+    "MSTR": 1796864435.564594,
+    "SNDK": 1796864435.564594,
+    "CRWD": 1796864435.564594,
+    "BTC-USD": 1796864435.564594,
+    "COIN": 1796864435.564594,
+    "LLY": 1796864435.564594,
     "ORCL": 1796863560.5051086,
     "MRNA": 1796863138.380443,
-    "MCD": 1796862922.0865889,
+    "MCD": 1796864435.564594,
     "NKE": 1796863138.380443,
     "V": 1796863138.380443,
     "JPM": 1796863138.380443,
@@ -3542,9 +3541,9 @@
     "CAT": 1796863138.380443,
     "ANT": 1796863560.5051086,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796862922.0865889,
-    "SKHYNIX": 1796862922.0865889,
-    "SAMSUNG": 1796862922.0865889,
+    "TQQQ": 1796864435.564594,
+    "SKHYNIX": 1796864435.564594,
+    "SAMSUNG": 1796864435.564594,
     "AEHR": 1796863845.7750375
   },
   "opex_shield": {
