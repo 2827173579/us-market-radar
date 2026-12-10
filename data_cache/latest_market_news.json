@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796878903.688,
-  "updated_at_et": "12-10 00:01 ET",
-  "updated_at_kst": "14:01 KST",
+  "updated_at_ts": 1796878990.073,
+  "updated_at_et": "12-10 00:03 ET",
+  "updated_at_kst": "14:03 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 509,
+      "minutes_left": 507,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,13 +36,27 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 509,
+      "minutes_left": 507,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210130226149800",
+      "title": "特朗普拒绝从中东撤军，称美国正赢得对伊战争！暗示或打击“镐山”核设施",
+      "summary": "特朗普宣称美国正在赢得对伊战争，明确表示不会撤回部署在中东的军队。他还暗示美军可能进一步打击伊朗“镐山”核设施，而民主党正推动限制战争资金。点击查看...",
+      "keywords": [
+        "特朗普",
+        "中东"
+      ],
+      "pub_ts": 1796878946.0,
+      "time_et": "12-10 00:02 ET",
+      "time_bj": "13:02 BJ",
+      "time_kst": "14:02 KST",
+      "time_display": "00:02 ET / 13:02 BJ"
+    },
     {
       "id": "20261210120825094800",
       "title": "鲁比奥怒批泽连斯基“忘恩负义”，直言俄乌和平恐难迅速实现",
@@ -381,20 +395,6 @@
       "time_bj": "09:25 BJ",
       "time_kst": "10:25 KST",
       "time_display": "20:25 ET / 09:25 BJ"
-    },
-    {
-      "id": "20261210091952481800",
-      "title": "现货黄金日内下跌50.00美元，现报3782.98美元/盎司，跌幅1.30%。",
-      "summary": "现货黄金日内下跌50.00美元，现报3782.98美元/盎司，跌幅1.30%。",
-      "keywords": [
-        "现货黄金",
-        "黄金"
-      ],
-      "pub_ts": 1796865592.0,
-      "time_et": "12-09 20:19 ET",
-      "time_bj": "09:19 BJ",
-      "time_kst": "10:19 KST",
-      "time_display": "20:19 ET / 09:19 BJ"
     }
   ],
   "ticker_news": {
@@ -3584,10 +3584,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 509 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 507 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 509,
+    "minutes_left": 507,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
