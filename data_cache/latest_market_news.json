@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796943768.456,
-  "updated_at_et": "12-10 18:02 ET",
-  "updated_at_kst": "08:02 KST",
+  "updated_at_ts": 1796943855.366,
+  "updated_at_et": "12-10 18:04 ET",
+  "updated_at_kst": "08:04 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -993,21 +993,28 @@
         "pub_ts": 1796940089.0
       },
       {
-        "title": "Stock Market Today, Dec. 10: Nvidia Slides on Possible Fines and Export-Control Risks in Late 10-Q",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-nvidia-slides-on-possible-fines-and-export-control-risks-in-late-10-q/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 17:15 ET",
-        "pub_ts": 1796940914.0
-      },
-      {
         "title": "Dow Jones Futures: Market Dives In Ugly Day Two Fed Reaction; Nvidia Nears Lows As Recent Buys Buckle",
         "url": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures%3A-market.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 17:05 ET",
-        "pub_ts": 1796940337.0
+        "time": "12-10 17:53 ET",
+        "pub_ts": 1796943217.0
+      },
+      {
+        "title": "2 No-Brainer Growth Stocks To Buy for 2027 No Matter What Happens With AI",
+        "url": "https://www.fool.com/investing/2026/12/10/2-no-brainer-growth-stocks-to-buy-for-2027-no-matter-what-happens-with-ai/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 17:41 ET",
+        "pub_ts": 1796942461.0
       }
     ],
     "TSM": [
+      {
+        "title": "SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers",
+        "url": "https://finance.yahoo.com/m/fb0b38bf-8c37-340c-b360-5693ec734c70/spacex-gets-a-gift-as-tsmc.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 16:23 ET",
+        "pub_ts": 1796937780.0
+      },
       {
         "title": "Applied Materials Sinks 7%, Lam Research Down 6% as Fed Hike Deepens Chip Selloff",
         "url": "https://www.tikr.com/blog/applied-materials-sinks-7-lam-research-down-6-as-fed-hike-deepens-chip-selloff?ref=yahoofinance&tlnk=yf-261210-rjfmpgp5&.tsrc=rss",
@@ -1035,16 +1042,16 @@
         "source": "Yahoo Finance",
         "time": "12-10 10:20 ET",
         "pub_ts": 1796916000.0
-      },
-      {
-        "title": "AMD, Marvell, and TSMC Could Be Setting Up for a Massive AI Rally Before Year-End",
-        "url": "https://247wallst.com/investing/2026/12/10/amd-marvell-and-tsmc-could-be-setting-up-for-a-massive-ai-rally-before-year-end/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:17 ET",
-        "pub_ts": 1796915850.0
       }
     ],
     "AMD": [
+      {
+        "title": "Advanced Micro Devices (AMD) Suffers a Larger Drop Than the General Market: Key Insights",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-suffers-214503062.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 16:45 ET",
+        "pub_ts": 1796939103.0
+      },
       {
         "title": "AMD Sinks 7% on AI Financing Fears After Nscale Pauses Anthropic’s $45 Billion Data Center",
         "url": "https://www.tikr.com/blog/amd-sinks-7-on-ai-financing-fears-after-nscale-pauses-anthropics-45-billion-data-center?ref=yahoofinance&tlnk=yf-261210-q5j25p2g&.tsrc=rss",
@@ -1072,13 +1079,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 14:06 ET",
         "pub_ts": 1796929586.0
-      },
-      {
-        "title": "AMD Has Doubled This Year but Is Still 32% Below Its Record. Is the Pullback a Gift?",
-        "url": "https://247wallst.com/investing/2026/12/10/amd-has-doubled-this-year-but-is-still-32-below-its-record-is-the-pullback-a-gift/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 13:17 ET",
-        "pub_ts": 1796926649.0
       }
     ],
     "AVGO": [
@@ -1194,6 +1194,13 @@
     ],
     "MSFT": [
       {
+        "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+        "url": "https://finance.yahoo.com/technology/ai/articles/runlayer-nabs-90m-iconiq-satya-222615548.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 17:26 ET",
+        "pub_ts": 1796941575.0
+      },
+      {
         "title": "I’m 58, Took Microsoft’s Buyout and Retire Dec. 31 With $400,000 of Company Stock in My 401(k). Should I Roll It Into an IRA?",
         "url": "https://247wallst.com/investing/2026/12/10/im-58-took-microsofts-buyout-and-retire-dec-31-with-400000-of-company-stock-in-my-401k-should-i-roll-it-into-an-ira/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1215,27 +1222,27 @@
         "pub_ts": 1796919540.0
       },
       {
-        "title": "Opinion: “A 20 Trailing Multiple on 500” Puts the S&P at 10,000 in 2030, per David Bianco",
-        "url": "https://www.tikr.com/blog/opinion-a-20-trailing-multiple-on-500-puts-the-sp-at-10000-in-2030-per-david-bianco?ref=yahoofinance&tlnk=yf-261210-r6qwf363&.tsrc=rss",
+        "title": "Palantir CEO Alex Karp on AI's future",
+        "url": "https://finance.yahoo.com/video/palantir-ceo-alex-karp-on-ais-future-221045532.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 11:17 ET",
-        "pub_ts": 1796919441.0
-      },
-      {
-        "title": "Palantir CEO Alex Karp's latest AI offering fuels the open vs. closed model debate",
-        "url": "https://finance.yahoo.com/video/palantir-ceo-alex-karps-latest-ai-offering-fuels-the-open-vs-closed-model-debate-213220474.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 16:27 ET",
-        "pub_ts": 1796938058.0
+        "time": "12-10 17:10 ET",
+        "pub_ts": 1796940645.0
       }
     ],
     "GOOGL": [
       {
-        "title": "Quantum computers could crack bitcoin in just 21 seconds, Google says",
-        "url": "https://www.independent.co.uk/tech/quantum-computer-bitcoin-google-crypto-b3100510.html?.tsrc=rss",
+        "title": "Alphabet (GOOGL) Falls More Steeply Than Broader Market: What Investors Need to Know",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-falls-more-steeply-214505415.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 12:33 ET",
-        "pub_ts": 1796924001.0
+        "time": "12-10 16:45 ET",
+        "pub_ts": 1796939105.0
+      },
+      {
+        "title": "Alphabet Inc. (GOOG) Dips More Than Broader Market: What You Should Know",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-inc-goog-dips-more-214505524.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 16:45 ET",
+        "pub_ts": 1796939105.0
       },
       {
         "title": "TeraWulf Sinks 9%, Applied Digital Down 11% as Nvidia Flags Funding Risks for Neocloud Partners",
@@ -1252,13 +1259,6 @@
         "pub_ts": 1796938853.0
       },
       {
-        "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-        "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 12:52 ET",
-        "pub_ts": 1796925149.0
-      },
-      {
         "title": "Reddit’s (RDDT) Human Content Could Be Its Biggest AI Advantage",
         "url": "https://finance.yahoo.com/media-advertising/articles/reddit-rddt-human-content-could-213100178.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1267,6 +1267,13 @@
       }
     ],
     "ASML": [
+      {
+        "title": "ASML (ASML) Registers a Bigger Fall Than the Market: Important Facts to Note",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/asml-asml-registers-bigger-fall-215003989.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 16:50 ET",
+        "pub_ts": 1796939403.0
+      },
       {
         "title": "ASML vs. Dell Technologies: Which Tech Stock Is a Better Buy for 2027?",
         "url": "https://www.fool.com/coverage/better-buy/2026/12/10/asml-vs-dell-technologies-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
@@ -1294,13 +1301,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 15:21 ET",
         "pub_ts": 1796847696.0
-      },
-      {
-        "title": "“Not Having Access to EUV” Holds China’s Memory Makers Back, Says Micron’s CEO. Micron Kept Its Share",
-        "url": "https://www.tikr.com/blog/not-having-access-to-euv-holds-chinas-memory-makers-back-says-microns-ceo-micron-kept-its-share?ref=yahoofinance&tlnk=yf-261210-jv789xjp&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 15:06 ET",
-        "pub_ts": 1796933186.0
       }
     ],
     "KOSPI": [
@@ -1453,6 +1453,13 @@
     ],
     "PLTR": [
       {
+        "title": "Palantir CEO Alex Karp on AI's future",
+        "url": "https://finance.yahoo.com/video/palantir-ceo-alex-karp-on-ais-future-221045532.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 17:10 ET",
+        "pub_ts": 1796940645.0
+      },
+      {
         "title": "Palantir's Alex Karp praises Nvidia CEO Jensen Huang as a 'titan' of AI industry",
         "url": "https://finance.yahoo.com/video/palantirs-alex-karp-praises-nvidia-ceo-jensen-huang-as-a-titan-of-ai-industry-220944735.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1477,18 +1484,18 @@
         "title": "Dow Jones Futures: Market Dives In Ugly Day Two Fed Reaction; Nvidia Nears Lows As Recent Buys Buckle",
         "url": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures%3A-market.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 17:05 ET",
-        "pub_ts": 1796940337.0
-      },
-      {
-        "title": "Fastly vs. Palantir Technologies: Which Stock Is a Better Buy for 2027?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/10/fastly-vs-palantir-technologies-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 13:54 ET",
-        "pub_ts": 1796928884.0
+        "time": "12-10 17:53 ET",
+        "pub_ts": 1796943217.0
       }
     ],
     "CRWV": [
+      {
+        "title": "Nvidia sends warning on CoreWeave stock after Bank of America nod",
+        "url": "https://www.thestreet.com/investing/stocks/nvidia-sends-warning-on-coreweave-stock-after-bank-of-america-nod?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 17:33 ET",
+        "pub_ts": 1796941980.0
+      },
       {
         "title": "Riot Platforms Falls 5%, MARA Down 7% as Bitcoin Slips Below $50,000 After Hawkish Fed",
         "url": "https://www.tikr.com/blog/riot-platforms-falls-5-mara-down-7-as-bitcoin-slips-below-50000-after-hawkish-fed?ref=yahoofinance&tlnk=yf-261210-vqhf9qj6&.tsrc=rss",
@@ -1516,13 +1523,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 14:22 ET",
         "pub_ts": 1796930559.0
-      },
-      {
-        "title": "Musk Says the Data Center Debt Crisis Is “Already Here.” That’s Bad News for CoreWeave and Nebius",
-        "url": "https://www.tikr.com/blog/musk-says-the-data-center-debt-crisis-is-already-here-thats-bad-news-for-coreweave-and-nebius?ref=yahoofinance&tlnk=yf-261210-422p45hf&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 13:24 ET",
-        "pub_ts": 1796927093.0
       }
     ],
     "NBIS": [
@@ -3516,28 +3516,28 @@
     "SMH": 1796942854.5817091,
     "KSTR": 1796942854.5817091,
     "TLT": 1796942854.5817091,
-    "SQQQ": 1796942281.9682338,
-    "GLD": 1796942281.9682338,
+    "SQQQ": 1796943855.36614,
+    "GLD": 1796943855.36614,
     "IGV": 1796943207.277142,
-    "SOXS": 1796942281.9682338,
-    "VIXY": 1796942281.9682338,
-    "NVDA": 1796942281.9682338,
-    "TSM": 1796942281.9682338,
-    "AMD": 1796942281.9682338,
+    "SOXS": 1796943855.36614,
+    "VIXY": 1796943855.36614,
+    "NVDA": 1796943855.36614,
+    "TSM": 1796943855.36614,
+    "AMD": 1796943855.36614,
     "AVGO": 1796942854.5817091,
-    "AMAT": 1796942281.9682338,
+    "AMAT": 1796943855.36614,
     "QCOM": 1796942854.5817091,
-    "MSFT": 1796942281.9682338,
-    "GOOGL": 1796942281.9682338,
-    "ASML": 1796942281.9682338,
+    "MSFT": 1796943855.36614,
+    "GOOGL": 1796943855.36614,
+    "ASML": 1796943855.36614,
     "KOSPI": 1796943207.277142,
-    "META": 1796942281.9682338,
-    "AAPL": 1796942281.9682338,
-    "AMZN": 1796942281.9682338,
-    "PLTR": 1796942281.9682338,
-    "CRWV": 1796942281.9682338,
+    "META": 1796943855.36614,
+    "AAPL": 1796943855.36614,
+    "AMZN": 1796943855.36614,
+    "PLTR": 1796943855.36614,
+    "CRWV": 1796943855.36614,
     "NBIS": 1796942570.3581011,
-    "NOW": 1796942281.9682338,
+    "NOW": 1796943855.36614,
     "BE": 1796942570.3581011,
     "APLD": 1796942570.3581011,
     "VST": 1796942570.3581011,
@@ -3590,7 +3590,7 @@
     "TQQQ": 1796942570.3581011,
     "SKHYNIX": 1796943207.277142,
     "SAMSUNG": 1796942641.9560058,
-    "AEHR": 1796942281.9682338
+    "AEHR": 1796943855.36614
   },
   "opex_shield": {
     "date": "2026-12-10",
