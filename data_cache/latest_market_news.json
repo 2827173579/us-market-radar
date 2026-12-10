@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796876997.38,
-  "updated_at_et": "12-09 23:29 ET",
-  "updated_at_kst": "13:29 KST",
+  "updated_at_ts": 1796877255.584,
+  "updated_at_et": "12-09 23:34 ET",
+  "updated_at_kst": "13:34 KST",
   "macro_calendar": [
     {
-      "event_id": "1599955",
-      "name": "美国FOMC利率决策(下限)",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "3.75%",
-      "forecast": "4%",
-      "actual": "4%",
-      "unit": "%",
-      "status": "released",
+      "previous": "4.00%",
+      "forecast": "4.25%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "bearish",
-      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -1047,11 +1047,18 @@
     ],
     "AVGO": [
       {
+        "title": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-slip-as-fed-delivers-rate-hike-cpi-looms/cN5ZpjUR9Dj?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 23:24 ET",
+        "pub_ts": 1796876697.0
+      },
+      {
         "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
         "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 22:56 ET",
-        "pub_ts": 1796875009.0
+        "time": "12-09 23:08 ET",
+        "pub_ts": 1796875734.0
       },
       {
         "title": "‘Absolutely Crushes It’: Analysts Laud Broadcom’s Beat And Raise Quarter, $50B Compute Lease Guarantees Draw Attention",
@@ -1073,13 +1080,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 19:20 ET",
         "pub_ts": 1796862025.0
-      },
-      {
-        "title": "What Is Broadcom (AVGO) Telling Investors With Its AI Infrastructure Push?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-telling-investors-ai-001558709.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 19:15 ET",
-        "pub_ts": 1796861758.0
       }
     ],
     "AMAT": [
@@ -2557,6 +2557,13 @@
     ],
     "MU": [
       {
+        "title": "Asia stocks rise as tech shares rebound; Fed’s hawkish outlook in focus",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-rise-tech-shares-042127472.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 23:21 ET",
+        "pub_ts": 1796876487.0
+      },
+      {
         "title": "Micron Technology (MU) Soars Ahead of This Multi-Billion-Dollar Move",
         "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-soars-ahead-003331084.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2583,13 +2590,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 18:28 ET",
         "pub_ts": 1796858882.0
-      },
-      {
-        "title": "Micron Stock Is Rallying Today — What Top Analysts See Ahead of December 17 Earnings",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-rallying-today-top-223843423.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 17:38 ET",
-        "pub_ts": 1796855923.0
       }
     ],
     "SKHY": [
@@ -3463,14 +3463,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796875680.1752687,
-    "IWM": 1796875680.1752687,
-    "SOXX": 1796875680.1752687,
-    "SPY": 1796875680.1752687,
-    "QQQ": 1796875680.1752687,
+    "DIA": 1796877255.5841389,
+    "IWM": 1796877255.5841389,
+    "SOXX": 1796877255.5841389,
+    "SPY": 1796877255.5841389,
+    "QQQ": 1796877255.5841389,
     "KORU": 1796876033.4721835,
-    "SOXL": 1796875680.1752687,
-    "SMH": 1796875680.1752687,
+    "SOXL": 1796877255.5841389,
+    "SMH": 1796877255.5841389,
     "KSTR": 1796876317.0602136,
     "TLT": 1796876317.0602136,
     "SQQQ": 1796876317.0602136,
@@ -3481,9 +3481,9 @@
     "NVDA": 1796876805.289524,
     "TSM": 1796876805.289524,
     "AMD": 1796876805.289524,
-    "AVGO": 1796875680.1752687,
+    "AVGO": 1796877255.5841389,
     "AMAT": 1796876317.0602136,
-    "QCOM": 1796875680.1752687,
+    "QCOM": 1796877255.5841389,
     "MSFT": 1796876317.0602136,
     "GOOGL": 1796876317.0602136,
     "ASML": 1796876317.0602136,
@@ -3510,25 +3510,25 @@
     "SPCX": 1796876805.289524,
     "RKLB": 1796876805.289524,
     "FLY": 1796876805.289524,
-    "LUNR": 1796875680.1752687,
+    "LUNR": 1796877255.5841389,
     "NASA": 1796876805.289524,
     "KO": 1796876805.289524,
-    "INTC": 1796875566.158852,
-    "AXP": 1796875680.1752687,
+    "INTC": 1796877255.5841389,
+    "AXP": 1796877255.5841389,
     "VRT": 1796876317.0602136,
     "DELL": 1796876317.0602136,
     "CEG": 1796876317.0602136,
     "TSLA": 1796876317.0602136,
     "HPE": 1796876805.289524,
-    "OKLO": 1796875566.158852,
-    "FPS": 1796875566.158852,
-    "MU": 1796875680.1752687,
-    "SKHY": 1796875566.158852,
-    "WDC": 1796875680.1752687,
-    "STX": 1796875680.1752687,
-    "MSTR": 1796875680.1752687,
-    "SNDK": 1796875680.1752687,
-    "CRWD": 1796875680.1752687,
+    "OKLO": 1796877255.5841389,
+    "FPS": 1796877255.5841389,
+    "MU": 1796877255.5841389,
+    "SKHY": 1796877255.5841389,
+    "WDC": 1796877255.5841389,
+    "STX": 1796877255.5841389,
+    "MSTR": 1796877255.5841389,
+    "SNDK": 1796877255.5841389,
+    "CRWD": 1796877255.5841389,
     "BTC-USD": 1796875680.1752687,
     "COIN": 1796875680.1752687,
     "LLY": 1796875680.1752687,
@@ -3544,9 +3544,9 @@
     "CAT": 1796876033.4721835,
     "ANT": 1796876317.0602136,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796875680.1752687,
-    "SKHYNIX": 1796875680.1752687,
-    "SAMSUNG": 1796875680.1752687,
+    "TQQQ": 1796877255.5841389,
+    "SKHYNIX": 1796877255.5841389,
+    "SAMSUNG": 1796877255.5841389,
     "AEHR": 1796876805.289524
   },
   "opex_shield": {
@@ -3564,10 +3564,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
-    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
-    "event_name": "美国FOMC利率决策(下限)",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
