@@ -318,11 +318,11 @@
     },
     "2026-12-10:BLUE_BAND:SPY:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796916653.4293048
+      "ts": 1796917298.438075
     },
     "2026-12-10:BLUE_BAND:QQQ:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796916639.7050955
+      "ts": 1796917299.3608208
     },
     "2026-12-10:SR_ANCHOR:SOXS:R2:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -338,7 +338,7 @@
     },
     "2026-12-10:BLUE_BAND:QQQ:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796916571.260248
+      "ts": 1796917238.8661366
     },
     "2026-12-10:SR_ANCHOR:SOXS:R2:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -346,7 +346,7 @@
     },
     "2026-12-10:BLUE_BAND:SPY:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796916614.0774465
+      "ts": 1796917233.6650252
     },
     "2026-12-10:SR_ANCHOR:BTC-USD:PML:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
@@ -394,6 +394,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796916944.6973093,
-  "updated_at": "2026-12-10T15:37:15.661964+00:00"
+  "last_heartbeat_ts": 1796917060.8676674,
+  "updated_at": "2026-12-10T15:41:39.360868+00:00"
 }

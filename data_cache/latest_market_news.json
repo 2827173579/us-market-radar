@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796917004.689,
-  "updated_at_et": "12-10 10:36 ET",
-  "updated_at_kst": "00:36 KST",
+  "updated_at_ts": 1796917277.008,
+  "updated_at_et": "12-10 10:41 ET",
+  "updated_at_kst": "00:41 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,21 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210233649466800",
+      "title": "美国白宫国家经济委员会主任哈塞特：如果后续公布的CPI数据继续保持这样的表现，我认为美联…",
+      "summary": "美国白宫国家经济委员会主任哈塞特：如果后续公布的CPI数据继续保持这样的表现，我认为美联储不会再加息两次。",
+      "keywords": [
+        "美联储",
+        "加息",
+        "CPI"
+      ],
+      "pub_ts": 1796917009.0,
+      "time_et": "12-10 10:36 ET",
+      "time_bj": "23:36 BJ",
+      "time_kst": "00:36 KST",
+      "time_display": "10:36 ET / 23:36 BJ"
+    },
     {
       "id": "20261210233506063800",
       "title": "美国总统特朗普：美联储正在竭尽全力扼杀美国历史上潜在最伟大的经济。",
@@ -391,21 +406,6 @@
       "time_bj": "21:51 BJ",
       "time_kst": "22:51 KST",
       "time_display": "08:51 ET / 21:51 BJ"
-    },
-    {
-      "id": "20261210215039753800",
-      "title": "【CPI公布后 市场加大对美联储明年进一步加息的押注】 12月10日讯，周四，在美国政府…",
-      "summary": "【CPI公布后 市场加大对美联储明年进一步加息的押注】 12月10日讯，周四，在美国政府公布的数据显示11月CPI年率录得3.7%、符合市场预期后，市场加大了对美联储明年再加息两次的押注。与美联储政策利率挂钩的期货价格下跌，市场预计美联储明年1月加息25个基点的概率约为80%，3月再次加息25个基点的概率约为50%。",
-      "keywords": [
-        "美联储",
-        "加息",
-        "CPI"
-      ],
-      "pub_ts": 1796910639.0,
-      "time_et": "12-10 08:50 ET",
-      "time_bj": "21:50 BJ",
-      "time_kst": "22:50 KST",
-      "time_display": "08:50 ET / 21:50 BJ"
     }
   ],
   "ticker_news": {
@@ -1077,6 +1077,13 @@
     ],
     "AVGO": [
       {
+        "title": "Broadcom stock pares gains as BofA cuts price target on 2028 AI spending concerns",
+        "url": "https://finance.yahoo.com/technology/article/broadcom-stock-pares-gains-as-bofa-cuts-price-target-on-2028-ai-spending-concerns-154018948.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:40 ET",
+        "pub_ts": 1796917218.0
+      },
+      {
         "title": "Q4 earnings roundup: Broadcom and Adobe both beat estimates",
         "url": "https://finance.yahoo.com/video/q4-earnings-roundup-broadcom-and-adobe-both-beat-estimates-150502605.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1098,18 +1105,11 @@
         "pub_ts": 1796913921.0
       },
       {
-        "title": "Neoclouds and chip stocks mixed as market digests AI financing concerns, hawkish Fed signals",
-        "url": "https://finance.yahoo.com/markets/article/chip-stock-declines-as-market-digests-hawkish-fed-133138667.html?.tsrc=rss",
+        "title": "Stock Market Today: Dow Drops 1,000 Points On Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
+        "url": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-drops.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 08:31 ET",
-        "pub_ts": 1796909498.0
-      },
-      {
-        "title": "Broadcom Stock Gets a Double Wall Street Warning",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stock-gets-double-wall-150325439.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:03 ET",
-        "pub_ts": 1796915005.0
+        "time": "12-10 10:32 ET",
+        "pub_ts": 1796916766.0
       }
     ],
     "AMAT": [
@@ -1151,6 +1151,13 @@
     ],
     "QCOM": [
       {
+        "title": "Can QCOM's Automotive Technology Shape the Future of Smart Vehicles?",
+        "url": "https://finance.yahoo.com/technology/articles/qcoms-automotive-technology-shape-future-143000124.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 09:30 ET",
+        "pub_ts": 1796913000.0
+      },
+      {
         "title": "Applied Materials vs. Qualcomm: Which Stock Is a Better Buy for 2027?",
         "url": "https://www.fool.com/coverage/better-buy/2026/12/09/applied-materials-vs-qualcomm-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1177,13 +1184,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 08:37 ET",
         "pub_ts": 1796823420.0
-      },
-      {
-        "title": "Qualcomm’s Handset Revenue Fell 26%. Now Phones Will “Continue to Collapse in 2027”",
-        "url": "https://www.tikr.com/blog/qualcomms-handset-revenue-fell-26-now-phones-will-continue-to-collapse-in-2027?ref=yahoofinance&tlnk=yf-261208-4pf25xq8&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 17:50 ET",
-        "pub_ts": 1796770235.0
       }
     ],
     "MSFT": [
@@ -2920,6 +2920,13 @@
     ],
     "LLY": [
       {
+        "title": "MBX Rattled Eli Lilly's Weight-Loss Kingdom — And Catapulted 64%. What's Next?",
+        "url": "https://finance.yahoo.com/m/febf8eb8-f1a8-3c25-8a4c-87d88fa7edfc/mbx-rattled-eli-lilly%27s.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:23 ET",
+        "pub_ts": 1796916203.0
+      },
+      {
         "title": "FDA cracks down on telehealth companies selling compounded weight loss drugs",
         "url": "https://www.pharmaceutical-technology.com/news/fda-warns-telehealth-companies-selling-compounded-weight-loss-drugs/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2946,13 +2953,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 10:11 ET",
         "pub_ts": 1796829080.0
-      },
-      {
-        "title": "Eli Lilly Stock Gets a New Billion-Dollar Market Opportunity in China",
-        "url": "https://www.barchart.com/story/news/9207248/eli-lilly-stock-gets-a-new-billion-dollar-market-opportunity-in-china?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:15 ET",
-        "pub_ts": 1796825701.0
       }
     ],
     "ORCL": [
@@ -3082,25 +3082,25 @@
         "pub_ts": 1796900400.0
       },
       {
+        "title": "SNIPES to Open its Newest Store in the Borough That Birthed Hip Hop, Kicking Off its Official Partnership with The Hip Hop Museum",
+        "url": "https://finance.yahoo.com/media-advertising/articles/snipes-open-newest-store-borough-151500862.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:15 ET",
+        "pub_ts": 1796915700.0
+      },
+      {
+        "title": "Nike (NKE) Stock May Be Reasonable As Moodys Cuts Its Rating",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nike-nke-stock-may-reasonable-151400417.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:14 ET",
+        "pub_ts": 1796915640.0
+      },
+      {
         "title": "Is Buying Nike Stock Before 2027 a Brilliant Move or a Disaster Waiting to Happen?",
         "url": "https://www.fool.com/investing/2026/12/10/buying-nike-stock-before-2027-brilliant-move-disaster-waiting-to-happen/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 08:22 ET",
         "pub_ts": 1796908921.0
-      },
-      {
-        "title": "Nike vs. Coca-Cola: Which Dividend Stock Is the Better Buy Over the Next 5 Years?",
-        "url": "https://www.fool.com/investing/2026/12/10/nike-vs-coca-cola-which-dividend-stock-better-buy-over-next-5-years/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 06:50 ET",
-        "pub_ts": 1796903402.0
-      },
-      {
-        "title": "This Dividend Stock Yielding Nearly 5% Is a ‘Buy’ After Crashing 12% in a Month",
-        "url": "https://www.barchart.com/story/news/9216004/this-dividend-stock-yielding-nearly-5-is-a-buy-after-crashing-12-in-a-month?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 19:30 ET",
-        "pub_ts": 1796862602.0
       }
     ],
     "V": [
@@ -3149,6 +3149,13 @@
         "pub_ts": 1796900400.0
       },
       {
+        "title": "Chipotle Is Up 21% in a Year. J.P. Morgan Sees More Upside",
+        "url": "https://www.tikr.com/blog/chipotle-is-up-21-in-a-year-j-p-morgan-sees-more-upside?ref=yahoofinance&tlnk=yf-261210-rw2xhqq9&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 09:12 ET",
+        "pub_ts": 1796911934.0
+      },
+      {
         "title": "Avenzo Therapeutics to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
         "url": "https://finance.yahoo.com/healthcare/articles/avenzo-therapeutics-participate-45th-annual-140000334.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3168,13 +3175,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 08:48 ET",
         "pub_ts": 1796910480.0
-      },
-      {
-        "title": "A Fintech VC Says AI and Stablecoins Make “a Perfect Storm” for Incumbents. Bad Sign for JPMorgan and Visa?",
-        "url": "https://www.tikr.com/blog/a-fintech-vc-says-ai-and-stablecoins-make-a-perfect-storm-for-incumbents-bad-sign-for-jpmorgan-and-visa?ref=yahoofinance&tlnk=yf-261210-3qfhg373&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:22 ET",
-        "pub_ts": 1796908956.0
       }
     ],
     "WMT": [
@@ -3253,6 +3253,13 @@
     ],
     "PEP": [
       {
+        "title": "PepsiCo shakes up US leadership, pauses supply chain overhaul",
+        "url": "https://www.fooddive.com/news/Pepsico-snacking-beverages-supply-chain-executives/876870/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:00 ET",
+        "pub_ts": 1796914800.0
+      },
+      {
         "title": "Meet the Value Stock With a 4.3% Yield That’s Begging to Be Bought Right Now",
         "url": "https://www.fool.com/investing/2026/12/10/meet-value-stock-4-3-dividend-yield-begging-to-be-bought-now-pep-ko/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3279,13 +3286,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 18:35 ET",
         "pub_ts": 1796859358.0
-      },
-      {
-        "title": "PepsiCo Stock And 2 Consumer Staples Picks For Higher Rates",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/pepsico-stock-2-consumer-staples-211204728.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:12 ET",
-        "pub_ts": 1796850724.0
       }
     ],
     "CAT": [
@@ -3327,18 +3327,32 @@
     ],
     "ANT": [
       {
-        "title": "TIME's Person of the Year Dario Amodei manages stress by feeding chickens and talking to his horse",
-        "url": "https://finance.yahoo.com/markets/article/times-person-of-the-year-dario-amodei-manages-stress-by-feeding-chickens-and-talking-to-his-horse-134817991.html?.tsrc=rss",
+        "title": "Understanding Anthropic CEO Dario Amodei's routine to managing stress",
+        "url": "https://finance.yahoo.com/video/understanding-anthropic-ceo-dario-amodeis-routine-to-managing-stress-152143093.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 08:48 ET",
-        "pub_ts": 1796910497.0
+        "time": "12-10 10:21 ET",
+        "pub_ts": 1796916103.0
       },
       {
-        "title": "303 million Anthropic shares are about to hit the market. Investors should be nervous.",
-        "url": "https://finance.yahoo.com/markets/stocks/article/303-million-anthropic-shares-are-about-to-hit-the-market-investors-should-be-nervous-131458583.html?.tsrc=rss",
+        "title": "Anthropic's next big test: 300 million shares set to unlock and more to come in Q1",
+        "url": "https://finance.yahoo.com/video/anthropics-next-big-test-300-million-shares-set-to-unlock-and-more-to-come-in-q1-152138372.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 08:14 ET",
-        "pub_ts": 1796908498.0
+        "time": "12-10 10:21 ET",
+        "pub_ts": 1796916098.0
+      },
+      {
+        "title": "TSG Invest Adds Blue Origin to the Venture 50 Index",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tsg-invest-adds-blue-origin-152500342.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:25 ET",
+        "pub_ts": 1796916300.0
+      },
+      {
+        "title": "TeraWulf (WULF) Gets Google Backing, Is The Valuation Upside Already Priced In?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/terawulf-wulf-gets-google-backing-152150366.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:21 ET",
+        "pub_ts": 1796916110.0
       },
       {
         "title": "Nscale Hits Pause on a Campus Built for Anthropic",
@@ -3346,20 +3360,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 09:57 ET",
         "pub_ts": 1796914673.0
-      },
-      {
-        "title": "Anthropic Stock Shows It's Possible to Create Generational Wealth With AI Stocks",
-        "url": "https://www.fool.com/investing/2026/12/10/anthropic-stock-shows-it-s-possible-to-create-generational-wealth-with-ai-stocks/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 09:36 ET",
-        "pub_ts": 1796913361.0
-      },
-      {
-        "title": "Nscale halts construction of £33.9bn Anthropic data centre amid financing woes",
-        "url": "https://www.independent.co.uk/tech/nscale-stock-news-anthropic-ai-data-centre-b3100420.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 09:23 ET",
-        "pub_ts": 1796912599.0
       }
     ],
     "XAUUSD": [
@@ -3495,14 +3495,14 @@
   "ticker_news_ts": {
     "DIA": 1796917004.6887,
     "IWM": 1796917004.6887,
-    "SOXX": 1796915599.2722828,
+    "SOXX": 1796917277.0078793,
     "SPY": 1796917004.6887,
     "QQQ": 1796917004.6887,
-    "KORU": 1796915599.2722828,
-    "SOXL": 1796915599.2722828,
-    "SMH": 1796915599.2722828,
-    "KSTR": 1796915599.2722828,
-    "TLT": 1796915599.2722828,
+    "KORU": 1796917277.0078793,
+    "SOXL": 1796917277.0078793,
+    "SMH": 1796917277.0078793,
+    "KSTR": 1796917277.0078793,
+    "TLT": 1796917277.0078793,
     "SQQQ": 1796916651.561718,
     "GLD": 1796916651.561718,
     "IGV": 1796916037.6924286,
@@ -3511,9 +3511,9 @@
     "NVDA": 1796916908.8617933,
     "TSM": 1796916908.8617933,
     "AMD": 1796916908.8617933,
-    "AVGO": 1796915599.2722828,
+    "AVGO": 1796917277.0078793,
     "AMAT": 1796916651.561718,
-    "QCOM": 1796915599.2722828,
+    "QCOM": 1796917277.0078793,
     "MSFT": 1796916651.561718,
     "GOOGL": 1796916908.8617933,
     "ASML": 1796916908.8617933,
@@ -3535,13 +3535,13 @@
     "AAOI": 1796917004.6887,
     "LITE": 1796917004.6887,
     "GLW": 1796917004.6887,
-    "ASTS": 1796915599.2722828,
+    "ASTS": 1796917277.0078793,
     "FN": 1796917004.6887,
     "SPCX": 1796917004.6887,
     "RKLB": 1796916037.6924286,
     "FLY": 1796916037.6924286,
     "LUNR": 1796916037.6924286,
-    "NASA": 1796915599.2722828,
+    "NASA": 1796917277.0078793,
     "KO": 1796916037.6924286,
     "INTC": 1796916037.6924286,
     "AXP": 1796916037.6924286,
@@ -3561,18 +3561,18 @@
     "CRWD": 1796916908.8617933,
     "BTC-USD": 1796916908.8617933,
     "COIN": 1796917004.6887,
-    "LLY": 1796915599.2722828,
+    "LLY": 1796917277.0078793,
     "ORCL": 1796917004.6887,
-    "MRNA": 1796915599.2722828,
-    "MCD": 1796915599.2722828,
-    "NKE": 1796915599.2722828,
-    "V": 1796915599.2722828,
-    "JPM": 1796915599.2722828,
-    "WMT": 1796915599.2722828,
-    "XOM": 1796915599.2722828,
-    "PEP": 1796915599.2722828,
-    "CAT": 1796915599.2722828,
-    "ANT": 1796915599.2722828,
+    "MRNA": 1796917277.0078793,
+    "MCD": 1796917277.0078793,
+    "NKE": 1796917277.0078793,
+    "V": 1796917277.0078793,
+    "JPM": 1796917277.0078793,
+    "WMT": 1796917277.0078793,
+    "XOM": 1796917277.0078793,
+    "PEP": 1796917277.0078793,
+    "CAT": 1796917277.0078793,
+    "ANT": 1796917277.0078793,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796917004.6887,
     "SKHYNIX": 1796916140.4908564,
