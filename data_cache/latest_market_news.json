@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796894028.176,
-  "updated_at_et": "12-10 04:13 ET",
-  "updated_at_kst": "18:13 KST",
+  "updated_at_ts": 1796894172.682,
+  "updated_at_et": "12-10 04:16 ET",
+  "updated_at_kst": "18:16 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 257,
+      "minutes_left": 254,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 257,
+      "minutes_left": 254,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -3284,6 +3284,13 @@
     ],
     "CAT": [
       {
+        "title": "Caterpillar announces $3 million investment in Georgia workforce | WATCH",
+        "url": "https://www.onlineathens.com/videos/business/2026/12/10/caterpillar-unveils-100-million-workforce-initiative-at-athens-plant/93166354007/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 04:00 ET",
+        "pub_ts": 1796893204.0
+      },
+      {
         "title": "Investors Heavily Search Caterpillar Inc. (CAT): Here is What You Need to Know",
         "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-caterpillar-inc-130007569.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3310,13 +3317,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 11:35 ET",
         "pub_ts": 1796747752.0
-      },
-      {
-        "title": "Caterpillar Invests in Georgia's Manufacturing Workforce",
-        "url": "https://finance.yahoo.com/small-business/articles/caterpillar-invests-georgias-manufacturing-workforce-160000286.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 11:00 ET",
-        "pub_ts": 1796745600.0
       }
     ],
     "ANT": [
@@ -3565,7 +3565,7 @@
     "WMT": 1796894028.1764772,
     "XOM": 1796894028.1764772,
     "PEP": 1796894028.1764772,
-    "CAT": 1796892651.667931,
+    "CAT": 1796894172.6815493,
     "ANT": 1796894028.1764772,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796893235.3688655,
@@ -3589,10 +3589,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 257 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 254 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 257,
+    "minutes_left": 254,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
