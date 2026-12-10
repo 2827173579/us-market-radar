@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796868505.384,
-  "updated_at_et": "12-09 21:08 ET",
-  "updated_at_kst": "11:08 KST",
+  "updated_at_ts": 1796868808.496,
+  "updated_at_et": "12-09 21:13 ET",
+  "updated_at_kst": "11:13 KST",
   "macro_calendar": [
     {
-      "event_id": "1599955",
-      "name": "美国FOMC利率决策(下限)",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "3.75%",
-      "forecast": "4%",
-      "actual": "4%",
-      "unit": "%",
-      "status": "released",
+      "previous": "4.00%",
+      "forecast": "4.25%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "bearish",
-      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -938,8 +938,8 @@
         "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
         "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 20:35 ET",
-        "pub_ts": 1796866550.0
+        "time": "12-09 21:05 ET",
+        "pub_ts": 1796868300.0
       },
       {
         "title": "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives",
@@ -1742,6 +1742,13 @@
     ],
     "MRVL": [
       {
+        "title": "Investors are bailing on Marvell, but its CEO isn't",
+        "url": "https://www.thestreet.com/investing/stocks/investors-are-bailing-on-marvell-but-its-ceo-isnt?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 21:03 ET",
+        "pub_ts": 1796868180.0
+      },
+      {
         "title": "Marvell CEO Bets on $40 EPS Payday With $115 Billion Lumentum Mega Deal",
         "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-ceo-bets-40-eps-204150853.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1768,13 +1775,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 12:33 ET",
         "pub_ts": 1796837592.0
-      },
-      {
-        "title": "A 60-Year-Old Who Bought 1,000 Marvell Shares at $92 Just Watched It Rise 3% After CEO Matt Murphy Defended the Lumentum Deal to Jim Cramer. Here’s How Much His Gain Has Grown",
-        "url": "https://247wallst.com/investing/2026/12/09/a-60-year-old-who-bought-1000-marvell-shares-at-92-just-watched-it-rise-3-after-ceo-matt-murphy-defended-the-lumentum-deal-to-jim-cramer-heres-how-much-his-gain-has-grown/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:56 ET",
-        "pub_ts": 1796831816.0
       }
     ],
     "AXTI": [
@@ -1853,6 +1853,13 @@
     ],
     "LITE": [
       {
+        "title": "Investors are bailing on Marvell, but its CEO isn't",
+        "url": "https://www.thestreet.com/investing/stocks/investors-are-bailing-on-marvell-but-its-ceo-isnt?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 21:03 ET",
+        "pub_ts": 1796868180.0
+      },
+      {
         "title": "Marvell CEO Bets on $40 EPS Payday With $115 Billion Lumentum Mega Deal",
         "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-ceo-bets-40-eps-204150853.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1879,13 +1886,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 10:18 ET",
         "pub_ts": 1796829511.0
-      },
-      {
-        "title": "Lumentum (LITE) Stock May Be A Bargain As All Stock Deal Nears",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-stock-may-bargain-141227474.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:12 ET",
-        "pub_ts": 1796825547.0
       }
     ],
     "GLW": [
@@ -2001,6 +2001,13 @@
     ],
     "SPCX": [
       {
+        "title": "Dec. 16 Could Be a Huge Day for SpaceX Stock",
+        "url": "https://www.fool.com/investing/2026/12/09/dec-16-could-be-a-huge-day-for-spacex-stock/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 20:36 ET",
+        "pub_ts": 1796866593.0
+      },
+      {
         "title": "SpaceX Is Buying Gas Turbines, Building Its Own Pipeline, and Ordering 4.3 Gigawatts of Fuel Cells. Is SpaceX Becoming a Power Company?",
         "url": "https://www.fool.com/investing/2026/12/09/spacex-is-buying-gas-turbines-building-its-own-pipeline-and-ordering-43-gigawatts-of-fuel-cells-is-spacex-becoming-a-power-company/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2027,13 +2034,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 18:35 ET",
         "pub_ts": 1796859323.0
-      },
-      {
-        "title": "Tesla Stock’s SpaceX Premium Is Fading Fast",
-        "url": "https://finance.yahoo.com/m/1c5bd7c3-1239-398e-ba96-40a9d283f8e3/tesla-stock%E2%80%99s-spacex-premium.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:15 ET",
-        "pub_ts": 1796850900.0
       }
     ],
     "RKLB": [
@@ -3475,11 +3475,11 @@
     "SQQQ": 1796868342.475829,
     "GLD": 1796868342.475829,
     "IGV": 1796868342.475829,
-    "SOXS": 1796867049.187954,
+    "SOXS": 1796868808.4957767,
     "VIXY": 1796868342.475829,
-    "NVDA": 1796867049.187954,
-    "TSM": 1796867049.187954,
-    "AMD": 1796867049.187954,
+    "NVDA": 1796868808.4957767,
+    "TSM": 1796868808.4957767,
+    "AMD": 1796868808.4957767,
     "AVGO": 1796867694.7946208,
     "AMAT": 1796868342.475829,
     "QCOM": 1796867694.7946208,
@@ -3492,33 +3492,33 @@
     "AMZN": 1796868342.475829,
     "PLTR": 1796868342.475829,
     "CRWV": 1796868342.475829,
-    "NBIS": 1796867049.187954,
+    "NBIS": 1796868808.4957767,
     "NOW": 1796868342.475829,
-    "BE": 1796867049.187954,
-    "APLD": 1796867049.187954,
-    "VST": 1796867049.187954,
-    "COHR": 1796867049.187954,
-    "CRDO": 1796867049.187954,
-    "MRVL": 1796867049.187954,
-    "AXTI": 1796867049.187954,
-    "AAOI": 1796867049.187954,
-    "LITE": 1796867049.187954,
-    "GLW": 1796867049.187954,
-    "ASTS": 1796867049.187954,
-    "FN": 1796867049.187954,
-    "SPCX": 1796867049.187954,
-    "RKLB": 1796867049.187954,
-    "FLY": 1796867049.187954,
+    "BE": 1796868808.4957767,
+    "APLD": 1796868808.4957767,
+    "VST": 1796868808.4957767,
+    "COHR": 1796868808.4957767,
+    "CRDO": 1796868808.4957767,
+    "MRVL": 1796868808.4957767,
+    "AXTI": 1796868808.4957767,
+    "AAOI": 1796868808.4957767,
+    "LITE": 1796868808.4957767,
+    "GLW": 1796868808.4957767,
+    "ASTS": 1796868808.4957767,
+    "FN": 1796868808.4957767,
+    "SPCX": 1796868808.4957767,
+    "RKLB": 1796868808.4957767,
+    "FLY": 1796868808.4957767,
     "LUNR": 1796867694.7946208,
-    "NASA": 1796867049.187954,
-    "KO": 1796867049.187954,
+    "NASA": 1796868808.4957767,
+    "KO": 1796868808.4957767,
     "INTC": 1796867437.4670138,
     "AXP": 1796867694.7946208,
     "VRT": 1796868342.475829,
     "DELL": 1796868342.475829,
     "CEG": 1796868342.475829,
     "TSLA": 1796868342.475829,
-    "HPE": 1796867049.187954,
+    "HPE": 1796868808.4957767,
     "OKLO": 1796867437.4670138,
     "FPS": 1796867437.4670138,
     "MU": 1796867694.7946208,
@@ -3546,7 +3546,7 @@
     "TQQQ": 1796867694.7946208,
     "SKHYNIX": 1796867694.7946208,
     "SAMSUNG": 1796867694.7946208,
-    "AEHR": 1796867049.187954
+    "AEHR": 1796868808.4957767
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3563,10 +3563,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
-    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
-    "event_name": "美国FOMC利率决策(下限)",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",

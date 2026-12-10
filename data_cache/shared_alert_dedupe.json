@@ -13323,9 +13323,17 @@
     "JIN10_FLASH:20261210100430216800": {
       "device": "PC",
       "ts": 1796868385.1619895
+    },
+    "JIN10_FLASH:20261210100743504800": {
+      "device": "PC",
+      "ts": 1796868551.95939
+    },
+    "2026-12-10:BLUE_BAND:XAUUSD:BREAK_BELOW_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796868857.4700265
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796868394.9676344,
-  "updated_at": "2026-12-10T02:09:07.735925+00:00"
+  "last_heartbeat_ts": 1796868564.5793679,
+  "updated_at": "2026-12-10T02:14:17.470082+00:00"
 }
