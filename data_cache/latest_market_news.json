@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796923605.383,
-  "updated_at_et": "12-10 12:26 ET",
-  "updated_at_kst": "02:26 KST",
+  "updated_at_ts": 1796923899.995,
+  "updated_at_et": "12-10 12:31 ET",
+  "updated_at_kst": "02:31 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,20 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211012943736800",
+      "title": "现货黄金回落至3720美元/盎司下方，日内跌3.03%。",
+      "summary": "现货黄金回落至3720美元/盎司下方，日内跌3.03%。",
+      "keywords": [
+        "现货黄金",
+        "黄金"
+      ],
+      "pub_ts": 1796923783.0,
+      "time_et": "12-10 12:29 ET",
+      "time_bj": "01:29 BJ",
+      "time_kst": "02:29 KST",
+      "time_display": "12:29 ET / 01:29 BJ"
+    },
     {
       "id": "20261211003923070800",
       "title": "现货黄金失守3730美元/盎司，日内跌幅2.69%。",
@@ -393,21 +407,6 @@
       "time_bj": "22:18 BJ",
       "time_kst": "23:18 KST",
       "time_display": "09:18 ET / 22:18 BJ"
-    },
-    {
-      "id": "20261210221232895800",
-      "title": "财料",
-      "summary": "通胀年率仍维持半年来高位，油价下跌推动CPI环比转降。但能源成本回落难抵其他物价上涨，市场仍强化明年美联储加息预期……一图读懂11月美国CPI",
-      "keywords": [
-        "美联储",
-        "加息",
-        "CPI"
-      ],
-      "pub_ts": 1796911952.0,
-      "time_et": "12-10 09:12 ET",
-      "time_bj": "22:12 BJ",
-      "time_kst": "23:12 KST",
-      "time_display": "09:12 ET / 22:12 BJ"
     }
   ],
   "ticker_news": {
@@ -753,6 +752,13 @@
         "pub_ts": 1796387403.0
       },
       {
+        "title": "8 Fed Officials Now See 3 More Rate Hikes in 2027, the New Dot Plot Shows",
+        "url": "https://247wallst.com/investing/2026/12/10/8-fed-officials-now-see-3-more-rate-hikes-in-2027-the-new-dot-plot-shows/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 11:42 ET",
+        "pub_ts": 1796920959.0
+      },
+      {
         "title": "The Yield Curve Is the Flattest Since 2024. Here’s Why Bank Stocks Should Care",
         "url": "https://247wallst.com/investing/2026/12/09/the-yield-curve-is-the-flattest-since-2024-heres-why-bank-stocks-should-care/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -772,13 +778,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 07:02 ET",
         "pub_ts": 1796731348.0
-      },
-      {
-        "title": "Trump Blames the Fed for a “Dead” Housing Market and Wants a “Giant” Rate Cut",
-        "url": "https://247wallst.com/investing/2026/12/07/trump-blames-the-fed-for-a-dead-housing-market-and-wants-a-giant-rate-cut/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 07:57 ET",
-        "pub_ts": 1796648264.0
       }
     ],
     "SQQQ": [
@@ -1093,25 +1092,25 @@
         "pub_ts": 1796915428.0
       },
       {
-        "title": "Q4 earnings roundup: Broadcom and Adobe both beat estimates",
-        "url": "https://finance.yahoo.com/video/q4-earnings-roundup-broadcom-and-adobe-both-beat-estimates-150502605.html?.tsrc=rss",
+        "title": "Broadcom Just Raised Its Dividend 10.8%. 3 Chip Dividend Growers to Buy for 2027",
+        "url": "https://247wallst.com/investing/2026/12/10/broadcom-just-raised-its-dividend-10-8-3-chip-dividend-growers-to-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 10:05 ET",
-        "pub_ts": 1796915102.0
+        "time": "12-10 12:17 ET",
+        "pub_ts": 1796923030.0
       },
       {
-        "title": "15 things to like about Broadcom's Q4",
-        "url": "https://finance.yahoo.com/video/15-things-to-like-about-broadcoms-q4-145616032.html?.tsrc=rss",
+        "title": "Top Midday Stories: Nscale Pauses Work on Anthropic Data Center; Broadcom's Q4 Earnings, Q1 Guidance Top Estimates",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-nscale-pauses-171139144.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 09:56 ET",
-        "pub_ts": 1796914576.0
+        "time": "12-10 12:11 ET",
+        "pub_ts": 1796922699.0
       },
       {
-        "title": "Broadcom’s AI Chip Sales Soared 245%. Here’s Where The Stock’s Going",
-        "url": "https://247wallst.com/investing/2026/12/10/broadcoms-ai-chip-sales-soared-245-heres-where-the-stocks-going/?.tsrc=rss",
+        "title": "Marvell Grew Data Center Sales 75%. Broadcom’s AI Chips Just Grew 245%",
+        "url": "https://www.tikr.com/blog/marvell-grew-data-center-sales-75-broadcoms-ai-chips-just-grew-245?ref=yahoofinance&tlnk=yf-261210-c2jxvh38&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 11:17 ET",
-        "pub_ts": 1796919436.0
+        "time": "12-10 11:51 ET",
+        "pub_ts": 1796921490.0
       }
     ],
     "AMAT": [
@@ -2929,6 +2928,13 @@
     ],
     "LLY": [
       {
+        "title": "FDA calls out Lilly trial clinical investigator’s research conduct in warning letter",
+        "url": "https://www.clinicaltrialsarena.com/news/fda-warning-letter-lilly-clinical-investigator-research-conduct/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:12 ET",
+        "pub_ts": 1796922733.0
+      },
+      {
         "title": "MBX Rattled Eli Lilly's Weight-Loss Kingdom — And Catapulted 64%. What's Next?",
         "url": "https://finance.yahoo.com/m/febf8eb8-f1a8-3c25-8a4c-87d88fa7edfc/mbx-rattled-eli-lilly%27s.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2955,13 +2961,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 11:52 ET",
         "pub_ts": 1796835120.0
-      },
-      {
-        "title": "Missed Eli Lilly's Run? Here's What Holders Had To Believe",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/missed-eli-lillys-run-heres-151120441.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:11 ET",
-        "pub_ts": 1796829080.0
       }
     ],
     "ORCL": [
@@ -3091,6 +3090,13 @@
         "pub_ts": 1796900400.0
       },
       {
+        "title": "Will Nike (NKE) Beat Estimates Again in Its Next Earnings Report?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nike-nke-beat-estimates-again-161001295.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 11:10 ET",
+        "pub_ts": 1796919001.0
+      },
+      {
         "title": "SNIPES to Open its Newest Store in the Borough That Birthed Hip Hop, Kicking Off its Official Partnership with The Hip Hop Museum",
         "url": "https://finance.yahoo.com/media-advertising/articles/snipes-open-newest-store-borough-151500862.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3103,13 +3109,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 10:14 ET",
         "pub_ts": 1796915640.0
-      },
-      {
-        "title": "Is Buying Nike Stock Before 2027 a Brilliant Move or a Disaster Waiting to Happen?",
-        "url": "https://www.fool.com/investing/2026/12/10/buying-nike-stock-before-2027-brilliant-move-disaster-waiting-to-happen/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:22 ET",
-        "pub_ts": 1796908921.0
       }
     ],
     "V": [
@@ -3165,6 +3164,13 @@
         "pub_ts": 1796900400.0
       },
       {
+        "title": "How much JPMorganChase stock does CEO Jamie Dimon actually own?",
+        "url": "https://www.thestreet.com/personalities/how-much-jpmorganchase-jpm-stock-does-jamie-dimon-own?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:12 ET",
+        "pub_ts": 1796922720.0
+      },
+      {
         "title": "Chipotle Is Up 21% in a Year. J.P. Morgan Sees More Upside",
         "url": "https://www.tikr.com/blog/chipotle-is-up-21-in-a-year-j-p-morgan-sees-more-upside?ref=yahoofinance&tlnk=yf-261210-rw2xhqq9&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3174,13 +3180,6 @@
       {
         "title": "Avenzo Therapeutics to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
         "url": "https://finance.yahoo.com/healthcare/articles/avenzo-therapeutics-participate-45th-annual-140000334.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 09:00 ET",
-        "pub_ts": 1796911200.0
-      },
-      {
-        "title": "Secretome Therapeutics to Present at the 2027 J.P. Morgan Healthcare Conference",
-        "url": "https://finance.yahoo.com/healthcare/articles/secretome-therapeutics-present-2027-j-140000173.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 09:00 ET",
         "pub_ts": 1796911200.0
@@ -3262,6 +3261,13 @@
     ],
     "PEP": [
       {
+        "title": "General Mills vs. PepsiCo: Which Dividend Stock Pays You More in 10 Years?",
+        "url": "https://www.tikr.com/blog/general-mills-vs-pepsico-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261210-hf3jx8j7&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 11:11 ET",
+        "pub_ts": 1796919118.0
+      },
+      {
         "title": "PepsiCo overhauls US leadership, pauses supply chain transformation",
         "url": "https://www.fooddive.com/news/Pepsico-snacking-beverages-supply-chain-executives/876870/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3288,16 +3294,16 @@
         "source": "Yahoo Finance",
         "time": "12-10 06:26 ET",
         "pub_ts": 1796901999.0
-      },
-      {
-        "title": "A 70-Year-Old With $1,000,000 in PepsiCo, STAG Industrial and McCormick Collects $3,566 a Month in Dividends. How Safe Is Each Check?",
-        "url": "https://www.tikr.com/blog/a-70-year-old-with-1000000-in-pepsico-stag-industrial-and-mccormick-collects-3513-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261209-g56xpc66&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 18:35 ET",
-        "pub_ts": 1796859358.0
       }
     ],
     "CAT": [
+      {
+        "title": "Caterpillar shares slide nearly 6% as Nscale data center pause raises AI spending concerns",
+        "url": "https://www.proactiveinvestors.com/companies/news/1103343/caterpillar-shares-slide-nearly-6-as-nscale-data-center-pause-raises-ai-spending-concerns-1103343.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:09 ET",
+        "pub_ts": 1796922540.0
+      },
       {
         "title": "Stock Market Today: Dow Drops 1,100 Points On Inflation Data; Caterpillar Sinks (Live Coverage)",
         "url": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-drops.html?.tsrc=rss",
@@ -3325,13 +3331,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 10:55 ET",
         "pub_ts": 1796918120.0
-      },
-      {
-        "title": "Caterpillar Expands Skills Development: What's Behind the Move?",
-        "url": "https://finance.yahoo.com/small-business/articles/caterpillar-expands-skills-development-whats-130700157.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:07 ET",
-        "pub_ts": 1796908020.0
       }
     ],
     "ANT": [
@@ -3350,25 +3349,25 @@
         "pub_ts": 1796918590.0
       },
       {
-        "title": "Understanding Anthropic CEO Dario Amodei's routine to managing stress",
-        "url": "https://finance.yahoo.com/video/understanding-anthropic-ceo-dario-amodeis-routine-to-managing-stress-152143093.html?.tsrc=rss",
+        "title": "Mintlify Announces Enhanced Autopilot Product, Saving Customers Millions of Dollars Annually by Transforming Self-Updating Docs into Critical Business Infrastructure",
+        "url": "https://finance.yahoo.com/technology/ai/articles/mintlify-announces-enhanced-autopilot-product-171700124.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 10:21 ET",
-        "pub_ts": 1796916103.0
+        "time": "12-10 12:17 ET",
+        "pub_ts": 1796923020.0
       },
       {
-        "title": "Anthropic's next big test: 300 million shares set to unlock and more to come in Q1",
-        "url": "https://finance.yahoo.com/video/anthropics-next-big-test-300-million-shares-set-to-unlock-and-more-to-come-in-q1-152138372.html?.tsrc=rss",
+        "title": "Top Midday Stories: Nscale Pauses Work on Anthropic Data Center; Broadcom's Q4 Earnings, Q1 Guidance Top Estimates",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-nscale-pauses-171139144.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 10:21 ET",
-        "pub_ts": 1796916098.0
+        "time": "12-10 12:11 ET",
+        "pub_ts": 1796922699.0
       },
       {
-        "title": "Musk Sees “Little Hope” for Junk-Rated AI Builders. SpaceX Wins From Nscale’s Pause",
-        "url": "https://www.tikr.com/blog/musk-sees-little-hope-for-junk-rated-ai-builders-spacex-wins-from-nscales-pause?ref=yahoofinance&tlnk=yf-261210-3vxjf4p5&.tsrc=rss",
+        "title": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
+        "url": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 11:35 ET",
-        "pub_ts": 1796920549.0
+        "time": "12-10 12:06 ET",
+        "pub_ts": 1796922375.0
       }
     ],
     "XAUUSD": [
@@ -3504,14 +3503,14 @@
   "ticker_news_ts": {
     "DIA": 1796923468.7828195,
     "IWM": 1796923468.7828195,
-    "SOXX": 1796922189.5679672,
+    "SOXX": 1796923899.9952044,
     "SPY": 1796923468.7828195,
     "QQQ": 1796923468.7828195,
-    "KORU": 1796922189.5679672,
-    "SOXL": 1796922189.5679672,
-    "SMH": 1796922189.5679672,
-    "KSTR": 1796922189.5679672,
-    "TLT": 1796922189.5679672,
+    "KORU": 1796923899.9952044,
+    "SOXL": 1796923899.9952044,
+    "SMH": 1796923899.9952044,
+    "KSTR": 1796923899.9952044,
+    "TLT": 1796923899.9952044,
     "SQQQ": 1796923231.763809,
     "GLD": 1796923231.763809,
     "IGV": 1796922541.7745132,
@@ -3520,9 +3519,9 @@
     "NVDA": 1796923231.763809,
     "TSM": 1796923231.763809,
     "AMD": 1796923231.763809,
-    "AVGO": 1796922189.5679672,
+    "AVGO": 1796923899.9952044,
     "AMAT": 1796923231.763809,
-    "QCOM": 1796922189.5679672,
+    "QCOM": 1796923899.9952044,
     "MSFT": 1796923231.763809,
     "GOOGL": 1796923231.763809,
     "ASML": 1796923231.763809,
@@ -3544,13 +3543,13 @@
     "AAOI": 1796923468.7828195,
     "LITE": 1796923468.7828195,
     "GLW": 1796923468.7828195,
-    "ASTS": 1796922189.5679672,
+    "ASTS": 1796923899.9952044,
     "FN": 1796923468.7828195,
     "SPCX": 1796923468.7828195,
     "RKLB": 1796922541.7745132,
     "FLY": 1796922541.7745132,
     "LUNR": 1796922541.7745132,
-    "NASA": 1796922189.5679672,
+    "NASA": 1796923899.9952044,
     "KO": 1796922541.7745132,
     "INTC": 1796922541.7745132,
     "AXP": 1796922541.7745132,
@@ -3570,18 +3569,18 @@
     "CRWD": 1796923313.5962176,
     "BTC-USD": 1796923313.5962176,
     "COIN": 1796923468.7828195,
-    "LLY": 1796922189.5679672,
+    "LLY": 1796923899.9952044,
     "ORCL": 1796923468.7828195,
-    "MRNA": 1796922189.5679672,
-    "MCD": 1796922189.5679672,
-    "NKE": 1796922189.5679672,
-    "V": 1796922189.5679672,
-    "JPM": 1796922189.5679672,
-    "WMT": 1796922189.5679672,
-    "XOM": 1796922189.5679672,
-    "PEP": 1796922189.5679672,
-    "CAT": 1796922189.5679672,
-    "ANT": 1796922189.5679672,
+    "MRNA": 1796923899.9952044,
+    "MCD": 1796923899.9952044,
+    "NKE": 1796923899.9952044,
+    "V": 1796923899.9952044,
+    "JPM": 1796923899.9952044,
+    "WMT": 1796923899.9952044,
+    "XOM": 1796923899.9952044,
+    "PEP": 1796923899.9952044,
+    "CAT": 1796923899.9952044,
+    "ANT": 1796923899.9952044,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796923468.7828195,
     "SKHYNIX": 1796922541.7745132,
