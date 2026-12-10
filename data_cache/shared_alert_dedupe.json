@@ -559,9 +559,17 @@
     "2026-12-10:DEFENSIVE_FLIGHT:danger:SEVERE:+5.2": {
       "device": "PC",
       "ts": 1796925783.1214497
+    },
+    "2026-12-10:SR_ANCHOR:SOXX:S1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796925875.8611255
+    },
+    "2026-12-10:SR_ANCHOR:SQQQ:R2:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796925939.5384662
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796925800.0727887,
-  "updated_at": "2026-12-10T18:03:20.072831+00:00"
+  "last_heartbeat_ts": 1796925874.3579445,
+  "updated_at": "2026-12-10T18:05:39.538510+00:00"
 }
