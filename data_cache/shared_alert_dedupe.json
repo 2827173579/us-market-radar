@@ -166,7 +166,7 @@
     },
     "2026-12-10:XAUUSD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796924579.6588056
+      "ts": 1796925780.2860358
     },
     "2026-12-10:BLUE_BAND:TQQQ:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
@@ -551,9 +551,17 @@
     "copy_close:2026-12-10:VIXY_LONG_2026-12-07:TP_HIT": {
       "device": "PC",
       "ts": 1796925543.9277885
+    },
+    "2026-12-10:SR_ANCHOR:SMH:S1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796925641.565884
+    },
+    "2026-12-10:DEFENSIVE_FLIGHT:danger:SEVERE:+5.2": {
+      "device": "PC",
+      "ts": 1796925783.1214497
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796925492.832496,
-  "updated_at": "2026-12-10T17:59:03.927835+00:00"
+  "last_heartbeat_ts": 1796925556.1749604,
+  "updated_at": "2026-12-10T18:03:03.121495+00:00"
 }

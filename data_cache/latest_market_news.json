@@ -1,45 +1,83 @@
 {
-  "updated_at_ts": 1796925531.901,
-  "updated_at_et": "12-10 12:58 ET",
-  "updated_at_kst": "02:58 KST",
+  "updated_at_ts": 1796925757.156,
+  "updated_at_et": "12-10 13:02 ET",
+  "updated_at_kst": "03:02 KST",
   "macro_calendar": [
     {
-      "event_id": "1599971",
-      "name": "美国11月核心CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI m/m",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "2.9%",
-      "actual": "2.9%",
-      "unit": "%",
-      "status": "released",
+      "previous": "0.3%",
+      "forecast": "0.2%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     },
     {
-      "event_id": "1599970",
-      "name": "美国11月CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI y/y",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "3.7%",
-      "actual": "3.7%",
-      "unit": "%",
-      "status": "released",
+      "previous": "2.6%",
+      "forecast": "2.9%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI m/m",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "0.4%",
+      "forecast": "-0.1%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI y/y",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "3.7%",
+      "forecast": "3.7%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -2077,6 +2115,13 @@
     ],
     "RKLB": [
       {
+        "title": "3 Stocks With Price Targets That Could Surprise Investors",
+        "url": "https://247wallst.com/investing/2026/12/10/3-stocks-with-price-targets-that-could-surprise-investors/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:47 ET",
+        "pub_ts": 1796924828.0
+      },
+      {
         "title": "Cathie Wood Owns These 2 Space and eVTOL Stocks. Here's the One I'd Buy First.",
         "url": "https://www.fool.com/investing/2026/12/10/cathie-wood-owns-these-2-space-and-evtol-stocks-here-s-the-one-i-d-buy-first/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2103,13 +2148,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:20 ET",
         "pub_ts": 1796844002.0
-      },
-      {
-        "title": "Berenberg Just Named Rocket Lab ‘the Best-Placed Public Play on Launch’ as SpaceX’s Falcon 9 Is Booked Through 2028. Here’s What It Means for a 65-Year-Old With $150,000 in Rocket Lab",
-        "url": "https://247wallst.com/investing/2026/12/09/berenberg-just-named-rocket-lab-the-best-placed-public-play-on-launch-as-spacexs-falcon-9-is-booked-through-2028-heres-what-it-means-for-a-65-year-old-with-150000-in-rocket-lab/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:55 ET",
-        "pub_ts": 1796838915.0
       }
     ],
     "FLY": [
@@ -2262,6 +2300,13 @@
     ],
     "INTC": [
       {
+        "title": "Intel’s 45% Drop Over 3 Months: Why One Analyst Still Sees 145% Gains Within a Year After Its Recent Troubles",
+        "url": "https://247wallst.com/investing/2026/12/10/intels-45-drop-over-3-months-why-one-analyst-still-sees-145-gains-within-a-year-after-its-recent-troubles/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:45 ET",
+        "pub_ts": 1796924739.0
+      },
+      {
         "title": "Trends & Strategies Shaping the $5.68 Billion AI Image Recognition Market 2026-2031 Featuring Google, Clarifai, IBM, Intel, Micron Technology, Microsoft, NVIDIA & Other Key Players",
         "url": "https://finance.yahoo.com/technology/ai/articles/trends-strategies-shaping-5-68-161900364.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2288,13 +2333,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 08:04 ET",
         "pub_ts": 1796907841.0
-      },
-      {
-        "title": "Why Has Intel Stock Fallen So Far?",
-        "url": "https://www.trefis.com/stock/intc/articles/633456/why-has-intel-stock-fallen-so-far/2026-12-10?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 06:05 ET",
-        "pub_ts": 1796900715.0
       }
     ],
     "AXP": [
@@ -2595,6 +2633,13 @@
     ],
     "MU": [
       {
+        "title": "Nvidia, Broadcom, Anthropic, Nebius, Ciena, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/e827d167-42d3-3bfd-b671-dd0fa6a8ae01/nvidia%2C-broadcom%2C-anthropic%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:37 ET",
+        "pub_ts": 1796924220.0
+      },
+      {
         "title": "Melius: Micron Could Buy Back 15% of Its Value in a Year. The Ban Lifted Dec. 9",
         "url": "https://www.tikr.com/blog/melius-micron-could-buy-back-15-of-its-value-in-a-year-the-ban-lifted-dec-9?ref=yahoofinance&tlnk=yf-261210-4cmpp9c8&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2618,13 +2663,6 @@
       {
         "title": "Micron Rises 0.8% as Broadcom Earnings Lift AI Chips, UBS Names It a Top Memory Buy",
         "url": "https://www.tikr.com/blog/micron-rises-0-8-as-broadcom-earnings-lift-ai-chips-ubs-names-it-a-top-memory-buy?ref=yahoofinance&tlnk=yf-261210-hxm82xj5&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 11:07 ET",
-        "pub_ts": 1796918868.0
-      },
-      {
-        "title": "Why Micron Stock Is Still Going Up",
-        "url": "https://www.fool.com/investing/2026/12/10/why-micron-stock-is-still-going-up/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 11:07 ET",
         "pub_ts": 1796918868.0
@@ -2669,6 +2707,13 @@
     ],
     "WDC": [
       {
+        "title": "Western Digital’s CFO: Flash Is “50x Higher” in Capital Intensity Than Hard Drives. So Where Does That Leave Sandisk?",
+        "url": "https://www.tikr.com/blog/western-digitals-cfo-flash-is-50x-higher-in-capital-intensity-than-hard-drives-so-where-does-that-leave-sandisk?ref=yahoofinance&tlnk=yf-261210-439xm3q8&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:07 ET",
+        "pub_ts": 1796922474.0
+      },
+      {
         "title": "Here’s Why Western Digital Corporation (WDC) Slid in Q3",
         "url": "https://finance.yahoo.com/markets/stocks/articles/why-western-digital-corporation-wdc-163944991.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2695,13 +2740,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 05:07 ET",
         "pub_ts": 1796897245.0
-      },
-      {
-        "title": "Zacks.com featured highlights include Western Digital, Keysight and Pebblebrook",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-western-054000537.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 00:40 ET",
-        "pub_ts": 1796881200.0
       }
     ],
     "STX": [
@@ -3513,7 +3551,7 @@
     "TLT": 1796925463.8979645,
     "SQQQ": 1796924775.0711644,
     "GLD": 1796924775.0711644,
-    "IGV": 1796924082.677182,
+    "IGV": 1796925757.1561522,
     "SOXS": 1796924775.0711644,
     "VIXY": 1796924775.0711644,
     "NVDA": 1796924775.0711644,
@@ -3525,7 +3563,7 @@
     "MSFT": 1796924775.0711644,
     "GOOGL": 1796924775.0711644,
     "ASML": 1796924775.0711644,
-    "KOSPI": 1796924082.677182,
+    "KOSPI": 1796925757.1561522,
     "META": 1796924775.0711644,
     "AAPL": 1796924775.0711644,
     "AMZN": 1796924775.0711644,
@@ -3546,23 +3584,23 @@
     "ASTS": 1796925463.8979645,
     "FN": 1796925180.4564416,
     "SPCX": 1796925180.4564416,
-    "RKLB": 1796924082.677182,
-    "FLY": 1796924082.677182,
-    "LUNR": 1796924082.677182,
+    "RKLB": 1796925757.1561522,
+    "FLY": 1796925757.1561522,
+    "LUNR": 1796925757.1561522,
     "NASA": 1796925463.8979645,
-    "KO": 1796924082.677182,
-    "INTC": 1796924082.677182,
-    "AXP": 1796924082.677182,
+    "KO": 1796925757.1561522,
+    "INTC": 1796925757.1561522,
+    "AXP": 1796925757.1561522,
     "VRT": 1796924775.0711644,
     "DELL": 1796924775.0711644,
     "CEG": 1796924775.0711644,
     "TSLA": 1796924775.0711644,
-    "HPE": 1796924082.677182,
-    "OKLO": 1796924082.677182,
-    "FPS": 1796924082.677182,
-    "MU": 1796924082.677182,
-    "SKHY": 1796924082.677182,
-    "WDC": 1796924082.677182,
+    "HPE": 1796925757.1561522,
+    "OKLO": 1796925757.1561522,
+    "FPS": 1796925757.1561522,
+    "MU": 1796925757.1561522,
+    "SKHY": 1796925757.1561522,
+    "WDC": 1796925757.1561522,
     "STX": 1796924775.0711644,
     "MSTR": 1796924855.694322,
     "SNDK": 1796924775.0711644,
@@ -3583,7 +3621,7 @@
     "ANT": 1796925463.8979645,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796925180.4564416,
-    "SKHYNIX": 1796924082.677182,
+    "SKHYNIX": 1796925757.1561522,
     "SAMSUNG": 1796925180.4564416,
     "AEHR": 1796924775.0711644
   },
@@ -3602,10 +3640,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
-    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
-    "event_name": "美国11月核心CPI同比",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Core CPI m/m",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
