@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796886660.376,
-  "updated_at_et": "12-10 02:11 ET",
-  "updated_at_kst": "16:11 KST",
+  "updated_at_ts": 1796886765.361,
+  "updated_at_et": "12-10 02:12 ET",
+  "updated_at_kst": "16:12 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 379,
+      "minutes_left": 378,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 379,
+      "minutes_left": 378,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -1070,6 +1070,13 @@
     ],
     "AVGO": [
       {
+        "title": "Broadcom CEO Hock Tan Just Delivered Great News for AI Investors",
+        "url": "https://www.fool.com/investing/2026/12/10/broadcom-ceo-hock-tan-just-delivered-great-news-for-ai-investors/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 01:51 ET",
+        "pub_ts": 1796885462.0
+      },
+      {
         "title": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
         "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-samsung-shares-jump-050554902.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1096,13 +1103,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 21:38 ET",
         "pub_ts": 1796870293.0
-      },
-      {
-        "title": "Broadcom Q4 Earnings Call Highlights",
-        "url": "https://www.marketbeat.com/instant-alerts/transcript-broadcom-q4-earnings-call-highlights-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 20:13 ET",
-        "pub_ts": 1796865187.0
       }
     ],
     "AMAT": [
@@ -3486,14 +3486,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796885211.4670231,
-    "IWM": 1796885211.4670231,
-    "SOXX": 1796885211.4670231,
-    "SPY": 1796885211.4670231,
-    "QQQ": 1796885211.4670231,
+    "DIA": 1796886765.3611116,
+    "IWM": 1796886765.3611116,
+    "SOXX": 1796886765.3611116,
+    "SPY": 1796886765.3611116,
+    "QQQ": 1796886765.3611116,
     "KORU": 1796885871.175492,
-    "SOXL": 1796885211.4670231,
-    "SMH": 1796885211.4670231,
+    "SOXL": 1796886765.3611116,
+    "SMH": 1796886765.3611116,
     "KSTR": 1796885871.175492,
     "TLT": 1796885871.175492,
     "SQQQ": 1796885871.175492,
@@ -3504,9 +3504,9 @@
     "NVDA": 1796886456.513966,
     "TSM": 1796886456.513966,
     "AMD": 1796886456.513966,
-    "AVGO": 1796885211.4670231,
+    "AVGO": 1796886765.3611116,
     "AMAT": 1796885871.175492,
-    "QCOM": 1796885211.4670231,
+    "QCOM": 1796886765.3611116,
     "MSFT": 1796885871.175492,
     "GOOGL": 1796885871.175492,
     "ASML": 1796885871.175492,
@@ -3533,20 +3533,20 @@
     "SPCX": 1796886456.513966,
     "RKLB": 1796886456.513966,
     "FLY": 1796886456.513966,
-    "LUNR": 1796885211.4670231,
+    "LUNR": 1796886765.3611116,
     "NASA": 1796886456.513966,
     "KO": 1796886456.513966,
-    "INTC": 1796885211.4670231,
-    "AXP": 1796885211.4670231,
+    "INTC": 1796886765.3611116,
+    "AXP": 1796886765.3611116,
     "VRT": 1796886005.882849,
     "DELL": 1796886005.882849,
     "CEG": 1796886005.882849,
     "TSLA": 1796886005.882849,
     "HPE": 1796886456.513966,
-    "OKLO": 1796885211.4670231,
-    "FPS": 1796885211.4670231,
-    "MU": 1796885211.4670231,
-    "SKHY": 1796885211.4670231,
+    "OKLO": 1796886765.3611116,
+    "FPS": 1796886765.3611116,
+    "MU": 1796886765.3611116,
+    "SKHY": 1796886765.3611116,
     "WDC": 1796885429.975029,
     "STX": 1796885429.975029,
     "MSTR": 1796885429.975029,
@@ -3567,7 +3567,7 @@
     "CAT": 1796885871.175492,
     "ANT": 1796886005.882849,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796885211.4670231,
+    "TQQQ": 1796886765.3611116,
     "SKHYNIX": 1796885429.975029,
     "SAMSUNG": 1796885429.975029,
     "AEHR": 1796886456.513966
@@ -3588,10 +3588,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 379 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 378 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 379,
+    "minutes_left": 378,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
