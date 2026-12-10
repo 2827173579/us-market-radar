@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796879320.599,
-  "updated_at_et": "12-10 00:08 ET",
-  "updated_at_kst": "14:08 KST",
+  "updated_at_ts": 1796879436.478,
+  "updated_at_et": "12-10 00:10 ET",
+  "updated_at_kst": "14:10 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 502,
+      "minutes_left": 500,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 502,
+      "minutes_left": 500,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2428,6 +2428,13 @@
     ],
     "TSLA": [
       {
+        "title": "Deutsche Bank sees a SpaceX stock win in the dead Tesla deal",
+        "url": "https://www.thestreet.com/investing/stocks/deutsche-bank-sees-a-spacex-stock-win-in-the-dead-tesla-deal?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 00:03 ET",
+        "pub_ts": 1796878980.0
+      },
+      {
         "title": "Michael Dell sends urgent message on Elon Musk’s SpaceX stock giveaway",
         "url": "https://www.thestreet.com/investing/stocks/michael-dell-elon-musk-spacex-stock-giveaway?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2454,13 +2461,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 19:25 ET",
         "pub_ts": 1796862301.0
-      },
-      {
-        "title": "Prediction: Tesla Stock Will Do This in 2027 (Hint: It's Not About Cars)",
-        "url": "https://www.fool.com/investing/2026/12/09/prediction-tesla-stock-will-do-this-2027-hint-not-about-cars-spacex/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 17:43 ET",
-        "pub_ts": 1796856181.0
       }
     ],
     "HPE": [
@@ -2953,6 +2953,13 @@
         "pub_ts": 1796872357.0
       },
       {
+        "title": "Why This Analyst Says Oracle Stock Is ‘Too Cheap to Ignore’ in December 2026",
+        "url": "https://www.barchart.com/story/news/9215268/why-this-analyst-says-oracle-stock-is-too-cheap-to-ignore-in-december-2026?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 17:49 ET",
+        "pub_ts": 1796856590.0
+      },
+      {
         "title": "Oracle’s Forward P/E Is 11x, 47% Below Its 5-Year Average of 21x. Is the Discount Earned?",
         "url": "https://www.tikr.com/blog/oracles-forward-p-e-is-11x-46-below-its-5-year-average-of-21x-is-the-discount-earned?ref=yahoofinance&tlnk=yf-261209-g6hf7rqq&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2972,13 +2979,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 16:45 ET",
         "pub_ts": 1796852703.0
-      },
-      {
-        "title": "Oracle Gets a $150 Target the Market Isn't Buying",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-gets-150-target-market-204209103.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:42 ET",
-        "pub_ts": 1796848929.0
       }
     ],
     "MRNA": [
@@ -3490,30 +3490,30 @@
     "KORU": 1796879320.5989592,
     "SOXL": 1796878778.5598242,
     "SMH": 1796878778.5598242,
-    "KSTR": 1796877935.5699515,
-    "TLT": 1796877935.5699515,
-    "SQQQ": 1796877935.5699515,
-    "GLD": 1796877935.5699515,
-    "IGV": 1796877935.5699515,
+    "KSTR": 1796879436.4776099,
+    "TLT": 1796879436.4776099,
+    "SQQQ": 1796879436.4776099,
+    "GLD": 1796879436.4776099,
+    "IGV": 1796879436.4776099,
     "SOXS": 1796878330.3769178,
-    "VIXY": 1796877935.5699515,
+    "VIXY": 1796879436.4776099,
     "NVDA": 1796878330.3769178,
     "TSM": 1796878330.3769178,
     "AMD": 1796878330.3769178,
     "AVGO": 1796878778.5598242,
-    "AMAT": 1796877935.5699515,
+    "AMAT": 1796879436.4776099,
     "QCOM": 1796878778.5598242,
-    "MSFT": 1796877935.5699515,
-    "GOOGL": 1796877935.5699515,
-    "ASML": 1796877935.5699515,
-    "KOSPI": 1796877935.5699515,
-    "META": 1796877935.5699515,
-    "AAPL": 1796877935.5699515,
-    "AMZN": 1796877935.5699515,
-    "PLTR": 1796877935.5699515,
-    "CRWV": 1796877935.5699515,
+    "MSFT": 1796879436.4776099,
+    "GOOGL": 1796879436.4776099,
+    "ASML": 1796879436.4776099,
+    "KOSPI": 1796879436.4776099,
+    "META": 1796879436.4776099,
+    "AAPL": 1796879436.4776099,
+    "AMZN": 1796879436.4776099,
+    "PLTR": 1796879436.4776099,
+    "CRWV": 1796879436.4776099,
     "NBIS": 1796878330.3769178,
-    "NOW": 1796877935.5699515,
+    "NOW": 1796879436.4776099,
     "BE": 1796878330.3769178,
     "APLD": 1796878330.3769178,
     "VST": 1796878330.3769178,
@@ -3534,10 +3534,10 @@
     "KO": 1796878330.3769178,
     "INTC": 1796878778.5598242,
     "AXP": 1796878778.5598242,
-    "VRT": 1796877935.5699515,
-    "DELL": 1796877935.5699515,
-    "CEG": 1796877935.5699515,
-    "TSLA": 1796877935.5699515,
+    "VRT": 1796879436.4776099,
+    "DELL": 1796879436.4776099,
+    "CEG": 1796879436.4776099,
+    "TSLA": 1796879436.4776099,
     "HPE": 1796878330.3769178,
     "OKLO": 1796878778.5598242,
     "FPS": 1796878778.5598242,
@@ -3551,7 +3551,7 @@
     "BTC-USD": 1796878903.688337,
     "COIN": 1796878903.688337,
     "LLY": 1796878903.688337,
-    "ORCL": 1796877935.5699515,
+    "ORCL": 1796879436.4776099,
     "MRNA": 1796879320.5989592,
     "MCD": 1796878903.688337,
     "NKE": 1796879320.5989592,
@@ -3561,7 +3561,7 @@
     "XOM": 1796879320.5989592,
     "PEP": 1796879320.5989592,
     "CAT": 1796879320.5989592,
-    "ANT": 1796877935.5699515,
+    "ANT": 1796879436.4776099,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796878778.5598242,
     "SKHYNIX": 1796878778.5598242,
@@ -3584,10 +3584,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 502 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 500 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 502,
+    "minutes_left": 500,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
