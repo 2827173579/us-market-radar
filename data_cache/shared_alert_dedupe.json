@@ -251,9 +251,17 @@
     "2026-12-10:SR_ANCHOR:SQQQ:PML:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796915528.7575045
+    },
+    "2026-12-10:SR_ANCHOR:SPY:S1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796915591.7592869
+    },
+    "2026-12-10:DEFENSIVE_FLIGHT:yellow:+1.8": {
+      "device": "PC",
+      "ts": 1796915628.9582155
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796915445.7568233,
-  "updated_at": "2026-12-10T15:12:08.758974+00:00"
+  "last_heartbeat_ts": 1796915546.8564398,
+  "updated_at": "2026-12-10T15:13:48.958256+00:00"
 }
