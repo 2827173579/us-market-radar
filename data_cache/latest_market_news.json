@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796896633.8,
-  "updated_at_et": "12-10 04:57 ET",
-  "updated_at_kst": "18:57 KST",
+  "updated_at_ts": 1796896738.274,
+  "updated_at_et": "12-10 04:58 ET",
+  "updated_at_kst": "18:58 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 213,
+      "minutes_left": 212,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,13 +36,26 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 213,
+      "minutes_left": 212,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210175758239800",
+      "title": "【DeepSeek计划在明年2月初前提交IPO文件】 12月10日讯，两位知情人士称，中…",
+      "summary": "【DeepSeek计划在明年2月初前提交IPO文件】 12月10日讯，两位知情人士称，中国AI初创公司DeepSeek正寻求在首次公开募股（IPO）中取得约2500亿美元估值，并计划在明年2月初之前提交在上海上市的申请文件。若这一估值得以实现，将比几个月前暴涨近三倍。截至发稿，DeepSeek尚未作出回应。",
+      "keywords": [
+        "AI"
+      ],
+      "pub_ts": 1796896678.0,
+      "time_et": "12-10 04:57 ET",
+      "time_bj": "17:57 BJ",
+      "time_kst": "18:57 KST",
+      "time_display": "04:57 ET / 17:57 BJ"
+    },
     {
       "id": "20261210175056983800",
       "title": "整理：特朗普过去24小时都忙了什么？（2026-12-10）",
@@ -382,19 +395,6 @@
       "time_bj": "15:00 BJ",
       "time_kst": "16:00 KST",
       "time_display": "02:00 ET / 15:00 BJ"
-    },
-    {
-      "id": "20261210145902568800",
-      "title": "【国家发改委：2026年12月10日国内成品油价格不作调整】 12月10日讯，国家发改委…",
-      "summary": "【国家发改委：2026年12月10日国内成品油价格不作调整】 12月10日讯，国家发改委表示，11月26日国内成品油价格调整以来，国际市场原油价格震荡运行，按现行国内成品油价格机制测算，本次调价的前10个工作日平均价格与上次调价前10个工作日平均价格相比，调价金额每吨不足50元。根据《石油价格管理办法》第七条规定，本次汽、柴油价格不作调整，未调金额纳入下次调价时累加或冲抵。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796885942.0,
-      "time_et": "12-10 01:59 ET",
-      "time_bj": "14:59 BJ",
-      "time_kst": "15:59 KST",
-      "time_display": "01:59 ET / 14:59 BJ"
     }
   ],
   "ticker_news": {
@@ -3584,10 +3584,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 213 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 212 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 213,
+    "minutes_left": 212,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
