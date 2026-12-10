@@ -2,22 +2,22 @@
   {
     "id": "DEF_FLIGHT_2026-12-10",
     "date_et": "2026-12-10",
-    "time": "12-10 09:25",
+    "time": "12-10 09:28",
     "category": "defensive_flight",
     "cat_label": "🚨 防御起飞",
     "level": "danger",
     "ticker": "DEFENSE",
     "name": "去杠杆风控",
     "cat": "系统警报",
-    "price": 2.6,
-    "pct_change": 2.6,
-    "title": "🚨 防御因子起飞 · 警惕机构盘中去杠杆踩踏 (+2.6%)",
-    "desc": "防御避险资产(KO/PEP/MCD/LLY/TLT/GLD/VIXY)超额走强 +2.6%，科技成长显著弱势，机构正在盘中去杠杆避险，警惕踩踏风险！"
+    "price": 2.38,
+    "pct_change": 2.38,
+    "title": "🚨 防御因子起飞 · 警惕机构盘中去杠杆踩踏 (+2.4%)",
+    "desc": "防御避险资产(KO/PEP/MCD/LLY/TLT/GLD/VIXY)超额走强 +2.4%，科技成长显著弱势，机构正在盘中去杠杆避险，警惕踩踏风险！"
   },
   {
     "id": "TP_FLY_2026-12-10",
     "date_et": "2026-12-10",
-    "time": "12-10 09:25",
+    "time": "12-10 09:28",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
@@ -32,7 +32,7 @@
   {
     "id": "WEATHER_暴雨空仓_2026-12-10",
     "date_et": "2026-12-10",
-    "time": "12-10 09:25",
+    "time": "12-10 09:28",
     "category": "macro_weather",
     "cat_label": "⛅ 宏观气象",
     "level": "info",
