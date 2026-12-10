@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796899962.978,
-  "updated_at_et": "12-10 05:52 ET",
-  "updated_at_kst": "19:52 KST",
+  "updated_at_ts": 1796900550.485,
+  "updated_at_et": "12-10 06:02 ET",
+  "updated_at_kst": "20:02 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 158,
+      "minutes_left": 148,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 158,
+      "minutes_left": 148,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -1187,6 +1187,13 @@
         "pub_ts": 1796893200.0
       },
       {
+        "title": "Brad Smith: Daily Life Has “More Safety Requirements” Than the Most Powerful AI Model. Rules Are Coming",
+        "url": "https://www.tikr.com/blog/brad-smith-daily-life-has-more-safety-requirements-than-the-most-powerful-ai-model-rules-are-coming?ref=yahoofinance&tlnk=yf-261210-5jh2m2cp&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 00:16 ET",
+        "pub_ts": 1796879796.0
+      },
+      {
         "title": "Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI",
         "url": "https://www.marketbeat.com/instant-alerts/event-microsoft-says-large-copilot-deployments-rose-eightfold-as-companies-embrace-ai-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1206,13 +1213,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 16:45 ET",
         "pub_ts": 1796852705.0
-      },
-      {
-        "title": "Correction: Power Apps for Manufacturers: Custom Shop-Floor Apps Built Inside Microsoft 365",
-        "url": "https://finance.yahoo.com/technology/articles/correction-power-apps-manufacturers-custom-203000494.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:30 ET",
-        "pub_ts": 1796848200.0
       }
     ],
     "GOOGL": [
@@ -1224,32 +1224,32 @@
         "pub_ts": 1796856420.0
       },
       {
+        "title": "Why the Fed may be 'fighting the wrong battle' with higher rates",
+        "url": "https://finance.yahoo.com/economy/article/why-the-fed-may-be-fighting-the-wrong-battle-with-higher-rates-110000544.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:00 ET",
+        "pub_ts": 1796900400.0
+      },
+      {
+        "title": "ZWC Partners' Portfolio Company Gentle Monster Unveils Its First Intelligent Eyewear Collection",
+        "url": "https://finance.yahoo.com/technology/ai/articles/zwc-partners-portfolio-company-gentle-105700653.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 05:57 ET",
+        "pub_ts": 1796900220.0
+      },
+      {
+        "title": "LCI to build Broadwing Energy plant in Illinois",
+        "url": "https://www.power-technology.com/news/lci-to-build-broadwing-energy/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 05:56 ET",
+        "pub_ts": 1796900183.0
+      },
+      {
         "title": "Google Backs Upgrade of 16 Hydropower Plants in Japan",
         "url": "https://finance.yahoo.com/energy/articles/google-backs-upgrade-16-hydropower-081500774.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 03:15 ET",
         "pub_ts": 1796890500.0
-      },
-      {
-        "title": "Fervo Energy (FRVO) Could Be 55% Undervalued Following Its Google Power Deal",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/fervo-energy-frvo-could-55-081256111.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 03:12 ET",
-        "pub_ts": 1796890376.0
-      },
-      {
-        "title": "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: ‘Communication-Services And Technology Most Undervalued’",
-        "url": "https://stocktwits.com/news-articles/markets/equity/morningstar-sees-value-in-avgo-mrvl-amat-stocks-communication-services-and-technology-most-undervalued/cN5ZHoVR9Dx?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 02:38 ET",
-        "pub_ts": 1796888290.0
-      },
-      {
-        "title": "Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-earnings-trends-highlights-nvidia-052500450.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 00:25 ET",
-        "pub_ts": 1796880300.0
       }
     ],
     "ASML": [
@@ -1379,21 +1379,28 @@
         "pub_ts": 1796843101.0
       },
       {
-        "title": "Apple Stocks Edge Lower as EU Court Hears Its $2 Billion Fine Appeal",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-edge-lower-eu-181736215.html?.tsrc=rss",
+        "title": "Stock Futures Fall After Fed Decision — AAPL, ADBE, AVGO In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-fall-after-fed-decision-apple-adobe-broadcom-in-focus/cN5ZCoTR9xE?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 13:17 ET",
-        "pub_ts": 1796840256.0
+        "time": "12-10 05:45 ET",
+        "pub_ts": 1796899527.0
       },
       {
-        "title": "Why Is Billionaire Richard Chilton Betting $127 Million on Cintas Corporation (CTAS) Stock?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/why-billionaire-richard-chilton-betting-225148825.html?.tsrc=rss",
+        "title": "Apple and Amazon Are by Far the Best-Performing “Magnificent Seven” Stocks This Year. Here’s the Better Buy for 2027.",
+        "url": "https://www.fool.com/investing/2026/12/10/apple-and-amazon-are-by-far-the-best-performing-magnificent-seven-stocks-this-year-heres-the-better-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 17:51 ET",
-        "pub_ts": 1796856708.0
+        "time": "12-10 05:25 ET",
+        "pub_ts": 1796898302.0
       }
     ],
     "AMZN": [
+      {
+        "title": "Apple and Amazon Are by Far the Best-Performing “Magnificent Seven” Stocks This Year. Here’s the Better Buy for 2027.",
+        "url": "https://www.fool.com/investing/2026/12/10/apple-and-amazon-are-by-far-the-best-performing-magnificent-seven-stocks-this-year-heres-the-better-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 05:25 ET",
+        "pub_ts": 1796898302.0
+      },
       {
         "title": "Amazon widens same-day grocery delivery to 3,000-plus US cities and towns",
         "url": "https://www.retail-insight-network.com/news/amazon-widens-same-day-grocery-delivery/?.tsrc=rss",
@@ -1421,13 +1428,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 21:17 ET",
         "pub_ts": 1796869020.0
-      },
-      {
-        "title": "Is Amazon Stock a Buy After AWS re:Invent?",
-        "url": "https://www.fool.com/investing/2026/12/09/is-amazon-stock-a-buy-after-aws-re-invent/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 20:02 ET",
-        "pub_ts": 1796864522.0
       }
     ],
     "PLTR": [
@@ -1469,6 +1469,13 @@
     ],
     "CRWV": [
       {
+        "title": "Nvidia-backed CoreWeave prepares for an AI winter",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-backed-coreweave-prepares-for-an-ai-winter-095316019.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 04:53 ET",
+        "pub_ts": 1796896396.0
+      },
+      {
         "title": "Michael Burry Names His Suspect In Nvidia’s Pay-Later Mystery — Gene Munster Calls The 10-Q A ‘Material Positive’",
         "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-suspect-nvidia-pay-later-mystery-gene-munster-10q-material-positive/cN5ZuD9R9Dt?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1495,13 +1502,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:06 ET",
         "pub_ts": 1796843175.0
-      },
-      {
-        "title": "Needham sees about 4 GW of neocloud capacity coming online in 2027, keeps ratings unchanged",
-        "url": "https://blockspace.media/insight/needham-neocloud-capacity-forecast/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:59 ET",
-        "pub_ts": 1796842777.0
       }
     ],
     "NBIS": [
@@ -2949,6 +2949,20 @@
     ],
     "ORCL": [
       {
+        "title": "Oracle's AI spending spree has Wall Street pricing its debt like junk: Chart of the Day",
+        "url": "https://finance.yahoo.com/markets/article/oracles-ai-spending-spree-has-wall-street-pricing-its-debt-like-junk-chart-of-the-day-110000046.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:00 ET",
+        "pub_ts": 1796900400.0
+      },
+      {
+        "title": "126% Upside for Oracle? Oppenheimer Thinks So, and Here’s How",
+        "url": "https://www.tikr.com/blog/126-upside-for-oracle-oppenheimer-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261210-9vv2xq4w&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 23:30 ET",
+        "pub_ts": 1796877052.0
+      },
+      {
         "title": "Oracle (ORCL) Stock Sees Modest Fair Value Cut As Analysts Weigh AI Demand And Costs",
         "url": "https://finance.yahoo.com/technology/ai/articles/oracle-orcl-stock-sees-modest-031237997.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2968,20 +2982,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 17:21 ET",
         "pub_ts": 1796854904.0
-      },
-      {
-        "title": "Glob.AI, Globant's AI-Native Services Platform, Launches Three New Application Management Services for SAP, Oracle JD Edwards and Salesforce",
-        "url": "https://finance.yahoo.com/technology/ai/articles/glob-ai-globants-ai-native-220800274.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 17:08 ET",
-        "pub_ts": 1796854080.0
-      },
-      {
-        "title": "Oracle (ORCL) Rises Higher Than Market: Key Facts",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-rises-higher-market-214503641.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:45 ET",
-        "pub_ts": 1796852703.0
       }
     ],
     "MRNA": [
@@ -3495,28 +3495,28 @@
     "SMH": 1796897967.088554,
     "KSTR": 1796898795.4731162,
     "TLT": 1796898795.4731162,
-    "SQQQ": 1796897173.781307,
-    "GLD": 1796897173.781307,
+    "SQQQ": 1796900550.4845977,
+    "GLD": 1796900550.4845977,
     "IGV": 1796899962.9776182,
     "SOXS": 1796897689.6911798,
-    "VIXY": 1796897173.781307,
+    "VIXY": 1796900550.4845977,
     "NVDA": 1796897689.6911798,
     "TSM": 1796897689.6911798,
     "AMD": 1796897689.6911798,
     "AVGO": 1796897967.088554,
-    "AMAT": 1796897173.781307,
+    "AMAT": 1796900550.4845977,
     "QCOM": 1796898795.4731162,
-    "MSFT": 1796897173.781307,
-    "GOOGL": 1796897173.781307,
-    "ASML": 1796897173.781307,
+    "MSFT": 1796900550.4845977,
+    "GOOGL": 1796900550.4845977,
+    "ASML": 1796900550.4845977,
     "KOSPI": 1796899962.9776182,
-    "META": 1796897173.781307,
-    "AAPL": 1796897173.781307,
-    "AMZN": 1796897173.781307,
-    "PLTR": 1796897173.781307,
-    "CRWV": 1796897173.781307,
+    "META": 1796900550.4845977,
+    "AAPL": 1796900550.4845977,
+    "AMZN": 1796900550.4845977,
+    "PLTR": 1796900550.4845977,
+    "CRWV": 1796900550.4845977,
     "NBIS": 1796897689.6911798,
-    "NOW": 1796897173.781307,
+    "NOW": 1796900550.4845977,
     "BE": 1796897689.6911798,
     "APLD": 1796897689.6911798,
     "VST": 1796897689.6911798,
@@ -3537,10 +3537,10 @@
     "KO": 1796897689.6911798,
     "INTC": 1796898795.4731162,
     "AXP": 1796897967.088554,
-    "VRT": 1796897173.781307,
-    "DELL": 1796897343.461647,
-    "CEG": 1796897343.461647,
-    "TSLA": 1796897173.781307,
+    "VRT": 1796900550.4845977,
+    "DELL": 1796900550.4845977,
+    "CEG": 1796900550.4845977,
+    "TSLA": 1796900550.4845977,
     "HPE": 1796897689.6911798,
     "OKLO": 1796899962.9776182,
     "FPS": 1796899962.9776182,
@@ -3552,13 +3552,13 @@
     "SNDK": 1796899962.9776182,
     "CRWD": 1796899962.9776182,
     "BTC-USD": 1796899962.9776182,
-    "COIN": 1796897048.5753255,
-    "LLY": 1796897048.5753255,
-    "ORCL": 1796897343.461647,
-    "MRNA": 1796897343.461647,
-    "MCD": 1796897048.5753255,
-    "NKE": 1796897343.461647,
-    "V": 1796897343.461647,
+    "COIN": 1796900550.4845977,
+    "LLY": 1796900550.4845977,
+    "ORCL": 1796900550.4845977,
+    "MRNA": 1796900550.4845977,
+    "MCD": 1796900550.4845977,
+    "NKE": 1796900550.4845977,
+    "V": 1796900550.4845977,
     "JPM": 1796897343.461647,
     "WMT": 1796897343.461647,
     "XOM": 1796897343.461647,
@@ -3587,10 +3587,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 158 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 148 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 158,
+    "minutes_left": 148,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
