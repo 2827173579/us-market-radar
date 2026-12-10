@@ -79,9 +79,17 @@
     "2026-12-10:BLUE_BAND:XAUUSD:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
       "ts": 1796914026.7687967
+    },
+    "2026-12-10:SR_ANCHOR:SPY:S1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796914045.3561304
+    },
+    "2026-12-10:XAUUSD/NKE:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796914115.25907
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796913797.9394205,
-  "updated_at": "2026-12-10T14:47:06.768837+00:00"
+  "last_heartbeat_ts": 1796914049.681325,
+  "updated_at": "2026-12-10T14:48:35.259117+00:00"
 }
