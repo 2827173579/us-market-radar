@@ -11958,7 +11958,7 @@
     },
     "2026-12-09:RKLB:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796870131.1826997
+      "ts": 1796877694.368905
     },
     "2026-12-09:DEFENSIVE_FLIGHT:blue:+0.8": {
       "device": "PC",
@@ -13330,7 +13330,7 @@
     },
     "2026-12-10:BLUE_BAND:XAUUSD:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796876657.2552366
+      "ts": 1796877694.169563
     },
     "2026-12-10:BLUE_BAND:KOSPI:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
@@ -13414,6 +13414,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796877506.3208952,
-  "updated_at": "2026-12-10T04:38:26.320960+00:00"
+  "last_heartbeat_ts": 1796877597.194156,
+  "updated_at": "2026-12-10T04:41:34.368948+00:00"
 }
