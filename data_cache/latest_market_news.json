@@ -1,86 +1,65 @@
 {
-  "updated_at_ts": 1796903231.884,
-  "updated_at_et": "12-10 06:47 ET",
-  "updated_at_kst": "20:47 KST",
+  "updated_at_ts": 1796903595.167,
+  "updated_at_et": "12-10 06:53 ET",
+  "updated_at_kst": "20:53 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI m/m",
-      "country": "USD",
+      "event_id": "1599971",
+      "name": "美国11月核心CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.3%",
-      "forecast": "0.2%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 103,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "2.6%",
+      "previous": "待公布",
       "forecast": "2.9%",
       "actual": "待公布",
-      "unit": "",
+      "unit": "%",
       "status": "upcoming",
-      "minutes_left": 103,
+      "minutes_left": 97,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     },
     {
-      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI m/m",
-      "country": "USD",
+      "event_id": "1599970",
+      "name": "美国11月CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.4%",
-      "forecast": "-0.1%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 103,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "3.7%",
+      "previous": "待公布",
       "forecast": "3.7%",
       "actual": "待公布",
-      "unit": "",
+      "unit": "%",
       "status": "upcoming",
-      "minutes_left": 103,
+      "minutes_left": 97,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210195221522800",
+      "title": "【芯片元器件，迎来新一轮涨价】 12月10日讯，近日，Power Integration…",
+      "summary": "【芯片元器件，迎来新一轮涨价】 12月10日讯，近日，Power Integrations（帕沃英蒂格盛，PI）、Semtech（升特公司）、Altera（阿尔特拉）等多家半导体公司对客户发出新一轮的涨价函件。对于涨价原因，三家公司均提及供应链成本持续走高：本轮涨价受市场环境变化等多种因素影响，包括能源价格、原材料及元器件成本的上升等。Semtech还提到，所有产品线的供应仍然受限；PI表示涨价也受到关税波动和出口规定等影响。梳理发现，2026年10月份以来，已经有国科微、恩智浦、意法半导体、南亚科、AMD、Microchip（微芯科技）等十多家半导体公司对客户发出新一轮的涨价函。对于半导体新一轮的价格上涨，有业内人士表示，AI发展及投资并没有看到退坡的迹象，其对半导体的需求已经从AI芯片延伸到电源管理等配套芯片领域，带动半导体需求和价格全面提升。展望2027年，半导体市场需求和价格都有望维持在较高水平。",
+      "keywords": [
+        "关税",
+        "芯片",
+        "半导体",
+        "AI",
+        "AMD"
+      ],
+      "pub_ts": 1796903541.0,
+      "time_et": "12-10 06:52 ET",
+      "time_bj": "19:52 BJ",
+      "time_kst": "20:52 KST",
+      "time_display": "06:52 ET / 19:52 BJ"
+    },
     {
       "id": "20261210193657302800",
       "title": "鹰派沃什难稳美债涨势，市场屏息静待CPI大考",
@@ -425,20 +404,6 @@
       "time_bj": "15:42 BJ",
       "time_kst": "16:42 KST",
       "time_display": "02:42 ET / 15:42 BJ"
-    },
-    {
-      "id": "20261210153302398800",
-      "title": "整理：A股每日市场要闻回顾（2026-12-10）",
-      "summary": "重要新闻 1. 中汽协：我国汽车1至11月出口量首次突破千万辆，新能源汽车占比过半。 2. 晶科能源、天合光能等10家头部企业参与发起的光伏组件质量提升工作正式启动。 个股新闻 1. 主力资金流向数据显示，四川长虹主力资金净流入19.43亿元居首位，北方华创、荣联科技、天娱数科、新易盛获主力资金净流入居前；常山北明主力资金净流出9.35亿元居首位，拓维信息、中国长城、招商银行、立讯精密主力资金净流出居前。 2. 比亚迪半导体推出二代偏航率传感器BIE1T7A1。 3. 宁德时代钠电储能系统批量下线，明年将推进规模化应用。 4. 天赐材料新能源电池材料产业链项目正式开工。 5. 美迪凯：功率芯片晶圆级封测业务已量产。 6. 钜泉科技：面向数码市场的消费级BMS芯片已实现量产。 7. 瑞晟智能：加快机器人产品在智慧工厂场景的商业化应用。 8. 信通电子：加快“小黄人”市场推广工作，目前已有少量订单落地。 9. 电科思仪：量子计算方向相关产品以科研机构定制为主 营业收入占比极小。 10. 顺络电子：IoT业务目前进展顺利，产品推广及市场推进持续进行中。 11. 国博电子：在低轨卫星领域，多款T/R组件产品已大批量交付客户。 12. 兆日科技：持续关注密码技术动态，将结合市场情况审慎评估。 13. 豪威集团：机器人视觉为图像传感器业务重点拓展方向之一。",
-      "keywords": [
-        "芯片",
-        "半导体"
-      ],
-      "pub_ts": 1796887982.0,
-      "time_et": "12-10 02:33 ET",
-      "time_bj": "15:33 BJ",
-      "time_kst": "16:33 KST",
-      "time_display": "02:33 ET / 15:33 BJ"
     }
   ],
   "ticker_news": {
@@ -2768,13 +2733,6 @@
     ],
     "MSTR": [
       {
-        "title": "Bitcoin races back above $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
-        "url": "https://finance.yahoo.com/markets/article/bitcoin-races-back-above-50000-with-strategy-coinbase-and-robinhood-leading-the-stock-market-170744417.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:42 ET",
-        "pub_ts": 1796827349.0
-      },
-      {
         "title": "Strategy’s Bitcoin Pile Sits on an “Unrealized Loss of $24 Billion,” per Michael Batnick. Oops.",
         "url": "https://www.tikr.com/blog/strategys-bitcoin-pile-sits-on-an-unrealized-loss-of-24-billion-per-michael-batnick-oops?ref=yahoofinance&tlnk=yf-261210-8p86xqj6&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2787,6 +2745,13 @@
         "source": "Yahoo Finance",
         "time": "12-09 20:26 ET",
         "pub_ts": 1796866012.0
+      },
+      {
+        "title": "Bitcoin races back above $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
+        "url": "https://finance.yahoo.com/markets/article/bitcoin-races-back-above-50000-with-strategy-coinbase-and-robinhood-leading-the-stock-market-170744417.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:42 ET",
+        "pub_ts": 1796827349.0
       },
       {
         "title": "Michael Burry Called Bitcoin ‘Rat Poison.’ A 60-Year-Old Who Bought 1,000 Strategy Shares at $59 Just Watched It Jump 8% Anyway. Here’s How Much His Gain Has Grown",
@@ -2879,6 +2844,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Is the Bitcoin Price Bottom In? 4 Risks to Watch Before March",
+        "url": "https://beincrypto.com/is-bitcoin-price-bottom-in/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:00 ET",
+        "pub_ts": 1796900400.0
+      },
+      {
         "title": "Who's Buying Bitcoin and Who's Dumping It? The Corporate Scorecard",
         "url": "https://beincrypto.com/remixpoint-bitcoin-purchase-surplus-cash/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2905,13 +2877,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 04:56 ET",
         "pub_ts": 1796896604.0
-      },
-      {
-        "title": "Fed Dot Plot Flips From Pause to Two More Hikes in 2027",
-        "url": "https://beincrypto.com/fed-dot-plot-two-hikes-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 03:00 ET",
-        "pub_ts": 1796889600.0
       }
     ],
     "COIN": [
@@ -3588,11 +3553,11 @@
     "MU": 1796903231.8844666,
     "SKHY": 1796903231.8844666,
     "WDC": 1796903231.8844666,
-    "STX": 1796901627.1689854,
-    "MSTR": 1796901627.1689854,
-    "SNDK": 1796901627.1689854,
-    "CRWD": 1796901627.1689854,
-    "BTC-USD": 1796901627.1689854,
+    "STX": 1796903595.1669734,
+    "MSTR": 1796903595.1669734,
+    "SNDK": 1796903595.1669734,
+    "CRWD": 1796903595.1669734,
+    "BTC-USD": 1796903595.1669734,
     "COIN": 1796902259.1617904,
     "LLY": 1796902259.1617904,
     "ORCL": 1796902259.1617904,
@@ -3609,7 +3574,7 @@
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796902587.081518,
     "SKHYNIX": 1796903231.8844666,
-    "SAMSUNG": 1796901627.1689854,
+    "SAMSUNG": 1796903595.1669734,
     "AEHR": 1796902379.591845
   },
   "opex_shield": {
@@ -3628,10 +3593,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 103 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Core CPI m/m",
-    "minutes_left": 103,
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 97 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国11月核心CPI同比",
+    "minutes_left": 97,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
