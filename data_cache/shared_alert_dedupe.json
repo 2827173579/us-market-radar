@@ -171,9 +171,17 @@
     "2026-12-10:DEFENSIVE_FLIGHT:danger:SEVERE:+5.8": {
       "device": "PC",
       "ts": 1796932931.1697993
+    },
+    "2026-12-10:NKE:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796933019.662917
+    },
+    "2026-12-10:DEFENSIVE_FLIGHT:warning:SEVERE:+5.7": {
+      "device": "PC",
+      "ts": 1796933022.7000253
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796932557.6922755,
-  "updated_at": "2026-12-10T20:02:11.169846+00:00"
+  "last_heartbeat_ts": 1796932945.6777098,
+  "updated_at": "2026-12-10T20:03:42.700070+00:00"
 }
