@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796928717.274,
-  "updated_at_et": "12-10 13:51 ET",
-  "updated_at_kst": "03:51 KST",
+  "updated_at_ts": 1796928999.186,
+  "updated_at_et": "12-10 13:56 ET",
+  "updated_at_kst": "03:56 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211025242708800",
+      "title": "据华尔街日报：英伟达(NVDA.O)拟调整海外业务模式。",
+      "summary": "据华尔街日报：英伟达(NVDA.O)拟调整海外业务模式。",
+      "keywords": [
+        "英伟达"
+      ],
+      "pub_ts": 1796928762.0,
+      "time_et": "12-10 13:52 ET",
+      "time_bj": "02:52 BJ",
+      "time_kst": "03:52 KST",
+      "time_display": "13:52 ET / 02:52 BJ"
+    },
     {
       "id": "20261211024329847800",
       "title": "【英伟达盘中跌超5% 几乎回吐黄仁勋复职以来全部涨幅】 12月11日讯，英伟达(NVDA…",
@@ -398,20 +411,6 @@
       "time_bj": "22:30 BJ",
       "time_kst": "23:30 KST",
       "time_display": "09:30 ET / 22:30 BJ"
-    },
-    {
-      "id": "20261210222316622800",
-      "title": "【特朗普谈黄仁勋：我的支持是有限度的】 12月10日讯，美国总统特朗普当地时间周四接受媒…",
-      "summary": "【特朗普谈黄仁勋：我的支持是有限度的】 12月10日讯，美国总统特朗普当地时间周四接受媒体采访，当被问及支持英伟达CEO黄仁勋一事时，特朗普称：“支持总是有限度的。”",
-      "keywords": [
-        "英伟达",
-        "特朗普"
-      ],
-      "pub_ts": 1796912596.0,
-      "time_et": "12-10 09:23 ET",
-      "time_bj": "22:23 BJ",
-      "time_kst": "23:23 KST",
-      "time_display": "09:23 ET / 22:23 BJ"
     }
   ],
   "ticker_news": {
@@ -2230,6 +2229,20 @@
     ],
     "KO": [
       {
+        "title": "Sector Update: Consumer Stocks Lower in Afternoon Trading",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-183958564.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:39 ET",
+        "pub_ts": 1796927998.0
+      },
+      {
+        "title": "Berkshire Hathaway’s Chairman Howard Buffett Just Joined Coca-Cola’s Board",
+        "url": "https://247wallst.com/investing/2026/12/10/berkshire-hathaways-chairman-howard-buffett-just-joined-coca-colas-board/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:33 ET",
+        "pub_ts": 1796927630.0
+      },
+      {
         "title": "European Stocks Close Sharply Lower Thursday Following US Rate Hike; German Inflation Slows Again",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-sharply-lower-165906313.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2249,20 +2262,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 09:30 ET",
         "pub_ts": 1796913000.0
-      },
-      {
-        "title": "Has Your Coca-Cola Stock Become A Different Bet?",
-        "url": "https://www.trefis.com/stock/ko/articles/633590/has-your-coca-cola-stock-become-a-different-bet/2026-12-10?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:54 ET",
-        "pub_ts": 1796910865.0
-      },
-      {
-        "title": "Market Chatter: Putin Says He Will Not Seize Coca-Cola's Assets in Russia",
-        "url": "https://finance.yahoo.com/economy/policy/articles/market-chatter-putin-says-not-133139502.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:31 ET",
-        "pub_ts": 1796909499.0
       }
     ],
     "INTC": [
@@ -3518,7 +3517,7 @@
     "TLT": 1796928633.6857686,
     "SQQQ": 1796927999.6804779,
     "GLD": 1796927999.6804779,
-    "IGV": 1796927301.498918,
+    "IGV": 1796928999.1864965,
     "SOXS": 1796927999.6804779,
     "VIXY": 1796927999.6804779,
     "NVDA": 1796927999.6804779,
@@ -3530,7 +3529,7 @@
     "MSFT": 1796927999.6804779,
     "GOOGL": 1796927999.6804779,
     "ASML": 1796927999.6804779,
-    "KOSPI": 1796927301.498918,
+    "KOSPI": 1796928999.1864965,
     "META": 1796927999.6804779,
     "AAPL": 1796927999.6804779,
     "AMZN": 1796927999.6804779,
@@ -3551,23 +3550,23 @@
     "ASTS": 1796928633.6857686,
     "FN": 1796928369.7979367,
     "SPCX": 1796928369.7979367,
-    "RKLB": 1796927301.498918,
-    "FLY": 1796927301.498918,
-    "LUNR": 1796927301.498918,
+    "RKLB": 1796928999.1864965,
+    "FLY": 1796928999.1864965,
+    "LUNR": 1796928999.1864965,
     "NASA": 1796928633.6857686,
-    "KO": 1796927301.498918,
-    "INTC": 1796927301.498918,
-    "AXP": 1796927301.498918,
+    "KO": 1796928999.1864965,
+    "INTC": 1796928999.1864965,
+    "AXP": 1796928999.1864965,
     "VRT": 1796927999.6804779,
     "DELL": 1796927999.6804779,
     "CEG": 1796927999.6804779,
     "TSLA": 1796927999.6804779,
-    "HPE": 1796927301.498918,
-    "OKLO": 1796927301.498918,
-    "FPS": 1796927301.498918,
-    "MU": 1796927301.498918,
-    "SKHY": 1796927301.498918,
-    "WDC": 1796927301.498918,
+    "HPE": 1796928999.1864965,
+    "OKLO": 1796928999.1864965,
+    "FPS": 1796928999.1864965,
+    "MU": 1796928999.1864965,
+    "SKHY": 1796928999.1864965,
+    "WDC": 1796928999.1864965,
     "STX": 1796927999.6804779,
     "MSTR": 1796928084.1590738,
     "SNDK": 1796927999.6804779,
@@ -3588,7 +3587,7 @@
     "ANT": 1796928633.6857686,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796928369.7979367,
-    "SKHYNIX": 1796927301.498918,
+    "SKHYNIX": 1796928999.1864965,
     "SAMSUNG": 1796928369.7979367,
     "AEHR": 1796927999.6804779
   },
