@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796897048.575,
-  "updated_at_et": "12-10 05:04 ET",
-  "updated_at_kst": "19:04 KST",
+  "updated_at_ts": 1796897173.781,
+  "updated_at_et": "12-10 05:06 ET",
+  "updated_at_kst": "19:06 KST",
   "macro_calendar": [
     {
       "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 206,
+      "minutes_left": 204,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 206,
+      "minutes_left": 204,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -55,7 +55,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 206,
+      "minutes_left": 204,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -74,7 +74,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 206,
+      "minutes_left": 204,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -1431,6 +1431,13 @@
     ],
     "AMZN": [
       {
+        "title": "Amazon widens same-day grocery delivery to 3,000-plus US cities and towns",
+        "url": "https://www.retail-insight-network.com/news/amazon-widens-same-day-grocery-delivery/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 04:29 ET",
+        "pub_ts": 1796894996.0
+      },
+      {
         "title": "Is Buying Amazon Stock Now a Brilliant Move or a Disaster Waiting to Happen?",
         "url": "https://www.fool.com/investing/2026/12/10/is-buying-amazon-stock-now-a-brilliant-move-or-a-disaster-waiting-to-happen/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1457,13 +1464,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 20:02 ET",
         "pub_ts": 1796864522.0
-      },
-      {
-        "title": "$1,000 in Amazon 10 Years Ago Is Worth $6,984 Today. $1,000 in the S&P 500? Just $3,324",
-        "url": "https://www.tikr.com/blog/1000-in-amazon-10-years-ago-is-worth-6859-today-1000-in-the-sp-500-just-3324?ref=yahoofinance&tlnk=yf-261209-5wv2wpfg&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:50 ET",
-        "pub_ts": 1796849427.0
       }
     ],
     "PLTR": [
@@ -3531,28 +3531,28 @@
     "SMH": 1796896409.7715938,
     "KSTR": 1796897048.5753255,
     "TLT": 1796897048.5753255,
-    "SQQQ": 1796895423.174547,
-    "GLD": 1796895423.174547,
+    "SQQQ": 1796897173.781307,
+    "GLD": 1796897173.781307,
     "IGV": 1796897048.5753255,
     "SOXS": 1796895994.8797848,
-    "VIXY": 1796895423.174547,
+    "VIXY": 1796897173.781307,
     "NVDA": 1796895994.8797848,
     "TSM": 1796895994.8797848,
     "AMD": 1796895994.8797848,
     "AVGO": 1796896409.7715938,
-    "AMAT": 1796895423.174547,
+    "AMAT": 1796897173.781307,
     "QCOM": 1796897048.5753255,
-    "MSFT": 1796895423.174547,
-    "GOOGL": 1796895423.174547,
-    "ASML": 1796895423.174547,
+    "MSFT": 1796897173.781307,
+    "GOOGL": 1796897173.781307,
+    "ASML": 1796897173.781307,
     "KOSPI": 1796897048.5753255,
-    "META": 1796895423.174547,
-    "AAPL": 1796895423.174547,
-    "AMZN": 1796895423.174547,
-    "PLTR": 1796895423.174547,
-    "CRWV": 1796895423.174547,
+    "META": 1796897173.781307,
+    "AAPL": 1796897173.781307,
+    "AMZN": 1796897173.781307,
+    "PLTR": 1796897173.781307,
+    "CRWV": 1796897173.781307,
     "NBIS": 1796895994.8797848,
-    "NOW": 1796895423.174547,
+    "NOW": 1796897173.781307,
     "BE": 1796895994.8797848,
     "APLD": 1796895994.8797848,
     "VST": 1796895994.8797848,
@@ -3573,10 +3573,10 @@
     "KO": 1796895994.8797848,
     "INTC": 1796897048.5753255,
     "AXP": 1796896409.7715938,
-    "VRT": 1796895423.174547,
+    "VRT": 1796897173.781307,
     "DELL": 1796895740.183887,
     "CEG": 1796895740.183887,
-    "TSLA": 1796895423.174547,
+    "TSLA": 1796897173.781307,
     "HPE": 1796895994.8797848,
     "OKLO": 1796897048.5753255,
     "FPS": 1796897048.5753255,
@@ -3623,10 +3623,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 206 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 204 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国Core CPI m/m",
-    "minutes_left": 206,
+    "minutes_left": 204,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
