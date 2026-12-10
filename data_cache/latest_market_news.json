@@ -1,83 +1,45 @@
 {
-  "updated_at_ts": 1796905228.369,
-  "updated_at_et": "12-10 07:20 ET",
-  "updated_at_kst": "21:20 KST",
+  "updated_at_ts": 1796905357.364,
+  "updated_at_et": "12-10 07:22 ET",
+  "updated_at_kst": "21:22 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI m/m",
-      "country": "USD",
+      "event_id": "1599971",
+      "name": "美国11月核心CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.3%",
-      "forecast": "0.2%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 70,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "2.6%",
+      "previous": "待公布",
       "forecast": "2.9%",
       "actual": "待公布",
-      "unit": "",
+      "unit": "%",
       "status": "upcoming",
-      "minutes_left": 70,
+      "minutes_left": 68,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     },
     {
-      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI m/m",
-      "country": "USD",
+      "event_id": "1599970",
+      "name": "美国11月CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.4%",
-      "forecast": "-0.1%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 70,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "3.7%",
+      "previous": "待公布",
       "forecast": "3.7%",
       "actual": "待公布",
-      "unit": "",
+      "unit": "%",
       "status": "upcoming",
-      "minutes_left": 70,
+      "minutes_left": 68,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -1254,39 +1216,39 @@
     ],
     "GOOGL": [
       {
-        "title": "Social Buzz: Wallstreetbets Stocks Mostly Lower Pre-Bell Thursday; Broadcom to Advance, Adobe to Decline",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mostly-114300156.html?.tsrc=rss",
+        "title": "A non-biologist's AI found 235,000 new species of bacteria",
+        "url": "https://finance.yahoo.com/video/non-biologists-ai-found-235-120000251.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 06:43 ET",
-        "pub_ts": 1796902980.0
+        "time": "12-10 07:00 ET",
+        "pub_ts": 1796904000.0
       },
       {
-        "title": "The Dip Is Here: 2 AI Power Stocks Down More Than 45% That I'd Buy Before 2027",
-        "url": "https://www.fool.com/investing/2026/12/10/dip-here-ai-power-stocks-down-that-id-buy-before-2027-vertiv-bloom-energy/?.tsrc=rss",
+        "title": "Jim Cramer’s AI & Biotech Playbook: 5 Stocks He’s Backing for the Next Wave (2027)",
+        "url": "https://finance.yahoo.com/healthcare/articles/jim-cramer-ai-biotech-playbook-120552560.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 06:20 ET",
-        "pub_ts": 1796901602.0
+        "time": "12-10 07:05 ET",
+        "pub_ts": 1796904352.0
       },
       {
-        "title": "Why the Fed may be 'fighting the wrong battle' with higher rates",
-        "url": "https://finance.yahoo.com/economy/article/why-the-fed-may-be-fighting-the-wrong-battle-with-higher-rates-110000544.html?.tsrc=rss",
+        "title": "As AI Reshapes Cryptographic Risk, EigenQ Highlights a Practical Path to Quantum Readiness Through TD SYNNEX",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ai-reshapes-cryptographic-risk-eigenq-120000288.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 06:00 ET",
-        "pub_ts": 1796900400.0
+        "time": "12-10 07:00 ET",
+        "pub_ts": 1796904000.0
       },
       {
-        "title": "N-able Expands Cove Data Protection to Google Workspace, Simplifying Backup and Recovery",
-        "url": "https://finance.yahoo.com/technology/articles/n-able-expands-cove-data-110000478.html?.tsrc=rss",
+        "title": "Citi just promoted this chip stock to top compute pick in 2027",
+        "url": "https://finance.yahoo.com/technology/articles/citi-just-promoted-chip-stock-115929352.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 06:00 ET",
-        "pub_ts": 1796900400.0
+        "time": "12-10 06:59 ET",
+        "pub_ts": 1796903969.0
       },
       {
-        "title": "ZWC Partners' Portfolio Company Gentle Monster Unveils Its First Intelligent Eyewear Collection",
-        "url": "https://finance.yahoo.com/technology/ai/articles/zwc-partners-portfolio-company-gentle-105700653.html?.tsrc=rss",
+        "title": "SpaceX Clears Key Hurdle Toward $50 Billion Arizona Data Center",
+        "url": "https://finance.yahoo.com/technology/articles/spacex-clears-key-hurdle-toward-072823496.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 05:57 ET",
-        "pub_ts": 1796900220.0
+        "time": "12-10 02:28 ET",
+        "pub_ts": 1796887703.0
       }
     ],
     "ASML": [
@@ -1432,6 +1394,13 @@
     ],
     "AMZN": [
       {
+        "title": "Unifor takes legal action to block Amazon policy change that silences workers",
+        "url": "https://finance.yahoo.com/small-business/articles/unifor-takes-legal-action-block-120100696.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:01 ET",
+        "pub_ts": 1796904060.0
+      },
+      {
         "title": "New York City to Vote on Legislation Restricting Amazon’s Control Over Third-Party Delivery Workers",
         "url": "https://investorshub.advfn.com/market-news/article/41612/new-york-city-to-vote-on-legislation-restricting-amazons-control-over-third-party-delivery-workers?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1458,16 +1427,23 @@
         "source": "Yahoo Finance",
         "time": "12-10 03:35 ET",
         "pub_ts": 1796891702.0
-      },
-      {
-        "title": "O'BRIEN TO NEW YORK CITY COUNCIL: 'MAKE HISTORY BY PASSING THE DELIVERY PROTECTION ACT'",
-        "url": "https://finance.yahoo.com/economy/policy/articles/obrien-york-city-council-history-080000233.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 03:00 ET",
-        "pub_ts": 1796889600.0
       }
     ],
     "PLTR": [
+      {
+        "title": "Palantir and Thinking Machines Lab Partner to Enable Commercial Customers to Train and Own Their AI Models",
+        "url": "https://finance.yahoo.com/technology/ai/articles/palantir-thinking-machines-lab-partner-115900367.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:59 ET",
+        "pub_ts": 1796903940.0
+      },
+      {
+        "title": "A New Surge of Customers Deliver Sovereign AI at Palantir AIPCon 12",
+        "url": "https://finance.yahoo.com/technology/ai/articles/surge-customers-deliver-sovereign-ai-115000757.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:50 ET",
+        "pub_ts": 1796903400.0
+      },
       {
         "title": "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
         "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-doubles-down-on-xe-beam-crsp-ktos-stocks-offloads-amd-nvda-pltr-shop/cN5ZMh2R9Ds?.tsrc=rss",
@@ -1488,20 +1464,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 13:25 ET",
         "pub_ts": 1796840701.0
-      },
-      {
-        "title": "Palantir Stock Has Another 50% Rally Potential",
-        "url": "https://247wallst.com/investing/2026/12/09/palantir-stock-has-another-50-rally-potential/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:03 ET",
-        "pub_ts": 1796835790.0
-      },
-      {
-        "title": "Oracle, Palantir, and Dell Could Ride the Next Wave of AI Growth",
-        "url": "https://247wallst.com/investing/2026/12/09/oracle-palantir-and-dell-could-ride-the-next-wave-of-ai-growth/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:37 ET",
-        "pub_ts": 1796830634.0
       }
     ],
     "CRWV": [
@@ -2468,6 +2430,13 @@
     ],
     "TSLA": [
       {
+        "title": "INVENTIS Appoints Former Tesla Korea Sales Executive as Co-CEO, Expands into AI-Powered Automotive Commerce Across North America",
+        "url": "https://finance.yahoo.com/technology/ai/articles/inventis-appoints-former-tesla-korea-120000283.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:00 ET",
+        "pub_ts": 1796904000.0
+      },
+      {
         "title": "Eldorado Gold Releases Updated Mineral Reserve and Mineral Resource Statement; Highlights Growth at the Lamaque Complex and Announces Inaugural Inferred Mineral Resource at Tesla",
         "url": "https://finance.yahoo.com/markets/commodities/articles/eldorado-gold-releases-updated-mineral-110000183.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2494,13 +2463,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 00:03 ET",
         "pub_ts": 1796878980.0
-      },
-      {
-        "title": "Michael Dell sends urgent message on Elon Musk’s SpaceX stock giveaway",
-        "url": "https://www.thestreet.com/investing/stocks/michael-dell-elon-musk-spacex-stock-giveaway?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 22:33 ET",
-        "pub_ts": 1796873580.0
       }
     ],
     "HPE": [
@@ -3023,6 +2985,13 @@
     ],
     "MRNA": [
       {
+        "title": "Moderna to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+        "url": "https://finance.yahoo.com/healthcare/articles/moderna-present-45th-annual-j-120000198.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:00 ET",
+        "pub_ts": 1796904000.0
+      },
+      {
         "title": "Sector Update: Healthcare Stocks Retreat Late Afternoon",
         "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-retreat-afternoon-204948716.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3049,13 +3018,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 15:21 ET",
         "pub_ts": 1796761262.0
-      },
-      {
-        "title": "FDA revamps mRNA policies ahead of Moderna’s cancer vaccine filing",
-        "url": "https://www.pharmaceutical-technology.com/news/fda-revamps-mrna-policies-ahead-of-modernas-cancer-vaccine-filing/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 07:53 ET",
-        "pub_ts": 1796648034.0
       }
     ],
     "MCD": [
@@ -3097,6 +3059,13 @@
     ],
     "NKE": [
       {
+        "title": "Can Arc'teryx succeed where Lululemon couldn't?",
+        "url": "https://finance.yahoo.com/video/arcteryx-succeed-where-lululemon-couldnt-120000314.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:00 ET",
+        "pub_ts": 1796904000.0
+      },
+      {
         "title": "How Arc'teryx gets people to buy $1K jackets in this economy: CEO",
         "url": "https://finance.yahoo.com/video/arcteryx-gets-people-buy-1k-110000431.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3123,13 +3092,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 16:51 ET",
         "pub_ts": 1796853069.0
-      },
-      {
-        "title": "Nike Stock: Why BofA Says to Sell Ahead of Q2 Earnings",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nike-stock-why-bofa-says-205809089.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:58 ET",
-        "pub_ts": 1796849889.0
       }
     ],
     "V": [
@@ -3532,28 +3494,28 @@
     "SMH": 1796904291.2987812,
     "KSTR": 1796904291.2987812,
     "TLT": 1796904291.2987812,
-    "SQQQ": 1796903827.8893747,
-    "GLD": 1796903827.8893747,
+    "SQQQ": 1796905357.363686,
+    "GLD": 1796905357.363686,
     "IGV": 1796904965.564322,
     "SOXS": 1796903940.2865229,
-    "VIXY": 1796903827.8893747,
+    "VIXY": 1796905357.363686,
     "NVDA": 1796903940.2865229,
     "TSM": 1796903940.2865229,
     "AMD": 1796903940.2865229,
     "AVGO": 1796904291.2987812,
-    "AMAT": 1796903827.8893747,
+    "AMAT": 1796905357.363686,
     "QCOM": 1796904291.2987812,
-    "MSFT": 1796903827.8893747,
-    "GOOGL": 1796903827.8893747,
-    "ASML": 1796903827.8893747,
+    "MSFT": 1796905357.363686,
+    "GOOGL": 1796905357.363686,
+    "ASML": 1796905357.363686,
     "KOSPI": 1796904965.564322,
-    "META": 1796903827.8893747,
-    "AAPL": 1796903827.8893747,
-    "AMZN": 1796903827.8893747,
-    "PLTR": 1796903827.8893747,
-    "CRWV": 1796903827.8893747,
+    "META": 1796905357.363686,
+    "AAPL": 1796905357.363686,
+    "AMZN": 1796905357.363686,
+    "PLTR": 1796905357.363686,
+    "CRWV": 1796905357.363686,
     "NBIS": 1796903940.2865229,
-    "NOW": 1796903827.8893747,
+    "NOW": 1796905357.363686,
     "BE": 1796903940.2865229,
     "APLD": 1796903940.2865229,
     "VST": 1796903940.2865229,
@@ -3574,10 +3536,10 @@
     "KO": 1796904291.2987812,
     "INTC": 1796904291.2987812,
     "AXP": 1796904291.2987812,
-    "VRT": 1796903827.8893747,
-    "DELL": 1796903827.8893747,
-    "CEG": 1796903827.8893747,
-    "TSLA": 1796903827.8893747,
+    "VRT": 1796905357.363686,
+    "DELL": 1796905357.363686,
+    "CEG": 1796905357.363686,
+    "TSLA": 1796905357.363686,
     "HPE": 1796904291.2987812,
     "OKLO": 1796904965.564322,
     "FPS": 1796904965.564322,
@@ -3589,13 +3551,13 @@
     "SNDK": 1796905107.880978,
     "CRWD": 1796905107.880978,
     "BTC-USD": 1796905107.880978,
-    "COIN": 1796903827.8893747,
-    "LLY": 1796903827.8893747,
-    "ORCL": 1796903827.8893747,
-    "MRNA": 1796903827.8893747,
-    "MCD": 1796903827.8893747,
-    "NKE": 1796903827.8893747,
-    "V": 1796903827.8893747,
+    "COIN": 1796905357.363686,
+    "LLY": 1796905357.363686,
+    "ORCL": 1796905357.363686,
+    "MRNA": 1796905357.363686,
+    "MCD": 1796905357.363686,
+    "NKE": 1796905357.363686,
+    "V": 1796905357.363686,
     "JPM": 1796903940.2865229,
     "WMT": 1796903940.2865229,
     "XOM": 1796903940.2865229,
@@ -3624,10 +3586,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 70 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Core CPI m/m",
-    "minutes_left": 70,
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 68 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国11月核心CPI同比",
+    "minutes_left": 68,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
