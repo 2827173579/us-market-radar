@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796934953.591,
-  "updated_at_et": "12-10 15:35 ET",
-  "updated_at_kst": "05:35 KST",
+  "updated_at_ts": 1796935022.276,
+  "updated_at_et": "12-10 15:37 ET",
+  "updated_at_kst": "05:37 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -1082,6 +1082,20 @@
     ],
     "AVGO": [
       {
+        "title": "Wall Street may be overlooking a critical AI bottleneck",
+        "url": "https://finance.yahoo.com/technology/ai/articles/wall-street-may-overlooking-critical-201308446.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 15:13 ET",
+        "pub_ts": 1796933588.0
+      },
+      {
+        "title": "AMD Stocks Rise 0.5% as Broadcom's 270% Custom Chip Growth Tests Merchant GPU Case",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-rise-0-5-200919112.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 15:09 ET",
+        "pub_ts": 1796933359.0
+      },
+      {
         "title": "Large-cap US stocks holding gains as broader market sells off",
         "url": "https://finance.yahoo.com/markets/stocks/articles/large-cap-us-stocks-holding-195622565.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1096,25 +1110,11 @@
         "pub_ts": 1796929200.0
       },
       {
-        "title": "Broadcom: 3 Key Takeaways for Long-Term Investors",
-        "url": "https://www.fool.com/earnings/takeaways/2026/12/10/broadcom-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+        "title": "Broadcom Q4 Earnings Beat: Is AVGO the Next Big AI Stock Winner?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-q4-earnings-beat-avgo-190000305.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 13:51 ET",
-        "pub_ts": 1796928709.0
-      },
-      {
-        "title": "Broadcom Stock Just Took a 15% Price Target Cut After Earnings, but One Analyst Still Sees 50% Upside. Is It a Buy?",
-        "url": "https://www.fool.com/investing/2026/12/10/broadcom-stock-just-took-a-15-price-target-cut-after-earnings-but-one-analyst-still-sees-50-upside-is-it-a-buy/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 13:24 ET",
-        "pub_ts": 1796927085.0
-      },
-      {
-        "title": "Broadcom Stocks Jump 6.52% After AI Chip Sales Surge 245% to $22.3 Billion",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-jump-6-52-175755643.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 12:57 ET",
-        "pub_ts": 1796925475.0
+        "time": "12-10 14:00 ET",
+        "pub_ts": 1796929200.0
       }
     ],
     "AMAT": [
@@ -1156,6 +1156,13 @@
     ],
     "QCOM": [
       {
+        "title": "Qualcomm Sees Automotive AI Growth Despite Memory Crunch, Targets Data Centers and Robotics",
+        "url": "https://www.marketbeat.com/instant-alerts/event-qualcomm-sees-automotive-ai-growth-despite-memory-crunch-targets-data-centers-and-robotics-2026-12-10/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 15:12 ET",
+        "pub_ts": 1796933566.0
+      },
+      {
         "title": "Prediction: Qualcomm Could Become an AI Winner Without Winning the Data Center",
         "url": "https://247wallst.com/investing/2026/12/10/prediction-qualcomm-could-become-an-ai-winner-without-winning-the-data-center/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1182,13 +1189,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 09:13 ET",
         "pub_ts": 1796912018.0
-      },
-      {
-        "title": "Applied Materials vs. Qualcomm: Which Stock Is a Better Buy for 2027?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/09/applied-materials-vs-qualcomm-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:48 ET",
-        "pub_ts": 1796845739.0
       }
     ],
     "MSFT": [
@@ -3161,11 +3161,18 @@
         "pub_ts": 1796919584.0
       },
       {
-        "title": "The wave of cyberattack news may lull the public into a sense of security: BofA",
-        "url": "https://finance.yahoo.com/technology/article/the-wave-of-cyberattack-news-may-lull-the-public-into-a-sense-of-security-bofa-110000309.html?.tsrc=rss",
+        "title": "JPMorgan Issues Stark Warning on UPS Stock for 2027",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-issues-stark-warning-ups-202353594.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 06:00 ET",
-        "pub_ts": 1796900400.0
+        "time": "12-10 15:23 ET",
+        "pub_ts": 1796934233.0
+      },
+      {
+        "title": "JPMorgan Leaves Bitcoin Out of Its 2027 Outlook, Weeks After Tipping It to Beat Gold",
+        "url": "https://beincrypto.com/jpmorgan-2027-outlook-gold-bitcoin/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 15:00 ET",
+        "pub_ts": 1796932800.0
       },
       {
         "title": "JP Morgan unveils plans to build London ‘glass pyramid’",
@@ -3180,13 +3187,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 12:30 ET",
         "pub_ts": 1796923847.0
-      },
-      {
-        "title": "How much JPMorganChase stock does CEO Jamie Dimon actually own?",
-        "url": "https://www.thestreet.com/personalities/how-much-jpmorganchase-jpm-stock-does-jamie-dimon-own?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 12:12 ET",
-        "pub_ts": 1796922720.0
       }
     ],
     "WMT": [
@@ -3339,18 +3339,25 @@
     ],
     "ANT": [
       {
-        "title": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low",
-        "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 12:52 ET",
-        "pub_ts": 1796925149.0
-      },
-      {
         "title": "Amodei's Person of the Year nod puts AI next to Amazon, Facebook",
         "url": "https://finance.yahoo.com/video/amodeis-person-of-the-year-nod-puts-ai-next-to-amazon-facebook-182047532.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 13:20 ET",
         "pub_ts": 1796926847.0
+      },
+      {
+        "title": "Oracle Stocks Climb 3.02% as AI Financing Scare Spreads Before December 14 Earnings",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-climb-3-02-200921896.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 15:09 ET",
+        "pub_ts": 1796933361.0
+      },
+      {
+        "title": "Anthropic CEO Lands TIME Honor as Wall Street Eyes Next Move",
+        "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-lands-time-honor-200853172.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 15:08 ET",
+        "pub_ts": 1796933333.0
       },
       {
         "title": "Caterpillar Shares Fall as Nscale Ramps Down Monarch Data Center Work",
@@ -3365,13 +3372,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 14:26 ET",
         "pub_ts": 1796930806.0
-      },
-      {
-        "title": "Rosenblatt, Evercore ISI Rate Anthropic Stock A Buy On Enterprise Growth",
-        "url": "https://finance.yahoo.com/m/6817f147-f0b3-3843-be71-e37c4c49f314/rosenblatt%2C-evercore-isi-rate.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 14:10 ET",
-        "pub_ts": 1796929804.0
       }
     ],
     "XAUUSD": [
@@ -3507,14 +3507,14 @@
   "ticker_news_ts": {
     "DIA": 1796934659.1124594,
     "IWM": 1796934659.1124594,
-    "SOXX": 1796933470.9079697,
+    "SOXX": 1796935022.2761855,
     "SPY": 1796934659.1124594,
     "QQQ": 1796934659.1124594,
-    "KORU": 1796933470.9079697,
-    "SOXL": 1796933470.9079697,
-    "SMH": 1796933470.9079697,
-    "KSTR": 1796933470.9079697,
-    "TLT": 1796933470.9079697,
+    "KORU": 1796935022.2761855,
+    "SOXL": 1796935022.2761855,
+    "SMH": 1796935022.2761855,
+    "KSTR": 1796935022.2761855,
+    "TLT": 1796935022.2761855,
     "SQQQ": 1796934405.66904,
     "GLD": 1796934405.66904,
     "IGV": 1796933789.375712,
@@ -3523,9 +3523,9 @@
     "NVDA": 1796934405.66904,
     "TSM": 1796934405.66904,
     "AMD": 1796934405.66904,
-    "AVGO": 1796933470.9079697,
+    "AVGO": 1796935022.2761855,
     "AMAT": 1796934405.66904,
-    "QCOM": 1796933470.9079697,
+    "QCOM": 1796935022.2761855,
     "MSFT": 1796934405.66904,
     "GOOGL": 1796934405.66904,
     "ASML": 1796934405.66904,
@@ -3547,13 +3547,13 @@
     "AAOI": 1796934659.1124594,
     "LITE": 1796934659.1124594,
     "GLW": 1796934659.1124594,
-    "ASTS": 1796933470.9079697,
+    "ASTS": 1796935022.2761855,
     "FN": 1796934659.1124594,
     "SPCX": 1796934659.1124594,
     "RKLB": 1796933789.375712,
     "FLY": 1796933789.375712,
     "LUNR": 1796933789.375712,
-    "NASA": 1796933470.9079697,
+    "NASA": 1796935022.2761855,
     "KO": 1796933789.375712,
     "INTC": 1796933789.375712,
     "AXP": 1796933789.375712,
@@ -3573,18 +3573,18 @@
     "CRWD": 1796934659.1124594,
     "BTC-USD": 1796934659.1124594,
     "COIN": 1796934659.1124594,
-    "LLY": 1796933470.9079697,
+    "LLY": 1796935022.2761855,
     "ORCL": 1796934659.1124594,
-    "MRNA": 1796933470.9079697,
-    "MCD": 1796933470.9079697,
-    "NKE": 1796933470.9079697,
-    "V": 1796933470.9079697,
-    "JPM": 1796933470.9079697,
-    "WMT": 1796933470.9079697,
-    "XOM": 1796933470.9079697,
-    "PEP": 1796933470.9079697,
-    "CAT": 1796933470.9079697,
-    "ANT": 1796933470.9079697,
+    "MRNA": 1796935022.2761855,
+    "MCD": 1796935022.2761855,
+    "NKE": 1796935022.2761855,
+    "V": 1796935022.2761855,
+    "JPM": 1796935022.2761855,
+    "WMT": 1796935022.2761855,
+    "XOM": 1796935022.2761855,
+    "PEP": 1796935022.2761855,
+    "CAT": 1796935022.2761855,
+    "ANT": 1796935022.2761855,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796934659.1124594,
     "SKHYNIX": 1796933789.375712,
