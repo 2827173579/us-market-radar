@@ -154,8 +154,8 @@
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796878369.7898057
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
@@ -167,7 +167,7 @@
     },
     "GLD": {
       "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796874722.6696563
+      "last_notified_at": 1796878369.7898057
     },
     "MU": {
       "state": "NORMAL",
