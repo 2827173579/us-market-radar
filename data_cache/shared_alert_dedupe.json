@@ -13435,9 +13435,13 @@
     "2026-12-10:SR_ANCHOR:BTC-USD:R1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796880532.663219
+    },
+    "JIN10_FLASH:20261210133040839800": {
+      "device": "PC",
+      "ts": 1796880779.9719536
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796880660.6249964,
-  "updated_at": "2026-12-10T05:31:00.625055+00:00"
+  "last_heartbeat_ts": 1796880788.1764216,
+  "updated_at": "2026-12-10T05:33:08.176477+00:00"
 }
