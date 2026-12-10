@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796901964.09,
-  "updated_at_et": "12-10 06:26 ET",
-  "updated_at_kst": "20:26 KST",
+  "updated_at_ts": 1796902259.162,
+  "updated_at_et": "12-10 06:30 ET",
+  "updated_at_kst": "20:30 KST",
   "macro_calendar": [
     {
       "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 124,
+      "minutes_left": 120,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 124,
+      "minutes_left": 120,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -55,7 +55,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 124,
+      "minutes_left": 120,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -74,7 +74,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 124,
+      "minutes_left": 120,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -1218,6 +1218,13 @@
     ],
     "MSFT": [
       {
+        "title": "N-able Expands Cove Data Protection to Google Workspace, Simplifying Backup and Recovery",
+        "url": "https://finance.yahoo.com/technology/articles/n-able-expands-cove-data-110000478.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:00 ET",
+        "pub_ts": 1796900400.0
+      },
+      {
         "title": "BearingPoint strengthens Microsoft capabilities with acquisition of UK consultancy Crimson",
         "url": "https://finance.yahoo.com/technology/articles/bearingpoint-strengthens-microsoft-capabilities-acquisition-090000204.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1244,13 +1251,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 17:11 ET",
         "pub_ts": 1796854260.0
-      },
-      {
-        "title": "Microsoft (MSFT) Stock Dips While Market Gains: Key Facts",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-stock-dips-while-214505207.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:45 ET",
-        "pub_ts": 1796852705.0
       }
     ],
     "GOOGL": [
@@ -1269,6 +1269,13 @@
         "pub_ts": 1796900400.0
       },
       {
+        "title": "N-able Expands Cove Data Protection to Google Workspace, Simplifying Backup and Recovery",
+        "url": "https://finance.yahoo.com/technology/articles/n-able-expands-cove-data-110000478.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:00 ET",
+        "pub_ts": 1796900400.0
+      },
+      {
         "title": "ZWC Partners' Portfolio Company Gentle Monster Unveils Its First Intelligent Eyewear Collection",
         "url": "https://finance.yahoo.com/technology/ai/articles/zwc-partners-portfolio-company-gentle-105700653.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1281,13 +1288,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 05:56 ET",
         "pub_ts": 1796900183.0
-      },
-      {
-        "title": "Google Backs Upgrade of 16 Hydropower Plants in Japan",
-        "url": "https://finance.yahoo.com/energy/articles/google-backs-upgrade-16-hydropower-081500774.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 03:15 ET",
-        "pub_ts": 1796890500.0
       }
     ],
     "ASML": [
@@ -1359,6 +1359,27 @@
     ],
     "META": [
       {
+        "title": "Elon Musk Issues Grave Warning About Financing After Nscale Pauses A Crucial West Virginia Data Center For Anthropic",
+        "url": "https://247wallst.com/investing/2026/12/10/elon-musk-issues-grave-warning-about-financing-after-nscale-pauses-a-crucial-west-virginia-data-center-for-anthropic/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:08 ET",
+        "pub_ts": 1796900892.0
+      },
+      {
+        "title": "EU Court Rejects Meta’s Challenge to Information Requests in Two Antitrust Investigations",
+        "url": "https://investorshub.advfn.com/market-news/article/41614/eu-court-rejects-metas-challenge-to-information-requests-in-two-antitrust-investigations?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 05:51 ET",
+        "pub_ts": 1796899894.0
+      },
+      {
+        "title": "How much does it take to build a data center for Meta? One developer is issuing $1.49 billion in debt",
+        "url": "https://finance.yahoo.com/technology/articles/much-does-build-data-center-080000400.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 03:00 ET",
+        "pub_ts": 1796889600.0
+      },
+      {
         "title": "Meta Faces UK Antitrust Probe Over Alleged Restrictions on Rival AI Assistants in WhatsApp",
         "url": "https://www.ibtimes.com/uk-antitrust-probe-meta-whatsapp-ai-assistants-3810702?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1371,30 +1392,16 @@
         "source": "Yahoo Finance",
         "time": "12-09 16:45 ET",
         "pub_ts": 1796852705.0
-      },
-      {
-        "title": "Meta Platforms (META) Moves Deeper Into AI Coding Tools",
-        "url": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-moves-deeper-211330219.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:13 ET",
-        "pub_ts": 1796850810.0
-      },
-      {
-        "title": "The Market Still Doesn’t Give Meta Credit for Muse, Says Morgan Stanley. Bank of America Estimates 5.85 Million Daily Users",
-        "url": "https://www.tikr.com/blog/the-market-still-doesnt-give-meta-credit-for-muse-says-morgan-stanley-bank-of-america-estimates-5-85-million-daily-users?ref=yahoofinance&tlnk=yf-261209-vvmr5hvc&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:05 ET",
-        "pub_ts": 1796846746.0
-      },
-      {
-        "title": "Meta Stock in Spotlight as EU Court Upholds Restrictions on User Data",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-spotlight-eu-court-185939492.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:59 ET",
-        "pub_ts": 1796842779.0
       }
     ],
     "AAPL": [
+      {
+        "title": "How Arc'teryx gets people to buy $1K jackets in this economy: CEO",
+        "url": "https://finance.yahoo.com/video/arcteryx-gets-people-buy-1k-110000431.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:00 ET",
+        "pub_ts": 1796900400.0
+      },
       {
         "title": "Apple And GTA 6 Maker Take-Two Are Among This Analyst’s December Stocks To Sell — Here’s Why",
         "url": "https://stocktwits.com/news-articles/markets/equity/apple-and-gta-6-maker-take-two-analyst-december-stocks-to-sell/cN5ZD4YR9xb?.tsrc=rss",
@@ -1410,28 +1417,28 @@
         "pub_ts": 1796856598.0
       },
       {
+        "title": "Morgan Stanley Raises Its Apple Target to $373. Is It Still Too Low?",
+        "url": "https://www.tikr.com/blog/morgan-stanley-raises-its-apple-target-to-373-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261210-f9wvm499&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 17:23 ET",
+        "pub_ts": 1796854990.0
+      },
+      {
         "title": "Apple Rose Nearly 30% in 2026. Can It Repeat in 2027?",
         "url": "https://www.fool.com/investing/2026/12/09/apple-rose-nearly-30-in-2026-can-it-repeat-in-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 14:05 ET",
         "pub_ts": 1796843101.0
-      },
-      {
-        "title": "Stock Futures Fall After Fed Decision — AAPL, ADBE, AVGO In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-fall-after-fed-decision-apple-adobe-broadcom-in-focus/cN5ZCoTR9xE?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 05:45 ET",
-        "pub_ts": 1796899527.0
-      },
-      {
-        "title": "Apple and Amazon Are by Far the Best-Performing “Magnificent Seven” Stocks This Year. Here’s the Better Buy for 2027.",
-        "url": "https://www.fool.com/investing/2026/12/10/apple-and-amazon-are-by-far-the-best-performing-magnificent-seven-stocks-this-year-heres-the-better-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 05:25 ET",
-        "pub_ts": 1796898302.0
       }
     ],
     "AMZN": [
+      {
+        "title": "New York City to Vote on Legislation Restricting Amazon’s Control Over Third-Party Delivery Workers",
+        "url": "https://investorshub.advfn.com/market-news/article/41612/new-york-city-to-vote-on-legislation-restricting-amazons-control-over-third-party-delivery-workers?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 05:50 ET",
+        "pub_ts": 1796899806.0
+      },
       {
         "title": "Apple and Amazon Are by Far the Best-Performing “Magnificent Seven” Stocks This Year. Here’s the Better Buy for 2027.",
         "url": "https://www.fool.com/investing/2026/12/10/apple-and-amazon-are-by-far-the-best-performing-magnificent-seven-stocks-this-year-heres-the-better-buy-for-2027/?.tsrc=rss",
@@ -1459,13 +1466,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 03:00 ET",
         "pub_ts": 1796889600.0
-      },
-      {
-        "title": "Amazon's latest grocery move puts Walmart and Costco on notice",
-        "url": "https://www.thestreet.com/retail/amazon-latest-grocery-move-walmart-and-costco-competition?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 21:17 ET",
-        "pub_ts": 1796869020.0
       }
     ],
     "PLTR": [
@@ -1514,6 +1514,13 @@
         "pub_ts": 1796896396.0
       },
       {
+        "title": "CoreWeave, Oracle and Nebius Stocks Fall as Nscale Delays $45 Billion Anthropic Project",
+        "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-oracle-nebius-stocks-fall-112210287.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:22 ET",
+        "pub_ts": 1796901730.0
+      },
+      {
         "title": "Michael Burry Names His Suspect In Nvidia’s Pay-Later Mystery — Gene Munster Calls The 10-Q A ‘Material Positive’",
         "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-suspect-nvidia-pay-later-mystery-gene-munster-10q-material-positive/cN5ZuD9R9Dt?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1533,13 +1540,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:35 ET",
         "pub_ts": 1796844934.0
-      },
-      {
-        "title": "Is Jane Street the new Buffett for the neocloud crisis?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jane-street-buffett-neocloud-crisis-190615403.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:06 ET",
-        "pub_ts": 1796843175.0
       }
     ],
     "NBIS": [
@@ -2469,6 +2469,13 @@
     ],
     "TSLA": [
       {
+        "title": "Eldorado Gold Releases Updated Mineral Reserve and Mineral Resource Statement; Highlights Growth at the Lamaque Complex and Announces Inaugural Inferred Mineral Resource at Tesla",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/eldorado-gold-releases-updated-mineral-110000183.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:00 ET",
+        "pub_ts": 1796900400.0
+      },
+      {
         "title": "Are Tesla, Rivian, and Lucid Chasing an Opportunity Detroit Was Smart to Abandon?",
         "url": "https://www.fool.com/investing/2026/12/10/are-tesla-rivian-and-lucid-chasing-an-opportunity-detroit-was-smart-to-abandon/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2495,13 +2502,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 22:33 ET",
         "pub_ts": 1796873580.0
-      },
-      {
-        "title": "Is Space Exploration Technologies (SPCX) Undervalued After Tesla Halted Merger Talks?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/space-exploration-technologies-spcx-undervalued-031236719.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 22:12 ET",
-        "pub_ts": 1796872356.0
       }
     ],
     "HPE": [
@@ -3098,6 +3098,13 @@
     ],
     "NKE": [
       {
+        "title": "How Arc'teryx gets people to buy $1K jackets in this economy: CEO",
+        "url": "https://finance.yahoo.com/video/arcteryx-gets-people-buy-1k-110000431.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:00 ET",
+        "pub_ts": 1796900400.0
+      },
+      {
         "title": "This Dividend Stock Yielding Nearly 5% Is a ‘Buy’ After Crashing 12% in a Month",
         "url": "https://www.barchart.com/story/news/9216004/this-dividend-stock-yielding-nearly-5-is-a-buy-after-crashing-12-in-a-month?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3124,13 +3131,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:22 ET",
         "pub_ts": 1796844127.0
-      },
-      {
-        "title": "NIKE And 2 More Dividend Stocks To Watch",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nike-2-more-dividend-stocks-191020336.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:10 ET",
-        "pub_ts": 1796843420.0
       }
     ],
     "V": [
@@ -3533,28 +3533,28 @@
     "SMH": 1796901001.0789242,
     "KSTR": 1796901001.0789242,
     "TLT": 1796901001.0789242,
-    "SQQQ": 1796900550.4845977,
-    "GLD": 1796900550.4845977,
+    "SQQQ": 1796902259.1617904,
+    "GLD": 1796902259.1617904,
     "IGV": 1796901627.1689854,
     "SOXS": 1796900677.7785146,
-    "VIXY": 1796900550.4845977,
+    "VIXY": 1796902259.1617904,
     "NVDA": 1796900677.7785146,
     "TSM": 1796900677.7785146,
     "AMD": 1796900677.7785146,
     "AVGO": 1796901001.0789242,
-    "AMAT": 1796900550.4845977,
+    "AMAT": 1796902259.1617904,
     "QCOM": 1796901001.0789242,
-    "MSFT": 1796900550.4845977,
-    "GOOGL": 1796900550.4845977,
-    "ASML": 1796900550.4845977,
+    "MSFT": 1796902259.1617904,
+    "GOOGL": 1796902259.1617904,
+    "ASML": 1796902259.1617904,
     "KOSPI": 1796901627.1689854,
-    "META": 1796900550.4845977,
-    "AAPL": 1796900550.4845977,
-    "AMZN": 1796900550.4845977,
-    "PLTR": 1796900550.4845977,
-    "CRWV": 1796900550.4845977,
+    "META": 1796902259.1617904,
+    "AAPL": 1796902259.1617904,
+    "AMZN": 1796902259.1617904,
+    "PLTR": 1796902259.1617904,
+    "CRWV": 1796902259.1617904,
     "NBIS": 1796900677.7785146,
-    "NOW": 1796900550.4845977,
+    "NOW": 1796902259.1617904,
     "BE": 1796900677.7785146,
     "APLD": 1796900677.7785146,
     "VST": 1796900677.7785146,
@@ -3575,10 +3575,10 @@
     "KO": 1796901001.0789242,
     "INTC": 1796901001.0789242,
     "AXP": 1796901001.0789242,
-    "VRT": 1796900550.4845977,
-    "DELL": 1796900550.4845977,
-    "CEG": 1796900550.4845977,
-    "TSLA": 1796900550.4845977,
+    "VRT": 1796902259.1617904,
+    "DELL": 1796902259.1617904,
+    "CEG": 1796902259.1617904,
+    "TSLA": 1796902259.1617904,
     "HPE": 1796901001.0789242,
     "OKLO": 1796901627.1689854,
     "FPS": 1796901627.1689854,
@@ -3590,13 +3590,13 @@
     "SNDK": 1796901627.1689854,
     "CRWD": 1796901627.1689854,
     "BTC-USD": 1796901627.1689854,
-    "COIN": 1796900550.4845977,
-    "LLY": 1796900550.4845977,
-    "ORCL": 1796900550.4845977,
-    "MRNA": 1796900550.4845977,
-    "MCD": 1796900550.4845977,
-    "NKE": 1796900550.4845977,
-    "V": 1796900550.4845977,
+    "COIN": 1796902259.1617904,
+    "LLY": 1796902259.1617904,
+    "ORCL": 1796902259.1617904,
+    "MRNA": 1796902259.1617904,
+    "MCD": 1796902259.1617904,
+    "NKE": 1796902259.1617904,
+    "V": 1796902259.1617904,
     "JPM": 1796900677.7785146,
     "WMT": 1796900677.7785146,
     "XOM": 1796900677.7785146,
@@ -3625,10 +3625,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 124 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 120 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国Core CPI m/m",
-    "minutes_left": 124,
+    "minutes_left": 120,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
