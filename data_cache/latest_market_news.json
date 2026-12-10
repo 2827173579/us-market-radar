@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796893460.965,
-  "updated_at_et": "12-10 04:04 ET",
-  "updated_at_kst": "18:04 KST",
+  "updated_at_ts": 1796893770.586,
+  "updated_at_et": "12-10 04:09 ET",
+  "updated_at_kst": "18:09 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 266,
+      "minutes_left": 261,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,13 +36,26 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 266,
+      "minutes_left": 261,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210170718562800",
+      "title": "欧美股市明年预期涨幅相近，瑞银为何首选欧元区？",
+      "summary": "今年3月，投资者开始从欧洲股票基金撤资，欧股却在当月触底。瑞银财富管理将欧元斯托克50指数的明年底目标定在7000点，潜在涨幅约13%。点击查看…",
+      "keywords": [
+        "美股"
+      ],
+      "pub_ts": 1796893638.0,
+      "time_et": "12-10 04:07 ET",
+      "time_bj": "17:07 BJ",
+      "time_kst": "18:07 KST",
+      "time_display": "04:07 ET / 17:07 BJ"
+    },
     {
       "id": "20261210170327407800",
       "title": "瑞银集团全球研究预计，美联储将在2027年3月再加息25个基点，而此前预测为仅在明年1月…",
@@ -387,21 +400,6 @@
       "time_bj": "14:25 BJ",
       "time_kst": "15:25 KST",
       "time_display": "01:25 ET / 14:25 BJ"
-    },
-    {
-      "id": "20261210141906884800",
-      "title": "黄金遭遇十多年来最惨一年，市场开始寻底！世界黄金协会称“跌不深了”",
-      "summary": "黄金正走向2013年来最差年度表现。但世界黄金协会认为，AI投资热潮逆转、金融环境收紧或促使美联储转向，亚洲投资者和富裕人群的增持意愿也为黄金提供支撑。点击查看",
-      "keywords": [
-        "美联储",
-        "AI",
-        "黄金"
-      ],
-      "pub_ts": 1796883546.0,
-      "time_et": "12-10 01:19 ET",
-      "time_bj": "14:19 BJ",
-      "time_kst": "15:19 KST",
-      "time_display": "01:19 ET / 14:19 BJ"
     }
   ],
   "ticker_news": {
@@ -2694,39 +2692,39 @@
     ],
     "STX": [
       {
-        "title": "Opinion: Sandisk Is 68% Below Its High. 8x Fiscal 2028 Earnings Would Take It Back to $292",
-        "url": "https://finnhub.io/api/news?id=e2d232ea81acf948bd7fad1e92116cdfde953f7e175b8b0c40da99e9f0f7b299",
-        "source": "Yahoo",
-        "time": "12-09 19:06 ET",
-        "pub_ts": 1796861168.0
-      },
-      {
-        "title": "10 Tech Stocks Insiders Are Selling Right Now",
-        "url": "https://finnhub.io/api/news?id=cba80f9377a6221c9452b279d0aa68dffd9bb55a706d537ec8ae70a250946635",
-        "source": "Yahoo",
-        "time": "12-09 15:50 ET",
-        "pub_ts": 1796849425.0
-      },
-      {
-        "title": "214% Upside for Sandisk? JPMorgan Thinks So, and Here’s How",
-        "url": "https://finnhub.io/api/news?id=6600270d7e525a56b7fdcc13664180dd18e6757687f425ec0609f6c32d414cf9",
-        "source": "Yahoo",
-        "time": "12-09 13:51 ET",
-        "pub_ts": 1796842282.0
-      },
-      {
         "title": "Seagate Technology Stock Is Down Nearly 55% from Its Highs. Here’s How You Should Play STX Now.",
-        "url": "https://finnhub.io/api/news?id=bb1f9b5eda67e4890ba8d6a87a62461855714887cb5a71a939cc28895c0b9e71",
-        "source": "Yahoo",
+        "url": "https://www.barchart.com/story/news/9211854/seagate-technology-stock-is-down-nearly-55-from-its-highs-heres-how-you-should-play-stx-now?.tsrc=rss",
+        "source": "Yahoo Finance",
         "time": "12-09 13:35 ET",
         "pub_ts": 1796841306.0
       },
       {
         "title": "Seagate Sinks 13%, Western Digital Down 11% in a Week. Is There “Much, Much Less Risk” in Hard Drives?",
-        "url": "https://finnhub.io/api/news?id=991f125d3fd01dde8097da745187136901a4e875e38775088520fa0e61ae6365",
-        "source": "Yahoo",
+        "url": "https://www.tikr.com/blog/seagate-sinks-13-western-digital-down-11-in-a-week-is-there-much-much-less-risk-in-hard-drives?ref=yahoofinance&tlnk=yf-261209-mj3rm279&.tsrc=rss",
+        "source": "Yahoo Finance",
         "time": "12-09 12:36 ET",
         "pub_ts": 1796837772.0
+      },
+      {
+        "title": "Will Seagate's Edge IoT Business Maintain Its Growth Trajectory?",
+        "url": "https://finance.yahoo.com/technology/articles/seagates-edge-iot-business-maintain-142600176.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 09:26 ET",
+        "pub_ts": 1796826360.0
+      },
+      {
+        "title": "Morgan Stanley Cut Its Seagate Target to $1,073. It Still Sees 109% Upside",
+        "url": "https://www.tikr.com/blog/seagate-stock-morgan-stanley-price-target-upside?ref=yahoofinance&tlnk=yf-261209-vqm9hrw2&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 08:57 ET",
+        "pub_ts": 1796824668.0
+      },
+      {
+        "title": "Wall Street Is Losing Confidence in Seagate Stock. How You Should Play It Here",
+        "url": "https://www.barchart.com/story/news/9195050/wall-street-is-losing-confidence-in-seagate-stock-how-you-should-play-it-here?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 16:40 ET",
+        "pub_ts": 1796766024.0
       }
     ],
     "MSTR": [
@@ -2879,13 +2877,6 @@
     ],
     "COIN": [
       {
-        "title": "Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist",
-        "url": "https://finance.yahoo.com/technology/article/google-says-13-quantum-computers-could-break-a-bitcoin-key-in-21-seconds--the-trick-is-when-those-machines-will-exist-165904910.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 11:59 ET",
-        "pub_ts": 1796835544.0
-      },
-      {
         "title": "Coinbase Global (COIN) Drawn Into Industry Push For Post Quantum Crypto Security",
         "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-drawn-industry-061520130.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2912,6 +2903,13 @@
         "source": "Yahoo Finance",
         "time": "12-09 19:31 ET",
         "pub_ts": 1796862679.0
+      },
+      {
+        "title": "Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/f94f232b-66ef-3d10-96f5-61c2492c1c29/nvidia%2C-micron%2C-broadcom%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:39 ET",
+        "pub_ts": 1796852340.0
       }
     ],
     "LLY": [
@@ -3495,7 +3493,7 @@
     "SPY": 1796893235.3688655,
     "QQQ": 1796893235.3688655,
     "KORU": 1796892339.587803,
-    "SOXL": 1796891982.0731614,
+    "SOXL": 1796893770.586153,
     "SMH": 1796893235.3688655,
     "KSTR": 1796892339.587803,
     "TLT": 1796892339.587803,
@@ -3509,7 +3507,7 @@
     "AMD": 1796892761.770129,
     "AVGO": 1796893235.3688655,
     "AMAT": 1796892339.587803,
-    "QCOM": 1796891982.0731614,
+    "QCOM": 1796893770.586153,
     "MSFT": 1796892339.587803,
     "GOOGL": 1796892339.587803,
     "ASML": 1796892339.587803,
@@ -3536,31 +3534,31 @@
     "SPCX": 1796892761.770129,
     "RKLB": 1796892761.770129,
     "FLY": 1796892761.770129,
-    "LUNR": 1796891982.0731614,
+    "LUNR": 1796893770.586153,
     "NASA": 1796892761.770129,
     "KO": 1796892761.770129,
-    "INTC": 1796891982.0731614,
+    "INTC": 1796893770.586153,
     "AXP": 1796893235.3688655,
     "VRT": 1796892339.587803,
     "DELL": 1796892339.587803,
     "CEG": 1796892339.587803,
     "TSLA": 1796892339.587803,
     "HPE": 1796892761.770129,
-    "OKLO": 1796891982.0731614,
-    "FPS": 1796891982.0731614,
-    "MU": 1796891982.0731614,
-    "SKHY": 1796891982.0731614,
-    "WDC": 1796891982.0731614,
-    "STX": 1796891982.0731614,
-    "MSTR": 1796891982.0731614,
-    "SNDK": 1796891982.0731614,
-    "CRWD": 1796891982.0731614,
-    "BTC-USD": 1796891982.0731614,
-    "COIN": 1796891982.0731614,
-    "LLY": 1796891982.0731614,
+    "OKLO": 1796893770.586153,
+    "FPS": 1796893770.586153,
+    "MU": 1796893770.586153,
+    "SKHY": 1796893770.586153,
+    "WDC": 1796893770.586153,
+    "STX": 1796893770.586153,
+    "MSTR": 1796893770.586153,
+    "SNDK": 1796893770.586153,
+    "CRWD": 1796893770.586153,
+    "BTC-USD": 1796893770.586153,
+    "COIN": 1796893770.586153,
+    "LLY": 1796893770.586153,
     "ORCL": 1796892339.587803,
     "MRNA": 1796892339.587803,
-    "MCD": 1796891982.0731614,
+    "MCD": 1796893770.586153,
     "NKE": 1796892437.786034,
     "V": 1796892437.786034,
     "JPM": 1796892437.786034,
@@ -3571,8 +3569,8 @@
     "ANT": 1796892437.786034,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796893235.3688655,
-    "SKHYNIX": 1796891982.0731614,
-    "SAMSUNG": 1796891982.0731614,
+    "SKHYNIX": 1796893770.586153,
+    "SAMSUNG": 1796893770.586153,
     "AEHR": 1796892761.770129
   },
   "opex_shield": {
@@ -3591,10 +3589,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 266 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 261 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 266,
+    "minutes_left": 261,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
