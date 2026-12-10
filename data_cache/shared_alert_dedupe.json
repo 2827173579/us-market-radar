@@ -211,9 +211,13 @@
     "2026-12-10:SR_ANCHOR:XAUUSD:S2:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796936155.3221967
+    },
+    "2026-12-10:DEFENSIVE_FLIGHT:danger:SEVERE:+7.2": {
+      "device": "PC",
+      "ts": 1796936299.2823884
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796936157.2438858,
-  "updated_at": "2026-12-10T20:55:57.243930+00:00"
+  "last_heartbeat_ts": 1796936227.2171428,
+  "updated_at": "2026-12-10T20:58:19.282435+00:00"
 }
