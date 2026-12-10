@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796936350.179,
-  "updated_at_et": "12-10 15:59 ET",
-  "updated_at_kst": "05:59 KST",
+  "updated_at_ts": 1796936641.469,
+  "updated_at_et": "12-10 16:04 ET",
+  "updated_at_kst": "06:04 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,24 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211050229125800",
+      "title": "【美股收盘：股指均跌于3%一线 英伟达跌超5%】 12月11日讯，美股周四收盘，道指初步…",
+      "summary": "【美股收盘：股指均跌于3%一线 英伟达跌超5%】 12月11日讯，美股周四收盘，道指初步收跌3.1%，标普500指数跌2.9%，纳指跌3%。SK海力士(SKHY.O)跌近7%，英伟达(NVDA.O)跌5.4%，英特尔(INTC.O)跌超7%，Nebius(NBIS.O)跌近10%，SEALSQ涨超10%。纳斯达克中国金龙指数收跌0.18%，蔚来汽车(NIO.N)、爱奇艺(IQ.O)和小鹏集团(XPEV.N)均涨超7%。",
+      "keywords": [
+        "英伟达",
+        "纳斯达克",
+        "标普",
+        "海力士",
+        "纳指",
+        "美股"
+      ],
+      "pub_ts": 1796936549.0,
+      "time_et": "12-10 16:02 ET",
+      "time_bj": "05:02 BJ",
+      "time_kst": "06:02 KST",
+      "time_display": "16:02 ET / 05:02 BJ"
+    },
     {
       "id": "20261211042953886800",
       "title": "道指扩大跌幅至3%，标普500指数跌2.8%，纳指跌2.9%。",
@@ -398,19 +416,6 @@
       "time_bj": "23:26 BJ",
       "time_kst": "00:26 KST",
       "time_display": "10:26 ET / 23:26 BJ"
-    },
-    {
-      "id": "20261210232011155800",
-      "title": "美国白宫国家经济委员会主任哈塞特：我认为加息并不合理。",
-      "summary": "美国白宫国家经济委员会主任哈塞特：我认为加息并不合理。",
-      "keywords": [
-        "加息"
-      ],
-      "pub_ts": 1796916011.0,
-      "time_et": "12-10 10:20 ET",
-      "time_bj": "23:20 BJ",
-      "time_kst": "00:20 KST",
-      "time_display": "10:20 ET / 23:20 BJ"
     }
   ],
   "ticker_news": {
@@ -1082,6 +1087,13 @@
     ],
     "AVGO": [
       {
+        "title": "Broadcom earnings analysis: questions answered and next catalysts",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-earnings-analysis-questions-answered-204654291.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 15:46 ET",
+        "pub_ts": 1796935614.0
+      },
+      {
         "title": "Wall Street may be overlooking a critical AI bottleneck",
         "url": "https://finance.yahoo.com/technology/ai/articles/wall-street-may-overlooking-critical-201308446.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1105,13 +1117,6 @@
       {
         "title": "Broadcom and 4 More Chip Stocks That Can Hold Up During Tough Times",
         "url": "https://finance.yahoo.com/m/5522c2a9-b39b-3963-973b-c8469ebe37a1/broadcom-and-4-more-chip.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 14:00 ET",
-        "pub_ts": 1796929200.0
-      },
-      {
-        "title": "Broadcom Q4 Earnings Beat: Is AVGO the Next Big AI Stock Winner?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-q4-earnings-beat-avgo-190000305.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 14:00 ET",
         "pub_ts": 1796929200.0
@@ -3302,18 +3307,18 @@
     ],
     "CAT": [
       {
+        "title": "Stock Market Today: Dow Tanks By 1,500 Points On Inflation, AI Woes; Caterpillar, Banks Drop (Live Coverage)",
+        "url": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-tanks.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 15:49 ET",
+        "pub_ts": 1796935743.0
+      },
+      {
         "title": "Caterpillar Shares Fall as Nscale Ramps Down Monarch Data Center Work",
         "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-shares-fall-nscale-ramps-194940888.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 14:49 ET",
         "pub_ts": 1796932180.0
-      },
-      {
-        "title": "Stock Market Today: Dow Drops 1,400 Points On Inflation, AI Woes; Caterpillar, Banks Slide (Live Coverage)",
-        "url": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-drops.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 14:40 ET",
-        "pub_ts": 1796931639.0
       },
       {
         "title": "Stock Market Midday, Dec. 10: Markets Slide on Inflation Data and Caterpillar Falls 6%",
@@ -3339,11 +3344,18 @@
     ],
     "ANT": [
       {
-        "title": "Amodei's Person of the Year nod puts AI next to Amazon, Facebook",
-        "url": "https://finance.yahoo.com/video/amodeis-person-of-the-year-nod-puts-ai-next-to-amazon-facebook-182047532.html?.tsrc=rss",
+        "title": "Prediction: These Will Be Nvidia's and Anthropic's Stock Prices by the End of 2027 (Hint: Only One Is a Buy)",
+        "url": "https://www.fool.com/investing/2026/12/10/prediction-these-will-be-nvidias-and-anthropics-stock-prices-by-the-end-of-2027-hint-only-1-is-a-buy/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 13:20 ET",
-        "pub_ts": 1796926847.0
+        "time": "12-10 15:37 ET",
+        "pub_ts": 1796935021.0
+      },
+      {
+        "title": "Open-Source Models Went “From 10% of Tokens to 80% of Tokens,” per a Top Investor. Bad News for Anthropic",
+        "url": "https://www.tikr.com/blog/open-source-models-went-from-10-of-tokens-to-80-of-tokens-per-a-top-investor-bad-news-for-anthropic?ref=yahoofinance&tlnk=yf-261210-f9c43qq4&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 15:35 ET",
+        "pub_ts": 1796934942.0
       },
       {
         "title": "Oracle Stocks Climb 3.02% as AI Financing Scare Spreads Before December 14 Earnings",
@@ -3365,13 +3377,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 14:49 ET",
         "pub_ts": 1796932180.0
-      },
-      {
-        "title": "Update: US Equity Indexes Sink as Core Inflation Supports Fed's Hawkish Thesis While West Virginia Datacenter Buildout Halted",
-        "url": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-sink-core-192646839.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 14:26 ET",
-        "pub_ts": 1796930806.0
       }
     ],
     "XAUUSD": [
@@ -3507,14 +3512,14 @@
   "ticker_news_ts": {
     "DIA": 1796936193.1649828,
     "IWM": 1796936193.1649828,
-    "SOXX": 1796935022.2761855,
+    "SOXX": 1796936641.4686525,
     "SPY": 1796936193.1649828,
     "QQQ": 1796936193.1649828,
-    "KORU": 1796935022.2761855,
-    "SOXL": 1796935022.2761855,
-    "SMH": 1796935022.2761855,
-    "KSTR": 1796935022.2761855,
-    "TLT": 1796935022.2761855,
+    "KORU": 1796936641.4686525,
+    "SOXL": 1796936641.4686525,
+    "SMH": 1796936641.4686525,
+    "KSTR": 1796936641.4686525,
+    "TLT": 1796936641.4686525,
     "SQQQ": 1796935976.2008777,
     "GLD": 1796935976.2008777,
     "IGV": 1796935308.7006197,
@@ -3523,9 +3528,9 @@
     "NVDA": 1796935976.2008777,
     "TSM": 1796935976.2008777,
     "AMD": 1796935976.2008777,
-    "AVGO": 1796935022.2761855,
+    "AVGO": 1796936641.4686525,
     "AMAT": 1796935976.2008777,
-    "QCOM": 1796935022.2761855,
+    "QCOM": 1796936641.4686525,
     "MSFT": 1796935976.2008777,
     "GOOGL": 1796935976.2008777,
     "ASML": 1796935976.2008777,
@@ -3547,13 +3552,13 @@
     "AAOI": 1796936193.1649828,
     "LITE": 1796936193.1649828,
     "GLW": 1796936193.1649828,
-    "ASTS": 1796935022.2761855,
+    "ASTS": 1796936641.4686525,
     "FN": 1796936193.1649828,
     "SPCX": 1796936193.1649828,
     "RKLB": 1796935308.7006197,
     "FLY": 1796935308.7006197,
     "LUNR": 1796935308.7006197,
-    "NASA": 1796935022.2761855,
+    "NASA": 1796936641.4686525,
     "KO": 1796935308.7006197,
     "INTC": 1796935308.7006197,
     "AXP": 1796935308.7006197,
@@ -3573,18 +3578,18 @@
     "CRWD": 1796936193.1649828,
     "BTC-USD": 1796936193.1649828,
     "COIN": 1796936193.1649828,
-    "LLY": 1796935022.2761855,
+    "LLY": 1796936641.4686525,
     "ORCL": 1796936193.1649828,
-    "MRNA": 1796935022.2761855,
-    "MCD": 1796935022.2761855,
-    "NKE": 1796935022.2761855,
-    "V": 1796935022.2761855,
-    "JPM": 1796935022.2761855,
-    "WMT": 1796935022.2761855,
-    "XOM": 1796935022.2761855,
-    "PEP": 1796935022.2761855,
-    "CAT": 1796935022.2761855,
-    "ANT": 1796935022.2761855,
+    "MRNA": 1796936641.4686525,
+    "MCD": 1796936641.4686525,
+    "NKE": 1796936641.4686525,
+    "V": 1796936641.4686525,
+    "JPM": 1796936641.4686525,
+    "WMT": 1796936641.4686525,
+    "XOM": 1796936641.4686525,
+    "PEP": 1796936641.4686525,
+    "CAT": 1796936641.4686525,
+    "ANT": 1796936641.4686525,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796936193.1649828,
     "SKHYNIX": 1796935308.7006197,
