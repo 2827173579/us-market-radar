@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796877646.498,
-  "updated_at_et": "12-09 23:40 ET",
-  "updated_at_kst": "13:40 KST",
+  "updated_at_ts": 1796877935.57,
+  "updated_at_et": "12-09 23:45 ET",
+  "updated_at_kst": "13:45 KST",
   "macro_calendar": [
     {
-      "event_id": "1599955",
-      "name": "美国FOMC利率决策(下限)",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "3.75%",
-      "forecast": "4%",
-      "actual": "4%",
-      "unit": "%",
-      "status": "released",
+      "previous": "4.00%",
+      "forecast": "4.25%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "bearish",
-      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -1202,6 +1202,13 @@
         "pub_ts": 1796856420.0
       },
       {
+        "title": "Anthropic Is Public, but It's Still Losing Money. This 1 Profitable AI Stock Is the Safer Way to Play 2027.",
+        "url": "https://www.fool.com/investing/2026/12/09/anthropic-is-public-but-its-still-losing-money-this-1-profitable-ai-stock-is-the-safer-way-to-play-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 23:26 ET",
+        "pub_ts": 1796876818.0
+      },
+      {
         "title": "Investors are bailing on Marvell, but its CEO isn't",
         "url": "https://www.thestreet.com/investing/stocks/investors-are-bailing-on-marvell-but-its-ceo-isnt?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1221,13 +1228,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 18:35 ET",
         "pub_ts": 1796859323.0
-      },
-      {
-        "title": "Why Bitcoin Is Gaining Again",
-        "url": "https://www.fool.com/investing/2026/12/09/why-bitcoin-is-gaining-again/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 18:28 ET",
-        "pub_ts": 1796858882.0
       }
     ],
     "ASML": [
@@ -1447,6 +1447,13 @@
     ],
     "CRWV": [
       {
+        "title": "CRWV, IREN, NBIS Dip As Nvidia Warns Neocloud Funding Risks, Says ‘Adverse Market Conditions’ Could Further Constrain Financing",
+        "url": "https://stocktwits.com/news-articles/markets/equity/crwv-iren-nbis-dip-as-nvidia-warns-of-neocloud-funding-risks-says-adverse-market-conditions-could-further-constrain-financing/cN5ZpWwR9DS?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 23:19 ET",
+        "pub_ts": 1796876398.0
+      },
+      {
         "title": "CoreWeave Rises 3% as Canaccord Starts at Buy, Says “Lean Into the Discounts Fear Has Created”",
         "url": "https://www.tikr.com/blog/coreweave-rises-3-as-canaccord-starts-at-buy-says-lean-into-the-discounts-fear-has-created?ref=yahoofinance&tlnk=yf-261209-mvmw55rj&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1473,13 +1480,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 13:27 ET",
         "pub_ts": 1796840842.0
-      },
-      {
-        "title": "Nebius Sinks 7% in a Week as Bloomberg Intelligence Warns “Nearly Every Enabling Condition Has Since Weakened.” Time to Buy?",
-        "url": "https://www.tikr.com/blog/nebius-sinks-11-in-a-week-as-bloomberg-intelligence-warns-nearly-every-enabling-condition-has-since-weakened-time-to-buy?ref=yahoofinance&tlnk=yf-261209-59842hc3&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:20 ET",
-        "pub_ts": 1796836856.0
       }
     ],
     "NBIS": [
@@ -3311,6 +3311,13 @@
         "pub_ts": 1796852622.0
       },
       {
+        "title": "Anthropic Is Public, but It's Still Losing Money. This 1 Profitable AI Stock Is the Safer Way to Play 2027.",
+        "url": "https://www.fool.com/investing/2026/12/09/anthropic-is-public-but-its-still-losing-money-this-1-profitable-ai-stock-is-the-safer-way-to-play-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 23:26 ET",
+        "pub_ts": 1796876818.0
+      },
+      {
         "title": "Nscale to temporarily pause construction of Anthropic data centre",
         "url": "https://finance.yahoo.com/technology/ai/articles/nscale-temporarily-pause-construction-anthropic-030017825.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3323,13 +3330,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 21:41 ET",
         "pub_ts": 1796870462.0
-      },
-      {
-        "title": "Prediction: This Will Be Anthropic's Stock Price by the End of 2027",
-        "url": "https://www.fool.com/investing/2026/12/09/prediction-this-will-be-anthropic-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:50 ET",
-        "pub_ts": 1796849401.0
       }
     ],
     "XAUUSD": [
@@ -3471,30 +3471,30 @@
     "KORU": 1796877557.460759,
     "SOXL": 1796877255.5841389,
     "SMH": 1796877255.5841389,
-    "KSTR": 1796876317.0602136,
-    "TLT": 1796876317.0602136,
-    "SQQQ": 1796876317.0602136,
-    "GLD": 1796876317.0602136,
-    "IGV": 1796876317.0602136,
+    "KSTR": 1796877935.5699515,
+    "TLT": 1796877935.5699515,
+    "SQQQ": 1796877935.5699515,
+    "GLD": 1796877935.5699515,
+    "IGV": 1796877935.5699515,
     "SOXS": 1796876805.289524,
-    "VIXY": 1796876317.0602136,
+    "VIXY": 1796877935.5699515,
     "NVDA": 1796876805.289524,
     "TSM": 1796876805.289524,
     "AMD": 1796876805.289524,
     "AVGO": 1796877255.5841389,
-    "AMAT": 1796876317.0602136,
+    "AMAT": 1796877935.5699515,
     "QCOM": 1796877255.5841389,
-    "MSFT": 1796876317.0602136,
-    "GOOGL": 1796876317.0602136,
-    "ASML": 1796876317.0602136,
-    "KOSPI": 1796876317.0602136,
-    "META": 1796876317.0602136,
-    "AAPL": 1796876317.0602136,
-    "AMZN": 1796876317.0602136,
-    "PLTR": 1796876317.0602136,
-    "CRWV": 1796876317.0602136,
+    "MSFT": 1796877935.5699515,
+    "GOOGL": 1796877935.5699515,
+    "ASML": 1796877935.5699515,
+    "KOSPI": 1796877935.5699515,
+    "META": 1796877935.5699515,
+    "AAPL": 1796877935.5699515,
+    "AMZN": 1796877935.5699515,
+    "PLTR": 1796877935.5699515,
+    "CRWV": 1796877935.5699515,
     "NBIS": 1796876805.289524,
-    "NOW": 1796876317.0602136,
+    "NOW": 1796877935.5699515,
     "BE": 1796876805.289524,
     "APLD": 1796876805.289524,
     "VST": 1796876805.289524,
@@ -3515,10 +3515,10 @@
     "KO": 1796876805.289524,
     "INTC": 1796877255.5841389,
     "AXP": 1796877255.5841389,
-    "VRT": 1796876317.0602136,
-    "DELL": 1796876317.0602136,
-    "CEG": 1796876317.0602136,
-    "TSLA": 1796876317.0602136,
+    "VRT": 1796877935.5699515,
+    "DELL": 1796877935.5699515,
+    "CEG": 1796877935.5699515,
+    "TSLA": 1796877935.5699515,
     "HPE": 1796876805.289524,
     "OKLO": 1796877255.5841389,
     "FPS": 1796877255.5841389,
@@ -3532,7 +3532,7 @@
     "BTC-USD": 1796877367.0609248,
     "COIN": 1796877367.0609248,
     "LLY": 1796877367.0609248,
-    "ORCL": 1796876317.0602136,
+    "ORCL": 1796877935.5699515,
     "MRNA": 1796877557.460759,
     "MCD": 1796877367.0609248,
     "NKE": 1796877557.460759,
@@ -3542,7 +3542,7 @@
     "XOM": 1796877557.460759,
     "PEP": 1796877557.460759,
     "CAT": 1796877557.460759,
-    "ANT": 1796876317.0602136,
+    "ANT": 1796877935.5699515,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796877255.5841389,
     "SKHYNIX": 1796877255.5841389,
@@ -3564,10 +3564,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
-    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
-    "event_name": "美国FOMC利率决策(下限)",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
