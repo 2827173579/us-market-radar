@@ -1,45 +1,83 @@
 {
-  "updated_at_ts": 1796920311.957,
-  "updated_at_et": "12-10 11:31 ET",
-  "updated_at_kst": "01:31 KST",
+  "updated_at_ts": 1796920613.695,
+  "updated_at_et": "12-10 11:36 ET",
+  "updated_at_kst": "01:36 KST",
   "macro_calendar": [
     {
-      "event_id": "1599971",
-      "name": "美国11月核心CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI m/m",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "2.9%",
-      "actual": "2.9%",
-      "unit": "%",
-      "status": "released",
+      "previous": "0.3%",
+      "forecast": "0.2%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     },
     {
-      "event_id": "1599970",
-      "name": "美国11月CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI y/y",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "3.7%",
-      "actual": "3.7%",
-      "unit": "%",
-      "status": "released",
+      "previous": "2.6%",
+      "forecast": "2.9%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI m/m",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "0.4%",
+      "forecast": "-0.1%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI y/y",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "3.7%",
+      "forecast": "3.7%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -1110,11 +1148,11 @@
         "pub_ts": 1796914576.0
       },
       {
-        "title": "Nvidia, AMD, and now Broadcom show how much demand there is just to run AI",
-        "url": "https://finance.yahoo.com/technology/article/nvidia-amd-and-now-broadcom-show-how-much-demand-there-is-just-to-run-ai-144521547.html?.tsrc=rss",
+        "title": "Broadcom’s AI Chip Sales Soared 245%. Here’s Where The Stock’s Going",
+        "url": "https://247wallst.com/investing/2026/12/10/broadcoms-ai-chip-sales-soared-245-heres-where-the-stocks-going/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 09:45 ET",
-        "pub_ts": 1796913921.0
+        "time": "12-10 11:17 ET",
+        "pub_ts": 1796919436.0
       }
     ],
     "AMAT": [
@@ -1156,11 +1194,25 @@
     ],
     "QCOM": [
       {
+        "title": "Is Handset Weakness Altering The Investment Case For Qualcomm (QCOM)?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/handset-weakness-altering-investment-case-160908489.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 11:09 ET",
+        "pub_ts": 1796918948.0
+      },
+      {
         "title": "Can QCOM's Automotive Technology Shape the Future of Smart Vehicles?",
         "url": "https://finance.yahoo.com/technology/articles/qcoms-automotive-technology-shape-future-143000124.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 09:30 ET",
         "pub_ts": 1796913000.0
+      },
+      {
+        "title": "Qualcomm Is 38% Below Its High. Fiscal 2027 Needs Its $5 Billion Data Center Bet to Land",
+        "url": "https://www.tikr.com/blog/qualcomm-is-38-below-its-high-fiscal-2027-needs-its-5-billion-data-center-bet-to-land?ref=yahoofinance&tlnk=yf-261210-98f9prg6&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 09:13 ET",
+        "pub_ts": 1796912018.0
       },
       {
         "title": "Applied Materials vs. Qualcomm: Which Stock Is a Better Buy for 2027?",
@@ -1175,20 +1227,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 10:22 ET",
         "pub_ts": 1796829739.0
-      },
-      {
-        "title": "AI Audio and Video SoC Market Forecast to Grow from $11.4 Billion (2025) to $160.0 Billion by 2032, Profiling Qualcomm, MediaTek, Ambarella, Broadcom & 16 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/ai/articles/ai-audio-video-soc-market-143800907.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:38 ET",
-        "pub_ts": 1796827080.0
-      },
-      {
-        "title": "TSM vs. Qualcomm: Which Chip Stock Has More Growth Potential?",
-        "url": "https://finance.yahoo.com/technology/articles/tsm-vs-qualcomm-chip-stock-133700304.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:37 ET",
-        "pub_ts": 1796823420.0
       }
     ],
     "MSFT": [
@@ -3147,6 +3185,13 @@
     ],
     "JPM": [
       {
+        "title": "A few of the shocking numbers from JPMorgan's sports-betting report",
+        "url": "https://finance.yahoo.com/video/a-few-of-the-shocking-numbers-from-jpmorgans-sports-betting-report-161944789.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 11:19 ET",
+        "pub_ts": 1796919584.0
+      },
+      {
         "title": "The wave of cyberattack news may lull the public into a sense of security: BofA",
         "url": "https://finance.yahoo.com/technology/article/the-wave-of-cyberattack-news-may-lull-the-public-into-a-sense-of-security-bofa-110000309.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3173,13 +3218,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 09:00 ET",
         "pub_ts": 1796911200.0
-      },
-      {
-        "title": "JPMorgan Targets 2027 Growth Amid Rising Expenses: What's Ahead?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-targets-2027-growth-amid-134800387.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:48 ET",
-        "pub_ts": 1796910480.0
       }
     ],
     "WMT": [
@@ -3189,6 +3227,13 @@
         "source": "Yahoo Finance",
         "time": "12-10 06:00 ET",
         "pub_ts": 1796900400.0
+      },
+      {
+        "title": "DTC Fresh Meal-Kit and Perishable Grocery Logistics Market 2027-2032 Featuring Profiles of HelloFresh, Blue Apron, The Kroger Co., Marley Spoon Group, Gousto Group, Instacart, Amazon Fresh, Walmart, DoorDash & More",
+        "url": "https://finance.yahoo.com/small-business/articles/dtc-fresh-meal-kit-perishable-160200222.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 11:02 ET",
+        "pub_ts": 1796918520.0
       },
       {
         "title": "Walmart and the Walmart Foundation Commit $500,000 for Weekend Storm Response",
@@ -3210,13 +3255,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 07:45 ET",
         "pub_ts": 1796906730.0
-      },
-      {
-        "title": "Costco’s November Sales Rose 11.9%. At 53x Earnings, Thursday’s Report Has to Show Profits Keep Up",
-        "url": "https://www.tikr.com/blog/costco-stock-earnings-preview-margin-november-sales?ref=yahoofinance&tlnk=yf-261210-2grq334x&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 04:40 ET",
-        "pub_ts": 1796895614.0
       }
     ],
     "XOM": [
@@ -3258,7 +3296,7 @@
     ],
     "PEP": [
       {
-        "title": "PepsiCo shakes up US leadership, pauses supply chain overhaul",
+        "title": "PepsiCo overhauls US leadership, pauses supply chain transformation",
         "url": "https://www.fooddive.com/news/Pepsico-snacking-beverages-supply-chain-executives/876870/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 10:00 ET",
@@ -3295,6 +3333,13 @@
     ],
     "CAT": [
       {
+        "title": "Construction Equipment Market to Hit USD 347.3 Billion by 2034 as Data Center Digging Surges: Maximize Market Research",
+        "url": "https://finance.yahoo.com/real-estate/articles/construction-equipment-market-hit-usd-161500511.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 11:15 ET",
+        "pub_ts": 1796919300.0
+      },
+      {
         "title": "Caterpillar (CAT) Pulled back Amid AI Infrastructure Pacing Scrutiny",
         "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-cat-pulled-back-amid-155520835.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3316,13 +3361,6 @@
         "pub_ts": 1796893204.0
       },
       {
-        "title": "MARKETS LIVE: Dow drops 460 points while Nasdaq trades higher",
-        "url": "https://www.proactiveinvestors.com/companies/news/1103291/markets-live-metals-one-shares-halted-for-proposed-fundraising-1103291.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 01:54 ET",
-        "pub_ts": 1796885640.0
-      },
-      {
         "title": "Investors Heavily Search Caterpillar Inc. (CAT): Here is What You Need to Know",
         "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-caterpillar-inc-130007569.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3331,6 +3369,13 @@
       }
     ],
     "ANT": [
+      {
+        "title": "How engineers used Anthropic's Claude to crack 8 complex Math problems",
+        "url": "https://finance.yahoo.com/video/how-engineers-used-anthropics-claude-to-crack-8-complex-math-problems-161426946.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 11:14 ET",
+        "pub_ts": 1796919266.0
+      },
       {
         "title": "Nscale begins 'managed ramp-down' at data center Anthropic promised $45B toward",
         "url": "https://finance.yahoo.com/technology/article/nscale-begins-managed-ramp-down-at-data-center-anthropic-promised-45b-toward-160310846.html?.tsrc=rss",
@@ -3353,18 +3398,11 @@
         "pub_ts": 1796916098.0
       },
       {
-        "title": "Nscale pauses Anthropic data center build, hitting neocloud stocks",
-        "url": "https://www.proactiveinvestors.com/companies/news/1103338/nscale-pauses-anthropic-data-center-build-hitting-neocloud-stocks-1103338.html?.tsrc=rss",
+        "title": "Learn Why The Bull Case For TeraWulf (WULF) Could Change Following Google Rent Backstop",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-terawulf-160823950.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 11:00 ET",
-        "pub_ts": 1796918400.0
-      },
-      {
-        "title": "TSG Invest Adds Blue Origin to the Venture 50 Index",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tsg-invest-adds-blue-origin-152500342.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:25 ET",
-        "pub_ts": 1796916300.0
+        "time": "12-10 11:08 ET",
+        "pub_ts": 1796918903.0
       }
     ],
     "XAUUSD": [
@@ -3500,14 +3538,14 @@
   "ticker_news_ts": {
     "DIA": 1796920227.1844018,
     "IWM": 1796920227.1844018,
-    "SOXX": 1796918814.1833916,
+    "SOXX": 1796920613.695438,
     "SPY": 1796920227.1844018,
     "QQQ": 1796920227.1844018,
-    "KORU": 1796918814.1833916,
-    "SOXL": 1796918814.1833916,
-    "SMH": 1796918814.1833916,
-    "KSTR": 1796918814.1833916,
-    "TLT": 1796918814.1833916,
+    "KORU": 1796920613.695438,
+    "SOXL": 1796920613.695438,
+    "SMH": 1796920613.695438,
+    "KSTR": 1796920613.695438,
+    "TLT": 1796920613.695438,
     "SQQQ": 1796919940.9673371,
     "GLD": 1796919940.9673371,
     "IGV": 1796919339.9936357,
@@ -3516,9 +3554,9 @@
     "NVDA": 1796919940.9673371,
     "TSM": 1796919940.9673371,
     "AMD": 1796919940.9673371,
-    "AVGO": 1796918814.1833916,
+    "AVGO": 1796920613.695438,
     "AMAT": 1796919940.9673371,
-    "QCOM": 1796918814.1833916,
+    "QCOM": 1796920613.695438,
     "MSFT": 1796919940.9673371,
     "GOOGL": 1796919940.9673371,
     "ASML": 1796919940.9673371,
@@ -3540,13 +3578,13 @@
     "AAOI": 1796920227.1844018,
     "LITE": 1796920227.1844018,
     "GLW": 1796920227.1844018,
-    "ASTS": 1796918814.1833916,
+    "ASTS": 1796920613.695438,
     "FN": 1796920227.1844018,
     "SPCX": 1796920227.1844018,
     "RKLB": 1796919339.9936357,
     "FLY": 1796919339.9936357,
     "LUNR": 1796919339.9936357,
-    "NASA": 1796918814.1833916,
+    "NASA": 1796920613.695438,
     "KO": 1796919339.9936357,
     "INTC": 1796919339.9936357,
     "AXP": 1796919339.9936357,
@@ -3566,18 +3604,18 @@
     "CRWD": 1796920050.0564167,
     "BTC-USD": 1796920050.0564167,
     "COIN": 1796920227.1844018,
-    "LLY": 1796918814.1833916,
+    "LLY": 1796920613.695438,
     "ORCL": 1796920227.1844018,
-    "MRNA": 1796918814.1833916,
-    "MCD": 1796918814.1833916,
-    "NKE": 1796918814.1833916,
-    "V": 1796918814.1833916,
-    "JPM": 1796918814.1833916,
-    "WMT": 1796918814.1833916,
-    "XOM": 1796918814.1833916,
-    "PEP": 1796918814.1833916,
-    "CAT": 1796918814.1833916,
-    "ANT": 1796918814.1833916,
+    "MRNA": 1796920613.695438,
+    "MCD": 1796920613.695438,
+    "NKE": 1796920613.695438,
+    "V": 1796920613.695438,
+    "JPM": 1796920613.695438,
+    "WMT": 1796920613.695438,
+    "XOM": 1796920613.695438,
+    "PEP": 1796920613.695438,
+    "CAT": 1796920613.695438,
+    "ANT": 1796920613.695438,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796920227.1844018,
     "SKHYNIX": 1796919339.9936357,
@@ -3599,10 +3637,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
-    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
-    "event_name": "美国11月核心CPI同比",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Core CPI m/m",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
