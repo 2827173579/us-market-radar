@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796930013.091,
-  "updated_at_et": "12-10 14:13 ET",
-  "updated_at_kst": "04:13 KST",
+  "updated_at_ts": 1796930308.27,
+  "updated_at_et": "12-10 14:18 ET",
+  "updated_at_kst": "04:18 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,35 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211031647118800",
+      "title": "【特朗普将股市暴跌归咎于美联储 再度要求降息】 12月11日讯，美国总统特朗普：美联储理…",
+      "summary": "【特朗普将股市暴跌归咎于美联储 再度要求降息】 12月11日讯，美国总统特朗普：美联储理事会刚刚导致股市暴跌1500点，市值蒸发2.3万亿美元。他们的利率政策简直荒唐！如果美联储降息，每降低一个百分点就能为美国节省6600亿美元，还能重新激活住房市场，让美国经济开始创造大量财富，并立即将这些收入用于偿还国债。这几乎让人觉得，他们希望看到美国经济表现糟糕，但这怎么可能呢？事情其实很简单。美国理应享有全球最低的利率，因为如果没有美国，这些国家就无法跻身世界领先行列，甚至可能陷入破产！",
+      "keywords": [
+        "美联储",
+        "降息",
+        "特朗普"
+      ],
+      "pub_ts": 1796930207.0,
+      "time_et": "12-10 14:16 ET",
+      "time_bj": "03:16 BJ",
+      "time_kst": "04:16 KST",
+      "time_display": "14:16 ET / 03:16 BJ"
+    },
+    {
+      "id": "20261211031404782800",
+      "title": "美国总统特朗普：美联储刚刚导致股市下跌了1500点，相当于2.3万亿美元的市值蒸发。",
+      "summary": "美国总统特朗普：美联储刚刚导致股市下跌了1500点，相当于2.3万亿美元的市值蒸发。",
+      "keywords": [
+        "美联储",
+        "特朗普"
+      ],
+      "pub_ts": 1796930044.0,
+      "time_et": "12-10 14:14 ET",
+      "time_bj": "03:14 BJ",
+      "time_kst": "04:14 KST",
+      "time_display": "14:14 ET / 03:14 BJ"
+    },
     {
       "id": "20261211030216639800",
       "title": "【英伟达拟保留芯片所有权并监控芯片流向】 12月11日讯，据华尔街日报报道，英伟达(NV…",
@@ -379,32 +408,6 @@
       "time_bj": "23:00 BJ",
       "time_kst": "00:00 KST",
       "time_display": "10:00 ET / 23:00 BJ"
-    },
-    {
-      "id": "20261210225000000800",
-      "title": "美联储将于十分钟后举行公开会议讨论最终规则，以修订针对大型银行的风险加权资本要求，并最终…",
-      "summary": "美联储将于十分钟后举行公开会议讨论最终规则，以修订针对大型银行的风险加权资本要求，并最终确定美国全球系统重要性银行附加资本要求的调整方案。",
-      "keywords": [
-        "美联储"
-      ],
-      "pub_ts": 1796914200.0,
-      "time_et": "12-10 09:50 ET",
-      "time_bj": "22:50 BJ",
-      "time_kst": "23:50 KST",
-      "time_display": "09:50 ET / 22:50 BJ"
-    },
-    {
-      "id": "20261210224232306800",
-      "title": "市场消息：美联储势将最终敲定大型银行资本金要求改革，料利好华尔街银行。",
-      "summary": "市场消息：美联储势将最终敲定大型银行资本金要求改革，料利好华尔街银行。",
-      "keywords": [
-        "美联储"
-      ],
-      "pub_ts": 1796913752.0,
-      "time_et": "12-10 09:42 ET",
-      "time_bj": "22:42 BJ",
-      "time_kst": "23:42 KST",
-      "time_display": "09:42 ET / 22:42 BJ"
     }
   ],
   "ticker_news": {
@@ -1076,6 +1079,13 @@
     ],
     "AVGO": [
       {
+        "title": "Broadcom: 3 Key Takeaways for Long-Term Investors",
+        "url": "https://www.fool.com/earnings/takeaways/2026/12/10/broadcom-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:51 ET",
+        "pub_ts": 1796928709.0
+      },
+      {
         "title": "Broadcom Stock Just Took a 15% Price Target Cut After Earnings, but One Analyst Still Sees 50% Upside. Is It a Buy?",
         "url": "https://www.fool.com/investing/2026/12/10/broadcom-stock-just-took-a-15-price-target-cut-after-earnings-but-one-analyst-still-sees-50-upside-is-it-a-buy/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1102,13 +1112,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 12:17 ET",
         "pub_ts": 1796923030.0
-      },
-      {
-        "title": "Top Midday Stories: Nscale Pauses Work on Anthropic Data Center; Broadcom's Q4 Earnings, Q1 Guidance Top Estimates",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-nscale-pauses-171139144.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 12:11 ET",
-        "pub_ts": 1796922699.0
       }
     ],
     "AMAT": [
@@ -1150,6 +1153,13 @@
     ],
     "QCOM": [
       {
+        "title": "Prediction: Qualcomm Could Become an AI Winner Without Winning the Data Center",
+        "url": "https://247wallst.com/investing/2026/12/10/prediction-qualcomm-could-become-an-ai-winner-without-winning-the-data-center/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:47 ET",
+        "pub_ts": 1796928466.0
+      },
+      {
         "title": "Is Handset Weakness Altering The Investment Case For Qualcomm (QCOM)?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/handset-weakness-altering-investment-case-160908489.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1176,13 +1186,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:48 ET",
         "pub_ts": 1796845739.0
-      },
-      {
-        "title": "Should You Buy Qualcomm Stock Now Or Wait?",
-        "url": "https://www.trefis.com/stock/qcom/articles/632470/should-you-buy-qualcomm-stock-now-or-wait-2/2026-12-09?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:22 ET",
-        "pub_ts": 1796829739.0
       }
     ],
     "MSFT": [
@@ -3333,6 +3336,13 @@
     ],
     "ANT": [
       {
+        "title": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low",
+        "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:52 ET",
+        "pub_ts": 1796925149.0
+      },
+      {
         "title": "Amodei's Person of the Year nod puts AI next to Amazon, Facebook",
         "url": "https://finance.yahoo.com/video/amodeis-person-of-the-year-nod-puts-ai-next-to-amazon-facebook-182047532.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3340,11 +3350,18 @@
         "pub_ts": 1796926847.0
       },
       {
-        "title": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps",
-        "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-1-trillion-off-wall-street-as-nvidia-slides-and-anthropic-jumps-175229173.html?.tsrc=rss",
+        "title": "Rosenblatt, Evercore ISI Rate Anthropic Stock A Buy On Enterprise Growth",
+        "url": "https://finance.yahoo.com/m/6817f147-f0b3-3843-be71-e37c4c49f314/rosenblatt%2C-evercore-isi-rate.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 12:52 ET",
-        "pub_ts": 1796925149.0
+        "time": "12-10 14:10 ET",
+        "pub_ts": 1796929804.0
+      },
+      {
+        "title": "Anthropic Stock Is Up 46% From Its IPO and Near an All-Time High. Is It Still Worth Buying?",
+        "url": "https://www.fool.com/investing/2026/12/10/anthropic-stock-is-up-46-from-its-ipo-and-near-an-all-time-high-is-it-still-worth-buying/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 14:04 ET",
+        "pub_ts": 1796929442.0
       },
       {
         "title": "Anthropic Is Up 24% Since Its First Day of Trading Last Month. What Will It Take to Get ANT Stock to Rosenblatt’s $145 Target?",
@@ -3352,20 +3369,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 13:06 ET",
         "pub_ts": 1796925994.0
-      },
-      {
-        "title": "Chainlink Launches AI-Backed Service to Settle Prediction Markets Faster",
-        "url": "https://www.cryptoprowl.com/releases/chainlink-launches-ai-backed-service-to-settle-prediction-markets-faster-8337?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 13:01 ET",
-        "pub_ts": 1796925660.0
-      },
-      {
-        "title": "Nscale Is Pausing Construction of a Data Center That Anthropic Had Committed $45 Billion to Rent Compute From. Is This the First Major Crack in the AI Trade?",
-        "url": "https://www.fool.com/investing/2026/12/10/nscale-is-pausing-construction-of-a-data-center-that-anthropic-had-committed-usd45-billion-to-rent-compute-from-is-this-the-first-major-crack-in-the-ai-trade/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 12:50 ET",
-        "pub_ts": 1796925029.0
       }
     ],
     "XAUUSD": [
@@ -3501,14 +3504,14 @@
   "ticker_news_ts": {
     "DIA": 1796929925.9938688,
     "IWM": 1796929925.9938688,
-    "SOXX": 1796928633.6857686,
+    "SOXX": 1796930308.2704303,
     "SPY": 1796929925.9938688,
     "QQQ": 1796929925.9938688,
-    "KORU": 1796928633.6857686,
-    "SOXL": 1796928633.6857686,
-    "SMH": 1796928633.6857686,
-    "KSTR": 1796928633.6857686,
-    "TLT": 1796928633.6857686,
+    "KORU": 1796930308.2704303,
+    "SOXL": 1796930308.2704303,
+    "SMH": 1796930308.2704303,
+    "KSTR": 1796930308.2704303,
+    "TLT": 1796930308.2704303,
     "SQQQ": 1796929691.8794086,
     "GLD": 1796929691.8794086,
     "IGV": 1796928999.1864965,
@@ -3517,9 +3520,9 @@
     "NVDA": 1796929691.8794086,
     "TSM": 1796929691.8794086,
     "AMD": 1796929691.8794086,
-    "AVGO": 1796928633.6857686,
+    "AVGO": 1796930308.2704303,
     "AMAT": 1796929691.8794086,
-    "QCOM": 1796928633.6857686,
+    "QCOM": 1796930308.2704303,
     "MSFT": 1796929691.8794086,
     "GOOGL": 1796929691.8794086,
     "ASML": 1796929691.8794086,
@@ -3541,13 +3544,13 @@
     "AAOI": 1796929925.9938688,
     "LITE": 1796929925.9938688,
     "GLW": 1796929925.9938688,
-    "ASTS": 1796928633.6857686,
+    "ASTS": 1796930308.2704303,
     "FN": 1796929925.9938688,
     "SPCX": 1796929925.9938688,
     "RKLB": 1796928999.1864965,
     "FLY": 1796928999.1864965,
     "LUNR": 1796928999.1864965,
-    "NASA": 1796928633.6857686,
+    "NASA": 1796930308.2704303,
     "KO": 1796928999.1864965,
     "INTC": 1796928999.1864965,
     "AXP": 1796928999.1864965,
@@ -3567,18 +3570,18 @@
     "CRWD": 1796929789.9944143,
     "BTC-USD": 1796929789.9944143,
     "COIN": 1796929925.9938688,
-    "LLY": 1796928633.6857686,
+    "LLY": 1796930308.2704303,
     "ORCL": 1796929925.9938688,
-    "MRNA": 1796928633.6857686,
-    "MCD": 1796928633.6857686,
-    "NKE": 1796928633.6857686,
-    "V": 1796928633.6857686,
-    "JPM": 1796928633.6857686,
-    "WMT": 1796928633.6857686,
-    "XOM": 1796928633.6857686,
-    "PEP": 1796928633.6857686,
-    "CAT": 1796928633.6857686,
-    "ANT": 1796928633.6857686,
+    "MRNA": 1796930308.2704303,
+    "MCD": 1796930308.2704303,
+    "NKE": 1796930308.2704303,
+    "V": 1796930308.2704303,
+    "JPM": 1796930308.2704303,
+    "WMT": 1796930308.2704303,
+    "XOM": 1796930308.2704303,
+    "PEP": 1796930308.2704303,
+    "CAT": 1796930308.2704303,
+    "ANT": 1796930308.2704303,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796929925.9938688,
     "SKHYNIX": 1796928999.1864965,
