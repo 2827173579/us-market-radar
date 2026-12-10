@@ -13431,9 +13431,13 @@
     "2026-12-10:5M_ENTRY": {
       "device": "PC",
       "ts": 1796880180.014417
+    },
+    "2026-12-10:SR_ANCHOR:BTC-USD:R1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796880532.663219
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796880194.1608233,
-  "updated_at": "2026-12-10T05:23:14.160882+00:00"
+  "last_heartbeat_ts": 1796880281.9554563,
+  "updated_at": "2026-12-10T05:28:52.663269+00:00"
 }

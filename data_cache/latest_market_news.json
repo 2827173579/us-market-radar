@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796880247.207,
-  "updated_at_et": "12-10 00:24 ET",
-  "updated_at_kst": "14:24 KST",
+  "updated_at_ts": 1796880518.872,
+  "updated_at_et": "12-10 00:28 ET",
+  "updated_at_kst": "14:28 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 486,
+      "minutes_left": 482,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 486,
+      "minutes_left": 482,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -1066,6 +1066,13 @@
     ],
     "AVGO": [
       {
+        "title": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-samsung-shares-jump-050554902.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 00:05 ET",
+        "pub_ts": 1796879154.0
+      },
+      {
         "title": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus",
         "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-slip-as-fed-delivers-rate-hike-cpi-looms/cN5ZpjUR9Dj?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1092,13 +1099,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 20:13 ET",
         "pub_ts": 1796865187.0
-      },
-      {
-        "title": "Broadcom Inc (AVGO) Q4 2026 Earnings Call Highlights: Record $35. ...",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-avgo-q4-2026-002025492.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 19:20 ET",
-        "pub_ts": 1796862025.0
       }
     ],
     "AMAT": [
@@ -2576,6 +2576,13 @@
     ],
     "MU": [
       {
+        "title": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-samsung-shares-jump-050554902.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 00:05 ET",
+        "pub_ts": 1796879154.0
+      },
+      {
         "title": "Asia stocks rise as tech shares rebound; Fed’s hawkish outlook in focus",
         "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-rise-tech-shares-042127472.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2602,16 +2609,16 @@
         "source": "Yahoo Finance",
         "time": "12-09 18:45 ET",
         "pub_ts": 1796859959.0
-      },
-      {
-        "title": "Why Micron Stock Just Jumped",
-        "url": "https://www.fool.com/investing/2026/12/09/why-micron-stock-just-jumped/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 18:28 ET",
-        "pub_ts": 1796858882.0
       }
     ],
     "SKHY": [
+      {
+        "title": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-samsung-shares-jump-050554902.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 00:05 ET",
+        "pub_ts": 1796879154.0
+      },
       {
         "title": "SK hynix (KOSE:A000660) Pullback Tests The Bull Case As Undervalued View Holds",
         "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-kose-a000660-pullback-001535844.html?.tsrc=rss",
@@ -2639,13 +2646,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 11:56 ET",
         "pub_ts": 1796835375.0
-      },
-      {
-        "title": "SK Hynix Investor Call Indicates Chinese NAND Weakness Contained to Spot Markets, RBC Says",
-        "url": "https://finance.yahoo.com/technology/articles/sk-hynix-investor-call-indicates-163045824.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 11:30 ET",
-        "pub_ts": 1796833845.0
       }
     ],
     "WDC": [
@@ -3482,14 +3482,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796878778.5598242,
-    "IWM": 1796878778.5598242,
-    "SOXX": 1796878778.5598242,
-    "SPY": 1796878778.5598242,
-    "QQQ": 1796878778.5598242,
+    "DIA": 1796880518.8721037,
+    "IWM": 1796880518.8721037,
+    "SOXX": 1796880518.8721037,
+    "SPY": 1796880518.8721037,
+    "QQQ": 1796880518.8721037,
     "KORU": 1796879320.5989592,
-    "SOXL": 1796878778.5598242,
-    "SMH": 1796878778.5598242,
+    "SOXL": 1796880518.8721037,
+    "SMH": 1796880518.8721037,
     "KSTR": 1796879436.4776099,
     "TLT": 1796879436.4776099,
     "SQQQ": 1796879436.4776099,
@@ -3500,9 +3500,9 @@
     "NVDA": 1796879927.973977,
     "TSM": 1796879927.973977,
     "AMD": 1796879927.973977,
-    "AVGO": 1796878778.5598242,
+    "AVGO": 1796880518.8721037,
     "AMAT": 1796879436.4776099,
-    "QCOM": 1796878778.5598242,
+    "QCOM": 1796880518.8721037,
     "MSFT": 1796879436.4776099,
     "GOOGL": 1796879436.4776099,
     "ASML": 1796879436.4776099,
@@ -3529,25 +3529,25 @@
     "SPCX": 1796879927.973977,
     "RKLB": 1796879927.973977,
     "FLY": 1796879927.973977,
-    "LUNR": 1796878778.5598242,
+    "LUNR": 1796880518.8721037,
     "NASA": 1796879927.973977,
     "KO": 1796879927.973977,
-    "INTC": 1796878778.5598242,
-    "AXP": 1796878778.5598242,
+    "INTC": 1796880518.8721037,
+    "AXP": 1796880518.8721037,
     "VRT": 1796879436.4776099,
     "DELL": 1796879436.4776099,
     "CEG": 1796879436.4776099,
     "TSLA": 1796879436.4776099,
     "HPE": 1796879927.973977,
-    "OKLO": 1796878778.5598242,
-    "FPS": 1796878778.5598242,
-    "MU": 1796878778.5598242,
-    "SKHY": 1796878778.5598242,
-    "WDC": 1796878778.5598242,
-    "STX": 1796878778.5598242,
-    "MSTR": 1796878778.5598242,
-    "SNDK": 1796878778.5598242,
-    "CRWD": 1796878778.5598242,
+    "OKLO": 1796880518.8721037,
+    "FPS": 1796880518.8721037,
+    "MU": 1796880518.8721037,
+    "SKHY": 1796880518.8721037,
+    "WDC": 1796880518.8721037,
+    "STX": 1796880518.8721037,
+    "MSTR": 1796880518.8721037,
+    "SNDK": 1796880518.8721037,
+    "CRWD": 1796880518.8721037,
     "BTC-USD": 1796878903.688337,
     "COIN": 1796878903.688337,
     "LLY": 1796878903.688337,
@@ -3563,9 +3563,9 @@
     "CAT": 1796879320.5989592,
     "ANT": 1796879436.4776099,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796878778.5598242,
-    "SKHYNIX": 1796878778.5598242,
-    "SAMSUNG": 1796878778.5598242,
+    "TQQQ": 1796880518.8721037,
+    "SKHYNIX": 1796880518.8721037,
+    "SAMSUNG": 1796880518.8721037,
     "AEHR": 1796879927.973977
   },
   "opex_shield": {
@@ -3584,10 +3584,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 486 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 482 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 486,
+    "minutes_left": 482,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
