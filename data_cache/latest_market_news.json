@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796889903.099,
-  "updated_at_et": "12-10 03:05 ET",
-  "updated_at_kst": "17:05 KST",
+  "updated_at_ts": 1796890074.066,
+  "updated_at_et": "12-10 03:07 ET",
+  "updated_at_kst": "17:07 KST",
   "macro_calendar": [
     {
       "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 325,
+      "minutes_left": 323,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 325,
+      "minutes_left": 323,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -55,7 +55,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 325,
+      "minutes_left": 323,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -74,7 +74,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 325,
+      "minutes_left": 323,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -1106,11 +1106,25 @@
     ],
     "AVGO": [
       {
+        "title": "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: ‘Communication-Services And Technology Most Undervalued’",
+        "url": "https://stocktwits.com/news-articles/markets/equity/morningstar-sees-value-in-avgo-mrvl-amat-stocks-communication-services-and-technology-most-undervalued/cN5ZHoVR9Dx?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 02:38 ET",
+        "pub_ts": 1796888290.0
+      },
+      {
         "title": "Broadcom CEO Hock Tan Just Delivered Great News for AI Investors",
         "url": "https://www.fool.com/investing/2026/12/10/broadcom-ceo-hock-tan-just-delivered-great-news-for-ai-investors/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 01:51 ET",
         "pub_ts": 1796885462.0
+      },
+      {
+        "title": "Broadcom Is Propping Up Two AI Startups, but Hock Tan Expects Them to Walk Soon: 'We Expect Them to Be Independent…'",
+        "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-propping-two-ai-startups-064840324.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 01:48 ET",
+        "pub_ts": 1796885320.0
       },
       {
         "title": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
@@ -1125,20 +1139,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 23:24 ET",
         "pub_ts": 1796876697.0
-      },
-      {
-        "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
-        "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 23:08 ET",
-        "pub_ts": 1796875734.0
-      },
-      {
-        "title": "‘Absolutely Crushes It’: Analysts Laud Broadcom’s Beat And Raise Quarter, $50B Compute Lease Guarantees Draw Attention",
-        "url": "https://stocktwits.com/news-articles/markets/equity/absolutely-crushes-it-analysts-laud-broadcom-s-beat-and-raise-quarter-50-b-compute-lease-guarantees-draw-attention/cN5ZnoeR9DL?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 21:38 ET",
-        "pub_ts": 1796870293.0
       }
     ],
     "AMAT": [
@@ -3522,14 +3522,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796888468.203803,
-    "IWM": 1796888468.203803,
-    "SOXX": 1796888468.203803,
-    "SPY": 1796888468.203803,
-    "QQQ": 1796888468.203803,
+    "DIA": 1796890074.0664418,
+    "IWM": 1796890074.0664418,
+    "SOXX": 1796890074.0664418,
+    "SPY": 1796890074.0664418,
+    "QQQ": 1796890074.0664418,
     "KORU": 1796889048.6799808,
     "SOXL": 1796888468.203803,
-    "SMH": 1796888468.203803,
+    "SMH": 1796890074.0664418,
     "KSTR": 1796889048.6799808,
     "TLT": 1796889048.6799808,
     "SQQQ": 1796889048.6799808,
@@ -3540,7 +3540,7 @@
     "NVDA": 1796889684.1885924,
     "TSM": 1796889684.1885924,
     "AMD": 1796889684.1885924,
-    "AVGO": 1796888468.203803,
+    "AVGO": 1796890074.0664418,
     "AMAT": 1796889048.6799808,
     "QCOM": 1796888468.203803,
     "MSFT": 1796889048.6799808,
@@ -3573,7 +3573,7 @@
     "NASA": 1796889684.1885924,
     "KO": 1796889684.1885924,
     "INTC": 1796888468.203803,
-    "AXP": 1796888468.203803,
+    "AXP": 1796890074.0664418,
     "VRT": 1796889185.981461,
     "DELL": 1796889185.981461,
     "CEG": 1796889185.981461,
@@ -3603,7 +3603,7 @@
     "CAT": 1796889185.981461,
     "ANT": 1796889185.981461,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796888468.203803,
+    "TQQQ": 1796890074.0664418,
     "SKHYNIX": 1796888684.566229,
     "SAMSUNG": 1796888684.566229,
     "AEHR": 1796889684.1885924
@@ -3624,10 +3624,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 325 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 323 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国Core CPI m/m",
-    "minutes_left": 325,
+    "minutes_left": 323,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
