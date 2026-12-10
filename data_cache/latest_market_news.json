@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796943939.29,
-  "updated_at_et": "12-10 18:05 ET",
-  "updated_at_kst": "08:05 KST",
+  "updated_at_ts": 1796944253.193,
+  "updated_at_et": "12-10 18:10 ET",
+  "updated_at_kst": "08:10 KST",
   "macro_calendar": [
     {
       "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
@@ -81,6 +81,22 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211070553468800",
+      "title": "全球财经早餐 | 2026年12月11日",
+      "summary": "CPI未改美联储加息预期，美指创一年半新高，国际金暴跌近150美元，国际银重挫逾8%！特朗普又怒了，内塔尼亚胡时代正式落幕……昨日今晨，全球都发生了哪些大事？",
+      "keywords": [
+        "美联储",
+        "加息",
+        "CPI",
+        "特朗普"
+      ],
+      "pub_ts": 1796943953.0,
+      "time_et": "12-10 18:05 ET",
+      "time_bj": "07:05 BJ",
+      "time_kst": "08:05 KST",
+      "time_display": "18:05 ET / 07:05 BJ"
+    },
     {
       "id": "20261211065000001800",
       "title": "【今日重点关注的财经数据与事件：2026年12月11日 周五】 ① 15:00 英国10…",
@@ -435,21 +451,6 @@
       "time_bj": "00:38 BJ",
       "time_kst": "01:38 KST",
       "time_display": "11:38 ET / 00:38 BJ"
-    },
-    {
-      "id": "20261211002247249800",
-      "title": "【美联储传声筒：美联储加息倾向已形成 单月CPI难以改变政策路径】 12月11日讯，被称…",
-      "summary": "【美联储传声筒：美联储加息倾向已形成 单月CPI难以改变政策路径】 12月11日讯，被称为“美联储传声筒”的尼克·蒂米劳斯撰文指出，11月汽油价格下跌带动整体消费者价格回落，但这不太可能改变美联储对下一步利率行动的判断，即1月加息。剔除食品和能源价格后的通胀改善幅度要小得多，单月数据不足以扭转近期趋势，尤其是在官员前一天刚刚更加明确地释放继续加息信号之后。周四CPI报告公布后，根据芝商所数据，投资者预计美联储在1月26日至27日的下次会议上加息的概率约为80%，高于周三加息前的67%。美联储主席沃什周三表示，自他今年5月上任以来，他并不认为通胀有所恶化。但官员此前曾预计通胀今年会下降。由于通胀并未如预期回落，官员们的立场变得更加鹰派，而单月数据不太可能改变这一判断。更重要的信号来自周三公布的官员利率预测。会议前，市场关注的焦点是官员们明年会预测再加息一次还是两次。但最终，18名官员中有17人预计明年将加息两至三次。加息两次与三次之间的区别并非最重要，真正反映出的是委员会普遍倾向于采取更多行动。官员们还上调了2027年通胀预测，表明他们认为通胀风险仍偏向上行，利率也可能进一步走高。",
-      "keywords": [
-        "美联储",
-        "加息",
-        "CPI"
-      ],
-      "pub_ts": 1796919767.0,
-      "time_et": "12-10 11:22 ET",
-      "time_bj": "00:22 BJ",
-      "time_kst": "01:22 KST",
-      "time_display": "11:22 ET / 00:22 BJ"
     }
   ],
   "ticker_news": {
@@ -1579,6 +1580,13 @@
         "pub_ts": 1796938979.0
       },
       {
+        "title": "Nvidia, Broadcom, Anthropic, Nebius, Ciena, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/e827d167-42d3-3bfd-b671-dd0fa6a8ae01/nvidia%2C-broadcom%2C-anthropic%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 16:25 ET",
+        "pub_ts": 1796937900.0
+      },
+      {
         "title": "Nebius Group (NBIS) Stock May Look Reasonable On Fresh AI Partner Expansion",
         "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-group-nbis-stock-may-210853629.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1591,13 +1599,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 15:35 ET",
         "pub_ts": 1796934927.0
-      },
-      {
-        "title": "Elon’s Warning for Neoclouds, Nebius’ PA Data Center Delay, Strategy’s STRC Blunder",
-        "url": "https://blockspace.media/podcast/elons-warning-for-neoclouds-nebius-pa-data-center-delay-strategys-strc-blunder/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 15:29 ET",
-        "pub_ts": 1796934597.0
       }
     ],
     "NOW": [
@@ -2104,18 +2105,18 @@
         "pub_ts": 1796938696.0
       },
       {
+        "title": "SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers",
+        "url": "https://finance.yahoo.com/m/fb0b38bf-8c37-340c-b360-5693ec734c70/spacex-gets-a-gift-as-tsmc.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 16:23 ET",
+        "pub_ts": 1796937780.0
+      },
+      {
         "title": "3 ETFs For Owning SpaceX In Very Different Proportions",
         "url": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-owning-spacex-very-211032784.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 16:10 ET",
         "pub_ts": 1796937032.0
-      },
-      {
-        "title": "SpaceX Clears Key Hurdle for $50 Billion Arizona Data Center",
-        "url": "https://finance.yahoo.com/technology/articles/spacex-clears-key-hurdle-50-203859947.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 15:38 ET",
-        "pub_ts": 1796935139.0
       }
     ],
     "RKLB": [
@@ -2490,6 +2491,13 @@
     ],
     "TSLA": [
       {
+        "title": "Tesla Stock Extends Losing Streak, Despite an Assist From Battery Storage",
+        "url": "https://finance.yahoo.com/m/06db142e-ba07-399a-a500-ceef96335f0e/tesla-stock-extends-losing.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 17:41 ET",
+        "pub_ts": 1796942460.0
+      },
+      {
         "title": "SpaceX and Tesla Just Scrapped Their Merger. Why I Wouldn't Buy Either Stock Right Now.",
         "url": "https://www.fool.com/investing/2026/12/10/spacex-and-tesla-just-scrapped-their-merger-why-i-wouldnt-buy-either-stock-right-now/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2516,13 +2524,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 14:34 ET",
         "pub_ts": 1796931293.0
-      },
-      {
-        "title": "Elon Musk's Brother Cashed Out His Last $375,000 in Apple Stock for Tesla While the Bank Threatened to Take Both Houses",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-brother-cashed-last-193010270.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 14:30 ET",
-        "pub_ts": 1796931010.0
       }
     ],
     "HPE": [
@@ -3544,11 +3545,11 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796942570.3581011,
-    "IWM": 1796942570.3581011,
+    "DIA": 1796944253.192872,
+    "IWM": 1796944253.192872,
     "SOXX": 1796942854.5817091,
-    "SPY": 1796942570.3581011,
-    "QQQ": 1796942570.3581011,
+    "SPY": 1796944253.192872,
+    "QQQ": 1796944253.192872,
     "KORU": 1796942854.5817091,
     "SOXL": 1796942854.5817091,
     "SMH": 1796942854.5817091,
@@ -3574,21 +3575,21 @@
     "AMZN": 1796943855.36614,
     "PLTR": 1796943855.36614,
     "CRWV": 1796943855.36614,
-    "NBIS": 1796942570.3581011,
+    "NBIS": 1796944253.192872,
     "NOW": 1796943855.36614,
-    "BE": 1796942570.3581011,
-    "APLD": 1796942570.3581011,
-    "VST": 1796942570.3581011,
-    "COHR": 1796942570.3581011,
-    "CRDO": 1796942570.3581011,
-    "MRVL": 1796942570.3581011,
-    "AXTI": 1796942570.3581011,
-    "AAOI": 1796942570.3581011,
-    "LITE": 1796942570.3581011,
-    "GLW": 1796942570.3581011,
+    "BE": 1796944253.192872,
+    "APLD": 1796944253.192872,
+    "VST": 1796944253.192872,
+    "COHR": 1796944253.192872,
+    "CRDO": 1796944253.192872,
+    "MRVL": 1796944253.192872,
+    "AXTI": 1796944253.192872,
+    "AAOI": 1796944253.192872,
+    "LITE": 1796944253.192872,
+    "GLW": 1796944253.192872,
     "ASTS": 1796942854.5817091,
-    "FN": 1796942570.3581011,
-    "SPCX": 1796942570.3581011,
+    "FN": 1796944253.192872,
+    "SPCX": 1796944253.192872,
     "RKLB": 1796943207.277142,
     "FLY": 1796943207.277142,
     "LUNR": 1796943207.277142,
@@ -3596,19 +3597,19 @@
     "KO": 1796943207.277142,
     "INTC": 1796943207.277142,
     "AXP": 1796943207.277142,
-    "VRT": 1796942570.3581011,
-    "DELL": 1796942570.3581011,
-    "CEG": 1796942570.3581011,
-    "TSLA": 1796942570.3581011,
+    "VRT": 1796944253.192872,
+    "DELL": 1796944253.192872,
+    "CEG": 1796944253.192872,
+    "TSLA": 1796944253.192872,
     "HPE": 1796943207.277142,
     "OKLO": 1796943207.277142,
     "FPS": 1796943207.277142,
     "MU": 1796943207.277142,
     "SKHY": 1796943207.277142,
     "WDC": 1796943207.277142,
-    "STX": 1796942570.3581011,
+    "STX": 1796944253.192872,
     "MSTR": 1796942641.9560058,
-    "SNDK": 1796942570.3581011,
+    "SNDK": 1796944253.192872,
     "CRWD": 1796942641.9560058,
     "BTC-USD": 1796942641.9560058,
     "COIN": 1796942641.9560058,
@@ -3625,7 +3626,7 @@
     "CAT": 1796942854.5817091,
     "ANT": 1796942854.5817091,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796942570.3581011,
+    "TQQQ": 1796944253.192872,
     "SKHYNIX": 1796943207.277142,
     "SAMSUNG": 1796942641.9560058,
     "AEHR": 1796943855.36614
