@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796889048.68,
-  "updated_at_et": "12-10 02:50 ET",
-  "updated_at_kst": "16:50 KST",
+  "updated_at_ts": 1796889185.981,
+  "updated_at_et": "12-10 02:53 ET",
+  "updated_at_kst": "16:53 KST",
   "macro_calendar": [
     {
       "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 340,
+      "minutes_left": 337,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 340,
+      "minutes_left": 337,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -55,7 +55,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 340,
+      "minutes_left": 337,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -74,7 +74,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 340,
+      "minutes_left": 337,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -1416,18 +1416,18 @@
         "pub_ts": 1796840256.0
       },
       {
-        "title": "Apple's iPhone $250M settlement claim deadline is coming up",
-        "url": "https://www.usatoday.com/story/money/personal-finance/income/2026/12/09/apple-iphone-siri-settlement-claim-deadline/93158946007/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:01 ET",
-        "pub_ts": 1796835664.0
-      },
-      {
         "title": "Why Is Billionaire Richard Chilton Betting $127 Million on Cintas Corporation (CTAS) Stock?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/why-billionaire-richard-chilton-betting-225148825.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 17:51 ET",
         "pub_ts": 1796856708.0
+      },
+      {
+        "title": "Is Mastercard Incorporated (MA) One of the Best Payment Stocks to Buy for 2027?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/mastercard-incorporated-ma-one-best-225051509.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 17:50 ET",
+        "pub_ts": 1796856651.0
       }
     ],
     "AMZN": [
@@ -3171,13 +3171,6 @@
     ],
     "JPM": [
       {
-        "title": "Nvidia is not Enron: Why JPMorgan says the comparison goes too far",
-        "url": "https://finance.yahoo.com/video/nvidia-is-not-enron-why-jpmorgan-says-the-comparison-goes-too-far-152842945.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:28 ET",
-        "pub_ts": 1796830122.0
-      },
-      {
         "title": "Wild market swings are prompting nervous CEOs to rush mergers, JPMorgan warns",
         "url": "https://nypost.com/2026/12/09/business/wild-market-swings-are-prompting-nervous-ceos-to-rush-mergers-jpmorgan-warns/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3204,9 +3197,23 @@
         "source": "Yahoo Finance",
         "time": "12-09 13:12 ET",
         "pub_ts": 1796839949.0
+      },
+      {
+        "title": "Jamie Dimon says JPMorgan’s outage was its own mistake—and warns the AI security rush will bring 10 times more errors",
+        "url": "https://finance.yahoo.com/technology/ai/articles/jamie-dimon-says-jpmorgan-outage-175626324.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 12:56 ET",
+        "pub_ts": 1796838986.0
       }
     ],
     "WMT": [
+      {
+        "title": "Revisiting Former Stock Picks Walmart, Armstrong World Industries, and Atlanta Braves Holdings",
+        "url": "https://finance.yahoo.com/m/965e6d99-987a-375f-928e-ba11475731d1/revisiting-former-stock-picks.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 01:28 ET",
+        "pub_ts": 1796884080.0
+      },
       {
         "title": "Walmart (WMT) Backs $500 Million Energy Deal And Adds Real Time Bank Payments",
         "url": "https://finance.yahoo.com/energy/articles/walmart-wmt-backs-500-million-031958205.html?.tsrc=rss",
@@ -3234,13 +3241,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 08:52 ET",
         "pub_ts": 1796824375.0
-      },
-      {
-        "title": "Should You Be Worried About Walmart Stock?",
-        "url": "https://www.trefis.com/stock/wmt/articles/632382/should-you-be-worried-about-walmart-stock/2026-12-09?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:56 ET",
-        "pub_ts": 1796817367.0
       }
     ],
     "XOM": [
@@ -3370,6 +3370,13 @@
         "pub_ts": 1796852622.0
       },
       {
+        "title": "Neocloud funding risks explained for CoreWeave, Nebius, IREN and Applied Digital",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-funding-risks-explained-coreweave-073547926.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 02:35 ET",
+        "pub_ts": 1796888147.0
+      },
+      {
         "title": "Neocloud stocks fall after-hours as Nscale delays $45 bln Anthropic project",
         "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3382,13 +3389,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 23:26 ET",
         "pub_ts": 1796876818.0
-      },
-      {
-        "title": "Nscale to temporarily pause construction of Anthropic data centre",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nscale-temporarily-pause-construction-anthropic-030017825.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 22:00 ET",
-        "pub_ts": 1796871617.0
       }
     ],
     "XAUUSD": [
@@ -3547,13 +3547,13 @@
     "GOOGL": 1796889048.6799808,
     "ASML": 1796889048.6799808,
     "KOSPI": 1796889048.6799808,
-    "META": 1796887444.469413,
-    "AAPL": 1796887444.469413,
+    "META": 1796889185.981461,
+    "AAPL": 1796889185.981461,
     "AMZN": 1796889048.6799808,
-    "PLTR": 1796887444.469413,
-    "CRWV": 1796887532.9827719,
+    "PLTR": 1796889185.981461,
+    "CRWV": 1796889185.981461,
     "NBIS": 1796888045.0082831,
-    "NOW": 1796887532.9827719,
+    "NOW": 1796889185.981461,
     "BE": 1796888045.0082831,
     "APLD": 1796888045.0082831,
     "VST": 1796888045.0082831,
@@ -3574,10 +3574,10 @@
     "KO": 1796888045.0082831,
     "INTC": 1796888468.203803,
     "AXP": 1796888468.203803,
-    "VRT": 1796887532.9827719,
-    "DELL": 1796887532.9827719,
-    "CEG": 1796887532.9827719,
-    "TSLA": 1796887532.9827719,
+    "VRT": 1796889185.981461,
+    "DELL": 1796889185.981461,
+    "CEG": 1796889185.981461,
+    "TSLA": 1796889185.981461,
     "HPE": 1796888045.0082831,
     "OKLO": 1796888468.203803,
     "FPS": 1796888468.203803,
@@ -3591,17 +3591,17 @@
     "BTC-USD": 1796888684.566229,
     "COIN": 1796888684.566229,
     "LLY": 1796888684.566229,
-    "ORCL": 1796887532.9827719,
-    "MRNA": 1796887444.469413,
+    "ORCL": 1796889185.981461,
+    "MRNA": 1796889185.981461,
     "MCD": 1796888684.566229,
-    "NKE": 1796887444.469413,
-    "V": 1796887444.469413,
-    "JPM": 1796887444.469413,
-    "WMT": 1796887444.469413,
-    "XOM": 1796887444.469413,
-    "PEP": 1796887444.469413,
-    "CAT": 1796887444.469413,
-    "ANT": 1796887532.9827719,
+    "NKE": 1796889185.981461,
+    "V": 1796889185.981461,
+    "JPM": 1796889185.981461,
+    "WMT": 1796889185.981461,
+    "XOM": 1796889185.981461,
+    "PEP": 1796889185.981461,
+    "CAT": 1796889185.981461,
+    "ANT": 1796889185.981461,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796888468.203803,
     "SKHYNIX": 1796888684.566229,
@@ -3624,10 +3624,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 340 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 337 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国Core CPI m/m",
-    "minutes_left": 340,
+    "minutes_left": 337,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
