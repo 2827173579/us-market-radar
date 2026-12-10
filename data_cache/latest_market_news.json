@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796942479.706,
-  "updated_at_et": "12-10 17:41 ET",
-  "updated_at_kst": "07:41 KST",
+  "updated_at_ts": 1796942570.358,
+  "updated_at_et": "12-10 17:42 ET",
+  "updated_at_kst": "07:42 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211064026053800",
+      "title": "美国众议院支持限制美国总统特朗普对伊朗动武权力的决议。",
+      "summary": "美国众议院支持限制美国总统特朗普对伊朗动武权力的决议。",
+      "keywords": [
+        "特朗普"
+      ],
+      "pub_ts": 1796942426.0,
+      "time_et": "12-10 17:40 ET",
+      "time_bj": "06:40 BJ",
+      "time_kst": "07:40 KST",
+      "time_display": "17:40 ET / 06:40 BJ"
+    },
     {
       "id": "20261211063119675800",
       "title": "整理：昨日今晨重要新闻汇总（2026-12-11）",
@@ -396,21 +409,6 @@
       "time_bj": "23:43 BJ",
       "time_kst": "00:43 KST",
       "time_display": "10:43 ET / 23:43 BJ"
-    },
-    {
-      "id": "20261210233649466800",
-      "title": "美国白宫国家经济委员会主任哈塞特：如果后续公布的CPI数据继续保持这样的表现，我认为美联…",
-      "summary": "美国白宫国家经济委员会主任哈塞特：如果后续公布的CPI数据继续保持这样的表现，我认为美联储不会再加息两次。",
-      "keywords": [
-        "美联储",
-        "加息",
-        "CPI"
-      ],
-      "pub_ts": 1796917009.0,
-      "time_et": "12-10 10:36 ET",
-      "time_bj": "23:36 BJ",
-      "time_kst": "00:36 KST",
-      "time_display": "10:36 ET / 23:36 BJ"
     }
   ],
   "ticker_news": {
@@ -1554,11 +1552,11 @@
         "pub_ts": 1796934927.0
       },
       {
-        "title": "Elon Musk Just Warned That AI Data Center Money Is Running Out. Are Nebius and CoreWeave Stocks in Trouble?",
-        "url": "https://www.fool.com/investing/2026/12/10/elon-musk-just-warned-that-ai-data-center-money-is-running-out-are-nebius-and-coreweave-stocks-in-trouble/?.tsrc=rss",
+        "title": "Elon’s Warning for Neoclouds, Nebius’ PA Data Center Delay, Strategy’s STRC Blunder",
+        "url": "https://blockspace.media/podcast/elons-warning-for-neoclouds-nebius-pa-data-center-delay-strategys-strc-blunder/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 14:22 ET",
-        "pub_ts": 1796930559.0
+        "time": "12-10 15:29 ET",
+        "pub_ts": 1796934597.0
       }
     ],
     "NOW": [
@@ -2044,11 +2042,11 @@
     ],
     "SPCX": [
       {
-        "title": "Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard",
-        "url": "https://finance.yahoo.com/technology/article/amazons-rocket-deals-show-why-catching-up-to-spacexs-starlink-will-be-so-hard-180122383.html?.tsrc=rss",
+        "title": "Musk: Starship Launches From Cape Canaveral “Next Month.” BNP Paribas Says Wall Street Is Too Optimistic. Who’s Right?",
+        "url": "https://www.tikr.com/blog/musk-starship-launches-from-cape-canaveral-next-month-bnp-paribas-says-wall-street-is-too-optimistic-whos-right?ref=yahoofinance&tlnk=yf-261210-g5vfx386&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 13:01 ET",
-        "pub_ts": 1796925682.0
+        "time": "12-10 17:12 ET",
+        "pub_ts": 1796940760.0
       },
       {
         "title": "SpaceX and Tesla Just Scrapped Their Merger. Why I Wouldn't Buy Either Stock Right Now.",
@@ -3505,11 +3503,11 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796940990.5759392,
-    "IWM": 1796940990.5759392,
+    "DIA": 1796942570.3581011,
+    "IWM": 1796942570.3581011,
     "SOXX": 1796941285.5060139,
-    "SPY": 1796940990.5759392,
-    "QQQ": 1796940990.5759392,
+    "SPY": 1796942570.3581011,
+    "QQQ": 1796942570.3581011,
     "KORU": 1796941285.5060139,
     "SOXL": 1796941285.5060139,
     "SMH": 1796941285.5060139,
@@ -3535,21 +3533,21 @@
     "AMZN": 1796942281.9682338,
     "PLTR": 1796942281.9682338,
     "CRWV": 1796942281.9682338,
-    "NBIS": 1796940990.5759392,
+    "NBIS": 1796942570.3581011,
     "NOW": 1796942281.9682338,
-    "BE": 1796940990.5759392,
-    "APLD": 1796940990.5759392,
-    "VST": 1796940990.5759392,
-    "COHR": 1796940990.5759392,
-    "CRDO": 1796940990.5759392,
-    "MRVL": 1796940990.5759392,
-    "AXTI": 1796940990.5759392,
-    "AAOI": 1796940990.5759392,
-    "LITE": 1796940990.5759392,
-    "GLW": 1796940990.5759392,
+    "BE": 1796942570.3581011,
+    "APLD": 1796942570.3581011,
+    "VST": 1796942570.3581011,
+    "COHR": 1796942570.3581011,
+    "CRDO": 1796942570.3581011,
+    "MRVL": 1796942570.3581011,
+    "AXTI": 1796942570.3581011,
+    "AAOI": 1796942570.3581011,
+    "LITE": 1796942570.3581011,
+    "GLW": 1796942570.3581011,
     "ASTS": 1796941285.5060139,
-    "FN": 1796940990.5759392,
-    "SPCX": 1796940990.5759392,
+    "FN": 1796942570.3581011,
+    "SPCX": 1796942570.3581011,
     "RKLB": 1796941643.7556353,
     "FLY": 1796941643.7556353,
     "LUNR": 1796941643.7556353,
@@ -3557,19 +3555,19 @@
     "KO": 1796941643.7556353,
     "INTC": 1796941643.7556353,
     "AXP": 1796941643.7556353,
-    "VRT": 1796940990.5759392,
-    "DELL": 1796940990.5759392,
-    "CEG": 1796940990.5759392,
-    "TSLA": 1796940990.5759392,
+    "VRT": 1796942570.3581011,
+    "DELL": 1796942570.3581011,
+    "CEG": 1796942570.3581011,
+    "TSLA": 1796942570.3581011,
     "HPE": 1796941643.7556353,
     "OKLO": 1796941643.7556353,
     "FPS": 1796941643.7556353,
     "MU": 1796941643.7556353,
     "SKHY": 1796941643.7556353,
     "WDC": 1796941643.7556353,
-    "STX": 1796940990.5759392,
+    "STX": 1796942570.3581011,
     "MSTR": 1796941078.2830822,
-    "SNDK": 1796940990.5759392,
+    "SNDK": 1796942570.3581011,
     "CRWD": 1796941078.2830822,
     "BTC-USD": 1796941078.2830822,
     "COIN": 1796941078.2830822,
@@ -3586,7 +3584,7 @@
     "CAT": 1796941285.5060139,
     "ANT": 1796941285.5060139,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796940990.5759392,
+    "TQQQ": 1796942570.3581011,
     "SKHYNIX": 1796941643.7556353,
     "SAMSUNG": 1796941078.2830822,
     "AEHR": 1796942281.9682338
