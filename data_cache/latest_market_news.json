@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796895193.087,
-  "updated_at_et": "12-10 04:33 ET",
-  "updated_at_kst": "18:33 KST",
+  "updated_at_ts": 1796895309.892,
+  "updated_at_et": "12-10 04:35 ET",
+  "updated_at_kst": "18:35 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 237,
+      "minutes_left": 235,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 237,
+      "minutes_left": 235,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2503,6 +2503,13 @@
     ],
     "OKLO": [
       {
+        "title": "Is UBS Wrong to Keep Cutting Oklo? Wall Street Still Sees $55",
+        "url": "https://www.tikr.com/blog/is-ubs-wrong-to-keep-cutting-oklo-wall-street-still-sees-55?ref=yahoofinance&tlnk=yf-261210-q9mggq8j&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 15:40 ET",
+        "pub_ts": 1796848856.0
+      },
+      {
         "title": "Oklo's Zeno Power Deals Open New Growth Avenue in Space Energy",
         "url": "https://finance.yahoo.com/energy/articles/oklos-zeno-power-deals-open-160900660.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2529,13 +2536,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 09:48 ET",
         "pub_ts": 1796654916.0
-      },
-      {
-        "title": "Oklo Signs Multi-Million-Dollar Deals With Zeno Power – A Look At The Key Highlights",
-        "url": "https://stocktwits.com/news-articles/markets/equity/oklo-signs-multi-million-dollar-deals-with-zeno-power-a-look-at-the-key-highlights/cN5WkKjR9ML?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 09:00 ET",
-        "pub_ts": 1796652026.0
       }
     ],
     "FPS": [
@@ -2762,6 +2762,13 @@
     ],
     "SNDK": [
       {
+        "title": "More Competition For MU, SNDK, SKHY? Chinese Giant YMTC Reportedly Plans 4 New Factories",
+        "url": "https://stocktwits.com/news-articles/markets/equity/more-competition-for-mu-sndk-skhy-chinese-giant-ymtc-reportedly-plans-4-new-factories/cN5ZUJFR9xR?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 04:13 ET",
+        "pub_ts": 1796894038.0
+      },
+      {
         "title": "Take-Two Interactive and Sprouts Farmers have been highlighted as Zacks Bull and Bear of the Day",
         "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-sprouts-farmers-highlighted-045900481.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2788,13 +2795,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 16:20 ET",
         "pub_ts": 1796851223.0
-      },
-      {
-        "title": "Is Sandisk a Millionaire-Maker Stock for 2027?",
-        "url": "https://www.fool.com/investing/2026/12/09/is-sandisk-a-millionaire-maker-stock-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:20 ET",
-        "pub_ts": 1796851202.0
       }
     ],
     "CRWD": [
@@ -3489,7 +3489,7 @@
     "SPY": 1796894801.684288,
     "QQQ": 1796894801.684288,
     "KORU": 1796893900.4875844,
-    "SOXL": 1796893770.586153,
+    "SOXL": 1796895309.8924267,
     "SMH": 1796894801.684288,
     "KSTR": 1796893900.4875844,
     "TLT": 1796893900.4875844,
@@ -3503,7 +3503,7 @@
     "AMD": 1796894446.5867443,
     "AVGO": 1796894801.684288,
     "AMAT": 1796893900.4875844,
-    "QCOM": 1796893770.586153,
+    "QCOM": 1796895309.8924267,
     "MSFT": 1796893900.4875844,
     "GOOGL": 1796893900.4875844,
     "ASML": 1796893900.4875844,
@@ -3530,31 +3530,31 @@
     "SPCX": 1796894446.5867443,
     "RKLB": 1796894446.5867443,
     "FLY": 1796894446.5867443,
-    "LUNR": 1796893770.586153,
+    "LUNR": 1796895309.8924267,
     "NASA": 1796894446.5867443,
     "KO": 1796894446.5867443,
-    "INTC": 1796893770.586153,
+    "INTC": 1796895309.8924267,
     "AXP": 1796894801.684288,
     "VRT": 1796893900.4875844,
     "DELL": 1796893900.4875844,
     "CEG": 1796893900.4875844,
     "TSLA": 1796893900.4875844,
     "HPE": 1796894446.5867443,
-    "OKLO": 1796893770.586153,
-    "FPS": 1796893770.586153,
-    "MU": 1796893770.586153,
-    "SKHY": 1796893770.586153,
-    "WDC": 1796893770.586153,
-    "STX": 1796893770.586153,
-    "MSTR": 1796893770.586153,
-    "SNDK": 1796893770.586153,
-    "CRWD": 1796893770.586153,
-    "BTC-USD": 1796893770.586153,
-    "COIN": 1796893770.586153,
-    "LLY": 1796893770.586153,
+    "OKLO": 1796895309.8924267,
+    "FPS": 1796895309.8924267,
+    "MU": 1796895309.8924267,
+    "SKHY": 1796895309.8924267,
+    "WDC": 1796895309.8924267,
+    "STX": 1796895309.8924267,
+    "MSTR": 1796895309.8924267,
+    "SNDK": 1796895309.8924267,
+    "CRWD": 1796895309.8924267,
+    "BTC-USD": 1796895309.8924267,
+    "COIN": 1796895309.8924267,
+    "LLY": 1796895309.8924267,
     "ORCL": 1796893900.4875844,
     "MRNA": 1796893900.4875844,
-    "MCD": 1796893770.586153,
+    "MCD": 1796895309.8924267,
     "NKE": 1796894028.1764772,
     "V": 1796894028.1764772,
     "JPM": 1796894028.1764772,
@@ -3565,8 +3565,8 @@
     "ANT": 1796894028.1764772,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796894801.684288,
-    "SKHYNIX": 1796893770.586153,
-    "SAMSUNG": 1796893770.586153,
+    "SKHYNIX": 1796895309.8924267,
+    "SAMSUNG": 1796895309.8924267,
     "AEHR": 1796894446.5867443
   },
   "opex_shield": {
@@ -3585,10 +3585,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 237 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 235 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 237,
+    "minutes_left": 235,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
