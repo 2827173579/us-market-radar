@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796910872.672,
-  "updated_at_et": "12-10 08:54 ET",
-  "updated_at_kst": "22:54 KST",
+  "updated_at_ts": 1796910986.467,
+  "updated_at_et": "12-10 08:56 ET",
+  "updated_at_kst": "22:56 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,33 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210215542147800",
+      "title": "能源价格下降未能缓解通胀担忧！美国11月CPI有何看点？",
+      "summary": "能源价格下降推动美国11月消费者价格回落，但这种由一次性因素带来的降温，恐怕不足以让美联储改变判断。报告还有哪些看点？一图看懂！",
+      "keywords": [
+        "美联储",
+        "CPI"
+      ],
+      "pub_ts": 1796910942.0,
+      "time_et": "12-10 08:55 ET",
+      "time_bj": "21:55 BJ",
+      "time_kst": "22:55 KST",
+      "time_display": "08:55 ET / 21:55 BJ"
+    },
+    {
+      "id": "20261210215341194800",
+      "title": "【伦敦金属交易所：调整铝近月借贷规则】 12月10日讯，伦敦金属交易所（LME）周四采取…",
+      "summary": "【伦敦金属交易所：调整铝近月借贷规则】 12月10日讯，伦敦金属交易所（LME）周四采取进一步措施，以平抑铝市场交易。当前铝市场正受到挤仓行情的困扰。这家全球历史最悠久、规模最大的工业金属交易所表示，将把近月借贷规则的最低门槛从50%下调至30%，新规将于明天（周五）生效。LME表示，此次措施旨在暂时缓解市场压力，但如有必要，不排除采取进一步行动。",
+      "keywords": [
+        "伦敦金"
+      ],
+      "pub_ts": 1796910821.0,
+      "time_et": "12-10 08:53 ET",
+      "time_bj": "21:53 BJ",
+      "time_kst": "22:53 KST",
+      "time_display": "08:53 ET / 21:53 BJ"
+    },
     {
       "id": "20261210215143719800",
       "title": "伦敦金属交易所（LME）：将近月铝合约借贷规则中的最低门槛从50%下调至30%，新规将于…",
@@ -356,36 +383,6 @@
       "time_bj": "20:37 BJ",
       "time_kst": "21:37 KST",
       "time_display": "07:37 ET / 20:37 BJ"
-    },
-    {
-      "id": "20261210202319469800",
-      "title": "今晚CPI将如何影响美元、黄金和美股？",
-      "summary": "美联储刚更新点阵图，CPI数据的任何细微变化，都可能影响市场对美联储政策路径的判断，进而改变美元、黄金和美股的短期走势。点击查看...",
-      "keywords": [
-        "美联储",
-        "CPI",
-        "美股",
-        "黄金"
-      ],
-      "pub_ts": 1796905399.0,
-      "time_et": "12-10 07:23 ET",
-      "time_bj": "20:23 BJ",
-      "time_kst": "21:23 KST",
-      "time_display": "07:23 ET / 20:23 BJ"
-    },
-    {
-      "id": "20261210200736275800",
-      "title": "金价从历史高位跌去约三分之一，摩根士丹利为何仍看好其反弹潜力？",
-      "summary": "受美联储加息与危机变现拖累，金价自高位大幅回撤，摩根士丹利下调明年预期。但投机多头出清后跌势已显超调，央行购金与抗贬值需求仍将支撑其长期价值。点击查看…",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796904456.0,
-      "time_et": "12-10 07:07 ET",
-      "time_bj": "20:07 BJ",
-      "time_kst": "21:07 KST",
-      "time_display": "07:07 ET / 20:07 BJ"
     }
   ],
   "ticker_news": {
@@ -2197,6 +2194,13 @@
     ],
     "KO": [
       {
+        "title": "Market Chatter: Putin Says He Will Not Seize Coca-Cola's Assets in Russia",
+        "url": "https://finance.yahoo.com/economy/policy/articles/market-chatter-putin-says-not-133139502.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:31 ET",
+        "pub_ts": 1796909499.0
+      },
+      {
         "title": "Coca-Cola (KO): A Brand-Based Moat, Even as the African Bottling Sale Shrinks Revenue",
         "url": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-brand-based-131040557.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2223,13 +2227,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 05:13 ET",
         "pub_ts": 1796897611.0
-      },
-      {
-        "title": "Coca-Cola Now Yields Just 2.2%. Is It the Safest Dividend Stock to Buy for 2027?",
-        "url": "https://www.fool.com/investing/2026/12/10/coca-cola-yield-22-percent-safest-dividend-stock-buy-2027-ko/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 05:05 ET",
-        "pub_ts": 1796897101.0
       }
     ],
     "INTC": [
@@ -3518,18 +3515,18 @@
     "ASTS": 1796910713.2851064,
     "FN": 1796910305.3639257,
     "SPCX": 1796910305.3639257,
-    "RKLB": 1796909438.8647609,
-    "FLY": 1796909438.8647609,
+    "RKLB": 1796910986.4666548,
+    "FLY": 1796910986.4666548,
     "LUNR": 1796909705.0038033,
     "NASA": 1796910713.2851064,
-    "KO": 1796909438.8647609,
-    "INTC": 1796909438.8647609,
-    "AXP": 1796909438.8647609,
+    "KO": 1796910986.4666548,
+    "INTC": 1796910986.4666548,
+    "AXP": 1796910986.4666548,
     "VRT": 1796910082.0865767,
     "DELL": 1796910082.0865767,
     "CEG": 1796910082.0865767,
     "TSLA": 1796910082.0865767,
-    "HPE": 1796909438.8647609,
+    "HPE": 1796910986.4666548,
     "OKLO": 1796909705.0038033,
     "FPS": 1796909705.0038033,
     "MU": 1796909705.0038033,
