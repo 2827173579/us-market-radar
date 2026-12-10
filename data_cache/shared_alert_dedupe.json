@@ -134,11 +134,11 @@
     },
     "2026-12-10:BLUE_BAND:SOXS:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796931937.891662
+      "ts": 1796932810.2934508
     },
     "2026-12-10:BLUE_BAND:SOXS:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796931164.0662858
+      "ts": 1796932720.9602041
     },
     "JIN10_FLASH:20261211034059765800": {
       "device": "PC",
@@ -167,9 +167,13 @@
     "2026-12-10:DEFENSIVE_FLIGHT:warning:SEVERE:+5.4": {
       "device": "PC",
       "ts": 1796932460.6805043
+    },
+    "2026-12-10:DEFENSIVE_FLIGHT:danger:SEVERE:+5.8": {
+      "device": "PC",
+      "ts": 1796932931.1697993
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796932478.0933886,
-  "updated_at": "2026-12-10T19:54:38.093434+00:00"
+  "last_heartbeat_ts": 1796932557.6922755,
+  "updated_at": "2026-12-10T20:02:11.169846+00:00"
 }
