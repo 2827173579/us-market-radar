@@ -235,9 +235,13 @@
     "2026-12-10:FLY:5M_ENTRY": {
       "device": "PC",
       "ts": 1796936914.2894862
+    },
+    "2026-12-10:DEFENSIVE_FLIGHT:neutral:NONE:-0.3": {
+      "device": "PC",
+      "ts": 1796936996.0595167
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796936763.0861685,
-  "updated_at": "2026-12-10T21:08:34.289560+00:00"
+  "last_heartbeat_ts": 1796936928.5003314,
+  "updated_at": "2026-12-10T21:09:56.059586+00:00"
 }
