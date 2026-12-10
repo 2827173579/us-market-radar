@@ -13235,9 +13235,21 @@
     "2026-12-10:SR_ANCHOR:SAMSUNG:S1:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796865109.0064268
+    },
+    "2026-12-10:SR_ANCHOR:XAUUSD:S1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796865259.171101
+    },
+    "JIN10_FLASH:20261210091353458800": {
+      "device": "PC",
+      "ts": 1796865259.462035
+    },
+    "2026-12-10:SR_ANCHOR:SAMSUNG:S1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796865289.287122
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796865186.175367,
-  "updated_at": "2026-12-10T01:13:06.175426+00:00"
+  "last_heartbeat_ts": 1796865266.8889725,
+  "updated_at": "2026-12-10T01:14:49.287982+00:00"
 }
