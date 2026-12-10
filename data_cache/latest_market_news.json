@@ -1,29 +1,42 @@
 {
-  "updated_at_ts": 1796867607.479,
-  "updated_at_et": "12-09 20:53 ET",
-  "updated_at_kst": "10:53 KST",
+  "updated_at_ts": 1796867694.795,
+  "updated_at_et": "12-09 20:54 ET",
+  "updated_at_kst": "10:54 KST",
   "macro_calendar": [
     {
-      "event_id": "1599955",
-      "name": "美国FOMC利率决策(下限)",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "3.75%",
-      "forecast": "4%",
-      "actual": "4%",
-      "unit": "%",
-      "status": "released",
+      "previous": "4.00%",
+      "forecast": "4.25%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "bearish",
-      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210095348005800",
+      "title": "特朗普或被禁止炒股！美众议院通过议员股票禁令，但民主党嫌力度不够",
+      "summary": "众议院通过限制国会议员、总统和副总统任内购买个股的法案。但方案没有要求相关官员出售已有持仓，遭民主党批评；参议院能否赶在本届国会结束前完成审议仍不确定。点击查看",
+      "keywords": [
+        "特朗普"
+      ],
+      "pub_ts": 1796867628.0,
+      "time_et": "12-09 20:53 ET",
+      "time_bj": "09:53 BJ",
+      "time_kst": "10:53 KST",
+      "time_display": "20:53 ET / 09:53 BJ"
+    },
     {
       "id": "20261210094802226800",
       "title": "纳指期货跌幅扩大至2%，标普500指数期货、道指期货跌超1%。",
@@ -363,24 +376,6 @@
       "time_bj": "06:36 BJ",
       "time_kst": "07:36 KST",
       "time_display": "17:36 ET / 06:36 BJ"
-    },
-    {
-      "id": "20261210063203047800",
-      "title": "整理：昨日今晨重要新闻汇总（2026-12-10）",
-      "summary": "国内新闻 1. 上交所召开市场专家座谈会、 2. 深圳证监局联合多部门推动辖区上市公司稳市值稳预期。 3. 外交部：中方将密切关注欧盟相关贸易工具的推进动向。 4. 外交部：美方情报机构窃取别国商业机密，扰乱全球经贸秩序。 5. 外交部：坚决反对美国国会借《国防授权法案》夹带涉华消极内容。 6. 统计局：11月份，居民消费价格同比上涨0.6%；全国工业生产者出厂价格同比上涨5.3%，环比下降0.3%。 国际新闻 1. 美联储12月议息：一致同意加息25BP，点阵图中值预计到明年底再加息50BP，8位官员预计到明年底再加75BP；沃什表示部分行业金融状况已收紧，但总体难言“紧”，还称此次加息为撤回第二剂宽松之举且未落后于形势，通胀偏高但未恶化。 2. 特朗普在美联储加息后发文：美联储正在全力扼杀美国经济，呼吁降息。 3. 日本就5500亿美元投资计划争端向美国提出抗议。 4. 韩国执政党等四党提交最高法院院长弹劾动议案。 5. 哥伦比亚发生疑似针对总统的恐袭，致一死一伤。 6. 加拿大央行连续第二次加息，暗示后续行动趋于谨慎。 7. 黄仁勋年薪降至1美元；英伟达提交10-Q文件，警告可能面临重大罚款。 8. 美国众议院通过避免政府停摆的临时拨款法案，后续将交由参议院审议。 9. 中东局势— ①伊朗拟大范围关闭学校及政府机构，能源危机持续蔓延。 ②伊拉克总理扎伊迪同意暂时允许亲伊朗民兵继续驻扎。 ③以色列正直党领导人埃森科特与极端正统派圣经犹太教联盟党达成协议。 ④北京时间今日（10日）23时30分，以色列议会拟对新政府进行信任投票。",
-      "keywords": [
-        "美联储",
-        "降息",
-        "加息",
-        "英伟达",
-        "特朗普",
-        "中东"
-      ],
-      "pub_ts": 1796855523.0,
-      "time_et": "12-09 17:32 ET",
-      "time_bj": "06:32 BJ",
-      "time_kst": "07:32 KST",
-      "time_display": "17:32 ET / 06:32 BJ"
     }
   ],
   "ticker_news": {
@@ -1052,18 +1047,18 @@
     ],
     "AVGO": [
       {
+        "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+        "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 20:49 ET",
+        "pub_ts": 1796867375.0
+      },
+      {
         "title": "Broadcom Q4 Earnings Call Highlights",
         "url": "https://www.marketbeat.com/instant-alerts/transcript-broadcom-q4-earnings-call-highlights-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 20:13 ET",
         "pub_ts": 1796865187.0
-      },
-      {
-        "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
-        "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures%3A-nvidia.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 20:01 ET",
-        "pub_ts": 1796864496.0
       },
       {
         "title": "Broadcom Inc (AVGO) Q4 2026 Earnings Call Highlights: Record $35. ...",
@@ -2717,6 +2712,13 @@
         "pub_ts": 1796827349.0
       },
       {
+        "title": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",
+        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/btc-coin-mstr-asst-hood-jump-google-research-bitcoin-quantum-threat/cN5ZZsIR9DB?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 20:26 ET",
+        "pub_ts": 1796866012.0
+      },
+      {
         "title": "Michael Burry Called Bitcoin ‘Rat Poison.’ A 60-Year-Old Who Bought 1,000 Strategy Shares at $59 Just Watched It Jump 8% Anyway. Here’s How Much His Gain Has Grown",
         "url": "https://247wallst.com/investing/2026/12/09/michael-burry-called-bitcoin-rat-poison-a-60-year-old-who-bought-1000-strategy-shares-at-59-just-watched-it-jump-8-anyway-heres-how-much-his-gain-has-grown/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2736,13 +2738,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 20:39 ET",
         "pub_ts": 1796780395.0
-      },
-      {
-        "title": "Strategy (MSTR) Is Not an Easy Buy After Bitcoin’s Latest Sell-Off",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-mstr-not-easy-buy-213300317.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:33 ET",
-        "pub_ts": 1796765580.0
       }
     ],
     "SNDK": [
@@ -2821,6 +2816,27 @@
     ],
     "BTC-USD": [
       {
+        "title": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",
+        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/btc-coin-mstr-asst-hood-jump-google-research-bitcoin-quantum-threat/cN5ZZsIR9DB?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 20:26 ET",
+        "pub_ts": 1796866012.0
+      },
+      {
+        "title": "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push",
+        "url": "https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-names-brittany-011745233.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 20:17 ET",
+        "pub_ts": 1796865465.0
+      },
+      {
+        "title": "What Is Galaxy Digital (GLXY) Gaining From This New Crypto Wealth Partnership?",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/galaxy-digital-glxy-gaining-crypto-011741627.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 20:17 ET",
+        "pub_ts": 1796865461.0
+      },
+      {
         "title": "Crypto Analyst That Called Bitcoin's Drop to $40,000 a Year Early Gives His Roadmap to $160,000",
         "url": "https://beincrypto.com/bitcoin-40k-investor-three-year-outlook/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2833,27 +2849,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 19:37 ET",
         "pub_ts": 1796863026.0
-      },
-      {
-        "title": "Hyperliquid (PURR) Roars Back. Here’s What Fueled Optimism",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/hyperliquid-purr-roars-back-fueled-003234312.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 19:32 ET",
-        "pub_ts": 1796862754.0
-      },
-      {
-        "title": "Bitcoin holds No. 53 spot on the Roundtable 100",
-        "url": "https://www.thestreet.com/crypto/markets/bitcoin-holds-no-53-spot-on-the-roundtable-100?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 18:57 ET",
-        "pub_ts": 1796860620.0
-      },
-      {
-        "title": "Why Bitcoin Is Gaining Again",
-        "url": "https://www.fool.com/investing/2026/12/09/why-bitcoin-is-gaining-again/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 18:28 ET",
-        "pub_ts": 1796858882.0
       }
     ],
     "COIN": [
@@ -2872,6 +2867,13 @@
         "pub_ts": 1796835544.0
       },
       {
+        "title": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",
+        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/btc-coin-mstr-asst-hood-jump-google-research-bitcoin-quantum-threat/cN5ZZsIR9DB?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 20:26 ET",
+        "pub_ts": 1796866012.0
+      },
+      {
         "title": "Coinbase (COIN) is Winning Big. Here’s What Propelled the Rally",
         "url": "https://finance.yahoo.com/markets/stocks/articles/coinbase-coin-winning-big-propelled-003119665.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2884,13 +2886,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 16:39 ET",
         "pub_ts": 1796852340.0
-      },
-      {
-        "title": "Strategy, Coinbase stocks rally on Google's new research",
-        "url": "https://www.thestreet.com/crypto/markets/strategy-coinbase-stocks-rally-on-googles-new-research?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:29 ET",
-        "pub_ts": 1796851740.0
       }
     ],
     "LLY": [
@@ -3468,14 +3463,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796866154.0736651,
-    "IWM": 1796866154.0736651,
-    "SOXX": 1796866154.0736651,
-    "SPY": 1796866154.0736651,
-    "QQQ": 1796866154.0736651,
+    "DIA": 1796867694.7946208,
+    "IWM": 1796867694.7946208,
+    "SOXX": 1796867694.7946208,
+    "SPY": 1796867694.7946208,
+    "QQQ": 1796867694.7946208,
     "KORU": 1796866262.5566468,
-    "SOXL": 1796866154.0736651,
-    "SMH": 1796866154.0736651,
+    "SOXL": 1796867694.7946208,
+    "SMH": 1796867694.7946208,
     "KSTR": 1796866790.2764547,
     "TLT": 1796866790.2764547,
     "SQQQ": 1796866790.2764547,
@@ -3486,9 +3481,9 @@
     "NVDA": 1796867049.187954,
     "TSM": 1796867049.187954,
     "AMD": 1796867049.187954,
-    "AVGO": 1796866154.0736651,
+    "AVGO": 1796867694.7946208,
     "AMAT": 1796866790.2764547,
-    "QCOM": 1796866154.0736651,
+    "QCOM": 1796867694.7946208,
     "MSFT": 1796866790.2764547,
     "GOOGL": 1796866790.2764547,
     "ASML": 1796866790.2764547,
@@ -3515,11 +3510,11 @@
     "SPCX": 1796867049.187954,
     "RKLB": 1796867049.187954,
     "FLY": 1796867049.187954,
-    "LUNR": 1796866154.0736651,
+    "LUNR": 1796867694.7946208,
     "NASA": 1796867049.187954,
     "KO": 1796867049.187954,
     "INTC": 1796867437.4670138,
-    "AXP": 1796866154.0736651,
+    "AXP": 1796867694.7946208,
     "VRT": 1796866790.2764547,
     "DELL": 1796866790.2764547,
     "CEG": 1796866790.2764547,
@@ -3527,19 +3522,19 @@
     "HPE": 1796867049.187954,
     "OKLO": 1796867437.4670138,
     "FPS": 1796867437.4670138,
-    "MU": 1796866154.0736651,
+    "MU": 1796867694.7946208,
     "SKHY": 1796867437.4670138,
-    "WDC": 1796866154.0736651,
-    "STX": 1796866154.0736651,
-    "MSTR": 1796866154.0736651,
-    "SNDK": 1796866154.0736651,
-    "CRWD": 1796866154.0736651,
-    "BTC-USD": 1796866154.0736651,
-    "COIN": 1796866154.0736651,
-    "LLY": 1796866154.0736651,
+    "WDC": 1796867694.7946208,
+    "STX": 1796867694.7946208,
+    "MSTR": 1796867694.7946208,
+    "SNDK": 1796867694.7946208,
+    "CRWD": 1796867694.7946208,
+    "BTC-USD": 1796867694.7946208,
+    "COIN": 1796867694.7946208,
+    "LLY": 1796867694.7946208,
     "ORCL": 1796866790.2764547,
     "MRNA": 1796866262.5566468,
-    "MCD": 1796866154.0736651,
+    "MCD": 1796867694.7946208,
     "NKE": 1796866262.5566468,
     "V": 1796866262.5566468,
     "JPM": 1796866262.5566468,
@@ -3549,9 +3544,9 @@
     "CAT": 1796866262.5566468,
     "ANT": 1796866790.2764547,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796866154.0736651,
-    "SKHYNIX": 1796866154.0736651,
-    "SAMSUNG": 1796866154.0736651,
+    "TQQQ": 1796867694.7946208,
+    "SKHYNIX": 1796867694.7946208,
+    "SAMSUNG": 1796867694.7946208,
     "AEHR": 1796867049.187954
   },
   "opex_shield": {
@@ -3569,10 +3564,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
-    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
-    "event_name": "美国FOMC利率决策(下限)",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
