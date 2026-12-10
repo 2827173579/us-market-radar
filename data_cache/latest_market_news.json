@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796870858.68,
-  "updated_at_et": "12-09 21:47 ET",
-  "updated_at_kst": "11:47 KST",
+  "updated_at_ts": 1796870959.664,
+  "updated_at_et": "12-09 21:49 ET",
+  "updated_at_kst": "11:49 KST",
   "macro_calendar": [
     {
       "event_id": "1599955",
@@ -497,13 +497,6 @@
         "pub_ts": 1796836023.0
       },
       {
-        "title": "Congress Could Ban Trump From Buying Stocks This Week",
-        "url": "https://247wallst.com/investing/2026/12/09/congress-could-ban-trump-from-buying-stocks-this-week/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 07:02 ET",
-        "pub_ts": 1796817731.0
-      },
-      {
         "title": "Was JEPI's Calm 2022 Worth About $242,000?",
         "url": "https://www.trefis.com/stock/jepi/articles/632339/was-jepi-s-calm-2022-worth-about-242-000/2026-12-09?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -523,6 +516,13 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:20 ET",
         "pub_ts": 1796826048.0
+      },
+      {
+        "title": "ETF League Tables: $6B in Outflows Hit SPDR ETFs",
+        "url": "http://www.etf.com/sections/etf-league-tables/etf-league-tables-6b-outflows-hit-spdr-etfs?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 18:42 ET",
+        "pub_ts": 1796859761.0
       }
     ],
     "QQQ": [
@@ -1048,8 +1048,8 @@
         "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
         "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 21:19 ET",
-        "pub_ts": 1796869157.0
+        "time": "12-09 21:45 ET",
+        "pub_ts": 1796870730.0
       },
       {
         "title": "Broadcom Q4 Earnings Call Highlights",
@@ -2814,39 +2814,39 @@
     ],
     "BTC-USD": [
       {
+        "title": "As Bitcoin Cracks $50,000 Long Positions Approach Record Highs",
+        "url": "https://beincrypto.com/bitcoin-long-positions-record-high-futures/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 21:28 ET",
+        "pub_ts": 1796869680.0
+      },
+      {
+        "title": "Core Scientific (CORZ) Stock Looks Overvalued Following Its 32% Slide",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/core-scientific-corz-stock-looks-021215599.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 21:12 ET",
+        "pub_ts": 1796868735.0
+      },
+      {
+        "title": "While Crypto ETFs Bleed, One Fund Just Absorbed 1.66% of Its Asset's Market Cap",
+        "url": "https://beincrypto.com/zcash-etf-inflows-market-cap-share/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 20:52 ET",
+        "pub_ts": 1796867575.0
+      },
+      {
+        "title": "How Bitcoin’s ‘Crisis of Confidence’ Could Become ETH’s ‘Huge Opportunity’",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crisis-confidence-could-become-013006646.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 20:30 ET",
+        "pub_ts": 1796866206.0
+      },
+      {
         "title": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",
         "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/btc-coin-mstr-asst-hood-jump-google-research-bitcoin-quantum-threat/cN5ZZsIR9DB?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 20:26 ET",
         "pub_ts": 1796866012.0
-      },
-      {
-        "title": "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push",
-        "url": "https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-names-brittany-011745233.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 20:17 ET",
-        "pub_ts": 1796865465.0
-      },
-      {
-        "title": "What Is Galaxy Digital (GLXY) Gaining From This New Crypto Wealth Partnership?",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/galaxy-digital-glxy-gaining-crypto-011741627.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 20:17 ET",
-        "pub_ts": 1796865461.0
-      },
-      {
-        "title": "Crypto Analyst That Called Bitcoin's Drop to $40,000 a Year Early Gives His Roadmap to $160,000",
-        "url": "https://beincrypto.com/bitcoin-40k-investor-three-year-outlook/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 19:37 ET",
-        "pub_ts": 1796863064.0
-      },
-      {
-        "title": "Bitdeer (BTDR) Skyrockets 22%. Here’s What Boosted Investor Confidence",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/bitdeer-btdr-skyrockets-22-boosted-003706964.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 19:37 ET",
-        "pub_ts": 1796863026.0
       }
     ],
     "COIN": [
@@ -3461,14 +3461,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796869436.8729367,
-    "IWM": 1796869436.8729367,
-    "SOXX": 1796869436.8729367,
-    "SPY": 1796869436.8729367,
-    "QQQ": 1796869436.8729367,
+    "DIA": 1796870959.6641963,
+    "IWM": 1796870959.6641963,
+    "SOXX": 1796870959.6641963,
+    "SPY": 1796870959.6641963,
+    "QQQ": 1796870959.6641963,
     "KORU": 1796869541.1703272,
-    "SOXL": 1796869436.8729367,
-    "SMH": 1796869436.8729367,
+    "SOXL": 1796870959.6641963,
+    "SMH": 1796870959.6641963,
     "KSTR": 1796870088.9675584,
     "TLT": 1796870088.9675584,
     "SQQQ": 1796870088.9675584,
@@ -3479,9 +3479,9 @@
     "NVDA": 1796870315.7955894,
     "TSM": 1796870315.7955894,
     "AMD": 1796870315.7955894,
-    "AVGO": 1796869436.8729367,
+    "AVGO": 1796870959.6641963,
     "AMAT": 1796870088.9675584,
-    "QCOM": 1796869436.8729367,
+    "QCOM": 1796870959.6641963,
     "MSFT": 1796870088.9675584,
     "GOOGL": 1796870088.9675584,
     "ASML": 1796870088.9675584,
@@ -3508,11 +3508,11 @@
     "SPCX": 1796870315.7955894,
     "RKLB": 1796870315.7955894,
     "FLY": 1796870315.7955894,
-    "LUNR": 1796869436.8729367,
+    "LUNR": 1796870959.6641963,
     "NASA": 1796870315.7955894,
     "KO": 1796870315.7955894,
     "INTC": 1796870667.919977,
-    "AXP": 1796869436.8729367,
+    "AXP": 1796870959.6641963,
     "VRT": 1796870088.9675584,
     "DELL": 1796870088.9675584,
     "CEG": 1796870088.9675584,
@@ -3520,19 +3520,19 @@
     "HPE": 1796870315.7955894,
     "OKLO": 1796870667.919977,
     "FPS": 1796870667.919977,
-    "MU": 1796869436.8729367,
+    "MU": 1796870959.6641963,
     "SKHY": 1796870667.919977,
-    "WDC": 1796869436.8729367,
-    "STX": 1796869436.8729367,
-    "MSTR": 1796869436.8729367,
-    "SNDK": 1796869436.8729367,
-    "CRWD": 1796869436.8729367,
-    "BTC-USD": 1796869436.8729367,
-    "COIN": 1796869436.8729367,
-    "LLY": 1796869436.8729367,
+    "WDC": 1796870959.6641963,
+    "STX": 1796870959.6641963,
+    "MSTR": 1796870959.6641963,
+    "SNDK": 1796870959.6641963,
+    "CRWD": 1796870959.6641963,
+    "BTC-USD": 1796870959.6641963,
+    "COIN": 1796870959.6641963,
+    "LLY": 1796870959.6641963,
     "ORCL": 1796870088.9675584,
     "MRNA": 1796869541.1703272,
-    "MCD": 1796869436.8729367,
+    "MCD": 1796870959.6641963,
     "NKE": 1796869541.1703272,
     "V": 1796869541.1703272,
     "JPM": 1796869541.1703272,
@@ -3542,9 +3542,9 @@
     "CAT": 1796869541.1703272,
     "ANT": 1796870088.9675584,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796869436.8729367,
-    "SKHYNIX": 1796869436.8729367,
-    "SAMSUNG": 1796869436.8729367,
+    "TQQQ": 1796870959.6641963,
+    "SKHYNIX": 1796870959.6641963,
+    "SAMSUNG": 1796870959.6641963,
     "AEHR": 1796870315.7955894
   },
   "opex_shield": {
