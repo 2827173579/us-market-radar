@@ -499,9 +499,13 @@
     "2026-12-10:SR_ANCHOR:SPY:S2:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796921633.4671185
+    },
+    "2026-12-10:NKE:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796922038.4423764
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796921677.5786867,
-  "updated_at": "2026-12-10T16:54:37.578735+00:00"
+  "last_heartbeat_ts": 1796921982.7623045,
+  "updated_at": "2026-12-10T17:00:38.442431+00:00"
 }
