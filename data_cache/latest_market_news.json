@@ -1,48 +1,101 @@
 {
-  "updated_at_ts": 1796883593.173,
-  "updated_at_et": "12-10 01:19 ET",
-  "updated_at_kst": "15:19 KST",
+  "updated_at_ts": 1796883873.769,
+  "updated_at_et": "12-10 01:24 ET",
+  "updated_at_kst": "15:24 KST",
   "macro_calendar": [
     {
-      "event_id": "1599971",
-      "name": "美国11月核心CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI m/m",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "2.9%",
+      "previous": "0.3%",
+      "forecast": "0.2%",
       "actual": "待公布",
-      "unit": "%",
+      "unit": "",
       "status": "upcoming",
-      "minutes_left": 431,
+      "minutes_left": 426,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     },
     {
-      "event_id": "1599970",
-      "name": "美国11月CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI y/y",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "3.7%",
+      "previous": "2.6%",
+      "forecast": "2.9%",
       "actual": "待公布",
-      "unit": "%",
+      "unit": "",
       "status": "upcoming",
-      "minutes_left": 431,
+      "minutes_left": 426,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI m/m",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "0.4%",
+      "forecast": "-0.1%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 426,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI y/y",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "3.7%",
+      "forecast": "3.7%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 426,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210141906884800",
+      "title": "黄金遭遇十多年来最惨一年，市场开始寻底！世界黄金协会称“跌不深了”",
+      "summary": "黄金正走向2013年来最差年度表现。但世界黄金协会认为，AI投资热潮逆转、金融环境收紧或促使美联储转向，亚洲投资者和富裕人群的增持意愿也为黄金提供支撑。点击查看",
+      "keywords": [
+        "美联储",
+        "AI",
+        "黄金"
+      ],
+      "pub_ts": 1796883546.0,
+      "time_et": "12-10 01:19 ET",
+      "time_bj": "14:19 BJ",
+      "time_kst": "15:19 KST",
+      "time_display": "01:19 ET / 14:19 BJ"
+    },
     {
       "id": "20261210140637275800",
       "title": "花旗与美联储唱反调：1月最后加息，6月起连降三次！",
@@ -384,19 +437,6 @@
       "time_bj": "10:49 BJ",
       "time_kst": "11:49 KST",
       "time_display": "21:49 ET / 10:49 BJ"
-    },
-    {
-      "id": "20261210103301906800",
-      "title": "众议院先行通过临时拨款法案，参议院谈判仍卡在伊朗问题",
-      "summary": "随着拨款期限逼近，民主党内部策略出现分歧！众议院求稳，参议院则希望借机施压特朗普。两党能否就相关条款妥协，将决定政府能否避免停摆。点击查看...",
-      "keywords": [
-        "特朗普"
-      ],
-      "pub_ts": 1796869981.0,
-      "time_et": "12-09 21:33 ET",
-      "time_bj": "10:33 BJ",
-      "time_kst": "11:33 KST",
-      "time_display": "21:33 ET / 10:33 BJ"
     }
   ],
   "ticker_news": {
@@ -2763,6 +2803,13 @@
     ],
     "SNDK": [
       {
+        "title": "Take-Two Interactive and Sprouts Farmers have been highlighted as Zacks Bull and Bear of the Day",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-sprouts-farmers-highlighted-045900481.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 23:59 ET",
+        "pub_ts": 1796878740.0
+      },
+      {
         "title": "Opinion: Sandisk Is 68% Below Its High. 8x Fiscal 2028 Earnings Would Take It Back to $292",
         "url": "https://www.tikr.com/blog/opinion-sandisk-is-65-below-its-high-8x-fiscal-2028-earnings-would-take-it-back-to-292?ref=yahoofinance&tlnk=yf-261209-x3wcmfr7&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2789,13 +2836,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 16:20 ET",
         "pub_ts": 1796851202.0
-      },
-      {
-        "title": "Opinion: Sandisk Is “Already Baking in Pretty Close to the Worst Case,” per Mark Newman. It’s at 2.9x Earnings",
-        "url": "https://www.tikr.com/blog/sandisk-stock-bernstein-worst-case-forward-earnings?ref=yahoofinance&tlnk=yf-261209-2vjg6wp7&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:50 ET",
-        "pub_ts": 1796845848.0
       }
     ],
     "CRWD": [
@@ -3545,17 +3585,17 @@
     "FPS": 1796883593.172515,
     "MU": 1796883593.172515,
     "SKHY": 1796883593.172515,
-    "WDC": 1796882087.457609,
-    "STX": 1796882087.457609,
-    "MSTR": 1796882087.457609,
-    "SNDK": 1796882087.457609,
-    "CRWD": 1796882087.457609,
-    "BTC-USD": 1796882189.092251,
-    "COIN": 1796882189.092251,
-    "LLY": 1796882189.092251,
+    "WDC": 1796883873.7689512,
+    "STX": 1796883873.7689512,
+    "MSTR": 1796883873.7689512,
+    "SNDK": 1796883873.7689512,
+    "CRWD": 1796883873.7689512,
+    "BTC-USD": 1796883873.7689512,
+    "COIN": 1796883873.7689512,
+    "LLY": 1796883873.7689512,
     "ORCL": 1796882717.9620557,
     "MRNA": 1796882599.9638631,
-    "MCD": 1796882189.092251,
+    "MCD": 1796883873.7689512,
     "NKE": 1796882599.9638631,
     "V": 1796882599.9638631,
     "JPM": 1796882599.9638631,
@@ -3566,8 +3606,8 @@
     "ANT": 1796882717.9620557,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796883593.172515,
-    "SKHYNIX": 1796882087.457609,
-    "SAMSUNG": 1796882087.457609,
+    "SKHYNIX": 1796883873.7689512,
+    "SAMSUNG": 1796883873.7689512,
     "AEHR": 1796883273.9894607
   },
   "opex_shield": {
@@ -3586,10 +3626,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 431 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国11月核心CPI同比",
-    "minutes_left": 431,
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 426 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Core CPI m/m",
+    "minutes_left": 426,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
