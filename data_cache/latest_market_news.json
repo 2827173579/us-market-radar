@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796876721.577,
-  "updated_at_et": "12-09 23:25 ET",
-  "updated_at_kst": "13:25 KST",
+  "updated_at_ts": 1796876805.29,
+  "updated_at_et": "12-09 23:26 ET",
+  "updated_at_kst": "13:26 KST",
   "macro_calendar": [
     {
       "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
@@ -936,11 +936,25 @@
     ],
     "NVDA": [
       {
+        "title": "Why Modexus Stock Soared Today",
+        "url": "https://www.fool.com/investing/2026/12/09/why-modexus-stock-soared-today/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 23:15 ET",
+        "pub_ts": 1796876132.0
+      },
+      {
         "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
         "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 22:44 ET",
-        "pub_ts": 1796874245.0
+        "time": "12-09 23:08 ET",
+        "pub_ts": 1796875734.0
+      },
+      {
+        "title": "Nscale funding squeeze halts work on giant US data center",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nscale-funding-squeeze-halts-giant-040414614.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 23:04 ET",
+        "pub_ts": 1796875454.0
       },
       {
         "title": "Here's What $5,000 Invested in Nvidia Could Be Worth by the End of 2027",
@@ -955,20 +969,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 21:33 ET",
         "pub_ts": 1796869984.0
-      },
-      {
-        "title": "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives",
-        "url": "https://www.fool.com/investing/2026/12/09/3-ai-stocks-to-buy-with-usd1-000-right-now-before-2027-arrives/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 20:02 ET",
-        "pub_ts": 1796864522.0
-      },
-      {
-        "title": "China Executive Charged by US Sold Underwear Before Nvidia Chips",
-        "url": "https://finance.yahoo.com/technology/ai/articles/china-executive-charged-us-sold-004413194.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 19:44 ET",
-        "pub_ts": 1796863453.0
       }
     ],
     "TSM": [
@@ -3476,11 +3476,11 @@
     "SQQQ": 1796876317.0602136,
     "GLD": 1796876317.0602136,
     "IGV": 1796876317.0602136,
-    "SOXS": 1796875253.2738223,
+    "SOXS": 1796876805.289524,
     "VIXY": 1796876317.0602136,
-    "NVDA": 1796875253.2738223,
-    "TSM": 1796875253.2738223,
-    "AMD": 1796875253.2738223,
+    "NVDA": 1796876805.289524,
+    "TSM": 1796876805.289524,
+    "AMD": 1796876805.289524,
     "AVGO": 1796875680.1752687,
     "AMAT": 1796876317.0602136,
     "QCOM": 1796875680.1752687,
@@ -3493,33 +3493,33 @@
     "AMZN": 1796876317.0602136,
     "PLTR": 1796876317.0602136,
     "CRWV": 1796876317.0602136,
-    "NBIS": 1796875253.2738223,
+    "NBIS": 1796876805.289524,
     "NOW": 1796876317.0602136,
-    "BE": 1796875253.2738223,
-    "APLD": 1796875253.2738223,
-    "VST": 1796875253.2738223,
-    "COHR": 1796875253.2738223,
-    "CRDO": 1796875253.2738223,
-    "MRVL": 1796875253.2738223,
-    "AXTI": 1796875253.2738223,
-    "AAOI": 1796875253.2738223,
-    "LITE": 1796875253.2738223,
-    "GLW": 1796875253.2738223,
-    "ASTS": 1796875253.2738223,
-    "FN": 1796875253.2738223,
-    "SPCX": 1796875253.2738223,
-    "RKLB": 1796875253.2738223,
-    "FLY": 1796875253.2738223,
+    "BE": 1796876805.289524,
+    "APLD": 1796876805.289524,
+    "VST": 1796876805.289524,
+    "COHR": 1796876805.289524,
+    "CRDO": 1796876805.289524,
+    "MRVL": 1796876805.289524,
+    "AXTI": 1796876805.289524,
+    "AAOI": 1796876805.289524,
+    "LITE": 1796876805.289524,
+    "GLW": 1796876805.289524,
+    "ASTS": 1796876805.289524,
+    "FN": 1796876805.289524,
+    "SPCX": 1796876805.289524,
+    "RKLB": 1796876805.289524,
+    "FLY": 1796876805.289524,
     "LUNR": 1796875680.1752687,
-    "NASA": 1796875253.2738223,
-    "KO": 1796875253.2738223,
+    "NASA": 1796876805.289524,
+    "KO": 1796876805.289524,
     "INTC": 1796875566.158852,
     "AXP": 1796875680.1752687,
     "VRT": 1796876317.0602136,
     "DELL": 1796876317.0602136,
     "CEG": 1796876317.0602136,
     "TSLA": 1796876317.0602136,
-    "HPE": 1796875253.2738223,
+    "HPE": 1796876805.289524,
     "OKLO": 1796875566.158852,
     "FPS": 1796875566.158852,
     "MU": 1796875680.1752687,
@@ -3547,7 +3547,7 @@
     "TQQQ": 1796875680.1752687,
     "SKHYNIX": 1796875680.1752687,
     "SAMSUNG": 1796875680.1752687,
-    "AEHR": 1796875253.2738223
+    "AEHR": 1796876805.289524
   },
   "opex_shield": {
     "date": "2026-12-09",
