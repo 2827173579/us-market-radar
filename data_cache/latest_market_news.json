@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796945804.474,
-  "updated_at_et": "12-10 18:36 ET",
-  "updated_at_kst": "08:36 KST",
+  "updated_at_ts": 1796945883.792,
+  "updated_at_et": "12-10 18:38 ET",
+  "updated_at_kst": "08:38 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -1083,6 +1083,13 @@
     ],
     "AVGO": [
       {
+        "title": "Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-broadcom-jumps-on-strong-fiscal-q4-results-and-ai-revenue-guidance/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 18:02 ET",
+        "pub_ts": 1796943758.0
+      },
+      {
         "title": "Could Broadcom Actually Climb 114%? Or Is Baird Totally Wrong?",
         "url": "https://www.tikr.com/blog/could-broadcom-actually-climb-114-or-is-baird-totally-wrong?ref=yahoofinance&tlnk=yf-261210-pvqwm76w&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1109,13 +1116,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 16:32 ET",
         "pub_ts": 1796938346.0
-      },
-      {
-        "title": "Nvidia, Broadcom, Anthropic, Nebius, Ciena, and More Stocks That Explain Today’s Market",
-        "url": "https://finance.yahoo.com/m/e827d167-42d3-3bfd-b671-dd0fa6a8ae01/nvidia%2C-broadcom%2C-anthropic%2C.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 16:25 ET",
-        "pub_ts": 1796937900.0
       }
     ],
     "AMAT": [
@@ -2859,6 +2859,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "'Rich Dad Poor Dad' author recommends crypto after selling entire portfolio",
+        "url": "https://www.thestreet.com/crypto/markets/rich-dad-poor-dad-author-recommends-crypto-after-selling-entire-portfolio?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 18:02 ET",
+        "pub_ts": 1796943720.0
+      },
+      {
         "title": "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto",
         "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/crypto-market-today-dec-10-bitcoin-falls-back-below-usd50-000-as-sticky-inflation-and-quantum-computing-fears-rattle-crypto/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2885,13 +2892,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 17:17 ET",
         "pub_ts": 1796941032.0
-      },
-      {
-        "title": "New Bitcoin fund sinks 8.5% in first 30 minutes",
-        "url": "https://www.thestreet.com/crypto/investing/new-bitcoin-fund-sinks-8-5-in-first-30-minutes?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 16:42 ET",
-        "pub_ts": 1796938970.0
       }
     ],
     "COIN": [
@@ -3508,14 +3508,14 @@
   "ticker_news_ts": {
     "DIA": 1796945804.4738128,
     "IWM": 1796945804.4738128,
-    "SOXX": 1796944359.59466,
+    "SOXX": 1796945883.791952,
     "SPY": 1796945804.4738128,
     "QQQ": 1796945804.4738128,
-    "KORU": 1796944359.59466,
-    "SOXL": 1796944359.59466,
-    "SMH": 1796944359.59466,
-    "KSTR": 1796944359.59466,
-    "TLT": 1796944359.59466,
+    "KORU": 1796945883.791952,
+    "SOXL": 1796945883.791952,
+    "SMH": 1796945883.791952,
+    "KSTR": 1796945883.791952,
+    "TLT": 1796945883.791952,
     "SQQQ": 1796945506.710918,
     "GLD": 1796945506.710918,
     "IGV": 1796944887.8961306,
@@ -3524,7 +3524,7 @@
     "NVDA": 1796945506.710918,
     "TSM": 1796945506.710918,
     "AMD": 1796945506.710918,
-    "AVGO": 1796944359.59466,
+    "AVGO": 1796945883.791952,
     "AMAT": 1796945506.710918,
     "QCOM": 1796944454.7572877,
     "MSFT": 1796945506.710918,
@@ -3569,13 +3569,13 @@
     "SKHY": 1796944887.8961306,
     "WDC": 1796944887.8961306,
     "STX": 1796945804.4738128,
-    "MSTR": 1796944359.59466,
+    "MSTR": 1796945883.791952,
     "SNDK": 1796945804.4738128,
-    "CRWD": 1796944359.59466,
-    "BTC-USD": 1796944359.59466,
-    "COIN": 1796944359.59466,
+    "CRWD": 1796945883.791952,
+    "BTC-USD": 1796945883.791952,
+    "COIN": 1796945883.791952,
     "LLY": 1796944454.7572877,
-    "ORCL": 1796944359.59466,
+    "ORCL": 1796945883.791952,
     "MRNA": 1796944454.7572877,
     "MCD": 1796944454.7572877,
     "NKE": 1796944454.7572877,
@@ -3589,7 +3589,7 @@
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796945804.4738128,
     "SKHYNIX": 1796944887.8961306,
-    "SAMSUNG": 1796944359.59466,
+    "SAMSUNG": 1796945883.791952,
     "AEHR": 1796945506.710918
   },
   "opex_shield": {
