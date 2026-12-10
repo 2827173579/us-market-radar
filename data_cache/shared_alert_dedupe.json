@@ -131,9 +131,17 @@
     "2026-12-10:SR_ANCHOR:SOXX:S1:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796930932.8752837
+    },
+    "2026-12-10:BLUE_BAND:SOXS:FALL_BELOW_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796931137.66164
+    },
+    "2026-12-10:BLUE_BAND:SOXS:BREAK_ABOVE_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796931164.0662858
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796931020.965789,
-  "updated_at": "2026-12-10T19:30:20.965834+00:00"
+  "last_heartbeat_ts": 1796931092.9609997,
+  "updated_at": "2026-12-10T19:32:44.066459+00:00"
 }
