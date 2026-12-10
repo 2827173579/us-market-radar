@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796939430.681,
-  "updated_at_et": "12-10 16:50 ET",
-  "updated_at_kst": "06:50 KST",
+  "updated_at_ts": 1796939516.289,
+  "updated_at_et": "12-10 16:51 ET",
+  "updated_at_kst": "06:51 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -2863,6 +2863,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "New Bitcoin fund sinks 8.5% in first 30 minutes",
+        "url": "https://www.thestreet.com/crypto/investing/new-bitcoin-fund-sinks-8-5-in-first-30-minutes?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 16:42 ET",
+        "pub_ts": 1796938970.0
+      },
+      {
         "title": "Coinbase sets Jan 19th deadline for quantum readiness",
         "url": "https://finance.yahoo.com/video/coinbase-sets-jan-19th-deadline-210000702.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2889,13 +2896,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 15:46 ET",
         "pub_ts": 1796935593.0
-      },
-      {
-        "title": "Robinhood Markets vs. Morningstar: Which Financial Stock Is a Better Buy for 2027?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/10/robinhood-markets-vs-morningstar-which-financial-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 15:37 ET",
-        "pub_ts": 1796935021.0
       }
     ],
     "COIN": [
@@ -3576,10 +3576,10 @@
     "MSTR": 1796939430.6808052,
     "SNDK": 1796939169.0556018,
     "CRWD": 1796939430.6808052,
-    "BTC-USD": 1796937866.7029388,
-    "COIN": 1796937866.7029388,
+    "BTC-USD": 1796939516.2893891,
+    "COIN": 1796939516.2893891,
     "LLY": 1796938197.4811785,
-    "ORCL": 1796937866.7029388,
+    "ORCL": 1796939516.2893891,
     "MRNA": 1796938197.4811785,
     "MCD": 1796938197.4811785,
     "NKE": 1796938197.4811785,
@@ -3593,7 +3593,7 @@
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796939430.6808052,
     "SKHYNIX": 1796938560.1703682,
-    "SAMSUNG": 1796937866.7029388,
+    "SAMSUNG": 1796939516.2893891,
     "AEHR": 1796939169.0556018
   },
   "opex_shield": {
