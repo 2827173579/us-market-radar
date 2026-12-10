@@ -1,48 +1,99 @@
 {
-  "updated_at_ts": 1796907573.977,
-  "updated_at_et": "12-10 07:59 ET",
-  "updated_at_kst": "21:59 KST",
+  "updated_at_ts": 1796907692.065,
+  "updated_at_et": "12-10 08:01 ET",
+  "updated_at_kst": "22:01 KST",
   "macro_calendar": [
     {
-      "event_id": "1599971",
-      "name": "美国11月核心CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI m/m",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "2.9%",
+      "previous": "0.3%",
+      "forecast": "0.2%",
       "actual": "待公布",
-      "unit": "%",
+      "unit": "",
       "status": "upcoming",
-      "minutes_left": 31,
+      "minutes_left": 29,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     },
     {
-      "event_id": "1599970",
-      "name": "美国11月CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI y/y",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "3.7%",
+      "previous": "2.6%",
+      "forecast": "2.9%",
       "actual": "待公布",
-      "unit": "%",
+      "unit": "",
       "status": "upcoming",
-      "minutes_left": 31,
+      "minutes_left": 29,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI m/m",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "0.4%",
+      "forecast": "-0.1%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 29,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI y/y",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "3.7%",
+      "forecast": "3.7%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 29,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210205859329800",
+      "title": "【东方金诚首席宏观分析师王青：2027年央行有可能实施全面降息降准】 12月10日讯，中…",
+      "summary": "【东方金诚首席宏观分析师王青：2027年央行有可能实施全面降息降准】 12月10日讯，中央经济工作会议12月9日至10日在北京举行，分析当前经济形势，部署2027年经济工作。东方金诚首席宏观分析师王青表示，本次会议要求2027年“实施更加积极有效的财政政策”。这一提法也与此前的“更加积极的财政政策”有所不同。这主要是指2027年财政政策在保持更加积极政策取向的同时，会更加重视政策效能，而非显著加大政策力度，重点包括财政资金投向要更加精准，优先投向消费扩容、现代化产业建设、民生保障、重点基建、基层“三保”等领域。王青认为， 2027年货币政策会进一步打通政策利率向信贷、债券市场的传导链条，强化与财政贴息、风险分担等政策协同，打通宽货币向宽信用的传导堵点，提振企业和居民融资需求。 他表示，需要指出的是，当前外部环境不确定性较大，2027年宏观政策还会具有较强的“因势而动、相机抉择”特征。“ 我们判断，着眼于大力提振内需，努力稳住房地产市场，央行有可能实施全面降息降准，其中，降息幅度将为10到20个基点，降准幅度将为0.5个百分点。 ”",
+      "keywords": [
+        "降息"
+      ],
+      "pub_ts": 1796907539.0,
+      "time_et": "12-10 07:58 ET",
+      "time_bj": "20:58 BJ",
+      "time_kst": "21:58 KST",
+      "time_display": "07:58 ET / 20:58 BJ"
+    },
     {
       "id": "20261210204530036800",
       "title": "DeepTalk：美联储再次加息，全票通过的背后，藏着一个巨大的矛盾",
@@ -386,20 +437,6 @@
       "time_bj": "17:07 BJ",
       "time_kst": "18:07 KST",
       "time_display": "04:07 ET / 17:07 BJ"
-    },
-    {
-      "id": "20261210170327407800",
-      "title": "瑞银集团全球研究预计，美联储将在2027年3月再加息25个基点，而此前预测为仅在明年1月…",
-      "summary": "瑞银集团全球研究预计，美联储将在2027年3月再加息25个基点，而此前预测为仅在明年1月加息一次。",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796893407.0,
-      "time_et": "12-10 04:03 ET",
-      "time_bj": "17:03 BJ",
-      "time_kst": "18:03 KST",
-      "time_display": "04:03 ET / 17:03 BJ"
     }
   ],
   "ticker_news": {
@@ -2211,6 +2248,13 @@
     ],
     "KO": [
       {
+        "title": "Apple Is Up 29% This Year While Tech Slumps. Is It the New Coca-Cola for Long-Term Investors?",
+        "url": "https://247wallst.com/investing/2026/12/10/apple-is-up-29-this-year-while-tech-slumps-is-it-the-new-coca-cola-for-long-term-investors/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:47 ET",
+        "pub_ts": 1796906854.0
+      },
+      {
         "title": "Nike vs. Coca-Cola: Which Dividend Stock Is the Better Buy Over the Next 5 Years?",
         "url": "https://www.fool.com/investing/2026/12/10/nike-vs-coca-cola-which-dividend-stock-better-buy-over-next-5-years/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2237,13 +2281,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 15:15 ET",
         "pub_ts": 1796847300.0
-      },
-      {
-        "title": "Here's How Much Income $10,000 in Coca-Cola Stock Pays Each Year",
-        "url": "https://www.fool.com/investing/2026/12/09/here-s-how-much-income-usd10-000-in-coca-cola-stock-pays-each-year/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:56 ET",
-        "pub_ts": 1796846162.0
       }
     ],
     "INTC": [
@@ -3536,14 +3573,14 @@
     "FLY": 1796907573.9774945,
     "LUNR": 1796906575.8694518,
     "NASA": 1796907573.9774945,
-    "KO": 1796905800.0028403,
+    "KO": 1796907692.0654953,
     "INTC": 1796907573.9774945,
-    "AXP": 1796905800.0028403,
+    "AXP": 1796907692.0654953,
     "VRT": 1796906924.6602743,
     "DELL": 1796906924.6602743,
     "CEG": 1796906924.6602743,
     "TSLA": 1796906924.6602743,
-    "HPE": 1796905800.0028403,
+    "HPE": 1796907692.0654953,
     "OKLO": 1796906575.8694518,
     "FPS": 1796906575.8694518,
     "MU": 1796906575.8694518,
@@ -3589,10 +3626,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 31 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国11月核心CPI同比",
-    "minutes_left": 31,
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 29 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Core CPI m/m",
+    "minutes_left": 29,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
