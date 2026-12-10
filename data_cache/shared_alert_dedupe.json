@@ -13330,7 +13330,7 @@
     },
     "2026-12-10:BLUE_BAND:XAUUSD:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796877694.169563
+      "ts": 1796878710.4807158
     },
     "2026-12-10:BLUE_BAND:KOSPI:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
@@ -13414,6 +13414,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796878383.5687983,
-  "updated_at": "2026-12-10T04:53:03.568836+00:00"
+  "last_heartbeat_ts": 1796878646.9671423,
+  "updated_at": "2026-12-10T04:58:30.480782+00:00"
 }
