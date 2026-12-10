@@ -19,9 +19,17 @@
     "2026-12-10:SR_ANCHOR:SOXL:PDL:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796926198.7992759
+    },
+    "2026-12-10:XAUUSD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796926483.561093
+    },
+    "2026-12-10:DEFENSIVE_FLIGHT:danger:SEVERE:+5.6": {
+      "device": "PC",
+      "ts": 1796926486.1891577
     }
   },
-  "device": "",
-  "last_heartbeat_ts": 0,
-  "updated_at": "2026-12-10T18:09:58.799352+00:00"
+  "device": "PC",
+  "last_heartbeat_ts": 1796926213.76616,
+  "updated_at": "2026-12-10T18:14:46.189208+00:00"
 }

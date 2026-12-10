@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796926148.18,
-  "updated_at_et": "12-10 13:09 ET",
-  "updated_at_kst": "03:09 KST",
+  "updated_at_ts": 1796926463.068,
+  "updated_at_et": "12-10 13:14 ET",
+  "updated_at_kst": "03:14 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211021122286800",
+      "title": "惠誉：预计2026年布伦特原油均价为90美元/桶，此前预期为87美元/桶。预计2027年…",
+      "summary": "惠誉：预计2026年布伦特原油均价为90美元/桶，此前预期为87美元/桶。预计2027年布伦特原油均价为80美元/桶，此前预期为70美元/桶。此外，小幅上调2028年布伦特原油价格预期。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796926282.0,
+      "time_et": "12-10 13:11 ET",
+      "time_bj": "02:11 BJ",
+      "time_kst": "03:11 KST",
+      "time_display": "13:11 ET / 02:11 BJ"
+    },
     {
       "id": "20261211012943736800",
       "title": "现货黄金回落至3720美元/盎司下方，日内跌3.03%。",
@@ -390,19 +403,6 @@
         "特朗普"
       ],
       "pub_ts": 1796912330.0,
-      "time_et": "12-10 09:18 ET",
-      "time_bj": "22:18 BJ",
-      "time_kst": "23:18 KST",
-      "time_display": "09:18 ET / 22:18 BJ"
-    },
-    {
-      "id": "20261210221833103800",
-      "title": "美国总统特朗普：利率应该更低。",
-      "summary": "美国总统特朗普：利率应该更低。",
-      "keywords": [
-        "特朗普"
-      ],
-      "pub_ts": 1796912313.0,
       "time_et": "12-10 09:18 ET",
       "time_bj": "22:18 BJ",
       "time_kst": "23:18 KST",
@@ -967,39 +967,39 @@
     ],
     "NVDA": [
       {
-        "title": "Stock Market Midday, Dec. 10: Markets Slide on Inflation Data and Caterpillar Falls 6%",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-midday-dec-10-markets-slide-on-inflation-data-and-caterpillar-falls-6/?.tsrc=rss",
+        "title": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps",
+        "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-1-trillion-off-wall-street-as-nvidia-slides-and-anthropic-jumps-175229173.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 12:34 ET",
-        "pub_ts": 1796924085.0
+        "time": "12-10 12:52 ET",
+        "pub_ts": 1796925149.0
       },
       {
-        "title": "I'd Put $1,000 Into Each of These 2 Dividend Stocks in December and Never Sell",
-        "url": "https://www.fool.com/investing/2026/12/10/id-put-1000-into-each-of-these-2-dividend-stocks-in-december-and-never-sell/?.tsrc=rss",
+        "title": "Nvidia and Apple Stocks: Wall Street Says to Buy 1 and Avoid the Other in 2027",
+        "url": "https://www.fool.com/investing/2026/12/10/nvidia-and-apple-stocks-wall-street-says-to-buy-1-and-avoid-the-other-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 12:20 ET",
-        "pub_ts": 1796923202.0
+        "time": "12-10 13:05 ET",
+        "pub_ts": 1796925902.0
       },
       {
-        "title": "Nvidia CFO Colette Kress gets eye-popping payout for 11-day stint filling in for CEO Jensen Huang",
-        "url": "https://nypost.com/2026/12/10/business/nvidia-cfo-colette-kress-eye-popping-payout-filling-in-for-ceo-jensen-huang/?.tsrc=rss",
+        "title": "Nvidia’s 10-Q: The bad, the ugly and what the market may be getting wrong",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-bad-ugly-175306779.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 12:17 ET",
-        "pub_ts": 1796923025.0
+        "time": "12-10 12:53 ET",
+        "pub_ts": 1796925186.0
       },
       {
-        "title": "Nvidia Hearing Puts Marvell Stock And Defense AI Chips In Focus",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-hearing-puts-marvell-stock-171519268.html?.tsrc=rss",
+        "title": "Hugging Face CEO: “72% of the Compute Is Concentrated in the US,” Thanks to Nvidia. Congress Should Take Note",
+        "url": "https://www.tikr.com/blog/hugging-face-ceo-72-of-the-compute-is-concentrated-in-the-us-thanks-to-nvidia-congress-should-take-note?ref=yahoofinance&tlnk=yf-261210-v98422w7&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 12:15 ET",
-        "pub_ts": 1796922919.0
+        "time": "12-10 12:52 ET",
+        "pub_ts": 1796925162.0
       },
       {
-        "title": "Top Midday Stories: Nscale Pauses Work on Anthropic Data Center; Broadcom's Q4 Earnings, Q1 Guidance Top Estimates",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-nscale-pauses-171139144.html?.tsrc=rss",
+        "title": "Update: Equities Fall Intraday Amid Nvidia Drop as Markets Evaluate CPI Report",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-intraday-amid-nvidia-175117250.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 12:11 ET",
-        "pub_ts": 1796922699.0
+        "time": "12-10 12:51 ET",
+        "pub_ts": 1796925077.0
       }
     ],
     "TSM": [
@@ -1041,6 +1041,13 @@
     ],
     "AMD": [
       {
+        "title": "Lisa Su Puts “Godmother Of AI” Fei-Fei Li In Charge Of AMD Research, As Cathie Wood Adds $10.83 Million More AMD Stock",
+        "url": "https://247wallst.com/investing/2026/12/10/lisa-su-puts-godmother-of-ai-fei-fei-li-in-charge-of-amd-research-as-cathie-wood-adds-10-83-million-more-amd-stock/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:35 ET",
+        "pub_ts": 1796924113.0
+      },
+      {
         "title": "Intel Sinks 5% on AI Financing Fears as CFO Says Challenge Is “Still on the Supply Side”",
         "url": "https://www.tikr.com/blog/intel-sinks-5-on-ai-financing-fears-as-cfo-says-challenge-is-still-on-the-supply-side?ref=yahoofinance&tlnk=yf-261210-9q82fjrw&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1067,13 +1074,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 09:28 ET",
         "pub_ts": 1796912924.0
-      },
-      {
-        "title": "Intel’s Foundry Bleeds While AMD Prints 56% Margins—Who Actually Survives Next Year’s Chip Reckoning?",
-        "url": "https://247wallst.com/investing/2026/12/10/intels-foundry-bleeds-while-amd-prints-56-margins-who-actually-survives-next-years-chip-reckoning/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:45 ET",
-        "pub_ts": 1796910351.0
       }
     ],
     "AVGO": [
@@ -1189,6 +1189,13 @@
     ],
     "MSFT": [
       {
+        "title": "Microsoft Quadrupled Its Anthropic Stake—Now Its Own Cash Cow Is in the Crosshairs",
+        "url": "https://247wallst.com/investing/2026/12/10/microsoft-quadrupled-its-anthropic-stake-now-its-own-cash-cow-is-in-the-crosshairs/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:45 ET",
+        "pub_ts": 1796924733.0
+      },
+      {
         "title": "Trends & Strategies Shaping the $5.68 Billion AI Image Recognition Market 2026-2031 Featuring Google, Clarifai, IBM, Intel, Micron Technology, Microsoft, NVIDIA & Other Key Players",
         "url": "https://finance.yahoo.com/technology/ai/articles/trends-strategies-shaping-5-68-161900364.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1215,13 +1222,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 10:47 ET",
         "pub_ts": 1796917632.0
-      },
-      {
-        "title": "Auterion raises $150 million to make military drone software",
-        "url": "https://www.axios.com/2026/12/10/auterion-drone-software#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:34 ET",
-        "pub_ts": 1796916866.0
       }
     ],
     "GOOGL": [
@@ -1240,25 +1240,25 @@
         "pub_ts": 1796916540.0
       },
       {
-        "title": "DoorDash expands futuristic delivery service to millions more Americans",
-        "url": "https://www.thestreet.com/retail/doordash-alphabet-wing-expands-futuristic-delivery-service-drone-to-millions-more-americans?.tsrc=rss",
+        "title": "Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard",
+        "url": "https://finance.yahoo.com/technology/article/amazons-rocket-deals-show-why-catching-up-to-spacexs-starlink-will-be-so-hard-180122383.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 12:33 ET",
-        "pub_ts": 1796923980.0
+        "time": "12-10 13:01 ET",
+        "pub_ts": 1796925682.0
       },
       {
-        "title": "$10,000 in Apple Stock vs. $10,000 in Alphabet: Which Could Be Worth More by 2030?",
-        "url": "https://247wallst.com/investing/2026/12/10/10000-in-apple-stock-vs-10000-in-alphabet-which-could-be-worth-more-by-2030/?.tsrc=rss",
+        "title": "Chainlink Launches AI-Backed Service to Settle Prediction Markets Faster",
+        "url": "https://www.cryptoprowl.com/releases/chainlink-launches-ai-backed-service-to-settle-prediction-markets-faster-8337?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 12:17 ET",
-        "pub_ts": 1796923047.0
+        "time": "12-10 13:01 ET",
+        "pub_ts": 1796925660.0
       },
       {
-        "title": "Bank of America spots familiar danger in Big Tech spending",
-        "url": "https://www.thestreet.com/investing/stocks/bank-of-america-spots-familiar-danger-in-big-tech-spending?.tsrc=rss",
+        "title": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps",
+        "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-1-trillion-off-wall-street-as-nvidia-slides-and-anthropic-jumps-175229173.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 12:17 ET",
-        "pub_ts": 1796923020.0
+        "time": "12-10 12:52 ET",
+        "pub_ts": 1796925149.0
       }
     ],
     "ASML": [
@@ -1344,6 +1344,13 @@
         "pub_ts": 1796915381.0
       },
       {
+        "title": "Meta's Muse AI app gains momentum after EU expansion, Jefferies says",
+        "url": "https://www.proactiveinvestors.com/companies/news/1103349/meta-s-muse-ai-app-gains-momentum-after-eu-expansion-jefferies-says-1103349.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:48 ET",
+        "pub_ts": 1796924880.0
+      },
+      {
         "title": "Musk Credits Meta With “Niagara Falls Levels of Free Cash Flow.” Can It Fund Its AI Build Without Debt?",
         "url": "https://www.tikr.com/blog/musk-credits-meta-with-niagara-falls-levels-of-free-cash-flow-can-it-fund-its-ai-build-without-debt?ref=yahoofinance&tlnk=yf-261210-qpqf8rcm&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1363,16 +1370,16 @@
         "source": "Yahoo Finance",
         "time": "12-10 09:41 ET",
         "pub_ts": 1796913687.0
-      },
-      {
-        "title": "Meta’s Deal Is “Up to $27 Billion” Over 5 Years, Says a Nebius Executive. Bigger Than Microsoft’s",
-        "url": "https://www.tikr.com/blog/metas-deal-is-up-to-27-billion-over-5-years-says-a-nebius-cfo-bigger-than-microsofts?ref=yahoofinance&tlnk=yf-261210-64phhj6v&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:21 ET",
-        "pub_ts": 1796908870.0
       }
     ],
     "AAPL": [
+      {
+        "title": "Nvidia and Apple Stocks: Wall Street Says to Buy 1 and Avoid the Other in 2027",
+        "url": "https://www.fool.com/investing/2026/12/10/nvidia-and-apple-stocks-wall-street-says-to-buy-1-and-avoid-the-other-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:05 ET",
+        "pub_ts": 1796925902.0
+      },
       {
         "title": "$10,000 in Apple Stock vs. $10,000 in Alphabet: Which Could Be Worth More by 2030?",
         "url": "https://247wallst.com/investing/2026/12/10/10000-in-apple-stock-vs-10000-in-alphabet-which-could-be-worth-more-by-2030/?.tsrc=rss",
@@ -1400,29 +1407,22 @@
         "source": "Yahoo Finance",
         "time": "12-10 11:17 ET",
         "pub_ts": 1796919441.0
-      },
-      {
-        "title": "Fidelity Built an ETF for Investors Who Hate Big Swings. It Has Averaged About 13% a Year Since 2016 for a 0.15% Fee",
-        "url": "https://247wallst.com/investing/etf/2026/12/10/fidelity-built-an-etf-for-investors-who-hate-big-swings-it-has-averaged-about-13-a-year-since-2016-for-a-0-15-fee/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:33 ET",
-        "pub_ts": 1796916829.0
       }
     ],
     "AMZN": [
+      {
+        "title": "Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard",
+        "url": "https://finance.yahoo.com/technology/article/amazons-rocket-deals-show-why-catching-up-to-spacexs-starlink-will-be-so-hard-180122383.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:01 ET",
+        "pub_ts": 1796925682.0
+      },
       {
         "title": "Amazon plans to launch portable AI gadgets in 2027",
         "url": "https://finance.yahoo.com/technology/article/amazon-plans-to-launch-portable-ai-gadgets-in-2027-150941565.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 10:09 ET",
         "pub_ts": 1796915381.0
-      },
-      {
-        "title": "NYC Mayor Mamdani takes aim at Amazon's delivery operations",
-        "url": "https://finance.yahoo.com/video/nyc-mayor-mamdani-takes-aim-at-amazons-delivery-operations-144209105.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 09:42 ET",
-        "pub_ts": 1796913729.0
       },
       {
         "title": "Mintlify Announces Enhanced Autopilot Product, Saving Customers Millions of Dollars Annually by Transforming Self-Updating Docs into Critical Business Infrastructure",
@@ -1492,6 +1492,13 @@
         "pub_ts": 1796918590.0
       },
       {
+        "title": "Nvidia, Broadcom, Anthropic, Nebius, Ciena, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/e827d167-42d3-3bfd-b671-dd0fa6a8ae01/nvidia%2C-broadcom%2C-anthropic%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:37 ET",
+        "pub_ts": 1796924220.0
+      },
+      {
         "title": "CoreWeave Plans 192.5 MW Florida AI Data Center, Eyes 1,200 Construction Jobs",
         "url": "https://stocktwits.com/news-articles/markets/equity/core-weave-plans-192-5-mw-florida-ai-data-center-eyes-1-200-construction-jobs/cN5NeLVR9xv?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1511,13 +1518,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 10:30 ET",
         "pub_ts": 1796916605.0
-      },
-      {
-        "title": "Nvidia, Broadcom, Anthropic, Micron, CoreWeave, Ciena, and More Stocks That Explain Today’s Market",
-        "url": "https://finance.yahoo.com/m/e827d167-42d3-3bfd-b671-dd0fa6a8ae01/nvidia%2C-broadcom%2C-anthropic%2C.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 09:58 ET",
-        "pub_ts": 1796914680.0
       }
     ],
     "NBIS": [
@@ -2461,6 +2461,13 @@
         "pub_ts": 1796915428.0
       },
       {
+        "title": "Tesla, Matthews International End Dispute Over Dry Battery Electrode Technology – MATW Stock Jumps 20%",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tesla-matthews-international-end-dispute-over-dry-battery-electrode-technology-tsla-matw-stock/cN5NBzFR9Ud?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:48 ET",
+        "pub_ts": 1796924890.0
+      },
+      {
         "title": "Tesla buys 1,345 acres in Fort Bend County for proposed solar factory",
         "url": "https://finance.yahoo.com/real-estate/articles/tesla-buys-1-345-acres-171707578.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2473,13 +2480,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 12:13 ET",
         "pub_ts": 1796922804.0
-      },
-      {
-        "title": "Tesla’s FSD Has a “Good Chance” at EU Approval Within Days, Says Germany’s Transport Minister. Time to Buy?",
-        "url": "https://www.tikr.com/blog/teslas-fsd-has-a-good-chance-at-eu-approval-within-days-says-germanys-transport-minister-time-to-buy?ref=yahoofinance&tlnk=yf-261210-hf39mc49&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 12:12 ET",
-        "pub_ts": 1796922731.0
       }
     ],
     "HPE": [
@@ -3511,28 +3511,28 @@
     "SMH": 1796925463.8979645,
     "KSTR": 1796925463.8979645,
     "TLT": 1796925463.8979645,
-    "SQQQ": 1796924775.0711644,
-    "GLD": 1796924775.0711644,
+    "SQQQ": 1796926463.0679708,
+    "GLD": 1796926463.0679708,
     "IGV": 1796925757.1561522,
-    "SOXS": 1796924775.0711644,
-    "VIXY": 1796924775.0711644,
-    "NVDA": 1796924775.0711644,
-    "TSM": 1796924775.0711644,
-    "AMD": 1796924775.0711644,
+    "SOXS": 1796926463.0679708,
+    "VIXY": 1796926463.0679708,
+    "NVDA": 1796926463.0679708,
+    "TSM": 1796926463.0679708,
+    "AMD": 1796926463.0679708,
     "AVGO": 1796925463.8979645,
-    "AMAT": 1796924775.0711644,
+    "AMAT": 1796926463.0679708,
     "QCOM": 1796925463.8979645,
-    "MSFT": 1796924775.0711644,
-    "GOOGL": 1796924775.0711644,
-    "ASML": 1796924775.0711644,
+    "MSFT": 1796926463.0679708,
+    "GOOGL": 1796926463.0679708,
+    "ASML": 1796926463.0679708,
     "KOSPI": 1796925757.1561522,
-    "META": 1796924775.0711644,
-    "AAPL": 1796924775.0711644,
-    "AMZN": 1796924775.0711644,
-    "PLTR": 1796924775.0711644,
-    "CRWV": 1796924775.0711644,
+    "META": 1796926463.0679708,
+    "AAPL": 1796926463.0679708,
+    "AMZN": 1796926463.0679708,
+    "PLTR": 1796926463.0679708,
+    "CRWV": 1796926463.0679708,
     "NBIS": 1796925180.4564416,
-    "NOW": 1796924775.0711644,
+    "NOW": 1796926463.0679708,
     "BE": 1796925180.4564416,
     "APLD": 1796925180.4564416,
     "VST": 1796925180.4564416,
@@ -3553,19 +3553,19 @@
     "KO": 1796925757.1561522,
     "INTC": 1796925757.1561522,
     "AXP": 1796925757.1561522,
-    "VRT": 1796924775.0711644,
-    "DELL": 1796924775.0711644,
-    "CEG": 1796924775.0711644,
-    "TSLA": 1796924775.0711644,
+    "VRT": 1796926463.0679708,
+    "DELL": 1796926463.0679708,
+    "CEG": 1796926463.0679708,
+    "TSLA": 1796926463.0679708,
     "HPE": 1796925757.1561522,
     "OKLO": 1796925757.1561522,
     "FPS": 1796925757.1561522,
     "MU": 1796925757.1561522,
     "SKHY": 1796925757.1561522,
     "WDC": 1796925757.1561522,
-    "STX": 1796924775.0711644,
+    "STX": 1796926463.0679708,
     "MSTR": 1796924855.694322,
-    "SNDK": 1796924775.0711644,
+    "SNDK": 1796926463.0679708,
     "CRWD": 1796924855.694322,
     "BTC-USD": 1796924855.694322,
     "COIN": 1796925180.4564416,
@@ -3585,7 +3585,7 @@
     "TQQQ": 1796925180.4564416,
     "SKHYNIX": 1796925757.1561522,
     "SAMSUNG": 1796925180.4564416,
-    "AEHR": 1796924775.0711644
+    "AEHR": 1796926463.0679708
   },
   "opex_shield": {
     "date": "2026-12-10",
