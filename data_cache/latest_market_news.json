@@ -1,29 +1,42 @@
 {
-  "updated_at_ts": 1796873022.77,
-  "updated_at_et": "12-09 22:23 ET",
-  "updated_at_kst": "12:23 KST",
+  "updated_at_ts": 1796873260.965,
+  "updated_at_et": "12-09 22:27 ET",
+  "updated_at_kst": "12:27 KST",
   "macro_calendar": [
     {
-      "event_id": "1599955",
-      "name": "美国FOMC利率决策(下限)",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "3.75%",
-      "forecast": "4%",
-      "actual": "4%",
-      "unit": "%",
-      "status": "released",
+      "previous": "4.00%",
+      "forecast": "4.25%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "bearish",
-      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210112429764800",
+      "title": "日本央行鹰派路线浮出水面：本月加息后明年再出手，终端利率预期升至2%",
+      "summary": "路透社调查显示，经济学家一致预计日本央行12月加息，且终端利率预期中值上调。不过，两名鹰派委员明年7月任期届满，继任人选可能影响未来的政策方向。",
+      "keywords": [
+        "加息"
+      ],
+      "pub_ts": 1796873069.0,
+      "time_et": "12-09 22:24 ET",
+      "time_bj": "11:24 BJ",
+      "time_kst": "12:24 KST",
+      "time_display": "22:24 ET / 11:24 BJ"
+    },
     {
       "id": "20261210110824125800",
       "title": "美指在美联储鹰派指引中冲高回落，市场对紧缩计价似乎不买账了？",
@@ -363,21 +376,6 @@
       "time_bj": "08:05 BJ",
       "time_kst": "09:05 KST",
       "time_display": "19:05 ET / 08:05 BJ"
-    },
-    {
-      "id": "20261210080123729800",
-      "title": "韩国KOSPI指数盘初涨3.07%，SK海力士涨5.8%，三星电子涨超4%。",
-      "summary": "韩国KOSPI指数盘初涨3.07%，SK海力士涨5.8%，三星电子涨超4%。",
-      "keywords": [
-        "海力士",
-        "三星",
-        "KOSPI"
-      ],
-      "pub_ts": 1796860883.0,
-      "time_et": "12-09 19:01 ET",
-      "time_bj": "08:01 BJ",
-      "time_kst": "09:01 KST",
-      "time_display": "19:01 ET / 08:01 BJ"
     }
   ],
   "ticker_news": {
@@ -2411,6 +2409,13 @@
     ],
     "TSLA": [
       {
+        "title": "Is Space Exploration Technologies (SPCX) Undervalued After Tesla Halted Merger Talks?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/space-exploration-technologies-spcx-undervalued-031236719.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 22:12 ET",
+        "pub_ts": 1796872356.0
+      },
+      {
         "title": "Tesla Falls 4% as Morgan Stanley Says SpaceX Merger Revival May Need a “$1T Market Cap Gap”",
         "url": "https://www.tikr.com/blog/tesla-falls-4-as-morgan-stanley-says-spacex-merger-revival-may-need-a-1t-market-cap-gap?ref=yahoofinance&tlnk=yf-261209-hxcpc5fp&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2437,13 +2442,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 17:35 ET",
         "pub_ts": 1796855759.0
-      },
-      {
-        "title": "Tesla Stock (TSLA) May Have Become Too Expensive Even for Elon Musk",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-tsla-may-become-214100762.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:41 ET",
-        "pub_ts": 1796852460.0
       }
     ],
     "HPE": [
@@ -2929,6 +2927,13 @@
     ],
     "ORCL": [
       {
+        "title": "Oracle (ORCL) Stock Sees Modest Fair Value Cut As Analysts Weigh AI Demand And Costs",
+        "url": "https://finance.yahoo.com/technology/ai/articles/oracle-orcl-stock-sees-modest-031237997.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 22:12 ET",
+        "pub_ts": 1796872357.0
+      },
+      {
         "title": "Oracle’s Forward P/E Is 11x, 47% Below Its 5-Year Average of 21x. Is the Discount Earned?",
         "url": "https://www.tikr.com/blog/oracles-forward-p-e-is-11x-46-below-its-5-year-average-of-21x-is-the-discount-earned?ref=yahoofinance&tlnk=yf-261209-g6hf7rqq&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2955,13 +2960,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 15:42 ET",
         "pub_ts": 1796848929.0
-      },
-      {
-        "title": "Citi Makes Surprising $270 Call on Oracle Stock",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/citi-makes-surprising-270-call-204150631.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:41 ET",
-        "pub_ts": 1796848910.0
       }
     ],
     "MRNA": [
@@ -3313,6 +3311,13 @@
         "pub_ts": 1796852622.0
       },
       {
+        "title": "Nscale to temporarily pause construction of Anthropic data centre",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nscale-temporarily-pause-construction-anthropic-030017825.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 22:00 ET",
+        "pub_ts": 1796871617.0
+      },
+      {
         "title": "Here's What 5,000 Invested in Anthropic Could Be Worth by the End of 2027",
         "url": "https://www.fool.com/investing/2026/12/09/here-s-what-5-000-invested-in-anthropic-could-be-worth-by-the-end-of-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3325,13 +3330,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 15:50 ET",
         "pub_ts": 1796849401.0
-      },
-      {
-        "title": "Anthropic Imposes Major New Restrictions on Claude Users",
-        "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-imposes-major-restrictions-claude-193145508.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:31 ET",
-        "pub_ts": 1796844705.0
       }
     ],
     "XAUUSD": [
@@ -3473,30 +3471,30 @@
     "KORU": 1796872743.3935716,
     "SOXL": 1796872632.6849444,
     "SMH": 1796872632.6849444,
-    "KSTR": 1796871629.556565,
-    "TLT": 1796871629.556565,
-    "SQQQ": 1796871629.556565,
-    "GLD": 1796871629.556565,
-    "IGV": 1796871629.556565,
+    "KSTR": 1796873260.965202,
+    "TLT": 1796873260.965202,
+    "SQQQ": 1796873260.965202,
+    "GLD": 1796873260.965202,
+    "IGV": 1796873260.965202,
     "SOXS": 1796871997.3560386,
-    "VIXY": 1796871629.556565,
+    "VIXY": 1796873260.965202,
     "NVDA": 1796871997.3560386,
     "TSM": 1796871997.3560386,
     "AMD": 1796871997.3560386,
     "AVGO": 1796872632.6849444,
-    "AMAT": 1796871629.556565,
+    "AMAT": 1796873260.965202,
     "QCOM": 1796872632.6849444,
-    "MSFT": 1796871629.556565,
-    "GOOGL": 1796871629.556565,
-    "ASML": 1796871629.556565,
-    "KOSPI": 1796871629.556565,
-    "META": 1796871629.556565,
-    "AAPL": 1796871629.556565,
-    "AMZN": 1796871629.556565,
-    "PLTR": 1796871629.556565,
-    "CRWV": 1796871629.556565,
+    "MSFT": 1796873260.965202,
+    "GOOGL": 1796873260.965202,
+    "ASML": 1796873260.965202,
+    "KOSPI": 1796873260.965202,
+    "META": 1796873260.965202,
+    "AAPL": 1796873260.965202,
+    "AMZN": 1796873260.965202,
+    "PLTR": 1796873260.965202,
+    "CRWV": 1796873260.965202,
     "NBIS": 1796871997.3560386,
-    "NOW": 1796871629.556565,
+    "NOW": 1796873260.965202,
     "BE": 1796871997.3560386,
     "APLD": 1796871997.3560386,
     "VST": 1796871997.3560386,
@@ -3517,10 +3515,10 @@
     "KO": 1796871997.3560386,
     "INTC": 1796872214.4869864,
     "AXP": 1796872632.6849444,
-    "VRT": 1796871629.556565,
-    "DELL": 1796871629.556565,
-    "CEG": 1796871629.556565,
-    "TSLA": 1796871629.556565,
+    "VRT": 1796873260.965202,
+    "DELL": 1796873260.965202,
+    "CEG": 1796873260.965202,
+    "TSLA": 1796873260.965202,
     "HPE": 1796871997.3560386,
     "OKLO": 1796872214.4869864,
     "FPS": 1796872214.4869864,
@@ -3534,7 +3532,7 @@
     "BTC-USD": 1796872632.6849444,
     "COIN": 1796872632.6849444,
     "LLY": 1796872632.6849444,
-    "ORCL": 1796871629.556565,
+    "ORCL": 1796873260.965202,
     "MRNA": 1796872743.3935716,
     "MCD": 1796872632.6849444,
     "NKE": 1796872743.3935716,
@@ -3544,7 +3542,7 @@
     "XOM": 1796872743.3935716,
     "PEP": 1796872743.3935716,
     "CAT": 1796872743.3935716,
-    "ANT": 1796871629.556565,
+    "ANT": 1796873260.965202,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796872632.6849444,
     "SKHYNIX": 1796872632.6849444,
@@ -3566,10 +3564,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
-    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
-    "event_name": "美国FOMC利率决策(下限)",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
