@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796874990.193,
-  "updated_at_et": "12-09 22:56 ET",
-  "updated_at_kst": "12:56 KST",
+  "updated_at_ts": 1796875253.274,
+  "updated_at_et": "12-09 23:00 ET",
+  "updated_at_kst": "13:00 KST",
   "macro_calendar": [
     {
       "event_id": "1599955",
@@ -24,6 +24,33 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210115857916800",
+      "title": "日本央行鹰派路线浮出水面：本月加息后明年再出手，终端利率预期升至2%",
+      "summary": "路透社调查显示，经济学家一致预计日本央行12月加息，且终端利率预期中值上调。不过，两名鹰派委员明年7月任期届满，继任人选可能影响未来的政策方向。",
+      "keywords": [
+        "加息"
+      ],
+      "pub_ts": 1796875137.0,
+      "time_et": "12-09 22:58 ET",
+      "time_bj": "11:58 BJ",
+      "time_kst": "12:58 KST",
+      "time_display": "22:58 ET / 11:58 BJ"
+    },
+    {
+      "id": "20261210115723232800",
+      "title": "巴克莱：预计美联储将在2027年3月再加息25个基点，而此前预测1月将是最后一次加息。",
+      "summary": "巴克莱：预计美联储将在2027年3月再加息25个基点，而此前预测1月将是最后一次加息。",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796875043.0,
+      "time_et": "12-09 22:57 ET",
+      "time_bj": "11:57 BJ",
+      "time_kst": "12:57 KST",
+      "time_display": "22:57 ET / 11:57 BJ"
+    },
     {
       "id": "20261210114647088800",
       "title": "加息不能太少，也不能太猛！沃什面临“两种毒药”抉择",
@@ -350,34 +377,6 @@
       "time_bj": "09:13 BJ",
       "time_kst": "10:13 KST",
       "time_display": "20:13 ET / 09:13 BJ"
-    },
-    {
-      "id": "20261210090341949800",
-      "title": "决战CPI！鹰派点阵图待通胀验证，1月加息预期会如何受到冲击？",
-      "summary": "美联储如预期加息25bp并在点阵图上给出鹰派指引，今晚11月CPI将对鹰派点阵图进行首次“拷问”，1月接近75%的加息预期是否会受到冲击？",
-      "keywords": [
-        "美联储",
-        "加息",
-        "CPI"
-      ],
-      "pub_ts": 1796864621.0,
-      "time_et": "12-09 20:03 ET",
-      "time_bj": "09:03 BJ",
-      "time_kst": "10:03 KST",
-      "time_display": "20:03 ET / 09:03 BJ"
-    },
-    {
-      "id": "20261210090005302800",
-      "title": "早盘开盘，国内期货主力合约涨多跌少，铂涨超3%，沪银、对二甲苯涨超2%，瓶片、20号胶、…",
-      "summary": "早盘开盘，国内期货主力合约涨多跌少，铂涨超3%，沪银、对二甲苯涨超2%，瓶片、20号胶、PTA涨近2%。跌幅方面，燃料油、生猪跌超1%，苹果、纸浆跌近1%。",
-      "keywords": [
-        "苹果"
-      ],
-      "pub_ts": 1796864405.0,
-      "time_et": "12-09 20:00 ET",
-      "time_bj": "09:00 BJ",
-      "time_kst": "10:00 KST",
-      "time_display": "20:00 ET / 09:00 BJ"
     }
   ],
   "ticker_news": {
@@ -941,8 +940,15 @@
         "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
         "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 22:28 ET",
-        "pub_ts": 1796873294.0
+        "time": "12-09 22:44 ET",
+        "pub_ts": 1796874245.0
+      },
+      {
+        "title": "Here's What $5,000 Invested in Nvidia Could Be Worth by the End of 2027",
+        "url": "https://www.fool.com/investing/2026/12/09/here-s-what-usd5-000-invested-in-nvidia-could-be-worth-by-the-end-of-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 22:36 ET",
+        "pub_ts": 1796873761.0
       },
       {
         "title": "Asian stocks lifted by Fed rate optimism after latest hike",
@@ -964,13 +970,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 19:44 ET",
         "pub_ts": 1796863453.0
-      },
-      {
-        "title": "U.S. stock futures turn sharply lower as Nscale delay sparks AI funding fears",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-nvidia-004018960.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 19:40 ET",
-        "pub_ts": 1796863218.0
       }
     ],
     "TSM": [
@@ -2004,6 +2003,13 @@
     ],
     "SPCX": [
       {
+        "title": "Michael Dell sends urgent message on Elon Musk’s SpaceX stock giveaway",
+        "url": "https://www.thestreet.com/investing/stocks/michael-dell-elon-musk-spacex-stock-giveaway?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 22:33 ET",
+        "pub_ts": 1796873580.0
+      },
+      {
         "title": "Is Space Exploration Technologies (SPCX) Undervalued After Tesla Halted Merger Talks?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/space-exploration-technologies-spcx-undervalued-031236719.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2030,13 +2036,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 20:05 ET",
         "pub_ts": 1796864739.0
-      },
-      {
-        "title": "Here's What $5,000 in SpaceX and $5,000 in Tesla Could Be Worth by 2035",
-        "url": "https://www.fool.com/investing/2026/12/09/heres-what-5000-in-spacex-and-5000-in-tesla-could-be-worth-by-2035/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 19:25 ET",
-        "pub_ts": 1796862301.0
       }
     ],
     "RKLB": [
@@ -3478,11 +3477,11 @@
     "SQQQ": 1796874790.979499,
     "GLD": 1796874790.979499,
     "IGV": 1796874790.979499,
-    "SOXS": 1796873514.762887,
+    "SOXS": 1796875253.2738223,
     "VIXY": 1796874790.979499,
-    "NVDA": 1796873514.762887,
-    "TSM": 1796873514.762887,
-    "AMD": 1796873514.762887,
+    "NVDA": 1796875253.2738223,
+    "TSM": 1796875253.2738223,
+    "AMD": 1796875253.2738223,
     "AVGO": 1796874163.3848996,
     "AMAT": 1796874790.979499,
     "QCOM": 1796874163.3848996,
@@ -3495,33 +3494,33 @@
     "AMZN": 1796874790.979499,
     "PLTR": 1796874790.979499,
     "CRWV": 1796874790.979499,
-    "NBIS": 1796873514.762887,
+    "NBIS": 1796875253.2738223,
     "NOW": 1796874790.979499,
-    "BE": 1796873514.762887,
-    "APLD": 1796873514.762887,
-    "VST": 1796873514.762887,
-    "COHR": 1796873514.762887,
-    "CRDO": 1796873514.762887,
-    "MRVL": 1796873514.762887,
-    "AXTI": 1796873514.762887,
-    "AAOI": 1796873514.762887,
-    "LITE": 1796873514.762887,
-    "GLW": 1796873514.762887,
-    "ASTS": 1796873514.762887,
-    "FN": 1796873514.762887,
-    "SPCX": 1796873514.762887,
-    "RKLB": 1796873514.762887,
-    "FLY": 1796873514.762887,
+    "BE": 1796875253.2738223,
+    "APLD": 1796875253.2738223,
+    "VST": 1796875253.2738223,
+    "COHR": 1796875253.2738223,
+    "CRDO": 1796875253.2738223,
+    "MRVL": 1796875253.2738223,
+    "AXTI": 1796875253.2738223,
+    "AAOI": 1796875253.2738223,
+    "LITE": 1796875253.2738223,
+    "GLW": 1796875253.2738223,
+    "ASTS": 1796875253.2738223,
+    "FN": 1796875253.2738223,
+    "SPCX": 1796875253.2738223,
+    "RKLB": 1796875253.2738223,
+    "FLY": 1796875253.2738223,
     "LUNR": 1796874163.3848996,
-    "NASA": 1796873514.762887,
-    "KO": 1796873514.762887,
+    "NASA": 1796875253.2738223,
+    "KO": 1796875253.2738223,
     "INTC": 1796873960.8912723,
     "AXP": 1796874163.3848996,
     "VRT": 1796874790.979499,
     "DELL": 1796874790.979499,
     "CEG": 1796874790.979499,
     "TSLA": 1796874790.979499,
-    "HPE": 1796873514.762887,
+    "HPE": 1796875253.2738223,
     "OKLO": 1796873960.8912723,
     "FPS": 1796873960.8912723,
     "MU": 1796874163.3848996,
@@ -3549,7 +3548,7 @@
     "TQQQ": 1796874163.3848996,
     "SKHYNIX": 1796874163.3848996,
     "SAMSUNG": 1796874163.3848996,
-    "AEHR": 1796873514.762887
+    "AEHR": 1796875253.2738223
   },
   "opex_shield": {
     "date": "2026-12-09",
