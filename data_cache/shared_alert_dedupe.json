@@ -207,9 +207,13 @@
     "2026-12-10:DEFENSIVE_FLIGHT:danger:SEVERE:+6.1": {
       "device": "PC",
       "ts": 1796936011.9022589
+    },
+    "2026-12-10:SR_ANCHOR:XAUUSD:S2:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796936155.3221967
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796936095.5643306,
-  "updated_at": "2026-12-10T20:54:55.564377+00:00"
+  "last_heartbeat_ts": 1796936157.2438858,
+  "updated_at": "2026-12-10T20:55:57.243930+00:00"
 }
