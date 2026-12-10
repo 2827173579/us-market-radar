@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796897343.462,
-  "updated_at_et": "12-10 05:09 ET",
-  "updated_at_kst": "19:09 KST",
+  "updated_at_ts": 1796897689.691,
+  "updated_at_et": "12-10 05:14 ET",
+  "updated_at_kst": "19:14 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 201,
+      "minutes_left": 196,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 201,
+      "minutes_left": 196,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -58,10 +58,11 @@
     },
     {
       "id": "20261210180632903800",
-      "title": "中央经济工作会议：要实施适度宽松的货币政策。综合运用降准降息等多种货币政策工具，保持流动…",
-      "summary": "中央经济工作会议：要实施适度宽松的货币政策。综合运用降准降息等多种货币政策工具，保持流动性充裕，适应融资结构变化优化金融供给，引导金融机构加大对科技创新、“六张网”建设、民营和中小微企业、服务消费等领域的支持力度。",
+      "title": "【中央经济工作会议：要实施适度宽松的货币政策，综合运用降准降息等多种货币政策工具，保持流…",
+      "summary": "【中央经济工作会议：要实施适度宽松的货币政策，综合运用降准降息等多种货币政策工具，保持流动性充裕】 12月10日讯，中央经济工作会议12月9日至10日在北京举行。中共中央总书记、国家主席、中央军委主席习近平出席会议并发表重要讲话。会议指出，要实施适度宽松的货币政策。综合运用降准降息等多种货币政策工具，保持流动性充裕。适应融资结构变化优化金融供给，引导金融机构加大对科技创新、“六张网”建设、民营和中小微企业、服务消费等领域的支持力度。保持人民币汇率在合理均衡水平上基本稳定。要强化就业优先政策。扩大就业容量，优化就业结构。加强对人工智能就业影响的监测评估和有效应对。搞活各类经营主体，支持创业带动就业，充分发挥中小微企业和服务业吸纳就业作用。要加强各类政策统筹协调。强化宏观政策取向一致性评估的约束力。涉企重大政策调整充分听取地方和企业意见，留出合理过渡期。坚持向改革要动力，坚决破除制约高质量发展的体制机制障碍。加强预期引导，营造理性平和、积极向上的社会氛围。",
       "keywords": [
-        "降息"
+        "降息",
+        "人工智能"
       ],
       "pub_ts": 1796897192.0,
       "time_et": "12-10 05:06 ET",
@@ -955,6 +956,13 @@
     ],
     "NVDA": [
       {
+        "title": "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&P, Nasdaq, Wall Street",
+        "url": "https://investorshub.advfn.com/market-news/article/41600/us-stock-futures-fall-as-nvidia-warns-of-potential-fines-and-investors-await-inflation-data-following-fed-rate-hike-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 04:57 ET",
+        "pub_ts": 1796896651.0
+      },
+      {
         "title": "Buy the Nvidia Dip: Jensen Huang Congressional Hearing Noise and Delayed Filing Doesn't Change the AI Bull Case",
         "url": "https://www.fool.com/investing/2026/12/10/buy-nvidia-dip-jensen-huang-congressional-hearing-noise-delayed-filing-change-ai-bull-case/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -981,13 +989,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 03:30 ET",
         "pub_ts": 1796891400.0
-      },
-      {
-        "title": "Dan Ives Cuts Jensen Huang’s Odds Of Staying Nvidia CEO To 70% — Sees A Decision Within 4 Weeks",
-        "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-cuts-jensen-huang-odds-nvidia-ceo-sees-decision-within-4-weeks/cN5ZwhSR9Dy?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 03:04 ET",
-        "pub_ts": 1796889877.0
       }
     ],
     "TSM": [
@@ -2206,6 +2207,13 @@
     ],
     "KO": [
       {
+        "title": "Coca-Cola Now Yields Just 2.2%. Is It the Safest Dividend Stock to Buy for 2027?",
+        "url": "https://www.fool.com/investing/2026/12/10/coca-cola-yield-22-percent-safest-dividend-stock-buy-2027-ko/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 05:05 ET",
+        "pub_ts": 1796897101.0
+      },
+      {
         "title": "Board of Directors of The Coca-Cola Company Elects New Officer",
         "url": "https://finance.yahoo.com/markets/stocks/articles/board-directors-coca-cola-company-201500400.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2232,13 +2240,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 08:48 ET",
         "pub_ts": 1796824110.0
-      },
-      {
-        "title": "Berkshire Hathaway Held These Consumer Dividend Stocks. Here’s What Each One Pays",
-        "url": "https://247wallst.com/investing/2026/12/09/berkshire-hathaway-held-these-consumer-dividend-stocks-heres-what-each-one-pays/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:00 ET",
-        "pub_ts": 1796821249.0
       }
     ],
     "INTC": [
@@ -3495,11 +3496,11 @@
     "SQQQ": 1796897173.781307,
     "GLD": 1796897173.781307,
     "IGV": 1796897048.5753255,
-    "SOXS": 1796895994.8797848,
+    "SOXS": 1796897689.6911798,
     "VIXY": 1796897173.781307,
-    "NVDA": 1796895994.8797848,
-    "TSM": 1796895994.8797848,
-    "AMD": 1796895994.8797848,
+    "NVDA": 1796897689.6911798,
+    "TSM": 1796897689.6911798,
+    "AMD": 1796897689.6911798,
     "AVGO": 1796896409.7715938,
     "AMAT": 1796897173.781307,
     "QCOM": 1796897048.5753255,
@@ -3512,33 +3513,33 @@
     "AMZN": 1796897173.781307,
     "PLTR": 1796897173.781307,
     "CRWV": 1796897173.781307,
-    "NBIS": 1796895994.8797848,
+    "NBIS": 1796897689.6911798,
     "NOW": 1796897173.781307,
-    "BE": 1796895994.8797848,
-    "APLD": 1796895994.8797848,
-    "VST": 1796895994.8797848,
-    "COHR": 1796895994.8797848,
-    "CRDO": 1796895994.8797848,
-    "MRVL": 1796895994.8797848,
-    "AXTI": 1796895994.8797848,
-    "AAOI": 1796895994.8797848,
-    "LITE": 1796895994.8797848,
-    "GLW": 1796895994.8797848,
-    "ASTS": 1796895994.8797848,
-    "FN": 1796895994.8797848,
-    "SPCX": 1796895994.8797848,
-    "RKLB": 1796895994.8797848,
-    "FLY": 1796895994.8797848,
+    "BE": 1796897689.6911798,
+    "APLD": 1796897689.6911798,
+    "VST": 1796897689.6911798,
+    "COHR": 1796897689.6911798,
+    "CRDO": 1796897689.6911798,
+    "MRVL": 1796897689.6911798,
+    "AXTI": 1796897689.6911798,
+    "AAOI": 1796897689.6911798,
+    "LITE": 1796897689.6911798,
+    "GLW": 1796897689.6911798,
+    "ASTS": 1796897689.6911798,
+    "FN": 1796897689.6911798,
+    "SPCX": 1796897689.6911798,
+    "RKLB": 1796897689.6911798,
+    "FLY": 1796897689.6911798,
     "LUNR": 1796897048.5753255,
-    "NASA": 1796895994.8797848,
-    "KO": 1796895994.8797848,
+    "NASA": 1796897689.6911798,
+    "KO": 1796897689.6911798,
     "INTC": 1796897048.5753255,
     "AXP": 1796896409.7715938,
     "VRT": 1796897173.781307,
     "DELL": 1796897343.461647,
     "CEG": 1796897343.461647,
     "TSLA": 1796897173.781307,
-    "HPE": 1796895994.8797848,
+    "HPE": 1796897689.6911798,
     "OKLO": 1796897048.5753255,
     "FPS": 1796897048.5753255,
     "MU": 1796897048.5753255,
@@ -3566,7 +3567,7 @@
     "TQQQ": 1796896409.7715938,
     "SKHYNIX": 1796897048.5753255,
     "SAMSUNG": 1796897048.5753255,
-    "AEHR": 1796895994.8797848
+    "AEHR": 1796897689.6911798
   },
   "opex_shield": {
     "date": "2026-12-10",
@@ -3584,10 +3585,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 201 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 196 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 201,
+    "minutes_left": 196,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
