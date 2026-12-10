@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796886456.514,
-  "updated_at_et": "12-10 02:07 ET",
-  "updated_at_kst": "16:07 KST",
+  "updated_at_ts": 1796886572.585,
+  "updated_at_et": "12-10 02:09 ET",
+  "updated_at_kst": "16:09 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 383,
+      "minutes_left": 381,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,13 +36,26 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 383,
+      "minutes_left": 381,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210150749185800",
+      "title": "【中国关税总水平降至7.3%，低于加入世贸组织承诺】 12月10日讯，从10日举行的国新…",
+      "summary": "【中国关税总水平降至7.3%，低于加入世贸组织承诺】 12月10日讯，从10日举行的国新办新闻发布会上获悉，中国加入世界贸易组织25年来，关税总水平从15.3%降至7.3%，低于9.8%的加入世贸组织承诺。服务贸易实际开放近120个分部门，增值电信、生物技术等服务业领域开放试点有序推进，金融、制造业领域准入限制已全部“清零”。",
+      "keywords": [
+        "关税"
+      ],
+      "pub_ts": 1796886469.0,
+      "time_et": "12-10 02:07 ET",
+      "time_bj": "15:07 BJ",
+      "time_kst": "16:07 KST",
+      "time_display": "02:07 ET / 15:07 BJ"
+    },
     {
       "id": "20261210150429757800",
       "title": "挂单报告：国际现货黄金有所反弹 欧美此处多空博弈激烈",
@@ -386,20 +399,6 @@
       "time_bj": "11:58 BJ",
       "time_kst": "12:58 KST",
       "time_display": "22:58 ET / 11:58 BJ"
-    },
-    {
-      "id": "20261210115723232800",
-      "title": "巴克莱：预计美联储将在2027年3月再加息25个基点，而此前预测1月将是最后一次加息。",
-      "summary": "巴克莱：预计美联储将在2027年3月再加息25个基点，而此前预测1月将是最后一次加息。",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796875043.0,
-      "time_et": "12-09 22:57 ET",
-      "time_bj": "11:57 BJ",
-      "time_kst": "12:57 KST",
-      "time_display": "22:57 ET / 11:57 BJ"
     }
   ],
   "ticker_news": {
@@ -3589,10 +3588,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 383 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 381 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 383,
+    "minutes_left": 381,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
