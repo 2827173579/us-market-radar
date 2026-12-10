@@ -1,29 +1,43 @@
 {
-  "updated_at_ts": 1796873260.965,
-  "updated_at_et": "12-09 22:27 ET",
-  "updated_at_kst": "12:27 KST",
+  "updated_at_ts": 1796873378.57,
+  "updated_at_et": "12-09 22:29 ET",
+  "updated_at_kst": "12:29 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "1599955",
+      "name": "美国FOMC利率决策(下限)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "previous": "3.75%",
+      "forecast": "4%",
+      "actual": "4%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "bearish",
+      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210112700491800",
+      "title": "美联储鹰派信号再升级，金价为何上演先跌后涨？",
+      "summary": "隔夜美联储如期加息，点阵图却比之前市场预期更鹰，金价短暂下探后突然拉升，随后又陷入反复。市场到底改了哪一笔押注，才让这一夜如此曲折？",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796873220.0,
+      "time_et": "12-09 22:27 ET",
+      "time_bj": "11:27 BJ",
+      "time_kst": "12:27 KST",
+      "time_display": "22:27 ET / 11:27 BJ"
+    },
     {
       "id": "20261210112429764800",
       "title": "日本央行鹰派路线浮出水面：本月加息后明年再出手，终端利率预期升至2%",
@@ -363,19 +377,6 @@
       "time_bj": "08:19 BJ",
       "time_kst": "09:19 KST",
       "time_display": "19:19 ET / 08:19 BJ"
-    },
-    {
-      "id": "20261210080548573800",
-      "title": "新闻交易员：一次负通胀读数，可能是今年最大的障眼法",
-      "summary": "美国11月CPI今夜公布，整体通胀可能转负，核心压力却仍在扩散，政策拐点远没有标题里那么近。美国政府停摆风险逼近，可能制造新的数据盲区。点击查看...",
-      "keywords": [
-        "CPI"
-      ],
-      "pub_ts": 1796861148.0,
-      "time_et": "12-09 19:05 ET",
-      "time_bj": "08:05 BJ",
-      "time_kst": "09:05 KST",
-      "time_display": "19:05 ET / 08:05 BJ"
     }
   ],
   "ticker_news": {
@@ -3564,10 +3565,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
+    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
+    "event_name": "美国FOMC利率决策(下限)",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
