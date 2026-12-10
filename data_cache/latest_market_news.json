@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796924916.669,
-  "updated_at_et": "12-10 12:48 ET",
-  "updated_at_kst": "02:48 KST",
+  "updated_at_ts": 1796925180.456,
+  "updated_at_et": "12-10 12:53 ET",
+  "updated_at_kst": "02:53 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -419,6 +419,13 @@
         "pub_ts": 1796123477.0
       },
       {
+        "title": "3 ETFs For Caterpillar As The Construction Boom Takes Shape",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-caterpillar-construction-boom-171339540.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:13 ET",
+        "pub_ts": 1796922819.0
+      },
+      {
         "title": "Stock Market Today: The Fed, Inflation, NVIDIA, and Jensen Huang Set to Make For a Volatile Morning",
         "url": "https://247wallst.com/?p=1729135&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -438,13 +445,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:22 ET",
         "pub_ts": 1796826120.0
-      },
-      {
-        "title": "Is DIA's Smaller Fall Worth $120,000 Of Gains?",
-        "url": "https://www.trefis.com/stock/dia/articles/631924/is-dia-s-smaller-fall-worth-120-000-of-gains/2026-12-07?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 13:28 ET",
-        "pub_ts": 1796668087.0
       }
     ],
     "IWM": [
@@ -1781,6 +1781,13 @@
     ],
     "MRVL": [
       {
+        "title": "Nvidia Hearing Puts Marvell Stock And Defense AI Chips In Focus",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-hearing-puts-marvell-stock-171519268.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:15 ET",
+        "pub_ts": 1796922919.0
+      },
+      {
         "title": "Marvell Grew Data Center Sales 75%. Broadcom’s AI Chips Just Grew 245%",
         "url": "https://www.tikr.com/blog/marvell-grew-data-center-sales-75-broadcoms-ai-chips-just-grew-245?ref=yahoofinance&tlnk=yf-261210-c2jxvh38&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1807,13 +1814,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 10:51 ET",
         "pub_ts": 1796917904.0
-      },
-      {
-        "title": "AMD, Marvell, and TSMC Could Be Setting Up for a Massive AI Rally Before Year-End",
-        "url": "https://247wallst.com/investing/2026/12/10/amd-marvell-and-tsmc-could-be-setting-up-for-a-massive-ai-rally-before-year-end/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:17 ET",
-        "pub_ts": 1796915850.0
       }
     ],
     "AXTI": [
@@ -2054,25 +2054,25 @@
         "pub_ts": 1796915428.0
       },
       {
+        "title": "SpaceX Stock Is Down 14% Since Its Public Debut. Is It a Buy for 2027?",
+        "url": "https://www.fool.com/investing/2026/12/10/spacex-stock-is-down-14-since-its-public-debut-is-it-a-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:31 ET",
+        "pub_ts": 1796923862.0
+      },
+      {
+        "title": "Musk: “They’re Running Out of Math Puzzles That AI Can’t Solve.” Good News for SpaceX’s Grok",
+        "url": "https://www.tikr.com/blog/musk-theyre-running-out-of-math-puzzles-that-ai-cant-solve-good-news-for-spacexs-grok?ref=yahoofinance&tlnk=yf-261210-xvghj7mh&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:15 ET",
+        "pub_ts": 1796922939.0
+      },
+      {
         "title": "ASI and SpaceX Combine Efforts to Enable a New Era of Space Transportation",
         "url": "https://finance.yahoo.com/technology/ai/articles/asi-spacex-combine-efforts-enable-170000820.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 12:00 ET",
         "pub_ts": 1796922000.0
-      },
-      {
-        "title": "SpaceX Tried to Buy Tesla. If They Try Again, It Should Be the Other Way Around.",
-        "url": "https://www.fool.com/investing/2026/12/10/spacex-tried-to-buy-tesla-if-they-try-again-it-should-be-the-other-way-around/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 11:58 ET",
-        "pub_ts": 1796921909.0
-      },
-      {
-        "title": "The Veiled Warning for Elon Musk and SpaceX Buried in Nvidia’s New 10-Q",
-        "url": "https://www.tikr.com/blog/the-veiled-warning-for-elon-musk-and-spacex-buried-in-nvidias-new-10-q?ref=yahoofinance&tlnk=yf-261210-xvqqwcrj&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 11:36 ET",
-        "pub_ts": 1796920568.0
       }
     ],
     "RKLB": [
@@ -2891,11 +2891,18 @@
     ],
     "COIN": [
       {
-        "title": "QUANTUM THREATS PUT BITCOIN SECURITY IN THE SPOTLIGHT",
+        "title": "Quantum threats put bitcoin Security in the spotlight",
         "url": "https://finance.yahoo.com/video/quantum-threats-put-bitcoin-security-in-the-spotlight-164855356.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 11:48 ET",
         "pub_ts": 1796921335.0
+      },
+      {
+        "title": "Coinbase (COIN) Stock May Look Rich After Code Red Security Push",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/coinbase-coin-stock-may-look-171338514.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:13 ET",
+        "pub_ts": 1796922818.0
       },
       {
         "title": "Coinbase Sets January Deadline To Make Bitcoin Holdings Resistant To Quantum Attacks, Sets Year-End 2027 Target For All Assets",
@@ -2917,13 +2924,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 10:29 ET",
         "pub_ts": 1796916540.0
-      },
-      {
-        "title": "What Sent Coinbase Stock Higher?",
-        "url": "https://www.trefis.com/stock/coin/articles/633674/what-sent-coinbase-stock-higher/2026-12-10?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:09 ET",
-        "pub_ts": 1796915359.0
       }
     ],
     "LLY": [
@@ -3501,11 +3501,11 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796923468.7828195,
-    "IWM": 1796923468.7828195,
+    "DIA": 1796925180.4564416,
+    "IWM": 1796925180.4564416,
     "SOXX": 1796923899.9952044,
-    "SPY": 1796923468.7828195,
-    "QQQ": 1796923468.7828195,
+    "SPY": 1796925180.4564416,
+    "QQQ": 1796925180.4564416,
     "KORU": 1796923899.9952044,
     "SOXL": 1796923899.9952044,
     "SMH": 1796923899.9952044,
@@ -3531,21 +3531,21 @@
     "AMZN": 1796924775.0711644,
     "PLTR": 1796924775.0711644,
     "CRWV": 1796924775.0711644,
-    "NBIS": 1796923468.7828195,
+    "NBIS": 1796925180.4564416,
     "NOW": 1796924775.0711644,
-    "BE": 1796923468.7828195,
-    "APLD": 1796923468.7828195,
-    "VST": 1796923468.7828195,
-    "COHR": 1796923468.7828195,
-    "CRDO": 1796923468.7828195,
-    "MRVL": 1796923468.7828195,
-    "AXTI": 1796923468.7828195,
-    "AAOI": 1796923468.7828195,
-    "LITE": 1796923468.7828195,
-    "GLW": 1796923468.7828195,
+    "BE": 1796925180.4564416,
+    "APLD": 1796925180.4564416,
+    "VST": 1796925180.4564416,
+    "COHR": 1796925180.4564416,
+    "CRDO": 1796925180.4564416,
+    "MRVL": 1796925180.4564416,
+    "AXTI": 1796925180.4564416,
+    "AAOI": 1796925180.4564416,
+    "LITE": 1796925180.4564416,
+    "GLW": 1796925180.4564416,
     "ASTS": 1796923899.9952044,
-    "FN": 1796923468.7828195,
-    "SPCX": 1796923468.7828195,
+    "FN": 1796925180.4564416,
+    "SPCX": 1796925180.4564416,
     "RKLB": 1796924082.677182,
     "FLY": 1796924082.677182,
     "LUNR": 1796924082.677182,
@@ -3568,9 +3568,9 @@
     "SNDK": 1796924775.0711644,
     "CRWD": 1796924855.694322,
     "BTC-USD": 1796924855.694322,
-    "COIN": 1796923468.7828195,
+    "COIN": 1796925180.4564416,
     "LLY": 1796923899.9952044,
-    "ORCL": 1796923468.7828195,
+    "ORCL": 1796925180.4564416,
     "MRNA": 1796923899.9952044,
     "MCD": 1796923899.9952044,
     "NKE": 1796923899.9952044,
@@ -3582,9 +3582,9 @@
     "CAT": 1796923899.9952044,
     "ANT": 1796923899.9952044,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796923468.7828195,
+    "TQQQ": 1796925180.4564416,
     "SKHYNIX": 1796924082.677182,
-    "SAMSUNG": 1796923538.6591206,
+    "SAMSUNG": 1796925180.4564416,
     "AEHR": 1796924775.0711644
   },
   "opex_shield": {
