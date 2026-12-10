@@ -1,86 +1,62 @@
 {
-  "updated_at_ts": 1796945234.176,
-  "updated_at_et": "12-10 18:27 ET",
-  "updated_at_kst": "08:27 KST",
+  "updated_at_ts": 1796945506.711,
+  "updated_at_et": "12-10 18:31 ET",
+  "updated_at_kst": "08:31 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI m/m",
-      "country": "USD",
+      "event_id": "1599971",
+      "name": "美国11月核心CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.3%",
-      "forecast": "0.2%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "2.6%",
+      "previous": "待公布",
       "forecast": "2.9%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "actual": "2.9%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "wscn"
     },
     {
-      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI m/m",
-      "country": "USD",
+      "event_id": "1599970",
+      "name": "美国11月CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.4%",
-      "forecast": "-0.1%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "3.7%",
+      "previous": "待公布",
       "forecast": "3.7%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "actual": "3.7%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211072508007800",
+      "title": "【美国得州ERCOT推迟18个AI开发项目】 12月11日讯，在美国得州州长格雷格·阿博…",
+      "summary": "【美国得州ERCOT推迟18个AI开发项目】 12月11日讯，在美国得州州长格雷格·阿博特下令审查数十亿美元规模的项目后，得克萨斯州电力可靠性委员会（ERCOT）推迟了18个与人工智能相关的开发项目。这一决定涉及约11吉瓦的预计电力需求。1吉瓦相当于一座传统核反应堆的发电容量。",
+      "keywords": [
+        "人工智能",
+        "AI"
+      ],
+      "pub_ts": 1796945108.0,
+      "time_et": "12-10 18:25 ET",
+      "time_bj": "07:25 BJ",
+      "time_kst": "08:25 KST",
+      "time_display": "18:25 ET / 07:25 BJ"
+    },
     {
       "id": "20261211070553468800",
       "title": "全球财经早餐 | 2026年12月11日",
@@ -436,21 +412,6 @@
       "time_bj": "00:39 BJ",
       "time_kst": "01:39 KST",
       "time_display": "11:39 ET / 00:39 BJ"
-    },
-    {
-      "id": "20261211003812383800",
-      "title": "标普500指数跌幅扩大至2%，纳指跌1.78%，道指跌2.33%。",
-      "summary": "标普500指数跌幅扩大至2%，纳指跌1.78%，道指跌2.33%。",
-      "keywords": [
-        "标普",
-        "纳指",
-        "道指"
-      ],
-      "pub_ts": 1796920692.0,
-      "time_et": "12-10 11:38 ET",
-      "time_bj": "00:38 BJ",
-      "time_kst": "01:38 KST",
-      "time_display": "11:38 ET / 00:38 BJ"
     }
   ],
   "ticker_news": {
@@ -1011,32 +972,25 @@
     ],
     "NVDA": [
       {
-        "title": "Palantir's Alex Karp praises Nvidia CEO Jensen Huang as a 'titan' of AI industry",
-        "url": "https://finance.yahoo.com/video/palantirs-alex-karp-praises-nvidia-ceo-jensen-huang-as-a-titan-of-ai-industry-220944735.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 17:09 ET",
-        "pub_ts": 1796940584.0
-      },
-      {
-        "title": "Could Washington's AI pushback end up hindering open-weight models?",
-        "url": "https://finance.yahoo.com/video/could-washingtons-ai-pushback-end-up-hindering-open-weight-models-220504392.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 17:05 ET",
-        "pub_ts": 1796940304.0
-      },
-      {
-        "title": "Nvidia's 'fourfold' developments are driving the tech sell-off: Strategist",
-        "url": "https://finance.yahoo.com/video/nvidias-fourfold-developments-are-driving-the-tech-sell-off-strategist-220129751.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 17:01 ET",
-        "pub_ts": 1796940089.0
-      },
-      {
         "title": "Dow Jones Futures: Market Dives In Ugly Day Two Fed Reaction; Nvidia Nears Lows As Recent Buys Buckle",
         "url": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures%3A-market.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 17:53 ET",
-        "pub_ts": 1796943217.0
+        "time": "12-10 18:29 ET",
+        "pub_ts": 1796945351.0
+      },
+      {
+        "title": "The Road Ahead for CEO Jensen Huang Will Likely Be a \"Roller-Coaster Ride.\" Here's What a $7,000 Investment in Nvidia Stock Could Be Worth in 1 Year, According to Wall Street.",
+        "url": "https://www.fool.com/investing/2026/12/10/the-road-ahead-for-ceo-jensen-huang-will-likely-be-a-roller-coaster-ride-here-s-what-a-usd7-000-investment-in-nvidia-stock-could-be-worth-in-1-year-according-to-wall-street/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 18:20 ET",
+        "pub_ts": 1796944801.0
+      },
+      {
+        "title": "Recession Chances for 2027 Are “Now 30%,” Double Normal, per Diane Swonk. An AI Unwind Would Hit Nvidia First",
+        "url": "https://www.tikr.com/blog/recession-chances-for-2027-are-now-30-double-normal-per-diane-swonk-an-ai-unwind-would-hit-nvidia-first?ref=yahoofinance&tlnk=yf-261210-cm9w3q84&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 17:46 ET",
+        "pub_ts": 1796942760.0
       },
       {
         "title": "2 No-Brainer Growth Stocks To Buy for 2027 No Matter What Happens With AI",
@@ -1044,6 +998,13 @@
         "source": "Yahoo Finance",
         "time": "12-10 17:41 ET",
         "pub_ts": 1796942461.0
+      },
+      {
+        "title": "Nvidia sends warning on CoreWeave stock after Bank of America nod",
+        "url": "https://www.thestreet.com/investing/stocks/nvidia-sends-warning-on-coreweave-stock-after-bank-of-america-nod?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 17:33 ET",
+        "pub_ts": 1796941980.0
       }
     ],
     "TSM": [
@@ -1085,6 +1046,13 @@
     ],
     "AMD": [
       {
+        "title": "AMD Lost 17% in a Week on AI Spending Fears. Citi Still Sees $720",
+        "url": "https://www.tikr.com/blog/amd-lost-17-in-a-week-on-ai-spending-fears-citi-still-sees-720?ref=yahoofinance&tlnk=yf-261210-cp6c7v9j&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 18:16 ET",
+        "pub_ts": 1796944607.0
+      },
+      {
         "title": "Advanced Micro Devices (AMD) Suffers a Larger Drop Than the General Market: Key Insights",
         "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-suffers-214503062.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1111,13 +1079,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 15:09 ET",
         "pub_ts": 1796933359.0
-      },
-      {
-        "title": "AI Server Forecast Cut “by 21%” per Bloomberg. Cue the AI Cliff.",
-        "url": "https://www.tikr.com/blog/ai-server-forecast-cut-by-21-per-bloomberg-cue-the-ai-cliff?ref=yahoofinance&tlnk=yf-261210-6f7863cg&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 14:06 ET",
-        "pub_ts": 1796929586.0
       }
     ],
     "AVGO": [
@@ -1254,18 +1215,18 @@
         "pub_ts": 1796924733.0
       },
       {
-        "title": "Trends & Strategies Shaping the $5.68 Billion AI Image Recognition Market 2026-2031 Featuring Google, Clarifai, IBM, Intel, Micron Technology, Microsoft, NVIDIA & Other Key Players",
-        "url": "https://finance.yahoo.com/technology/ai/articles/trends-strategies-shaping-5-68-161900364.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 11:19 ET",
-        "pub_ts": 1796919540.0
-      },
-      {
         "title": "Palantir CEO Alex Karp on AI's future",
         "url": "https://finance.yahoo.com/video/palantir-ceo-alex-karp-on-ais-future-221045532.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 17:10 ET",
         "pub_ts": 1796940645.0
+      },
+      {
+        "title": "Palantir CEO Alex Karp's latest AI offering fuels the open vs. closed model debate",
+        "url": "https://finance.yahoo.com/video/palantir-ceo-alex-karps-latest-ai-offering-fuels-the-open-vs-closed-model-debate-213220474.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 16:27 ET",
+        "pub_ts": 1796938058.0
       }
     ],
     "GOOGL": [
@@ -1275,6 +1236,13 @@
         "source": "Yahoo Finance",
         "time": "12-10 16:45 ET",
         "pub_ts": 1796939105.0
+      },
+      {
+        "title": "Could Broadcom Actually Climb 114%? Or Is Baird Totally Wrong?",
+        "url": "https://www.tikr.com/blog/could-broadcom-actually-climb-114-or-is-baird-totally-wrong?ref=yahoofinance&tlnk=yf-261210-pvqwm76w&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 17:53 ET",
+        "pub_ts": 1796943204.0
       },
       {
         "title": "Alphabet Inc. (GOOG) Dips More Than Broader Market: What You Should Know",
@@ -1296,13 +1264,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 16:40 ET",
         "pub_ts": 1796938853.0
-      },
-      {
-        "title": "Reddit’s (RDDT) Human Content Could Be Its Biggest AI Advantage",
-        "url": "https://finance.yahoo.com/media-advertising/articles/reddit-rddt-human-content-could-213100178.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 16:31 ET",
-        "pub_ts": 1796938260.0
       }
     ],
     "ASML": [
@@ -1476,21 +1437,28 @@
         "pub_ts": 1796925682.0
       },
       {
+        "title": "Costco Wholesale Corp. Q1 2027 Earnings Call: Live Updates of $COST Earnings, Stock Forecast",
+        "url": "https://www.thestreet.com/latest-news/costco-wholesale-corp-cost-q1-2027-earnings-call-stock-updates?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 18:20 ET",
+        "pub_ts": 1796944831.0
+      },
+      {
         "title": "Amazon Takes Aim at Apple's Turf With Major AI Push",
         "url": "https://finance.yahoo.com/technology/ai/articles/amazon-takes-aim-apples-turf-202324971.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 15:23 ET",
         "pub_ts": 1796934204.0
-      },
-      {
-        "title": "Shippers Are Screaming: Freight Capacity Crunch is Here",
-        "url": "https://finance.yahoo.com/economy/articles/shippers-screaming-freight-capacity-crunch-194317007.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 14:43 ET",
-        "pub_ts": 1796931797.0
       }
     ],
     "PLTR": [
+      {
+        "title": "Palantir CEO Alex Karp warns one AI model to rule them all would be 'disastrous' for the US",
+        "url": "https://finance.yahoo.com/technology/article/palantir-ceo-alex-karp-warns-one-ai-model-to-rule-them-all-would-be-disastrous-for-the-us-230349858.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 18:03 ET",
+        "pub_ts": 1796943829.0
+      },
       {
         "title": "Palantir CEO Alex Karp on AI's future",
         "url": "https://finance.yahoo.com/video/palantir-ceo-alex-karp-on-ais-future-221045532.html?.tsrc=rss",
@@ -1518,13 +1486,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 16:27 ET",
         "pub_ts": 1796938058.0
-      },
-      {
-        "title": "Dow Jones Futures: Market Dives In Ugly Day Two Fed Reaction; Nvidia Nears Lows As Recent Buys Buckle",
-        "url": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures%3A-market.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 17:53 ET",
-        "pub_ts": 1796943217.0
       }
     ],
     "CRWV": [
@@ -3555,28 +3516,28 @@
     "SMH": 1796944359.59466,
     "KSTR": 1796944359.59466,
     "TLT": 1796944359.59466,
-    "SQQQ": 1796943855.36614,
-    "GLD": 1796943855.36614,
+    "SQQQ": 1796945506.710918,
+    "GLD": 1796945506.710918,
     "IGV": 1796944887.8961306,
-    "SOXS": 1796943855.36614,
-    "VIXY": 1796943855.36614,
-    "NVDA": 1796943855.36614,
-    "TSM": 1796943855.36614,
-    "AMD": 1796943855.36614,
+    "SOXS": 1796945506.710918,
+    "VIXY": 1796945506.710918,
+    "NVDA": 1796945506.710918,
+    "TSM": 1796945506.710918,
+    "AMD": 1796945506.710918,
     "AVGO": 1796944359.59466,
-    "AMAT": 1796943855.36614,
+    "AMAT": 1796945506.710918,
     "QCOM": 1796944454.7572877,
-    "MSFT": 1796943855.36614,
-    "GOOGL": 1796943855.36614,
-    "ASML": 1796943855.36614,
+    "MSFT": 1796945506.710918,
+    "GOOGL": 1796945506.710918,
+    "ASML": 1796945506.710918,
     "KOSPI": 1796944887.8961306,
-    "META": 1796943855.36614,
-    "AAPL": 1796943855.36614,
-    "AMZN": 1796943855.36614,
-    "PLTR": 1796943855.36614,
-    "CRWV": 1796943855.36614,
+    "META": 1796945506.710918,
+    "AAPL": 1796945506.710918,
+    "AMZN": 1796945506.710918,
+    "PLTR": 1796945506.710918,
+    "CRWV": 1796945506.710918,
     "NBIS": 1796944253.192872,
-    "NOW": 1796943855.36614,
+    "NOW": 1796945506.710918,
     "BE": 1796944253.192872,
     "APLD": 1796944253.192872,
     "VST": 1796944253.192872,
@@ -3629,7 +3590,7 @@
     "TQQQ": 1796944253.192872,
     "SKHYNIX": 1796944887.8961306,
     "SAMSUNG": 1796944359.59466,
-    "AEHR": 1796943855.36614
+    "AEHR": 1796945506.710918
   },
   "opex_shield": {
     "date": "2026-12-10",
@@ -3646,10 +3607,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Core CPI m/m",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
+    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
+    "event_name": "美国11月核心CPI同比",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
