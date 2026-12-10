@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796863930.378,
-  "updated_at_et": "12-09 19:52 ET",
-  "updated_at_kst": "09:52 KST",
+  "updated_at_ts": 1796864233.162,
+  "updated_at_et": "12-09 19:57 ET",
+  "updated_at_kst": "09:57 KST",
   "macro_calendar": [
     {
-      "event_id": "1599955",
-      "name": "美国FOMC利率决策(下限)",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "3.75%",
-      "forecast": "4%",
-      "actual": "4%",
-      "unit": "%",
-      "status": "released",
+      "previous": "4.00%",
+      "forecast": "4.25%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "bearish",
-      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -2592,6 +2592,13 @@
     ],
     "SKHY": [
       {
+        "title": "SK hynix (KOSE:A000660) Pullback Tests The Bull Case As Undervalued View Holds",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-kose-a000660-pullback-001535844.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 19:15 ET",
+        "pub_ts": 1796861735.0
+      },
+      {
         "title": "Applied Materials vs. SK Hynix: Which Tech Stock Is a Better Buy for 2027?",
         "url": "https://www.fool.com/coverage/better-buy/2026/12/09/applied-materials-vs-sk-hynix-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2618,13 +2625,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 11:30 ET",
         "pub_ts": 1796833845.0
-      },
-      {
-        "title": "Down More Than 30% in 3 Months, Here’s How You Should Play the SK Hynix Stock Dip",
-        "url": "https://www.barchart.com/story/news/9208507/down-more-than-30-in-3-months-heres-how-you-should-play-the-sk-hynix-stock-dip?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:10 ET",
-        "pub_ts": 1796829043.0
       }
     ],
     "WDC": [
@@ -3511,17 +3511,17 @@
     "LUNR": 1796862922.0865889,
     "NASA": 1796863845.7750375,
     "KO": 1796863845.7750375,
-    "INTC": 1796862599.9556122,
+    "INTC": 1796864233.1620395,
     "AXP": 1796862922.0865889,
     "VRT": 1796863560.5051086,
     "DELL": 1796863560.5051086,
     "CEG": 1796863560.5051086,
     "TSLA": 1796863560.5051086,
     "HPE": 1796863930.3775918,
-    "OKLO": 1796862599.9556122,
-    "FPS": 1796862599.9556122,
+    "OKLO": 1796864233.1620395,
+    "FPS": 1796864233.1620395,
     "MU": 1796862922.0865889,
-    "SKHY": 1796862599.9556122,
+    "SKHY": 1796864233.1620395,
     "WDC": 1796862922.0865889,
     "STX": 1796862922.0865889,
     "MSTR": 1796862922.0865889,
@@ -3562,10 +3562,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
-    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
-    "event_name": "美国FOMC利率决策(下限)",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
