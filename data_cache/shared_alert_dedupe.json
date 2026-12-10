@@ -247,9 +247,13 @@
     "2026-12-10:DEFENSIVE_FLIGHT:neutral:NONE:+0.3": {
       "device": "PC",
       "ts": 1796939191.7254548
+    },
+    "2026-12-10:PEP:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796939279.0718918
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796938927.4063137,
-  "updated_at": "2026-12-10T21:46:31.725500+00:00"
+  "last_heartbeat_ts": 1796939204.9213057,
+  "updated_at": "2026-12-10T21:47:59.071938+00:00"
 }
