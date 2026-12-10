@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796892525.694,
-  "updated_at_et": "12-10 03:48 ET",
-  "updated_at_kst": "17:48 KST",
+  "updated_at_ts": 1796892651.668,
+  "updated_at_et": "12-10 03:50 ET",
+  "updated_at_kst": "17:50 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 282,
+      "minutes_left": 280,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 282,
+      "minutes_left": 280,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -3570,7 +3570,7 @@
     "WMT": 1796892437.786034,
     "XOM": 1796892437.786034,
     "PEP": 1796892437.786034,
-    "CAT": 1796891064.064398,
+    "CAT": 1796892651.667931,
     "ANT": 1796892437.786034,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796891711.1878932,
@@ -3594,10 +3594,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 282 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 280 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 282,
+    "minutes_left": 280,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
