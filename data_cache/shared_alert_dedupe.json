@@ -39,9 +39,21 @@
     "2026-12-10:XAUUSD/GLD:5M_ENTRY": {
       "device": "PC",
       "ts": 1796926615.4425538
+    },
+    "2026-12-10:SR_ANCHOR:SOXX:S1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796927387.08077
+    },
+    "KOL_PARTIAL:2026-12-10:KOL_AMAT_SHORT_2026-12-10_1": {
+      "device": "PC",
+      "ts": 1796927394.7534773
+    },
+    "2026-12-10:DEFENSIVE_FLIGHT:danger:SEVERE:+6.2": {
+      "device": "PC",
+      "ts": 1796927397.5572934
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796927247.8711307,
-  "updated_at": "2026-12-10T18:27:27.871181+00:00"
+  "last_heartbeat_ts": 1796927334.3567896,
+  "updated_at": "2026-12-10T18:29:57.557352+00:00"
 }
