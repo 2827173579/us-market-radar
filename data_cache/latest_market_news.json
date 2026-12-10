@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796865926.087,
-  "updated_at_et": "12-09 20:25 ET",
-  "updated_at_kst": "10:25 KST",
+  "updated_at_ts": 1796866154.074,
+  "updated_at_et": "12-09 20:29 ET",
+  "updated_at_kst": "10:29 KST",
   "macro_calendar": [
     {
       "event_id": "1599955",
@@ -24,6 +24,33 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210092838703800",
+      "title": "WTI原油日内下跌1.00%，现报81.48美元/桶。",
+      "summary": "WTI原油日内下跌1.00%，现报81.48美元/桶。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796866118.0,
+      "time_et": "12-09 20:28 ET",
+      "time_bj": "09:28 BJ",
+      "time_kst": "10:28 KST",
+      "time_display": "20:28 ET / 09:28 BJ"
+    },
+    {
+      "id": "20261210092525238800",
+      "title": "A股开盘，上证指数涨0.32%，深证成指涨0.55%，创业板指涨0.95%。白酒、乳业、…",
+      "summary": "A股开盘，上证指数涨0.32%，深证成指涨0.55%，创业板指涨0.95%。白酒、乳业、量子科技板块跌幅居前，存储芯片、CPO、PCB概念涨幅居前。",
+      "keywords": [
+        "芯片",
+        "存储"
+      ],
+      "pub_ts": 1796865925.0,
+      "time_et": "12-09 20:25 ET",
+      "time_bj": "09:25 BJ",
+      "time_kst": "10:25 KST",
+      "time_display": "20:25 ET / 09:25 BJ"
+    },
     {
       "id": "20261210091952481800",
       "title": "现货黄金日内下跌50.00美元，现报3782.98美元/盎司，跌幅1.30%。",
@@ -354,34 +381,6 @@
       "time_bj": "05:52 BJ",
       "time_kst": "06:52 KST",
       "time_display": "16:52 ET / 05:52 BJ"
-    },
-    {
-      "id": "20261210055141908800",
-      "title": "英伟达(NVDA.O)：警告人工智能算力新兴云服务商正面临融资延迟。",
-      "summary": "英伟达(NVDA.O)：警告人工智能算力新兴云服务商正面临融资延迟。",
-      "keywords": [
-        "英伟达",
-        "人工智能",
-        "算力"
-      ],
-      "pub_ts": 1796853101.0,
-      "time_et": "12-09 16:51 ET",
-      "time_bj": "05:51 BJ",
-      "time_kst": "06:51 KST",
-      "time_display": "16:51 ET / 05:51 BJ"
-    },
-    {
-      "id": "20261210054957953800",
-      "title": "英伟达(NVDA.O)：可能因交付问题面临重大罚款。",
-      "summary": "英伟达(NVDA.O)：可能因交付问题面临重大罚款。",
-      "keywords": [
-        "英伟达"
-      ],
-      "pub_ts": 1796852997.0,
-      "time_et": "12-09 16:49 ET",
-      "time_bj": "05:49 BJ",
-      "time_kst": "06:49 KST",
-      "time_display": "16:49 ET / 05:49 BJ"
     }
   ],
   "ticker_news": {
@@ -1053,11 +1052,18 @@
     ],
     "AVGO": [
       {
+        "title": "Broadcom Q4 Earnings Call Highlights",
+        "url": "https://www.marketbeat.com/instant-alerts/transcript-broadcom-q4-earnings-call-highlights-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 20:13 ET",
+        "pub_ts": 1796865187.0
+      },
+      {
         "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
         "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures%3A-nvidia.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 19:49 ET",
-        "pub_ts": 1796863798.0
+        "time": "12-09 20:01 ET",
+        "pub_ts": 1796864496.0
       },
       {
         "title": "Broadcom Inc (AVGO) Q4 2026 Earnings Call Highlights: Record $35. ...",
@@ -1079,13 +1085,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 19:05 ET",
         "pub_ts": 1796861152.0
-      },
-      {
-        "title": "Broadcom Inc. Q4 2026 Earnings Call: Recap of $AVGO Earnings, Stock Forecast",
-        "url": "https://www.thestreet.com/latest-news/broadcom-inc-avgo-q4-2026-earnings-call-stock-updates?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 18:29 ET",
-        "pub_ts": 1796858980.0
       }
     ],
     "AMAT": [
@@ -2570,6 +2569,13 @@
         "pub_ts": 1796862811.0
       },
       {
+        "title": "Opinion: Sandisk Is 68% Below Its High. 8x Fiscal 2028 Earnings Would Take It Back to $292",
+        "url": "https://www.tikr.com/blog/opinion-sandisk-is-65-below-its-high-8x-fiscal-2028-earnings-would-take-it-back-to-292?ref=yahoofinance&tlnk=yf-261209-x3wcmfr7&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 19:06 ET",
+        "pub_ts": 1796861168.0
+      },
+      {
         "title": "Micron, Sandisk or Western Digital? Only One Memory Stock Gets My Money Through 2027",
         "url": "https://www.tikr.com/blog/micron-sandisk-or-western-digital-only-one-memory-stock-gets-my-money-through-2027?ref=yahoofinance&tlnk=yf-261209-37mg9h6q&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2589,13 +2595,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 17:38 ET",
         "pub_ts": 1796855923.0
-      },
-      {
-        "title": "Stock Market Today, Dec. 9: Micron Jumps as CHIPS Act Buyback Restriction Expires",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-micron-jumps-as-chips-act-buyback-restriction-expires/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 17:09 ET",
-        "pub_ts": 1796854181.0
       }
     ],
     "SKHY": [
@@ -2748,6 +2747,13 @@
     ],
     "SNDK": [
       {
+        "title": "Opinion: Sandisk Is 68% Below Its High. 8x Fiscal 2028 Earnings Would Take It Back to $292",
+        "url": "https://www.tikr.com/blog/opinion-sandisk-is-65-below-its-high-8x-fiscal-2028-earnings-would-take-it-back-to-292?ref=yahoofinance&tlnk=yf-261209-x3wcmfr7&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 19:06 ET",
+        "pub_ts": 1796861168.0
+      },
+      {
         "title": "Micron, Sandisk or Western Digital? Only One Memory Stock Gets My Money Through 2027",
         "url": "https://www.tikr.com/blog/micron-sandisk-or-western-digital-only-one-memory-stock-gets-my-money-through-2027?ref=yahoofinance&tlnk=yf-261209-37mg9h6q&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2774,13 +2780,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:50 ET",
         "pub_ts": 1796845848.0
-      },
-      {
-        "title": "SanDisk Corporation (SNDK) Is Betting on an AI Memory Boom: Could NAND Demand Drive Higher Earnings?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/sandisk-corporation-sndk-betting-ai-194427911.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:44 ET",
-        "pub_ts": 1796845467.0
       }
     ],
     "CRWD": [
@@ -2822,6 +2821,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Crypto Analyst That Called Bitcoin's Drop to $40,000 a Year Early Gives His Roadmap to $160,000",
+        "url": "https://beincrypto.com/bitcoin-40k-investor-three-year-outlook/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 19:37 ET",
+        "pub_ts": 1796863064.0
+      },
+      {
         "title": "Bitdeer (BTDR) Skyrockets 22%. Here’s What Boosted Investor Confidence",
         "url": "https://finance.yahoo.com/markets/stocks/articles/bitdeer-btdr-skyrockets-22-boosted-003706964.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2848,13 +2854,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 18:28 ET",
         "pub_ts": 1796858882.0
-      },
-      {
-        "title": "1. Crypto Market Today, Dec. 9: Bitcoin Climbs Past $50,000 as Fed Raises Rates and Wall Street Gets a Major Crypto Policy Boost",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/1-crypto-market-today-dec-9-bitcoin-climbs-past-usd50-000-as-fed-raises-rates-and-wall-street-gets-a-major-crypto-policy-boost/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 17:53 ET",
-        "pub_ts": 1796856786.0
       }
     ],
     "COIN": [
@@ -3469,14 +3468,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796864640.5944037,
-    "IWM": 1796864640.5944037,
-    "SOXX": 1796864640.5944037,
-    "SPY": 1796864640.5944037,
-    "QQQ": 1796864435.564594,
+    "DIA": 1796866154.0736651,
+    "IWM": 1796866154.0736651,
+    "SOXX": 1796866154.0736651,
+    "SPY": 1796866154.0736651,
+    "QQQ": 1796866154.0736651,
     "KORU": 1796864640.5944037,
-    "SOXL": 1796864640.5944037,
-    "SMH": 1796864640.5944037,
+    "SOXL": 1796866154.0736651,
+    "SMH": 1796866154.0736651,
     "KSTR": 1796865070.0736854,
     "TLT": 1796865070.0736854,
     "SQQQ": 1796865070.0736854,
@@ -3487,9 +3486,9 @@
     "NVDA": 1796865518.4696229,
     "TSM": 1796865518.4696229,
     "AMD": 1796865518.4696229,
-    "AVGO": 1796864435.564594,
+    "AVGO": 1796866154.0736651,
     "AMAT": 1796865070.0736854,
-    "QCOM": 1796864435.564594,
+    "QCOM": 1796866154.0736651,
     "MSFT": 1796865070.0736854,
     "GOOGL": 1796865070.0736854,
     "ASML": 1796865070.0736854,
@@ -3516,11 +3515,11 @@
     "SPCX": 1796865518.4696229,
     "RKLB": 1796865518.4696229,
     "FLY": 1796865518.4696229,
-    "LUNR": 1796864435.564594,
+    "LUNR": 1796866154.0736651,
     "NASA": 1796865518.4696229,
     "KO": 1796865518.4696229,
     "INTC": 1796865759.2612314,
-    "AXP": 1796864435.564594,
+    "AXP": 1796866154.0736651,
     "VRT": 1796865070.0736854,
     "DELL": 1796865070.0736854,
     "CEG": 1796865070.0736854,
@@ -3528,19 +3527,19 @@
     "HPE": 1796865518.4696229,
     "OKLO": 1796865759.2612314,
     "FPS": 1796865759.2612314,
-    "MU": 1796864435.564594,
+    "MU": 1796866154.0736651,
     "SKHY": 1796865759.2612314,
-    "WDC": 1796864435.564594,
-    "STX": 1796864435.564594,
-    "MSTR": 1796864435.564594,
-    "SNDK": 1796864435.564594,
-    "CRWD": 1796864435.564594,
-    "BTC-USD": 1796864435.564594,
-    "COIN": 1796864435.564594,
-    "LLY": 1796864435.564594,
+    "WDC": 1796866154.0736651,
+    "STX": 1796866154.0736651,
+    "MSTR": 1796866154.0736651,
+    "SNDK": 1796866154.0736651,
+    "CRWD": 1796866154.0736651,
+    "BTC-USD": 1796866154.0736651,
+    "COIN": 1796866154.0736651,
+    "LLY": 1796866154.0736651,
     "ORCL": 1796865070.0736854,
     "MRNA": 1796864640.5944037,
-    "MCD": 1796864435.564594,
+    "MCD": 1796866154.0736651,
     "NKE": 1796864640.5944037,
     "V": 1796864640.5944037,
     "JPM": 1796864640.5944037,
@@ -3550,9 +3549,9 @@
     "CAT": 1796864640.5944037,
     "ANT": 1796865070.0736854,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796864435.564594,
-    "SKHYNIX": 1796864435.564594,
-    "SAMSUNG": 1796864435.564594,
+    "TQQQ": 1796866154.0736651,
+    "SKHYNIX": 1796866154.0736651,
+    "SAMSUNG": 1796866154.0736651,
     "AEHR": 1796865518.4696229
   },
   "opex_shield": {
