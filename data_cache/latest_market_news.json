@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796918417.569,
-  "updated_at_et": "12-10 11:00 ET",
-  "updated_at_kst": "01:00 KST",
+  "updated_at_ts": 1796918697.266,
+  "updated_at_et": "12-10 11:04 ET",
+  "updated_at_kst": "01:04 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,21 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211000000001800",
+      "title": "【今日重点关注的财经数据与事件：2026年12月11日 周五】 ① 15:00 英国10…",
+      "summary": "【今日重点关注的财经数据与事件：2026年12月11日 周五】 ① 15:00 英国10月三个月GDP月率 ② 15:00 英国10月制造业产出月率 ③ 15:00 英国10月季调后商品贸易帐 ④ 15:00 英国10月工业产出月率 ⑤ 15:45 法国11月CPI月率终值 ⑥ 17:00 IEA公布月度原油市场报告 ⑦ 22:40 美联储古尔斯比发表讲话 ⑧ 22:40 美联储巴尔金发表讲话 ⑨ 次日02:00 美国至12月11日当周石油钻井总数 ⑩ 次日03:00 美联储理事沃勒发表讲话 ⑪ 次日03:15 美联储理事丽莎·库克发表讲话",
+      "keywords": [
+        "美联储",
+        "CPI",
+        "原油"
+      ],
+      "pub_ts": 1796918400.0,
+      "time_et": "12-10 11:00 ET",
+      "time_bj": "00:00 BJ",
+      "time_kst": "01:00 KST",
+      "time_display": "11:00 ET / 00:00 BJ"
+    },
     {
       "id": "20261210234304141800",
       "title": "【通胀顽固叠加鹰派加息预期 美元迎来强势窗口】 12月10日讯， 因美国通胀数据进一步巩…",
@@ -395,19 +410,6 @@
       "time_bj": "21:55 BJ",
       "time_kst": "22:55 KST",
       "time_display": "08:55 ET / 21:55 BJ"
-    },
-    {
-      "id": "20261210215341194800",
-      "title": "【伦敦金属交易所：调整铝近月借贷规则】 12月10日讯，伦敦金属交易所（LME）周四采取…",
-      "summary": "【伦敦金属交易所：调整铝近月借贷规则】 12月10日讯，伦敦金属交易所（LME）周四采取进一步措施，以平抑铝市场交易。当前铝市场正受到挤仓行情的困扰。这家全球历史最悠久、规模最大的工业金属交易所表示，将把近月借贷规则的最低门槛从50%下调至30%，新规将于明天（周五）生效。LME表示，此次措施旨在暂时缓解市场压力，但如有必要，不排除采取进一步行动。",
-      "keywords": [
-        "伦敦金"
-      ],
-      "pub_ts": 1796910821.0,
-      "time_et": "12-10 08:53 ET",
-      "time_bj": "21:53 BJ",
-      "time_kst": "22:53 KST",
-      "time_display": "08:53 ET / 21:53 BJ"
     }
   ],
   "ticker_news": {
@@ -1516,6 +1518,20 @@
     ],
     "NBIS": [
       {
+        "title": "Nscale begins 'managed ramp-down' at data center Anthropic promised $45B toward",
+        "url": "https://finance.yahoo.com/technology/article/nscale-begins-managed-ramp-down-at-data-center-anthropic-promised-45b-toward-160310846.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 11:03 ET",
+        "pub_ts": 1796918590.0
+      },
+      {
+        "title": "Nebius’ IR Head on Nvidia: “There’s No Guarantees, Backstop, Revenue Share.” Nvidia’s 10-Q Can Check That",
+        "url": "https://www.tikr.com/blog/nebius-ir-head-on-nvidia-theres-no-guarantees-backstop-revenue-share-nvidias-10-q-can-check-that?ref=yahoofinance&tlnk=yf-261210-c9jg34f5&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:21 ET",
+        "pub_ts": 1796916069.0
+      },
+      {
         "title": "BlackRock Just Added $300 Million of Nebius Which is Enough to Keep Me Adding",
         "url": "https://247wallst.com/investing/2026/12/10/blackrock-just-added-300-million-of-nebius-which-is-enough-to-keep-me-adding/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1535,20 +1551,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 08:21 ET",
         "pub_ts": 1796908870.0
-      },
-      {
-        "title": "Nebius Group (NBIS) Brings Global Security Tools Into Its AI Cloud",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nebius-group-nbis-brings-global-131006939.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:10 ET",
-        "pub_ts": 1796908206.0
-      },
-      {
-        "title": "Why Nebius Stock At $100 Hinges On Lenders",
-        "url": "https://www.trefis.com/stock/nbis/articles/633518/why-nebius-stock-at-100-hinges-on-lenders/2026-12-10?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 07:03 ET",
-        "pub_ts": 1796904203.0
       }
     ],
     "NOW": [
@@ -2041,6 +2043,13 @@
         "pub_ts": 1796916080.0
       },
       {
+        "title": "Decoding the Fed rate decision, and Sozzi's bottom lines for Nvidia and Broadcom",
+        "url": "https://finance.yahoo.com/video/decoding-the-fed-rate-decision-and-sozzis-bottom-lines-for-nvidia-and-broadcom-151028190.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:10 ET",
+        "pub_ts": 1796915428.0
+      },
+      {
         "title": "Apollo CEO Marc Rowan: SpaceX Asked for $40 Billion and Got $44 Billion",
         "url": "https://247wallst.com/investing/2026/12/10/apollo-ceo-marc-rowan-spacex-asked-for-40-billion-and-got-44-billion/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2048,25 +2057,18 @@
         "pub_ts": 1796916217.0
       },
       {
+        "title": "Musk Says Digital Intelligence Will Be “Quadrillions More Than Human.” Nvidia and SpaceX Sell the Compute",
+        "url": "https://www.tikr.com/blog/musk-says-digital-intelligence-will-be-quadrillions-more-than-human-nvidia-and-spacex-sell-the-compute?ref=yahoofinance&tlnk=yf-261210-fhvhw3vw&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:21 ET",
+        "pub_ts": 1796916078.0
+      },
+      {
         "title": "Prediction: These 2 Stocks Will Be Worth More Than SpaceX by the End of 2027",
         "url": "https://www.fool.com/investing/2026/12/10/prediction-these-2-stocks-will-be-worth-more-than-spacex-by-the-end-of-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 10:20 ET",
         "pub_ts": 1796916002.0
-      },
-      {
-        "title": "SpaceX Clears First Hurdle for $50 Billion Arizona AI Campus",
-        "url": "https://finance.yahoo.com/technology/ai/articles/spacex-clears-first-hurdle-50-150606167.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:06 ET",
-        "pub_ts": 1796915166.0
-      },
-      {
-        "title": "Arizona Officials Approve SpaceX Data Center. Will It Consume Tesla's Megapack Output?",
-        "url": "https://finance.yahoo.com/m/09eccf41-6c66-37f1-a200-beb11bbef284/arizona-officials-approve.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 09:51 ET",
-        "pub_ts": 1796914286.0
       }
     ],
     "RKLB": [
@@ -2885,6 +2887,13 @@
     ],
     "COIN": [
       {
+        "title": "Coinbase to Make Bitcoin Holdings Quantum-Resistant by January 2027",
+        "url": "https://www.cryptoprowl.com/releases/coinbase-to-make-bitcoin-holdings-quantum-resistant-by-january-2027-8334?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:29 ET",
+        "pub_ts": 1796916540.0
+      },
+      {
         "title": "What Sent Coinbase Stock Higher?",
         "url": "https://www.trefis.com/stock/coin/articles/633674/what-sent-coinbase-stock-higher/2026-12-10?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2911,13 +2920,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 01:15 ET",
         "pub_ts": 1796883320.0
-      },
-      {
-        "title": "Coinbase Global Calls Quantum Security ‘Code Red’ as It Plans for 2027 Growth",
-        "url": "https://www.marketbeat.com/instant-alerts/event-coinbase-global-calls-quantum-security-code-red-as-it-plans-for-2027-growth-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 22:12 ET",
-        "pub_ts": 1796872327.0
       }
     ],
     "LLY": [
@@ -2980,18 +2982,18 @@
         "pub_ts": 1796915880.0
       },
       {
+        "title": "Oracle (ORCL) Faces New Local Pushback Over Data Center Expansion",
+        "url": "https://finance.yahoo.com/technology/ai/articles/oracle-orcl-faces-local-pushback-151518749.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:15 ET",
+        "pub_ts": 1796915718.0
+      },
+      {
         "title": "What's Going To Happen With Oracle Stock By March?",
         "url": "https://www.trefis.com/stock/orcl/articles/633601/what-s-going-to-happen-with-oracle-stock-by-march/2026-12-10?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 08:49 ET",
         "pub_ts": 1796910587.0
-      },
-      {
-        "title": "Bloom Energy Sinks 14% in a Week on AI Funding Fears. Buy the Dip Before Oracle Reports?",
-        "url": "https://www.tikr.com/blog/bloom-energy-sinks-14-in-a-week-on-ai-funding-fears-buy-the-dip-before-oracle-reports?ref=yahoofinance&tlnk=yf-261210-p4g9wr5r&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:00 ET",
-        "pub_ts": 1796907601.0
       }
     ],
     "MRNA": [
@@ -3495,11 +3497,11 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796917004.6887,
-    "IWM": 1796917004.6887,
+    "DIA": 1796918697.2661083,
+    "IWM": 1796918697.2661083,
     "SOXX": 1796917277.0078793,
-    "SPY": 1796917004.6887,
-    "QQQ": 1796917004.6887,
+    "SPY": 1796918697.2661083,
+    "QQQ": 1796918697.2661083,
     "KORU": 1796917277.0078793,
     "SOXL": 1796917277.0078793,
     "SMH": 1796917277.0078793,
@@ -3525,21 +3527,21 @@
     "AMZN": 1796918417.5692496,
     "PLTR": 1796918417.5692496,
     "CRWV": 1796918417.5692496,
-    "NBIS": 1796917004.6887,
+    "NBIS": 1796918697.2661083,
     "NOW": 1796918417.5692496,
-    "BE": 1796917004.6887,
-    "APLD": 1796917004.6887,
-    "VST": 1796917004.6887,
-    "COHR": 1796917004.6887,
-    "CRDO": 1796917004.6887,
-    "MRVL": 1796917004.6887,
-    "AXTI": 1796917004.6887,
-    "AAOI": 1796917004.6887,
-    "LITE": 1796917004.6887,
-    "GLW": 1796917004.6887,
+    "BE": 1796918697.2661083,
+    "APLD": 1796918697.2661083,
+    "VST": 1796918697.2661083,
+    "COHR": 1796918697.2661083,
+    "CRDO": 1796918697.2661083,
+    "MRVL": 1796918697.2661083,
+    "AXTI": 1796918697.2661083,
+    "AAOI": 1796918697.2661083,
+    "LITE": 1796918697.2661083,
+    "GLW": 1796918697.2661083,
     "ASTS": 1796917277.0078793,
-    "FN": 1796917004.6887,
-    "SPCX": 1796917004.6887,
+    "FN": 1796918697.2661083,
+    "SPCX": 1796918697.2661083,
     "RKLB": 1796917593.8999212,
     "FLY": 1796917593.8999212,
     "LUNR": 1796917593.8999212,
@@ -3562,9 +3564,9 @@
     "SNDK": 1796918417.5692496,
     "CRWD": 1796918417.5692496,
     "BTC-USD": 1796918417.5692496,
-    "COIN": 1796917004.6887,
+    "COIN": 1796918697.2661083,
     "LLY": 1796917277.0078793,
-    "ORCL": 1796917004.6887,
+    "ORCL": 1796918697.2661083,
     "MRNA": 1796917277.0078793,
     "MCD": 1796917277.0078793,
     "NKE": 1796917277.0078793,
@@ -3576,9 +3578,9 @@
     "CAT": 1796917277.0078793,
     "ANT": 1796917277.0078793,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796917004.6887,
+    "TQQQ": 1796918697.2661083,
     "SKHYNIX": 1796917668.3772688,
-    "SAMSUNG": 1796917004.6887,
+    "SAMSUNG": 1796918697.2661083,
     "AEHR": 1796918417.5692496
   },
   "opex_shield": {
