@@ -174,7 +174,7 @@
     },
     "2026-12-10:NKE:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796934128.2112179
+      "ts": 1796947010.05636
     },
     "2026-12-10:DEFENSIVE_FLIGHT:warning:SEVERE:+5.7": {
       "device": "PC",
@@ -303,9 +303,13 @@
     "JIN10_FLASH:20261211075004212800": {
       "device": "PC",
       "ts": 1796946820.320176
+    },
+    "2026-12-10:DEFENSIVE_FLIGHT:neutral:NONE:+0.4": {
+      "device": "PC",
+      "ts": 1796947012.776074
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796946830.7616444,
-  "updated_at": "2026-12-10T23:53:50.761693+00:00"
+  "last_heartbeat_ts": 1796946931.155876,
+  "updated_at": "2026-12-10T23:56:52.776144+00:00"
 }
