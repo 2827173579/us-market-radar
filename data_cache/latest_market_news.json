@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796907820.104,
-  "updated_at_et": "12-10 08:03 ET",
-  "updated_at_kst": "22:03 KST",
+  "updated_at_ts": 1796908202.56,
+  "updated_at_et": "12-10 08:10 ET",
+  "updated_at_kst": "22:10 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 27,
+      "minutes_left": 20,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,13 +36,26 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 27,
+      "minutes_left": 20,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210210601128800",
+      "title": "美联储拟敲定大行资本新规，华尔街会迎来回购潮吗？",
+      "summary": "花旗今年前三季度已回购133亿美元股票。美联储准备表决的新规，可能让部分银行腾出更多资本，但回购只是银行可以选择的一种用途。",
+      "keywords": [
+        "美联储"
+      ],
+      "pub_ts": 1796907961.0,
+      "time_et": "12-10 08:06 ET",
+      "time_bj": "21:06 BJ",
+      "time_kst": "22:06 KST",
+      "time_display": "08:06 ET / 21:06 BJ"
+    },
     {
       "id": "20261210210258296800",
       "title": "回购价上限668元/股！国产GPU厂商拟斥资1亿至2亿元回购 | 盘后公告精选",
@@ -384,21 +397,6 @@
       "time_bj": "17:29 BJ",
       "time_kst": "18:29 KST",
       "time_display": "04:29 ET / 17:29 BJ"
-    },
-    {
-      "id": "20261210172238358800",
-      "title": "【天量成交 多只ETF成交额刷新纪录】 12月10日讯，今日，科创成长板块剧烈波动，半导…",
-      "summary": "【天量成交 多只ETF成交额刷新纪录】 12月10日讯，今日，科创成长板块剧烈波动，半导体主题ETF成交量劲增，15只半导体主题ETF成交959亿元。从市场表现看，科技主题ETF冲高回落。上午多只半导体主题ETF飙升15%左右，截至下午收盘，大多回落至3%以下。市场关注板块后续演绎进程，华夏基金基金经理高翔表示，国内半导体行业中长期空间有两个变量：一是这个链条上每个环节的技术进步速度，二是国内企业市场份额提升的速度。这两个速度，决定了国内半导体企业的成长空间和天花板。只要中长期逻辑持续兑现，一定程度上可以忽略市场短期的周期波动。易方达基金认为，从需求侧看，AI基础设施投资加速，先进逻辑、存储及先进封装持续扩产，带动设备采购与材料需求。从供给侧看，国产设备材料逐步进入客户验证与供货环节，去胶、清洗、热处理、刻蚀等设备已实现规模化自主可控，产业机会正从需求预期延伸至供货落地。同时由于海外设备厂商产能释放偏慢、交期拉长，国内半导体设备厂商有望迎来出海新机遇。",
-      "keywords": [
-        "半导体",
-        "AI",
-        "存储"
-      ],
-      "pub_ts": 1796894558.0,
-      "time_et": "12-10 04:22 ET",
-      "time_bj": "17:22 BJ",
-      "time_kst": "18:22 KST",
-      "time_display": "04:22 ET / 17:22 BJ"
     }
   ],
   "ticker_news": {
@@ -2580,6 +2578,20 @@
     ],
     "MU": [
       {
+        "title": "Would You Love To Own Micron Stock At A Discount?",
+        "url": "https://www.trefis.com/stock/mu/articles/633517/would-you-love-to-own-micron-stock-at-a-discount/2026-12-10?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:47 ET",
+        "pub_ts": 1796906855.0
+      },
+      {
+        "title": "RBC Just Cut Its Micron Target From $1,500 to $1,000. It Still Sees 35% Upside",
+        "url": "https://www.tikr.com/blog/rbc-just-cut-its-micron-target-from-1500-to-1000-it-still-sees-35-upside?ref=yahoofinance&tlnk=yf-261210-fghcr44p&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:36 ET",
+        "pub_ts": 1796906194.0
+      },
+      {
         "title": "Micron Stock Suddenly Looks Immune to AI Jitters",
         "url": "https://finance.yahoo.com/m/41ae127e-b447-35a4-8ecd-d9cb69c70320/micron-stock-suddenly-looks.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2599,20 +2611,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 23:21 ET",
         "pub_ts": 1796876487.0
-      },
-      {
-        "title": "Micron Technology (MU) Soars Ahead of This Multi-Billion-Dollar Move",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-soars-ahead-003331084.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 19:33 ET",
-        "pub_ts": 1796862811.0
-      },
-      {
-        "title": "Opinion: Sandisk Is 68% Below Its High. 8x Fiscal 2028 Earnings Would Take It Back to $292",
-        "url": "https://www.tikr.com/blog/opinion-sandisk-is-65-below-its-high-8x-fiscal-2028-earnings-would-take-it-back-to-292?ref=yahoofinance&tlnk=yf-261209-x3wcmfr7&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 19:06 ET",
-        "pub_ts": 1796861168.0
       }
     ],
     "SKHY": [
@@ -3498,7 +3496,7 @@
     "TLT": 1796907573.9774945,
     "SQQQ": 1796906924.6602743,
     "GLD": 1796906924.6602743,
-    "IGV": 1796906575.8694518,
+    "IGV": 1796908202.5602345,
     "SOXS": 1796907189.0757205,
     "VIXY": 1796906924.6602743,
     "NVDA": 1796907189.0757205,
@@ -3510,7 +3508,7 @@
     "MSFT": 1796906924.6602743,
     "GOOGL": 1796906924.6602743,
     "ASML": 1796906924.6602743,
-    "KOSPI": 1796906575.8694518,
+    "KOSPI": 1796908202.5602345,
     "META": 1796906924.6602743,
     "AAPL": 1796906924.6602743,
     "AMZN": 1796906924.6602743,
@@ -3533,7 +3531,7 @@
     "SPCX": 1796907189.0757205,
     "RKLB": 1796907573.9774945,
     "FLY": 1796907573.9774945,
-    "LUNR": 1796906575.8694518,
+    "LUNR": 1796908202.5602345,
     "NASA": 1796907573.9774945,
     "KO": 1796907692.0654953,
     "INTC": 1796907573.9774945,
@@ -3543,11 +3541,11 @@
     "CEG": 1796906924.6602743,
     "TSLA": 1796906924.6602743,
     "HPE": 1796907692.0654953,
-    "OKLO": 1796906575.8694518,
-    "FPS": 1796906575.8694518,
-    "MU": 1796906575.8694518,
-    "SKHY": 1796906575.8694518,
-    "WDC": 1796906575.8694518,
+    "OKLO": 1796908202.5602345,
+    "FPS": 1796908202.5602345,
+    "MU": 1796908202.5602345,
+    "SKHY": 1796908202.5602345,
+    "WDC": 1796908202.5602345,
     "STX": 1796906924.6602743,
     "MSTR": 1796906924.6602743,
     "SNDK": 1796906924.6602743,
@@ -3568,7 +3566,7 @@
     "ANT": 1796907189.0757205,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796907573.9774945,
-    "SKHYNIX": 1796906575.8694518,
+    "SKHYNIX": 1796908202.5602345,
     "SAMSUNG": 1796906924.6602743,
     "AEHR": 1796907189.0757205
   },
@@ -3588,10 +3586,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 27 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 20 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 27,
+    "minutes_left": 20,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
