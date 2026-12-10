@@ -1,45 +1,83 @@
 {
-  "updated_at_ts": 1796925388.185,
-  "updated_at_et": "12-10 12:56 ET",
-  "updated_at_kst": "02:56 KST",
+  "updated_at_ts": 1796925463.898,
+  "updated_at_et": "12-10 12:57 ET",
+  "updated_at_kst": "02:57 KST",
   "macro_calendar": [
     {
-      "event_id": "1599971",
-      "name": "美国11月核心CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI m/m",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "2.9%",
-      "actual": "2.9%",
-      "unit": "%",
-      "status": "released",
+      "previous": "0.3%",
+      "forecast": "0.2%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     },
     {
-      "event_id": "1599970",
-      "name": "美国11月CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI y/y",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "3.7%",
-      "actual": "3.7%",
-      "unit": "%",
-      "status": "released",
+      "previous": "2.6%",
+      "forecast": "2.9%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI m/m",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "0.4%",
+      "forecast": "-0.1%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI y/y",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "3.7%",
+      "forecast": "3.7%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -1085,13 +1123,6 @@
         "pub_ts": 1796917218.0
       },
       {
-        "title": "Decoding the Fed rate decision, and Sozzi's bottom lines for Nvidia and Broadcom",
-        "url": "https://finance.yahoo.com/video/decoding-the-fed-rate-decision-and-sozzis-bottom-lines-for-nvidia-and-broadcom-151028190.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:10 ET",
-        "pub_ts": 1796915428.0
-      },
-      {
         "title": "Broadcom Just Raised Its Dividend 10.8%. 3 Chip Dividend Growers to Buy for 2027",
         "url": "https://247wallst.com/investing/2026/12/10/broadcom-just-raised-its-dividend-10-8-3-chip-dividend-growers-to-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1111,6 +1142,13 @@
         "source": "Yahoo Finance",
         "time": "12-10 11:51 ET",
         "pub_ts": 1796921490.0
+      },
+      {
+        "title": "Broadcom Just Hiked Its Dividend 11% and Authorized a $20 Billion Buyback. Here Is What 100 Shares Pay Before December 18.",
+        "url": "https://247wallst.com/investing/2026/12/10/broadcom-just-hiked-its-dividend-11-and-authorized-a-20-billion-buyback-here-is-what-100-shares-pay-before-december-18/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 11:46 ET",
+        "pub_ts": 1796921161.0
       }
     ],
     "AMAT": [
@@ -3164,25 +3202,25 @@
         "pub_ts": 1796900400.0
       },
       {
+        "title": "JP Morgan unveils plans to build London ‘glass pyramid’",
+        "url": "https://uk.finance.yahoo.com/news/jp-morgan-unveils-plans-build-173114144.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:31 ET",
+        "pub_ts": 1796923874.0
+      },
+      {
+        "title": "Jamie Dimon’s JPMorgan plans London HQ that will be one of Europe’s largest buildings — See pyramid-shaped skyscraper",
+        "url": "https://nypost.com/2026/12/10/business/jpmorgan-plans-london-hq-that-will-be-one-of-europes-largest-buildings/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:30 ET",
+        "pub_ts": 1796923847.0
+      },
+      {
         "title": "How much JPMorganChase stock does CEO Jamie Dimon actually own?",
         "url": "https://www.thestreet.com/personalities/how-much-jpmorganchase-jpm-stock-does-jamie-dimon-own?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 12:12 ET",
         "pub_ts": 1796922720.0
-      },
-      {
-        "title": "Chipotle Is Up 21% in a Year. J.P. Morgan Sees More Upside",
-        "url": "https://www.tikr.com/blog/chipotle-is-up-21-in-a-year-j-p-morgan-sees-more-upside?ref=yahoofinance&tlnk=yf-261210-rw2xhqq9&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 09:12 ET",
-        "pub_ts": 1796911934.0
-      },
-      {
-        "title": "Avenzo Therapeutics to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
-        "url": "https://finance.yahoo.com/healthcare/articles/avenzo-therapeutics-participate-45th-annual-140000334.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 09:00 ET",
-        "pub_ts": 1796911200.0
       }
     ],
     "WMT": [
@@ -3192,6 +3230,13 @@
         "source": "Yahoo Finance",
         "time": "12-10 06:00 ET",
         "pub_ts": 1796900400.0
+      },
+      {
+        "title": "Lowe’s to sell appliances on Walmart’s marketplace",
+        "url": "https://www.retaildive.com/news/lowes-walmart-marketplace-appliances-strategy/876972/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:29 ET",
+        "pub_ts": 1796923740.0
       },
       {
         "title": "Bullion International Group Names Zac Bensinger President, Retail eCommerce",
@@ -3213,13 +3258,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 10:00 ET",
         "pub_ts": 1796914800.0
-      },
-      {
-        "title": "Walmart (WMT): Advertising and Membership Are Adding to the Retail Moat",
-        "url": "https://finance.yahoo.com/media-advertising/articles/walmart-wmt-advertising-membership-adding-130156511.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:01 ET",
-        "pub_ts": 1796907716.0
       }
     ],
     "XOM": [
@@ -3298,6 +3336,20 @@
     ],
     "CAT": [
       {
+        "title": "Stock Market Midday, Dec. 10: Markets Slide on Inflation Data and Caterpillar Falls 6%",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-midday-dec-10-markets-slide-on-inflation-data-and-caterpillar-falls-6/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:34 ET",
+        "pub_ts": 1796924085.0
+      },
+      {
+        "title": "3 ETFs For Caterpillar As The Construction Boom Takes Shape",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-caterpillar-construction-boom-171339540.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:13 ET",
+        "pub_ts": 1796922819.0
+      },
+      {
         "title": "Caterpillar shares slide nearly 6% as Nscale data center pause raises AI spending concerns",
         "url": "https://www.proactiveinvestors.com/companies/news/1103343/caterpillar-shares-slide-nearly-6-as-nscale-data-center-pause-raises-ai-spending-concerns-1103343.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3317,23 +3369,16 @@
         "source": "Yahoo Finance",
         "time": "12-10 11:34 ET",
         "pub_ts": 1796920484.0
-      },
-      {
-        "title": "Construction Equipment Market to Hit USD 347.3 Billion by 2034 as Data Center Digging Surges: Maximize Market Research",
-        "url": "https://finance.yahoo.com/real-estate/articles/construction-equipment-market-hit-usd-161500511.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 11:15 ET",
-        "pub_ts": 1796919300.0
-      },
-      {
-        "title": "Caterpillar (CAT) Pulled back Amid AI Infrastructure Pacing Scrutiny",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-cat-pulled-back-amid-155520835.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:55 ET",
-        "pub_ts": 1796918120.0
       }
     ],
     "ANT": [
+      {
+        "title": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps",
+        "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-1-trillion-off-wall-street-as-nvidia-slides-and-anthropic-jumps-175229173.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:52 ET",
+        "pub_ts": 1796925149.0
+      },
       {
         "title": "How engineers used Anthropic's Claude to crack 8 complex Math problems",
         "url": "https://finance.yahoo.com/video/how-engineers-used-anthropics-claude-to-crack-8-complex-math-problems-161426946.html?.tsrc=rss",
@@ -3349,25 +3394,18 @@
         "pub_ts": 1796918590.0
       },
       {
-        "title": "Mintlify Announces Enhanced Autopilot Product, Saving Customers Millions of Dollars Annually by Transforming Self-Updating Docs into Critical Business Infrastructure",
-        "url": "https://finance.yahoo.com/technology/ai/articles/mintlify-announces-enhanced-autopilot-product-171700124.html?.tsrc=rss",
+        "title": "Analyzing Anthropic's Latest Options Activity",
+        "url": "https://finance.yahoo.com/markets/options/articles/analyzing-anthropics-latest-options-activity-173430467.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 12:17 ET",
-        "pub_ts": 1796923020.0
+        "time": "12-10 12:34 ET",
+        "pub_ts": 1796924070.0
       },
       {
-        "title": "Top Midday Stories: Nscale Pauses Work on Anthropic Data Center; Broadcom's Q4 Earnings, Q1 Guidance Top Estimates",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-nscale-pauses-171139144.html?.tsrc=rss",
+        "title": "Anthropic CEO Dario Amodei Upsets Donald Trump, Zohran Mamdani to Win TIME Person of the Year",
+        "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64046966/dario-amodei-person-of-the-year?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 12:11 ET",
-        "pub_ts": 1796922699.0
-      },
-      {
-        "title": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
-        "url": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 12:06 ET",
-        "pub_ts": 1796922375.0
+        "time": "12-10 12:27 ET",
+        "pub_ts": 1796923651.0
       }
     ],
     "XAUUSD": [
@@ -3503,14 +3541,14 @@
   "ticker_news_ts": {
     "DIA": 1796925180.4564416,
     "IWM": 1796925180.4564416,
-    "SOXX": 1796923899.9952044,
+    "SOXX": 1796925463.8979645,
     "SPY": 1796925180.4564416,
     "QQQ": 1796925180.4564416,
-    "KORU": 1796923899.9952044,
-    "SOXL": 1796923899.9952044,
-    "SMH": 1796923899.9952044,
-    "KSTR": 1796923899.9952044,
-    "TLT": 1796923899.9952044,
+    "KORU": 1796925463.8979645,
+    "SOXL": 1796925463.8979645,
+    "SMH": 1796925463.8979645,
+    "KSTR": 1796925463.8979645,
+    "TLT": 1796925463.8979645,
     "SQQQ": 1796924775.0711644,
     "GLD": 1796924775.0711644,
     "IGV": 1796924082.677182,
@@ -3519,9 +3557,9 @@
     "NVDA": 1796924775.0711644,
     "TSM": 1796924775.0711644,
     "AMD": 1796924775.0711644,
-    "AVGO": 1796923899.9952044,
+    "AVGO": 1796925463.8979645,
     "AMAT": 1796924775.0711644,
-    "QCOM": 1796923899.9952044,
+    "QCOM": 1796925463.8979645,
     "MSFT": 1796924775.0711644,
     "GOOGL": 1796924775.0711644,
     "ASML": 1796924775.0711644,
@@ -3543,13 +3581,13 @@
     "AAOI": 1796925180.4564416,
     "LITE": 1796925180.4564416,
     "GLW": 1796925180.4564416,
-    "ASTS": 1796923899.9952044,
+    "ASTS": 1796925463.8979645,
     "FN": 1796925180.4564416,
     "SPCX": 1796925180.4564416,
     "RKLB": 1796924082.677182,
     "FLY": 1796924082.677182,
     "LUNR": 1796924082.677182,
-    "NASA": 1796923899.9952044,
+    "NASA": 1796925463.8979645,
     "KO": 1796924082.677182,
     "INTC": 1796924082.677182,
     "AXP": 1796924082.677182,
@@ -3569,18 +3607,18 @@
     "CRWD": 1796924855.694322,
     "BTC-USD": 1796924855.694322,
     "COIN": 1796925180.4564416,
-    "LLY": 1796923899.9952044,
+    "LLY": 1796925463.8979645,
     "ORCL": 1796925180.4564416,
-    "MRNA": 1796923899.9952044,
-    "MCD": 1796923899.9952044,
-    "NKE": 1796923899.9952044,
-    "V": 1796923899.9952044,
-    "JPM": 1796923899.9952044,
-    "WMT": 1796923899.9952044,
-    "XOM": 1796923899.9952044,
-    "PEP": 1796923899.9952044,
-    "CAT": 1796923899.9952044,
-    "ANT": 1796923899.9952044,
+    "MRNA": 1796925463.8979645,
+    "MCD": 1796925463.8979645,
+    "NKE": 1796925463.8979645,
+    "V": 1796925463.8979645,
+    "JPM": 1796925463.8979645,
+    "WMT": 1796925463.8979645,
+    "XOM": 1796925463.8979645,
+    "PEP": 1796925463.8979645,
+    "CAT": 1796925463.8979645,
+    "ANT": 1796925463.8979645,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796925180.4564416,
     "SKHYNIX": 1796924082.677182,
@@ -3602,10 +3640,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
-    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
-    "event_name": "美国11月核心CPI同比",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Core CPI m/m",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
