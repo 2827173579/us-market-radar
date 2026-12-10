@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796908791.864,
-  "updated_at_et": "12-10 08:19 ET",
-  "updated_at_kst": "22:19 KST",
+  "updated_at_ts": 1796908906.188,
+  "updated_at_et": "12-10 08:21 ET",
+  "updated_at_kst": "22:21 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "countdown_15m",
-      "minutes_left": 11,
+      "minutes_left": 9,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,13 +36,26 @@
       "actual": "待公布",
       "unit": "%",
       "status": "countdown_15m",
-      "minutes_left": 11,
+      "minutes_left": 9,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210212000002800",
+      "title": "美国上周初请数据、11月季调后CPI及核心CPI月率、未季调CPI及核心CPI年率将于十…",
+      "summary": "美国上周初请数据、11月季调后CPI及核心CPI月率、未季调CPI及核心CPI年率将于十分钟后公布。",
+      "keywords": [
+        "CPI"
+      ],
+      "pub_ts": 1796908800.0,
+      "time_et": "12-10 08:20 ET",
+      "time_bj": "21:20 BJ",
+      "time_kst": "22:20 KST",
+      "time_display": "08:20 ET / 21:20 BJ"
+    },
     {
       "id": "20261210211424476800",
       "title": "特朗普频频施压美联储，诺奖得主痛批：“对天大喊的可悲老人”",
@@ -386,19 +399,6 @@
       "time_bj": "17:36 BJ",
       "time_kst": "18:36 KST",
       "time_display": "04:36 ET / 17:36 BJ"
-    },
-    {
-      "id": "20261210173459219800",
-      "title": "巴克莱：预计2027年布伦特原油均价为每桶88美元，且风险偏向上行。",
-      "summary": "巴克莱：预计2027年布伦特原油均价为每桶88美元，且风险偏向上行。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796895299.0,
-      "time_et": "12-10 04:34 ET",
-      "time_bj": "17:34 BJ",
-      "time_kst": "18:34 KST",
-      "time_display": "04:34 ET / 17:34 BJ"
     }
   ],
   "ticker_news": {
@@ -3142,6 +3142,13 @@
         "pub_ts": 1796900400.0
       },
       {
+        "title": "Chipotle stock soars as J.P. Morgan and Mizuho hike price targets",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/chipotle-stock-soars-j-p-123558975.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:35 ET",
+        "pub_ts": 1796906158.0
+      },
+      {
         "title": "JPMorganChase and Infleqtion Test Logical Qubits on a Mortgage Pooling Problem",
         "url": "https://finance.yahoo.com/technology/ai/articles/jpmorganchase-infleqtion-test-logical-qubits-123000476.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3161,13 +3168,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 07:00 ET",
         "pub_ts": 1796904000.0
-      },
-      {
-        "title": "JPMorgan Sees $45B Precision Oncology Opportunity For NeoGenomics – Says Market Is ‘Underappreciating’ This Growth Factor",
-        "url": "https://stocktwits.com/news-articles/markets/equity/jp-morgan-sees-45-b-precision-oncology-opportunity-for-neo-genomics-says-market-is-underappreciating-this-growth-factor/cN5NbglR9xa?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 06:49 ET",
-        "pub_ts": 1796903352.0
       }
     ],
     "WMT": [
@@ -3177,6 +3177,20 @@
         "source": "Yahoo Finance",
         "time": "12-10 06:00 ET",
         "pub_ts": 1796900400.0
+      },
+      {
+        "title": "Walmart (WMT): Advertising and Membership Are Adding to the Retail Moat",
+        "url": "https://finance.yahoo.com/media-advertising/articles/walmart-wmt-advertising-membership-adding-130156511.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:01 ET",
+        "pub_ts": 1796907716.0
+      },
+      {
+        "title": "Are You Overpaying For Amazon Stock Versus Its Rivals?",
+        "url": "https://www.trefis.com/stock/amzn/articles/633551/are-you-overpaying-for-amazon-stock-versus-its-rivals/2026-12-10?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:45 ET",
+        "pub_ts": 1796906730.0
       },
       {
         "title": "Revisiting Former Stock Picks Walmart, Armstrong World Industries, and Atlanta Braves Holdings",
@@ -3191,20 +3205,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 22:19 ET",
         "pub_ts": 1796872798.0
-      },
-      {
-        "title": "Base Power Announces $500 Million Tax Equity Investment With Walmart to Bring Affordable, Reliable Power to More Homes",
-        "url": "https://finance.yahoo.com/energy/articles/power-announces-500-million-tax-213000258.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:30 ET",
-        "pub_ts": 1796851800.0
-      },
-      {
-        "title": "JSAIY or WMT: Which Is the Better Value Stock Right Now?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jsaiy-wmt-better-value-stock-154004346.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:40 ET",
-        "pub_ts": 1796830804.0
       }
     ],
     "XOM": [
@@ -3320,6 +3320,20 @@
     ],
     "ANT": [
       {
+        "title": "303 million Anthropic shares are about to hit the market. Investors should be nervous.",
+        "url": "https://finance.yahoo.com/markets/stocks/article/303-million-anthropic-shares-are-about-to-hit-the-market-investors-should-be-nervous-131458583.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:14 ET",
+        "pub_ts": 1796908498.0
+      },
+      {
+        "title": "Premarket movers: Birkenstock, Oxford Industries sink; Neocloud stocks slide",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-birkenstock-oxford-industries-130453191.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:04 ET",
+        "pub_ts": 1796907893.0
+      },
+      {
         "title": "Anthropic Rated Outperform On Long-Term Enterprise Software Opportunity. New IPO Rises In Buy Zone.",
         "url": "https://finance.yahoo.com/m/6817f147-f0b3-3843-be71-e37c4c49f314/anthropic-rated-outperform-on.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3327,32 +3341,18 @@
         "pub_ts": 1796906378.0
       },
       {
+        "title": "ANT Stock Alert: Anthropic Just Got Two Stunning 'Buy' Ratings",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ant-stock-alert-anthropic-just-123409726.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:34 ET",
+        "pub_ts": 1796906049.0
+      },
+      {
         "title": "Prediction: Anthropic Stock Will Do This After the Dec. 15 Lock-Up Expiration, According to History",
         "url": "https://www.fool.com/investing/2026/12/10/prediction-anthropic-stock-will-do-this-after-the-dec-15-lock-up-expiration-according-to-history/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 07:24 ET",
         "pub_ts": 1796905441.0
-      },
-      {
-        "title": "Dario Amodei’s “Deepest Business Dilemma” Makes Anthropic a Buy Under $105",
-        "url": "https://247wallst.com/investing/2026/12/10/dario-amodeis-deepest-business-dilemma-makes-anthropic-a-buy-under-105/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 07:15 ET",
-        "pub_ts": 1796904924.0
-      },
-      {
-        "title": "CoreWeave, Oracle and Nebius Stocks Fall as Nscale Delays $45 Billion Anthropic Project",
-        "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-oracle-nebius-stocks-fall-112210287.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 06:22 ET",
-        "pub_ts": 1796901730.0
-      },
-      {
-        "title": "ANT Approaches 50% Gains Since IPO: Rosenblatt Starts ANT Coverage With Buy — Sees Claude Growth, Margin Upside Still Underpriced",
-        "url": "https://stocktwits.com/news-articles/markets/equity/ant-approaches-50-gains-since-ipo-rosenblatt-starts-ant-coverage-with-buy-sees-claude-growth-margin-upside-still-underpriced/cN5Zw8oR9Dz?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 03:14 ET",
-        "pub_ts": 1796890480.0
       }
     ],
     "XAUUSD": [
@@ -3560,12 +3560,12 @@
     "MCD": 1796908791.8640034,
     "NKE": 1796908791.8640034,
     "V": 1796908791.8640034,
-    "JPM": 1796907189.0757205,
-    "WMT": 1796907189.0757205,
-    "XOM": 1796907189.0757205,
-    "PEP": 1796907189.0757205,
-    "CAT": 1796907189.0757205,
-    "ANT": 1796907189.0757205,
+    "JPM": 1796908906.1884243,
+    "WMT": 1796908906.1884243,
+    "XOM": 1796908906.1884243,
+    "PEP": 1796908906.1884243,
+    "CAT": 1796908906.1884243,
+    "ANT": 1796908906.1884243,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796907573.9774945,
     "SKHYNIX": 1796908202.5602345,
@@ -3588,10 +3588,10 @@
   },
   "calendar_banner": {
     "level": "countdown_15m",
-    "headline": "⚠️ 宏观防插针预警：距离【美国11月核心CPI同比】公布还有 11 分钟，盘口极易上下剧烈插针，暂停左侧盲目挂单！",
+    "headline": "⚠️ 宏观防插针预警：距离【美国11月核心CPI同比】公布还有 9 分钟，盘口极易上下剧烈插针，暂停左侧盲目挂单！",
     "detail": "公布时间 12-10 08:30 ET / 22:30 KST ｜ 前值 待公布 · 预期 2.9%",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 11,
+    "minutes_left": 9,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
