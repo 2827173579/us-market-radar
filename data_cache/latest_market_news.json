@@ -1,86 +1,61 @@
 {
-  "updated_at_ts": 1796916037.692,
-  "updated_at_et": "12-10 10:20 ET",
-  "updated_at_kst": "00:20 KST",
+  "updated_at_ts": 1796916140.491,
+  "updated_at_et": "12-10 10:22 ET",
+  "updated_at_kst": "00:22 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI m/m",
-      "country": "USD",
+      "event_id": "1599971",
+      "name": "美国11月核心CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.3%",
-      "forecast": "0.2%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "2.6%",
+      "previous": "待公布",
       "forecast": "2.9%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "actual": "2.9%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "wscn"
     },
     {
-      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI m/m",
-      "country": "USD",
+      "event_id": "1599970",
+      "name": "美国11月CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.4%",
-      "forecast": "-0.1%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "3.7%",
+      "previous": "待公布",
       "forecast": "3.7%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "actual": "3.7%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210232011155800",
+      "title": "美国白宫国家经济委员会主任哈塞特：我认为加息并不合理。",
+      "summary": "美国白宫国家经济委员会主任哈塞特：我认为加息并不合理。",
+      "keywords": [
+        "加息"
+      ],
+      "pub_ts": 1796916011.0,
+      "time_et": "12-10 10:20 ET",
+      "time_bj": "23:20 BJ",
+      "time_kst": "00:20 KST",
+      "time_display": "10:20 ET / 23:20 BJ"
+    },
     {
       "id": "20261210231101412800",
       "title": "汇丰控股预计美联储将在2027年3月加息25个基点，此前预测为维持不变。",
@@ -424,19 +399,6 @@
       "time_bj": "21:33 BJ",
       "time_kst": "22:33 KST",
       "time_display": "08:33 ET / 21:33 BJ"
-    },
-    {
-      "id": "20261210213110174800",
-      "title": "【美国11月核心CPI月率如期回落】 12月10日讯，美国11月季调后核心CPI月率录得…",
-      "summary": "【美国11月核心CPI月率如期回落】 12月10日讯，美国11月季调后核心CPI月率录得0.2%，为今年7月以来新低，符合市场预期。",
-      "keywords": [
-        "CPI"
-      ],
-      "pub_ts": 1796909470.0,
-      "time_et": "12-10 08:31 ET",
-      "time_bj": "21:31 BJ",
-      "time_kst": "22:31 KST",
-      "time_display": "08:31 ET / 21:31 BJ"
     }
   ],
   "ticker_news": {
@@ -2544,6 +2506,13 @@
     ],
     "OKLO": [
       {
+        "title": "Uranium Energy Just Tumbled 16% Despite CEO Amir Adnani Calling Uranium Demand ‘the Strongest We Have Seen in Decades.’ Oklo and NuScale Power Are Sliding Too",
+        "url": "https://247wallst.com/investing/2026/12/10/uranium-energy-just-tumbled-16-despite-ceo-amir-adnani-calling-uranium-demand-the-strongest-we-have-seen-in-decades-oklo-and-nuscale-power-are-sliding-too/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:02 ET",
+        "pub_ts": 1796914938.0
+      },
+      {
         "title": "Constellation Energy Sinks 12% in a Month as the AI Sell-Off Drags Power Stocks. Time to Load Up?",
         "url": "https://www.tikr.com/blog/constellation-energy-sinks-12-in-a-month-as-the-ai-sell-off-drags-power-stocks-time-to-load-up?ref=yahoofinance&tlnk=yf-261210-8ww53v5q&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2570,13 +2539,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 11:09 ET",
         "pub_ts": 1796746140.0
-      },
-      {
-        "title": "Oklo Sinks 14% in a Week, NuScale Down 13%, as the AI Selloff Buries Oklo’s First Isotope Deal",
-        "url": "https://www.tikr.com/blog/oklo-sinks-14-in-a-week-nuscale-down-13-as-the-ai-selloff-buries-oklos-first-isotope-deal?ref=yahoofinance&tlnk=yf-261208-4wvf7jrp&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 05:46 ET",
-        "pub_ts": 1796726762.0
       }
     ],
     "FPS": [
@@ -2618,6 +2580,13 @@
     ],
     "MU": [
       {
+        "title": "Prediction: These Will Be Micron's and Sandisk's Stock Prices by the End of 2027 (Hint: Only 1 Is a Buy)",
+        "url": "https://www.fool.com/investing/2026/12/10/prediction-these-will-be-microns-and-sandisks-stock-prices-by-the-end-of-2027-hint-only-1-is-a-buy/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:05 ET",
+        "pub_ts": 1796915102.0
+      },
+      {
         "title": "Cathie Wood makes a $10.8 million bet on AMD as she trims Nvidia",
         "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-makes-10-8-142844407.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2632,25 +2601,18 @@
         "pub_ts": 1796910564.0
       },
       {
+        "title": "Memory Stacked on AI Chips Arrives in 2028, 2029, per Micron’s Scott DeBoer. The Demand Is “Massive”",
+        "url": "https://www.tikr.com/blog/memory-stacked-on-ai-chips-arrives-in-2028-2029-per-microns-scott-deboer-the-demand-is-massive?ref=yahoofinance&tlnk=yf-261210-vcj57gqf&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:36 ET",
+        "pub_ts": 1796909803.0
+      },
+      {
         "title": "Would You Love To Own Micron Stock At A Discount?",
         "url": "https://www.trefis.com/stock/mu/articles/633517/would-you-love-to-own-micron-stock-at-a-discount/2026-12-10?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 07:47 ET",
         "pub_ts": 1796906855.0
-      },
-      {
-        "title": "RBC Just Cut Its Micron Target From $1,500 to $1,000. It Still Sees 35% Upside",
-        "url": "https://www.tikr.com/blog/rbc-just-cut-its-micron-target-from-1500-to-1000-it-still-sees-35-upside?ref=yahoofinance&tlnk=yf-261210-fghcr44p&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 07:36 ET",
-        "pub_ts": 1796906194.0
-      },
-      {
-        "title": "Micron Stock Suddenly Looks Immune to AI Jitters",
-        "url": "https://finance.yahoo.com/m/41ae127e-b447-35a4-8ecd-d9cb69c70320/micron-stock-suddenly-looks.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 06:30 ET",
-        "pub_ts": 1796902200.0
       }
     ],
     "SKHY": [
@@ -3548,7 +3510,7 @@
     "MSFT": 1796914920.765969,
     "GOOGL": 1796915403.4863524,
     "ASML": 1796915403.4863524,
-    "KOSPI": 1796914416.8559873,
+    "KOSPI": 1796916140.4908564,
     "META": 1796915403.4863524,
     "AAPL": 1796915403.4863524,
     "AMZN": 1796915403.4863524,
@@ -3580,12 +3542,12 @@
     "DELL": 1796915403.4863524,
     "CEG": 1796915403.4863524,
     "TSLA": 1796915403.4863524,
-    "HPE": 1796914416.8559873,
-    "OKLO": 1796914416.8559873,
-    "FPS": 1796914416.8559873,
-    "MU": 1796914416.8559873,
-    "SKHY": 1796914416.8559873,
-    "WDC": 1796914416.8559873,
+    "HPE": 1796916140.4908564,
+    "OKLO": 1796916140.4908564,
+    "FPS": 1796916140.4908564,
+    "MU": 1796916140.4908564,
+    "SKHY": 1796916140.4908564,
+    "WDC": 1796916140.4908564,
     "STX": 1796915403.4863524,
     "MSTR": 1796915403.4863524,
     "SNDK": 1796915403.4863524,
@@ -3606,7 +3568,7 @@
     "ANT": 1796915599.2722828,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796915500.8823106,
-    "SKHYNIX": 1796914416.8559873,
+    "SKHYNIX": 1796916140.4908564,
     "SAMSUNG": 1796915500.8823106,
     "AEHR": 1796915403.4863524
   },
@@ -3625,10 +3587,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Core CPI m/m",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
+    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
+    "event_name": "美国11月核心CPI同比",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
