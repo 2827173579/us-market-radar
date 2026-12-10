@@ -27,7 +27,7 @@
     },
     "FLY": {
       "state": "TAKE_PROFIT",
-      "last_notified_at": 1796864568.3871458
+      "last_notified_at": 1796872062.4783826
     },
     "IWM": {
       "state": "NORMAL",
@@ -142,8 +142,8 @@
       "last_notified_at": 1796259683.1053941
     },
     "SKHYNIX": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796871759.5940266
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "KOSPI": {
       "state": "NORMAL",
@@ -154,8 +154,8 @@
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796871651.0677934
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
