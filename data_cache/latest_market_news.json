@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796882717.962,
-  "updated_at_et": "12-10 01:05 ET",
-  "updated_at_kst": "15:05 KST",
+  "updated_at_ts": 1796882809.864,
+  "updated_at_et": "12-10 01:06 ET",
+  "updated_at_kst": "15:06 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 445,
+      "minutes_left": 444,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,13 +36,28 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 445,
+      "minutes_left": 444,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210140637275800",
+      "title": "花旗与美联储唱反调：1月最后加息，6月起连降三次！",
+      "summary": "美联储点阵图显示明年还将加息50个基点，花旗却预计明年1月最后加息一次后，从6月起连续降息三次。双方通胀预测几乎一致，利率判断却相差100个基点。点击查看...",
+      "keywords": [
+        "美联储",
+        "降息",
+        "加息"
+      ],
+      "pub_ts": 1796882797.0,
+      "time_et": "12-10 01:06 ET",
+      "time_bj": "14:06 BJ",
+      "time_kst": "15:06 KST",
+      "time_display": "01:06 ET / 14:06 BJ"
+    },
     {
       "id": "20261210140249195800",
       "title": "“美联储传声筒”NickTimiraos：预计11月份汽油价格的下跌将导致整体CPI环比…",
@@ -382,21 +397,6 @@
       "time_bj": "10:33 BJ",
       "time_kst": "11:33 KST",
       "time_display": "21:33 ET / 10:33 BJ"
-    },
-    {
-      "id": "20261210100743504800",
-      "title": "【期货盯盘神器专属文章】市场深谈：美联储这次加息，是不是加错了方向？阿波罗首席经济学家斯…",
-      "summary": "【期货盯盘神器专属文章】市场深谈：美联储这次加息，是不是加错了方向？阿波罗首席经济学家斯洛克认为，真正的风险不在通胀，而在数据中心。点击阅读。",
-      "keywords": [
-        "美联储",
-        "加息",
-        "数据中心"
-      ],
-      "pub_ts": 1796868463.0,
-      "time_et": "12-09 21:07 ET",
-      "time_bj": "10:07 BJ",
-      "time_kst": "11:07 KST",
-      "time_display": "21:07 ET / 10:07 BJ"
     }
   ],
   "ticker_news": {
@@ -3586,10 +3586,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 445 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 444 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 445,
+    "minutes_left": 444,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
