@@ -13131,9 +13131,17 @@
     "2026-12-10:BLUE_BAND:XAUUSD:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
       "ts": 1796861635.064606
+    },
+    "2026-12-10:SR_ANCHOR:SAMSUNG:R1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796861702.7453256
+    },
+    "2026-12-10:SR_ANCHOR:SAMSUNG:R1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796861717.9207842
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796861388.0403569,
-  "updated_at": "2026-12-10T00:13:55.064658+00:00"
+  "last_heartbeat_ts": 1796861646.9787838,
+  "updated_at": "2026-12-10T00:15:17.920842+00:00"
 }
