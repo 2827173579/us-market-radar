@@ -543,9 +543,13 @@
     "2026-12-10:DEFENSIVE_FLIGHT:danger:SEVERE:+4.5": {
       "device": "PC",
       "ts": 1796924583.1711893
+    },
+    "2026-12-10:SR_ANCHOR:SQQQ:R2:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796924920.6326096
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796924806.8185236,
-  "updated_at": "2026-12-10T17:46:46.818590+00:00"
+  "last_heartbeat_ts": 1796924877.758521,
+  "updated_at": "2026-12-10T17:48:40.632656+00:00"
 }
