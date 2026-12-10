@@ -451,9 +451,13 @@
     "2026-12-10:SR_ANCHOR:TQQQ:S1:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796918862.7652705
+    },
+    "2026-12-10:SR_ANCHOR:QQQ:PDL:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796919061.8629553
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796918746.1779253,
-  "updated_at": "2026-12-10T16:07:52.556429+00:00"
+  "last_heartbeat_ts": 1796918891.6609688,
+  "updated_at": "2026-12-10T16:11:01.862992+00:00"
 }
