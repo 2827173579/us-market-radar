@@ -1,83 +1,45 @@
 {
-  "updated_at_ts": 1796903710.373,
-  "updated_at_et": "12-10 06:55 ET",
-  "updated_at_kst": "20:55 KST",
+  "updated_at_ts": 1796903827.889,
+  "updated_at_et": "12-10 06:57 ET",
+  "updated_at_kst": "20:57 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI m/m",
-      "country": "USD",
+      "event_id": "1599971",
+      "name": "美国11月核心CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.3%",
-      "forecast": "0.2%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 95,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "2.6%",
+      "previous": "待公布",
       "forecast": "2.9%",
       "actual": "待公布",
-      "unit": "",
+      "unit": "%",
       "status": "upcoming",
-      "minutes_left": 95,
+      "minutes_left": 93,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     },
     {
-      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI m/m",
-      "country": "USD",
+      "event_id": "1599970",
+      "name": "美国11月CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.4%",
-      "forecast": "-0.1%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 95,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "3.7%",
+      "previous": "待公布",
       "forecast": "3.7%",
       "actual": "待公布",
-      "unit": "",
+      "unit": "%",
       "status": "upcoming",
-      "minutes_left": 95,
+      "minutes_left": 93,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -1224,6 +1186,13 @@
     ],
     "MSFT": [
       {
+        "title": "Microsoft Shares Fall as Copilot, Azure and Microsoft 365 Concerns Mount",
+        "url": "https://finance.yahoo.com/technology/articles/microsoft-shares-fall-copilot-azure-111840528.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:18 ET",
+        "pub_ts": 1796901520.0
+      },
+      {
         "title": "N-able Expands Cove Data Protection to Google Workspace, Simplifying Backup and Recovery",
         "url": "https://finance.yahoo.com/technology/articles/n-able-expands-cove-data-110000478.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1250,22 +1219,22 @@
         "source": "Yahoo Finance",
         "time": "12-09 19:13 ET",
         "pub_ts": 1796861619.0
-      },
-      {
-        "title": "Microsoft Security Shock Puts Check Point Stock In Focus",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-security-shock-puts-check-221100798.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 17:11 ET",
-        "pub_ts": 1796854260.0
       }
     ],
     "GOOGL": [
       {
-        "title": "Strong Fundamentals, Shaky Sentiment: Navigating the Market-Earnings Divide",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/strong-fundamentals-shaky-sentiment-navigating-224700522.html?.tsrc=rss",
+        "title": "Social Buzz: Wallstreetbets Stocks Mostly Lower Pre-Bell Thursday; Broadcom to Advance, Adobe to Decline",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mostly-114300156.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 17:47 ET",
-        "pub_ts": 1796856420.0
+        "time": "12-10 06:43 ET",
+        "pub_ts": 1796902980.0
+      },
+      {
+        "title": "The Dip Is Here: 2 AI Power Stocks Down More Than 45% That I'd Buy Before 2027",
+        "url": "https://www.fool.com/investing/2026/12/10/dip-here-ai-power-stocks-down-that-id-buy-before-2027-vertiv-bloom-energy/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:20 ET",
+        "pub_ts": 1796901602.0
       },
       {
         "title": "Why the Fed may be 'fighting the wrong battle' with higher rates",
@@ -1287,13 +1256,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 05:57 ET",
         "pub_ts": 1796900220.0
-      },
-      {
-        "title": "LCI to build Broadwing Energy plant in Illinois",
-        "url": "https://www.power-technology.com/news/lci-to-build-broadwing-energy/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 05:56 ET",
-        "pub_ts": 1796900183.0
       }
     ],
     "ASML": [
@@ -1409,6 +1371,13 @@
         "pub_ts": 1796900400.0
       },
       {
+        "title": "TSMC Sales Jump Nearly 64% as Nvidia and Apple Supplier Rides AI Boom",
+        "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-sales-jump-nearly-64-111047840.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:10 ET",
+        "pub_ts": 1796901047.0
+      },
+      {
         "title": "Apple And GTA 6 Maker Take-Two Are Among This Analyst’s December Stocks To Sell — Here’s Why",
         "url": "https://stocktwits.com/news-articles/markets/equity/apple-and-gta-6-maker-take-two-analyst-december-stocks-to-sell/cN5ZD4YR9xb?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1428,13 +1397,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 17:23 ET",
         "pub_ts": 1796854990.0
-      },
-      {
-        "title": "Apple Rose Nearly 30% in 2026. Can It Repeat in 2027?",
-        "url": "https://www.fool.com/investing/2026/12/09/apple-rose-nearly-30-in-2026-can-it-repeat-in-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:05 ET",
-        "pub_ts": 1796843101.0
       }
     ],
     "AMZN": [
@@ -2919,6 +2881,13 @@
     ],
     "COIN": [
       {
+        "title": "Coinbase CEO Brian Armstrong Looks to Back Potential Venture Exploring Human Intelligence Enhancement: ‘Could We Safely...’",
+        "url": "https://finance.yahoo.com/technology/ai/articles/coinbase-ceo-brian-armstrong-looks-104505106.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 05:45 ET",
+        "pub_ts": 1796899505.0
+      },
+      {
         "title": "Coinbase Global (COIN) Drawn Into Industry Push For Post Quantum Crypto Security",
         "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-drawn-industry-061520130.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2945,13 +2914,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 19:31 ET",
         "pub_ts": 1796862679.0
-      },
-      {
-        "title": "Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More Stocks That Explain Today’s Market",
-        "url": "https://finance.yahoo.com/m/f94f232b-66ef-3d10-96f5-61c2492c1c29/nvidia%2C-micron%2C-broadcom%2C.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:39 ET",
-        "pub_ts": 1796852340.0
       }
     ],
     "LLY": [
@@ -3000,6 +2962,13 @@
         "pub_ts": 1796900400.0
       },
       {
+        "title": "CoreWeave, Oracle and Nebius Stocks Fall as Nscale Delays $45 Billion Anthropic Project",
+        "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-oracle-nebius-stocks-fall-112210287.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:22 ET",
+        "pub_ts": 1796901730.0
+      },
+      {
         "title": "126% Upside for Oracle? Oppenheimer Thinks So, and Here’s How",
         "url": "https://www.tikr.com/blog/126-upside-for-oracle-oppenheimer-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261210-9vv2xq4w&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3019,13 +2988,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 17:49 ET",
         "pub_ts": 1796856590.0
-      },
-      {
-        "title": "Oracle’s Forward P/E Is 11x, 47% Below Its 5-Year Average of 21x. Is the Discount Earned?",
-        "url": "https://www.tikr.com/blog/oracles-forward-p-e-is-11x-46-below-its-5-year-average-of-21x-is-the-discount-earned?ref=yahoofinance&tlnk=yf-261209-g6hf7rqq&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 17:21 ET",
-        "pub_ts": 1796854904.0
       }
     ],
     "MRNA": [
@@ -3111,6 +3073,13 @@
         "pub_ts": 1796900400.0
       },
       {
+        "title": "Nike vs. Coca-Cola: Which Dividend Stock Is the Better Buy Over the Next 5 Years?",
+        "url": "https://www.fool.com/investing/2026/12/10/nike-vs-coca-cola-which-dividend-stock-better-buy-over-next-5-years/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:50 ET",
+        "pub_ts": 1796903402.0
+      },
+      {
         "title": "This Dividend Stock Yielding Nearly 5% Is a ‘Buy’ After Crashing 12% in a Month",
         "url": "https://www.barchart.com/story/news/9216004/this-dividend-stock-yielding-nearly-5-is-a-buy-after-crashing-12-in-a-month?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3130,13 +3099,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 15:58 ET",
         "pub_ts": 1796849889.0
-      },
-      {
-        "title": "“Our Patience May Be Tested”: Why One Dividend Manager Is Buying Nike Stock at $35",
-        "url": "https://247wallst.com/investing/2026/12/09/our-patience-may-be-tested-why-one-dividend-manager-is-buying-nike-stock-at-35/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:22 ET",
-        "pub_ts": 1796844127.0
       }
     ],
     "V": [
@@ -3539,28 +3501,28 @@
     "SMH": 1796902587.081518,
     "KSTR": 1796902587.081518,
     "TLT": 1796902587.081518,
-    "SQQQ": 1796902259.1617904,
-    "GLD": 1796902259.1617904,
+    "SQQQ": 1796903827.8893747,
+    "GLD": 1796903827.8893747,
     "IGV": 1796903231.8844666,
     "SOXS": 1796902379.591845,
-    "VIXY": 1796902259.1617904,
+    "VIXY": 1796903827.8893747,
     "NVDA": 1796902379.591845,
     "TSM": 1796902379.591845,
     "AMD": 1796902379.591845,
     "AVGO": 1796902587.081518,
-    "AMAT": 1796902259.1617904,
+    "AMAT": 1796903827.8893747,
     "QCOM": 1796902587.081518,
-    "MSFT": 1796902259.1617904,
-    "GOOGL": 1796902259.1617904,
-    "ASML": 1796902259.1617904,
+    "MSFT": 1796903827.8893747,
+    "GOOGL": 1796903827.8893747,
+    "ASML": 1796903827.8893747,
     "KOSPI": 1796903231.8844666,
-    "META": 1796902259.1617904,
-    "AAPL": 1796902259.1617904,
-    "AMZN": 1796902259.1617904,
-    "PLTR": 1796902259.1617904,
-    "CRWV": 1796902259.1617904,
+    "META": 1796903827.8893747,
+    "AAPL": 1796903827.8893747,
+    "AMZN": 1796903827.8893747,
+    "PLTR": 1796903827.8893747,
+    "CRWV": 1796903827.8893747,
     "NBIS": 1796902379.591845,
-    "NOW": 1796902259.1617904,
+    "NOW": 1796903827.8893747,
     "BE": 1796902379.591845,
     "APLD": 1796902379.591845,
     "VST": 1796902379.591845,
@@ -3581,10 +3543,10 @@
     "KO": 1796902587.081518,
     "INTC": 1796902587.081518,
     "AXP": 1796902587.081518,
-    "VRT": 1796902259.1617904,
-    "DELL": 1796902259.1617904,
-    "CEG": 1796902259.1617904,
-    "TSLA": 1796902259.1617904,
+    "VRT": 1796903827.8893747,
+    "DELL": 1796903827.8893747,
+    "CEG": 1796903827.8893747,
+    "TSLA": 1796903827.8893747,
     "HPE": 1796902587.081518,
     "OKLO": 1796903231.8844666,
     "FPS": 1796903231.8844666,
@@ -3596,13 +3558,13 @@
     "SNDK": 1796903595.1669734,
     "CRWD": 1796903595.1669734,
     "BTC-USD": 1796903595.1669734,
-    "COIN": 1796902259.1617904,
-    "LLY": 1796902259.1617904,
-    "ORCL": 1796902259.1617904,
-    "MRNA": 1796902259.1617904,
-    "MCD": 1796902259.1617904,
-    "NKE": 1796902259.1617904,
-    "V": 1796902259.1617904,
+    "COIN": 1796903827.8893747,
+    "LLY": 1796903827.8893747,
+    "ORCL": 1796903827.8893747,
+    "MRNA": 1796903827.8893747,
+    "MCD": 1796903827.8893747,
+    "NKE": 1796903827.8893747,
+    "V": 1796903827.8893747,
     "JPM": 1796902379.591845,
     "WMT": 1796902379.591845,
     "XOM": 1796902379.591845,
@@ -3631,10 +3593,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 95 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Core CPI m/m",
-    "minutes_left": 95,
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 93 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国11月核心CPI同比",
+    "minutes_left": 93,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
