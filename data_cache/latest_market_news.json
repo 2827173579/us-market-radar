@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796941213.283,
-  "updated_at_et": "12-10 17:20 ET",
-  "updated_at_kst": "07:20 KST",
+  "updated_at_ts": 1796941285.506,
+  "updated_at_et": "12-10 17:21 ET",
+  "updated_at_kst": "07:21 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -1078,6 +1078,13 @@
     ],
     "AVGO": [
       {
+        "title": "Broadcom's AI Business Just Topped $22 Billion",
+        "url": "https://www.fool.com/investing/2026/12/10/broadcoms-ai-business-just-topped-22-billion/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 17:10 ET",
+        "pub_ts": 1796940659.0
+      },
+      {
         "title": "Broadcom (AVGO) Growth May Not Be Enough to Drive More Upside in 2027",
         "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-growth-may-not-213226949.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1104,13 +1111,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 15:13 ET",
         "pub_ts": 1796933588.0
-      },
-      {
-        "title": "AMD Stocks Rise 0.5% as Broadcom's 270% Custom Chip Growth Tests Merchant GPU Case",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-rise-0-5-200919112.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 15:09 ET",
-        "pub_ts": 1796933359.0
       }
     ],
     "AMAT": [
@@ -3335,6 +3335,27 @@
     ],
     "ANT": [
       {
+        "title": "Could Washington's AI pushback end up hindering open-weight models?",
+        "url": "https://finance.yahoo.com/video/could-washingtons-ai-pushback-end-up-hindering-open-weight-models-220504392.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 17:05 ET",
+        "pub_ts": 1796940304.0
+      },
+      {
+        "title": "Dow Jones Futures: Market Dives In Ugly Day Two Fed Reaction; Nvidia Nears Lows As Recent Buys Buckle",
+        "url": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures%3A-market.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 17:05 ET",
+        "pub_ts": 1796940337.0
+      },
+      {
+        "title": "AMD Sinks 7% on AI Financing Fears After Nscale Pauses Anthropic’s $45 Billion Data Center",
+        "url": "https://www.tikr.com/blog/amd-sinks-7-on-ai-financing-fears-after-nscale-pauses-anthropics-45-billion-data-center?ref=yahoofinance&tlnk=yf-261210-q5j25p2g&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 16:40 ET",
+        "pub_ts": 1796938820.0
+      },
+      {
         "title": "Prediction: These Will Be Nvidia's and Anthropic's Stock Prices by the End of 2027 (Hint: Only One Is a Buy)",
         "url": "https://www.fool.com/investing/2026/12/10/prediction-these-will-be-nvidias-and-anthropics-stock-prices-by-the-end-of-2027-hint-only-1-is-a-buy/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3347,27 +3368,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 15:35 ET",
         "pub_ts": 1796934942.0
-      },
-      {
-        "title": "Oracle Stocks Climb 3.02% as AI Financing Scare Spreads Before December 14 Earnings",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-climb-3-02-200921896.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 15:09 ET",
-        "pub_ts": 1796933361.0
-      },
-      {
-        "title": "Anthropic CEO Lands TIME Honor as Wall Street Eyes Next Move",
-        "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-lands-time-honor-200853172.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 15:08 ET",
-        "pub_ts": 1796933333.0
-      },
-      {
-        "title": "Caterpillar Shares Fall as Nscale Ramps Down Monarch Data Center Work",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-shares-fall-nscale-ramps-194940888.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 14:49 ET",
-        "pub_ts": 1796932180.0
       }
     ],
     "XAUUSD": [
@@ -3503,14 +3503,14 @@
   "ticker_news_ts": {
     "DIA": 1796940990.5759392,
     "IWM": 1796940990.5759392,
-    "SOXX": 1796939732.4558778,
+    "SOXX": 1796941285.5060139,
     "SPY": 1796940990.5759392,
     "QQQ": 1796940990.5759392,
-    "KORU": 1796939732.4558778,
-    "SOXL": 1796939732.4558778,
-    "SMH": 1796939732.4558778,
-    "KSTR": 1796939732.4558778,
-    "TLT": 1796939732.4558778,
+    "KORU": 1796941285.5060139,
+    "SOXL": 1796941285.5060139,
+    "SMH": 1796941285.5060139,
+    "KSTR": 1796941285.5060139,
+    "TLT": 1796941285.5060139,
     "SQQQ": 1796940731.6691196,
     "GLD": 1796940731.6691196,
     "IGV": 1796940115.9616394,
@@ -3519,9 +3519,9 @@
     "NVDA": 1796940731.6691196,
     "TSM": 1796940731.6691196,
     "AMD": 1796940731.6691196,
-    "AVGO": 1796939732.4558778,
+    "AVGO": 1796941285.5060139,
     "AMAT": 1796940731.6691196,
-    "QCOM": 1796939732.4558778,
+    "QCOM": 1796941285.5060139,
     "MSFT": 1796940731.6691196,
     "GOOGL": 1796940731.6691196,
     "ASML": 1796940731.6691196,
@@ -3543,13 +3543,13 @@
     "AAOI": 1796940990.5759392,
     "LITE": 1796940990.5759392,
     "GLW": 1796940990.5759392,
-    "ASTS": 1796939732.4558778,
+    "ASTS": 1796941285.5060139,
     "FN": 1796940990.5759392,
     "SPCX": 1796940990.5759392,
     "RKLB": 1796940115.9616394,
     "FLY": 1796940115.9616394,
     "LUNR": 1796940115.9616394,
-    "NASA": 1796939732.4558778,
+    "NASA": 1796941285.5060139,
     "KO": 1796940115.9616394,
     "INTC": 1796940115.9616394,
     "AXP": 1796940115.9616394,
@@ -3569,18 +3569,18 @@
     "CRWD": 1796941078.2830822,
     "BTC-USD": 1796941078.2830822,
     "COIN": 1796941078.2830822,
-    "LLY": 1796939732.4558778,
+    "LLY": 1796941285.5060139,
     "ORCL": 1796941078.2830822,
-    "MRNA": 1796939732.4558778,
-    "MCD": 1796939732.4558778,
-    "NKE": 1796939732.4558778,
-    "V": 1796939732.4558778,
-    "JPM": 1796939732.4558778,
-    "WMT": 1796939732.4558778,
-    "XOM": 1796939732.4558778,
-    "PEP": 1796939732.4558778,
-    "CAT": 1796939732.4558778,
-    "ANT": 1796939732.4558778,
+    "MRNA": 1796941285.5060139,
+    "MCD": 1796941285.5060139,
+    "NKE": 1796941285.5060139,
+    "V": 1796941285.5060139,
+    "JPM": 1796941285.5060139,
+    "WMT": 1796941285.5060139,
+    "XOM": 1796941285.5060139,
+    "PEP": 1796941285.5060139,
+    "CAT": 1796941285.5060139,
+    "ANT": 1796941285.5060139,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796940990.5759392,
     "SKHYNIX": 1796940115.9616394,
