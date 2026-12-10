@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796872413.678,
-  "updated_at_et": "12-09 22:13 ET",
-  "updated_at_kst": "12:13 KST",
+  "updated_at_ts": 1796872632.685,
+  "updated_at_et": "12-09 22:17 ET",
+  "updated_at_kst": "12:17 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "1599955",
+      "name": "美国FOMC利率决策(下限)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "previous": "3.75%",
+      "forecast": "4%",
+      "actual": "4%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "bearish",
+      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -1052,8 +1052,15 @@
         "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
         "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 21:45 ET",
-        "pub_ts": 1796870730.0
+        "time": "12-09 21:52 ET",
+        "pub_ts": 1796871126.0
+      },
+      {
+        "title": "‘Absolutely Crushes It’: Analysts Laud Broadcom’s Beat And Raise Quarter, $50B Compute Lease Guarantees Draw Attention",
+        "url": "https://stocktwits.com/news-articles/markets/equity/absolutely-crushes-it-analysts-laud-broadcom-s-beat-and-raise-quarter-50-b-compute-lease-guarantees-draw-attention/cN5ZnoeR9DL?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 21:38 ET",
+        "pub_ts": 1796870293.0
       },
       {
         "title": "Broadcom Q4 Earnings Call Highlights",
@@ -1075,13 +1082,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 19:15 ET",
         "pub_ts": 1796861758.0
-      },
-      {
-        "title": "AVGO Stock Gains After-Hours: Broadcom Tops Q4 Estimates As AI Silicon Surge Fuels Record Quarter",
-        "url": "https://stocktwits.com/news-articles/markets/equity/avgo-stock-gains-after-hours-broadcom-tops-q4-estimates-as-ai-silicon-surge-fuels-record-quarter/cN5ZknRR9D7?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 19:05 ET",
-        "pub_ts": 1796861152.0
       }
     ],
     "AMAT": [
@@ -2818,6 +2818,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Coinbase Global Calls Quantum Security ‘Code Red’ as It Plans for 2027 Growth",
+        "url": "https://www.marketbeat.com/instant-alerts/event-coinbase-global-calls-quantum-security-code-red-as-it-plans-for-2027-growth-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 22:12 ET",
+        "pub_ts": 1796872327.0
+      },
+      {
         "title": "As Bitcoin Cracks $50,000 Long Positions Approach Record Highs",
         "url": "https://beincrypto.com/bitcoin-long-positions-record-high-futures/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2844,29 +2851,22 @@
         "source": "Yahoo Finance",
         "time": "12-09 20:30 ET",
         "pub_ts": 1796866206.0
-      },
-      {
-        "title": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",
-        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/btc-coin-mstr-asst-hood-jump-google-research-bitcoin-quantum-threat/cN5ZZsIR9DB?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 20:26 ET",
-        "pub_ts": 1796866012.0
       }
     ],
     "COIN": [
-      {
-        "title": "Bitcoin races back above $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
-        "url": "https://finance.yahoo.com/markets/article/bitcoin-races-back-above-50000-with-strategy-coinbase-and-robinhood-leading-the-stock-market-170744417.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:42 ET",
-        "pub_ts": 1796827349.0
-      },
       {
         "title": "Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist",
         "url": "https://finance.yahoo.com/technology/article/google-says-13-quantum-computers-could-break-a-bitcoin-key-in-21-seconds--the-trick-is-when-those-machines-will-exist-165904910.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 11:59 ET",
         "pub_ts": 1796835544.0
+      },
+      {
+        "title": "Coinbase Global Calls Quantum Security ‘Code Red’ as It Plans for 2027 Growth",
+        "url": "https://www.marketbeat.com/instant-alerts/event-coinbase-global-calls-quantum-security-code-red-as-it-plans-for-2027-growth-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 22:12 ET",
+        "pub_ts": 1796872327.0
       },
       {
         "title": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",
@@ -3465,14 +3465,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796870959.6641963,
-    "IWM": 1796870959.6641963,
-    "SOXX": 1796870959.6641963,
-    "SPY": 1796870959.6641963,
-    "QQQ": 1796870959.6641963,
+    "DIA": 1796872632.6849444,
+    "IWM": 1796872632.6849444,
+    "SOXX": 1796872632.6849444,
+    "SPY": 1796872632.6849444,
+    "QQQ": 1796872632.6849444,
     "KORU": 1796871045.9754288,
-    "SOXL": 1796870959.6641963,
-    "SMH": 1796870959.6641963,
+    "SOXL": 1796872632.6849444,
+    "SMH": 1796872632.6849444,
     "KSTR": 1796871629.556565,
     "TLT": 1796871629.556565,
     "SQQQ": 1796871629.556565,
@@ -3483,9 +3483,9 @@
     "NVDA": 1796871997.3560386,
     "TSM": 1796871997.3560386,
     "AMD": 1796871997.3560386,
-    "AVGO": 1796870959.6641963,
+    "AVGO": 1796872632.6849444,
     "AMAT": 1796871629.556565,
-    "QCOM": 1796870959.6641963,
+    "QCOM": 1796872632.6849444,
     "MSFT": 1796871629.556565,
     "GOOGL": 1796871629.556565,
     "ASML": 1796871629.556565,
@@ -3512,11 +3512,11 @@
     "SPCX": 1796871997.3560386,
     "RKLB": 1796871997.3560386,
     "FLY": 1796871997.3560386,
-    "LUNR": 1796870959.6641963,
+    "LUNR": 1796872632.6849444,
     "NASA": 1796871997.3560386,
     "KO": 1796871997.3560386,
     "INTC": 1796872214.4869864,
-    "AXP": 1796870959.6641963,
+    "AXP": 1796872632.6849444,
     "VRT": 1796871629.556565,
     "DELL": 1796871629.556565,
     "CEG": 1796871629.556565,
@@ -3524,19 +3524,19 @@
     "HPE": 1796871997.3560386,
     "OKLO": 1796872214.4869864,
     "FPS": 1796872214.4869864,
-    "MU": 1796870959.6641963,
+    "MU": 1796872632.6849444,
     "SKHY": 1796872214.4869864,
-    "WDC": 1796870959.6641963,
-    "STX": 1796870959.6641963,
-    "MSTR": 1796870959.6641963,
-    "SNDK": 1796870959.6641963,
-    "CRWD": 1796870959.6641963,
-    "BTC-USD": 1796870959.6641963,
-    "COIN": 1796870959.6641963,
-    "LLY": 1796870959.6641963,
+    "WDC": 1796872632.6849444,
+    "STX": 1796872632.6849444,
+    "MSTR": 1796872632.6849444,
+    "SNDK": 1796872632.6849444,
+    "CRWD": 1796872632.6849444,
+    "BTC-USD": 1796872632.6849444,
+    "COIN": 1796872632.6849444,
+    "LLY": 1796872632.6849444,
     "ORCL": 1796871629.556565,
     "MRNA": 1796871045.9754288,
-    "MCD": 1796870959.6641963,
+    "MCD": 1796872632.6849444,
     "NKE": 1796871045.9754288,
     "V": 1796871045.9754288,
     "JPM": 1796871045.9754288,
@@ -3546,9 +3546,9 @@
     "CAT": 1796871045.9754288,
     "ANT": 1796871629.556565,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796870959.6641963,
-    "SKHYNIX": 1796870959.6641963,
-    "SAMSUNG": 1796870959.6641963,
+    "TQQQ": 1796872632.6849444,
+    "SKHYNIX": 1796872632.6849444,
+    "SAMSUNG": 1796872632.6849444,
     "AEHR": 1796871997.3560386
   },
   "opex_shield": {
@@ -3566,10 +3566,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
+    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
+    "event_name": "美国FOMC利率决策(下限)",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
