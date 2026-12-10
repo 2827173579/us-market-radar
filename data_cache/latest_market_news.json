@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796890672.47,
-  "updated_at_et": "12-10 03:17 ET",
-  "updated_at_kst": "17:17 KST",
+  "updated_at_ts": 1796890770.561,
+  "updated_at_et": "12-10 03:19 ET",
+  "updated_at_kst": "17:19 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 313,
+      "minutes_left": 311,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 313,
+      "minutes_left": 311,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2434,6 +2434,13 @@
     ],
     "TSLA": [
       {
+        "title": "Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks — Gary Black Sees ‘No Chance’ Musk Gives Up Shares",
+        "url": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-spacex-lead-tesla-merger-talks-gary-black-no-chance-musk-shares/cN5ZHt1R9DU?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 02:42 ET",
+        "pub_ts": 1796888556.0
+      },
+      {
         "title": "Deutsche Bank sees a SpaceX stock win in the dead Tesla deal",
         "url": "https://www.thestreet.com/investing/stocks/deutsche-bank-sees-a-spacex-stock-win-in-the-dead-tesla-deal?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2460,13 +2467,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 20:05 ET",
         "pub_ts": 1796864739.0
-      },
-      {
-        "title": "Here's What $5,000 in SpaceX and $5,000 in Tesla Could Be Worth by 2035",
-        "url": "https://www.fool.com/investing/2026/12/09/heres-what-5000-in-spacex-and-5000-in-tesla-could-be-worth-by-2035/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 19:25 ET",
-        "pub_ts": 1796862301.0
       }
     ],
     "HPE": [
@@ -3343,18 +3343,18 @@
         "pub_ts": 1796888147.0
       },
       {
+        "title": "Broadcom Is Propping Up Two AI Startups, but Hock Tan Expects Them to Walk Soon: 'We Expect Them to Be Independent…'",
+        "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-propping-two-ai-startups-064840324.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 01:48 ET",
+        "pub_ts": 1796885320.0
+      },
+      {
         "title": "Neocloud stocks fall after-hours as Nscale delays $45 bln Anthropic project",
         "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 01:05 ET",
         "pub_ts": 1796882731.0
-      },
-      {
-        "title": "Anthropic Is Public, but It's Still Losing Money. This 1 Profitable AI Stock Is the Safer Way to Play 2027.",
-        "url": "https://www.fool.com/investing/2026/12/09/anthropic-is-public-but-its-still-losing-money-this-1-profitable-ai-stock-is-the-safer-way-to-play-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 23:26 ET",
-        "pub_ts": 1796876818.0
       }
     ],
     "XAUUSD": [
@@ -3513,13 +3513,13 @@
     "GOOGL": 1796890672.4701524,
     "ASML": 1796890672.4701524,
     "KOSPI": 1796890672.4701524,
-    "META": 1796889185.981461,
-    "AAPL": 1796889185.981461,
+    "META": 1796890770.561368,
+    "AAPL": 1796890770.561368,
     "AMZN": 1796890672.4701524,
-    "PLTR": 1796889185.981461,
-    "CRWV": 1796889185.981461,
+    "PLTR": 1796890770.561368,
+    "CRWV": 1796890770.561368,
     "NBIS": 1796889684.1885924,
-    "NOW": 1796889185.981461,
+    "NOW": 1796890770.561368,
     "BE": 1796889684.1885924,
     "APLD": 1796889684.1885924,
     "VST": 1796889684.1885924,
@@ -3540,10 +3540,10 @@
     "KO": 1796889684.1885924,
     "INTC": 1796890422.1956925,
     "AXP": 1796890074.0664418,
-    "VRT": 1796889185.981461,
-    "DELL": 1796889185.981461,
-    "CEG": 1796889185.981461,
-    "TSLA": 1796889185.981461,
+    "VRT": 1796890770.561368,
+    "DELL": 1796890770.561368,
+    "CEG": 1796890770.561368,
+    "TSLA": 1796890770.561368,
     "HPE": 1796889684.1885924,
     "OKLO": 1796890422.1956925,
     "FPS": 1796890422.1956925,
@@ -3557,17 +3557,17 @@
     "BTC-USD": 1796890422.1956925,
     "COIN": 1796890422.1956925,
     "LLY": 1796890422.1956925,
-    "ORCL": 1796889185.981461,
-    "MRNA": 1796889185.981461,
+    "ORCL": 1796890770.561368,
+    "MRNA": 1796890770.561368,
     "MCD": 1796890422.1956925,
-    "NKE": 1796889185.981461,
-    "V": 1796889185.981461,
-    "JPM": 1796889185.981461,
-    "WMT": 1796889185.981461,
-    "XOM": 1796889185.981461,
-    "PEP": 1796889185.981461,
+    "NKE": 1796890770.561368,
+    "V": 1796890770.561368,
+    "JPM": 1796890770.561368,
+    "WMT": 1796890770.561368,
+    "XOM": 1796890770.561368,
+    "PEP": 1796890770.561368,
     "CAT": 1796889185.981461,
-    "ANT": 1796889185.981461,
+    "ANT": 1796890770.561368,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796890074.0664418,
     "SKHYNIX": 1796890422.1956925,
@@ -3590,10 +3590,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 313 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 311 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 313,
+    "minutes_left": 311,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
