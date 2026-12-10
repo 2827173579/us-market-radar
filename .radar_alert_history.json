@@ -38,8 +38,8 @@
       "last_notified_at": 0.0
     },
     "KSTR": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796909634.1831398
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "DELL": {
       "state": "NORMAL",
@@ -202,8 +202,8 @@
       "last_notified_at": 1796691904.0636718
     },
     "MRNA": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "TAKE_PROFIT",
+      "last_notified_at": 1796912172.9731116
     }
   },
   "position_peaks": {}
