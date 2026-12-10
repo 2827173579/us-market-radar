@@ -62,7 +62,7 @@
     },
     "2026-12-10:GLD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796921662.4670248
+      "ts": 1796922957.3703887
     },
     "2026-12-10:INTRADAY_CORRIDOR:SPY:ABOVE_P75": {
       "device": "PC",
@@ -511,9 +511,13 @@
     "2026-12-10:DEFENSIVE_FLIGHT:danger:SEVERE:+4.3": {
       "device": "PC",
       "ts": 1796922889.069098
+    },
+    "2026-12-10:DEFENSIVE_FLIGHT:warning:SEVERE:+4.0": {
+      "device": "PC",
+      "ts": 1796922960.743295
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796922828.9625518,
-  "updated_at": "2026-12-10T17:14:49.069144+00:00"
+  "last_heartbeat_ts": 1796922900.1565814,
+  "updated_at": "2026-12-10T17:16:00.743339+00:00"
 }
