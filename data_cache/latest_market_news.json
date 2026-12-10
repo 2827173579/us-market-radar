@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796881207.391,
-  "updated_at_et": "12-10 00:40 ET",
-  "updated_at_kst": "14:40 KST",
+  "updated_at_ts": 1796881316.868,
+  "updated_at_et": "12-10 00:41 ET",
+  "updated_at_kst": "14:41 KST",
   "macro_calendar": [
     {
       "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 470,
+      "minutes_left": 469,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 470,
+      "minutes_left": 469,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -55,7 +55,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 470,
+      "minutes_left": 469,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -74,13 +74,27 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 470,
+      "minutes_left": 469,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210134000001800",
+      "title": "【今日重点关注的财经数据与事件：2026年12月10日 周四】 ① 待定 国内成品油开启…",
+      "summary": "【今日重点关注的财经数据与事件：2026年12月10日 周四】 ① 待定 国内成品油开启新一轮调价窗口 ② 15:00 德国11月CPI月率终值 ③ 16:30 瑞士央行公布利率决议 ④ 21:30 美国11月未季调CPI年率 ⑤ 21:30 美国11月季调后CPI月率 ⑥ 21:30 美国至12月5日当周初请失业金人数 ⑦ 21:30 美国11月季调后核心CPI月率 ⑧ 21:30 美国11月未季调核心CPI年率 ⑨ 23:00 美联储讨论修订大型银行风险加权资本要求 ⑩ 23:30 美国至12月4日当周EIA天然气库存",
+      "keywords": [
+        "美联储",
+        "CPI"
+      ],
+      "pub_ts": 1796881200.0,
+      "time_et": "12-10 00:40 ET",
+      "time_bj": "13:40 BJ",
+      "time_kst": "14:40 KST",
+      "time_display": "00:40 ET / 13:40 BJ"
+    },
     {
       "id": "20261210133756268800",
       "title": "【期货热点追踪】2027年展望：印尼新增产能狂奔，中东减产产能也全面复产！全球原铝供需面…",
@@ -423,19 +437,6 @@
       "time_bj": "09:37 BJ",
       "time_kst": "10:37 KST",
       "time_display": "20:37 ET / 09:37 BJ"
-    },
-    {
-      "id": "20261210093616922800",
-      "title": "布伦特原油日内下跌1.00%，现报89.16美元/桶。",
-      "summary": "布伦特原油日内下跌1.00%，现报89.16美元/桶。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796866576.0,
-      "time_et": "12-09 20:36 ET",
-      "time_bj": "09:36 BJ",
-      "time_kst": "10:36 KST",
-      "time_display": "20:36 ET / 09:36 BJ"
     }
   ],
   "ticker_news": {
@@ -3625,10 +3626,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 470 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 469 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国Core CPI m/m",
-    "minutes_left": 470,
+    "minutes_left": 469,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
