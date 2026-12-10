@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796884273.183,
-  "updated_at_et": "12-10 01:31 ET",
-  "updated_at_kst": "15:31 KST",
+  "updated_at_ts": 1796884609.673,
+  "updated_at_et": "12-10 01:36 ET",
+  "updated_at_kst": "15:36 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 419,
+      "minutes_left": 414,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,13 +36,27 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 419,
+      "minutes_left": 414,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210143207774800",
+      "title": "偏鹰加息之夜，资金开始改变方向｜MarketTalk",
+      "summary": "美联储继续释放鹰派信号，贵金属内部的多空格局会不会迎来一次重新洗牌？点击查看三分钟电报...",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796884327.0,
+      "time_et": "12-10 01:32 ET",
+      "time_bj": "14:32 BJ",
+      "time_kst": "15:32 KST",
+      "time_display": "01:32 ET / 14:32 BJ"
+    },
     {
       "id": "20261210142517385800",
       "title": "整理：每日全球外汇市场要闻速递（2026-12-10）",
@@ -390,19 +404,6 @@
       "time_bj": "10:54 BJ",
       "time_kst": "11:54 KST",
       "time_display": "21:54 ET / 10:54 BJ"
-    },
-    {
-      "id": "20261210105332265800",
-      "title": "【多只半导体设备ETF涨幅扩大至9%】 12月10日讯，半导体设备ETF广发、半导体设备…",
-      "summary": "【多只半导体设备ETF涨幅扩大至9%】 12月10日讯，半导体设备ETF广发、半导体设备ETF国泰、半导体设备ETF易方达、科创半导体设备ETF华泰柏瑞等多只半导体设备ETF涨幅扩大至9%。",
-      "keywords": [
-        "半导体"
-      ],
-      "pub_ts": 1796871212.0,
-      "time_et": "12-09 21:53 ET",
-      "time_bj": "10:53 BJ",
-      "time_kst": "11:53 KST",
-      "time_display": "21:53 ET / 10:53 BJ"
     }
   ],
   "ticker_news": {
@@ -3592,10 +3593,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 419 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 414 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 419,
+    "minutes_left": 414,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
