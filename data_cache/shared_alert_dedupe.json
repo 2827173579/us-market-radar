@@ -223,9 +223,21 @@
     "JIN10_FLASH:20261211050229125800": {
       "device": "PC",
       "ts": 1796936664.2563996
+    },
+    "2026-12-10:post_close": {
+      "device": "PC",
+      "ts": 1796936869.572748
+    },
+    "2026-12-10:SR_ANCHOR_POST:SOXL:S2:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796936895.348228
+    },
+    "2026-12-10:FLY:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796936914.2894862
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796936678.3698227,
-  "updated_at": "2026-12-10T21:04:38.369857+00:00"
+  "last_heartbeat_ts": 1796936763.0861685,
+  "updated_at": "2026-12-10T21:08:34.289560+00:00"
 }
