@@ -191,9 +191,17 @@
     "2026-12-10:DEFENSIVE_FLIGHT:warning:SEVERE:+5.5": {
       "device": "PC",
       "ts": 1796934772.0942402
+    },
+    "2026-12-10:BLUE_BAND:SOXX:RECLAIM_ABOVE_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796935216.7792835
+    },
+    "2026-12-10:BLUE_BAND:SOXX:BREAK_BELOW_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796935332.2694612
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796934978.5949683,
-  "updated_at": "2026-12-10T20:36:18.595012+00:00"
+  "last_heartbeat_ts": 1796935074.790244,
+  "updated_at": "2026-12-10T20:42:12.269503+00:00"
 }
