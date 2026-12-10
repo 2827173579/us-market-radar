@@ -19,9 +19,17 @@
     "2026-12-10:VIX_REGIME:BACKWARDATION_BRAKE": {
       "device": "PC",
       "ts": 1796913425.3618665
+    },
+    "2026-12-10:QQQ/KSTR:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796913541.2326295
+    },
+    "2026-12-10:DEFENSIVE_FLIGHT:blue:+0.2": {
+      "device": "PC",
+      "ts": 1796913544.4051025
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796913134.5742793,
-  "updated_at": "2026-12-10T14:37:05.361913+00:00"
+  "last_heartbeat_ts": 1796913451.0605497,
+  "updated_at": "2026-12-10T14:39:04.405150+00:00"
 }
