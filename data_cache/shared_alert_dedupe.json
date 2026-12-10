@@ -239,9 +239,13 @@
     "2026-12-10:DEFENSIVE_FLIGHT:neutral:NONE:-0.3": {
       "device": "PC",
       "ts": 1796936996.0595167
+    },
+    "2026-12-10:SR_ANCHOR_POST:TQQQ:S2:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796937463.6572735
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796937241.056464,
-  "updated_at": "2026-12-10T21:14:01.056507+00:00"
+  "last_heartbeat_ts": 1796937312.0651202,
+  "updated_at": "2026-12-10T21:17:43.658546+00:00"
 }
