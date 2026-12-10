@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796933709.179,
-  "updated_at_et": "12-10 15:15 ET",
-  "updated_at_kst": "05:15 KST",
+  "updated_at_ts": 1796933789.376,
+  "updated_at_et": "12-10 15:16 ET",
+  "updated_at_kst": "05:16 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -2265,6 +2265,13 @@
     ],
     "INTC": [
       {
+        "title": "Intel Stock Keeps Falling. Weak PC Demand Are Taking a Toll",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stock-keeps-falling-weak-195928349.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 14:59 ET",
+        "pub_ts": 1796932768.0
+      },
+      {
         "title": "Intel Slides 5% as Chip Stocks Extend Their Selloff, Leaving It Down 10% for the Week but Still Up 48% This Year",
         "url": "https://247wallst.com/investing/2026/12/10/intel-slides-5-as-chip-stocks-extend-their-selloff-leaving-it-down-10-for-the-week-but-still-up-48-this-year/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2291,13 +2298,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 10:31 ET",
         "pub_ts": 1796916713.0
-      },
-      {
-        "title": "Intel’s Foundry Bleeds While AMD Prints 56% Margins—Who Actually Survives Next Year’s Chip Reckoning?",
-        "url": "https://247wallst.com/investing/2026/12/10/intels-foundry-bleeds-while-amd-prints-56-margins-who-actually-survives-next-years-chip-reckoning/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:45 ET",
-        "pub_ts": 1796910351.0
       }
     ],
     "AXP": [
@@ -2598,6 +2598,20 @@
     ],
     "MU": [
       {
+        "title": "Samsung Electronics Stocks Rise 2.47% in Seoul on Micron's 11% Buyback Rally",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-stocks-rise-2-200048239.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 15:00 ET",
+        "pub_ts": 1796932848.0
+      },
+      {
+        "title": "SK hynix Stocks Climb 3.17% After Giving Back Half of a 6.75% Intraday Surge",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-climb-3-195602044.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 14:56 ET",
+        "pub_ts": 1796932562.0
+      },
+      {
         "title": "Billionaire Cliff Asness’ AQR Capital Management Reported a $337 Billion 13F Portfolio, Up Nearly 18% From the Prior Quarter",
         "url": "https://247wallst.com/investing/2026/12/10/billionaire-cliff-asness-aqr-capital-management-reported-a-337-billion-13f-portfolio-up-nearly-18-from-the-prior-quarter/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2617,23 +2631,16 @@
         "source": "Yahoo Finance",
         "time": "12-10 13:52 ET",
         "pub_ts": 1796928721.0
-      },
-      {
-        "title": "Opinion: Sinking Micron Would Require “an 80% Decline in DRAM From Here” per Nancy Tengler",
-        "url": "https://www.tikr.com/blog/opinion-sinking-micron-would-require-an-80-decline-in-dram-from-here-per-nancy-tengler?ref=yahoofinance&tlnk=yf-261210-j87qg5mr&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 13:07 ET",
-        "pub_ts": 1796926020.0
-      },
-      {
-        "title": "Micron Sees Supply Growth “in the Low 20s” for 2027 and 2028, Yet Tighter Than 2026. Bernstein Has a Problem",
-        "url": "https://www.tikr.com/blog/micron-sees-supply-growth-in-the-low-20s-for-2027-and-2028-yet-tighter-than-2026-bernstein-has-a-problem?ref=yahoofinance&tlnk=yf-261210-h8xvjmpw&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 13:06 ET",
-        "pub_ts": 1796925984.0
       }
     ],
     "SKHY": [
+      {
+        "title": "SK hynix Stocks Climb 3.17% After Giving Back Half of a 6.75% Intraday Surge",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-climb-3-195602044.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 14:56 ET",
+        "pub_ts": 1796932562.0
+      },
       {
         "title": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
         "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-samsung-shares-jump-050554902.html?.tsrc=rss",
@@ -2661,13 +2668,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:19 ET",
         "pub_ts": 1796843966.0
-      },
-      {
-        "title": "Jim Cramer: Micron Is “Much Higher Quality” Than SK Hynix. Nope, I Don’t Buy It.",
-        "url": "https://www.tikr.com/blog/jim-cramer-micron-is-much-higher-quality-than-sk-hynix-nope-i-dont-buy-it?ref=yahoofinance&tlnk=yf-261209-34c7fjcw&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 11:56 ET",
-        "pub_ts": 1796835375.0
       }
     ],
     "WDC": [
@@ -3516,7 +3516,7 @@
     "TLT": 1796933470.9079697,
     "SQQQ": 1796932889.275366,
     "GLD": 1796932889.275366,
-    "IGV": 1796932284.1836786,
+    "IGV": 1796933789.375712,
     "SOXS": 1796932889.275366,
     "VIXY": 1796932889.275366,
     "NVDA": 1796932889.275366,
@@ -3528,7 +3528,7 @@
     "MSFT": 1796932889.275366,
     "GOOGL": 1796932889.275366,
     "ASML": 1796932889.275366,
-    "KOSPI": 1796932284.1836786,
+    "KOSPI": 1796933789.375712,
     "META": 1796932889.275366,
     "AAPL": 1796932889.275366,
     "AMZN": 1796932889.275366,
@@ -3549,23 +3549,23 @@
     "ASTS": 1796933470.9079697,
     "FN": 1796933002.2850711,
     "SPCX": 1796933002.2850711,
-    "RKLB": 1796932284.1836786,
-    "FLY": 1796932284.1836786,
-    "LUNR": 1796932284.1836786,
+    "RKLB": 1796933789.375712,
+    "FLY": 1796933789.375712,
+    "LUNR": 1796933789.375712,
     "NASA": 1796933470.9079697,
-    "KO": 1796932284.1836786,
-    "INTC": 1796932284.1836786,
-    "AXP": 1796932284.1836786,
+    "KO": 1796933789.375712,
+    "INTC": 1796933789.375712,
+    "AXP": 1796933789.375712,
     "VRT": 1796932889.275366,
     "DELL": 1796932889.275366,
     "CEG": 1796932889.275366,
     "TSLA": 1796932889.275366,
-    "HPE": 1796932284.1836786,
-    "OKLO": 1796932284.1836786,
-    "FPS": 1796932284.1836786,
-    "MU": 1796932284.1836786,
-    "SKHY": 1796932284.1836786,
-    "WDC": 1796932284.1836786,
+    "HPE": 1796933789.375712,
+    "OKLO": 1796933789.375712,
+    "FPS": 1796933789.375712,
+    "MU": 1796933789.375712,
+    "SKHY": 1796933789.375712,
+    "WDC": 1796933789.375712,
     "STX": 1796932889.275366,
     "MSTR": 1796933002.2850711,
     "SNDK": 1796932889.275366,
@@ -3586,7 +3586,7 @@
     "ANT": 1796933470.9079697,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796933002.2850711,
-    "SKHYNIX": 1796932284.1836786,
+    "SKHYNIX": 1796933789.375712,
     "SAMSUNG": 1796933002.2850711,
     "AEHR": 1796932889.275366
   },
