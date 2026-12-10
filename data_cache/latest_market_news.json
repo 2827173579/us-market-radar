@@ -1,48 +1,99 @@
 {
-  "updated_at_ts": 1796880624.482,
-  "updated_at_et": "12-10 00:30 ET",
-  "updated_at_kst": "14:30 KST",
+  "updated_at_ts": 1796880736.661,
+  "updated_at_et": "12-10 00:32 ET",
+  "updated_at_kst": "14:32 KST",
   "macro_calendar": [
     {
-      "event_id": "1599971",
-      "name": "美国11月核心CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI m/m",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "2.9%",
+      "previous": "0.3%",
+      "forecast": "0.2%",
       "actual": "待公布",
-      "unit": "%",
+      "unit": "",
       "status": "upcoming",
-      "minutes_left": 480,
+      "minutes_left": 478,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     },
     {
-      "event_id": "1599970",
-      "name": "美国11月CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI y/y",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "3.7%",
+      "previous": "2.6%",
+      "forecast": "2.9%",
       "actual": "待公布",
-      "unit": "%",
+      "unit": "",
       "status": "upcoming",
-      "minutes_left": 480,
+      "minutes_left": 478,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI m/m",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "0.4%",
+      "forecast": "-0.1%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 478,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI y/y",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "3.7%",
+      "forecast": "3.7%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 478,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210133040839800",
+      "title": "台积电(TSM.N)：11月营收5619.1亿新台币，11月为3436.1亿新台币。",
+      "summary": "台积电(TSM.N)：11月营收5619.1亿新台币，11月为3436.1亿新台币。",
+      "keywords": [
+        "台积电"
+      ],
+      "pub_ts": 1796880640.0,
+      "time_et": "12-10 00:30 ET",
+      "time_bj": "13:30 BJ",
+      "time_kst": "14:30 KST",
+      "time_display": "00:30 ET / 13:30 BJ"
+    },
     {
       "id": "20261210130226149800",
       "title": "特朗普拒绝从中东撤军，称美国正赢得对伊战争！暗示或打击“镐山”核设施",
@@ -381,20 +432,6 @@
       "time_bj": "09:28 BJ",
       "time_kst": "10:28 KST",
       "time_display": "20:28 ET / 09:28 BJ"
-    },
-    {
-      "id": "20261210092525238800",
-      "title": "A股开盘，上证指数涨0.32%，深证成指涨0.55%，创业板指涨0.95%。白酒、乳业、…",
-      "summary": "A股开盘，上证指数涨0.32%，深证成指涨0.55%，创业板指涨0.95%。白酒、乳业、量子科技板块跌幅居前，存储芯片、CPO、PCB概念涨幅居前。",
-      "keywords": [
-        "芯片",
-        "存储"
-      ],
-      "pub_ts": 1796865925.0,
-      "time_et": "12-09 20:25 ET",
-      "time_bj": "09:25 BJ",
-      "time_kst": "10:25 KST",
-      "time_display": "20:25 ET / 09:25 BJ"
     }
   ],
   "ticker_news": {
@@ -3584,10 +3621,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 480 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国11月核心CPI同比",
-    "minutes_left": 480,
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 478 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Core CPI m/m",
+    "minutes_left": 478,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
