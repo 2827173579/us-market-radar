@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796861319.795,
-  "updated_at_et": "12-09 19:08 ET",
-  "updated_at_kst": "09:08 KST",
+  "updated_at_ts": 1796861591.678,
+  "updated_at_et": "12-09 19:13 ET",
+  "updated_at_kst": "09:13 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "1599955",
+      "name": "美国FOMC利率决策(下限)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "previous": "3.75%",
+      "forecast": "4%",
+      "actual": "4%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "bearish",
+      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -3222,6 +3222,13 @@
     ],
     "PEP": [
       {
+        "title": "A 70-Year-Old With $1,000,000 in PepsiCo, STAG Industrial and McCormick Collects $3,566 a Month in Dividends. How Safe Is Each Check?",
+        "url": "https://www.tikr.com/blog/a-70-year-old-with-1000000-in-pepsico-stag-industrial-and-mccormick-collects-3513-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261209-g56xpc66&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 18:35 ET",
+        "pub_ts": 1796859358.0
+      },
+      {
         "title": "PepsiCo Stock And 2 Consumer Staples Picks For Higher Rates",
         "url": "https://finance.yahoo.com/markets/stocks/articles/pepsico-stock-2-consumer-staples-211204728.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3248,13 +3255,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:05 ET",
         "pub_ts": 1796825100.0
-      },
-      {
-        "title": "The Dividend Payers That Kept Paying Through 2008 and 2020: What $500,000 in Them Pays a Month Today",
-        "url": "https://247wallst.com/personal-finance/2026/12/09/the-dividend-payers-that-kept-paying-through-2008-and-2020-what-500000-in-them-pays-a-month-today/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:42 ET",
-        "pub_ts": 1796823761.0
       }
     ],
     "CAT": [
@@ -3462,14 +3462,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796860000.6905627,
-    "IWM": 1796860000.6905627,
-    "SOXX": 1796860000.6905627,
-    "SPY": 1796860000.6905627,
+    "DIA": 1796861591.6778073,
+    "IWM": 1796861591.6778073,
+    "SOXX": 1796861591.6778073,
+    "SPY": 1796861591.6778073,
     "QQQ": 1796861319.7948983,
-    "KORU": 1796860000.6905627,
-    "SOXL": 1796860000.6905627,
-    "SMH": 1796860000.6905627,
+    "KORU": 1796861591.6778073,
+    "SOXL": 1796861591.6778073,
+    "SMH": 1796861591.6778073,
     "KSTR": 1796860389.3729053,
     "TLT": 1796860389.3729053,
     "SQQQ": 1796860389.3729053,
@@ -3532,15 +3532,15 @@
     "COIN": 1796861319.7948983,
     "LLY": 1796861319.7948983,
     "ORCL": 1796860389.3729053,
-    "MRNA": 1796859788.7989626,
+    "MRNA": 1796861591.6778073,
     "MCD": 1796861319.7948983,
-    "NKE": 1796859788.7989626,
-    "V": 1796859788.7989626,
-    "JPM": 1796859788.7989626,
-    "WMT": 1796860000.6905627,
-    "XOM": 1796859788.7989626,
-    "PEP": 1796859788.7989626,
-    "CAT": 1796860000.6905627,
+    "NKE": 1796861591.6778073,
+    "V": 1796861591.6778073,
+    "JPM": 1796861591.6778073,
+    "WMT": 1796861591.6778073,
+    "XOM": 1796861591.6778073,
+    "PEP": 1796861591.6778073,
+    "CAT": 1796861591.6778073,
     "ANT": 1796860389.3729053,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796861319.7948983,
@@ -3563,10 +3563,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
+    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
+    "event_name": "美国FOMC利率决策(下限)",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
