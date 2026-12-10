@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796893235.369,
-  "updated_at_et": "12-10 04:00 ET",
-  "updated_at_kst": "18:00 KST",
+  "updated_at_ts": 1796893460.965,
+  "updated_at_et": "12-10 04:04 ET",
+  "updated_at_kst": "18:04 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 270,
+      "minutes_left": 266,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,13 +36,40 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 270,
+      "minutes_left": 266,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210170327407800",
+      "title": "瑞银集团全球研究预计，美联储将在2027年3月再加息25个基点，而此前预测为仅在明年1月…",
+      "summary": "瑞银集团全球研究预计，美联储将在2027年3月再加息25个基点，而此前预测为仅在明年1月加息一次。",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796893407.0,
+      "time_et": "12-10 04:03 ET",
+      "time_bj": "17:03 BJ",
+      "time_kst": "18:03 KST",
+      "time_display": "04:03 ET / 17:03 BJ"
+    },
+    {
+      "id": "20261210170202312800",
+      "title": "金价下挫引来买盘，印度黄金ETF净流入创10个月新高",
+      "summary": "印度黄金ETF在11月录得近10亿美元净流入，创今年1月以来新高。但总体来看，印度今年的实物黄金需求一直偏弱。点击查看...",
+      "keywords": [
+        "黄金"
+      ],
+      "pub_ts": 1796893322.0,
+      "time_et": "12-10 04:02 ET",
+      "time_bj": "17:02 BJ",
+      "time_kst": "18:02 KST",
+      "time_display": "04:02 ET / 17:02 BJ"
+    },
     {
       "id": "20261210165219412800",
       "title": "【迅策：决定启动于深圳证券交易所进行A股上市计划】 12月10日讯，据迅策(03317.…",
@@ -375,35 +402,6 @@
       "time_bj": "14:19 BJ",
       "time_kst": "15:19 KST",
       "time_display": "01:19 ET / 14:19 BJ"
-    },
-    {
-      "id": "20261210140637275800",
-      "title": "花旗与美联储唱反调：1月最后加息，6月起连降三次！",
-      "summary": "美联储点阵图显示明年还将加息50个基点，花旗却预计明年1月最后加息一次后，从6月起连续降息三次。双方通胀预测几乎一致，利率判断却相差100个基点。点击查看...",
-      "keywords": [
-        "美联储",
-        "降息",
-        "加息"
-      ],
-      "pub_ts": 1796882797.0,
-      "time_et": "12-10 01:06 ET",
-      "time_bj": "14:06 BJ",
-      "time_kst": "15:06 KST",
-      "time_display": "01:06 ET / 14:06 BJ"
-    },
-    {
-      "id": "20261210140249195800",
-      "title": "“美联储传声筒”Nick Timiraos：预计11月份汽油价格的下跌将导致整体CPI环…",
-      "summary": "“美联储传声筒”Nick Timiraos：预计11月份汽油价格的下跌将导致整体CPI环比下降，核心通胀预计也将有所放缓，涨幅可能低于过去几个月的水平。",
-      "keywords": [
-        "美联储",
-        "CPI"
-      ],
-      "pub_ts": 1796882569.0,
-      "time_et": "12-10 01:02 ET",
-      "time_bj": "14:02 BJ",
-      "time_kst": "15:02 KST",
-      "time_display": "01:02 ET / 14:02 BJ"
     }
   ],
   "ticker_news": {
@@ -3593,10 +3591,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 270 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 266 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 270,
+    "minutes_left": 266,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
