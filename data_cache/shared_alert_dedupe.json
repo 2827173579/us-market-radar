@@ -191,9 +191,13 @@
     "2026-12-10:BLUE_BAND:SQQQ:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
       "ts": 1796914960.0566177
+    },
+    "2026-12-10:SR_ANCHOR:SOXS:R1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796915063.0470026
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796914969.4269843,
-  "updated_at": "2026-12-10T15:02:49.427034+00:00"
+  "last_heartbeat_ts": 1796915041.6517923,
+  "updated_at": "2026-12-10T15:04:23.047069+00:00"
 }
