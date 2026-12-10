@@ -13330,7 +13330,7 @@
     },
     "2026-12-10:BLUE_BAND:XAUUSD:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796908841.1991837
+      "ts": 1796910228.5325143
     },
     "2026-12-10:BLUE_BAND:KOSPI:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
@@ -13678,7 +13678,7 @@
     },
     "2026-12-10:MRNA:TAKE_PROFIT": {
       "device": "PC",
-      "ts": 1796897097.6084082
+      "ts": 1796910223.5638123
     },
     "JIN10_FLASH:20261210180227658800": {
       "device": "PC",
@@ -13935,9 +13935,25 @@
     "2026-12-10:SPCX/XAUUSD/GLD:5M_ENTRY": {
       "device": "PC",
       "ts": 1796910120.9719615
+    },
+    "JIN10_FLASH:20261210213603429800": {
+      "device": "PC",
+      "ts": 1796910125.6653545
+    },
+    "JIN10_FLASH:20261210213704150800": {
+      "device": "PC",
+      "ts": 1796910127.6763036
+    },
+    "JIN10_ACTUAL:2026-12-10:CPI_YOY": {
+      "device": "PC",
+      "ts": 1796910132.2183933
+    },
+    "JIN10_FLASH:20261210214210658800": {
+      "device": "PC",
+      "ts": 1796910227.3858387
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796909761.8685105,
-  "updated_at": "2026-12-10T13:42:00.972018+00:00"
+  "last_heartbeat_ts": 1796910136.953679,
+  "updated_at": "2026-12-10T13:43:48.532588+00:00"
 }

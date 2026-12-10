@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796910082.087,
-  "updated_at_et": "12-10 08:41 ET",
-  "updated_at_kst": "22:41 KST",
+  "updated_at_ts": 1796910188.097,
+  "updated_at_et": "12-10 08:43 ET",
+  "updated_at_kst": "22:43 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210214210658800",
+      "title": "速递：美国11月CPI报告全文",
+      "summary": "美国CPI终于出现降温信号。但当能源价格开始松动，其他价格却依然坚挺，这份通胀报告释放的信号值得审视。点击查看CPI报告全文",
+      "keywords": [
+        "CPI"
+      ],
+      "pub_ts": 1796910130.0,
+      "time_et": "12-10 08:42 ET",
+      "time_bj": "21:42 BJ",
+      "time_kst": "22:42 KST",
+      "time_display": "08:42 ET / 21:42 BJ"
+    },
     {
       "id": "20261210213704150800",
       "title": "LME：持续监控铝合约市场运行，必要时或采取进一步措施",
@@ -372,19 +385,6 @@
       "time_bj": "19:59 BJ",
       "time_kst": "20:59 KST",
       "time_display": "06:59 ET / 19:59 BJ"
-    },
-    {
-      "id": "20261210195834331800",
-      "title": "美国核心CPI即将揭晓：同比预期集中在2.9%，环比放缓至0.2%能否兑现？",
-      "summary": "美国核心CPI环比增速能否从前值0.3%回落，成为本次数据前瞻的一大看点。目前，多数机构给出了0.2%的预测，路透预期也与之吻合。",
-      "keywords": [
-        "CPI"
-      ],
-      "pub_ts": 1796903914.0,
-      "time_et": "12-10 06:58 ET",
-      "time_bj": "19:58 BJ",
-      "time_kst": "20:58 KST",
-      "time_display": "06:58 ET / 19:58 BJ"
     }
   ],
   "ticker_news": {
