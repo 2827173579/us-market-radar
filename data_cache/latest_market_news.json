@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796928084.159,
-  "updated_at_et": "12-10 13:41 ET",
-  "updated_at_kst": "03:41 KST",
+  "updated_at_ts": 1796928369.798,
+  "updated_at_et": "12-10 13:46 ET",
+  "updated_at_kst": "03:46 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,20 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211024329847800",
+      "title": "【英伟达盘中跌超5% 几乎回吐黄仁勋复职以来全部涨幅】 12月11日讯，英伟达(NVDA…",
+      "summary": "【英伟达盘中跌超5% 几乎回吐黄仁勋复职以来全部涨幅】 12月11日讯，英伟达(NVDA.O)周四盘中跌超5%，几乎抹去CEO黄仁勋上月复职以来的全部涨幅，股价跌至约125美元，势创11月20日以来最低收盘水平。消息面上，英伟达内部财务报告控制存在重大缺陷，加上AI基础设施投资前景及借贷成本引发担忧，持续对股价构成压力。与此同时，黄仁勋已抵达美国众议院接受问询，这是他10日以来第三次接受国会问询。",
+      "keywords": [
+        "英伟达",
+        "AI"
+      ],
+      "pub_ts": 1796928209.0,
+      "time_et": "12-10 13:43 ET",
+      "time_bj": "02:43 BJ",
+      "time_kst": "03:43 KST",
+      "time_display": "13:43 ET / 02:43 BJ"
+    },
     {
       "id": "20261211023324294800",
       "title": "费城半导体指数日内跌幅扩大至4%，英特尔(INTC.O)跌超6%，AMD(AMD.O)、…",
@@ -398,21 +412,6 @@
       "time_bj": "22:23 BJ",
       "time_kst": "23:23 KST",
       "time_display": "09:23 ET / 22:23 BJ"
-    },
-    {
-      "id": "20261210222239756800",
-      "title": "【特朗普：对美联储加息无比失望 但沃什是个“好人”】 12月10日讯，美国总统特朗普最新…",
-      "summary": "【特朗普：对美联储加息无比失望 但沃什是个“好人”】 12月10日讯，美国总统特朗普最新发表讲话：“我对美联储加息真的感到失望，通胀数据明明好于预期，所以我们的利率应该更低，只能说美联储这样做伤害了国家。我还没跟美联储主席沃什聊过，但我基本知道他会怎么做，沃什是个好人。”特朗普还谈到政府停摆问题：“很快将会见舒默和杰弗里斯，我们都在努力避免政府停摆。”",
-      "keywords": [
-        "美联储",
-        "加息",
-        "特朗普"
-      ],
-      "pub_ts": 1796912559.0,
-      "time_et": "12-10 09:22 ET",
-      "time_bj": "22:22 BJ",
-      "time_kst": "23:22 KST",
-      "time_display": "09:22 ET / 22:22 BJ"
     }
   ],
   "ticker_news": {
@@ -1535,6 +1534,13 @@
         "pub_ts": 1796918590.0
       },
       {
+        "title": "Nebius Drops 7% and Is Down 34% in a Month as Nscale’s Paused West Virginia Data Center Puts AI Cloud Funding in Focus",
+        "url": "https://247wallst.com/investing/2026/12/10/nebius-drops-7-and-is-down-34-in-a-month-as-nscales-paused-west-virginia-data-center-puts-ai-cloud-funding-in-focus/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:03 ET",
+        "pub_ts": 1796925807.0
+      },
+      {
         "title": "Nebius Sinks 7% as Nvidia Flags Neocloud Financing Delays: Cramer Says “The Winnowing Out Is Beginning”",
         "url": "https://www.tikr.com/blog/nebius-sinks-7-as-nvidia-flags-neocloud-financing-delays-cramer-says-the-winnowing-out-is-beginning?ref=yahoofinance&tlnk=yf-261210-w6fr7w9q&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1554,13 +1560,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 08:45 ET",
         "pub_ts": 1796910355.0
-      },
-      {
-        "title": "Will Nebius Partnership Help Cloudflare Capture Enterprise AI Demand?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nebius-partnership-help-cloudflare-capture-133500445.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:35 ET",
-        "pub_ts": 1796909700.0
       }
     ],
     "NOW": [
@@ -2053,6 +2052,13 @@
         "pub_ts": 1796925682.0
       },
       {
+        "title": "Musk Says the Data Center Debt Crisis Is “Already Here.” That’s Bad News for CoreWeave and Nebius",
+        "url": "https://www.tikr.com/blog/musk-says-the-data-center-debt-crisis-is-already-here-thats-bad-news-for-coreweave-and-nebius?ref=yahoofinance&tlnk=yf-261210-422p45hf&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:24 ET",
+        "pub_ts": 1796927093.0
+      },
+      {
         "title": "How Jeff Bezos’ Blue Origin Plans to Challenge SpaceX in 2027",
         "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64049036/blue-origin-spacex-launch-competition?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2067,18 +2073,11 @@
         "pub_ts": 1796923862.0
       },
       {
-        "title": "Musk: “They’re Running Out of Math Puzzles That AI Can’t Solve.” Good News for SpaceX’s Grok",
-        "url": "https://www.tikr.com/blog/musk-theyre-running-out-of-math-puzzles-that-ai-cant-solve-good-news-for-spacexs-grok?ref=yahoofinance&tlnk=yf-261210-xvghj7mh&.tsrc=rss",
+        "title": "Elon Musk Joins Michael Dell in Urging Parents to Claim Trump Accounts: Here’s What Kids Stand to Get",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-joins-michael-dell-173010337.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 12:15 ET",
-        "pub_ts": 1796922939.0
-      },
-      {
-        "title": "ASI and SpaceX Combine Efforts to Enable a New Era of Space Transportation",
-        "url": "https://finance.yahoo.com/technology/ai/articles/asi-spacex-combine-efforts-enable-170000820.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 12:00 ET",
-        "pub_ts": 1796922000.0
+        "time": "12-10 12:30 ET",
+        "pub_ts": 1796923810.0
       }
     ],
     "RKLB": [
@@ -2904,6 +2903,13 @@
         "pub_ts": 1796921335.0
       },
       {
+        "title": "Coinbase Sets Crucial January Deadline for Bitcoin Security",
+        "url": "https://finance.yahoo.com/news/coinbase-sets-crucial-january-deadline-182309105.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:23 ET",
+        "pub_ts": 1796926989.0
+      },
+      {
         "title": "Coinbase Sinks 8% as Bitcoin Slides Again: Gundlach Says It “Would Go to Zero”",
         "url": "https://www.tikr.com/blog/coinbase-sinks-8-as-bitcoin-slides-again-gundlach-says-it-would-go-to-zero?ref=yahoofinance&tlnk=yf-261210-9gv344p3&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2923,13 +2929,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 11:03 ET",
         "pub_ts": 1796918627.0
-      },
-      {
-        "title": "Coinbase Gives Itself 40 Days to Quantum-Proof Every Bitcoin It Holds Amid New Warning",
-        "url": "https://beincrypto.com/coinbase-40-days-quantum-proof-bitcoin/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:41 ET",
-        "pub_ts": 1796917288.0
       }
     ],
     "LLY": [
@@ -3507,11 +3506,11 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796926748.562522,
-    "IWM": 1796926748.562522,
+    "DIA": 1796928369.7979367,
+    "IWM": 1796928369.7979367,
     "SOXX": 1796927082.2808335,
-    "SPY": 1796926748.562522,
-    "QQQ": 1796926748.562522,
+    "SPY": 1796928369.7979367,
+    "QQQ": 1796928369.7979367,
     "KORU": 1796927082.2808335,
     "SOXL": 1796927082.2808335,
     "SMH": 1796927082.2808335,
@@ -3537,21 +3536,21 @@
     "AMZN": 1796927999.6804779,
     "PLTR": 1796927999.6804779,
     "CRWV": 1796927999.6804779,
-    "NBIS": 1796926748.562522,
+    "NBIS": 1796928369.7979367,
     "NOW": 1796927999.6804779,
-    "BE": 1796926748.562522,
-    "APLD": 1796926748.562522,
-    "VST": 1796926748.562522,
-    "COHR": 1796926748.562522,
-    "CRDO": 1796926748.562522,
-    "MRVL": 1796926748.562522,
-    "AXTI": 1796926748.562522,
-    "AAOI": 1796926748.562522,
-    "LITE": 1796926748.562522,
-    "GLW": 1796926748.562522,
+    "BE": 1796928369.7979367,
+    "APLD": 1796928369.7979367,
+    "VST": 1796928369.7979367,
+    "COHR": 1796928369.7979367,
+    "CRDO": 1796928369.7979367,
+    "MRVL": 1796928369.7979367,
+    "AXTI": 1796928369.7979367,
+    "AAOI": 1796928369.7979367,
+    "LITE": 1796928369.7979367,
+    "GLW": 1796928369.7979367,
     "ASTS": 1796927082.2808335,
-    "FN": 1796926748.562522,
-    "SPCX": 1796926748.562522,
+    "FN": 1796928369.7979367,
+    "SPCX": 1796928369.7979367,
     "RKLB": 1796927301.498918,
     "FLY": 1796927301.498918,
     "LUNR": 1796927301.498918,
@@ -3574,9 +3573,9 @@
     "SNDK": 1796927999.6804779,
     "CRWD": 1796928084.1590738,
     "BTC-USD": 1796928084.1590738,
-    "COIN": 1796926748.562522,
+    "COIN": 1796928369.7979367,
     "LLY": 1796927082.2808335,
-    "ORCL": 1796926748.562522,
+    "ORCL": 1796928369.7979367,
     "MRNA": 1796927082.2808335,
     "MCD": 1796927082.2808335,
     "NKE": 1796927082.2808335,
@@ -3588,9 +3587,9 @@
     "CAT": 1796927082.2808335,
     "ANT": 1796927082.2808335,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796926748.562522,
+    "TQQQ": 1796928369.7979367,
     "SKHYNIX": 1796927301.498918,
-    "SAMSUNG": 1796926748.562522,
+    "SAMSUNG": 1796928369.7979367,
     "AEHR": 1796927999.6804779
   },
   "opex_shield": {
