@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796871342.806,
-  "updated_at_et": "12-09 21:55 ET",
-  "updated_at_kst": "11:55 KST",
+  "updated_at_ts": 1796871459.48,
+  "updated_at_et": "12-09 21:57 ET",
+  "updated_at_kst": "11:57 KST",
   "macro_calendar": [
     {
       "event_id": "1599955",
@@ -24,6 +24,20 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210105545643800",
+      "title": "创业板指涨超4% 全市场上涨个股超5000只",
+      "summary": "创业板指涨超4%，深成指涨2.5%，沪指涨1.21%。科创50指数涨超6.6%。存储芯片、光刻机概念涨幅居前。全市场上涨个股超5000只。",
+      "keywords": [
+        "芯片",
+        "存储"
+      ],
+      "pub_ts": 1796871345.0,
+      "time_et": "12-09 21:55 ET",
+      "time_bj": "10:55 BJ",
+      "time_kst": "11:55 KST",
+      "time_display": "21:55 ET / 10:55 BJ"
+    },
     {
       "id": "20261210105424953800",
       "title": "沃什释放强硬信号，华尔街重新评估“美联储看跌期权”！",
@@ -360,19 +374,6 @@
       "time_bj": "07:31 BJ",
       "time_kst": "08:31 KST",
       "time_display": "18:31 ET / 07:31 BJ"
-    },
-    {
-      "id": "20261210072308986800",
-      "title": "全球最大黄金ETF--SPDR Gold Trust持仓较上日增加1.424吨，当前持仓…",
-      "summary": "全球最大黄金ETF--SPDR Gold Trust持仓较上日增加1.424吨，当前持仓量为1034.433吨。",
-      "keywords": [
-        "黄金"
-      ],
-      "pub_ts": 1796858588.0,
-      "time_et": "12-09 18:23 ET",
-      "time_bj": "07:23 BJ",
-      "time_kst": "08:23 KST",
-      "time_display": "18:23 ET / 07:23 BJ"
     }
   ],
   "ticker_news": {
