@@ -422,11 +422,11 @@
     },
     "2026-12-10:BLUE_BAND:SOXS:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796923945.258419
+      "ts": 1796924755.2724974
     },
     "2026-12-10:BLUE_BAND:SOXS:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796923928.7570934
+      "ts": 1796924739.904959
     },
     "2026-12-10:SR_ANCHOR:SPY:S2:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -546,6 +546,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796924667.371049,
-  "updated_at": "2026-12-10T17:44:27.371097+00:00"
+  "last_heartbeat_ts": 1796924735.9463203,
+  "updated_at": "2026-12-10T17:45:55.272579+00:00"
 }
