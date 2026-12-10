@@ -1,83 +1,45 @@
 {
-  "updated_at_ts": 1796926674.872,
-  "updated_at_et": "12-10 13:17 ET",
-  "updated_at_kst": "03:17 KST",
+  "updated_at_ts": 1796926748.563,
+  "updated_at_et": "12-10 13:19 ET",
+  "updated_at_kst": "03:19 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI m/m",
-      "country": "USD",
+      "event_id": "1599971",
+      "name": "美国11月核心CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.3%",
-      "forecast": "0.2%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "2.6%",
+      "previous": "待公布",
       "forecast": "2.9%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "actual": "2.9%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "wscn"
     },
     {
-      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI m/m",
-      "country": "USD",
+      "event_id": "1599970",
+      "name": "美国11月CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.4%",
-      "forecast": "-0.1%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "3.7%",
+      "previous": "待公布",
       "forecast": "3.7%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "actual": "3.7%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -603,6 +565,13 @@
     ],
     "QQQ": [
       {
+        "title": "Exchange-Traded Funds Lower as US Equities Decline After Midday",
+        "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-181635010.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:16 ET",
+        "pub_ts": 1796926595.0
+      },
+      {
         "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Fed's Interest Rate Hike",
         "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141618662.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -629,13 +598,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 14:44 ET",
         "pub_ts": 1796759042.0
-      },
-      {
-        "title": "Exchange-Traded Funds Mixed as US Equities Rise After Midday",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-mixed-us-181658646.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 13:16 ET",
-        "pub_ts": 1796753818.0
       }
     ],
     "KORU": [
@@ -1572,6 +1534,13 @@
         "pub_ts": 1796918590.0
       },
       {
+        "title": "Nebius Sinks 7% as Nvidia Flags Neocloud Financing Delays: Cramer Says “The Winnowing Out Is Beginning”",
+        "url": "https://www.tikr.com/blog/nebius-sinks-7-as-nvidia-flags-neocloud-financing-delays-cramer-says-the-winnowing-out-is-beginning?ref=yahoofinance&tlnk=yf-261210-w6fr7w9q&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:40 ET",
+        "pub_ts": 1796924432.0
+      },
+      {
         "title": "Nebius’ IR Head on Nvidia: “There’s No Guarantees, Backstop, Revenue Share.” Nvidia’s 10-Q Can Check That",
         "url": "https://www.tikr.com/blog/nebius-ir-head-on-nvidia-theres-no-guarantees-backstop-revenue-share-nvidias-10-q-can-check-that?ref=yahoofinance&tlnk=yf-261210-c9jg34f5&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1591,13 +1560,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 08:35 ET",
         "pub_ts": 1796909700.0
-      },
-      {
-        "title": "Meta’s Deal Is “Up to $27 Billion” Over 5 Years, Says a Nebius Executive. Bigger Than Microsoft’s",
-        "url": "https://www.tikr.com/blog/metas-deal-is-up-to-27-billion-over-5-years-says-a-nebius-cfo-bigger-than-microsofts?ref=yahoofinance&tlnk=yf-261210-64phhj6v&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:21 ET",
-        "pub_ts": 1796908870.0
       }
     ],
     "NOW": [
@@ -2083,18 +2045,18 @@
     ],
     "SPCX": [
       {
-        "title": "Analyst: Tesla now a bet on 'humanoid robots and autonomy'",
-        "url": "https://finance.yahoo.com/video/analyst-tesla-now-a-bet-on-humanoid-robots-and-autonomy-152120274.html?.tsrc=rss",
+        "title": "Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard",
+        "url": "https://finance.yahoo.com/technology/article/amazons-rocket-deals-show-why-catching-up-to-spacexs-starlink-will-be-so-hard-180122383.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 10:21 ET",
-        "pub_ts": 1796916080.0
+        "time": "12-10 13:01 ET",
+        "pub_ts": 1796925682.0
       },
       {
-        "title": "Decoding the Fed rate decision, and Sozzi's bottom lines for Nvidia and Broadcom",
-        "url": "https://finance.yahoo.com/video/decoding-the-fed-rate-decision-and-sozzis-bottom-lines-for-nvidia-and-broadcom-151028190.html?.tsrc=rss",
+        "title": "How Jeff Bezos’ Blue Origin Plans to Challenge SpaceX in 2027",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64049036/blue-origin-spacex-launch-competition?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 10:10 ET",
-        "pub_ts": 1796915428.0
+        "time": "12-10 13:00 ET",
+        "pub_ts": 1796925607.0
       },
       {
         "title": "SpaceX Stock Is Down 14% Since Its Public Debut. Is It a Buy for 2027?",
@@ -2934,11 +2896,18 @@
     ],
     "COIN": [
       {
-        "title": "Quantum threats put bitcoin Security in the spotlight",
+        "title": "Quantum threats put bitcoin security in the spotlight",
         "url": "https://finance.yahoo.com/video/quantum-threats-put-bitcoin-security-in-the-spotlight-164855356.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 11:48 ET",
         "pub_ts": 1796921335.0
+      },
+      {
+        "title": "Coinbase Sinks 8% as Bitcoin Slides Again: Gundlach Says It “Would Go to Zero”",
+        "url": "https://www.tikr.com/blog/coinbase-sinks-8-as-bitcoin-slides-again-gundlach-says-it-would-go-to-zero?ref=yahoofinance&tlnk=yf-261210-9gv344p3&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:07 ET",
+        "pub_ts": 1796926034.0
       },
       {
         "title": "Coinbase (COIN) Stock May Look Rich After Code Red Security Push",
@@ -2960,13 +2929,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 10:41 ET",
         "pub_ts": 1796917288.0
-      },
-      {
-        "title": "Coinbase to Make Bitcoin Holdings Quantum-Resistant by January 2027",
-        "url": "https://www.cryptoprowl.com/releases/coinbase-to-make-bitcoin-holdings-quantum-resistant-by-january-2027-8334?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:29 ET",
-        "pub_ts": 1796916540.0
       }
     ],
     "LLY": [
@@ -3008,13 +2970,6 @@
     ],
     "ORCL": [
       {
-        "title": "Oracle's AI spending spree has Wall Street pricing its debt like junk: Chart of the Day",
-        "url": "https://finance.yahoo.com/markets/article/oracles-ai-spending-spree-has-wall-street-pricing-its-debt-like-junk-chart-of-the-day-110000046.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 06:00 ET",
-        "pub_ts": 1796900400.0
-      },
-      {
         "title": "Oracle Before Q2 Earnings: Should You Buy, Sell or Hold the Stock?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-q2-earnings-buy-sell-152900152.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3041,6 +2996,13 @@
         "source": "Yahoo Finance",
         "time": "12-10 10:15 ET",
         "pub_ts": 1796915718.0
+      },
+      {
+        "title": "What's Going To Happen With Oracle Stock By March?",
+        "url": "https://www.trefis.com/stock/orcl/articles/633601/what-s-going-to-happen-with-oracle-stock-by-march/2026-12-10?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:49 ET",
+        "pub_ts": 1796910587.0
       }
     ],
     "MRNA": [
@@ -3544,11 +3506,11 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796925180.4564416,
-    "IWM": 1796925180.4564416,
+    "DIA": 1796926748.562522,
+    "IWM": 1796926748.562522,
     "SOXX": 1796925463.8979645,
-    "SPY": 1796925180.4564416,
-    "QQQ": 1796925180.4564416,
+    "SPY": 1796926748.562522,
+    "QQQ": 1796926748.562522,
     "KORU": 1796925463.8979645,
     "SOXL": 1796925463.8979645,
     "SMH": 1796925463.8979645,
@@ -3574,21 +3536,21 @@
     "AMZN": 1796926463.0679708,
     "PLTR": 1796926463.0679708,
     "CRWV": 1796926463.0679708,
-    "NBIS": 1796925180.4564416,
+    "NBIS": 1796926748.562522,
     "NOW": 1796926463.0679708,
-    "BE": 1796925180.4564416,
-    "APLD": 1796925180.4564416,
-    "VST": 1796925180.4564416,
-    "COHR": 1796925180.4564416,
-    "CRDO": 1796925180.4564416,
-    "MRVL": 1796925180.4564416,
-    "AXTI": 1796925180.4564416,
-    "AAOI": 1796925180.4564416,
-    "LITE": 1796925180.4564416,
-    "GLW": 1796925180.4564416,
+    "BE": 1796926748.562522,
+    "APLD": 1796926748.562522,
+    "VST": 1796926748.562522,
+    "COHR": 1796926748.562522,
+    "CRDO": 1796926748.562522,
+    "MRVL": 1796926748.562522,
+    "AXTI": 1796926748.562522,
+    "AAOI": 1796926748.562522,
+    "LITE": 1796926748.562522,
+    "GLW": 1796926748.562522,
     "ASTS": 1796925463.8979645,
-    "FN": 1796925180.4564416,
-    "SPCX": 1796925180.4564416,
+    "FN": 1796926748.562522,
+    "SPCX": 1796926748.562522,
     "RKLB": 1796925757.1561522,
     "FLY": 1796925757.1561522,
     "LUNR": 1796925757.1561522,
@@ -3611,9 +3573,9 @@
     "SNDK": 1796926463.0679708,
     "CRWD": 1796926538.6784992,
     "BTC-USD": 1796926538.6784992,
-    "COIN": 1796925180.4564416,
+    "COIN": 1796926748.562522,
     "LLY": 1796925463.8979645,
-    "ORCL": 1796925180.4564416,
+    "ORCL": 1796926748.562522,
     "MRNA": 1796925463.8979645,
     "MCD": 1796925463.8979645,
     "NKE": 1796925463.8979645,
@@ -3625,9 +3587,9 @@
     "CAT": 1796925463.8979645,
     "ANT": 1796925463.8979645,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796925180.4564416,
+    "TQQQ": 1796926748.562522,
     "SKHYNIX": 1796925757.1561522,
-    "SAMSUNG": 1796925180.4564416,
+    "SAMSUNG": 1796926748.562522,
     "AEHR": 1796926463.0679708
   },
   "opex_shield": {
@@ -3645,10 +3607,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Core CPI m/m",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
+    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
+    "event_name": "美国11月核心CPI同比",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
