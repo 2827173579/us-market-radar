@@ -1,29 +1,57 @@
 {
-  "updated_at_ts": 1796866560.063,
-  "updated_at_et": "12-09 20:36 ET",
-  "updated_at_kst": "10:36 KST",
+  "updated_at_ts": 1796866790.276,
+  "updated_at_et": "12-09 20:39 ET",
+  "updated_at_kst": "10:39 KST",
   "macro_calendar": [
     {
-      "event_id": "1599955",
-      "name": "美国FOMC利率决策(下限)",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "3.75%",
-      "forecast": "4%",
-      "actual": "4%",
-      "unit": "%",
-      "status": "released",
+      "previous": "4.00%",
+      "forecast": "4.25%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "bearish",
-      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210093752680800",
+      "title": "纳指期货跌幅扩大至1%，标普500指数期货跌0.6%，道指期货跌0.55%。",
+      "summary": "纳指期货跌幅扩大至1%，标普500指数期货跌0.6%，道指期货跌0.55%。",
+      "keywords": [
+        "标普",
+        "纳指",
+        "道指"
+      ],
+      "pub_ts": 1796866672.0,
+      "time_et": "12-09 20:37 ET",
+      "time_bj": "09:37 BJ",
+      "time_kst": "10:37 KST",
+      "time_display": "20:37 ET / 09:37 BJ"
+    },
+    {
+      "id": "20261210093616922800",
+      "title": "布伦特原油日内下跌1.00%，现报89.16美元/桶。",
+      "summary": "布伦特原油日内下跌1.00%，现报89.16美元/桶。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796866576.0,
+      "time_et": "12-09 20:36 ET",
+      "time_bj": "09:36 BJ",
+      "time_kst": "10:36 KST",
+      "time_display": "20:36 ET / 09:36 BJ"
+    },
     {
       "id": "20261210093024158800",
       "title": "美国会推1.15万亿美元国防法案！美以军事合作条款被删，“战争部”更名搁置",
@@ -352,34 +380,6 @@
       "time_bj": "06:07 BJ",
       "time_kst": "07:07 KST",
       "time_display": "17:07 ET / 06:07 BJ"
-    },
-    {
-      "id": "20261210055914167800",
-      "title": "【黄仁勋年薪降至1美元】 12月10日讯，英伟达(NVDA.O)在提交给美国证交会的文件…",
-      "summary": "【黄仁勋年薪降至1美元】 12月10日讯，英伟达(NVDA.O)在提交给美国证交会的文件中披露，黄仁勋重新出任公司总裁兼CEO后，薪酬委员会作出决定，将其年度基本工资降至1美元（扣除用于支付员工福利缴费的必要金额后），黄仁勋也表示同意。此外，直至公司2028财年结束，他将不再参与任何现金激励计划，也不会在于2027年3月进行的2028财年高管年度薪酬评定中获得任何新的股权奖励。公司还披露，黄仁勋此前放弃了所有尚未归属的股权奖励。按照英伟达11月11日的收盘股价计算，这些股权奖励价值约1.89亿美元。",
-      "keywords": [
-        "英伟达"
-      ],
-      "pub_ts": 1796853554.0,
-      "time_et": "12-09 16:59 ET",
-      "time_bj": "05:59 BJ",
-      "time_kst": "06:59 KST",
-      "time_display": "16:59 ET / 05:59 BJ"
-    },
-    {
-      "id": "20261210055422459800",
-      "title": "财料",
-      "summary": "无视特朗普施压，美联储加息收官2026！通胀不容乐观，明年料将继续加息，而点阵图可能被取消……一图读懂美联储12月利率决议",
-      "keywords": [
-        "美联储",
-        "加息",
-        "特朗普"
-      ],
-      "pub_ts": 1796853262.0,
-      "time_et": "12-09 16:54 ET",
-      "time_bj": "05:54 BJ",
-      "time_kst": "06:54 KST",
-      "time_display": "16:54 ET / 05:54 BJ"
     }
   ],
   "ticker_news": {
@@ -1377,39 +1377,39 @@
     ],
     "AMZN": [
       {
-        "title": "77% Conviction: The 5 Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio",
-        "url": "https://finnhub.io/api/news?id=e287c6f2b8c53991943d6416e75909e5c470fbaa10c50f52d4b7c230018fba84",
-        "source": "Yahoo",
-        "time": "12-09 17:56 ET",
-        "pub_ts": 1796856965.0
-      },
-      {
-        "title": "Deirdre Bosa on what the Fed's 25 bps hike means for AI stocks",
-        "url": "https://finnhub.io/api/news?id=7498396c974d2046a8a1513ecc396f212ef0da5a0eaca463785b7ec6c20d5a14",
-        "source": "Yahoo",
-        "time": "12-09 16:24 ET",
-        "pub_ts": 1796851443.0
+        "title": "Is Amazon Stock a Buy After AWS re:Invent?",
+        "url": "https://www.fool.com/investing/2026/12/09/is-amazon-stock-a-buy-after-aws-re-invent/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 20:02 ET",
+        "pub_ts": 1796864522.0
       },
       {
         "title": "$1,000 in Amazon 10 Years Ago Is Worth $6,984 Today. $1,000 in the S&P 500? Just $3,324",
-        "url": "https://finnhub.io/api/news?id=b114decd0587fb5e6cfd0e824e47291de1f0936a27c7c7bb8fbd914285d46806",
-        "source": "Yahoo",
+        "url": "https://www.tikr.com/blog/1000-in-amazon-10-years-ago-is-worth-6859-today-1000-in-the-sp-500-just-3324?ref=yahoofinance&tlnk=yf-261209-5wv2wpfg&.tsrc=rss",
+        "source": "Yahoo Finance",
         "time": "12-09 15:50 ET",
         "pub_ts": 1796849427.0
       },
       {
-        "title": "What Just Happened To Target Stock This Year?",
-        "url": "https://finnhub.io/api/news?id=b4e2aefba3816eea1ceff2bd39507e8940bfdb8d68b3620fd89b59dfc8316b2f",
-        "source": "Yahoo",
-        "time": "12-09 15:39 ET",
-        "pub_ts": 1796848788.0
+        "title": "Microsoft, Alphabet or Amazon: The One Cloud Stock I’d Own Through 2027",
+        "url": "https://www.tikr.com/blog/microsoft-alphabet-or-amazon-the-one-cloud-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-mq5qchq6&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:23 ET",
+        "pub_ts": 1796844188.0
       },
       {
-        "title": "What Check Point Software Technologies (CHKP)'s Board Appointment Means For Shareholders",
-        "url": "https://finnhub.io/api/news?id=9e6566a47ff22e4fc2f0a7adc830bfa49ede38844c13730ff200f8bcf9026764",
-        "source": "Yahoo",
-        "time": "12-09 15:11 ET",
-        "pub_ts": 1796847096.0
+        "title": "Amazon Stock Is Down 9% From Its High. Here's the Price at Which I'd Buy.",
+        "url": "https://www.fool.com/investing/2026/12/09/amazon-stock-is-down-9-from-its-high-here-s-the-price-at-which-i-d-buy/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 14:01 ET",
+        "pub_ts": 1796842864.0
+      },
+      {
+        "title": "Autonomous Last-Mile Delivery Market Forecast to Grow from $2.01 Billion (2026) to $6.82 Billion by 2032, Profiling Amazon, Starship Technologies, Nuro, Zipline, Wing & 27 Other Key Players",
+        "url": "https://finance.yahoo.com/technology/articles/autonomous-last-mile-delivery-market-184600166.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 13:46 ET",
+        "pub_ts": 1796841960.0
       }
     ],
     "PLTR": [
@@ -2413,6 +2413,13 @@
     ],
     "TSLA": [
       {
+        "title": "Tesla Falls 4% as Morgan Stanley Says SpaceX Merger Revival May Need a “$1T Market Cap Gap”",
+        "url": "https://www.tikr.com/blog/tesla-falls-4-as-morgan-stanley-says-spacex-merger-revival-may-need-a-1t-market-cap-gap?ref=yahoofinance&tlnk=yf-261209-hxcpc5fp&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 20:05 ET",
+        "pub_ts": 1796864739.0
+      },
+      {
         "title": "Here's What $5,000 in SpaceX and $5,000 in Tesla Could Be Worth by 2035",
         "url": "https://www.fool.com/investing/2026/12/09/heres-what-5000-in-spacex-and-5000-in-tesla-could-be-worth-by-2035/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2439,13 +2446,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 16:41 ET",
         "pub_ts": 1796852460.0
-      },
-      {
-        "title": "Musk Calls Chinese Carmakers “Super Good.” BYD Is the Proof in Tesla’s Own Market",
-        "url": "https://www.tikr.com/blog/musk-calls-chinese-carmakers-super-good-byd-is-the-proof-in-teslas-own-market?ref=yahoofinance&tlnk=yf-261209-3hhx79qq&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:35 ET",
-        "pub_ts": 1796852123.0
       }
     ],
     "HPE": [
@@ -3475,30 +3475,30 @@
     "KORU": 1796866262.5566468,
     "SOXL": 1796866154.0736651,
     "SMH": 1796866154.0736651,
-    "KSTR": 1796865070.0736854,
-    "TLT": 1796865070.0736854,
-    "SQQQ": 1796865070.0736854,
-    "GLD": 1796865070.0736854,
-    "IGV": 1796865070.0736854,
+    "KSTR": 1796866790.2764547,
+    "TLT": 1796866790.2764547,
+    "SQQQ": 1796866790.2764547,
+    "GLD": 1796866790.2764547,
+    "IGV": 1796866790.2764547,
     "SOXS": 1796865518.4696229,
-    "VIXY": 1796865070.0736854,
+    "VIXY": 1796866790.2764547,
     "NVDA": 1796865518.4696229,
     "TSM": 1796865518.4696229,
     "AMD": 1796865518.4696229,
     "AVGO": 1796866154.0736651,
-    "AMAT": 1796865070.0736854,
+    "AMAT": 1796866790.2764547,
     "QCOM": 1796866154.0736651,
-    "MSFT": 1796865070.0736854,
-    "GOOGL": 1796865070.0736854,
-    "ASML": 1796865070.0736854,
-    "KOSPI": 1796865070.0736854,
-    "META": 1796865070.0736854,
-    "AAPL": 1796865070.0736854,
-    "AMZN": 1796865070.0736854,
-    "PLTR": 1796865070.0736854,
-    "CRWV": 1796865070.0736854,
+    "MSFT": 1796866790.2764547,
+    "GOOGL": 1796866790.2764547,
+    "ASML": 1796866790.2764547,
+    "KOSPI": 1796866790.2764547,
+    "META": 1796866790.2764547,
+    "AAPL": 1796866790.2764547,
+    "AMZN": 1796866790.2764547,
+    "PLTR": 1796866790.2764547,
+    "CRWV": 1796866790.2764547,
     "NBIS": 1796865518.4696229,
-    "NOW": 1796865070.0736854,
+    "NOW": 1796866790.2764547,
     "BE": 1796865518.4696229,
     "APLD": 1796865518.4696229,
     "VST": 1796865518.4696229,
@@ -3519,10 +3519,10 @@
     "KO": 1796865518.4696229,
     "INTC": 1796865759.2612314,
     "AXP": 1796866154.0736651,
-    "VRT": 1796865070.0736854,
-    "DELL": 1796865070.0736854,
-    "CEG": 1796865070.0736854,
-    "TSLA": 1796865070.0736854,
+    "VRT": 1796866790.2764547,
+    "DELL": 1796866790.2764547,
+    "CEG": 1796866790.2764547,
+    "TSLA": 1796866790.2764547,
     "HPE": 1796865518.4696229,
     "OKLO": 1796865759.2612314,
     "FPS": 1796865759.2612314,
@@ -3536,7 +3536,7 @@
     "BTC-USD": 1796866154.0736651,
     "COIN": 1796866154.0736651,
     "LLY": 1796866154.0736651,
-    "ORCL": 1796865070.0736854,
+    "ORCL": 1796866790.2764547,
     "MRNA": 1796866262.5566468,
     "MCD": 1796866154.0736651,
     "NKE": 1796866262.5566468,
@@ -3546,7 +3546,7 @@
     "XOM": 1796866262.5566468,
     "PEP": 1796866262.5566468,
     "CAT": 1796866262.5566468,
-    "ANT": 1796865070.0736854,
+    "ANT": 1796866790.2764547,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796866154.0736651,
     "SKHYNIX": 1796866154.0736651,
@@ -3568,10 +3568,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
-    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
-    "event_name": "美国FOMC利率决策(下限)",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",

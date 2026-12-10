@@ -13279,9 +13279,17 @@
     "2026-12-09:overnight": {
       "device": "PC",
       "ts": 1796866360.2859159
+    },
+    "2026-12-10:SR_ANCHOR:XAUUSD:S1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796866826.0160234
+    },
+    "2026-12-09:NKE/XAUUSD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796866835.8106651
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796866509.9377143,
-  "updated_at": "2026-12-10T01:35:09.937768+00:00"
+  "last_heartbeat_ts": 1796866591.5350528,
+  "updated_at": "2026-12-10T01:40:35.810718+00:00"
 }
