@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796905357.364,
-  "updated_at_et": "12-10 07:22 ET",
-  "updated_at_kst": "21:22 KST",
+  "updated_at_ts": 1796905684.586,
+  "updated_at_et": "12-10 07:28 ET",
+  "updated_at_kst": "21:28 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 68,
+      "minutes_left": 62,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,13 +36,29 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 68,
+      "minutes_left": 62,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210202319469800",
+      "title": "今晚CPI将如何影响美元、黄金和美股？",
+      "summary": "美联储刚更新点阵图，CPI数据的任何细微变化，都可能影响市场对美联储政策路径的判断，进而改变美元、黄金和美股的短期走势。点击查看...",
+      "keywords": [
+        "美联储",
+        "CPI",
+        "美股",
+        "黄金"
+      ],
+      "pub_ts": 1796905399.0,
+      "time_et": "12-10 07:23 ET",
+      "time_bj": "20:23 BJ",
+      "time_kst": "21:23 KST",
+      "time_display": "07:23 ET / 20:23 BJ"
+    },
     {
       "id": "20261210200736275800",
       "title": "金价从历史高位跌去约三分之一，摩根士丹利为何仍看好其反弹潜力？",
@@ -382,21 +398,6 @@
       "time_bj": "16:36 BJ",
       "time_kst": "17:36 KST",
       "time_display": "03:36 ET / 16:36 BJ"
-    },
-    {
-      "id": "20261210163405350800",
-      "title": "美国11月CPI偏热风险获加价，美联储明年1月加息概率单日飙升至...｜市场赔率数据表",
-      "summary": "11月CPI重磅来袭，预测市场对通胀偏热的押注明显升温，受通胀黏性担忧与机构偏鹰判断推动，美联储紧缩预期向明年延伸，1月加息的赔率单日暴涨至...",
-      "keywords": [
-        "美联储",
-        "加息",
-        "CPI"
-      ],
-      "pub_ts": 1796891645.0,
-      "time_et": "12-10 03:34 ET",
-      "time_bj": "16:34 BJ",
-      "time_kst": "17:34 KST",
-      "time_display": "03:34 ET / 16:34 BJ"
     }
   ],
   "ticker_news": {
@@ -964,32 +965,32 @@
         "pub_ts": 1796900735.0
       },
       {
-        "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
-        "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
+        "title": "Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due",
+        "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall-after.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 06:39 ET",
-        "pub_ts": 1796902749.0
+        "time": "12-10 07:19 ET",
+        "pub_ts": 1796905194.0
       },
       {
-        "title": "Nvidia Shares in Spotlight as Jensen Huang Agrees to $1 Annual Salary",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-spotlight-jensen-huang-111628131.html?.tsrc=rss",
+        "title": "Fund Favorite Aramark Joins Nvidia, Amazon On Fortune AIQ 75",
+        "url": "https://finance.yahoo.com/m/9e2390f1-4ec6-3eb1-aa1a-8cd78f998373/fund-favorite-aramark-joins.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 06:16 ET",
-        "pub_ts": 1796901388.0
+        "time": "12-10 07:17 ET",
+        "pub_ts": 1796905061.0
       },
       {
-        "title": "Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-chip-prices-surge-china-111328883.html?.tsrc=rss",
+        "title": "DeepSeek Reportedly Targets $250B Valuation For Shanghai IPO — Nearly Triple Its October Valuation",
+        "url": "https://stocktwits.com/news-articles/markets/equity/deepseek-reportedly-targets-250-b-valuation-for-shanghai-ipo-nearly-triple-its-october-valuation/cN5NRrTR9xO?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 06:13 ET",
-        "pub_ts": 1796901208.0
+        "time": "12-10 07:02 ET",
+        "pub_ts": 1796904133.0
       },
       {
-        "title": "TSMC Sales Jump Nearly 64% as Nvidia and Apple Supplier Rides AI Boom",
-        "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-sales-jump-nearly-64-111047840.html?.tsrc=rss",
+        "title": "Nvidia Faces Increased Regulatory, Litigation Risks as Chip Giant Reviews Certain Taiwanese Deliveries",
+        "url": "https://finance.yahoo.com/technology/articles/nvidia-faces-increased-regulatory-litigation-115951468.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 06:10 ET",
-        "pub_ts": 1796901047.0
+        "time": "12-10 06:59 ET",
+        "pub_ts": 1796903991.0
       }
     ],
     "TSM": [
@@ -1505,6 +1506,13 @@
     ],
     "NBIS": [
       {
+        "title": "Why Nebius Stock At $100 Hinges On Lenders",
+        "url": "https://www.trefis.com/stock/nbis/articles/633518/why-nebius-stock-at-100-hinges-on-lenders/2026-12-10?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:03 ET",
+        "pub_ts": 1796904203.0
+      },
+      {
         "title": "CoreWeave, Oracle and Nebius Stocks Fall as Nscale Delays $45 Billion Anthropic Project",
         "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-oracle-nebius-stocks-fall-112210287.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1531,13 +1539,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:40 ET",
         "pub_ts": 1796845228.0
-      },
-      {
-        "title": "Nebius Stocks Rise 3.97% After Canaccord Starts at Buy With $190 Target",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-stocks-rise-3-97-182905087.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:29 ET",
-        "pub_ts": 1796840945.0
       }
     ],
     "NOW": [
@@ -2023,6 +2024,13 @@
     ],
     "SPCX": [
       {
+        "title": "SpaceX Clears Key Hurdle Toward $50 Billion Arizona Data Center",
+        "url": "https://finance.yahoo.com/technology/articles/spacex-clears-key-hurdle-toward-072823496.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 02:28 ET",
+        "pub_ts": 1796887703.0
+      },
+      {
         "title": "Good News For SpaceX Stock Investors",
         "url": "https://finance.yahoo.com/markets/stocks/articles/good-news-spacex-stock-investors-112243522.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2049,13 +2057,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 05:25 ET",
         "pub_ts": 1796898302.0
-      },
-      {
-        "title": "SPCX Stock Edges Higher Premarket: SpaceX Wins Key Approval For $50B Arizona Supercomputer Campus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/spcx-stock-edges-higher-premarket-space-x-wins-key-approval-for-50-b-arizona-supercomputer-campus/cN5ZUMKR9xc?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 04:35 ET",
-        "pub_ts": 1796895317.0
       }
     ],
     "RKLB": [
@@ -3140,32 +3141,32 @@
         "pub_ts": 1796900400.0
       },
       {
+        "title": "Retail investors have a lot of AI exposure",
+        "url": "https://www.axios.com/2026/12/10/ai-stocks-retail-investors#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:10 ET",
+        "pub_ts": 1796904605.0
+      },
+      {
+        "title": "Moderna to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+        "url": "https://finance.yahoo.com/healthcare/articles/moderna-present-45th-annual-j-120000198.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:00 ET",
+        "pub_ts": 1796904000.0
+      },
+      {
+        "title": "JPMorgan Sees $45B Precision Oncology Opportunity For NeoGenomics – Says Market Is ‘Underappreciating’ This Growth Factor",
+        "url": "https://stocktwits.com/news-articles/markets/equity/jp-morgan-sees-45-b-precision-oncology-opportunity-for-neo-genomics-says-market-is-underappreciating-this-growth-factor/cN5NbglR9xa?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:49 ET",
+        "pub_ts": 1796903352.0
+      },
+      {
         "title": "Wild market swings are prompting nervous CEOs to rush mergers, JPMorgan warns",
         "url": "https://nypost.com/2026/12/09/business/wild-market-swings-are-prompting-nervous-ceos-to-rush-mergers-jpmorgan-warns/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 16:54 ET",
         "pub_ts": 1796853269.0
-      },
-      {
-        "title": "84% Upside for Broadcom? JPMorgan Thinks So, and Here’s How",
-        "url": "https://www.tikr.com/blog/84-upside-for-broadcom-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261209-wpxj5pv3&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:48 ET",
-        "pub_ts": 1796849315.0
-      },
-      {
-        "title": "214% Upside for Sandisk? JPMorgan Thinks So, and Here’s How",
-        "url": "https://www.tikr.com/blog/214-upside-for-sandisk-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261209-v68v8pg2&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:51 ET",
-        "pub_ts": 1796842282.0
-      },
-      {
-        "title": "JPMorgan Chase & Co. Raises 2027 Expense Outlook to $117 Billion as Investment Plans Grow",
-        "url": "https://www.marketbeat.com/instant-alerts/event-jpmorgan-chase-co-raises-2027-expense-outlook-to-117-billion-as-investment-plans-grow-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:12 ET",
-        "pub_ts": 1796839949.0
       }
     ],
     "WMT": [
@@ -3346,11 +3347,11 @@
         "pub_ts": 1796885320.0
       },
       {
-        "title": "Neocloud stocks fall after-hours as Nscale delays $45 bln Anthropic project",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html?.tsrc=rss",
+        "title": "Bitcoin Drops Under $50,000 Again After Fed Hike and Nscale Data Center Pause",
+        "url": "https://unchainedcrypto.com/bitcoin-drops-under-50000-again-after-fed-hike-and-nscale-data-center-pause/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 01:05 ET",
-        "pub_ts": 1796882731.0
+        "time": "12-10 05:00 ET",
+        "pub_ts": 1796896831.0
       }
     ],
     "XAUUSD": [
@@ -3497,11 +3498,11 @@
     "SQQQ": 1796905357.363686,
     "GLD": 1796905357.363686,
     "IGV": 1796904965.564322,
-    "SOXS": 1796903940.2865229,
+    "SOXS": 1796905684.5862334,
     "VIXY": 1796905357.363686,
-    "NVDA": 1796903940.2865229,
-    "TSM": 1796903940.2865229,
-    "AMD": 1796903940.2865229,
+    "NVDA": 1796905684.5862334,
+    "TSM": 1796905684.5862334,
+    "AMD": 1796905684.5862334,
     "AVGO": 1796904291.2987812,
     "AMAT": 1796905357.363686,
     "QCOM": 1796904291.2987812,
@@ -3514,21 +3515,21 @@
     "AMZN": 1796905357.363686,
     "PLTR": 1796905357.363686,
     "CRWV": 1796905357.363686,
-    "NBIS": 1796903940.2865229,
+    "NBIS": 1796905684.5862334,
     "NOW": 1796905357.363686,
-    "BE": 1796903940.2865229,
-    "APLD": 1796903940.2865229,
-    "VST": 1796903940.2865229,
-    "COHR": 1796903940.2865229,
-    "CRDO": 1796903940.2865229,
-    "MRVL": 1796903940.2865229,
-    "AXTI": 1796903940.2865229,
-    "AAOI": 1796903940.2865229,
-    "LITE": 1796903940.2865229,
-    "GLW": 1796903940.2865229,
+    "BE": 1796905684.5862334,
+    "APLD": 1796905684.5862334,
+    "VST": 1796905684.5862334,
+    "COHR": 1796905684.5862334,
+    "CRDO": 1796905684.5862334,
+    "MRVL": 1796905684.5862334,
+    "AXTI": 1796905684.5862334,
+    "AAOI": 1796905684.5862334,
+    "LITE": 1796905684.5862334,
+    "GLW": 1796905684.5862334,
     "ASTS": 1796904291.2987812,
-    "FN": 1796903940.2865229,
-    "SPCX": 1796903940.2865229,
+    "FN": 1796905684.5862334,
+    "SPCX": 1796905684.5862334,
     "RKLB": 1796904291.2987812,
     "FLY": 1796904291.2987812,
     "LUNR": 1796904965.564322,
@@ -3558,17 +3559,17 @@
     "MCD": 1796905357.363686,
     "NKE": 1796905357.363686,
     "V": 1796905357.363686,
-    "JPM": 1796903940.2865229,
-    "WMT": 1796903940.2865229,
-    "XOM": 1796903940.2865229,
-    "PEP": 1796903940.2865229,
-    "CAT": 1796903940.2865229,
-    "ANT": 1796903940.2865229,
+    "JPM": 1796905684.5862334,
+    "WMT": 1796905684.5862334,
+    "XOM": 1796905684.5862334,
+    "PEP": 1796905684.5862334,
+    "CAT": 1796905684.5862334,
+    "ANT": 1796905684.5862334,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796904291.2987812,
     "SKHYNIX": 1796904965.564322,
     "SAMSUNG": 1796905107.880978,
-    "AEHR": 1796903940.2865229
+    "AEHR": 1796905684.5862334
   },
   "opex_shield": {
     "date": "2026-12-10",
@@ -3586,10 +3587,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 68 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 62 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 68,
+    "minutes_left": 62,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
