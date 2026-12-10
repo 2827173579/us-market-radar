@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796913768.896,
-  "updated_at_et": "12-10 09:42 ET",
-  "updated_at_kst": "23:42 KST",
+  "updated_at_ts": 1796913998.658,
+  "updated_at_et": "12-10 09:46 ET",
+  "updated_at_kst": "23:46 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210224232306800",
+      "title": "市场消息：美联储势将最终敲定大型银行资本金要求改革，料利好华尔街银行。",
+      "summary": "市场消息：美联储势将最终敲定大型银行资本金要求改革，料利好华尔街银行。",
+      "keywords": [
+        "美联储"
+      ],
+      "pub_ts": 1796913752.0,
+      "time_et": "12-10 09:42 ET",
+      "time_bj": "22:42 BJ",
+      "time_kst": "23:42 KST",
+      "time_display": "09:42 ET / 22:42 BJ"
+    },
     {
       "id": "20261210223914824800",
       "title": "美股三大股指盘初走高，纳指率先转涨，标普500指数跌幅收窄至0.13%，道指跌0.77%…",
@@ -379,19 +392,6 @@
         "CPI"
       ],
       "pub_ts": 1796909410.0,
-      "time_et": "12-10 08:30 ET",
-      "time_bj": "21:30 BJ",
-      "time_kst": "22:30 KST",
-      "time_display": "08:30 ET / 21:30 BJ"
-    },
-    {
-      "id": "20261210213009589800",
-      "title": "【美国11月CPI年率符合预期】 12月10日讯，美国11月未季调CPI年率录得3.7%…",
-      "summary": "【美国11月CPI年率符合预期】 12月10日讯，美国11月未季调CPI年率录得3.7%，符合市场预期。",
-      "keywords": [
-        "CPI"
-      ],
-      "pub_ts": 1796909409.0,
       "time_et": "12-10 08:30 ET",
       "time_bj": "21:30 BJ",
       "time_kst": "22:30 KST",
@@ -1067,6 +1067,13 @@
     ],
     "AVGO": [
       {
+        "title": "Nvidia, AMD, and now Broadcom show how much demand there is just to run AI",
+        "url": "https://finance.yahoo.com/technology/article/nvidia-amd-and-now-broadcom-show-how-much-demand-there-is-just-to-run-ai-144521547.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 09:45 ET",
+        "pub_ts": 1796913921.0
+      },
+      {
         "title": "Neoclouds and chip stocks mixed as market digests AI financing concerns, hawkish Fed signals",
         "url": "https://finance.yahoo.com/markets/article/chip-stock-declines-as-market-digests-hawkish-fed-133138667.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1081,25 +1088,18 @@
         "pub_ts": 1796911846.0
       },
       {
+        "title": "A 60-Year-Old Who Bought 1,000 Broadcom Shares at $63 Just Watched Citi Name It Its Top Compute Chip Pick for 2027. Here’s How Much His Gain Has Grown",
+        "url": "https://247wallst.com/investing/2026/12/10/a-60-year-old-who-bought-1000-broadcom-shares-at-63-just-watched-citi-name-it-its-top-compute-chip-pick-for-2027-heres-how-much-his-gain-has-grown/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 09:10 ET",
+        "pub_ts": 1796911839.0
+      },
+      {
         "title": "Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles",
         "url": "https://www.proactiveinvestors.com/companies/news/1103325/broadcom-beats-forecasts-and-lifts-ai-outlook-as-revenue-nearly-doubles-1103325.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 08:26 ET",
         "pub_ts": 1796909160.0
-      },
-      {
-        "title": "Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due",
-        "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall-after.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 07:59 ET",
-        "pub_ts": 1796907582.0
-      },
-      {
-        "title": "Broadcom Could Benefit From Google ‘Asking For More, Not Less,’ Citi Says, Naming AVGO Stock Its Top 2027 Chip Pick",
-        "url": "https://stocktwits.com/news-articles/markets/equity/broadcom-could-benefit-from-google-asking-for-more-not-less-citi-says-naming-avgo-stock-its-top-2027-chip-pick/cN5NT5DR9xf?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 07:16 ET",
-        "pub_ts": 1796904989.0
       }
     ],
     "AMAT": [
@@ -1948,6 +1948,13 @@
     ],
     "ASTS": [
       {
+        "title": "Should You Buy AST SpaceMobile Stock Now Or Wait?",
+        "url": "https://www.trefis.com/stock/asts/articles/633583/should-you-buy-ast-spacemobile-stock-now-or-wait/2026-12-10?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 09:02 ET",
+        "pub_ts": 1796911341.0
+      },
+      {
         "title": "ASTS vs. VSAT: Which Satellite Stock Holds More Promise Today?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/asts-vs-vsat-satellite-stock-123200042.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1974,13 +1981,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 10:10 ET",
         "pub_ts": 1796829021.0
-      },
-      {
-        "title": "AST SpaceMobile Has 13 BlueBirds in Orbit, While SpaceX’s Orbital Scale Rewrites the Math",
-        "url": "https://247wallst.com/investing/2026/12/09/ast-spacemobile-has-13-bluebirds-in-orbit-while-spacexs-orbital-scale-rewrites-the-math/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:45 ET",
-        "pub_ts": 1796823914.0
       }
     ],
     "FN": [
@@ -3206,6 +3206,13 @@
     ],
     "XOM": [
       {
+        "title": "ExxonMobil Holdings (XOM) Wins Guyana Approval For New Border Offshore Block",
+        "url": "https://finance.yahoo.com/energy/articles/exxonmobil-holdings-xom-wins-guyana-141142872.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 09:11 ET",
+        "pub_ts": 1796911902.0
+      },
+      {
         "title": "ExxonMobil Weighs Cepu Block Exit as Pertamina Eyes its Stake",
         "url": "https://finance.yahoo.com/energy/articles/exxonmobil-weighs-cepu-block-exit-141500670.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3227,21 +3234,21 @@
         "pub_ts": 1796734803.0
       },
       {
-        "title": "How Many Shares of Chevron, Exxon or National Fuel Gas Pay $1,000 a Month in Dividends?",
-        "url": "https://www.tikr.com/blog/how-many-shares-of-chevron-exxon-or-national-fuel-gas-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261205-c6pgrw8x&.tsrc=rss",
+        "title": "BP Stock Trades at a Discount: A Buying Opportunity or a Value Trap?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bp-stock-trades-discount-buying-131500537.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-05 11:51 ET",
-        "pub_ts": 1796489481.0
-      },
-      {
-        "title": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next",
-        "url": "https://247wallst.com/investing/2026/12/10/crude-oil-prices-today-whats-driving-wti-and-what-investors-should-watch-next-2/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:26 ET",
-        "pub_ts": 1796909174.0
+        "time": "12-10 08:15 ET",
+        "pub_ts": 1796908500.0
       }
     ],
     "PEP": [
+      {
+        "title": "Meet the Value Stock With a 4.3% Yield That’s Begging to Be Bought Right Now",
+        "url": "https://www.fool.com/investing/2026/12/10/meet-value-stock-4-3-dividend-yield-begging-to-be-bought-now-pep-ko/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 09:08 ET",
+        "pub_ts": 1796911682.0
+      },
       {
         "title": "The One Number PepsiCo Stock Investors Should Watch",
         "url": "https://www.trefis.com/stock/pep/articles/633570/the-one-number-pepsico-stock-investors-should-watch/2026-12-10?.tsrc=rss",
@@ -3269,16 +3276,16 @@
         "source": "Yahoo Finance",
         "time": "12-09 16:12 ET",
         "pub_ts": 1796850724.0
-      },
-      {
-        "title": "PepsiCo overhauls U.S. leadership and halts supply chain integration - CNBC",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/pepsico-overhauls-u-leadership-halts-184441680.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:44 ET",
-        "pub_ts": 1796841881.0
       }
     ],
     "CAT": [
+      {
+        "title": "Caterpillar Expands Skills Development: What's Behind the Move?",
+        "url": "https://finance.yahoo.com/small-business/articles/caterpillar-expands-skills-development-whats-130700157.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:07 ET",
+        "pub_ts": 1796908020.0
+      },
       {
         "title": "Caterpillar announces $3 million investment in Georgia workforce | WATCH",
         "url": "https://www.onlineathens.com/videos/business/2026/12/10/caterpillar-unveils-100-million-workforce-initiative-at-athens-plant/93166354007/?.tsrc=rss",
@@ -3306,13 +3313,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 12:11 ET",
         "pub_ts": 1796749908.0
-      },
-      {
-        "title": "Cathie Wood, Ken Fisher and Another Famous Investor Own Caterpillar. Here’s Who Sold Recently",
-        "url": "https://www.tikr.com/blog/cathie-wood-ken-fisher-and-another-famous-investor-own-caterpillar-heres-who-sold-recently?ref=yahoofinance&tlnk=yf-261208-hg77r4w6&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 11:35 ET",
-        "pub_ts": 1796747752.0
       }
     ],
     "ANT": [
@@ -3331,25 +3331,25 @@
         "pub_ts": 1796908498.0
       },
       {
-        "title": "TIME Names the 2026 TIME Person of the Year: Dario Amodei",
-        "url": "https://finance.yahoo.com/technology/ai/articles/time-names-2026-time-person-135800242.html?.tsrc=rss",
+        "title": "Anthropic Stock Shows It's Possible to Create Generational Wealth With AI Stocks",
+        "url": "https://www.fool.com/investing/2026/12/10/anthropic-stock-shows-it-s-possible-to-create-generational-wealth-with-ai-stocks/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 08:58 ET",
-        "pub_ts": 1796911080.0
+        "time": "12-10 09:36 ET",
+        "pub_ts": 1796913361.0
       },
       {
-        "title": "Anthropic Rated Outperform On Long-Term Enterprise Software Opportunity. New IPO Rises In Buy Zone.",
-        "url": "https://finance.yahoo.com/m/6817f147-f0b3-3843-be71-e37c4c49f314/anthropic-rated-outperform-on.html?.tsrc=rss",
+        "title": "Nscale halts construction of £33.9bn Anthropic data centre amid financing woes",
+        "url": "https://www.independent.co.uk/tech/nscale-stock-news-anthropic-ai-data-centre-b3100420.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 08:35 ET",
-        "pub_ts": 1796909738.0
+        "time": "12-10 09:23 ET",
+        "pub_ts": 1796912599.0
       },
       {
-        "title": "Premarket movers: Birkenstock, Oxford Industries sink; Neocloud stocks slide",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-birkenstock-oxford-industries-130453191.html?.tsrc=rss",
+        "title": "Are Claude’s Refusals Pushing Enterprise Users to Google, Amazon and Open Models?",
+        "url": "https://unchainedcrypto.com/are-claudes-refusals-pushing-enterprise-users-to-google-amazon-and-open-models/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 08:04 ET",
-        "pub_ts": 1796907893.0
+        "time": "12-10 09:15 ET",
+        "pub_ts": 1796912100.0
       }
     ],
     "XAUUSD": [
@@ -3485,14 +3485,14 @@
   "ticker_news_ts": {
     "DIA": 1796913768.8958771,
     "IWM": 1796913768.8958771,
-    "SOXX": 1796912356.6951654,
+    "SOXX": 1796913998.658457,
     "SPY": 1796913768.8958771,
     "QQQ": 1796913768.8958771,
-    "KORU": 1796912356.6951654,
-    "SOXL": 1796912356.6951654,
-    "SMH": 1796912356.6951654,
-    "KSTR": 1796912356.6951654,
-    "TLT": 1796912356.6951654,
+    "KORU": 1796913998.658457,
+    "SOXL": 1796913998.658457,
+    "SMH": 1796913998.658457,
+    "KSTR": 1796913998.658457,
+    "TLT": 1796913998.658457,
     "SQQQ": 1796913400.6993299,
     "GLD": 1796913400.6993299,
     "IGV": 1796912857.799454,
@@ -3501,9 +3501,9 @@
     "NVDA": 1796913684.0798423,
     "TSM": 1796913684.0798423,
     "AMD": 1796913684.0798423,
-    "AVGO": 1796912356.6951654,
+    "AVGO": 1796913998.658457,
     "AMAT": 1796913400.6993299,
-    "QCOM": 1796912356.6951654,
+    "QCOM": 1796913998.658457,
     "MSFT": 1796913400.6993299,
     "GOOGL": 1796913684.0798423,
     "ASML": 1796913684.0798423,
@@ -3525,13 +3525,13 @@
     "AAOI": 1796913768.8958771,
     "LITE": 1796913768.8958771,
     "GLW": 1796913768.8958771,
-    "ASTS": 1796912356.6951654,
+    "ASTS": 1796913998.658457,
     "FN": 1796913768.8958771,
     "SPCX": 1796913768.8958771,
     "RKLB": 1796912857.799454,
     "FLY": 1796912857.799454,
     "LUNR": 1796912857.799454,
-    "NASA": 1796912356.6951654,
+    "NASA": 1796913998.658457,
     "KO": 1796912857.799454,
     "INTC": 1796912857.799454,
     "AXP": 1796912857.799454,
@@ -3557,12 +3557,12 @@
     "MCD": 1796913768.8958771,
     "NKE": 1796913768.8958771,
     "V": 1796913768.8958771,
-    "JPM": 1796912356.6951654,
-    "WMT": 1796912356.6951654,
-    "XOM": 1796912356.6951654,
-    "PEP": 1796912356.6951654,
-    "CAT": 1796912356.6951654,
-    "ANT": 1796912356.6951654,
+    "JPM": 1796913998.658457,
+    "WMT": 1796913998.658457,
+    "XOM": 1796913998.658457,
+    "PEP": 1796913998.658457,
+    "CAT": 1796913998.658457,
+    "ANT": 1796913998.658457,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796913768.8958771,
     "SKHYNIX": 1796912857.799454,
