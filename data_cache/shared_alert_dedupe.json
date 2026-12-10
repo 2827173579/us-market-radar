@@ -139,9 +139,13 @@
     "2026-12-10:BLUE_BAND:SOXS:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
       "ts": 1796931164.0662858
+    },
+    "JIN10_FLASH:20261211034059765800": {
+      "device": "PC",
+      "ts": 1796931751.183962
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796931665.1759727,
-  "updated_at": "2026-12-10T19:41:05.176018+00:00"
+  "last_heartbeat_ts": 1796931761.392217,
+  "updated_at": "2026-12-10T19:42:41.392292+00:00"
 }

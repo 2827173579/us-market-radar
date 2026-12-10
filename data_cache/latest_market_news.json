@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796931718.1,
-  "updated_at_et": "12-10 14:41 ET",
-  "updated_at_kst": "04:41 KST",
+  "updated_at_ts": 1796931812.569,
+  "updated_at_et": "12-10 14:43 ET",
+  "updated_at_kst": "04:43 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,23 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211034231762800",
+      "title": "【AI钱荒前兆？Nscale考虑出售旗舰数据中心项目】 12月11日讯，据英国金融时报援…",
+      "summary": "【AI钱荒前兆？Nscale考虑出售旗舰数据中心项目】 12月11日讯，据英国金融时报援引三名知情人士透露，英国AI云计算公司Nscale董事会本周将讨论出售其位于美国西弗吉尼亚州的Monarch数据中心园区，作为紧急融资的备选方案之一，但出售目前被视为最后手段。知情人士称，公司还在考虑过桥融资，以及与英伟达重新建立信贷担保安排，双方已就此讨论数周。Nscale周三宣布暂停该园区建设，并取消对软件平台Anyscale价值16.5亿美元的收购。该园区与Anthropic签有450亿美元算力租赁协议，占Nscale未交付订单总额的40%；若融资或交付期限无法满足，Anthropic有权终止合同。Nscale须在明年2月前落实项目全部融资，若出售这一核心资产将严重影响其AI基础设施扩张计划。",
+      "keywords": [
+        "英伟达",
+        "Anthropic",
+        "AI",
+        "算力",
+        "数据中心"
+      ],
+      "pub_ts": 1796931751.0,
+      "time_et": "12-10 14:42 ET",
+      "time_bj": "03:42 BJ",
+      "time_kst": "04:42 KST",
+      "time_display": "14:42 ET / 03:42 BJ"
+    },
     {
       "id": "20261211034059765800",
       "title": "【现货黄金跌破3700美元关口】 12月11日讯，现货黄金跌破3700美元/盎司，日内跌…",
@@ -393,20 +410,6 @@
       "time_bj": "23:11 BJ",
       "time_kst": "00:11 KST",
       "time_display": "10:11 ET / 23:11 BJ"
-    },
-    {
-      "id": "20261210230322197800",
-      "title": "现货白银日内大跌5%，现报44.62美元/盎司。现货黄金失守3750美元/盎司，日内跌幅…",
-      "summary": "现货白银日内大跌5%，现报44.62美元/盎司。现货黄金失守3750美元/盎司，日内跌幅2.18%。",
-      "keywords": [
-        "现货黄金",
-        "黄金"
-      ],
-      "pub_ts": 1796915002.0,
-      "time_et": "12-10 10:03 ET",
-      "time_bj": "23:03 BJ",
-      "time_kst": "00:03 KST",
-      "time_display": "10:03 ET / 23:03 BJ"
     }
   ],
   "ticker_news": {
@@ -1078,6 +1081,13 @@
     ],
     "AVGO": [
       {
+        "title": "Broadcom and 4 More Chip Stocks That Can Hold Up During Tough Times",
+        "url": "https://finance.yahoo.com/m/5522c2a9-b39b-3963-973b-c8469ebe37a1/broadcom-and-4-more-chip.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 14:00 ET",
+        "pub_ts": 1796929200.0
+      },
+      {
         "title": "Broadcom: 3 Key Takeaways for Long-Term Investors",
         "url": "https://www.fool.com/earnings/takeaways/2026/12/10/broadcom-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1104,13 +1114,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 12:37 ET",
         "pub_ts": 1796924220.0
-      },
-      {
-        "title": "Broadcom Just Raised Its Dividend 10.8%. 3 Chip Dividend Growers to Buy for 2027",
-        "url": "https://247wallst.com/investing/2026/12/10/broadcom-just-raised-its-dividend-10-8-3-chip-dividend-growers-to-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 12:17 ET",
-        "pub_ts": 1796923030.0
       }
     ],
     "AMAT": [
@@ -3349,6 +3352,13 @@
         "pub_ts": 1796926847.0
       },
       {
+        "title": "Update: US Equity Indexes Sink as Core Inflation Supports Fed's Hawkish Thesis While West Virginia Datacenter Buildout Halted",
+        "url": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-sink-core-192646839.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 14:26 ET",
+        "pub_ts": 1796930806.0
+      },
+      {
         "title": "Rosenblatt, Evercore ISI Rate Anthropic Stock A Buy On Enterprise Growth",
         "url": "https://finance.yahoo.com/m/6817f147-f0b3-3843-be71-e37c4c49f314/rosenblatt%2C-evercore-isi-rate.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3361,13 +3371,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 14:04 ET",
         "pub_ts": 1796929442.0
-      },
-      {
-        "title": "Anthropic Is Up 24% Since Its First Day of Trading Last Month. What Will It Take to Get ANT Stock to Rosenblatt’s $145 Target?",
-        "url": "https://247wallst.com/investing/2026/12/10/anthropic-is-up-24-since-its-first-day-of-trading-last-month-what-will-it-take-to-get-ant-stock-to-rosenblatts-145-target/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 13:06 ET",
-        "pub_ts": 1796925994.0
       }
     ],
     "XAUUSD": [
@@ -3503,14 +3506,14 @@
   "ticker_news_ts": {
     "DIA": 1796931481.0655541,
     "IWM": 1796931481.0655541,
-    "SOXX": 1796930308.2704303,
+    "SOXX": 1796931812.5692227,
     "SPY": 1796931481.0655541,
     "QQQ": 1796931481.0655541,
-    "KORU": 1796930308.2704303,
-    "SOXL": 1796930308.2704303,
-    "SMH": 1796930308.2704303,
-    "KSTR": 1796930308.2704303,
-    "TLT": 1796930308.2704303,
+    "KORU": 1796931812.5692227,
+    "SOXL": 1796931812.5692227,
+    "SMH": 1796931812.5692227,
+    "KSTR": 1796931812.5692227,
+    "TLT": 1796931812.5692227,
     "SQQQ": 1796931230.0680094,
     "GLD": 1796931230.0680094,
     "IGV": 1796930536.965854,
@@ -3519,9 +3522,9 @@
     "NVDA": 1796931230.0680094,
     "TSM": 1796931230.0680094,
     "AMD": 1796931230.0680094,
-    "AVGO": 1796930308.2704303,
+    "AVGO": 1796931812.5692227,
     "AMAT": 1796931230.0680094,
-    "QCOM": 1796930308.2704303,
+    "QCOM": 1796931812.5692227,
     "MSFT": 1796931230.0680094,
     "GOOGL": 1796931230.0680094,
     "ASML": 1796931230.0680094,
@@ -3543,13 +3546,13 @@
     "AAOI": 1796931481.0655541,
     "LITE": 1796931481.0655541,
     "GLW": 1796931481.0655541,
-    "ASTS": 1796930308.2704303,
+    "ASTS": 1796931812.5692227,
     "FN": 1796931481.0655541,
     "SPCX": 1796931481.0655541,
     "RKLB": 1796930536.965854,
     "FLY": 1796930536.965854,
     "LUNR": 1796930536.965854,
-    "NASA": 1796930308.2704303,
+    "NASA": 1796931812.5692227,
     "KO": 1796930536.965854,
     "INTC": 1796930536.965854,
     "AXP": 1796930536.965854,
@@ -3569,18 +3572,18 @@
     "CRWD": 1796931481.0655541,
     "BTC-USD": 1796931481.0655541,
     "COIN": 1796931481.0655541,
-    "LLY": 1796930308.2704303,
+    "LLY": 1796931812.5692227,
     "ORCL": 1796931481.0655541,
-    "MRNA": 1796930308.2704303,
-    "MCD": 1796930308.2704303,
-    "NKE": 1796930308.2704303,
-    "V": 1796930308.2704303,
-    "JPM": 1796930308.2704303,
-    "WMT": 1796930308.2704303,
-    "XOM": 1796930308.2704303,
-    "PEP": 1796930308.2704303,
-    "CAT": 1796930308.2704303,
-    "ANT": 1796930308.2704303,
+    "MRNA": 1796931812.5692227,
+    "MCD": 1796931812.5692227,
+    "NKE": 1796931812.5692227,
+    "V": 1796931812.5692227,
+    "JPM": 1796931812.5692227,
+    "WMT": 1796931812.5692227,
+    "XOM": 1796931812.5692227,
+    "PEP": 1796931812.5692227,
+    "CAT": 1796931812.5692227,
+    "ANT": 1796931812.5692227,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796931481.0655541,
     "SKHYNIX": 1796930536.965854,
