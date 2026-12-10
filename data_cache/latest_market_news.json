@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796915403.486,
-  "updated_at_et": "12-10 10:10 ET",
-  "updated_at_kst": "00:10 KST",
+  "updated_at_ts": 1796915500.882,
+  "updated_at_et": "12-10 10:11 ET",
+  "updated_at_kst": "00:11 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -1514,6 +1514,13 @@
         "pub_ts": 1796910355.0
       },
       {
+        "title": "Will Nebius Partnership Help Cloudflare Capture Enterprise AI Demand?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nebius-partnership-help-cloudflare-capture-133500445.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:35 ET",
+        "pub_ts": 1796909700.0
+      },
+      {
         "title": "Nebius Group (NBIS) Brings Global Security Tools Into Its AI Cloud",
         "url": "https://finance.yahoo.com/technology/ai/articles/nebius-group-nbis-brings-global-131006939.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1533,13 +1540,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 06:22 ET",
         "pub_ts": 1796901730.0
-      },
-      {
-        "title": "Canaccord’s $190 Target Says Nebius’s Selloff Went Too Far",
-        "url": "https://www.tikr.com/blog/canaccords-190-target-says-nebiuss-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261210-c2q8378w&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 23:32 ET",
-        "pub_ts": 1796877138.0
       }
     ],
     "NOW": [
@@ -2025,11 +2025,25 @@
     ],
     "SPCX": [
       {
+        "title": "Arizona Officials Approve SpaceX Data Center. Will It Consume Tesla's Megapack Output?",
+        "url": "https://finance.yahoo.com/m/09eccf41-6c66-37f1-a200-beb11bbef284/arizona-officials-approve.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 09:51 ET",
+        "pub_ts": 1796914286.0
+      },
+      {
         "title": "ZaiNar Raises $190 Million at $3.5 Billion Valuation to Build the Missing Infrastructure for Physical AI",
         "url": "https://finance.yahoo.com/technology/ai/articles/zainar-raises-190-million-3-140000852.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 09:00 ET",
         "pub_ts": 1796911200.0
+      },
+      {
+        "title": "SpaceX's AI Growth Accelerates: Is More Upside Ahead?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/spacexs-ai-growth-accelerates-more-134100539.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:41 ET",
+        "pub_ts": 1796910060.0
       },
       {
         "title": "SpaceX Could Make This AI Stock a Huge Winner Too (Hint: It's Not Tesla)",
@@ -2039,25 +2053,11 @@
         "pub_ts": 1796910002.0
       },
       {
-        "title": "SpaceX CFO Accuses AT&T, Verizon and T-Mobile of Forming ‘Cartel’ to Stop Elon Musk’s Wireless Push With Starlink Mobile: ‘Pretty Freaked Out’",
-        "url": "https://finance.yahoo.com/technology/articles/spacex-cfo-accuses-t-verizon-133006160.html?.tsrc=rss",
+        "title": "Crown Castle on the Rival Threat: “The Short Answer Is No.” Tower Bears, Take Note",
+        "url": "https://www.tikr.com/blog/crown-castle-on-the-rival-threat-the-short-answer-is-no-tower-bears-take-note?ref=yahoofinance&tlnk=yf-261210-66pm754p&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 08:30 ET",
-        "pub_ts": 1796909406.0
-      },
-      {
-        "title": "SpaceX’s CFO Says the Big Phone Carriers Are Ganging Up on Starlink Mobile",
-        "url": "https://247wallst.com/investing/2026/12/10/spacexs-cfo-says-the-big-phone-carriers-are-ganging-up-on-starlink-mobile/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 07:18 ET",
-        "pub_ts": 1796905123.0
-      },
-      {
-        "title": "SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers",
-        "url": "https://finance.yahoo.com/m/fb0b38bf-8c37-340c-b360-5693ec734c70/spacex-gets-a-gift-as-tsmc.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 07:14 ET",
-        "pub_ts": 1796904840.0
+        "time": "12-10 08:34 ET",
+        "pub_ts": 1796909678.0
       }
     ],
     "RKLB": [
@@ -3486,11 +3486,11 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796913768.8958771,
-    "IWM": 1796913768.8958771,
+    "DIA": 1796915500.8823106,
+    "IWM": 1796915500.8823106,
     "SOXX": 1796913998.658457,
-    "SPY": 1796913768.8958771,
-    "QQQ": 1796913768.8958771,
+    "SPY": 1796915500.8823106,
+    "QQQ": 1796915500.8823106,
     "KORU": 1796913998.658457,
     "SOXL": 1796913998.658457,
     "SMH": 1796913998.658457,
@@ -3516,21 +3516,21 @@
     "AMZN": 1796915403.4863524,
     "PLTR": 1796915403.4863524,
     "CRWV": 1796915403.4863524,
-    "NBIS": 1796913768.8958771,
+    "NBIS": 1796915500.8823106,
     "NOW": 1796915403.4863524,
-    "BE": 1796913768.8958771,
-    "APLD": 1796913768.8958771,
-    "VST": 1796913768.8958771,
-    "COHR": 1796913768.8958771,
-    "CRDO": 1796913768.8958771,
-    "MRVL": 1796913768.8958771,
-    "AXTI": 1796913768.8958771,
-    "AAOI": 1796913768.8958771,
-    "LITE": 1796913768.8958771,
-    "GLW": 1796913768.8958771,
+    "BE": 1796915500.8823106,
+    "APLD": 1796915500.8823106,
+    "VST": 1796915500.8823106,
+    "COHR": 1796915500.8823106,
+    "CRDO": 1796915500.8823106,
+    "MRVL": 1796915500.8823106,
+    "AXTI": 1796915500.8823106,
+    "AAOI": 1796915500.8823106,
+    "LITE": 1796915500.8823106,
+    "GLW": 1796915500.8823106,
     "ASTS": 1796913998.658457,
-    "FN": 1796913768.8958771,
-    "SPCX": 1796913768.8958771,
+    "FN": 1796915500.8823106,
+    "SPCX": 1796915500.8823106,
     "RKLB": 1796914416.8559873,
     "FLY": 1796914416.8559873,
     "LUNR": 1796914416.8559873,
@@ -3553,9 +3553,9 @@
     "SNDK": 1796915403.4863524,
     "CRWD": 1796915403.4863524,
     "BTC-USD": 1796915403.4863524,
-    "COIN": 1796913684.0798423,
+    "COIN": 1796915500.8823106,
     "LLY": 1796913768.8958771,
-    "ORCL": 1796913768.8958771,
+    "ORCL": 1796915500.8823106,
     "MRNA": 1796913768.8958771,
     "MCD": 1796913768.8958771,
     "NKE": 1796913768.8958771,
@@ -3567,9 +3567,9 @@
     "CAT": 1796913998.658457,
     "ANT": 1796913998.658457,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796913768.8958771,
+    "TQQQ": 1796915500.8823106,
     "SKHYNIX": 1796914416.8559873,
-    "SAMSUNG": 1796913684.0798423,
+    "SAMSUNG": 1796915500.8823106,
     "AEHR": 1796915403.4863524
   },
   "opex_shield": {

@@ -231,9 +231,29 @@
     "2026-12-10:DEFENSIVE_FLIGHT:yellow:+1.6": {
       "device": "PC",
       "ts": 1796915432.4241266
+    },
+    "2026-12-10:SR_ANCHOR:SOXL:S1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796915472.786279
+    },
+    "KOL_ADDON:2026-12-10:KOL_AMAT_SHORT_2026-12-10_1": {
+      "device": "PC",
+      "ts": 1796915522.090462
+    },
+    "2026-12-10:DEFENSIVE_FLIGHT:red:+1.9": {
+      "device": "PC",
+      "ts": 1796915527.7685685
+    },
+    "JIN10_FLASH:20261210231101412800": {
+      "device": "PC",
+      "ts": 1796915528.6712344
+    },
+    "2026-12-10:SR_ANCHOR:SQQQ:PML:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796915528.7575045
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796915111.478001,
-  "updated_at": "2026-12-10T15:10:32.424174+00:00"
+  "last_heartbeat_ts": 1796915445.7568233,
+  "updated_at": "2026-12-10T15:12:08.758974+00:00"
 }
