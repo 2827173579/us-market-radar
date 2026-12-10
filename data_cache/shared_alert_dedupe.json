@@ -13247,9 +13247,17 @@
     "2026-12-10:SR_ANCHOR:SAMSUNG:S1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796865289.287122
+    },
+    "JIN10_FLASH:20261210091356499800": {
+      "device": "PC",
+      "ts": 1796865334.3717997
+    },
+    "2026-12-10:SR_ANCHOR:SAMSUNG:S1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796865424.2431843
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796865266.8889725,
-  "updated_at": "2026-12-10T01:14:49.287982+00:00"
+  "last_heartbeat_ts": 1796865343.0029132,
+  "updated_at": "2026-12-10T01:17:04.245368+00:00"
 }
