@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796926463.068,
-  "updated_at_et": "12-10 13:14 ET",
-  "updated_at_kst": "03:14 KST",
+  "updated_at_ts": 1796926538.678,
+  "updated_at_et": "12-10 13:15 ET",
+  "updated_at_kst": "03:15 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,24 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211021409653800",
+      "title": "【美联储鹰派信号叠加AI融资担忧 美股与贵金属同步下跌】 12月11日讯，美股周四遭遇普…",
+      "summary": "【美联储鹰派信号叠加AI融资担忧 美股与贵金属同步下跌】 12月11日讯，美股周四遭遇普遍抛售，道指跌超2.7%，日内跌超1400点；标普500指数和纳指均跌超2.5%。美联储周三加息25个基点，并释放2027年可能继续加息的信号，市场最新预测指向明年再加息两次，推动美债收益率走高，10年期美债收益率一度触及4.99%，进一步压制股票估值。此外，11月CPI虽受汽油价格下跌推动而环比下降0.1%，但核心CPI年率反而升至2.9%，创今年5月以来新高；初请失业金人数也低于预期，市场对通胀和利率维持高位的担忧未减。AI投资前景也受到融资问题冲击。英伟达支持的数据中心开发商Nscale暂停西弗吉尼亚州数据中心项目建设，等待融资落实，引发市场对AI基础设施投资能否按计划推进的担忧，相关芯片及供应链企业未来订单和收入兑现时间可能因此推迟。尽管博通强劲业绩显示AI需求仍然存在，但项目融资延迟令市场开始重新评估AI资本开支的风险。贵金属方面，美元和美债收益率同步走高，令贵金属反弹受阻。黄金日内跌超100美元，一度回落至3720美元下方，日内跌超3%。白银亦同步走低，日内一度跌6%，回落至本周低位。",
+      "keywords": [
+        "美联储",
+        "加息",
+        "CPI",
+        "芯片",
+        "英伟达",
+        "美债"
+      ],
+      "pub_ts": 1796926449.0,
+      "time_et": "12-10 13:14 ET",
+      "time_bj": "02:14 BJ",
+      "time_kst": "03:14 KST",
+      "time_display": "13:14 ET / 02:14 BJ"
+    },
     {
       "id": "20261211021122286800",
       "title": "惠誉：预计2026年布伦特原油均价为90美元/桶，此前预期为87美元/桶。预计2027年…",
@@ -394,19 +412,6 @@
       "time_bj": "22:19 BJ",
       "time_kst": "23:19 KST",
       "time_display": "09:19 ET / 22:19 BJ"
-    },
-    {
-      "id": "20261210221850430800",
-      "title": "美国总统特朗普：（谈及利率）感到失望。",
-      "summary": "美国总统特朗普：（谈及利率）感到失望。",
-      "keywords": [
-        "特朗普"
-      ],
-      "pub_ts": 1796912330.0,
-      "time_et": "12-10 09:18 ET",
-      "time_bj": "22:18 BJ",
-      "time_kst": "23:18 KST",
-      "time_display": "09:18 ET / 22:18 BJ"
     }
   ],
   "ticker_news": {
@@ -2854,11 +2859,25 @@
     ],
     "BTC-USD": [
       {
+        "title": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
+        "url": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:46 ET",
+        "pub_ts": 1796924790.0
+      },
+      {
         "title": "Quantum computers could crack bitcoin in just 21 seconds, Google says",
         "url": "https://www.independent.co.uk/tech/quantum-computer-bitcoin-google-crypto-b3100510.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 12:33 ET",
         "pub_ts": 1796924001.0
+      },
+      {
+        "title": "Bitcoin Tumbles Below $50,000 as the Fed Squashes the Crypto Rally",
+        "url": "https://finance.yahoo.com/m/49ab5371-b66e-3133-a6b9-f0e3c1f3f8b8/bitcoin-tumbles-below-%2450%2C000.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:29 ET",
+        "pub_ts": 1796923740.0
       },
       {
         "title": "Ripple veteran denies being Satoshi but his response raises eyebrows",
@@ -2868,25 +2887,11 @@
         "pub_ts": 1796923740.0
       },
       {
-        "title": "Quantum threats put bitcoin Security in the spotlight",
+        "title": "Quantum threats put bitcoin security in the spotlight",
         "url": "https://finance.yahoo.com/video/quantum-threats-put-bitcoin-security-in-the-spotlight-164855356.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 11:48 ET",
         "pub_ts": 1796921335.0
-      },
-      {
-        "title": "Over 600,000 Bitcoin Moved To Quantum-Safe Addresses Since NSA Warning, Galaxy Research Says",
-        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/over-600-000-bitcoin-moved-to-quantum-safe-addresses-since-nsa-warning-galaxy-research-says/cN5NJATR9UG?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 12:01 ET",
-        "pub_ts": 1796922083.0
-      },
-      {
-        "title": "Bitcoin holders see first paper losses in nearly 4 years",
-        "url": "https://www.thestreet.com/crypto/markets/bitcoin-holders-see-first-paper-losses-in-nearly-4-years?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 12:00 ET",
-        "pub_ts": 1796922000.0
       }
     ],
     "COIN": [
@@ -3564,10 +3569,10 @@
     "SKHY": 1796925757.1561522,
     "WDC": 1796925757.1561522,
     "STX": 1796926463.0679708,
-    "MSTR": 1796924855.694322,
+    "MSTR": 1796926538.6784992,
     "SNDK": 1796926463.0679708,
-    "CRWD": 1796924855.694322,
-    "BTC-USD": 1796924855.694322,
+    "CRWD": 1796926538.6784992,
+    "BTC-USD": 1796926538.6784992,
     "COIN": 1796925180.4564416,
     "LLY": 1796925463.8979645,
     "ORCL": 1796925180.4564416,
