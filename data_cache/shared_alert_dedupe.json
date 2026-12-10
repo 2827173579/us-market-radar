@@ -13671,9 +13671,17 @@
     "2026-12-10:SPCX/GLD/MRNA:5M_ENTRY+TAKE_PROFIT": {
       "device": "PC",
       "ts": 1796896669.0676084
+    },
+    "JIN10_FLASH:20261210175758239800": {
+      "device": "PC",
+      "ts": 1796896783.6209562
+    },
+    "2026-12-10:MRNA:TAKE_PROFIT": {
+      "device": "PC",
+      "ts": 1796897097.6084082
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796896682.7920067,
-  "updated_at": "2026-12-10T09:59:39.802051+00:00"
+  "last_heartbeat_ts": 1796896791.5647712,
+  "updated_at": "2026-12-10T10:04:57.608484+00:00"
 }
