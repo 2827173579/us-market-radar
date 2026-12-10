@@ -13991,9 +13991,17 @@
     "2026-12-10:SR_ANCHOR_PRE:SQQQ:R1:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796911451.1700234
+    },
+    "2026-12-10:META/MRNA:5M_ENTRY+TAKE_PROFIT": {
+      "device": "PC",
+      "ts": 1796911580.6246047
+    },
+    "2026-12-10:DEFENSIVE_FLIGHT:yellow:+1.5": {
+      "device": "PC",
+      "ts": 1796911584.3720977
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796911391.9710567,
-  "updated_at": "2026-12-10T14:04:27.665713+00:00"
+  "last_heartbeat_ts": 1796911480.3008668,
+  "updated_at": "2026-12-10T14:06:24.372136+00:00"
 }
