@@ -1,45 +1,83 @@
 {
-  "updated_at_ts": 1796940731.669,
-  "updated_at_et": "12-10 17:12 ET",
-  "updated_at_kst": "07:12 KST",
+  "updated_at_ts": 1796940990.576,
+  "updated_at_et": "12-10 17:16 ET",
+  "updated_at_kst": "07:16 KST",
   "macro_calendar": [
     {
-      "event_id": "1599971",
-      "name": "美国11月核心CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI m/m",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "2.9%",
-      "actual": "2.9%",
-      "unit": "%",
-      "status": "released",
+      "previous": "0.3%",
+      "forecast": "0.2%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     },
     {
-      "event_id": "1599970",
-      "name": "美国11月CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI y/y",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "3.7%",
-      "actual": "3.7%",
-      "unit": "%",
-      "status": "released",
+      "previous": "2.6%",
+      "forecast": "2.9%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI m/m",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "0.4%",
+      "forecast": "-0.1%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI y/y",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "3.7%",
+      "forecast": "3.7%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -545,18 +583,18 @@
         "pub_ts": 1796908859.0
       },
       {
-        "title": "A Government Shutdown Could Start Friday Night. Here’s What It Means for Your Stocks",
-        "url": "https://247wallst.com/investing/2026/12/10/a-government-shutdown-could-start-friday-night-heres-what-it-means-for-your-stocks/?.tsrc=rss",
+        "title": "Jim Cramer Says Wall Street Keeps Underestimating Fed Chair Kevin Warsh",
+        "url": "https://247wallst.com/investing/2026/12/10/jim-cramer-says-wall-street-keeps-underestimating-fed-chair-kevin-warsh/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 14:43 ET",
-        "pub_ts": 1796931827.0
+        "time": "12-10 17:07 ET",
+        "pub_ts": 1796940422.0
       },
       {
-        "title": "NVIDIA Falls 5% and Is Down 30% in a Month as Bloomberg Says Nscale’s Cash Crunch Is Hitting Market Sentiment",
-        "url": "https://247wallst.com/investing/2026/12/10/nvidia-falls-5-and-is-down-30-in-a-month-as-bloomberg-says-nscales-cash-crunch-is-hitting-market-sentiment/?.tsrc=rss",
+        "title": "Two Years From Retirement, He Rolls $500,000 of His 401(k) Into Farmland to Ride Out the Next Stock Slump. The Fund Locks Up Every Dollar for 10 Years",
+        "url": "https://247wallst.com/personal-finance/2026/12/10/two-years-from-retirement-he-rolls-500000-of-his-401k-into-farmland-to-ride-out-the-next-stock-slump-the-fund-locks-up-every-dollar-for-10-years/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 14:06 ET",
-        "pub_ts": 1796929608.0
+        "time": "12-10 16:40 ET",
+        "pub_ts": 1796938828.0
       }
     ],
     "QQQ": [
@@ -1530,6 +1568,13 @@
         "pub_ts": 1796918590.0
       },
       {
+        "title": "Vertiv Sinks 8%, Nebius Down as Nvidia Warns of Delays at AI Data Center Builders",
+        "url": "https://www.tikr.com/blog/vertiv-sinks-8-nebius-down-as-nvidia-warns-of-delays-at-ai-data-center-builders?ref=yahoofinance&tlnk=yf-261210-4f223mpc&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 16:42 ET",
+        "pub_ts": 1796938979.0
+      },
+      {
         "title": "Nebius Group (NBIS) Stock May Look Reasonable On Fresh AI Partner Expansion",
         "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-group-nbis-stock-may-210853629.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1549,13 +1594,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 14:22 ET",
         "pub_ts": 1796930559.0
-      },
-      {
-        "title": "Nebius Drops 7% and Is Down 34% in a Month as Nscale’s Paused West Virginia Data Center Puts AI Cloud Funding in Focus",
-        "url": "https://247wallst.com/investing/2026/12/10/nebius-drops-7-and-is-down-34-in-a-month-as-nscales-paused-west-virginia-data-center-puts-ai-cloud-funding-in-focus/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 13:03 ET",
-        "pub_ts": 1796925807.0
       }
     ],
     "NOW": [
@@ -1597,6 +1635,20 @@
     ],
     "BE": [
       {
+        "title": "2 Customers Made Up 69% of Bloom Energy's Revenue Last Quarter. Is That a Warning Sign or a Moat?",
+        "url": "https://www.fool.com/investing/2026/12/10/2-customers-made-up-69-of-bloom-energys-revenue-last-quarter-is-that-a-warning-sign-or-a-moat/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 17:05 ET",
+        "pub_ts": 1796940302.0
+      },
+      {
+        "title": "Bloom Energy Sinks 7% as Nvidia Warns AI Builders Face Trouble “Securing Land and Power”",
+        "url": "https://www.tikr.com/blog/bloom-energy-sinks-7-as-nvidia-warns-ai-builders-face-trouble-securing-land-and-power?ref=yahoofinance&tlnk=yf-261210-3wxrpw46&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 16:42 ET",
+        "pub_ts": 1796938937.0
+      },
+      {
         "title": "Bloom Energy Slides 6% as the AI Trade Unravels, but the Fuel Cell Maker Has Still More Than Doubled This Year",
         "url": "https://247wallst.com/investing/2026/12/10/bloom-energy-slides-6-as-the-ai-trade-unravels-but-the-fuel-cell-maker-has-still-more-than-doubled-this-year/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1616,20 +1668,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 10:07 ET",
         "pub_ts": 1796915260.0
-      },
-      {
-        "title": "How Is Bloom Energy's Stock Performance Compared to Other Hydrogen Stocks?",
-        "url": "https://www.barchart.com/story/news/9227417/how-is-bloom-energy-s-stock-performance-compared-to-other-hydrogen-stocks?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 09:54 ET",
-        "pub_ts": 1796914481.0
-      },
-      {
-        "title": "More Than Half of U.S. Commercial and Industrial Businesses Are Pursuing Onsite Power as Grid Constraints Intensify, Bloom Energy Survey Finds",
-        "url": "https://finance.yahoo.com/energy/articles/more-half-u-commercial-industrial-140000208.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 09:00 ET",
-        "pub_ts": 1796911200.0
       }
     ],
     "APLD": [
@@ -2337,6 +2375,20 @@
     ],
     "VRT": [
       {
+        "title": "Vertiv Sinks 8%, Nebius Down as Nvidia Warns of Delays at AI Data Center Builders",
+        "url": "https://www.tikr.com/blog/vertiv-sinks-8-nebius-down-as-nvidia-warns-of-delays-at-ai-data-center-builders?ref=yahoofinance&tlnk=yf-261210-4f223mpc&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 16:42 ET",
+        "pub_ts": 1796938979.0
+      },
+      {
+        "title": "Bloom Energy Sinks 7% as Nvidia Warns AI Builders Face Trouble “Securing Land and Power”",
+        "url": "https://www.tikr.com/blog/bloom-energy-sinks-7-as-nvidia-warns-ai-builders-face-trouble-securing-land-and-power?ref=yahoofinance&tlnk=yf-261210-3wxrpw46&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 16:42 ET",
+        "pub_ts": 1796938937.0
+      },
+      {
         "title": "Vertiv Stocks Fall 3.07% Even as GuruFocus Gives It a Perfect Valuation Rank",
         "url": "https://finance.yahoo.com/markets/stocks/articles/vertiv-stocks-fall-3-07-182752404.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2356,23 +2408,16 @@
         "source": "Yahoo Finance",
         "time": "12-09 15:12 ET",
         "pub_ts": 1796847167.0
-      },
-      {
-        "title": "Data Center Cooling Market Forecast to Grow from $19.78 Billion (2026) to $38.83 Billion by 2032, Profiling Schneider Electric, Vertiv, Johnson Controls, STULZ, Rittal & 38 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/articles/data-center-cooling-market-forecast-183600418.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:36 ET",
-        "pub_ts": 1796841360.0
-      },
-      {
-        "title": "Vertiv Sinks 12% in a Week on AI Spending Fears. Is a Capex “Plateau” Already in the Price?",
-        "url": "https://www.tikr.com/blog/vertiv-sinks-12-in-a-week-on-ai-spending-fears-is-a-capex-plateau-already-in-the-price?ref=yahoofinance&tlnk=yf-261209-x8r63vfr&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:20 ET",
-        "pub_ts": 1796840442.0
       }
     ],
     "DELL": [
+      {
+        "title": "ASML vs. Dell Technologies: Which Tech Stock Is a Better Buy for 2027?",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/10/asml-vs-dell-technologies-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 16:35 ET",
+        "pub_ts": 1796938501.0
+      },
       {
         "title": "Super Micro Falls 4%, Dell Down 6% as Rate-Hike Sell-Off Hits AI Server Stocks",
         "url": "https://www.tikr.com/blog/super-micro-falls-4-dell-down-6-as-rate-hike-sell-off-hits-ai-server-stocks?ref=yahoofinance&tlnk=yf-261210-7qmjpjr9&.tsrc=rss",
@@ -2400,13 +2445,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 11:46 ET",
         "pub_ts": 1796921172.0
-      },
-      {
-        "title": "Generative AI Server Market Forecast to Grow from $79.81 Billion (2026) to $204.75 Billion by 2030, Profiling NVIDIA, Dell Technologies, Super Micro Computer, Lenovo & 19 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/ai/articles/generative-ai-server-market-forecast-144200510.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 09:42 ET",
-        "pub_ts": 1796913720.0
       }
     ],
     "CEG": [
@@ -2448,6 +2486,20 @@
     ],
     "TSLA": [
       {
+        "title": "SpaceX and Tesla Just Scrapped Their Merger. Why I Wouldn't Buy Either Stock Right Now.",
+        "url": "https://www.fool.com/investing/2026/12/10/spacex-and-tesla-just-scrapped-their-merger-why-i-wouldnt-buy-either-stock-right-now/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 16:39 ET",
+        "pub_ts": 1796938761.0
+      },
+      {
+        "title": "Tesla Turned $1,000 Into $28,738 in 10 Years, Even After Falling 30% Since Last December",
+        "url": "https://www.tikr.com/blog/tesla-turned-1000-into-33859-in-10-years-even-after-falling-16-since-last-december?ref=yahoofinance&tlnk=yf-261210-pchg3rmj&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 16:06 ET",
+        "pub_ts": 1796936808.0
+      },
+      {
         "title": "Musk Says Tesla Is Building Optimus “in Our Image.” To the Robots, “We Are the Gods”",
         "url": "https://www.tikr.com/blog/musk-says-tesla-is-building-optimus-in-our-image-to-the-robots-we-are-the-gods?ref=yahoofinance&tlnk=yf-261210-54v3m82g&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2467,20 +2519,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 14:30 ET",
         "pub_ts": 1796931010.0
-      },
-      {
-        "title": "Rivian Takes Aim at Tesla With Self-Driving Push",
-        "url": "https://finance.yahoo.com/video/rivian-takes-aim-tesla-self-192141353.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 14:21 ET",
-        "pub_ts": 1796930501.0
-      },
-      {
-        "title": "Musk Says Tesla Plans a Driverless Model Y for Six or Seven, With No Steering Wheel. Cybercab Seats Two",
-        "url": "https://www.tikr.com/blog/musk-says-tesla-plans-a-driverless-model-y-for-six-or-seven-with-no-steering-wheel-cybercab-seats-two?ref=yahoofinance&tlnk=yf-261210-hj86pr7c&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 13:50 ET",
-        "pub_ts": 1796928605.0
       }
     ],
     "HPE": [
@@ -3502,11 +3540,11 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796939430.6808052,
-    "IWM": 1796939430.6808052,
+    "DIA": 1796940990.5759392,
+    "IWM": 1796940990.5759392,
     "SOXX": 1796939732.4558778,
-    "SPY": 1796939430.6808052,
-    "QQQ": 1796939430.6808052,
+    "SPY": 1796940990.5759392,
+    "QQQ": 1796940990.5759392,
     "KORU": 1796939732.4558778,
     "SOXL": 1796939732.4558778,
     "SMH": 1796939732.4558778,
@@ -3532,21 +3570,21 @@
     "AMZN": 1796940731.6691196,
     "PLTR": 1796940731.6691196,
     "CRWV": 1796940731.6691196,
-    "NBIS": 1796939430.6808052,
+    "NBIS": 1796940990.5759392,
     "NOW": 1796940731.6691196,
-    "BE": 1796939430.6808052,
-    "APLD": 1796939430.6808052,
-    "VST": 1796939430.6808052,
-    "COHR": 1796939430.6808052,
-    "CRDO": 1796939430.6808052,
-    "MRVL": 1796939430.6808052,
-    "AXTI": 1796939430.6808052,
-    "AAOI": 1796939430.6808052,
-    "LITE": 1796939430.6808052,
-    "GLW": 1796939430.6808052,
+    "BE": 1796940990.5759392,
+    "APLD": 1796940990.5759392,
+    "VST": 1796940990.5759392,
+    "COHR": 1796940990.5759392,
+    "CRDO": 1796940990.5759392,
+    "MRVL": 1796940990.5759392,
+    "AXTI": 1796940990.5759392,
+    "AAOI": 1796940990.5759392,
+    "LITE": 1796940990.5759392,
+    "GLW": 1796940990.5759392,
     "ASTS": 1796939732.4558778,
-    "FN": 1796939430.6808052,
-    "SPCX": 1796939430.6808052,
+    "FN": 1796940990.5759392,
+    "SPCX": 1796940990.5759392,
     "RKLB": 1796940115.9616394,
     "FLY": 1796940115.9616394,
     "LUNR": 1796940115.9616394,
@@ -3554,19 +3592,19 @@
     "KO": 1796940115.9616394,
     "INTC": 1796940115.9616394,
     "AXP": 1796940115.9616394,
-    "VRT": 1796939169.0556018,
-    "DELL": 1796939169.0556018,
-    "CEG": 1796939169.0556018,
-    "TSLA": 1796939169.0556018,
+    "VRT": 1796940990.5759392,
+    "DELL": 1796940990.5759392,
+    "CEG": 1796940990.5759392,
+    "TSLA": 1796940990.5759392,
     "HPE": 1796940115.9616394,
     "OKLO": 1796940115.9616394,
     "FPS": 1796940115.9616394,
     "MU": 1796940115.9616394,
     "SKHY": 1796940115.9616394,
     "WDC": 1796940115.9616394,
-    "STX": 1796939169.0556018,
+    "STX": 1796940990.5759392,
     "MSTR": 1796939430.6808052,
-    "SNDK": 1796939169.0556018,
+    "SNDK": 1796940990.5759392,
     "CRWD": 1796939430.6808052,
     "BTC-USD": 1796939516.2893891,
     "COIN": 1796939516.2893891,
@@ -3583,7 +3621,7 @@
     "CAT": 1796939732.4558778,
     "ANT": 1796939732.4558778,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796939430.6808052,
+    "TQQQ": 1796940990.5759392,
     "SKHYNIX": 1796940115.9616394,
     "SAMSUNG": 1796939516.2893891,
     "AEHR": 1796940731.6691196
@@ -3603,10 +3641,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
-    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
-    "event_name": "美国11月核心CPI同比",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Core CPI m/m",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
