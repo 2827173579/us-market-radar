@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796898795.473,
-  "updated_at_et": "12-10 05:33 ET",
-  "updated_at_kst": "19:33 KST",
+  "updated_at_ts": 1796899962.978,
+  "updated_at_et": "12-10 05:52 ET",
+  "updated_at_kst": "19:52 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 177,
+      "minutes_left": 158,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,13 +36,31 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 177,
+      "minutes_left": 158,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210183448838800",
+      "title": "鹰派点阵图抬高明年融资门槛，CPI与芯片财报再验美股成色 | 每日市场观察12.10",
+      "summary": "美联储暗示明年继续紧缩，高资本成本令美股承压。盈利支撑估值的门槛抬高，周四CPI、英伟达季报及博通业绩将决定年末走向。",
+      "keywords": [
+        "美联储",
+        "CPI",
+        "芯片",
+        "英伟达",
+        "博通",
+        "美股"
+      ],
+      "pub_ts": 1796898888.0,
+      "time_et": "12-10 05:34 ET",
+      "time_bj": "18:34 BJ",
+      "time_kst": "19:34 KST",
+      "time_display": "05:34 ET / 18:34 BJ"
+    },
     {
       "id": "20261210183128369800",
       "title": "财料",
@@ -380,20 +398,6 @@
       "time_bj": "15:28 BJ",
       "time_kst": "16:28 KST",
       "time_display": "02:28 ET / 15:28 BJ"
-    },
-    {
-      "id": "20261210152729816800",
-      "title": "【美国会提出法案要求平台登记下载中国AI工具的人员，外交部回应】 12月10日讯，12月…",
-      "summary": "【美国会提出法案要求平台登记下载中国AI工具的人员，外交部回应】 12月10日讯，12月10日，外交部发言人毛宁主持例行记者会。法新社记者提问，美国国会昨天提出《TRACE》法案，该法案如果通过，将要求美国的网络平台对下载中国AI工具的人员进行登记。提出该法案的议员表示，之所以这么做是因为有中国政府支持的黑客已经在利用开源人工智能工具攻击美国目标。请问中方对此有何回应？毛宁表示，人工智能是一种关乎全人类福祉的新兴技术，世界各国应该就人工智能的治理加强合作，而不是以意识形态划线，泛化国家安全概念，任意出台各种措施打压其他国家。",
-      "keywords": [
-        "人工智能",
-        "AI"
-      ],
-      "pub_ts": 1796887649.0,
-      "time_et": "12-10 02:27 ET",
-      "time_bj": "15:27 BJ",
-      "time_kst": "16:27 KST",
-      "time_display": "02:27 ET / 15:27 BJ"
     }
   ],
   "ticker_news": {
@@ -2649,6 +2653,13 @@
     ],
     "WDC": [
       {
+        "title": "Forget 90x Chip Stocks: Western Digital Is Growing Sales 64% at 11x",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/forget-90x-chip-stocks-western-100725525.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 05:07 ET",
+        "pub_ts": 1796897245.0
+      },
+      {
         "title": "Zacks.com featured highlights include Western Digital, Keysight and Pebblebrook",
         "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-western-054000537.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2675,16 +2686,16 @@
         "source": "Yahoo Finance",
         "time": "12-09 12:36 ET",
         "pub_ts": 1796837772.0
-      },
-      {
-        "title": "Western Digital (WDC) Stock May Still Be A Bargain As AI Storage Demand Builds",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-wdc-stock-may-171037138.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:10 ET",
-        "pub_ts": 1796836237.0
       }
     ],
     "STX": [
+      {
+        "title": "Seagate (STX) Stock Gets Fair Value Trim As Analysts Cut Targets",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-stx-stock-gets-fair-100910582.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 05:09 ET",
+        "pub_ts": 1796897350.0
+      },
       {
         "title": "Seagate Technology Stock Is Down Nearly 55% from Its Highs. Here’s How You Should Play STX Now.",
         "url": "https://www.barchart.com/story/news/9211854/seagate-technology-stock-is-down-nearly-55-from-its-highs-heres-how-you-should-play-stx-now?.tsrc=rss",
@@ -2712,13 +2723,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 08:57 ET",
         "pub_ts": 1796824668.0
-      },
-      {
-        "title": "Wall Street Is Losing Confidence in Seagate Stock. How You Should Play It Here",
-        "url": "https://www.barchart.com/story/news/9195050/wall-street-is-losing-confidence-in-seagate-stock-how-you-should-play-it-here?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 16:40 ET",
-        "pub_ts": 1796766024.0
       }
     ],
     "MSTR": [
@@ -2728,6 +2732,13 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:42 ET",
         "pub_ts": 1796827349.0
+      },
+      {
+        "title": "Strategy’s Bitcoin Pile Sits on an “Unrealized Loss of $24 Billion,” per Michael Batnick. Oops.",
+        "url": "https://www.tikr.com/blog/strategys-bitcoin-pile-sits-on-an-unrealized-loss-of-24-billion-per-michael-batnick-oops?ref=yahoofinance&tlnk=yf-261210-8p86xqj6&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 00:18 ET",
+        "pub_ts": 1796879918.0
       },
       {
         "title": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",
@@ -2749,13 +2760,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 10:48 ET",
         "pub_ts": 1796831290.0
-      },
-      {
-        "title": "MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now.",
-        "url": "https://www.fool.com/investing/2026/12/08/msci-just-removed-strategy-stock-from-its-indexes-heres-the-contrarian-case-for-buying-mstr-now/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 20:39 ET",
-        "pub_ts": 1796780395.0
       }
     ],
     "SNDK": [
@@ -2834,39 +2838,39 @@
     ],
     "BTC-USD": [
       {
+        "title": "Who's Buying Bitcoin and Who's Dumping It? The Corporate Scorecard",
+        "url": "https://beincrypto.com/remixpoint-bitcoin-purchase-surplus-cash/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 05:37 ET",
+        "pub_ts": 1796899031.0
+      },
+      {
+        "title": "Bitcoin Drops Under $50,000 Again After Fed Hike and Nscale Data Center Pause",
+        "url": "https://unchainedcrypto.com/bitcoin-drops-under-50000-again-after-fed-hike-and-nscale-data-center-pause/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 05:00 ET",
+        "pub_ts": 1796896831.0
+      },
+      {
+        "title": "“Trading Turds”: Charlie Munger Was Never Shy About Bashing Bitcoin, Calling It “Noxious Poison.” Will The Latest Fed Hike Prove Munger Right With BTC Already About 60% Below Its Record?",
+        "url": "https://247wallst.com/investing/2026/12/10/trading-turds-charlie-munger-was-never-shy-about-bashing-bitcoin-calling-it-noxious-poison-will-the-latest-fed-hike-prove-munger-right-with-btc-already-about-60-below-its-record/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 04:57 ET",
+        "pub_ts": 1796896629.0
+      },
+      {
+        "title": "Bitcoin’s Quantum Risk: 35% of BTC Supply Has Exposed Public Keys",
+        "url": "https://www.ccn.com/news/crypto/bitcoins-quantum-risk-35-percent-btc-supply-exposed-public-keys/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 04:56 ET",
+        "pub_ts": 1796896604.0
+      },
+      {
         "title": "Fed Dot Plot Flips From Pause to Two More Hikes in 2027",
         "url": "https://beincrypto.com/fed-dot-plot-two-hikes-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 03:00 ET",
         "pub_ts": 1796889600.0
-      },
-      {
-        "title": "Bitcoin Fails To Hold $50,000: Speculative Long Positioning In BTC Futures Near Record High Despite Crypto Downturn",
-        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-fails-to-hold-50-000-speculative-long-positioning-in-btc-futures-near-record-high-despite-crypto-downturn/cN5ZHbRR9DM?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 02:12 ET",
-        "pub_ts": 1796886752.0
-      },
-      {
-        "title": "Bitcoin technical outlook after short-lived bounce above $50k",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-technical-outlook-short-lived-051128787.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 00:11 ET",
-        "pub_ts": 1796879488.0
-      },
-      {
-        "title": "Core Scientific Stock Turns To AI Data Centers With $1.125b Bridge Loan",
-        "url": "https://finance.yahoo.com/technology/ai/articles/core-scientific-stock-turns-ai-042927535.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 23:29 ET",
-        "pub_ts": 1796876967.0
-      },
-      {
-        "title": "Trump Says Fed Is Killing Economy After Rate Hike While Bitcoin Holds Near $50,000",
-        "url": "https://beincrypto.com/trump-fed-killing-economy-rate-hike/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 23:00 ET",
-        "pub_ts": 1796875200.0
       }
     ],
     "COIN": [
@@ -3493,7 +3497,7 @@
     "TLT": 1796898795.4731162,
     "SQQQ": 1796897173.781307,
     "GLD": 1796897173.781307,
-    "IGV": 1796897048.5753255,
+    "IGV": 1796899962.9776182,
     "SOXS": 1796897689.6911798,
     "VIXY": 1796897173.781307,
     "NVDA": 1796897689.6911798,
@@ -3505,7 +3509,7 @@
     "MSFT": 1796897173.781307,
     "GOOGL": 1796897173.781307,
     "ASML": 1796897173.781307,
-    "KOSPI": 1796897048.5753255,
+    "KOSPI": 1796899962.9776182,
     "META": 1796897173.781307,
     "AAPL": 1796897173.781307,
     "AMZN": 1796897173.781307,
@@ -3528,7 +3532,7 @@
     "SPCX": 1796897689.6911798,
     "RKLB": 1796897689.6911798,
     "FLY": 1796897689.6911798,
-    "LUNR": 1796897048.5753255,
+    "LUNR": 1796899962.9776182,
     "NASA": 1796897689.6911798,
     "KO": 1796897689.6911798,
     "INTC": 1796898795.4731162,
@@ -3538,16 +3542,16 @@
     "CEG": 1796897343.461647,
     "TSLA": 1796897173.781307,
     "HPE": 1796897689.6911798,
-    "OKLO": 1796897048.5753255,
-    "FPS": 1796897048.5753255,
-    "MU": 1796897048.5753255,
-    "SKHY": 1796897048.5753255,
-    "WDC": 1796897048.5753255,
-    "STX": 1796897048.5753255,
-    "MSTR": 1796897048.5753255,
-    "SNDK": 1796897048.5753255,
-    "CRWD": 1796897048.5753255,
-    "BTC-USD": 1796897048.5753255,
+    "OKLO": 1796899962.9776182,
+    "FPS": 1796899962.9776182,
+    "MU": 1796899962.9776182,
+    "SKHY": 1796899962.9776182,
+    "WDC": 1796899962.9776182,
+    "STX": 1796899962.9776182,
+    "MSTR": 1796899962.9776182,
+    "SNDK": 1796899962.9776182,
+    "CRWD": 1796899962.9776182,
+    "BTC-USD": 1796899962.9776182,
     "COIN": 1796897048.5753255,
     "LLY": 1796897048.5753255,
     "ORCL": 1796897343.461647,
@@ -3563,8 +3567,8 @@
     "ANT": 1796897343.461647,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796897967.088554,
-    "SKHYNIX": 1796897048.5753255,
-    "SAMSUNG": 1796897048.5753255,
+    "SKHYNIX": 1796899962.9776182,
+    "SAMSUNG": 1796899962.9776182,
     "AEHR": 1796897689.6911798
   },
   "opex_shield": {
@@ -3583,10 +3587,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 177 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 158 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 177,
+    "minutes_left": 158,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
