@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796880518.872,
-  "updated_at_et": "12-10 00:28 ET",
-  "updated_at_kst": "14:28 KST",
+  "updated_at_ts": 1796880624.482,
+  "updated_at_et": "12-10 00:30 ET",
+  "updated_at_kst": "14:30 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 482,
+      "minutes_left": 480,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 482,
+      "minutes_left": 480,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2835,6 +2835,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Bitcoin technical outlook after short-lived bounce above $50k",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-technical-outlook-short-lived-051128787.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 00:11 ET",
+        "pub_ts": 1796879488.0
+      },
+      {
         "title": "Core Scientific Stock Turns To AI Data Centers With $1.125b Bridge Loan",
         "url": "https://finance.yahoo.com/technology/ai/articles/core-scientific-stock-turns-ai-042927535.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2861,13 +2868,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 22:12 ET",
         "pub_ts": 1796872327.0
-      },
-      {
-        "title": "As Bitcoin Cracks $50,000 Long Positions Approach Record Highs",
-        "url": "https://beincrypto.com/bitcoin-long-positions-record-high-futures/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 21:28 ET",
-        "pub_ts": 1796869680.0
       }
     ],
     "COIN": [
@@ -3548,12 +3548,12 @@
     "MSTR": 1796880518.8721037,
     "SNDK": 1796880518.8721037,
     "CRWD": 1796880518.8721037,
-    "BTC-USD": 1796878903.688337,
-    "COIN": 1796878903.688337,
-    "LLY": 1796878903.688337,
+    "BTC-USD": 1796880624.4818497,
+    "COIN": 1796880624.4818497,
+    "LLY": 1796880624.4818497,
     "ORCL": 1796879436.4776099,
     "MRNA": 1796879320.5989592,
-    "MCD": 1796878903.688337,
+    "MCD": 1796880624.4818497,
     "NKE": 1796879320.5989592,
     "V": 1796879320.5989592,
     "JPM": 1796879320.5989592,
@@ -3584,10 +3584,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 482 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 480 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 482,
+    "minutes_left": 480,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,

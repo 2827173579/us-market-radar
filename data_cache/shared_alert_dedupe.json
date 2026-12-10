@@ -13162,7 +13162,7 @@
     },
     "2026-12-10:SR_ANCHOR:KOSPI:R1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
-      "ts": 1796875804.6712632
+      "ts": 1796880638.7767117
     },
     "2026-12-10:SR_ANCHOR:KOSPI:R1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
@@ -13438,6 +13438,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796880281.9554563,
-  "updated_at": "2026-12-10T05:28:52.663269+00:00"
+  "last_heartbeat_ts": 1796880569.448549,
+  "updated_at": "2026-12-10T05:30:38.777021+00:00"
 }
