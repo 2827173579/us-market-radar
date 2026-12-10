@@ -1,86 +1,66 @@
 {
-  "updated_at_ts": 1796916364.303,
-  "updated_at_et": "12-10 10:26 ET",
-  "updated_at_kst": "00:26 KST",
+  "updated_at_ts": 1796916651.562,
+  "updated_at_et": "12-10 10:30 ET",
+  "updated_at_kst": "00:30 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI m/m",
-      "country": "USD",
+      "event_id": "1599971",
+      "name": "美国11月核心CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.3%",
-      "forecast": "0.2%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "2.6%",
+      "previous": "待公布",
       "forecast": "2.9%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "actual": "2.9%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "wscn"
     },
     {
-      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI m/m",
-      "country": "USD",
+      "event_id": "1599970",
+      "name": "美国11月CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.4%",
-      "forecast": "-0.1%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "3.7%",
+      "previous": "待公布",
       "forecast": "3.7%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "actual": "3.7%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210232647759800",
+      "title": "【道指盘初跌超千点】 12月10日讯，美股三大股指持续下挫，道指跌超千点，跌幅超2%；标…",
+      "summary": "【道指盘初跌超千点】 12月10日讯，美股三大股指持续下挫，道指跌超千点，跌幅超2%；标普500指数跌1.47%，纳指跌1.27%。费城半导体指数跌超2%，英特尔(INTC.O)、微芯科技(MCHP.O)跌超4%，高通(QCOM.O)跌3.5%，英伟达(NVDA.O)跌超3%，台积电(TSM.N)跌2.6%。",
+      "keywords": [
+        "半导体",
+        "英伟达",
+        "台积电",
+        "标普",
+        "纳指",
+        "美股"
+      ],
+      "pub_ts": 1796916407.0,
+      "time_et": "12-10 10:26 ET",
+      "time_bj": "23:26 BJ",
+      "time_kst": "00:26 KST",
+      "time_display": "10:26 ET / 23:26 BJ"
+    },
     {
       "id": "20261210232011155800",
       "title": "美国白宫国家经济委员会主任哈塞特：我认为加息并不合理。",
@@ -423,20 +403,6 @@
       "time_bj": "21:36 BJ",
       "time_kst": "22:36 KST",
       "time_display": "08:36 ET / 21:36 BJ"
-    },
-    {
-      "id": "20261210213320021800",
-      "title": "现货黄金冲高回落，短线波幅超60美元，现报3771.86美元/盎司。",
-      "summary": "现货黄金冲高回落，短线波幅超60美元，现报3771.86美元/盎司。",
-      "keywords": [
-        "现货黄金",
-        "黄金"
-      ],
-      "pub_ts": 1796909600.0,
-      "time_et": "12-10 08:33 ET",
-      "time_bj": "21:33 BJ",
-      "time_kst": "22:33 KST",
-      "time_display": "08:33 ET / 21:33 BJ"
     }
   ],
   "ticker_news": {
@@ -1219,6 +1185,20 @@
     ],
     "MSFT": [
       {
+        "title": "Cognitive Analytics - Global Strategic Business Report 2026-2032: AWS, Google, IBM, Microsoft, and Oracle Reshape Enterprise Decisions",
+        "url": "https://finance.yahoo.com/technology/ai/articles/cognitive-analytics-global-strategic-business-151800002.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:18 ET",
+        "pub_ts": 1796915880.0
+      },
+      {
+        "title": "Microsoft sounds the alarm over a mysterious new AI language",
+        "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-sounds-alarm-over-mysterious-145617318.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 09:56 ET",
+        "pub_ts": 1796914577.0
+      },
+      {
         "title": "AI-Powered Personalized Learning and EdTech Tutoring Platforms Market Forecast to Grow from $10.03 Billion (2026) to $23.42 Billion by 2030, Profiling Alphabet, Microsoft, Pearson & 22 Other Key Players",
         "url": "https://finance.yahoo.com/technology/ai/articles/ai-powered-personalized-learning-edtech-144300721.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1238,20 +1218,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 09:17 ET",
         "pub_ts": 1796912248.0
-      },
-      {
-        "title": "Wipeboard Publishes Guide to Replacing the Daily Standup Meeting with a Shared Board",
-        "url": "https://finance.yahoo.com/small-business/articles/wipeboard-publishes-guide-replacing-daily-140000408.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 09:00 ET",
-        "pub_ts": 1796911200.0
-      },
-      {
-        "title": "Microsoft’s Spending Warning Has Wall Street Worried Again. Investors Have Seen This Pivot Before.",
-        "url": "https://247wallst.com/investing/2026/12/10/microsofts-spending-warning-has-wall-street-worried-again-investors-have-seen-this-pivot-before/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:19 ET",
-        "pub_ts": 1796908770.0
       }
     ],
     "GOOGL": [
@@ -3534,18 +3500,18 @@
     "SMH": 1796915599.2722828,
     "KSTR": 1796915599.2722828,
     "TLT": 1796915599.2722828,
-    "SQQQ": 1796914920.765969,
-    "GLD": 1796914920.765969,
+    "SQQQ": 1796916651.561718,
+    "GLD": 1796916651.561718,
     "IGV": 1796916037.6924286,
     "SOXS": 1796915403.4863524,
-    "VIXY": 1796914920.765969,
+    "VIXY": 1796916651.561718,
     "NVDA": 1796915403.4863524,
     "TSM": 1796915403.4863524,
     "AMD": 1796915403.4863524,
     "AVGO": 1796915599.2722828,
-    "AMAT": 1796914920.765969,
+    "AMAT": 1796916651.561718,
     "QCOM": 1796915599.2722828,
-    "MSFT": 1796914920.765969,
+    "MSFT": 1796916651.561718,
     "GOOGL": 1796915403.4863524,
     "ASML": 1796915403.4863524,
     "KOSPI": 1796916140.4908564,
@@ -3625,10 +3591,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Core CPI m/m",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
+    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
+    "event_name": "美国11月核心CPI同比",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
