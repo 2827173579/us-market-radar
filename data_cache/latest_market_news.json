@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796942570.358,
-  "updated_at_et": "12-10 17:42 ET",
-  "updated_at_kst": "07:42 KST",
+  "updated_at_ts": 1796942641.956,
+  "updated_at_et": "12-10 17:44 ET",
+  "updated_at_kst": "07:44 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,24 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211064232669800",
+      "title": "华尔街担忧美联储加息过猛：美股全线大跌，黄金白银同步跳水！",
+      "summary": "美联储加息恐“刺杀”四年牛市！标普500跌2.9%创1980年来最差12月开局，道指跌1586点；金银跳水，VIX飙升27%。特朗普抨击利率政策疯狂。点击查看",
+      "keywords": [
+        "美联储",
+        "加息",
+        "特朗普",
+        "标普",
+        "美股",
+        "道指"
+      ],
+      "pub_ts": 1796942552.0,
+      "time_et": "12-10 17:42 ET",
+      "time_bj": "06:42 BJ",
+      "time_kst": "07:42 KST",
+      "time_display": "17:42 ET / 06:42 BJ"
+    },
     {
       "id": "20261211064026053800",
       "title": "美国众议院支持限制美国总统特朗普对伊朗动武权力的决议。",
@@ -394,21 +412,6 @@
       "time_bj": "00:00 BJ",
       "time_kst": "01:00 KST",
       "time_display": "11:00 ET / 00:00 BJ"
-    },
-    {
-      "id": "20261210234304141800",
-      "title": "【通胀顽固叠加鹰派加息预期 美元迎来强势窗口】 12月10日讯， 因美国通胀数据进一步巩…",
-      "summary": "【通胀顽固叠加鹰派加息预期 美元迎来强势窗口】 12月10日讯， 因美国通胀数据进一步巩固了市场对美联储将继续加息的预期，美元创一个月来最大涨幅 ，兑所有主要货币大幅走强。交易员目前预计，美联储明年1月再次加息25个基点的可能性较高，且年中前还将进一步加息。这可能扩大美国与其他国家之间的利差，推动美元兑欧元一度上涨1%，兑瑞士法郎上涨1.2%。美国银行策略师Alex Cohen表示：“ CPI报告进一步证实，通胀取得的进展十分有限，货币政策需要进一步收紧。这是又一个支撑美元的信号 。”Brown Brothers Harriman全球市场策略主管Elias Haddad表示：“美联储更强硬的紧缩倾向，使利差继续有利于美元。 只有当美联储收紧政策开始拖累美国经济增长时，美元才可能出现持续性转跌。近期数据表明，目前还没有出现这种情况 。”受到美联储加息预期拖累，周四美国股市普遍下跌。",
-      "keywords": [
-        "美联储",
-        "加息",
-        "CPI"
-      ],
-      "pub_ts": 1796917384.0,
-      "time_et": "12-10 10:43 ET",
-      "time_bj": "23:43 BJ",
-      "time_kst": "00:43 KST",
-      "time_display": "10:43 ET / 23:43 BJ"
     }
   ],
   "ticker_news": {
@@ -2752,6 +2755,13 @@
         "pub_ts": 1796935594.0
       },
       {
+        "title": "Elon’s Warning for Neoclouds, Nebius’ PA Data Center Delay, Strategy’s STRC Blunder",
+        "url": "https://blockspace.media/podcast/elons-warning-for-neoclouds-nebius-pa-data-center-delay-strategys-strc-blunder/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 15:29 ET",
+        "pub_ts": 1796934597.0
+      },
+      {
         "title": "Strategy Is Down 6% Despite Google Research Showing a Bitcoin Quantum Attack Would Need 13 Machines Built on Technology That Doesn’t Exist Yet",
         "url": "https://247wallst.com/investing/2026/12/10/strategy-is-down-6-despite-google-research-showing-a-bitcoin-quantum-attack-would-need-13-machines-built-on-technology-that-doesnt-exist-yet/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2771,13 +2781,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 07:15 ET",
         "pub_ts": 1796904958.0
-      },
-      {
-        "title": "Strategy’s Bitcoin Pile Sits on an “Unrealized Loss of $24 Billion,” per Michael Batnick. Oops.",
-        "url": "https://www.tikr.com/blog/strategys-bitcoin-pile-sits-on-an-unrealized-loss-of-24-billion-per-michael-batnick-oops?ref=yahoofinance&tlnk=yf-261210-8p86xqj6&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 00:18 ET",
-        "pub_ts": 1796879918.0
       }
     ],
     "SNDK": [
@@ -2856,6 +2859,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash?",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/10/what-has-kept-xrp-above-its-2022-low-during-the-latest-crypto-crash/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 17:33 ET",
+        "pub_ts": 1796942004.0
+      },
+      {
+        "title": "Does Extreme Fear Really Signal a Bitcoin Bottom? History Says Otherwise",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/10/does-extreme-fear-really-signal-a-bitcoin-bottom-history-says-otherwise/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 17:17 ET",
+        "pub_ts": 1796941032.0
+      },
+      {
         "title": "New Bitcoin fund sinks 8.5% in first 30 minutes",
         "url": "https://www.thestreet.com/crypto/investing/new-bitcoin-fund-sinks-8-5-in-first-30-minutes?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2875,20 +2892,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 15:57 ET",
         "pub_ts": 1796936270.0
-      },
-      {
-        "title": "Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero”",
-        "url": "https://www.tikr.com/blog/strategy-sinks-8-as-hawkish-fed-erases-bitcoins-quantum-rally-gundlach-says-bitcoin-would-go-to-zero?ref=yahoofinance&tlnk=yf-261210-qr5chj4x&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 15:46 ET",
-        "pub_ts": 1796935594.0
-      },
-      {
-        "title": "Riot Platforms Falls 5%, MARA Down 7% as Bitcoin Slips Below $50,000 After Hawkish Fed",
-        "url": "https://www.tikr.com/blog/riot-platforms-falls-5-mara-down-7-as-bitcoin-slips-below-50000-after-hawkish-fed?ref=yahoofinance&tlnk=yf-261210-vqhf9qj6&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 15:46 ET",
-        "pub_ts": 1796935593.0
       }
     ],
     "COIN": [
@@ -3566,13 +3569,13 @@
     "SKHY": 1796941643.7556353,
     "WDC": 1796941643.7556353,
     "STX": 1796942570.3581011,
-    "MSTR": 1796941078.2830822,
+    "MSTR": 1796942641.9560058,
     "SNDK": 1796942570.3581011,
-    "CRWD": 1796941078.2830822,
-    "BTC-USD": 1796941078.2830822,
-    "COIN": 1796941078.2830822,
+    "CRWD": 1796942641.9560058,
+    "BTC-USD": 1796942641.9560058,
+    "COIN": 1796942641.9560058,
     "LLY": 1796941285.5060139,
-    "ORCL": 1796941078.2830822,
+    "ORCL": 1796942641.9560058,
     "MRNA": 1796941285.5060139,
     "MCD": 1796941285.5060139,
     "NKE": 1796941285.5060139,
@@ -3586,7 +3589,7 @@
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796942570.3581011,
     "SKHYNIX": 1796941643.7556353,
-    "SAMSUNG": 1796941078.2830822,
+    "SAMSUNG": 1796942641.9560058,
     "AEHR": 1796942281.9682338
   },
   "opex_shield": {
