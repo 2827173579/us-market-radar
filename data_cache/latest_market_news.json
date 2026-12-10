@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796929376.47,
-  "updated_at_et": "12-10 14:02 ET",
-  "updated_at_kst": "04:02 KST",
+  "updated_at_ts": 1796929691.879,
+  "updated_at_et": "12-10 14:08 ET",
+  "updated_at_kst": "04:08 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,20 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211030216639800",
+      "title": "【英伟达拟保留芯片所有权并监控芯片流向】 12月11日讯，据华尔街日报报道，英伟达(NV…",
+      "summary": "【英伟达拟保留芯片所有权并监控芯片流向】 12月11日讯，据华尔街日报报道，英伟达(NVDA.O)CEO黄仁勋将向美国众议院介绍公司海外业务调整方案，包括收紧区域云服务商管理、保留芯片所有权、要求合作伙伴披露最终用户身份，并通过定期实地检查及软件监控GPU流向，以防芯片被非法转运。新机制预计率先应用于最新一代VeraRubinAI服务器。",
+      "keywords": [
+        "芯片",
+        "英伟达"
+      ],
+      "pub_ts": 1796929336.0,
+      "time_et": "12-10 14:02 ET",
+      "time_bj": "03:02 BJ",
+      "time_kst": "04:02 KST",
+      "time_display": "14:02 ET / 03:02 BJ"
+    },
     {
       "id": "20261211030158073800",
       "title": "现货黄金跌破3710美元/盎司，日内跌3.22%。",
@@ -391,22 +405,6 @@
       "time_bj": "22:42 BJ",
       "time_kst": "23:42 KST",
       "time_display": "09:42 ET / 22:42 BJ"
-    },
-    {
-      "id": "20261210223914824800",
-      "title": "美股三大股指盘初走高，纳指率先转涨，标普500指数跌幅收窄至0.13%，道指跌0.77%…",
-      "summary": "美股三大股指盘初走高，纳指率先转涨，标普500指数跌幅收窄至0.13%，道指跌0.77%。",
-      "keywords": [
-        "标普",
-        "纳指",
-        "美股",
-        "道指"
-      ],
-      "pub_ts": 1796913554.0,
-      "time_et": "12-10 09:39 ET",
-      "time_bj": "22:39 BJ",
-      "time_kst": "23:39 KST",
-      "time_display": "09:39 ET / 22:39 BJ"
     }
   ],
   "ticker_news": {
@@ -967,39 +965,39 @@
     ],
     "NVDA": [
       {
-        "title": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps",
-        "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-1-trillion-off-wall-street-as-nvidia-slides-and-anthropic-jumps-175229173.html?.tsrc=rss",
+        "title": "Nvidia CEO Huang lays out new export controls in opening statement to House Intelligence Committee",
+        "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-new-export-controls-in-opening-statement-to-house-intelligence-committee-185506989.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 12:52 ET",
-        "pub_ts": 1796925149.0
+        "time": "12-10 13:55 ET",
+        "pub_ts": 1796928906.0
       },
       {
-        "title": "Sector Update: Tech Stocks Fall Thursday Afternoon",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-thursday-182734855.html?.tsrc=rss",
+        "title": "NXP Semiconductors Stocks Fall 3.9% on Export Fears Despite Minimal AI Exposure",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-stocks-fall-3-185449916.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 13:27 ET",
-        "pub_ts": 1796927254.0
+        "time": "12-10 13:54 ET",
+        "pub_ts": 1796928889.0
       },
       {
-        "title": "Kash Patel Purchased Chip Stock Fund, Including Nvidia, the Same Day President Trump Paused Tariffs",
-        "url": "https://firstformoney.com/kash-patel-purchased-chip-stock-fund-including-nvidia-the-same-day-president-trump-paused-tariffs/?.tsrc=rss",
+        "title": "Jensen Huang Takes $1 Salary as Nvidia’s Late Filing Warns of Export-Rule Penalties",
+        "url": "https://unchainedcrypto.com/jensen-huang-takes-1-salary-as-nvidias-late-filing-warns-of-export-rule-penalties/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 13:20 ET",
-        "pub_ts": 1796926832.0
+        "time": "12-10 13:49 ET",
+        "pub_ts": 1796928540.0
       },
       {
-        "title": "‘I Do Not Recall’ 138 Times: What Jensen Huang’s House Interview Showed",
-        "url": "https://unchainedcrypto.com/i-do-not-recall-138-times-what-jensen-huangs-house-interview-showed/?.tsrc=rss",
+        "title": "The Stock Market Is Flashing This Warning for Only the 6th Time in 156 Years. What Does It Mean for Your Investment Portfolio?",
+        "url": "https://www.fool.com/investing/2026/12/10/the-stock-market-is-flashing-this-warning-for-only-the-6th-time-in-156-years-what-does-it-mean-for-your-investment-portfolio/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 13:15 ET",
-        "pub_ts": 1796926500.0
+        "time": "12-10 13:42 ET",
+        "pub_ts": 1796928121.0
       },
       {
-        "title": "NVIDIA Stocks Move Lower 0.53% as Delayed 10-Q Discloses SEC, DOJ and Commerce Probes",
-        "url": "https://finance.yahoo.com/news/nvidia-stocks-move-lower-0-181000400.html?.tsrc=rss",
+        "title": "Forget Exxon and Chevron. This Group of Energy Stocks is Crushing Them.",
+        "url": "https://www.fool.com/investing/2026/12/10/forget-exxon-and-chevron-this-group-of-energy-stocks-is-crushing-them/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 13:10 ET",
-        "pub_ts": 1796926200.0
+        "time": "12-10 13:35 ET",
+        "pub_ts": 1796927702.0
       }
     ],
     "TSM": [
@@ -1240,25 +1238,25 @@
         "pub_ts": 1796916540.0
       },
       {
+        "title": "From Gridlock to Growth: How AI Data Centers and Utilities Will Unlock Hidden Grid Capacity to Lower Bills in 2027",
+        "url": "https://finance.yahoo.com/energy/articles/gridlock-growth-ai-data-centers-185600390.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:56 ET",
+        "pub_ts": 1796928960.0
+      },
+      {
+        "title": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low",
+        "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:52 ET",
+        "pub_ts": 1796925149.0
+      },
+      {
         "title": "Amazon Books 70 More Launches in Its Race With Starlink",
         "url": "https://finance.yahoo.com/news/amazon-books-70-more-launches-181111776.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 13:11 ET",
         "pub_ts": 1796926271.0
-      },
-      {
-        "title": "Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard",
-        "url": "https://finance.yahoo.com/technology/article/amazons-rocket-deals-show-why-catching-up-to-spacexs-starlink-will-be-so-hard-180122383.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 13:01 ET",
-        "pub_ts": 1796925682.0
-      },
-      {
-        "title": "Chainlink Launches AI-Backed Service to Settle Prediction Markets Faster",
-        "url": "https://www.cryptoprowl.com/releases/chainlink-launches-ai-backed-service-to-settle-prediction-markets-faster-8337?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 13:01 ET",
-        "pub_ts": 1796925660.0
       }
     ],
     "ASML": [
@@ -1344,6 +1342,13 @@
         "pub_ts": 1796915381.0
       },
       {
+        "title": "Meta's Muse Ember 1.1 Matches OpenAI's GPT-6.1 Sol on the DualEntry Accounting AI Benchmark for 64 Cents a Run",
+        "url": "https://finance.yahoo.com/technology/ai/articles/metas-muse-ember-1-1-183500417.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:35 ET",
+        "pub_ts": 1796927700.0
+      },
+      {
         "title": "Elon Musk sends a stark signal to Meta stock investors",
         "url": "https://www.thestreet.com/investing/stocks/elon-musk-stark-signal-meta-stock-investors?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1351,25 +1356,18 @@
         "pub_ts": 1796927580.0
       },
       {
+        "title": "Meta Lab opens Mall of America experience",
+        "url": "https://www.retaildive.com/news/meta-lab-opens-mall-of-america-experience/876964/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:03 ET",
+        "pub_ts": 1796925780.0
+      },
+      {
         "title": "Meta's Muse AI app gains momentum after EU expansion, Jefferies says",
         "url": "https://www.proactiveinvestors.com/companies/news/1103349/meta-s-muse-ai-app-gains-momentum-after-eu-expansion-jefferies-says-1103349.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 12:48 ET",
         "pub_ts": 1796924880.0
-      },
-      {
-        "title": "Musk Credits Meta With “Niagara Falls Levels of Free Cash Flow.” Can It Fund Its AI Build Without Debt?",
-        "url": "https://www.tikr.com/blog/musk-credits-meta-with-niagara-falls-levels-of-free-cash-flow-can-it-fund-its-ai-build-without-debt?ref=yahoofinance&tlnk=yf-261210-qpqf8rcm&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 12:06 ET",
-        "pub_ts": 1796922380.0
-      },
-      {
-        "title": "Nebius’ IR Head on Nvidia: “There’s No Guarantees, Backstop, Revenue Share.” Nvidia’s 10-Q Can Check That",
-        "url": "https://www.tikr.com/blog/nebius-ir-head-on-nvidia-theres-no-guarantees-backstop-revenue-share-nvidias-10-q-can-check-that?ref=yahoofinance&tlnk=yf-261210-c9jg34f5&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:21 ET",
-        "pub_ts": 1796916069.0
       }
     ],
     "AAPL": [
@@ -1425,13 +1423,6 @@
         "pub_ts": 1796925682.0
       },
       {
-        "title": "Amazon plans to launch portable AI gadgets in 2027",
-        "url": "https://finance.yahoo.com/technology/article/amazon-plans-to-launch-portable-ai-gadgets-in-2027-150941565.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:09 ET",
-        "pub_ts": 1796915381.0
-      },
-      {
         "title": "Amazon Books 70 More Launches in Its Race With Starlink",
         "url": "https://finance.yahoo.com/news/amazon-books-70-more-launches-181111776.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1444,9 +1435,23 @@
         "source": "Yahoo Finance",
         "time": "12-10 12:17 ET",
         "pub_ts": 1796923020.0
+      },
+      {
+        "title": "Bank of America spots familiar danger in Big Tech spending",
+        "url": "https://www.thestreet.com/investing/stocks/bank-of-america-spots-familiar-danger-in-big-tech-spending?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:17 ET",
+        "pub_ts": 1796923020.0
       }
     ],
     "PLTR": [
+      {
+        "title": "Fastly vs. Palantir Technologies: Which Stock Is a Better Buy for 2027?",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/10/fastly-vs-palantir-technologies-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:54 ET",
+        "pub_ts": 1796928884.0
+      },
       {
         "title": "Palantir Doubles Down on Its Fastest-Growing Business",
         "url": "https://finance.yahoo.com/news/palantir-doubles-down-fastest-growing-181403368.html?.tsrc=rss",
@@ -1474,13 +1479,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 09:48 ET",
         "pub_ts": 1796914128.0
-      },
-      {
-        "title": "Prediction: Palantir Stock Could Have Another Breakout Year After 96% Revenue Growth",
-        "url": "https://247wallst.com/investing/2026/12/10/prediction-palantir-stock-could-have-another-breakout-year-after-96-revenue-growth/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 09:47 ET",
-        "pub_ts": 1796914055.0
       }
     ],
     "CRWV": [
@@ -2336,6 +2334,13 @@
     ],
     "VRT": [
       {
+        "title": "Vertiv Stocks Fall 3.07% Even as GuruFocus Gives It a Perfect Valuation Rank",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/vertiv-stocks-fall-3-07-182752404.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:27 ET",
+        "pub_ts": 1796927272.0
+      },
+      {
         "title": "2 Growth Stocks to Buy Before They Soar in 2027 Thanks to This $1.5 Trillion Opportunity",
         "url": "https://www.fool.com/investing/2026/12/10/2-growth-stocks-to-buy-before-they-soar-in-2027-thanks-to-this-usd1-5-trillion-opportunity/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2362,16 +2367,16 @@
         "source": "Yahoo Finance",
         "time": "12-09 13:20 ET",
         "pub_ts": 1796840442.0
-      },
-      {
-        "title": "Is Vertiv Holdings Stock Underperforming the Dow?",
-        "url": "https://www.barchart.com/story/news/9203523/is-vertiv-holdings-stock-underperforming-the-dow?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 07:04 ET",
-        "pub_ts": 1796817871.0
       }
     ],
     "DELL": [
+      {
+        "title": "Michael Dell’s Stake in Dell Has Lost $62 Billion Since September. He Had Already Halved His Class C Shares",
+        "url": "https://www.tikr.com/blog/michael-dells-stake-in-dell-has-lost-62-billion-since-september-he-had-already-halved-his-class-c-shares?ref=yahoofinance&tlnk=yf-261210-8h223p29&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:20 ET",
+        "pub_ts": 1796926837.0
+      },
       {
         "title": "Dell Has a $132 Billion AI Backlog and Trades at 10 Times Forward Earnings. Buy the Dip?",
         "url": "https://247wallst.com/investing/2026/12/10/dell-has-a-132-billion-ai-backlog-and-trades-at-10-times-forward-earnings-buy-the-dip/?.tsrc=rss",
@@ -2399,13 +2404,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 08:47 ET",
         "pub_ts": 1796910421.0
-      },
-      {
-        "title": "Dell Technologies’ $132 Billion Backlog Highlights Surging AI Demand as PC Outlook Weakens",
-        "url": "https://www.marketbeat.com/instant-alerts/event-dell-technologies-132-billion-backlog-highlights-surging-ai-demand-as-pc-outlook-weakens-2026-12-10/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 02:12 ET",
-        "pub_ts": 1796886727.0
       }
     ],
     "CEG": [
@@ -2461,25 +2459,25 @@
         "pub_ts": 1796915428.0
       },
       {
+        "title": "Musk Says Tesla Plans a Driverless Model Y for Six or Seven, With No Steering Wheel. Cybercab Seats Two",
+        "url": "https://www.tikr.com/blog/musk-says-tesla-plans-a-driverless-model-y-for-six-or-seven-with-no-steering-wheel-cybercab-seats-two?ref=yahoofinance&tlnk=yf-261210-hj86pr7c&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:50 ET",
+        "pub_ts": 1796928605.0
+      },
+      {
+        "title": "Tesla’s Robotaxi Says Miami “Cybercab Rides Start” Dec. 10. Its First Cybercab City Outside Texas Should Worry Uber",
+        "url": "https://www.tikr.com/blog/teslas-robotaxi-says-miami-cybercab-rides-start-dec-10-its-first-cybercab-city-outside-texas-should-worry-uber?ref=yahoofinance&tlnk=yf-261210-7xr4c3f2&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:39 ET",
+        "pub_ts": 1796927965.0
+      },
+      {
         "title": "Tesla, Matthews International End Dispute Over Dry Battery Electrode Technology – MATW Stock Jumps 20%",
         "url": "https://stocktwits.com/news-articles/markets/equity/tesla-matthews-international-end-dispute-over-dry-battery-electrode-technology-tsla-matw-stock/cN5NBzFR9Ud?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 12:48 ET",
         "pub_ts": 1796924890.0
-      },
-      {
-        "title": "Tesla buys 1,345 acres in Fort Bend County for proposed solar factory",
-        "url": "https://finance.yahoo.com/real-estate/articles/tesla-buys-1-345-acres-171707578.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 12:17 ET",
-        "pub_ts": 1796923027.0
-      },
-      {
-        "title": "Elon Musk’s 2021 $11 Billion Tax Bill Was More Than 15 States Collected. Being Rich Had Little to Do With It",
-        "url": "https://247wallst.com/investing/2026/12/10/elon-musks-2021-11-billion-tax-bill-was-more-than-15-states-collected-being-rich-had-little-to-do-with-it/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 12:13 ET",
-        "pub_ts": 1796922804.0
       }
     ],
     "HPE": [
@@ -3511,28 +3509,28 @@
     "SMH": 1796928633.6857686,
     "KSTR": 1796928633.6857686,
     "TLT": 1796928633.6857686,
-    "SQQQ": 1796927999.6804779,
-    "GLD": 1796927999.6804779,
+    "SQQQ": 1796929691.8794086,
+    "GLD": 1796929691.8794086,
     "IGV": 1796928999.1864965,
-    "SOXS": 1796927999.6804779,
-    "VIXY": 1796927999.6804779,
-    "NVDA": 1796927999.6804779,
-    "TSM": 1796927999.6804779,
-    "AMD": 1796927999.6804779,
+    "SOXS": 1796929691.8794086,
+    "VIXY": 1796929691.8794086,
+    "NVDA": 1796929691.8794086,
+    "TSM": 1796929691.8794086,
+    "AMD": 1796929691.8794086,
     "AVGO": 1796928633.6857686,
-    "AMAT": 1796927999.6804779,
+    "AMAT": 1796929691.8794086,
     "QCOM": 1796928633.6857686,
-    "MSFT": 1796927999.6804779,
-    "GOOGL": 1796927999.6804779,
-    "ASML": 1796927999.6804779,
+    "MSFT": 1796929691.8794086,
+    "GOOGL": 1796929691.8794086,
+    "ASML": 1796929691.8794086,
     "KOSPI": 1796928999.1864965,
-    "META": 1796927999.6804779,
-    "AAPL": 1796927999.6804779,
-    "AMZN": 1796927999.6804779,
-    "PLTR": 1796927999.6804779,
-    "CRWV": 1796927999.6804779,
+    "META": 1796929691.8794086,
+    "AAPL": 1796929691.8794086,
+    "AMZN": 1796929691.8794086,
+    "PLTR": 1796929691.8794086,
+    "CRWV": 1796929691.8794086,
     "NBIS": 1796928369.7979367,
-    "NOW": 1796927999.6804779,
+    "NOW": 1796929691.8794086,
     "BE": 1796928369.7979367,
     "APLD": 1796928369.7979367,
     "VST": 1796928369.7979367,
@@ -3553,19 +3551,19 @@
     "KO": 1796928999.1864965,
     "INTC": 1796928999.1864965,
     "AXP": 1796928999.1864965,
-    "VRT": 1796927999.6804779,
-    "DELL": 1796927999.6804779,
-    "CEG": 1796927999.6804779,
-    "TSLA": 1796927999.6804779,
+    "VRT": 1796929691.8794086,
+    "DELL": 1796929691.8794086,
+    "CEG": 1796929691.8794086,
+    "TSLA": 1796929691.8794086,
     "HPE": 1796928999.1864965,
     "OKLO": 1796928999.1864965,
     "FPS": 1796928999.1864965,
     "MU": 1796928999.1864965,
     "SKHY": 1796928999.1864965,
     "WDC": 1796928999.1864965,
-    "STX": 1796927999.6804779,
+    "STX": 1796929691.8794086,
     "MSTR": 1796928084.1590738,
-    "SNDK": 1796927999.6804779,
+    "SNDK": 1796929691.8794086,
     "CRWD": 1796928084.1590738,
     "BTC-USD": 1796928084.1590738,
     "COIN": 1796928369.7979367,
@@ -3585,7 +3583,7 @@
     "TQQQ": 1796928369.7979367,
     "SKHYNIX": 1796928999.1864965,
     "SAMSUNG": 1796928369.7979367,
-    "AEHR": 1796927999.6804779
+    "AEHR": 1796929691.8794086
   },
   "opex_shield": {
     "date": "2026-12-10",
