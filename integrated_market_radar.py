@@ -90,6 +90,7 @@ MONITORED_TARGETS = {
         "QCOM":  {"name": "高通", "sub": "全球移动基带与端侧AI芯片霸主", "cat": "通信芯片", "cost": 0.0, "shares": 0.0, "base_val": 160.0},
         "ASML":  {"name": "阿斯麦", "sub": "光刻机绝对霸主", "cat": "制造设备", "cost": 0.0, "shares": 0.0, "base_val": 820.0},
         "AMAT":  {"name": "应用材料", "sub": "半导体薄膜沉积与设备龙头", "cat": "制造设备", "cost": 0.0, "shares": 0.0, "base_val": 210.0},
+        "AEHR":  {"name": "Aehr Test", "sub": "AI芯片与SiC晶圆级老化测试设备", "cat": "制造设备", "cost": 0.0, "shares": 0.0, "base_val": 45.0},
         
         # 2. 商业化巨头与企业级AI
         "MSFT":  {"name": "微软", "sub": "企业软件与Copilot商业化", "cat": "云与软件", "cost": 0.0, "shares": 0.0, "base_val": 420.0},
@@ -379,6 +380,78 @@ class WatchlistApiHandler(BaseHTTPRequestHandler):
                     self.end_headers()
                     self.wfile.write(data)
                     return
+            elif parsed.path in ("/zenoview_dashboard.json", "/zenoview_rrg.json"):
+                fname = "zenoview_dashboard.json" if parsed.path == "/zenoview_dashboard.json" else "zenoview_rrg.json"
+                dash_path = os.path.join(SCRATCH_DIR, "data_cache", fname)
+                if os.path.exists(dash_path):
+                    with open(dash_path, "rb") as f:
+                        d_bytes = f.read()
+                    self.send_response(200)
+                else:
+                    d_bytes = f'{{"error":"{fname} not found"}}'.encode("utf-8")
+                    self.send_response(404)
+                origin = str(self.headers.get("Origin") or "").strip()
+                self.send_header("Vary", "Origin")
+                if origin in (
+                    "http://localhost:5173",
+                    "http://127.0.0.1:5173",
+                    "https://2827173579.github.io",
+                    "https://zenoview.app",
+                    "https://www.zenoview.app",
+                    "https://silent-darkness-b5fa.a18669358277.workers.dev",
+                ):
+                    self.send_header("Access-Control-Allow-Origin", origin)
+                    self.send_header("Access-Control-Allow-Methods", "GET, OPTIONS")
+                    self.send_header("Access-Control-Allow-Headers", "Accept")
+                self.send_header("Content-Type", "application/json; charset=utf-8")
+                self.send_header("Cache-Control", "no-store, no-cache, must-revalidate, max-age=0")
+                self.send_header("X-Content-Type-Options", "nosniff")
+                self.send_header("Content-Length", str(len(d_bytes)))
+                self.end_headers()
+                self.wfile.write(d_bytes)
+                return
+            elif parsed.path.startswith("/zenoview_chart/") and parsed.path.endswith(".json"):
+                from urllib.parse import unquote
+                import re
+                raw_part = unquote(parsed.path[len("/zenoview_chart/") : -len(".json")])
+                charts_root = os.path.realpath(os.path.join(SCRATCH_DIR, "data_cache", "zenoview_charts"))
+                if (
+                    ".." in raw_part
+                    or "/" in raw_part
+                    or "\\" in raw_part
+                    or not re.match(r"^[A-Z0-9.\-^]{1,12}$", raw_part)
+                ):
+                    c_bytes = b'{"error":"invalid chart symbol"}'
+                    self.send_response(400)
+                else:
+                    cand = os.path.realpath(os.path.join(charts_root, f"{raw_part}.json"))
+                    if not cand.startswith(charts_root + os.sep) or not os.path.exists(cand):
+                        c_bytes = b'{"error":"chart not found"}'
+                        self.send_response(404)
+                    else:
+                        with open(cand, "rb") as f:
+                            c_bytes = f.read()
+                        self.send_response(200)
+                origin = str(self.headers.get("Origin") or "").strip()
+                self.send_header("Vary", "Origin")
+                if origin in (
+                    "http://localhost:5173",
+                    "http://127.0.0.1:5173",
+                    "https://2827173579.github.io",
+                    "https://zenoview.app",
+                    "https://www.zenoview.app",
+                    "https://silent-darkness-b5fa.a18669358277.workers.dev",
+                ):
+                    self.send_header("Access-Control-Allow-Origin", origin)
+                    self.send_header("Access-Control-Allow-Methods", "GET, OPTIONS")
+                    self.send_header("Access-Control-Allow-Headers", "Accept")
+                self.send_header("Content-Type", "application/json; charset=utf-8")
+                self.send_header("Cache-Control", "no-store, no-cache, must-revalidate, max-age=0")
+                self.send_header("X-Content-Type-Options", "nosniff")
+                self.send_header("Content-Length", str(len(c_bytes)))
+                self.end_headers()
+                self.wfile.write(c_bytes)
+                return
             elif parsed.path == "/manifest.json":
                 manifest_data = {
                     "name": "富途牛牛专业全周期看盘终端",
@@ -503,6 +576,25 @@ class WatchlistApiHandler(BaseHTTPRequestHandler):
         self.end_headers()
 
     def do_OPTIONS(self):
+        parsed = urlparse(self.path)
+        if parsed.path in ("/zenoview_dashboard.json", "/zenoview_rrg.json") or parsed.path.startswith("/zenoview_chart/"):
+            origin = str(self.headers.get("Origin") or "").strip()
+            self.send_response(204)
+            self.send_header("Vary", "Origin")
+            if origin in (
+                "http://localhost:5173",
+                "http://127.0.0.1:5173",
+                "https://2827173579.github.io",
+                "https://zenoview.app",
+                "https://www.zenoview.app",
+                "https://silent-darkness-b5fa.a18669358277.workers.dev",
+            ):
+                self.send_header("Access-Control-Allow-Origin", origin)
+                self.send_header("Access-Control-Allow-Methods", "GET, OPTIONS")
+                self.send_header("Access-Control-Allow-Headers", "Accept")
+                self.send_header("Access-Control-Max-Age", "600")
+            self.end_headers()
+            return
         self.send_response(200)
         self.send_header("Access-Control-Allow-Origin", "*")
         self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
@@ -3081,6 +3173,94 @@ def evaluate_defensive_flight_v2(
     }
 
 
+def _resolve_unified_macro_risk_for_push(
+    df_alert: dict,
+    live_lookup=None,
+    session_code: str = "REGULAR",
+    weather_info=None,
+    unified_payload: Optional[Dict[str, Any]] = None,
+) -> Dict[str, Any]:
+    """优先同源读取本机 8789 / 本地 MacroRiskEngine；仅在无本地缓存时基于当前参数合成兼容结构。"""
+    if isinstance(unified_payload, dict) and isinstance(unified_payload.get("defensive_factor"), dict):
+        return unified_payload
+
+    try:
+        import discord_defensive_formatter as _ddf
+        fetched = _ddf.fetch_unified_macro_risk(
+            timeout=1.5,
+            cache_dir=os.path.join(SCRATCH_DIR, "data_cache"),
+        )
+        if isinstance(fetched, dict) and fetched.get("available"):
+            df_blk = fetched.get("defensive_factor")
+            if isinstance(df_blk, dict) and df_blk.get("available"):
+                return fetched
+    except Exception:
+        pass
+
+    score = round(float((df_alert or {}).get("flight_score", 0.0)), 2)
+    def_mean = round(float((df_alert or {}).get("def_mean_chg", 0.0)), 2)
+    off_mean = round(float((df_alert or {}).get("off_mean_chg", 0.0)), 2)
+    sess_u = str(session_code or (df_alert or {}).get("session") or "REGULAR").strip().upper()
+    live_map = live_lookup if isinstance(live_lookup, dict) else {}
+
+    def_comps = []
+    for s in _DEF_BASKET_SYMBOLS:
+        if s in live_map:
+            def_comps.append({"symbol": s, "pct": round(_defensive_component_pct(live_map[s]), 2)})
+    off_comps = []
+    for s in _OFF_BASKET_SYMBOLS:
+        if s in live_map:
+            off_comps.append({"symbol": s, "pct": round(_defensive_component_pct(live_map[s]), 2)})
+
+    s2, s1, r1, r2 = -2.20, -1.10, 1.10, 2.20
+    cls_state = {
+        "day_high": score,
+        "day_low": score,
+        "from_high_pp": 0.0,
+        "from_low_pp": 0.0,
+        "regime": "NEUTRAL",
+        "direction": "flat",
+        "severity": "neutral",
+        "action_hint": "多空均衡 · 专注个股结构与撑压位",
+    }
+    try:
+        import zenoview_macro_risk as _zmr
+        cls_state = _zmr.classify_defensive_state(score, score, score, s2, s1, r1, r2)
+    except Exception:
+        pass
+
+    selloff = {"level": "NONE", "trad_down_count": 0, "trad_total": 7, "trad_median_pct": 0.0, "tech_median_pct": 0.0}
+    try:
+        import zenoview_macro_risk as _zmr
+        selloff = _zmr.evaluate_broad_selloff(live_map, {}, sess_u)
+    except Exception:
+        pass
+
+    return {
+        "available": True,
+        "source": "radar_synthesized",
+        "updated_at_et": now_et_str("%Y-%m-%d %H:%M:%S"),
+        "session_code": sess_u,
+        "session_name": "",
+        "defensive_factor": {
+            "available": True,
+            "session_code": sess_u,
+            "score_pp": score,
+            "def_mean_pp": def_mean,
+            "off_mean_pp": off_mean,
+            "s2": s2,
+            "s1": s1,
+            "r1": r1,
+            "r2": r2,
+            "vix_scale": 1.0,
+            **cls_state,
+            "def_components": def_comps,
+            "off_components": off_comps,
+        },
+        "broad_selloff": selloff,
+    }
+
+
 def build_defensive_flight_discord_payload(
     df_alert: dict,
     live_lookup=None,
@@ -3089,8 +3269,9 @@ def build_defensive_flight_discord_payload(
     weather_info=None,
     state=None,
     date_et: str = None,
+    unified_payload: Optional[Dict[str, Any]] = None,
 ) -> tuple:
-    """构造新版精简 5 段式防御因子背离哨 Discord Webhook Payload 与评估结果。"""
+    """构造与 Discord /def 同源的极简 4 行防御因子背离与普跌预警 Embed Payload。"""
     ev = evaluate_defensive_flight_v2(
         df_alert=df_alert,
         live_lookup=live_lookup,
@@ -3099,57 +3280,34 @@ def build_defensive_flight_discord_payload(
         state=state,
         date_et=date_et,
     )
-    live_lookup = live_lookup or {}
-    _is_futures = ((df_alert or {}).get("score_source") == "futures_proxy")
+    unified = _resolve_unified_macro_risk_for_push(
+        df_alert=df_alert,
+        live_lookup=live_lookup,
+        session_code=session_code,
+        weather_info=weather_info,
+        unified_payload=unified_payload,
+    )
+    df_blk = unified.get("defensive_factor") if isinstance(unified.get("defensive_factor"), dict) else {}
+    bs_blk = unified.get("broad_selloff") if isinstance(unified.get("broad_selloff"), dict) else {}
+    if df_blk.get("available") and df_blk.get("score_pp") is not None:
+        ev["score"] = float(df_blk["score_pp"])
+    ev["severity"] = str(df_blk.get("severity") or ev.get("lamp_level") or "neutral").strip().lower()
+    ev["selloff_level"] = str(bs_blk.get("level") or "NONE").strip().upper()
+    ev["is_alert"] = bool(ev["severity"] == "danger" or ev["selloff_level"] == "SEVERE")
 
-    def_pairs = []
-    off_pairs = []
-    if _is_futures:
-        _comps = (df_alert or {}).get("components", {}) or {}
-        for _s in ("ZB=F", "GC=F"):
-            if _s in _comps:
-                def_pairs.append((_s, float(_comps[_s].get("pct", 0.0))))
-        if "NQ=F" in _comps:
-            off_pairs.append(("NQ=F", float(_comps["NQ=F"].get("pct", 0.0))))
-    else:
-        for s in _DEF_BASKET_SYMBOLS:
-            if s in live_lookup:
-                def_pairs.append((s, _defensive_component_pct(live_lookup[s])))
-        # 防御篮子 8 只按绝对波动幅度从大到小精简展示前 4 只代表
-        def_pairs.sort(key=lambda kv: abs(kv[1]), reverse=True)
-        def_pairs = def_pairs[:4]
-        for s in _OFF_BASKET_SYMBOLS:
-            if s in live_lookup:
-                off_pairs.append((s, _defensive_component_pct(live_lookup[s])))
+    try:
+        import discord_defensive_formatter as _ddf
+        embed = _ddf.build_defensive_discord_embed(unified, update_time_str=update_time_str)
+    except Exception:
+        now_t = update_time_str or now_et_str("%Y-%m-%d %H:%M:%S")
+        embed = {
+            "title": f"🛡️ 防御因子 · {ev['score']:+.2f}%p",
+            "description": f"**实战提示**：{ev.get('advice', '控制仓位')}",
+            "color": ev["color"],
+            "timestamp": datetime.now(timezone.utc).isoformat(),
+            "footer": {"text": f"{now_t} ET · ZenoView · 芝诺视界"},
+        }
 
-    off_str = " · ".join(f"{s} `{p:+.1f}%`" for s, p in off_pairs) if off_pairs else "暂无明细"
-    def_str = " · ".join(f"{s} `{p:+.1f}%`" for s, p in def_pairs) if def_pairs else "暂无明细"
-
-    line1 = f"{ev['lamp_emoji']} **防御/科技背离：{ev['score']:+.2f}% ｜ {ev['status_label']}{ev['session_suffix']}**"
-    if ev["is_regular"] and ev["rth_min_score"] is not None:
-        if ev["is_fade_red"] or ev["is_fade_yellow"]:
-            line2 = f"⚠️ **盘中偏移**：较日内低点(`{ev['rth_min_score']:+.2f}%`) 回升 **`{ev['rebound_from_low']:+.2f}%`**（高开低走预警）"
-        else:
-            line2 = f"📈 **盘中偏移**：较日内低点(`{ev['rth_min_score']:+.2f}%`) 回升 `{ev['rebound_from_low']:+.2f}%`"
-    elif ev["session_code"] in ("PRE_MARKET", "PRE", "PREMARKET"):
-        line2 = "📈 **盘中偏移**：待 09:30 ET 开盘锁定基准"
-    else:
-        line2 = "📈 **盘中偏移**：非正规盘时段（待 09:30 ET 开盘锁定基准）"
-
-    line3 = f"⚔️ **进攻 `{ev['off_mean']:+.2f}%`**：{off_str}\n🛡️ **防御 `{ev['def_mean']:+.2f}%`**：{def_str}"
-    line4 = f"💡 **结论**：{ev['advice']}"
-    line5 = _DEF_LAMP_RULER
-
-    desc = "\n".join([line1, line2, line3, line4, line5])
-    now_t = update_time_str or now_et_str("%Y-%m-%d %H:%M:%S")
-    embed = {
-        "description": desc,
-        "color": ev["color"],
-        "timestamp": datetime.now(timezone.utc).isoformat(),
-        "footer": {
-            "text": f"美股全周期量化雷达 · 实时监测 | {now_t}"
-        },
-    }
     payload = {
         "username": "小豆泥·防御因子背离哨",
         "embeds": [embed],
@@ -3164,11 +3322,12 @@ def send_discord_defensive_flight_alert(
     webhook_url=None,
     session_code="REGULAR",
     weather_info=None,
+    unified_payload=None,
 ):
     """
-    通过专属 Webhook 向【防御因子背离百分比】频道推送精简 5 段式四色变灯卡片。
+    通过专属 Webhook 向【防御因子背离百分比】频道推送极简 4 行动态卡片。
     """
-    if _external_alerts_disabled():
+    if _external_alerts_disabled() and unified_payload is None:
         print("  [*] [Dry-Run Guard] 已屏蔽防御因子 Discord 推送")
         return False
     if not df_alert:
@@ -3199,13 +3358,22 @@ def send_discord_defensive_flight_alert(
         session_code=session_code,
         weather_info=weather_info,
         state=state,
+        unified_payload=unified_payload,
     )
     score = ev["score"]
     lamp_level = ev["lamp_level"]
+    sev_tag = ev.get("severity", "neutral")
+    selloff_tag = ev.get("selloff_level", "NONE")
     is_alert = ev["is_alert"]
 
     _score_bucket = f"{round(score, 1):+.1f}"
-    _def_key = "" if webhook_url else f"{shared_alert_state.et_day()}:DEFENSIVE_FLIGHT:{lamp_level}:{_score_bucket}" if _SHARED_ALERTS else ""
+    _def_key = (
+        ""
+        if webhook_url
+        else f"{shared_alert_state.et_day()}:DEFENSIVE_FLIGHT:{sev_tag}:{selloff_tag}:{_score_bucket}"
+        if _SHARED_ALERTS
+        else ""
+    )
     if _def_key and shared_alert_state.is_sent(_def_key):
         print(f"  [*] 跨设备去重跳过重复防御因子告警 ({_def_key})")
         return False
@@ -3218,7 +3386,7 @@ def send_discord_defensive_flight_alert(
         )
         with urllib.request.urlopen(req, timeout=10) as resp:
             if resp.status in (200, 204):
-                print(f"  [+] 💬 Discord 防御因子背离专属频道推送成功: {score:+.2f}% (lamp={lamp_level}, is_alert={is_alert})")
+                print(f"  [+] 💬 Discord 防御因子背离专属频道推送成功: {score:+.2f}% (sev={sev_tag}, selloff={selloff_tag}, is_alert={is_alert})")
                 if _def_key:
                     shared_alert_state.mark(_def_key, _shared_device_tag())
                 return True
@@ -4025,16 +4193,24 @@ def _defensive_flight_current_components(df_alert, live_lookup):
     return {s: _defensive_component_pct(live_lookup.get(s, {})) for s in _DEFENSIVE_FLIGHT_CORE_SYMBOLS if s in (live_lookup or {})}
 
 
-def should_send_defensive_flight_alert(df_alert, live_lookup, session_code="REGULAR", weather_info=None, date_et=None, now_ts=None):
+def should_send_defensive_flight_alert(
+    df_alert,
+    live_lookup,
+    session_code="REGULAR",
+    weather_info=None,
+    date_et=None,
+    now_ts=None,
+    unified_payload=None,
+):
     """
     严格两档防抖冷却（彻底移除单只成分 >= 0.5% 触发，根治盘前/3x ETF 正常抖动刷屏）：
-    1. 即时穿透（0 冷却）：首次推送 / 跨美东交易日 / 切入新时段 / 四色灯级切换 / 高开低走警报翻转 / |Δscore| >= 1.00%p；
-    2. 同色冷却：必须同时满足 (REGULAR >= 15分钟 或 非正规盘 >= 30分钟) 且 |Δscore| >= 0.50%p。
+    1. 即时穿透（0 冷却）：首次推送 / 跨美东交易日 / 切入新时段 / 防御 severity 切换（含遇阻降级与触撑） /
+       broad_selloff.level 切换（如切入 SEVERE 或降级 RECOVERING） / 高开低走翻转 / |Δscore| >= 1.00%p；
+    2. 同态冷却：必须同时满足 (REGULAR >= 15分钟 或 非正规盘 >= 30分钟) 且 |Δscore| >= 0.50%p。
     """
     try:
         if df_alert.get("skip_reason"):
             return False
-        score = float(df_alert.get("flight_score", 0.0))
         sess_u = str(session_code or "REGULAR").strip().upper()
         is_regular = sess_u in ("REGULAR", "RTH", "INTRADAY")
         cur_date_et = str(date_et or now_et_str("%Y-%m-%d"))[:10]
@@ -4050,11 +4226,25 @@ def should_send_defensive_flight_alert(df_alert, live_lookup, session_code="REGU
             state=state,
             date_et=cur_date_et,
         )
+        unified = _resolve_unified_macro_risk_for_push(
+            df_alert=df_alert,
+            live_lookup=live_lookup,
+            session_code=sess_u,
+            weather_info=weather_info,
+            unified_payload=unified_payload,
+        )
+        df_blk = unified.get("defensive_factor") if isinstance(unified.get("defensive_factor"), dict) else {}
+        bs_blk = unified.get("broad_selloff") if isinstance(unified.get("broad_selloff"), dict) else {}
+        score = float(df_blk["score_pp"]) if (df_blk.get("available") and df_blk.get("score_pp") is not None) else float(df_alert.get("flight_score", 0.0))
+        cur_sev = str(df_blk.get("severity") or ev.get("lamp_level") or "neutral").strip().lower()
+        cur_selloff = str(bs_blk.get("level") or "NONE").strip().upper()
+
         # 无论本轮是否推送，都持久化当日正规盘 rth_tracker 以便准确捕捉日内最低分
         if not _external_alerts_disabled() and ev.get("rth_tracker") != state.get("rth_tracker"):
             try:
                 state["rth_tracker"] = ev.get("rth_tracker") or {}
-                json.dump(state, open(_DEFENSIVE_FLIGHT_PUSH_STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+                with open(_DEFENSIVE_FLIGHT_PUSH_STATE, "w", encoding="utf-8") as _sf:
+                    json.dump(state, _sf, ensure_ascii=False, indent=2)
             except Exception:
                 pass
 
@@ -4069,9 +4259,15 @@ def should_send_defensive_flight_alert(df_alert, live_lookup, session_code="REGU
         prev_sess = str(prev.get("session") or "").strip().upper()
         if prev_sess and prev_sess != sess_u:
             return True
+        prev_sev = str(prev.get("last_severity") or "").strip().lower()
+        if prev_sev and cur_sev and prev_sev != cur_sev:
+            return True
         prev_lamp = str(prev.get("last_lamp_level") or "").strip().lower()
         cur_lamp = str(ev.get("lamp_level") or "").strip().lower()
-        if prev_lamp and cur_lamp and prev_lamp != cur_lamp:
+        if not prev_sev and prev_lamp and cur_lamp and prev_lamp != cur_lamp:
+            return True
+        prev_selloff = str(prev.get("last_selloff_level") or "NONE").strip().upper()
+        if prev_selloff != cur_selloff:
             return True
         prev_fade = bool(prev.get("last_fade_active", False))
         cur_fade = bool(ev.get("is_fade_yellow", False) or ev.get("is_fade_red", False))
@@ -4082,7 +4278,7 @@ def should_send_defensive_flight_alert(df_alert, live_lookup, session_code="REGU
         if delta_score >= 1.00:
             return True
 
-        # --- 同色防刷屏冷却：必须同时满足时间冷却 + |Δscore| >= 0.50%p ---
+        # --- 同态防刷屏冷却：必须同时满足时间冷却 + |Δscore| >= 0.50%p ---
         cooldown_sec = 15 * 60.0 if is_regular else 30 * 60.0
         last_push_ts = prev.get("last_push_ts")
         if last_push_ts is None:
@@ -4102,7 +4298,15 @@ def should_send_defensive_flight_alert(df_alert, live_lookup, session_code="REGU
         return True
 
 
-def record_defensive_flight_sent(df_alert, live_lookup, session_code="REGULAR", weather_info=None, date_et=None, now_ts=None):
+def record_defensive_flight_sent(
+    df_alert,
+    live_lookup,
+    session_code="REGULAR",
+    weather_info=None,
+    date_et=None,
+    now_ts=None,
+    unified_payload=None,
+):
     try:
         comps = {s: round(float(p), 4) for s, p in _defensive_flight_current_components(df_alert, live_lookup).items()}
         sess_u = str(session_code or "REGULAR").strip().upper()
@@ -4118,10 +4322,25 @@ def record_defensive_flight_sent(df_alert, live_lookup, session_code="REGULAR", 
             state=state,
             date_et=cur_date_et,
         )
+        unified = _resolve_unified_macro_risk_for_push(
+            df_alert=df_alert,
+            live_lookup=live_lookup,
+            session_code=sess_u,
+            weather_info=weather_info,
+            unified_payload=unified_payload,
+        )
+        df_blk = unified.get("defensive_factor") if isinstance(unified.get("defensive_factor"), dict) else {}
+        bs_blk = unified.get("broad_selloff") if isinstance(unified.get("broad_selloff"), dict) else {}
+        eff_score = float(df_blk["score_pp"]) if (df_blk.get("available") and df_blk.get("score_pp") is not None) else float(df_alert.get("flight_score", 0.0))
+        cur_sev = str(df_blk.get("severity") or ev.get("lamp_level") or "neutral").strip().lower()
+        cur_selloff = str(bs_blk.get("level") or "NONE").strip().upper()
+
         state["rth_tracker"] = ev.get("rth_tracker") or {}
         state[key] = {
-            "last_score": round(float(df_alert.get("flight_score", 0.0)), 4),
+            "last_score": round(eff_score, 4),
             "last_lamp_level": ev.get("lamp_level"),
+            "last_severity": cur_sev,
+            "last_selloff_level": cur_selloff,
             "last_fade_active": bool(ev.get("is_fade_yellow", False) or ev.get("is_fade_red", False)),
             "last_date_et": cur_date_et,
             "last_push_ts": round(cur_ts, 2),
@@ -4129,7 +4348,8 @@ def record_defensive_flight_sent(df_alert, live_lookup, session_code="REGULAR", 
             "session": sess_u,
             "sent_at": now_et_str("%Y-%m-%d %H:%M:%S"),
         }
-        json.dump(state, open(_DEFENSIVE_FLIGHT_PUSH_STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+        with open(_DEFENSIVE_FLIGHT_PUSH_STATE, "w", encoding="utf-8") as _sf:
+            json.dump(state, _sf, ensure_ascii=False, indent=2)
     except Exception:
         pass
 

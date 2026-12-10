@@ -16,6 +16,7 @@ import math
 import os
 import re
 import sys
+import threading
 from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional, Tuple
 
@@ -40,6 +41,11 @@ except Exception:
     copy_trade_kol_engine = None
 
 try:
+    import discord_defensive_formatter
+except Exception:
+    discord_defensive_formatter = None
+
+try:
     import discord
     from discord import app_commands
     _DISCORD_PY_AVAILABLE = True
@@ -58,6 +64,52 @@ DEFAULT_KOL_COPY_LEDGER_PATH = os.path.join(BASE_DIR, "data_cache", "copy_trade_
 DEFAULT_MARK_WATCH_PATH = os.path.join(BASE_DIR, "data_cache", "mark_t_watch_state.json")
 DEFAULT_LIVE_QUOTES_PATH = os.path.join(BASE_DIR, "data_cache", "live_quotes.json")
 BOT_COOLDOWN_SECONDS = 3.0
+AICHAT_COOLDOWN_SECONDS = 5.0
+AICHAT_DAILY_LIMIT = 500
+AICHAT_MAX_QUESTION_LEN = 800
+AICHAT_MAX_ANSWER_CHARS = 800
+
+_AICHAT_DAILY_LOCK = threading.Lock()
+_AICHAT_DAILY_STATE: Dict[str, Any] = {"date_kst": "", "count": 0}
+
+
+def _current_kst_date_str() -> str:
+    try:
+        from zoneinfo import ZoneInfo
+        kst_tz = ZoneInfo("Asia/Seoul")
+    except Exception:
+        from datetime import timedelta
+        kst_tz = timezone(timedelta(hours=9))
+    return datetime.now(kst_tz).strftime("%Y-%m-%d")
+
+
+def reset_aichat_daily_quota() -> None:
+    """仅供单元测试重置 /aichat 每日计数。"""
+    with _AICHAT_DAILY_LOCK:
+        _AICHAT_DAILY_STATE["date_kst"] = ""
+        _AICHAT_DAILY_STATE["count"] = 0
+
+
+def _consume_aichat_daily_quota(daily_limit: int = AICHAT_DAILY_LIMIT) -> Tuple[bool, int, int, str]:
+    """按 KST 自然日统计并原子扣减全群 /aichat 配额，返回 (allowed, used, limit, date_kst)。"""
+    lim = max(1, int(daily_limit))
+    today = _current_kst_date_str()
+    with _AICHAT_DAILY_LOCK:
+        if _AICHAT_DAILY_STATE.get("date_kst") != today:
+            _AICHAT_DAILY_STATE["date_kst"] = today
+            _AICHAT_DAILY_STATE["count"] = 0
+        cur = int(_AICHAT_DAILY_STATE.get("count") or 0)
+        if cur >= lim:
+            return False, cur, lim, today
+        _AICHAT_DAILY_STATE["count"] = cur + 1
+        return True, cur + 1, lim, today
+
+
+def _refund_aichat_daily_quota(date_kst: str) -> None:
+    """当 DeepSeek 请求失败时不消耗全群每日额度。"""
+    with _AICHAT_DAILY_LOCK:
+        if _AICHAT_DAILY_STATE.get("date_kst") == date_kst and int(_AICHAT_DAILY_STATE.get("count") or 0) > 0:
+            _AICHAT_DAILY_STATE["count"] = int(_AICHAT_DAILY_STATE["count"]) - 1
 
 # 终端编码与实时行缓冲适配 (Windows PowerShell / CMD)
 if sys.platform == "win32":
@@ -145,6 +197,8 @@ BUILTIN_TICKER_ALIASES: Dict[str, List[str]] = {
     "博通": ["AVGO"],
     "intc": ["INTC"],
     "英特尔": ["INTC"],
+    "aehr": ["AEHR"],
+    "艾尔测试": ["AEHR"],
     "mu": ["MU"],
     "美光": ["MU"],
     "pltr": ["PLTR"],
@@ -262,18 +316,45 @@ def load_env_values(env_path: Optional[str] = None) -> Dict[str, str]:
     return loaded
 
 
-def load_radar_snapshot(snapshot_path: Optional[str] = None) -> Optional[Dict[str, Any]]:
-    """严格只读加载主雷达最新全市场快照 (`latest_radar_snapshot.json`)。"""
-    target = os.path.abspath(snapshot_path or DEFAULT_SNAPSHOT_PATH)
-    if not os.path.exists(target):
+_JSON_READ_CACHE_LOCK = threading.Lock()
+_JSON_READ_CACHE: Dict[str, Tuple[int, int, Dict[str, Any]]] = {}
+
+
+def _load_json_cached(path: str) -> Optional[Dict[str, Any]]:
+    """按 (abs_path, mtime_ns, size) 内存缓存只读 JSON，避免高并发/autocomplete 重复磁盘反序列化。"""
+    target = os.path.abspath(path)
+    try:
+        st = os.stat(target)
+    except OSError:
         return None
+    sig = (int(getattr(st, "st_mtime_ns", int(st.st_mtime * 1_000_000_000))), int(st.st_size))
+    with _JSON_READ_CACHE_LOCK:
+        cached = _JSON_READ_CACHE.get(target)
+        if cached is not None and cached[0] == sig[0] and cached[1] == sig[1]:
+            return cached[2]
     try:
         with open(target, "r", encoding="utf-8") as f:
             data = json.load(f)
-        if isinstance(data, dict) and isinstance(data.get("tickers"), dict):
-            return data
     except Exception:
         return None
+    if not isinstance(data, dict):
+        return None
+    with _JSON_READ_CACHE_LOCK:
+        _JSON_READ_CACHE[target] = (sig[0], sig[1], data)
+    return data
+
+
+def _load_live_quotes_safe(live_quotes_path: Optional[str] = None) -> Dict[str, Any]:
+    """严格只读加载 10 秒实时跳价缓存 (`live_quotes.json`)，缺失或异常时返回空字典。"""
+    data = _load_json_cached(live_quotes_path or DEFAULT_LIVE_QUOTES_PATH)
+    return data if isinstance(data, dict) else {}
+
+
+def load_radar_snapshot(snapshot_path: Optional[str] = None) -> Optional[Dict[str, Any]]:
+    """严格只读加载主雷达最新全市场快照 (`latest_radar_snapshot.json`)。"""
+    data = _load_json_cached(snapshot_path or DEFAULT_SNAPSHOT_PATH)
+    if isinstance(data, dict) and isinstance(data.get("tickers"), dict):
+        return data
     return None
 
 
@@ -574,6 +655,7 @@ def _pick_profit_protection_line(item: Dict[str, Any], price: Optional[float]) -
 def build_check_embed_dict(
     query: str,
     snapshot: Optional[Dict[str, Any]],
+    live_quotes: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
     """构建 `/check <ticker>` 3 秒通俗诊断卡 Embed 字典。"""
     footer_txt = _build_footer_text(snapshot)
@@ -771,7 +853,50 @@ def build_check_embed_dict(
     ext_px = _opt_float(item.get("ext_price"))
     ext_pct = _opt_float(item.get("ext_pct"))
     sess_code = str(snapshot.get("session_code") or "").strip().upper()
+    if not sess_code and isinstance(live_quotes, dict):
+        sess_code = str(live_quotes.get("session") or "").strip().upper()
     sess_tag = str(item.get("session_tag") or "").strip()
+
+    is_post_or_weekend = sess_code in (
+        "POST_MARKET", "AFTER_HOURS", "WEEKEND", "WEEKEND_CLOSED", "HOLIDAY", "MAINTENANCE_PAUSE",
+    ) or (not sess_code and sess_tag in ("休市", "盘后"))
+    is_pre_or_night = sess_code in ("PRE_MARKET", "OVERNIGHT", "OVERNIGHT_23X5") or (
+        not sess_code and sess_tag in ("盘前", "夜盘")
+    )
+
+    if isinstance(live_quotes, dict) and not is_pts_tk:
+        lq_map = live_quotes.get("q") or live_quotes.get("quotes") or {}
+        lq_it = lq_map.get(tk) if isinstance(lq_map, dict) else None
+        if isinstance(lq_it, dict):
+            lq_p = _opt_float(lq_it.get("p"))
+            lq_c = _opt_float(lq_it.get("c"))
+            lq_ep = _opt_float(lq_it.get("ep"))
+            lq_ec = _opt_float(lq_it.get("ec"))
+            if is_pre_or_night or is_post_or_weekend:
+                rth_ref = last or price
+                if lq_ep is not None and lq_ep > 0:
+                    ext_px = lq_ep
+                    if lq_ec is not None:
+                        ext_pct = lq_ec
+                    elif rth_ref and rth_ref > 0:
+                        ext_pct = round(((lq_ep - rth_ref) / rth_ref) * 100.0, 2)
+                elif (
+                    lq_p is not None
+                    and lq_p > 0
+                    and rth_ref
+                    and rth_ref > 0
+                    and abs(lq_p - rth_ref) > 1e-6
+                    and sess_code in ("OVERNIGHT", "OVERNIGHT_23X5", "PRE_MARKET", "POST_MARKET", "AFTER_HOURS")
+                ):
+                    # 兼容旧格式 live_quotes（若未拆分 ep/ec，p 即为盘外最新价）
+                    ext_px = lq_p
+                    ext_pct = round(((lq_p - rth_ref) / rth_ref) * 100.0, 2)
+            else:
+                if lq_p is not None and lq_p > 0:
+                    price = lq_p
+                    if lq_c is not None:
+                        pct_rth = lq_c
+                        eff_pct = lq_c
 
     anc_s1 = item.get("anchor_s1") if item.get("anchor_s1") is not None else item.get("s1")
     anc_s2 = item.get("anchor_s2") if item.get("anchor_s2") is not None else item.get("s2")
@@ -804,10 +929,14 @@ def build_check_embed_dict(
 
     # 薄盘夜盘/盘前/盘后判定（严禁把薄盘报价误判为有效突破/有效击穿）
     is_thin_ext = (not is_pts_tk) and (
-        sess_code in ("OVERNIGHT", "PRE_MARKET", "POST_MARKET", "AFTER_HOURS")
+        sess_code in ("OVERNIGHT", "OVERNIGHT_23X5", "PRE_MARKET", "POST_MARKET", "AFTER_HOURS")
         or (not sess_code and sess_tag in ("夜盘", "盘前", "盘后"))
     )
-    thin_sess_cn = "夜盘" if (sess_code == "OVERNIGHT" or sess_tag == "夜盘") else ("盘前" if (sess_code == "PRE_MARKET" or sess_tag == "盘前") else "盘后")
+    thin_sess_cn = (
+        "夜盘"
+        if (sess_code in ("OVERNIGHT", "OVERNIGHT_23X5") or sess_tag == "夜盘")
+        else ("盘前" if (sess_code == "PRE_MARKET" or sess_tag == "盘前") else "盘后")
+    )
 
     if is_ipo:
         one_liner = "刚上市没几天，波动大、规律还没出来，先看少动。"
@@ -848,8 +977,6 @@ def build_check_embed_dict(
         one_liner = "正在不上不下地晃悠，没有高把握买点，先观望最省心。"
 
     # 1. 💰 价格（严格区分盘后/休市薄盘 vs 正规盘收盘；KOSPI 显示韩国 KRX 时段与无$点数）
-    is_post_or_weekend = sess_code in ("POST_MARKET", "WEEKEND", "HOLIDAY") or (not sess_code and sess_tag in ("休市", "盘后"))
-    is_pre_or_night = sess_code in ("PRE_MARKET", "OVERNIGHT") or (not sess_code and sess_tag in ("盘前", "夜盘"))
     if is_pts_tk:
         krx_lbl = str(item.get("krx_session_label") or "韩国交易时段 09:00–15:30 KST").strip()
         price_text = f"指数点位 **{_fmt_price(last or price, is_pts=True)} pt**（{_fmt_pct(pct_rth if pct_rth is not None else eff_pct)} · {krx_lbl}）"
@@ -859,7 +986,7 @@ def build_check_embed_dict(
         else:
             price_text = f"正规盘收 **{_fmt_price(last or price)}**（{_fmt_pct(pct_rth if pct_rth is not None else eff_pct)}）· 当前休市"
     elif is_pre_or_night:
-        ext_lbl = "夜盘" if (sess_code == "OVERNIGHT" or sess_tag == "夜盘") else "盘前"
+        ext_lbl = "夜盘" if (sess_code in ("OVERNIGHT", "OVERNIGHT_23X5") or sess_tag == "夜盘") else "盘前"
         if ext_px and ext_px > 0 and last and last > 0:
             price_text = f"{ext_lbl} **{_fmt_price(ext_px)}**（{ext_lbl} {_fmt_pct(ext_pct)}，薄盘供参考）｜上日正规盘收 **{_fmt_price(last)}**（{_fmt_pct(pct_rth)}）"
         else:
@@ -1012,18 +1139,29 @@ def build_check_embed_dict(
 
     cor = item.get("corridor") if isinstance(item.get("corridor"), dict) else {}
     cor_stat = str(cor.get("status") or "").upper()
+    is_non_rth_prior_band = sess_code in (
+        "OVERNIGHT", "OVERNIGHT_23X5", "POST_MARKET", "AFTER_HOURS",
+        "WEEKEND", "WEEKEND_CLOSED", "HOLIDAY", "MAINTENANCE_PAUSE",
+    )
     if cor_stat == "BELOW_P25":
         path_desc = "比预期弱很多，已跌破正常波动范围"
     elif cor_stat == "ABOVE_P75":
-        path_desc = "走势很强，超出正常预期"
+        if is_non_rth_prior_band and (is_crash or is_bear):
+            path_desc = "尾盘回升至上日模型上沿上方（仍处空头防守，仅作参考）"
+        else:
+            path_desc = "走势很强，超出正常预期"
     elif cor_stat == "IN_CORRIDOR":
         path_desc = "基本按正常预期节奏走，没明显走坏"
     else:
         path_desc = "今日正常波动范围尚未生成"
     pm_hl = ""
     if cor.get("pmh") or cor.get("pml"):
-        pm_hl = f"（盘前高 {_fmt_price(cor.get('pmh'))} / 盘前低 {_fmt_price(cor.get('pml'))}）"
-    path_line = f"• **今日强弱**：{path_desc}{pm_hl}"
+        pm_prefix = "上日盘前" if is_non_rth_prior_band else "盘前"
+        pm_hl = f"（{pm_prefix}高 {_fmt_price(cor.get('pmh'))} / {pm_prefix}低 {_fmt_price(cor.get('pml'))}）"
+    if is_non_rth_prior_band:
+        path_line = f"• **上日波动带**：{path_desc}{pm_hl}（上日参考 · 开盘重置）"
+    else:
+        path_line = f"• **今日强弱**：{path_desc}{pm_hl}"
 
     rs20 = _opt_float(item.get("rs_20d"))
     if rs20 is None:
@@ -1102,6 +1240,36 @@ def build_check_embed_dict(
         "fields": fields,
         "timestamp": now_iso,
         "footer": {"text": footer_txt},
+    }
+
+
+def build_def_embed_dict(
+    payload: Optional[Dict[str, Any]] = None,
+    snapshot_path: str = DEFAULT_SNAPSHOT_PATH,
+    api_url: str = "http://127.0.0.1:8789/api/macro_pulse",
+) -> Dict[str, Any]:
+    """构建 `/def` 防御因子动态撑压与普跌预警极简 Embed 字典。"""
+    if discord_defensive_formatter is not None:
+        try:
+            doc = payload
+            if doc is None:
+                cache_dir = os.path.dirname(os.path.abspath(snapshot_path))
+                doc = discord_defensive_formatter.fetch_unified_macro_risk(
+                    api_url=api_url,
+                    timeout=1.5,
+                    cache_dir=cache_dir,
+                )
+            return discord_defensive_formatter.build_defensive_discord_embed(doc)
+        except Exception:
+            pass
+
+    now_iso = datetime.now(timezone.utc).isoformat()
+    return {
+        "title": "🛡️ 防御因子 · 暂不可用",
+        "description": "**状态提示**：防御因子与普跌数据正在刷新中，请稍后重试。",
+        "color": 0x64748B,
+        "timestamp": now_iso,
+        "footer": {"text": "ZenoView · 芝诺视界"},
     }
 
 
@@ -1520,6 +1688,131 @@ def handle_ai_command_request(
     }
 
 
+def handle_aichat_command_request(
+    question: str,
+    *,
+    requester_name: str = "",
+    env_path: Optional[str] = None,
+    env_override: Optional[Dict[str, str]] = None,
+    http_post_fn: Any = None,
+    search_fn: Any = None,
+    quote_fn: Any = None,
+    enable_web_search: bool = True,
+    daily_limit: int = AICHAT_DAILY_LIMIT,
+) -> Dict[str, Any]:
+    """纯函数封装 `/aichat` 通用 DeepSeek 问答（含输入校验、每日配额护栏、失败退还额度、零敏感信息）。"""
+    now_iso = datetime.now(timezone.utc).isoformat()
+    clean_q = " ".join(str(question or "").strip().split())
+    if not clean_q:
+        return {
+            "ok": False,
+            "reason": "empty_question",
+            "embed": {
+                "title": "❓ 请输入你想问的问题",
+                "description": "示例：`/aichat question: 解释一下什么是期权隐含波动率`",
+                "color": 0xF59E0B,
+                "timestamp": now_iso,
+            },
+        }
+    if len(clean_q) > AICHAT_MAX_QUESTION_LEN:
+        clean_q = clean_q[:AICHAT_MAX_QUESTION_LEN]
+
+    if ai_commentary_engine is None:
+        return {
+            "ok": False,
+            "reason": "engine_unavailable",
+            "embed": {
+                "title": "🤖 DeepSeek AI 问答",
+                "description": "❌ AI 对话模块暂未加载，请稍后再试。",
+                "color": 0xEF4444,
+                "timestamp": now_iso,
+            },
+        }
+
+    allowed, used, lim, date_kst = _consume_aichat_daily_quota(daily_limit=daily_limit)
+    if not allowed:
+        return {
+            "ok": False,
+            "reason": "daily_limit_exceeded",
+            "used": used,
+            "limit": lim,
+            "embed": {
+                "title": "⏳ 今日全群 /aichat 额度已达上限",
+                "description": (
+                    f"今日全群已使用 **{used}/{lim}** 次问答，将于韩国时间明日 `00:00 KST` 自动重置。"
+                ),
+                "color": 0xF59E0B,
+                "timestamp": now_iso,
+            },
+        }
+
+    target_env = env_path or DEFAULT_ENV_PATH
+    res = ai_commentary_engine.ask_deepseek_general_chat(
+        clean_q,
+        max_tokens=4096,
+        timeout=60,
+        model_override="deepseek-flash",
+        reasoning_effort="high",
+        enable_web_search=enable_web_search,
+        env_path=target_env,
+        env_override=env_override,
+        http_post_fn=http_post_fn,
+        search_fn=search_fn,
+        quote_fn=quote_fn,
+    )
+    if not res.get("ok"):
+        _refund_aichat_daily_quota(date_kst)
+        err_code = str(res.get("error") or "unknown")
+        hint = (
+            "服务端尚未配置 `DEEPSEEK_API_KEY`，请联系管理员检查配置。"
+            if err_code == "missing_deepseek_key"
+            else f"DeepSeek 接口临时繁忙或超时（`{err_code}`），本次未扣减额度，请稍后再试。"
+        )
+        return {
+            "ok": False,
+            "reason": err_code,
+            "embed": {
+                "title": "🤖 DeepSeek AI 问答暂时不可用",
+                "description": hint,
+                "color": 0xF59E0B,
+                "timestamp": now_iso,
+                "footer": {"text": f"{res.get('provider_label') or 'DeepSeek'} · 通用问答"},
+            },
+        }
+
+    q_preview = clean_q if len(clean_q) <= 180 else (clean_q[:177] + "...")
+    ans_txt = str(res.get("answer") or "").strip()
+    if len(ans_txt) > AICHAT_MAX_ANSWER_CHARS:
+        ans_txt = ans_txt[: AICHAT_MAX_ANSWER_CHARS - 12].rstrip() + "\n...(已截断)"
+
+    asker = str(requester_name or "").strip()
+    asker_prefix = f"**提问（{asker}）**：" if asker else "**提问**："
+    desc = _strip_bare_hr_lines(f"{asker_prefix}{q_preview}\n\n{ans_txt}")[:4000]
+    provider_lbl = str(res.get("provider_label") or "DeepSeek V4.1 Flash")
+    hits = int(res.get("search_hits") or 0)
+    q_hits = int(res.get("quote_hits") or 0)
+    src = str(res.get("search_source") or "")
+    tags = ["深度思考"]
+    if q_hits > 0:
+        tags.append("实时行情")
+    if res.get("web_searched") and hits > 0:
+        tags.append(f"Tavily联网 {hits} 条" if src == "tavily" else f"已联网 {hits} 条")
+    mode_tag = f"{provider_lbl} ({' · '.join(tags)})"
+    return {
+        "ok": True,
+        "used": used,
+        "limit": lim,
+        "result": res,
+        "embed": {
+            "title": "🤖 DeepSeek AI 问答",
+            "description": desc,
+            "color": 0x38BDF8,
+            "timestamp": now_iso,
+            "footer": {"text": f"{mode_tag} · 今日全群额度 {used}/{lim} · 仅供参考"},
+        },
+    }
+
+
 def build_top5_embed_dict(snapshot: Optional[Dict[str, Any]]) -> Dict[str, Any]:
     """构建 `/top5` 大盘震荡期最抗跌的 5 只票（紧凑 2 行防折行、休市统一用正规盘数据）。"""
     footer_txt = _build_footer_text(snapshot)
@@ -1550,7 +1843,10 @@ def build_top5_embed_dict(snapshot: Optional[Dict[str, Any]]) -> Dict[str, Any]:
         }
 
     sess_code = str(snapshot.get("session_code") or "").strip().upper()
-    is_closed_rth = sess_code in ("POST_MARKET", "WEEKEND")
+    is_closed_rth = sess_code in (
+        "POST_MARKET", "AFTER_HOURS", "WEEKEND", "WEEKEND_CLOSED",
+        "HOLIDAY", "MAINTENANCE_PAUSE", "OVERNIGHT", "OVERNIGHT_23X5",
+    )
     px_lbl = "收" if is_closed_rth else ("盘前" if sess_code == "PRE_MARKET" else "现")
 
     rows: List[str] = []
@@ -1946,7 +2242,8 @@ if _DISCORD_PY_AVAILABLE:
             @app_commands.checks.cooldown(1, BOT_COOLDOWN_SECONDS, key=lambda i: i.user.id)
             async def check_cmd(interaction: discord.Interaction, ticker: str):
                 snap = load_radar_snapshot(bot_ref.snapshot_path)
-                emb = _embed_from_dict(build_check_embed_dict(ticker, snap))
+                lq = _load_live_quotes_safe(bot_ref.live_quotes_path)
+                emb = _embed_from_dict(build_check_embed_dict(ticker, snap, live_quotes=lq))
                 await interaction.response.send_message(embed=emb)
 
             @check_cmd.autocomplete("ticker")
@@ -1961,6 +2258,13 @@ if _DISCORD_PY_AVAILABLE:
                 snap = load_radar_snapshot(bot_ref.snapshot_path)
                 emb = _embed_from_dict(build_vix_embed_dict(snap))
                 await interaction.response.send_message(embed=emb)
+
+            @self.tree.command(name="def", description="一键查看防御因子动态撑压、拐头状态与全市场普跌预警")
+            @app_commands.checks.cooldown(1, BOT_COOLDOWN_SECONDS, key=lambda i: i.user.id)
+            async def def_cmd(interaction: discord.Interaction):
+                await interaction.response.defer()
+                emb_dict = await asyncio.to_thread(build_def_embed_dict, None, bot_ref.snapshot_path)
+                await interaction.followup.send(embed=_embed_from_dict(emb_dict))
 
             @self.tree.command(name="top5", description="大盘震荡期最抗跌、资金还在买的 5 只股票")
             @app_commands.checks.cooldown(1, BOT_COOLDOWN_SECONDS, key=lambda i: i.user.id)
@@ -2057,10 +2361,31 @@ if _DISCORD_PY_AVAILABLE:
                 emb = _embed_from_dict(resp["embed"])
                 await interaction.followup.send(embed=emb, ephemeral=private)
 
+            @self.tree.command(name="aichat", description="DeepSeek 深度思考 + 实时联网问答：任何问题都能聊（默认全群可见）")
+            @app_commands.describe(
+                question="你想问的问题（任何话题都可以，最多 800 字）",
+                private="False=公开回复到当前频道（默认）/ True=仅自己可见",
+            )
+            @app_commands.checks.cooldown(1, AICHAT_COOLDOWN_SECONDS, key=lambda i: i.user.id)
+            async def aichat_cmd(
+                interaction: discord.Interaction,
+                question: str,
+                private: bool = False,
+            ):
+                await interaction.response.defer(ephemeral=private)
+                asker_name = getattr(interaction.user, "display_name", None) or getattr(interaction.user, "name", "")
+                resp = await asyncio.to_thread(
+                    handle_aichat_command_request,
+                    question,
+                    requester_name=str(asker_name or ""),
+                )
+                emb = _embed_from_dict(resp["embed"])
+                await interaction.followup.send(embed=emb, ephemeral=private)
+
             @self.tree.error
             async def on_tree_error(interaction: discord.Interaction, error: app_commands.AppCommandError):
                 if isinstance(error, app_commands.CommandOnCooldown):
-                    msg = f"⏳ 查询太快啦，请 **{error.retry_after:.1f} 秒** 后再试（单用户 3 秒防刷屏冷却）。"
+                    msg = f"⏳ 查询太快啦，请 **{error.retry_after:.1f} 秒** 后再试（防刷屏冷却保护）。"
                     try:
                         if interaction.response.is_done():
                             await interaction.followup.send(msg, ephemeral=True)

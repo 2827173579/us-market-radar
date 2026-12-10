@@ -49,7 +49,7 @@ def _assert_clean_embed(testcase: unittest.TestCase, emb_dict: dict) -> None:
 def _build_full_79_pool_fixture(session_code: str = "REGULAR"):
     etf_map = radar.MONITORED_TARGETS["ETFS"]
     stock_map = radar.MONITORED_TARGETS["STOCKS"]
-    assert len(etf_map) == 17 and len(stock_map) == 67
+    assert len(etf_map) == 17 and len(stock_map) == 68
 
     macro_data = {}
     for idx, (tk, meta) in enumerate(etf_map.items()):
@@ -286,8 +286,9 @@ class TestDiscordRadarBot(unittest.TestCase):
 
             loaded = bot.load_radar_snapshot(snap_path)
             self.assertIsNotNone(loaded)
-            self.assertEqual(loaded["ticker_count"], 84)
+            self.assertEqual(loaded["ticker_count"], 85)
             expected_pool = set(radar.MONITORED_TARGETS["ETFS"]) | set(radar.MONITORED_TARGETS["STOCKS"])
+            self.assertIn("AEHR", expected_pool)
             self.assertEqual(set(loaded["tickers"].keys()), expected_pool)
             for idx_sym in ("^VIX", "^VXN", "^VIX3M", "^VVIX", "^TNX"):
                 self.assertNotIn(idx_sym, loaded["tickers"])
@@ -472,10 +473,10 @@ class TestDiscordRadarBot(unittest.TestCase):
         rc = bot.main(env_override={})
         self.assertEqual(rc, 0)
 
-        # 离线构建 Client 确认 8 个斜杠命令注册完毕 (含 V5.0 /temp, V5.1 /ai, V5.4 /copy, /mark)
+        # 离线构建 Client 确认 10 个斜杠命令注册完毕 (含 V5.0 /temp, V5.1 /ai, /aichat, V5.4 /copy, /mark, /def)
         client = bot.RadarBotClient(guild_id="1569503976477433987")
         cmd_names = {c.name for c in client.tree.get_commands()}
-        self.assertEqual(cmd_names, {"check", "vix", "top5", "ledger", "temp", "ai", "copy", "mark"})
+        self.assertEqual(cmd_names, {"check", "vix", "def", "top5", "ledger", "temp", "ai", "aichat", "copy", "mark"})
 
         # 静态安全审计：零外部行情 API 导入、零硬编码密钥/Webhook
         bot_src = pathlib.Path(bot.__file__).read_text(encoding="utf-8")
@@ -588,6 +589,331 @@ class TestDiscordRadarBot(unittest.TestCase):
         _assert_clean_embed(self, emb_reg_below)
         txt_reg_below = json.dumps(emb_reg_below, ensure_ascii=False)
         self.assertIn("等待股价站稳均价线 $640.00", txt_reg_below)
+
+    def test_07_overnight_23x5_live_quotes_merge_and_corridor_label(self):
+        """验证 OVERNIGHT_23X5 合并 live_quotes 实时夜盘价、不再误标常规盘中且正确标注上日波动带。"""
+        snap_23x5 = {
+            "session_code": "OVERNIGHT_23X5",
+            "session_name": "官方夜盘 23/5",
+            "market_regime": "BEAR_DEFENSE",
+            "weather": "暴雨空仓",
+            "vix_regime": {"vix_hard_brake": False},
+            "tickers": {
+                "SNDK": {
+                    "ticker": "SNDK",
+                    "name": "闪迪",
+                    "sub": "独立上市NAND闪存与企业级SSD",
+                    "cat": "闪存存储",
+                    "price": 90.86,
+                    "last": 90.86,
+                    "pct_change": -11.32,
+                    "ext_price": None,
+                    "ext_pct": None,
+                    "effective_pct": -11.32,
+                    "session_tag": "🌙 ",
+                    "vwap": 90.63,
+                    "vwap_stale": True,
+                    "rs_20d": -11.13,
+                    "ai_long_win_rate_pct": 33.4,
+                    "ai_long_raw_pct": 15.0,
+                    "ai_short_win_rate_pct": 49.0,
+                    "is_bear_defense_card": True,
+                    "is_crash_halt": True,
+                    "decision_stance": "BEAR",
+                    "anchor_s1": 90.0,
+                    "anchor_s2": 82.8,
+                    "anchor_r1": 91.75,
+                    "anchor_r2": 98.58,
+                    "corridor": {"status": "ABOVE_P75", "pmh": 100.35, "pml": 94.24},
+                }
+            },
+        }
+        # 场景 1：新格式 live_quotes (ep/ec)
+        lq_new = {"session": "OVERNIGHT_23X5", "q": {"SNDK": {"p": 90.86, "c": -11.32, "ep": 92.9, "ec": 2.25}}}
+        emb_new = bot.build_check_embed_dict("SNDK", snap_23x5, live_quotes=lq_new)
+        _assert_clean_embed(self, emb_new)
+        txt_new = json.dumps(emb_new, ensure_ascii=False)
+        self.assertIn("夜盘 **$92.90**（夜盘 +2.25%，薄盘供参考）｜上日正规盘收 **$90.86**（-11.32%）", txt_new)
+        self.assertNotIn("常规盘中", txt_new)
+        self.assertNotIn("走势很强", txt_new)
+        self.assertIn("上日波动带", txt_new)
+        self.assertIn("上日参考 · 开盘重置", txt_new)
+        self.assertIn("上日盘前高 $100.35 / 上日盘前低 $94.24", txt_new)
+
+        # 场景 2：旧格式 live_quotes (未拆 ep/ec，p 直接给夜盘最新价)
+        lq_old = {"session": "OVERNIGHT_23X5", "q": {"SNDK": {"p": 92.9, "c": -9.33}}}
+        emb_old = bot.build_check_embed_dict("SNDK", snap_23x5, live_quotes=lq_old)
+        _assert_clean_embed(self, emb_old)
+        txt_old = json.dumps(emb_old, ensure_ascii=False)
+        self.assertIn("夜盘 **$92.90**（夜盘 +2.25%，薄盘供参考）｜上日正规盘收 **$90.86**（-11.32%）", txt_old)
+        self.assertNotIn("常规盘中", txt_old)
+
+    def test_08_snapshot_and_live_quotes_mtime_cache(self):
+        """验证 load_radar_snapshot 与 _load_live_quotes_safe 在文件未变时命中内存缓存，变更后自动刷新。"""
+        with tempfile.TemporaryDirectory() as td:
+            sp = os.path.join(td, "snap.json")
+            lq = os.path.join(td, "lq.json")
+            with open(sp, "w", encoding="utf-8") as f:
+                json.dump({"session_code": "REGULAR", "tickers": {"NVDA": {"last": 130.0}}}, f)
+            with open(lq, "w", encoding="utf-8") as f:
+                json.dump({"session": "REGULAR", "q": {"NVDA": {"p": 130.5}}}, f)
+
+            s1 = bot.load_radar_snapshot(sp)
+            s2 = bot.load_radar_snapshot(sp)
+            self.assertIsNotNone(s1)
+            self.assertIs(s1, s2)
+
+            q1 = bot._load_live_quotes_safe(lq)
+            q2 = bot._load_live_quotes_safe(lq)
+            self.assertIs(q1, q2)
+
+            # 改写大小不同的新内容 -> 自动失效并加载新值
+            with open(sp, "w", encoding="utf-8") as f:
+                json.dump({"session_code": "PRE_MARKET", "tickers": {"NVDA": {"last": 131.25}}}, f)
+            with open(lq, "w", encoding="utf-8") as f:
+                json.dump({"session": "PRE_MARKET", "q": {"NVDA": {"p": 131.25, "ep": 134.5}}}, f)
+
+            s3 = bot.load_radar_snapshot(sp)
+            q3 = bot._load_live_quotes_safe(lq)
+            self.assertEqual(s3["session_code"], "PRE_MARKET")
+            self.assertAlmostEqual(q3["q"]["NVDA"]["ep"], 134.5, places=2)
+
+    def test_09_aichat_general_qa_and_daily_quota_guard(self):
+        """验证 /aichat 通用 DeepSeek 问答、空输入保护、每日配额拦截以及失败不扣额度。"""
+        bot.reset_aichat_daily_quota()
+        try:
+            # 1) 空问题保护，0 次 API 调用
+            calls = []
+
+            def fake_post(url, headers, payload, timeout):
+                calls.append((url, headers, payload, timeout))
+                return 200, json.dumps({"choices": [{"message": {"content": "2026年海力士完成40万亿韩元回购，美光禁令12月解禁。"}}]})
+
+            def fake_search(queries):
+                return [
+                    {"title": "SK Hynix Completes 40 Trillion Won Share Buyback in Oct 2026", "date": "2026-10-21", "snippet": "Largest ever buyback."},
+                    {"title": "Micron $35.16B Buyback Restriction Ends Dec 9 2026", "date": "2026-12-09", "snippet": "CHIPS Act cap expires."},
+                ]
+
+            def fake_quote(symbols):
+                return [
+                    {"symbol": "MU", "name": "Micron", "price": 100.0, "day_chg_pct": 1.2, "high_52w": 120.0, "high_52w_date": "2026-10-01", "drawdown_from_52w_high_pct": -16.67, "ytd_pct": 15.0, "as_of_date": "2026-12-09"}
+                ]
+
+            r_empty = bot.handle_aichat_command_request(
+                "   ", env_override={"DEEPSEEK_API_KEY": "sk-mock-secret-xyz"}, http_post_fn=fake_post, search_fn=fake_search, quote_fn=fake_quote, daily_limit=2
+            )
+            self.assertFalse(r_empty["ok"])
+            self.assertEqual(r_empty["reason"], "empty_question")
+            self.assertEqual(len(calls), 0)
+
+            # 2) 正常问答成功（额度 1/2，校验 deepseek-flash + high + 行情与 Tavily 注入 + 零密钥泄露）
+            r1 = bot.handle_aichat_command_request(
+                "mu和海力士哪个回购最猛？",
+                requester_name="zhuzhu",
+                env_override={"DEEPSEEK_API_KEY": "sk-mock-secret-xyz", "TAVILY_API_KEY": "tvly-mock-canary-999"},
+                http_post_fn=fake_post,
+                search_fn=fake_search,
+                quote_fn=fake_quote,
+                daily_limit=2,
+            )
+            self.assertTrue(r1["ok"])
+            self.assertEqual(r1["used"], 1)
+            self.assertEqual(r1["limit"], 2)
+            self.assertEqual(calls[0][2]["model"], "deepseek-flash")
+            self.assertEqual(calls[0][2]["reasoning_effort"], "high")
+            sent_prompt = calls[0][2]["messages"][1]["content"]
+            self.assertIn("40 Trillion Won", sent_prompt)
+            self.assertIn("实时权威行情与回撤数据", sent_prompt)
+            self.assertIn("-16.67%", sent_prompt)
+            emb_txt = json.dumps(r1["embed"], ensure_ascii=False)
+            self.assertIn("40万亿韩元", emb_txt)
+            self.assertIn("深度思考", emb_txt)
+            self.assertIn("实时行情", emb_txt)
+            self.assertIn("Tavily联网 2 条", emb_txt)
+            self.assertIn("1/2", emb_txt)
+            self.assertNotIn("sk-mock-secret-xyz", emb_txt)
+            self.assertNotIn("tvly-mock-canary-999", emb_txt)
+
+            # 3) 上游 HTTP 500 失败 -> 退还额度，仍保留 1/2
+            def fake_err(url, headers, payload, timeout):
+                return 500, "internal error"
+
+            r_err = bot.handle_aichat_command_request(
+                "测试失败退额度",
+                env_override={"DEEPSEEK_API_KEY": "sk-mock-secret-xyz"},
+                http_post_fn=fake_err,
+                search_fn=fake_search,
+                daily_limit=2,
+            )
+            self.assertFalse(r_err["ok"])
+            self.assertEqual(r_err["reason"], "http_500")
+            self.assertNotIn("sk-mock-secret-xyz", json.dumps(r_err["embed"], ensure_ascii=False))
+
+            # 4) 再次成功用完第 2/2 个名额
+            r2 = bot.handle_aichat_command_request(
+                "第二个问题",
+                env_override={"DEEPSEEK_API_KEY": "sk-mock-secret-xyz"},
+                http_post_fn=fake_post,
+                search_fn=fake_search,
+                daily_limit=2,
+            )
+            self.assertTrue(r2["ok"])
+            self.assertEqual(r2["used"], 2)
+
+            # 5) 第 3 次超额拦截
+            r3 = bot.handle_aichat_command_request(
+                "超额问题",
+                env_override={"DEEPSEEK_API_KEY": "sk-mock-secret-xyz"},
+                http_post_fn=fake_post,
+                search_fn=fake_search,
+                daily_limit=2,
+            )
+            self.assertFalse(r3["ok"])
+            self.assertEqual(r3["reason"], "daily_limit_exceeded")
+        finally:
+            bot.reset_aichat_daily_quota()
+
+    def test_10_def_command_embed_and_selloff_states(self):
+        """验证 /def 极简卡片在 SEVERE/RECOVERING/MODERATE/NONE 下的显隐与 8789 同源回退（全程 Mock）。"""
+        import discord_defensive_formatter as ddf
+
+        base_df = {
+            "available": True,
+            "et_date": "2026-12-10",
+            "session_code": "REGULAR",
+            "score_pp": 3.79,
+            "def_mean_pp": -0.42,
+            "off_mean_pp": -4.21,
+            "s2": -5.0,
+            "s1": -3.2,
+            "r1": 3.2,
+            "r2": 5.5,
+            "vix_scale": 1.05,
+            "day_high": 4.50,
+            "day_low": 3.64,
+            "from_high_pp": -0.71,
+            "from_low_pp": 0.15,
+            "regime": "RESISTANCE_PULLBACK",
+            "direction": "pullback",
+            "severity": "warning",
+            "action_hint": "防御遇阻回落（距日高 -0.71%p）· 恐慌缓和，忌盲目割肉",
+            "def_components": [
+                {"symbol": "VIXY", "pct": 8.02},
+                {"symbol": "MRNA", "pct": -4.06},
+                {"symbol": "KO", "pct": -1.72},
+            ],
+            "off_components": [
+                {"symbol": "SOXL", "pct": -8.90},
+                {"symbol": "NVDA", "pct": -4.31},
+            ],
+        }
+
+        # 1. SEVERE -> 警示红 + 第4行系统性普跌
+        p_sev = {
+            "available": True,
+            "updated_at_et": "2026-12-10 11:45:00",
+            "session_code": "REGULAR",
+            "defensive_factor": dict(base_df),
+            "broad_selloff": {
+                "level": "SEVERE",
+                "trad_down_count": 7,
+                "trad_total": 7,
+                "trad_median_pct": -1.72,
+                "tech_median_pct": -3.28,
+            },
+        }
+        e_sev = bot.build_def_embed_dict(payload=p_sev)
+        _assert_clean_embed(self, e_sev)
+        self.assertEqual(e_sev["color"], 0xEF4444)
+        self.assertIn("遇阻降级 ↓", e_sev["title"])
+        lines_sev = e_sev["description"].splitlines()
+        self.assertEqual(len(lines_sev), 4)
+        self.assertIn("🚨", lines_sev[3])
+        self.assertIn("S1/S2 易击穿禁抄底", lines_sev[3])
+        self.assertIn("ZenoView · 芝诺视界", e_sev["footer"]["text"])
+
+        # 2. RECOVERING -> warning 橙黄 + 第4行低开修复中
+        p_rec = dict(p_sev)
+        p_rec["broad_selloff"] = {
+            "level": "RECOVERING",
+            "trad_down_count": 6,
+            "trad_total": 7,
+            "trad_median_pct": -1.42,
+            "tech_median_pct": -2.10,
+        }
+        e_rec = bot.build_def_embed_dict(payload=p_rec)
+        _assert_clean_embed(self, e_rec)
+        self.assertEqual(e_rec["color"], 0xF59E0B)
+        lines_rec = e_rec["description"].splitlines()
+        self.assertEqual(len(lines_rec), 4)
+        self.assertIn("🟡", lines_rec[3])
+        self.assertIn("低开修复中", lines_rec[3])
+
+        # 3. MODERATE -> 第4行市场偏弱
+        p_mod = dict(p_sev)
+        p_mod["broad_selloff"] = {
+            "level": "MODERATE",
+            "trad_down_count": 5,
+            "trad_total": 7,
+            "trad_median_pct": -0.68,
+            "tech_median_pct": -1.25,
+        }
+        e_mod = bot.build_def_embed_dict(payload=p_mod)
+        _assert_clean_embed(self, e_mod)
+        lines_mod = e_mod["description"].splitlines()
+        self.assertEqual(len(lines_mod), 4)
+        self.assertIn("市场偏弱", lines_mod[3])
+
+        # 4. NONE -> 完全隐藏第4行（仅 3 行正文）
+        p_none = dict(p_sev)
+        p_none["broad_selloff"] = {"level": "NONE"}
+        e_none = bot.build_def_embed_dict(payload=p_none)
+        _assert_clean_embed(self, e_none)
+        lines_none = e_none["description"].splitlines()
+        self.assertEqual(len(lines_none), 3)
+        self.assertNotIn("普跌", e_none["description"])
+        self.assertNotIn("市场偏弱", e_none["description"])
+
+        # 5. 验证 fetch_unified_macro_risk 同源优先 + 8789 不可达静默回退本地
+        hit = ddf.fetch_unified_macro_risk(
+            http_get_fn=lambda url, timeout: (200, json.dumps(p_sev, ensure_ascii=False))
+        )
+        self.assertEqual(hit["source"], "api_8789")
+        self.assertEqual(hit["defensive_factor"]["score_pp"], 3.79)
+
+        with tempfile.TemporaryDirectory() as td:
+            with open(os.path.join(td, "latest_radar_snapshot.json"), "w", encoding="utf-8") as f:
+                json.dump({
+                    "updated_at_et": "2026-12-10 10:30:00",
+                    "session_code": "REGULAR",
+                    "vix_regime": {"vix_spot": 21.0},
+                    "tickers": {"SPY": {"last": 710.0, "vwap": 712.0}, "QQQ": {"last": 640.0, "vwap": 643.0}},
+                }, f)
+            with open(os.path.join(td, "live_quotes.json"), "w", encoding="utf-8") as f:
+                json.dump({
+                    "updated_et": "2026-12-10 10:32:00",
+                    "session": "REGULAR",
+                    "q": {
+                        "KO": {"p": 95.0, "c": 0.4},
+                        "PEP": {"p": 134.0, "c": 0.3},
+                        "MCD": {"p": 280.0, "c": 0.2},
+                        "LLY": {"p": 1380.0, "c": 0.1},
+                        "VIXY": {"p": 20.0, "c": 3.0},
+                        "SOXL": {"p": 35.0, "c": -2.5},
+                        "SMH": {"p": 420.0, "c": -1.2},
+                        "NVDA": {"p": 129.0, "c": -1.5},
+                        "QQQ": {"p": 640.0, "c": -0.9},
+                    },
+                }, f)
+
+            def _boom(_url, _timeout):
+                raise OSError("8789 down")
+
+            fb = ddf.fetch_unified_macro_risk(cache_dir=td, http_get_fn=_boom)
+            self.assertTrue(fb["available"])
+            self.assertEqual(fb["source"], "local_fallback")
+            self.assertTrue(fb["defensive_factor"]["available"])
 
 
 if __name__ == "__main__":
