@@ -1,48 +1,125 @@
 {
-  "updated_at_ts": 1796912247.989,
-  "updated_at_et": "12-10 09:17 ET",
-  "updated_at_kst": "23:17 KST",
+  "updated_at_ts": 1796912356.695,
+  "updated_at_et": "12-10 09:19 ET",
+  "updated_at_kst": "23:19 KST",
   "macro_calendar": [
     {
-      "event_id": "1599971",
-      "name": "美国11月核心CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI m/m",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "2.9%",
-      "actual": "2.9%",
-      "unit": "%",
-      "status": "released",
+      "previous": "0.3%",
+      "forecast": "0.2%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     },
     {
-      "event_id": "1599970",
-      "name": "美国11月CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI y/y",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "3.7%",
-      "actual": "3.7%",
-      "unit": "%",
-      "status": "released",
+      "previous": "2.6%",
+      "forecast": "2.9%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI m/m",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "0.4%",
+      "forecast": "-0.1%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI y/y",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "3.7%",
+      "forecast": "3.7%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210221902277800",
+      "title": "美国总统特朗普：（关于利率）他们这样做伤害了国家。",
+      "summary": "美国总统特朗普：（关于利率）他们这样做伤害了国家。",
+      "keywords": [
+        "特朗普"
+      ],
+      "pub_ts": 1796912342.0,
+      "time_et": "12-10 09:19 ET",
+      "time_bj": "22:19 BJ",
+      "time_kst": "23:19 KST",
+      "time_display": "09:19 ET / 22:19 BJ"
+    },
+    {
+      "id": "20261210221850430800",
+      "title": "美国总统特朗普：（谈及利率）感到失望。",
+      "summary": "美国总统特朗普：（谈及利率）感到失望。",
+      "keywords": [
+        "特朗普"
+      ],
+      "pub_ts": 1796912330.0,
+      "time_et": "12-10 09:18 ET",
+      "time_bj": "22:18 BJ",
+      "time_kst": "23:18 KST",
+      "time_display": "09:18 ET / 22:18 BJ"
+    },
+    {
+      "id": "20261210221833103800",
+      "title": "美国总统特朗普：利率应该更低。",
+      "summary": "美国总统特朗普：利率应该更低。",
+      "keywords": [
+        "特朗普"
+      ],
+      "pub_ts": 1796912313.0,
+      "time_et": "12-10 09:18 ET",
+      "time_bj": "22:18 BJ",
+      "time_kst": "23:18 KST",
+      "time_display": "09:18 ET / 22:18 BJ"
+    },
     {
       "id": "20261210221232895800",
       "title": "财料",
@@ -347,45 +424,6 @@
       "time_bj": "21:14 BJ",
       "time_kst": "22:14 KST",
       "time_display": "08:14 ET / 21:14 BJ"
-    },
-    {
-      "id": "20261210210601128800",
-      "title": "美联储拟敲定大行资本新规，华尔街会迎来回购潮吗？",
-      "summary": "花旗今年前三季度已回购133亿美元股票。美联储准备表决的新规，可能让部分银行腾出更多资本，但回购只是银行可以选择的一种用途。",
-      "keywords": [
-        "美联储"
-      ],
-      "pub_ts": 1796907961.0,
-      "time_et": "12-10 08:06 ET",
-      "time_bj": "21:06 BJ",
-      "time_kst": "22:06 KST",
-      "time_display": "08:06 ET / 21:06 BJ"
-    },
-    {
-      "id": "20261210210258296800",
-      "title": "回购价上限668元/股！国产GPU厂商拟斥资1亿至2亿元回购 | 盘后公告精选",
-      "summary": "国产GPU厂商拟斥资1亿至2亿元回购；航运巨头旗下公司订造12艘集装箱船；半导体材料股筹划并购，股票及可转债明起停牌……今日盘后有哪些值得关注的公告？",
-      "keywords": [
-        "半导体"
-      ],
-      "pub_ts": 1796907778.0,
-      "time_et": "12-10 08:02 ET",
-      "time_bj": "21:02 BJ",
-      "time_kst": "22:02 KST",
-      "time_display": "08:02 ET / 21:02 BJ"
-    },
-    {
-      "id": "20261210205859329800",
-      "title": "【东方金诚首席宏观分析师王青：2027年央行有可能实施全面降息降准】 12月10日讯，中…",
-      "summary": "【东方金诚首席宏观分析师王青：2027年央行有可能实施全面降息降准】 12月10日讯，中央经济工作会议12月9日至10日在北京举行，分析当前经济形势，部署2027年经济工作。东方金诚首席宏观分析师王青表示，本次会议要求2027年“实施更加积极有效的财政政策”。这一提法也与此前的“更加积极的财政政策”有所不同。这主要是指2027年财政政策在保持更加积极政策取向的同时，会更加重视政策效能，而非显著加大政策力度，重点包括财政资金投向要更加精准，优先投向消费扩容、现代化产业建设、民生保障、重点基建、基层“三保”等领域。王青认为， 2027年货币政策会进一步打通政策利率向信贷、债券市场的传导链条，强化与财政贴息、风险分担等政策协同，打通宽货币向宽信用的传导堵点，提振企业和居民融资需求。 他表示，需要指出的是，当前外部环境不确定性较大，2027年宏观政策还会具有较强的“因势而动、相机抉择”特征。“ 我们判断，着眼于大力提振内需，努力稳住房地产市场，央行有可能实施全面降息降准，其中，降息幅度将为10到20个基点，降准幅度将为0.5个百分点。 ”",
-      "keywords": [
-        "降息"
-      ],
-      "pub_ts": 1796907539.0,
-      "time_et": "12-10 07:58 ET",
-      "time_bj": "20:58 BJ",
-      "time_kst": "21:58 KST",
-      "time_display": "07:58 ET / 20:58 BJ"
     }
   ],
   "ticker_news": {
@@ -1057,11 +1095,18 @@
     ],
     "AVGO": [
       {
-        "title": "Chip stocks mixed as market digests AI financing concerns, hawkish Fed signals",
+        "title": "Neoclouds and chip stocks mixed as market digests AI financing concerns, hawkish Fed signals",
         "url": "https://finance.yahoo.com/markets/article/chip-stock-declines-as-market-digests-hawkish-fed-133138667.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 08:31 ET",
         "pub_ts": 1796909498.0
+      },
+      {
+        "title": "Stock Market Today: Dow Sells Off 600 Points On Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
+        "url": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-sells.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 09:10 ET",
+        "pub_ts": 1796911846.0
       },
       {
         "title": "Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles",
@@ -1069,13 +1114,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 08:26 ET",
         "pub_ts": 1796909160.0
-      },
-      {
-        "title": "Stock Market Today: Dow Falls Ahead Of Inflation Report; Broadcom, Nvidia Are Key Market Movers (Live Coverage)",
-        "url": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-falls.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:10 ET",
-        "pub_ts": 1796908212.0
       },
       {
         "title": "Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due",
@@ -3129,6 +3167,13 @@
         "pub_ts": 1796900400.0
       },
       {
+        "title": "Avenzo Therapeutics to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
+        "url": "https://finance.yahoo.com/healthcare/articles/avenzo-therapeutics-participate-45th-annual-140000334.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 09:00 ET",
+        "pub_ts": 1796911200.0
+      },
+      {
         "title": "A Fintech VC Says AI and Stablecoins Make “a Perfect Storm” for Incumbents. Bad Sign for JPMorgan and Visa?",
         "url": "https://www.tikr.com/blog/a-fintech-vc-says-ai-and-stablecoins-make-a-perfect-storm-for-incumbents-bad-sign-for-jpmorgan-and-visa?ref=yahoofinance&tlnk=yf-261210-3qfhg373&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3148,13 +3193,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 07:30 ET",
         "pub_ts": 1796905800.0
-      },
-      {
-        "title": "Retail investors have a lot of AI exposure",
-        "url": "https://www.axios.com/2026/12/10/ai-stocks-retail-investors#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 07:10 ET",
-        "pub_ts": 1796904605.0
       }
     ],
     "WMT": [
@@ -3233,6 +3271,13 @@
     ],
     "PEP": [
       {
+        "title": "The One Number PepsiCo Stock Investors Should Watch",
+        "url": "https://www.trefis.com/stock/pep/articles/633570/the-one-number-pepsico-stock-investors-should-watch/2026-12-10?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:11 ET",
+        "pub_ts": 1796908263.0
+      },
+      {
         "title": "PepsiCo Reshuffles its U.S. Leadership and Halts Supply Chain Overhaul. Its Shares Edged Down.",
         "url": "https://www.ibtimes.com/pepsico-us-leadership-distribution-integration-halted-3810718?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3259,13 +3304,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 13:44 ET",
         "pub_ts": 1796841881.0
-      },
-      {
-        "title": "Leading Belgian Non-Alcoholic Elixir Company Opius Announces $3.3 Million Equity Financing Round Led by Albert Baladi",
-        "url": "https://finance.yahoo.com/small-business/articles/leading-belgian-non-alcoholic-elixir-160100699.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 11:01 ET",
-        "pub_ts": 1796832060.0
       }
     ],
     "CAT": [
@@ -3321,6 +3359,13 @@
         "pub_ts": 1796908498.0
       },
       {
+        "title": "TIME Names the 2026 TIME Person of the Year: Dario Amodei",
+        "url": "https://finance.yahoo.com/technology/ai/articles/time-names-2026-time-person-135800242.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:58 ET",
+        "pub_ts": 1796911080.0
+      },
+      {
         "title": "Anthropic Rated Outperform On Long-Term Enterprise Software Opportunity. New IPO Rises In Buy Zone.",
         "url": "https://finance.yahoo.com/m/6817f147-f0b3-3843-be71-e37c4c49f314/anthropic-rated-outperform-on.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3333,13 +3378,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 08:04 ET",
         "pub_ts": 1796907893.0
-      },
-      {
-        "title": "ANT Stock Alert: Anthropic Just Got Two Stunning 'Buy' Ratings",
-        "url": "https://finance.yahoo.com/technology/ai/articles/ant-stock-alert-anthropic-just-123409726.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 07:34 ET",
-        "pub_ts": 1796906049.0
       }
     ],
     "XAUUSD": [
@@ -3475,14 +3513,14 @@
   "ticker_news_ts": {
     "DIA": 1796912247.989155,
     "IWM": 1796912247.989155,
-    "SOXX": 1796910713.2851064,
+    "SOXX": 1796912356.6951654,
     "SPY": 1796912247.989155,
     "QQQ": 1796912247.989155,
-    "KORU": 1796910713.2851064,
-    "SOXL": 1796910713.2851064,
-    "SMH": 1796910713.2851064,
-    "KSTR": 1796910713.2851064,
-    "TLT": 1796910713.2851064,
+    "KORU": 1796912356.6951654,
+    "SOXL": 1796912356.6951654,
+    "SMH": 1796912356.6951654,
+    "KSTR": 1796912356.6951654,
+    "TLT": 1796912356.6951654,
     "SQQQ": 1796911715.6766,
     "GLD": 1796911715.6766,
     "IGV": 1796911331.576003,
@@ -3491,9 +3529,9 @@
     "NVDA": 1796912127.3775723,
     "TSM": 1796912127.3775723,
     "AMD": 1796912127.3775723,
-    "AVGO": 1796910713.2851064,
+    "AVGO": 1796912356.6951654,
     "AMAT": 1796911715.6766,
-    "QCOM": 1796910713.2851064,
+    "QCOM": 1796912356.6951654,
     "MSFT": 1796911715.6766,
     "GOOGL": 1796912127.3775723,
     "ASML": 1796912127.3775723,
@@ -3515,13 +3553,13 @@
     "AAOI": 1796912247.989155,
     "LITE": 1796912247.989155,
     "GLW": 1796912247.989155,
-    "ASTS": 1796910713.2851064,
+    "ASTS": 1796912356.6951654,
     "FN": 1796912247.989155,
     "SPCX": 1796912247.989155,
     "RKLB": 1796910986.4666548,
     "FLY": 1796910986.4666548,
     "LUNR": 1796911331.576003,
-    "NASA": 1796910713.2851064,
+    "NASA": 1796912356.6951654,
     "KO": 1796910986.4666548,
     "INTC": 1796910986.4666548,
     "AXP": 1796910986.4666548,
@@ -3547,12 +3585,12 @@
     "MCD": 1796912247.989155,
     "NKE": 1796912247.989155,
     "V": 1796912247.989155,
-    "JPM": 1796910713.2851064,
-    "WMT": 1796910713.2851064,
-    "XOM": 1796910713.2851064,
-    "PEP": 1796910713.2851064,
-    "CAT": 1796910713.2851064,
-    "ANT": 1796910713.2851064,
+    "JPM": 1796912356.6951654,
+    "WMT": 1796912356.6951654,
+    "XOM": 1796912356.6951654,
+    "PEP": 1796912356.6951654,
+    "CAT": 1796912356.6951654,
+    "ANT": 1796912356.6951654,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796912247.989155,
     "SKHYNIX": 1796911331.576003,
@@ -3574,10 +3612,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
-    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
-    "event_name": "美国11月核心CPI同比",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Core CPI m/m",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
