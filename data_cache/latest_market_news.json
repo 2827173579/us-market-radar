@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796869819.873,
-  "updated_at_et": "12-09 21:30 ET",
-  "updated_at_kst": "11:30 KST",
+  "updated_at_ts": 1796870088.968,
+  "updated_at_et": "12-09 21:34 ET",
+  "updated_at_kst": "11:34 KST",
   "macro_calendar": [
     {
       "event_id": "1599955",
@@ -24,6 +24,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210103301906800",
+      "title": "众议院先行通过临时拨款法案，参议院谈判仍卡在伊朗问题",
+      "summary": "随着拨款期限逼近，民主党内部策略出现分歧！众议院求稳，参议院则希望借机施压特朗普。两党能否就相关条款妥协，将决定政府能否避免停摆。点击查看...",
+      "keywords": [
+        "特朗普"
+      ],
+      "pub_ts": 1796869981.0,
+      "time_et": "12-09 21:33 ET",
+      "time_bj": "10:33 BJ",
+      "time_kst": "11:33 KST",
+      "time_display": "21:33 ET / 10:33 BJ"
+    },
     {
       "id": "20261210100743504800",
       "title": "【期货盯盘神器专属文章】市场深谈：美联储这次加息，是不是加错了方向？阿波罗首席经济学家斯…",
@@ -361,20 +374,6 @@
       "time_bj": "07:09 BJ",
       "time_kst": "08:09 KST",
       "time_display": "18:09 ET / 07:09 BJ"
-    },
-    {
-      "id": "20261210065000001800",
-      "title": "【今日重点关注的财经数据与事件：2026年12月10日 周四】 ① 待定 国内成品油开启…",
-      "summary": "【今日重点关注的财经数据与事件：2026年12月10日 周四】 ① 待定 国内成品油开启新一轮调价窗口 ② 15:00 德国11月CPI月率终值 ③ 16:30 瑞士央行公布利率决议 ④ 21:30 美国11月未季调CPI年率 ⑤ 21:30 美国11月季调后CPI月率 ⑥ 21:30 美国至12月5日当周初请失业金人数 ⑦ 21:30 美国11月季调后核心CPI月率 ⑧ 21:30 美国11月未季调核心CPI年率 ⑨ 23:00 美联储讨论修订大型银行风险加权资本要求 ⑩ 23:30 美国至12月4日当周EIA天然气库存",
-      "keywords": [
-        "美联储",
-        "CPI"
-      ],
-      "pub_ts": 1796856600.0,
-      "time_et": "12-09 17:50 ET",
-      "time_bj": "06:50 BJ",
-      "time_kst": "07:50 KST",
-      "time_display": "17:50 ET / 06:50 BJ"
     }
   ],
   "ticker_news": {
@@ -1201,6 +1200,13 @@
         "pub_ts": 1796856420.0
       },
       {
+        "title": "Investors are bailing on Marvell, but its CEO isn't",
+        "url": "https://www.thestreet.com/investing/stocks/investors-are-bailing-on-marvell-but-its-ceo-isnt?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 21:03 ET",
+        "pub_ts": 1796868180.0
+      },
+      {
         "title": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",
         "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/btc-coin-mstr-asst-hood-jump-google-research-bitcoin-quantum-threat/cN5ZZsIR9DB?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1220,13 +1226,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 18:28 ET",
         "pub_ts": 1796858882.0
-      },
-      {
-        "title": "Why Broadcom's Record Quarter Leaves Its $115 Billion AI Target in Question",
-        "url": "https://beincrypto.com/broadcom-record-quarter-ai-target-question/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 18:00 ET",
-        "pub_ts": 1796857200.0
       }
     ],
     "ASML": [
@@ -1372,6 +1371,13 @@
     ],
     "AMZN": [
       {
+        "title": "Amazon's latest grocery move puts Walmart and Costco on notice",
+        "url": "https://www.thestreet.com/retail/amazon-latest-grocery-move-walmart-and-costco-competition?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 21:17 ET",
+        "pub_ts": 1796869020.0
+      },
+      {
         "title": "Is Amazon Stock a Buy After AWS re:Invent?",
         "url": "https://www.fool.com/investing/2026/12/09/is-amazon-stock-a-buy-after-aws-re-invent/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1398,13 +1404,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:01 ET",
         "pub_ts": 1796842864.0
-      },
-      {
-        "title": "Autonomous Last-Mile Delivery Market Forecast to Grow from $2.01 Billion (2026) to $6.82 Billion by 2032, Profiling Amazon, Starship Technologies, Nuro, Zipline, Wing & 27 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/articles/autonomous-last-mile-delivery-market-184600166.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:46 ET",
-        "pub_ts": 1796841960.0
       }
     ],
     "PLTR": [
@@ -3470,30 +3469,30 @@
     "KORU": 1796869541.1703272,
     "SOXL": 1796869436.8729367,
     "SMH": 1796869436.8729367,
-    "KSTR": 1796868342.475829,
-    "TLT": 1796868342.475829,
-    "SQQQ": 1796868342.475829,
-    "GLD": 1796868342.475829,
-    "IGV": 1796868342.475829,
+    "KSTR": 1796870088.9675584,
+    "TLT": 1796870088.9675584,
+    "SQQQ": 1796870088.9675584,
+    "GLD": 1796870088.9675584,
+    "IGV": 1796870088.9675584,
     "SOXS": 1796868808.4957767,
-    "VIXY": 1796868342.475829,
+    "VIXY": 1796870088.9675584,
     "NVDA": 1796868808.4957767,
     "TSM": 1796868808.4957767,
     "AMD": 1796868808.4957767,
     "AVGO": 1796869436.8729367,
-    "AMAT": 1796868342.475829,
+    "AMAT": 1796870088.9675584,
     "QCOM": 1796869436.8729367,
-    "MSFT": 1796868342.475829,
-    "GOOGL": 1796868342.475829,
-    "ASML": 1796868342.475829,
-    "KOSPI": 1796868342.475829,
-    "META": 1796868342.475829,
-    "AAPL": 1796868342.475829,
-    "AMZN": 1796868342.475829,
-    "PLTR": 1796868342.475829,
-    "CRWV": 1796868342.475829,
+    "MSFT": 1796870088.9675584,
+    "GOOGL": 1796870088.9675584,
+    "ASML": 1796870088.9675584,
+    "KOSPI": 1796870088.9675584,
+    "META": 1796870088.9675584,
+    "AAPL": 1796870088.9675584,
+    "AMZN": 1796870088.9675584,
+    "PLTR": 1796870088.9675584,
+    "CRWV": 1796870088.9675584,
     "NBIS": 1796868808.4957767,
-    "NOW": 1796868342.475829,
+    "NOW": 1796870088.9675584,
     "BE": 1796868808.4957767,
     "APLD": 1796868808.4957767,
     "VST": 1796868808.4957767,
@@ -3514,10 +3513,10 @@
     "KO": 1796868808.4957767,
     "INTC": 1796869009.388067,
     "AXP": 1796869436.8729367,
-    "VRT": 1796868342.475829,
-    "DELL": 1796868342.475829,
-    "CEG": 1796868342.475829,
-    "TSLA": 1796868342.475829,
+    "VRT": 1796870088.9675584,
+    "DELL": 1796870088.9675584,
+    "CEG": 1796870088.9675584,
+    "TSLA": 1796870088.9675584,
     "HPE": 1796868808.4957767,
     "OKLO": 1796869009.388067,
     "FPS": 1796869009.388067,
@@ -3531,7 +3530,7 @@
     "BTC-USD": 1796869436.8729367,
     "COIN": 1796869436.8729367,
     "LLY": 1796869436.8729367,
-    "ORCL": 1796868342.475829,
+    "ORCL": 1796870088.9675584,
     "MRNA": 1796869541.1703272,
     "MCD": 1796869436.8729367,
     "NKE": 1796869541.1703272,
@@ -3541,7 +3540,7 @@
     "XOM": 1796869541.1703272,
     "PEP": 1796869541.1703272,
     "CAT": 1796869541.1703272,
-    "ANT": 1796868342.475829,
+    "ANT": 1796870088.9675584,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796869436.8729367,
     "SKHYNIX": 1796869436.8729367,
