@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796873446.206,
-  "updated_at_et": "12-09 22:30 ET",
-  "updated_at_kst": "12:30 KST",
+  "updated_at_ts": 1796873514.763,
+  "updated_at_et": "12-09 22:31 ET",
+  "updated_at_kst": "12:31 KST",
   "macro_calendar": [
     {
       "event_id": "1599955",
@@ -940,8 +940,8 @@
         "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
         "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 21:52 ET",
-        "pub_ts": 1796871126.0
+        "time": "12-09 22:28 ET",
+        "pub_ts": 1796873294.0
       },
       {
         "title": "Asian stocks lifted by Fed rate optimism after latest hike",
@@ -958,18 +958,18 @@
         "pub_ts": 1796864522.0
       },
       {
+        "title": "China Executive Charged by US Sold Underwear Before Nvidia Chips",
+        "url": "https://finance.yahoo.com/technology/ai/articles/china-executive-charged-us-sold-004413194.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 19:44 ET",
+        "pub_ts": 1796863453.0
+      },
+      {
         "title": "U.S. stock futures turn sharply lower as Nscale delay sparks AI funding fears",
         "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-nvidia-004018960.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 19:40 ET",
         "pub_ts": 1796863218.0
-      },
-      {
-        "title": "Nvidia just issued a slew of new warnings about problems with its business",
-        "url": "https://finance.yahoo.com/technology/articles/nvidia-just-issued-slew-warnings-003814192.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 19:38 ET",
-        "pub_ts": 1796863094.0
       }
     ],
     "TSM": [
@@ -2003,6 +2003,13 @@
     ],
     "SPCX": [
       {
+        "title": "Is Space Exploration Technologies (SPCX) Undervalued After Tesla Halted Merger Talks?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/space-exploration-technologies-spcx-undervalued-031236719.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 22:12 ET",
+        "pub_ts": 1796872356.0
+      },
+      {
         "title": "Dec. 16 Could Be a Huge Day for SpaceX Stock",
         "url": "https://www.fool.com/investing/2026/12/09/dec-16-could-be-a-huge-day-for-spacex-stock/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2029,13 +2036,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 19:25 ET",
         "pub_ts": 1796862301.0
-      },
-      {
-        "title": "Musk Jealous? He Calls YouTube “the Best Dataset” for AI Training. That’s Alphabet’s Edge as Grok Imagine Gains Traction",
-        "url": "https://www.tikr.com/blog/musk-jealous-he-calls-youtube-the-best-dataset-for-ai-training-thats-alphabets-edge-as-grok-imagine-gains-traction?ref=yahoofinance&tlnk=yf-261209-mgcw8c46&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 18:35 ET",
-        "pub_ts": 1796859323.0
       }
     ],
     "RKLB": [
@@ -3477,11 +3477,11 @@
     "SQQQ": 1796873260.965202,
     "GLD": 1796873260.965202,
     "IGV": 1796873260.965202,
-    "SOXS": 1796871997.3560386,
+    "SOXS": 1796873514.762887,
     "VIXY": 1796873260.965202,
-    "NVDA": 1796871997.3560386,
-    "TSM": 1796871997.3560386,
-    "AMD": 1796871997.3560386,
+    "NVDA": 1796873514.762887,
+    "TSM": 1796873514.762887,
+    "AMD": 1796873514.762887,
     "AVGO": 1796872632.6849444,
     "AMAT": 1796873260.965202,
     "QCOM": 1796872632.6849444,
@@ -3494,33 +3494,33 @@
     "AMZN": 1796873260.965202,
     "PLTR": 1796873260.965202,
     "CRWV": 1796873260.965202,
-    "NBIS": 1796871997.3560386,
+    "NBIS": 1796873514.762887,
     "NOW": 1796873260.965202,
-    "BE": 1796871997.3560386,
-    "APLD": 1796871997.3560386,
-    "VST": 1796871997.3560386,
-    "COHR": 1796871997.3560386,
-    "CRDO": 1796871997.3560386,
-    "MRVL": 1796871997.3560386,
-    "AXTI": 1796871997.3560386,
-    "AAOI": 1796871997.3560386,
-    "LITE": 1796871997.3560386,
-    "GLW": 1796871997.3560386,
-    "ASTS": 1796871997.3560386,
-    "FN": 1796871997.3560386,
-    "SPCX": 1796871997.3560386,
-    "RKLB": 1796871997.3560386,
-    "FLY": 1796871997.3560386,
+    "BE": 1796873514.762887,
+    "APLD": 1796873514.762887,
+    "VST": 1796873514.762887,
+    "COHR": 1796873514.762887,
+    "CRDO": 1796873514.762887,
+    "MRVL": 1796873514.762887,
+    "AXTI": 1796873514.762887,
+    "AAOI": 1796873514.762887,
+    "LITE": 1796873514.762887,
+    "GLW": 1796873514.762887,
+    "ASTS": 1796873514.762887,
+    "FN": 1796873514.762887,
+    "SPCX": 1796873514.762887,
+    "RKLB": 1796873514.762887,
+    "FLY": 1796873514.762887,
     "LUNR": 1796872632.6849444,
-    "NASA": 1796871997.3560386,
-    "KO": 1796871997.3560386,
+    "NASA": 1796873514.762887,
+    "KO": 1796873514.762887,
     "INTC": 1796872214.4869864,
     "AXP": 1796872632.6849444,
     "VRT": 1796873260.965202,
     "DELL": 1796873260.965202,
     "CEG": 1796873260.965202,
     "TSLA": 1796873260.965202,
-    "HPE": 1796871997.3560386,
+    "HPE": 1796873514.762887,
     "OKLO": 1796872214.4869864,
     "FPS": 1796872214.4869864,
     "MU": 1796872632.6849444,
@@ -3548,7 +3548,7 @@
     "TQQQ": 1796872632.6849444,
     "SKHYNIX": 1796872632.6849444,
     "SAMSUNG": 1796872632.6849444,
-    "AEHR": 1796871997.3560386
+    "AEHR": 1796873514.762887
   },
   "opex_shield": {
     "date": "2026-12-09",
