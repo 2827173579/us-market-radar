@@ -1,8 +1,28 @@
 {
-  "updated_at_ts": 1796861877.256,
-  "updated_at_et": "12-09 19:17 ET",
-  "updated_at_kst": "09:17 KST",
-  "macro_calendar": [],
+  "updated_at_ts": 1796861953.969,
+  "updated_at_et": "12-09 19:19 ET",
+  "updated_at_kst": "09:19 KST",
+  "macro_calendar": [
+    {
+      "event_id": "1599955",
+      "name": "美国FOMC利率决策(下限)",
+      "country": "美国",
+      "star": 5,
+      "pub_time_ts": 1796842800.0,
+      "pub_time_et": "12-09 14:00 ET",
+      "pub_time_bj": "03:00 BJ",
+      "pub_time_kst": "04:00 KST",
+      "previous": "3.75%",
+      "forecast": "4%",
+      "actual": "4%",
+      "unit": "%",
+      "status": "released",
+      "minutes_left": 0,
+      "impact_tone": "bearish",
+      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
+      "source": "wscn"
+    }
+  ],
   "macro_flashes": [
     {
       "id": "20261210080548573800",
@@ -1137,6 +1157,13 @@
     ],
     "MSFT": [
       {
+        "title": "Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI",
+        "url": "https://www.marketbeat.com/instant-alerts/event-microsoft-says-large-copilot-deployments-rose-eightfold-as-companies-embrace-ai-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 19:13 ET",
+        "pub_ts": 1796861619.0
+      },
+      {
         "title": "Microsoft Security Shock Puts Check Point Stock In Focus",
         "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-security-shock-puts-check-221100798.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1163,13 +1190,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:23 ET",
         "pub_ts": 1796844188.0
-      },
-      {
-        "title": "Musk Sees GPU Rents “Increase Significantly.” IREN Rented Microsoft Its Biggest Block at $9.7 Million per MW",
-        "url": "https://www.tikr.com/blog/musk-sees-gpu-rents-increase-significantly-iren-rented-microsoft-its-biggest-block-at-9-7-million-per-mw?ref=yahoofinance&tlnk=yf-261209-84m44whp&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:35 ET",
-        "pub_ts": 1796841334.0
       }
     ],
     "GOOGL": [
@@ -1179,6 +1199,13 @@
         "source": "Yahoo Finance",
         "time": "12-09 17:47 ET",
         "pub_ts": 1796856420.0
+      },
+      {
+        "title": "Musk Jealous? He Calls YouTube “the Best Dataset” for AI Training. That’s Alphabet’s Edge as Grok Imagine Gains Traction",
+        "url": "https://www.tikr.com/blog/musk-jealous-he-calls-youtube-the-best-dataset-for-ai-training-thats-alphabets-edge-as-grok-imagine-gains-traction?ref=yahoofinance&tlnk=yf-261209-mgcw8c46&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 18:35 ET",
+        "pub_ts": 1796859323.0
       },
       {
         "title": "Why Bitcoin Is Gaining Again",
@@ -1200,13 +1227,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 17:58 ET",
         "pub_ts": 1796857123.0
-      },
-      {
-        "title": "Is Alphabet Inc. (GOOGL) One of the Best AI Investments to Buy for 2027?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-inc-googl-one-best-224852642.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 17:48 ET",
-        "pub_ts": 1796856532.0
       }
     ],
     "ASML": [
@@ -3293,8 +3313,8 @@
         "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
         "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures%3A-nvidia.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 18:46 ET",
-        "pub_ts": 1796859979.0
+        "time": "12-09 18:50 ET",
+        "pub_ts": 1796860222.0
       },
       {
         "title": "Prediction: This Will Be Anthropic's Stock Price by the End of 2027",
@@ -3450,30 +3470,30 @@
     "KORU": 1796861591.6778073,
     "SOXL": 1796861591.6778073,
     "SMH": 1796861591.6778073,
-    "KSTR": 1796860389.3729053,
-    "TLT": 1796860389.3729053,
-    "SQQQ": 1796860389.3729053,
-    "GLD": 1796860389.3729053,
-    "IGV": 1796860389.3729053,
+    "KSTR": 1796861953.969325,
+    "TLT": 1796861953.969325,
+    "SQQQ": 1796861953.969325,
+    "GLD": 1796861953.969325,
+    "IGV": 1796861953.969325,
     "SOXS": 1796860629.788971,
-    "VIXY": 1796860389.3729053,
+    "VIXY": 1796861953.969325,
     "NVDA": 1796860629.788971,
     "TSM": 1796860629.788971,
     "AMD": 1796860629.788971,
     "AVGO": 1796861319.7948983,
-    "AMAT": 1796860389.3729053,
+    "AMAT": 1796861953.969325,
     "QCOM": 1796861319.7948983,
-    "MSFT": 1796860389.3729053,
-    "GOOGL": 1796860389.3729053,
-    "ASML": 1796860389.3729053,
-    "KOSPI": 1796860389.3729053,
-    "META": 1796860389.3729053,
-    "AAPL": 1796860389.3729053,
-    "AMZN": 1796860389.3729053,
-    "PLTR": 1796860389.3729053,
-    "CRWV": 1796860389.3729053,
+    "MSFT": 1796861953.969325,
+    "GOOGL": 1796861953.969325,
+    "ASML": 1796861953.969325,
+    "KOSPI": 1796861953.969325,
+    "META": 1796861953.969325,
+    "AAPL": 1796861953.969325,
+    "AMZN": 1796861953.969325,
+    "PLTR": 1796861953.969325,
+    "CRWV": 1796861953.969325,
     "NBIS": 1796860629.788971,
-    "NOW": 1796860389.3729053,
+    "NOW": 1796861953.969325,
     "BE": 1796860629.788971,
     "APLD": 1796860629.788971,
     "VST": 1796860629.788971,
@@ -3494,10 +3514,10 @@
     "KO": 1796860733.4925752,
     "INTC": 1796861008.9033883,
     "AXP": 1796861319.7948983,
-    "VRT": 1796860389.3729053,
-    "DELL": 1796860389.3729053,
-    "CEG": 1796860389.3729053,
-    "TSLA": 1796860389.3729053,
+    "VRT": 1796861953.969325,
+    "DELL": 1796861953.969325,
+    "CEG": 1796861953.969325,
+    "TSLA": 1796861953.969325,
     "HPE": 1796860733.4925752,
     "OKLO": 1796861008.9033883,
     "FPS": 1796861008.9033883,
@@ -3511,7 +3531,7 @@
     "BTC-USD": 1796861319.7948983,
     "COIN": 1796861319.7948983,
     "LLY": 1796861319.7948983,
-    "ORCL": 1796860389.3729053,
+    "ORCL": 1796861953.969325,
     "MRNA": 1796861591.6778073,
     "MCD": 1796861319.7948983,
     "NKE": 1796861591.6778073,
@@ -3521,7 +3541,7 @@
     "XOM": 1796861591.6778073,
     "PEP": 1796861591.6778073,
     "CAT": 1796861591.6778073,
-    "ANT": 1796860389.3729053,
+    "ANT": 1796861953.969325,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796861319.7948983,
     "SKHYNIX": 1796861319.7948983,
@@ -3543,10 +3563,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "idle_with_flash",
-    "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (19:05 ET / 08:05 BJ) [CPI]：美国11月CPI今夜公布，整体通胀可能转负，核心压力却仍在扩散，政策拐点远没有标题里那么近。美国政府停摆风险逼近，可能制造新的数据盲区。点击查看...",
-    "event_name": "",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
+    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
+    "event_name": "美国FOMC利率决策(下限)",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
