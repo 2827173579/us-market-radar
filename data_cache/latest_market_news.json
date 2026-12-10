@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796882087.458,
-  "updated_at_et": "12-10 00:54 ET",
-  "updated_at_kst": "14:54 KST",
+  "updated_at_ts": 1796882189.092,
+  "updated_at_et": "12-10 00:56 ET",
+  "updated_at_kst": "14:56 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 456,
+      "minutes_left": 454,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 456,
+      "minutes_left": 454,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -3550,12 +3550,12 @@
     "MSTR": 1796882087.457609,
     "SNDK": 1796882087.457609,
     "CRWD": 1796882087.457609,
-    "BTC-USD": 1796880624.4818497,
-    "COIN": 1796880624.4818497,
-    "LLY": 1796880624.4818497,
+    "BTC-USD": 1796882189.092251,
+    "COIN": 1796882189.092251,
+    "LLY": 1796882189.092251,
     "ORCL": 1796881207.391215,
     "MRNA": 1796880839.7605817,
-    "MCD": 1796880624.4818497,
+    "MCD": 1796882189.092251,
     "NKE": 1796880839.7605817,
     "V": 1796880839.7605817,
     "JPM": 1796880839.7605817,
@@ -3586,10 +3586,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 456 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 454 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 456,
+    "minutes_left": 454,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
