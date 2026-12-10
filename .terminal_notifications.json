@@ -2,7 +2,7 @@
   {
     "id": "TP_FLY_2026-12-10",
     "date_et": "2026-12-10",
-    "time": "12-10 06:43",
+    "time": "12-10 06:46",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
@@ -17,22 +17,22 @@
   {
     "id": "TP_VIXY_2026-12-10",
     "date_et": "2026-12-10",
-    "time": "12-10 06:43",
+    "time": "12-10 06:46",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
     "ticker": "VIXY",
     "name": "短期恐慌指数",
     "cat": "黑天鹅对冲",
-    "price": 19.44,
+    "price": 19.455,
     "pct_change": -2.5290867283076985,
     "title": "🟣 VIXY (短期恐慌指数) 极度超买，触发高位减仓指令",
-    "desc": "偏离 MA50 +4.9%，RSI 48.5，进入极端冲顶兑现区，建议分批减半锁定利润！"
+    "desc": "偏离 MA50 +5.0%，RSI 48.5，进入极端冲顶兑现区，建议分批减半锁定利润！"
   },
   {
     "id": "WEATHER_暴雨空仓_2026-12-10",
     "date_et": "2026-12-10",
-    "time": "12-10 06:43",
+    "time": "12-10 06:46",
     "category": "macro_weather",
     "cat_label": "⛅ 宏观气象",
     "level": "info",
