@@ -1,29 +1,42 @@
 {
-  "updated_at_ts": 1796861185.202,
-  "updated_at_et": "12-09 19:06 ET",
-  "updated_at_kst": "09:06 KST",
+  "updated_at_ts": 1796861319.795,
+  "updated_at_et": "12-09 19:08 ET",
+  "updated_at_kst": "09:08 KST",
   "macro_calendar": [
     {
-      "event_id": "1599955",
-      "name": "美国FOMC利率决策(下限)",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "3.75%",
-      "forecast": "4%",
-      "actual": "4%",
-      "unit": "%",
-      "status": "released",
+      "previous": "4.00%",
+      "forecast": "4.25%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "bearish",
-      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210080548573800",
+      "title": "新闻交易员：一次负通胀读数，可能是今年最大的障眼法",
+      "summary": "美国11月CPI今夜公布，整体通胀可能转负，核心压力却仍在扩散，政策拐点远没有标题里那么近。美国政府停摆风险逼近，可能制造新的数据盲区。点击查看...",
+      "keywords": [
+        "CPI"
+      ],
+      "pub_ts": 1796861148.0,
+      "time_et": "12-09 19:05 ET",
+      "time_bj": "08:05 BJ",
+      "time_kst": "09:05 KST",
+      "time_display": "19:05 ET / 08:05 BJ"
+    },
     {
       "id": "20261210080123729800",
       "title": "韩国KOSPI指数盘初涨3.07%，SK海力士涨5.8%，三星电子涨超4%。",
@@ -362,22 +375,6 @@
       "time_bj": "05:35 BJ",
       "time_kst": "06:35 KST",
       "time_display": "16:35 ET / 05:35 BJ"
-    },
-    {
-      "id": "20261210052744188800",
-      "title": "【特朗普在美联储加息后发文：美联储正在全力扼杀美国经济】 12月10日讯，美国总统特朗普…",
-      "summary": "【特朗普在美联储加息后发文：美联储正在全力扼杀美国经济】 12月10日讯，美国总统特朗普在美联储议息结束后发文表示：美联储正在竭尽全力扼杀可能是美国历史上最伟大的经济。美联储不应该加息，而应该降息，并将由此节省的巨额资金用于偿还债务——这样，我们的利息成本就会降低，经济也将腾飞。这笔利息差额极其庞大。然而，美联储却说：“经济真的很强劲，让我们把它扼杀吧。”他们对通胀过度紧张，却没有意识到，成功不会导致通胀，愚蠢的决策才会。我们理应享有全球最低的利率，降低利率！",
-      "keywords": [
-        "美联储",
-        "降息",
-        "加息",
-        "特朗普"
-      ],
-      "pub_ts": 1796851664.0,
-      "time_et": "12-09 16:27 ET",
-      "time_bj": "05:27 BJ",
-      "time_kst": "06:27 KST",
-      "time_display": "16:27 ET / 05:27 BJ"
     }
   ],
   "ticker_news": {
@@ -1059,8 +1056,8 @@
         "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
         "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures%3A-nvidia.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 18:36 ET",
-        "pub_ts": 1796859386.0
+        "time": "12-09 18:50 ET",
+        "pub_ts": 1796860222.0
       },
       {
         "title": "Broadcom Inc. Q4 2026 Earnings Call: Recap of $AVGO Earnings, Stock Forecast",
@@ -2559,6 +2556,20 @@
     ],
     "MU": [
       {
+        "title": "Micron, Sandisk or Western Digital? Only One Memory Stock Gets My Money Through 2027",
+        "url": "https://www.tikr.com/blog/micron-sandisk-or-western-digital-only-one-memory-stock-gets-my-money-through-2027?ref=yahoofinance&tlnk=yf-261209-37mg9h6q&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 18:45 ET",
+        "pub_ts": 1796859959.0
+      },
+      {
+        "title": "Why Micron Stock Just Jumped",
+        "url": "https://www.fool.com/investing/2026/12/09/why-micron-stock-just-jumped/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 18:28 ET",
+        "pub_ts": 1796858882.0
+      },
+      {
         "title": "Micron Stock Is Rallying Today — What Top Analysts See Ahead of December 17 Earnings",
         "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-rallying-today-top-223843423.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2578,20 +2589,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 17:01 ET",
         "pub_ts": 1796853662.0
-      },
-      {
-        "title": "Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More Stocks That Explain Today’s Market",
-        "url": "https://finance.yahoo.com/m/f94f232b-66ef-3d10-96f5-61c2492c1c29/nvidia%2C-micron%2C-broadcom%2C.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:39 ET",
-        "pub_ts": 1796852340.0
-      },
-      {
-        "title": "MU Stock Alert: Veteran Bank Just Slashed Micron's Price Target by $500",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/mu-stock-alert-veteran-bank-192857572.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:28 ET",
-        "pub_ts": 1796844537.0
       }
     ],
     "SKHY": [
@@ -2633,6 +2630,13 @@
     ],
     "WDC": [
       {
+        "title": "Micron, Sandisk or Western Digital? Only One Memory Stock Gets My Money Through 2027",
+        "url": "https://www.tikr.com/blog/micron-sandisk-or-western-digital-only-one-memory-stock-gets-my-money-through-2027?ref=yahoofinance&tlnk=yf-261209-37mg9h6q&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 18:45 ET",
+        "pub_ts": 1796859959.0
+      },
+      {
         "title": "Arm vs. Western Digital: Which Stock Is a Better Buy for 2027?",
         "url": "https://www.fool.com/coverage/better-buy/2026/12/09/arm-vs-western-digital-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2659,13 +2663,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 11:21 ET",
         "pub_ts": 1796833294.0
-      },
-      {
-        "title": "Should Western Digital Stock Holders Sell Over One Risk?",
-        "url": "https://www.trefis.com/stock/wdc/articles/632454/should-western-digital-stock-holders-sell-over-one-risk/2026-12-09?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:52 ET",
-        "pub_ts": 1796831539.0
       }
     ],
     "STX": [
@@ -2744,6 +2741,13 @@
     ],
     "SNDK": [
       {
+        "title": "Micron, Sandisk or Western Digital? Only One Memory Stock Gets My Money Through 2027",
+        "url": "https://www.tikr.com/blog/micron-sandisk-or-western-digital-only-one-memory-stock-gets-my-money-through-2027?ref=yahoofinance&tlnk=yf-261209-37mg9h6q&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 18:45 ET",
+        "pub_ts": 1796859959.0
+      },
+      {
         "title": "Sandisk Sees Data Center at “Probably 60% of the Market” Within Two Years. Phones Matter Less and Less",
         "url": "https://www.tikr.com/blog/sandisk-sees-data-center-at-probably-60-of-the-market-within-two-years-phones-matter-less-and-less?ref=yahoofinance&tlnk=yf-261209-3xpxf65m&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2770,13 +2774,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:44 ET",
         "pub_ts": 1796845467.0
-      },
-      {
-        "title": "Sandisk Is the Second-Best Performing S&P 500 Stock This Year. It Could Be the Best in 2027.",
-        "url": "https://www.fool.com/investing/2026/12/09/sandisk-is-the-second-best-performing-s-and-p-500-stock-this-year-it-could-be-the-best-in-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:05 ET",
-        "pub_ts": 1796843101.0
       }
     ],
     "CRWD": [
@@ -2818,6 +2815,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Bitcoin holds No. 53 spot on the Roundtable 100",
+        "url": "https://www.thestreet.com/crypto/markets/bitcoin-holds-no-53-spot-on-the-roundtable-100?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 18:57 ET",
+        "pub_ts": 1796860620.0
+      },
+      {
         "title": "Why Bitcoin Is Gaining Again",
         "url": "https://www.fool.com/investing/2026/12/09/why-bitcoin-is-gaining-again/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2844,13 +2848,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 17:31 ET",
         "pub_ts": 1796855465.0
-      },
-      {
-        "title": "Bitcoin is down 45% since Ray Dalio's quantum warning",
-        "url": "https://www.thestreet.com/crypto/markets/bitcoin-is-down-45-since-ray-dalios-quantum-warning?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 17:30 ET",
-        "pub_ts": 1796855400.0
       }
     ],
     "COIN": [
@@ -3469,7 +3466,7 @@
     "IWM": 1796860000.6905627,
     "SOXX": 1796860000.6905627,
     "SPY": 1796860000.6905627,
-    "QQQ": 1796859788.7989626,
+    "QQQ": 1796861319.7948983,
     "KORU": 1796860000.6905627,
     "SOXL": 1796860000.6905627,
     "SMH": 1796860000.6905627,
@@ -3483,9 +3480,9 @@
     "NVDA": 1796860629.788971,
     "TSM": 1796860629.788971,
     "AMD": 1796860629.788971,
-    "AVGO": 1796859788.7989626,
+    "AVGO": 1796861319.7948983,
     "AMAT": 1796860389.3729053,
-    "QCOM": 1796859788.7989626,
+    "QCOM": 1796861319.7948983,
     "MSFT": 1796860389.3729053,
     "GOOGL": 1796860389.3729053,
     "ASML": 1796860389.3729053,
@@ -3512,11 +3509,11 @@
     "SPCX": 1796860629.788971,
     "RKLB": 1796860629.788971,
     "FLY": 1796860629.788971,
-    "LUNR": 1796859788.7989626,
+    "LUNR": 1796861319.7948983,
     "NASA": 1796860629.788971,
     "KO": 1796860733.4925752,
     "INTC": 1796861008.9033883,
-    "AXP": 1796859788.7989626,
+    "AXP": 1796861319.7948983,
     "VRT": 1796860389.3729053,
     "DELL": 1796860389.3729053,
     "CEG": 1796860389.3729053,
@@ -3524,19 +3521,19 @@
     "HPE": 1796860733.4925752,
     "OKLO": 1796861008.9033883,
     "FPS": 1796861008.9033883,
-    "MU": 1796859788.7989626,
+    "MU": 1796861319.7948983,
     "SKHY": 1796861008.9033883,
-    "WDC": 1796859788.7989626,
-    "STX": 1796859788.7989626,
-    "MSTR": 1796859788.7989626,
-    "SNDK": 1796859788.7989626,
-    "CRWD": 1796859788.7989626,
-    "BTC-USD": 1796859788.7989626,
-    "COIN": 1796859788.7989626,
-    "LLY": 1796859788.7989626,
+    "WDC": 1796861319.7948983,
+    "STX": 1796861319.7948983,
+    "MSTR": 1796861319.7948983,
+    "SNDK": 1796861319.7948983,
+    "CRWD": 1796861319.7948983,
+    "BTC-USD": 1796861319.7948983,
+    "COIN": 1796861319.7948983,
+    "LLY": 1796861319.7948983,
     "ORCL": 1796860389.3729053,
     "MRNA": 1796859788.7989626,
-    "MCD": 1796859788.7989626,
+    "MCD": 1796861319.7948983,
     "NKE": 1796859788.7989626,
     "V": 1796859788.7989626,
     "JPM": 1796859788.7989626,
@@ -3546,9 +3543,9 @@
     "CAT": 1796860000.6905627,
     "ANT": 1796860389.3729053,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796859788.7989626,
-    "SKHYNIX": 1796859788.7989626,
-    "SAMSUNG": 1796859788.7989626,
+    "TQQQ": 1796861319.7948983,
+    "SKHYNIX": 1796861319.7948983,
+    "SAMSUNG": 1796861319.7948983,
     "AEHR": 1796860629.788971
   },
   "opex_shield": {
@@ -3566,10 +3563,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
-    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
-    "event_name": "美国FOMC利率决策(下限)",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
