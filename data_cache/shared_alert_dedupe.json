@@ -183,9 +183,17 @@
     "2026-12-10:DEFENSIVE_FLIGHT:danger:SEVERE:+5.9": {
       "device": "PC",
       "ts": 1796933184.057406
+    },
+    "JIN10_FLASH:20261211042953886800": {
+      "device": "PC",
+      "ts": 1796934683.0642056
+    },
+    "2026-12-10:DEFENSIVE_FLIGHT:warning:SEVERE:+5.5": {
+      "device": "PC",
+      "ts": 1796934772.0942402
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796934458.6637437,
-  "updated_at": "2026-12-10T20:30:09.259856+00:00"
+  "last_heartbeat_ts": 1796934693.4704568,
+  "updated_at": "2026-12-10T20:32:52.094294+00:00"
 }
