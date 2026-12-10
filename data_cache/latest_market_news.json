@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796909705.004,
-  "updated_at_et": "12-10 08:35 ET",
-  "updated_at_kst": "22:35 KST",
+  "updated_at_ts": 1796910082.087,
+  "updated_at_et": "12-10 08:41 ET",
+  "updated_at_kst": "22:41 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,36 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210213704150800",
+      "title": "LME：持续监控铝合约市场运行，必要时或采取进一步措施",
+      "summary": "据外媒报道，伦敦金属交易所（LME）发布声明称：自11月修改铝合约的“次日/翌日”（Tom-Next）借贷规则以来，一直在密切监控该合约的市场运行状况。LME强调，目前采取的相关调控措施属于临时性安排，但若市场有必要，交易所可能会采取进一步的干预或应对行动。",
+      "keywords": [
+        "伦敦金"
+      ],
+      "pub_ts": 1796909824.0,
+      "time_et": "12-10 08:37 ET",
+      "time_bj": "21:37 BJ",
+      "time_kst": "22:37 KST",
+      "time_display": "08:37 ET / 21:37 BJ"
+    },
+    {
+      "id": "20261210213603429800",
+      "title": "【美国11月CPI年率持稳于3.7% 物价压力持续施压经济】 12月10日讯，美国11月…",
+      "summary": "【美国11月CPI年率持稳于3.7% 物价压力持续施压经济】 12月10日讯，美国11月通胀率持稳于3.7%， 尽管美联储努力遏制物价上涨，但经济仍面临持续的通胀压力 。美国劳工统计局周四公布的CPI年率与9月持平，符合市场预期（9月是此前最近一个有同比数据可供比较的月份）。受伊朗战争、关税以及AI基础设施建设热潮的推动，美国今年的通胀率一直居高不下。美联储本周投票决定加息25个基点，将利率目标区间上调至4.00%-4.25%，以遏制物价上涨。这是美联储今年第二次加息，此前已于9月实施了自2023年以来的首次加息。美联储多数官员还预计明年将进一步加息两至三次，美联储主席沃什则誓言实现物价稳定。由于2025年美国政府停摆导致美国劳工统计局无法收集去年同期的数据，该机构未公布今年10月的通胀同比数据。按环比计算，美国10月物价上涨0.4%。",
+      "keywords": [
+        "美联储",
+        "加息",
+        "CPI",
+        "关税",
+        "AI"
+      ],
+      "pub_ts": 1796909763.0,
+      "time_et": "12-10 08:36 ET",
+      "time_bj": "21:36 BJ",
+      "time_kst": "22:36 KST",
+      "time_display": "08:36 ET / 21:36 BJ"
+    },
     {
       "id": "20261210213320021800",
       "title": "现货黄金冲高回落，短线波幅超60美元，现报3771.86美元/盎司。",
@@ -355,39 +385,6 @@
       "time_bj": "19:58 BJ",
       "time_kst": "20:58 KST",
       "time_display": "06:58 ET / 19:58 BJ"
-    },
-    {
-      "id": "20261210195221522800",
-      "title": "【芯片元器件，迎来新一轮涨价】 12月10日讯，近日，Power Integration…",
-      "summary": "【芯片元器件，迎来新一轮涨价】 12月10日讯，近日，Power Integrations（帕沃英蒂格盛，PI）、Semtech（升特公司）、Altera（阿尔特拉）等多家半导体公司对客户发出新一轮的涨价函件。对于涨价原因，三家公司均提及供应链成本持续走高：本轮涨价受市场环境变化等多种因素影响，包括能源价格、原材料及元器件成本的上升等。Semtech还提到，所有产品线的供应仍然受限；PI表示涨价也受到关税波动和出口规定等影响。梳理发现，2026年10月份以来，已经有国科微、恩智浦、意法半导体、南亚科、AMD、Microchip（微芯科技）等十多家半导体公司对客户发出新一轮的涨价函。对于半导体新一轮的价格上涨，有业内人士表示，AI发展及投资并没有看到退坡的迹象，其对半导体的需求已经从AI芯片延伸到电源管理等配套芯片领域，带动半导体需求和价格全面提升。展望2027年，半导体市场需求和价格都有望维持在较高水平。",
-      "keywords": [
-        "关税",
-        "芯片",
-        "半导体",
-        "AI",
-        "AMD"
-      ],
-      "pub_ts": 1796903541.0,
-      "time_et": "12-10 06:52 ET",
-      "time_bj": "19:52 BJ",
-      "time_kst": "20:52 KST",
-      "time_display": "06:52 ET / 19:52 BJ"
-    },
-    {
-      "id": "20261210193657302800",
-      "title": "鹰派沃什难稳美债涨势，市场屏息静待CPI大考",
-      "summary": "美联储刚刚加息，美债市场的短暂反弹却戛然而止。围绕周四即将公布的通胀报告，以及白宫与美联储之间的博弈，华尔街正重新校准美国利率的未来走向。点击查看…",
-      "keywords": [
-        "美联储",
-        "加息",
-        "CPI",
-        "美债"
-      ],
-      "pub_ts": 1796902617.0,
-      "time_et": "12-10 06:36 ET",
-      "time_bj": "19:36 BJ",
-      "time_kst": "20:36 KST",
-      "time_display": "06:36 ET / 19:36 BJ"
     }
   ],
   "ticker_news": {
@@ -1170,8 +1167,22 @@
     ],
     "MSFT": [
       {
+        "title": "Microsoft’s Spending Warning Has Wall Street Worried Again. Investors Have Seen This Pivot Before.",
+        "url": "https://247wallst.com/investing/2026/12/10/microsofts-spending-warning-has-wall-street-worried-again-investors-have-seen-this-pivot-before/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:19 ET",
+        "pub_ts": 1796908770.0
+      },
+      {
         "title": "Druva Extends FedRAMP Certified Services to Azure Government Workloads and Identity Systems",
         "url": "https://finance.yahoo.com/technology/articles/druva-extends-fedramp-certified-services-130000630.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:00 ET",
+        "pub_ts": 1796907600.0
+      },
+      {
+        "title": "Sprinklr Announces Local Data Hosting Solution in the UAE via Microsoft Azure",
+        "url": "https://finance.yahoo.com/technology/ai/articles/sprinklr-announces-local-data-hosting-130000742.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 08:00 ET",
         "pub_ts": 1796907600.0
@@ -1189,20 +1200,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 06:00 ET",
         "pub_ts": 1796900400.0
-      },
-      {
-        "title": "BearingPoint strengthens Microsoft capabilities with acquisition of UK consultancy Crimson",
-        "url": "https://finance.yahoo.com/technology/articles/bearingpoint-strengthens-microsoft-capabilities-acquisition-090000204.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 04:00 ET",
-        "pub_ts": 1796893200.0
-      },
-      {
-        "title": "Brad Smith: Daily Life Has “More Safety Requirements” Than the Most Powerful AI Model. Rules Are Coming",
-        "url": "https://www.tikr.com/blog/brad-smith-daily-life-has-more-safety-requirements-than-the-most-powerful-ai-model-rules-are-coming?ref=yahoofinance&tlnk=yf-261210-5jh2m2cp&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 00:16 ET",
-        "pub_ts": 1796879796.0
       }
     ],
     "GOOGL": [
@@ -1422,6 +1419,13 @@
     ],
     "PLTR": [
       {
+        "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+        "url": "https://finance.yahoo.com/technology/ai/articles/palantir-alums-hit-1-35b-130000478.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:00 ET",
+        "pub_ts": 1796907600.0
+      },
+      {
         "title": "Palantir and Thinking Machines Lab Partner to Enable Commercial Customers to Train and Own Their AI Models",
         "url": "https://finance.yahoo.com/technology/ai/articles/palantir-thinking-machines-lab-partner-115900367.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1448,13 +1452,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 16:45 ET",
         "pub_ts": 1796852703.0
-      },
-      {
-        "title": "Palantir Billionaire Peter Thiel Just Bought the iShares Semiconductor ETF (SOXX). Is It a Buy for 2027?",
-        "url": "https://www.fool.com/investing/2026/12/09/palantir-billionaire-peter-thiel-just-bought-the-ishares-semiconductor-etf-soxx-is-it-a-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:25 ET",
-        "pub_ts": 1796840701.0
       }
     ],
     "CRWV": [
@@ -2828,11 +2825,25 @@
     ],
     "BTC-USD": [
       {
-        "title": "Stock Market Today: Dow Falls Ahead Of Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
+        "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
+        "url": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:34 ET",
+        "pub_ts": 1796909660.0
+      },
+      {
+        "title": "Stock Market Today: Dow Falls Ahead Of Inflation Report; Broadcom, Nvidia Are Key Market Movers (Live Coverage)",
         "url": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-falls.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 07:59 ET",
-        "pub_ts": 1796907573.0
+        "time": "12-10 08:10 ET",
+        "pub_ts": 1796908212.0
+      },
+      {
+        "title": "Bitcoin Futures Net Longs Near Record at 12% of Open Interest Despite Crypto Slump",
+        "url": "https://www.ccn.com/news/crypto/bitcoin-futures-net-longs-near-record-12-percent-open-interest/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:07 ET",
+        "pub_ts": 1796908036.0
       },
       {
         "title": "What Is The Biggest Risk To Cipher Digital Stock?",
@@ -2847,20 +2858,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 07:35 ET",
         "pub_ts": 1796906131.0
-      },
-      {
-        "title": "Strategy Faces a $5.9B Debt Cliff While Riot Unlocks $9.8B in AI Deals in Early 2027—One Balance Sheet Is Built to Break",
-        "url": "https://247wallst.com/investing/2026/12/10/strategy-faces-a-5-9b-debt-cliff-while-riot-unlocks-9-8b-in-ai-deals-in-early-2027-one-balance-sheet-is-built-to-break/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 07:15 ET",
-        "pub_ts": 1796904958.0
-      },
-      {
-        "title": "Bitcoin to $1M or Zero? Famed XRP Lawyer John Deaton's AI Test Divides Chatbots",
-        "url": "https://www.ccn.com/news/crypto/bitcoin-1m-zero-xrp-lawyer-john-deatons-ai-test-split/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 07:07 ET",
-        "pub_ts": 1796904439.0
       }
     ],
     "COIN": [
@@ -3485,28 +3482,28 @@
     "SMH": 1796909080.3769817,
     "KSTR": 1796909080.3769817,
     "TLT": 1796909080.3769817,
-    "SQQQ": 1796908453.404613,
-    "GLD": 1796908453.404613,
+    "SQQQ": 1796910082.0865767,
+    "GLD": 1796910082.0865767,
     "IGV": 1796909705.0038033,
     "SOXS": 1796908791.8640034,
-    "VIXY": 1796908453.404613,
+    "VIXY": 1796910082.0865767,
     "NVDA": 1796908791.8640034,
     "TSM": 1796908791.8640034,
     "AMD": 1796908791.8640034,
     "AVGO": 1796909080.3769817,
-    "AMAT": 1796908453.404613,
+    "AMAT": 1796910082.0865767,
     "QCOM": 1796909080.3769817,
-    "MSFT": 1796908453.404613,
-    "GOOGL": 1796908453.404613,
-    "ASML": 1796908453.404613,
+    "MSFT": 1796910082.0865767,
+    "GOOGL": 1796910082.0865767,
+    "ASML": 1796910082.0865767,
     "KOSPI": 1796909705.0038033,
-    "META": 1796908453.404613,
-    "AAPL": 1796908453.404613,
-    "AMZN": 1796908453.404613,
-    "PLTR": 1796908453.404613,
-    "CRWV": 1796908453.404613,
+    "META": 1796910082.0865767,
+    "AAPL": 1796910082.0865767,
+    "AMZN": 1796910082.0865767,
+    "PLTR": 1796910082.0865767,
+    "CRWV": 1796910082.0865767,
     "NBIS": 1796908791.8640034,
-    "NOW": 1796908453.404613,
+    "NOW": 1796910082.0865767,
     "BE": 1796908791.8640034,
     "APLD": 1796908791.8640034,
     "VST": 1796908791.8640034,
@@ -3527,22 +3524,22 @@
     "KO": 1796909438.8647609,
     "INTC": 1796909438.8647609,
     "AXP": 1796909438.8647609,
-    "VRT": 1796908453.404613,
-    "DELL": 1796908453.404613,
-    "CEG": 1796908453.404613,
-    "TSLA": 1796908453.404613,
+    "VRT": 1796910082.0865767,
+    "DELL": 1796910082.0865767,
+    "CEG": 1796910082.0865767,
+    "TSLA": 1796910082.0865767,
     "HPE": 1796909438.8647609,
     "OKLO": 1796909705.0038033,
     "FPS": 1796909705.0038033,
     "MU": 1796909705.0038033,
     "SKHY": 1796909705.0038033,
     "WDC": 1796909705.0038033,
-    "STX": 1796908453.404613,
-    "MSTR": 1796908453.404613,
-    "SNDK": 1796908453.404613,
-    "CRWD": 1796908453.404613,
-    "BTC-USD": 1796908453.404613,
-    "COIN": 1796908453.404613,
+    "STX": 1796910082.0865767,
+    "MSTR": 1796910082.0865767,
+    "SNDK": 1796910082.0865767,
+    "CRWD": 1796910082.0865767,
+    "BTC-USD": 1796910082.0865767,
+    "COIN": 1796910082.0865767,
     "LLY": 1796908791.8640034,
     "ORCL": 1796908791.8640034,
     "MRNA": 1796908791.8640034,
@@ -3558,7 +3555,7 @@
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796909080.3769817,
     "SKHYNIX": 1796909705.0038033,
-    "SAMSUNG": 1796908453.404613,
+    "SAMSUNG": 1796910082.0865767,
     "AEHR": 1796908791.8640034
   },
   "opex_shield": {

@@ -13354,7 +13354,7 @@
     },
     "2026-12-10:SR_ANCHOR:XAUUSD:S1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
-      "ts": 1796905132.4616323
+      "ts": 1796909759.0606186
     },
     "2026-12-10:BLUE_BAND:XAUUSD:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
@@ -13927,9 +13927,17 @@
     "2026-12-10:VST/MRNA:5M_ENTRY+TAKE_PROFIT": {
       "device": "PC",
       "ts": 1796909737.5871692
+    },
+    "JIN10_FLASH:20261210213320021800": {
+      "device": "PC",
+      "ts": 1796909743.5686283
+    },
+    "2026-12-10:SPCX/XAUUSD/GLD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796910120.9719615
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796909651.667794,
-  "updated_at": "2026-12-10T13:35:37.587244+00:00"
+  "last_heartbeat_ts": 1796909761.8685105,
+  "updated_at": "2026-12-10T13:42:00.972018+00:00"
 }
