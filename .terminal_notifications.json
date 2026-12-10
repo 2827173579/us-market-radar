@@ -2,29 +2,29 @@
   {
     "id": "TP_FLY_2026-12-10",
     "date_et": "2026-12-10",
-    "time": "12-10 07:37",
+    "time": "12-10 07:39",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
     "ticker": "FLY",
     "name": "Firefly Aerospace",
     "cat": "太空商业",
-    "price": 20.7097,
+    "price": 20.825,
     "pct_change": -2.0979,
     "title": "🟣 FLY (Firefly Aerospace) 极度超买，触发高位减仓指令",
-    "desc": "偏离 MA50 +2.6%，RSI 50.9，进入极端冲顶兑现区，建议分批减半锁定利润！"
+    "desc": "偏离 MA50 +3.2%，RSI 50.9，进入极端冲顶兑现区，建议分批减半锁定利润！"
   },
   {
     "id": "TP_VIXY_2026-12-10",
     "date_et": "2026-12-10",
-    "time": "12-10 07:37",
+    "time": "12-10 07:39",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
     "ticker": "VIXY",
     "name": "短期恐慌指数",
     "cat": "黑天鹅对冲",
-    "price": 19.525,
+    "price": 19.53,
     "pct_change": -2.5290867283076985,
     "title": "🟣 VIXY (短期恐慌指数) 极度超买，触发高位减仓指令",
     "desc": "偏离 MA50 +5.4%，RSI 48.5，进入极端冲顶兑现区，建议分批减半锁定利润！"
@@ -32,7 +32,7 @@
   {
     "id": "WEATHER_暴雨空仓_2026-12-10",
     "date_et": "2026-12-10",
-    "time": "12-10 07:37",
+    "time": "12-10 07:39",
     "category": "macro_weather",
     "cat_label": "⛅ 宏观气象",
     "level": "info",
