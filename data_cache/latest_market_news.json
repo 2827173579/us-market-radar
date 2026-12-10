@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796939516.289,
-  "updated_at_et": "12-10 16:51 ET",
-  "updated_at_kst": "06:51 KST",
+  "updated_at_ts": 1796939732.456,
+  "updated_at_et": "12-10 16:55 ET",
+  "updated_at_kst": "06:55 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -1087,6 +1087,20 @@
     ],
     "AVGO": [
       {
+        "title": "Broadcom (AVGO) Growth May Not Be Enough to Drive More Upside in 2027",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-growth-may-not-213226949.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 16:32 ET",
+        "pub_ts": 1796938346.0
+      },
+      {
+        "title": "Marvell Sinks 6% on Nvidia’s Neocloud Warning; CEO Says Demand Isn’t Slowing",
+        "url": "https://www.tikr.com/blog/marvell-sinks-6-on-nvidias-neocloud-warning-ceo-says-demand-isnt-slowing?ref=yahoofinance&tlnk=yf-261210-j4hm4gf9&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 16:21 ET",
+        "pub_ts": 1796937678.0
+      },
+      {
         "title": "Broadcom earnings analysis: questions answered and next catalysts",
         "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-earnings-analysis-questions-answered-204654291.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1106,20 +1120,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 15:09 ET",
         "pub_ts": 1796933359.0
-      },
-      {
-        "title": "Large-cap US stocks holding gains as broader market sells off",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/large-cap-us-stocks-holding-195622565.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 14:56 ET",
-        "pub_ts": 1796932582.0
-      },
-      {
-        "title": "Broadcom and 4 More Chip Stocks That Can Hold Up During Tough Times",
-        "url": "https://finance.yahoo.com/m/5522c2a9-b39b-3963-973b-c8469ebe37a1/broadcom-and-4-more-chip.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 14:00 ET",
-        "pub_ts": 1796929200.0
       }
     ],
     "AMAT": [
@@ -3166,6 +3166,13 @@
         "pub_ts": 1796919584.0
       },
       {
+        "title": "JPMorgan Investment Arm Wins Approval For Office Development",
+        "url": "https://www.bisnow.com/news/london/office/jp-morgan-investment-arm-wins-approval-for-latest-office-development-play?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 16:26 ET",
+        "pub_ts": 1796938019.0
+      },
+      {
         "title": "JPMorgan Issues Stark Warning on UPS Stock for 2027",
         "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-issues-stark-warning-ups-202353594.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3185,13 +3192,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 12:31 ET",
         "pub_ts": 1796923874.0
-      },
-      {
-        "title": "Jamie Dimon’s JPMorgan plans London HQ that will be one of Europe’s largest buildings — See pyramid-shaped skyscraper",
-        "url": "https://nypost.com/2026/12/10/business/jpmorgan-plans-london-hq-that-will-be-one-of-europes-largest-buildings/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 12:30 ET",
-        "pub_ts": 1796923847.0
       }
     ],
     "WMT": [
@@ -3270,6 +3270,13 @@
     ],
     "PEP": [
       {
+        "title": "PepsiCo puts food, beverage supply chain combination on ice",
+        "url": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 16:30 ET",
+        "pub_ts": 1796938200.0
+      },
+      {
         "title": "Costco Takes Aim at PepsiCo With Bold New Product(edit1)",
         "url": "https://finance.yahoo.com/news/costco-takes-aim-pepsico-bold-182256923.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3296,22 +3303,15 @@
         "source": "Yahoo Finance",
         "time": "12-10 10:00 ET",
         "pub_ts": 1796914800.0
-      },
-      {
-        "title": "Meet the Value Stock With a 4.3% Yield That’s Begging to Be Bought Right Now",
-        "url": "https://www.fool.com/investing/2026/12/10/meet-value-stock-4-3-dividend-yield-begging-to-be-bought-now-pep-ko/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 09:08 ET",
-        "pub_ts": 1796911682.0
       }
     ],
     "CAT": [
       {
-        "title": "Stock Market Today: Dow Tanks By 1,500 Points On Inflation, AI Woes; Caterpillar, Banks Drop (Live Coverage)",
+        "title": "Stock Market Today: Dow Tanks 1,500 Points On Inflation, AI Woes; Nvidia, Caterpillar Drop",
         "url": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-tanks.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 15:49 ET",
-        "pub_ts": 1796935743.0
+        "time": "12-10 16:45 ET",
+        "pub_ts": 1796939141.0
       },
       {
         "title": "Caterpillar Shares Fall as Nscale Ramps Down Monarch Data Center Work",
@@ -3512,14 +3512,14 @@
   "ticker_news_ts": {
     "DIA": 1796939430.6808052,
     "IWM": 1796939430.6808052,
-    "SOXX": 1796938197.4811785,
+    "SOXX": 1796939732.4558778,
     "SPY": 1796939430.6808052,
     "QQQ": 1796939430.6808052,
-    "KORU": 1796938197.4811785,
-    "SOXL": 1796938197.4811785,
-    "SMH": 1796938197.4811785,
-    "KSTR": 1796938197.4811785,
-    "TLT": 1796938197.4811785,
+    "KORU": 1796939732.4558778,
+    "SOXL": 1796939732.4558778,
+    "SMH": 1796939732.4558778,
+    "KSTR": 1796939732.4558778,
+    "TLT": 1796939732.4558778,
     "SQQQ": 1796939169.0556018,
     "GLD": 1796939169.0556018,
     "IGV": 1796938560.1703682,
@@ -3528,9 +3528,9 @@
     "NVDA": 1796939169.0556018,
     "TSM": 1796939169.0556018,
     "AMD": 1796939169.0556018,
-    "AVGO": 1796938197.4811785,
+    "AVGO": 1796939732.4558778,
     "AMAT": 1796939169.0556018,
-    "QCOM": 1796938197.4811785,
+    "QCOM": 1796939732.4558778,
     "MSFT": 1796939169.0556018,
     "GOOGL": 1796939169.0556018,
     "ASML": 1796939169.0556018,
@@ -3552,13 +3552,13 @@
     "AAOI": 1796939430.6808052,
     "LITE": 1796939430.6808052,
     "GLW": 1796939430.6808052,
-    "ASTS": 1796938197.4811785,
+    "ASTS": 1796939732.4558778,
     "FN": 1796939430.6808052,
     "SPCX": 1796939430.6808052,
     "RKLB": 1796938560.1703682,
     "FLY": 1796938560.1703682,
     "LUNR": 1796938560.1703682,
-    "NASA": 1796938197.4811785,
+    "NASA": 1796939732.4558778,
     "KO": 1796938560.1703682,
     "INTC": 1796938560.1703682,
     "AXP": 1796938560.1703682,
@@ -3578,18 +3578,18 @@
     "CRWD": 1796939430.6808052,
     "BTC-USD": 1796939516.2893891,
     "COIN": 1796939516.2893891,
-    "LLY": 1796938197.4811785,
+    "LLY": 1796939732.4558778,
     "ORCL": 1796939516.2893891,
-    "MRNA": 1796938197.4811785,
-    "MCD": 1796938197.4811785,
-    "NKE": 1796938197.4811785,
-    "V": 1796938197.4811785,
-    "JPM": 1796938197.4811785,
-    "WMT": 1796938197.4811785,
-    "XOM": 1796938197.4811785,
-    "PEP": 1796938197.4811785,
-    "CAT": 1796938197.4811785,
-    "ANT": 1796938197.4811785,
+    "MRNA": 1796939732.4558778,
+    "MCD": 1796939732.4558778,
+    "NKE": 1796939732.4558778,
+    "V": 1796939732.4558778,
+    "JPM": 1796939732.4558778,
+    "WMT": 1796939732.4558778,
+    "XOM": 1796939732.4558778,
+    "PEP": 1796939732.4558778,
+    "CAT": 1796939732.4558778,
+    "ANT": 1796939732.4558778,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796939430.6808052,
     "SKHYNIX": 1796938560.1703682,
