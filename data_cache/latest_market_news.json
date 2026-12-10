@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796904412.162,
-  "updated_at_et": "12-10 07:06 ET",
-  "updated_at_kst": "21:06 KST",
+  "updated_at_ts": 1796904626.587,
+  "updated_at_et": "12-10 07:10 ET",
+  "updated_at_kst": "21:10 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 84,
+      "minutes_left": 80,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,13 +36,27 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 84,
+      "minutes_left": 80,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210200736275800",
+      "title": "金价从历史高位跌去约三分之一，摩根士丹利为何仍看好其反弹潜力？",
+      "summary": "受美联储加息与危机变现拖累，金价自高位大幅回撤，摩根士丹利下调明年预期。但投机多头出清后跌势已显超调，央行购金与抗贬值需求仍将支撑其长期价值。点击查看…",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796904456.0,
+      "time_et": "12-10 07:07 ET",
+      "time_bj": "20:07 BJ",
+      "time_kst": "21:07 KST",
+      "time_display": "07:07 ET / 20:07 BJ"
+    },
     {
       "id": "20261210200545528800",
       "title": "国际金走势或遭CPI逆转？核心通胀将成关键胜负手 | Live分析更新中",
@@ -383,20 +397,6 @@
       "time_bj": "16:34 BJ",
       "time_kst": "17:34 KST",
       "time_display": "03:34 ET / 16:34 BJ"
-    },
-    {
-      "id": "20261210162259186800",
-      "title": "英伟达补交季报，但仍有许多问题亟待解决",
-      "summary": "因内控缺陷，英伟达压哨补交Q3季报，但缺陷整改与安全许可审查未了，约1180亿美元担保亦因AI云客户筹资放缓暗藏风险。",
-      "keywords": [
-        "英伟达",
-        "AI"
-      ],
-      "pub_ts": 1796890979.0,
-      "time_et": "12-10 03:22 ET",
-      "time_bj": "16:22 BJ",
-      "time_kst": "17:22 KST",
-      "time_display": "03:22 ET / 16:22 BJ"
     }
   ],
   "ticker_news": {
@@ -3586,10 +3586,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 84 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 80 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 84,
+    "minutes_left": 80,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
