@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796900550.485,
-  "updated_at_et": "12-10 06:02 ET",
-  "updated_at_kst": "20:02 KST",
+  "updated_at_ts": 1796900677.779,
+  "updated_at_et": "12-10 06:04 ET",
+  "updated_at_kst": "20:04 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 148,
+      "minutes_left": 146,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 148,
+      "minutes_left": 146,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -958,39 +958,39 @@
     ],
     "NVDA": [
       {
-        "title": "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&P, Nasdaq, Wall Street",
-        "url": "https://investorshub.advfn.com/market-news/article/41600/us-stock-futures-fall-as-nvidia-warns-of-potential-fines-and-investors-await-inflation-data-following-fed-rate-hike-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+        "title": "Nvidia-backed CoreWeave prepares for an AI winter",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-backed-coreweave-prepares-for-an-ai-winter-095316019.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 04:57 ET",
-        "pub_ts": 1796896651.0
+        "time": "12-10 04:53 ET",
+        "pub_ts": 1796896396.0
       },
       {
-        "title": "Buy the Nvidia Dip: Jensen Huang Congressional Hearing Noise and Delayed Filing Doesn't Change the AI Bull Case",
-        "url": "https://www.fool.com/investing/2026/12/10/buy-nvidia-dip-jensen-huang-congressional-hearing-noise-delayed-filing-change-ai-bull-case/?.tsrc=rss",
+        "title": "US Fed, Nvidia Outcomes Lift Asian Stock Markets",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/us-fed-nvidia-outcomes-lift-104420011.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 04:15 ET",
-        "pub_ts": 1796894102.0
+        "time": "12-10 05:44 ET",
+        "pub_ts": 1796899460.0
       },
       {
-        "title": "European shares slip as hawkish Fed and Nvidia risk sour mood",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-hawkish-fed-084944151.html?.tsrc=rss",
+        "title": "Nvidia Says Jensen Huang Resigned Last Month Over Code of Conduct Violations. He’s Back at a $1 Salary",
+        "url": "https://247wallst.com/investing/2026/12/10/nvidia-says-jensen-huang-resigned-last-month-over-code-of-conduct-violations-hes-back-at-a-1-salary/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 03:49 ET",
-        "pub_ts": 1796892584.0
+        "time": "12-10 05:43 ET",
+        "pub_ts": 1796899380.0
       },
       {
-        "title": "Asian stocks lifted by Fed rate optimism after latest hike",
-        "url": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-lifted-fed-rate-023304729.html?.tsrc=rss",
+        "title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
+        "url": "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 03:31 ET",
-        "pub_ts": 1796891478.0
+        "time": "12-10 05:39 ET",
+        "pub_ts": 1796899166.0
       },
       {
-        "title": "LTM Named a Leader Across All Three Quadrants in ISG Provider Lens® NVIDIA Ecosystem 2026 U.S. Report",
-        "url": "https://finance.yahoo.com/technology/ai/articles/ltm-named-leader-across-three-083000104.html?.tsrc=rss",
+        "title": "Warren Buffett Died at Age 96. Here Are His 5 Greatest Lessons for Everyday Investors.",
+        "url": "https://www.fool.com/investing/2026/12/10/warren-buffett-died-at-age-96-here-are-his-5-greatest-lessons-for-everyday-investors/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 03:30 ET",
-        "pub_ts": 1796891400.0
+        "time": "12-10 05:25 ET",
+        "pub_ts": 1796898302.0
       }
     ],
     "TSM": [
@@ -1023,11 +1023,11 @@
         "pub_ts": 1796823420.0
       },
       {
-        "title": "Apple Stock And AI Infrastructure Leaders Worth A Closer Look",
-        "url": "https://finance.yahoo.com/technology/articles/apple-stock-ai-infrastructure-leaders-100802924.html?.tsrc=rss",
+        "title": "Jim Cramer Feels “Very Strongly That AMD Should Be Bought.” Nvidia’s Mess Is AMD’s Opening",
+        "url": "https://www.tikr.com/blog/jim-cramer-feels-very-strongly-that-amd-should-be-bought-nvidias-mess-is-amds-opening?ref=yahoofinance&tlnk=yf-261210-5gcxcj3g&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 05:08 ET",
-        "pub_ts": 1796810882.0
+        "time": "12-10 00:17 ET",
+        "pub_ts": 1796879860.0
       }
     ],
     "AMD": [
@@ -1037,6 +1037,13 @@
         "source": "Yahoo Finance",
         "time": "12-10 01:50 ET",
         "pub_ts": 1796885435.0
+      },
+      {
+        "title": "Jim Cramer Feels “Very Strongly That AMD Should Be Bought.” Nvidia’s Mess Is AMD’s Opening",
+        "url": "https://www.tikr.com/blog/jim-cramer-feels-very-strongly-that-amd-should-be-bought-nvidias-mess-is-amds-opening?ref=yahoofinance&tlnk=yf-261210-5gcxcj3g&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 00:17 ET",
+        "pub_ts": 1796879860.0
       },
       {
         "title": "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD",
@@ -1058,13 +1065,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 15:42 ET",
         "pub_ts": 1796848959.0
-      },
-      {
-        "title": "Lisa Su Makes Bold Move in AMD's Battle With Nvidia",
-        "url": "https://finance.yahoo.com/technology/articles/lisa-su-makes-bold-move-204221706.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:42 ET",
-        "pub_ts": 1796848941.0
       }
     ],
     "AVGO": [
@@ -1506,6 +1506,13 @@
     ],
     "NBIS": [
       {
+        "title": "Canaccord’s $190 Target Says Nebius’s Selloff Went Too Far",
+        "url": "https://www.tikr.com/blog/canaccords-190-target-says-nebiuss-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261210-c2q8378w&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 23:32 ET",
+        "pub_ts": 1796877138.0
+      },
+      {
         "title": "CRWV, IREN, NBIS Dip As Nvidia Warns Neocloud Funding Risks, Says ‘Adverse Market Conditions’ Could Further Constrain Financing",
         "url": "https://stocktwits.com/news-articles/markets/equity/crwv-iren-nbis-dip-as-nvidia-warns-of-neocloud-funding-risks-says-adverse-market-conditions-could-further-constrain-financing/cN5ZpWwR9DS?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1532,13 +1539,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 12:20 ET",
         "pub_ts": 1796836856.0
-      },
-      {
-        "title": "NBIS Stock Could Double On AI Demand Being 'Real And Still Compounding,' Canaccord Says",
-        "url": "https://stocktwits.com/news-articles/markets/equity/nbis-stock-could-double-on-ai-demand-being-real-and-still-compounding-canaccord-says/cN5kRQAR9wt?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 11:53 ET",
-        "pub_ts": 1796835212.0
       }
     ],
     "NOW": [
@@ -1617,6 +1617,13 @@
     ],
     "APLD": [
       {
+        "title": "Is Applied Digital (APLD) Undervalued As Its $1.49b Debt Deal Tests Funding Risk?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-apld-undervalued-1-100959528.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 05:09 ET",
+        "pub_ts": 1796897399.0
+      },
+      {
         "title": "Neocloud funding risks explained for CoreWeave, Nebius, IREN and Applied Digital",
         "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-funding-risks-explained-coreweave-073547926.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1643,13 +1650,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 10:01 ET",
         "pub_ts": 1796828489.0
-      },
-      {
-        "title": "Applied Digital Just Dropped 16% in a Week on AI Spending Fears. Is It Time to Sell, or Load Up?",
-        "url": "https://www.tikr.com/blog/applied-digital-just-dropped-16-in-a-week-on-ai-spending-fears-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261209-492wfxq3&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:37 ET",
-        "pub_ts": 1796823459.0
       }
     ],
     "VST": [
@@ -1883,6 +1883,13 @@
         "pub_ts": 1796868180.0
       },
       {
+        "title": "Marvell’s CEO: “11 Billion Is the Synergy Number” for 2030 in the Lumentum Deal. Cramer Was Skeptical",
+        "url": "https://www.tikr.com/blog/marvells-ceo-11-billion-is-the-synergy-number-for-2030-in-the-lumentum-deal-cramer-was-skeptical?ref=yahoofinance&tlnk=yf-261210-wg253cgf&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 17:02 ET",
+        "pub_ts": 1796853736.0
+      },
+      {
         "title": "Marvell CEO Bets on $40 EPS Payday With $115 Billion Lumentum Mega Deal",
         "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-ceo-bets-40-eps-204150853.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1902,13 +1909,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 10:56 ET",
         "pub_ts": 1796831816.0
-      },
-      {
-        "title": "Marvell Rises 3% as CEO Defends Lumentum Deal on Mad Money",
-        "url": "https://www.tikr.com/blog/marvell-rises-3-as-ceo-defends-lumentum-deal-on-mad-money?ref=yahoofinance&tlnk=yf-261209-c8xrx7wc&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:18 ET",
-        "pub_ts": 1796829511.0
       }
     ],
     "GLW": [
@@ -2024,6 +2024,20 @@
     ],
     "SPCX": [
       {
+        "title": "Prediction: SpaceX Stock Will Be Worth This Much at the End of 2027",
+        "url": "https://www.fool.com/investing/2026/12/10/prediction-spacex-stock-will-be-worth-this-much-end-of-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 05:25 ET",
+        "pub_ts": 1796898302.0
+      },
+      {
+        "title": "SPCX Stock Edges Higher Premarket: SpaceX Wins Key Approval For $50B Arizona Supercomputer Campus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/spcx-stock-edges-higher-premarket-space-x-wins-key-approval-for-50-b-arizona-supercomputer-campus/cN5ZUMKR9xc?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 04:35 ET",
+        "pub_ts": 1796895317.0
+      },
+      {
         "title": "Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks — Gary Black Sees ‘No Chance’ Musk Gives Up Shares",
         "url": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-spacex-lead-tesla-merger-talks-gary-black-no-chance-musk-shares/cN5ZHt1R9DU?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2043,20 +2057,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 00:35 ET",
         "pub_ts": 1796880944.0
-      },
-      {
-        "title": "Deutsche Bank sees a SpaceX stock win in the dead Tesla deal",
-        "url": "https://www.thestreet.com/investing/stocks/deutsche-bank-sees-a-spacex-stock-win-in-the-dead-tesla-deal?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 00:03 ET",
-        "pub_ts": 1796878980.0
-      },
-      {
-        "title": "Michael Dell sends urgent message on Elon Musk’s SpaceX stock giveaway",
-        "url": "https://www.thestreet.com/investing/stocks/michael-dell-elon-musk-spacex-stock-giveaway?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 22:33 ET",
-        "pub_ts": 1796873580.0
       }
     ],
     "RKLB": [
@@ -3134,6 +3134,13 @@
     ],
     "JPM": [
       {
+        "title": "The wave of cyberattack news may lull the public into a sense of security: BofA",
+        "url": "https://finance.yahoo.com/technology/article/the-wave-of-cyberattack-news-may-lull-the-public-into-a-sense-of-security-bofa-110000309.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:00 ET",
+        "pub_ts": 1796900400.0
+      },
+      {
         "title": "Wild market swings are prompting nervous CEOs to rush mergers, JPMorgan warns",
         "url": "https://nypost.com/2026/12/09/business/wild-market-swings-are-prompting-nervous-ceos-to-rush-mergers-jpmorgan-warns/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3160,13 +3167,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 13:12 ET",
         "pub_ts": 1796839949.0
-      },
-      {
-        "title": "Jamie Dimon says JPMorgan’s outage was its own mistake—and warns the AI security rush will bring 10 times more errors",
-        "url": "https://finance.yahoo.com/technology/ai/articles/jamie-dimon-says-jpmorgan-outage-175626324.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:56 ET",
-        "pub_ts": 1796838986.0
       }
     ],
     "WMT": [
@@ -3319,20 +3319,6 @@
     ],
     "ANT": [
       {
-        "title": "The Fed's rate hike puts AI's debt-fueled boom under pressure",
-        "url": "https://finance.yahoo.com/video/the-feds-rate-hike-puts-ais-debt-fueled-boom-under-pressure-220545128.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 17:05 ET",
-        "pub_ts": 1796853945.0
-      },
-      {
-        "title": "OpenAI's growth may be stalling, but AI chip rental prices keep climbing",
-        "url": "https://finance.yahoo.com/video/openais-growth-may-be-stalling-but-ai-chip-rental-prices-keep-climbing-214342929.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:43 ET",
-        "pub_ts": 1796852622.0
-      },
-      {
         "title": "ANT Approaches 50% Gains Since IPO: Rosenblatt Starts ANT Coverage With Buy — Sees Claude Growth, Margin Upside Still Underpriced",
         "url": "https://stocktwits.com/news-articles/markets/equity/ant-approaches-50-gains-since-ipo-rosenblatt-starts-ant-coverage-with-buy-sees-claude-growth-margin-upside-still-underpriced/cN5Zw8oR9Dz?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3352,6 +3338,20 @@
         "source": "Yahoo Finance",
         "time": "12-10 01:48 ET",
         "pub_ts": 1796885320.0
+      },
+      {
+        "title": "Neocloud stocks fall after-hours as Nscale delays $45 bln Anthropic project",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 01:05 ET",
+        "pub_ts": 1796882731.0
+      },
+      {
+        "title": "Anthropic Is Public, but It's Still Losing Money. This 1 Profitable AI Stock Is the Safer Way to Play 2027.",
+        "url": "https://www.fool.com/investing/2026/12/09/anthropic-is-public-but-its-still-losing-money-this-1-profitable-ai-stock-is-the-safer-way-to-play-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 23:26 ET",
+        "pub_ts": 1796876818.0
       }
     ],
     "XAUUSD": [
@@ -3498,11 +3498,11 @@
     "SQQQ": 1796900550.4845977,
     "GLD": 1796900550.4845977,
     "IGV": 1796899962.9776182,
-    "SOXS": 1796897689.6911798,
+    "SOXS": 1796900677.7785146,
     "VIXY": 1796900550.4845977,
-    "NVDA": 1796897689.6911798,
-    "TSM": 1796897689.6911798,
-    "AMD": 1796897689.6911798,
+    "NVDA": 1796900677.7785146,
+    "TSM": 1796900677.7785146,
+    "AMD": 1796900677.7785146,
     "AVGO": 1796897967.088554,
     "AMAT": 1796900550.4845977,
     "QCOM": 1796898795.4731162,
@@ -3515,21 +3515,21 @@
     "AMZN": 1796900550.4845977,
     "PLTR": 1796900550.4845977,
     "CRWV": 1796900550.4845977,
-    "NBIS": 1796897689.6911798,
+    "NBIS": 1796900677.7785146,
     "NOW": 1796900550.4845977,
-    "BE": 1796897689.6911798,
-    "APLD": 1796897689.6911798,
-    "VST": 1796897689.6911798,
-    "COHR": 1796897689.6911798,
-    "CRDO": 1796897689.6911798,
-    "MRVL": 1796897689.6911798,
-    "AXTI": 1796897689.6911798,
-    "AAOI": 1796897689.6911798,
-    "LITE": 1796897689.6911798,
-    "GLW": 1796897689.6911798,
+    "BE": 1796900677.7785146,
+    "APLD": 1796900677.7785146,
+    "VST": 1796900677.7785146,
+    "COHR": 1796900677.7785146,
+    "CRDO": 1796900677.7785146,
+    "MRVL": 1796900677.7785146,
+    "AXTI": 1796900677.7785146,
+    "AAOI": 1796900677.7785146,
+    "LITE": 1796900677.7785146,
+    "GLW": 1796900677.7785146,
     "ASTS": 1796897689.6911798,
-    "FN": 1796897689.6911798,
-    "SPCX": 1796897689.6911798,
+    "FN": 1796900677.7785146,
+    "SPCX": 1796900677.7785146,
     "RKLB": 1796897689.6911798,
     "FLY": 1796897689.6911798,
     "LUNR": 1796899962.9776182,
@@ -3559,17 +3559,17 @@
     "MCD": 1796900550.4845977,
     "NKE": 1796900550.4845977,
     "V": 1796900550.4845977,
-    "JPM": 1796897343.461647,
-    "WMT": 1796897343.461647,
-    "XOM": 1796897343.461647,
-    "PEP": 1796897343.461647,
-    "CAT": 1796897343.461647,
-    "ANT": 1796897343.461647,
+    "JPM": 1796900677.7785146,
+    "WMT": 1796900677.7785146,
+    "XOM": 1796900677.7785146,
+    "PEP": 1796900677.7785146,
+    "CAT": 1796900677.7785146,
+    "ANT": 1796900677.7785146,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796897967.088554,
     "SKHYNIX": 1796899962.9776182,
     "SAMSUNG": 1796899962.9776182,
-    "AEHR": 1796897689.6911798
+    "AEHR": 1796900677.7785146
   },
   "opex_shield": {
     "date": "2026-12-10",
@@ -3587,10 +3587,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 148 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 146 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 148,
+    "minutes_left": 146,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
