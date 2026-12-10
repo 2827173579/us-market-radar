@@ -59,9 +59,13 @@
     "2026-12-10:SR_ANCHOR:SOXL:S2:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796927476.9682
+    },
+    "JIN10_FLASH:20261211023324294800": {
+      "device": "PC",
+      "ts": 1796927762.2633815
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796927473.0294006,
-  "updated_at": "2026-12-10T18:31:16.968294+00:00"
+  "last_heartbeat_ts": 1796927773.861587,
+  "updated_at": "2026-12-10T18:36:13.861642+00:00"
 }
