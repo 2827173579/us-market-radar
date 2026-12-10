@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796882189.092,
-  "updated_at_et": "12-10 00:56 ET",
-  "updated_at_kst": "14:56 KST",
+  "updated_at_ts": 1796882279.067,
+  "updated_at_et": "12-10 00:57 ET",
+  "updated_at_kst": "14:57 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 454,
+      "minutes_left": 453,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,13 +36,28 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 454,
+      "minutes_left": 453,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210135600936800",
+      "title": "美国11月CPI有望转负，但核心通胀才是真正考验！美联储“鹰”魂难散？",
+      "summary": "受汽油价格下跌推动，整体CPI或创6月以来最弱表现，但能源成本下降能否传导至其他商品和服务仍存疑，CPI中的疲软表现未必能够传导至美联储更关注的PCE。点击查看",
+      "keywords": [
+        "美联储",
+        "CPI",
+        "PCE"
+      ],
+      "pub_ts": 1796882160.0,
+      "time_et": "12-10 00:56 ET",
+      "time_bj": "13:56 BJ",
+      "time_kst": "14:56 KST",
+      "time_display": "00:56 ET / 13:56 BJ"
+    },
     {
       "id": "20261210134651973800",
       "title": "据日经新闻：日本央行计划在12月召开的货币政策会议上，将政策利率从目前的1.25%上调至…",
@@ -383,20 +398,6 @@
       "time_bj": "09:48 BJ",
       "time_kst": "10:48 KST",
       "time_display": "20:48 ET / 09:48 BJ"
-    },
-    {
-      "id": "20261210094524924800",
-      "title": "现货黄金日内下跌2.00%，现报3756.06美元/盎司。",
-      "summary": "现货黄金日内下跌2.00%，现报3756.06美元/盎司。",
-      "keywords": [
-        "现货黄金",
-        "黄金"
-      ],
-      "pub_ts": 1796867124.0,
-      "time_et": "12-09 20:45 ET",
-      "time_bj": "09:45 BJ",
-      "time_kst": "10:45 KST",
-      "time_display": "20:45 ET / 09:45 BJ"
     }
   ],
   "ticker_news": {
@@ -3586,10 +3587,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 454 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 453 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 454,
+    "minutes_left": 453,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
