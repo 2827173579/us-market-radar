@@ -1,83 +1,45 @@
 {
-  "updated_at_ts": 1796879634.994,
-  "updated_at_et": "12-10 00:13 ET",
-  "updated_at_kst": "14:13 KST",
+  "updated_at_ts": 1796879927.974,
+  "updated_at_et": "12-10 00:18 ET",
+  "updated_at_kst": "14:18 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI m/m",
-      "country": "USD",
+      "event_id": "1599971",
+      "name": "美国11月核心CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.3%",
-      "forecast": "0.2%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 497,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "2.6%",
+      "previous": "待公布",
       "forecast": "2.9%",
       "actual": "待公布",
-      "unit": "",
+      "unit": "%",
       "status": "upcoming",
-      "minutes_left": 497,
+      "minutes_left": 492,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     },
     {
-      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI m/m",
-      "country": "USD",
+      "event_id": "1599970",
+      "name": "美国11月CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.4%",
-      "forecast": "-0.1%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 497,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "3.7%",
+      "previous": "待公布",
       "forecast": "3.7%",
       "actual": "待公布",
-      "unit": "",
+      "unit": "%",
       "status": "upcoming",
-      "minutes_left": 497,
+      "minutes_left": 492,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -993,6 +955,27 @@
     ],
     "NVDA": [
       {
+        "title": "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD",
+        "url": "https://www.thestreet.com/investing/stocks/jim-cramer-makes-blunt-call-on-nvidia-stock-doubles-down-on-amd?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 00:03 ET",
+        "pub_ts": 1796878980.0
+      },
+      {
+        "title": "AP Top Extended Financial Headlines at 12:05 a.m. EST",
+        "url": "https://finance.yahoo.com/technology/articles/ap-top-extended-financial-headlines-050000003.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 00:00 ET",
+        "pub_ts": 1796878800.0
+      },
+      {
+        "title": "AP Top Financial News at 12:05 a.m. EST",
+        "url": "https://finance.yahoo.com/technology/articles/ap-top-financial-news-12-050000933.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 00:00 ET",
+        "pub_ts": 1796878800.0
+      },
+      {
         "title": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus",
         "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-slip-as-fed-delivers-rate-hike-cpi-looms/cN5ZpjUR9Dj?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1005,27 +988,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 23:21 ET",
         "pub_ts": 1796876487.0
-      },
-      {
-        "title": "CRWV, IREN, NBIS Dip As Nvidia Warns Neocloud Funding Risks, Says ‘Adverse Market Conditions’ Could Further Constrain Financing",
-        "url": "https://stocktwits.com/news-articles/markets/equity/crwv-iren-nbis-dip-as-nvidia-warns-of-neocloud-funding-risks-says-adverse-market-conditions-could-further-constrain-financing/cN5ZpWwR9DS?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 23:19 ET",
-        "pub_ts": 1796876398.0
-      },
-      {
-        "title": "Why Modexus Stock Soared Today",
-        "url": "https://www.fool.com/investing/2026/12/09/why-modexus-stock-soared-today/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 23:15 ET",
-        "pub_ts": 1796876132.0
-      },
-      {
-        "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
-        "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 23:08 ET",
-        "pub_ts": 1796875734.0
       }
     ],
     "TSM": [
@@ -1067,6 +1029,13 @@
     ],
     "AMD": [
       {
+        "title": "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD",
+        "url": "https://www.thestreet.com/investing/stocks/jim-cramer-makes-blunt-call-on-nvidia-stock-doubles-down-on-amd?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 00:03 ET",
+        "pub_ts": 1796878980.0
+      },
+      {
         "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
         "url": "https://www.fool.com/investing/2026/12/09/amd-broadcom-or-nvidia-which-ai-chip-stock-is-the-best-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1093,13 +1062,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 15:35 ET",
         "pub_ts": 1796848553.0
-      },
-      {
-        "title": "Advanced Micro Devices Sees 80% Revenue Growth in 2027 Despite Tight Chip Supplies",
-        "url": "https://www.marketbeat.com/instant-alerts/event-advanced-micro-devices-sees-80-revenue-growth-in-2027-despite-tight-chip-supplies-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:12 ET",
-        "pub_ts": 1796847140.0
       }
     ],
     "AVGO": [
@@ -2059,6 +2021,13 @@
     ],
     "SPCX": [
       {
+        "title": "Deutsche Bank sees a SpaceX stock win in the dead Tesla deal",
+        "url": "https://www.thestreet.com/investing/stocks/deutsche-bank-sees-a-spacex-stock-win-in-the-dead-tesla-deal?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 00:03 ET",
+        "pub_ts": 1796878980.0
+      },
+      {
         "title": "Michael Dell sends urgent message on Elon Musk’s SpaceX stock giveaway",
         "url": "https://www.thestreet.com/investing/stocks/michael-dell-elon-musk-spacex-stock-giveaway?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2085,13 +2054,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 20:20 ET",
         "pub_ts": 1796865602.0
-      },
-      {
-        "title": "Tesla Falls 4% as Morgan Stanley Says SpaceX Merger Revival May Need a “$1T Market Cap Gap”",
-        "url": "https://www.tikr.com/blog/tesla-falls-4-as-morgan-stanley-says-spacex-merger-revival-may-need-a-1t-market-cap-gap?ref=yahoofinance&tlnk=yf-261209-hxcpc5fp&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 20:05 ET",
-        "pub_ts": 1796864739.0
       }
     ],
     "RKLB": [
@@ -3533,11 +3495,11 @@
     "SQQQ": 1796879436.4776099,
     "GLD": 1796879436.4776099,
     "IGV": 1796879436.4776099,
-    "SOXS": 1796878330.3769178,
+    "SOXS": 1796879927.973977,
     "VIXY": 1796879436.4776099,
-    "NVDA": 1796878330.3769178,
-    "TSM": 1796878330.3769178,
-    "AMD": 1796878330.3769178,
+    "NVDA": 1796879927.973977,
+    "TSM": 1796879927.973977,
+    "AMD": 1796879927.973977,
     "AVGO": 1796878778.5598242,
     "AMAT": 1796879436.4776099,
     "QCOM": 1796878778.5598242,
@@ -3550,33 +3512,33 @@
     "AMZN": 1796879436.4776099,
     "PLTR": 1796879436.4776099,
     "CRWV": 1796879436.4776099,
-    "NBIS": 1796878330.3769178,
+    "NBIS": 1796879927.973977,
     "NOW": 1796879436.4776099,
-    "BE": 1796878330.3769178,
-    "APLD": 1796878330.3769178,
-    "VST": 1796878330.3769178,
-    "COHR": 1796878330.3769178,
-    "CRDO": 1796878330.3769178,
-    "MRVL": 1796878330.3769178,
-    "AXTI": 1796878330.3769178,
-    "AAOI": 1796878330.3769178,
-    "LITE": 1796878330.3769178,
-    "GLW": 1796878330.3769178,
-    "ASTS": 1796878330.3769178,
-    "FN": 1796878330.3769178,
-    "SPCX": 1796878330.3769178,
-    "RKLB": 1796878330.3769178,
-    "FLY": 1796878330.3769178,
+    "BE": 1796879927.973977,
+    "APLD": 1796879927.973977,
+    "VST": 1796879927.973977,
+    "COHR": 1796879927.973977,
+    "CRDO": 1796879927.973977,
+    "MRVL": 1796879927.973977,
+    "AXTI": 1796879927.973977,
+    "AAOI": 1796879927.973977,
+    "LITE": 1796879927.973977,
+    "GLW": 1796879927.973977,
+    "ASTS": 1796879927.973977,
+    "FN": 1796879927.973977,
+    "SPCX": 1796879927.973977,
+    "RKLB": 1796879927.973977,
+    "FLY": 1796879927.973977,
     "LUNR": 1796878778.5598242,
-    "NASA": 1796878330.3769178,
-    "KO": 1796878330.3769178,
+    "NASA": 1796879927.973977,
+    "KO": 1796879927.973977,
     "INTC": 1796878778.5598242,
     "AXP": 1796878778.5598242,
     "VRT": 1796879436.4776099,
     "DELL": 1796879436.4776099,
     "CEG": 1796879436.4776099,
     "TSLA": 1796879436.4776099,
-    "HPE": 1796878330.3769178,
+    "HPE": 1796879927.973977,
     "OKLO": 1796878778.5598242,
     "FPS": 1796878778.5598242,
     "MU": 1796878778.5598242,
@@ -3604,7 +3566,7 @@
     "TQQQ": 1796878778.5598242,
     "SKHYNIX": 1796878778.5598242,
     "SAMSUNG": 1796878778.5598242,
-    "AEHR": 1796878330.3769178
+    "AEHR": 1796879927.973977
   },
   "opex_shield": {
     "date": "2026-12-10",
@@ -3622,10 +3584,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 497 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Core CPI m/m",
-    "minutes_left": 497,
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 492 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国11月核心CPI同比",
+    "minutes_left": 492,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
