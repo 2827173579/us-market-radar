@@ -6,8 +6,8 @@
       "last_notified_at": 0.0
     },
     "SPY": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796861816.19905
     },
     "QCOM": {
       "state": "NORMAL",
@@ -30,8 +30,8 @@
       "last_notified_at": 0.0
     },
     "IWM": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796861816.19905
     },
     "AVGO": {
       "state": "NORMAL",
@@ -46,16 +46,16 @@
       "last_notified_at": 0.0
     },
     "SPCX": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796861816.19905
     },
     "META": {
       "state": "WATCHLIST_ENTRY_READY",
       "last_notified_at": 1796861050.9758143
     },
     "QQQ": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796861816.19905
     },
     "COHR": {
       "state": "NORMAL",
@@ -90,8 +90,8 @@
       "last_notified_at": 1796691904.0636718
     },
     "BE": {
-      "state": "NORMAL",
-      "last_notified_at": 0.0
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796861816.19905
     },
     "ASTS": {
       "state": "STOP_LOSS",
@@ -154,8 +154,8 @@
       "last_notified_at": 0.0
     },
     "XAUUSD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796861630.99683
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "BTC-USD": {
       "state": "STOP_LOSS",

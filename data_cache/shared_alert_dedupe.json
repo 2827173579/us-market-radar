@@ -13139,9 +13139,13 @@
     "2026-12-10:SR_ANCHOR:SAMSUNG:R1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796861717.9207842
+    },
+    "2026-12-09:BE/SPCX/QQQ/SPY/IWM:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796861817.1437123
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796861646.9787838,
-  "updated_at": "2026-12-10T00:15:17.920842+00:00"
+  "last_heartbeat_ts": 1796861728.7447844,
+  "updated_at": "2026-12-10T00:16:57.143769+00:00"
 }
