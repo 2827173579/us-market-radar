@@ -1,86 +1,63 @@
 {
-  "updated_at_ts": 1796919663.788,
-  "updated_at_et": "12-10 11:21 ET",
-  "updated_at_kst": "01:21 KST",
+  "updated_at_ts": 1796919940.967,
+  "updated_at_et": "12-10 11:25 ET",
+  "updated_at_kst": "01:25 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI m/m",
-      "country": "USD",
+      "event_id": "1599971",
+      "name": "美国11月核心CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.3%",
-      "forecast": "0.2%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "2.6%",
+      "previous": "待公布",
       "forecast": "2.9%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "actual": "2.9%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "wscn"
     },
     {
-      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI m/m",
-      "country": "USD",
+      "event_id": "1599970",
+      "name": "美国11月CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.4%",
-      "forecast": "-0.1%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "3.7%",
+      "previous": "待公布",
       "forecast": "3.7%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "actual": "3.7%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211002247249800",
+      "title": "【美联储传声筒：美联储加息倾向已形成 单月CPI难以改变政策路径】 12月11日讯，被称…",
+      "summary": "【美联储传声筒：美联储加息倾向已形成 单月CPI难以改变政策路径】 12月11日讯，被称为“美联储传声筒”的尼克·蒂米劳斯撰文指出，11月汽油价格下跌带动整体消费者价格回落，但这不太可能改变美联储对下一步利率行动的判断，即1月加息。剔除食品和能源价格后的通胀改善幅度要小得多，单月数据不足以扭转近期趋势，尤其是在官员前一天刚刚更加明确地释放继续加息信号之后。周四CPI报告公布后，根据芝商所数据，投资者预计美联储在1月26日至27日的下次会议上加息的概率约为80%，高于周三加息前的67%。美联储主席沃什周三表示，自他今年5月上任以来，他并不认为通胀有所恶化。但官员此前曾预计通胀今年会下降。由于通胀并未如预期回落，官员们的立场变得更加鹰派，而单月数据不太可能改变这一判断。更重要的信号来自周三公布的官员利率预测。会议前，市场关注的焦点是官员们明年会预测再加息一次还是两次。但最终，18名官员中有17人预计明年将加息两至三次。加息两次与三次之间的区别并非最重要，真正反映出的是委员会普遍倾向于采取更多行动。官员们还上调了2027年通胀预测，表明他们认为通胀风险仍偏向上行，利率也可能进一步走高。",
+      "keywords": [
+        "美联储",
+        "加息",
+        "CPI"
+      ],
+      "pub_ts": 1796919767.0,
+      "time_et": "12-10 11:22 ET",
+      "time_bj": "00:22 BJ",
+      "time_kst": "01:22 KST",
+      "time_display": "11:22 ET / 00:22 BJ"
+    },
     {
       "id": "20261211000000001800",
       "title": "【今日重点关注的财经数据与事件：2026年12月11日 周五】 ① 15:00 英国10…",
@@ -434,20 +411,6 @@
       "time_bj": "22:07 BJ",
       "time_kst": "23:07 KST",
       "time_display": "09:07 ET / 22:07 BJ"
-    },
-    {
-      "id": "20261210215542147800",
-      "title": "能源价格下降未能缓解通胀担忧！美国11月CPI有何看点？",
-      "summary": "能源价格下降推动美国11月消费者价格回落，但这种由一次性因素带来的降温，恐怕不足以让美联储改变判断。报告还有哪些看点？一图看懂！",
-      "keywords": [
-        "美联储",
-        "CPI"
-      ],
-      "pub_ts": 1796910942.0,
-      "time_et": "12-10 08:55 ET",
-      "time_bj": "21:55 BJ",
-      "time_kst": "22:55 KST",
-      "time_display": "08:55 ET / 21:55 BJ"
     }
   ],
   "ticker_news": {
@@ -1008,6 +971,13 @@
     ],
     "NVDA": [
       {
+        "title": "Nscale begins 'managed ramp-down' at data center Anthropic promised $45B toward",
+        "url": "https://finance.yahoo.com/technology/article/nscale-begins-managed-ramp-down-at-data-center-anthropic-promised-45b-toward-160310846.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 11:03 ET",
+        "pub_ts": 1796918590.0
+      },
+      {
         "title": "Key takeaways from Nvidia's delayed 10-Q SEC filing",
         "url": "https://finance.yahoo.com/video/key-takeaways-from-nvidias-delayed-10-q-sec-filing-154641972.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1015,11 +985,11 @@
         "pub_ts": 1796917601.0
       },
       {
-        "title": "Decoding the Fed rate decision, and Sozzi's bottom lines for Nvidia and Broadcom",
-        "url": "https://finance.yahoo.com/video/decoding-the-fed-rate-decision-and-sozzis-bottom-lines-for-nvidia-and-broadcom-151028190.html?.tsrc=rss",
+        "title": "Trends & Strategies Shaping the $5.68 Billion AI Image Recognition Market 2026-2031 Featuring Google, Clarifai, IBM, Intel, Micron Technology, Microsoft, NVIDIA & Other Key Players",
+        "url": "https://finance.yahoo.com/technology/ai/articles/trends-strategies-shaping-5-68-161900364.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 10:10 ET",
-        "pub_ts": 1796915428.0
+        "time": "12-10 11:19 ET",
+        "pub_ts": 1796919540.0
       },
       {
         "title": "Stock Market Today: Dow Drops 1,000 Points On Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
@@ -1034,13 +1004,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 10:26 ET",
         "pub_ts": 1796916413.0
-      },
-      {
-        "title": "Nvidia CEO Jensen Huang Forfeited Up to $189 Million in Stock Awards and Takes $1 Salary on Affair Woes",
-        "url": "https://www.ibtimes.com/nvidia-jensen-huang-one-dollar-salary-2028-3810735?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:24 ET",
-        "pub_ts": 1796916292.0
       }
     ],
     "TSM": [
@@ -1066,18 +1029,18 @@
         "pub_ts": 1796914746.0
       },
       {
+        "title": "SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers",
+        "url": "https://finance.yahoo.com/m/fb0b38bf-8c37-340c-b360-5693ec734c70/spacex-gets-a-gift-as-tsmc.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 09:49 ET",
+        "pub_ts": 1796914140.0
+      },
+      {
         "title": "TSMC Dropped 12% in a Month. Chip Stocks Were Pricing “Almost No Forward Earnings Growth,” per Morgan Stanley’s Mike Wilson",
         "url": "https://www.tikr.com/blog/tsmc-dropped-12-in-a-month-chip-stocks-were-pricing-almost-no-forward-earnings-growth-per-morgan-stanleys-mike-wilson?ref=yahoofinance&tlnk=yf-261210-wcwv5prw&.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 07:48 ET",
         "pub_ts": 1796906924.0
-      },
-      {
-        "title": "SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers",
-        "url": "https://finance.yahoo.com/m/fb0b38bf-8c37-340c-b360-5693ec734c70/spacex-gets-a-gift-as-tsmc.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 07:14 ET",
-        "pub_ts": 1796904840.0
       }
     ],
     "AMD": [
@@ -1230,48 +1193,69 @@
     ],
     "MSFT": [
       {
+        "title": "Trends & Strategies Shaping the $5.68 Billion AI Image Recognition Market 2026-2031 Featuring Google, Clarifai, IBM, Intel, Micron Technology, Microsoft, NVIDIA & Other Key Players",
+        "url": "https://finance.yahoo.com/technology/ai/articles/trends-strategies-shaping-5-68-161900364.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 11:19 ET",
+        "pub_ts": 1796919540.0
+      },
+      {
+        "title": "Opinion: “A 20 Trailing Multiple on 500” Puts the S&P at 10,000 in 2030, per David Bianco",
+        "url": "https://www.tikr.com/blog/opinion-a-20-trailing-multiple-on-500-puts-the-sp-at-10000-in-2030-per-david-bianco?ref=yahoofinance&tlnk=yf-261210-r6qwf363&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 11:17 ET",
+        "pub_ts": 1796919441.0
+      },
+      {
+        "title": "Artificial Intelligence in Medical Imaging Market Forecast to Grow from $1.62 Billion (2025) to $12.33 Billion by 2035, Profiling GE HealthCare, Microsoft, Tempus, Butterfly Network & Other Key Players",
+        "url": "https://finance.yahoo.com/healthcare/articles/artificial-intelligence-medical-imaging-market-161300652.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 11:13 ET",
+        "pub_ts": 1796919180.0
+      },
+      {
+        "title": "Prediction: This Could Be One of the Best Stocks to Own Through 2030",
+        "url": "https://247wallst.com/investing/2026/12/10/prediction-this-could-be-one-of-the-best-stocks-to-own-through-2030-2/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:47 ET",
+        "pub_ts": 1796917632.0
+      },
+      {
         "title": "Auterion raises $150 million to make military drone software",
         "url": "https://www.axios.com/2026/12/10/auterion-drone-software#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 10:34 ET",
         "pub_ts": 1796916866.0
-      },
-      {
-        "title": "Is IBM Stock Priced Right Against Its Peers?",
-        "url": "https://www.trefis.com/stock/ibm/articles/633557/is-ibm-stock-priced-right-against-its-peers/2026-12-10?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:33 ET",
-        "pub_ts": 1796916788.0
-      },
-      {
-        "title": "Nebius’ IR Head on Nvidia: “There’s No Guarantees, Backstop, Revenue Share.” Nvidia’s 10-Q Can Check That",
-        "url": "https://www.tikr.com/blog/nebius-ir-head-on-nvidia-theres-no-guarantees-backstop-revenue-share-nvidias-10-q-can-check-that?ref=yahoofinance&tlnk=yf-261210-c9jg34f5&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:21 ET",
-        "pub_ts": 1796916069.0
-      },
-      {
-        "title": "Cognitive Analytics - Global Strategic Business Report 2026-2032: AWS, Google, IBM, Microsoft, and Oracle Reshape Enterprise Decisions",
-        "url": "https://finance.yahoo.com/technology/ai/articles/cognitive-analytics-global-strategic-business-151800002.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:18 ET",
-        "pub_ts": 1796915880.0
-      },
-      {
-        "title": "Microsoft sounds the alarm over a mysterious new AI language",
-        "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-sounds-alarm-over-mysterious-145617318.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 09:56 ET",
-        "pub_ts": 1796914577.0
       }
     ],
     "GOOGL": [
       {
-        "title": "3 Digital Advertising Stocks to Watch as AI Changes Search in 2027",
-        "url": "https://finance.yahoo.com/media-advertising/articles/3-digital-advertising-stocks-watch-131100908.html?.tsrc=rss",
+        "title": "Trends & Strategies Shaping the $5.68 Billion AI Image Recognition Market 2026-2031 Featuring Google, Clarifai, IBM, Intel, Micron Technology, Microsoft, NVIDIA & Other Key Players",
+        "url": "https://finance.yahoo.com/technology/ai/articles/trends-strategies-shaping-5-68-161900364.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 08:11 ET",
-        "pub_ts": 1796908260.0
+        "time": "12-10 11:19 ET",
+        "pub_ts": 1796919540.0
+      },
+      {
+        "title": "Learn Why The Bull Case For TeraWulf (WULF) Could Change Following Google Rent Backstop",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-terawulf-160823950.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 11:08 ET",
+        "pub_ts": 1796918903.0
+      },
+      {
+        "title": "Strategy Is Down 6% Despite Google Research Showing a Bitcoin Quantum Attack Would Need 13 Machines Built on Technology That Doesn’t Exist Yet",
+        "url": "https://247wallst.com/investing/2026/12/10/strategy-is-down-6-despite-google-research-showing-a-bitcoin-quantum-attack-would-need-13-machines-built-on-technology-that-doesnt-exist-yet/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:57 ET",
+        "pub_ts": 1796918228.0
+      },
+      {
+        "title": "IBM Finally Puts a Price Tag on Quantum Computing",
+        "url": "https://finance.yahoo.com/m/f8f29eab-1c7e-3f68-a442-fbfb46ae7312/ibm-finally-puts-a-price-tag.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:50 ET",
+        "pub_ts": 1796917800.0
       },
       {
         "title": "Waymo Starts To Fail And Runs Low On Time",
@@ -1279,27 +1263,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 10:27 ET",
         "pub_ts": 1796916476.0
-      },
-      {
-        "title": "Broadcom Rises 5% on 100% Growth Guide as Citi Says “Google Demand Is Increasing”",
-        "url": "https://www.tikr.com/blog/broadcom-rises-5-on-100-growth-guide-as-citi-says-google-demand-is-increasing?ref=yahoofinance&tlnk=yf-261210-79757p7w&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:22 ET",
-        "pub_ts": 1796916157.0
-      },
-      {
-        "title": "TeraWulf (WULF) Gets Google Backing, Is The Valuation Upside Already Priced In?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/terawulf-wulf-gets-google-backing-152150366.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:21 ET",
-        "pub_ts": 1796916110.0
-      },
-      {
-        "title": "Cognitive Analytics - Global Strategic Business Report 2026-2032: AWS, Google, IBM, Microsoft, and Oracle Reshape Enterprise Decisions",
-        "url": "https://finance.yahoo.com/technology/ai/articles/cognitive-analytics-global-strategic-business-151800002.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:18 ET",
-        "pub_ts": 1796915880.0
       }
     ],
     "ASML": [
@@ -1415,6 +1378,13 @@
         "pub_ts": 1796900400.0
       },
       {
+        "title": "Opinion: “A 20 Trailing Multiple on 500” Puts the S&P at 10,000 in 2030, per David Bianco",
+        "url": "https://www.tikr.com/blog/opinion-a-20-trailing-multiple-on-500-puts-the-sp-at-10000-in-2030-per-david-bianco?ref=yahoofinance&tlnk=yf-261210-r6qwf363&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 11:17 ET",
+        "pub_ts": 1796919441.0
+      },
+      {
         "title": "Fidelity Built an ETF for Investors Who Hate Big Swings. It Has Averaged About 13% a Year Since 2016 for a 0.15% Fee",
         "url": "https://247wallst.com/investing/etf/2026/12/10/fidelity-built-an-etf-for-investors-who-hate-big-swings-it-has-averaged-about-13-a-year-since-2016-for-a-0-15-fee/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1434,13 +1404,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 09:00 ET",
         "pub_ts": 1796911200.0
-      },
-      {
-        "title": "Apple Is Up 29% This Year While Tech Slumps. Is It the New Coca-Cola for Long-Term Investors?",
-        "url": "https://247wallst.com/investing/2026/12/10/apple-is-up-29-this-year-while-tech-slumps-is-it-the-new-coca-cola-for-long-term-investors/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 07:47 ET",
-        "pub_ts": 1796906854.0
       }
     ],
     "AMZN": [
@@ -1459,25 +1422,25 @@
         "pub_ts": 1796913729.0
       },
       {
-        "title": "Fund Favorite Aramark Joins Nvidia, Amazon On Fortune AIQ 75",
-        "url": "https://finance.yahoo.com/m/9e2390f1-4ec6-3eb1-aa1a-8cd78f998373/fund-favorite-aramark-joins.html?.tsrc=rss",
+        "title": "Amazon.com (AMZN) Backs $10 Billion Raise To Speed 120 Satellite Launches",
+        "url": "https://finance.yahoo.com/technology/articles/amazon-com-amzn-backs-10-160913732.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 09:57 ET",
-        "pub_ts": 1796914631.0
+        "time": "12-10 11:09 ET",
+        "pub_ts": 1796918953.0
       },
       {
-        "title": "Veteran Bank Names Amazon Its Top Internet Stock Pick for 2027",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/veteran-bank-names-amazon-top-144008971.html?.tsrc=rss",
+        "title": "Is Handset Weakness Altering The Investment Case For Qualcomm (QCOM)?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/handset-weakness-altering-investment-case-160908489.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 09:40 ET",
-        "pub_ts": 1796913608.0
+        "time": "12-10 11:09 ET",
+        "pub_ts": 1796918948.0
       },
       {
-        "title": "Amazon faces a major new challenge to its delivery business",
-        "url": "https://finance.yahoo.com/economy/policy/articles/amazon-faces-major-challenge-delivery-143659940.html?.tsrc=rss",
+        "title": "Productive Compute Is “Beneficial to the Storage Business”, Says Western Digital’s CEO. Amazon’s DRAM Cuts Spare Hard Drives",
+        "url": "https://www.tikr.com/blog/productive-compute-is-beneficial-to-the-storage-business-says-western-digitals-ceo-amazons-dram-cuts-spare-hard-drives?ref=yahoofinance&tlnk=yf-261210-jwvj7f7v&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 09:36 ET",
-        "pub_ts": 1796913419.0
+        "time": "12-10 10:51 ET",
+        "pub_ts": 1796917912.0
       }
     ],
     "PLTR": [
@@ -1519,6 +1482,13 @@
     ],
     "CRWV": [
       {
+        "title": "Nscale begins 'managed ramp-down' at data center Anthropic promised $45B toward",
+        "url": "https://finance.yahoo.com/technology/article/nscale-begins-managed-ramp-down-at-data-center-anthropic-promised-45b-toward-160310846.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 11:03 ET",
+        "pub_ts": 1796918590.0
+      },
+      {
         "title": "Nvidia-backed CoreWeave prepares for an AI winter",
         "url": "https://finance.yahoo.com/markets/article/nvidia-backed-coreweave-prepares-for-an-ai-winter-095316019.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1533,25 +1503,18 @@
         "pub_ts": 1796917558.0
       },
       {
+        "title": "Nvidia, Broadcom, Anthropic, Micron, CoreWeave, Ciena, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/e827d167-42d3-3bfd-b671-dd0fa6a8ae01/nvidia%2C-broadcom%2C-anthropic%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 09:58 ET",
+        "pub_ts": 1796914680.0
+      },
+      {
         "title": "CoreWeave Joins Fontainebleau Digital and Warfield 18 on Planned Development in Indiantown, Florida",
         "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-joins-fontainebleau-digital-warfield-140000723.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 09:00 ET",
         "pub_ts": 1796911200.0
-      },
-      {
-        "title": "CoreWeave stands out as the top neocloud investment candidate",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-stands-top-neocloud-investment-135433760.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:54 ET",
-        "pub_ts": 1796910873.0
-      },
-      {
-        "title": "CRWV, NBIS and IREN compared: scale, margins and risk across three AI infrastructure plays",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/crwv-nbis-iren-compared-scale-135259590.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:52 ET",
-        "pub_ts": 1796910779.0
       }
     ],
     "NBIS": [
@@ -2444,6 +2407,20 @@
     ],
     "CEG": [
       {
+        "title": "Constellation Energy Keeps Sliding: Why KeyBanc Still Sees 31% Upside",
+        "url": "https://www.tikr.com/blog/constellation-energy-keeps-sliding-why-keybanc-still-sees-27-upside?ref=yahoofinance&tlnk=yf-261210-9j8fh55c&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:51 ET",
+        "pub_ts": 1796917891.0
+      },
+      {
+        "title": "Can Strategic Nuclear Investments Boost CEG's Long-Term Growth?",
+        "url": "https://finance.yahoo.com/energy/articles/strategic-nuclear-investments-boost-cegs-150700878.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:07 ET",
+        "pub_ts": 1796915220.0
+      },
+      {
         "title": "Constellation Energy Sinks 12% in a Month as the AI Sell-Off Drags Power Stocks. Time to Load Up?",
         "url": "https://www.tikr.com/blog/constellation-energy-sinks-12-in-a-month-as-the-ai-sell-off-drags-power-stocks-time-to-load-up?ref=yahoofinance&tlnk=yf-261210-8ww53v5q&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2463,20 +2440,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 07:00 ET",
         "pub_ts": 1796817600.0
-      },
-      {
-        "title": "Constellation Energy Is Down 40% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028.",
-        "url": "https://www.fool.com/investing/2026/12/08/constellation-energy-is-down-40-from-its-high-history-suggests-a-usd5-000-investment-now-will-be-worth-this-much-by-2028/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:15 ET",
-        "pub_ts": 1796760901.0
-      },
-      {
-        "title": "Constellation Energy Corporation (CEG) is Attracting Investor Attention: Here is What You Should Know",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/constellation-energy-corporation-ceg-attracting-130005950.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 08:00 ET",
-        "pub_ts": 1796734805.0
       }
     ],
     "TSLA": [
@@ -2502,18 +2465,18 @@
         "pub_ts": 1796905539.0
       },
       {
+        "title": "An Analyst Cuts Tesla’s “Price Target to $375.” Here’s What His 2030 EBITDA Math Needs",
+        "url": "https://www.tikr.com/blog/an-analyst-cuts-teslas-price-target-to-375-heres-what-his-2030-ebitda-math-needs?ref=yahoofinance&tlnk=yf-261210-p527h7c2&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 11:18 ET",
+        "pub_ts": 1796919485.0
+      },
+      {
         "title": "Harley-Davidson motorcycle spinoff files Chapter 11 bankruptcy",
         "url": "https://www.thestreet.com/retail/harley-davidson-motorcycle-spinoff-livewire-files-chapter-11-bankruptcy?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 10:52 ET",
         "pub_ts": 1796917920.0
-      },
-      {
-        "title": "Waymo Starts To Fail And Runs Low On Time",
-        "url": "https://247wallst.com/investing/2026/12/10/waymo-starts-to-fail-and-runs-low-on-time/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:27 ET",
-        "pub_ts": 1796916476.0
       }
     ],
     "HPE": [
@@ -2814,6 +2777,13 @@
     ],
     "SNDK": [
       {
+        "title": "Morgan Stanley’s Joe Moore: Customers Put Down “Multiple Billions of Dollars of Deposits” for 2031 Memory",
+        "url": "https://www.tikr.com/blog/morgan-stanleys-joe-moore-customers-put-down-multiple-billions-of-dollars-of-deposits-for-2031-memory?ref=yahoofinance&tlnk=yf-261210-pmgqh3w3&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:51 ET",
+        "pub_ts": 1796917895.0
+      },
+      {
         "title": "Prediction: These Will Be Micron's and Sandisk's Stock Prices by the End of 2027 (Hint: Only 1 Is a Buy)",
         "url": "https://www.fool.com/investing/2026/12/10/prediction-these-will-be-microns-and-sandisks-stock-prices-by-the-end-of-2027-hint-only-1-is-a-buy/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2833,13 +2803,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 09:14 ET",
         "pub_ts": 1796912045.0
-      },
-      {
-        "title": "Nvidia, Broadcom, Sandisk, Adobe, and More Stocks That Explain Today’s Market",
-        "url": "https://finance.yahoo.com/m/e827d167-42d3-3bfd-b671-dd0fa6a8ae01/nvidia%2C-broadcom%2C-sandisk%2C.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 06:41 ET",
-        "pub_ts": 1796902860.0
       },
       {
         "title": "“We Now Have 3 U.S. Hyperscalers” Signed, Says Sandisk’s CFO. 96% of the Bits Go to Top Credits",
@@ -3545,28 +3508,28 @@
     "SMH": 1796918814.1833916,
     "KSTR": 1796918814.1833916,
     "TLT": 1796918814.1833916,
-    "SQQQ": 1796918165.5554724,
-    "GLD": 1796918165.5554724,
+    "SQQQ": 1796919940.9673371,
+    "GLD": 1796919940.9673371,
     "IGV": 1796919339.9936357,
-    "SOXS": 1796918417.5692496,
-    "VIXY": 1796918165.5554724,
-    "NVDA": 1796918417.5692496,
-    "TSM": 1796918417.5692496,
-    "AMD": 1796918417.5692496,
+    "SOXS": 1796919940.9673371,
+    "VIXY": 1796919940.9673371,
+    "NVDA": 1796919940.9673371,
+    "TSM": 1796919940.9673371,
+    "AMD": 1796919940.9673371,
     "AVGO": 1796918814.1833916,
-    "AMAT": 1796918165.5554724,
+    "AMAT": 1796919940.9673371,
     "QCOM": 1796918814.1833916,
-    "MSFT": 1796918165.5554724,
-    "GOOGL": 1796918417.5692496,
-    "ASML": 1796918417.5692496,
+    "MSFT": 1796919940.9673371,
+    "GOOGL": 1796919940.9673371,
+    "ASML": 1796919940.9673371,
     "KOSPI": 1796919339.9936357,
-    "META": 1796918417.5692496,
-    "AAPL": 1796918417.5692496,
-    "AMZN": 1796918417.5692496,
-    "PLTR": 1796918417.5692496,
-    "CRWV": 1796918417.5692496,
+    "META": 1796919940.9673371,
+    "AAPL": 1796919940.9673371,
+    "AMZN": 1796919940.9673371,
+    "PLTR": 1796919940.9673371,
+    "CRWV": 1796919940.9673371,
     "NBIS": 1796918697.2661083,
-    "NOW": 1796918417.5692496,
+    "NOW": 1796919940.9673371,
     "BE": 1796918697.2661083,
     "APLD": 1796918697.2661083,
     "VST": 1796918697.2661083,
@@ -3587,19 +3550,19 @@
     "KO": 1796919339.9936357,
     "INTC": 1796919339.9936357,
     "AXP": 1796919339.9936357,
-    "VRT": 1796918417.5692496,
-    "DELL": 1796918417.5692496,
-    "CEG": 1796918417.5692496,
-    "TSLA": 1796918417.5692496,
+    "VRT": 1796919940.9673371,
+    "DELL": 1796919940.9673371,
+    "CEG": 1796919940.9673371,
+    "TSLA": 1796919940.9673371,
     "HPE": 1796919339.9936357,
     "OKLO": 1796919339.9936357,
     "FPS": 1796919339.9936357,
     "MU": 1796919339.9936357,
     "SKHY": 1796919339.9936357,
     "WDC": 1796919339.9936357,
-    "STX": 1796918417.5692496,
+    "STX": 1796919940.9673371,
     "MSTR": 1796918417.5692496,
-    "SNDK": 1796918417.5692496,
+    "SNDK": 1796919940.9673371,
     "CRWD": 1796918417.5692496,
     "BTC-USD": 1796918417.5692496,
     "COIN": 1796918697.2661083,
@@ -3619,7 +3582,7 @@
     "TQQQ": 1796918697.2661083,
     "SKHYNIX": 1796919339.9936357,
     "SAMSUNG": 1796918697.2661083,
-    "AEHR": 1796918417.5692496
+    "AEHR": 1796919940.9673371
   },
   "opex_shield": {
     "date": "2026-12-10",
@@ -3636,10 +3599,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Core CPI m/m",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
+    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
+    "event_name": "美国11月核心CPI同比",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
