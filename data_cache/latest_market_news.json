@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796887144.759,
-  "updated_at_et": "12-10 02:19 ET",
-  "updated_at_kst": "16:19 KST",
+  "updated_at_ts": 1796887262.071,
+  "updated_at_et": "12-10 02:21 ET",
+  "updated_at_kst": "16:21 KST",
   "macro_calendar": [
     {
       "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 371,
+      "minutes_left": 369,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 371,
+      "minutes_left": 369,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -55,7 +55,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 371,
+      "minutes_left": 369,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -74,7 +74,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 371,
+      "minutes_left": 369,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -3628,10 +3628,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 371 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 369 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国Core CPI m/m",
-    "minutes_left": 371,
+    "minutes_left": 369,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
