@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796933157.374,
-  "updated_at_et": "12-10 15:05 ET",
-  "updated_at_kst": "05:05 KST",
+  "updated_at_ts": 1796933470.908,
+  "updated_at_et": "12-10 15:11 ET",
+  "updated_at_kst": "05:11 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -1081,6 +1081,13 @@
     ],
     "AVGO": [
       {
+        "title": "Large-cap US stocks holding gains as broader market sells off",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/large-cap-us-stocks-holding-195622565.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 14:56 ET",
+        "pub_ts": 1796932582.0
+      },
+      {
         "title": "Broadcom and 4 More Chip Stocks That Can Hold Up During Tough Times",
         "url": "https://finance.yahoo.com/m/5522c2a9-b39b-3963-973b-c8469ebe37a1/broadcom-and-4-more-chip.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1107,13 +1114,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 12:57 ET",
         "pub_ts": 1796925475.0
-      },
-      {
-        "title": "Nvidia, Broadcom, Anthropic, Nebius, Ciena, and More Stocks That Explain Today’s Market",
-        "url": "https://finance.yahoo.com/m/e827d167-42d3-3bfd-b671-dd0fa6a8ae01/nvidia%2C-broadcom%2C-anthropic%2C.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 12:37 ET",
-        "pub_ts": 1796924220.0
       }
     ],
     "AMAT": [
@@ -3301,11 +3301,18 @@
     ],
     "CAT": [
       {
-        "title": "Stock Market Today: Dow Drops 1,400 Points On Inflation Data; Caterpillar Sinks (Live Coverage)",
+        "title": "Caterpillar Shares Fall as Nscale Ramps Down Monarch Data Center Work",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-shares-fall-nscale-ramps-194940888.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 14:49 ET",
+        "pub_ts": 1796932180.0
+      },
+      {
+        "title": "Stock Market Today: Dow Drops 1,400 Points On Inflation, AI Woes; Caterpillar, Banks Slide (Live Coverage)",
         "url": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-drops.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 13:14 ET",
-        "pub_ts": 1796926491.0
+        "time": "12-10 14:40 ET",
+        "pub_ts": 1796931639.0
       },
       {
         "title": "Stock Market Midday, Dec. 10: Markets Slide on Inflation Data and Caterpillar Falls 6%",
@@ -3327,13 +3334,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 12:09 ET",
         "pub_ts": 1796922540.0
-      },
-      {
-        "title": "Caterpillar Sinks 6% as Nscale Pauses Data Center Behind $45 Billion Anthropic Deal: “A Managed Ramp-Down”",
-        "url": "https://www.tikr.com/blog/caterpillar-sinks-6-as-nscale-pauses-data-center-behind-45-billion-anthropic-deal-a-managed-ramp-down?ref=yahoofinance&tlnk=yf-261210-35236wff&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 11:34 ET",
-        "pub_ts": 1796920484.0
       }
     ],
     "ANT": [
@@ -3352,6 +3352,13 @@
         "pub_ts": 1796926847.0
       },
       {
+        "title": "Caterpillar Shares Fall as Nscale Ramps Down Monarch Data Center Work",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-shares-fall-nscale-ramps-194940888.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 14:49 ET",
+        "pub_ts": 1796932180.0
+      },
+      {
         "title": "Update: US Equity Indexes Sink as Core Inflation Supports Fed's Hawkish Thesis While West Virginia Datacenter Buildout Halted",
         "url": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-sink-core-192646839.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3364,13 +3371,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 14:10 ET",
         "pub_ts": 1796929804.0
-      },
-      {
-        "title": "Anthropic Stock Is Up 46% From Its IPO and Near an All-Time High. Is It Still Worth Buying?",
-        "url": "https://www.fool.com/investing/2026/12/10/anthropic-stock-is-up-46-from-its-ipo-and-near-an-all-time-high-is-it-still-worth-buying/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 14:04 ET",
-        "pub_ts": 1796929442.0
       }
     ],
     "XAUUSD": [
@@ -3506,14 +3506,14 @@
   "ticker_news_ts": {
     "DIA": 1796933002.2850711,
     "IWM": 1796933002.2850711,
-    "SOXX": 1796931812.5692227,
+    "SOXX": 1796933470.9079697,
     "SPY": 1796933002.2850711,
     "QQQ": 1796933002.2850711,
-    "KORU": 1796931812.5692227,
-    "SOXL": 1796931812.5692227,
-    "SMH": 1796931812.5692227,
-    "KSTR": 1796931812.5692227,
-    "TLT": 1796931812.5692227,
+    "KORU": 1796933470.9079697,
+    "SOXL": 1796933470.9079697,
+    "SMH": 1796933470.9079697,
+    "KSTR": 1796933470.9079697,
+    "TLT": 1796933470.9079697,
     "SQQQ": 1796932889.275366,
     "GLD": 1796932889.275366,
     "IGV": 1796932284.1836786,
@@ -3522,9 +3522,9 @@
     "NVDA": 1796932889.275366,
     "TSM": 1796932889.275366,
     "AMD": 1796932889.275366,
-    "AVGO": 1796931812.5692227,
+    "AVGO": 1796933470.9079697,
     "AMAT": 1796932889.275366,
-    "QCOM": 1796931812.5692227,
+    "QCOM": 1796933470.9079697,
     "MSFT": 1796932889.275366,
     "GOOGL": 1796932889.275366,
     "ASML": 1796932889.275366,
@@ -3546,13 +3546,13 @@
     "AAOI": 1796933002.2850711,
     "LITE": 1796933002.2850711,
     "GLW": 1796933002.2850711,
-    "ASTS": 1796931812.5692227,
+    "ASTS": 1796933470.9079697,
     "FN": 1796933002.2850711,
     "SPCX": 1796933002.2850711,
     "RKLB": 1796932284.1836786,
     "FLY": 1796932284.1836786,
     "LUNR": 1796932284.1836786,
-    "NASA": 1796931812.5692227,
+    "NASA": 1796933470.9079697,
     "KO": 1796932284.1836786,
     "INTC": 1796932284.1836786,
     "AXP": 1796932284.1836786,
@@ -3572,18 +3572,18 @@
     "CRWD": 1796933002.2850711,
     "BTC-USD": 1796933002.2850711,
     "COIN": 1796933002.2850711,
-    "LLY": 1796931812.5692227,
+    "LLY": 1796933470.9079697,
     "ORCL": 1796933002.2850711,
-    "MRNA": 1796931812.5692227,
-    "MCD": 1796931812.5692227,
-    "NKE": 1796931812.5692227,
-    "V": 1796931812.5692227,
-    "JPM": 1796931812.5692227,
-    "WMT": 1796931812.5692227,
-    "XOM": 1796931812.5692227,
-    "PEP": 1796931812.5692227,
-    "CAT": 1796931812.5692227,
-    "ANT": 1796931812.5692227,
+    "MRNA": 1796933470.9079697,
+    "MCD": 1796933470.9079697,
+    "NKE": 1796933470.9079697,
+    "V": 1796933470.9079697,
+    "JPM": 1796933470.9079697,
+    "WMT": 1796933470.9079697,
+    "XOM": 1796933470.9079697,
+    "PEP": 1796933470.9079697,
+    "CAT": 1796933470.9079697,
+    "ANT": 1796933470.9079697,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796933002.2850711,
     "SKHYNIX": 1796932284.1836786,
