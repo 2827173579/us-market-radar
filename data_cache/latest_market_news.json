@@ -1,83 +1,45 @@
 {
-  "updated_at_ts": 1796888597.583,
-  "updated_at_et": "12-10 02:43 ET",
-  "updated_at_kst": "16:43 KST",
+  "updated_at_ts": 1796888684.566,
+  "updated_at_et": "12-10 02:44 ET",
+  "updated_at_kst": "16:44 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI m/m",
-      "country": "USD",
+      "event_id": "1599971",
+      "name": "美国11月核心CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.3%",
-      "forecast": "0.2%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 347,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "2.6%",
+      "previous": "待公布",
       "forecast": "2.9%",
       "actual": "待公布",
-      "unit": "",
+      "unit": "%",
       "status": "upcoming",
-      "minutes_left": 347,
+      "minutes_left": 346,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     },
     {
-      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI m/m",
-      "country": "USD",
+      "event_id": "1599970",
+      "name": "美国11月CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.4%",
-      "forecast": "-0.1%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 347,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "3.7%",
+      "previous": "待公布",
       "forecast": "3.7%",
       "actual": "待公布",
-      "unit": "",
+      "unit": "%",
       "status": "upcoming",
-      "minutes_left": 347,
+      "minutes_left": 346,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -2875,6 +2837,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Bitcoin Fails To Hold $50,000: Speculative Long Positioning In BTC Futures Near Record High Despite Crypto Downturn",
+        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-fails-to-hold-50-000-speculative-long-positioning-in-btc-futures-near-record-high-despite-crypto-downturn/cN5ZHbRR9DM?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 02:12 ET",
+        "pub_ts": 1796886752.0
+      },
+      {
         "title": "Bitcoin technical outlook after short-lived bounce above $50k",
         "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-technical-outlook-short-lived-051128787.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2901,13 +2870,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 22:52 ET",
         "pub_ts": 1796874770.0
-      },
-      {
-        "title": "Coinbase Global Calls Quantum Security ‘Code Red’ as It Plans for 2027 Growth",
-        "url": "https://www.marketbeat.com/instant-alerts/event-coinbase-global-calls-quantum-security-code-red-as-it-plans-for-2027-growth-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 22:12 ET",
-        "pub_ts": 1796872327.0
       }
     ],
     "COIN": [
@@ -2933,18 +2895,18 @@
         "pub_ts": 1796872327.0
       },
       {
+        "title": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",
+        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/btc-coin-mstr-asst-hood-jump-google-research-bitcoin-quantum-threat/cN5ZZsIR9DB?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 20:26 ET",
+        "pub_ts": 1796866012.0
+      },
+      {
         "title": "Coinbase (COIN) is Winning Big. Here’s What Propelled the Rally",
         "url": "https://finance.yahoo.com/markets/stocks/articles/coinbase-coin-winning-big-propelled-003119665.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 19:31 ET",
         "pub_ts": 1796862679.0
-      },
-      {
-        "title": "Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More Stocks That Explain Today’s Market",
-        "url": "https://finance.yahoo.com/m/f94f232b-66ef-3d10-96f5-61c2492c1c29/nvidia%2C-micron%2C-broadcom%2C.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:39 ET",
-        "pub_ts": 1796852340.0
       }
     ],
     "LLY": [
@@ -3583,17 +3545,17 @@
     "FPS": 1796888468.203803,
     "MU": 1796888468.203803,
     "SKHY": 1796888468.203803,
-    "WDC": 1796887144.7593076,
-    "STX": 1796887144.7593076,
-    "MSTR": 1796887144.7593076,
-    "SNDK": 1796887144.7593076,
-    "CRWD": 1796887144.7593076,
-    "BTC-USD": 1796887144.7593076,
-    "COIN": 1796887144.7593076,
-    "LLY": 1796887144.7593076,
+    "WDC": 1796888684.566229,
+    "STX": 1796888684.566229,
+    "MSTR": 1796888684.566229,
+    "SNDK": 1796888684.566229,
+    "CRWD": 1796888684.566229,
+    "BTC-USD": 1796888684.566229,
+    "COIN": 1796888684.566229,
+    "LLY": 1796888684.566229,
     "ORCL": 1796887532.9827719,
     "MRNA": 1796887444.469413,
-    "MCD": 1796887144.7593076,
+    "MCD": 1796888684.566229,
     "NKE": 1796887444.469413,
     "V": 1796887444.469413,
     "JPM": 1796887444.469413,
@@ -3604,8 +3566,8 @@
     "ANT": 1796887532.9827719,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796888468.203803,
-    "SKHYNIX": 1796887144.7593076,
-    "SAMSUNG": 1796887144.7593076,
+    "SKHYNIX": 1796888684.566229,
+    "SAMSUNG": 1796888684.566229,
     "AEHR": 1796888045.0082831
   },
   "opex_shield": {
@@ -3624,10 +3586,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 347 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Core CPI m/m",
-    "minutes_left": 347,
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 346 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国11月核心CPI同比",
+    "minutes_left": 346,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
