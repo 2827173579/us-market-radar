@@ -391,9 +391,25 @@
     "JIN10_FLASH:20261210233649466800": {
       "device": "PC",
       "ts": 1796917035.6619198
+    },
+    "JIN10_FLASH:20261210234304141800": {
+      "device": "PC",
+      "ts": 1796917521.7692535
+    },
+    "2026-12-10:SR_ANCHOR:SQQQ:R1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796917562.2804852
+    },
+    "2026-12-10:XAUUSD/VST/GLD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796917607.776515
+    },
+    "2026-12-10:DEFENSIVE_FLIGHT:red:+2.5": {
+      "device": "PC",
+      "ts": 1796917611.1702015
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796917451.3659093,
-  "updated_at": "2026-12-10T15:44:11.365965+00:00"
+  "last_heartbeat_ts": 1796917531.8132913,
+  "updated_at": "2026-12-10T15:46:51.170247+00:00"
 }
