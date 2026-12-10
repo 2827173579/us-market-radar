@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796866972.567,
-  "updated_at_et": "12-09 20:42 ET",
-  "updated_at_kst": "10:42 KST",
+  "updated_at_ts": 1796867049.188,
+  "updated_at_et": "12-09 20:44 ET",
+  "updated_at_kst": "10:44 KST",
   "macro_calendar": [
     {
-      "event_id": "1599955",
-      "name": "美国FOMC利率决策(下限)",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "3.75%",
-      "forecast": "4%",
-      "actual": "4%",
-      "unit": "%",
-      "status": "released",
+      "previous": "4.00%",
+      "forecast": "4.25%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "bearish",
-      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -940,18 +940,18 @@
     ],
     "NVDA": [
       {
+        "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+        "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 20:35 ET",
+        "pub_ts": 1796866550.0
+      },
+      {
         "title": "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives",
         "url": "https://www.fool.com/investing/2026/12/09/3-ai-stocks-to-buy-with-usd1-000-right-now-before-2027-arrives/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 20:02 ET",
         "pub_ts": 1796864522.0
-      },
-      {
-        "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
-        "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures%3A-nvidia.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 20:01 ET",
-        "pub_ts": 1796864496.0
       },
       {
         "title": "U.S. stock futures rise after Nvidia files delayed 10-Q, Fed hikes rates",
@@ -968,11 +968,11 @@
         "pub_ts": 1796863094.0
       },
       {
-        "title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-boss-jensen-huang-agrees-001448351.html?.tsrc=rss",
+        "title": "Nvidia cuts Jensen Huang’s salary to $1 and files delayed financial statement with SEC",
+        "url": "https://www.cnn.com/2026/12/09/business/nvidia-sec-filing-jensen-huang?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 19:14 ET",
-        "pub_ts": 1796861688.0
+        "time": "12-09 19:34 ET",
+        "pub_ts": 1796862877.0
       }
     ],
     "TSM": [
@@ -2006,6 +2006,13 @@
     ],
     "SPCX": [
       {
+        "title": "SpaceX Is Buying Gas Turbines, Building Its Own Pipeline, and Ordering 4.3 Gigawatts of Fuel Cells. Is SpaceX Becoming a Power Company?",
+        "url": "https://www.fool.com/investing/2026/12/09/spacex-is-buying-gas-turbines-building-its-own-pipeline-and-ordering-43-gigawatts-of-fuel-cells-is-spacex-becoming-a-power-company/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 20:20 ET",
+        "pub_ts": 1796865602.0
+      },
+      {
         "title": "Tesla Falls 4% as Morgan Stanley Says SpaceX Merger Revival May Need a “$1T Market Cap Gap”",
         "url": "https://www.tikr.com/blog/tesla-falls-4-as-morgan-stanley-says-spacex-merger-revival-may-need-a-1t-market-cap-gap?ref=yahoofinance&tlnk=yf-261209-hxcpc5fp&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2032,13 +2039,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 16:15 ET",
         "pub_ts": 1796850900.0
-      },
-      {
-        "title": "Sell SpaceX Stock, Says Analyst, as Shares Are Headed to $100",
-        "url": "https://finance.yahoo.com/m/d1506fa0-dc9e-312f-ab53-de1c55ace46c/sell-spacex-stock%2C-says.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:10 ET",
-        "pub_ts": 1796850600.0
       }
     ],
     "RKLB": [
@@ -3480,11 +3480,11 @@
     "SQQQ": 1796866790.2764547,
     "GLD": 1796866790.2764547,
     "IGV": 1796866790.2764547,
-    "SOXS": 1796865518.4696229,
+    "SOXS": 1796867049.187954,
     "VIXY": 1796866790.2764547,
-    "NVDA": 1796865518.4696229,
-    "TSM": 1796865518.4696229,
-    "AMD": 1796865518.4696229,
+    "NVDA": 1796867049.187954,
+    "TSM": 1796867049.187954,
+    "AMD": 1796867049.187954,
     "AVGO": 1796866154.0736651,
     "AMAT": 1796866790.2764547,
     "QCOM": 1796866154.0736651,
@@ -3497,33 +3497,33 @@
     "AMZN": 1796866790.2764547,
     "PLTR": 1796866790.2764547,
     "CRWV": 1796866790.2764547,
-    "NBIS": 1796865518.4696229,
+    "NBIS": 1796867049.187954,
     "NOW": 1796866790.2764547,
-    "BE": 1796865518.4696229,
-    "APLD": 1796865518.4696229,
-    "VST": 1796865518.4696229,
-    "COHR": 1796865518.4696229,
-    "CRDO": 1796865518.4696229,
-    "MRVL": 1796865518.4696229,
-    "AXTI": 1796865518.4696229,
-    "AAOI": 1796865518.4696229,
-    "LITE": 1796865518.4696229,
-    "GLW": 1796865518.4696229,
-    "ASTS": 1796865518.4696229,
-    "FN": 1796865518.4696229,
-    "SPCX": 1796865518.4696229,
-    "RKLB": 1796865518.4696229,
-    "FLY": 1796865518.4696229,
+    "BE": 1796867049.187954,
+    "APLD": 1796867049.187954,
+    "VST": 1796867049.187954,
+    "COHR": 1796867049.187954,
+    "CRDO": 1796867049.187954,
+    "MRVL": 1796867049.187954,
+    "AXTI": 1796867049.187954,
+    "AAOI": 1796867049.187954,
+    "LITE": 1796867049.187954,
+    "GLW": 1796867049.187954,
+    "ASTS": 1796867049.187954,
+    "FN": 1796867049.187954,
+    "SPCX": 1796867049.187954,
+    "RKLB": 1796867049.187954,
+    "FLY": 1796867049.187954,
     "LUNR": 1796866154.0736651,
-    "NASA": 1796865518.4696229,
-    "KO": 1796865518.4696229,
+    "NASA": 1796867049.187954,
+    "KO": 1796867049.187954,
     "INTC": 1796865759.2612314,
     "AXP": 1796866154.0736651,
     "VRT": 1796866790.2764547,
     "DELL": 1796866790.2764547,
     "CEG": 1796866790.2764547,
     "TSLA": 1796866790.2764547,
-    "HPE": 1796865518.4696229,
+    "HPE": 1796867049.187954,
     "OKLO": 1796865759.2612314,
     "FPS": 1796865759.2612314,
     "MU": 1796866154.0736651,
@@ -3551,7 +3551,7 @@
     "TQQQ": 1796866154.0736651,
     "SKHYNIX": 1796866154.0736651,
     "SAMSUNG": 1796866154.0736651,
-    "AEHR": 1796865518.4696229
+    "AEHR": 1796867049.187954
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3568,10 +3568,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
-    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
-    "event_name": "美国FOMC利率决策(下限)",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
