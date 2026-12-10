@@ -1,45 +1,83 @@
 {
-  "updated_at_ts": 1796910188.097,
-  "updated_at_et": "12-10 08:43 ET",
-  "updated_at_kst": "22:43 KST",
+  "updated_at_ts": 1796910305.364,
+  "updated_at_et": "12-10 08:45 ET",
+  "updated_at_kst": "22:45 KST",
   "macro_calendar": [
     {
-      "event_id": "1599971",
-      "name": "美国11月核心CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI m/m",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "2.9%",
-      "actual": "2.9%",
-      "unit": "%",
-      "status": "released",
+      "previous": "0.3%",
+      "forecast": "0.2%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     },
     {
-      "event_id": "1599970",
-      "name": "美国11月CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI y/y",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "3.7%",
-      "actual": "3.7%",
-      "unit": "%",
-      "status": "released",
+      "previous": "2.6%",
+      "forecast": "2.9%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI m/m",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "0.4%",
+      "forecast": "-0.1%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI y/y",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "3.7%",
+      "forecast": "3.7%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -945,6 +983,13 @@
     ],
     "NVDA": [
       {
+        "title": "Chip stocks mixed as market digests AI financing concerns, hawkish Fed signals",
+        "url": "https://finance.yahoo.com/markets/article/chip-stock-declines-as-market-digests-hawkish-fed-133138667.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:31 ET",
+        "pub_ts": 1796909498.0
+      },
+      {
         "title": "Stock market today: Dow, S&P 500, Nasdaq futures slide ahead of CPI report, Jensen Huang's congressional hearing",
         "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -959,28 +1004,28 @@
         "pub_ts": 1796907222.0
       },
       {
-        "title": "Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due",
-        "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall-after.html?.tsrc=rss",
+        "title": "Stock Market Today: The Fed, Inflation, NVIDIA, and Jensen Huang Set to Make For a Volatile Morning",
+        "url": "https://247wallst.com/?p=1729135&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 07:59 ET",
-        "pub_ts": 1796907582.0
+        "time": "12-10 08:24 ET",
+        "pub_ts": 1796909067.0
       },
       {
-        "title": "Stock Market Today: Dow Falls Ahead Of Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
-        "url": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-falls.html?.tsrc=rss",
+        "title": "S&P 500 Today: NVIDIA-Backed Data Center Delay Rattles Markets",
+        "url": "https://247wallst.com/investing/2026/12/10/sp-500-today-nvidia-backed-data-center-delay-rattles-markets/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 07:59 ET",
-        "pub_ts": 1796907573.0
-      },
-      {
-        "title": "Nvidia CEO Jensen Huang’s Salary Is Now $1 a Year While Interim CEO Got $20M for 11 Days",
-        "url": "https://247wallst.com/investing/2026/12/10/nvidia-ceo-jensen-huangs-salary-is-now-1-a-year-while-interim-ceo-got-20m-for-11-days/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 07:28 ET",
-        "pub_ts": 1796905728.0
+        "time": "12-10 08:20 ET",
+        "pub_ts": 1796908859.0
       }
     ],
     "TSM": [
+      {
+        "title": "TSMC Dropped 12% in a Month. Chip Stocks Were Pricing “Almost No Forward Earnings Growth,” per Morgan Stanley’s Mike Wilson",
+        "url": "https://www.tikr.com/blog/tsmc-dropped-12-in-a-month-chip-stocks-were-pricing-almost-no-forward-earnings-growth-per-morgan-stanleys-mike-wilson?ref=yahoofinance&tlnk=yf-261210-wcwv5prw&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:48 ET",
+        "pub_ts": 1796906924.0
+      },
       {
         "title": "SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers",
         "url": "https://finance.yahoo.com/m/fb0b38bf-8c37-340c-b360-5693ec734c70/spacex-gets-a-gift-as-tsmc.html?.tsrc=rss",
@@ -1008,16 +1053,23 @@
         "source": "Yahoo Finance",
         "time": "12-10 02:17 ET",
         "pub_ts": 1796887065.0
-      },
-      {
-        "title": "Opinion: Taiwan Semiconductor Stock Can Retake Its $486 High at 16x Earnings. Its 5-Year Average Is 20x",
-        "url": "https://www.tikr.com/blog/opinion-taiwan-semiconductor-stock-can-retake-its-486-high-at-16x-earnings-its-5-year-average-is-20x?ref=yahoofinance&tlnk=yf-261209-6jj32hcr&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:22 ET",
-        "pub_ts": 1796847754.0
       }
     ],
     "AMD": [
+      {
+        "title": "AMD Says AI Chip Demand Is Gated by Supply and Still Expects 80%+ Growth in 2027",
+        "url": "https://247wallst.com/investing/2026/12/10/amd-says-ai-chip-demand-is-gated-by-supply-and-still-expects-80-growth-in-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:18 ET",
+        "pub_ts": 1796908730.0
+      },
+      {
+        "title": "TSMC Dropped 12% in a Month. Chip Stocks Were Pricing “Almost No Forward Earnings Growth,” per Morgan Stanley’s Mike Wilson",
+        "url": "https://www.tikr.com/blog/tsmc-dropped-12-in-a-month-chip-stocks-were-pricing-almost-no-forward-earnings-growth-per-morgan-stanleys-mike-wilson?ref=yahoofinance&tlnk=yf-261210-wcwv5prw&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:48 ET",
+        "pub_ts": 1796906924.0
+      },
       {
         "title": "Where Could AMD Stock Be A Year From Now?",
         "url": "https://www.trefis.com/stock/amd/articles/633525/where-could-amd-stock-be-a-year-from-now/2026-12-10?.tsrc=rss",
@@ -1038,20 +1090,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 00:17 ET",
         "pub_ts": 1796879860.0
-      },
-      {
-        "title": "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD",
-        "url": "https://www.thestreet.com/investing/stocks/jim-cramer-makes-blunt-call-on-nvidia-stock-doubles-down-on-amd?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 00:03 ET",
-        "pub_ts": 1796878980.0
-      },
-      {
-        "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
-        "url": "https://www.fool.com/investing/2026/12/09/amd-broadcom-or-nvidia-which-ai-chip-stock-is-the-best-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:50 ET",
-        "pub_ts": 1796849401.0
       }
     ],
     "AVGO": [
@@ -1493,6 +1531,13 @@
     ],
     "NBIS": [
       {
+        "title": "Nebius Group (NBIS) Brings Global Security Tools Into Its AI Cloud",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nebius-group-nbis-brings-global-131006939.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:10 ET",
+        "pub_ts": 1796908206.0
+      },
+      {
         "title": "Why Nebius Stock At $100 Hinges On Lenders",
         "url": "https://www.trefis.com/stock/nbis/articles/633518/why-nebius-stock-at-100-hinges-on-lenders/2026-12-10?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1519,13 +1564,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 23:19 ET",
         "pub_ts": 1796876398.0
-      },
-      {
-        "title": "Nebius Soars 6% on Canaccord’s $190 Target: Analyst Says AI Demand Is “Real And Still Compounding”",
-        "url": "https://www.tikr.com/blog/nebius-soars-6-on-canaccords-190-target-analyst-says-ai-demand-is-real-and-still-compounding?ref=yahoofinance&tlnk=yf-261209-m7x2cg4v&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:40 ET",
-        "pub_ts": 1796845228.0
       }
     ],
     "NOW": [
@@ -3061,6 +3099,13 @@
         "pub_ts": 1796900400.0
       },
       {
+        "title": "Is Buying Nike Stock Before 2027 a Brilliant Move or a Disaster Waiting to Happen?",
+        "url": "https://www.fool.com/investing/2026/12/10/buying-nike-stock-before-2027-brilliant-move-disaster-waiting-to-happen/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:22 ET",
+        "pub_ts": 1796908921.0
+      },
+      {
         "title": "Nike vs. Coca-Cola: Which Dividend Stock Is the Better Buy Over the Next 5 Years?",
         "url": "https://www.fool.com/investing/2026/12/10/nike-vs-coca-cola-which-dividend-stock-better-buy-over-next-5-years/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3073,16 +3118,16 @@
         "source": "Yahoo Finance",
         "time": "12-09 19:30 ET",
         "pub_ts": 1796862602.0
-      },
-      {
-        "title": "Nike vs. Sonoco Products: Which Dividend Stock Pays You More in 10 Years?",
-        "url": "https://www.tikr.com/blog/nike-vs-sonoco-products-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261209-rqgqxmqx&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:51 ET",
-        "pub_ts": 1796853069.0
       }
     ],
     "V": [
+      {
+        "title": "A Fintech VC Says AI and Stablecoins Make “a Perfect Storm” for Incumbents. Bad Sign for JPMorgan and Visa?",
+        "url": "https://www.tikr.com/blog/a-fintech-vc-says-ai-and-stablecoins-make-a-perfect-storm-for-incumbents-bad-sign-for-jpmorgan-and-visa?ref=yahoofinance&tlnk=yf-261210-3qfhg373&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:22 ET",
+        "pub_ts": 1796908956.0
+      },
       {
         "title": "Here’s Why Visa is Among the Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio",
         "url": "https://finance.yahoo.com/markets/stocks/articles/why-visa-among-stocks-billionaire-230123255.html?.tsrc=rss",
@@ -3110,13 +3155,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:36 ET",
         "pub_ts": 1796826960.0
-      },
-      {
-        "title": "Visa CEO: U.S. Payment Volume Up 10% as Consumer Spending Holds Firm",
-        "url": "https://www.marketbeat.com/instant-alerts/event-visa-ceo-us-payment-volume-up-10-as-consumer-spending-holds-firm-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 18:12 ET",
-        "pub_ts": 1796771530.0
       }
     ],
     "JPM": [
@@ -3485,11 +3523,11 @@
     "SQQQ": 1796910082.0865767,
     "GLD": 1796910082.0865767,
     "IGV": 1796909705.0038033,
-    "SOXS": 1796908791.8640034,
+    "SOXS": 1796910305.3639257,
     "VIXY": 1796910082.0865767,
-    "NVDA": 1796908791.8640034,
-    "TSM": 1796908791.8640034,
-    "AMD": 1796908791.8640034,
+    "NVDA": 1796910305.3639257,
+    "TSM": 1796910305.3639257,
+    "AMD": 1796910305.3639257,
     "AVGO": 1796909080.3769817,
     "AMAT": 1796910082.0865767,
     "QCOM": 1796909080.3769817,
@@ -3502,21 +3540,21 @@
     "AMZN": 1796910082.0865767,
     "PLTR": 1796910082.0865767,
     "CRWV": 1796910082.0865767,
-    "NBIS": 1796908791.8640034,
+    "NBIS": 1796910305.3639257,
     "NOW": 1796910082.0865767,
-    "BE": 1796908791.8640034,
-    "APLD": 1796908791.8640034,
-    "VST": 1796908791.8640034,
-    "COHR": 1796908791.8640034,
-    "CRDO": 1796908791.8640034,
-    "MRVL": 1796908791.8640034,
-    "AXTI": 1796908791.8640034,
-    "AAOI": 1796908791.8640034,
-    "LITE": 1796908791.8640034,
-    "GLW": 1796908791.8640034,
+    "BE": 1796910305.3639257,
+    "APLD": 1796910305.3639257,
+    "VST": 1796910305.3639257,
+    "COHR": 1796910305.3639257,
+    "CRDO": 1796910305.3639257,
+    "MRVL": 1796910305.3639257,
+    "AXTI": 1796910305.3639257,
+    "AAOI": 1796910305.3639257,
+    "LITE": 1796910305.3639257,
+    "GLW": 1796910305.3639257,
     "ASTS": 1796909080.3769817,
-    "FN": 1796908791.8640034,
-    "SPCX": 1796908791.8640034,
+    "FN": 1796910305.3639257,
+    "SPCX": 1796910305.3639257,
     "RKLB": 1796909438.8647609,
     "FLY": 1796909438.8647609,
     "LUNR": 1796909705.0038033,
@@ -3540,12 +3578,12 @@
     "CRWD": 1796910082.0865767,
     "BTC-USD": 1796910082.0865767,
     "COIN": 1796910082.0865767,
-    "LLY": 1796908791.8640034,
-    "ORCL": 1796908791.8640034,
-    "MRNA": 1796908791.8640034,
-    "MCD": 1796908791.8640034,
-    "NKE": 1796908791.8640034,
-    "V": 1796908791.8640034,
+    "LLY": 1796910305.3639257,
+    "ORCL": 1796910305.3639257,
+    "MRNA": 1796910305.3639257,
+    "MCD": 1796910305.3639257,
+    "NKE": 1796910305.3639257,
+    "V": 1796910305.3639257,
     "JPM": 1796908906.1884243,
     "WMT": 1796908906.1884243,
     "XOM": 1796908906.1884243,
@@ -3556,7 +3594,7 @@
     "TQQQ": 1796909080.3769817,
     "SKHYNIX": 1796909705.0038033,
     "SAMSUNG": 1796910082.0865767,
-    "AEHR": 1796908791.8640034
+    "AEHR": 1796910305.3639257
   },
   "opex_shield": {
     "date": "2026-12-10",
@@ -3573,10 +3611,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
-    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
-    "event_name": "美国11月核心CPI同比",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Core CPI m/m",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
