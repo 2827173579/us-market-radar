@@ -134,7 +134,7 @@
     },
     "2026-12-10:BLUE_BAND:SOXS:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796931137.66164
+      "ts": 1796931937.891662
     },
     "2026-12-10:BLUE_BAND:SOXS:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
@@ -147,9 +147,21 @@
     "JIN10_FLASH:20261211034231762800": {
       "device": "PC",
       "ts": 1796931834.7655811
+    },
+    "2026-12-10:afternoon": {
+      "device": "PC",
+      "ts": 1796932042.6694763
+    },
+    "2026-12-10:DEFENSIVE_FLIGHT:warning:SEVERE:+5.6": {
+      "device": "PC",
+      "ts": 1796932304.0049503
+    },
+    "2026-12-10:SR_ANCHOR:BTC-USD:PML:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796932304.8060842
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796931846.6595557,
-  "updated_at": "2026-12-10T19:44:06.659604+00:00"
+  "last_heartbeat_ts": 1796931941.269662,
+  "updated_at": "2026-12-10T19:51:44.806132+00:00"
 }
