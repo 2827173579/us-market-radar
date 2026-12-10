@@ -1,25 +1,44 @@
 {
-  "updated_at_ts": 1796878778.56,
-  "updated_at_et": "12-09 23:59 ET",
-  "updated_at_kst": "13:59 KST",
+  "updated_at_ts": 1796878903.688,
+  "updated_at_et": "12-10 00:01 ET",
+  "updated_at_kst": "14:01 KST",
   "macro_calendar": [
     {
-      "event_id": "1599955",
-      "name": "美国FOMC利率决策(下限)",
+      "event_id": "1599971",
+      "name": "美国11月核心CPI同比",
       "country": "美国",
       "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "3.75%",
-      "forecast": "4%",
-      "actual": "4%",
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "待公布",
+      "forecast": "2.9%",
+      "actual": "待公布",
       "unit": "%",
-      "status": "released",
-      "minutes_left": 0,
-      "impact_tone": "bearish",
-      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
+      "status": "upcoming",
+      "minutes_left": 509,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "wscn"
+    },
+    {
+      "event_id": "1599970",
+      "name": "美国11月CPI同比",
+      "country": "美国",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "待公布",
+      "forecast": "3.7%",
+      "actual": "待公布",
+      "unit": "%",
+      "status": "upcoming",
+      "minutes_left": 509,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
@@ -2816,6 +2835,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "Core Scientific Stock Turns To AI Data Centers With $1.125b Bridge Loan",
+        "url": "https://finance.yahoo.com/technology/ai/articles/core-scientific-stock-turns-ai-042927535.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 23:29 ET",
+        "pub_ts": 1796876967.0
+      },
+      {
+        "title": "Trump Says Fed Is Killing Economy After Rate Hike While Bitcoin Holds Near $50,000",
+        "url": "https://beincrypto.com/trump-fed-killing-economy-rate-hike/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 23:00 ET",
+        "pub_ts": 1796875200.0
+      },
+      {
         "title": "Bitcoin falls back below $50k as post-Fed rebound stalls",
         "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-back-below-50k-035250210.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2835,20 +2868,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 21:28 ET",
         "pub_ts": 1796869680.0
-      },
-      {
-        "title": "Core Scientific (CORZ) Stock Looks Overvalued Following Its 32% Slide",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/core-scientific-corz-stock-looks-021215599.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 21:12 ET",
-        "pub_ts": 1796868735.0
-      },
-      {
-        "title": "While Crypto ETFs Bleed, One Fund Just Absorbed 1.66% of Its Asset's Market Cap",
-        "url": "https://beincrypto.com/zcash-etf-inflows-market-cap-share/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 20:52 ET",
-        "pub_ts": 1796867575.0
       }
     ],
     "COIN": [
@@ -3529,12 +3548,12 @@
     "MSTR": 1796878778.5598242,
     "SNDK": 1796878778.5598242,
     "CRWD": 1796878778.5598242,
-    "BTC-USD": 1796877367.0609248,
-    "COIN": 1796877367.0609248,
-    "LLY": 1796877367.0609248,
+    "BTC-USD": 1796878903.688337,
+    "COIN": 1796878903.688337,
+    "LLY": 1796878903.688337,
     "ORCL": 1796877935.5699515,
     "MRNA": 1796877557.460759,
-    "MCD": 1796877367.0609248,
+    "MCD": 1796878903.688337,
     "NKE": 1796877557.460759,
     "V": 1796877557.460759,
     "JPM": 1796877557.460759,
@@ -3550,7 +3569,7 @@
     "AEHR": 1796878330.3769178
   },
   "opex_shield": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "active": false,
     "timing": "NONE",
     "kind": "NONE",
@@ -3558,19 +3577,19 @@
     "opex_date": "2026-12-18",
     "next_opex_date": "2026-12-18",
     "next_is_quad_witching": true,
-    "days_to_opex": 9,
+    "days_to_opex": 8,
     "badge": "",
     "headline": "",
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
-    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
-    "event_name": "美国FOMC利率决策(下限)",
-    "minutes_left": 0,
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 509 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国11月核心CPI同比",
+    "minutes_left": 509,
     "opex_shield": {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "active": false,
       "timing": "NONE",
       "kind": "NONE",
@@ -3578,7 +3597,7 @@
       "opex_date": "2026-12-18",
       "next_opex_date": "2026-12-18",
       "next_is_quad_witching": true,
-      "days_to_opex": 9,
+      "days_to_opex": 8,
       "badge": "",
       "headline": "",
       "detail": ""
