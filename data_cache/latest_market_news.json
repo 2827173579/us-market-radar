@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796887444.469,
-  "updated_at_et": "12-10 02:24 ET",
-  "updated_at_kst": "16:24 KST",
+  "updated_at_ts": 1796887532.983,
+  "updated_at_et": "12-10 02:25 ET",
+  "updated_at_kst": "16:25 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 366,
+      "minutes_left": 365,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 366,
+      "minutes_left": 365,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -1468,6 +1468,13 @@
     ],
     "CRWV": [
       {
+        "title": "Michael Burry Names His Suspect In Nvidia’s Pay-Later Mystery — Gene Munster Calls The 10-Q A ‘Material Positive’",
+        "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-suspect-nvidia-pay-later-mystery-gene-munster-10q-material-positive/cN5ZuD9R9Dt?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 02:07 ET",
+        "pub_ts": 1796886471.0
+      },
+      {
         "title": "CRWV, IREN, NBIS Dip As Nvidia Warns Neocloud Funding Risks, Says ‘Adverse Market Conditions’ Could Further Constrain Financing",
         "url": "https://stocktwits.com/news-articles/markets/equity/crwv-iren-nbis-dip-as-nvidia-warns-of-neocloud-funding-risks-says-adverse-market-conditions-could-further-constrain-financing/cN5ZpWwR9DS?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1494,13 +1501,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 13:59 ET",
         "pub_ts": 1796842777.0
-      },
-      {
-        "title": "CoreWeave Stocks Rise 4.5% as $3 Billion Jane Street Deal Closes and Canaccord Starts at Buy",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-stocks-rise-4-5-182722477.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:27 ET",
-        "pub_ts": 1796840842.0
       }
     ],
     "NBIS": [
@@ -2356,6 +2356,13 @@
     ],
     "DELL": [
       {
+        "title": "Dell Technologies’ $132 Billion Backlog Highlights Surging AI Demand as PC Outlook Weakens",
+        "url": "https://www.marketbeat.com/instant-alerts/event-dell-technologies-132-billion-backlog-highlights-surging-ai-demand-as-pc-outlook-weakens-2026-12-10/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 02:12 ET",
+        "pub_ts": 1796886727.0
+      },
+      {
         "title": "Is Dell Technologies (DELL) Becoming A Bigger Force In AI Infrastructure?",
         "url": "https://finance.yahoo.com/technology/ai/articles/dell-technologies-dell-becoming-bigger-002137278.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2382,13 +2389,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 10:36 ET",
         "pub_ts": 1796830575.0
-      },
-      {
-        "title": "Josh Brown on Dell: “$200 Billion in Revenue This Year” and Still a Down Stock. Time to Buy?",
-        "url": "https://www.tikr.com/blog/josh-brown-on-dell-200-billion-in-revenue-this-year-and-still-a-down-stock-time-to-buy?ref=yahoofinance&tlnk=yf-261209-r7hmcv82&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:54 ET",
-        "pub_ts": 1796824473.0
       }
     ],
     "CEG": [
@@ -3513,9 +3513,9 @@
     "AAPL": 1796887444.469413,
     "AMZN": 1796887444.469413,
     "PLTR": 1796887444.469413,
-    "CRWV": 1796886005.882849,
+    "CRWV": 1796887532.9827719,
     "NBIS": 1796886456.513966,
-    "NOW": 1796886005.882849,
+    "NOW": 1796887532.9827719,
     "BE": 1796886456.513966,
     "APLD": 1796886456.513966,
     "VST": 1796886456.513966,
@@ -3536,10 +3536,10 @@
     "KO": 1796886456.513966,
     "INTC": 1796886765.3611116,
     "AXP": 1796886765.3611116,
-    "VRT": 1796886005.882849,
-    "DELL": 1796886005.882849,
-    "CEG": 1796886005.882849,
-    "TSLA": 1796886005.882849,
+    "VRT": 1796887532.9827719,
+    "DELL": 1796887532.9827719,
+    "CEG": 1796887532.9827719,
+    "TSLA": 1796887532.9827719,
     "HPE": 1796886456.513966,
     "OKLO": 1796886765.3611116,
     "FPS": 1796886765.3611116,
@@ -3553,7 +3553,7 @@
     "BTC-USD": 1796887144.7593076,
     "COIN": 1796887144.7593076,
     "LLY": 1796887144.7593076,
-    "ORCL": 1796886005.882849,
+    "ORCL": 1796887532.9827719,
     "MRNA": 1796887444.469413,
     "MCD": 1796887144.7593076,
     "NKE": 1796887444.469413,
@@ -3563,7 +3563,7 @@
     "XOM": 1796887444.469413,
     "PEP": 1796887444.469413,
     "CAT": 1796887444.469413,
-    "ANT": 1796886005.882849,
+    "ANT": 1796887532.9827719,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796886765.3611116,
     "SKHYNIX": 1796887144.7593076,
@@ -3586,10 +3586,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 366 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 365 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 366,
+    "minutes_left": 365,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
