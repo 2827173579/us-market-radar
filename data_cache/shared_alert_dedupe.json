@@ -18,7 +18,7 @@
     },
     "2026-12-10:SR_ANCHOR:SOXL:PDL:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
-      "ts": 1796926198.7992759
+      "ts": 1796930934.7579386
     },
     "2026-12-10:XAUUSD:5M_ENTRY": {
       "device": "PC",
@@ -123,9 +123,17 @@
     "2026-12-10:MRNA:TAKE_PROFIT": {
       "device": "PC",
       "ts": 1796930558.2997816
+    },
+    "2026-12-10:DEFENSIVE_FLIGHT:danger:SEVERE:+5.7": {
+      "device": "PC",
+      "ts": 1796930931.480238
+    },
+    "2026-12-10:SR_ANCHOR:SOXX:S1:SWEEP_RECLAIM": {
+      "device": "SR_SENTINEL",
+      "ts": 1796930932.8752837
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796930570.8559241,
-  "updated_at": "2026-12-10T19:22:50.855968+00:00"
+  "last_heartbeat_ts": 1796930651.0713153,
+  "updated_at": "2026-12-10T19:28:54.757983+00:00"
 }
