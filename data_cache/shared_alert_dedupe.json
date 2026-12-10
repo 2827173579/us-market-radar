@@ -13810,7 +13810,7 @@
     },
     "2026-12-10:SR_ANCHOR:BTC-USD:R1:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
-      "ts": 1796906505.621499
+      "ts": 1796911467.6656525
     },
     "2026-12-10:SR_ANCHOR_PRE:SQQQ:R1:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -13987,9 +13987,13 @@
     "2026-12-10:SR_ANCHOR_PRE:SOXL:S1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796911083.973607
+    },
+    "2026-12-10:SR_ANCHOR_PRE:SQQQ:R1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796911451.1700234
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796911057.0870419,
-  "updated_at": "2026-12-10T14:02:56.162017+00:00"
+  "last_heartbeat_ts": 1796911391.9710567,
+  "updated_at": "2026-12-10T14:04:27.665713+00:00"
 }
