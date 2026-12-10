@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796893770.586,
-  "updated_at_et": "12-10 04:09 ET",
-  "updated_at_kst": "18:09 KST",
+  "updated_at_ts": 1796893900.488,
+  "updated_at_et": "12-10 04:11 ET",
+  "updated_at_kst": "18:11 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 261,
+      "minutes_left": 259,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 261,
+      "minutes_left": 259,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -1182,6 +1182,13 @@
     ],
     "MSFT": [
       {
+        "title": "BearingPoint strengthens Microsoft capabilities with acquisition of UK consultancy Crimson",
+        "url": "https://finance.yahoo.com/technology/articles/bearingpoint-strengthens-microsoft-capabilities-acquisition-090000204.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 04:00 ET",
+        "pub_ts": 1796893200.0
+      },
+      {
         "title": "Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI",
         "url": "https://www.marketbeat.com/instant-alerts/event-microsoft-says-large-copilot-deployments-rose-eightfold-as-companies-embrace-ai-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1208,13 +1215,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 15:30 ET",
         "pub_ts": 1796848200.0
-      },
-      {
-        "title": "Microsoft, Alphabet or Amazon: The One Cloud Stock I’d Own Through 2027",
-        "url": "https://www.tikr.com/blog/microsoft-alphabet-or-amazon-the-one-cloud-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-mq5qchq6&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:23 ET",
-        "pub_ts": 1796844188.0
       }
     ],
     "GOOGL": [
@@ -1360,6 +1360,13 @@
     ],
     "AAPL": [
       {
+        "title": "Apple And GTA 6 Maker Take-Two Are Among This Analyst’s December Stocks To Sell — Here’s Why",
+        "url": "https://stocktwits.com/news-articles/markets/equity/apple-and-gta-6-maker-take-two-analyst-december-stocks-to-sell/cN5ZD4YR9xb?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 03:34 ET",
+        "pub_ts": 1796891665.0
+      },
+      {
         "title": "Why Is Apple Inc. (AAPL) Attracting Billionaire Investors Despite Its Expensive Valuation?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/why-apple-inc-aapl-attracting-224958601.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1386,13 +1393,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 17:51 ET",
         "pub_ts": 1796856708.0
-      },
-      {
-        "title": "Is Mastercard Incorporated (MA) One of the Best Payment Stocks to Buy for 2027?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/mastercard-incorporated-ma-one-best-225051509.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 17:50 ET",
-        "pub_ts": 1796856651.0
       }
     ],
     "AMZN": [
@@ -2433,6 +2433,13 @@
     ],
     "TSLA": [
       {
+        "title": "Are Tesla, Rivian, and Lucid Chasing an Opportunity Detroit Was Smart to Abandon?",
+        "url": "https://www.fool.com/investing/2026/12/10/are-tesla-rivian-and-lucid-chasing-an-opportunity-detroit-was-smart-to-abandon/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 03:53 ET",
+        "pub_ts": 1796892781.0
+      },
+      {
         "title": "Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks — Gary Black Sees ‘No Chance’ Musk Gives Up Shares",
         "url": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-spacex-lead-tesla-merger-talks-gary-black-no-chance-musk-shares/cN5ZHt1R9DU?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2459,13 +2466,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 22:12 ET",
         "pub_ts": 1796872356.0
-      },
-      {
-        "title": "Tesla Falls 4% as Morgan Stanley Says SpaceX Merger Revival May Need a “$1T Market Cap Gap”",
-        "url": "https://www.tikr.com/blog/tesla-falls-4-as-morgan-stanley-says-spacex-merger-revival-may-need-a-1t-market-cap-gap?ref=yahoofinance&tlnk=yf-261209-hxcpc5fp&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 20:05 ET",
-        "pub_ts": 1796864739.0
       }
     ],
     "HPE": [
@@ -3492,33 +3492,33 @@
     "SOXX": 1796893235.3688655,
     "SPY": 1796893235.3688655,
     "QQQ": 1796893235.3688655,
-    "KORU": 1796892339.587803,
+    "KORU": 1796893900.4875844,
     "SOXL": 1796893770.586153,
     "SMH": 1796893235.3688655,
-    "KSTR": 1796892339.587803,
-    "TLT": 1796892339.587803,
-    "SQQQ": 1796892339.587803,
-    "GLD": 1796892339.587803,
-    "IGV": 1796892339.587803,
+    "KSTR": 1796893900.4875844,
+    "TLT": 1796893900.4875844,
+    "SQQQ": 1796893900.4875844,
+    "GLD": 1796893900.4875844,
+    "IGV": 1796893900.4875844,
     "SOXS": 1796892761.770129,
-    "VIXY": 1796892339.587803,
+    "VIXY": 1796893900.4875844,
     "NVDA": 1796892761.770129,
     "TSM": 1796892761.770129,
     "AMD": 1796892761.770129,
     "AVGO": 1796893235.3688655,
-    "AMAT": 1796892339.587803,
+    "AMAT": 1796893900.4875844,
     "QCOM": 1796893770.586153,
-    "MSFT": 1796892339.587803,
-    "GOOGL": 1796892339.587803,
-    "ASML": 1796892339.587803,
-    "KOSPI": 1796892339.587803,
-    "META": 1796892339.587803,
-    "AAPL": 1796892339.587803,
-    "AMZN": 1796892339.587803,
-    "PLTR": 1796892339.587803,
-    "CRWV": 1796892339.587803,
+    "MSFT": 1796893900.4875844,
+    "GOOGL": 1796893900.4875844,
+    "ASML": 1796893900.4875844,
+    "KOSPI": 1796893900.4875844,
+    "META": 1796893900.4875844,
+    "AAPL": 1796893900.4875844,
+    "AMZN": 1796893900.4875844,
+    "PLTR": 1796893900.4875844,
+    "CRWV": 1796893900.4875844,
     "NBIS": 1796892761.770129,
-    "NOW": 1796892339.587803,
+    "NOW": 1796893900.4875844,
     "BE": 1796892761.770129,
     "APLD": 1796892761.770129,
     "VST": 1796892761.770129,
@@ -3539,10 +3539,10 @@
     "KO": 1796892761.770129,
     "INTC": 1796893770.586153,
     "AXP": 1796893235.3688655,
-    "VRT": 1796892339.587803,
-    "DELL": 1796892339.587803,
-    "CEG": 1796892339.587803,
-    "TSLA": 1796892339.587803,
+    "VRT": 1796893900.4875844,
+    "DELL": 1796893900.4875844,
+    "CEG": 1796893900.4875844,
+    "TSLA": 1796893900.4875844,
     "HPE": 1796892761.770129,
     "OKLO": 1796893770.586153,
     "FPS": 1796893770.586153,
@@ -3556,8 +3556,8 @@
     "BTC-USD": 1796893770.586153,
     "COIN": 1796893770.586153,
     "LLY": 1796893770.586153,
-    "ORCL": 1796892339.587803,
-    "MRNA": 1796892339.587803,
+    "ORCL": 1796893900.4875844,
+    "MRNA": 1796893900.4875844,
     "MCD": 1796893770.586153,
     "NKE": 1796892437.786034,
     "V": 1796892437.786034,
@@ -3589,10 +3589,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 261 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 259 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 261,
+    "minutes_left": 259,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
