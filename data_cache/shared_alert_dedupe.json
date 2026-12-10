@@ -11726,7 +11726,7 @@
     },
     "2026-12-09:FLY:TAKE_PROFIT": {
       "device": "PC",
-      "ts": 1796849859.4363604
+      "ts": 1796864569.4825947
     },
     "JIN10_FLASH:20261209172449214800": {
       "device": "PC",
@@ -13219,9 +13219,17 @@
     "2026-12-10:BLUE_BAND:SAMSUNG:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
       "ts": 1796864403.4794428
+    },
+    "JIN10_FLASH:20261210090005302800": {
+      "device": "PC",
+      "ts": 1796864484.3829105
+    },
+    "2026-12-09:DEFENSIVE_FLIGHT:green:-4.7": {
+      "device": "PC",
+      "ts": 1796864571.7935545
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796864380.1670213,
-  "updated_at": "2026-12-10T01:00:03.482335+00:00"
+  "last_heartbeat_ts": 1796864494.6481285,
+  "updated_at": "2026-12-10T01:02:51.793611+00:00"
 }
