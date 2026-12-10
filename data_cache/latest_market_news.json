@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796892339.588,
-  "updated_at_et": "12-10 03:45 ET",
-  "updated_at_kst": "17:45 KST",
+  "updated_at_ts": 1796892437.786,
+  "updated_at_et": "12-10 03:47 ET",
+  "updated_at_kst": "17:47 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 285,
+      "minutes_left": 283,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 285,
+      "minutes_left": 283,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -3340,6 +3340,13 @@
         "pub_ts": 1796852622.0
       },
       {
+        "title": "ANT Approaches 50% Gains Since IPO: Rosenblatt Starts ANT Coverage With Buy — Sees Claude Growth, Margin Upside Still Underpriced",
+        "url": "https://stocktwits.com/news-articles/markets/equity/ant-approaches-50-gains-since-ipo-rosenblatt-starts-ant-coverage-with-buy-sees-claude-growth-margin-upside-still-underpriced/cN5Zw8oR9Dz?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 03:14 ET",
+        "pub_ts": 1796890480.0
+      },
+      {
         "title": "Neocloud funding risks explained for CoreWeave, Nebius, IREN and Applied Digital",
         "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-funding-risks-explained-coreweave-073547926.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3352,13 +3359,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 01:48 ET",
         "pub_ts": 1796885320.0
-      },
-      {
-        "title": "Neocloud stocks fall after-hours as Nscale delays $45 bln Anthropic project",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 01:05 ET",
-        "pub_ts": 1796882731.0
       }
     ],
     "XAUUSD": [
@@ -3564,14 +3564,14 @@
     "ORCL": 1796892339.587803,
     "MRNA": 1796892339.587803,
     "MCD": 1796891982.0731614,
-    "NKE": 1796890770.561368,
-    "V": 1796890770.561368,
-    "JPM": 1796890770.561368,
-    "WMT": 1796890770.561368,
-    "XOM": 1796890770.561368,
-    "PEP": 1796890770.561368,
+    "NKE": 1796892437.786034,
+    "V": 1796892437.786034,
+    "JPM": 1796892437.786034,
+    "WMT": 1796892437.786034,
+    "XOM": 1796892437.786034,
+    "PEP": 1796892437.786034,
     "CAT": 1796891064.064398,
-    "ANT": 1796890770.561368,
+    "ANT": 1796892437.786034,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796891711.1878932,
     "SKHYNIX": 1796891982.0731614,
@@ -3594,10 +3594,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 285 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 283 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 285,
+    "minutes_left": 283,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
