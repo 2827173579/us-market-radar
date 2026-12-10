@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796908906.188,
-  "updated_at_et": "12-10 08:21 ET",
-  "updated_at_kst": "22:21 KST",
+  "updated_at_ts": 1796909080.377,
+  "updated_at_et": "12-10 08:24 ET",
+  "updated_at_kst": "22:24 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "countdown_15m",
-      "minutes_left": 9,
+      "minutes_left": 6,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "countdown_15m",
-      "minutes_left": 9,
+      "minutes_left": 6,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -1070,11 +1070,18 @@
     ],
     "AVGO": [
       {
+        "title": "Stock Market Today: Dow Falls Ahead Of Inflation Report; Broadcom, Nvidia Are Key Market Movers (Live Coverage)",
+        "url": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-falls.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:10 ET",
+        "pub_ts": 1796908212.0
+      },
+      {
         "title": "Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due",
         "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall-after.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 07:44 ET",
-        "pub_ts": 1796906679.0
+        "time": "12-10 07:59 ET",
+        "pub_ts": 1796907582.0
       },
       {
         "title": "Broadcom Could Benefit From Google ‘Asking For More, Not Less,’ Citi Says, Naming AVGO Stock Its Top 2027 Chip Pick",
@@ -1096,13 +1103,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 06:43 ET",
         "pub_ts": 1796902980.0
-      },
-      {
-        "title": "Nvidia, Broadcom, Sandisk, Adobe, and More Stocks That Explain Today’s Market",
-        "url": "https://finance.yahoo.com/m/e827d167-42d3-3bfd-b671-dd0fa6a8ae01/nvidia%2C-broadcom%2C-sandisk%2C.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 06:41 ET",
-        "pub_ts": 1796902860.0
       }
     ],
     "AMAT": [
@@ -3486,16 +3486,16 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796907573.9774945,
-    "IWM": 1796907573.9774945,
-    "SOXX": 1796907573.9774945,
-    "SPY": 1796907573.9774945,
-    "QQQ": 1796907573.9774945,
-    "KORU": 1796907573.9774945,
-    "SOXL": 1796907573.9774945,
-    "SMH": 1796907573.9774945,
-    "KSTR": 1796907573.9774945,
-    "TLT": 1796907573.9774945,
+    "DIA": 1796909080.3769817,
+    "IWM": 1796909080.3769817,
+    "SOXX": 1796909080.3769817,
+    "SPY": 1796909080.3769817,
+    "QQQ": 1796909080.3769817,
+    "KORU": 1796909080.3769817,
+    "SOXL": 1796909080.3769817,
+    "SMH": 1796909080.3769817,
+    "KSTR": 1796909080.3769817,
+    "TLT": 1796909080.3769817,
     "SQQQ": 1796908453.404613,
     "GLD": 1796908453.404613,
     "IGV": 1796908202.5602345,
@@ -3504,9 +3504,9 @@
     "NVDA": 1796908791.8640034,
     "TSM": 1796908791.8640034,
     "AMD": 1796908791.8640034,
-    "AVGO": 1796907573.9774945,
+    "AVGO": 1796909080.3769817,
     "AMAT": 1796908453.404613,
-    "QCOM": 1796907573.9774945,
+    "QCOM": 1796909080.3769817,
     "MSFT": 1796908453.404613,
     "GOOGL": 1796908453.404613,
     "ASML": 1796908453.404613,
@@ -3528,13 +3528,13 @@
     "AAOI": 1796908791.8640034,
     "LITE": 1796908791.8640034,
     "GLW": 1796908791.8640034,
-    "ASTS": 1796907573.9774945,
+    "ASTS": 1796909080.3769817,
     "FN": 1796908791.8640034,
     "SPCX": 1796908791.8640034,
     "RKLB": 1796907573.9774945,
     "FLY": 1796907573.9774945,
     "LUNR": 1796908202.5602345,
-    "NASA": 1796907573.9774945,
+    "NASA": 1796909080.3769817,
     "KO": 1796907692.0654953,
     "INTC": 1796907573.9774945,
     "AXP": 1796907692.0654953,
@@ -3567,7 +3567,7 @@
     "CAT": 1796908906.1884243,
     "ANT": 1796908906.1884243,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796907573.9774945,
+    "TQQQ": 1796909080.3769817,
     "SKHYNIX": 1796908202.5602345,
     "SAMSUNG": 1796908453.404613,
     "AEHR": 1796908791.8640034
@@ -3588,10 +3588,10 @@
   },
   "calendar_banner": {
     "level": "countdown_15m",
-    "headline": "⚠️ 宏观防插针预警：距离【美国11月核心CPI同比】公布还有 9 分钟，盘口极易上下剧烈插针，暂停左侧盲目挂单！",
+    "headline": "⚠️ 宏观防插针预警：距离【美国11月核心CPI同比】公布还有 6 分钟，盘口极易上下剧烈插针，暂停左侧盲目挂单！",
     "detail": "公布时间 12-10 08:30 ET / 22:30 KST ｜ 前值 待公布 · 预期 2.9%",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 9,
+    "minutes_left": 6,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
