@@ -143,9 +143,17 @@
     "2026-12-10:DEFENSIVE_FLIGHT:green:-2.1": {
       "device": "PC",
       "ts": 1796914707.5073786
+    },
+    "2026-12-10:BLUE_BAND:SMH:FALL_BELOW_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796914837.8602216
+    },
+    "2026-12-10:AXP/KSTR/IGV/MRNA:5M_ENTRY+TAKE_PROFIT": {
+      "device": "PC",
+      "ts": 1796914852.9824715
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796914718.7559443,
-  "updated_at": "2026-12-10T14:58:38.755990+00:00"
+  "last_heartbeat_ts": 1796914784.4609623,
+  "updated_at": "2026-12-10T15:00:52.982522+00:00"
 }
