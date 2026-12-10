@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796904965.564,
-  "updated_at_et": "12-10 07:16 ET",
-  "updated_at_kst": "21:16 KST",
+  "updated_at_ts": 1796905107.881,
+  "updated_at_et": "12-10 07:18 ET",
+  "updated_at_kst": "21:18 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 74,
+      "minutes_left": 72,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 74,
+      "minutes_left": 72,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2837,6 +2837,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "How a Government-Owned Swiss Bank Overtook HSBC and BNY in Crypto Banking",
+        "url": "https://beincrypto.com/swiss-bank-overtakes-hsbc-bny-crypto-banking/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:00 ET",
+        "pub_ts": 1796904000.0
+      },
+      {
+        "title": "Kevin O'Leary Warns Bitcoin Faces a 'Slow Grind Down': Why Risk Even 1%?",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/kevin-oleary-warns-bitcoin-faces-110006304.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:00 ET",
+        "pub_ts": 1796900406.0
+      },
+      {
         "title": "Is the Bitcoin Price Bottom In? 4 Risks to Watch Before March",
         "url": "https://beincrypto.com/is-bitcoin-price-bottom-in/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2856,20 +2870,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 05:00 ET",
         "pub_ts": 1796896831.0
-      },
-      {
-        "title": "“Trading Turds”: Charlie Munger Was Never Shy About Bashing Bitcoin, Calling It “Noxious Poison.” Will The Latest Fed Hike Prove Munger Right With BTC Already About 60% Below Its Record?",
-        "url": "https://247wallst.com/investing/2026/12/10/trading-turds-charlie-munger-was-never-shy-about-bashing-bitcoin-calling-it-noxious-poison-will-the-latest-fed-hike-prove-munger-right-with-btc-already-about-60-below-its-record/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 04:57 ET",
-        "pub_ts": 1796896629.0
-      },
-      {
-        "title": "Bitcoin’s Quantum Risk: 35% of BTC Supply Has Exposed Public Keys",
-        "url": "https://www.ccn.com/news/crypto/bitcoins-quantum-risk-35-percent-btc-supply-exposed-public-keys/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 04:56 ET",
-        "pub_ts": 1796896604.0
       }
     ],
     "COIN": [
@@ -3546,11 +3546,11 @@
     "MU": 1796904965.564322,
     "SKHY": 1796904965.564322,
     "WDC": 1796904965.564322,
-    "STX": 1796903595.1669734,
-    "MSTR": 1796903595.1669734,
-    "SNDK": 1796903595.1669734,
-    "CRWD": 1796903595.1669734,
-    "BTC-USD": 1796903595.1669734,
+    "STX": 1796905107.880978,
+    "MSTR": 1796905107.880978,
+    "SNDK": 1796905107.880978,
+    "CRWD": 1796905107.880978,
+    "BTC-USD": 1796905107.880978,
     "COIN": 1796903827.8893747,
     "LLY": 1796903827.8893747,
     "ORCL": 1796903827.8893747,
@@ -3567,7 +3567,7 @@
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796904291.2987812,
     "SKHYNIX": 1796904965.564322,
-    "SAMSUNG": 1796903595.1669734,
+    "SAMSUNG": 1796905107.880978,
     "AEHR": 1796903940.2865229
   },
   "opex_shield": {
@@ -3586,10 +3586,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 74 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 72 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 74,
+    "minutes_left": 72,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
