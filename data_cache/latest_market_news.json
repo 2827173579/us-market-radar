@@ -1,86 +1,77 @@
 {
-  "updated_at_ts": 1796906575.869,
-  "updated_at_et": "12-10 07:42 ET",
-  "updated_at_kst": "21:42 KST",
+  "updated_at_ts": 1796906924.66,
+  "updated_at_et": "12-10 07:48 ET",
+  "updated_at_kst": "21:48 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI m/m",
-      "country": "USD",
+      "event_id": "1599971",
+      "name": "美国11月核心CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.3%",
-      "forecast": "0.2%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 48,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "2.6%",
+      "previous": "待公布",
       "forecast": "2.9%",
       "actual": "待公布",
-      "unit": "",
+      "unit": "%",
       "status": "upcoming",
-      "minutes_left": 48,
+      "minutes_left": 42,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     },
     {
-      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI m/m",
-      "country": "USD",
+      "event_id": "1599970",
+      "name": "美国11月CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.4%",
-      "forecast": "-0.1%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 48,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "3.7%",
+      "previous": "待公布",
       "forecast": "3.7%",
       "actual": "待公布",
-      "unit": "",
+      "unit": "%",
       "status": "upcoming",
-      "minutes_left": 48,
+      "minutes_left": 42,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210204530036800",
+      "title": "DeepTalk：美联储再次加息，全票通过的背后，藏着一个巨大的矛盾",
+      "summary": "美联储本次加息有“内幕”？前达拉斯联储顾问剖析：“全票通过”加息25个基点，不过是沃什向极端鹰派妥协的内部交易……点击查看...",
+      "keywords": [
+        "美联储",
+        "加息"
+      ],
+      "pub_ts": 1796906730.0,
+      "time_et": "12-10 07:45 ET",
+      "time_bj": "20:45 BJ",
+      "time_kst": "21:45 KST",
+      "time_display": "07:45 ET / 20:45 BJ"
+    },
+    {
+      "id": "20261210204425561800",
+      "title": "决战CPI！鹰派点阵图待通胀验证，1月加息预期会如何受到冲击？",
+      "summary": "美联储如预期加息25bp并在点阵图上给出鹰派指引，今晚11月CPI将对鹰派点阵图进行首次“拷问”，1月接近75%的加息预期是否会受到冲击？",
+      "keywords": [
+        "美联储",
+        "加息",
+        "CPI"
+      ],
+      "pub_ts": 1796906665.0,
+      "time_et": "12-10 07:44 ET",
+      "time_bj": "20:44 BJ",
+      "time_kst": "21:44 KST",
+      "time_display": "07:44 ET / 20:44 BJ"
+    },
     {
       "id": "20261210203754771800",
       "title": "【商务部新闻发言人就美国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本答记…",
@@ -409,32 +400,6 @@
       "time_bj": "17:03 BJ",
       "time_kst": "18:03 KST",
       "time_display": "04:03 ET / 17:03 BJ"
-    },
-    {
-      "id": "20261210170202312800",
-      "title": "金价下挫引来买盘，印度黄金ETF净流入创10个月新高",
-      "summary": "印度黄金ETF在11月录得近10亿美元净流入，创今年1月以来新高。但总体来看，印度今年的实物黄金需求一直偏弱。点击查看...",
-      "keywords": [
-        "黄金"
-      ],
-      "pub_ts": 1796893322.0,
-      "time_et": "12-10 04:02 ET",
-      "time_bj": "17:02 BJ",
-      "time_kst": "18:02 KST",
-      "time_display": "04:02 ET / 17:02 BJ"
-    },
-    {
-      "id": "20261210165219412800",
-      "title": "【迅策：决定启动于深圳证券交易所进行A股上市计划】 12月10日讯，据迅策(03317.…",
-      "summary": "【迅策：决定启动于深圳证券交易所进行A股上市计划】 12月10日讯，据迅策(03317.HK)港交所公告，本公司董事会欣然宣布，本公司于香港联交所成功上市后，已审慎评估资本市场机遇，为把握企业AI应用落地发展机遇，推动业务发展、增强其整体竞争力，并支持达成运营目标及长远发展策略，本公司已决定启动首次公开发行人民币普通股并于深圳证券交易所上市的计划，为本公司长期可持续发展提供更坚实的资本平台支撑。董事会已议决及批准开始有关建议A股上市的相关工作。",
-      "keywords": [
-        "AI"
-      ],
-      "pub_ts": 1796892739.0,
-      "time_et": "12-10 03:52 ET",
-      "time_bj": "16:52 BJ",
-      "time_kst": "17:52 KST",
-      "time_display": "03:52 ET / 16:52 BJ"
     }
   ],
   "ticker_news": {
@@ -1261,32 +1226,32 @@
         "pub_ts": 1796904000.0
       },
       {
-        "title": "Jim Cramer’s AI & Biotech Playbook: 5 Stocks He’s Backing for the Next Wave (2027)",
-        "url": "https://finance.yahoo.com/healthcare/articles/jim-cramer-ai-biotech-playbook-120552560.html?.tsrc=rss",
+        "title": "What Sent Fervo Energy Stock Lower?",
+        "url": "https://www.trefis.com/stock/frvo/articles/633490/what-sent-fervo-energy-stock-lower/2026-12-10?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 07:05 ET",
-        "pub_ts": 1796904352.0
+        "time": "12-10 07:20 ET",
+        "pub_ts": 1796905208.0
       },
       {
-        "title": "As AI Reshapes Cryptographic Risk, EigenQ Highlights a Practical Path to Quantum Readiness Through TD SYNNEX",
-        "url": "https://finance.yahoo.com/technology/ai/articles/ai-reshapes-cryptographic-risk-eigenq-120000288.html?.tsrc=rss",
+        "title": "Fund Favorite Aramark Joins Nvidia, Amazon On Fortune AIQ 75",
+        "url": "https://finance.yahoo.com/m/9e2390f1-4ec6-3eb1-aa1a-8cd78f998373/fund-favorite-aramark-joins.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 07:00 ET",
-        "pub_ts": 1796904000.0
+        "time": "12-10 07:17 ET",
+        "pub_ts": 1796905061.0
       },
       {
-        "title": "Citi just promoted this chip stock to top compute pick in 2027",
-        "url": "https://finance.yahoo.com/technology/articles/citi-just-promoted-chip-stock-115929352.html?.tsrc=rss",
+        "title": "Broadcom Could Benefit From Google ‘Asking For More, Not Less,’ Citi Says, Naming AVGO Stock Its Top 2027 Chip Pick",
+        "url": "https://stocktwits.com/news-articles/markets/equity/broadcom-could-benefit-from-google-asking-for-more-not-less-citi-says-naming-avgo-stock-its-top-2027-chip-pick/cN5NT5DR9xf?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 06:59 ET",
-        "pub_ts": 1796903969.0
+        "time": "12-10 07:16 ET",
+        "pub_ts": 1796904989.0
       },
       {
-        "title": "SpaceX Clears Key Hurdle Toward $50 Billion Arizona Data Center",
-        "url": "https://finance.yahoo.com/technology/articles/spacex-clears-key-hurdle-toward-072823496.html?.tsrc=rss",
+        "title": "Celestica Cratered 47% in 6 Months: This Major Bank Predicts 125% Gains at Today’s Entry Point",
+        "url": "https://247wallst.com/investing/2026/12/10/celestica-cratered-47-in-6-months-this-major-bank-predicts-125-gains-at-todays-entry-point/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 02:28 ET",
-        "pub_ts": 1796887703.0
+        "time": "12-10 07:15 ET",
+        "pub_ts": 1796904956.0
       }
     ],
     "ASML": [
@@ -1432,6 +1397,20 @@
     ],
     "AMZN": [
       {
+        "title": "Fund Favorite Aramark Joins Nvidia, Amazon On Fortune AIQ 75",
+        "url": "https://finance.yahoo.com/m/9e2390f1-4ec6-3eb1-aa1a-8cd78f998373/fund-favorite-aramark-joins.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:17 ET",
+        "pub_ts": 1796905061.0
+      },
+      {
+        "title": "I Analyzed the Top Holdings for 16 of Wall Street's Savviest Billionaire Money Managers -- These 2 AI Stocks Appear Most Often",
+        "url": "https://www.fool.com/investing/2026/12/10/i-analyzed-top-holdings-16-wall-street-billionaire-money-managers-these-2-ai-stocks-appear-most-often/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:16 ET",
+        "pub_ts": 1796904961.0
+      },
+      {
         "title": "Unifor takes legal action to block Amazon policy change that silences workers",
         "url": "https://finance.yahoo.com/small-business/articles/unifor-takes-legal-action-block-120100696.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1451,20 +1430,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 05:25 ET",
         "pub_ts": 1796898302.0
-      },
-      {
-        "title": "Amazon widens same-day grocery delivery to 3,000-plus US cities and towns",
-        "url": "https://www.retail-insight-network.com/news/amazon-widens-same-day-grocery-delivery/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 04:29 ET",
-        "pub_ts": 1796894996.0
-      },
-      {
-        "title": "Is Buying Amazon Stock Now a Brilliant Move or a Disaster Waiting to Happen?",
-        "url": "https://www.fool.com/investing/2026/12/10/is-buying-amazon-stock-now-a-brilliant-move-or-a-disaster-waiting-to-happen/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 03:35 ET",
-        "pub_ts": 1796891702.0
       }
     ],
     "PLTR": [
@@ -2468,6 +2433,13 @@
     ],
     "TSLA": [
       {
+        "title": "Elon Musk says America's debt crisis is 'already here.' The numbers are ugly.",
+        "url": "https://finance.yahoo.com/economy/article/elon-musk-says-americas-debt-crisis-is-already-here-the-numbers-are-ugly-122539279.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:25 ET",
+        "pub_ts": 1796905539.0
+      },
+      {
         "title": "INVENTIS Appoints Former Tesla Korea Sales Executive as Co-CEO, Expands into AI-Powered Automotive Commerce Across North America",
         "url": "https://finance.yahoo.com/technology/ai/articles/inventis-appoints-former-tesla-korea-120000283.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2494,13 +2466,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 02:42 ET",
         "pub_ts": 1796888556.0
-      },
-      {
-        "title": "Deutsche Bank sees a SpaceX stock win in the dead Tesla deal",
-        "url": "https://www.thestreet.com/investing/stocks/deutsche-bank-sees-a-spacex-stock-win-in-the-dead-tesla-deal?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 00:03 ET",
-        "pub_ts": 1796878980.0
       }
     ],
     "HPE": [
@@ -2764,6 +2729,13 @@
     ],
     "MSTR": [
       {
+        "title": "Strategy Faces a $5.9B Debt Cliff While Riot Unlocks $9.8B in AI Deals in Early 2027—One Balance Sheet Is Built to Break",
+        "url": "https://247wallst.com/investing/2026/12/10/strategy-faces-a-5-9b-debt-cliff-while-riot-unlocks-9-8b-in-ai-deals-in-early-2027-one-balance-sheet-is-built-to-break/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:15 ET",
+        "pub_ts": 1796904958.0
+      },
+      {
         "title": "Strategy’s Bitcoin Pile Sits on an “Unrealized Loss of $24 Billion,” per Michael Batnick. Oops.",
         "url": "https://www.tikr.com/blog/strategys-bitcoin-pile-sits-on-an-unrealized-loss-of-24-billion-per-michael-batnick-oops?ref=yahoofinance&tlnk=yf-261210-8p86xqj6&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2790,16 +2762,16 @@
         "source": "Yahoo Finance",
         "time": "12-09 12:58 ET",
         "pub_ts": 1796839087.0
-      },
-      {
-        "title": "Strategy Soars 9% as Bitcoin Races Toward $50,000: Saylor Calls Selloff a “Quantum Panic”",
-        "url": "https://www.tikr.com/blog/strategy-soars-9-as-bitcoin-races-toward-50000-saylor-calls-selloff-a-quantum-panic?ref=yahoofinance&tlnk=yf-261209-ffwjvw2q&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:48 ET",
-        "pub_ts": 1796831290.0
       }
     ],
     "SNDK": [
+      {
+        "title": "Nvidia, Broadcom, Sandisk, Adobe, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/e827d167-42d3-3bfd-b671-dd0fa6a8ae01/nvidia%2C-broadcom%2C-sandisk%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:41 ET",
+        "pub_ts": 1796902860.0
+      },
       {
         "title": "More Competition For MU, SNDK, SKHY? Chinese Giant YMTC Reportedly Plans 4 New Factories",
         "url": "https://stocktwits.com/news-articles/markets/equity/more-competition-for-mu-sndk-skhy-chinese-giant-ymtc-reportedly-plans-4-new-factories/cN5ZUJFR9xR?.tsrc=rss",
@@ -2827,13 +2799,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 18:45 ET",
         "pub_ts": 1796859959.0
-      },
-      {
-        "title": "Sandisk Sees Data Center at “Probably 60% of the Market” Within Two Years. Phones Matter Less and Less",
-        "url": "https://www.tikr.com/blog/sandisk-sees-data-center-at-probably-60-of-the-market-within-two-years-phones-matter-less-and-less?ref=yahoofinance&tlnk=yf-261209-3xpxf65m&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:20 ET",
-        "pub_ts": 1796851223.0
       }
     ],
     "CRWD": [
@@ -2875,6 +2840,27 @@
     ],
     "BTC-USD": [
       {
+        "title": "Strategy Faces a $5.9B Debt Cliff While Riot Unlocks $9.8B in AI Deals in Early 2027—One Balance Sheet Is Built to Break",
+        "url": "https://247wallst.com/investing/2026/12/10/strategy-faces-a-5-9b-debt-cliff-while-riot-unlocks-9-8b-in-ai-deals-in-early-2027-one-balance-sheet-is-built-to-break/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:15 ET",
+        "pub_ts": 1796904958.0
+      },
+      {
+        "title": "Bitcoin to $1M or Zero? Famed XRP Lawyer John Deaton's AI Test Divides Chatbots",
+        "url": "https://www.ccn.com/news/crypto/bitcoin-1m-zero-xrp-lawyer-john-deatons-ai-test-split/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:07 ET",
+        "pub_ts": 1796904439.0
+      },
+      {
+        "title": "GameStop Sold All Its Bitcoin, But It Never Really Held It",
+        "url": "https://thewolfden.substack.com/p/gamestop-sold-all-its-bitcoin-but?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:02 ET",
+        "pub_ts": 1796904138.0
+      },
+      {
         "title": "How a Government-Owned Swiss Bank Overtook HSBC and BNY in Crypto Banking",
         "url": "https://beincrypto.com/swiss-bank-overtakes-hsbc-bny-crypto-banking/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2882,32 +2868,11 @@
         "pub_ts": 1796904000.0
       },
       {
-        "title": "Kevin O'Leary Warns Bitcoin Faces a 'Slow Grind Down': Why Risk Even 1%?",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/kevin-oleary-warns-bitcoin-faces-110006304.html?.tsrc=rss",
+        "title": "Nvidia, Broadcom, Sandisk, Adobe, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/e827d167-42d3-3bfd-b671-dd0fa6a8ae01/nvidia%2C-broadcom%2C-sandisk%2C.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 06:00 ET",
-        "pub_ts": 1796900406.0
-      },
-      {
-        "title": "Is the Bitcoin Price Bottom In? 4 Risks to Watch Before March",
-        "url": "https://beincrypto.com/is-bitcoin-price-bottom-in/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 06:00 ET",
-        "pub_ts": 1796900400.0
-      },
-      {
-        "title": "Who's Buying Bitcoin and Who's Dumping It? The Corporate Scorecard",
-        "url": "https://beincrypto.com/remixpoint-bitcoin-purchase-surplus-cash/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 05:37 ET",
-        "pub_ts": 1796899031.0
-      },
-      {
-        "title": "Bitcoin Drops Under $50,000 Again After Fed Hike and Nscale Data Center Pause",
-        "url": "https://unchainedcrypto.com/bitcoin-drops-under-50000-again-after-fed-hike-and-nscale-data-center-pause/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 05:00 ET",
-        "pub_ts": 1796896831.0
+        "time": "12-10 06:41 ET",
+        "pub_ts": 1796902860.0
       }
     ],
     "COIN": [
@@ -3532,28 +3497,28 @@
     "SMH": 1796905800.0028403,
     "KSTR": 1796905800.0028403,
     "TLT": 1796905800.0028403,
-    "SQQQ": 1796905357.363686,
-    "GLD": 1796905357.363686,
+    "SQQQ": 1796906924.6602743,
+    "GLD": 1796906924.6602743,
     "IGV": 1796906575.8694518,
     "SOXS": 1796905684.5862334,
-    "VIXY": 1796905357.363686,
+    "VIXY": 1796906924.6602743,
     "NVDA": 1796905684.5862334,
     "TSM": 1796905684.5862334,
     "AMD": 1796905684.5862334,
     "AVGO": 1796905800.0028403,
-    "AMAT": 1796905357.363686,
+    "AMAT": 1796906924.6602743,
     "QCOM": 1796905800.0028403,
-    "MSFT": 1796905357.363686,
-    "GOOGL": 1796905357.363686,
-    "ASML": 1796905357.363686,
+    "MSFT": 1796906924.6602743,
+    "GOOGL": 1796906924.6602743,
+    "ASML": 1796906924.6602743,
     "KOSPI": 1796906575.8694518,
-    "META": 1796905357.363686,
-    "AAPL": 1796905357.363686,
-    "AMZN": 1796905357.363686,
-    "PLTR": 1796905357.363686,
-    "CRWV": 1796905357.363686,
+    "META": 1796906924.6602743,
+    "AAPL": 1796906924.6602743,
+    "AMZN": 1796906924.6602743,
+    "PLTR": 1796906924.6602743,
+    "CRWV": 1796906924.6602743,
     "NBIS": 1796905684.5862334,
-    "NOW": 1796905357.363686,
+    "NOW": 1796906924.6602743,
     "BE": 1796905684.5862334,
     "APLD": 1796905684.5862334,
     "VST": 1796905684.5862334,
@@ -3574,22 +3539,22 @@
     "KO": 1796905800.0028403,
     "INTC": 1796905800.0028403,
     "AXP": 1796905800.0028403,
-    "VRT": 1796905357.363686,
-    "DELL": 1796905357.363686,
-    "CEG": 1796905357.363686,
-    "TSLA": 1796905357.363686,
+    "VRT": 1796906924.6602743,
+    "DELL": 1796906924.6602743,
+    "CEG": 1796906924.6602743,
+    "TSLA": 1796906924.6602743,
     "HPE": 1796905800.0028403,
     "OKLO": 1796906575.8694518,
     "FPS": 1796906575.8694518,
     "MU": 1796906575.8694518,
     "SKHY": 1796906575.8694518,
     "WDC": 1796906575.8694518,
-    "STX": 1796905107.880978,
-    "MSTR": 1796905107.880978,
-    "SNDK": 1796905107.880978,
-    "CRWD": 1796905107.880978,
-    "BTC-USD": 1796905107.880978,
-    "COIN": 1796905357.363686,
+    "STX": 1796906924.6602743,
+    "MSTR": 1796906924.6602743,
+    "SNDK": 1796906924.6602743,
+    "CRWD": 1796906924.6602743,
+    "BTC-USD": 1796906924.6602743,
+    "COIN": 1796906924.6602743,
     "LLY": 1796905357.363686,
     "ORCL": 1796905357.363686,
     "MRNA": 1796905357.363686,
@@ -3605,7 +3570,7 @@
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796905800.0028403,
     "SKHYNIX": 1796906575.8694518,
-    "SAMSUNG": 1796905107.880978,
+    "SAMSUNG": 1796906924.6602743,
     "AEHR": 1796905684.5862334
   },
   "opex_shield": {
@@ -3624,10 +3589,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 48 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Core CPI m/m",
-    "minutes_left": 48,
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 42 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国11月核心CPI同比",
+    "minutes_left": 42,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
