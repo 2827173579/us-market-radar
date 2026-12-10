@@ -13166,7 +13166,7 @@
     },
     "2026-12-10:SR_ANCHOR:KOSPI:R1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
-      "ts": 1796876963.1738942
+      "ts": 1796882472.0167766
     },
     "2026-12-09:META/SPCX/QQQ/SPY/GLD:5M_ENTRY": {
       "device": "PC",
@@ -13354,7 +13354,7 @@
     },
     "2026-12-10:SR_ANCHOR:XAUUSD:S1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
-      "ts": 1796875576.2295754
+      "ts": 1796882441.9710293
     },
     "2026-12-10:BLUE_BAND:XAUUSD:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
@@ -13418,7 +13418,7 @@
     },
     "2026-12-10:XAUUSD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796881255.4388156
+      "ts": 1796882647.9881103
     },
     "JIN10_FLASH:20261210130226149800": {
       "device": "PC",
@@ -13467,9 +13467,17 @@
     "2026-12-10:XAUUSD/GLD:5M_ENTRY": {
       "device": "PC",
       "ts": 1796882016.5791266
+    },
+    "JIN10_FLASH:20261210135600936800": {
+      "device": "PC",
+      "ts": 1796882322.055403
+    },
+    "2026-12-10:SR_ANCHOR:BTC-USD:R1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796882473.1320379
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796882217.6977456,
-  "updated_at": "2026-12-10T05:56:57.697800+00:00"
+  "last_heartbeat_ts": 1796882330.6690361,
+  "updated_at": "2026-12-10T06:04:08.174539+00:00"
 }
