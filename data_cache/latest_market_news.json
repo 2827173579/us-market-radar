@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796863306.975,
-  "updated_at_et": "12-09 19:41 ET",
-  "updated_at_kst": "09:41 KST",
+  "updated_at_ts": 1796863560.505,
+  "updated_at_et": "12-09 19:46 ET",
+  "updated_at_kst": "09:46 KST",
   "macro_calendar": [
     {
-      "event_id": "1599955",
-      "name": "美国FOMC利率决策(下限)",
-      "country": "美国",
+      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
+      "name": "美国Federal Funds Rate",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "3.75%",
-      "forecast": "4%",
-      "actual": "4%",
-      "unit": "%",
-      "status": "released",
+      "previous": "4.00%",
+      "forecast": "4.25%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "bearish",
-      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -1362,11 +1362,11 @@
         "pub_ts": 1796835664.0
       },
       {
-        "title": "Apple (AAPL) Is Fast Tracking A HomeView Robot For 2027",
-        "url": "https://finance.yahoo.com/technology/ai/articles/apple-aapl-fast-tracking-homeview-161032577.html?.tsrc=rss",
+        "title": "Why Is Billionaire Richard Chilton Betting $127 Million on Cintas Corporation (CTAS) Stock?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-billionaire-richard-chilton-betting-225148825.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 11:10 ET",
-        "pub_ts": 1796832632.0
+        "time": "12-09 17:51 ET",
+        "pub_ts": 1796856708.0
       }
     ],
     "AMZN": [
@@ -2333,6 +2333,13 @@
     ],
     "DELL": [
       {
+        "title": "Is Dell Technologies (DELL) Becoming A Bigger Force In AI Infrastructure?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/dell-technologies-dell-becoming-bigger-002137278.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 19:21 ET",
+        "pub_ts": 1796862097.0
+      },
+      {
         "title": "As NVIDIA & Fed Rattle Markets, Buy These 3 Earnings Growth Stocks Now",
         "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-fed-rattle-markets-buy-190000402.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2359,13 +2366,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 08:54 ET",
         "pub_ts": 1796824473.0
-      },
-      {
-        "title": "HPQ vs DELL: growth momentum against valuation and income",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/hpq-vs-dell-growth-momentum-135233341.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:52 ET",
-        "pub_ts": 1796824353.0
       }
     ],
     "CEG": [
@@ -2407,6 +2407,13 @@
     ],
     "TSLA": [
       {
+        "title": "Here's What $5,000 in SpaceX and $5,000 in Tesla Could Be Worth by 2035",
+        "url": "https://www.fool.com/investing/2026/12/09/heres-what-5000-in-spacex-and-5000-in-tesla-could-be-worth-by-2035/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 19:25 ET",
+        "pub_ts": 1796862301.0
+      },
+      {
         "title": "Prediction: Tesla Stock Will Do This in 2027 (Hint: It's Not About Cars)",
         "url": "https://www.fool.com/investing/2026/12/09/prediction-tesla-stock-will-do-this-2027-hint-not-about-cars-spacex/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2433,13 +2440,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 16:35 ET",
         "pub_ts": 1796852123.0
-      },
-      {
-        "title": "Tesla Stock’s SpaceX Premium Is Fading Fast",
-        "url": "https://finance.yahoo.com/m/1c5bd7c3-1239-398e-ba96-40a9d283f8e3/tesla-stock%E2%80%99s-spacex-premium.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:15 ET",
-        "pub_ts": 1796850900.0
       }
     ],
     "HPE": [
@@ -3312,8 +3312,8 @@
         "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
         "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures%3A-nvidia.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 18:50 ET",
-        "pub_ts": 1796860222.0
+        "time": "12-09 19:19 ET",
+        "pub_ts": 1796861958.0
       },
       {
         "title": "Prediction: This Will Be Anthropic's Stock Price by the End of 2027",
@@ -3469,30 +3469,30 @@
     "KORU": 1796863138.380443,
     "SOXL": 1796863138.380443,
     "SMH": 1796863138.380443,
-    "KSTR": 1796861953.969325,
-    "TLT": 1796861953.969325,
-    "SQQQ": 1796861953.969325,
-    "GLD": 1796861953.969325,
-    "IGV": 1796861953.969325,
+    "KSTR": 1796863560.5051086,
+    "TLT": 1796863560.5051086,
+    "SQQQ": 1796863560.5051086,
+    "GLD": 1796863560.5051086,
+    "IGV": 1796863560.5051086,
     "SOXS": 1796862308.5690074,
-    "VIXY": 1796861953.969325,
+    "VIXY": 1796863560.5051086,
     "NVDA": 1796862308.5690074,
     "TSM": 1796862308.5690074,
     "AMD": 1796862308.5690074,
     "AVGO": 1796862922.0865889,
-    "AMAT": 1796861953.969325,
+    "AMAT": 1796863560.5051086,
     "QCOM": 1796862922.0865889,
-    "MSFT": 1796861953.969325,
-    "GOOGL": 1796861953.969325,
-    "ASML": 1796861953.969325,
-    "KOSPI": 1796861953.969325,
-    "META": 1796861953.969325,
-    "AAPL": 1796861953.969325,
-    "AMZN": 1796861953.969325,
-    "PLTR": 1796861953.969325,
-    "CRWV": 1796861953.969325,
+    "MSFT": 1796863560.5051086,
+    "GOOGL": 1796863560.5051086,
+    "ASML": 1796863560.5051086,
+    "KOSPI": 1796863560.5051086,
+    "META": 1796863560.5051086,
+    "AAPL": 1796863560.5051086,
+    "AMZN": 1796863560.5051086,
+    "PLTR": 1796863560.5051086,
+    "CRWV": 1796863560.5051086,
     "NBIS": 1796862308.5690074,
-    "NOW": 1796861953.969325,
+    "NOW": 1796863560.5051086,
     "BE": 1796862308.5690074,
     "APLD": 1796862308.5690074,
     "VST": 1796862308.5690074,
@@ -3513,10 +3513,10 @@
     "KO": 1796862308.5690074,
     "INTC": 1796862599.9556122,
     "AXP": 1796862922.0865889,
-    "VRT": 1796861953.969325,
-    "DELL": 1796861953.969325,
-    "CEG": 1796861953.969325,
-    "TSLA": 1796861953.969325,
+    "VRT": 1796863560.5051086,
+    "DELL": 1796863560.5051086,
+    "CEG": 1796863560.5051086,
+    "TSLA": 1796863560.5051086,
     "HPE": 1796862308.5690074,
     "OKLO": 1796862599.9556122,
     "FPS": 1796862599.9556122,
@@ -3530,7 +3530,7 @@
     "BTC-USD": 1796862922.0865889,
     "COIN": 1796862922.0865889,
     "LLY": 1796862922.0865889,
-    "ORCL": 1796861953.969325,
+    "ORCL": 1796863560.5051086,
     "MRNA": 1796863138.380443,
     "MCD": 1796862922.0865889,
     "NKE": 1796863138.380443,
@@ -3540,7 +3540,7 @@
     "XOM": 1796863138.380443,
     "PEP": 1796863138.380443,
     "CAT": 1796863138.380443,
-    "ANT": 1796861953.969325,
+    "ANT": 1796863560.5051086,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796862922.0865889,
     "SKHYNIX": 1796862922.0865889,
@@ -3562,10 +3562,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
-    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
-    "event_name": "美国FOMC利率决策(下限)",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
+    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Federal Funds Rate",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
