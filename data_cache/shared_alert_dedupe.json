@@ -159,9 +159,13 @@
     "2026-12-10:SR_ANCHOR:BTC-USD:PML:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796932304.8060842
+    },
+    "2026-12-10:DEFENSIVE_FLIGHT:danger:SEVERE:+5.4": {
+      "device": "PC",
+      "ts": 1796932379.5621214
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796931941.269662,
-  "updated_at": "2026-12-10T19:51:44.806132+00:00"
+  "last_heartbeat_ts": 1796932317.9099705,
+  "updated_at": "2026-12-10T19:52:59.562170+00:00"
 }
