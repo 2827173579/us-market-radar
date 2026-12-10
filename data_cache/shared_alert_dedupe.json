@@ -382,7 +382,7 @@
     },
     "2026-12-10:XAUUSD/GLD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796917029.081223
+      "ts": 1796921494.9497066
     },
     "2026-12-10:DEFENSIVE_FLIGHT:red:+3.9": {
       "device": "PC",
@@ -426,7 +426,7 @@
     },
     "2026-12-10:BLUE_BAND:SOXS:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796918343.8286011
+      "ts": 1796921438.0629427
     },
     "2026-12-10:SR_ANCHOR:SPY:S2:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -494,6 +494,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796921328.5621219,
-  "updated_at": "2026-12-10T16:50:11.268095+00:00"
+  "last_heartbeat_ts": 1796921425.7770503,
+  "updated_at": "2026-12-10T16:51:34.949757+00:00"
 }
