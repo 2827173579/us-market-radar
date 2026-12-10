@@ -62,7 +62,7 @@
     },
     "2026-12-10:GLD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796920246.8637292
+      "ts": 1796920922.4411232
     },
     "2026-12-10:INTRADAY_CORRIDOR:SPY:ABOVE_P75": {
       "device": "PC",
@@ -467,9 +467,17 @@
     "2026-12-10:SR_ANCHOR:TQQQ:PDL:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
       "ts": 1796920067.6519198
+    },
+    "JIN10_FLASH:20261211003812383800": {
+      "device": "PC",
+      "ts": 1796920842.8611336
+    },
+    "JIN10_FLASH:20261211003923070800": {
+      "device": "PC",
+      "ts": 1796920844.2622395
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796920771.6769376,
-  "updated_at": "2026-12-10T16:39:31.676988+00:00"
+  "last_heartbeat_ts": 1796920853.9772909,
+  "updated_at": "2026-12-10T16:42:02.441171+00:00"
 }
