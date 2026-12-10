@@ -1,48 +1,115 @@
 {
-  "updated_at_ts": 1796912459.764,
-  "updated_at_et": "12-10 09:20 ET",
-  "updated_at_kst": "23:20 KST",
+  "updated_at_ts": 1796912857.799,
+  "updated_at_et": "12-10 09:27 ET",
+  "updated_at_kst": "23:27 KST",
   "macro_calendar": [
     {
-      "event_id": "1599971",
-      "name": "美国11月核心CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI m/m",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "2.9%",
-      "actual": "2.9%",
-      "unit": "%",
-      "status": "released",
+      "previous": "0.3%",
+      "forecast": "0.2%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     },
     {
-      "event_id": "1599970",
-      "name": "美国11月CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI y/y",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "3.7%",
-      "actual": "3.7%",
-      "unit": "%",
-      "status": "released",
+      "previous": "2.6%",
+      "forecast": "2.9%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI m/m",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "0.4%",
+      "forecast": "-0.1%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI y/y",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "3.7%",
+      "forecast": "3.7%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210222316622800",
+      "title": "美国总统特朗普：（谈及英伟达CEO黄仁勋）支持总是有限度的。",
+      "summary": "美国总统特朗普：（谈及英伟达CEO黄仁勋）支持总是有限度的。",
+      "keywords": [
+        "英伟达",
+        "特朗普"
+      ],
+      "pub_ts": 1796912596.0,
+      "time_et": "12-10 09:23 ET",
+      "time_bj": "22:23 BJ",
+      "time_kst": "23:23 KST",
+      "time_display": "09:23 ET / 22:23 BJ"
+    },
+    {
+      "id": "20261210222239756800",
+      "title": "【特朗普：对美联储加息无比失望 但沃什是个“好人”】 12月10日讯，美国总统特朗普最新…",
+      "summary": "【特朗普：对美联储加息无比失望 但沃什是个“好人”】 12月10日讯，美国总统特朗普最新发表讲话：“我对美联储加息真的感到失望，通胀数据明明好于预期，所以我们的利率应该更低，只能说美联储这样做伤害了国家。我还没跟美联储主席沃什聊过，但我基本知道他会怎么做，沃什是个好人。”特朗普还谈到政府停摆问题：“很快将会见舒默和杰弗里斯，我们都在努力避免政府停摆。”",
+      "keywords": [
+        "美联储",
+        "加息",
+        "特朗普"
+      ],
+      "pub_ts": 1796912559.0,
+      "time_et": "12-10 09:22 ET",
+      "time_bj": "22:22 BJ",
+      "time_kst": "23:22 KST",
+      "time_display": "09:22 ET / 22:22 BJ"
+    },
     {
       "id": "20261210221939034800",
       "title": "美国总统特朗普：（谈及美联储主席沃什）我基本知道他会怎么做。",
@@ -359,32 +426,6 @@
       "time_bj": "21:30 BJ",
       "time_kst": "22:30 KST",
       "time_display": "08:30 ET / 21:30 BJ"
-    },
-    {
-      "id": "20261210213005940800",
-      "title": "美国11月未季调CPI年率 3.7%，预期3.7%。",
-      "summary": "美国11月未季调CPI年率 3.7%，预期3.7%。",
-      "keywords": [
-        "CPI"
-      ],
-      "pub_ts": 1796909405.0,
-      "time_et": "12-10 08:30 ET",
-      "time_bj": "21:30 BJ",
-      "time_kst": "22:30 KST",
-      "time_display": "08:30 ET / 21:30 BJ"
-    },
-    {
-      "id": "20261210212000002800",
-      "title": "美国上周初请数据、11月季调后CPI及核心CPI月率、未季调CPI及核心CPI年率将于十…",
-      "summary": "美国上周初请数据、11月季调后CPI及核心CPI月率、未季调CPI及核心CPI年率将于十分钟后公布。",
-      "keywords": [
-        "CPI"
-      ],
-      "pub_ts": 1796908800.0,
-      "time_et": "12-10 08:20 ET",
-      "time_bj": "21:20 BJ",
-      "time_kst": "22:20 KST",
-      "time_display": "08:20 ET / 21:20 BJ"
     }
   ],
   "ticker_news": {
@@ -2196,6 +2237,13 @@
     ],
     "KO": [
       {
+        "title": "Has Your Coca-Cola Stock Become A Different Bet?",
+        "url": "https://www.trefis.com/stock/ko/articles/633590/has-your-coca-cola-stock-become-a-different-bet/2026-12-10?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:54 ET",
+        "pub_ts": 1796910865.0
+      },
+      {
         "title": "Market Chatter: Putin Says He Will Not Seize Coca-Cola's Assets in Russia",
         "url": "https://finance.yahoo.com/economy/policy/articles/market-chatter-putin-says-not-133139502.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2222,22 +2270,15 @@
         "source": "Yahoo Finance",
         "time": "12-10 06:50 ET",
         "pub_ts": 1796903402.0
-      },
-      {
-        "title": "Coca Cola (KO) Brings Howard G. Buffett Back To Its Board",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-brings-howard-101331254.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 05:13 ET",
-        "pub_ts": 1796897611.0
       }
     ],
     "INTC": [
       {
-        "title": "The Fed's rate hike puts AI's debt-fueled boom under pressure",
-        "url": "https://finance.yahoo.com/video/the-feds-rate-hike-puts-ais-debt-fueled-boom-under-pressure-220545128.html?.tsrc=rss",
+        "title": "Intel’s Foundry Bleeds While AMD Prints 56% Margins—Who Actually Survives Next Year’s Chip Reckoning?",
+        "url": "https://247wallst.com/investing/2026/12/10/intels-foundry-bleeds-while-amd-prints-56-margins-who-actually-survives-next-years-chip-reckoning/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 17:05 ET",
-        "pub_ts": 1796853945.0
+        "time": "12-10 08:45 ET",
+        "pub_ts": 1796910351.0
       },
       {
         "title": "Prediction: This Will Be Intel’s Stock Price by the End of 2027",
@@ -2640,6 +2681,13 @@
     ],
     "WDC": [
       {
+        "title": "What Did Western Digital Investors Miss Before The Run?",
+        "url": "https://www.trefis.com/stock/wdc/articles/633589/what-did-western-digital-investors-miss-before-the-run/2026-12-10?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 09:04 ET",
+        "pub_ts": 1796911465.0
+      },
+      {
         "title": "Forget 90x Chip Stocks: Western Digital Is Growing Sales 64% at 11x",
         "url": "https://finance.yahoo.com/markets/stocks/articles/forget-90x-chip-stocks-western-100725525.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2666,13 +2714,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 17:43 ET",
         "pub_ts": 1796856181.0
-      },
-      {
-        "title": "Seagate Sinks 13%, Western Digital Down 11% in a Week. Is There “Much, Much Less Risk” in Hard Drives?",
-        "url": "https://www.tikr.com/blog/seagate-sinks-13-western-digital-down-11-in-a-week-is-there-much-much-less-risk-in-hard-drives?ref=yahoofinance&tlnk=yf-261209-mj3rm279&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:36 ET",
-        "pub_ts": 1796837772.0
       }
     ],
     "STX": [
@@ -3484,7 +3525,7 @@
     "TLT": 1796912356.6951654,
     "SQQQ": 1796911715.6766,
     "GLD": 1796911715.6766,
-    "IGV": 1796911331.576003,
+    "IGV": 1796912857.799454,
     "SOXS": 1796912127.3775723,
     "VIXY": 1796911715.6766,
     "NVDA": 1796912127.3775723,
@@ -3496,7 +3537,7 @@
     "MSFT": 1796911715.6766,
     "GOOGL": 1796912127.3775723,
     "ASML": 1796912127.3775723,
-    "KOSPI": 1796911331.576003,
+    "KOSPI": 1796912857.799454,
     "META": 1796912127.3775723,
     "AAPL": 1796912127.3775723,
     "AMZN": 1796912127.3775723,
@@ -3517,23 +3558,23 @@
     "ASTS": 1796912356.6951654,
     "FN": 1796912247.989155,
     "SPCX": 1796912247.989155,
-    "RKLB": 1796910986.4666548,
-    "FLY": 1796910986.4666548,
-    "LUNR": 1796911331.576003,
+    "RKLB": 1796912857.799454,
+    "FLY": 1796912857.799454,
+    "LUNR": 1796912857.799454,
     "NASA": 1796912356.6951654,
-    "KO": 1796910986.4666548,
-    "INTC": 1796910986.4666548,
-    "AXP": 1796910986.4666548,
+    "KO": 1796912857.799454,
+    "INTC": 1796912857.799454,
+    "AXP": 1796912857.799454,
     "VRT": 1796912127.3775723,
     "DELL": 1796912127.3775723,
     "CEG": 1796912127.3775723,
     "TSLA": 1796912127.3775723,
-    "HPE": 1796910986.4666548,
-    "OKLO": 1796911331.576003,
-    "FPS": 1796911331.576003,
-    "MU": 1796911331.576003,
-    "SKHY": 1796911331.576003,
-    "WDC": 1796911331.576003,
+    "HPE": 1796912857.799454,
+    "OKLO": 1796912857.799454,
+    "FPS": 1796912857.799454,
+    "MU": 1796912857.799454,
+    "SKHY": 1796912857.799454,
+    "WDC": 1796912857.799454,
     "STX": 1796912127.3775723,
     "MSTR": 1796912127.3775723,
     "SNDK": 1796912127.3775723,
@@ -3554,7 +3595,7 @@
     "ANT": 1796912356.6951654,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796912247.989155,
-    "SKHYNIX": 1796911331.576003,
+    "SKHYNIX": 1796912857.799454,
     "SAMSUNG": 1796912127.3775723,
     "AEHR": 1796912127.3775723
   },
@@ -3573,10 +3614,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
-    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
-    "event_name": "美国11月核心CPI同比",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Core CPI m/m",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
