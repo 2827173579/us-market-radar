@@ -1,26 +1,26 @@
 {
-  "updated_at_ts": 1796867694.795,
-  "updated_at_et": "12-09 20:54 ET",
-  "updated_at_kst": "10:54 KST",
+  "updated_at_ts": 1796867785.465,
+  "updated_at_et": "12-09 20:56 ET",
+  "updated_at_kst": "10:56 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
-      "name": "美国Federal Funds Rate",
-      "country": "USD",
+      "event_id": "1599955",
+      "name": "美国FOMC利率决策(下限)",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796842800.0,
       "pub_time_et": "12-09 14:00 ET",
       "pub_time_bj": "03:00 BJ",
       "pub_time_kst": "04:00 KST",
-      "previous": "4.00%",
-      "forecast": "4.25%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "previous": "3.75%",
+      "forecast": "4%",
+      "actual": "4%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "bearish",
+      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -3149,13 +3149,6 @@
     ],
     "WMT": [
       {
-        "title": "Anthony O'Neal had a $40,000 car but couldn't afford a $5 meal. His money advice is a wake-up call.",
-        "url": "https://finance.yahoo.com/markets/article/anthony-oneal-had-a-40000-car-but-couldnt-afford-a-5-meal-his-money-advice-is-a-wake-up-call-205737171.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:57 ET",
-        "pub_ts": 1796763457.0
-      },
-      {
         "title": "Base Power Announces $500 Million Tax Equity Investment With Walmart to Bring Affordable, Reliable Power to More Homes",
         "url": "https://finance.yahoo.com/energy/articles/power-announces-500-million-tax-213000258.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3182,6 +3175,13 @@
         "source": "Yahoo Finance",
         "time": "12-09 06:56 ET",
         "pub_ts": 1796817367.0
+      },
+      {
+        "title": "Anthony O'Neal had a $40,000 car but couldn't afford a $5 meal. His money advice is a wake-up call.",
+        "url": "https://finance.yahoo.com/markets/article/anthony-oneal-had-a-40000-car-but-couldnt-afford-a-5-meal-his-money-advice-is-a-wake-up-call-205737171.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-08 15:57 ET",
+        "pub_ts": 1796763457.0
       }
     ],
     "XOM": [
@@ -3468,7 +3468,7 @@
     "SOXX": 1796867694.7946208,
     "SPY": 1796867694.7946208,
     "QQQ": 1796867694.7946208,
-    "KORU": 1796866262.5566468,
+    "KORU": 1796867785.4647512,
     "SOXL": 1796867694.7946208,
     "SMH": 1796867694.7946208,
     "KSTR": 1796866790.2764547,
@@ -3533,15 +3533,15 @@
     "COIN": 1796867694.7946208,
     "LLY": 1796867694.7946208,
     "ORCL": 1796866790.2764547,
-    "MRNA": 1796866262.5566468,
+    "MRNA": 1796867785.4647512,
     "MCD": 1796867694.7946208,
-    "NKE": 1796866262.5566468,
-    "V": 1796866262.5566468,
-    "JPM": 1796866262.5566468,
-    "WMT": 1796866262.5566468,
-    "XOM": 1796866262.5566468,
-    "PEP": 1796866262.5566468,
-    "CAT": 1796866262.5566468,
+    "NKE": 1796867785.4647512,
+    "V": 1796867785.4647512,
+    "JPM": 1796867785.4647512,
+    "WMT": 1796867785.4647512,
+    "XOM": 1796867785.4647512,
+    "PEP": 1796867785.4647512,
+    "CAT": 1796867785.4647512,
     "ANT": 1796866790.2764547,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796867694.7946208,
@@ -3564,10 +3564,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Federal Funds Rate】· 距公布约 0 分钟（12-09 14:00 ET / 04:00 KST）",
-    "detail": "前值 4.00% ｜ 预期 4.25% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Federal Funds Rate",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
+    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
+    "event_name": "美国FOMC利率决策(下限)",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
