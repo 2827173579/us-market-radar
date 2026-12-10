@@ -407,9 +407,17 @@
     "2026-12-10:DEFENSIVE_FLIGHT:red:+2.5": {
       "device": "PC",
       "ts": 1796917611.1702015
+    },
+    "2026-12-10:SR_ANCHOR:SOXL:S1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796917674.8627784
+    },
+    "2026-12-10:RKLB:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796917683.072798
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796917531.8132913,
-  "updated_at": "2026-12-10T15:46:51.170247+00:00"
+  "last_heartbeat_ts": 1796917623.774633,
+  "updated_at": "2026-12-10T15:48:03.072843+00:00"
 }
