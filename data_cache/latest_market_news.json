@@ -1,83 +1,45 @@
 {
-  "updated_at_ts": 1796920142.482,
-  "updated_at_et": "12-10 11:29 ET",
-  "updated_at_kst": "01:29 KST",
+  "updated_at_ts": 1796920227.184,
+  "updated_at_et": "12-10 11:30 ET",
+  "updated_at_kst": "01:30 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI m/m",
-      "country": "USD",
+      "event_id": "1599971",
+      "name": "美国11月核心CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.3%",
-      "forecast": "0.2%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "2.6%",
+      "previous": "待公布",
       "forecast": "2.9%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "actual": "2.9%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "wscn"
     },
     {
-      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI m/m",
-      "country": "USD",
+      "event_id": "1599970",
+      "name": "美国11月CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.4%",
-      "forecast": "-0.1%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "3.7%",
+      "previous": "待公布",
       "forecast": "3.7%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "actual": "3.7%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -1631,6 +1593,13 @@
     ],
     "BE": [
       {
+        "title": "SpaceX Sees “Line of Sight” to 10GW. Bloom Energy Has 4.3 Gigawatts Riding on It",
+        "url": "https://www.tikr.com/blog/spacex-sees-line-of-sight-to-10gw-bloom-energy-has-4-3-gigawatts-riding-on-it?ref=yahoofinance&tlnk=yf-261210-8699qcfw&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:07 ET",
+        "pub_ts": 1796915260.0
+      },
+      {
         "title": "More Than Half of U.S. Commercial and Industrial Businesses Are Pursuing Onsite Power as Grid Constraints Intensify, Bloom Energy Survey Finds",
         "url": "https://finance.yahoo.com/energy/articles/more-half-u-commercial-industrial-140000208.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1657,13 +1626,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 15:14 ET",
         "pub_ts": 1796847259.0
-      },
-      {
-        "title": "Bloom Energy (BE) Stock Could Be Reasonable Given Its Cash Flow Outlook",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stock-could-reasonable-171403852.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:14 ET",
-        "pub_ts": 1796836443.0
       }
     ],
     "APLD": [
@@ -1770,14 +1732,21 @@
         "pub_ts": 1796740543.0
       },
       {
-        "title": "4 Stocks to Grab as Business Services Activity Makes Solid Rebound",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/4-stocks-grab-business-services-123700339.html?.tsrc=rss",
+        "title": "A 60-Year-Old Who Bought 1,000 Marvell Shares at $92 Just Watched It Rise 3% After CEO Matt Murphy Defended the Lumentum Deal to Jim Cramer. Here’s How Much His Gain Has Grown",
+        "url": "https://247wallst.com/investing/2026/12/09/a-60-year-old-who-bought-1000-marvell-shares-at-92-just-watched-it-rise-3-after-ceo-matt-murphy-defended-the-lumentum-deal-to-jim-cramer-heres-how-much-his-gain-has-grown/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-08 07:37 ET",
-        "pub_ts": 1796733420.0
+        "time": "12-09 10:56 ET",
+        "pub_ts": 1796831816.0
       }
     ],
     "CRDO": [
+      {
+        "title": "Applied Optoelectronics Sinks 14% in a Week in the AI Selloff. Its Hyperscaler Deals Are Take-or-Pay. Time to Buy?",
+        "url": "https://www.tikr.com/blog/applied-optoelectronics-sinks-14-in-a-week-in-the-ai-selloff-its-hyperscaler-deals-are-take-or-pay-time-to-buy?ref=yahoofinance&tlnk=yf-261210-37cwvr84&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:51 ET",
+        "pub_ts": 1796917907.0
+      },
       {
         "title": "This Stock Has a Realistic Path to 100% Upside. Here’s the Case",
         "url": "https://247wallst.com/investing/2026/12/09/this-stock-has-a-realistic-path-to-100-upside-heres-the-case/?.tsrc=rss",
@@ -1805,16 +1774,23 @@
         "source": "Yahoo Finance",
         "time": "12-09 07:21 ET",
         "pub_ts": 1796818914.0
-      },
-      {
-        "title": "Credo Sinks 6% as Marvell Launches Rival Cables Claiming “Industry’s Longest AEC Reach”",
-        "url": "https://www.tikr.com/blog/credo-sinks-6-as-marvell-launches-rival-cables-claiming-industrys-longest-aec-reach?ref=yahoofinance&tlnk=yf-261208-frcrxffg&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 11:29 ET",
-        "pub_ts": 1796747395.0
       }
     ],
     "MRVL": [
+      {
+        "title": "Cable Launch Could Be A Game Changer For Marvell Stock (MRVL)",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/cable-launch-could-game-changer-160830212.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 11:08 ET",
+        "pub_ts": 1796918910.0
+      },
+      {
+        "title": "The Combined Company Is “Like $33 Billion” for 2027, Up From $26 Billion Three Months Ago, Says Marvell’s CEO",
+        "url": "https://www.tikr.com/blog/marvell-lumentum-33-billion-revenue-2027?ref=yahoofinance&tlnk=yf-261210-h44frhxg&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:51 ET",
+        "pub_ts": 1796917904.0
+      },
       {
         "title": "AMD, Marvell, and TSMC Could Be Setting Up for a Massive AI Rally Before Year-End",
         "url": "https://247wallst.com/investing/2026/12/10/amd-marvell-and-tsmc-could-be-setting-up-for-a-massive-ai-rally-before-year-end/?.tsrc=rss",
@@ -1835,20 +1811,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 08:00 ET",
         "pub_ts": 1796907606.0
-      },
-      {
-        "title": "Should You Be Worried About Marvell Stock?",
-        "url": "https://www.trefis.com/stock/mrvl/articles/633521/should-you-be-worried-about-marvell-stock-2/2026-12-10?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 07:05 ET",
-        "pub_ts": 1796904328.0
-      },
-      {
-        "title": "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: ‘Communication-Services And Technology Most Undervalued’",
-        "url": "https://stocktwits.com/news-articles/markets/equity/morningstar-sees-value-in-avgo-mrvl-amat-stocks-communication-services-and-technology-most-undervalued/cN5ZHoVR9Dx?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 02:38 ET",
-        "pub_ts": 1796888290.0
       }
     ],
     "AXTI": [
@@ -1890,6 +1852,13 @@
     ],
     "AAOI": [
       {
+        "title": "Applied Optoelectronics Sinks 14% in a Week in the AI Selloff. Its Hyperscaler Deals Are Take-or-Pay. Time to Buy?",
+        "url": "https://www.tikr.com/blog/applied-optoelectronics-sinks-14-in-a-week-in-the-ai-selloff-its-hyperscaler-deals-are-take-or-pay-time-to-buy?ref=yahoofinance&tlnk=yf-261210-37cwvr84&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:51 ET",
+        "pub_ts": 1796917907.0
+      },
+      {
         "title": "How Much Applied Optoelectronics Stock Should You Own?",
         "url": "https://www.trefis.com/stock/aaoi/articles/633685/how-much-applied-optoelectronics-stock-should-you-own/2026-12-10?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1916,16 +1885,16 @@
         "source": "Yahoo Finance",
         "time": "12-03 08:16 ET",
         "pub_ts": 1796303775.0
-      },
-      {
-        "title": "Applied Optoelectronics (AAOI) Stock Still Looks Undervalued After Its 6.3x Five Year Run",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/applied-optoelectronics-aaoi-stock-still-121350536.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 07:13 ET",
-        "pub_ts": 1796300030.0
       }
     ],
     "LITE": [
+      {
+        "title": "The Combined Company Is “Like $33 Billion” for 2027, Up From $26 Billion Three Months Ago, Says Marvell’s CEO",
+        "url": "https://www.tikr.com/blog/marvell-lumentum-33-billion-revenue-2027?ref=yahoofinance&tlnk=yf-261210-h44frhxg&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:51 ET",
+        "pub_ts": 1796917904.0
+      },
       {
         "title": "Investors are bailing on Marvell, but its CEO isn't",
         "url": "https://www.thestreet.com/investing/stocks/investors-are-bailing-on-marvell-but-its-ceo-isnt?.tsrc=rss",
@@ -1953,13 +1922,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:12 ET",
         "pub_ts": 1796843547.0
-      },
-      {
-        "title": "A 60-Year-Old Who Bought 1,000 Marvell Shares at $92 Just Watched It Rise 3% After CEO Matt Murphy Defended the Lumentum Deal to Jim Cramer. Here’s How Much His Gain Has Grown",
-        "url": "https://247wallst.com/investing/2026/12/09/a-60-year-old-who-bought-1000-marvell-shares-at-92-just-watched-it-rise-3-after-ceo-matt-murphy-defended-the-lumentum-deal-to-jim-cramer-heres-how-much-his-gain-has-grown/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:56 ET",
-        "pub_ts": 1796831816.0
       }
     ],
     "GLW": [
@@ -2926,6 +2888,20 @@
     ],
     "COIN": [
       {
+        "title": "Coinbase Sets January Deadline To Make Bitcoin Holdings Resistant To Quantum Attacks, Sets Year-End 2027 Target For All Assets",
+        "url": "https://stocktwits.com/news-articles/markets/equity/coinbase-sets-january-deadline-to-make-bitcoin-holdings-resistant-to-quantum-attacks-sets-year-end-2027-target-for-all-assets/cN5NeIgR9xH?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 11:03 ET",
+        "pub_ts": 1796918627.0
+      },
+      {
+        "title": "Coinbase Gives Itself 40 Days to Quantum-Proof Every Bitcoin It Holds Amid New Warning",
+        "url": "https://beincrypto.com/coinbase-40-days-quantum-proof-bitcoin/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:41 ET",
+        "pub_ts": 1796917288.0
+      },
+      {
         "title": "Coinbase to Make Bitcoin Holdings Quantum-Resistant by January 2027",
         "url": "https://www.cryptoprowl.com/releases/coinbase-to-make-bitcoin-holdings-quantum-resistant-by-january-2027-8334?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2945,20 +2921,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 09:02 ET",
         "pub_ts": 1796911340.0
-      },
-      {
-        "title": "Coinbase CEO Brian Armstrong Looks to Back Potential Venture Exploring Human Intelligence Enhancement: ‘Could We Safely...’",
-        "url": "https://finance.yahoo.com/technology/ai/articles/coinbase-ceo-brian-armstrong-looks-104505106.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 05:45 ET",
-        "pub_ts": 1796899505.0
-      },
-      {
-        "title": "Coinbase Global (COIN) Drawn Into Industry Push For Post Quantum Crypto Security",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-drawn-industry-061520130.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 01:15 ET",
-        "pub_ts": 1796883320.0
       }
     ],
     "LLY": [
@@ -3536,11 +3498,11 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796918697.2661083,
-    "IWM": 1796918697.2661083,
+    "DIA": 1796920227.1844018,
+    "IWM": 1796920227.1844018,
     "SOXX": 1796918814.1833916,
-    "SPY": 1796918697.2661083,
-    "QQQ": 1796918697.2661083,
+    "SPY": 1796920227.1844018,
+    "QQQ": 1796920227.1844018,
     "KORU": 1796918814.1833916,
     "SOXL": 1796918814.1833916,
     "SMH": 1796918814.1833916,
@@ -3566,21 +3528,21 @@
     "AMZN": 1796919940.9673371,
     "PLTR": 1796919940.9673371,
     "CRWV": 1796919940.9673371,
-    "NBIS": 1796918697.2661083,
+    "NBIS": 1796920227.1844018,
     "NOW": 1796919940.9673371,
-    "BE": 1796918697.2661083,
-    "APLD": 1796918697.2661083,
-    "VST": 1796918697.2661083,
-    "COHR": 1796918697.2661083,
-    "CRDO": 1796918697.2661083,
-    "MRVL": 1796918697.2661083,
-    "AXTI": 1796918697.2661083,
-    "AAOI": 1796918697.2661083,
-    "LITE": 1796918697.2661083,
-    "GLW": 1796918697.2661083,
+    "BE": 1796920227.1844018,
+    "APLD": 1796920227.1844018,
+    "VST": 1796920227.1844018,
+    "COHR": 1796920227.1844018,
+    "CRDO": 1796920227.1844018,
+    "MRVL": 1796920227.1844018,
+    "AXTI": 1796920227.1844018,
+    "AAOI": 1796920227.1844018,
+    "LITE": 1796920227.1844018,
+    "GLW": 1796920227.1844018,
     "ASTS": 1796918814.1833916,
-    "FN": 1796918697.2661083,
-    "SPCX": 1796918697.2661083,
+    "FN": 1796920227.1844018,
+    "SPCX": 1796920227.1844018,
     "RKLB": 1796919339.9936357,
     "FLY": 1796919339.9936357,
     "LUNR": 1796919339.9936357,
@@ -3603,9 +3565,9 @@
     "SNDK": 1796919940.9673371,
     "CRWD": 1796920050.0564167,
     "BTC-USD": 1796920050.0564167,
-    "COIN": 1796918697.2661083,
+    "COIN": 1796920227.1844018,
     "LLY": 1796918814.1833916,
-    "ORCL": 1796918697.2661083,
+    "ORCL": 1796920227.1844018,
     "MRNA": 1796918814.1833916,
     "MCD": 1796918814.1833916,
     "NKE": 1796918814.1833916,
@@ -3617,9 +3579,9 @@
     "CAT": 1796918814.1833916,
     "ANT": 1796918814.1833916,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796918697.2661083,
+    "TQQQ": 1796920227.1844018,
     "SKHYNIX": 1796919339.9936357,
-    "SAMSUNG": 1796918697.2661083,
+    "SAMSUNG": 1796920227.1844018,
     "AEHR": 1796919940.9673371
   },
   "opex_shield": {
@@ -3637,10 +3599,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Core CPI m/m",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
+    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
+    "event_name": "美国11月核心CPI同比",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
