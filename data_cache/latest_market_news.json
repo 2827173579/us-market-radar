@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796903940.287,
-  "updated_at_et": "12-10 06:59 ET",
-  "updated_at_kst": "20:59 KST",
+  "updated_at_ts": 1796904291.299,
+  "updated_at_et": "12-10 07:04 ET",
+  "updated_at_kst": "21:04 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 91,
+      "minutes_left": 86,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,13 +36,27 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 91,
+      "minutes_left": 86,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210195958386800",
+      "title": "挂单报告：国际金关注一处上行押注 国际银留意两大多单区间",
+      "summary": "根据最新经纪商挂单数据，国际现货黄金触及3780大关，现价上方留意一处上行动能；国际现货白银关注两大多单密集区……点击查看最新报告",
+      "keywords": [
+        "现货黄金",
+        "黄金"
+      ],
+      "pub_ts": 1796903998.0,
+      "time_et": "12-10 06:59 ET",
+      "time_bj": "19:59 BJ",
+      "time_kst": "20:59 KST",
+      "time_display": "06:59 ET / 19:59 BJ"
+    },
     {
       "id": "20261210195834331800",
       "title": "美国核心CPI即将揭晓：同比预期集中在2.9%，环比放缓至0.2%能否兑现？",
@@ -388,19 +402,6 @@
       "time_bj": "16:15 BJ",
       "time_kst": "17:15 KST",
       "time_display": "03:15 ET / 16:15 BJ"
-    },
-    {
-      "id": "20261210160913083800",
-      "title": "港股收盘，恒指收跌0.08%，科指收涨0.74%。汽车股、人工智能股表现活跃，天数智芯(…",
-      "summary": "港股收盘，恒指收跌0.08%，科指收涨0.74%。汽车股、人工智能股表现活跃，天数智芯(09903.HK)涨超8%，小鹏集团(09868.HK)涨超6%。",
-      "keywords": [
-        "人工智能"
-      ],
-      "pub_ts": 1796890153.0,
-      "time_et": "12-10 03:09 ET",
-      "time_bj": "16:09 BJ",
-      "time_kst": "17:09 KST",
-      "time_display": "03:09 ET / 16:09 BJ"
     }
   ],
   "ticker_news": {
@@ -538,11 +539,11 @@
         "pub_ts": 1796829380.0
       },
       {
-        "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Wednesday Ahead of Fed Policy Decision",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-142048229.html?.tsrc=rss",
+        "title": "What Have Howmet Stock Holders Had To Sit Through?",
+        "url": "https://www.trefis.com/stock/hwm/articles/632509/what-have-howmet-stock-holders-had-to-sit-through/2026-12-10?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 09:20 ET",
-        "pub_ts": 1796826048.0
+        "time": "12-10 06:40 ET",
+        "pub_ts": 1796902839.0
       },
       {
         "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
@@ -1072,6 +1073,27 @@
     ],
     "AVGO": [
       {
+        "title": "Citi just promoted this chip stock to top compute pick in 2027",
+        "url": "https://finance.yahoo.com/technology/articles/citi-just-promoted-chip-stock-115929352.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:59 ET",
+        "pub_ts": 1796903969.0
+      },
+      {
+        "title": "Social Buzz: Wallstreetbets Stocks Mostly Lower Pre-Bell Thursday; Broadcom to Advance, Adobe to Decline",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mostly-114300156.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:43 ET",
+        "pub_ts": 1796902980.0
+      },
+      {
+        "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+        "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:39 ET",
+        "pub_ts": 1796902749.0
+      },
+      {
         "title": "Broadcom Doubles Revenue and Expects to Do It Again",
         "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-doubles-revenue-expects-again-112710076.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1079,32 +1101,11 @@
         "pub_ts": 1796902030.0
       },
       {
-        "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
-        "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 06:24 ET",
-        "pub_ts": 1796901880.0
-      },
-      {
         "title": "Broadcom stock jumps as AI chip boom doubles sales and lifts guidance",
         "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-stock-jumps-ai-chip-112307983.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 06:23 ET",
         "pub_ts": 1796901787.0
-      },
-      {
-        "title": "Broadcom Shares Rise as Quarterly Revenue Increases 97% and AI Chip Demand Supports Above-Consensus Guidance",
-        "url": "https://investorshub.advfn.com/market-news/article/41610/broadcom-shares-rise-as-quarterly-revenue-increases-97-and-ai-chip-demand-supports-above-consensus-guidance?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 05:48 ET",
-        "pub_ts": 1796899720.0
-      },
-      {
-        "title": "Stock Futures Fall After Fed Decision — AAPL, ADBE, AVGO In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-fall-after-fed-decision-apple-adobe-broadcom-in-focus/cN5ZCoTR9xE?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 05:45 ET",
-        "pub_ts": 1796899527.0
       }
     ],
     "AMAT": [
@@ -2212,6 +2213,13 @@
     ],
     "KO": [
       {
+        "title": "Nike vs. Coca-Cola: Which Dividend Stock Is the Better Buy Over the Next 5 Years?",
+        "url": "https://www.fool.com/investing/2026/12/10/nike-vs-coca-cola-which-dividend-stock-better-buy-over-next-5-years/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:50 ET",
+        "pub_ts": 1796903402.0
+      },
+      {
         "title": "Coca Cola (KO) Brings Howard G. Buffett Back To Its Board",
         "url": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-brings-howard-101331254.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2238,13 +2246,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:56 ET",
         "pub_ts": 1796846162.0
-      },
-      {
-        "title": "Howard G. Buffett to Rejoin Board of Directors of The Coca-Cola Company",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/howard-g-buffett-rejoin-board-191500379.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:15 ET",
-        "pub_ts": 1796843700.0
       }
     ],
     "INTC": [
@@ -3488,16 +3489,16 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796902587.081518,
-    "IWM": 1796902587.081518,
-    "SOXX": 1796902587.081518,
-    "SPY": 1796902587.081518,
-    "QQQ": 1796902587.081518,
-    "KORU": 1796902587.081518,
-    "SOXL": 1796902587.081518,
-    "SMH": 1796902587.081518,
-    "KSTR": 1796902587.081518,
-    "TLT": 1796902587.081518,
+    "DIA": 1796904291.2987812,
+    "IWM": 1796904291.2987812,
+    "SOXX": 1796904291.2987812,
+    "SPY": 1796904291.2987812,
+    "QQQ": 1796904291.2987812,
+    "KORU": 1796904291.2987812,
+    "SOXL": 1796904291.2987812,
+    "SMH": 1796904291.2987812,
+    "KSTR": 1796904291.2987812,
+    "TLT": 1796904291.2987812,
     "SQQQ": 1796903827.8893747,
     "GLD": 1796903827.8893747,
     "IGV": 1796903231.8844666,
@@ -3506,9 +3507,9 @@
     "NVDA": 1796903940.2865229,
     "TSM": 1796903940.2865229,
     "AMD": 1796903940.2865229,
-    "AVGO": 1796902587.081518,
+    "AVGO": 1796904291.2987812,
     "AMAT": 1796903827.8893747,
-    "QCOM": 1796902587.081518,
+    "QCOM": 1796904291.2987812,
     "MSFT": 1796903827.8893747,
     "GOOGL": 1796903827.8893747,
     "ASML": 1796903827.8893747,
@@ -3530,21 +3531,21 @@
     "AAOI": 1796903940.2865229,
     "LITE": 1796903940.2865229,
     "GLW": 1796903940.2865229,
-    "ASTS": 1796902587.081518,
+    "ASTS": 1796904291.2987812,
     "FN": 1796903940.2865229,
     "SPCX": 1796903940.2865229,
-    "RKLB": 1796902587.081518,
-    "FLY": 1796902587.081518,
+    "RKLB": 1796904291.2987812,
+    "FLY": 1796904291.2987812,
     "LUNR": 1796903231.8844666,
-    "NASA": 1796902587.081518,
-    "KO": 1796902587.081518,
-    "INTC": 1796902587.081518,
-    "AXP": 1796902587.081518,
+    "NASA": 1796904291.2987812,
+    "KO": 1796904291.2987812,
+    "INTC": 1796904291.2987812,
+    "AXP": 1796904291.2987812,
     "VRT": 1796903827.8893747,
     "DELL": 1796903827.8893747,
     "CEG": 1796903827.8893747,
     "TSLA": 1796903827.8893747,
-    "HPE": 1796902587.081518,
+    "HPE": 1796904291.2987812,
     "OKLO": 1796903231.8844666,
     "FPS": 1796903231.8844666,
     "MU": 1796903231.8844666,
@@ -3569,7 +3570,7 @@
     "CAT": 1796903940.2865229,
     "ANT": 1796903940.2865229,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796902587.081518,
+    "TQQQ": 1796904291.2987812,
     "SKHYNIX": 1796903231.8844666,
     "SAMSUNG": 1796903595.1669734,
     "AEHR": 1796903940.2865229
@@ -3590,10 +3591,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 91 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 86 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 91,
+    "minutes_left": 86,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
