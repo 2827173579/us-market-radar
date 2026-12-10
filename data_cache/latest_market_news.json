@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796938285.661,
-  "updated_at_et": "12-10 16:31 ET",
-  "updated_at_kst": "06:31 KST",
+  "updated_at_ts": 1796938560.17,
+  "updated_at_et": "12-10 16:36 ET",
+  "updated_at_kst": "06:36 KST",
   "macro_calendar": [
     {
       "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
@@ -2716,6 +2716,13 @@
     ],
     "WDC": [
       {
+        "title": "Western Digital (WDC) Stock Gets Fair Value Trim As Analysts Cut Targets",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-wdc-stock-gets-211122177.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 16:11 ET",
+        "pub_ts": 1796937082.0
+      },
+      {
         "title": "Western Digital Falls 5%, Sandisk Down 7% as AI Financing Fears and Hawkish Fed Hit Storage",
         "url": "https://www.tikr.com/blog/western-digital-falls-5-sandisk-down-7-as-ai-financing-fears-and-hawkish-fed-hit-storage?ref=yahoofinance&tlnk=yf-261210-mmh463v3&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2742,13 +2749,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 10:51 ET",
         "pub_ts": 1796917912.0
-      },
-      {
-        "title": "What Did Western Digital Investors Miss Before The Run?",
-        "url": "https://www.trefis.com/stock/wdc/articles/633589/what-did-western-digital-investors-miss-before-the-run/2026-12-10?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 09:04 ET",
-        "pub_ts": 1796911465.0
       }
     ],
     "STX": [
@@ -3560,7 +3560,7 @@
     "TLT": 1796938197.4811785,
     "SQQQ": 1796937545.0720663,
     "GLD": 1796937545.0720663,
-    "IGV": 1796936894.9662008,
+    "IGV": 1796938560.1703682,
     "SOXS": 1796937545.0720663,
     "VIXY": 1796937545.0720663,
     "NVDA": 1796937545.0720663,
@@ -3572,7 +3572,7 @@
     "MSFT": 1796937545.0720663,
     "GOOGL": 1796937545.0720663,
     "ASML": 1796937545.0720663,
-    "KOSPI": 1796936894.9662008,
+    "KOSPI": 1796938560.1703682,
     "META": 1796937545.0720663,
     "AAPL": 1796937545.0720663,
     "AMZN": 1796937545.0720663,
@@ -3593,23 +3593,23 @@
     "ASTS": 1796938197.4811785,
     "FN": 1796937866.7029388,
     "SPCX": 1796937866.7029388,
-    "RKLB": 1796936894.9662008,
-    "FLY": 1796936894.9662008,
-    "LUNR": 1796936894.9662008,
+    "RKLB": 1796938560.1703682,
+    "FLY": 1796938560.1703682,
+    "LUNR": 1796938560.1703682,
     "NASA": 1796938197.4811785,
-    "KO": 1796936894.9662008,
-    "INTC": 1796936894.9662008,
-    "AXP": 1796936894.9662008,
+    "KO": 1796938560.1703682,
+    "INTC": 1796938560.1703682,
+    "AXP": 1796938560.1703682,
     "VRT": 1796937545.0720663,
     "DELL": 1796937545.0720663,
     "CEG": 1796937545.0720663,
     "TSLA": 1796937545.0720663,
-    "HPE": 1796936894.9662008,
-    "OKLO": 1796936894.9662008,
-    "FPS": 1796936894.9662008,
-    "MU": 1796936894.9662008,
-    "SKHY": 1796936894.9662008,
-    "WDC": 1796936894.9662008,
+    "HPE": 1796938560.1703682,
+    "OKLO": 1796938560.1703682,
+    "FPS": 1796938560.1703682,
+    "MU": 1796938560.1703682,
+    "SKHY": 1796938560.1703682,
+    "WDC": 1796938560.1703682,
     "STX": 1796937545.0720663,
     "MSTR": 1796937866.7029388,
     "SNDK": 1796937545.0720663,
@@ -3630,7 +3630,7 @@
     "ANT": 1796938197.4811785,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796937866.7029388,
-    "SKHYNIX": 1796936894.9662008,
+    "SKHYNIX": 1796938560.1703682,
     "SAMSUNG": 1796937866.7029388,
     "AEHR": 1796937545.0720663
   },
