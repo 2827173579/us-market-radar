@@ -1,86 +1,126 @@
 {
-  "updated_at_ts": 1796909438.865,
-  "updated_at_et": "12-10 08:30 ET",
-  "updated_at_kst": "22:30 KST",
+  "updated_at_ts": 1796909589.063,
+  "updated_at_et": "12-10 08:33 ET",
+  "updated_at_kst": "22:33 KST",
   "macro_calendar": [
     {
-      "event_id": "1599971",
-      "name": "美国11月核心CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI m/m",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
+      "previous": "0.3%",
+      "forecast": "0.2%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI y/y",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "2.6%",
       "forecast": "2.9%",
-      "actual": "2.9%",
-      "unit": "%",
-      "status": "released",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     },
     {
-      "event_id": "1599970",
-      "name": "美国11月CPI同比",
-      "country": "美国",
+      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI m/m",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "3.7%",
-      "actual": "3.7%",
-      "unit": "%",
-      "status": "released",
-      "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
-    },
-    {
-      "event_id": "1179530",
-      "name": "美国11月季调后核心CPI月率",
-      "country": "美国",
-      "star": 3,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "0.30%",
-      "forecast": "0.20%",
-      "actual": "0.2%",
-      "unit": "%",
-      "status": "released",
-      "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "jin10_flash_type1"
-    },
-    {
-      "event_id": "1179529",
-      "name": "美国11月季调后CPI月率",
-      "country": "美国",
-      "star": 4,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "0.40%",
+      "previous": "0.4%",
       "forecast": "-0.1%",
-      "actual": "-0.1%",
-      "unit": "%",
-      "status": "released",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "jin10_flash_type1"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI y/y",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "3.7%",
+      "forecast": "3.7%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210213110174800",
+      "title": "【美国11月核心CPI月率如期回落】 12月10日讯，美国11月季调后核心CPI月率录得…",
+      "summary": "【美国11月核心CPI月率如期回落】 12月10日讯，美国11月季调后核心CPI月率录得0.2%，为今年7月以来新低，符合市场预期。",
+      "keywords": [
+        "CPI"
+      ],
+      "pub_ts": 1796909470.0,
+      "time_et": "12-10 08:31 ET",
+      "time_bj": "21:31 BJ",
+      "time_kst": "22:31 KST",
+      "time_display": "08:31 ET / 21:31 BJ"
+    },
+    {
+      "id": "20261210213103048800",
+      "title": "美国通胀数据符合预期，现货黄金短线走高30美元，现报3803美元/盎司。",
+      "summary": "美国通胀数据符合预期，现货黄金短线走高30美元，现报3803美元/盎司。",
+      "keywords": [
+        "现货黄金",
+        "黄金"
+      ],
+      "pub_ts": 1796909463.0,
+      "time_et": "12-10 08:31 ET",
+      "time_bj": "21:31 BJ",
+      "time_kst": "22:31 KST",
+      "time_display": "08:31 ET / 21:31 BJ"
+    },
+    {
+      "id": "20261210213051044800",
+      "title": "【美国11月核心CPI年率为今年5月以来新高】 12月10日讯，美国11月未季调核心CP…",
+      "summary": "【美国11月核心CPI年率为今年5月以来新高】 12月10日讯，美国11月未季调核心CPI年率录得2.9%，为今年5月以来新高，符合市场预期。",
+      "keywords": [
+        "CPI"
+      ],
+      "pub_ts": 1796909451.0,
+      "time_et": "12-10 08:30 ET",
+      "time_bj": "21:30 BJ",
+      "time_kst": "22:30 KST",
+      "time_display": "08:30 ET / 21:30 BJ"
+    },
     {
       "id": "20261210213032887800",
       "title": "【美国11月CPI月率录得负值】 12月10日讯，美国11月季调后CPI月率录得-0.1…",
@@ -390,46 +430,6 @@
       "time_bj": "18:34 BJ",
       "time_kst": "19:34 KST",
       "time_display": "05:34 ET / 18:34 BJ"
-    },
-    {
-      "id": "20261210183128369800",
-      "title": "财料",
-      "summary": "拆解美国CPI：这次美联储抗击的是什么样的通胀？",
-      "keywords": [
-        "美联储",
-        "CPI"
-      ],
-      "pub_ts": 1796898688.0,
-      "time_et": "12-10 05:31 ET",
-      "time_bj": "18:31 BJ",
-      "time_kst": "19:31 KST",
-      "time_display": "05:31 ET / 18:31 BJ"
-    },
-    {
-      "id": "20261210180842924800",
-      "title": "【中央经济工作会议：要完善资本市场稳市机制，促进资本市场平稳健康发展】 12月10日讯，…",
-      "summary": "【中央经济工作会议：要完善资本市场稳市机制，促进资本市场平稳健康发展】 12月10日讯，中央经济工作会议12月9日至10日在北京举行。会议认为，要有序化解存量风险，有效防范增量风险。扎实有序化解地方政府债务风险，实施好一揽子化债方案，严肃查处违规新增隐性债务、虚假化债。确保融资平台按时退出，优化完善相关金融支持政策。稳妥推进中小金融机构改革化险，统筹用好各类风险处置资源。 完善资本市场稳市机制，促进资本市场平稳健康发展。 防范重大自然灾害风险，做好超强厄尔尼诺应对，全面排查和及时清除基础设施风险隐患。 建立完善人工智能治理和风险防范处置体系，确保网络和数据安全。",
-      "keywords": [
-        "人工智能"
-      ],
-      "pub_ts": 1796897322.0,
-      "time_et": "12-10 05:08 ET",
-      "time_bj": "18:08 BJ",
-      "time_kst": "19:08 KST",
-      "time_display": "05:08 ET / 18:08 BJ"
-    },
-    {
-      "id": "20261210180758718800",
-      "title": "【中央经济工作会议：要因地制宜发展新质生产力，完善适应科技创新规律的金融服务模式】 12…",
-      "summary": "【中央经济工作会议：要因地制宜发展新质生产力，完善适应科技创新规律的金融服务模式】 12月10日讯，中央经济工作会议12月9日至10日在北京举行。会议认为， 要因地制宜发展新质生产力，加快建设现代化产业体系。 推动科技创新和产业创新深度融合，畅通科技、产业、金融循环。强化原始创新和关键核心技术攻关。 完善适应科技创新规律的金融服务模式。深入推进“人工智能+”行动。深入整治“内卷式”竞争，坚持优质优价，强化优胜劣汰，有效解决大企业拖欠中小企业账款问题。 出台实施全国统一大市场建设“一个条例、三张清单”。推进国有经济布局优化和结构调整，开展民营经济发展环境优化行动。深化零基预算改革。渐进稳妥推进公用事业价格改革。深入实施区域协调发展战略、区域重大战略，培育壮大高质量发展增长极和动力源。 构建房地产发展新模式是推动经济转型发展的一项重要举措，要坚定不移控增量、分类施策去库存，完善住房需求支持政策，鼓励地方积极探索城市更新可持续发展模式，推动房地产发展新模式基础制度平稳落地，努力稳住房地产市场。",
-      "keywords": [
-        "人工智能"
-      ],
-      "pub_ts": 1796897278.0,
-      "time_et": "12-10 05:07 ET",
-      "time_bj": "18:07 BJ",
-      "time_kst": "19:07 KST",
-      "time_display": "05:07 ET / 18:07 BJ"
     }
   ],
   "ticker_news": {
@@ -3618,10 +3618,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
-    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
-    "event_name": "美国11月核心CPI同比",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Core CPI m/m",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
