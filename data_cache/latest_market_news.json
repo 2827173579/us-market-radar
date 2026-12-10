@@ -1,45 +1,83 @@
 {
-  "updated_at_ts": 1796905684.586,
-  "updated_at_et": "12-10 07:28 ET",
-  "updated_at_kst": "21:28 KST",
+  "updated_at_ts": 1796905800.003,
+  "updated_at_et": "12-10 07:30 ET",
+  "updated_at_kst": "21:30 KST",
   "macro_calendar": [
     {
-      "event_id": "1599971",
-      "name": "美国11月核心CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI m/m",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "2.9%",
+      "previous": "0.3%",
+      "forecast": "0.2%",
       "actual": "待公布",
-      "unit": "%",
+      "unit": "",
       "status": "upcoming",
-      "minutes_left": 62,
+      "minutes_left": 60,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     },
     {
-      "event_id": "1599970",
-      "name": "美国11月CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI y/y",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "3.7%",
+      "previous": "2.6%",
+      "forecast": "2.9%",
       "actual": "待公布",
-      "unit": "%",
+      "unit": "",
       "status": "upcoming",
-      "minutes_left": 62,
+      "minutes_left": 60,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI m/m",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "0.4%",
+      "forecast": "-0.1%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 60,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI y/y",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "3.7%",
+      "forecast": "3.7%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 60,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -535,18 +573,18 @@
         "pub_ts": 1796829380.0
       },
       {
+        "title": "Before You Buy Workday Stock, Settle This",
+        "url": "https://www.trefis.com/stock/wday/articles/632487/before-you-buy-workday-stock-settle-this/2026-12-10?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:46 ET",
+        "pub_ts": 1796903211.0
+      },
+      {
         "title": "What Have Howmet Stock Holders Had To Sit Through?",
         "url": "https://www.trefis.com/stock/hwm/articles/632509/what-have-howmet-stock-holders-had-to-sit-through/2026-12-10?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 06:40 ET",
         "pub_ts": 1796902839.0
-      },
-      {
-        "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-        "url": "https://www.benzinga.com/markets/equities/26/12/64022042/stock-market-will-sp-500-open-up-or-down-today-92?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 01:17 ET",
-        "pub_ts": 1796883465.0
       }
     ],
     "QQQ": [
@@ -625,6 +663,13 @@
     ],
     "SOXL": [
       {
+        "title": "Kash Patel’s Disclosure Shows a Big SOXL Buy the Day Trump Said “Great Time to Buy”",
+        "url": "https://247wallst.com/investing/2026/12/10/kash-patels-disclosure-shows-a-big-soxl-buy-the-day-trump-said-great-time-to-buy/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:07 ET",
+        "pub_ts": 1796904460.0
+      },
+      {
         "title": "How 23-hour stock trading works, and what Wall Street is learning from the rollout",
         "url": "https://finance.yahoo.com/markets/article/how-23-hour-stock-trading-works-and-what-wall-street-is-learning-from-the-rollout-182647809.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -651,13 +696,6 @@
         "source": "Yahoo Finance",
         "time": "11-19 10:39 ET",
         "pub_ts": 1795102762.0
-      },
-      {
-        "title": "‘Liquidity, Concentration, Leverage Are Three Things You Can’t Put Together’: Bobby Jain as a 3x Chip ETF Falls 50% in a Month",
-        "url": "https://247wallst.com/investing/etf/2026/11/13/liquidity-concentration-leverage-are-three-things-you-cant-put-together-bobby-jain-as-a-3x-chip-etf-falls-50-in-a-month/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "11-13 12:46 ET",
-        "pub_ts": 1794591988.0
       }
     ],
     "SMH": [
@@ -1069,6 +1107,20 @@
     ],
     "AVGO": [
       {
+        "title": "Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due",
+        "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall-after.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:19 ET",
+        "pub_ts": 1796905194.0
+      },
+      {
+        "title": "Broadcom Could Benefit From Google ‘Asking For More, Not Less,’ Citi Says, Naming AVGO Stock Its Top 2027 Chip Pick",
+        "url": "https://stocktwits.com/news-articles/markets/equity/broadcom-could-benefit-from-google-asking-for-more-not-less-citi-says-naming-avgo-stock-its-top-2027-chip-pick/cN5NT5DR9xf?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:16 ET",
+        "pub_ts": 1796904989.0
+      },
+      {
         "title": "Citi just promoted this chip stock to top compute pick in 2027",
         "url": "https://finance.yahoo.com/technology/articles/citi-just-promoted-chip-stock-115929352.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1083,25 +1135,11 @@
         "pub_ts": 1796902980.0
       },
       {
-        "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
-        "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 06:39 ET",
-        "pub_ts": 1796902749.0
-      },
-      {
         "title": "Broadcom Doubles Revenue and Expects to Do It Again",
         "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-doubles-revenue-expects-again-112710076.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 06:27 ET",
         "pub_ts": 1796902030.0
-      },
-      {
-        "title": "Broadcom stock jumps as AI chip boom doubles sales and lifts guidance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-stock-jumps-ai-chip-112307983.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 06:23 ET",
-        "pub_ts": 1796901787.0
       }
     ],
     "AMAT": [
@@ -3485,16 +3523,16 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796904291.2987812,
-    "IWM": 1796904291.2987812,
-    "SOXX": 1796904291.2987812,
-    "SPY": 1796904291.2987812,
-    "QQQ": 1796904291.2987812,
-    "KORU": 1796904291.2987812,
-    "SOXL": 1796904291.2987812,
-    "SMH": 1796904291.2987812,
-    "KSTR": 1796904291.2987812,
-    "TLT": 1796904291.2987812,
+    "DIA": 1796905800.0028403,
+    "IWM": 1796905800.0028403,
+    "SOXX": 1796905800.0028403,
+    "SPY": 1796905800.0028403,
+    "QQQ": 1796905800.0028403,
+    "KORU": 1796905800.0028403,
+    "SOXL": 1796905800.0028403,
+    "SMH": 1796905800.0028403,
+    "KSTR": 1796905800.0028403,
+    "TLT": 1796905800.0028403,
     "SQQQ": 1796905357.363686,
     "GLD": 1796905357.363686,
     "IGV": 1796904965.564322,
@@ -3503,9 +3541,9 @@
     "NVDA": 1796905684.5862334,
     "TSM": 1796905684.5862334,
     "AMD": 1796905684.5862334,
-    "AVGO": 1796904291.2987812,
+    "AVGO": 1796905800.0028403,
     "AMAT": 1796905357.363686,
-    "QCOM": 1796904291.2987812,
+    "QCOM": 1796905800.0028403,
     "MSFT": 1796905357.363686,
     "GOOGL": 1796905357.363686,
     "ASML": 1796905357.363686,
@@ -3527,21 +3565,21 @@
     "AAOI": 1796905684.5862334,
     "LITE": 1796905684.5862334,
     "GLW": 1796905684.5862334,
-    "ASTS": 1796904291.2987812,
+    "ASTS": 1796905800.0028403,
     "FN": 1796905684.5862334,
     "SPCX": 1796905684.5862334,
-    "RKLB": 1796904291.2987812,
-    "FLY": 1796904291.2987812,
+    "RKLB": 1796905800.0028403,
+    "FLY": 1796905800.0028403,
     "LUNR": 1796904965.564322,
-    "NASA": 1796904291.2987812,
-    "KO": 1796904291.2987812,
-    "INTC": 1796904291.2987812,
-    "AXP": 1796904291.2987812,
+    "NASA": 1796905800.0028403,
+    "KO": 1796905800.0028403,
+    "INTC": 1796905800.0028403,
+    "AXP": 1796905800.0028403,
     "VRT": 1796905357.363686,
     "DELL": 1796905357.363686,
     "CEG": 1796905357.363686,
     "TSLA": 1796905357.363686,
-    "HPE": 1796904291.2987812,
+    "HPE": 1796905800.0028403,
     "OKLO": 1796904965.564322,
     "FPS": 1796904965.564322,
     "MU": 1796904965.564322,
@@ -3566,7 +3604,7 @@
     "CAT": 1796905684.5862334,
     "ANT": 1796905684.5862334,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796904291.2987812,
+    "TQQQ": 1796905800.0028403,
     "SKHYNIX": 1796904965.564322,
     "SAMSUNG": 1796905107.880978,
     "AEHR": 1796905684.5862334
@@ -3587,10 +3625,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 62 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国11月核心CPI同比",
-    "minutes_left": 62,
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 60 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Core CPI m/m",
+    "minutes_left": 60,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
