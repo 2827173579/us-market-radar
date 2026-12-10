@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796892070.376,
-  "updated_at_et": "12-10 03:41 ET",
-  "updated_at_kst": "17:41 KST",
+  "updated_at_ts": 1796892339.588,
+  "updated_at_et": "12-10 03:45 ET",
+  "updated_at_kst": "17:45 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 289,
+      "minutes_left": 285,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 289,
+      "minutes_left": 285,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -1231,6 +1231,20 @@
         "pub_ts": 1796856420.0
       },
       {
+        "title": "Google Backs Upgrade of 16 Hydropower Plants in Japan",
+        "url": "https://finance.yahoo.com/energy/articles/google-backs-upgrade-16-hydropower-081500774.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 03:15 ET",
+        "pub_ts": 1796890500.0
+      },
+      {
+        "title": "Fervo Energy (FRVO) Could Be 55% Undervalued Following Its Google Power Deal",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/fervo-energy-frvo-could-55-081256111.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 03:12 ET",
+        "pub_ts": 1796890376.0
+      },
+      {
         "title": "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: ‘Communication-Services And Technology Most Undervalued’",
         "url": "https://stocktwits.com/news-articles/markets/equity/morningstar-sees-value-in-avgo-mrvl-amat-stocks-communication-services-and-technology-most-undervalued/cN5ZHoVR9Dx?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1243,20 +1257,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 00:25 ET",
         "pub_ts": 1796880300.0
-      },
-      {
-        "title": "Anthropic Is Public, but It's Still Losing Money. This 1 Profitable AI Stock Is the Safer Way to Play 2027.",
-        "url": "https://www.fool.com/investing/2026/12/09/anthropic-is-public-but-its-still-losing-money-this-1-profitable-ai-stock-is-the-safer-way-to-play-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 23:26 ET",
-        "pub_ts": 1796876818.0
-      },
-      {
-        "title": "Investors are bailing on Marvell, but its CEO isn't",
-        "url": "https://www.thestreet.com/investing/stocks/investors-are-bailing-on-marvell-but-its-ceo-isnt?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 21:03 ET",
-        "pub_ts": 1796868180.0
       }
     ],
     "ASML": [
@@ -1402,6 +1402,13 @@
     ],
     "AMZN": [
       {
+        "title": "Is Buying Amazon Stock Now a Brilliant Move or a Disaster Waiting to Happen?",
+        "url": "https://www.fool.com/investing/2026/12/10/is-buying-amazon-stock-now-a-brilliant-move-or-a-disaster-waiting-to-happen/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 03:35 ET",
+        "pub_ts": 1796891702.0
+      },
+      {
         "title": "O'BRIEN TO NEW YORK CITY COUNCIL: 'MAKE HISTORY BY PASSING THE DELIVERY PROTECTION ACT'",
         "url": "https://finance.yahoo.com/economy/policy/articles/obrien-york-city-council-history-080000233.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1428,13 +1435,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 15:50 ET",
         "pub_ts": 1796849427.0
-      },
-      {
-        "title": "Microsoft, Alphabet or Amazon: The One Cloud Stock I’d Own Through 2027",
-        "url": "https://www.tikr.com/blog/microsoft-alphabet-or-amazon-the-one-cloud-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-mq5qchq6&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:23 ET",
-        "pub_ts": 1796844188.0
       }
     ],
     "PLTR": [
@@ -3497,33 +3497,33 @@
     "SOXX": 1796891711.1878932,
     "SPY": 1796891711.1878932,
     "QQQ": 1796891711.1878932,
-    "KORU": 1796890672.4701524,
+    "KORU": 1796892339.587803,
     "SOXL": 1796891982.0731614,
     "SMH": 1796891711.1878932,
-    "KSTR": 1796890672.4701524,
-    "TLT": 1796890672.4701524,
-    "SQQQ": 1796890672.4701524,
-    "GLD": 1796890672.4701524,
-    "IGV": 1796890672.4701524,
+    "KSTR": 1796892339.587803,
+    "TLT": 1796892339.587803,
+    "SQQQ": 1796892339.587803,
+    "GLD": 1796892339.587803,
+    "IGV": 1796892339.587803,
     "SOXS": 1796891260.394638,
-    "VIXY": 1796890672.4701524,
+    "VIXY": 1796892339.587803,
     "NVDA": 1796891260.394638,
     "TSM": 1796891260.394638,
     "AMD": 1796891260.394638,
     "AVGO": 1796891711.1878932,
-    "AMAT": 1796890672.4701524,
+    "AMAT": 1796892339.587803,
     "QCOM": 1796891982.0731614,
-    "MSFT": 1796890672.4701524,
-    "GOOGL": 1796890672.4701524,
-    "ASML": 1796890672.4701524,
-    "KOSPI": 1796890672.4701524,
-    "META": 1796890770.561368,
-    "AAPL": 1796890770.561368,
-    "AMZN": 1796890672.4701524,
-    "PLTR": 1796890770.561368,
-    "CRWV": 1796890770.561368,
+    "MSFT": 1796892339.587803,
+    "GOOGL": 1796892339.587803,
+    "ASML": 1796892339.587803,
+    "KOSPI": 1796892339.587803,
+    "META": 1796892339.587803,
+    "AAPL": 1796892339.587803,
+    "AMZN": 1796892339.587803,
+    "PLTR": 1796892339.587803,
+    "CRWV": 1796892339.587803,
     "NBIS": 1796891260.394638,
-    "NOW": 1796890770.561368,
+    "NOW": 1796892339.587803,
     "BE": 1796891260.394638,
     "APLD": 1796891260.394638,
     "VST": 1796891260.394638,
@@ -3544,10 +3544,10 @@
     "KO": 1796891260.394638,
     "INTC": 1796891982.0731614,
     "AXP": 1796891711.1878932,
-    "VRT": 1796890770.561368,
-    "DELL": 1796890770.561368,
-    "CEG": 1796890770.561368,
-    "TSLA": 1796890770.561368,
+    "VRT": 1796892339.587803,
+    "DELL": 1796892339.587803,
+    "CEG": 1796892339.587803,
+    "TSLA": 1796892339.587803,
     "HPE": 1796891260.394638,
     "OKLO": 1796891982.0731614,
     "FPS": 1796891982.0731614,
@@ -3561,8 +3561,8 @@
     "BTC-USD": 1796891982.0731614,
     "COIN": 1796891982.0731614,
     "LLY": 1796891982.0731614,
-    "ORCL": 1796890770.561368,
-    "MRNA": 1796890770.561368,
+    "ORCL": 1796892339.587803,
+    "MRNA": 1796892339.587803,
     "MCD": 1796891982.0731614,
     "NKE": 1796890770.561368,
     "V": 1796890770.561368,
@@ -3594,10 +3594,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 289 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 285 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 289,
+    "minutes_left": 285,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
