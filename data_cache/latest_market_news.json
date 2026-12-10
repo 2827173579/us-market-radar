@@ -1,29 +1,22 @@
 {
-  "updated_at_ts": 1796861953.969,
-  "updated_at_et": "12-09 19:19 ET",
-  "updated_at_kst": "09:19 KST",
-  "macro_calendar": [
-    {
-      "event_id": "1599955",
-      "name": "美国FOMC利率决策(下限)",
-      "country": "美国",
-      "star": 5,
-      "pub_time_ts": 1796842800.0,
-      "pub_time_et": "12-09 14:00 ET",
-      "pub_time_bj": "03:00 BJ",
-      "pub_time_kst": "04:00 KST",
-      "previous": "3.75%",
-      "forecast": "4%",
-      "actual": "4%",
-      "unit": "%",
-      "status": "released",
-      "minutes_left": 0,
-      "impact_tone": "bearish",
-      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
-      "source": "wscn"
-    }
-  ],
+  "updated_at_ts": 1796862034.698,
+  "updated_at_et": "12-09 19:20 ET",
+  "updated_at_kst": "09:20 KST",
+  "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261210081958011800",
+      "title": "美联储一边谋划缩表，一边准备重启购债！报税季前或注入2000亿美元流动性",
+      "summary": "银行准备金面临季节性压力，美联储可能在本周会议后不久公布准备金管理购买计划，但长期缩表改革仍在推进，货币政策执行面临双重考验。点击查看...",
+      "keywords": [
+        "美联储"
+      ],
+      "pub_ts": 1796861998.0,
+      "time_et": "12-09 19:19 ET",
+      "time_bj": "08:19 BJ",
+      "time_kst": "09:19 KST",
+      "time_display": "19:19 ET / 08:19 BJ"
+    },
     {
       "id": "20261210080548573800",
       "title": "新闻交易员：一次负通胀读数，可能是今年最大的障眼法",
@@ -361,20 +354,6 @@
       "time_bj": "05:40 BJ",
       "time_kst": "06:40 KST",
       "time_display": "16:40 ET / 05:40 BJ"
-    },
-    {
-      "id": "20261210053541465800",
-      "title": "白宫声明：美国总统特朗普当地时间周三参加白宫人工智能工作组会议，讨论网络安全和人工智能问…",
-      "summary": "白宫声明：美国总统特朗普当地时间周三参加白宫人工智能工作组会议，讨论网络安全和人工智能问题。",
-      "keywords": [
-        "特朗普",
-        "人工智能"
-      ],
-      "pub_ts": 1796852141.0,
-      "time_et": "12-09 16:35 ET",
-      "time_bj": "05:35 BJ",
-      "time_kst": "06:35 KST",
-      "time_display": "16:35 ET / 05:35 BJ"
     }
   ],
   "ticker_news": {
@@ -3563,10 +3542,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
-    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
-    "event_name": "美国FOMC利率决策(下限)",
+    "level": "idle_with_flash",
+    "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
+    "detail": "⚡ 最新核心快讯 (19:19 ET / 08:19 BJ) [美联储]：银行准备金面临季节性压力，美联储可能在本周会议后不久公布准备金管理购买计划，但长期缩表改革仍在推进，货币政策执行面临双重考验。点击查看...",
+    "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",
