@@ -1,83 +1,45 @@
 {
-  "updated_at_ts": 1796902259.162,
-  "updated_at_et": "12-10 06:30 ET",
-  "updated_at_kst": "20:30 KST",
+  "updated_at_ts": 1796902379.592,
+  "updated_at_et": "12-10 06:32 ET",
+  "updated_at_kst": "20:32 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI m/m",
-      "country": "USD",
+      "event_id": "1599971",
+      "name": "美国11月核心CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.3%",
-      "forecast": "0.2%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 120,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "2.6%",
+      "previous": "待公布",
       "forecast": "2.9%",
       "actual": "待公布",
-      "unit": "",
+      "unit": "%",
       "status": "upcoming",
-      "minutes_left": 120,
+      "minutes_left": 118,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     },
     {
-      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI m/m",
-      "country": "USD",
+      "event_id": "1599970",
+      "name": "美国11月CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.4%",
-      "forecast": "-0.1%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 120,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "3.7%",
+      "previous": "待公布",
       "forecast": "3.7%",
       "actual": "待公布",
-      "unit": "",
+      "unit": "%",
       "status": "upcoming",
-      "minutes_left": 120,
+      "minutes_left": 118,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -996,42 +958,56 @@
     ],
     "NVDA": [
       {
-        "title": "Nvidia-backed CoreWeave prepares for an AI winter",
-        "url": "https://finance.yahoo.com/markets/article/nvidia-backed-coreweave-prepares-for-an-ai-winter-095316019.html?.tsrc=rss",
+        "title": "Nvidia just put a giant warning label on its own stock",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-just-put-a-giant-warning-label-on-its-own-stock-110535507.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 04:53 ET",
-        "pub_ts": 1796896396.0
+        "time": "12-10 06:05 ET",
+        "pub_ts": 1796900735.0
       },
       {
-        "title": "US Fed, Nvidia Outcomes Lift Asian Stock Markets",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/us-fed-nvidia-outcomes-lift-104420011.html?.tsrc=rss",
+        "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+        "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 05:44 ET",
-        "pub_ts": 1796899460.0
+        "time": "12-10 06:24 ET",
+        "pub_ts": 1796901880.0
       },
       {
-        "title": "Nvidia Says Jensen Huang Resigned Last Month Over Code of Conduct Violations. He’s Back at a $1 Salary",
-        "url": "https://247wallst.com/investing/2026/12/10/nvidia-says-jensen-huang-resigned-last-month-over-code-of-conduct-violations-hes-back-at-a-1-salary/?.tsrc=rss",
+        "title": "Nvidia Shares in Spotlight as Jensen Huang Agrees to $1 Annual Salary",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-spotlight-jensen-huang-111628131.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 05:43 ET",
-        "pub_ts": 1796899380.0
+        "time": "12-10 06:16 ET",
+        "pub_ts": 1796901388.0
       },
       {
-        "title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
-        "url": "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries?.tsrc=rss",
+        "title": "Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-chip-prices-surge-china-111328883.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 05:39 ET",
-        "pub_ts": 1796899166.0
+        "time": "12-10 06:13 ET",
+        "pub_ts": 1796901208.0
       },
       {
-        "title": "Warren Buffett Died at Age 96. Here Are His 5 Greatest Lessons for Everyday Investors.",
-        "url": "https://www.fool.com/investing/2026/12/10/warren-buffett-died-at-age-96-here-are-his-5-greatest-lessons-for-everyday-investors/?.tsrc=rss",
+        "title": "TSMC Sales Jump Nearly 64% as Nvidia and Apple Supplier Rides AI Boom",
+        "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-sales-jump-nearly-64-111047840.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 05:25 ET",
-        "pub_ts": 1796898302.0
+        "time": "12-10 06:10 ET",
+        "pub_ts": 1796901047.0
       }
     ],
     "TSM": [
+      {
+        "title": "TSMC Sales Jump Nearly 64% as Nvidia and Apple Supplier Rides AI Boom",
+        "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-sales-jump-nearly-64-111047840.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:10 ET",
+        "pub_ts": 1796901047.0
+      },
+      {
+        "title": "TSMC Reports 63.5% Year-on-Year Increase in November Revenue Amid Continued AI Chip Demand",
+        "url": "https://investorshub.advfn.com/market-news/article/41620/tsmc-reports-63-5-year-on-year-increase-in-november-revenue-amid-continued-ai-chip-demand?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 05:56 ET",
+        "pub_ts": 1796900173.0
+      },
       {
         "title": "TSMC November Sales Jumps 64%, But Stock Keeps Sliding",
         "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-november-sales-jumps-64-but-stock-keeps-sliding/cN5ZH3OR9Du?.tsrc=rss",
@@ -1052,20 +1028,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 15:21 ET",
         "pub_ts": 1796847696.0
-      },
-      {
-        "title": "TSM vs. Qualcomm: Which Chip Stock Has More Growth Potential?",
-        "url": "https://finance.yahoo.com/technology/articles/tsm-vs-qualcomm-chip-stock-133700304.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:37 ET",
-        "pub_ts": 1796823420.0
-      },
-      {
-        "title": "Jim Cramer Feels “Very Strongly That AMD Should Be Bought.” Nvidia’s Mess Is AMD’s Opening",
-        "url": "https://www.tikr.com/blog/jim-cramer-feels-very-strongly-that-amd-should-be-bought-nvidias-mess-is-amds-opening?ref=yahoofinance&tlnk=yf-261210-5gcxcj3g&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 00:17 ET",
-        "pub_ts": 1796879860.0
       }
     ],
     "AMD": [
@@ -1544,6 +1506,13 @@
     ],
     "NBIS": [
       {
+        "title": "CoreWeave, Oracle and Nebius Stocks Fall as Nscale Delays $45 Billion Anthropic Project",
+        "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-oracle-nebius-stocks-fall-112210287.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:22 ET",
+        "pub_ts": 1796901730.0
+      },
+      {
         "title": "Canaccord’s $190 Target Says Nebius’s Selloff Went Too Far",
         "url": "https://www.tikr.com/blog/canaccords-190-target-says-nebiuss-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261210-c2q8378w&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1570,13 +1539,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 13:29 ET",
         "pub_ts": 1796840945.0
-      },
-      {
-        "title": "Nebius Sinks 7% in a Week as Bloomberg Intelligence Warns “Nearly Every Enabling Condition Has Since Weakened.” Time to Buy?",
-        "url": "https://www.tikr.com/blog/nebius-sinks-11-in-a-week-as-bloomberg-intelligence-warns-nearly-every-enabling-condition-has-since-weakened-time-to-buy?ref=yahoofinance&tlnk=yf-261209-59842hc3&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:20 ET",
-        "pub_ts": 1796836856.0
       }
     ],
     "NOW": [
@@ -1662,6 +1624,13 @@
         "pub_ts": 1796897399.0
       },
       {
+        "title": "How much does it take to build a data center for Meta? One developer is issuing $1.49 billion in debt",
+        "url": "https://finance.yahoo.com/technology/articles/much-does-build-data-center-080000400.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 03:00 ET",
+        "pub_ts": 1796889600.0
+      },
+      {
         "title": "Neocloud funding risks explained for CoreWeave, Nebius, IREN and Applied Digital",
         "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-funding-risks-explained-coreweave-073547926.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1681,13 +1650,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 10:03 ET",
         "pub_ts": 1796828580.0
-      },
-      {
-        "title": "Applied Digital vs. IREN: Which AI Stock Comes Out Ahead?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/09/applied-digital-vs-iren-which-ai-stock-comes-out-ahead/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:01 ET",
-        "pub_ts": 1796828489.0
       }
     ],
     "VST": [
@@ -1817,6 +1779,13 @@
         "pub_ts": 1796868180.0
       },
       {
+        "title": "Marvell’s CEO: “11 Billion Is the Synergy Number” for 2030 in the Lumentum Deal. Cramer Was Skeptical",
+        "url": "https://www.tikr.com/blog/marvells-ceo-11-billion-is-the-synergy-number-for-2030-in-the-lumentum-deal-cramer-was-skeptical?ref=yahoofinance&tlnk=yf-261210-wg253cgf&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 17:02 ET",
+        "pub_ts": 1796853736.0
+      },
+      {
         "title": "Marvell CEO Bets on $40 EPS Payday With $115 Billion Lumentum Mega Deal",
         "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-ceo-bets-40-eps-204150853.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1829,13 +1798,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 15:11 ET",
         "pub_ts": 1796847088.0
-      },
-      {
-        "title": "Marvell Technology Sees AI Growth Through 2028, Defends $11 Billion Lumentum Deal Synergies",
-        "url": "https://www.marketbeat.com/instant-alerts/event-marvell-technology-sees-ai-growth-through-2028-defends-11-billion-lumentum-deal-synergies-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:12 ET",
-        "pub_ts": 1796843547.0
       }
     ],
     "AXTI": [
@@ -2062,6 +2024,27 @@
     ],
     "SPCX": [
       {
+        "title": "Good News For SpaceX Stock Investors",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/good-news-spacex-stock-investors-112243522.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:22 ET",
+        "pub_ts": 1796901763.0
+      },
+      {
+        "title": "The Dip Is Here: 2 AI Power Stocks Down More Than 45% That I'd Buy Before 2027",
+        "url": "https://www.fool.com/investing/2026/12/10/dip-here-ai-power-stocks-down-that-id-buy-before-2027-vertiv-bloom-energy/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:20 ET",
+        "pub_ts": 1796901602.0
+      },
+      {
+        "title": "SpaceX Receives County Approval for Planned $50 Billion Supercomputing Campus in Arizona",
+        "url": "https://investorshub.advfn.com/market-news/article/41618/spacex-receives-county-approval-for-planned-50-billion-supercomputing-campus-in-arizona?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 05:54 ET",
+        "pub_ts": 1796900077.0
+      },
+      {
         "title": "Prediction: SpaceX Stock Will Be Worth This Much at the End of 2027",
         "url": "https://www.fool.com/investing/2026/12/10/prediction-spacex-stock-will-be-worth-this-much-end-of-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2074,27 +2057,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 04:35 ET",
         "pub_ts": 1796895317.0
-      },
-      {
-        "title": "Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks — Gary Black Sees ‘No Chance’ Musk Gives Up Shares",
-        "url": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-spacex-lead-tesla-merger-talks-gary-black-no-chance-musk-shares/cN5ZHt1R9DU?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 02:42 ET",
-        "pub_ts": 1796888556.0
-      },
-      {
-        "title": "Prediction: SpaceX Stock Will Be Worth This Much by the end of 2027",
-        "url": "https://www.fool.com/investing/2026/12/10/prediction-spacex-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 01:51 ET",
-        "pub_ts": 1796885462.0
-      },
-      {
-        "title": "SpaceX Denies Using Grain To Buy T-Mobile’s Airwaves — Calls AT&T’s Claim A ‘Laughable Conspiracy Theory’",
-        "url": "https://stocktwits.com/news-articles/markets/equity/spacex-denies-grain-buy-tmobile-airwaves-laughable-conspiracy-theory/cN5ZrhAR9DF?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 00:35 ET",
-        "pub_ts": 1796880944.0
       }
     ],
     "RKLB": [
@@ -3209,6 +3171,13 @@
     ],
     "WMT": [
       {
+        "title": "How Arc'teryx gets people to buy $1K jackets in this economy: CEO",
+        "url": "https://finance.yahoo.com/video/arcteryx-gets-people-buy-1k-110000431.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:00 ET",
+        "pub_ts": 1796900400.0
+      },
+      {
         "title": "Revisiting Former Stock Picks Walmart, Armstrong World Industries, and Atlanta Braves Holdings",
         "url": "https://finance.yahoo.com/m/965e6d99-987a-375f-928e-ba11475731d1/revisiting-former-stock-picks.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3235,13 +3204,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 10:40 ET",
         "pub_ts": 1796830804.0
-      },
-      {
-        "title": "Campbell’s Rallied 23% Into a Quarter Its CEO Warned Would Squeeze Margins",
-        "url": "https://www.tikr.com/blog/campbells-stock-earnings-preview-margin-squeeze?ref=yahoofinance&tlnk=yf-261209-6vh39rjr&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:52 ET",
-        "pub_ts": 1796824375.0
       }
     ],
     "XOM": [
@@ -3357,6 +3319,13 @@
     ],
     "ANT": [
       {
+        "title": "CoreWeave, Oracle and Nebius Stocks Fall as Nscale Delays $45 Billion Anthropic Project",
+        "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-oracle-nebius-stocks-fall-112210287.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:22 ET",
+        "pub_ts": 1796901730.0
+      },
+      {
         "title": "ANT Approaches 50% Gains Since IPO: Rosenblatt Starts ANT Coverage With Buy — Sees Claude Growth, Margin Upside Still Underpriced",
         "url": "https://stocktwits.com/news-articles/markets/equity/ant-approaches-50-gains-since-ipo-rosenblatt-starts-ant-coverage-with-buy-sees-claude-growth-margin-upside-still-underpriced/cN5Zw8oR9Dz?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3383,13 +3352,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 01:05 ET",
         "pub_ts": 1796882731.0
-      },
-      {
-        "title": "Anthropic Is Public, but It's Still Losing Money. This 1 Profitable AI Stock Is the Safer Way to Play 2027.",
-        "url": "https://www.fool.com/investing/2026/12/09/anthropic-is-public-but-its-still-losing-money-this-1-profitable-ai-stock-is-the-safer-way-to-play-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 23:26 ET",
-        "pub_ts": 1796876818.0
       }
     ],
     "XAUUSD": [
@@ -3536,11 +3498,11 @@
     "SQQQ": 1796902259.1617904,
     "GLD": 1796902259.1617904,
     "IGV": 1796901627.1689854,
-    "SOXS": 1796900677.7785146,
+    "SOXS": 1796902379.591845,
     "VIXY": 1796902259.1617904,
-    "NVDA": 1796900677.7785146,
-    "TSM": 1796900677.7785146,
-    "AMD": 1796900677.7785146,
+    "NVDA": 1796902379.591845,
+    "TSM": 1796902379.591845,
+    "AMD": 1796902379.591845,
     "AVGO": 1796901001.0789242,
     "AMAT": 1796902259.1617904,
     "QCOM": 1796901001.0789242,
@@ -3553,21 +3515,21 @@
     "AMZN": 1796902259.1617904,
     "PLTR": 1796902259.1617904,
     "CRWV": 1796902259.1617904,
-    "NBIS": 1796900677.7785146,
+    "NBIS": 1796902379.591845,
     "NOW": 1796902259.1617904,
-    "BE": 1796900677.7785146,
-    "APLD": 1796900677.7785146,
-    "VST": 1796900677.7785146,
-    "COHR": 1796900677.7785146,
-    "CRDO": 1796900677.7785146,
-    "MRVL": 1796900677.7785146,
-    "AXTI": 1796900677.7785146,
-    "AAOI": 1796900677.7785146,
-    "LITE": 1796900677.7785146,
-    "GLW": 1796900677.7785146,
+    "BE": 1796902379.591845,
+    "APLD": 1796902379.591845,
+    "VST": 1796902379.591845,
+    "COHR": 1796902379.591845,
+    "CRDO": 1796902379.591845,
+    "MRVL": 1796902379.591845,
+    "AXTI": 1796902379.591845,
+    "AAOI": 1796902379.591845,
+    "LITE": 1796902379.591845,
+    "GLW": 1796902379.591845,
     "ASTS": 1796901001.0789242,
-    "FN": 1796900677.7785146,
-    "SPCX": 1796900677.7785146,
+    "FN": 1796902379.591845,
+    "SPCX": 1796902379.591845,
     "RKLB": 1796901001.0789242,
     "FLY": 1796901001.0789242,
     "LUNR": 1796901627.1689854,
@@ -3597,17 +3559,17 @@
     "MCD": 1796902259.1617904,
     "NKE": 1796902259.1617904,
     "V": 1796902259.1617904,
-    "JPM": 1796900677.7785146,
-    "WMT": 1796900677.7785146,
-    "XOM": 1796900677.7785146,
-    "PEP": 1796900677.7785146,
-    "CAT": 1796900677.7785146,
-    "ANT": 1796900677.7785146,
+    "JPM": 1796902379.591845,
+    "WMT": 1796902379.591845,
+    "XOM": 1796902379.591845,
+    "PEP": 1796902379.591845,
+    "CAT": 1796902379.591845,
+    "ANT": 1796902379.591845,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796901001.0789242,
     "SKHYNIX": 1796901627.1689854,
     "SAMSUNG": 1796901627.1689854,
-    "AEHR": 1796900677.7785146
+    "AEHR": 1796902379.591845
   },
   "opex_shield": {
     "date": "2026-12-10",
@@ -3625,10 +3587,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 120 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Core CPI m/m",
-    "minutes_left": 120,
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 118 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国11月核心CPI同比",
+    "minutes_left": 118,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
