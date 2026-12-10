@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796886858.161,
-  "updated_at_et": "12-10 02:14 ET",
-  "updated_at_kst": "16:14 KST",
+  "updated_at_ts": 1796887144.759,
+  "updated_at_et": "12-10 02:19 ET",
+  "updated_at_kst": "16:19 KST",
   "macro_calendar": [
     {
       "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 376,
+      "minutes_left": 371,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 376,
+      "minutes_left": 371,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -55,7 +55,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 376,
+      "minutes_left": 371,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -74,13 +74,28 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 376,
+      "minutes_left": 371,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210151706132800",
+      "title": "黄金空头缺乏布局下破意愿，CPI能否提供必要动能？",
+      "summary": "金银在美联储的鹰派信号中上演V型反弹，今日的下跌表明其仍处于震荡格局当中。今晚将公布11月CPI，行情能否实现有意义的突破？",
+      "keywords": [
+        "美联储",
+        "CPI",
+        "黄金"
+      ],
+      "pub_ts": 1796887026.0,
+      "time_et": "12-10 02:17 ET",
+      "time_bj": "15:17 BJ",
+      "time_kst": "16:17 KST",
+      "time_display": "02:17 ET / 15:17 BJ"
+    },
     {
       "id": "20261210150749185800",
       "title": "【中国关税总水平降至7.3%，低于加入世贸组织承诺】 12月10日讯，从10日举行的国新…",
@@ -424,19 +439,6 @@
       "time_bj": "12:01 BJ",
       "time_kst": "13:01 KST",
       "time_display": "23:01 ET / 12:01 BJ"
-    },
-    {
-      "id": "20261210115857916800",
-      "title": "日本央行鹰派路线浮出水面：本月加息后明年再出手，终端利率预期升至2%",
-      "summary": "路透社调查显示，经济学家一致预计日本央行12月加息，且终端利率预期中值上调。不过，两名鹰派委员明年7月任期届满，继任人选可能影响未来的政策方向。",
-      "keywords": [
-        "加息"
-      ],
-      "pub_ts": 1796875137.0,
-      "time_et": "12-09 22:58 ET",
-      "time_bj": "11:58 BJ",
-      "time_kst": "12:58 KST",
-      "time_display": "22:58 ET / 11:58 BJ"
     }
   ],
   "ticker_news": {
@@ -2935,18 +2937,18 @@
         "pub_ts": 1796872327.0
       },
       {
-        "title": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",
-        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/btc-coin-mstr-asst-hood-jump-google-research-bitcoin-quantum-threat/cN5ZZsIR9DB?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 20:26 ET",
-        "pub_ts": 1796866012.0
-      },
-      {
         "title": "Coinbase (COIN) is Winning Big. Here’s What Propelled the Rally",
         "url": "https://finance.yahoo.com/markets/stocks/articles/coinbase-coin-winning-big-propelled-003119665.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 19:31 ET",
         "pub_ts": 1796862679.0
+      },
+      {
+        "title": "Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/f94f232b-66ef-3d10-96f5-61c2492c1c29/nvidia%2C-micron%2C-broadcom%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 16:39 ET",
+        "pub_ts": 1796852340.0
       }
     ],
     "LLY": [
@@ -3585,17 +3587,17 @@
     "FPS": 1796886765.3611116,
     "MU": 1796886765.3611116,
     "SKHY": 1796886765.3611116,
-    "WDC": 1796885429.975029,
-    "STX": 1796885429.975029,
-    "MSTR": 1796885429.975029,
-    "SNDK": 1796885429.975029,
-    "CRWD": 1796885429.975029,
-    "BTC-USD": 1796885429.975029,
-    "COIN": 1796885429.975029,
-    "LLY": 1796885429.975029,
+    "WDC": 1796887144.7593076,
+    "STX": 1796887144.7593076,
+    "MSTR": 1796887144.7593076,
+    "SNDK": 1796887144.7593076,
+    "CRWD": 1796887144.7593076,
+    "BTC-USD": 1796887144.7593076,
+    "COIN": 1796887144.7593076,
+    "LLY": 1796887144.7593076,
     "ORCL": 1796886005.882849,
     "MRNA": 1796885871.175492,
-    "MCD": 1796885429.975029,
+    "MCD": 1796887144.7593076,
     "NKE": 1796885871.175492,
     "V": 1796885871.175492,
     "JPM": 1796885871.175492,
@@ -3606,8 +3608,8 @@
     "ANT": 1796886005.882849,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796886765.3611116,
-    "SKHYNIX": 1796885429.975029,
-    "SAMSUNG": 1796885429.975029,
+    "SKHYNIX": 1796887144.7593076,
+    "SAMSUNG": 1796887144.7593076,
     "AEHR": 1796886456.513966
   },
   "opex_shield": {
@@ -3626,10 +3628,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 376 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 371 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国Core CPI m/m",
-    "minutes_left": 376,
+    "minutes_left": 371,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
