@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796889390.894,
-  "updated_at_et": "12-10 02:56 ET",
-  "updated_at_kst": "16:56 KST",
+  "updated_at_ts": 1796889684.189,
+  "updated_at_et": "12-10 03:01 ET",
+  "updated_at_kst": "17:01 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 334,
+      "minutes_left": 329,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 334,
+      "minutes_left": 329,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -1616,6 +1616,13 @@
     ],
     "APLD": [
       {
+        "title": "Neocloud funding risks explained for CoreWeave, Nebius, IREN and Applied Digital",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-funding-risks-explained-coreweave-073547926.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 02:35 ET",
+        "pub_ts": 1796888147.0
+      },
+      {
         "title": "Needham sees about 4 GW of neocloud capacity coming online in 2027, keeps ratings unchanged",
         "url": "https://blockspace.media/insight/needham-neocloud-capacity-forecast/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1642,13 +1649,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 08:37 ET",
         "pub_ts": 1796823459.0
-      },
-      {
-        "title": "What Sent Applied Digital Stock Lower Since May?",
-        "url": "https://www.trefis.com/stock/apld/articles/632376/what-sent-applied-digital-stock-lower-since-may/2026-12-09?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:49 ET",
-        "pub_ts": 1796816976.0
       }
     ],
     "VST": [
@@ -1764,6 +1764,13 @@
     ],
     "MRVL": [
       {
+        "title": "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: ‘Communication-Services And Technology Most Undervalued’",
+        "url": "https://stocktwits.com/news-articles/markets/equity/morningstar-sees-value-in-avgo-mrvl-amat-stocks-communication-services-and-technology-most-undervalued/cN5ZHoVR9Dx?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 02:38 ET",
+        "pub_ts": 1796888290.0
+      },
+      {
         "title": "Investors are bailing on Marvell, but its CEO isn't",
         "url": "https://www.thestreet.com/investing/stocks/investors-are-bailing-on-marvell-but-its-ceo-isnt?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1790,13 +1797,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:12 ET",
         "pub_ts": 1796843547.0
-      },
-      {
-        "title": "Prediction: This Stock Could Be the Next Broadcom",
-        "url": "https://247wallst.com/investing/2026/12/09/prediction-this-stock-could-be-the-next-broadcom/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:33 ET",
-        "pub_ts": 1796837592.0
       }
     ],
     "AXTI": [
@@ -2023,6 +2023,13 @@
     ],
     "SPCX": [
       {
+        "title": "Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks — Gary Black Sees ‘No Chance’ Musk Gives Up Shares",
+        "url": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-spacex-lead-tesla-merger-talks-gary-black-no-chance-musk-shares/cN5ZHt1R9DU?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 02:42 ET",
+        "pub_ts": 1796888556.0
+      },
+      {
         "title": "Prediction: SpaceX Stock Will Be Worth This Much by the end of 2027",
         "url": "https://www.fool.com/investing/2026/12/10/prediction-spacex-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2049,13 +2056,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 22:33 ET",
         "pub_ts": 1796873580.0
-      },
-      {
-        "title": "Is Space Exploration Technologies (SPCX) Undervalued After Tesla Halted Merger Talks?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/space-exploration-technologies-spcx-undervalued-031236719.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 22:12 ET",
-        "pub_ts": 1796872356.0
       }
     ],
     "RKLB": [
@@ -3497,11 +3497,11 @@
     "SQQQ": 1796889048.6799808,
     "GLD": 1796889048.6799808,
     "IGV": 1796889048.6799808,
-    "SOXS": 1796888045.0082831,
+    "SOXS": 1796889684.1885924,
     "VIXY": 1796889048.6799808,
-    "NVDA": 1796888045.0082831,
-    "TSM": 1796888045.0082831,
-    "AMD": 1796888045.0082831,
+    "NVDA": 1796889684.1885924,
+    "TSM": 1796889684.1885924,
+    "AMD": 1796889684.1885924,
     "AVGO": 1796888468.203803,
     "AMAT": 1796889048.6799808,
     "QCOM": 1796888468.203803,
@@ -3514,33 +3514,33 @@
     "AMZN": 1796889048.6799808,
     "PLTR": 1796889185.981461,
     "CRWV": 1796889185.981461,
-    "NBIS": 1796888045.0082831,
+    "NBIS": 1796889684.1885924,
     "NOW": 1796889185.981461,
-    "BE": 1796888045.0082831,
-    "APLD": 1796888045.0082831,
-    "VST": 1796888045.0082831,
-    "COHR": 1796888045.0082831,
-    "CRDO": 1796888045.0082831,
-    "MRVL": 1796888045.0082831,
-    "AXTI": 1796888045.0082831,
-    "AAOI": 1796888045.0082831,
-    "LITE": 1796888045.0082831,
-    "GLW": 1796888045.0082831,
-    "ASTS": 1796888045.0082831,
-    "FN": 1796888045.0082831,
-    "SPCX": 1796888045.0082831,
-    "RKLB": 1796888045.0082831,
-    "FLY": 1796888045.0082831,
+    "BE": 1796889684.1885924,
+    "APLD": 1796889684.1885924,
+    "VST": 1796889684.1885924,
+    "COHR": 1796889684.1885924,
+    "CRDO": 1796889684.1885924,
+    "MRVL": 1796889684.1885924,
+    "AXTI": 1796889684.1885924,
+    "AAOI": 1796889684.1885924,
+    "LITE": 1796889684.1885924,
+    "GLW": 1796889684.1885924,
+    "ASTS": 1796889684.1885924,
+    "FN": 1796889684.1885924,
+    "SPCX": 1796889684.1885924,
+    "RKLB": 1796889684.1885924,
+    "FLY": 1796889684.1885924,
     "LUNR": 1796888468.203803,
-    "NASA": 1796888045.0082831,
-    "KO": 1796888045.0082831,
+    "NASA": 1796889684.1885924,
+    "KO": 1796889684.1885924,
     "INTC": 1796888468.203803,
     "AXP": 1796888468.203803,
     "VRT": 1796889185.981461,
     "DELL": 1796889185.981461,
     "CEG": 1796889185.981461,
     "TSLA": 1796889185.981461,
-    "HPE": 1796888045.0082831,
+    "HPE": 1796889684.1885924,
     "OKLO": 1796888468.203803,
     "FPS": 1796888468.203803,
     "MU": 1796888468.203803,
@@ -3568,7 +3568,7 @@
     "TQQQ": 1796888468.203803,
     "SKHYNIX": 1796888684.566229,
     "SAMSUNG": 1796888684.566229,
-    "AEHR": 1796888045.0082831
+    "AEHR": 1796889684.1885924
   },
   "opex_shield": {
     "date": "2026-12-10",
@@ -3586,10 +3586,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 334 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 329 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 334,
+    "minutes_left": 329,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
