@@ -1,86 +1,62 @@
 {
-  "updated_at_ts": 1796887262.071,
-  "updated_at_et": "12-10 02:21 ET",
-  "updated_at_kst": "16:21 KST",
+  "updated_at_ts": 1796887343.183,
+  "updated_at_et": "12-10 02:22 ET",
+  "updated_at_kst": "16:22 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI m/m",
-      "country": "USD",
+      "event_id": "1599971",
+      "name": "美国11月核心CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.3%",
-      "forecast": "0.2%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 369,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "2.6%",
+      "previous": "待公布",
       "forecast": "2.9%",
       "actual": "待公布",
-      "unit": "",
+      "unit": "%",
       "status": "upcoming",
-      "minutes_left": 369,
+      "minutes_left": 368,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     },
     {
-      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI m/m",
-      "country": "USD",
+      "event_id": "1599970",
+      "name": "美国11月CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.4%",
-      "forecast": "-0.1%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 369,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "3.7%",
+      "previous": "待公布",
       "forecast": "3.7%",
       "actual": "待公布",
-      "unit": "",
+      "unit": "%",
       "status": "upcoming",
-      "minutes_left": 369,
+      "minutes_left": 368,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210152108322800",
+      "title": "国际金走势或遭CPI逆转？核心通胀将成关键胜负手 | Live分析更新中",
+      "summary": "美指在美联储鹰派指引中冲高回落，市场对紧缩计价似乎不买账了？美国政府停摆恐致部分数据难补齐，美联储政策路径或添新变数！",
+      "keywords": [
+        "美联储",
+        "CPI"
+      ],
+      "pub_ts": 1796887268.0,
+      "time_et": "12-10 02:21 ET",
+      "time_bj": "15:21 BJ",
+      "time_kst": "16:21 KST",
+      "time_display": "02:21 ET / 15:21 BJ"
+    },
     {
       "id": "20261210151706132800",
       "title": "黄金空头缺乏布局下破意愿，CPI能否提供必要动能？",
@@ -421,24 +397,6 @@
       "time_bj": "12:08 BJ",
       "time_kst": "13:08 KST",
       "time_display": "23:08 ET / 12:08 BJ"
-    },
-    {
-      "id": "20261210120146391800",
-      "title": "整理：每日人工智能动态汇总（2026-12-10）",
-      "summary": "1. 中国信通院全球大模型测试结果公布，MiniMax M4是前10中唯一的国产大模型。 2. 美国共和党参议员拟推动全美暂停AI数据中心建设一年。 3. 谷歌论文：量子计算攻击或威胁无人机及车联网安全。 4. 美国民主党计划成立AI特别委员会，拟加强行业监管。 5. IBM与亚马逊AWS成立联合转型团队，推动企业AI智能体规模化部署并布局抗量子安全。 6. 谷歌Gemini企业代理全球上线，首次接入OpenAI和Anthropic模型。 7. Claude企业版接入微软敏感度标签，企业可限制AI读取特定文件。 8. 谷歌量子计算系统首次走出公司园区，MIT成为首个合作机构。 9. 博通将2027财年AI芯片收入预期上调至1,250亿美元。 10. Rapidus发布晶圆厂数字孪生平台，推动先进制程制造自动化。 11. 三星拟以145亿美元收购Modexus，扩大AI数据中心散热布局。 12. 极智嘉人形机器人Gino 1开始批量出货，将在客户仓库验证作业。",
-      "keywords": [
-        "芯片",
-        "微软",
-        "OpenAI",
-        "Anthropic",
-        "人工智能",
-        "AI"
-      ],
-      "pub_ts": 1796875306.0,
-      "time_et": "12-09 23:01 ET",
-      "time_bj": "12:01 BJ",
-      "time_kst": "13:01 KST",
-      "time_display": "23:01 ET / 12:01 BJ"
     }
   ],
   "ticker_news": {
@@ -3628,10 +3586,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 369 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Core CPI m/m",
-    "minutes_left": 369,
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 368 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国11月核心CPI同比",
+    "minutes_left": 368,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
