@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796874075.795,
-  "updated_at_et": "12-09 22:41 ET",
-  "updated_at_kst": "12:41 KST",
+  "updated_at_ts": 1796874163.385,
+  "updated_at_et": "12-09 22:42 ET",
+  "updated_at_kst": "12:42 KST",
   "macro_calendar": [
     {
       "event_id": "ff_Federal Funds Rate_2026-12-09T14:00:00-05:00",
@@ -456,6 +456,13 @@
     ],
     "SOXX": [
       {
+        "title": "Asian Stocks Climb While US Futures Slide After Fed Hike: Will Chip Rally Hold?",
+        "url": "https://beincrypto.com/asian-stocks-rise-us-futures-fall/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 22:05 ET",
+        "pub_ts": 1796871900.0
+      },
+      {
         "title": "Largest semiconductor ETFs by market cap",
         "url": "https://finance.yahoo.com/markets/stocks/articles/largest-semiconductor-etfs-market-cap-150429238.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -482,13 +489,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 04:17 ET",
         "pub_ts": 1796807861.0
-      },
-      {
-        "title": "Palantir Billionaire Peter Thiel Just Bought the iShares Semiconductor ETF (SOXX). Is It a Buy for 2027?",
-        "url": "https://www.fool.com/investing/2026/12/09/palantir-billionaire-peter-thiel-just-bought-the-ishares-semiconductor-etf-soxx-is-it-a-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:25 ET",
-        "pub_ts": 1796840701.0
       }
     ],
     "SPY": [
@@ -1051,8 +1051,8 @@
         "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
         "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 21:52 ET",
-        "pub_ts": 1796871126.0
+        "time": "12-09 22:28 ET",
+        "pub_ts": 1796873294.0
       },
       {
         "title": "‘Absolutely Crushes It’: Analysts Laud Broadcom’s Beat And Raise Quarter, $50B Compute Lease Guarantees Draw Attention",
@@ -3464,14 +3464,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796872632.6849444,
-    "IWM": 1796872632.6849444,
-    "SOXX": 1796872632.6849444,
-    "SPY": 1796872632.6849444,
-    "QQQ": 1796872632.6849444,
+    "DIA": 1796874163.3848996,
+    "IWM": 1796874163.3848996,
+    "SOXX": 1796874163.3848996,
+    "SPY": 1796874163.3848996,
+    "QQQ": 1796874163.3848996,
     "KORU": 1796872743.3935716,
-    "SOXL": 1796872632.6849444,
-    "SMH": 1796872632.6849444,
+    "SOXL": 1796874163.3848996,
+    "SMH": 1796874163.3848996,
     "KSTR": 1796873260.965202,
     "TLT": 1796873260.965202,
     "SQQQ": 1796873260.965202,
@@ -3482,9 +3482,9 @@
     "NVDA": 1796873514.762887,
     "TSM": 1796873514.762887,
     "AMD": 1796873514.762887,
-    "AVGO": 1796872632.6849444,
+    "AVGO": 1796874163.3848996,
     "AMAT": 1796873260.965202,
-    "QCOM": 1796872632.6849444,
+    "QCOM": 1796874163.3848996,
     "MSFT": 1796873260.965202,
     "GOOGL": 1796873260.965202,
     "ASML": 1796873260.965202,
@@ -3511,11 +3511,11 @@
     "SPCX": 1796873514.762887,
     "RKLB": 1796873514.762887,
     "FLY": 1796873514.762887,
-    "LUNR": 1796872632.6849444,
+    "LUNR": 1796874163.3848996,
     "NASA": 1796873514.762887,
     "KO": 1796873514.762887,
     "INTC": 1796873960.8912723,
-    "AXP": 1796872632.6849444,
+    "AXP": 1796874163.3848996,
     "VRT": 1796873260.965202,
     "DELL": 1796873260.965202,
     "CEG": 1796873260.965202,
@@ -3523,19 +3523,19 @@
     "HPE": 1796873514.762887,
     "OKLO": 1796873960.8912723,
     "FPS": 1796873960.8912723,
-    "MU": 1796872632.6849444,
+    "MU": 1796874163.3848996,
     "SKHY": 1796873960.8912723,
-    "WDC": 1796872632.6849444,
-    "STX": 1796872632.6849444,
-    "MSTR": 1796872632.6849444,
-    "SNDK": 1796872632.6849444,
-    "CRWD": 1796872632.6849444,
-    "BTC-USD": 1796872632.6849444,
-    "COIN": 1796872632.6849444,
-    "LLY": 1796872632.6849444,
+    "WDC": 1796874163.3848996,
+    "STX": 1796874163.3848996,
+    "MSTR": 1796874163.3848996,
+    "SNDK": 1796874163.3848996,
+    "CRWD": 1796874163.3848996,
+    "BTC-USD": 1796874163.3848996,
+    "COIN": 1796874163.3848996,
+    "LLY": 1796874163.3848996,
     "ORCL": 1796873260.965202,
     "MRNA": 1796872743.3935716,
-    "MCD": 1796872632.6849444,
+    "MCD": 1796874163.3848996,
     "NKE": 1796872743.3935716,
     "V": 1796872743.3935716,
     "JPM": 1796872743.3935716,
@@ -3545,9 +3545,9 @@
     "CAT": 1796872743.3935716,
     "ANT": 1796873260.965202,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796872632.6849444,
-    "SKHYNIX": 1796872632.6849444,
-    "SAMSUNG": 1796872632.6849444,
+    "TQQQ": 1796874163.3848996,
+    "SKHYNIX": 1796874163.3848996,
+    "SAMSUNG": 1796874163.3848996,
     "AEHR": 1796873514.762887
   },
   "opex_shield": {
