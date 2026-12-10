@@ -1,48 +1,100 @@
 {
-  "updated_at_ts": 1796887955.272,
-  "updated_at_et": "12-10 02:32 ET",
-  "updated_at_kst": "16:32 KST",
+  "updated_at_ts": 1796888045.008,
+  "updated_at_et": "12-10 02:34 ET",
+  "updated_at_kst": "16:34 KST",
   "macro_calendar": [
     {
-      "event_id": "1599971",
-      "name": "美国11月核心CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI m/m",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "2.9%",
+      "previous": "0.3%",
+      "forecast": "0.2%",
       "actual": "待公布",
-      "unit": "%",
+      "unit": "",
       "status": "upcoming",
-      "minutes_left": 358,
+      "minutes_left": 356,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     },
     {
-      "event_id": "1599970",
-      "name": "美国11月CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI y/y",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "3.7%",
+      "previous": "2.6%",
+      "forecast": "2.9%",
       "actual": "待公布",
-      "unit": "%",
+      "unit": "",
       "status": "upcoming",
-      "minutes_left": 358,
+      "minutes_left": 356,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI m/m",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "0.4%",
+      "forecast": "-0.1%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 356,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI y/y",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "3.7%",
+      "forecast": "3.7%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 356,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210153302398800",
+      "title": "整理：A股每日市场要闻回顾（2026-12-10）",
+      "summary": "重要新闻 1. 中汽协：我国汽车1至11月出口量首次突破千万辆，新能源汽车占比过半。 2. 晶科能源、天合光能等10家头部企业参与发起的光伏组件质量提升工作正式启动。 个股新闻 1. 主力资金流向数据显示，四川长虹主力资金净流入19.43亿元居首位，北方华创、荣联科技、天娱数科、新易盛获主力资金净流入居前；常山北明主力资金净流出9.35亿元居首位，拓维信息、中国长城、招商银行、立讯精密主力资金净流出居前。 2. 比亚迪半导体推出二代偏航率传感器BIE1T7A1。 3. 宁德时代钠电储能系统批量下线，明年将推进规模化应用。 4. 天赐材料新能源电池材料产业链项目正式开工。 5. 美迪凯：功率芯片晶圆级封测业务已量产。 6. 钜泉科技：面向数码市场的消费级BMS芯片已实现量产。 7. 瑞晟智能：加快机器人产品在智慧工厂场景的商业化应用。 8. 信通电子：加快“小黄人”市场推广工作，目前已有少量订单落地。 9. 电科思仪：量子计算方向相关产品以科研机构定制为主 营业收入占比极小。 10. 顺络电子：IoT业务目前进展顺利，产品推广及市场推进持续进行中。 11. 国博电子：在低轨卫星领域，多款T/R组件产品已大批量交付客户。 12. 兆日科技：持续关注密码技术动态，将结合市场情况审慎评估。 13. 豪威集团：机器人视觉为图像传感器业务重点拓展方向之一。",
+      "keywords": [
+        "芯片",
+        "半导体"
+      ],
+      "pub_ts": 1796887982.0,
+      "time_et": "12-10 02:33 ET",
+      "time_bj": "15:33 BJ",
+      "time_kst": "16:33 KST",
+      "time_display": "02:33 ET / 15:33 BJ"
+    },
     {
       "id": "20261210152831000800",
       "title": "COMEX黄金几近“零流动”：18673张交割通知已落地",
@@ -384,19 +436,6 @@
       "time_bj": "13:35 BJ",
       "time_kst": "14:35 KST",
       "time_display": "00:35 ET / 13:35 BJ"
-    },
-    {
-      "id": "20261210133040839800",
-      "title": "【台积电11月营收5619.1亿新台币 同比增长63.5%】 12月10日讯，台积电公布…",
-      "summary": "【台积电11月营收5619.1亿新台币 同比增长63.5%】 12月10日讯，台积电公布2026年11月营收报告。2026年11月合并营收5619.07亿新台币，环比减少4.3%，同比增长63.5%。2026年1至11月累计营收为5.048万亿新台币，同比增长45.3%。",
-      "keywords": [
-        "台积电"
-      ],
-      "pub_ts": 1796880640.0,
-      "time_et": "12-10 00:30 ET",
-      "time_bj": "13:30 BJ",
-      "time_kst": "14:30 KST",
-      "time_display": "00:30 ET / 13:30 BJ"
     }
   ],
   "ticker_news": {
@@ -957,6 +996,20 @@
     ],
     "NVDA": [
       {
+        "title": "Asian stocks lifted by Fed rate optimism after latest hike",
+        "url": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-lifted-fed-rate-023304729.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 02:20 ET",
+        "pub_ts": 1796887212.0
+      },
+      {
+        "title": "Michael Burry Names His Suspect In Nvidia’s Pay-Later Mystery — Gene Munster Calls The 10-Q A ‘Material Positive’",
+        "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-suspect-nvidia-pay-later-mystery-gene-munster-10q-material-positive/cN5ZuD9R9Dt?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 02:07 ET",
+        "pub_ts": 1796886471.0
+      },
+      {
         "title": "Broadcom CEO Hock Tan Just Delivered Great News for AI Investors",
         "url": "https://www.fool.com/investing/2026/12/10/broadcom-ceo-hock-tan-just-delivered-great-news-for-ai-investors/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -964,35 +1017,28 @@
         "pub_ts": 1796885462.0
       },
       {
+        "title": "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
+        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-doubles-down-on-xe-beam-crsp-ktos-stocks-offloads-amd-nvda-pltr-shop/cN5ZMh2R9Ds?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 01:50 ET",
+        "pub_ts": 1796885435.0
+      },
+      {
         "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
         "url": "https://www.benzinga.com/markets/equities/26/12/64022042/stock-market-will-sp-500-open-up-or-down-today-92?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 01:17 ET",
         "pub_ts": 1796883465.0
-      },
-      {
-        "title": "The race to smash Jensen Huang’s chip monopoly",
-        "url": "https://www.telegraph.co.uk/business/2026/12/10/the-race-to-smash-jensen-huangs-chip-monopoly/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 01:00 ET",
-        "pub_ts": 1796882400.0
-      },
-      {
-        "title": "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD",
-        "url": "https://www.thestreet.com/investing/stocks/jim-cramer-makes-blunt-call-on-nvidia-stock-doubles-down-on-amd?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 00:03 ET",
-        "pub_ts": 1796878980.0
-      },
-      {
-        "title": "AP Top Extended Financial Headlines at 1:57 a.m. EST",
-        "url": "https://finance.yahoo.com/technology/articles/ap-top-extended-financial-headlines-050000003.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 00:00 ET",
-        "pub_ts": 1796878800.0
       }
     ],
     "TSM": [
+      {
+        "title": "TSMC November Sales Jumps 64%, But Stock Keeps Sliding",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-november-sales-jumps-64-but-stock-keeps-sliding/cN5ZH3OR9Du?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 02:17 ET",
+        "pub_ts": 1796887065.0
+      },
       {
         "title": "Opinion: Taiwan Semiconductor Stock Can Retake Its $486 High at 16x Earnings. Its 5-Year Average Is 20x",
         "url": "https://www.tikr.com/blog/opinion-taiwan-semiconductor-stock-can-retake-its-486-high-at-16x-earnings-its-5-year-average-is-20x?ref=yahoofinance&tlnk=yf-261209-6jj32hcr&.tsrc=rss",
@@ -1020,16 +1066,16 @@
         "source": "Yahoo Finance",
         "time": "12-09 05:08 ET",
         "pub_ts": 1796810882.0
-      },
-      {
-        "title": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Like a Modest Bargain on Cash Flow",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-stock-232418222.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 18:24 ET",
-        "pub_ts": 1796772258.0
       }
     ],
     "AMD": [
+      {
+        "title": "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
+        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-doubles-down-on-xe-beam-crsp-ktos-stocks-offloads-amd-nvda-pltr-shop/cN5ZMh2R9Ds?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 01:50 ET",
+        "pub_ts": 1796885435.0
+      },
       {
         "title": "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD",
         "url": "https://www.thestreet.com/investing/stocks/jim-cramer-makes-blunt-call-on-nvidia-stock-doubles-down-on-amd?.tsrc=rss",
@@ -1057,13 +1103,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 15:42 ET",
         "pub_ts": 1796848941.0
-      },
-      {
-        "title": "Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-203553332.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:35 ET",
-        "pub_ts": 1796848553.0
       }
     ],
     "AVGO": [
@@ -3497,11 +3536,11 @@
     "SQQQ": 1796887444.469413,
     "GLD": 1796887444.469413,
     "IGV": 1796887444.469413,
-    "SOXS": 1796886456.513966,
+    "SOXS": 1796888045.0082831,
     "VIXY": 1796887444.469413,
-    "NVDA": 1796886456.513966,
-    "TSM": 1796886456.513966,
-    "AMD": 1796886456.513966,
+    "NVDA": 1796888045.0082831,
+    "TSM": 1796888045.0082831,
+    "AMD": 1796888045.0082831,
     "AVGO": 1796886765.3611116,
     "AMAT": 1796887444.469413,
     "QCOM": 1796886765.3611116,
@@ -3514,33 +3553,33 @@
     "AMZN": 1796887444.469413,
     "PLTR": 1796887444.469413,
     "CRWV": 1796887532.9827719,
-    "NBIS": 1796886456.513966,
+    "NBIS": 1796888045.0082831,
     "NOW": 1796887532.9827719,
-    "BE": 1796886456.513966,
-    "APLD": 1796886456.513966,
-    "VST": 1796886456.513966,
-    "COHR": 1796886456.513966,
-    "CRDO": 1796886456.513966,
-    "MRVL": 1796886456.513966,
-    "AXTI": 1796886456.513966,
-    "AAOI": 1796886456.513966,
-    "LITE": 1796886456.513966,
-    "GLW": 1796886456.513966,
-    "ASTS": 1796886456.513966,
-    "FN": 1796886456.513966,
-    "SPCX": 1796886456.513966,
-    "RKLB": 1796886456.513966,
-    "FLY": 1796886456.513966,
+    "BE": 1796888045.0082831,
+    "APLD": 1796888045.0082831,
+    "VST": 1796888045.0082831,
+    "COHR": 1796888045.0082831,
+    "CRDO": 1796888045.0082831,
+    "MRVL": 1796888045.0082831,
+    "AXTI": 1796888045.0082831,
+    "AAOI": 1796888045.0082831,
+    "LITE": 1796888045.0082831,
+    "GLW": 1796888045.0082831,
+    "ASTS": 1796888045.0082831,
+    "FN": 1796888045.0082831,
+    "SPCX": 1796888045.0082831,
+    "RKLB": 1796888045.0082831,
+    "FLY": 1796888045.0082831,
     "LUNR": 1796886765.3611116,
-    "NASA": 1796886456.513966,
-    "KO": 1796886456.513966,
+    "NASA": 1796888045.0082831,
+    "KO": 1796888045.0082831,
     "INTC": 1796886765.3611116,
     "AXP": 1796886765.3611116,
     "VRT": 1796887532.9827719,
     "DELL": 1796887532.9827719,
     "CEG": 1796887532.9827719,
     "TSLA": 1796887532.9827719,
-    "HPE": 1796886456.513966,
+    "HPE": 1796888045.0082831,
     "OKLO": 1796886765.3611116,
     "FPS": 1796886765.3611116,
     "MU": 1796886765.3611116,
@@ -3568,7 +3607,7 @@
     "TQQQ": 1796886765.3611116,
     "SKHYNIX": 1796887144.7593076,
     "SAMSUNG": 1796887144.7593076,
-    "AEHR": 1796886456.513966
+    "AEHR": 1796888045.0082831
   },
   "opex_shield": {
     "date": "2026-12-10",
@@ -3586,10 +3625,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 358 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国11月核心CPI同比",
-    "minutes_left": 358,
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 356 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Core CPI m/m",
+    "minutes_left": 356,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
