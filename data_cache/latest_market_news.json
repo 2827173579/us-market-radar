@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796916908.862,
-  "updated_at_et": "12-10 10:35 ET",
-  "updated_at_kst": "00:35 KST",
+  "updated_at_ts": 1796917004.689,
+  "updated_at_et": "12-10 10:36 ET",
+  "updated_at_kst": "00:36 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,20 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210233506063800",
+      "title": "美国总统特朗普：美联储正在竭尽全力扼杀美国历史上潜在最伟大的经济。",
+      "summary": "美国总统特朗普：美联储正在竭尽全力扼杀美国历史上潜在最伟大的经济。",
+      "keywords": [
+        "美联储",
+        "特朗普"
+      ],
+      "pub_ts": 1796916906.0,
+      "time_et": "12-10 10:35 ET",
+      "time_bj": "23:35 BJ",
+      "time_kst": "00:35 KST",
+      "time_display": "10:35 ET / 23:35 BJ"
+    },
     {
       "id": "20261210233253457800",
       "title": "【现货黄金日内跌超100美元 现货白银跌超6%】 12月10日讯，现货金银持续走低，现货…",
@@ -392,19 +406,6 @@
       "time_bj": "21:50 BJ",
       "time_kst": "22:50 KST",
       "time_display": "08:50 ET / 21:50 BJ"
-    },
-    {
-      "id": "20261210214210658800",
-      "title": "速递：美国11月CPI报告全文",
-      "summary": "美国CPI终于出现降温信号。但当能源价格开始松动，其他价格却依然坚挺，这份通胀报告释放的信号值得审视。点击查看CPI报告全文",
-      "keywords": [
-        "CPI"
-      ],
-      "pub_ts": 1796910130.0,
-      "time_et": "12-10 08:42 ET",
-      "time_bj": "21:42 BJ",
-      "time_kst": "22:42 KST",
-      "time_display": "08:42 ET / 21:42 BJ"
     }
   ],
   "ticker_news": {
@@ -1527,6 +1528,13 @@
         "pub_ts": 1796909700.0
       },
       {
+        "title": "Meta’s Deal Is “Up to $27 Billion” Over 5 Years, Says a Nebius Executive. Bigger Than Microsoft’s",
+        "url": "https://www.tikr.com/blog/metas-deal-is-up-to-27-billion-over-5-years-says-a-nebius-cfo-bigger-than-microsofts?ref=yahoofinance&tlnk=yf-261210-64phhj6v&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:21 ET",
+        "pub_ts": 1796908870.0
+      },
+      {
         "title": "Nebius Group (NBIS) Brings Global Security Tools Into Its AI Cloud",
         "url": "https://finance.yahoo.com/technology/ai/articles/nebius-group-nbis-brings-global-131006939.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1539,13 +1547,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 07:03 ET",
         "pub_ts": 1796904203.0
-      },
-      {
-        "title": "CoreWeave, Oracle and Nebius Stocks Fall as Nscale Delays $45 Billion Anthropic Project",
-        "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-oracle-nebius-stocks-fall-112210287.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 06:22 ET",
-        "pub_ts": 1796901730.0
       }
     ],
     "NOW": [
@@ -1698,6 +1699,13 @@
     ],
     "COHR": [
       {
+        "title": "Coherent (COHR) After Record Datacenter Revenue And Margin Goals Still Looks Undervalued",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/coherent-cohr-record-datacenter-revenue-151135105.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:11 ET",
+        "pub_ts": 1796915495.0
+      },
+      {
         "title": "Coherent Corp. (COHR) Dropped Despite Strong AI Demand: Could Optical Networking Drive Its Next Rebound?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/coherent-corp-cohr-dropped-despite-195411500.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1724,13 +1732,6 @@
         "source": "Yahoo Finance",
         "time": "12-08 07:37 ET",
         "pub_ts": 1796733420.0
-      },
-      {
-        "title": "What Is The True Hidden Price Of Coherent Stock?",
-        "url": "https://www.trefis.com/stock/cohr/articles/632078/what-is-the-true-hidden-price-of-coherent-stock/2026-12-08?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 07:32 ET",
-        "pub_ts": 1796733151.0
       }
     ],
     "CRDO": [
@@ -1772,6 +1773,13 @@
     ],
     "MRVL": [
       {
+        "title": "AMD, Marvell, and TSMC Could Be Setting Up for a Massive AI Rally Before Year-End",
+        "url": "https://247wallst.com/investing/2026/12/10/amd-marvell-and-tsmc-could-be-setting-up-for-a-massive-ai-rally-before-year-end/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:17 ET",
+        "pub_ts": 1796915850.0
+      },
+      {
         "title": "Marvell’s CEO Sees “a Line Out the Door” of New Customers for the Technology. Demand Isn’t the Problem",
         "url": "https://www.tikr.com/blog/marvell-optical-circuit-switch-customers-lumentum-ai-spending?ref=yahoofinance&tlnk=yf-261210-crrxh4m3&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1798,13 +1806,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 02:38 ET",
         "pub_ts": 1796888290.0
-      },
-      {
-        "title": "Investors are bailing on Marvell, but its CEO isn't",
-        "url": "https://www.thestreet.com/investing/stocks/investors-are-bailing-on-marvell-but-its-ceo-isnt?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 21:03 ET",
-        "pub_ts": 1796868180.0
       }
     ],
     "AXTI": [
@@ -1846,6 +1847,13 @@
     ],
     "AAOI": [
       {
+        "title": "How Much Applied Optoelectronics Stock Should You Own?",
+        "url": "https://www.trefis.com/stock/aaoi/articles/633685/how-much-applied-optoelectronics-stock-should-you-own/2026-12-10?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:13 ET",
+        "pub_ts": 1796915608.0
+      },
+      {
         "title": "A 65-Year-Old Who Bought 1,000 Applied Optoelectronics Shares at $5 Five Years Ago Just Watched the AI Selloff Send It Down 9%. Here’s What’s Left of His $34,000 Gain",
         "url": "https://247wallst.com/investing/2026/12/07/a-65-year-old-who-bought-1000-applied-optoelectronics-shares-at-5-five-years-ago-just-watched-the-ai-selloff-send-it-down-9-heres-whats-left-of-his-34000-gain/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1872,13 +1880,6 @@
         "source": "Yahoo Finance",
         "time": "12-03 07:13 ET",
         "pub_ts": 1796300030.0
-      },
-      {
-        "title": "After Marvell’s $80B Lumentum Bet, STMicroelectronics Snaps Up Photonics Startup: AAOI, COHR, LITE Gain Overnight",
-        "url": "https://stocktwits.com/news-articles/markets/equity/after-marvell-s-80-b-lumentum-bet-st-microelectronics-snaps-up-photonics-startup-aaoi-cohr-lite-gain-overnight/cN55k6NR9qY?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 04:04 ET",
-        "pub_ts": 1796288679.0
       }
     ],
     "LITE": [
@@ -2031,39 +2032,39 @@
     ],
     "SPCX": [
       {
+        "title": "Analyst: Tesla now a bet on 'humanoid robots and autonomy'",
+        "url": "https://finance.yahoo.com/video/analyst-tesla-now-a-bet-on-humanoid-robots-and-autonomy-152120274.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:21 ET",
+        "pub_ts": 1796916080.0
+      },
+      {
+        "title": "Apollo CEO Marc Rowan: SpaceX Asked for $40 Billion and Got $44 Billion",
+        "url": "https://247wallst.com/investing/2026/12/10/apollo-ceo-marc-rowan-spacex-asked-for-40-billion-and-got-44-billion/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:23 ET",
+        "pub_ts": 1796916217.0
+      },
+      {
+        "title": "Prediction: These 2 Stocks Will Be Worth More Than SpaceX by the End of 2027",
+        "url": "https://www.fool.com/investing/2026/12/10/prediction-these-2-stocks-will-be-worth-more-than-spacex-by-the-end-of-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:20 ET",
+        "pub_ts": 1796916002.0
+      },
+      {
+        "title": "SpaceX Clears First Hurdle for $50 Billion Arizona AI Campus",
+        "url": "https://finance.yahoo.com/technology/ai/articles/spacex-clears-first-hurdle-50-150606167.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:06 ET",
+        "pub_ts": 1796915166.0
+      },
+      {
         "title": "Arizona Officials Approve SpaceX Data Center. Will It Consume Tesla's Megapack Output?",
         "url": "https://finance.yahoo.com/m/09eccf41-6c66-37f1-a200-beb11bbef284/arizona-officials-approve.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 09:51 ET",
         "pub_ts": 1796914286.0
-      },
-      {
-        "title": "ZaiNar Raises $190 Million at $3.5 Billion Valuation to Build the Missing Infrastructure for Physical AI",
-        "url": "https://finance.yahoo.com/technology/ai/articles/zainar-raises-190-million-3-140000852.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 09:00 ET",
-        "pub_ts": 1796911200.0
-      },
-      {
-        "title": "SpaceX's AI Growth Accelerates: Is More Upside Ahead?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/spacexs-ai-growth-accelerates-more-134100539.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:41 ET",
-        "pub_ts": 1796910060.0
-      },
-      {
-        "title": "SpaceX Could Make This AI Stock a Huge Winner Too (Hint: It's Not Tesla)",
-        "url": "https://www.fool.com/investing/2026/12/10/spacex-could-make-this-ai-stock-a-huge-winner-too-hint-its-not-tesla/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:40 ET",
-        "pub_ts": 1796910002.0
-      },
-      {
-        "title": "Crown Castle on the Rival Threat: “The Short Answer Is No.” Tower Bears, Take Note",
-        "url": "https://www.tikr.com/blog/crown-castle-on-the-rival-threat-the-short-answer-is-no-tower-bears-take-note?ref=yahoofinance&tlnk=yf-261210-66pm754p&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:34 ET",
-        "pub_ts": 1796909678.0
       }
     ],
     "RKLB": [
@@ -2882,6 +2883,13 @@
     ],
     "COIN": [
       {
+        "title": "What Sent Coinbase Stock Higher?",
+        "url": "https://www.trefis.com/stock/coin/articles/633674/what-sent-coinbase-stock-higher/2026-12-10?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:09 ET",
+        "pub_ts": 1796915359.0
+      },
+      {
         "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
         "url": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2908,13 +2916,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 22:12 ET",
         "pub_ts": 1796872327.0
-      },
-      {
-        "title": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",
-        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/btc-coin-mstr-asst-hood-jump-google-research-bitcoin-quantum-threat/cN5ZZsIR9DB?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 20:26 ET",
-        "pub_ts": 1796866012.0
       }
     ],
     "LLY": [
@@ -2963,6 +2964,20 @@
         "pub_ts": 1796900400.0
       },
       {
+        "title": "Procurement Software Market Report - Global Forecast (2026-2036) Featuring SAP, Coupa Software, Oracle Corporation, GEP Worldwide, Ivalua & Other Key Players",
+        "url": "https://finance.yahoo.com/technology/articles/procurement-software-market-report-global-152400793.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:24 ET",
+        "pub_ts": 1796916240.0
+      },
+      {
+        "title": "Cognitive Analytics - Global Strategic Business Report 2026-2032: AWS, Google, IBM, Microsoft, and Oracle Reshape Enterprise Decisions",
+        "url": "https://finance.yahoo.com/technology/ai/articles/cognitive-analytics-global-strategic-business-151800002.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:18 ET",
+        "pub_ts": 1796915880.0
+      },
+      {
         "title": "What's Going To Happen With Oracle Stock By March?",
         "url": "https://www.trefis.com/stock/orcl/articles/633601/what-s-going-to-happen-with-oracle-stock-by-march/2026-12-10?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2975,20 +2990,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 08:00 ET",
         "pub_ts": 1796907601.0
-      },
-      {
-        "title": "Oracle Named a Leader in the 2026 Gartner® Magic Quadrant™ for CSP AI-Enabled Marketing and Sales Solutions",
-        "url": "https://finance.yahoo.com/technology/ai/articles/oracle-named-leader-2026-gartner-130000306.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:00 ET",
-        "pub_ts": 1796907600.0
-      },
-      {
-        "title": "IBM vs. ORCL: Which Enterprise Software Stock Looks More Attractive?",
-        "url": "https://finance.yahoo.com/technology/articles/ibm-vs-orcl-enterprise-software-115100840.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 06:51 ET",
-        "pub_ts": 1796903460.0
       }
     ],
     "MRNA": [
@@ -3492,11 +3493,11 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796915500.8823106,
-    "IWM": 1796915500.8823106,
+    "DIA": 1796917004.6887,
+    "IWM": 1796917004.6887,
     "SOXX": 1796915599.2722828,
-    "SPY": 1796915500.8823106,
-    "QQQ": 1796915500.8823106,
+    "SPY": 1796917004.6887,
+    "QQQ": 1796917004.6887,
     "KORU": 1796915599.2722828,
     "SOXL": 1796915599.2722828,
     "SMH": 1796915599.2722828,
@@ -3522,21 +3523,21 @@
     "AMZN": 1796916908.8617933,
     "PLTR": 1796916908.8617933,
     "CRWV": 1796916908.8617933,
-    "NBIS": 1796915500.8823106,
+    "NBIS": 1796917004.6887,
     "NOW": 1796916908.8617933,
-    "BE": 1796915500.8823106,
-    "APLD": 1796915500.8823106,
-    "VST": 1796915500.8823106,
-    "COHR": 1796915500.8823106,
-    "CRDO": 1796915500.8823106,
-    "MRVL": 1796915500.8823106,
-    "AXTI": 1796915500.8823106,
-    "AAOI": 1796915500.8823106,
-    "LITE": 1796915500.8823106,
-    "GLW": 1796915500.8823106,
+    "BE": 1796917004.6887,
+    "APLD": 1796917004.6887,
+    "VST": 1796917004.6887,
+    "COHR": 1796917004.6887,
+    "CRDO": 1796917004.6887,
+    "MRVL": 1796917004.6887,
+    "AXTI": 1796917004.6887,
+    "AAOI": 1796917004.6887,
+    "LITE": 1796917004.6887,
+    "GLW": 1796917004.6887,
     "ASTS": 1796915599.2722828,
-    "FN": 1796915500.8823106,
-    "SPCX": 1796915500.8823106,
+    "FN": 1796917004.6887,
+    "SPCX": 1796917004.6887,
     "RKLB": 1796916037.6924286,
     "FLY": 1796916037.6924286,
     "LUNR": 1796916037.6924286,
@@ -3559,9 +3560,9 @@
     "SNDK": 1796916908.8617933,
     "CRWD": 1796916908.8617933,
     "BTC-USD": 1796916908.8617933,
-    "COIN": 1796915500.8823106,
+    "COIN": 1796917004.6887,
     "LLY": 1796915599.2722828,
-    "ORCL": 1796915500.8823106,
+    "ORCL": 1796917004.6887,
     "MRNA": 1796915599.2722828,
     "MCD": 1796915599.2722828,
     "NKE": 1796915599.2722828,
@@ -3573,9 +3574,9 @@
     "CAT": 1796915599.2722828,
     "ANT": 1796915599.2722828,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796915500.8823106,
+    "TQQQ": 1796917004.6887,
     "SKHYNIX": 1796916140.4908564,
-    "SAMSUNG": 1796915500.8823106,
+    "SAMSUNG": 1796917004.6887,
     "AEHR": 1796916908.8617933
   },
   "opex_shield": {

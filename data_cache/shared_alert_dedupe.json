@@ -371,9 +371,29 @@
     "2026-12-10:SR_ANCHOR:SOXS:R2:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796916932.5599644
+    },
+    "JIN10_FLASH:20261210233506063800": {
+      "device": "PC",
+      "ts": 1796916933.261603
+    },
+    "KOL_FASTBE:2026-12-10:KOL_AMAT_SHORT_2026-12-10_1": {
+      "device": "PC",
+      "ts": 1796917021.2706683
+    },
+    "2026-12-10:XAUUSD/GLD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796917029.081223
+    },
+    "2026-12-10:DEFENSIVE_FLIGHT:red:+3.9": {
+      "device": "PC",
+      "ts": 1796917034.7672937
+    },
+    "JIN10_FLASH:20261210233649466800": {
+      "device": "PC",
+      "ts": 1796917035.6619198
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796916789.4582794,
-  "updated_at": "2026-12-10T15:35:32.560009+00:00"
+  "last_heartbeat_ts": 1796916944.6973093,
+  "updated_at": "2026-12-10T15:37:15.661964+00:00"
 }
