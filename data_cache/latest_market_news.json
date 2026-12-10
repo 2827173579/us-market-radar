@@ -1,86 +1,61 @@
 {
-  "updated_at_ts": 1796907692.065,
-  "updated_at_et": "12-10 08:01 ET",
-  "updated_at_kst": "22:01 KST",
+  "updated_at_ts": 1796907820.104,
+  "updated_at_et": "12-10 08:03 ET",
+  "updated_at_kst": "22:03 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI m/m",
-      "country": "USD",
+      "event_id": "1599971",
+      "name": "美国11月核心CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.3%",
-      "forecast": "0.2%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 29,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "2.6%",
+      "previous": "待公布",
       "forecast": "2.9%",
       "actual": "待公布",
-      "unit": "",
+      "unit": "%",
       "status": "upcoming",
-      "minutes_left": 29,
+      "minutes_left": 27,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     },
     {
-      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI m/m",
-      "country": "USD",
+      "event_id": "1599970",
+      "name": "美国11月CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.4%",
-      "forecast": "-0.1%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 29,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "3.7%",
+      "previous": "待公布",
       "forecast": "3.7%",
       "actual": "待公布",
-      "unit": "",
+      "unit": "%",
       "status": "upcoming",
-      "minutes_left": 29,
+      "minutes_left": 27,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210210258296800",
+      "title": "回购价上限668元/股！国产GPU厂商拟斥资1亿至2亿元回购 | 盘后公告精选",
+      "summary": "国产GPU厂商拟斥资1亿至2亿元回购；航运巨头旗下公司订造12艘集装箱船；半导体材料股筹划并购，股票及可转债明起停牌……今日盘后有哪些值得关注的公告？",
+      "keywords": [
+        "半导体"
+      ],
+      "pub_ts": 1796907778.0,
+      "time_et": "12-10 08:02 ET",
+      "time_bj": "21:02 BJ",
+      "time_kst": "22:02 KST",
+      "time_display": "08:02 ET / 21:02 BJ"
+    },
     {
       "id": "20261210205859329800",
       "title": "【东方金诚首席宏观分析师王青：2027年央行有可能实施全面降息降准】 12月10日讯，中…",
@@ -424,19 +399,6 @@
       "time_bj": "17:22 BJ",
       "time_kst": "18:22 KST",
       "time_display": "04:22 ET / 17:22 BJ"
-    },
-    {
-      "id": "20261210170718562800",
-      "title": "欧美股市明年预期涨幅相近，瑞银为何首选欧元区？",
-      "summary": "今年3月，投资者开始从欧洲股票基金撤资，欧股却在当月触底。瑞银财富管理将欧元斯托克50指数的明年底目标定在7000点，潜在涨幅约13%。点击查看…",
-      "keywords": [
-        "美股"
-      ],
-      "pub_ts": 1796893638.0,
-      "time_et": "12-10 04:07 ET",
-      "time_bj": "17:07 BJ",
-      "time_kst": "18:07 KST",
-      "time_display": "04:07 ET / 17:07 BJ"
     }
   ],
   "ticker_news": {
@@ -3626,10 +3588,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 29 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Core CPI m/m",
-    "minutes_left": 29,
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 27 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国11月核心CPI同比",
+    "minutes_left": 27,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
