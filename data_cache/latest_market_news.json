@@ -1,83 +1,45 @@
 {
-  "updated_at_ts": 1796944253.193,
-  "updated_at_et": "12-10 18:10 ET",
-  "updated_at_kst": "08:10 KST",
+  "updated_at_ts": 1796944359.595,
+  "updated_at_et": "12-10 18:12 ET",
+  "updated_at_kst": "08:12 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI m/m",
-      "country": "USD",
+      "event_id": "1599971",
+      "name": "美国11月核心CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.3%",
-      "forecast": "0.2%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "2.6%",
+      "previous": "待公布",
       "forecast": "2.9%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "actual": "2.9%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "wscn"
     },
     {
-      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI m/m",
-      "country": "USD",
+      "event_id": "1599970",
+      "name": "美国11月CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.4%",
-      "forecast": "-0.1%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "3.7%",
+      "previous": "待公布",
       "forecast": "3.7%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "actual": "3.7%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -1122,6 +1084,20 @@
     ],
     "AVGO": [
       {
+        "title": "Could Broadcom Actually Climb 114%? Or Is Baird Totally Wrong?",
+        "url": "https://www.tikr.com/blog/could-broadcom-actually-climb-114-or-is-baird-totally-wrong?ref=yahoofinance&tlnk=yf-261210-pvqwm76w&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 17:53 ET",
+        "pub_ts": 1796943204.0
+      },
+      {
+        "title": "Is Broadcom Stock a Buy After It Raised Its 2027 AI Forecast to $125 Billion?",
+        "url": "https://www.fool.com/investing/2026/12/10/is-broadcom-stock-a-buy-after-it-raised-its-2027-ai-forecast-to-usd125-billion/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 17:41 ET",
+        "pub_ts": 1796942461.0
+      },
+      {
         "title": "Broadcom's AI Business Just Topped $22 Billion",
         "url": "https://www.fool.com/investing/2026/12/10/broadcoms-ai-business-just-topped-22-billion/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1136,25 +1112,11 @@
         "pub_ts": 1796938346.0
       },
       {
-        "title": "Marvell Sinks 6% on Nvidia’s Neocloud Warning; CEO Says Demand Isn’t Slowing",
-        "url": "https://www.tikr.com/blog/marvell-sinks-6-on-nvidias-neocloud-warning-ceo-says-demand-isnt-slowing?ref=yahoofinance&tlnk=yf-261210-j4hm4gf9&.tsrc=rss",
+        "title": "Nvidia, Broadcom, Anthropic, Nebius, Ciena, and More Stocks That Explain Today’s Market",
+        "url": "https://finance.yahoo.com/m/e827d167-42d3-3bfd-b671-dd0fa6a8ae01/nvidia%2C-broadcom%2C-anthropic%2C.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 16:21 ET",
-        "pub_ts": 1796937678.0
-      },
-      {
-        "title": "Broadcom earnings analysis: questions answered and next catalysts",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-earnings-analysis-questions-answered-204654291.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 15:46 ET",
-        "pub_ts": 1796935614.0
-      },
-      {
-        "title": "Wall Street may be overlooking a critical AI bottleneck",
-        "url": "https://finance.yahoo.com/technology/ai/articles/wall-street-may-overlooking-critical-201308446.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 15:13 ET",
-        "pub_ts": 1796933588.0
+        "time": "12-10 16:25 ET",
+        "pub_ts": 1796937900.0
       }
     ],
     "AMAT": [
@@ -2898,6 +2860,20 @@
     ],
     "BTC-USD": [
       {
+        "title": "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/crypto-market-today-dec-10-bitcoin-falls-back-below-usd50-000-as-sticky-inflation-and-quantum-computing-fears-rattle-crypto/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 17:48 ET",
+        "pub_ts": 1796942918.0
+      },
+      {
+        "title": "GameStop Stock (GME) Looks Like an Even Better Buy After Q3 Collectibles Milestone",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-stock-gme-looks-even-224109809.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 17:41 ET",
+        "pub_ts": 1796942469.0
+      },
+      {
         "title": "What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash?",
         "url": "https://247wallst.com/investing/cryptocurrency/2026/12/10/what-has-kept-xrp-above-its-2022-low-during-the-latest-crypto-crash/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2917,20 +2893,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 16:42 ET",
         "pub_ts": 1796938970.0
-      },
-      {
-        "title": "Coinbase sets Jan 19th deadline for quantum readiness",
-        "url": "https://finance.yahoo.com/video/coinbase-sets-jan-19th-deadline-210000702.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 16:00 ET",
-        "pub_ts": 1796936400.0
-      },
-      {
-        "title": "Sector Update: Financial Stocks Fall Late Afternoon",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-fall-afternoon-205750524.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 15:57 ET",
-        "pub_ts": 1796936270.0
       }
     ],
     "COIN": [
@@ -3547,14 +3509,14 @@
   "ticker_news_ts": {
     "DIA": 1796944253.192872,
     "IWM": 1796944253.192872,
-    "SOXX": 1796942854.5817091,
+    "SOXX": 1796944359.59466,
     "SPY": 1796944253.192872,
     "QQQ": 1796944253.192872,
-    "KORU": 1796942854.5817091,
-    "SOXL": 1796942854.5817091,
-    "SMH": 1796942854.5817091,
-    "KSTR": 1796942854.5817091,
-    "TLT": 1796942854.5817091,
+    "KORU": 1796944359.59466,
+    "SOXL": 1796944359.59466,
+    "SMH": 1796944359.59466,
+    "KSTR": 1796944359.59466,
+    "TLT": 1796944359.59466,
     "SQQQ": 1796943855.36614,
     "GLD": 1796943855.36614,
     "IGV": 1796943207.277142,
@@ -3563,7 +3525,7 @@
     "NVDA": 1796943855.36614,
     "TSM": 1796943855.36614,
     "AMD": 1796943855.36614,
-    "AVGO": 1796942854.5817091,
+    "AVGO": 1796944359.59466,
     "AMAT": 1796943855.36614,
     "QCOM": 1796942854.5817091,
     "MSFT": 1796943855.36614,
@@ -3608,13 +3570,13 @@
     "SKHY": 1796943207.277142,
     "WDC": 1796943207.277142,
     "STX": 1796944253.192872,
-    "MSTR": 1796942641.9560058,
+    "MSTR": 1796944359.59466,
     "SNDK": 1796944253.192872,
-    "CRWD": 1796942641.9560058,
-    "BTC-USD": 1796942641.9560058,
-    "COIN": 1796942641.9560058,
+    "CRWD": 1796944359.59466,
+    "BTC-USD": 1796944359.59466,
+    "COIN": 1796944359.59466,
     "LLY": 1796942854.5817091,
-    "ORCL": 1796942641.9560058,
+    "ORCL": 1796944359.59466,
     "MRNA": 1796942854.5817091,
     "MCD": 1796942854.5817091,
     "NKE": 1796942854.5817091,
@@ -3628,7 +3590,7 @@
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796944253.192872,
     "SKHYNIX": 1796943207.277142,
-    "SAMSUNG": 1796942641.9560058,
+    "SAMSUNG": 1796944359.59466,
     "AEHR": 1796943855.36614
   },
   "opex_shield": {
@@ -3646,10 +3608,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Core CPI m/m",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
+    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
+    "event_name": "美国11月核心CPI同比",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
