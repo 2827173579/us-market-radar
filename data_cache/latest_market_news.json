@@ -1,83 +1,45 @@
 {
-  "updated_at_ts": 1796927999.68,
-  "updated_at_et": "12-10 13:39 ET",
-  "updated_at_kst": "03:39 KST",
+  "updated_at_ts": 1796928084.159,
+  "updated_at_et": "12-10 13:41 ET",
+  "updated_at_kst": "03:41 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI m/m",
-      "country": "USD",
+      "event_id": "1599971",
+      "name": "美国11月核心CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.3%",
-      "forecast": "0.2%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "2.6%",
+      "previous": "待公布",
       "forecast": "2.9%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "actual": "2.9%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "wscn"
     },
     {
-      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI m/m",
-      "country": "USD",
+      "event_id": "1599970",
+      "name": "美国11月CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.4%",
-      "forecast": "-0.1%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "3.7%",
+      "previous": "待公布",
       "forecast": "3.7%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "actual": "3.7%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -2898,39 +2860,39 @@
     ],
     "BTC-USD": [
       {
-        "title": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-        "url": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation?.tsrc=rss",
+        "title": "Sector Update: Financial Stocks Decline Thursday Afternoon",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-decline-thursday-182542515.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 12:46 ET",
-        "pub_ts": 1796924790.0
+        "time": "12-10 13:25 ET",
+        "pub_ts": 1796927142.0
       },
       {
-        "title": "Quantum computers could crack bitcoin in just 21 seconds, Google says",
-        "url": "https://www.independent.co.uk/tech/quantum-computer-bitcoin-google-crypto-b3100510.html?.tsrc=rss",
+        "title": "Coinbase Sets Crucial January Deadline for Bitcoin Security",
+        "url": "https://finance.yahoo.com/news/coinbase-sets-crucial-january-deadline-182309105.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 12:33 ET",
-        "pub_ts": 1796924001.0
+        "time": "12-10 13:23 ET",
+        "pub_ts": 1796926989.0
       },
       {
-        "title": "Bitcoin Tumbles Below $50,000 as the Fed Squashes the Crypto Rally",
-        "url": "https://finance.yahoo.com/m/49ab5371-b66e-3133-a6b9-f0e3c1f3f8b8/bitcoin-tumbles-below-%2450%2C000.html?.tsrc=rss",
+        "title": "Robert Kiyosaki Was Bullish on Bitcoin. Why Has He Now Exited Crypto?",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/10/robert-kiyosaki-was-bullish-on-bitcoin-why-has-he-now-exited-crypto/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 12:29 ET",
-        "pub_ts": 1796923740.0
+        "time": "12-10 13:13 ET",
+        "pub_ts": 1796926394.0
       },
       {
-        "title": "Ripple veteran denies being Satoshi but his response raises eyebrows",
-        "url": "https://www.thestreet.com/crypto/markets/ripple-veteran-denies-being-satoshi-but-his-response-raises-eyebrows?.tsrc=rss",
+        "title": "Coinbase Sinks 8% as Bitcoin Slides Again: Gundlach Says It “Would Go to Zero”",
+        "url": "https://www.tikr.com/blog/coinbase-sinks-8-as-bitcoin-slides-again-gundlach-says-it-would-go-to-zero?ref=yahoofinance&tlnk=yf-261210-9gv344p3&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 12:29 ET",
-        "pub_ts": 1796923740.0
+        "time": "12-10 13:07 ET",
+        "pub_ts": 1796926034.0
       },
       {
-        "title": "Quantum threats put bitcoin security in the spotlight",
-        "url": "https://finance.yahoo.com/video/quantum-threats-put-bitcoin-security-in-the-spotlight-164855356.html?.tsrc=rss",
+        "title": "What Happened to Trump’s Plan to Put XRP in a U.S. Crypto Reserve?",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/10/what-happened-to-trumps-plan-to-put-xrp-in-a-u-s-crypto-reserve/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 11:48 ET",
-        "pub_ts": 1796921335.0
+        "time": "12-10 13:01 ET",
+        "pub_ts": 1796925688.0
       }
     ],
     "COIN": [
@@ -3608,10 +3570,10 @@
     "SKHY": 1796927301.498918,
     "WDC": 1796927301.498918,
     "STX": 1796927999.6804779,
-    "MSTR": 1796926538.6784992,
+    "MSTR": 1796928084.1590738,
     "SNDK": 1796927999.6804779,
-    "CRWD": 1796926538.6784992,
-    "BTC-USD": 1796926538.6784992,
+    "CRWD": 1796928084.1590738,
+    "BTC-USD": 1796928084.1590738,
     "COIN": 1796926748.562522,
     "LLY": 1796927082.2808335,
     "ORCL": 1796926748.562522,
@@ -3646,10 +3608,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Core CPI m/m",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
+    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
+    "event_name": "美国11月核心CPI同比",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
