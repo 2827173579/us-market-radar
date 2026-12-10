@@ -1,45 +1,83 @@
 {
-  "updated_at_ts": 1796927934.165,
-  "updated_at_et": "12-10 13:38 ET",
-  "updated_at_kst": "03:38 KST",
+  "updated_at_ts": 1796927999.68,
+  "updated_at_et": "12-10 13:39 ET",
+  "updated_at_kst": "03:39 KST",
   "macro_calendar": [
     {
-      "event_id": "1599971",
-      "name": "美国11月核心CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI m/m",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "2.9%",
-      "actual": "2.9%",
-      "unit": "%",
-      "status": "released",
+      "previous": "0.3%",
+      "forecast": "0.2%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     },
     {
-      "event_id": "1599970",
-      "name": "美国11月CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI y/y",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "3.7%",
-      "actual": "3.7%",
-      "unit": "%",
-      "status": "released",
+      "previous": "2.6%",
+      "forecast": "2.9%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI m/m",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "0.4%",
+      "forecast": "-0.1%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI y/y",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "3.7%",
+      "forecast": "3.7%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -832,6 +870,13 @@
         "pub_ts": 1796742650.0
       },
       {
+        "title": "What Gold’s Selloff Really Means for Your Retirement Portfolio",
+        "url": "https://247wallst.com/personal-finance/2026/12/10/what-golds-selloff-really-means-for-your-retirement-portfolio/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:05 ET",
+        "pub_ts": 1796925900.0
+      },
+      {
         "title": "Buy Gold Before The Fed Hike Or Wait?",
         "url": "https://www.trefis.com/stock/gld/articles/632403/buy-gold-before-the-fed-hike-or-wait/2026-12-09?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -851,13 +896,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 07:43 ET",
         "pub_ts": 1796647382.0
-      },
-      {
-        "title": "Holding Agnico Eagle Into The Fed? Mind Your Size",
-        "url": "https://www.trefis.com/stock/aem/articles/631894/holding-agnico-eagle-into-the-fed-mind-your-size/2026-12-07?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 07:38 ET",
-        "pub_ts": 1796647129.0
       }
     ],
     "IGV": [
@@ -980,32 +1018,32 @@
         "pub_ts": 1796925149.0
       },
       {
-        "title": "Nvidia and Apple Stocks: Wall Street Says to Buy 1 and Avoid the Other in 2027",
-        "url": "https://www.fool.com/investing/2026/12/10/nvidia-and-apple-stocks-wall-street-says-to-buy-1-and-avoid-the-other-for-2027/?.tsrc=rss",
+        "title": "Sector Update: Tech Stocks Fall Thursday Afternoon",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-thursday-182734855.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 13:05 ET",
-        "pub_ts": 1796925902.0
+        "time": "12-10 13:27 ET",
+        "pub_ts": 1796927254.0
       },
       {
-        "title": "Nvidia’s 10-Q: The bad, the ugly and what the market may be getting wrong",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-bad-ugly-175306779.html?.tsrc=rss",
+        "title": "Kash Patel Purchased Chip Stock Fund, Including Nvidia, the Same Day President Trump Paused Tariffs",
+        "url": "https://firstformoney.com/kash-patel-purchased-chip-stock-fund-including-nvidia-the-same-day-president-trump-paused-tariffs/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 12:53 ET",
-        "pub_ts": 1796925186.0
+        "time": "12-10 13:20 ET",
+        "pub_ts": 1796926832.0
       },
       {
-        "title": "Hugging Face CEO: “72% of the Compute Is Concentrated in the US,” Thanks to Nvidia. Congress Should Take Note",
-        "url": "https://www.tikr.com/blog/hugging-face-ceo-72-of-the-compute-is-concentrated-in-the-us-thanks-to-nvidia-congress-should-take-note?ref=yahoofinance&tlnk=yf-261210-v98422w7&.tsrc=rss",
+        "title": "‘I Do Not Recall’ 138 Times: What Jensen Huang’s House Interview Showed",
+        "url": "https://unchainedcrypto.com/i-do-not-recall-138-times-what-jensen-huangs-house-interview-showed/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 12:52 ET",
-        "pub_ts": 1796925162.0
+        "time": "12-10 13:15 ET",
+        "pub_ts": 1796926500.0
       },
       {
-        "title": "Update: Equities Fall Intraday Amid Nvidia Drop as Markets Evaluate CPI Report",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-intraday-amid-nvidia-175117250.html?.tsrc=rss",
+        "title": "NVIDIA Stocks Move Lower 0.53% as Delayed 10-Q Discloses SEC, DOJ and Commerce Probes",
+        "url": "https://finance.yahoo.com/news/nvidia-stocks-move-lower-0-181000400.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 12:51 ET",
-        "pub_ts": 1796925077.0
+        "time": "12-10 13:10 ET",
+        "pub_ts": 1796926200.0
       }
     ],
     "TSM": [
@@ -1047,6 +1085,13 @@
     ],
     "AMD": [
       {
+        "title": "AMD Has Doubled This Year but Is Still 32% Below Its Record. Is the Pullback a Gift?",
+        "url": "https://247wallst.com/investing/2026/12/10/amd-has-doubled-this-year-but-is-still-32-below-its-record-is-the-pullback-a-gift/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:17 ET",
+        "pub_ts": 1796926649.0
+      },
+      {
         "title": "Lisa Su Puts “Godmother Of AI” Fei-Fei Li In Charge Of AMD Research, As Cathie Wood Adds $10.83 Million More AMD Stock",
         "url": "https://247wallst.com/investing/2026/12/10/lisa-su-puts-godmother-of-ai-fei-fei-li-in-charge-of-amd-research-as-cathie-wood-adds-10-83-million-more-amd-stock/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1073,13 +1118,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 09:35 ET",
         "pub_ts": 1796913301.0
-      },
-      {
-        "title": "Cathie Wood makes a $10.8 million bet on AMD as she trims Nvidia",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-makes-10-8-142844407.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 09:28 ET",
-        "pub_ts": 1796912924.0
       }
     ],
     "AVGO": [
@@ -1246,6 +1284,13 @@
         "pub_ts": 1796916540.0
       },
       {
+        "title": "Amazon Books 70 More Launches in Its Race With Starlink",
+        "url": "https://finance.yahoo.com/news/amazon-books-70-more-launches-181111776.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:11 ET",
+        "pub_ts": 1796926271.0
+      },
+      {
         "title": "Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard",
         "url": "https://finance.yahoo.com/technology/article/amazons-rocket-deals-show-why-catching-up-to-spacexs-starlink-will-be-so-hard-180122383.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1258,13 +1303,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 13:01 ET",
         "pub_ts": 1796925660.0
-      },
-      {
-        "title": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps",
-        "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-1-trillion-off-wall-street-as-nvidia-slides-and-anthropic-jumps-175229173.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 12:52 ET",
-        "pub_ts": 1796925149.0
       }
     ],
     "ASML": [
@@ -1350,6 +1388,13 @@
         "pub_ts": 1796915381.0
       },
       {
+        "title": "Elon Musk sends a stark signal to Meta stock investors",
+        "url": "https://www.thestreet.com/investing/stocks/elon-musk-stark-signal-meta-stock-investors?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:33 ET",
+        "pub_ts": 1796927580.0
+      },
+      {
         "title": "Meta's Muse AI app gains momentum after EU expansion, Jefferies says",
         "url": "https://www.proactiveinvestors.com/companies/news/1103349/meta-s-muse-ai-app-gains-momentum-after-eu-expansion-jefferies-says-1103349.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1369,13 +1414,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 10:21 ET",
         "pub_ts": 1796916069.0
-      },
-      {
-        "title": "Meta suffers a fresh setback in its battle with European regulators",
-        "url": "https://finance.yahoo.com/technology/articles/meta-suffers-fresh-setback-battle-144127388.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 09:41 ET",
-        "pub_ts": 1796913687.0
       }
     ],
     "AAPL": [
@@ -1417,6 +1455,13 @@
     ],
     "AMZN": [
       {
+        "title": "Amazon is losing the fight against Mamdani-backed delivery worker bill",
+        "url": "https://finance.yahoo.com/markets/article/amazon-is-losing-the-fight-against-mamdani-backed-delivery-worker-bill-183825979.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:38 ET",
+        "pub_ts": 1796927905.0
+      },
+      {
         "title": "Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard",
         "url": "https://finance.yahoo.com/technology/article/amazons-rocket-deals-show-why-catching-up-to-spacexs-starlink-will-be-so-hard-180122383.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1431,28 +1476,28 @@
         "pub_ts": 1796915381.0
       },
       {
+        "title": "Amazon Books 70 More Launches in Its Race With Starlink",
+        "url": "https://finance.yahoo.com/news/amazon-books-70-more-launches-181111776.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:11 ET",
+        "pub_ts": 1796926271.0
+      },
+      {
         "title": "Mintlify Announces Enhanced Autopilot Product, Saving Customers Millions of Dollars Annually by Transforming Self-Updating Docs into Critical Business Infrastructure",
         "url": "https://finance.yahoo.com/technology/ai/articles/mintlify-announces-enhanced-autopilot-product-171700124.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 12:17 ET",
         "pub_ts": 1796923020.0
-      },
-      {
-        "title": "Bank of America spots familiar danger in Big Tech spending",
-        "url": "https://www.thestreet.com/investing/stocks/bank-of-america-spots-familiar-danger-in-big-tech-spending?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 12:17 ET",
-        "pub_ts": 1796923020.0
-      },
-      {
-        "title": "Amazon Expands Relativity Space Deal, Secures 28 Firm Launches On Terran R – A Look At The Key Updates",
-        "url": "https://stocktwits.com/news-articles/markets/equity/amazon-expands-relativity-space-deal-secures-28-firm-launches-on-terran-r-a-look-at-the-key-updates/cN5N7mvR9x6?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 11:56 ET",
-        "pub_ts": 1796921807.0
       }
     ],
     "PLTR": [
+      {
+        "title": "Palantir Doubles Down on Its Fastest-Growing Business",
+        "url": "https://finance.yahoo.com/news/palantir-doubles-down-fastest-growing-181403368.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:14 ET",
+        "pub_ts": 1796926443.0
+      },
       {
         "title": "Texas Shift Gives Florida a Shot at Corporate Headquarters",
         "url": "https://www.credaily.com/briefs/texas-shift-gives-florida-a-shot-at-corporate-headquarters/?.tsrc=rss",
@@ -1480,13 +1525,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 09:47 ET",
         "pub_ts": 1796914055.0
-      },
-      {
-        "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-        "url": "https://finance.yahoo.com/technology/ai/articles/palantir-alums-hit-1-35b-130000478.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:00 ET",
-        "pub_ts": 1796907600.0
       }
     ],
     "CRWV": [
@@ -1496,6 +1534,13 @@
         "source": "Yahoo Finance",
         "time": "12-10 11:03 ET",
         "pub_ts": 1796918590.0
+      },
+      {
+        "title": "Musk Says the Data Center Debt Crisis Is “Already Here.” That’s Bad News for CoreWeave and Nebius",
+        "url": "https://www.tikr.com/blog/musk-says-the-data-center-debt-crisis-is-already-here-thats-bad-news-for-coreweave-and-nebius?ref=yahoofinance&tlnk=yf-261210-422p45hf&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 13:24 ET",
+        "pub_ts": 1796927093.0
       },
       {
         "title": "Nvidia, Broadcom, Anthropic, Nebius, Ciena, and More Stocks That Explain Today’s Market",
@@ -1517,13 +1562,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 10:45 ET",
         "pub_ts": 1796917558.0
-      },
-      {
-        "title": "CoreWeave (CRWV) Down 22.8% Since Last Earnings Report: Can It Rebound?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-down-22-8-153005941.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:30 ET",
-        "pub_ts": 1796916605.0
       }
     ],
     "NBIS": [
@@ -2712,6 +2750,13 @@
     ],
     "STX": [
       {
+        "title": "What's Happening With Seagate's Boom Cash?",
+        "url": "https://www.trefis.com/stock/stx/articles/633796/what-s-happening-with-seagate-s-boom-cash/2026-12-10?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:59 ET",
+        "pub_ts": 1796925551.0
+      },
+      {
         "title": "Network-Attached Storage (NAS) Market: Global Forecast to 2032 Featuring Profiles of Everpure, Seagate Technology, IBM, Synology & Other Key Players",
         "url": "https://finance.yahoo.com/technology/articles/network-attached-storage-nas-market-164900864.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2738,13 +2783,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 12:36 ET",
         "pub_ts": 1796837772.0
-      },
-      {
-        "title": "Will Seagate's Edge IoT Business Maintain Its Growth Trajectory?",
-        "url": "https://finance.yahoo.com/technology/articles/seagates-edge-iot-business-maintain-142600176.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:26 ET",
-        "pub_ts": 1796826360.0
       }
     ],
     "MSTR": [
@@ -3517,28 +3555,28 @@
     "SMH": 1796927082.2808335,
     "KSTR": 1796927082.2808335,
     "TLT": 1796927082.2808335,
-    "SQQQ": 1796926463.0679708,
-    "GLD": 1796926463.0679708,
+    "SQQQ": 1796927999.6804779,
+    "GLD": 1796927999.6804779,
     "IGV": 1796927301.498918,
-    "SOXS": 1796926463.0679708,
-    "VIXY": 1796926463.0679708,
-    "NVDA": 1796926463.0679708,
-    "TSM": 1796926463.0679708,
-    "AMD": 1796926463.0679708,
+    "SOXS": 1796927999.6804779,
+    "VIXY": 1796927999.6804779,
+    "NVDA": 1796927999.6804779,
+    "TSM": 1796927999.6804779,
+    "AMD": 1796927999.6804779,
     "AVGO": 1796927082.2808335,
-    "AMAT": 1796926463.0679708,
+    "AMAT": 1796927999.6804779,
     "QCOM": 1796927082.2808335,
-    "MSFT": 1796926463.0679708,
-    "GOOGL": 1796926463.0679708,
-    "ASML": 1796926463.0679708,
+    "MSFT": 1796927999.6804779,
+    "GOOGL": 1796927999.6804779,
+    "ASML": 1796927999.6804779,
     "KOSPI": 1796927301.498918,
-    "META": 1796926463.0679708,
-    "AAPL": 1796926463.0679708,
-    "AMZN": 1796926463.0679708,
-    "PLTR": 1796926463.0679708,
-    "CRWV": 1796926463.0679708,
+    "META": 1796927999.6804779,
+    "AAPL": 1796927999.6804779,
+    "AMZN": 1796927999.6804779,
+    "PLTR": 1796927999.6804779,
+    "CRWV": 1796927999.6804779,
     "NBIS": 1796926748.562522,
-    "NOW": 1796926463.0679708,
+    "NOW": 1796927999.6804779,
     "BE": 1796926748.562522,
     "APLD": 1796926748.562522,
     "VST": 1796926748.562522,
@@ -3559,19 +3597,19 @@
     "KO": 1796927301.498918,
     "INTC": 1796927301.498918,
     "AXP": 1796927301.498918,
-    "VRT": 1796926463.0679708,
-    "DELL": 1796926463.0679708,
-    "CEG": 1796926463.0679708,
-    "TSLA": 1796926463.0679708,
+    "VRT": 1796927999.6804779,
+    "DELL": 1796927999.6804779,
+    "CEG": 1796927999.6804779,
+    "TSLA": 1796927999.6804779,
     "HPE": 1796927301.498918,
     "OKLO": 1796927301.498918,
     "FPS": 1796927301.498918,
     "MU": 1796927301.498918,
     "SKHY": 1796927301.498918,
     "WDC": 1796927301.498918,
-    "STX": 1796926463.0679708,
+    "STX": 1796927999.6804779,
     "MSTR": 1796926538.6784992,
-    "SNDK": 1796926463.0679708,
+    "SNDK": 1796927999.6804779,
     "CRWD": 1796926538.6784992,
     "BTC-USD": 1796926538.6784992,
     "COIN": 1796926748.562522,
@@ -3591,7 +3629,7 @@
     "TQQQ": 1796926748.562522,
     "SKHYNIX": 1796927301.498918,
     "SAMSUNG": 1796926748.562522,
-    "AEHR": 1796926463.0679708
+    "AEHR": 1796927999.6804779
   },
   "opex_shield": {
     "date": "2026-12-10",
@@ -3608,10 +3646,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
-    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
-    "event_name": "美国11月核心CPI同比",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Core CPI m/m",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
