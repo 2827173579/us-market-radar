@@ -199,9 +199,17 @@
     "2026-12-10:BLUE_BAND:SOXX:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
       "ts": 1796935332.2694612
+    },
+    "copy_close:2026-12-10:TLT_LONG_2026-12-03:T5_WIN": {
+      "device": "PC",
+      "ts": 1796936007.057269
+    },
+    "2026-12-10:DEFENSIVE_FLIGHT:danger:SEVERE:+6.1": {
+      "device": "PC",
+      "ts": 1796936011.9022589
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796935665.2638664,
-  "updated_at": "2026-12-10T20:47:45.263905+00:00"
+  "last_heartbeat_ts": 1796935731.6059794,
+  "updated_at": "2026-12-10T20:53:31.902309+00:00"
 }
