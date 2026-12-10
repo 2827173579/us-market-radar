@@ -183,9 +183,17 @@
     "2026-12-10:BLUE_BAND:TQQQ:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
       "ts": 1796914956.4785657
+    },
+    "2026-12-10:BLUE_BAND:QQQ:FALL_BELOW_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796914957.6688647
+    },
+    "2026-12-10:BLUE_BAND:SQQQ:RECLAIM_ABOVE_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796914960.0566177
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796914866.0853708,
-  "updated_at": "2026-12-10T15:02:36.478613+00:00"
+  "last_heartbeat_ts": 1796914969.4269843,
+  "updated_at": "2026-12-10T15:02:49.427034+00:00"
 }
