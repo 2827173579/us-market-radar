@@ -13167,9 +13167,17 @@
     "2026-12-10:SR_ANCHOR:KOSPI:R1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796862348.3178608
+    },
+    "2026-12-09:META/SPCX/QQQ/SPY/GLD:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796862433.9423504
+    },
+    "2026-12-09:DEFENSIVE_FLIGHT:green:-1.7": {
+      "device": "PC",
+      "ts": 1796862438.3803906
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796862091.0774033,
-  "updated_at": "2026-12-10T00:25:48.317924+00:00"
+  "last_heartbeat_ts": 1796862361.1145508,
+  "updated_at": "2026-12-10T00:27:18.380446+00:00"
 }
