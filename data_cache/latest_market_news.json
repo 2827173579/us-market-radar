@@ -1,86 +1,66 @@
 {
-  "updated_at_ts": 1796890539.472,
-  "updated_at_et": "12-10 03:15 ET",
-  "updated_at_kst": "17:15 KST",
+  "updated_at_ts": 1796890672.47,
+  "updated_at_et": "12-10 03:17 ET",
+  "updated_at_kst": "17:17 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI m/m",
-      "country": "USD",
+      "event_id": "1599971",
+      "name": "美国11月核心CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.3%",
-      "forecast": "0.2%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 315,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "2.6%",
+      "previous": "待公布",
       "forecast": "2.9%",
       "actual": "待公布",
-      "unit": "",
+      "unit": "%",
       "status": "upcoming",
-      "minutes_left": 315,
+      "minutes_left": 313,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     },
     {
-      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI m/m",
-      "country": "USD",
+      "event_id": "1599970",
+      "name": "美国11月CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.4%",
-      "forecast": "-0.1%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 315,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "3.7%",
+      "previous": "待公布",
       "forecast": "3.7%",
       "actual": "待公布",
-      "unit": "",
+      "unit": "%",
       "status": "upcoming",
-      "minutes_left": 315,
+      "minutes_left": 313,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210161549932800",
+      "title": "整理：每日投行/机构观点梳理（2026-12-10）",
+      "summary": "国外 1. 巴克莱：预计美联储将在2027年3月再加息25个基点，而此前预测1月将是最后一次加息。 2. 花旗：建议逢低买入美元，美联储势将继续保持鹰派路径。 3. 大和资本：美联储高估了明年通胀居高不下的程度。 4. 大华银行：美联储2027年或加息两次。 5. 摩根资管：美联储点阵图凸显华尔街对利率前景判断“错得离谱”。 6. 野村证券：将韩国KOSPI目标区间降至7500至8000点。 7. 高盛集团：私人信贷赎回限制频现，投资者正经历残酷市场教育。 8. 荷兰国际：欧洲央行下周加息或成收官之作。 9. 法巴银行：日本央行或维持鹰派指引，防范日元进一步走弱。 10. 摩根士丹利：美联储紧缩政策下，日本央行面临更严峻的政策路径。 国内 1. 中金：美联储本次指引可能成为“鹰派的顶点”。 2. 中金：从基本面看美联储不存在大幅且连续加息的基础。 3. 中金：黄金等待底部逐步确认，关注曲线倒挂的催化。 4. 中信证券：美联储可能高估就业市场的健康程度。 5. 东吴证券：明年社零增速或回升至2.3%，房地产有望迎拐点。 6. 国泰海通：电网与AI数据中心拉动用铜增长，铜价中枢仍有上修空间。",
+      "keywords": [
+        "美联储",
+        "加息",
+        "AI",
+        "数据中心",
+        "KOSPI",
+        "黄金"
+      ],
+      "pub_ts": 1796890549.0,
+      "time_et": "12-10 03:15 ET",
+      "time_bj": "16:15 BJ",
+      "time_kst": "17:15 KST",
+      "time_display": "03:15 ET / 16:15 BJ"
+    },
     {
       "id": "20261210160913083800",
       "title": "港股收盘，恒指收跌0.08%，科指收涨0.74%。汽车股、人工智能股表现活跃，天数智芯(…",
@@ -421,20 +401,6 @@
       "time_bj": "13:46 BJ",
       "time_kst": "14:46 KST",
       "time_display": "00:46 ET / 13:46 BJ"
-    },
-    {
-      "id": "20261210134000001800",
-      "title": "【今日重点关注的财经数据与事件：2026年12月10日 周四】 ① 待定 国内成品油开启…",
-      "summary": "【今日重点关注的财经数据与事件：2026年12月10日 周四】 ① 待定 国内成品油开启新一轮调价窗口 ② 15:00 德国11月CPI月率终值 ③ 16:30 瑞士央行公布利率决议 ④ 21:30 美国11月未季调CPI年率 ⑤ 21:30 美国11月季调后CPI月率 ⑥ 21:30 美国至12月5日当周初请失业金人数 ⑦ 21:30 美国11月季调后核心CPI月率 ⑧ 21:30 美国11月未季调核心CPI年率 ⑨ 23:00 美联储讨论修订大型银行风险加权资本要求 ⑩ 23:30 美国至12月4日当周EIA天然气库存",
-      "keywords": [
-        "美联储",
-        "CPI"
-      ],
-      "pub_ts": 1796881200.0,
-      "time_et": "12-10 00:40 ET",
-      "time_bj": "13:40 BJ",
-      "time_kst": "14:40 KST",
-      "time_display": "00:40 ET / 13:40 BJ"
     }
   ],
   "ticker_news": {
@@ -1143,6 +1109,13 @@
     ],
     "AMAT": [
       {
+        "title": "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: ‘Communication-Services And Technology Most Undervalued’",
+        "url": "https://stocktwits.com/news-articles/markets/equity/morningstar-sees-value-in-avgo-mrvl-amat-stocks-communication-services-and-technology-most-undervalued/cN5ZHoVR9Dx?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 02:38 ET",
+        "pub_ts": 1796888290.0
+      },
+      {
         "title": "Applied Materials vs. SK Hynix: Which Tech Stock Is a Better Buy for 2027?",
         "url": "https://www.fool.com/coverage/better-buy/2026/12/09/applied-materials-vs-sk-hynix-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1169,13 +1142,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:48 ET",
         "pub_ts": 1796845739.0
-      },
-      {
-        "title": "Semiconductor Wafer Polishing & Grinding Systems Market Forecast to Grow from $5.43 Billion (2026) to $9.21 Billion by 2032, Profiling DISCO, Applied Materials, Ebara, Tokyo Seimitsu & 16 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/articles/semiconductor-wafer-polishing-grinding-systems-184400479.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 13:44 ET",
-        "pub_ts": 1796841840.0
       }
     ],
     "QCOM": [
@@ -1261,6 +1227,13 @@
         "pub_ts": 1796856420.0
       },
       {
+        "title": "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: ‘Communication-Services And Technology Most Undervalued’",
+        "url": "https://stocktwits.com/news-articles/markets/equity/morningstar-sees-value-in-avgo-mrvl-amat-stocks-communication-services-and-technology-most-undervalued/cN5ZHoVR9Dx?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 02:38 ET",
+        "pub_ts": 1796888290.0
+      },
+      {
         "title": "Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet",
         "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-earnings-trends-highlights-nvidia-052500450.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1280,13 +1253,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 21:03 ET",
         "pub_ts": 1796868180.0
-      },
-      {
-        "title": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",
-        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/btc-coin-mstr-asst-hood-jump-google-research-bitcoin-quantum-threat/cN5ZZsIR9DB?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 20:26 ET",
-        "pub_ts": 1796866012.0
       }
     ],
     "ASML": [
@@ -1432,6 +1398,13 @@
     ],
     "AMZN": [
       {
+        "title": "O'BRIEN TO NEW YORK CITY COUNCIL: 'MAKE HISTORY BY PASSING THE DELIVERY PROTECTION ACT'",
+        "url": "https://finance.yahoo.com/economy/policy/articles/obrien-york-city-council-history-080000233.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 03:00 ET",
+        "pub_ts": 1796889600.0
+      },
+      {
         "title": "Amazon's latest grocery move puts Walmart and Costco on notice",
         "url": "https://www.thestreet.com/retail/amazon-latest-grocery-move-walmart-and-costco-competition?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1458,13 +1431,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 14:23 ET",
         "pub_ts": 1796844188.0
-      },
-      {
-        "title": "Amazon Stock Is Down 9% From Its High. Here's the Price at Which I'd Buy.",
-        "url": "https://www.fool.com/investing/2026/12/09/amazon-stock-is-down-9-from-its-high-here-s-the-price-at-which-i-d-buy/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:01 ET",
-        "pub_ts": 1796842864.0
       }
     ],
     "PLTR": [
@@ -3527,29 +3493,29 @@
     "SOXX": 1796890074.0664418,
     "SPY": 1796890074.0664418,
     "QQQ": 1796890074.0664418,
-    "KORU": 1796889048.6799808,
+    "KORU": 1796890672.4701524,
     "SOXL": 1796890422.1956925,
     "SMH": 1796890074.0664418,
-    "KSTR": 1796889048.6799808,
-    "TLT": 1796889048.6799808,
-    "SQQQ": 1796889048.6799808,
-    "GLD": 1796889048.6799808,
-    "IGV": 1796889048.6799808,
+    "KSTR": 1796890672.4701524,
+    "TLT": 1796890672.4701524,
+    "SQQQ": 1796890672.4701524,
+    "GLD": 1796890672.4701524,
+    "IGV": 1796890672.4701524,
     "SOXS": 1796889684.1885924,
-    "VIXY": 1796889048.6799808,
+    "VIXY": 1796890672.4701524,
     "NVDA": 1796889684.1885924,
     "TSM": 1796889684.1885924,
     "AMD": 1796889684.1885924,
     "AVGO": 1796890074.0664418,
-    "AMAT": 1796889048.6799808,
+    "AMAT": 1796890672.4701524,
     "QCOM": 1796890422.1956925,
-    "MSFT": 1796889048.6799808,
-    "GOOGL": 1796889048.6799808,
-    "ASML": 1796889048.6799808,
-    "KOSPI": 1796889048.6799808,
+    "MSFT": 1796890672.4701524,
+    "GOOGL": 1796890672.4701524,
+    "ASML": 1796890672.4701524,
+    "KOSPI": 1796890672.4701524,
     "META": 1796889185.981461,
     "AAPL": 1796889185.981461,
-    "AMZN": 1796889048.6799808,
+    "AMZN": 1796890672.4701524,
     "PLTR": 1796889185.981461,
     "CRWV": 1796889185.981461,
     "NBIS": 1796889684.1885924,
@@ -3624,10 +3590,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 315 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Core CPI m/m",
-    "minutes_left": 315,
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 313 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国11月核心CPI同比",
+    "minutes_left": 313,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
