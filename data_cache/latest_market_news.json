@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796895994.88,
-  "updated_at_et": "12-10 04:46 ET",
-  "updated_at_kst": "18:46 KST",
+  "updated_at_ts": 1796896124.991,
+  "updated_at_et": "12-10 04:48 ET",
+  "updated_at_kst": "18:48 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 224,
+      "minutes_left": 222,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 224,
+      "minutes_left": 222,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -3580,10 +3580,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 224 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 222 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 224,
+    "minutes_left": 222,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
