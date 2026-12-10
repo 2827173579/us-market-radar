@@ -13807,9 +13807,17 @@
     "JIN10_FLASH:20261210203754771800": {
       "device": "PC",
       "ts": 1796906380.8733175
+    },
+    "2026-12-10:SR_ANCHOR:BTC-USD:R1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796906505.621499
+    },
+    "2026-12-10:SR_ANCHOR_PRE:SQQQ:R1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796906541.7722774
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796906395.781906,
-  "updated_at": "2026-12-10T12:41:25.971145+00:00"
+  "last_heartbeat_ts": 1796906498.9823525,
+  "updated_at": "2026-12-10T12:42:21.772335+00:00"
 }

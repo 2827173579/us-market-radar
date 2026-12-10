@@ -1,45 +1,83 @@
 {
-  "updated_at_ts": 1796906455.616,
-  "updated_at_et": "12-10 07:40 ET",
-  "updated_at_kst": "21:40 KST",
+  "updated_at_ts": 1796906575.869,
+  "updated_at_et": "12-10 07:42 ET",
+  "updated_at_kst": "21:42 KST",
   "macro_calendar": [
     {
-      "event_id": "1599971",
-      "name": "美国11月核心CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI m/m",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "2.9%",
+      "previous": "0.3%",
+      "forecast": "0.2%",
       "actual": "待公布",
-      "unit": "%",
+      "unit": "",
       "status": "upcoming",
-      "minutes_left": 50,
+      "minutes_left": 48,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
     },
     {
-      "event_id": "1599970",
-      "name": "美国11月CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI y/y",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "3.7%",
+      "previous": "2.6%",
+      "forecast": "2.9%",
       "actual": "待公布",
-      "unit": "%",
+      "unit": "",
       "status": "upcoming",
-      "minutes_left": 50,
+      "minutes_left": 48,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "wscn"
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI m/m",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "0.4%",
+      "forecast": "-0.1%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 48,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI y/y",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "3.7%",
+      "forecast": "3.7%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 48,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -2504,6 +2542,13 @@
     ],
     "OKLO": [
       {
+        "title": "Oklo Stock Could Have a Major Catalyst That Investors Aren’t Fully Appreciating",
+        "url": "https://247wallst.com/investing/2026/12/10/oklo-stock-could-have-a-major-catalyst-that-investors-arent-fully-appreciating/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:17 ET",
+        "pub_ts": 1796905077.0
+      },
+      {
         "title": "Is UBS Wrong to Keep Cutting Oklo? Wall Street Still Sees $55",
         "url": "https://www.tikr.com/blog/is-ubs-wrong-to-keep-cutting-oklo-wall-street-still-sees-55?ref=yahoofinance&tlnk=yf-261210-q9mggq8j&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2530,13 +2575,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 22:59 ET",
         "pub_ts": 1796702364.0
-      },
-      {
-        "title": "Oklo Signs Multi-Year Americium-241 Supply Agreements With Zeno Power for Lunar Applications",
-        "url": "https://investorshub.advfn.com/market-news/article/41363/oklo-signs-multi-year-americium-241-supply-agreements-with-zeno-power-for-lunar-applications?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 09:48 ET",
-        "pub_ts": 1796654916.0
       }
     ],
     "FPS": [
@@ -2578,6 +2616,13 @@
     ],
     "MU": [
       {
+        "title": "Micron Stock Suddenly Looks Immune to AI Jitters",
+        "url": "https://finance.yahoo.com/m/41ae127e-b447-35a4-8ecd-d9cb69c70320/micron-stock-suddenly-looks.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 06:30 ET",
+        "pub_ts": 1796902200.0
+      },
+      {
         "title": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
         "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-samsung-shares-jump-050554902.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2604,13 +2649,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 19:06 ET",
         "pub_ts": 1796861168.0
-      },
-      {
-        "title": "Micron, Sandisk or Western Digital? Only One Memory Stock Gets My Money Through 2027",
-        "url": "https://www.tikr.com/blog/micron-sandisk-or-western-digital-only-one-memory-stock-gets-my-money-through-2027?ref=yahoofinance&tlnk=yf-261209-37mg9h6q&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 18:45 ET",
-        "pub_ts": 1796859959.0
       }
     ],
     "SKHY": [
@@ -3496,7 +3534,7 @@
     "TLT": 1796905800.0028403,
     "SQQQ": 1796905357.363686,
     "GLD": 1796905357.363686,
-    "IGV": 1796904965.564322,
+    "IGV": 1796906575.8694518,
     "SOXS": 1796905684.5862334,
     "VIXY": 1796905357.363686,
     "NVDA": 1796905684.5862334,
@@ -3508,7 +3546,7 @@
     "MSFT": 1796905357.363686,
     "GOOGL": 1796905357.363686,
     "ASML": 1796905357.363686,
-    "KOSPI": 1796904965.564322,
+    "KOSPI": 1796906575.8694518,
     "META": 1796905357.363686,
     "AAPL": 1796905357.363686,
     "AMZN": 1796905357.363686,
@@ -3531,7 +3569,7 @@
     "SPCX": 1796905684.5862334,
     "RKLB": 1796905800.0028403,
     "FLY": 1796905800.0028403,
-    "LUNR": 1796904965.564322,
+    "LUNR": 1796906575.8694518,
     "NASA": 1796905800.0028403,
     "KO": 1796905800.0028403,
     "INTC": 1796905800.0028403,
@@ -3541,11 +3579,11 @@
     "CEG": 1796905357.363686,
     "TSLA": 1796905357.363686,
     "HPE": 1796905800.0028403,
-    "OKLO": 1796904965.564322,
-    "FPS": 1796904965.564322,
-    "MU": 1796904965.564322,
-    "SKHY": 1796904965.564322,
-    "WDC": 1796904965.564322,
+    "OKLO": 1796906575.8694518,
+    "FPS": 1796906575.8694518,
+    "MU": 1796906575.8694518,
+    "SKHY": 1796906575.8694518,
+    "WDC": 1796906575.8694518,
     "STX": 1796905107.880978,
     "MSTR": 1796905107.880978,
     "SNDK": 1796905107.880978,
@@ -3566,7 +3604,7 @@
     "ANT": 1796905684.5862334,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796905800.0028403,
-    "SKHYNIX": 1796904965.564322,
+    "SKHYNIX": 1796906575.8694518,
     "SAMSUNG": 1796905107.880978,
     "AEHR": 1796905684.5862334
   },
@@ -3586,10 +3624,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 50 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国11月核心CPI同比",
-    "minutes_left": 50,
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 48 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Core CPI m/m",
+    "minutes_left": 48,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
