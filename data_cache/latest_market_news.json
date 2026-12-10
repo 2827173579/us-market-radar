@@ -1,8 +1,28 @@
 {
-  "updated_at_ts": 1796862034.698,
-  "updated_at_et": "12-09 19:20 ET",
-  "updated_at_kst": "09:20 KST",
-  "macro_calendar": [],
+  "updated_at_ts": 1796862308.569,
+  "updated_at_et": "12-09 19:25 ET",
+  "updated_at_kst": "09:25 KST",
+  "macro_calendar": [
+    {
+      "event_id": "1599955",
+      "name": "美国FOMC利率决策(下限)",
+      "country": "美国",
+      "star": 5,
+      "pub_time_ts": 1796842800.0,
+      "pub_time_et": "12-09 14:00 ET",
+      "pub_time_bj": "03:00 BJ",
+      "pub_time_kst": "04:00 KST",
+      "previous": "3.75%",
+      "forecast": "4%",
+      "actual": "4%",
+      "unit": "%",
+      "status": "released",
+      "minutes_left": 0,
+      "impact_tone": "bearish",
+      "impact_note": "意外加息·立场偏鹰收紧（高估值成长股承压）",
+      "source": "wscn"
+    }
+  ],
   "macro_flashes": [
     {
       "id": "20261210081958011800",
@@ -924,8 +944,15 @@
         "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
         "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures%3A-nvidia.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 18:46 ET",
-        "pub_ts": 1796859979.0
+        "time": "12-09 19:19 ET",
+        "pub_ts": 1796861958.0
+      },
+      {
+        "title": "Nvidia Files Delayed 10-Q, Warns ‘Material’ Fines ‘Reasonably Possible’ On Taiwan Chip Export Review",
+        "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-files-delayed-10-q-warns-material-fines-reasonably-possible-on-taiwan-chip-export-review/cN5Zkj8R9De?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 19:01 ET",
+        "pub_ts": 1796860917.0
       },
       {
         "title": "Jensen Huang to be paid $1 a year, Nvidia says in delayed filing",
@@ -935,18 +962,11 @@
         "pub_ts": 1796859498.0
       },
       {
-        "title": "Nvidia cuts Jensen Huang’s pay to $1 in wake of ‘spy’ sex scandal",
-        "url": "https://uk.finance.yahoo.com/news/nvidia-cuts-jensen-huang-pay-233421812.html?.tsrc=rss",
+        "title": "Nvidia Still Needs to Solve 4 Legal Issues",
+        "url": "https://finance.yahoo.com/m/6ced6eac-793e-3bdf-8e0d-fa343f7ccfcd/nvidia-still-needs-to-solve-4.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-09 18:34 ET",
-        "pub_ts": 1796859261.0
-      },
-      {
-        "title": "Meet My Top 5 AI Stocks for 2027",
-        "url": "https://www.fool.com/investing/2026/12/09/meet-my-top-5-ai-stocks-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 18:28 ET",
-        "pub_ts": 1796858882.0
+        "time": "12-09 18:37 ET",
+        "pub_ts": 1796859420.0
       }
     ],
     "TSM": [
@@ -1980,6 +2000,13 @@
     ],
     "SPCX": [
       {
+        "title": "Musk Jealous? He Calls YouTube “the Best Dataset” for AI Training. That’s Alphabet’s Edge as Grok Imagine Gains Traction",
+        "url": "https://www.tikr.com/blog/musk-jealous-he-calls-youtube-the-best-dataset-for-ai-training-thats-alphabets-edge-as-grok-imagine-gains-traction?ref=yahoofinance&tlnk=yf-261209-mgcw8c46&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-09 18:35 ET",
+        "pub_ts": 1796859323.0
+      },
+      {
         "title": "Tesla Stock’s SpaceX Premium Is Fading Fast",
         "url": "https://finance.yahoo.com/m/1c5bd7c3-1239-398e-ba96-40a9d283f8e3/tesla-stock%E2%80%99s-spacex-premium.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2006,13 +2033,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 15:12 ET",
         "pub_ts": 1796847135.0
-      },
-      {
-        "title": "Musk’s Own SpaceX Lockup Ends “In June Next Year.” Tesla’s $2.9 Billion SpaceX Stake Gets Out First",
-        "url": "https://www.tikr.com/blog/musks-own-spacex-lockup-ends-in-june-next-year-teslas-2-9-billion-spacex-stake-gets-out-first?ref=yahoofinance&tlnk=yf-261209-42v24jmg&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 14:46 ET",
-        "pub_ts": 1796845584.0
       }
     ],
     "RKLB": [
@@ -3454,11 +3474,11 @@
     "SQQQ": 1796861953.969325,
     "GLD": 1796861953.969325,
     "IGV": 1796861953.969325,
-    "SOXS": 1796860629.788971,
+    "SOXS": 1796862308.5690074,
     "VIXY": 1796861953.969325,
-    "NVDA": 1796860629.788971,
-    "TSM": 1796860629.788971,
-    "AMD": 1796860629.788971,
+    "NVDA": 1796862308.5690074,
+    "TSM": 1796862308.5690074,
+    "AMD": 1796862308.5690074,
     "AVGO": 1796861319.7948983,
     "AMAT": 1796861953.969325,
     "QCOM": 1796861319.7948983,
@@ -3471,33 +3491,33 @@
     "AMZN": 1796861953.969325,
     "PLTR": 1796861953.969325,
     "CRWV": 1796861953.969325,
-    "NBIS": 1796860629.788971,
+    "NBIS": 1796862308.5690074,
     "NOW": 1796861953.969325,
-    "BE": 1796860629.788971,
-    "APLD": 1796860629.788971,
-    "VST": 1796860629.788971,
-    "COHR": 1796860629.788971,
-    "CRDO": 1796860629.788971,
-    "MRVL": 1796860629.788971,
-    "AXTI": 1796860629.788971,
-    "AAOI": 1796860629.788971,
-    "LITE": 1796860629.788971,
-    "GLW": 1796860629.788971,
-    "ASTS": 1796860629.788971,
-    "FN": 1796860629.788971,
-    "SPCX": 1796860629.788971,
-    "RKLB": 1796860629.788971,
-    "FLY": 1796860629.788971,
+    "BE": 1796862308.5690074,
+    "APLD": 1796862308.5690074,
+    "VST": 1796862308.5690074,
+    "COHR": 1796862308.5690074,
+    "CRDO": 1796862308.5690074,
+    "MRVL": 1796862308.5690074,
+    "AXTI": 1796862308.5690074,
+    "AAOI": 1796862308.5690074,
+    "LITE": 1796862308.5690074,
+    "GLW": 1796862308.5690074,
+    "ASTS": 1796862308.5690074,
+    "FN": 1796862308.5690074,
+    "SPCX": 1796862308.5690074,
+    "RKLB": 1796862308.5690074,
+    "FLY": 1796862308.5690074,
     "LUNR": 1796861319.7948983,
-    "NASA": 1796860629.788971,
-    "KO": 1796860733.4925752,
+    "NASA": 1796862308.5690074,
+    "KO": 1796862308.5690074,
     "INTC": 1796861008.9033883,
     "AXP": 1796861319.7948983,
     "VRT": 1796861953.969325,
     "DELL": 1796861953.969325,
     "CEG": 1796861953.969325,
     "TSLA": 1796861953.969325,
-    "HPE": 1796860733.4925752,
+    "HPE": 1796862308.5690074,
     "OKLO": 1796861008.9033883,
     "FPS": 1796861008.9033883,
     "MU": 1796861319.7948983,
@@ -3525,7 +3545,7 @@
     "TQQQ": 1796861319.7948983,
     "SKHYNIX": 1796861319.7948983,
     "SAMSUNG": 1796861319.7948983,
-    "AEHR": 1796860629.788971
+    "AEHR": 1796862308.5690074
   },
   "opex_shield": {
     "date": "2026-12-09",
@@ -3542,10 +3562,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "idle_with_flash",
-    "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
-    "detail": "⚡ 最新核心快讯 (19:19 ET / 08:19 BJ) [美联储]：银行准备金面临季节性压力，美联储可能在本周会议后不久公布准备金管理购买计划，但长期缩表改革仍在推进，货币政策执行面临双重考验。点击查看...",
-    "event_name": "",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国FOMC利率决策(下限)】· 公布值 4%（前值 3.75% / 预期 4%）",
+    "detail": "意外加息·立场偏鹰收紧（高估值成长股承压） · 12-09 14:00 ET / 04:00 KST",
+    "event_name": "美国FOMC利率决策(下限)",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-09",

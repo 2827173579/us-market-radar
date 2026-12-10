@@ -13151,9 +13151,25 @@
     "2026-12-10:SR_ANCHOR:KOSPI:R1:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796862018.6938622
+    },
+    "JIN10_FLASH:20261210081958011800": {
+      "device": "PC",
+      "ts": 1796862081.6838684
+    },
+    "2026-12-10:SR_ANCHOR:SAMSUNG:R1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796862092.667464
+    },
+    "2026-12-10:SR_ANCHOR:KOSPI:R1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796862310.8740118
+    },
+    "2026-12-10:SR_ANCHOR:KOSPI:R1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796862348.3178608
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796861981.584547,
-  "updated_at": "2026-12-10T00:21:18.060402+00:00"
+  "last_heartbeat_ts": 1796862091.0774033,
+  "updated_at": "2026-12-10T00:25:48.317924+00:00"
 }
