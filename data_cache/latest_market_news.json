@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796910404.884,
-  "updated_at_et": "12-10 08:46 ET",
-  "updated_at_kst": "22:46 KST",
+  "updated_at_ts": 1796910713.285,
+  "updated_at_et": "12-10 08:51 ET",
+  "updated_at_kst": "22:51 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,34 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210215143719800",
+      "title": "伦敦金属交易所（LME）：将近月借贷规则中的最低门槛从50%下调至30%，新规将于明天（…",
+      "summary": "伦敦金属交易所（LME）：将近月借贷规则中的最低门槛从50%下调至30%，新规将于明天（周五）起生效。",
+      "keywords": [
+        "伦敦金"
+      ],
+      "pub_ts": 1796910703.0,
+      "time_et": "12-10 08:51 ET",
+      "time_bj": "21:51 BJ",
+      "time_kst": "22:51 KST",
+      "time_display": "08:51 ET / 21:51 BJ"
+    },
+    {
+      "id": "20261210215039753800",
+      "title": "【CPI公布后 市场加大对美联储明年进一步加息的押注】 12月10日讯，周四，在美国政府…",
+      "summary": "【CPI公布后 市场加大对美联储明年进一步加息的押注】 12月10日讯，周四，在美国政府公布的数据显示11月CPI年率录得3.7%、符合市场预期后，市场加大了对美联储明年再加息两次的押注。与美联储政策利率挂钩的期货价格下跌，市场预计美联储明年1月加息25个基点的概率约为80%，3月再次加息25个基点的概率约为50%。",
+      "keywords": [
+        "美联储",
+        "加息",
+        "CPI"
+      ],
+      "pub_ts": 1796910639.0,
+      "time_et": "12-10 08:50 ET",
+      "time_bj": "21:50 BJ",
+      "time_kst": "22:50 KST",
+      "time_display": "08:50 ET / 21:50 BJ"
+    },
     {
       "id": "20261210214210658800",
       "title": "速递：美国11月CPI报告全文",
@@ -358,33 +386,6 @@
       "time_bj": "20:07 BJ",
       "time_kst": "21:07 KST",
       "time_display": "07:07 ET / 20:07 BJ"
-    },
-    {
-      "id": "20261210200545528800",
-      "title": "国际金走势或遭CPI逆转？核心通胀将成关键胜负手 | Live分析更新中",
-      "summary": "国际金后市走势仍取决CPI数据，油价下跌会否带来通胀惊喜？美元上涨风险可能尚未充分定价……",
-      "keywords": [
-        "CPI"
-      ],
-      "pub_ts": 1796904345.0,
-      "time_et": "12-10 07:05 ET",
-      "time_bj": "20:05 BJ",
-      "time_kst": "21:05 KST",
-      "time_display": "07:05 ET / 20:05 BJ"
-    },
-    {
-      "id": "20261210195958386800",
-      "title": "挂单报告：国际金关注一处上行押注 国际银留意两大多单区间",
-      "summary": "根据最新经纪商挂单数据，国际现货黄金触及3780大关，现价上方留意一处上行动能；国际现货白银关注两大多单密集区……点击查看最新报告",
-      "keywords": [
-        "现货黄金",
-        "黄金"
-      ],
-      "pub_ts": 1796903998.0,
-      "time_et": "12-10 06:59 ET",
-      "time_bj": "19:59 BJ",
-      "time_kst": "20:59 KST",
-      "time_display": "06:59 ET / 19:59 BJ"
     }
   ],
   "ticker_news": {
@@ -395,6 +396,13 @@
         "source": "Yahoo Finance",
         "time": "12-01 06:11 ET",
         "pub_ts": 1796123477.0
+      },
+      {
+        "title": "Stock Market Today: The Fed, Inflation, NVIDIA, and Jensen Huang Set to Make For a Volatile Morning",
+        "url": "https://247wallst.com/?p=1729135&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:24 ET",
+        "pub_ts": 1796909067.0
       },
       {
         "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
@@ -416,13 +424,6 @@
         "source": "Yahoo Finance",
         "time": "12-07 13:28 ET",
         "pub_ts": 1796668087.0
-      },
-      {
-        "title": "Dow Jones Today: What Investors Should Watch in Noontime Trading",
-        "url": "https://247wallst.com/investing/2026/12/07/dow-jones-today-what-investors-should-watch-in-noontime-trading/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-07 11:26 ET",
-        "pub_ts": 1796660789.0
       }
     ],
     "IWM": [
@@ -508,6 +509,13 @@
         "pub_ts": 1796836023.0
       },
       {
+        "title": "S&P 500 Today: NVIDIA-Backed Data Center Delay Rattles Markets",
+        "url": "https://247wallst.com/investing/2026/12/10/sp-500-today-nvidia-backed-data-center-delay-rattles-markets/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:20 ET",
+        "pub_ts": 1796908859.0
+      },
+      {
         "title": "Was JEPI's Calm 2022 Worth About $242,000?",
         "url": "https://www.trefis.com/stock/jepi/articles/632339/was-jepi-s-calm-2022-worth-about-242-000/2026-12-09?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -522,18 +530,11 @@
         "pub_ts": 1796829380.0
       },
       {
-        "title": "If You Ran Skyworks, What Would You Do?",
-        "url": "https://www.trefis.com/stock/swks/articles/632520/if-you-ran-skyworks-what-would-you-do/2026-12-10?.tsrc=rss",
+        "title": "Stock Market Today: The Fed, Inflation, NVIDIA, and Jensen Huang Set to Make For a Volatile Morning",
+        "url": "https://247wallst.com/?p=1729135&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 07:34 ET",
-        "pub_ts": 1796906094.0
-      },
-      {
-        "title": "Before You Buy Workday Stock, Settle This",
-        "url": "https://www.trefis.com/stock/wday/articles/632487/before-you-buy-workday-stock-settle-this/2026-12-10?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 06:46 ET",
-        "pub_ts": 1796903211.0
+        "time": "12-10 08:24 ET",
+        "pub_ts": 1796909067.0
       }
     ],
     "QQQ": [
@@ -1056,6 +1057,20 @@
     ],
     "AVGO": [
       {
+        "title": "Chip stocks mixed as market digests AI financing concerns, hawkish Fed signals",
+        "url": "https://finance.yahoo.com/markets/article/chip-stock-declines-as-market-digests-hawkish-fed-133138667.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:31 ET",
+        "pub_ts": 1796909498.0
+      },
+      {
+        "title": "Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles",
+        "url": "https://www.proactiveinvestors.com/companies/news/1103325/broadcom-beats-forecasts-and-lifts-ai-outlook-as-revenue-nearly-doubles-1103325.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:26 ET",
+        "pub_ts": 1796909160.0
+      },
+      {
         "title": "Stock Market Today: Dow Falls Ahead Of Inflation Report; Broadcom, Nvidia Are Key Market Movers (Live Coverage)",
         "url": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-falls.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1075,20 +1090,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 07:16 ET",
         "pub_ts": 1796904989.0
-      },
-      {
-        "title": "Citi just promoted this chip stock to top compute pick in 2027",
-        "url": "https://finance.yahoo.com/technology/articles/citi-just-promoted-chip-stock-115929352.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 06:59 ET",
-        "pub_ts": 1796903969.0
-      },
-      {
-        "title": "Social Buzz: Wallstreetbets Stocks Mostly Lower Pre-Bell Thursday; Broadcom to Advance, Adobe to Decline",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mostly-114300156.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 06:43 ET",
-        "pub_ts": 1796902980.0
       }
     ],
     "AMAT": [
@@ -1937,6 +1938,13 @@
     ],
     "ASTS": [
       {
+        "title": "ASTS vs. VSAT: Which Satellite Stock Holds More Promise Today?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/asts-vs-vsat-satellite-stock-123200042.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:32 ET",
+        "pub_ts": 1796905920.0
+      },
+      {
         "title": "AST SpaceMobile vs Rocket Lab: Which Space Stock Is Ready to Soar?",
         "url": "https://247wallst.com/investing/2026/12/09/ast-spacemobile-vs-rocket-lab-which-space-stock-is-ready-to-soar/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1963,13 +1971,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 08:45 ET",
         "pub_ts": 1796823914.0
-      },
-      {
-        "title": "AST SpaceMobile can't get enough rockets, so it's building one",
-        "url": "https://www.thestreet.com/investing/ast-spacemobile-building-own-rocket?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 19:37 ET",
-        "pub_ts": 1796776620.0
       }
     ],
     "FN": [
@@ -3128,6 +3129,13 @@
         "pub_ts": 1796900400.0
       },
       {
+        "title": "A Fintech VC Says AI and Stablecoins Make “a Perfect Storm” for Incumbents. Bad Sign for JPMorgan and Visa?",
+        "url": "https://www.tikr.com/blog/a-fintech-vc-says-ai-and-stablecoins-make-a-perfect-storm-for-incumbents-bad-sign-for-jpmorgan-and-visa?ref=yahoofinance&tlnk=yf-261210-3qfhg373&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:22 ET",
+        "pub_ts": 1796908956.0
+      },
+      {
         "title": "Chipotle stock soars as J.P. Morgan and Mizuho hike price targets",
         "url": "https://finance.yahoo.com/markets/stocks/articles/chipotle-stock-soars-j-p-123558975.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3147,13 +3155,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 07:10 ET",
         "pub_ts": 1796904605.0
-      },
-      {
-        "title": "Moderna to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-        "url": "https://finance.yahoo.com/healthcare/articles/moderna-present-45th-annual-j-120000198.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 07:00 ET",
-        "pub_ts": 1796904000.0
       }
     ],
     "WMT": [
@@ -3179,18 +3180,18 @@
         "pub_ts": 1796906730.0
       },
       {
+        "title": "Costco’s November Sales Rose 11.9%. At 53x Earnings, Thursday’s Report Has to Show Profits Keep Up",
+        "url": "https://www.tikr.com/blog/costco-stock-earnings-preview-margin-november-sales?ref=yahoofinance&tlnk=yf-261210-2grq334x&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 04:40 ET",
+        "pub_ts": 1796895614.0
+      },
+      {
         "title": "Revisiting Former Stock Picks Walmart, Armstrong World Industries, and Atlanta Braves Holdings",
         "url": "https://finance.yahoo.com/m/965e6d99-987a-375f-928e-ba11475731d1/revisiting-former-stock-picks.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 01:28 ET",
         "pub_ts": 1796884080.0
-      },
-      {
-        "title": "Walmart (WMT) Backs $500 Million Energy Deal And Adds Real Time Bank Payments",
-        "url": "https://finance.yahoo.com/energy/articles/walmart-wmt-backs-500-million-031958205.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 22:19 ET",
-        "pub_ts": 1796872798.0
       }
     ],
     "XOM": [
@@ -3223,11 +3224,11 @@
         "pub_ts": 1796489481.0
       },
       {
-        "title": "2 Oil Giants, 2 Different Bets Heading Into 2027. Which One Should You Buy?",
-        "url": "https://www.fool.com/investing/2026/12/05/2-oil-giants-2-different-bets-heading-into-2027-which-one-should-you-buy/?.tsrc=rss",
+        "title": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next",
+        "url": "https://247wallst.com/investing/2026/12/10/crude-oil-prices-today-whats-driving-wti-and-what-investors-should-watch-next-2/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-05 06:51 ET",
-        "pub_ts": 1796471462.0
+        "time": "12-10 08:26 ET",
+        "pub_ts": 1796909174.0
       }
     ],
     "PEP": [
@@ -3306,11 +3307,25 @@
     ],
     "ANT": [
       {
+        "title": "TIME's Person of the Year Dario Amodei manages stress by feeding chickens and talking to his horse",
+        "url": "https://finance.yahoo.com/markets/article/times-person-of-the-year-dario-amodei-manages-stress-by-feeding-chickens-and-talking-to-his-horse-134817991.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:48 ET",
+        "pub_ts": 1796910497.0
+      },
+      {
         "title": "303 million Anthropic shares are about to hit the market. Investors should be nervous.",
         "url": "https://finance.yahoo.com/markets/stocks/article/303-million-anthropic-shares-are-about-to-hit-the-market-investors-should-be-nervous-131458583.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 08:14 ET",
         "pub_ts": 1796908498.0
+      },
+      {
+        "title": "Anthropic Rated Outperform On Long-Term Enterprise Software Opportunity. New IPO Rises In Buy Zone.",
+        "url": "https://finance.yahoo.com/m/6817f147-f0b3-3843-be71-e37c4c49f314/anthropic-rated-outperform-on.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:35 ET",
+        "pub_ts": 1796909738.0
       },
       {
         "title": "Premarket movers: Birkenstock, Oxford Industries sink; Neocloud stocks slide",
@@ -3320,25 +3335,11 @@
         "pub_ts": 1796907893.0
       },
       {
-        "title": "Anthropic Rated Outperform On Long-Term Enterprise Software Opportunity. New IPO Rises In Buy Zone.",
-        "url": "https://finance.yahoo.com/m/6817f147-f0b3-3843-be71-e37c4c49f314/anthropic-rated-outperform-on.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 07:39 ET",
-        "pub_ts": 1796906378.0
-      },
-      {
         "title": "ANT Stock Alert: Anthropic Just Got Two Stunning 'Buy' Ratings",
         "url": "https://finance.yahoo.com/technology/ai/articles/ant-stock-alert-anthropic-just-123409726.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 07:34 ET",
         "pub_ts": 1796906049.0
-      },
-      {
-        "title": "Prediction: Anthropic Stock Will Do This After the Dec. 15 Lock-Up Expiration, According to History",
-        "url": "https://www.fool.com/investing/2026/12/10/prediction-anthropic-stock-will-do-this-after-the-dec-15-lock-up-expiration-according-to-history/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 07:24 ET",
-        "pub_ts": 1796905441.0
       }
     ],
     "XAUUSD": [
@@ -3472,16 +3473,16 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796909080.3769817,
-    "IWM": 1796909080.3769817,
-    "SOXX": 1796909080.3769817,
-    "SPY": 1796909080.3769817,
-    "QQQ": 1796909080.3769817,
-    "KORU": 1796909080.3769817,
-    "SOXL": 1796909080.3769817,
-    "SMH": 1796909080.3769817,
-    "KSTR": 1796909080.3769817,
-    "TLT": 1796909080.3769817,
+    "DIA": 1796910713.2851064,
+    "IWM": 1796910713.2851064,
+    "SOXX": 1796910713.2851064,
+    "SPY": 1796910713.2851064,
+    "QQQ": 1796910713.2851064,
+    "KORU": 1796910713.2851064,
+    "SOXL": 1796910713.2851064,
+    "SMH": 1796910713.2851064,
+    "KSTR": 1796910713.2851064,
+    "TLT": 1796910713.2851064,
     "SQQQ": 1796910082.0865767,
     "GLD": 1796910082.0865767,
     "IGV": 1796909705.0038033,
@@ -3490,9 +3491,9 @@
     "NVDA": 1796910305.3639257,
     "TSM": 1796910305.3639257,
     "AMD": 1796910305.3639257,
-    "AVGO": 1796909080.3769817,
+    "AVGO": 1796910713.2851064,
     "AMAT": 1796910082.0865767,
-    "QCOM": 1796909080.3769817,
+    "QCOM": 1796910713.2851064,
     "MSFT": 1796910082.0865767,
     "GOOGL": 1796910082.0865767,
     "ASML": 1796910082.0865767,
@@ -3514,13 +3515,13 @@
     "AAOI": 1796910305.3639257,
     "LITE": 1796910305.3639257,
     "GLW": 1796910305.3639257,
-    "ASTS": 1796909080.3769817,
+    "ASTS": 1796910713.2851064,
     "FN": 1796910305.3639257,
     "SPCX": 1796910305.3639257,
     "RKLB": 1796909438.8647609,
     "FLY": 1796909438.8647609,
     "LUNR": 1796909705.0038033,
-    "NASA": 1796909080.3769817,
+    "NASA": 1796910713.2851064,
     "KO": 1796909438.8647609,
     "INTC": 1796909438.8647609,
     "AXP": 1796909438.8647609,
@@ -3546,14 +3547,14 @@
     "MCD": 1796910305.3639257,
     "NKE": 1796910305.3639257,
     "V": 1796910305.3639257,
-    "JPM": 1796908906.1884243,
-    "WMT": 1796908906.1884243,
-    "XOM": 1796908906.1884243,
-    "PEP": 1796908906.1884243,
-    "CAT": 1796908906.1884243,
-    "ANT": 1796908906.1884243,
+    "JPM": 1796910713.2851064,
+    "WMT": 1796910713.2851064,
+    "XOM": 1796910713.2851064,
+    "PEP": 1796910713.2851064,
+    "CAT": 1796910713.2851064,
+    "ANT": 1796910713.2851064,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796909080.3769817,
+    "TQQQ": 1796910713.2851064,
     "SKHYNIX": 1796909705.0038033,
     "SAMSUNG": 1796910082.0865767,
     "AEHR": 1796910305.3639257

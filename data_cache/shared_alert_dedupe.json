@@ -13951,9 +13951,17 @@
     "JIN10_FLASH:20261210214210658800": {
       "device": "PC",
       "ts": 1796910227.3858387
+    },
+    "2026-12-10:SR_ANCHOR_PRE:TQQQ:S1:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796910609.0710201
+    },
+    "2026-12-10:XAUUSD/META:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796910759.6774988
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796910354.3867254,
-  "updated_at": "2026-12-10T13:45:54.386782+00:00"
+  "last_heartbeat_ts": 1796910447.0694454,
+  "updated_at": "2026-12-10T13:52:39.677575+00:00"
 }
