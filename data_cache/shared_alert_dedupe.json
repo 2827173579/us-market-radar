@@ -62,7 +62,7 @@
     },
     "2026-12-10:GLD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796920922.4411232
+      "ts": 1796921662.4670248
     },
     "2026-12-10:INTRADAY_CORRIDOR:SPY:ABOVE_P75": {
       "device": "PC",
@@ -491,9 +491,17 @@
     "2026-12-10:DEFENSIVE_FLIGHT:red:+4.7": {
       "device": "PC",
       "ts": 1796921411.268049
+    },
+    "2026-12-10:SR_ANCHOR:QQQ:S1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796921602.8620443
+    },
+    "2026-12-10:SR_ANCHOR:SPY:S2:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796921633.4671185
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796921507.766686,
-  "updated_at": "2026-12-10T16:51:47.766732+00:00"
+  "last_heartbeat_ts": 1796921584.8601327,
+  "updated_at": "2026-12-10T16:54:22.467071+00:00"
 }
