@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796908321.069,
-  "updated_at_et": "12-10 08:12 ET",
-  "updated_at_kst": "22:12 KST",
+  "updated_at_ts": 1796908453.405,
+  "updated_at_et": "12-10 08:14 ET",
+  "updated_at_kst": "22:14 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 18,
+      "minutes_left": 16,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 18,
+      "minutes_left": 16,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -1179,6 +1179,13 @@
     ],
     "MSFT": [
       {
+        "title": "Druva Extends FedRAMP Certified Services to Azure Government Workloads and Identity Systems",
+        "url": "https://finance.yahoo.com/technology/articles/druva-extends-fedramp-certified-services-130000630.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:00 ET",
+        "pub_ts": 1796907600.0
+      },
+      {
         "title": "Microsoft Shares Fall as Copilot, Azure and Microsoft 365 Concerns Mount",
         "url": "https://finance.yahoo.com/technology/articles/microsoft-shares-fall-copilot-azure-111840528.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1205,13 +1212,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 00:16 ET",
         "pub_ts": 1796879796.0
-      },
-      {
-        "title": "Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI",
-        "url": "https://www.marketbeat.com/instant-alerts/event-microsoft-says-large-copilot-deployments-rose-eightfold-as-companies-embrace-ai-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 19:13 ET",
-        "pub_ts": 1796861619.0
       }
     ],
     "GOOGL": [
@@ -1221,6 +1221,20 @@
         "source": "Yahoo Finance",
         "time": "12-10 07:00 ET",
         "pub_ts": 1796904000.0
+      },
+      {
+        "title": "Apple Is Up 29% This Year While Tech Slumps. Is It the New Coca-Cola for Long-Term Investors?",
+        "url": "https://247wallst.com/investing/2026/12/10/apple-is-up-29-this-year-while-tech-slumps-is-it-the-new-coca-cola-for-long-term-investors/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:47 ET",
+        "pub_ts": 1796906854.0
+      },
+      {
+        "title": "Are You Overpaying For Amazon Stock Versus Its Rivals?",
+        "url": "https://www.trefis.com/stock/amzn/articles/633551/are-you-overpaying-for-amazon-stock-versus-its-rivals/2026-12-10?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:45 ET",
+        "pub_ts": 1796906730.0
       },
       {
         "title": "What Sent Fervo Energy Stock Lower?",
@@ -1235,20 +1249,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 07:17 ET",
         "pub_ts": 1796905061.0
-      },
-      {
-        "title": "Broadcom Could Benefit From Google ‘Asking For More, Not Less,’ Citi Says, Naming AVGO Stock Its Top 2027 Chip Pick",
-        "url": "https://stocktwits.com/news-articles/markets/equity/broadcom-could-benefit-from-google-asking-for-more-not-less-citi-says-naming-avgo-stock-its-top-2027-chip-pick/cN5NT5DR9xf?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 07:16 ET",
-        "pub_ts": 1796904989.0
-      },
-      {
-        "title": "Celestica Cratered 47% in 6 Months: This Major Bank Predicts 125% Gains at Today’s Entry Point",
-        "url": "https://247wallst.com/investing/2026/12/10/celestica-cratered-47-in-6-months-this-major-bank-predicts-125-gains-at-todays-entry-point/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 07:15 ET",
-        "pub_ts": 1796904956.0
       }
     ],
     "ASML": [
@@ -1320,6 +1320,13 @@
     ],
     "META": [
       {
+        "title": "Are You Overpaying For Amazon Stock Versus Its Rivals?",
+        "url": "https://www.trefis.com/stock/amzn/articles/633551/are-you-overpaying-for-amazon-stock-versus-its-rivals/2026-12-10?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:45 ET",
+        "pub_ts": 1796906730.0
+      },
+      {
         "title": "Elon Musk Issues Grave Warning About Financing After Nscale Pauses A Crucial West Virginia Data Center For Anthropic",
         "url": "https://247wallst.com/investing/2026/12/10/elon-musk-issues-grave-warning-about-financing-after-nscale-pauses-a-crucial-west-virginia-data-center-for-anthropic/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1346,13 +1353,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 20:34 ET",
         "pub_ts": 1796866442.0
-      },
-      {
-        "title": "Meta Platforms (META) Stock Sinks As Market Gains: Here's Why",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-stock-sinks-214505599.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:45 ET",
-        "pub_ts": 1796852705.0
       }
     ],
     "AAPL": [
@@ -1362,6 +1362,13 @@
         "source": "Yahoo Finance",
         "time": "12-10 06:00 ET",
         "pub_ts": 1796900400.0
+      },
+      {
+        "title": "Apple Is Up 29% This Year While Tech Slumps. Is It the New Coca-Cola for Long-Term Investors?",
+        "url": "https://247wallst.com/investing/2026/12/10/apple-is-up-29-this-year-while-tech-slumps-is-it-the-new-coca-cola-for-long-term-investors/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:47 ET",
+        "pub_ts": 1796906854.0
       },
       {
         "title": "TSMC Sales Jump Nearly 64% as Nvidia and Apple Supplier Rides AI Boom",
@@ -1383,16 +1390,16 @@
         "source": "Yahoo Finance",
         "time": "12-09 17:49 ET",
         "pub_ts": 1796856598.0
-      },
-      {
-        "title": "Morgan Stanley Raises Its Apple Target to $373. Is It Still Too Low?",
-        "url": "https://www.tikr.com/blog/morgan-stanley-raises-its-apple-target-to-373-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261210-f9wvm499&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 17:23 ET",
-        "pub_ts": 1796854990.0
       }
     ],
     "AMZN": [
+      {
+        "title": "Are You Overpaying For Amazon Stock Versus Its Rivals?",
+        "url": "https://www.trefis.com/stock/amzn/articles/633551/are-you-overpaying-for-amazon-stock-versus-its-rivals/2026-12-10?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:45 ET",
+        "pub_ts": 1796906730.0
+      },
       {
         "title": "Fund Favorite Aramark Joins Nvidia, Amazon On Fortune AIQ 75",
         "url": "https://finance.yahoo.com/m/9e2390f1-4ec6-3eb1-aa1a-8cd78f998373/fund-favorite-aramark-joins.html?.tsrc=rss",
@@ -1420,13 +1427,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 05:50 ET",
         "pub_ts": 1796899806.0
-      },
-      {
-        "title": "Apple and Amazon Are by Far the Best-Performing “Magnificent Seven” Stocks This Year. Here’s the Better Buy for 2027.",
-        "url": "https://www.fool.com/investing/2026/12/10/apple-and-amazon-are-by-far-the-best-performing-magnificent-seven-stocks-this-year-heres-the-better-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 05:25 ET",
-        "pub_ts": 1796898302.0
       }
     ],
     "PLTR": [
@@ -2726,6 +2726,13 @@
     ],
     "MSTR": [
       {
+        "title": "Since BlackRock’s Bitcoin ETF Launched, Bitcoin Is Flat. Gold Is Up 89%. Bad News for Strategy",
+        "url": "https://www.tikr.com/blog/since-blackrocks-bitcoin-etf-launched-bitcoin-is-flat-gold-is-up-89-bad-news-for-strategy?ref=yahoofinance&tlnk=yf-261210-9pp77qhf&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:35 ET",
+        "pub_ts": 1796906131.0
+      },
+      {
         "title": "Strategy Faces a $5.9B Debt Cliff While Riot Unlocks $9.8B in AI Deals in Early 2027—One Balance Sheet Is Built to Break",
         "url": "https://247wallst.com/investing/2026/12/10/strategy-faces-a-5-9b-debt-cliff-while-riot-unlocks-9-8b-in-ai-deals-in-early-2027-one-balance-sheet-is-built-to-break/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2752,13 +2759,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:42 ET",
         "pub_ts": 1796827349.0
-      },
-      {
-        "title": "Michael Burry Called Bitcoin ‘Rat Poison.’ A 60-Year-Old Who Bought 1,000 Strategy Shares at $59 Just Watched It Jump 8% Anyway. Here’s How Much His Gain Has Grown",
-        "url": "https://247wallst.com/investing/2026/12/09/michael-burry-called-bitcoin-rat-poison-a-60-year-old-who-bought-1000-strategy-shares-at-59-just-watched-it-jump-8-anyway-heres-how-much-his-gain-has-grown/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:58 ET",
-        "pub_ts": 1796839087.0
       }
     ],
     "SNDK": [
@@ -2837,6 +2837,27 @@
     ],
     "BTC-USD": [
       {
+        "title": "Stock Market Today: Dow Falls Ahead Of Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
+        "url": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-falls.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:59 ET",
+        "pub_ts": 1796907573.0
+      },
+      {
+        "title": "What Is The Biggest Risk To Cipher Digital Stock?",
+        "url": "https://www.trefis.com/stock/cifr/articles/633549/what-is-the-biggest-risk-to-cipher-digital-stock/2026-12-10?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:37 ET",
+        "pub_ts": 1796906220.0
+      },
+      {
+        "title": "Since BlackRock’s Bitcoin ETF Launched, Bitcoin Is Flat. Gold Is Up 89%. Bad News for Strategy",
+        "url": "https://www.tikr.com/blog/since-blackrocks-bitcoin-etf-launched-bitcoin-is-flat-gold-is-up-89-bad-news-for-strategy?ref=yahoofinance&tlnk=yf-261210-9pp77qhf&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:35 ET",
+        "pub_ts": 1796906131.0
+      },
+      {
         "title": "Strategy Faces a $5.9B Debt Cliff While Riot Unlocks $9.8B in AI Deals in Early 2027—One Balance Sheet Is Built to Break",
         "url": "https://247wallst.com/investing/2026/12/10/strategy-faces-a-5-9b-debt-cliff-while-riot-unlocks-9-8b-in-ai-deals-in-early-2027-one-balance-sheet-is-built-to-break/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2849,27 +2870,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 07:07 ET",
         "pub_ts": 1796904439.0
-      },
-      {
-        "title": "GameStop Sold All Its Bitcoin, But It Never Really Held It",
-        "url": "https://thewolfden.substack.com/p/gamestop-sold-all-its-bitcoin-but?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 07:02 ET",
-        "pub_ts": 1796904138.0
-      },
-      {
-        "title": "How a Government-Owned Swiss Bank Overtook HSBC and BNY in Crypto Banking",
-        "url": "https://beincrypto.com/swiss-bank-overtakes-hsbc-bny-crypto-banking/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 07:00 ET",
-        "pub_ts": 1796904000.0
-      },
-      {
-        "title": "Nvidia, Broadcom, Sandisk, Adobe, and More Stocks That Explain Today’s Market",
-        "url": "https://finance.yahoo.com/m/e827d167-42d3-3bfd-b671-dd0fa6a8ae01/nvidia%2C-broadcom%2C-sandisk%2C.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 06:41 ET",
-        "pub_ts": 1796902860.0
       }
     ],
     "COIN": [
@@ -3494,28 +3494,28 @@
     "SMH": 1796907573.9774945,
     "KSTR": 1796907573.9774945,
     "TLT": 1796907573.9774945,
-    "SQQQ": 1796906924.6602743,
-    "GLD": 1796906924.6602743,
+    "SQQQ": 1796908453.404613,
+    "GLD": 1796908453.404613,
     "IGV": 1796908202.5602345,
     "SOXS": 1796907189.0757205,
-    "VIXY": 1796906924.6602743,
+    "VIXY": 1796908453.404613,
     "NVDA": 1796907189.0757205,
     "TSM": 1796907189.0757205,
     "AMD": 1796907189.0757205,
     "AVGO": 1796907573.9774945,
-    "AMAT": 1796906924.6602743,
+    "AMAT": 1796908453.404613,
     "QCOM": 1796907573.9774945,
-    "MSFT": 1796906924.6602743,
-    "GOOGL": 1796906924.6602743,
-    "ASML": 1796906924.6602743,
+    "MSFT": 1796908453.404613,
+    "GOOGL": 1796908453.404613,
+    "ASML": 1796908453.404613,
     "KOSPI": 1796908202.5602345,
-    "META": 1796906924.6602743,
-    "AAPL": 1796906924.6602743,
-    "AMZN": 1796906924.6602743,
-    "PLTR": 1796906924.6602743,
-    "CRWV": 1796906924.6602743,
+    "META": 1796908453.404613,
+    "AAPL": 1796908453.404613,
+    "AMZN": 1796908453.404613,
+    "PLTR": 1796908453.404613,
+    "CRWV": 1796908453.404613,
     "NBIS": 1796907189.0757205,
-    "NOW": 1796906924.6602743,
+    "NOW": 1796908453.404613,
     "BE": 1796907189.0757205,
     "APLD": 1796907189.0757205,
     "VST": 1796907189.0757205,
@@ -3536,22 +3536,22 @@
     "KO": 1796907692.0654953,
     "INTC": 1796907573.9774945,
     "AXP": 1796907692.0654953,
-    "VRT": 1796906924.6602743,
-    "DELL": 1796906924.6602743,
-    "CEG": 1796906924.6602743,
-    "TSLA": 1796906924.6602743,
+    "VRT": 1796908453.404613,
+    "DELL": 1796908453.404613,
+    "CEG": 1796908453.404613,
+    "TSLA": 1796908453.404613,
     "HPE": 1796907692.0654953,
     "OKLO": 1796908202.5602345,
     "FPS": 1796908202.5602345,
     "MU": 1796908202.5602345,
     "SKHY": 1796908202.5602345,
     "WDC": 1796908202.5602345,
-    "STX": 1796906924.6602743,
-    "MSTR": 1796906924.6602743,
-    "SNDK": 1796906924.6602743,
-    "CRWD": 1796906924.6602743,
-    "BTC-USD": 1796906924.6602743,
-    "COIN": 1796906924.6602743,
+    "STX": 1796908453.404613,
+    "MSTR": 1796908453.404613,
+    "SNDK": 1796908453.404613,
+    "CRWD": 1796908453.404613,
+    "BTC-USD": 1796908453.404613,
+    "COIN": 1796908453.404613,
     "LLY": 1796907056.6643205,
     "ORCL": 1796907056.6643205,
     "MRNA": 1796907056.6643205,
@@ -3567,7 +3567,7 @@
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796907573.9774945,
     "SKHYNIX": 1796908202.5602345,
-    "SAMSUNG": 1796906924.6602743,
+    "SAMSUNG": 1796908453.404613,
     "AEHR": 1796907189.0757205
   },
   "opex_shield": {
@@ -3586,10 +3586,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 18 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 16 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 18,
+    "minutes_left": 16,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
