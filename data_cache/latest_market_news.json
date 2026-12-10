@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796888468.204,
-  "updated_at_et": "12-10 02:41 ET",
-  "updated_at_kst": "16:41 KST",
+  "updated_at_ts": 1796888597.583,
+  "updated_at_et": "12-10 02:43 ET",
+  "updated_at_kst": "16:43 KST",
   "macro_calendar": [
     {
       "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 349,
+      "minutes_left": 347,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 349,
+      "minutes_left": 347,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -55,7 +55,7 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 349,
+      "minutes_left": 347,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
@@ -74,13 +74,29 @@
       "actual": "待公布",
       "unit": "",
       "status": "upcoming",
-      "minutes_left": 349,
+      "minutes_left": 347,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210154211679800",
+      "title": "【期货盯盘神器专属文章】欧美盘中关注：美联储如期加息25个基点，点阵图却暗示明年还要再加…",
+      "summary": "【期货盯盘神器专属文章】欧美盘中关注：美联储如期加息25个基点，点阵图却暗示明年还要再加两次，主席沃什更直言别指望央行救市。Saxo Bank指出，金价决议夜先跌近100美元再强力反弹，美元回落、美债曲线创2024年底以来最平。今晚美国11月CPI出炉，加息路径会就此改写吗？点击了解。",
+      "keywords": [
+        "美联储",
+        "加息",
+        "CPI",
+        "美债"
+      ],
+      "pub_ts": 1796888531.0,
+      "time_et": "12-10 02:42 ET",
+      "time_bj": "15:42 BJ",
+      "time_kst": "16:42 KST",
+      "time_display": "02:42 ET / 15:42 BJ"
+    },
     {
       "id": "20261210153302398800",
       "title": "整理：A股每日市场要闻回顾（2026-12-10）",
@@ -419,23 +435,6 @@
       "time_bj": "13:37 BJ",
       "time_kst": "14:37 KST",
       "time_display": "00:37 ET / 13:37 BJ"
-    },
-    {
-      "id": "20261210133515042800",
-      "title": "才加两次息，债市就怕美联储下手太重？",
-      "summary": "加息如期而至，美债收益率却反着走，一场倒挂把债市警告摆上台面。美联储说明年还能继续加，市场却有另一番顾虑。这场分歧，最终会怎样传到黄金和美股身上？",
-      "keywords": [
-        "美联储",
-        "加息",
-        "美债",
-        "美股",
-        "黄金"
-      ],
-      "pub_ts": 1796880915.0,
-      "time_et": "12-10 00:35 ET",
-      "time_bj": "13:35 BJ",
-      "time_kst": "14:35 KST",
-      "time_display": "00:35 ET / 13:35 BJ"
     }
   ],
   "ticker_news": {
@@ -3625,10 +3624,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 349 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 347 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国Core CPI m/m",
-    "minutes_left": 349,
+    "minutes_left": 347,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
