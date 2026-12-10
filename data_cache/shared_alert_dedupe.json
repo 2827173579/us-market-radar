@@ -87,9 +87,29 @@
     "2026-12-10:XAUUSD/NKE:5M_ENTRY": {
       "device": "PC",
       "ts": 1796914115.25907
+    },
+    "JIN10_FLASH:20261210224232306800": {
+      "device": "PC",
+      "ts": 1796914119.6354592
+    },
+    "2026-12-10:BLUE_BAND:SOXX:FALL_BELOW_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796914132.929773
+    },
+    "2026-12-10:SR_ANCHOR:SOXS:R1:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796914133.7310636
+    },
+    "2026-12-10:BLUE_BAND:SOXX:BREAK_ABOVE_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796914147.4587364
+    },
+    "KOL_OPEN:2026-12-10:KOL_AMAT_SHORT_2026-12-10_1": {
+      "device": "PC",
+      "ts": 1796914189.8827603
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796914049.681325,
-  "updated_at": "2026-12-10T14:48:35.259117+00:00"
+  "last_heartbeat_ts": 1796914128.571917,
+  "updated_at": "2026-12-10T14:49:49.882797+00:00"
 }
