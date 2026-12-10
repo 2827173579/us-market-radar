@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796934405.669,
-  "updated_at_et": "12-10 15:26 ET",
-  "updated_at_kst": "05:26 KST",
+  "updated_at_ts": 1796934659.112,
+  "updated_at_et": "12-10 15:30 ET",
+  "updated_at_kst": "05:30 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,21 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211042953886800",
+      "title": "道指扩大跌幅至3%，标普500指数跌2.8%，纳指跌2.9%。",
+      "summary": "道指扩大跌幅至3%，标普500指数跌2.8%，纳指跌2.9%。",
+      "keywords": [
+        "标普",
+        "纳指",
+        "道指"
+      ],
+      "pub_ts": 1796934593.0,
+      "time_et": "12-10 15:29 ET",
+      "time_bj": "04:29 BJ",
+      "time_kst": "05:29 KST",
+      "time_display": "15:29 ET / 04:29 BJ"
+    },
     {
       "id": "20261211034231762800",
       "title": "【AI钱荒前兆？Nscale考虑出售旗舰数据中心项目】 12月11日讯，据英国金融时报援…",
@@ -396,20 +411,6 @@
       "time_bj": "23:20 BJ",
       "time_kst": "00:20 KST",
       "time_display": "10:20 ET / 23:20 BJ"
-    },
-    {
-      "id": "20261210231101412800",
-      "title": "汇丰控股预计美联储将在2027年3月加息25个基点，此前预测为维持不变。",
-      "summary": "汇丰控股预计美联储将在2027年3月加息25个基点，此前预测为维持不变。",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796915461.0,
-      "time_et": "12-10 10:11 ET",
-      "time_bj": "23:11 BJ",
-      "time_kst": "00:11 KST",
-      "time_display": "10:11 ET / 23:11 BJ"
     }
   ],
   "ticker_news": {
@@ -1731,18 +1732,18 @@
         "pub_ts": 1796748300.0
       },
       {
+        "title": "Applied Optoelectronics Drops 6% and Is Down 33% in a Month as AI Networking Stocks Get Swept Up in the Tech Selloff",
+        "url": "https://247wallst.com/investing/2026/12/10/applied-optoelectronics-drops-6-and-is-down-33-in-a-month-as-ai-networking-stocks-get-swept-up-in-the-tech-selloff/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 14:56 ET",
+        "pub_ts": 1796932619.0
+      },
+      {
         "title": "A 60-Year-Old Who Bought 1,000 Marvell Shares at $92 Just Watched It Rise 3% After CEO Matt Murphy Defended the Lumentum Deal to Jim Cramer. Here’s How Much His Gain Has Grown",
         "url": "https://247wallst.com/investing/2026/12/09/a-60-year-old-who-bought-1000-marvell-shares-at-92-just-watched-it-rise-3-after-ceo-matt-murphy-defended-the-lumentum-deal-to-jim-cramer-heres-how-much-his-gain-has-grown/?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-09 10:56 ET",
         "pub_ts": 1796831816.0
-      },
-      {
-        "title": "Marvell Rises 3% as CEO Defends Lumentum Deal on Mad Money",
-        "url": "https://www.tikr.com/blog/marvell-rises-3-as-ceo-defends-lumentum-deal-on-mad-money?ref=yahoofinance&tlnk=yf-261209-c8xrx7wc&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:18 ET",
-        "pub_ts": 1796829511.0
       }
     ],
     "CRDO": [
@@ -1858,6 +1859,13 @@
     ],
     "AAOI": [
       {
+        "title": "Applied Optoelectronics Drops 6% and Is Down 33% in a Month as AI Networking Stocks Get Swept Up in the Tech Selloff",
+        "url": "https://247wallst.com/investing/2026/12/10/applied-optoelectronics-drops-6-and-is-down-33-in-a-month-as-ai-networking-stocks-get-swept-up-in-the-tech-selloff/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 14:56 ET",
+        "pub_ts": 1796932619.0
+      },
+      {
         "title": "Applied Optoelectronics Sinks 14% in a Week in the AI Selloff. Its Hyperscaler Deals Are Take-or-Pay. Time to Buy?",
         "url": "https://www.tikr.com/blog/applied-optoelectronics-sinks-14-in-a-week-in-the-ai-selloff-its-hyperscaler-deals-are-take-or-pay-time-to-buy?ref=yahoofinance&tlnk=yf-261210-37cwvr84&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1884,13 +1892,6 @@
         "source": "Yahoo Finance",
         "time": "12-05 09:05 ET",
         "pub_ts": 1796479536.0
-      },
-      {
-        "title": "Sandisk, Strategy Suffer Brutal November Stock Selloff",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-strategy-suffer-brutal-november-131615237.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-03 08:16 ET",
-        "pub_ts": 1796303775.0
       }
     ],
     "LITE": [
@@ -2050,6 +2051,20 @@
         "pub_ts": 1796925682.0
       },
       {
+        "title": "Musk: Starship’s 100 Tons Will “Cost Less Than a Rocket” Built for Half a Ton. Rocket Lab Has a Problem",
+        "url": "https://www.tikr.com/blog/musk-starships-100-tons-will-cost-less-than-a-rocket-built-for-half-a-ton-rocket-lab-has-a-problem?ref=yahoofinance&tlnk=yf-261210-h4xp75m6&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 15:10 ET",
+        "pub_ts": 1796933454.0
+      },
+      {
+        "title": "Jefferies’ Sheila Kahyaoglu Has a $210 Target on SpaceX. The Stock Is Down 14% Since Its June Debut, and Her Case Rests on the AI Buildout",
+        "url": "https://247wallst.com/investing/2026/12/10/jefferies-sheila-kahyaoglu-has-a-210-target-on-spacex-the-stock-is-down-14-since-its-june-debut-and-her-case-rests-on-the-ai-buildout/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 15:02 ET",
+        "pub_ts": 1796932971.0
+      },
+      {
         "title": "Tesla Stocks Climb 3.15% as StoneX Reiterates Buy After SpaceX Merger Collapse",
         "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-climb-3-15-193453641.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2062,20 +2077,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 13:39 ET",
         "pub_ts": 1796927980.0
-      },
-      {
-        "title": "Musk Says the Data Center Debt Crisis Is “Already Here.” That’s Bad News for CoreWeave and Nebius",
-        "url": "https://www.tikr.com/blog/musk-says-the-data-center-debt-crisis-is-already-here-thats-bad-news-for-coreweave-and-nebius?ref=yahoofinance&tlnk=yf-261210-422p45hf&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 13:24 ET",
-        "pub_ts": 1796927093.0
-      },
-      {
-        "title": "How Jeff Bezos’ Blue Origin Plans to Challenge SpaceX in 2027",
-        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64049036/blue-origin-spacex-launch-competition?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 13:00 ET",
-        "pub_ts": 1796925607.0
       }
     ],
     "RKLB": [
@@ -2857,6 +2858,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Bitcoin Is Headed for Its First Back-to-Back Losing Years. What Comes Next?",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/10/bitcoin-is-headed-for-its-first-back-to-back-losing-years-what-comes-next/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 15:13 ET",
+        "pub_ts": 1796933638.0
+      },
+      {
         "title": "What is the HOLD Act? Scott Melker on Lummis' bitcoin ETF bill",
         "url": "https://finance.yahoo.com/video/hold-act-scott-melker-lummis-200000679.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2864,32 +2872,25 @@
         "pub_ts": 1796932800.0
       },
       {
+        "title": "JPMorgan Leaves Bitcoin Out of Its 2027 Outlook, Weeks After Tipping It to Beat Gold",
+        "url": "https://beincrypto.com/jpmorgan-2027-outlook-gold-bitcoin/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 15:00 ET",
+        "pub_ts": 1796932800.0
+      },
+      {
+        "title": "Could You Soon Hold XRP in the Same Brokerage Account as Your Stocks?",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/10/could-you-soon-hold-xrp-in-the-same-brokerage-account-as-your-stocks/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 14:57 ET",
+        "pub_ts": 1796932637.0
+      },
+      {
         "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
         "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 14:46 ET",
         "pub_ts": 1796931963.0
-      },
-      {
-        "title": "Bitcoin Slides Below $48K as US Inflation Weighs on Crypto",
-        "url": "https://www.cryptoprowl.com/releases/bitcoin-slides-below-48k-as-us-inflation-weighs-on-crypto-8339?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 14:38 ET",
-        "pub_ts": 1796931480.0
-      },
-      {
-        "title": "Coinbase Flags Big Wallet Moves as It Sets Jan. 19 Quantum Target for Custodied Bitcoin",
-        "url": "https://unchainedcrypto.com/coinbase-flags-big-wallet-moves-as-it-sets-jan-19-quantum-target-for-custodied-bitcoin/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 14:30 ET",
-        "pub_ts": 1796931000.0
-      },
-      {
-        "title": "Coinbase Stocks Fall 4.23% as Bitcoin Slides Back Below $48,000",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-stocks-fall-4-23-190209946.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 14:02 ET",
-        "pub_ts": 1796929329.0
       }
     ],
     "COIN": [
@@ -2968,6 +2969,13 @@
     ],
     "ORCL": [
       {
+        "title": "Oracle Stocks Climb 3.02% as AI Financing Scare Spreads Before December 14 Earnings",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-climb-3-02-200921896.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 15:09 ET",
+        "pub_ts": 1796933361.0
+      },
+      {
         "title": "Oracle Before Q2 Earnings: Should You Buy, Sell or Hold the Stock?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-q2-earnings-buy-sell-152900152.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2994,13 +3002,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 10:15 ET",
         "pub_ts": 1796915718.0
-      },
-      {
-        "title": "What's Going To Happen With Oracle Stock By March?",
-        "url": "https://www.trefis.com/stock/orcl/articles/633601/what-s-going-to-happen-with-oracle-stock-by-march/2026-12-10?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:49 ET",
-        "pub_ts": 1796910587.0
       }
     ],
     "MRNA": [
@@ -3504,11 +3505,11 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796933002.2850711,
-    "IWM": 1796933002.2850711,
+    "DIA": 1796934659.1124594,
+    "IWM": 1796934659.1124594,
     "SOXX": 1796933470.9079697,
-    "SPY": 1796933002.2850711,
-    "QQQ": 1796933002.2850711,
+    "SPY": 1796934659.1124594,
+    "QQQ": 1796934659.1124594,
     "KORU": 1796933470.9079697,
     "SOXL": 1796933470.9079697,
     "SMH": 1796933470.9079697,
@@ -3534,21 +3535,21 @@
     "AMZN": 1796934405.66904,
     "PLTR": 1796934405.66904,
     "CRWV": 1796934405.66904,
-    "NBIS": 1796933002.2850711,
+    "NBIS": 1796934659.1124594,
     "NOW": 1796934405.66904,
-    "BE": 1796933002.2850711,
-    "APLD": 1796933002.2850711,
-    "VST": 1796933002.2850711,
-    "COHR": 1796933002.2850711,
-    "CRDO": 1796933002.2850711,
-    "MRVL": 1796933002.2850711,
-    "AXTI": 1796933002.2850711,
-    "AAOI": 1796933002.2850711,
-    "LITE": 1796933002.2850711,
-    "GLW": 1796933002.2850711,
+    "BE": 1796934659.1124594,
+    "APLD": 1796934659.1124594,
+    "VST": 1796934659.1124594,
+    "COHR": 1796934659.1124594,
+    "CRDO": 1796934659.1124594,
+    "MRVL": 1796934659.1124594,
+    "AXTI": 1796934659.1124594,
+    "AAOI": 1796934659.1124594,
+    "LITE": 1796934659.1124594,
+    "GLW": 1796934659.1124594,
     "ASTS": 1796933470.9079697,
-    "FN": 1796933002.2850711,
-    "SPCX": 1796933002.2850711,
+    "FN": 1796934659.1124594,
+    "SPCX": 1796934659.1124594,
     "RKLB": 1796933789.375712,
     "FLY": 1796933789.375712,
     "LUNR": 1796933789.375712,
@@ -3567,13 +3568,13 @@
     "SKHY": 1796933789.375712,
     "WDC": 1796933789.375712,
     "STX": 1796934405.66904,
-    "MSTR": 1796933002.2850711,
+    "MSTR": 1796934659.1124594,
     "SNDK": 1796934405.66904,
-    "CRWD": 1796933002.2850711,
-    "BTC-USD": 1796933002.2850711,
-    "COIN": 1796933002.2850711,
+    "CRWD": 1796934659.1124594,
+    "BTC-USD": 1796934659.1124594,
+    "COIN": 1796934659.1124594,
     "LLY": 1796933470.9079697,
-    "ORCL": 1796933002.2850711,
+    "ORCL": 1796934659.1124594,
     "MRNA": 1796933470.9079697,
     "MCD": 1796933470.9079697,
     "NKE": 1796933470.9079697,
@@ -3585,9 +3586,9 @@
     "CAT": 1796933470.9079697,
     "ANT": 1796933470.9079697,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796933002.2850711,
+    "TQQQ": 1796934659.1124594,
     "SKHYNIX": 1796933789.375712,
-    "SAMSUNG": 1796933002.2850711,
+    "SAMSUNG": 1796934659.1124594,
     "AEHR": 1796934405.66904
   },
   "opex_shield": {
