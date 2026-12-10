@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796892651.668,
-  "updated_at_et": "12-10 03:50 ET",
-  "updated_at_kst": "17:50 KST",
+  "updated_at_ts": 1796892761.77,
+  "updated_at_et": "12-10 03:52 ET",
+  "updated_at_kst": "17:52 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 280,
+      "minutes_left": 278,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 280,
+      "minutes_left": 278,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -965,18 +965,25 @@
     ],
     "NVDA": [
       {
+        "title": "Asian stocks lifted by Fed rate optimism after latest hike",
+        "url": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-lifted-fed-rate-023304729.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 03:31 ET",
+        "pub_ts": 1796891478.0
+      },
+      {
+        "title": "LTM Named a Leader Across All Three Quadrants in ISG Provider Lens® NVIDIA Ecosystem 2026 U.S. Report",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ltm-named-leader-across-three-083000104.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 03:30 ET",
+        "pub_ts": 1796891400.0
+      },
+      {
         "title": "Dan Ives Cuts Jensen Huang’s Odds Of Staying Nvidia CEO To 70% — Sees A Decision Within 4 Weeks",
         "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-cuts-jensen-huang-odds-nvidia-ceo-sees-decision-within-4-weeks/cN5ZwhSR9Dy?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 03:04 ET",
         "pub_ts": 1796889877.0
-      },
-      {
-        "title": "Asian stocks lifted by Fed rate optimism after latest hike",
-        "url": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-lifted-fed-rate-023304729.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 02:20 ET",
-        "pub_ts": 1796887212.0
       },
       {
         "title": "Michael Burry Names His Suspect In Nvidia’s Pay-Later Mystery — Gene Munster Calls The 10-Q A ‘Material Positive’",
@@ -991,13 +998,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 01:51 ET",
         "pub_ts": 1796885462.0
-      },
-      {
-        "title": "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
-        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-doubles-down-on-xe-beam-crsp-ktos-stocks-offloads-amd-nvda-pltr-shop/cN5ZMh2R9Ds?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 01:50 ET",
-        "pub_ts": 1796885435.0
       }
     ],
     "TSM": [
@@ -3505,11 +3505,11 @@
     "SQQQ": 1796892339.587803,
     "GLD": 1796892339.587803,
     "IGV": 1796892339.587803,
-    "SOXS": 1796891260.394638,
+    "SOXS": 1796892761.770129,
     "VIXY": 1796892339.587803,
-    "NVDA": 1796891260.394638,
-    "TSM": 1796891260.394638,
-    "AMD": 1796891260.394638,
+    "NVDA": 1796892761.770129,
+    "TSM": 1796892761.770129,
+    "AMD": 1796892761.770129,
     "AVGO": 1796891711.1878932,
     "AMAT": 1796892339.587803,
     "QCOM": 1796891982.0731614,
@@ -3522,33 +3522,33 @@
     "AMZN": 1796892339.587803,
     "PLTR": 1796892339.587803,
     "CRWV": 1796892339.587803,
-    "NBIS": 1796891260.394638,
+    "NBIS": 1796892761.770129,
     "NOW": 1796892339.587803,
-    "BE": 1796891260.394638,
-    "APLD": 1796891260.394638,
-    "VST": 1796891260.394638,
-    "COHR": 1796891260.394638,
-    "CRDO": 1796891260.394638,
-    "MRVL": 1796891260.394638,
-    "AXTI": 1796891260.394638,
-    "AAOI": 1796891260.394638,
-    "LITE": 1796891260.394638,
-    "GLW": 1796891260.394638,
-    "ASTS": 1796891260.394638,
-    "FN": 1796891260.394638,
-    "SPCX": 1796891260.394638,
-    "RKLB": 1796891260.394638,
-    "FLY": 1796891260.394638,
+    "BE": 1796892761.770129,
+    "APLD": 1796892761.770129,
+    "VST": 1796892761.770129,
+    "COHR": 1796892761.770129,
+    "CRDO": 1796892761.770129,
+    "MRVL": 1796892761.770129,
+    "AXTI": 1796892761.770129,
+    "AAOI": 1796892761.770129,
+    "LITE": 1796892761.770129,
+    "GLW": 1796892761.770129,
+    "ASTS": 1796892761.770129,
+    "FN": 1796892761.770129,
+    "SPCX": 1796892761.770129,
+    "RKLB": 1796892761.770129,
+    "FLY": 1796892761.770129,
     "LUNR": 1796891982.0731614,
-    "NASA": 1796891260.394638,
-    "KO": 1796891260.394638,
+    "NASA": 1796892761.770129,
+    "KO": 1796892761.770129,
     "INTC": 1796891982.0731614,
     "AXP": 1796891711.1878932,
     "VRT": 1796892339.587803,
     "DELL": 1796892339.587803,
     "CEG": 1796892339.587803,
     "TSLA": 1796892339.587803,
-    "HPE": 1796891260.394638,
+    "HPE": 1796892761.770129,
     "OKLO": 1796891982.0731614,
     "FPS": 1796891982.0731614,
     "MU": 1796891982.0731614,
@@ -3576,7 +3576,7 @@
     "TQQQ": 1796891711.1878932,
     "SKHYNIX": 1796891982.0731614,
     "SAMSUNG": 1796891982.0731614,
-    "AEHR": 1796891260.394638
+    "AEHR": 1796892761.770129
   },
   "opex_shield": {
     "date": "2026-12-10",
@@ -3594,10 +3594,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 280 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 278 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 280,
+    "minutes_left": 278,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
