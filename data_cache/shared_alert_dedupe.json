@@ -163,9 +163,13 @@
     "2026-12-10:DEFENSIVE_FLIGHT:danger:SEVERE:+5.4": {
       "device": "PC",
       "ts": 1796932379.5621214
+    },
+    "2026-12-10:DEFENSIVE_FLIGHT:warning:SEVERE:+5.4": {
+      "device": "PC",
+      "ts": 1796932460.6805043
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796932317.9099705,
-  "updated_at": "2026-12-10T19:52:59.562170+00:00"
+  "last_heartbeat_ts": 1796932402.668127,
+  "updated_at": "2026-12-10T19:54:20.680589+00:00"
 }
