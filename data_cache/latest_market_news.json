@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796916748.672,
-  "updated_at_et": "12-10 10:32 ET",
-  "updated_at_kst": "00:32 KST",
+  "updated_at_ts": 1796916908.862,
+  "updated_at_et": "12-10 10:35 ET",
+  "updated_at_kst": "00:35 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,20 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210233253457800",
+      "title": "【现货黄金日内跌超100美元 现货白银跌超6%】 12月10日讯，现货金银持续走低，现货…",
+      "summary": "【现货黄金日内跌超100美元 现货白银跌超6%】 12月10日讯，现货金银持续走低，现货黄金日内跌超100美元，跌破3740美元/盎司，日内跌2.45%。现货白银日内暴跌6.00%，现报44.15美元/盎司。",
+      "keywords": [
+        "现货黄金",
+        "黄金"
+      ],
+      "pub_ts": 1796916773.0,
+      "time_et": "12-10 10:32 ET",
+      "time_bj": "23:32 BJ",
+      "time_kst": "00:32 KST",
+      "time_display": "10:32 ET / 23:32 BJ"
+    },
     {
       "id": "20261210233100918800",
       "title": "整理：欧盘美盘重要新闻汇总（2026-12-10）",
@@ -391,19 +405,6 @@
       "time_bj": "21:42 BJ",
       "time_kst": "22:42 KST",
       "time_display": "08:42 ET / 21:42 BJ"
-    },
-    {
-      "id": "20261210213704150800",
-      "title": "LME：持续监控铝合约市场运行，必要时或采取进一步措施",
-      "summary": "据外媒报道，伦敦金属交易所（LME）发布声明称：自11月修改铝合约的“次日/翌日”（Tom-Next）借贷规则以来，一直在密切监控该合约的市场运行状况。LME强调，目前采取的相关调控措施属于临时性安排，但若市场有必要，交易所可能会采取进一步的干预或应对行动。",
-      "keywords": [
-        "伦敦金"
-      ],
-      "pub_ts": 1796909824.0,
-      "time_et": "12-10 08:37 ET",
-      "time_bj": "21:37 BJ",
-      "time_kst": "22:37 KST",
-      "time_display": "08:37 ET / 21:37 BJ"
     }
   ],
   "ticker_news": {
@@ -971,6 +972,20 @@
         "pub_ts": 1796913921.0
       },
       {
+        "title": "Nvidia CEO Jensen Huang Forfeited Up to $189 Million in Stock Awards and Takes $1 Salary on Affair Woes",
+        "url": "https://www.ibtimes.com/nvidia-jensen-huang-one-dollar-salary-2028-3810735?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:24 ET",
+        "pub_ts": 1796916292.0
+      },
+      {
+        "title": "“77% of the Street Still Say to Buy” Nvidia. Cue the Downgrades?",
+        "url": "https://www.tikr.com/blog/77-of-the-street-still-say-to-buy-nvidia-cue-the-downgrades?ref=yahoofinance&tlnk=yf-261210-jgh3jv3r&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:06 ET",
+        "pub_ts": 1796915161.0
+      },
+      {
         "title": "Nvidia AI Chips Are Selling for $2.7 Million on China Black Market",
         "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-ai-chips-selling-2-150510682.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -978,28 +993,21 @@
         "pub_ts": 1796915110.0
       },
       {
-        "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nscale-anthropic-data-center-hold-145802163.html?.tsrc=rss",
+        "title": "Here Are My Top 10 Stocks for 2027",
+        "url": "https://www.fool.com/investing/2026/12/10/here-are-my-top-10-stocks-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 09:58 ET",
-        "pub_ts": 1796914682.0
-      },
-      {
-        "title": "Nscale Hits Pause on a Campus Built for Anthropic",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nscale-hits-pause-campus-built-145753943.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 09:57 ET",
-        "pub_ts": 1796914673.0
-      },
-      {
-        "title": "Fund Favorite Aramark Joins Nvidia, Amazon On Fortune AIQ 75",
-        "url": "https://finance.yahoo.com/m/9e2390f1-4ec6-3eb1-aa1a-8cd78f998373/fund-favorite-aramark-joins.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 09:57 ET",
-        "pub_ts": 1796914631.0
+        "time": "12-10 10:05 ET",
+        "pub_ts": 1796915102.0
       }
     ],
     "TSM": [
+      {
+        "title": "AMD, Marvell, and TSMC Could Be Setting Up for a Massive AI Rally Before Year-End",
+        "url": "https://247wallst.com/investing/2026/12/10/amd-marvell-and-tsmc-could-be-setting-up-for-a-massive-ai-rally-before-year-end/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:17 ET",
+        "pub_ts": 1796915850.0
+      },
       {
         "title": "TSMC Revenue Cools in November, Still Up 64% on Year",
         "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-revenue-cools-november-still-145906051.html?.tsrc=rss",
@@ -1027,16 +1035,16 @@
         "source": "Yahoo Finance",
         "time": "12-10 06:10 ET",
         "pub_ts": 1796901047.0
-      },
-      {
-        "title": "TSMC Reports 63.5% Year-on-Year Increase in November Revenue Amid Continued AI Chip Demand",
-        "url": "https://investorshub.advfn.com/market-news/article/41620/tsmc-reports-63-5-year-on-year-increase-in-november-revenue-amid-continued-ai-chip-demand?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 05:56 ET",
-        "pub_ts": 1796900173.0
       }
     ],
     "AMD": [
+      {
+        "title": "AMD, Marvell, and TSMC Could Be Setting Up for a Massive AI Rally Before Year-End",
+        "url": "https://247wallst.com/investing/2026/12/10/amd-marvell-and-tsmc-could-be-setting-up-for-a-massive-ai-rally-before-year-end/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:17 ET",
+        "pub_ts": 1796915850.0
+      },
       {
         "title": "2 Growth Stocks to Buy Before They Soar in 2027 Thanks to This $1.5 Trillion Opportunity",
         "url": "https://www.fool.com/investing/2026/12/10/2-growth-stocks-to-buy-before-they-soar-in-2027-thanks-to-this-usd1-5-trillion-opportunity/?.tsrc=rss",
@@ -1064,13 +1072,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 08:18 ET",
         "pub_ts": 1796908730.0
-      },
-      {
-        "title": "TSMC Dropped 12% in a Month. Chip Stocks Were Pricing “Almost No Forward Earnings Growth,” per Morgan Stanley’s Mike Wilson",
-        "url": "https://www.tikr.com/blog/tsmc-dropped-12-in-a-month-chip-stocks-were-pricing-almost-no-forward-earnings-growth-per-morgan-stanleys-mike-wilson?ref=yahoofinance&tlnk=yf-261210-wcwv5prw&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 07:48 ET",
-        "pub_ts": 1796906924.0
       }
     ],
     "AVGO": [
@@ -1230,32 +1231,32 @@
         "pub_ts": 1796908260.0
       },
       {
-        "title": "A non-biologist's AI found 235,000 new species of bacteria",
-        "url": "https://finance.yahoo.com/video/non-biologists-ai-found-235-120000251.html?.tsrc=rss",
+        "title": "Waymo Starts To Fail And Runs Low On Time",
+        "url": "https://247wallst.com/investing/2026/12/10/waymo-starts-to-fail-and-runs-low-on-time/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 07:00 ET",
-        "pub_ts": 1796904000.0
+        "time": "12-10 10:27 ET",
+        "pub_ts": 1796916476.0
       },
       {
-        "title": "Q4 earnings roundup: Broadcom and Adobe both beat estimates",
-        "url": "https://finance.yahoo.com/video/q4-earnings-roundup-broadcom-and-adobe-both-beat-estimates-150502605.html?.tsrc=rss",
+        "title": "Broadcom Rises 5% on 100% Growth Guide as Citi Says “Google Demand Is Increasing”",
+        "url": "https://www.tikr.com/blog/broadcom-rises-5-on-100-growth-guide-as-citi-says-google-demand-is-increasing?ref=yahoofinance&tlnk=yf-261210-79757p7w&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 10:05 ET",
-        "pub_ts": 1796915102.0
+        "time": "12-10 10:22 ET",
+        "pub_ts": 1796916157.0
       },
       {
-        "title": "Fund Favorite Aramark Joins Nvidia, Amazon On Fortune AIQ 75",
-        "url": "https://finance.yahoo.com/m/9e2390f1-4ec6-3eb1-aa1a-8cd78f998373/fund-favorite-aramark-joins.html?.tsrc=rss",
+        "title": "Cognitive Analytics - Global Strategic Business Report 2026-2032: AWS, Google, IBM, Microsoft, and Oracle Reshape Enterprise Decisions",
+        "url": "https://finance.yahoo.com/technology/ai/articles/cognitive-analytics-global-strategic-business-151800002.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 09:57 ET",
-        "pub_ts": 1796914631.0
+        "time": "12-10 10:18 ET",
+        "pub_ts": 1796915880.0
       },
       {
-        "title": "Nvidia, AMD, and now Broadcom show how much demand there is just to run AI",
-        "url": "https://finance.yahoo.com/technology/article/nvidia-amd-and-now-broadcom-show-how-much-demand-there-is-just-to-run-ai-144521547.html?.tsrc=rss",
+        "title": "Could Fervo Energy Actually Climb 47%? Or Is UBS Totally Wrong?",
+        "url": "https://www.tikr.com/blog/could-fervo-energy-actually-climb-40-or-is-ubs-totally-wrong?ref=yahoofinance&tlnk=yf-261210-pmp4rw93&.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 09:45 ET",
-        "pub_ts": 1796913921.0
+        "time": "12-10 10:08 ET",
+        "pub_ts": 1796915326.0
       }
     ],
     "ASML": [
@@ -1327,11 +1328,25 @@
     ],
     "META": [
       {
+        "title": "Amazon plans to launch portable AI gadgets in 2027",
+        "url": "https://finance.yahoo.com/technology/article/amazon-plans-to-launch-portable-ai-gadgets-in-2027-150941565.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:09 ET",
+        "pub_ts": 1796915381.0
+      },
+      {
         "title": "Meta suffers a fresh setback in its battle with European regulators",
         "url": "https://finance.yahoo.com/technology/articles/meta-suffers-fresh-setback-battle-144127388.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 09:41 ET",
         "pub_ts": 1796913687.0
+      },
+      {
+        "title": "Meta’s Deal Is “Up to $27 Billion” Over 5 Years, Says a Nebius Executive. Bigger Than Microsoft’s",
+        "url": "https://www.tikr.com/blog/metas-deal-is-up-to-27-billion-over-5-years-says-a-nebius-cfo-bigger-than-microsofts?ref=yahoofinance&tlnk=yf-261210-64phhj6v&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:21 ET",
+        "pub_ts": 1796908870.0
       },
       {
         "title": "Are You Overpaying For Amazon Stock Versus Its Rivals?",
@@ -1346,20 +1361,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 06:08 ET",
         "pub_ts": 1796900892.0
-      },
-      {
-        "title": "EU Court Rejects Meta’s Challenge to Information Requests in Two Antitrust Investigations",
-        "url": "https://investorshub.advfn.com/market-news/article/41614/eu-court-rejects-metas-challenge-to-information-requests-in-two-antitrust-investigations?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 05:51 ET",
-        "pub_ts": 1796899894.0
-      },
-      {
-        "title": "How much does it take to build a data center for Meta? One developer is issuing $1.49 billion in debt",
-        "url": "https://finance.yahoo.com/technology/articles/much-does-build-data-center-080000400.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 03:00 ET",
-        "pub_ts": 1796889600.0
       }
     ],
     "AAPL": [
@@ -2437,11 +2438,25 @@
     ],
     "TSLA": [
       {
+        "title": "Analyst: Tesla now a bet on 'humanoid robots and autonomy'",
+        "url": "https://finance.yahoo.com/video/analyst-tesla-now-a-bet-on-humanoid-robots-and-autonomy-152120274.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:21 ET",
+        "pub_ts": 1796916080.0
+      },
+      {
         "title": "Elon Musk says America's debt crisis is 'already here.' The numbers are ugly.",
         "url": "https://finance.yahoo.com/economy/article/elon-musk-says-americas-debt-crisis-is-already-here-the-numbers-are-ugly-122539279.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 07:25 ET",
         "pub_ts": 1796905539.0
+      },
+      {
+        "title": "Waymo Starts To Fail And Runs Low On Time",
+        "url": "https://247wallst.com/investing/2026/12/10/waymo-starts-to-fail-and-runs-low-on-time/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:27 ET",
+        "pub_ts": 1796916476.0
       },
       {
         "title": "Arizona Officials Approve SpaceX Data Center. Will It Consume Tesla's Megapack Output?",
@@ -2456,20 +2471,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 09:38 ET",
         "pub_ts": 1796913505.0
-      },
-      {
-        "title": "At Tesla, Three in Four North American Buyers Take FSD at Purchase. Who Needs SpaceX?",
-        "url": "https://www.tikr.com/blog/at-tesla-three-in-four-north-american-buyers-take-fsd-at-purchase-who-needs-spacex?ref=yahoofinance&tlnk=yf-261210-j62vqw9c&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 09:00 ET",
-        "pub_ts": 1796911208.0
-      },
-      {
-        "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
-        "url": "https://finance.yahoo.com/energy/articles/tesla-supercharging-veterans-raise-20m-140000310.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 09:00 ET",
-        "pub_ts": 1796911200.0
       }
     ],
     "HPE": [
@@ -2770,6 +2771,13 @@
     ],
     "SNDK": [
       {
+        "title": "Prediction: These Will Be Micron's and Sandisk's Stock Prices by the End of 2027 (Hint: Only 1 Is a Buy)",
+        "url": "https://www.fool.com/investing/2026/12/10/prediction-these-will-be-microns-and-sandisks-stock-prices-by-the-end-of-2027-hint-only-1-is-a-buy/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:05 ET",
+        "pub_ts": 1796915102.0
+      },
+      {
         "title": "Cathie Wood makes a $10.8 million bet on AMD as she trims Nvidia",
         "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-makes-10-8-142844407.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2796,13 +2804,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 04:13 ET",
         "pub_ts": 1796894038.0
-      },
-      {
-        "title": "Take-Two Interactive and Sprouts Farmers have been highlighted as Zacks Bull and Bear of the Day",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-sprouts-farmers-highlighted-045900481.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 23:59 ET",
-        "pub_ts": 1796878740.0
       }
     ],
     "CRWD": [
@@ -2844,6 +2845,27 @@
     ],
     "BTC-USD": [
       {
+        "title": "Bitcoin falls below $48,000 as hawkish Fed, persistent inflation trims recent rally",
+        "url": "https://finance.yahoo.com/markets/article/bitcoin-falls-below-48000-as-hawkish-fed-persistent-inflation-trims-recent-rally-151941088.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:19 ET",
+        "pub_ts": 1796915981.0
+      },
+      {
+        "title": "What Is Behind The Move In Cipher Digital Stock?",
+        "url": "https://www.trefis.com/stock/cifr/articles/633661/what-is-behind-the-move-in-cipher-digital-stock-2/2026-12-10?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:05 ET",
+        "pub_ts": 1796915108.0
+      },
+      {
+        "title": "PowerCompute Boosts Bitcoin Production 39%, but Nasdaq Listing Faces a Hurdle",
+        "url": "https://www.cryptoprowl.com/releases/powercompute-boosts-bitcoin-production-39-but-nasdaq-listing-faces-a-hurdle-8332?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 09:59 ET",
+        "pub_ts": 1796914740.0
+      },
+      {
         "title": "Stock Market Today: Dow Slides On Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
         "url": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2851,32 +2873,11 @@
         "pub_ts": 1796913990.0
       },
       {
-        "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
-        "url": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase?.tsrc=rss",
+        "title": "Robinhood Launches Crypto Perpetual Futures: Can Revenues Rebound?",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/robinhood-launches-crypto-perpetual-futures-140900635.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 09:02 ET",
-        "pub_ts": 1796911340.0
-      },
-      {
-        "title": "5 Things Investors Need to Know About Thursday’s Markets",
-        "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-10-2026-12360138?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:39 ET",
-        "pub_ts": 1796909965.0
-      },
-      {
-        "title": "Bitcoin and Gold Jump on US Inflation Data, But Give It All Back in Minutes",
-        "url": "https://beincrypto.com/us-inflation-bitcoin-gold-reverse/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:37 ET",
-        "pub_ts": 1796909820.0
-      },
-      {
-        "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
-        "url": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 08:34 ET",
-        "pub_ts": 1796909660.0
+        "time": "12-10 09:09 ET",
+        "pub_ts": 1796911740.0
       }
     ],
     "COIN": [
@@ -3504,25 +3505,25 @@
     "SQQQ": 1796916651.561718,
     "GLD": 1796916651.561718,
     "IGV": 1796916037.6924286,
-    "SOXS": 1796915403.4863524,
+    "SOXS": 1796916908.8617933,
     "VIXY": 1796916651.561718,
-    "NVDA": 1796915403.4863524,
-    "TSM": 1796915403.4863524,
-    "AMD": 1796915403.4863524,
+    "NVDA": 1796916908.8617933,
+    "TSM": 1796916908.8617933,
+    "AMD": 1796916908.8617933,
     "AVGO": 1796915599.2722828,
     "AMAT": 1796916651.561718,
     "QCOM": 1796915599.2722828,
     "MSFT": 1796916651.561718,
-    "GOOGL": 1796915403.4863524,
-    "ASML": 1796915403.4863524,
+    "GOOGL": 1796916908.8617933,
+    "ASML": 1796916908.8617933,
     "KOSPI": 1796916140.4908564,
-    "META": 1796915403.4863524,
-    "AAPL": 1796915403.4863524,
-    "AMZN": 1796915403.4863524,
-    "PLTR": 1796915403.4863524,
-    "CRWV": 1796915403.4863524,
+    "META": 1796916908.8617933,
+    "AAPL": 1796916908.8617933,
+    "AMZN": 1796916908.8617933,
+    "PLTR": 1796916908.8617933,
+    "CRWV": 1796916908.8617933,
     "NBIS": 1796915500.8823106,
-    "NOW": 1796915403.4863524,
+    "NOW": 1796916908.8617933,
     "BE": 1796915500.8823106,
     "APLD": 1796915500.8823106,
     "VST": 1796915500.8823106,
@@ -3543,21 +3544,21 @@
     "KO": 1796916037.6924286,
     "INTC": 1796916037.6924286,
     "AXP": 1796916037.6924286,
-    "VRT": 1796915403.4863524,
-    "DELL": 1796915403.4863524,
-    "CEG": 1796915403.4863524,
-    "TSLA": 1796915403.4863524,
+    "VRT": 1796916908.8617933,
+    "DELL": 1796916908.8617933,
+    "CEG": 1796916908.8617933,
+    "TSLA": 1796916908.8617933,
     "HPE": 1796916140.4908564,
     "OKLO": 1796916140.4908564,
     "FPS": 1796916140.4908564,
     "MU": 1796916140.4908564,
     "SKHY": 1796916140.4908564,
     "WDC": 1796916140.4908564,
-    "STX": 1796915403.4863524,
-    "MSTR": 1796915403.4863524,
-    "SNDK": 1796915403.4863524,
-    "CRWD": 1796915403.4863524,
-    "BTC-USD": 1796915403.4863524,
+    "STX": 1796916908.8617933,
+    "MSTR": 1796916908.8617933,
+    "SNDK": 1796916908.8617933,
+    "CRWD": 1796916908.8617933,
+    "BTC-USD": 1796916908.8617933,
     "COIN": 1796915500.8823106,
     "LLY": 1796915599.2722828,
     "ORCL": 1796915500.8823106,
@@ -3575,7 +3576,7 @@
     "TQQQ": 1796915500.8823106,
     "SKHYNIX": 1796916140.4908564,
     "SAMSUNG": 1796915500.8823106,
-    "AEHR": 1796915403.4863524
+    "AEHR": 1796916908.8617933
   },
   "opex_shield": {
     "date": "2026-12-10",
