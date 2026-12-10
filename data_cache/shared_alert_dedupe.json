@@ -503,9 +503,13 @@
     "2026-12-10:NKE:5M_ENTRY": {
       "device": "PC",
       "ts": 1796922038.4423764
+    },
+    "2026-12-10:DEFENSIVE_FLIGHT:warning:SEVERE:+3.7": {
+      "device": "PC",
+      "ts": 1796922566.0927753
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796922225.9710248,
-  "updated_at": "2026-12-10T17:04:43.857369+00:00"
+  "last_heartbeat_ts": 1796922456.6768603,
+  "updated_at": "2026-12-10T17:09:26.092826+00:00"
 }
