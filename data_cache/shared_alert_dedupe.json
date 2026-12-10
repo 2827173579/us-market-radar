@@ -439,9 +439,13 @@
     "2026-12-10:INTRADAY_CORRIDOR:SPY:BELOW_P25": {
       "device": "PC",
       "ts": 1796918354.8399842
+    },
+    "2026-12-10:DEFENSIVE_FLIGHT:red:+4.1": {
+      "device": "PC",
+      "ts": 1796918440.308947
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796918294.0659485,
-  "updated_at": "2026-12-10T15:59:14.840030+00:00"
+  "last_heartbeat_ts": 1796918367.872152,
+  "updated_at": "2026-12-10T16:00:40.309006+00:00"
 }
