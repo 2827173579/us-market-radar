@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796909080.377,
-  "updated_at_et": "12-10 08:24 ET",
-  "updated_at_kst": "22:24 KST",
+  "updated_at_ts": 1796909438.865,
+  "updated_at_et": "12-10 08:30 ET",
+  "updated_at_kst": "22:30 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -14,12 +14,12 @@
       "pub_time_kst": "22:30 KST",
       "previous": "待公布",
       "forecast": "2.9%",
-      "actual": "待公布",
+      "actual": "2.9%",
       "unit": "%",
-      "status": "countdown_15m",
-      "minutes_left": 6,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "status": "released",
+      "minutes_left": 0,
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
       "source": "wscn"
     },
     {
@@ -33,16 +33,132 @@
       "pub_time_kst": "22:30 KST",
       "previous": "待公布",
       "forecast": "3.7%",
-      "actual": "待公布",
+      "actual": "3.7%",
       "unit": "%",
-      "status": "countdown_15m",
-      "minutes_left": 6,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "status": "released",
+      "minutes_left": 0,
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
       "source": "wscn"
+    },
+    {
+      "event_id": "1179530",
+      "name": "美国11月季调后核心CPI月率",
+      "country": "美国",
+      "star": 3,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "0.30%",
+      "forecast": "0.20%",
+      "actual": "0.2%",
+      "unit": "%",
+      "status": "released",
+      "minutes_left": 0,
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "jin10_flash_type1"
+    },
+    {
+      "event_id": "1179529",
+      "name": "美国11月季调后CPI月率",
+      "country": "美国",
+      "star": 4,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "0.40%",
+      "forecast": "-0.1%",
+      "actual": "-0.1%",
+      "unit": "%",
+      "status": "released",
+      "minutes_left": 0,
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "jin10_flash_type1"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210213032887800",
+      "title": "【美国11月CPI月率录得负值】 12月10日讯，美国11月季调后CPI月率录得-0.1…",
+      "summary": "【美国11月CPI月率录得负值】 12月10日讯，美国11月季调后CPI月率录得-0.1%，为今年6月以来再度录得负值，符合市场预期。",
+      "keywords": [
+        "CPI"
+      ],
+      "pub_ts": 1796909432.0,
+      "time_et": "12-10 08:30 ET",
+      "time_bj": "21:30 BJ",
+      "time_kst": "22:30 KST",
+      "time_display": "08:30 ET / 21:30 BJ"
+    },
+    {
+      "id": "20261210213010297800",
+      "title": "美国11月季调后核心CPI月率 0.2%，预期0.20%，前值0.30%。",
+      "summary": "美国11月季调后核心CPI月率 0.2%，预期0.20%，前值0.30%。",
+      "keywords": [
+        "CPI"
+      ],
+      "pub_ts": 1796909410.0,
+      "time_et": "12-10 08:30 ET",
+      "time_bj": "21:30 BJ",
+      "time_kst": "22:30 KST",
+      "time_display": "08:30 ET / 21:30 BJ"
+    },
+    {
+      "id": "20261210213009589800",
+      "title": "【美国11月CPI年率符合预期】 12月10日讯，美国11月未季调CPI年率录得3.7%…",
+      "summary": "【美国11月CPI年率符合预期】 12月10日讯，美国11月未季调CPI年率录得3.7%，符合市场预期。",
+      "keywords": [
+        "CPI"
+      ],
+      "pub_ts": 1796909409.0,
+      "time_et": "12-10 08:30 ET",
+      "time_bj": "21:30 BJ",
+      "time_kst": "22:30 KST",
+      "time_display": "08:30 ET / 21:30 BJ"
+    },
+    {
+      "id": "20261210213009532800",
+      "title": "美国11月未季调核心CPI年率 2.9%，预期2.90%。",
+      "summary": "美国11月未季调核心CPI年率 2.9%，预期2.90%。",
+      "keywords": [
+        "CPI"
+      ],
+      "pub_ts": 1796909409.0,
+      "time_et": "12-10 08:30 ET",
+      "time_bj": "21:30 BJ",
+      "time_kst": "22:30 KST",
+      "time_display": "08:30 ET / 21:30 BJ"
+    },
+    {
+      "id": "20261210213008445800",
+      "title": "美国11月季调后CPI月率 -0.1%，预期-0.1%，前值0.40%。",
+      "summary": "美国11月季调后CPI月率 -0.1%，预期-0.1%，前值0.40%。",
+      "keywords": [
+        "CPI"
+      ],
+      "pub_ts": 1796909408.0,
+      "time_et": "12-10 08:30 ET",
+      "time_bj": "21:30 BJ",
+      "time_kst": "22:30 KST",
+      "time_display": "08:30 ET / 21:30 BJ"
+    },
+    {
+      "id": "20261210213005940800",
+      "title": "美国11月未季调CPI年率 3.7%，预期3.7%。",
+      "summary": "美国11月未季调CPI年率 3.7%，预期3.7%。",
+      "keywords": [
+        "CPI"
+      ],
+      "pub_ts": 1796909405.0,
+      "time_et": "12-10 08:30 ET",
+      "time_bj": "21:30 BJ",
+      "time_kst": "22:30 KST",
+      "time_display": "08:30 ET / 21:30 BJ"
+    },
     {
       "id": "20261210212000002800",
       "title": "美国上周初请数据、11月季调后CPI及核心CPI月率、未季调CPI及核心CPI年率将于十…",
@@ -314,91 +430,6 @@
       "time_bj": "18:07 BJ",
       "time_kst": "19:07 KST",
       "time_display": "05:07 ET / 18:07 BJ"
-    },
-    {
-      "id": "20261210180632903800",
-      "title": "【中央经济工作会议：要实施适度宽松的货币政策，综合运用降准降息等多种货币政策工具，保持流…",
-      "summary": "【中央经济工作会议：要实施适度宽松的货币政策，综合运用降准降息等多种货币政策工具，保持流动性充裕】 12月10日讯，中央经济工作会议12月9日至10日在北京举行。中共中央总书记、国家主席、中央军委主席习近平出席会议并发表重要讲话。会议指出，要实施适度宽松的货币政策。综合运用降准降息等多种货币政策工具，保持流动性充裕。适应融资结构变化优化金融供给，引导金融机构加大对科技创新、“六张网”建设、民营和中小微企业、服务消费等领域的支持力度。保持人民币汇率在合理均衡水平上基本稳定。要强化就业优先政策。扩大就业容量，优化就业结构。加强对人工智能就业影响的监测评估和有效应对。搞活各类经营主体，支持创业带动就业，充分发挥中小微企业和服务业吸纳就业作用。要加强各类政策统筹协调。强化宏观政策取向一致性评估的约束力。涉企重大政策调整充分听取地方和企业意见，留出合理过渡期。坚持向改革要动力，坚决破除制约高质量发展的体制机制障碍。加强预期引导，营造理性平和、积极向上的社会氛围。",
-      "keywords": [
-        "降息",
-        "人工智能"
-      ],
-      "pub_ts": 1796897192.0,
-      "time_et": "12-10 05:06 ET",
-      "time_bj": "18:06 BJ",
-      "time_kst": "19:06 KST",
-      "time_display": "05:06 ET / 18:06 BJ"
-    },
-    {
-      "id": "20261210180227658800",
-      "title": "瑞士央行连续六次维持零利率，明年会加息吗？",
-      "summary": "美联储加息，瑞士央行却按兵不动。投资者押注该央行明年至少加息两次，凯投宏观却认为，零利率还可能维持两年。",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796896947.0,
-      "time_et": "12-10 05:02 ET",
-      "time_bj": "18:02 BJ",
-      "time_kst": "19:02 KST",
-      "time_display": "05:02 ET / 18:02 BJ"
-    },
-    {
-      "id": "20261210175758239800",
-      "title": "【DeepSeek计划在明年2月初前提交IPO文件】 12月10日讯，两位知情人士称，中…",
-      "summary": "【DeepSeek计划在明年2月初前提交IPO文件】 12月10日讯，两位知情人士称，中国AI初创公司DeepSeek正寻求在首次公开募股（IPO）中取得约2500亿美元估值，并计划在明年2月初之前提交在上海上市的申请文件。若这一估值得以实现，将比几个月前暴涨近三倍。截至发稿，DeepSeek尚未作出回应。",
-      "keywords": [
-        "AI"
-      ],
-      "pub_ts": 1796896678.0,
-      "time_et": "12-10 04:57 ET",
-      "time_bj": "17:57 BJ",
-      "time_kst": "18:57 KST",
-      "time_display": "04:57 ET / 17:57 BJ"
-    },
-    {
-      "id": "20261210175056983800",
-      "title": "整理：特朗普过去24小时都忙了什么？（2026-12-10）",
-      "summary": "1. GDP数据应该更高 ——美国副总统万斯：总统特朗普表示，GDP数据应该更高。 2. 扬言党内支持率达99% ——美国总统特朗普：我在共和党内的支持率高达99%！ 3. 或再次打击伊朗 ——美国总统特朗普：（谈及对伊朗的打击行动）或许还需要再进行一次打击。重申对伊朗镐山的威胁。 4. 正招聘网络安全软件工程师 ——美国总统特朗普政府正寻求招聘网络安全软件工程师，要求其能够运用人工智能保护关键联邦系统。 5. 重申正在赢得对伊战争 ——特朗普：我们正在赢得对伊朗的战争，而民主党却要求我们撤回军队、停止行动。但我们不能这么做，因为伊朗绝不能拥有核武器，而且他们绝不会得到核武器。 6. 怒斥美联储正在全力扼杀经济 ——特朗普在美联储议息结束后发文表示：美联储正在竭尽全力扼杀可能是美国历史上最伟大的经济。美联储不应该加息，而应该降息，并将由此节省的巨额资金用于偿还债务。 7. 强调加强合作保护关键基础设施 ——在白宫AI工作组举行的会议上，特朗普对目前各方的密切合作表示感谢，并鼓励继续投资于美国关键基础设施的安全和保护保工作。特朗普还称，人工智能创新必须增强网络安全。",
-      "keywords": [
-        "美联储",
-        "降息",
-        "加息",
-        "特朗普",
-        "人工智能",
-        "AI"
-      ],
-      "pub_ts": 1796896256.0,
-      "time_et": "12-10 04:50 ET",
-      "time_bj": "17:50 BJ",
-      "time_kst": "18:50 KST",
-      "time_display": "04:50 ET / 17:50 BJ"
-    },
-    {
-      "id": "20261210173914684800",
-      "title": "美油全面累库与远期破60美元交织，航运风险牵动供应预期",
-      "summary": "上周美国商业原油、汽油及馏分油库存同步大增，2032年底WTI远期合约亦跌破60美元，凸显中长期供应充裕定价。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796895554.0,
-      "time_et": "12-10 04:39 ET",
-      "time_bj": "17:39 BJ",
-      "time_kst": "18:39 KST",
-      "time_display": "04:39 ET / 17:39 BJ"
-    },
-    {
-      "id": "20261210173645107800",
-      "title": "机构预测今晚CPI：整体年率集中于3.6%至3.8%，月率多数看跌至负值",
-      "summary": "美国11月CPI能否释放通胀降温信号？机构预测显示，整体CPI年率可能落在3.6%至3.8%之间，而月率有望降至负值。部分机构甚至给出-0.2%的预测。",
-      "keywords": [
-        "CPI"
-      ],
-      "pub_ts": 1796895405.0,
-      "time_et": "12-10 04:36 ET",
-      "time_bj": "17:36 BJ",
-      "time_kst": "18:36 KST",
-      "time_display": "04:36 ET / 17:36 BJ"
     }
   ],
   "ticker_news": {
@@ -2210,6 +2241,13 @@
     ],
     "KO": [
       {
+        "title": "Coca-Cola (KO): A Brand-Based Moat, Even as the African Bottling Sale Shrinks Revenue",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-brand-based-131040557.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:10 ET",
+        "pub_ts": 1796908240.0
+      },
+      {
         "title": "Apple Is Up 29% This Year While Tech Slumps. Is It the New Coca-Cola for Long-Term Investors?",
         "url": "https://247wallst.com/investing/2026/12/10/apple-is-up-29-this-year-while-tech-slumps-is-it-the-new-coca-cola-for-long-term-investors/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2236,13 +2274,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 05:05 ET",
         "pub_ts": 1796897101.0
-      },
-      {
-        "title": "Board of Directors of The Coca-Cola Company Elects New Officer",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/board-directors-coca-cola-company-201500400.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 15:15 ET",
-        "pub_ts": 1796847300.0
       }
     ],
     "INTC": [
@@ -2252,6 +2283,13 @@
         "source": "Yahoo Finance",
         "time": "12-09 17:05 ET",
         "pub_ts": 1796853945.0
+      },
+      {
+        "title": "Prediction: This Will Be Intel’s Stock Price by the End of 2027",
+        "url": "https://www.fool.com/investing/2026/12/10/prediction-this-will-be-intel-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 08:04 ET",
+        "pub_ts": 1796907841.0
       },
       {
         "title": "Why Has Intel Stock Fallen So Far?",
@@ -2273,13 +2311,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 17:12 ET",
         "pub_ts": 1796854355.0
-      },
-      {
-        "title": "BC-Most Active Stocks",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153314832.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:33 ET",
-        "pub_ts": 1796830394.0
       }
     ],
     "AXP": [
@@ -3531,18 +3562,18 @@
     "ASTS": 1796909080.3769817,
     "FN": 1796908791.8640034,
     "SPCX": 1796908791.8640034,
-    "RKLB": 1796907573.9774945,
-    "FLY": 1796907573.9774945,
+    "RKLB": 1796909438.8647609,
+    "FLY": 1796909438.8647609,
     "LUNR": 1796908202.5602345,
     "NASA": 1796909080.3769817,
-    "KO": 1796907692.0654953,
-    "INTC": 1796907573.9774945,
-    "AXP": 1796907692.0654953,
+    "KO": 1796909438.8647609,
+    "INTC": 1796909438.8647609,
+    "AXP": 1796909438.8647609,
     "VRT": 1796908453.404613,
     "DELL": 1796908453.404613,
     "CEG": 1796908453.404613,
     "TSLA": 1796908453.404613,
-    "HPE": 1796907692.0654953,
+    "HPE": 1796909438.8647609,
     "OKLO": 1796908202.5602345,
     "FPS": 1796908202.5602345,
     "MU": 1796908202.5602345,
@@ -3587,11 +3618,11 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "countdown_15m",
-    "headline": "⚠️ 宏观防插针预警：距离【美国11月核心CPI同比】公布还有 6 分钟，盘口极易上下剧烈插针，暂停左侧盲目挂单！",
-    "detail": "公布时间 12-10 08:30 ET / 22:30 KST ｜ 前值 待公布 · 预期 2.9%",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
+    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 6,
+    "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
