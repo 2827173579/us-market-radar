@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796897856.356,
-  "updated_at_et": "12-10 05:17 ET",
-  "updated_at_kst": "19:17 KST",
+  "updated_at_ts": 1796897967.089,
+  "updated_at_et": "12-10 05:19 ET",
+  "updated_at_kst": "19:19 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 193,
+      "minutes_left": 191,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,13 +36,26 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 193,
+      "minutes_left": 191,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210180842924800",
+      "title": "【中央经济工作会议：要完善资本市场稳市机制，促进资本市场平稳健康发展】 12月10日讯，…",
+      "summary": "【中央经济工作会议：要完善资本市场稳市机制，促进资本市场平稳健康发展】 12月10日讯，中央经济工作会议12月9日至10日在北京举行。会议认为，要有序化解存量风险，有效防范增量风险。扎实有序化解地方政府债务风险，实施好一揽子化债方案，严肃查处违规新增隐性债务、虚假化债。确保融资平台按时退出，优化完善相关金融支持政策。稳妥推进中小金融机构改革化险，统筹用好各类风险处置资源。 完善资本市场稳市机制，促进资本市场平稳健康发展。 防范重大自然灾害风险，做好超强厄尔尼诺应对，全面排查和及时清除基础设施风险隐患。 建立完善人工智能治理和风险防范处置体系，确保网络和数据安全。",
+      "keywords": [
+        "人工智能"
+      ],
+      "pub_ts": 1796897322.0,
+      "time_et": "12-10 05:08 ET",
+      "time_bj": "18:08 BJ",
+      "time_kst": "19:08 KST",
+      "time_display": "05:08 ET / 18:08 BJ"
+    },
     {
       "id": "20261210180758718800",
       "title": "【中央经济工作会议：要因地制宜发展新质生产力，完善适应科技创新规律的金融服务模式】 12…",
@@ -381,21 +394,6 @@
       "time_bj": "15:21 BJ",
       "time_kst": "16:21 KST",
       "time_display": "02:21 ET / 15:21 BJ"
-    },
-    {
-      "id": "20261210151706132800",
-      "title": "黄金空头缺乏布局下破意愿，CPI能否提供必要动能？",
-      "summary": "金银在美联储的鹰派信号中上演V型反弹，今日的下跌表明其仍处于震荡格局当中。今晚将公布11月CPI，行情能否实现有意义的突破？",
-      "keywords": [
-        "美联储",
-        "CPI",
-        "黄金"
-      ],
-      "pub_ts": 1796887026.0,
-      "time_et": "12-10 02:17 ET",
-      "time_bj": "15:17 BJ",
-      "time_kst": "16:17 KST",
-      "time_display": "02:17 ET / 15:17 BJ"
     }
   ],
   "ticker_news": {
@@ -1067,6 +1065,13 @@
     ],
     "AVGO": [
       {
+        "title": "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&P, Nasdaq, Wall Street",
+        "url": "https://investorshub.advfn.com/market-news/article/41600/us-stock-futures-fall-as-nvidia-warns-of-potential-fines-and-investors-await-inflation-data-following-fed-rate-hike-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 04:57 ET",
+        "pub_ts": 1796896651.0
+      },
+      {
         "title": "Broadcom CEO Hock Tan Is Only Counting on 60% of AI Data Centers Coming Online in 2028: Here's Why AI Demand Will Get a 'Haircut'",
         "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-hock-tan-only-074134865.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1093,13 +1098,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 01:48 ET",
         "pub_ts": 1796885320.0
-      },
-      {
-        "title": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-samsung-shares-jump-050554902.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 00:05 ET",
-        "pub_ts": 1796879154.0
       }
     ],
     "AMAT": [
@@ -3483,14 +3481,14 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796896409.7715938,
-    "IWM": 1796896409.7715938,
-    "SOXX": 1796896409.7715938,
-    "SPY": 1796896409.7715938,
-    "QQQ": 1796896409.7715938,
+    "DIA": 1796897967.088554,
+    "IWM": 1796897967.088554,
+    "SOXX": 1796897967.088554,
+    "SPY": 1796897967.088554,
+    "QQQ": 1796897967.088554,
     "KORU": 1796897048.5753255,
     "SOXL": 1796897048.5753255,
-    "SMH": 1796896409.7715938,
+    "SMH": 1796897967.088554,
     "KSTR": 1796897048.5753255,
     "TLT": 1796897048.5753255,
     "SQQQ": 1796897173.781307,
@@ -3501,7 +3499,7 @@
     "NVDA": 1796897689.6911798,
     "TSM": 1796897689.6911798,
     "AMD": 1796897689.6911798,
-    "AVGO": 1796896409.7715938,
+    "AVGO": 1796897967.088554,
     "AMAT": 1796897173.781307,
     "QCOM": 1796897048.5753255,
     "MSFT": 1796897173.781307,
@@ -3534,7 +3532,7 @@
     "NASA": 1796897689.6911798,
     "KO": 1796897689.6911798,
     "INTC": 1796897048.5753255,
-    "AXP": 1796896409.7715938,
+    "AXP": 1796897967.088554,
     "VRT": 1796897173.781307,
     "DELL": 1796897343.461647,
     "CEG": 1796897343.461647,
@@ -3564,7 +3562,7 @@
     "CAT": 1796897343.461647,
     "ANT": 1796897343.461647,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796896409.7715938,
+    "TQQQ": 1796897967.088554,
     "SKHYNIX": 1796897048.5753255,
     "SAMSUNG": 1796897048.5753255,
     "AEHR": 1796897689.6911798
@@ -3585,10 +3583,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 193 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 191 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 193,
+    "minutes_left": 191,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
