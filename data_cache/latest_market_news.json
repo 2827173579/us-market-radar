@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796886197.174,
-  "updated_at_et": "12-10 02:03 ET",
-  "updated_at_kst": "16:03 KST",
+  "updated_at_ts": 1796886456.514,
+  "updated_at_et": "12-10 02:07 ET",
+  "updated_at_kst": "16:07 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 387,
+      "minutes_left": 383,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,13 +36,27 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 387,
+      "minutes_left": 383,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261210150429757800",
+      "title": "挂单报告：国际现货黄金有所反弹 欧美此处多空博弈激烈",
+      "summary": "根据最新经纪商挂单数据，国际现货黄金小幅反弹，现价附近空单挂单密集；欧美此处多空博弈激烈……点击查看最新报告",
+      "keywords": [
+        "现货黄金",
+        "黄金"
+      ],
+      "pub_ts": 1796886269.0,
+      "time_et": "12-10 02:04 ET",
+      "time_bj": "15:04 BJ",
+      "time_kst": "16:04 KST",
+      "time_display": "02:04 ET / 15:04 BJ"
+    },
     {
       "id": "20261210150006874800",
       "title": "德国11月CPI月率终值 -0.5%，预期-0.5%，前值-0.50%。",
@@ -386,20 +400,6 @@
       "time_bj": "11:57 BJ",
       "time_kst": "12:57 KST",
       "time_display": "22:57 ET / 11:57 BJ"
-    },
-    {
-      "id": "20261210114647088800",
-      "title": "加息不能太少，也不能太猛！沃什面临“两种毒药”抉择",
-      "summary": "“美联储传声筒”称，美联储正押注加息给经济降温，同时避免就业恶化和戳破繁荣。若加息不足，通胀或固化；过猛则可能戳破繁荣。美联储最终只能择其一。点击查看...",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796874407.0,
-      "time_et": "12-09 22:46 ET",
-      "time_bj": "11:46 BJ",
-      "time_kst": "12:46 KST",
-      "time_display": "22:46 ET / 11:46 BJ"
     }
   ],
   "ticker_news": {
@@ -960,11 +960,25 @@
     ],
     "NVDA": [
       {
+        "title": "Broadcom CEO Hock Tan Just Delivered Great News for AI Investors",
+        "url": "https://www.fool.com/investing/2026/12/10/broadcom-ceo-hock-tan-just-delivered-great-news-for-ai-investors/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 01:51 ET",
+        "pub_ts": 1796885462.0
+      },
+      {
         "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
         "url": "https://www.benzinga.com/markets/equities/26/12/64022042/stock-market-will-sp-500-open-up-or-down-today-92?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 01:17 ET",
         "pub_ts": 1796883465.0
+      },
+      {
+        "title": "The race to smash Jensen Huang’s chip monopoly",
+        "url": "https://www.telegraph.co.uk/business/2026/12/10/the-race-to-smash-jensen-huangs-chip-monopoly/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 01:00 ET",
+        "pub_ts": 1796882400.0
       },
       {
         "title": "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD",
@@ -974,25 +988,11 @@
         "pub_ts": 1796878980.0
       },
       {
-        "title": "AP Top Financial News at 1:13 a.m. EST",
-        "url": "https://finance.yahoo.com/technology/articles/ap-top-financial-news-12-050000933.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 00:00 ET",
-        "pub_ts": 1796878800.0
-      },
-      {
-        "title": "AP Top Extended Financial Headlines at 1:13 a.m. EST",
+        "title": "AP Top Extended Financial Headlines at 1:57 a.m. EST",
         "url": "https://finance.yahoo.com/technology/articles/ap-top-extended-financial-headlines-050000003.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 00:00 ET",
         "pub_ts": 1796878800.0
-      },
-      {
-        "title": "Trump May Have Jensen Huang’s Back, but Americans Sour on Nvidia CEO, AI: Poll",
-        "url": "https://finance.yahoo.com/technology/ai/articles/trump-may-jensen-huang-back-044551925.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 23:45 ET",
-        "pub_ts": 1796877951.0
       }
     ],
     "TSM": [
@@ -2026,6 +2026,13 @@
     ],
     "SPCX": [
       {
+        "title": "Prediction: SpaceX Stock Will Be Worth This Much by the end of 2027",
+        "url": "https://www.fool.com/investing/2026/12/10/prediction-spacex-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 01:51 ET",
+        "pub_ts": 1796885462.0
+      },
+      {
         "title": "SpaceX Denies Using Grain To Buy T-Mobile’s Airwaves — Calls AT&T’s Claim A ‘Laughable Conspiracy Theory’",
         "url": "https://stocktwits.com/news-articles/markets/equity/spacex-denies-grain-buy-tmobile-airwaves-laughable-conspiracy-theory/cN5ZrhAR9DF?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2052,13 +2059,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 22:12 ET",
         "pub_ts": 1796872356.0
-      },
-      {
-        "title": "Dec. 16 Could Be a Huge Day for SpaceX Stock",
-        "url": "https://www.fool.com/investing/2026/12/09/dec-16-could-be-a-huge-day-for-spacex-stock/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 20:36 ET",
-        "pub_ts": 1796866593.0
       }
     ],
     "RKLB": [
@@ -3500,11 +3500,11 @@
     "SQQQ": 1796885871.175492,
     "GLD": 1796885871.175492,
     "IGV": 1796885871.175492,
-    "SOXS": 1796884830.3839166,
+    "SOXS": 1796886456.513966,
     "VIXY": 1796885871.175492,
-    "NVDA": 1796884830.3839166,
-    "TSM": 1796884830.3839166,
-    "AMD": 1796884830.3839166,
+    "NVDA": 1796886456.513966,
+    "TSM": 1796886456.513966,
+    "AMD": 1796886456.513966,
     "AVGO": 1796885211.4670231,
     "AMAT": 1796885871.175492,
     "QCOM": 1796885211.4670231,
@@ -3517,33 +3517,33 @@
     "AMZN": 1796885871.175492,
     "PLTR": 1796885871.175492,
     "CRWV": 1796886005.882849,
-    "NBIS": 1796884830.3839166,
+    "NBIS": 1796886456.513966,
     "NOW": 1796886005.882849,
-    "BE": 1796884830.3839166,
-    "APLD": 1796884830.3839166,
-    "VST": 1796884830.3839166,
-    "COHR": 1796884830.3839166,
-    "CRDO": 1796884830.3839166,
-    "MRVL": 1796884830.3839166,
-    "AXTI": 1796884830.3839166,
-    "AAOI": 1796884830.3839166,
-    "LITE": 1796884830.3839166,
-    "GLW": 1796884830.3839166,
-    "ASTS": 1796884830.3839166,
-    "FN": 1796884830.3839166,
-    "SPCX": 1796884830.3839166,
-    "RKLB": 1796884830.3839166,
-    "FLY": 1796884830.3839166,
+    "BE": 1796886456.513966,
+    "APLD": 1796886456.513966,
+    "VST": 1796886456.513966,
+    "COHR": 1796886456.513966,
+    "CRDO": 1796886456.513966,
+    "MRVL": 1796886456.513966,
+    "AXTI": 1796886456.513966,
+    "AAOI": 1796886456.513966,
+    "LITE": 1796886456.513966,
+    "GLW": 1796886456.513966,
+    "ASTS": 1796886456.513966,
+    "FN": 1796886456.513966,
+    "SPCX": 1796886456.513966,
+    "RKLB": 1796886456.513966,
+    "FLY": 1796886456.513966,
     "LUNR": 1796885211.4670231,
-    "NASA": 1796884830.3839166,
-    "KO": 1796884830.3839166,
+    "NASA": 1796886456.513966,
+    "KO": 1796886456.513966,
     "INTC": 1796885211.4670231,
     "AXP": 1796885211.4670231,
     "VRT": 1796886005.882849,
     "DELL": 1796886005.882849,
     "CEG": 1796886005.882849,
     "TSLA": 1796886005.882849,
-    "HPE": 1796884830.3839166,
+    "HPE": 1796886456.513966,
     "OKLO": 1796885211.4670231,
     "FPS": 1796885211.4670231,
     "MU": 1796885211.4670231,
@@ -3571,7 +3571,7 @@
     "TQQQ": 1796885211.4670231,
     "SKHYNIX": 1796885429.975029,
     "SAMSUNG": 1796885429.975029,
-    "AEHR": 1796884830.3839166
+    "AEHR": 1796886456.513966
   },
   "opex_shield": {
     "date": "2026-12-10",
@@ -3589,10 +3589,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 387 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 383 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 387,
+    "minutes_left": 383,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
