@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796924000.88,
-  "updated_at_et": "12-10 12:33 ET",
-  "updated_at_kst": "02:33 KST",
+  "updated_at_ts": 1796924082.677,
+  "updated_at_et": "12-10 12:34 ET",
+  "updated_at_kst": "02:34 KST",
   "macro_calendar": [
     {
       "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
@@ -2337,6 +2337,13 @@
     ],
     "AXP": [
       {
+        "title": "Amex weighs in on rate cap",
+        "url": "https://www.paymentsdive.com/news/amex-weighs-in-on-rate-cap/876977/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 11:21 ET",
+        "pub_ts": 1796919660.0
+      },
+      {
         "title": "NUBURU Advances Orbit Software Platform, Targeting Q1 2027 Launch as Dual-Use Defense Opportunity Expands",
         "url": "https://investorshub.advfn.com/market-news/article/41590/nuburu-advances-orbit-software-platform-targeting-q1-2027-launch-as-dual-use-defense-opportunity-expands?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2363,13 +2370,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 04:12 ET",
         "pub_ts": 1796807538.0
-      },
-      {
-        "title": "American Express (AXP) Added Kathryn A Mikells To Its Board On December 2",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-axp-added-kathryn-021350822.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 21:13 ET",
-        "pub_ts": 1796782430.0
       }
     ],
     "VRT": [
@@ -2633,6 +2633,13 @@
     ],
     "MU": [
       {
+        "title": "Melius: Micron Could Buy Back 15% of Its Value in a Year. The Ban Lifted Dec. 9",
+        "url": "https://www.tikr.com/blog/melius-micron-could-buy-back-15-of-its-value-in-a-year-the-ban-lifted-dec-9?ref=yahoofinance&tlnk=yf-261210-4cmpp9c8&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 11:51 ET",
+        "pub_ts": 1796921471.0
+      },
+      {
         "title": "Nvidia Just Committed $390 Billion to Suppliers, Mainly for Memory and Capacity. Here’s What That Means for Micron",
         "url": "https://www.tikr.com/blog/nvidia-just-committed-390-billion-to-suppliers-mainly-for-memory-and-capacity-heres-what-that-means-for-micron?ref=yahoofinance&tlnk=yf-261210-hxh7c63j&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2659,13 +2666,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 11:07 ET",
         "pub_ts": 1796918868.0
-      },
-      {
-        "title": "Productive Compute Is “Beneficial to the Storage Business”, Says Western Digital’s CEO. Amazon’s DRAM Cuts Spare Hard Drives",
-        "url": "https://www.tikr.com/blog/productive-compute-is-beneficial-to-the-storage-business-says-western-digitals-ceo-amazons-dram-cuts-spare-hard-drives?ref=yahoofinance&tlnk=yf-261210-jwvj7f7v&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:51 ET",
-        "pub_ts": 1796917912.0
       }
     ],
     "SKHY": [
@@ -3551,7 +3551,7 @@
     "TLT": 1796923899.9952044,
     "SQQQ": 1796923231.763809,
     "GLD": 1796923231.763809,
-    "IGV": 1796922541.7745132,
+    "IGV": 1796924082.677182,
     "SOXS": 1796923231.763809,
     "VIXY": 1796923231.763809,
     "NVDA": 1796923231.763809,
@@ -3563,7 +3563,7 @@
     "MSFT": 1796923231.763809,
     "GOOGL": 1796923231.763809,
     "ASML": 1796923231.763809,
-    "KOSPI": 1796922541.7745132,
+    "KOSPI": 1796924082.677182,
     "META": 1796923231.763809,
     "AAPL": 1796923231.763809,
     "AMZN": 1796923231.763809,
@@ -3584,23 +3584,23 @@
     "ASTS": 1796923899.9952044,
     "FN": 1796923468.7828195,
     "SPCX": 1796923468.7828195,
-    "RKLB": 1796922541.7745132,
-    "FLY": 1796922541.7745132,
-    "LUNR": 1796922541.7745132,
+    "RKLB": 1796924082.677182,
+    "FLY": 1796924082.677182,
+    "LUNR": 1796924082.677182,
     "NASA": 1796923899.9952044,
-    "KO": 1796922541.7745132,
-    "INTC": 1796922541.7745132,
-    "AXP": 1796922541.7745132,
+    "KO": 1796924082.677182,
+    "INTC": 1796924082.677182,
+    "AXP": 1796924082.677182,
     "VRT": 1796923231.763809,
     "DELL": 1796923231.763809,
     "CEG": 1796923231.763809,
     "TSLA": 1796923231.763809,
-    "HPE": 1796922541.7745132,
-    "OKLO": 1796922541.7745132,
-    "FPS": 1796922541.7745132,
-    "MU": 1796922541.7745132,
-    "SKHY": 1796922541.7745132,
-    "WDC": 1796922541.7745132,
+    "HPE": 1796924082.677182,
+    "OKLO": 1796924082.677182,
+    "FPS": 1796924082.677182,
+    "MU": 1796924082.677182,
+    "SKHY": 1796924082.677182,
+    "WDC": 1796924082.677182,
     "STX": 1796923231.763809,
     "MSTR": 1796923313.5962176,
     "SNDK": 1796923231.763809,
@@ -3621,7 +3621,7 @@
     "ANT": 1796923899.9952044,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796923468.7828195,
-    "SKHYNIX": 1796922541.7745132,
+    "SKHYNIX": 1796924082.677182,
     "SAMSUNG": 1796923538.6591206,
     "AEHR": 1796923231.763809
   },
