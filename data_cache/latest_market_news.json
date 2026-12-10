@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796906924.66,
-  "updated_at_et": "12-10 07:48 ET",
-  "updated_at_kst": "21:48 KST",
+  "updated_at_ts": 1796907056.664,
+  "updated_at_et": "12-10 07:50 ET",
+  "updated_at_kst": "21:50 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -17,7 +17,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 42,
+      "minutes_left": 40,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -36,7 +36,7 @@
       "actual": "待公布",
       "unit": "%",
       "status": "upcoming",
-      "minutes_left": 42,
+      "minutes_left": 40,
       "impact_tone": "pending",
       "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
       "source": "wscn"
@@ -2914,6 +2914,13 @@
     ],
     "LLY": [
       {
+        "title": "FDA cracks down on telehealth companies selling compounded weight loss drugs",
+        "url": "https://www.pharmaceutical-technology.com/news/fda-warns-telehealth-companies-selling-compounded-weight-loss-drugs/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:28 ET",
+        "pub_ts": 1796905721.0
+      },
+      {
         "title": "Eli Lilly Is Near a Record High. Novo Nordisk Is Down 70%. Here's My Honest Take on Both",
         "url": "https://www.fool.com/investing/2026/12/09/eli-lilly-is-near-a-record-high-novo-nordisk-is-down-70-here-s-my-honest-take-on-both/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2940,13 +2947,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 09:15 ET",
         "pub_ts": 1796825701.0
-      },
-      {
-        "title": "The GLP-1 Boom Is Bigger Than Weight Loss. These Industries Are Getting Pulled Into the Market.",
-        "url": "https://finance.yahoo.com/healthcare/articles/glp-1-boom-bigger-weight-133006618.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 08:30 ET",
-        "pub_ts": 1796823006.0
       }
     ],
     "ORCL": [
@@ -2988,6 +2988,13 @@
     ],
     "MRNA": [
       {
+        "title": "What Could Still Go Wrong At Moderna?",
+        "url": "https://www.trefis.com/stock/mrna/articles/633543/what-could-still-go-wrong-at-moderna/2026-12-10?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 07:32 ET",
+        "pub_ts": 1796905968.0
+      },
+      {
         "title": "Moderna to Present at the 45th Annual J.P. Morgan Healthcare Conference",
         "url": "https://finance.yahoo.com/healthcare/articles/moderna-present-45th-annual-j-120000198.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3014,13 +3021,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 07:21 ET",
         "pub_ts": 1796818904.0
-      },
-      {
-        "title": "Moderna vs. Vertex Pharmaceuticals: Which Pharmaceutical Stock Is a Better Buy for 2027?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/08/moderna-vs-vertex-pharmaceuticals-which-pharmaceutical-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-08 15:21 ET",
-        "pub_ts": 1796761262.0
       }
     ],
     "MCD": [
@@ -3555,12 +3555,12 @@
     "CRWD": 1796906924.6602743,
     "BTC-USD": 1796906924.6602743,
     "COIN": 1796906924.6602743,
-    "LLY": 1796905357.363686,
-    "ORCL": 1796905357.363686,
-    "MRNA": 1796905357.363686,
-    "MCD": 1796905357.363686,
-    "NKE": 1796905357.363686,
-    "V": 1796905357.363686,
+    "LLY": 1796907056.6643205,
+    "ORCL": 1796907056.6643205,
+    "MRNA": 1796907056.6643205,
+    "MCD": 1796907056.6643205,
+    "NKE": 1796907056.6643205,
+    "V": 1796907056.6643205,
     "JPM": 1796905684.5862334,
     "WMT": 1796905684.5862334,
     "XOM": 1796905684.5862334,
@@ -3589,10 +3589,10 @@
   },
   "calendar_banner": {
     "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 42 分钟（12-10 08:30 ET / 22:30 KST）",
+    "headline": "📅 今日美股重磅预告【美国11月核心CPI同比】· 距公布约 40 分钟（12-10 08:30 ET / 22:30 KST）",
     "detail": "前值 待公布 ｜ 预期 2.9% ｜ 临近公布前15分钟将自动触发防插针预警",
     "event_name": "美国11月核心CPI同比",
-    "minutes_left": 42,
+    "minutes_left": 40,
     "opex_shield": {
       "date": "2026-12-10",
       "active": false,
