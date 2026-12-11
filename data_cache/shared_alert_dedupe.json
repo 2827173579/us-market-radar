@@ -395,9 +395,13 @@
     "2026-12-11:BLUE_BAND:KOSPI:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
       "ts": 1796949002.4888632
+    },
+    "JIN10_FLASH:20261211083133601800": {
+      "device": "PC",
+      "ts": 1796949361.8594384
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796949109.3605232,
-  "updated_at": "2026-12-11T00:35:48.759692+00:00"
+  "last_heartbeat_ts": 1796949371.9384491,
+  "updated_at": "2026-12-11T00:36:11.938491+00:00"
 }
