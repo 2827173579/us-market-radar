@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796948772.469,
-  "updated_at_et": "12-10 19:26 ET",
-  "updated_at_kst": "09:26 KST",
+  "updated_at_ts": 1796948857.765,
+  "updated_at_et": "12-10 19:27 ET",
+  "updated_at_kst": "09:27 KST",
   "macro_calendar": [
     {
       "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
@@ -81,6 +81,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211082627967800",
+      "title": "埃森科特议会就职演说全文：誓言与内塔尼亚胡路线决裂！",
+      "summary": "埃森科特发表26分钟就职演说，承诺结束内塔尼亚胡政府的执政路线，开启政治新篇章。他直面加沙战争、伊朗核威胁及国际孤立等难题。他同时高度评价特朗普。",
+      "keywords": [
+        "特朗普"
+      ],
+      "pub_ts": 1796948787.0,
+      "time_et": "12-10 19:26 ET",
+      "time_bj": "08:26 BJ",
+      "time_kst": "09:26 KST",
+      "time_display": "19:26 ET / 08:26 BJ"
+    },
     {
       "id": "20261211081509417800",
       "title": "美元强势反扑，日元跌势难止！日本央行下周加息也未必救得了汇率？",
@@ -432,21 +445,6 @@
       "time_bj": "02:43 BJ",
       "time_kst": "03:43 KST",
       "time_display": "13:43 ET / 02:43 BJ"
-    },
-    {
-      "id": "20261211023324294800",
-      "title": "费城半导体指数日内跌幅扩大至4%，英特尔(INTC.O)跌超6%，AMD(AMD.O)、…",
-      "summary": "费城半导体指数日内跌幅扩大至4%，英特尔(INTC.O)跌超6%，AMD(AMD.O)、英伟达(NVDA.O)和德州仪器(TXN.O)跌超5%。",
-      "keywords": [
-        "半导体",
-        "英伟达",
-        "AMD"
-      ],
-      "pub_ts": 1796927604.0,
-      "time_et": "12-10 13:33 ET",
-      "time_bj": "02:33 BJ",
-      "time_kst": "03:33 KST",
-      "time_display": "13:33 ET / 02:33 BJ"
     }
   ],
   "ticker_news": {

@@ -354,7 +354,7 @@
     },
     "2026-12-11:BLUE_BAND:SKHYNIX:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796948587.637079
+      "ts": 1796948821.7358177
     },
     "2026-12-11:BLUE_BAND:SKHYNIX:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
@@ -382,10 +382,10 @@
     },
     "2026-12-11:BLUE_BAND:SAMSUNG:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796948588.4639778
+      "ts": 1796948838.262303
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796948716.9392655,
-  "updated_at": "2026-12-11T00:26:32.278134+00:00"
+  "last_heartbeat_ts": 1796948809.667473,
+  "updated_at": "2026-12-11T00:27:18.262375+00:00"
 }
