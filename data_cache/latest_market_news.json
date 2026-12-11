@@ -1,48 +1,22 @@
 {
-  "updated_at_ts": 1796965088.174,
-  "updated_at_et": "12-10 23:58 ET",
-  "updated_at_kst": "13:58 KST",
-  "macro_calendar": [
-    {
-      "event_id": "1599971",
-      "name": "美国11月核心CPI同比",
-      "country": "美国",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "2.9%",
-      "actual": "2.9%",
-      "unit": "%",
-      "status": "released",
-      "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
-    },
-    {
-      "event_id": "1599970",
-      "name": "美国11月CPI同比",
-      "country": "美国",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "3.7%",
-      "actual": "3.7%",
-      "unit": "%",
-      "status": "released",
-      "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
-    }
-  ],
+  "updated_at_ts": 1796965416.064,
+  "updated_at_et": "12-11 00:03 ET",
+  "updated_at_kst": "14:03 KST",
+  "macro_calendar": [],
   "macro_flashes": [
+    {
+      "id": "20261211130221385800",
+      "title": "WTI原油日内跌幅达2.00%，现报79.71美元/桶。",
+      "summary": "WTI原油日内跌幅达2.00%，现报79.71美元/桶。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796965341.0,
+      "time_et": "12-11 00:02 ET",
+      "time_bj": "13:02 BJ",
+      "time_kst": "14:02 KST",
+      "time_display": "00:02 ET / 13:02 BJ"
+    },
     {
       "id": "20261211124900468800",
       "title": "布伦特原油回落至88美元/桶下方，为8月底以来首次，日内跌1.77%。",
@@ -385,20 +359,6 @@
       "time_bj": "08:58 BJ",
       "time_kst": "09:58 KST",
       "time_display": "19:58 ET / 08:58 BJ"
-    },
-    {
-      "id": "20261211084455626800",
-      "title": "【Anthropic将AI自动化研发风险评级从“低”上调至“不确定”】 12月11日讯，…",
-      "summary": "【Anthropic将AI自动化研发风险评级从“低”上调至“不确定”】 12月11日讯，Anthropic更新其8月发布的《风险报告》，将AI自动化研发风险评级从“低”上调至“不确定”，将“对齐”风险评级上调至“低”。Anthropic表示，此次风险评级调整的一个核心原因是安全问题。尽管我们采取的措施增强了安全防护能力，但正如我们在8月所指出的，目前任何前沿模型开发商都尚未建立足够强大的安全防护体系，无法阻止那些技术最先进、资源最充足的威胁行为者窃取模型权重或其他关键资产。我们尚未实现AI研发的完全自动化，也就是说，模型还无法从零开始、独立完成下一代模型的研发。不过，我们已经开始观察到一些案例：模型能够从头到尾自主开发出某项改进，而且其效果足以直接用于生产环境。如果不主动控制能力提升的节奏，AI研发进程可能进一步大幅加速，从而加剧一系列广泛的风险。",
-      "keywords": [
-        "Anthropic",
-        "AI"
-      ],
-      "pub_ts": 1796949895.0,
-      "time_et": "12-10 19:44 ET",
-      "time_bj": "08:44 BJ",
-      "time_kst": "09:44 KST",
-      "time_display": "19:44 ET / 08:44 BJ"
     }
   ],
   "ticker_news": {
@@ -2513,6 +2473,13 @@
     ],
     "OKLO": [
       {
+        "title": "As Oklo Signs a New Nuclear Battery Power Deal, Here’s How You Should Play OKLO Stock",
+        "url": "https://www.barchart.com/story/news/9235417/as-oklo-signs-a-new-nuclear-battery-power-deal-heres-how-you-should-play-oklo-stock?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 17:53 ET",
+        "pub_ts": 1796943194.0
+      },
+      {
         "title": "Oklo Sinks 7% as Hot Inflation and a Fed Hike Hit Rate-Sensitive Nuclear Stocks",
         "url": "https://www.tikr.com/blog/oklo-sinks-7-as-hot-inflation-and-a-fed-hike-hit-rate-sensitive-nuclear-stocks?ref=yahoofinance&tlnk=yf-261210-qqp94ch2&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2539,13 +2506,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 08:01 ET",
         "pub_ts": 1796907711.0
-      },
-      {
-        "title": "Oklo Stock Could Have a Major Catalyst That Investors Aren’t Fully Appreciating",
-        "url": "https://247wallst.com/investing/2026/12/10/oklo-stock-could-have-a-major-catalyst-that-investors-arent-fully-appreciating/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 07:17 ET",
-        "pub_ts": 1796905077.0
       }
     ],
     "FPS": [
@@ -3327,6 +3287,13 @@
     ],
     "ANT": [
       {
+        "title": "Anthropic's $1.5 trillion debut raises new retirement concern",
+        "url": "https://www.thestreet.com/investing/anthropics-1-5-trillion-debut-raises-new-retirement-concern?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 23:33 ET",
+        "pub_ts": 1796963580.0
+      },
+      {
         "title": "Hugging Face CEO: Anthropic Went “From Zero to $1.3 Trillion in Six Years.” That’s His Warning on AI Power",
         "url": "https://www.tikr.com/blog/hugging-face-ceo-anthropic-went-from-zero-to-1-3-trillion-in-six-years-thats-his-warning-on-ai-power?ref=yahoofinance&tlnk=yf-261210-hp4rqj73&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3353,13 +3320,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 19:58 ET",
         "pub_ts": 1796950682.0
-      },
-      {
-        "title": "Dow Jones Suffers Worst Day in 5 Weeks as AI Funding Fears Meet Sticky Inflation",
-        "url": "https://beincrypto.com/dow-jones-worst-day-ai-funding-fears/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 19:01 ET",
-        "pub_ts": 1796947260.0
       }
     ],
     "XAUUSD": [
@@ -3505,7 +3465,7 @@
     "TLT": 1796964926.659311,
     "SQQQ": 1796964703.1711287,
     "GLD": 1796964703.1711287,
-    "IGV": 1796963887.0720005,
+    "IGV": 1796965416.0640643,
     "SOXS": 1796964703.1711287,
     "VIXY": 1796964703.1711287,
     "NVDA": 1796964703.1711287,
@@ -3517,7 +3477,7 @@
     "MSFT": 1796964703.1711287,
     "GOOGL": 1796964703.1711287,
     "ASML": 1796964703.1711287,
-    "KOSPI": 1796963887.0720005,
+    "KOSPI": 1796965416.0640643,
     "META": 1796964703.1711287,
     "AAPL": 1796964703.1711287,
     "AMZN": 1796964703.1711287,
@@ -3538,23 +3498,23 @@
     "ASTS": 1796964926.659311,
     "FN": 1796964821.0874896,
     "SPCX": 1796964821.0874896,
-    "RKLB": 1796963887.0720005,
-    "FLY": 1796963887.0720005,
-    "LUNR": 1796963887.0720005,
+    "RKLB": 1796965416.0640643,
+    "FLY": 1796965416.0640643,
+    "LUNR": 1796965416.0640643,
     "NASA": 1796964926.659311,
-    "KO": 1796963887.0720005,
-    "INTC": 1796963887.0720005,
-    "AXP": 1796963887.0720005,
+    "KO": 1796965416.0640643,
+    "INTC": 1796965416.0640643,
+    "AXP": 1796965416.0640643,
     "VRT": 1796964821.0874896,
     "DELL": 1796964821.0874896,
     "CEG": 1796964821.0874896,
     "TSLA": 1796964821.0874896,
-    "HPE": 1796963887.0720005,
-    "OKLO": 1796963887.0720005,
-    "FPS": 1796963887.0720005,
-    "MU": 1796963887.0720005,
-    "SKHY": 1796963887.0720005,
-    "WDC": 1796963887.0720005,
+    "HPE": 1796965416.0640643,
+    "OKLO": 1796965416.0640643,
+    "FPS": 1796965416.0640643,
+    "MU": 1796965416.0640643,
+    "SKHY": 1796965416.0640643,
+    "WDC": 1796965416.0640643,
     "STX": 1796964821.0874896,
     "MSTR": 1796964926.659311,
     "SNDK": 1796964821.0874896,
@@ -3567,20 +3527,20 @@
     "MCD": 1796964926.659311,
     "NKE": 1796964926.659311,
     "V": 1796964926.659311,
-    "JPM": 1796963635.280773,
-    "WMT": 1796963635.280773,
-    "XOM": 1796963635.280773,
-    "PEP": 1796963635.280773,
-    "CAT": 1796963635.280773,
-    "ANT": 1796963635.280773,
+    "JPM": 1796965416.0640643,
+    "WMT": 1796965416.0640643,
+    "XOM": 1796965416.0640643,
+    "PEP": 1796965416.0640643,
+    "CAT": 1796965416.0640643,
+    "ANT": 1796965416.0640643,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796964821.0874896,
-    "SKHYNIX": 1796963887.0720005,
+    "SKHYNIX": 1796965416.0640643,
     "SAMSUNG": 1796964926.659311,
     "AEHR": 1796964703.1711287
   },
   "opex_shield": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "active": false,
     "timing": "NONE",
     "kind": "NONE",
@@ -3588,19 +3548,19 @@
     "opex_date": "2026-12-18",
     "next_opex_date": "2026-12-18",
     "next_is_quad_witching": true,
-    "days_to_opex": 8,
+    "days_to_opex": 7,
     "badge": "",
     "headline": "",
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
-    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
-    "event_name": "美国11月核心CPI同比",
+    "level": "idle_with_flash",
+    "headline": "📡 宏观消息面监控中 · 今日暂无美股五星级经济数据大考",
+    "detail": "⚡ 最新核心快讯 (00:02 ET / 13:02 BJ) [原油]：WTI原油日内跌幅达2.00%，现报79.71美元/桶。",
+    "event_name": "",
     "minutes_left": 0,
     "opex_shield": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "active": false,
       "timing": "NONE",
       "kind": "NONE",
@@ -3608,7 +3568,7 @@
       "opex_date": "2026-12-18",
       "next_opex_date": "2026-12-18",
       "next_is_quad_witching": true,
-      "days_to_opex": 8,
+      "days_to_opex": 7,
       "badge": "",
       "headline": "",
       "detail": ""
