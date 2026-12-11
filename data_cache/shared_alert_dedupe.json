@@ -122,7 +122,7 @@
     },
     "2026-12-10:MRNA:TAKE_PROFIT": {
       "device": "PC",
-      "ts": 1796945161.3689685
+      "ts": 1796952549.0864859
     },
     "2026-12-10:DEFENSIVE_FLIGHT:danger:SEVERE:+5.7": {
       "device": "PC",
@@ -378,7 +378,7 @@
     },
     "2026-12-11:SR_ANCHOR:SKHYNIX:S2:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
-      "ts": 1796948469.3564987
+      "ts": 1796952379.530897
     },
     "2026-12-11:BLUE_BAND:SAMSUNG:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
@@ -447,9 +447,13 @@
     "JIN10_FLASH:20261211091033425800": {
       "device": "PC",
       "ts": 1796951542.46814
+    },
+    "2026-12-11:BLUE_BAND:BTC-USD:FALL_BELOW_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796952396.75698
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796952205.6659389,
-  "updated_at": "2026-12-11T01:24:34.758756+00:00"
+  "last_heartbeat_ts": 1796952286.4586968,
+  "updated_at": "2026-12-11T01:29:09.086554+00:00"
 }
