@@ -37,6 +37,37 @@ VALID_TICKER_RE = re.compile(r"^[A-Z]{1,5}([.-][A-Z]{1,2})?$")
 VALID_TIMEFRAMES = frozenset({"1d", "1w", "4h", "65m", "60m", "15m", "5m", "1m"})
 CN_CODE_RE = re.compile(r"^(?:(SH|SZ|BJ))?(\d{6})(?:\.(SS|SZ|BJ))?$")
 _CN_ETF_PREFIXES = ("51", "56", "58", "159", "50", "52")
+CRYPTO_CANON_RE = re.compile(r"^([A-Z0-9]{2,10})-USD$")
+CRYPTO_USDT_RE = re.compile(r"^([A-Z0-9]{2,10})USDT$")
+CRYPTO_SLASH_RE = re.compile(r"^([A-Z0-9]{2,10})/(?:USDT|USD)$")
+_CRYPTO_RESERVED_TRADFI = frozenset({"SAMSUNG", "SKHYNIX"})
+_CRYPTO_BLOCKED_BASES = frozenset({"USD", "USDT", "USDC", "BUSD", "FDUSD", "TUSD", "USDP"})
+BINANCE_SPOT_BASES: Tuple[str, ...] = (
+    "https://api.binance.com",
+    "https://data-api.binance.vision",
+)
+CRYPTO_DISPLAY_NAMES: Dict[str, str] = {
+    "BTC-USD": "比特币 (BTC)",
+    "ETH-USD": "以太坊 (ETH)",
+    "BNB-USD": "币安币 (BNB)",
+    "SOL-USD": "索拉纳 (SOL)",
+    "ZEC-USD": "大零币 (ZEC)",
+    "XRP-USD": "瑞波币 (XRP)",
+    "DOGE-USD": "狗狗币 (DOGE)",
+    "SUI-USD": "Sui (SUI)",
+    "LINK-USD": "Chainlink (LINK)",
+    "AVAX-USD": "雪崩 (AVAX)",
+    "ADA-USD": "艾达币 (ADA)",
+    "LTC-USD": "莱特币 (LTC)",
+    "AAVE-USD": "Aave (AAVE)",
+    "UNI-USD": "Uniswap (UNI)",
+    "TON-USD": "Toncoin (TON)",
+    "DOT-USD": "Polkadot (DOT)",
+    "NEAR-USD": "Near (NEAR)",
+    "ARB-USD": "Arbitrum (ARB)",
+    "OP-USD": "Optimism (OP)",
+    "APT-USD": "Aptos (APT)",
+}
 
 APAC_WHITELIST_ORDER: Tuple[str, ...] = (
     "SAMSUNG",
@@ -110,6 +141,8 @@ _SPY_CACHE_LOCK = threading.Lock()
 _SPY_CACHE: Dict[str, Any] = {"ts": 0.0, "series": None}
 _HS300_CACHE_LOCK = threading.Lock()
 _HS300_CACHE: Dict[str, Any] = {"ts": 0.0, "series": None}
+_BTC_CACHE_LOCK = threading.Lock()
+_BTC_CACHE: Dict[str, Any] = {"ts": 0.0, "series": None}
 _CN_NAME_LOCK = threading.Lock()
 _CN_NAME_CACHE: Dict[str, str] = {}
 _CN_QUOTES_MEM_LOCK = threading.Lock()
@@ -196,15 +229,59 @@ def _get_cn_display_name(cn_sym: str) -> str:
         return _CN_NAME_CACHE.get(cn_sym, cn_sym)
 
 
+def normalize_crypto_symbol(raw_symbol: str) -> Optional[str]:
+    s = str(raw_symbol or "").strip().upper()
+    if not s or ".." in s or "\\" in s:
+        return None
+    for pat in (CRYPTO_CANON_RE, CRYPTO_USDT_RE, CRYPTO_SLASH_RE):
+        m = pat.match(s)
+        if m:
+            base = m.group(1)
+            if base in _CRYPTO_RESERVED_TRADFI or base in _CRYPTO_BLOCKED_BASES:
+                return None
+            return f"{base}-USD"
+    return None
+
+
+def is_crypto_symbol(raw_symbol: str) -> bool:
+    return bool(CRYPTO_CANON_RE.match(str(raw_symbol or "").strip().upper()))
+
+
+def crypto_to_binance_pair(sym: str) -> Optional[str]:
+    canon = normalize_crypto_symbol(sym)
+    if not canon:
+        return None
+    return f"{canon.split('-', 1)[0]}USDT"
+
+
+def _crypto_decimals_for_price(price: Any) -> int:
+    try:
+        fv = abs(float(price))
+    except Exception:
+        return 2
+    if not math.isfinite(fv) or fv <= 0:
+        return 2
+    if fv < 1.0:
+        return 4
+    if fv < 10.0:
+        return 3
+    return 2
+
+
 def validate_symbol(raw_symbol: str) -> Optional[str]:
     sym = str(raw_symbol or "").strip().upper()
-    if not sym or ".." in sym or "/" in sym or "\\" in sym:
+    if not sym or ".." in sym or "\\" in sym:
         return None
+    crypto_sym = normalize_crypto_symbol(sym)
+    if "/" in sym:
+        return crypto_sym
     if sym in APAC_WHITELIST_SPECS:
         return sym
     cn_sym = normalize_cn_symbol(sym)
     if cn_sym:
         return cn_sym
+    if crypto_sym:
+        return crypto_sym
     if not VALID_TICKER_RE.match(sym):
         return None
     return sym
@@ -1093,6 +1170,312 @@ def _apply_apac_decimals_overlay(payload: Dict[str, Any], df: "pd.DataFrame", tf
             b.update(ov)
 
 
+def _apply_crypto_decimals_overlay(payload: Dict[str, Any], df: "pd.DataFrame", tf: str, digits: int) -> None:
+    """为低价加密货币 (<$1 / <$10) 回填与日/周线算法一致的 3~4 位小数 OHLC 与 EMA 精度。"""
+    if digits <= 2 or tf not in ("1d", "1w"):
+        return
+    bars = payload.get("bars")
+    if not isinstance(bars, list) or not bars:
+        return
+    from zenoview_v2_engine import _clean_float, _normalize_ohlcv_df, _resample_daily_to_weekly
+
+    work_df = _normalize_ohlcv_df(df)
+    if tf == "1w":
+        work_df = _resample_daily_to_weekly(work_df)
+    if len(work_df) == 0:
+        return
+    close_s = work_df["close"]
+    ema10_s = close_s.ewm(span=10, adjust=False).mean()
+    ema20_s = close_s.ewm(span=20, adjust=False).mean()
+    ema50_s = close_s.ewm(span=50, adjust=False).mean()
+    ema200_s = close_s.ewm(span=200, adjust=False).mean()
+    by_day: Dict[str, Dict[str, float]] = {}
+    for idx in range(len(work_df)):
+        dt_str = work_df.index[idx].strftime("%Y-%m-%d")
+        by_day[dt_str] = {
+            "open": _clean_float(work_df["open"].iloc[idx], digits),
+            "high": _clean_float(work_df["high"].iloc[idx], digits),
+            "low": _clean_float(work_df["low"].iloc[idx], digits),
+            "close": _clean_float(close_s.iloc[idx], digits),
+            "ema10": _clean_float(ema10_s.iloc[idx], digits),
+            "ema20": _clean_float(ema20_s.iloc[idx], digits),
+            "ema50": _clean_float(ema50_s.iloc[idx], digits),
+            "ema200": _clean_float(ema200_s.iloc[idx], digits),
+        }
+    for b in bars:
+        if not isinstance(b, dict):
+            continue
+        ov = by_day.get(str(b.get("time") or ""))
+        if ov:
+            b.update(ov)
+
+
+def _compute_crypto_sr_ladder_precise(df: "pd.DataFrame", sym: str, digits: int) -> Optional[Dict[str, Any]]:
+    from zenoview_v2_engine import compute_sr_ladder
+
+    if digits <= 3:
+        return compute_sr_ladder(df, symbol=sym)
+    scaled = df.copy()
+    for col in ("open", "high", "low", "close", "Open", "High", "Low", "Close"):
+        if col in scaled.columns:
+            scaled[col] = scaled[col].astype(float) * 100.0
+    sr = compute_sr_ladder(scaled, symbol=sym)
+    if not isinstance(sr, dict):
+        return None
+    out = dict(sr)
+    for k in ("r2", "r1", "s1", "s2", "sl", "poc", "anchor_close"):
+        if isinstance(out.get(k), (int, float)):
+            out[k] = round(float(out[k]) / 100.0, digits)
+    hz = out.get("hunt_zone")
+    if isinstance(hz, list) and len(hz) == 2:
+        out["hunt_zone"] = [round(float(hz[0]) / 100.0, digits), round(float(hz[1]) / 100.0, digits)]
+    return out
+
+
+def _binance_spot_get_json(path_and_query: str, timeout: float = 5.0) -> Any:
+    import urllib.request
+
+    last_err: Optional[Exception] = None
+    for base in BINANCE_SPOT_BASES:
+        url = f"{base.rstrip('/')}{path_and_query}"
+        req = urllib.request.Request(
+            url,
+            headers={"User-Agent": "ZenoView/3.3", "Accept": "application/json"},
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=float(timeout)) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except Exception as exc:
+            last_err = exc
+            continue
+    if last_err is not None:
+        raise last_err
+    raise RuntimeError("binance spot fetch failed")
+
+
+def _fetch_binance_spot_klines_df(
+    binance_pair: str,
+    tf: str,
+    limit: Optional[int] = None,
+    timeout: float = 6.0,
+) -> "pd.DataFrame":
+    """拉取币安公开现货 K 线；日/周线用 quoteAssetVolume/close 折算量以确保 close*vol 精确等于 USDT 成交额。"""
+    import pandas as pd
+
+    iv_map = {
+        "1d": ("1d", 500),
+        "1w": ("1w", 200),
+        "4h": ("4h", 300),
+        "65m": ("1h", 300),
+        "60m": ("1h", 300),
+        "15m": ("15m", 300),
+        "5m": ("5m", 300),
+        "1m": ("1m", 300),
+    }
+    iv, def_lim = iv_map.get(tf, ("1d", 300))
+    lim = int(limit or def_lim)
+    raw = _binance_spot_get_json(
+        f"/api/v3/klines?symbol={binance_pair}&interval={iv}&limit={lim}",
+        timeout=timeout,
+    )
+    if not isinstance(raw, list) or not raw:
+        return pd.DataFrame(columns=["open", "high", "low", "close", "volume"])
+
+    is_daily_or_weekly = tf in ("1d", "1w")
+    parsed = []
+    for row in raw:
+        if not isinstance(row, list) or len(row) < 8:
+            continue
+        try:
+            dt = pd.to_datetime(int(row[0]), unit="ms", utc=True).tz_localize(None)
+            if is_daily_or_weekly:
+                dt = dt.normalize()
+            o_v = float(row[1])
+            h_v = float(row[2])
+            l_v = float(row[3])
+            c_v = float(row[4])
+            base_vol = float(row[5] or 0.0)
+            quote_vol = float(row[7] or 0.0)
+            if c_v <= 0 or min(o_v, h_v, l_v) <= 0:
+                continue
+            eff_vol = (quote_vol / c_v) if (is_daily_or_weekly and quote_vol > 0) else base_vol
+            parsed.append((dt, o_v, max(h_v, o_v, c_v), min(l_v, o_v, c_v), c_v, max(0.0, eff_vol)))
+        except Exception:
+            continue
+    if not parsed:
+        return pd.DataFrame(columns=["open", "high", "low", "close", "volume"])
+    df = pd.DataFrame(
+        [{"open": o, "high": h, "low": l, "close": c, "volume": v} for _, o, h, l, c, v in parsed],
+        index=pd.DatetimeIndex([dt for dt, *_ in parsed]),
+    )
+    return df[~df.index.duplicated(keep="last")].sort_index()
+
+
+def _get_cached_btc_close(cache_root: Optional[Path] = None) -> Optional["pd.Series"]:
+    """拉取并缓存 6 小时 BTCUSDT 收盘价序列，供加密货币相对强弱 RS 计算。"""
+    import pandas as pd
+
+    if cache_root is None:
+        cache_root = Path(os.path.dirname(os.path.abspath(__file__))) / "data_cache" / "zenoview_ondemand"
+
+    now = time.time()
+    with _BTC_CACHE_LOCK:
+        if _BTC_CACHE["series"] is not None and (now - float(_BTC_CACHE["ts"])) < 21600.0:
+            return _BTC_CACHE["series"]
+
+    disk_path = (cache_root / "_btc_bench.json") if cache_root is not None else None
+    if disk_path is not None and disk_path.exists():
+        try:
+            if (now - disk_path.stat().st_mtime) < 21600.0:
+                doc = json.loads(disk_path.read_text(encoding="utf-8"))
+                pts = doc.get("rows") if isinstance(doc, dict) else None
+                if isinstance(pts, list) and len(pts) >= 30:
+                    s = pd.Series(
+                        [float(r[1]) for r in pts],
+                        index=pd.DatetimeIndex([pd.Timestamp(r[0]) for r in pts]),
+                    ).sort_index()
+                    with _BTC_CACHE_LOCK:
+                        _BTC_CACHE["ts"] = now
+                        _BTC_CACHE["series"] = s
+                    return s
+        except Exception:
+            pass
+
+    df = _fetch_binance_spot_klines_df("BTCUSDT", "1d", limit=500, timeout=6.0)
+    if df is not None and len(df) >= 30:
+        s = df["close"].astype(float).sort_index()
+        with _BTC_CACHE_LOCK:
+            _BTC_CACHE["ts"] = now
+            _BTC_CACHE["series"] = s
+        if disk_path is not None:
+            try:
+                disk_path.parent.mkdir(parents=True, exist_ok=True)
+                rows = [[dt.strftime("%Y-%m-%d"), round(float(v), 2)] for dt, v in s.items()]
+                tmp = disk_path.with_suffix(".tmp")
+                tmp.write_text(json.dumps({"rows": rows}, separators=(",", ":")), encoding="utf-8")
+                os.replace(tmp, disk_path)
+            except Exception:
+                pass
+        return s
+    return None
+
+
+def _build_crypto_intraday_payload(
+    sym: str, tf: str, df: "pd.DataFrame", daily_sr: Optional[Dict[str, Any]]
+) -> Dict[str, Any]:
+    """为币安 7×24 现货组装全时段分时图（UTC 对齐、零美股 RTH 裁剪、严格无日线信号）。"""
+    import pandas as pd
+    from zenoview_v2_engine import _clean_float, _normalize_ohlcv_df
+
+    norm = _normalize_ohlcv_df(df)
+    tail = norm.iloc[-(300 if tf == "1m" else 240) :] if len(norm) > 0 else norm
+    last_close = float(tail["close"].iloc[-1]) if len(tail) > 0 else 100.0
+    digits = _crypto_decimals_for_price(last_close)
+
+    bars_out = []
+    vwap_val: Optional[float] = None
+    pdh_val: Optional[float] = None
+    pdl_val: Optional[float] = None
+
+    if len(tail) > 0:
+        dates = pd.Series(tail.index.date, index=tail.index)
+        last_day = dates.iloc[-1]
+        today_df = tail[dates == last_day]
+        prev_df = tail[dates < last_day]
+        if len(prev_df) > 0:
+            prev_day = pd.Series(prev_df.index.date, index=prev_df.index).iloc[-1]
+            p_df = prev_df[pd.Series(prev_df.index.date, index=prev_df.index) == prev_day]
+            pdh_val = _clean_float(p_df["high"].max(), digits)
+            pdl_val = _clean_float(p_df["low"].min(), digits)
+        if len(today_df) > 0:
+            tp = (today_df["high"] + today_df["low"] + today_df["close"]) / 3.0
+            v_sum = float(today_df["volume"].sum())
+            if v_sum > 0:
+                vwap_val = _clean_float((tp * today_df["volume"]).sum() / v_sum, digits)
+        for dt, row in tail.iterrows():
+            c_v = float(row["close"])
+            v_v = max(0.0, float(row["volume"]))
+            vol_val: Any = round(v_v, 4) if v_v < 100 else int(round(v_v))
+            bars_out.append({
+                "time": dt.strftime("%Y-%m-%d %H:%M"),
+                "open": _clean_float(row["open"], digits),
+                "high": _clean_float(row["high"], digits),
+                "low": _clean_float(row["low"], digits),
+                "close": _clean_float(c_v, digits),
+                "volume": vol_val,
+                "dollar_vol": _clean_float(c_v * v_v, 0),
+                "vol_color": "NEUTRAL",
+                "signal": None,
+                "pocket_pivot": False,
+                "checkup": {"good": [], "bad": []},
+            })
+
+    d_name = CRYPTO_DISPLAY_NAMES.get(sym, sym)
+    return {
+        "symbol": sym,
+        "tf": tf,
+        "signal_daily_only": True,
+        "signal_notice": "分时仅展示 7×24 现货走势与成交量，信号请切回日K",
+        "signals": [],
+        "daily_checkup": [],
+        "intraday_levels": {"vwap": vwap_val, "pdh": pdh_val, "pdl": pdl_val},
+        "meta": {
+            "name": d_name,
+            "display_name": d_name,
+            "currency": "USD",
+            "decimals": digits,
+            "market": "CRYPTO",
+            "is_etf": False,
+            "zeno_score": 50,
+            "health": "WATCH",
+            "stage": 1,
+            "adr_20": 0.0,
+            "rs_rating": 50,
+        },
+        "has_options": False,
+        "options_wall": None,
+        "sr_ladder": daily_sr,
+        "bars": bars_out,
+    }
+
+
+def _fetch_binance_spot_quote(sym: str, timeout: float = 4.0) -> Dict[str, Any]:
+    pair = crypto_to_binance_pair(sym)
+    if not pair:
+        return {"symbol": sym, "error": "invalid_crypto_pair"}
+    price: Optional[float] = None
+    chg_pct: Optional[float] = None
+    try:
+        doc24 = _binance_spot_get_json(f"/api/v3/ticker/24hr?symbol={pair}", timeout=timeout)
+        if isinstance(doc24, dict):
+            p_raw = float(doc24.get("lastPrice") or 0.0)
+            if p_raw > 0:
+                price = p_raw
+            if doc24.get("priceChangePercent") is not None:
+                chg_pct = float(doc24["priceChangePercent"])
+    except Exception:
+        pass
+    if price is None:
+        docp = _binance_spot_get_json(f"/api/v3/ticker/price?symbol={pair}", timeout=timeout)
+        if isinstance(docp, dict):
+            p_raw = float(docp.get("price") or 0.0)
+            if p_raw > 0:
+                price = p_raw
+    if price is None or price <= 0:
+        return {"symbol": sym, "error": "quote_unavailable"}
+    digits = _crypto_decimals_for_price(price)
+    return {
+        "symbol": sym,
+        "p": round(float(price), digits),
+        "c": round(float(chg_pct), 2) if chg_pct is not None else None,
+        "currency": "USD",
+        "decimals": digits,
+        "market": "CRYPTO",
+        "source": "BINANCE_SPOT",
+        "ts": int(time.time()),
+    }
+
+
 def _resolve_apac_yf_symbol(sym: str) -> str:
     if sym.startswith("^"):
         return sym
@@ -1209,6 +1592,13 @@ def _default_chart_fetcher(symbol: str, tf: str) -> Tuple["pd.DataFrame", Option
     from zenoview_v2_engine import normalize_yf_symbol
 
     sym_u = str(symbol or "").strip().upper()
+    if is_crypto_symbol(sym_u):
+        pair = crypto_to_binance_pair(sym_u)
+        if not pair:
+            raise RuntimeError(f"Unsupported crypto pair for {sym_u}")
+        df = _fetch_binance_spot_klines_df(pair, tf)
+        btc_close = _get_cached_btc_close() if (tf == "1d" and sym_u != "BTC-USD") else None
+        return df, btc_close
     spec = APAC_WHITELIST_SPECS.get(sym_u)
     if spec is not None and spec.get("binance_symbol"):
         fetch_tf = "1d" if tf == "1w" else tf
@@ -1327,6 +1717,7 @@ class OnDemandCacheEngine:
         options_fetcher: Optional[Callable[[str], Dict[str, Any]]] = None,
         quote_fetcher: Optional[Callable[[str], Dict[str, Any]]] = None,
         tradfi_fetcher: Optional[Callable[[], Dict[str, Dict[str, Any]]]] = None,
+        crypto_quote_fetcher: Optional[Callable[[str], Dict[str, Any]]] = None,
     ) -> None:
         self.root = Path(cache_dir).resolve()
         self.ondemand_dir = self.root / "zenoview_ondemand"
@@ -1349,6 +1740,7 @@ class OnDemandCacheEngine:
         self.options_fetcher = options_fetcher or _default_options_fetcher
         self.quote_fetcher = quote_fetcher or _default_single_quote_fetcher
         self.tradfi_fetcher = tradfi_fetcher
+        self.crypto_quote_fetcher = crypto_quote_fetcher or _fetch_binance_spot_quote
 
         self._sf_lock = threading.Lock()
         self._inflight: Dict[str, _InFlightSlot] = {}
@@ -1799,7 +2191,15 @@ class OnDemandCacheEngine:
                     return 200, _to_json_bytes(payload)
 
         sym_cn = is_cn_symbol(sym)
-        if (sym_cn or is_cn_etf_apac) and tf not in ("1d", "1w"):
+        sym_crypto = is_crypto_symbol(sym)
+        if sym_crypto:
+            if tf in ("1d", "1w"):
+                ttl = self.chart_1d_ttl_sec if self.chart_1d_ttl_sec != DEFAULT_CHART_1D_TTL_SEC else 600.0
+            elif self.chart_intra_ttl_sec != DEFAULT_CHART_INTRA_TTL_SEC:
+                ttl = self.chart_intra_ttl_sec
+            else:
+                ttl = 60.0 if tf in ("1m", "5m") else (300.0 if tf == "4h" else 180.0)
+        elif (sym_cn or is_cn_etf_apac) and tf not in ("1d", "1w"):
             ttl = DEFAULT_CHART_TTL_BY_TF.get(tf, 300.0)
         elif tf in ("1d", "1w"):
             ttl = self.chart_1d_ttl_sec
@@ -1833,10 +2233,14 @@ class OnDemandCacheEngine:
                 if df is None or df_len == 0:
                     raise RuntimeError(f"APAC daily history unavailable for {sym}")
 
-            if (sym_cn or is_cn_etf_apac) and (df is None or df_len == 0):
-                raise RuntimeError(f"CN history unavailable for {sym}")
+            if (sym_cn or is_cn_etf_apac or sym_crypto) and (df is None or df_len == 0):
+                raise RuntimeError(f"History unavailable for {sym}")
 
             daily_sr = None if tf == "1d" else self._get_daily_sr_ladder(sym)
+            if sym_crypto and tf not in ("1d", "1w"):
+                payload = _build_crypto_intraday_payload(sym, tf, df, daily_sr)
+                return _to_json_bytes(payload)
+
             if is_kr_perp and tf not in ("1d", "1w"):
                 payload = _build_kr_perp_intraday_payload(sym, tf, df, spec, daily_sr)
                 return _to_json_bytes(payload)
@@ -1845,6 +2249,22 @@ class OnDemandCacheEngine:
                 cn_disp = spec["name"] if is_cn_etf_apac else _get_cn_display_name(sym)
                 payload = _build_cn_intraday_payload(sym, tf, df, daily_sr, cn_disp)
                 return _to_json_bytes(payload)
+
+            crypto_meta = None
+            if sym_crypto:
+                crypto_name = CRYPTO_DISPLAY_NAMES.get(sym, sym)
+                crypto_meta = {
+                    "name": crypto_name,
+                    "display_name": crypto_name,
+                    "currency": "USD",
+                    "market": "CRYPTO",
+                    "is_etf": False,
+                }
+                if tf == "1d" and spy_close is None and sym != "BTC-USD":
+                    try:
+                        spy_close = _get_cached_btc_close(self.ondemand_dir)
+                    except Exception:
+                        spy_close = None
 
             cn_meta = None
             if sym_cn or is_cn_etf_apac:
@@ -1866,11 +2286,27 @@ class OnDemandCacheEngine:
                 sym,
                 tf,
                 df,
-                meta=spec or cn_meta,
+                meta=spec or cn_meta or crypto_meta,
                 spy_close=spy_close,
                 sr_ladder=daily_sr,
             )
-            if spec is not None and isinstance(payload.get("meta"), dict):
+            if sym_crypto and isinstance(payload.get("meta"), dict):
+                last_c = float(df["close"].iloc[-1])
+                c_digits = _crypto_decimals_for_price(last_c)
+                c_name = CRYPTO_DISPLAY_NAMES.get(sym, sym)
+                payload["meta"]["currency"] = "USD"
+                payload["meta"]["decimals"] = c_digits
+                payload["meta"]["market"] = "CRYPTO"
+                payload["meta"]["is_etf"] = False
+                payload["meta"]["name"] = c_name
+                payload["meta"]["display_name"] = c_name
+                payload["has_options"] = False
+                payload["options_wall"] = None
+                if c_digits > 2:
+                    _apply_crypto_decimals_overlay(payload, df, tf, c_digits)
+                if c_digits > 3 and tf == "1d":
+                    payload["sr_ladder"] = _compute_crypto_sr_ladder_precise(df, sym, c_digits)
+            elif spec is not None and isinstance(payload.get("meta"), dict):
                 digits = int(spec.get("decimals", 2))
                 payload["meta"]["currency"] = spec["currency"]
                 payload["meta"]["decimals"] = digits
@@ -1916,6 +2352,15 @@ class OnDemandCacheEngine:
         sym = validate_symbol(raw_symbol)
         if not sym:
             return 400, b'{"error":"invalid_symbol"}'
+        if is_crypto_symbol(sym):
+            return 200, _to_json_bytes({
+                "symbol": sym,
+                "covered": False,
+                "has_options": False,
+                "market": "CRYPTO",
+                "status": "not_applicable",
+                "retryable": False,
+            })
         if sym in APAC_WHITELIST_SPECS or is_cn_symbol(sym):
             return 200, _to_json_bytes({
                 "symbol": sym,
@@ -2050,6 +2495,14 @@ class OnDemandCacheEngine:
         sym = validate_symbol(raw_symbol)
         if not sym:
             return 400, b'{"error":"invalid_symbol"}'
+        if is_crypto_symbol(sym):
+            key = f"quote_{sym}"
+            return self._run_with_singleflight_and_semaphore(
+                key,
+                8.0,
+                lambda: _to_json_bytes(self.crypto_quote_fetcher(sym)),
+                use_semaphore=False,
+            )
         if is_cn_symbol(sym):
             if not is_cn_market_open_cst():
                 snap = self._cn_cached_quotes_snapshot([sym]).get(sym)

@@ -40,6 +40,38 @@ _CN_CANON_RE = re.compile(r"^(\d{6})\.(SS|SZ|BJ)$")
 _CN_CODE_INPUT_RE = re.compile(r"^(?:(SH|SZ|BJ))?(\d{6})(?:\.(SS|SZ|BJ))?$")
 _CN_ETF_PREFIXES = ("51", "56", "58", "159", "50", "52")
 _CN_INDEX_CODES = frozenset({"000300", "000001", "000688", "399001", "399006"})
+_CRYPTO_CANON_RE = re.compile(r"^([A-Z0-9]{2,10})-USD$")
+_CRYPTO_USDT_RE = re.compile(r"^([A-Z0-9]{2,10})USDT$")
+_CRYPTO_SLASH_RE = re.compile(r"^([A-Z0-9]{2,10})/(?:USDT|USD)$")
+_CRYPTO_RESERVED_TRADFI = frozenset({"SAMSUNG", "SKHYNIX"})
+_CRYPTO_BLOCKED_BASES = frozenset({"USD", "USDT", "USDC", "BUSD", "FDUSD", "TUSD", "USDP"})
+
+_CRYPTO_SPECS: Dict[str, str] = {
+    "BTC-USD": "比特币 (BTC)",
+    "ETH-USD": "以太坊 (ETH)",
+    "BNB-USD": "币安币 (BNB)",
+    "SOL-USD": "索拉纳 (SOL)",
+    "ZEC-USD": "大零币 (ZEC)",
+    "XRP-USD": "瑞波币 (XRP)",
+    "DOGE-USD": "狗狗币 (DOGE)",
+    "SUI-USD": "Sui (SUI)",
+    "LINK-USD": "Chainlink (LINK)",
+    "AVAX-USD": "雪崩 (AVAX)",
+    "ADA-USD": "艾达币 (ADA)",
+    "LTC-USD": "莱特币 (LTC)",
+    "AAVE-USD": "Aave (AAVE)",
+    "UNI-USD": "Uniswap (UNI)",
+    "TON-USD": "Toncoin (TON)",
+    "DOT-USD": "Polkadot (DOT)",
+    "NEAR-USD": "Near (NEAR)",
+    "ARB-USD": "Arbitrum (ARB)",
+    "OP-USD": "Optimism (OP)",
+    "APT-USD": "Aptos (APT)",
+}
+_CRYPTO_COLLISION_ETFS: Dict[str, str] = {
+    "BTC": "Grayscale Bitcoin Mini Trust (美股 ETF)",
+    "ETH": "Grayscale Ethereum Mini Trust (美股 ETF)",
+}
 
 _APAC_SPECS: Dict[str, Dict[str, Any]] = {
     "SAMSUNG": {"name": "三星电子", "market": "KR_PERP", "currency": "USD", "decimals": 2, "cat": "韩国芯片 · 24H永续"},
@@ -115,6 +147,22 @@ ZENOVIEW_ALIASES: Dict[str, List[str]] = {
     "银行etf": ["512800.SS"], "银行": ["512800.SS"], "512800": ["512800.SS"],
     "酒etf": ["512690.SS"], "白酒etf": ["512690.SS"], "白酒": ["512690.SS"], "512690": ["512690.SS"],
     "沪深300红利": ["512530.SS"], "红利etf": ["512530.SS"], "512530": ["512530.SS"],
+    # 加密货币现货（币安 24H）
+    "比特币": ["BTC-USD"], "大饼": ["BTC-USD"], "bitcoin": ["BTC-USD"], "btc-usd": ["BTC-USD"], "btcusdt": ["BTC-USD"], "btc": ["BTC-USD", "BTC"],
+    "以太坊": ["ETH-USD"], "二饼": ["ETH-USD"], "ethereum": ["ETH-USD"], "eth-usd": ["ETH-USD"], "ethusdt": ["ETH-USD"], "eth": ["ETH-USD", "ETH"],
+    "币安币": ["BNB-USD"], "bnb": ["BNB-USD"], "bnb-usd": ["BNB-USD"], "bnbusdt": ["BNB-USD"],
+    "索拉纳": ["SOL-USD"], "solana": ["SOL-USD"], "sol": ["SOL-USD"], "sol-usd": ["SOL-USD"], "solusdt": ["SOL-USD"],
+    "大零币": ["ZEC-USD"], "zcash": ["ZEC-USD"], "zec": ["ZEC-USD"], "zec-usd": ["ZEC-USD"], "zecusdt": ["ZEC-USD"],
+    "瑞波": ["XRP-USD"], "瑞波币": ["XRP-USD"], "xrp": ["XRP-USD"], "xrpusdt": ["XRP-USD"],
+    "狗狗币": ["DOGE-USD"], "dogecoin": ["DOGE-USD"], "doge": ["DOGE-USD"], "dogeusdt": ["DOGE-USD"],
+    "sui-usd": ["SUI-USD"], "suiusdt": ["SUI-USD"],
+    "link": ["LINK-USD"], "linkusdt": ["LINK-USD"],
+    "雪崩": ["AVAX-USD"], "avax": ["AVAX-USD"], "avaxusdt": ["AVAX-USD"],
+    "艾达": ["ADA-USD"], "艾达币": ["ADA-USD"], "ada": ["ADA-USD"], "adausdt": ["ADA-USD"],
+    "莱特币": ["LTC-USD"], "ltc": ["LTC-USD"], "ltcusdt": ["LTC-USD"],
+    "aave": ["AAVE-USD"], "aaveusdt": ["AAVE-USD"],
+    "ton": ["TON-USD"], "tonusdt": ["TON-USD"],
+    "dot": ["DOT-USD"], "near": ["NEAR-USD"], "arb": ["ARB-USD"], "op": ["OP-USD"], "apt": ["APT-USD"],
 }
 
 _STAGE_CN = {
@@ -150,6 +198,24 @@ def is_cn_symbol(sym: str) -> bool:
 
 def is_apac_symbol(sym: str) -> bool:
     return str(sym or "").strip().upper() in _APAC_SPECS
+
+
+def is_crypto_symbol(sym: str) -> bool:
+    return bool(_CRYPTO_CANON_RE.match(str(sym or "").strip().upper()))
+
+
+def normalize_crypto_symbol(raw: str) -> Optional[str]:
+    s = str(raw or "").strip().upper()
+    if not s or ".." in s or "\\" in s:
+        return None
+    for pat in (_CRYPTO_CANON_RE, _CRYPTO_USDT_RE, _CRYPTO_SLASH_RE):
+        m = pat.match(s)
+        if m:
+            base = m.group(1)
+            if base in _CRYPTO_RESERVED_TRADFI or base in _CRYPTO_BLOCKED_BASES:
+                return None
+            return f"{base}-USD"
+    return None
 
 
 def is_cn_etf_symbol(sym: str) -> bool:
@@ -204,7 +270,7 @@ def fmt_asset_price(val: Any, sym: str, meta: Optional[Dict[str, Any]] = None) -
         return f"¥{fv:.{dec}f}"
     if cur_m == "PT":
         return f"{fv:,.2f} pt"
-    dec = 3 if fv < 10 else 2
+    dec = 4 if fv < 1 else (3 if fv < 10 else 2)
     return f"${fv:.{dec}f}"
 
 
@@ -431,6 +497,9 @@ def resolve_zenoview_symbol(
         return qu
     if ql in ZENOVIEW_ALIASES:
         return ZENOVIEW_ALIASES[ql][0]
+    crypto_canon = normalize_crypto_symbol(qu)
+    if crypto_canon:
+        return crypto_canon
 
     # APAC 指数 000688 / 399006 裸代码保留亚太索引，若带 .SS/.SZ 后缀或普通 6 位则按 A 股归一化
     cn_canon = normalize_cn_code(qu)
@@ -548,10 +617,24 @@ def build_zenoview_autocomplete_choices(
             if it:
                 mkt = "A股" if is_cn_symbol(su) else "美股"
                 _push(120.0, su, f"{it.get('name', su)} ({mkt} · Z{it.get('zeno_score', '--')})")
+            elif su in _CRYPTO_SPECS:
+                _push(122.0, su, f"{_CRYPTO_SPECS[su]} (加密货币现货 · 币安 24H)")
+            elif su in _CRYPTO_COLLISION_ETFS:
+                _push(119.0, su, _CRYPTO_COLLISION_ETFS[su])
             elif su in _APAC_SPECS:
                 _push(120.0, su, f"{_APAC_SPECS[su]['name']} ({_APAC_SPECS[su]['cat']})")
             else:
                 _push(118.0, su, "ZenoView 按需看盘")
+
+    # 1b. 加密货币现货匹配与防撞车（BTC/ETH 同列现货+ETF；BNB/SOL/ZEC 置顶现货）
+    norm_crypto_q = normalize_crypto_symbol(qu)
+    if norm_crypto_q:
+        _push(121.0, norm_crypto_q, f"{_CRYPTO_SPECS.get(norm_crypto_q, norm_crypto_q)} (加密货币现货 · 币安 24H)")
+    for c_sym, c_name in _CRYPTO_SPECS.items():
+        c_base = c_sym.split("-", 1)[0].lower()
+        if c_base == ql or c_sym.lower().startswith(ql) or ql in c_name.lower():
+            sc_c = 119.0 if c_base == ql else 86.0
+            _push(sc_c, c_sym, f"{c_name} (加密货币现货 · 币安 24H)")
 
     # 2. APAC
     for sym_u, sp in _APAC_SPECS.items():
@@ -772,13 +855,14 @@ def fetch_zenoview_check_bundle(
 
         cn_sym = is_cn_symbol(sym)
         apac_sym = is_apac_symbol(sym)
+        crypto_sym = is_crypto_symbol(sym)
 
         options_doc: Optional[Dict[str, Any]] = None
         ai_doc: Optional[Dict[str, Any]] = None
         live_quote: Optional[Dict[str, Any]] = None
 
         rem = deadline - time.monotonic()
-        if rem > 0.6 and (not cn_sym) and (not apac_sym):
+        if rem > 0.6 and (not cn_sym) and (not apac_sym) and (not crypto_sym):
             try:
                 oc, ob = getter(f"{base}/api/options_wall?symbol={urllib.parse.quote(sym)}", min(2.0, rem))
                 if int(oc) == 200 and ob:
@@ -787,7 +871,7 @@ def fetch_zenoview_check_bundle(
                 options_doc = None
 
         rem = deadline - time.monotonic()
-        if rem > 0.4:
+        if rem > 0.4 and (not crypto_sym):
             try:
                 ac, ab = getter(f"{base}/api/ai_prediction?symbol={urllib.parse.quote(sym)}", min(1.5, rem))
                 if int(ac) == 200 and ab:
@@ -796,10 +880,25 @@ def fetch_zenoview_check_bundle(
                 ai_doc = None
 
         rem = deadline - time.monotonic()
-        macro_doc = fetch_zenoview_macro_pulse(api_base=base, timeout=min(1.2, max(0.3, rem)), http_get_fn=http_get_fn) if rem > 0.3 else None
+        macro_doc = (
+            fetch_zenoview_macro_pulse(api_base=base, timeout=min(1.2, max(0.3, rem)), http_get_fn=http_get_fn)
+            if (rem > 0.3 and not crypto_sym)
+            else None
+        )
 
-        # 实时价叠加：A 股用 /api/cn_quotes（非交易时段零外部 HTTP）；美股优先读本地 live_quotes.json
-        if cn_sym:
+        # 实时价叠加：加密货币走 7x24 /api/quote；A股用 /api/cn_quotes；美股优先读本地 live_quotes.json
+        if crypto_sym:
+            rem = deadline - time.monotonic()
+            if rem > 0.3:
+                try:
+                    qc, qb = getter(f"{base}/api/quote?symbol={urllib.parse.quote(sym)}", min(2.5, rem))
+                    if int(qc) == 200 and qb:
+                        q_row = json.loads(qb)
+                        if isinstance(q_row, dict) and _opt_float(q_row.get("p")):
+                            live_quote = q_row
+                except Exception:
+                    pass
+        elif cn_sym:
             rem = deadline - time.monotonic()
             if rem > 0.3:
                 try:
@@ -898,7 +997,7 @@ def build_zenoview_check_embed_dict(
         hint = f"\n你是不是想查：**{sug}**？" if sug else ""
         return _build_check_error_embed(
             f"🔎 未能识别标的 `{str(query or '').strip()}`",
-            f"支持输入任意美股代码/中文名（如 `NVDA`、`SOXL`、`RBLX`、`英伟达`）或 5,000+ A 股（`600519`、`茅台`、`gzmt`、`588200`）。{hint}",
+            f"支持输入美股（`NVDA`、`SOXL`）、5,000+ A 股（`600519`、`茅台`、`588200`）或加密货币现货（`BTC-USD`、`SOL`、`ZEC`、`比特币`）。{hint}",
             color=0xF59E0B,
         )
 
@@ -937,6 +1036,7 @@ def build_zenoview_check_embed_dict(
 
     cn_sym = is_cn_symbol(sym) or str(meta.get("currency") or "").upper() == "CNY"
     apac_sym = is_apac_symbol(sym)
+    crypto_sym = is_crypto_symbol(sym) or str(meta.get("market") or "").upper() == "CRYPTO"
     apac_spec = _APAC_SPECS.get(sym, {})
 
     last_bar = bars[-1]
@@ -957,6 +1057,7 @@ def build_zenoview_check_embed_dict(
     # 显示名称去重（避免 AAPL · AAPL）
     raw_name = str(
         apac_spec.get("name")
+        or _CRYPTO_SPECS.get(sym)
         or meta.get("display_name")
         or meta.get("name")
         or pool_row.get("name")
@@ -1015,11 +1116,15 @@ def build_zenoview_check_embed_dict(
     px_str = fmt_asset_price(spot_px, sym, meta)
     chg_str = f"{chg_pct:+.2f}%" if chg_pct is not None else "--"
     score_suffix = (
-        f" ｜ **Zeno 分 {int(zeno_score)}**" + (f" · 紧度 **{int(tight_score)}**" if tight_score is not None else "")
-        if zeno_score is not None and (sym in st.get_us_map() or sym in st.get_cn_map())
-        else " ｜ 池外实时按需"
+        " ｜ 币安 24H 现货"
+        if crypto_sym
+        else (
+            f" ｜ **Zeno 分 {int(zeno_score)}**" + (f" · 紧度 **{int(tight_score)}**" if tight_score is not None else "")
+            if zeno_score is not None and (sym in st.get_us_map() or sym in st.get_cn_map())
+            else " ｜ 池外实时按需"
+        )
     )
-    market_tag = "A股" if cn_sym else ("亚太" if apac_sym else "美股")
+    market_tag = "加密货币" if crypto_sym else ("A股" if cn_sym else ("亚太" if apac_sym else "美股"))
 
     desc_lines = [
         f"💰 **现价**：`{px_str}`（`{chg_str}`）｜ **{stage_txt}**{score_suffix}",
@@ -1052,9 +1157,9 @@ def build_zenoview_check_embed_dict(
             f"• 支撑 `S1`: {_lv('s1')} ｜ 防守 `SL`: {_lv('sl')} ｜ 深撑 `S2`: {_lv('s2')}",
             f"• **S1 猎杀区{buf_tag}**：{hz_s}",
         ]
-        # 美股系统性普跌联动警告（绝不误触 A 股或亚太）
+        # 美股系统性普跌联动警告（绝不误触 A 股、亚太或加密货币）
         selloff = (macro or {}).get("broad_selloff") if isinstance((macro or {}).get("broad_selloff"), dict) else {}
-        if (not cn_sym) and (not apac_sym) and str(selloff.get("level") or "").upper() == "SEVERE":
+        if (not cn_sym) and (not apac_sym) and (not crypto_sym) and str(selloff.get("level") or "").upper() == "SEVERE":
             sr_lines.append("• ⚠️ **全市场普跌 · S1 易击穿禁抄底**（优先参考防守 SL 或空仓观望）")
 
         fields.append({
@@ -1063,10 +1168,11 @@ def build_zenoview_check_embed_dict(
             "inline": False,
         })
 
-    # Field 2: 美股期权墙（A 股/亚太及无期权标的自动隐藏）
+    # Field 2: 美股期权墙（A 股/亚太/加密货币及无期权标的自动隐藏）
     if (
         (not cn_sym)
         and (not apac_sym)
+        and (not crypto_sym)
         and isinstance(options_wall, dict)
         and options_wall.get("has_options") is True
         and (options_wall.get("call_wall") is not None or options_wall.get("put_wall") is not None)
@@ -1117,7 +1223,10 @@ def build_zenoview_check_embed_dict(
         })
 
     desc_lines.append(f"\n📊 在 ZenoView 查看完整交互图表：{DEFAULT_WEB_URL}")
-    if cn_sym:
+    if crypto_sym:
+        sess_lbl = "币安 24H 现货实时" if live_q else "币安 24H 现货"
+        upd_ts = str(last_bar.get("time") or "")
+    elif cn_sym:
         m_st = str((live_q or {}).get("market_status") or "").upper()
         sess_lbl = "A股盘中实时" if m_st == "OPEN" else "A股闭市快照"
         upd_ts = str(last_bar.get("time") or "")

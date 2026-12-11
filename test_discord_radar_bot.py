@@ -1145,6 +1145,65 @@ class TestDiscordRadarBot(unittest.TestCase):
             self.assertIn("25,822.50", e_temp["fields"][0]["value"])
             self.assertEqual(merged["zenoview_regime"]["score"], 28)
 
+    def test_13_zenoview_bridge_crypto_spot_and_collision_safe_search(self):
+        """验证 Discord /check 加密货币现货解析、BTC/ETH 防撞车、BNB/SOL/ZEC 自动映射、无期权墙与不误触美股普跌。"""
+        import discord_zenoview_bridge as dzb
+
+        with tempfile.TemporaryDirectory() as td:
+            store = dzb.ZenoViewStaticStore(cache_dir=td, allow_remote_sync=False)
+
+            # 中文别名与代码解析
+            for q_in, expected in (
+                ("比特币", "BTC-USD"),
+                ("以太坊", "ETH-USD"),
+                ("币安币", "BNB-USD"),
+                ("索拉纳", "SOL-USD"),
+                ("BNB", "BNB-USD"),
+                ("sol", "SOL-USD"),
+                ("ZEC", "ZEC-USD"),
+                ("BTC-USD", "BTC-USD"),
+                ("zecusdt", "ZEC-USD"),
+            ):
+                self.assertEqual(dzb.resolve_zenoview_symbol(q_in, store=store), expected)
+
+            # Autocomplete: btc 同时展示 BTC-USD 现货与 BTC 美股 ETF；sol 置顶 SOL-USD
+            btc_choices = dzb.build_zenoview_autocomplete_choices("btc", store=store, limit=25)
+            btc_vals = [v for _, v in btc_choices]
+            self.assertIn("BTC-USD", btc_vals)
+            self.assertIn("BTC", btc_vals)
+            sol_choices = dzb.build_zenoview_autocomplete_choices("sol", store=store, limit=25)
+            self.assertEqual(sol_choices[0][1], "SOL-USD")
+
+            def mock_crypto_http(url: str, timeout: float):
+                if "/api/options_wall" in url or "/api/ai_prediction" in url:
+                    raise AssertionError(f"Unexpected US-only call for crypto: {url}")
+                if "symbol=SOL-USD" in url and "/api/chart" in url:
+                    return 200, json.dumps({
+                        "symbol": "SOL-USD",
+                        "tf": "1d",
+                        "meta": {"name": "索拉纳 (SOL)", "display_name": "索拉纳 (SOL)", "currency": "USD", "decimals": 2, "market": "CRYPTO", "stage": 2, "zeno_score": 78},
+                        "sr_ladder": {"r2": 225.0, "r1": 210.0, "s1": 185.0, "sl": 176.0, "s2": 168.0, "hunt_zone": [183.98, 185.0], "buffer_pct": 0.55},
+                        "bars": [
+                            {"time": "2026-12-09", "open": 190.0, "high": 195.0, "low": 188.0, "close": 192.0, "dollar_vol": 1.8e9, "vol_color": "NEUTRAL", "ema10": 188.0, "signal": None, "checkup": {"good": [], "bad": []}},
+                            {"time": "2026-12-10", "open": 192.0, "high": 201.0, "low": 191.0, "close": 198.5, "dollar_vol": 2.6e9, "vol_color": "BLUE", "ema10": 190.2, "signal": "BUY", "checkup": {"good": ["收盘站稳 10 日线", "放量上攻"], "bad": []}},
+                        ],
+                    })
+                if "symbol=SOL-USD" in url and "/api/quote" in url:
+                    return 200, json.dumps({"symbol": "SOL-USD", "p": 201.25, "c": 4.82, "currency": "USD", "decimals": 2, "market": "CRYPTO", "source": "BINANCE_SPOT"})
+                if "/api/macro_pulse" in url:
+                    return 200, json.dumps({"available": True, "broad_selloff": {"level": "SEVERE"}})
+                return 404, "{}"
+
+            e_sol = dzb.build_zenoview_check_embed_dict("SOL", store=store, cache_dir=td, http_get_fn=mock_crypto_http)
+            _assert_clean_embed(self, e_sol)
+            sol_all = e_sol["title"] + "\n" + e_sol["description"] + "\n" + "\n".join(f["name"] + f["value"] for f in e_sol["fields"])
+            self.assertIn("SOL-USD · 索拉纳 (SOL)", e_sol["title"])
+            self.assertIn("$201.25", sol_all)
+            self.assertIn("+4.82%", sol_all)
+            self.assertIn("币安 24H 现货", sol_all)
+            self.assertNotIn("CALL 墙", sol_all)
+            self.assertNotIn("全市场普跌", sol_all)
+
 
 if __name__ == "__main__":
     unittest.main()
