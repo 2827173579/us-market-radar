@@ -102,7 +102,7 @@ DEFAULT_LIVE_V2_TTL_SEC = 15.0
 
 DEFAULT_MAX_CONCURRENT_FETCH = 2
 DEFAULT_SEMAPHORE_WAIT_SEC = 4.0
-DEFAULT_FETCH_TIMEOUT_SEC = 8.0
+DEFAULT_FETCH_TIMEOUT_SEC = 12.0
 DEFAULT_MAX_CACHE_FILES = 300
 DEFAULT_MAX_CACHE_BYTES = 50 * 1024 * 1024
 
@@ -1159,6 +1159,9 @@ def _get_cached_hs300_close(cache_root: Optional[Path] = None) -> Optional["pd.S
     """拉取并缓存 24 小时沪深300（000300.SS）基准收盘价序列，供 A 股相对强弱 RS 计算。"""
     import pandas as pd
 
+    if cache_root is None:
+        cache_root = Path(os.path.dirname(os.path.abspath(__file__))) / "data_cache" / "zenoview_ondemand"
+
     now = time.time()
     with _HS300_CACHE_LOCK:
         if _HS300_CACHE["series"] is not None and (now - float(_HS300_CACHE["ts"])) < 86400.0:
@@ -1216,15 +1219,17 @@ def _default_chart_fetcher(symbol: str, tf: str) -> Tuple["pd.DataFrame", Option
         return df, None
     if is_apac_symbol(sym_u) and tf in ("1d", "1w") and sym_u in APAC_TENCENT_DAILY_MAP:
         return _fetch_tencent_daily_df(APAC_TENCENT_DAILY_MAP[sym_u], limit=320), None
-    if is_cn_symbol(sym_u):
+    is_cn_etf_apac = bool(spec is not None and spec.get("market") == "CN_ETF")
+    if is_cn_symbol(sym_u) or is_cn_etf_apac:
+        cn_norm = normalize_cn_symbol(sym_u) or sym_u
         if tf in ("1d", "1w"):
             try:
-                df, _ = _fetch_cn_tencent_daily_df(sym_u, limit=400, timeout=7.5)
+                df, _ = _fetch_cn_tencent_daily_df(cn_norm, limit=400, timeout=10.0)
             except Exception:
                 df = None
-            if (df is None or len(df) < 25) and not sym_u.endswith(".BJ"):
+            if (df is None or len(df) < 25) and not cn_norm.endswith(".BJ"):
                 try:
-                    fb = yf.download(sym_u, period="2y", interval="1d", auto_adjust=False, progress=False, threads=False)
+                    fb = yf.download(cn_norm, period="2y", interval="1d", auto_adjust=False, progress=False, threads=False)
                     if fb is not None and len(fb) >= 25:
                         df = fb
                 except Exception:
@@ -1234,7 +1239,7 @@ def _default_chart_fetcher(symbol: str, tf: str) -> Tuple["pd.DataFrame", Option
             except Exception:
                 hs300_close = None
             return df, hs300_close
-        df = _fetch_cn_tencent_mkline_df(sym_u, tf, timeout=7.5)
+        df = _fetch_cn_tencent_mkline_df(cn_norm, tf, timeout=9.0)
         return df, None
 
     yf_sym = _resolve_apac_yf_symbol(sym_u) if is_apac_symbol(sym_u) else normalize_yf_symbol(sym_u)
@@ -1784,6 +1789,7 @@ class OnDemandCacheEngine:
 
         spec = APAC_WHITELIST_SPECS.get(sym)
         is_kr_perp = bool(spec is not None and spec.get("market") == "KR_PERP")
+        is_cn_etf_apac = bool(spec is not None and spec.get("market") == "CN_ETF")
         if spec is not None and (not is_kr_perp) and tf not in ("1d", "1w"):
             cache_item = self._load_apac_cache_item(sym)
             if cache_item is not None:
@@ -1793,7 +1799,7 @@ class OnDemandCacheEngine:
                     return 200, _to_json_bytes(payload)
 
         sym_cn = is_cn_symbol(sym)
-        if sym_cn and tf not in ("1d", "1w"):
+        if (sym_cn or is_cn_etf_apac) and tf not in ("1d", "1w"):
             ttl = DEFAULT_CHART_TTL_BY_TF.get(tf, 300.0)
         elif tf in ("1d", "1w"):
             ttl = self.chart_1d_ttl_sec
@@ -1827,7 +1833,7 @@ class OnDemandCacheEngine:
                 if df is None or df_len == 0:
                     raise RuntimeError(f"APAC daily history unavailable for {sym}")
 
-            if sym_cn and (df is None or df_len == 0):
+            if (sym_cn or is_cn_etf_apac) and (df is None or df_len == 0):
                 raise RuntimeError(f"CN history unavailable for {sym}")
 
             daily_sr = None if tf == "1d" else self._get_daily_sr_ladder(sym)
@@ -1835,21 +1841,22 @@ class OnDemandCacheEngine:
                 payload = _build_kr_perp_intraday_payload(sym, tf, df, spec, daily_sr)
                 return _to_json_bytes(payload)
 
-            if sym_cn and tf not in ("1d", "1w"):
-                payload = _build_cn_intraday_payload(sym, tf, df, daily_sr, _get_cn_display_name(sym))
+            if (sym_cn or is_cn_etf_apac) and tf not in ("1d", "1w"):
+                cn_disp = spec["name"] if is_cn_etf_apac else _get_cn_display_name(sym)
+                payload = _build_cn_intraday_payload(sym, tf, df, daily_sr, cn_disp)
                 return _to_json_bytes(payload)
 
             cn_meta = None
-            if sym_cn:
-                is_etf = is_cn_etf_code(sym)
+            if sym_cn or is_cn_etf_apac:
+                is_etf = True if is_cn_etf_apac else is_cn_etf_code(sym)
                 digits = 3 if is_etf else 2
-                cn_name = _get_cn_display_name(sym)
+                cn_name = spec["name"] if is_cn_etf_apac else _get_cn_display_name(sym)
                 cn_meta = {
                     "name": cn_name,
                     "display_name": cn_name,
                     "currency": "CNY",
                     "decimals": digits,
-                    "market": "CN",
+                    "market": spec["market"] if is_cn_etf_apac else "CN",
                     "is_etf": is_etf,
                 }
                 if spy_close is None:
@@ -1901,7 +1908,7 @@ class OnDemandCacheEngine:
             use_semaphore=True,
             fetch_timeout_sec=max(
                 self.fetch_timeout_sec,
-                16.0 if (is_kr_perp and tf in ("1d", "1w")) else (14.0 if (sym_cn and tf in ("1d", "1w")) else self.fetch_timeout_sec),
+                16.0 if (is_kr_perp and tf in ("1d", "1w")) else (18.0 if ((sym_cn or is_cn_etf_apac) and tf in ("1d", "1w")) else self.fetch_timeout_sec),
             ),
         )
 
