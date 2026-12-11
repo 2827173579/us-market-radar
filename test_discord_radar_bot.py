@@ -1050,6 +1050,44 @@ class TestDiscordRadarBot(unittest.TestCase):
             e_to = dzb.build_zenoview_check_embed_dict("NVDA", store=store, cache_dir=td, http_get_fn=_timeout_http)
             _assert_clean_embed(self, e_to)
             self.assertIn("超时", e_to["title"])
+            self.assertIn("已自动重试仍超时", e_to["description"])
+
+            # 6. 冷拉首次 504 -> 自动重试第2次 200 成功恢复
+            retry_calls = {"chart": 0}
+
+            def _retry_504_then_200(u: str, t: float):
+                if "symbol=600519.SS" in u and "/api/chart" in u:
+                    retry_calls["chart"] += 1
+                    if retry_calls["chart"] == 1:
+                        return 504, '{"error":"upstream_timeout"}'
+                    return 200, json.dumps(_make_chart("600519.SS", 1533.41, 1525.52, "CNY", 2, False, "贵州茅台", "BUY"))
+                return mock_http(u, t)
+
+            e_retry = dzb.build_zenoview_check_embed_dict("600519.SS", store=store, cache_dir=td, http_get_fn=_retry_504_then_200)
+            _assert_clean_embed(self, e_retry)
+            self.assertEqual(retry_calls["chart"], 2)
+            self.assertIn("600519.SS · 贵州茅台", e_retry["title"])
+            self.assertIn("¥1533.41", e_retry["description"])
+
+            # 7. 双次 504 时优雅回退本地过期磁盘缓存 + 叠加实时 A 股开盘行情
+            od_dir = os.path.join(td, "zenoview_ondemand")
+            os.makedirs(od_dir, exist_ok=True)
+            with open(os.path.join(od_dir, "chart_600519.SS_1d.json"), "w", encoding="utf-8") as f:
+                json.dump(_make_chart("600519.SS", 1533.41, 1525.52, "CNY", 2, False, "贵州茅台", "BUY"), f)
+
+            def _double_504_with_live_cn(u: str, t: float):
+                if "/api/chart" in u:
+                    return 504, '{"error":"upstream_timeout"}'
+                if "/api/cn_quotes" in u:
+                    return 200, json.dumps({"market_status": "OPEN", "quotes": {"600519.SS": {"p": 1545.0, "c": 1.5}}})
+                return mock_http(u, t)
+
+            e_stale = dzb.build_zenoview_check_embed_dict("600519.SS", store=store, cache_dir=td, http_get_fn=_double_504_with_live_cn)
+            _assert_clean_embed(self, e_stale)
+            self.assertIn("600519.SS · 贵州茅台", e_stale["title"])
+            self.assertIn("¥1545.00", e_stale["description"])
+            self.assertIn("A股盘中实时", e_stale["footer"]["text"])
+            self.assertIn("缓存兜底", e_stale["footer"]["text"])
 
     def test_12_zenoview_top5_and_macro_alignment(self):
         """验证 /top5 美股/A股切换与 /vix + /temp 合并 8789 /api/macro_pulse 一致性。"""

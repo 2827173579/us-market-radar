@@ -7,7 +7,7 @@ Discord Bot <-> ZenoView 8789 只读服务桥梁 (discord_zenoview_bridge.py)
    复用 `/api/chart`、`/api/options_wall`、`/api/ai_prediction`、`/api/macro_pulse` 与 `/api/cn_quotes`。
 2. 内置只读静态池缓存（`universe_screener.json`、`market_overview.json`、`cn_screener.json`、`cn_symbol_directory.json`），
    支持数千只美股（711 核心 + 池外按需）+ 7,201 只全市场 A 股（6位代码/中文名/拼音首字母）+ 韩股/亚太指数查询与补全。
-3. 严格防超时（总预算 7.5s）与防打爆 1G 内存（本机并发锁 Semaphore(2)，遇 503 友好退让提示），零触碰任何账本或主雷达源码。
+3. 严格防超时（总预算 22.0s，含冷拉重试与本地磁盘缓存兜底）与防打爆 1G 内存（本机并发锁 Semaphore(2)，遇 503 友好退让提示），零触碰任何账本或主雷达源码。
 """
 
 from __future__ import annotations
@@ -31,7 +31,7 @@ DEFAULT_STATIC_SUBDIR = "zenoview_static"
 DEFAULT_API_BASE = "http://127.0.0.1:8789"
 DEFAULT_WEB_URL = "https://zenoview.app"
 DEFAULT_REMOTE_DATA_BASE = "https://zenoview.app/data"
-DEFAULT_CHECK_TIMEOUT_SEC = 12.0
+DEFAULT_CHECK_TIMEOUT_SEC = 22.0
 STATIC_SYNC_TTL_SEC = 6 * 3600.0
 MACRO_MEM_TTL_SEC = 10.0
 
@@ -656,6 +656,31 @@ def fetch_zenoview_macro_pulse(
     return None
 
 
+def _load_stale_ondemand_chart(
+    symbol: str,
+    cache_dir: str = DEFAULT_CACHE_DIR,
+    max_age_sec: float = 48 * 3600.0,
+) -> Optional[Dict[str, Any]]:
+    """当上游冷拉超时或暂时失败时，回退读取 48 小时内同源磁盘日线缓存，保证仍有完整图表数据。"""
+    sym = str(symbol or "").strip().upper()
+    if not sym:
+        return None
+    safe = re.sub(r"[^A-Za-z0-9_.\-]", "_", f"chart_{sym}_1d")
+    cpath = os.path.join(cache_dir or DEFAULT_CACHE_DIR, "zenoview_ondemand", f"{safe}.json")
+    try:
+        if not os.path.exists(cpath):
+            return None
+        if (time.time() - os.path.getmtime(cpath)) > float(max_age_sec):
+            return None
+        with open(cpath, "r", encoding="utf-8") as f:
+            doc = json.load(f)
+        if isinstance(doc, dict) and isinstance(doc.get("bars"), list) and doc["bars"]:
+            return doc
+    except Exception:
+        return None
+    return None
+
+
 def fetch_zenoview_check_bundle(
     symbol: str,
     store: Optional[ZenoViewStaticStore] = None,
@@ -664,7 +689,7 @@ def fetch_zenoview_check_bundle(
     timeout_sec: float = DEFAULT_CHECK_TIMEOUT_SEC,
     http_get_fn: Optional[Callable[[str, float], Tuple[int, str]]] = None,
 ) -> Dict[str, Any]:
-    """从本机 8789 只读服务并发/限时拉取个股全套诊断数据（防超时 7.5s + Semaphore(2) 并发保护）。"""
+    """从本机 8789 只读服务并发/限时拉取个股全套诊断数据（总预算 22.0s，冷拉 504 自动重试 1 次 + 磁盘缓存兜底）。"""
     sym = str(symbol or "").strip().upper()
     st = store or get_static_store(cache_dir=cache_dir)
     getter = http_get_fn or _default_http_get
@@ -676,30 +701,74 @@ def fetch_zenoview_check_bundle(
         return {"status": "busy", "symbol": sym}
 
     try:
-        rem = max(1.0, deadline - time.monotonic())
         chart_url = f"{base}/api/chart?symbol={urllib.parse.quote(sym)}&tf=1d"
-        try:
-            code, raw = getter(chart_url, min(10.5, rem))
-        except (TimeoutError, socket.timeout):
-            return {"status": "timeout", "symbol": sym}
-        except Exception as exc:
-            if "timed out" in str(exc).lower():
-                return {"status": "timeout", "symbol": sym}
-            return {"status": "error", "symbol": sym, "reason": str(exc)}
+        chart_doc: Optional[Dict[str, Any]] = None
+        stale_fallback = False
+        fail_status = "error"
+        fail_reason = "upstream_unavailable"
 
-        if int(code) == 503:
-            return {"status": "busy", "symbol": sym}
-        if int(code) == 504:
-            return {"status": "timeout", "symbol": sym}
-        if int(code) != 200 or not raw:
-            return {"status": "error", "symbol": sym, "reason": f"HTTP {code}"}
+        for attempt in range(2):
+            rem = max(1.0, deadline - time.monotonic())
+            try:
+                code, raw = getter(chart_url, min(15.0, rem))
+            except (TimeoutError, socket.timeout):
+                fail_status = "timeout"
+                fail_reason = "timeout"
+                if attempt == 0 and (deadline - time.monotonic()) > 2.0:
+                    time.sleep(0.02 if http_get_fn is not None else 0.35)
+                    continue
+                break
+            except Exception as exc:
+                if "timed out" in str(exc).lower():
+                    fail_status = "timeout"
+                    fail_reason = "timeout"
+                    if attempt == 0 and (deadline - time.monotonic()) > 2.0:
+                        time.sleep(0.02 if http_get_fn is not None else 0.35)
+                        continue
+                    break
+                fail_status = "error"
+                fail_reason = str(exc)
+                break
 
-        try:
-            chart_doc = json.loads(raw)
-        except Exception:
-            return {"status": "error", "symbol": sym, "reason": "invalid_json"}
-        if not isinstance(chart_doc, dict) or not isinstance(chart_doc.get("bars"), list) or not chart_doc["bars"]:
-            return {"status": "error", "symbol": sym, "reason": "empty_bars"}
+            code_i = int(code)
+            if code_i == 503:
+                return {"status": "busy", "symbol": sym}
+            if code_i == 504:
+                fail_status = "timeout"
+                fail_reason = "HTTP 504"
+                if attempt == 0 and (deadline - time.monotonic()) > 2.0:
+                    time.sleep(0.02 if http_get_fn is not None else 0.35)
+                    continue
+                break
+            if code_i != 200 or not raw:
+                fail_status = "error"
+                fail_reason = f"HTTP {code_i}"
+                break
+
+            try:
+                parsed_doc = json.loads(raw)
+            except Exception:
+                fail_status = "error"
+                fail_reason = "invalid_json"
+                break
+            if not isinstance(parsed_doc, dict) or not isinstance(parsed_doc.get("bars"), list) or not parsed_doc["bars"]:
+                fail_status = "error"
+                fail_reason = "empty_bars"
+                break
+            chart_doc = parsed_doc
+            break
+
+        if chart_doc is None:
+            if fail_status == "timeout" or fail_reason in ("HTTP 502", "HTTP 504"):
+                stale_doc = _load_stale_ondemand_chart(sym, cache_dir=cache_dir)
+                if stale_doc is not None:
+                    chart_doc = stale_doc
+                    stale_fallback = True
+            if chart_doc is None:
+                out_err: Dict[str, Any] = {"status": fail_status, "symbol": sym}
+                if fail_status != "timeout":
+                    out_err["reason"] = fail_reason
+                return out_err
 
         cn_sym = is_cn_symbol(sym)
         apac_sym = is_apac_symbol(sym)
@@ -734,12 +803,15 @@ def fetch_zenoview_check_bundle(
             rem = deadline - time.monotonic()
             if rem > 0.3:
                 try:
-                    qc, qb = getter(f"{base}/api/cn_quotes?symbols={urllib.parse.quote(sym)}", min(1.2, rem))
+                    qc, qb = getter(f"{base}/api/cn_quotes?symbols={urllib.parse.quote(sym)}", min(3.0, rem))
                     if int(qc) == 200 and qb:
                         qdoc = json.loads(qb)
                         q_row = ((qdoc.get("quotes") or {}) if isinstance(qdoc, dict) else {}).get(sym)
                         if isinstance(q_row, dict) and _opt_float(q_row.get("p")):
-                            live_quote = q_row
+                            q_copy = dict(q_row)
+                            if qdoc.get("market_status"):
+                                q_copy["market_status"] = qdoc.get("market_status")
+                            live_quote = q_copy
                 except Exception:
                     pass
         elif not apac_sym:
@@ -779,6 +851,7 @@ def fetch_zenoview_check_bundle(
             "macro_pulse": macro_doc,
             "live_quote": live_quote,
             "pool_row": pool_row,
+            "stale_fallback": stale_fallback,
         }
     finally:
         _CHECK_LOCAL_SEM.release()
@@ -842,7 +915,7 @@ def build_zenoview_check_embed_dict(
     if status == "timeout":
         return _build_check_error_embed(
             f"⏱️ {sym} · 实时拉取超时",
-            "上游行情响应较慢（超过 7.5s 保护上限），请稍后重试或直接在网页端打开查看。",
+            "上游行情响应较慢（已自动重试仍超时），请稍后重试或直接在网页端打开查看。",
             color=0xF59E0B,
         )
     if status != "ok":
@@ -1051,6 +1124,8 @@ def build_zenoview_check_embed_dict(
     else:
         sess_lbl = str((macro or {}).get("session_name") or "日K/实时同源")
         upd_ts = str((macro or {}).get("updated_at_et") or last_bar.get("time") or "")
+    if res.get("stale_fallback"):
+        sess_lbl = f"{sess_lbl} · 缓存兜底"
     footer_txt = f"ZenoView · {market_tag}新看盘 ({sess_lbl}) ｜ {upd_ts}"
 
     return {
