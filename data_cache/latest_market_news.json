@@ -1,48 +1,104 @@
 {
-  "updated_at_ts": 1796958217.282,
-  "updated_at_et": "12-10 22:03 ET",
-  "updated_at_kst": "12:03 KST",
+  "updated_at_ts": 1796958511.264,
+  "updated_at_et": "12-10 22:08 ET",
+  "updated_at_kst": "12:08 KST",
   "macro_calendar": [
     {
-      "event_id": "1599971",
-      "name": "美国11月核心CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI m/m",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "2.9%",
-      "actual": "2.9%",
-      "unit": "%",
-      "status": "released",
+      "previous": "0.3%",
+      "forecast": "0.2%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     },
     {
-      "event_id": "1599970",
-      "name": "美国11月CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI y/y",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "3.7%",
-      "actual": "3.7%",
-      "unit": "%",
-      "status": "released",
+      "previous": "2.6%",
+      "forecast": "2.9%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI m/m",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "0.4%",
+      "forecast": "-0.1%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI y/y",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "3.7%",
+      "forecast": "3.7%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211110548372800",
+      "title": "整理：每日存储市场要闻速递（2026-12-11）",
+      "summary": "1. 野村：美国AI监管趋严或压制存储芯片需求。 2. 机构：2026年第三季度DRAM市场同比暴涨369%。 3. 机构：2026年第三季度全球前十大晶圆代工厂产值季增13.9%。 4. Counterpoint公布三季度DRAM数据，三星份额38%，海力士领跑HBM。 5. 机构：第三季度全球NAND市场三星以28%份额居首 铠侠超越美光跃居第三。 6. 江波龙：已经与AMD、高通等众多主芯片厂商完成端侧AI存储方案适配工作。 7. 集邦咨询：主流DDR4颗粒现货均价降至40.607美元，市场成交有限。 8. SK海力士确认评估马来西亚封测项目，选址、投资额和规模待定。 9. 美光调整全球制造组织，卢东晖接手全球扩产与产能建设。 10. Rapidus展示集成八组HBM的封装原型，采用600毫米方形面板。 11. 集邦：全球前十大晶圆代工产值季增13.9%，华虹NOR Flash出货增加。",
+      "keywords": [
+        "芯片",
+        "AI",
+        "AMD",
+        "美光",
+        "海力士",
+        "三星"
+      ],
+      "pub_ts": 1796958348.0,
+      "time_et": "12-10 22:05 ET",
+      "time_bj": "11:05 BJ",
+      "time_kst": "12:05 KST",
+      "time_display": "22:05 ET / 11:05 BJ"
+    },
     {
       "id": "20261211105623048800",
       "title": "美债收益率曲线加速趋平！衰退风险恐卷土重来？",
@@ -383,21 +439,6 @@
       "time_bj": "07:05 BJ",
       "time_kst": "08:05 KST",
       "time_display": "18:05 ET / 07:05 BJ"
-    },
-    {
-      "id": "20261211065000001800",
-      "title": "【今日重点关注的财经数据与事件：2026年12月11日 周五】 ① 15:00 英国10…",
-      "summary": "【今日重点关注的财经数据与事件：2026年12月11日 周五】 ① 15:00 英国10月三个月GDP月率 ② 15:00 英国10月制造业产出月率 ③ 15:00 英国10月季调后商品贸易帐 ④ 15:00 英国10月工业产出月率 ⑤ 15:45 法国11月CPI月率终值 ⑥ 17:00 IEA公布月度原油市场报告 ⑦ 22:40 美联储古尔斯比发表讲话 ⑧ 22:40 美联储巴尔金发表讲话 ⑨ 次日02:00 美国至12月11日当周石油钻井总数 ⑩ 次日03:00 美联储理事沃勒发表讲话 ⑪ 次日03:15 美联储理事丽莎·库克发表讲话",
-      "keywords": [
-        "美联储",
-        "CPI",
-        "原油"
-      ],
-      "pub_ts": 1796943000.0,
-      "time_et": "12-10 17:50 ET",
-      "time_bj": "06:50 BJ",
-      "time_kst": "07:50 KST",
-      "time_display": "17:50 ET / 06:50 BJ"
     }
   ],
   "ticker_news": {
@@ -2031,6 +2072,13 @@
     ],
     "SPCX": [
       {
+        "title": "TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger Talks Returning In Weeks",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tsla-spcx-terafab-samsung-tsmc-chip-talent-gary-black-merger-talks-returning-weeks/cN5FHTVR9US?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 21:47 ET",
+        "pub_ts": 1796957224.0
+      },
+      {
         "title": "Musk Says Tesla Is Worth “1,000 Times” Its IPO Value. With the SpaceX Deal Dead, Here’s What It Must Earn",
         "url": "https://www.tikr.com/blog/musk-says-tesla-is-worth-1000-times-its-ipo-value-with-the-spacex-deal-dead-heres-what-it-must-earn?ref=yahoofinance&tlnk=yf-261210-5382fxj9&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2057,13 +2105,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 17:12 ET",
         "pub_ts": 1796940760.0
-      },
-      {
-        "title": "SpaceX and Tesla Just Scrapped Their Merger. Why I Wouldn't Buy Either Stock Right Now.",
-        "url": "https://www.fool.com/investing/2026/12/10/spacex-and-tesla-just-scrapped-their-merger-why-i-wouldnt-buy-either-stock-right-now/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 16:39 ET",
-        "pub_ts": 1796938761.0
       }
     ],
     "RKLB": [
@@ -2438,6 +2479,13 @@
     ],
     "TSLA": [
       {
+        "title": "TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger Talks Returning In Weeks",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tsla-spcx-terafab-samsung-tsmc-chip-talent-gary-black-merger-talks-returning-weeks/cN5FHTVR9US?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 21:47 ET",
+        "pub_ts": 1796957224.0
+      },
+      {
         "title": "Musk Says Tesla Is Worth “1,000 Times” Its IPO Value. With the SpaceX Deal Dead, Here’s What It Must Earn",
         "url": "https://www.tikr.com/blog/musk-says-tesla-is-worth-1000-times-its-ipo-value-with-the-spacex-deal-dead-heres-what-it-must-earn?ref=yahoofinance&tlnk=yf-261210-5382fxj9&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2464,13 +2512,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 18:07 ET",
         "pub_ts": 1796944020.0
-      },
-      {
-        "title": "Tesla Stock Extends Losing Streak, Despite an Assist From Battery Storage",
-        "url": "https://finance.yahoo.com/m/06db142e-ba07-399a-a500-ceef96335f0e/tesla-stock-extends-losing.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 17:41 ET",
-        "pub_ts": 1796942460.0
       }
     ],
     "HPE": [
@@ -3492,11 +3533,11 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796956918.1823587,
-    "IWM": 1796956918.1823587,
+    "DIA": 1796958511.2635975,
+    "IWM": 1796958511.2635975,
     "SOXX": 1796957130.5626256,
-    "SPY": 1796956918.1823587,
-    "QQQ": 1796956918.1823587,
+    "SPY": 1796958511.2635975,
+    "QQQ": 1796958511.2635975,
     "KORU": 1796957130.5626256,
     "SOXL": 1796957130.5626256,
     "SMH": 1796957130.5626256,
@@ -3522,21 +3563,21 @@
     "AMZN": 1796958217.2819529,
     "PLTR": 1796958217.2819529,
     "CRWV": 1796958217.2819529,
-    "NBIS": 1796956918.1823587,
+    "NBIS": 1796958511.2635975,
     "NOW": 1796958217.2819529,
-    "BE": 1796956918.1823587,
-    "APLD": 1796956918.1823587,
-    "VST": 1796956918.1823587,
-    "COHR": 1796956918.1823587,
-    "CRDO": 1796956918.1823587,
-    "MRVL": 1796956918.1823587,
-    "AXTI": 1796956918.1823587,
-    "AAOI": 1796956918.1823587,
-    "LITE": 1796956918.1823587,
-    "GLW": 1796956918.1823587,
+    "BE": 1796958511.2635975,
+    "APLD": 1796958511.2635975,
+    "VST": 1796958511.2635975,
+    "COHR": 1796958511.2635975,
+    "CRDO": 1796958511.2635975,
+    "MRVL": 1796958511.2635975,
+    "AXTI": 1796958511.2635975,
+    "AAOI": 1796958511.2635975,
+    "LITE": 1796958511.2635975,
+    "GLW": 1796958511.2635975,
     "ASTS": 1796957130.5626256,
-    "FN": 1796956918.1823587,
-    "SPCX": 1796956918.1823587,
+    "FN": 1796958511.2635975,
+    "SPCX": 1796958511.2635975,
     "RKLB": 1796957558.470203,
     "FLY": 1796957558.470203,
     "LUNR": 1796957558.470203,
@@ -3544,19 +3585,19 @@
     "KO": 1796957558.470203,
     "INTC": 1796957558.470203,
     "AXP": 1796957558.470203,
-    "VRT": 1796956918.1823587,
-    "DELL": 1796956918.1823587,
-    "CEG": 1796956918.1823587,
-    "TSLA": 1796956918.1823587,
+    "VRT": 1796958511.2635975,
+    "DELL": 1796958511.2635975,
+    "CEG": 1796958511.2635975,
+    "TSLA": 1796958511.2635975,
     "HPE": 1796957558.470203,
     "OKLO": 1796957558.470203,
     "FPS": 1796957558.470203,
     "MU": 1796957558.470203,
     "SKHY": 1796957558.470203,
     "WDC": 1796957558.470203,
-    "STX": 1796956918.1823587,
+    "STX": 1796958511.2635975,
     "MSTR": 1796957130.5626256,
-    "SNDK": 1796956918.1823587,
+    "SNDK": 1796958511.2635975,
     "CRWD": 1796957130.5626256,
     "BTC-USD": 1796957130.5626256,
     "COIN": 1796957130.5626256,
@@ -3573,7 +3614,7 @@
     "CAT": 1796957245.1984587,
     "ANT": 1796957245.1984587,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796956918.1823587,
+    "TQQQ": 1796958511.2635975,
     "SKHYNIX": 1796957558.470203,
     "SAMSUNG": 1796957130.5626256,
     "AEHR": 1796958217.2819529
@@ -3593,10 +3634,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
-    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
-    "event_name": "美国11月核心CPI同比",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Core CPI m/m",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",

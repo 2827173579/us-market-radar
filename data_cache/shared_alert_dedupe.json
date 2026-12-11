@@ -519,9 +519,13 @@
     "2026-12-10:DEFENSIVE_FLIGHT:neutral:NONE:+2.2": {
       "device": "PC",
       "ts": 1796958260.0387056
+    },
+    "2026-12-11:SR_ANCHOR:KOSPI:S1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796958270.1563416
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796958155.1897724,
-  "updated_at": "2026-12-11T03:04:20.038749+00:00"
+  "last_heartbeat_ts": 1796958275.8704228,
+  "updated_at": "2026-12-11T03:04:35.870523+00:00"
 }
