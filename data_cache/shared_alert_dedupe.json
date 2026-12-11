@@ -591,9 +591,17 @@
     "2026-12-11:VXN_TECH_DELEVERAGING": {
       "device": "PC",
       "ts": 1796965476.9721434
+    },
+    "2026-12-11:PEP:5M_ENTRY": {
+      "device": "PC",
+      "ts": 1796965557.9140449
+    },
+    "2026-12-11:DEFENSIVE_FLIGHT:neutral:NONE:+1.8": {
+      "device": "PC",
+      "ts": 1796965560.6562548
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796965133.860313,
-  "updated_at": "2026-12-11T05:04:36.972204+00:00"
+  "last_heartbeat_ts": 1796965489.158975,
+  "updated_at": "2026-12-11T05:06:00.656297+00:00"
 }
