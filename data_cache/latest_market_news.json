@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796950931.086,
-  "updated_at_et": "12-10 20:02 ET",
-  "updated_at_kst": "10:02 KST",
+  "updated_at_ts": 1796951220.063,
+  "updated_at_et": "12-10 20:07 ET",
+  "updated_at_kst": "10:07 KST",
   "macro_calendar": [
     {
       "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
@@ -2338,6 +2338,13 @@
     ],
     "AXP": [
       {
+        "title": "Principal Financial Group, American Express Reporting Outages",
+        "url": "https://finance.yahoo.com/m/2c20bdae-b68f-309e-8891-1ca74e38f3be/principal-financial-group%2C.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 18:03 ET",
+        "pub_ts": 1796943780.0
+      },
+      {
         "title": "American Express (AXP) Falls More Steeply Than Broader Market: What Investors Need to Know",
         "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-axp-falls-more-215004156.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2364,13 +2371,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 13:56 ET",
         "pub_ts": 1796842561.0
-      },
-      {
-        "title": "American Express Introduces AI-Powered Experiences that Make Travel and Dining Discovery More Personal",
-        "url": "https://finance.yahoo.com/technology/ai/articles/american-express-introduces-ai-powered-140000815.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:00 ET",
-        "pub_ts": 1796824800.0
       }
     ],
     "VRT": [
@@ -3552,7 +3552,7 @@
     "TLT": 1796950670.6587367,
     "SQQQ": 1796950183.360649,
     "GLD": 1796950183.360649,
-    "IGV": 1796949615.0805771,
+    "IGV": 1796951220.063137,
     "SOXS": 1796950183.360649,
     "VIXY": 1796950183.360649,
     "NVDA": 1796950183.360649,
@@ -3564,7 +3564,7 @@
     "MSFT": 1796950183.360649,
     "GOOGL": 1796950183.360649,
     "ASML": 1796950183.360649,
-    "KOSPI": 1796949615.0805771,
+    "KOSPI": 1796951220.063137,
     "META": 1796950183.360649,
     "AAPL": 1796950183.360649,
     "AMZN": 1796950183.360649,
@@ -3585,23 +3585,23 @@
     "ASTS": 1796950841.580172,
     "FN": 1796950543.786967,
     "SPCX": 1796950543.786967,
-    "RKLB": 1796949615.0805771,
-    "FLY": 1796949615.0805771,
-    "LUNR": 1796949615.0805771,
+    "RKLB": 1796951220.063137,
+    "FLY": 1796951220.063137,
+    "LUNR": 1796951220.063137,
     "NASA": 1796950841.580172,
-    "KO": 1796949615.0805771,
-    "INTC": 1796949615.0805771,
-    "AXP": 1796949615.0805771,
+    "KO": 1796951220.063137,
+    "INTC": 1796951220.063137,
+    "AXP": 1796951220.063137,
     "VRT": 1796950543.786967,
     "DELL": 1796950543.786967,
     "CEG": 1796950543.786967,
     "TSLA": 1796950543.786967,
-    "HPE": 1796949615.0805771,
-    "OKLO": 1796949615.0805771,
-    "FPS": 1796949615.0805771,
-    "MU": 1796949615.0805771,
-    "SKHY": 1796949615.0805771,
-    "WDC": 1796949615.0805771,
+    "HPE": 1796951220.063137,
+    "OKLO": 1796951220.063137,
+    "FPS": 1796951220.063137,
+    "MU": 1796951220.063137,
+    "SKHY": 1796951220.063137,
+    "WDC": 1796951220.063137,
     "STX": 1796950543.786967,
     "MSTR": 1796950670.6587367,
     "SNDK": 1796950543.786967,
@@ -3622,7 +3622,7 @@
     "ANT": 1796950841.580172,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796950543.786967,
-    "SKHYNIX": 1796949615.0805771,
+    "SKHYNIX": 1796951220.063137,
     "SAMSUNG": 1796950670.6587367,
     "AEHR": 1796950183.360649
   },

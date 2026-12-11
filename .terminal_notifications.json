@@ -2,22 +2,37 @@
   {
     "id": "DEF_FLIGHT_2026-12-10",
     "date_et": "2026-12-10",
-    "time": "12-10 20:01",
+    "time": "12-10 20:05",
     "category": "defensive_flight",
     "cat_label": "🚨 防御起飞",
     "level": "danger",
     "ticker": "DEFENSE",
     "name": "去杠杆风控",
     "cat": "系统警报",
-    "price": 7.41,
-    "pct_change": 7.41,
+    "price": 7.4,
+    "pct_change": 7.4,
     "title": "🚨 防御因子起飞 · 警惕机构盘中去杠杆踩踏 (+7.4%)",
     "desc": "防御避险资产(KO/PEP/MCD/LLY/TLT/GLD/VIXY)超额走强 +7.4%，科技成长显著弱势，机构正在盘中去杠杆避险，警惕踩踏风险！"
   },
   {
+    "id": "TP_FLY_2026-12-10",
+    "date_et": "2026-12-10",
+    "time": "12-10 20:05",
+    "category": "take_profit",
+    "cat_label": "🟣 冲顶减仓",
+    "level": "purple",
+    "ticker": "FLY",
+    "name": "Firefly Aerospace",
+    "cat": "太空商业",
+    "price": 20.41,
+    "pct_change": -2.8095,
+    "title": "🟣 FLY (Firefly Aerospace) 极度超买，触发高位减仓指令",
+    "desc": "偏离 MA50 +1.2%，RSI 48.9，进入极端冲顶兑现区，建议分批减半锁定利润！"
+  },
+  {
     "id": "TP_MRNA_2026-12-10",
     "date_et": "2026-12-10",
-    "time": "12-10 20:01",
+    "time": "12-10 20:05",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
@@ -27,12 +42,12 @@
     "price": 238.59,
     "pct_change": -4.701230460799459,
     "title": "🟣 MRNA (Moderna) 极度超买，触发高位减仓指令",
-    "desc": "偏离 MA50 +6.0%，RSI 52.2，进入极端冲顶兑现区，建议分批减半锁定利润！"
+    "desc": "偏离 MA50 +6.6%，RSI 52.6，进入极端冲顶兑现区，建议分批减半锁定利润！"
   },
   {
     "id": "TP_VIXY_2026-12-10",
     "date_et": "2026-12-10",
-    "time": "12-10 20:01",
+    "time": "12-10 20:05",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
@@ -42,12 +57,12 @@
     "price": 21.98,
     "pct_change": 14.122532392493525,
     "title": "🟣 VIXY (短期恐慌指数) 极度超买，触发高位减仓指令",
-    "desc": "偏离 MA50 +18.0%，RSI 56.8，进入极端冲顶兑现区，建议分批减半锁定利润！"
+    "desc": "偏离 MA50 +18.3%，RSI 56.6，进入极端冲顶兑现区，建议分批减半锁定利润！"
   },
   {
     "id": "TP_SQQQ_2026-12-10",
     "date_et": "2026-12-10",
-    "time": "12-10 20:01",
+    "time": "12-10 20:05",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
@@ -57,12 +72,12 @@
     "price": 49.25,
     "pct_change": 9.81048311164994,
     "title": "🟣 SQQQ (3倍做空纳指) 极度超买，触发高位减仓指令",
-    "desc": "偏离 MA50 +19.3%，RSI 57.2，进入极端冲顶兑现区，建议分批减半锁定利润！"
+    "desc": "偏离 MA50 +19.9%，RSI 57.1，进入极端冲顶兑现区，建议分批减半锁定利润！"
   },
   {
     "id": "TP_SOXS_2026-12-10",
     "date_et": "2026-12-10",
-    "time": "12-10 20:01",
+    "time": "12-10 20:05",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
@@ -72,12 +87,12 @@
     "price": 54.81,
     "pct_change": 15.0987,
     "title": "🟣 SOXS (3倍做空半导体) 极度超买，触发高位减仓指令",
-    "desc": "偏离 MA50 +11.9%，RSI 51.7，进入极端冲顶兑现区，建议分批减半锁定利润！"
+    "desc": "偏离 MA50 +12.6%，RSI 51.7，进入极端冲顶兑现区，建议分批减半锁定利润！"
   },
   {
     "id": "WEATHER_暴雨空仓_2026-12-10",
     "date_et": "2026-12-10",
-    "time": "12-10 20:01",
+    "time": "12-10 20:05",
     "category": "macro_weather",
     "cat_label": "⛅ 宏观气象",
     "level": "info",
@@ -88,20 +103,5 @@
     "pct_change": -2.9430838220075946,
     "title": "⛅ 宏观大盘司令塔：【暴雨空仓】",
     "desc": "科技基准与半导体共振破位下行，系统性流动性挤压，严禁盲目抄底。 ｜ 🚨 全市场系统性普跌预警（常规支撑S1/S2易失效·切勿盲目抄底） ｜ 🔴 真VIX期限倒挂刹车 (^VIX=26.2, 比值=1.01) ｜ 操盘军规：严格执行个股硬止损，碎股进攻全面暂停，保留充沛现金与防守底仓。 ｜ 🔄 风格主线：硬件休整、软件应用占优（严禁追高芯片，关注软件与高低切） ｜ 🚨 全市场系统性普跌预警：传统龙头与科技同步下杀，常规支撑(S1/S2)极易失效，严禁盲目抄底接飞刀！ ｜ 🔴 机构恐慌倒挂踩踏期：严禁左侧接飞刀，常规多头胜率锁死 <=48%"
-  },
-  {
-    "id": "TP_FLY_2026-12-10",
-    "date_et": "2026-12-10",
-    "time": "12-10 09:28",
-    "category": "take_profit",
-    "cat_label": "🟣 冲顶减仓",
-    "level": "purple",
-    "ticker": "FLY",
-    "name": "Firefly Aerospace",
-    "cat": "太空商业",
-    "price": 20.5,
-    "pct_change": -2.0979,
-    "title": "🟣 FLY (Firefly Aerospace) 极度超买，触发高位减仓指令",
-    "desc": "偏离 MA50 +1.6%，RSI 50.9，进入极端冲顶兑现区，建议分批减半锁定利润！"
   }
 ]

@@ -390,11 +390,11 @@
     },
     "2026-12-11:BLUE_BAND:KOSPI:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796949348.7596407
+      "ts": 1796951278.1693594
     },
     "2026-12-11:BLUE_BAND:KOSPI:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796949002.4888632
+      "ts": 1796951194.0611706
     },
     "JIN10_FLASH:20261211083133601800": {
       "device": "PC",
@@ -431,9 +431,17 @@
     "2026-12-10:DEFENSIVE_FLIGHT:danger:SEVERE:+7.4": {
       "device": "PC",
       "ts": 1796950982.4607072
+    },
+    "2026-12-10:FLY:TAKE_PROFIT": {
+      "device": "PC",
+      "ts": 1796951275.3462348
+    },
+    "JIN10_FLASH:20261211090645483800": {
+      "device": "PC",
+      "ts": 1796951278.2591474
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796950872.81687,
-  "updated_at": "2026-12-11T01:03:02.460758+00:00"
+  "last_heartbeat_ts": 1796950993.5099726,
+  "updated_at": "2026-12-11T01:07:58.259195+00:00"
 }
