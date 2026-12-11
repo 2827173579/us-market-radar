@@ -366,7 +366,7 @@
     },
     "2026-12-11:SR_ANCHOR:SKHYNIX:S2:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
-      "ts": 1796948256.8004751
+      "ts": 1796952755.299664
     },
     "2026-12-11:SR_ANCHOR:SKHYNIX:S2:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
@@ -451,9 +451,13 @@
     "2026-12-11:BLUE_BAND:BTC-USD:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
       "ts": 1796952396.75698
+    },
+    "2026-12-10:overnight": {
+      "device": "PC",
+      "ts": 1796952738.2000134
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796952567.5783417,
-  "updated_at": "2026-12-11T01:29:27.578386+00:00"
+  "last_heartbeat_ts": 1796952669.2622178,
+  "updated_at": "2026-12-11T01:32:35.299710+00:00"
 }
