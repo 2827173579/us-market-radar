@@ -1,45 +1,83 @@
 {
-  "updated_at_ts": 1796947410.856,
-  "updated_at_et": "12-10 19:03 ET",
-  "updated_at_kst": "09:03 KST",
+  "updated_at_ts": 1796947522.7,
+  "updated_at_et": "12-10 19:05 ET",
+  "updated_at_kst": "09:05 KST",
   "macro_calendar": [
     {
-      "event_id": "1599971",
-      "name": "美国11月核心CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI m/m",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "2.9%",
-      "actual": "2.9%",
-      "unit": "%",
-      "status": "released",
+      "previous": "0.3%",
+      "forecast": "0.2%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     },
     {
-      "event_id": "1599970",
-      "name": "美国11月CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI y/y",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "3.7%",
-      "actual": "3.7%",
-      "unit": "%",
-      "status": "released",
+      "previous": "2.6%",
+      "forecast": "2.9%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI m/m",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "0.4%",
+      "forecast": "-0.1%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI y/y",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "3.7%",
+      "forecast": "3.7%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -1085,6 +1123,13 @@
     ],
     "AVGO": [
       {
+        "title": "Broadcom (AVGO) Stock Can Q4 Earnings Justify Its AI Valuation",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-stock-q4-earnings-232300809.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 18:23 ET",
+        "pub_ts": 1796944980.0
+      },
+      {
         "title": "Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance",
         "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-broadcom-jumps-on-strong-fiscal-q4-results-and-ai-revenue-guidance/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1111,13 +1156,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 17:10 ET",
         "pub_ts": 1796940659.0
-      },
-      {
-        "title": "Broadcom (AVGO) Growth May Not Be Enough to Drive More Upside in 2027",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-growth-may-not-213226949.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 16:32 ET",
-        "pub_ts": 1796938346.0
       }
     ],
     "AMAT": [
@@ -2979,6 +3017,13 @@
         "pub_ts": 1796933361.0
       },
       {
+        "title": "Another Analyst Just Cut Their Oracle Stock Price Target, This Time by 15%",
+        "url": "https://www.barchart.com/story/news/9230993/another-analyst-just-cut-their-oracle-stock-price-target-this-time-by-15?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 12:44 ET",
+        "pub_ts": 1796924642.0
+      },
+      {
         "title": "Oracle Before Q2 Earnings: Should You Buy, Sell or Hold the Stock?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-q2-earnings-buy-sell-152900152.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2998,13 +3043,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 10:18 ET",
         "pub_ts": 1796915880.0
-      },
-      {
-        "title": "Oracle (ORCL) Faces New Local Pushback Over Data Center Expansion",
-        "url": "https://finance.yahoo.com/technology/ai/articles/oracle-orcl-faces-local-pushback-151518749.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:15 ET",
-        "pub_ts": 1796915718.0
       }
     ],
     "MRNA": [
@@ -3510,14 +3548,14 @@
   "ticker_news_ts": {
     "DIA": 1796947410.8556542,
     "IWM": 1796947410.8556542,
-    "SOXX": 1796945883.791952,
+    "SOXX": 1796947522.6995506,
     "SPY": 1796947410.8556542,
     "QQQ": 1796947410.8556542,
-    "KORU": 1796945883.791952,
-    "SOXL": 1796945883.791952,
-    "SMH": 1796945883.791952,
-    "KSTR": 1796945883.791952,
-    "TLT": 1796945883.791952,
+    "KORU": 1796947522.6995506,
+    "SOXL": 1796947522.6995506,
+    "SMH": 1796947522.6995506,
+    "KSTR": 1796947522.6995506,
+    "TLT": 1796947522.6995506,
     "SQQQ": 1796947076.790153,
     "GLD": 1796947076.790153,
     "IGV": 1796946431.6630979,
@@ -3526,7 +3564,7 @@
     "NVDA": 1796947076.790153,
     "TSM": 1796947076.790153,
     "AMD": 1796947076.790153,
-    "AVGO": 1796945883.791952,
+    "AVGO": 1796947522.6995506,
     "AMAT": 1796947076.790153,
     "QCOM": 1796946124.68804,
     "MSFT": 1796947076.790153,
@@ -3571,13 +3609,13 @@
     "SKHY": 1796946431.6630979,
     "WDC": 1796946539.1901555,
     "STX": 1796947410.8556542,
-    "MSTR": 1796945883.791952,
+    "MSTR": 1796947522.6995506,
     "SNDK": 1796947410.8556542,
-    "CRWD": 1796945883.791952,
-    "BTC-USD": 1796945883.791952,
-    "COIN": 1796945883.791952,
+    "CRWD": 1796947522.6995506,
+    "BTC-USD": 1796947522.6995506,
+    "COIN": 1796947522.6995506,
     "LLY": 1796946124.68804,
-    "ORCL": 1796945883.791952,
+    "ORCL": 1796947522.6995506,
     "MRNA": 1796946124.68804,
     "MCD": 1796946124.68804,
     "NKE": 1796946124.68804,
@@ -3591,7 +3629,7 @@
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796947410.8556542,
     "SKHYNIX": 1796946539.1901555,
-    "SAMSUNG": 1796945883.791952,
+    "SAMSUNG": 1796947522.6995506,
     "AEHR": 1796947076.790153
   },
   "opex_shield": {
@@ -3609,10 +3647,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
-    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
-    "event_name": "美国11月核心CPI同比",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Core CPI m/m",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
