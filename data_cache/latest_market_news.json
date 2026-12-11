@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796960169.289,
-  "updated_at_et": "12-10 22:36 ET",
-  "updated_at_kst": "12:36 KST",
+  "updated_at_ts": 1796960267.769,
+  "updated_at_et": "12-10 22:37 ET",
+  "updated_at_kst": "12:37 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -2844,6 +2844,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Strive Inc. (ASST) Investors Head for the Exits. What’s Happening?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/strive-inc-asst-investors-head-031351426.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 22:13 ET",
+        "pub_ts": 1796958831.0
+      },
+      {
         "title": "Bitcoin dips below $47k, but set for first positive week in 10",
         "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-dips-below-47k-set-024452951.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2870,13 +2877,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 19:45 ET",
         "pub_ts": 1796949900.0
-      },
-      {
-        "title": "Riot Platforms Stock Has The Bull Case Changed After Activist Pressure?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/riot-platforms-stock-bull-case-001736072.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 19:17 ET",
-        "pub_ts": 1796948256.0
       }
     ],
     "COIN": [
@@ -2955,6 +2955,13 @@
     ],
     "ORCL": [
       {
+        "title": "ORCL Stock Near 3-Year Low: ‘Customer Concentration Risk Is Real,’ Say Analysts Ahead Of Earnings",
+        "url": "https://stocktwits.com/news-articles/markets/equity/orcl-stock-near-3-year-low-customer-concentration-risk-is-real-say-analysts-ahead-of-earnings/cN5FvsFR9Um?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 22:13 ET",
+        "pub_ts": 1796958820.0
+      },
+      {
         "title": "Guggenheim’s $400 Target Says Oracle’s Selloff Went Too Far",
         "url": "https://www.tikr.com/blog/guggenheims-400-target-says-oracles-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261210-7r57m8w9&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2981,13 +2988,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 10:29 ET",
         "pub_ts": 1796916540.0
-      },
-      {
-        "title": "Procurement Software Market Report - Global Forecast (2026-2036) Featuring SAP, Coupa Software, Oracle Corporation, GEP Worldwide, Ivalua & Other Key Players",
-        "url": "https://finance.yahoo.com/technology/articles/procurement-software-market-report-global-152400793.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:24 ET",
-        "pub_ts": 1796916240.0
       }
     ],
     "MRNA": [
@@ -3493,14 +3493,14 @@
   "ticker_news_ts": {
     "DIA": 1796960053.9866657,
     "IWM": 1796960053.9866657,
-    "SOXX": 1796958700.4648857,
+    "SOXX": 1796960267.7685146,
     "SPY": 1796960053.9866657,
     "QQQ": 1796960053.9866657,
-    "KORU": 1796958700.4648857,
-    "SOXL": 1796958700.4648857,
-    "SMH": 1796958700.4648857,
-    "KSTR": 1796958700.4648857,
-    "TLT": 1796958700.4648857,
+    "KORU": 1796960267.7685146,
+    "SOXL": 1796960267.7685146,
+    "SMH": 1796960267.7685146,
+    "KSTR": 1796960267.7685146,
+    "TLT": 1796960267.7685146,
     "SQQQ": 1796959853.5112042,
     "GLD": 1796959853.5112042,
     "IGV": 1796959148.381475,
@@ -3509,9 +3509,9 @@
     "NVDA": 1796959853.5112042,
     "TSM": 1796959853.5112042,
     "AMD": 1796959853.5112042,
-    "AVGO": 1796958700.4648857,
+    "AVGO": 1796960267.7685146,
     "AMAT": 1796959853.5112042,
-    "QCOM": 1796958700.4648857,
+    "QCOM": 1796960267.7685146,
     "MSFT": 1796959853.5112042,
     "GOOGL": 1796959853.5112042,
     "ASML": 1796959853.5112042,
@@ -3533,13 +3533,13 @@
     "AAOI": 1796960053.9866657,
     "LITE": 1796960053.9866657,
     "GLW": 1796960053.9866657,
-    "ASTS": 1796958700.4648857,
+    "ASTS": 1796960267.7685146,
     "FN": 1796960053.9866657,
     "SPCX": 1796960053.9866657,
     "RKLB": 1796959148.381475,
     "FLY": 1796959148.381475,
     "LUNR": 1796959148.381475,
-    "NASA": 1796958700.4648857,
+    "NASA": 1796960267.7685146,
     "KO": 1796959148.381475,
     "INTC": 1796959148.381475,
     "AXP": 1796959148.381475,
@@ -3554,17 +3554,17 @@
     "SKHY": 1796959148.381475,
     "WDC": 1796959148.381475,
     "STX": 1796960053.9866657,
-    "MSTR": 1796958700.4648857,
+    "MSTR": 1796960267.7685146,
     "SNDK": 1796960053.9866657,
-    "CRWD": 1796958700.4648857,
-    "BTC-USD": 1796958700.4648857,
-    "COIN": 1796958700.4648857,
-    "LLY": 1796958700.4648857,
-    "ORCL": 1796958700.4648857,
-    "MRNA": 1796958700.4648857,
-    "MCD": 1796958700.4648857,
-    "NKE": 1796958700.4648857,
-    "V": 1796958700.4648857,
+    "CRWD": 1796960267.7685146,
+    "BTC-USD": 1796960267.7685146,
+    "COIN": 1796960267.7685146,
+    "LLY": 1796960267.7685146,
+    "ORCL": 1796960267.7685146,
+    "MRNA": 1796960267.7685146,
+    "MCD": 1796960267.7685146,
+    "NKE": 1796960267.7685146,
+    "V": 1796960267.7685146,
     "JPM": 1796958803.5972373,
     "WMT": 1796958803.5972373,
     "XOM": 1796958803.5972373,
@@ -3574,7 +3574,7 @@
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796960053.9866657,
     "SKHYNIX": 1796959148.381475,
-    "SAMSUNG": 1796958700.4648857,
+    "SAMSUNG": 1796960267.7685146,
     "AEHR": 1796959853.5112042
   },
   "opex_shield": {

@@ -366,7 +366,7 @@
     },
     "2026-12-11:SR_ANCHOR:SKHYNIX:S2:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
-      "ts": 1796952755.299664
+      "ts": 1796960249.861971
     },
     "2026-12-11:SR_ANCHOR:SKHYNIX:S2:SWEEP_RECLAIM": {
       "device": "SR_SENTINEL",
@@ -382,7 +382,7 @@
     },
     "2026-12-11:BLUE_BAND:SAMSUNG:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796959782.4722273
+      "ts": 1796960188.3594594
     },
     "JIN10_FLASH:20261211082627967800": {
       "device": "PC",
@@ -550,6 +550,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796960109.3056195,
-  "updated_at": "2026-12-11T03:35:29.392072+00:00"
+  "last_heartbeat_ts": 1796960197.5879047,
+  "updated_at": "2026-12-11T03:37:29.862011+00:00"
 }
