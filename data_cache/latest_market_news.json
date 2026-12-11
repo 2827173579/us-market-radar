@@ -1,83 +1,45 @@
 {
-  "updated_at_ts": 1796955393.379,
-  "updated_at_et": "12-10 21:16 ET",
-  "updated_at_kst": "11:16 KST",
+  "updated_at_ts": 1796955506.783,
+  "updated_at_et": "12-10 21:18 ET",
+  "updated_at_kst": "11:18 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI m/m",
-      "country": "USD",
+      "event_id": "1599971",
+      "name": "美国11月核心CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.3%",
-      "forecast": "0.2%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "2.6%",
+      "previous": "待公布",
       "forecast": "2.9%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "actual": "2.9%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "wscn"
     },
     {
-      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI m/m",
-      "country": "USD",
+      "event_id": "1599970",
+      "name": "美国11月CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.4%",
-      "forecast": "-0.1%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "3.7%",
+      "previous": "待公布",
       "forecast": "3.7%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "actual": "3.7%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -2942,6 +2904,13 @@
         "pub_ts": 1796921335.0
       },
       {
+        "title": "Coinbase (COIN) Already Runs a 24-Hour Market. What Does It Tell Us?",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-coin-already-runs-24-020538877.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 21:05 ET",
+        "pub_ts": 1796954738.0
+      },
+      {
         "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
         "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2954,13 +2923,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 14:30 ET",
         "pub_ts": 1796931000.0
-      },
-      {
-        "title": "Coinbase Stocks Fall 4.23% as Bitcoin Slides Back Below $48,000",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-stocks-fall-4-23-190209946.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 14:02 ET",
-        "pub_ts": 1796929329.0
       }
     ],
     "LLY": [
@@ -3002,6 +2964,13 @@
     ],
     "ORCL": [
       {
+        "title": "Guggenheim’s $400 Target Says Oracle’s Selloff Went Too Far",
+        "url": "https://www.tikr.com/blog/guggenheims-400-target-says-oracles-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261210-7r57m8w9&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 20:44 ET",
+        "pub_ts": 1796953443.0
+      },
+      {
         "title": "Oracle Stocks Climb 3.02% as AI Financing Scare Spreads Before December 14 Earnings",
         "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-climb-3-02-200921896.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3028,13 +2997,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 10:24 ET",
         "pub_ts": 1796916240.0
-      },
-      {
-        "title": "Cognitive Analytics - Global Strategic Business Report 2026-2032: AWS, Google, IBM, Microsoft, and Oracle Reshape Enterprise Decisions",
-        "url": "https://finance.yahoo.com/technology/ai/articles/cognitive-analytics-global-strategic-business-151800002.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:18 ET",
-        "pub_ts": 1796915880.0
       }
     ],
     "MRNA": [
@@ -3540,14 +3502,14 @@
   "ticker_news_ts": {
     "DIA": 1796955306.4939313,
     "IWM": 1796955306.4939313,
-    "SOXX": 1796953895.2909927,
+    "SOXX": 1796955506.7832706,
     "SPY": 1796955306.4939313,
     "QQQ": 1796955306.4939313,
-    "KORU": 1796953895.2909927,
-    "SOXL": 1796953895.2909927,
-    "SMH": 1796953895.2909927,
-    "KSTR": 1796953895.2909927,
-    "TLT": 1796953895.2909927,
+    "KORU": 1796955506.7832706,
+    "SOXL": 1796955506.7832706,
+    "SMH": 1796955506.7832706,
+    "KSTR": 1796955506.7832706,
+    "TLT": 1796955506.7832706,
     "SQQQ": 1796955184.373734,
     "GLD": 1796955184.373734,
     "IGV": 1796954380.6733394,
@@ -3556,7 +3518,7 @@
     "NVDA": 1796955184.373734,
     "TSM": 1796955184.373734,
     "AMD": 1796955184.373734,
-    "AVGO": 1796953895.2909927,
+    "AVGO": 1796955506.7832706,
     "AMAT": 1796955184.373734,
     "QCOM": 1796954065.6843038,
     "MSFT": 1796955184.373734,
@@ -3601,13 +3563,13 @@
     "SKHY": 1796954380.6733394,
     "WDC": 1796954380.6733394,
     "STX": 1796955306.4939313,
-    "MSTR": 1796953895.2909927,
+    "MSTR": 1796955506.7832706,
     "SNDK": 1796955306.4939313,
-    "CRWD": 1796953895.2909927,
-    "BTC-USD": 1796953895.2909927,
-    "COIN": 1796953895.2909927,
+    "CRWD": 1796955506.7832706,
+    "BTC-USD": 1796955506.7832706,
+    "COIN": 1796955506.7832706,
     "LLY": 1796954065.6843038,
-    "ORCL": 1796953895.2909927,
+    "ORCL": 1796955506.7832706,
     "MRNA": 1796954065.6843038,
     "MCD": 1796954065.6843038,
     "NKE": 1796954065.6843038,
@@ -3621,7 +3583,7 @@
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796955306.4939313,
     "SKHYNIX": 1796954380.6733394,
-    "SAMSUNG": 1796953895.2909927,
+    "SAMSUNG": 1796955506.7832706,
     "AEHR": 1796955184.373734
   },
   "opex_shield": {
@@ -3639,10 +3601,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Core CPI m/m",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
+    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
+    "event_name": "美国11月核心CPI同比",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
