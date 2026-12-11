@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796957327.389,
-  "updated_at_et": "12-10 21:48 ET",
-  "updated_at_kst": "11:48 KST",
+  "updated_at_ts": 1796957462.86,
+  "updated_at_et": "12-10 21:51 ET",
+  "updated_at_kst": "11:51 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,20 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211104918913800",
+      "title": "现货黄金日内走低1.00%，现报3646.17美元/盎司。",
+      "summary": "现货黄金日内走低1.00%，现报3646.17美元/盎司。",
+      "keywords": [
+        "现货黄金",
+        "黄金"
+      ],
+      "pub_ts": 1796957358.0,
+      "time_et": "12-10 21:49 ET",
+      "time_bj": "10:49 BJ",
+      "time_kst": "11:49 KST",
+      "time_display": "21:49 ET / 10:49 BJ"
+    },
     {
       "id": "20261211102927876800",
       "title": "原油的“战争保费”难以完全清除，库存下降不代表需求转好？",
@@ -388,19 +402,6 @@
       "time_bj": "06:42 BJ",
       "time_kst": "07:42 KST",
       "time_display": "17:42 ET / 06:42 BJ"
-    },
-    {
-      "id": "20261211064026053800",
-      "title": "美国众议院支持限制美国总统特朗普对伊朗动武权力的决议。",
-      "summary": "美国众议院支持限制美国总统特朗普对伊朗动武权力的决议。",
-      "keywords": [
-        "特朗普"
-      ],
-      "pub_ts": 1796942426.0,
-      "time_et": "12-10 17:40 ET",
-      "time_bj": "06:40 BJ",
-      "time_kst": "07:40 KST",
-      "time_display": "17:40 ET / 06:40 BJ"
     }
   ],
   "ticker_news": {
