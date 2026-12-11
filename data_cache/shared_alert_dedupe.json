@@ -543,9 +543,13 @@
     "2026-12-11:SR_ANCHOR:SAMSUNG:S2:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796959634.6576335
+    },
+    "JIN10_FLASH:20261211113040690800": {
+      "device": "PC",
+      "ts": 1796959907.4910882
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796959611.1713204,
-  "updated_at": "2026-12-11T03:31:42.381186+00:00"
+  "last_heartbeat_ts": 1796959916.6709893,
+  "updated_at": "2026-12-11T03:31:56.671210+00:00"
 }
