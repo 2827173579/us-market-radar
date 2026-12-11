@@ -1,0 +1,1181 @@
+# -*- coding: utf-8 -*-
+"""
+Discord Bot <-> ZenoView 8789 只读服务桥梁 (discord_zenoview_bridge.py)
+
+职责与安全红线：
+1. 优先直连迪拜本机 `http://127.0.0.1:8789` 回环只读 API（永久免鉴权、零外部 API 配额压力），
+   复用 `/api/chart`、`/api/options_wall`、`/api/ai_prediction`、`/api/macro_pulse` 与 `/api/cn_quotes`。
+2. 内置只读静态池缓存（`universe_screener.json`、`market_overview.json`、`cn_screener.json`、`cn_symbol_directory.json`），
+   支持数千只美股（711 核心 + 池外按需）+ 7,201 只全市场 A 股（6位代码/中文名/拼音首字母）+ 韩股/亚太指数查询与补全。
+3. 严格防超时（总预算 7.5s）与防打爆 1G 内存（本机并发锁 Semaphore(2)，遇 503 友好退让提示），零触碰任何账本或主雷达源码。
+"""
+
+from __future__ import annotations
+
+import json
+import math
+import os
+import re
+import socket
+import threading
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from typing import Any, Callable, Dict, List, Optional, Tuple
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DEFAULT_CACHE_DIR = os.path.join(BASE_DIR, "data_cache")
+DEFAULT_STATIC_SUBDIR = "zenoview_static"
+DEFAULT_API_BASE = "http://127.0.0.1:8789"
+DEFAULT_WEB_URL = "https://zenoview.app"
+DEFAULT_REMOTE_DATA_BASE = "https://zenoview.app/data"
+DEFAULT_CHECK_TIMEOUT_SEC = 12.0
+STATIC_SYNC_TTL_SEC = 6 * 3600.0
+MACRO_MEM_TTL_SEC = 10.0
+
+_US_TICKER_RE = re.compile(r"^[A-Z]{1,5}([.-][A-Z]{1,2})?$")
+_CN_CANON_RE = re.compile(r"^(\d{6})\.(SS|SZ|BJ)$")
+_CN_CODE_INPUT_RE = re.compile(r"^(?:(SH|SZ|BJ))?(\d{6})(?:\.(SS|SZ|BJ))?$")
+_CN_ETF_PREFIXES = ("51", "56", "58", "159", "50", "52")
+_CN_INDEX_CODES = frozenset({"000300", "000001", "000688", "399001", "399006"})
+
+_APAC_SPECS: Dict[str, Dict[str, Any]] = {
+    "SAMSUNG": {"name": "三星电子", "market": "KR_PERP", "currency": "USD", "decimals": 2, "cat": "韩国芯片 · 24H永续"},
+    "SKHYNIX": {"name": "SK海力士", "market": "KR_PERP", "currency": "USD", "decimals": 2, "cat": "韩国芯片 · 24H永续"},
+    "^KS11": {"name": "韩国综指", "market": "APAC_INDEX", "currency": "PT", "decimals": 2, "cat": "亚太指数"},
+    "^N225": {"name": "日经225", "market": "APAC_INDEX", "currency": "PT", "decimals": 2, "cat": "亚太指数"},
+    "^TWII": {"name": "台湾加权", "market": "APAC_INDEX", "currency": "PT", "decimals": 2, "cat": "亚太指数"},
+    "^HSI": {"name": "恒生指数", "market": "APAC_INDEX", "currency": "PT", "decimals": 2, "cat": "亚太指数"},
+    "HSTECH": {"name": "恒生科技", "market": "APAC_INDEX", "currency": "PT", "decimals": 2, "cat": "亚太指数"},
+    "000688": {"name": "科创50", "market": "APAC_INDEX", "currency": "PT", "decimals": 2, "cat": "亚太指数"},
+    "399006": {"name": "创业板指", "market": "APAC_INDEX", "currency": "PT", "decimals": 2, "cat": "亚太指数"},
+}
+
+ZENOVIEW_ALIASES: Dict[str, List[str]] = {
+    # 美股龙头与大盘 ETF
+    "英伟达": ["NVDA"], "老黄": ["NVDA"], "nvda": ["NVDA"],
+    "特斯拉": ["TSLA"], "tsla": ["TSLA"],
+    "苹果": ["AAPL"], "aapl": ["AAPL"],
+    "微软": ["MSFT"], "msft": ["MSFT"],
+    "谷歌": ["GOOGL"], "goog": ["GOOGL"], "googl": ["GOOGL"],
+    "亚马逊": ["AMZN"], "amzn": ["AMZN"],
+    "脸书": ["META"], "meta": ["META"],
+    "博通": ["AVGO"], "avgo": ["AVGO"],
+    "超微": ["AMD"], "amd": ["AMD"],
+    "美光": ["MU"], "mu": ["MU"],
+    "台积电": ["TSM"], "tsm": ["TSM"],
+    "英特尔": ["INTC"], "intc": ["INTC"],
+    "阿斯麦": ["ASML"], "asml": ["ASML"],
+    "帕兰提尔": ["PLTR"], "pltr": ["PLTR"],
+    "艾尔测试": ["AEHR"], "aehr": ["AEHR"],
+    "康宁": ["GLW"], "glw": ["GLW"],
+    "可口可乐": ["KO"], "ko": ["KO"],
+    "纳指": ["QQQ"], "纳斯达克": ["QQQ"], "nasdaq": ["QQQ"], "qqq": ["QQQ"],
+    "标普": ["SPY"], "大盘": ["SPY", "QQQ"], "sp500": ["SPY"], "spy": ["SPY"],
+    "道指": ["DIA"], "道琼斯": ["DIA"], "dia": ["DIA"],
+    "罗素": ["IWM"], "小盘": ["IWM"], "iwm": ["IWM"],
+    "三倍芯片": ["SOXL"], "费半": ["SOXL", "SOXX", "SMH"], "半导体": ["SMH", "SOXL", "SOXX"], "芯片": ["NVDA", "SOXL", "SMH", "AMD"], "soxl": ["SOXL"],
+    "三倍纳指": ["TQQQ"], "tqqq": ["TQQQ"],
+    "做空纳指": ["SQQQ"], "sqqq": ["SQQQ"],
+    "做空半导体": ["SOXS"], "soxs": ["SOXS"],
+    "软件": ["IGV", "MSFT"], "igv": ["IGV"],
+    "美债": ["TLT"], "国债": ["TLT"], "tlt": ["TLT"],
+    "黄金": ["GLD"], "金价": ["GLD"], "现货黄金": ["GLD"], "xau": ["GLD"], "xauusd": ["GLD"], "gld": ["GLD"],
+    "恐慌": ["VIXY"], "恐慌指数": ["VIXY"], "vixy": ["VIXY"],
+    # 韩股永续 & 亚太指数
+    "三星": ["SAMSUNG"], "三星电子": ["SAMSUNG"], "samsung": ["SAMSUNG"],
+    "海力士": ["SKHYNIX"], "sk海力士": ["SKHYNIX"], "skhynix": ["SKHYNIX"], "skhy": ["SKHYNIX"],
+    "韩国综指": ["^KS11"], "韩国指数": ["^KS11"], "韩股": ["^KS11"], "韩国": ["^KS11"], "kospi": ["^KS11"], "ks11": ["^KS11"], "^ks11": ["^KS11"],
+    "koru": ["KORU"],
+    "日经": ["^N225"], "日经225": ["^N225"], "日股": ["^N225"], "nikkei": ["^N225"], "n225": ["^N225"], "^n225": ["^N225"],
+    "台股": ["^TWII"], "台湾加权": ["^TWII"], "加权指数": ["^TWII"], "twii": ["^TWII"], "^twii": ["^TWII"],
+    "恒指": ["^HSI"], "恒生": ["^HSI"], "恒生指数": ["^HSI"], "港股": ["^HSI", "HSTECH"], "hsi": ["^HSI"], "^hsi": ["^HSI"],
+    "恒科": ["HSTECH"], "恒生科技": ["HSTECH"], "hstech": ["HSTECH"],
+    "科创50": ["000688"], "科创板": ["000688"], "000688": ["000688"],
+    "创业板": ["399006"], "创业板指": ["399006"], "创指": ["399006"], "399006": ["399006"],
+    # 核心 A 股 & 场内 ETF 中文/拼音别名
+    "茅台": ["600519.SS"], "贵州茅台": ["600519.SS"], "600519": ["600519.SS"],
+    "宁德": ["300750.SZ"], "宁德时代": ["300750.SZ"], "300750": ["300750.SZ"],
+    "比亚迪": ["002594.SZ"], "002594": ["002594.SZ"],
+    "中芯国际": ["688981.SS"], "中芯": ["688981.SS"], "688981": ["688981.SS"],
+    "寒武纪": ["688256.SS"], "688256": ["688256.SS"],
+    "中国平安": ["601318.SS"], "平安": ["601318.SS"], "601318": ["601318.SS"],
+    "招商银行": ["600036.SS"], "招行": ["600036.SS"], "600036": ["600036.SS"],
+    "中际旭创": ["300308.SZ"], "新易盛": ["300502.SZ"], "天孚通信": ["300394.SZ"],
+    "沪深300": ["510300.SS"], "300etf": ["510300.SS"], "510300": ["510300.SS"],
+    "科创芯片": ["588200.SS"], "科创芯片etf": ["588200.SS"], "588200": ["588200.SS"],
+    "科创半导体": ["588170.SS"], "科创半导体etf": ["588170.SS"], "588170": ["588170.SS"],
+    "通信etf": ["515880.SS"], "通信": ["515880.SS"], "515880": ["515880.SS"],
+    "芯片etf": ["159995.SZ"], "159995": ["159995.SZ"],
+    "机器人etf": ["159530.SZ"], "机器人": ["159530.SZ"], "159530": ["159530.SZ"],
+    "黄金股etf": ["159562.SZ"], "黄金股": ["159562.SZ"], "159562": ["159562.SZ"],
+    "证券etf": ["512880.SS"], "券商etf": ["512880.SS"], "券商": ["512880.SS"], "512880": ["512880.SS"],
+    "银行etf": ["512800.SS"], "银行": ["512800.SS"], "512800": ["512800.SS"],
+    "酒etf": ["512690.SS"], "白酒etf": ["512690.SS"], "白酒": ["512690.SS"], "512690": ["512690.SS"],
+    "沪深300红利": ["512530.SS"], "红利etf": ["512530.SS"], "512530": ["512530.SS"],
+}
+
+_STAGE_CN = {
+    1: "第1阶段(筑底蓄势)",
+    2: "第2阶段(主升多头)",
+    3: "第3阶段(高位震荡)",
+    4: "第4阶段(弱势下行)",
+}
+
+_CHECK_LOCAL_SEM = threading.Semaphore(2)
+_MACRO_CACHE_LOCK = threading.Lock()
+_MACRO_CACHE: Dict[str, Any] = {"ts": 0.0, "payload": None}
+
+
+def _strip_bare_hr(text: str) -> str:
+    lines = [ln for ln in str(text or "").splitlines() if not re.match(r"^\s*[-*_]{3,}\s*$", ln)]
+    return "\n".join(lines).strip()
+
+
+def _opt_float(val: Any) -> Optional[float]:
+    if val is None or isinstance(val, bool) or val == "":
+        return None
+    try:
+        f = float(val)
+        return None if (math.isnan(f) or math.isinf(f)) else f
+    except Exception:
+        return None
+
+
+def is_cn_symbol(sym: str) -> bool:
+    return bool(_CN_CANON_RE.match(str(sym or "").strip().upper()))
+
+
+def is_apac_symbol(sym: str) -> bool:
+    return str(sym or "").strip().upper() in _APAC_SPECS
+
+
+def is_cn_etf_symbol(sym: str) -> bool:
+    m = _CN_CANON_RE.match(str(sym or "").strip().upper())
+    if not m:
+        return False
+    code6 = m.group(1)
+    if code6 in _CN_INDEX_CODES:
+        return False
+    return code6.startswith(_CN_ETF_PREFIXES)
+
+
+def normalize_cn_code(raw: str) -> Optional[str]:
+    s = str(raw or "").strip().upper()
+    m = _CN_CODE_INPUT_RE.match(s)
+    if not m:
+        return None
+    prefix, code6, suffix = m.group(1), m.group(2), m.group(3)
+    if suffix:
+        return f"{code6}.{suffix}"
+    if prefix == "SH":
+        return f"{code6}.SS"
+    if prefix in ("SZ", "BJ"):
+        return f"{code6}.{prefix}"
+    if code6.startswith(("600", "601", "603", "605", "688", "689", "50", "51", "52", "56", "58")):
+        return f"{code6}.SS"
+    if code6.startswith(("000", "001", "002", "003", "300", "301", "159", "16", "18")):
+        return f"{code6}.SZ"
+    if code6.startswith(("43", "83", "87", "920")):
+        return f"{code6}.BJ"
+    return None
+
+
+def fmt_asset_price(val: Any, sym: str, meta: Optional[Dict[str, Any]] = None) -> str:
+    fv = _opt_float(val)
+    if fv is None or fv <= 0:
+        return "--"
+    up = str(sym or "").strip().upper()
+    apac = _APAC_SPECS.get(up)
+    if apac:
+        cur = apac["currency"]
+        dec = int(apac["decimals"])
+        if cur == "PT":
+            return f"{fv:,.{dec}f} pt"
+        return f"${fv:.{dec}f}"
+    m = meta if isinstance(meta, dict) else {}
+    cur_m = str(m.get("currency") or "").upper()
+    if is_cn_symbol(up) or cur_m == "CNY":
+        is_etf = bool(m.get("is_etf")) or is_cn_etf_symbol(up)
+        dec = int(m.get("decimals") or (3 if is_etf else 2))
+        dec = 3 if dec == 3 else 2
+        return f"¥{fv:.{dec}f}"
+    if cur_m == "PT":
+        return f"{fv:,.2f} pt"
+    dec = 3 if fv < 10 else 2
+    return f"${fv:.{dec}f}"
+
+
+def fmt_turnover(val: Any, sym: str, meta: Optional[Dict[str, Any]] = None) -> str:
+    fv = _opt_float(val)
+    if fv is None or fv <= 0:
+        return "--"
+    up = str(sym or "").strip().upper()
+    cur_m = str((meta or {}).get("currency") or "").upper()
+    if is_cn_symbol(up) or cur_m == "CNY":
+        if fv >= 1e8:
+            return f"¥{fv / 1e8:.2f}亿"
+        if fv >= 1e4:
+            return f"¥{fv / 1e4:.0f}万"
+        return f"¥{fv:.0f}"
+    if _APAC_SPECS.get(up, {}).get("currency") == "PT":
+        if fv >= 1e9:
+            return f"{fv / 1e9:.2f}B"
+        if fv >= 1e6:
+            return f"{fv / 1e6:.1f}M"
+        return f"{fv / 1e3:.0f}K"
+    if fv >= 1e9:
+        return f"${fv / 1e9:.2f}B"
+    if fv >= 1e6:
+        return f"${fv / 1e6:.1f}M"
+    if fv >= 1e3:
+        return f"${fv / 1e3:.0f}K"
+    return f"${fv:.0f}"
+
+
+def _default_http_get(url: str, timeout: float) -> Tuple[int, str]:
+    req = urllib.request.Request(
+        url,
+        headers={
+            "Accept": "application/json",
+            "User-Agent": "ZenoViewDiscordBridge/3.1",
+        },
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=float(timeout)) as resp:
+            status = int(getattr(resp, "status", 200) or 200)
+            body = resp.read().decode("utf-8", errors="replace")
+            return status, body
+    except urllib.error.HTTPError as exc:
+        body = ""
+        try:
+            body = exc.read().decode("utf-8", errors="replace")
+        except Exception:
+            pass
+        return int(exc.code), body
+
+
+class ZenoViewStaticStore:
+    """只读静态池缓存（美股 711 + A 股 399 核心 + A 股 7,201 全市场检索词典）。"""
+
+    _FILES: Dict[str, str] = {
+        "market_overview.json": "market_overview.json",
+        "universe_screener.json": "universe_screener.json",
+        "cn_screener.json": "cn/cn_screener.json",
+        "cn_symbol_directory.json": "cn/cn_symbol_directory.json",
+    }
+
+    def __init__(
+        self,
+        cache_dir: str = DEFAULT_CACHE_DIR,
+        remote_data_base: str = DEFAULT_REMOTE_DATA_BASE,
+        allow_remote_sync: bool = False,
+    ) -> None:
+        self.cache_dir = os.path.realpath(cache_dir or DEFAULT_CACHE_DIR)
+        self.static_dir = os.path.join(self.cache_dir, DEFAULT_STATIC_SUBDIR)
+        self.local_repo_data_dir = os.path.join(BASE_DIR, "web-terminal", "public", "data")
+        self.remote_data_base = remote_data_base.rstrip("/")
+        self.allow_remote_sync = allow_remote_sync
+        self._lock = threading.Lock()
+        self._mem: Dict[str, Tuple[str, int, int, Any]] = {}
+        self._last_sync_attempt = 0.0
+
+    def _resolve_path(self, filename: str) -> Optional[str]:
+        rel = self._FILES.get(filename, filename)
+        cands = [
+            os.path.join(self.static_dir, os.path.basename(filename)),
+            os.path.join(self.local_repo_data_dir, rel),
+        ]
+        for p in cands:
+            if os.path.exists(p):
+                return p
+        return None
+
+    def ensure_static_files(
+        self,
+        force: bool = False,
+        http_get_fn: Optional[Callable[[str, float], Tuple[int, str]]] = None,
+    ) -> None:
+        if not self.allow_remote_sync and not force:
+            return
+        now = time.time()
+        with self._lock:
+            if not force and (now - self._last_sync_attempt) < STATIC_SYNC_TTL_SEC:
+                return
+            self._last_sync_attempt = now
+
+        getter = http_get_fn or _default_http_get
+        os.makedirs(self.static_dir, exist_ok=True)
+        for fname, rel in self._FILES.items():
+            target = os.path.join(self.static_dir, os.path.basename(fname))
+            if not force and os.path.exists(target):
+                try:
+                    if (now - os.stat(target).st_mtime) < STATIC_SYNC_TTL_SEC:
+                        continue
+                except OSError:
+                    pass
+            url = f"{self.remote_data_base}/{rel}"
+            try:
+                status, body = getter(url, 8.0)
+                if int(status) == 200 and body:
+                    json.loads(body)
+                    tmp = target + ".tmp"
+                    with open(tmp, "w", encoding="utf-8") as f:
+                        f.write(body)
+                    os.replace(tmp, target)
+            except Exception:
+                continue
+
+    def _read_json(self, filename: str) -> Optional[Dict[str, Any]]:
+        path = self._resolve_path(filename)
+        if not path:
+            if self.allow_remote_sync:
+                self.ensure_static_files(force=False)
+                path = self._resolve_path(filename)
+        if not path or not os.path.exists(path):
+            return None
+        try:
+            st = os.stat(path)
+            key = os.path.abspath(path)
+            with self._lock:
+                cached = self._mem.get(filename)
+                if cached and cached[0] == key and cached[1] == st.st_mtime_ns and cached[2] == st.st_size:
+                    return cached[3]
+            with open(path, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            if not isinstance(data, dict):
+                return None
+            with self._lock:
+                self._mem[filename] = (key, st.st_mtime_ns, st.st_size, data)
+            return data
+        except Exception:
+            return None
+
+    def get_market_overview(self) -> Optional[Dict[str, Any]]:
+        return self._read_json("market_overview.json")
+
+    def get_us_items(self) -> List[Dict[str, Any]]:
+        doc = self._read_json("universe_screener.json")
+        items = doc.get("items") if isinstance(doc, dict) else None
+        return items if isinstance(items, list) else []
+
+    def get_cn_items(self) -> List[Dict[str, Any]]:
+        doc = self._read_json("cn_screener.json")
+        items = doc.get("items") if isinstance(doc, dict) else None
+        return items if isinstance(items, list) else []
+
+    def get_cn_directory_rows(self) -> List[List[Any]]:
+        doc = self._read_json("cn_symbol_directory.json")
+        items = doc.get("items") if isinstance(doc, dict) else None
+        return items if isinstance(items, list) else []
+
+    def get_us_map(self) -> Dict[str, Dict[str, Any]]:
+        out: Dict[str, Dict[str, Any]] = {}
+        for it in self.get_us_items():
+            if isinstance(it, dict) and it.get("symbol"):
+                out[str(it["symbol"]).upper()] = it
+        return out
+
+    def get_cn_map(self) -> Dict[str, Dict[str, Any]]:
+        out: Dict[str, Dict[str, Any]] = {}
+        for it in self.get_cn_items():
+            if isinstance(it, dict) and it.get("symbol"):
+                out[str(it["symbol"]).upper()] = it
+        return out
+
+    def find_cn_directory_entry(self, sym: str) -> Optional[Tuple[str, str, str, bool]]:
+        up = str(sym or "").strip().upper()
+        code6 = up.split(".")[0]
+        for row in self.get_cn_directory_rows():
+            if not isinstance(row, list) or len(row) < 4:
+                continue
+            r_sym = str(row[0] or "").upper()
+            r_code6 = r_sym.split(".")[0]
+            if r_sym == up or r_code6 == code6:
+                return (r_sym, str(row[1] or r_sym), str(row[2] or "").lower(), bool(row[3]))
+        return None
+
+
+_DEFAULT_STORE_LOCK = threading.Lock()
+_DEFAULT_STORES: Dict[str, ZenoViewStaticStore] = {}
+
+
+def get_static_store(cache_dir: str = DEFAULT_CACHE_DIR, allow_remote_sync: bool = True) -> ZenoViewStaticStore:
+    key = os.path.realpath(cache_dir or DEFAULT_CACHE_DIR)
+    with _DEFAULT_STORE_LOCK:
+        st = _DEFAULT_STORES.get(key)
+        if st is None:
+            st = ZenoViewStaticStore(cache_dir=key, allow_remote_sync=allow_remote_sync)
+            _DEFAULT_STORES[key] = st
+        return st
+
+
+def resolve_zenoview_symbol(
+    query: str,
+    store: Optional[ZenoViewStaticStore] = None,
+    snapshot: Optional[Dict[str, Any]] = None,
+) -> Optional[str]:
+    """将用户输入解析至合法美股 / 5,000+ A股(.SS/.SZ/.BJ) / 亚太指数或韩股永续代码。"""
+    raw = str(query or "").strip()
+    if not raw or ".." in raw or "/" in raw or "\\" in raw:
+        return None
+    if " · " in raw:
+        raw = raw.split(" · ", 1)[0].strip()
+
+    ql = raw.lower()
+    qu = raw.upper()
+
+    if qu in _APAC_SPECS:
+        return qu
+    if ql in ZENOVIEW_ALIASES:
+        return ZENOVIEW_ALIASES[ql][0]
+
+    # APAC 指数 000688 / 399006 裸代码保留亚太索引，若带 .SS/.SZ 后缀或普通 6 位则按 A 股归一化
+    cn_canon = normalize_cn_code(qu)
+    if cn_canon and qu not in ("000688", "399006"):
+        return cn_canon
+
+    st = store or get_static_store()
+    us_map = st.get_us_map()
+    cn_map = st.get_cn_map()
+
+    if qu in us_map:
+        return qu
+    if qu in cn_map:
+        return qu
+
+    # A 股 7,201 全市场词典精确/首字母/名称匹配
+    dir_rows = st.get_cn_directory_rows()
+    exact_cn: List[str] = []
+    partial_cn: List[str] = []
+    for row in dir_rows:
+        if not isinstance(row, list) or len(row) < 4:
+            continue
+        r_sym = str(row[0] or "").upper()
+        r_name = str(row[1] or "").strip().lower()
+        r_py = str(row[2] or "").strip().lower()
+        if r_name == ql or r_py == ql:
+            exact_cn.append(r_sym)
+        elif ql and (ql in r_name or r_py.startswith(ql)):
+            partial_cn.append(r_sym)
+    if exact_cn:
+        return exact_cn[0]
+
+    # 美股名称精确/唯一匹配
+    for sym_u, it in us_map.items():
+        if str(it.get("name") or "").strip().lower() == ql:
+            return sym_u
+
+    # 兼容老快照中额外名称匹配
+    if isinstance(snapshot, dict):
+        tks = snapshot.get("tickers") if isinstance(snapshot.get("tickers"), dict) else {}
+        for sym_u, it in tks.items():
+            if isinstance(it, dict) and str(it.get("name") or "").strip().lower() == ql:
+                su = str(sym_u).upper()
+                if _US_TICKER_RE.match(su) or su in _APAC_SPECS:
+                    return su
+
+    if len(partial_cn) == 1:
+        return partial_cn[0]
+
+    # 任意合法池外美股代码（SOXL / RBLX / APP / BRK.B）直接放行按需看盘
+    if _US_TICKER_RE.match(qu):
+        return qu
+
+    if partial_cn:
+        return partial_cn[0]
+
+    return None
+
+
+def build_zenoview_autocomplete_choices(
+    query: str,
+    store: Optional[ZenoViewStaticStore] = None,
+    snapshot: Optional[Dict[str, Any]] = None,
+    limit: int = 25,
+) -> List[Tuple[str, str]]:
+    """构建支持美股核心+按需、5,000+ A 股（代码/中文/拼音）与亚太标的的 Autocomplete 列表（<=25 条，<=100 字符）。"""
+    st = store or get_static_store()
+    max_n = max(1, min(25, int(limit or 25)))
+    raw = str(query or "").strip()
+    ql = raw.lower()
+    qu = raw.upper()
+
+    us_items = st.get_us_items()
+    cn_items = st.get_cn_items()
+    dir_rows = st.get_cn_directory_rows()
+    us_map = {str(x.get("symbol", "")).upper(): x for x in us_items if isinstance(x, dict)}
+    cn_map = {str(x.get("symbol", "")).upper(): x for x in cn_items if isinstance(x, dict)}
+
+    scored: List[Tuple[float, str, str]] = []
+    seen_vals: set[str] = set()
+
+    def _push(sc: float, sym: str, desc: str) -> None:
+        su = sym.upper()
+        if su in seen_vals:
+            return
+        seen_vals.add(su)
+        lbl = f"{su} · {desc}" if desc and desc.upper() != su else su
+        if len(lbl) > 100:
+            lbl = lbl[:97] + "..."
+        scored.append((sc, lbl, su[:100]))
+
+    if not ql:
+        for sym_u in ("NVDA", "QQQ", "SPY", "TSLA", "AMD", "MU", "SOXL"):
+            it = us_map.get(sym_u)
+            if it:
+                _push(100.0, sym_u, f"{it.get('name', sym_u)} (美股 · Z{it.get('zeno_score', '--')})")
+        for sym_u in ("600519.SS", "300750.SZ", "588200.SS", "002594.SZ"):
+            it = cn_map.get(sym_u)
+            if it:
+                _push(95.0, sym_u, f"{it.get('name', sym_u)} (A股 · Z{it.get('zeno_score', '--')})")
+        for sym_u in ("SAMSUNG", "SKHYNIX", "^KS11", "^N225", "^HSI"):
+            sp = _APAC_SPECS[sym_u]
+            _push(90.0, sym_u, f"{sp['name']} ({sp['cat']})")
+        for it in us_items[:12]:
+            sym_u = str(it.get("symbol") or "").upper()
+            _push(70.0 + float(it.get("zeno_score") or 0) * 0.1, sym_u, f"{it.get('name', sym_u)} ({it.get('sector', '美股')})")
+        scored.sort(key=lambda x: (-x[0], x[2]))
+        return [(lbl, val) for _, lbl, val in scored[:max_n]]
+
+    # 1. Alias 优先
+    if ql in ZENOVIEW_ALIASES:
+        for sym in ZENOVIEW_ALIASES[ql]:
+            su = sym.upper()
+            it = us_map.get(su) or cn_map.get(su)
+            if it:
+                mkt = "A股" if is_cn_symbol(su) else "美股"
+                _push(120.0, su, f"{it.get('name', su)} ({mkt} · Z{it.get('zeno_score', '--')})")
+            elif su in _APAC_SPECS:
+                _push(120.0, su, f"{_APAC_SPECS[su]['name']} ({_APAC_SPECS[su]['cat']})")
+            else:
+                _push(118.0, su, "ZenoView 按需看盘")
+
+    # 2. APAC
+    for sym_u, sp in _APAC_SPECS.items():
+        nm_l = sp["name"].lower()
+        if sym_u.lower().startswith(ql) or ql in nm_l or ql in sym_u.lower():
+            sc = 112.0 if sym_u == qu or nm_l == ql else 85.0
+            _push(sc, sym_u, f"{sp['name']} ({sp['cat']})")
+
+    # 3. 美股核心 711
+    for it in us_items:
+        sym_u = str(it.get("symbol") or "").upper()
+        nm = str(it.get("name") or sym_u)
+        sec = str(it.get("sector") or "")
+        if sym_u == qu:
+            sc = 115.0
+        elif sym_u.startswith(qu):
+            sc = 96.0
+        elif ql in sym_u.lower() or ql in nm.lower() or ql in sec.lower():
+            sc = 75.0
+        else:
+            continue
+        _push(sc + float(it.get("zeno_score") or 0) * 0.05, sym_u, f"{nm} ({sec or '美股'})")
+
+    # 4. A 股核心 399
+    for it in cn_items:
+        sym_u = str(it.get("symbol") or "").upper()
+        code6 = sym_u.split(".")[0]
+        nm = str(it.get("name") or sym_u)
+        py = str(it.get("py") or "").lower()
+        sec = str(it.get("sector") or "A股")
+        if code6 == qu or sym_u == qu or nm.lower() == ql or py == ql:
+            sc = 114.0
+        elif code6.startswith(qu) or py.startswith(ql) or nm.lower().startswith(ql):
+            sc = 94.0
+        elif ql in code6 or ql in nm.lower() or ql in py:
+            sc = 72.0
+        else:
+            continue
+        _push(sc + float(it.get("zeno_score") or 0) * 0.05, sym_u, f"{nm} ({sec})")
+
+    # 5. A 股 7,201 全市场词典（池外直查）
+    dir_hits = 0
+    for row in dir_rows:
+        if dir_hits >= 15:
+            break
+        if not isinstance(row, list) or len(row) < 4:
+            continue
+        sym_u = str(row[0] or "").upper()
+        if sym_u in seen_vals:
+            continue
+        code6 = sym_u.split(".")[0]
+        nm = str(row[1] or sym_u)
+        py = str(row[2] or "").lower()
+        is_etf = bool(row[3])
+        if code6 == qu or nm.lower() == ql or py == ql:
+            sc = 110.0
+        elif code6.startswith(qu) or py.startswith(ql) or nm.lower().startswith(ql):
+            sc = 88.0
+        elif ql in code6 or ql in nm.lower() or ql in py:
+            sc = 65.0
+        else:
+            continue
+        dir_hits += 1
+        _push(sc, sym_u, f"{nm} ({'A股ETF · 按需' if is_etf else 'A股 · 全市场按需'})")
+
+    # 6. 池外任意合法代码直达兜底
+    cn_direct = normalize_cn_code(qu)
+    if cn_direct and cn_direct not in seen_vals and qu not in ("000688", "399006"):
+        _push(108.0, cn_direct, "A股 · 按需实时看盘")
+    elif _US_TICKER_RE.match(qu) and qu not in seen_vals:
+        _push(108.0, qu, "美股 · 池外按需实时看盘")
+
+    scored.sort(key=lambda x: (-x[0], x[2]))
+    return [(lbl, val) for _, lbl, val in scored[:max_n]]
+
+
+def fetch_zenoview_macro_pulse(
+    api_base: str = DEFAULT_API_BASE,
+    timeout: float = 1.5,
+    http_get_fn: Optional[Callable[[str, float], Tuple[int, str]]] = None,
+) -> Optional[Dict[str, Any]]:
+    now = time.time()
+    if http_get_fn is None:
+        with _MACRO_CACHE_LOCK:
+            if _MACRO_CACHE["payload"] is not None and (now - float(_MACRO_CACHE["ts"])) < MACRO_MEM_TTL_SEC:
+                return _MACRO_CACHE["payload"]
+
+    getter = http_get_fn or _default_http_get
+    url = f"{api_base.rstrip('/')}/api/macro_pulse"
+    try:
+        st, body = getter(url, float(timeout))
+        if int(st) == 200 and body:
+            doc = json.loads(body)
+            if isinstance(doc, dict) and doc.get("available"):
+                if http_get_fn is None:
+                    with _MACRO_CACHE_LOCK:
+                        _MACRO_CACHE["ts"] = time.time()
+                        _MACRO_CACHE["payload"] = doc
+                return doc
+    except Exception:
+        pass
+    return None
+
+
+def fetch_zenoview_check_bundle(
+    symbol: str,
+    store: Optional[ZenoViewStaticStore] = None,
+    api_base: str = DEFAULT_API_BASE,
+    cache_dir: str = DEFAULT_CACHE_DIR,
+    timeout_sec: float = DEFAULT_CHECK_TIMEOUT_SEC,
+    http_get_fn: Optional[Callable[[str, float], Tuple[int, str]]] = None,
+) -> Dict[str, Any]:
+    """从本机 8789 只读服务并发/限时拉取个股全套诊断数据（防超时 7.5s + Semaphore(2) 并发保护）。"""
+    sym = str(symbol or "").strip().upper()
+    st = store or get_static_store(cache_dir=cache_dir)
+    getter = http_get_fn or _default_http_get
+    base = api_base.rstrip("/")
+    deadline = time.monotonic() + float(timeout_sec)
+
+    acquired = _CHECK_LOCAL_SEM.acquire(timeout=2.5)
+    if not acquired:
+        return {"status": "busy", "symbol": sym}
+
+    try:
+        rem = max(1.0, deadline - time.monotonic())
+        chart_url = f"{base}/api/chart?symbol={urllib.parse.quote(sym)}&tf=1d"
+        try:
+            code, raw = getter(chart_url, min(10.5, rem))
+        except (TimeoutError, socket.timeout):
+            return {"status": "timeout", "symbol": sym}
+        except Exception as exc:
+            if "timed out" in str(exc).lower():
+                return {"status": "timeout", "symbol": sym}
+            return {"status": "error", "symbol": sym, "reason": str(exc)}
+
+        if int(code) == 503:
+            return {"status": "busy", "symbol": sym}
+        if int(code) == 504:
+            return {"status": "timeout", "symbol": sym}
+        if int(code) != 200 or not raw:
+            return {"status": "error", "symbol": sym, "reason": f"HTTP {code}"}
+
+        try:
+            chart_doc = json.loads(raw)
+        except Exception:
+            return {"status": "error", "symbol": sym, "reason": "invalid_json"}
+        if not isinstance(chart_doc, dict) or not isinstance(chart_doc.get("bars"), list) or not chart_doc["bars"]:
+            return {"status": "error", "symbol": sym, "reason": "empty_bars"}
+
+        cn_sym = is_cn_symbol(sym)
+        apac_sym = is_apac_symbol(sym)
+
+        options_doc: Optional[Dict[str, Any]] = None
+        ai_doc: Optional[Dict[str, Any]] = None
+        live_quote: Optional[Dict[str, Any]] = None
+
+        rem = deadline - time.monotonic()
+        if rem > 0.6 and (not cn_sym) and (not apac_sym):
+            try:
+                oc, ob = getter(f"{base}/api/options_wall?symbol={urllib.parse.quote(sym)}", min(2.0, rem))
+                if int(oc) == 200 and ob:
+                    options_doc = json.loads(ob)
+            except Exception:
+                options_doc = None
+
+        rem = deadline - time.monotonic()
+        if rem > 0.4:
+            try:
+                ac, ab = getter(f"{base}/api/ai_prediction?symbol={urllib.parse.quote(sym)}", min(1.5, rem))
+                if int(ac) == 200 and ab:
+                    ai_doc = json.loads(ab)
+            except Exception:
+                ai_doc = None
+
+        rem = deadline - time.monotonic()
+        macro_doc = fetch_zenoview_macro_pulse(api_base=base, timeout=min(1.2, max(0.3, rem)), http_get_fn=http_get_fn) if rem > 0.3 else None
+
+        # 实时价叠加：A 股用 /api/cn_quotes（非交易时段零外部 HTTP）；美股优先读本地 live_quotes.json
+        if cn_sym:
+            rem = deadline - time.monotonic()
+            if rem > 0.3:
+                try:
+                    qc, qb = getter(f"{base}/api/cn_quotes?symbols={urllib.parse.quote(sym)}", min(1.2, rem))
+                    if int(qc) == 200 and qb:
+                        qdoc = json.loads(qb)
+                        q_row = ((qdoc.get("quotes") or {}) if isinstance(qdoc, dict) else {}).get(sym)
+                        if isinstance(q_row, dict) and _opt_float(q_row.get("p")):
+                            live_quote = q_row
+                except Exception:
+                    pass
+        elif not apac_sym:
+            lq_path = os.path.join(cache_dir or DEFAULT_CACHE_DIR, "live_quotes.json")
+            if os.path.exists(lq_path):
+                try:
+                    with open(lq_path, "r", encoding="utf-8") as f:
+                        lq_all = json.load(f)
+                    q_row = ((lq_all.get("q") or {}) if isinstance(lq_all, dict) else {}).get(sym)
+                    if isinstance(q_row, dict) and _opt_float(q_row.get("p")):
+                        live_quote = q_row
+                except Exception:
+                    pass
+            if live_quote is None and (deadline - time.monotonic()) > 0.4:
+                try:
+                    lc, lb = getter(f"{base}/api/live_quotes_v2.json", min(1.0, deadline - time.monotonic()))
+                    if int(lc) == 200 and lb:
+                        lq2 = json.loads(lb)
+                        q_row = ((lq2.get("q") or {}) if isinstance(lq2, dict) else {}).get(sym)
+                        if isinstance(q_row, dict) and _opt_float(q_row.get("p")):
+                            live_quote = q_row
+                except Exception:
+                    pass
+
+        pool_row = st.get_cn_map().get(sym) if cn_sym else st.get_us_map().get(sym)
+        if pool_row is None and cn_sym:
+            dir_hit = st.find_cn_directory_entry(sym)
+            if dir_hit:
+                pool_row = {"symbol": dir_hit[0], "name": dir_hit[1], "is_etf": dir_hit[3], "currency": "CNY"}
+
+        return {
+            "status": "ok",
+            "symbol": sym,
+            "chart": chart_doc,
+            "options_wall": options_doc,
+            "ai_prediction": ai_doc,
+            "macro_pulse": macro_doc,
+            "live_quote": live_quote,
+            "pool_row": pool_row,
+        }
+    finally:
+        _CHECK_LOCAL_SEM.release()
+
+
+def _vol_color_cn_desc(vol_color: Any, chg_pct: Optional[float]) -> str:
+    vc = str(vol_color or "NEUTRAL").upper()
+    if vc == "BLUE":
+        return "放量大买（巨额资金进场）"
+    if vc == "RED":
+        return "放量砸盘（巨额资金流出）"
+    if vc == "PURPLE":
+        return "极致缩量（交投清淡/蓄势）"
+    if chg_pct is not None and chg_pct > 0:
+        return "常规温和放量/平稳"
+    return "常规成交量"
+
+
+def _build_check_error_embed(title: str, desc: str, color: int = 0xF59E0B, footer: str = "ZenoView 芝诺视界 · https://zenoview.app") -> Dict[str, Any]:
+    return {
+        "title": title,
+        "description": _strip_bare_hr(f"{desc}\n\n📊 前往 ZenoView 查看完整图表：{DEFAULT_WEB_URL}"),
+        "color": color,
+        "timestamp": datetime.now(timezone.utc).isoformat(),
+        "footer": {"text": footer},
+    }
+
+
+def build_zenoview_check_embed_dict(
+    query: str,
+    store: Optional[ZenoViewStaticStore] = None,
+    snapshot: Optional[Dict[str, Any]] = None,
+    bundle: Optional[Dict[str, Any]] = None,
+    api_base: str = DEFAULT_API_BASE,
+    cache_dir: str = DEFAULT_CACHE_DIR,
+    http_get_fn: Optional[Callable[[str, float], Tuple[int, str]]] = None,
+) -> Dict[str, Any]:
+    """构建 `/check` 与 https://zenoview.app 100% 同源的诊断 Embed 字典。"""
+    st = store or get_static_store(cache_dir=cache_dir)
+    sym = resolve_zenoview_symbol(query, store=st, snapshot=snapshot)
+    if not sym:
+        cands = build_zenoview_autocomplete_choices(query, store=st, snapshot=snapshot, limit=5)
+        sug = "、".join(val for _, val in cands[:5])
+        hint = f"\n你是不是想查：**{sug}**？" if sug else ""
+        return _build_check_error_embed(
+            f"🔎 未能识别标的 `{str(query or '').strip()}`",
+            f"支持输入任意美股代码/中文名（如 `NVDA`、`SOXL`、`RBLX`、`英伟达`）或 5,000+ A 股（`600519`、`茅台`、`gzmt`、`588200`）。{hint}",
+            color=0xF59E0B,
+        )
+
+    res = bundle or fetch_zenoview_check_bundle(
+        sym, store=st, api_base=api_base, cache_dir=cache_dir, http_get_fn=http_get_fn
+    )
+    status = str(res.get("status") or "error")
+    if status == "busy":
+        return _build_check_error_embed(
+            f"⏳ {sym} · 当前实时算力繁忙",
+            "8789 实时计算引擎当前并发已满，请 **3 秒后重试**。",
+            color=0xF59E0B,
+        )
+    if status == "timeout":
+        return _build_check_error_embed(
+            f"⏱️ {sym} · 实时拉取超时",
+            "上游行情响应较慢（超过 7.5s 保护上限），请稍后重试或直接在网页端打开查看。",
+            color=0xF59E0B,
+        )
+    if status != "ok":
+        return _build_check_error_embed(
+            f"⚠️ 暂未获取到 {sym} 的日线数据",
+            f"请确认代码是否正确，或稍后重试（原因：`{res.get('reason') or 'upstream_unavailable'}`）。",
+            color=0xEF4444,
+        )
+
+    chart = res["chart"]
+    bars: List[Dict[str, Any]] = chart.get("bars") or []
+    meta = chart.get("meta") if isinstance(chart.get("meta"), dict) else {}
+    pool_row = res.get("pool_row") if isinstance(res.get("pool_row"), dict) else {}
+    live_q = res.get("live_quote") if isinstance(res.get("live_quote"), dict) else None
+    sr = chart.get("sr_ladder") if isinstance(chart.get("sr_ladder"), dict) else None
+    options_wall = res.get("options_wall") if isinstance(res.get("options_wall"), dict) else None
+    ai_pred = res.get("ai_prediction") if isinstance(res.get("ai_prediction"), dict) else None
+    macro = res.get("macro_pulse") if isinstance(res.get("macro_pulse"), dict) else None
+
+    cn_sym = is_cn_symbol(sym) or str(meta.get("currency") or "").upper() == "CNY"
+    apac_sym = is_apac_symbol(sym)
+    apac_spec = _APAC_SPECS.get(sym, {})
+
+    last_bar = bars[-1]
+    prev_bar = bars[-2] if len(bars) >= 2 else None
+    close_px = _opt_float(last_bar.get("close"))
+    prev_px = _opt_float(prev_bar.get("close")) if prev_bar else None
+
+    live_p = _opt_float((live_q or {}).get("p"))
+    live_c = _opt_float((live_q or {}).get("c"))
+    spot_px = live_p if (live_p and live_p > 0) else close_px
+    if live_c is not None:
+        chg_pct = live_c
+    elif spot_px and prev_px and prev_px > 0:
+        chg_pct = ((spot_px / prev_px) - 1.0) * 100.0
+    else:
+        chg_pct = _opt_float(pool_row.get("chg_1d"))
+
+    # 显示名称去重（避免 AAPL · AAPL）
+    raw_name = str(
+        apac_spec.get("name")
+        or meta.get("display_name")
+        or meta.get("name")
+        or pool_row.get("name")
+        or ""
+    ).strip()
+    display_name = "" if (not raw_name or raw_name.upper() == sym) else raw_name
+    title_core = f"{sym} · {display_name}" if display_name else sym
+
+    stage_num = int(_opt_float(meta.get("stage")) or _opt_float(pool_row.get("stage")) or 1)
+    stage_txt = _STAGE_CN.get(stage_num, f"第{stage_num}阶段")
+    zeno_score = _opt_float(pool_row.get("zeno_score")) or _opt_float(meta.get("zeno_score"))
+    tight_score = _opt_float(pool_row.get("tightness")) or _opt_float(pool_row.get("tight_score"))
+
+    # 最近一次白盒日线信号 (BUY / TRIM / SELL)
+    last_sig = None
+    last_sig_date = None
+    bars_ago = 0
+    for idx in range(len(bars) - 1, -1, -1):
+        sig_val = bars[idx].get("signal")
+        if sig_val in ("BUY", "TRIM", "SELL"):
+            last_sig = sig_val
+            last_sig_date = str(bars[idx].get("time") or "")[:10]
+            bars_ago = (len(bars) - 1) - idx
+            break
+
+    if last_sig == "BUY":
+        sig_emoji = "🟢"
+        color = 0x10B981
+    elif last_sig == "TRIM":
+        sig_emoji = "🟡"
+        color = 0xF59E0B
+    elif last_sig == "SELL":
+        sig_emoji = "🔴"
+        color = 0xEF4444
+    else:
+        sig_emoji = "🟢" if stage_num == 2 else ("🔴" if stage_num == 4 else "🟡")
+        color = 0x10B981 if stage_num == 2 else (0xEF4444 if stage_num == 4 else 0x38BDF8)
+
+    if last_sig:
+        ago_txt = "今日最新触发" if bars_ago == 0 else f"{bars_ago} 个交易日前"
+        sig_line = f"• **日线信号**：{sig_emoji} **{last_sig}**（`{last_sig_date}` · {ago_txt}）"
+    else:
+        sig_line = "• **日线信号**：近期无明确 BUY/TRIM/SELL 触发"
+
+    checkup = last_bar.get("checkup") if isinstance(last_bar.get("checkup"), dict) else {}
+    good_list = checkup.get("good") if isinstance(checkup.get("good"), list) else []
+    bad_list = checkup.get("bad") if isinstance(checkup.get("bad"), list) else []
+    top_evts = [f"+{x}" for x in good_list[:2]] + [f"-{x}" for x in bad_list[:2]]
+    evt_summary = "｜".join(top_evts[:3]) if top_evts else "当日无显著异动"
+
+    ema10 = _opt_float(last_bar.get("ema10"))
+    dist10_s = f"{((spot_px / ema10) - 1.0) * 100.0:+.1f}%" if (spot_px and ema10 and ema10 > 0) else "--"
+    dvol_val = _opt_float(last_bar.get("dollar_vol"))
+    vol_desc = _vol_color_cn_desc(last_bar.get("vol_color"), chg_pct)
+
+    px_str = fmt_asset_price(spot_px, sym, meta)
+    chg_str = f"{chg_pct:+.2f}%" if chg_pct is not None else "--"
+    score_suffix = (
+        f" ｜ **Zeno 分 {int(zeno_score)}**" + (f" · 紧度 **{int(tight_score)}**" if tight_score is not None else "")
+        if zeno_score is not None and (sym in st.get_us_map() or sym in st.get_cn_map())
+        else " ｜ 池外实时按需"
+    )
+    market_tag = "A股" if cn_sym else ("亚太" if apac_sym else "美股")
+
+    desc_lines = [
+        f"💰 **现价**：`{px_str}`（`{chg_str}`）｜ **{stage_txt}**{score_suffix}",
+        sig_line,
+        f"• **逐日体检**：好 **{len(good_list)}** / 坏 **{len(bad_list)}**（{evt_summary}）",
+        f"• **均线与量能**：距 10EMA `{dist10_s}` ｜ 成交额 `{fmt_turnover(dvol_val, sym, meta)}`（{vol_desc}）",
+    ]
+
+    fields: List[Dict[str, Any]] = []
+
+    # Field 1: 同源撑压天梯 & S1 猎杀区
+    if sr:
+        def _lv(k: str) -> str:
+            v = _opt_float(sr.get(k))
+            if v is None or v <= 0:
+                return "--"
+            pct_s = f" ({((v / spot_px) - 1.0) * 100.0:+.1f}%)" if (spot_px and spot_px > 0) else ""
+            return f"{fmt_asset_price(v, sym, meta)}{pct_s}"
+
+        hz = sr.get("hunt_zone") if isinstance(sr.get("hunt_zone"), list) and len(sr["hunt_zone"]) == 2 else None
+        hz_s = (
+            f"`{fmt_asset_price(hz[0], sym, meta)} ~ {fmt_asset_price(hz[1], sym, meta)}`"
+            if hz
+            else "--"
+        )
+        buf_pct = sr.get("buffer_pct")
+        buf_tag = f" (-{buf_pct}%)" if buf_pct is not None else ""
+        sr_lines = [
+            f"• 强阻 `R2`: {_lv('r2')} ｜ 压力 `R1`: {_lv('r1')}",
+            f"• 支撑 `S1`: {_lv('s1')} ｜ 防守 `SL`: {_lv('sl')} ｜ 深撑 `S2`: {_lv('s2')}",
+            f"• **S1 猎杀区{buf_tag}**：{hz_s}",
+        ]
+        # 美股系统性普跌联动警告（绝不误触 A 股或亚太）
+        selloff = (macro or {}).get("broad_selloff") if isinstance((macro or {}).get("broad_selloff"), dict) else {}
+        if (not cn_sym) and (not apac_sym) and str(selloff.get("level") or "").upper() == "SEVERE":
+            sr_lines.append("• ⚠️ **全市场普跌 · S1 易击穿禁抄底**（优先参考防守 SL 或空仓观望）")
+
+        fields.append({
+            "name": "🧭 撑压天梯 & S1 猎杀区",
+            "value": _strip_bare_hr("\n".join(sr_lines))[:1024],
+            "inline": False,
+        })
+
+    # Field 2: 美股期权墙（A 股/亚太及无期权标的自动隐藏）
+    if (
+        (not cn_sym)
+        and (not apac_sym)
+        and isinstance(options_wall, dict)
+        and options_wall.get("has_options") is True
+        and (options_wall.get("call_wall") is not None or options_wall.get("put_wall") is not None)
+    ):
+        cw = fmt_asset_price(options_wall.get("call_wall"), sym, meta)
+        pw = fmt_asset_price(options_wall.get("put_wall"), sym, meta)
+        el = fmt_asset_price(options_wall.get("exp_low"), sym, meta)
+        eh = fmt_asset_price(options_wall.get("exp_high"), sym, meta)
+        spct = _opt_float(options_wall.get("straddle_pct"))
+        pcr = _opt_float(options_wall.get("pcr_vol"))
+        exp = str(options_wall.get("expiry") or "--")
+        opt_lines = [
+            f"• **CALL 墙压力**：`{cw}`（OI {int(options_wall.get('call_wall_oi') or 0):,}）｜ **PUT 墙支撑**：`{pw}`（OI {int(options_wall.get('put_wall_oi') or 0):,}）",
+            f"• **本周预期波动 ({exp})**：`{el} ~ {eh}`" + (f"（±{spct:.1f}%）" if spct is not None else "") + (f" ｜ PCR `{pcr:.2f}`" if pcr is not None else ""),
+        ]
+        fields.append({
+            "name": "🧱 期权墙 · 机构筹码锚点",
+            "value": _strip_bare_hr("\n".join(opt_lines))[:1024],
+            "inline": False,
+        })
+
+    # Field 3: AI 5 年多空校准胜率（仅 covered == True 时显示）
+    if isinstance(ai_pred, dict) and ai_pred.get("covered") is True:
+        l_win = _opt_float(ai_pred.get("long_win_rate"))
+        s_win = _opt_float(ai_pred.get("short_win_rate"))
+        l_tp = fmt_asset_price(ai_pred.get("long_target"), sym, meta)
+        l_sl = fmt_asset_price(ai_pred.get("long_stop"), sym, meta)
+        l_rr = _opt_float(ai_pred.get("long_rr"))
+        s_rr = _opt_float(ai_pred.get("short_rr"))
+        bias = "震荡 / 观望"
+        if l_win is not None and l_win >= 55 and (s_win is None or l_win - s_win >= 5):
+            bias = "偏多占优"
+        elif s_win is not None and s_win >= 55 and (l_win is None or s_win - l_win >= 5):
+            bias = "偏空占优"
+        ai_lines = [
+            f"• **多空校准胜率**：做多 **{l_win:.1f}%** vs 做空 **{s_win:.1f}%**（{bias}）"
+            if (l_win is not None and s_win is not None)
+            else f"• **校准胜率**：做多 `{l_win or '--'}%` / 做空 `{s_win or '--'}%`",
+            f"• **参考多标盈亏**：止盈 `{l_tp}` ｜ 止损 `{l_sl}`" + (f" ｜ RR `{l_rr:.2f}`" if l_rr else "") + (f"（空 RR `{s_rr:.2f}`）" if s_rr else ""),
+        ]
+        path_sum = ((ai_pred.get("path_15d") or {}) if isinstance(ai_pred.get("path_15d"), dict) else {}).get("summary")
+        if path_sum:
+            ai_lines.append(f"• **15日路径**：{path_sum}")
+        fields.append({
+            "name": "🤖 AI 5年多空校准胜率",
+            "value": _strip_bare_hr("\n".join(ai_lines))[:1024],
+            "inline": False,
+        })
+
+    desc_lines.append(f"\n📊 在 ZenoView 查看完整交互图表：{DEFAULT_WEB_URL}")
+    if cn_sym:
+        m_st = str((live_q or {}).get("market_status") or "").upper()
+        sess_lbl = "A股盘中实时" if m_st == "OPEN" else "A股闭市快照"
+        upd_ts = str(last_bar.get("time") or "")
+    else:
+        sess_lbl = str((macro or {}).get("session_name") or "日K/实时同源")
+        upd_ts = str((macro or {}).get("updated_at_et") or last_bar.get("time") or "")
+    footer_txt = f"ZenoView · {market_tag}新看盘 ({sess_lbl}) ｜ {upd_ts}"
+
+    return {
+        "title": f"{sig_emoji} {title_core}",
+        "description": _strip_bare_hr("\n".join(desc_lines)),
+        "color": color,
+        "fields": fields,
+        "timestamp": datetime.now(timezone.utc).isoformat(),
+        "footer": {"text": footer_txt},
+    }
+
+
+def build_zenoview_top5_embed_dict(
+    market: str = "US",
+    store: Optional[ZenoViewStaticStore] = None,
+    cache_dir: str = DEFAULT_CACHE_DIR,
+) -> Dict[str, Any]:
+    """构建 `/top5` ZenoView 强势榜 Embed 字典（支持美股 / A股切换）。"""
+    st = store or get_static_store(cache_dir=cache_dir)
+    mkt_u = "CN" if str(market or "US").strip().upper() in ("CN", "A股", "ASHARE", "CN_A") else "US"
+    now_iso = datetime.now(timezone.utc).isoformat()
+
+    if mkt_u == "CN":
+        raw_items = st.get_cn_items()
+        cands = [x for x in raw_items if isinstance(x, dict) and (_opt_float(x.get("avg_dvol_20d")) or 0) >= 300_000_000]
+        if len(cands) < 5:
+            cands = [x for x in raw_items if isinstance(x, dict)]
+        cands.sort(key=lambda x: (-int(x.get("zeno_score") or 0), -float(x.get("avg_dvol_20d") or 0)))
+        title = "🇨🇳 A股强势领涨 · Top 5（ZenoView 新看盘）"
+        headline = "筛选 20日均成交额 ≥ ¥3亿 的核心高流动性标的，按 Zeno 强弱综合分排序："
+        footer = "ZenoView A股核心池 (沪深300基准 · 零未来因子)"
+    else:
+        raw_items = st.get_us_items()
+        cands = [
+            x
+            for x in raw_items
+            if isinstance(x, dict)
+            and str(x.get("asset_type") or "stock") != "inverse_etf"
+            and (_opt_float(x.get("avg_dvol_20d")) or 0) >= 50_000_000
+        ]
+        if len(cands) < 5:
+            cands = [x for x in raw_items if isinstance(x, dict) and str(x.get("asset_type") or "") != "inverse_etf"]
+        cands.sort(key=lambda x: (-int(x.get("zeno_score") or 0), -float(x.get("avg_dvol_20d") or 0)))
+        title = "🇺🇸 美股强势领涨 · Top 5（ZenoView 新看盘）"
+        headline = "剔除反向 ETF 且过滤日均成交额 ≥ $50M 流动性底线，按 Zeno 综合分排序："
+        footer = "ZenoView 美股核心池 (SPY基准 · 零未来因子)"
+
+    if not cands:
+        return _build_check_error_embed(title, "静态榜单尚未就绪，请稍后重试。", color=0x64748B, footer=footer)
+
+    lq_map: Dict[str, Dict[str, Any]] = {}
+    if mkt_u == "US":
+        lq_path = os.path.join(cache_dir or DEFAULT_CACHE_DIR, "live_quotes.json")
+        if os.path.exists(lq_path):
+            try:
+                with open(lq_path, "r", encoding="utf-8") as f:
+                    lq_doc = json.load(f)
+                lq_map = lq_doc.get("q") if isinstance(lq_doc.get("q"), dict) else {}
+            except Exception:
+                lq_map = {}
+
+    rows: List[str] = []
+    for idx, it in enumerate(cands[:5], 1):
+        sym = str(it.get("symbol") or "--").upper()
+        nm = str(it.get("name") or "").strip()
+        nm_part = f" {nm}" if (nm and nm.upper() != sym) else ""
+        sec = str(it.get("sector") or "")
+        lq = lq_map.get(sym) if mkt_u == "US" else None
+        px = _opt_float((lq or {}).get("p")) or _opt_float(it.get("price"))
+        pct = _opt_float((lq or {}).get("c"))
+        if pct is None:
+            pct = _opt_float(it.get("chg_1d"))
+        px_s = fmt_asset_price(px, sym, it)
+        pct_s = f"{pct:+.2f}%" if pct is not None else "--"
+        z_s = int(_opt_float(it.get("zeno_score")) or 0)
+        tg_s = int(_opt_float(it.get("tightness") or it.get("tight_score")) or 0)
+        stg = int(_opt_float(it.get("stage")) or 1)
+        sig = it.get("signal")
+        sig_part = f" · 🚨 **{sig}**" if sig in ("BUY", "TRIM", "SELL") else ""
+        rows.append(
+            f"**{idx}. {sym}**{nm_part}（{sec}）{sig_part}\n"
+            f"现 `{px_s}` (`{pct_s}`) ｜ Zeno **{z_s}** · 紧度 {tg_s} · 第{stg}阶段"
+        )
+
+    rows.append(f"📊 查看完整筛选榜单：{DEFAULT_WEB_URL}")
+    return {
+        "title": title,
+        "description": _strip_bare_hr(f"💬 {headline}\n\n" + "\n\n".join(rows)),
+        "color": 0x10B981,
+        "timestamp": now_iso,
+        "footer": {"text": footer},
+    }
+
+
+def merge_macro_pulse_into_snapshot(
+    snapshot: Optional[Dict[str, Any]],
+    macro_pulse: Optional[Dict[str, Any]],
+    market_overview: Optional[Dict[str, Any]] = None,
+) -> Dict[str, Any]:
+    """将 8789 `/api/macro_pulse` 与 `market_overview.json` 同源合并入 snapshot 副本，供 `/vix` 与 `/temp` 复用。"""
+    base: Dict[str, Any] = dict(snapshot) if isinstance(snapshot, dict) else {}
+    if isinstance(macro_pulse, dict) and macro_pulse.get("available"):
+        for k in ("updated_at_et", "session_code", "session_name", "market_regime", "market_regime_cn", "vix_regime", "market_temperature", "cross_market_liquidity", "broad_selloff"):
+            if macro_pulse.get(k) is not None:
+                base[k] = macro_pulse[k]
+        futs_raw = macro_pulse.get("futures")
+        if isinstance(futs_raw, dict):
+            mapped_futs = dict(futs_raw)
+            if isinstance(futs_raw.get("nq"), dict) and "NQ=F" not in mapped_futs:
+                mapped_futs["NQ=F"] = {
+                    "last": futs_raw["nq"].get("price") or futs_raw["nq"].get("last"),
+                    "pct_chg": futs_raw["nq"].get("pct_chg"),
+                    "vwap_diff_pct": futs_raw["nq"].get("vwap_diff_pct"),
+                    "status_tag": futs_raw["nq"].get("status_tag") or "24H 期货实时",
+                }
+            if isinstance(futs_raw.get("es"), dict) and "ES=F" not in mapped_futs:
+                mapped_futs["ES=F"] = {
+                    "last": futs_raw["es"].get("price") or futs_raw["es"].get("last"),
+                    "pct_chg": futs_raw["es"].get("pct_chg"),
+                    "vwap_diff_pct": futs_raw["es"].get("vwap_diff_pct"),
+                    "status_tag": futs_raw["es"].get("status_tag") or "24H 期货实时",
+                }
+            base["futures"] = mapped_futs
+
+    if isinstance(market_overview, dict) and isinstance(market_overview.get("regime"), dict):
+        base["zenoview_regime"] = market_overview["regime"]
+
+    return base

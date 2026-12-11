@@ -915,6 +915,198 @@ class TestDiscordRadarBot(unittest.TestCase):
             self.assertEqual(fb["source"], "local_fallback")
             self.assertTrue(fb["defensive_factor"]["available"])
 
+    def test_11_zenoview_bridge_us_cn_ooc_and_resilience(self):
+        """验证 Discord /check 桥接：核心美股(含期权墙+AI+普跌警告)、池外美股、A股个股/ETF(¥且零$且不误触美股普跌)、503/超时降级与 Autocomplete。"""
+        import discord_zenoview_bridge as dzb
+
+        with tempfile.TemporaryDirectory() as td:
+            static_dir = os.path.join(td, "zenoview_static")
+            os.makedirs(static_dir, exist_ok=True)
+            with open(os.path.join(static_dir, "universe_screener.json"), "w", encoding="utf-8") as f:
+                json.dump({
+                    "items": [
+                        {"symbol": "NVDA", "name": "英伟达", "sector": "科技", "asset_type": "stock", "zeno_score": 91, "tightness": 78, "stage": 2, "price": 135.5, "chg_1d": 2.4, "avg_dvol_20d": 2.5e10, "signal": "BUY"},
+                        {"symbol": "AMD", "name": "超微", "sector": "科技", "asset_type": "stock", "zeno_score": 82, "tightness": 70, "stage": 2, "price": 152.0, "chg_1d": 1.1, "avg_dvol_20d": 8e9, "signal": None},
+                    ]
+                }, f)
+            with open(os.path.join(static_dir, "cn_screener.json"), "w", encoding="utf-8") as f:
+                json.dump({
+                    "items": [
+                        {"symbol": "600519.SS", "name": "贵州茅台", "py": "gzmt", "sector": "食品饮料", "asset_type": "stock", "is_etf": False, "decimals": 2, "currency": "CNY", "zeno_score": 93, "tightness": 89, "stage": 2, "price": 1533.41, "chg_1d": 0.52, "avg_dvol_20d": 6.0e9, "signal": None},
+                        {"symbol": "588200.SS", "name": "科创芯片ETF嘉实", "py": "kcxpetfjs", "sector": "半导体与算力ETF", "asset_type": "etf", "is_etf": True, "decimals": 3, "currency": "CNY", "zeno_score": 43, "tightness": 70, "stage": 4, "price": 0.903, "chg_1d": -4.65, "avg_dvol_20d": 4.1e9, "signal": "SELL"},
+                    ]
+                }, f)
+            with open(os.path.join(static_dir, "cn_symbol_directory.json"), "w", encoding="utf-8") as f:
+                json.dump({
+                    "items": [
+                        ["600519.SS", "贵州茅台", "gzmt", 0],
+                        ["588200.SS", "科创芯片ETF嘉实", "kcxpetfjs", 1],
+                        ["600004.SS", "白云机场", "byjc", 0],
+                    ]
+                }, f)
+
+            store = dzb.ZenoViewStaticStore(cache_dir=td, allow_remote_sync=False)
+
+            # Autocomplete 验证（中文、拼音、池外美股、A股代码）
+            for q_in, expected_val in (("茅台", "600519.SS"), ("gzmt", "600519.SS"), ("byjc", "600004.SS"), ("588200", "588200.SS"), ("RBLX", "RBLX"), ("三星", "SAMSUNG")):
+                ch = dzb.build_zenoview_autocomplete_choices(q_in, store=store, limit=25)
+                self.assertGreater(len(ch), 0, f"Empty autocomplete for {q_in}")
+                self.assertLessEqual(len(ch), 25)
+                for lbl, val in ch:
+                    self.assertLessEqual(len(lbl), 100)
+                    self.assertLessEqual(len(val), 100)
+                self.assertIn(expected_val, [v for _, v in ch], f"{expected_val} missing in {ch} for {q_in}")
+
+            def _make_chart(sym: str, px: float, prev_px: float, cur: str, dec: int, is_etf: bool, dn: str, sig="BUY"):
+                return {
+                    "symbol": sym,
+                    "tf": "1d",
+                    "meta": {"name": dn, "display_name": dn, "currency": cur, "decimals": dec, "is_etf": is_etf, "stage": 2, "zeno_score": 88},
+                    "sr_ladder": {"r2": round(px * 1.08, dec), "r1": round(px * 1.03, dec), "s1": round(px * 0.96, dec), "sl": round(px * 0.93, dec), "s2": round(px * 0.90, dec), "hunt_zone": [round(px * 0.955, dec), round(px * 0.96, dec)], "buffer_pct": 0.55},
+                    "bars": [
+                        {"time": "2026-12-09", "open": prev_px, "high": prev_px * 1.01, "low": prev_px * 0.99, "close": prev_px, "dollar_vol": 2.1e9, "vol_color": "NEUTRAL", "ema10": prev_px, "signal": None, "checkup": {"good": [], "bad": []}},
+                        {"time": "2026-12-10", "open": prev_px, "high": px * 1.01, "low": px * 0.98, "close": px, "dollar_vol": 3.5e9, "vol_color": "BLUE", "ema10": prev_px * 0.99, "signal": sig, "checkup": {"good": ["收盘站稳 10 日线", "放量上攻"], "bad": []}},
+                    ],
+                }
+
+            macro_severe = {
+                "available": True,
+                "session_name": "🌙 官方夜盘 23/5",
+                "updated_at_et": "2026-12-11 00:05:00",
+                "broad_selloff": {"level": "SEVERE"},
+            }
+
+            def mock_http(url: str, timeout: float):
+                if "symbol=NVDA" in url and "/api/chart" in url:
+                    return 200, json.dumps(_make_chart("NVDA", 136.2, 132.0, "USD", 2, False, "英伟达", "BUY"))
+                if "symbol=RBLX" in url and "/api/chart" in url:
+                    return 200, json.dumps(_make_chart("RBLX", 58.4, 57.1, "USD", 2, False, "RBLX", None))
+                if "symbol=600519.SS" in url and "/api/chart" in url:
+                    return 200, json.dumps(_make_chart("600519.SS", 1533.41, 1525.52, "CNY", 2, False, "贵州茅台", "BUY"))
+                if "symbol=588200.SS" in url and "/api/chart" in url:
+                    return 200, json.dumps(_make_chart("588200.SS", 0.903, 0.947, "CNY", 3, True, "科创芯片ETF嘉实", "SELL"))
+                if "symbol=NVDA" in url and "/api/options_wall" in url:
+                    return 200, json.dumps({"symbol": "NVDA", "has_options": True, "call_wall": 145.0, "put_wall": 130.0, "call_wall_oi": 45000, "put_wall_oi": 38000, "exp_low": 129.5, "exp_high": 142.8, "straddle_pct": 4.9, "pcr_vol": 0.68, "expiry": "2026-12-18"})
+                if "symbol=RBLX" in url and "/api/options_wall" in url:
+                    return 200, json.dumps({"symbol": "RBLX", "has_options": False, "status": "no_options"})
+                if "symbol=NVDA" in url and "/api/ai_prediction" in url:
+                    return 200, json.dumps({"symbol": "NVDA", "covered": True, "long_win_rate": 64.2, "short_win_rate": 29.1, "long_target": 152.0, "long_stop": 127.0, "long_rr": 1.85})
+                if "symbol=588200.SS" in url and "/api/ai_prediction" in url:
+                    return 200, json.dumps({"symbol": "588200.SS", "covered": True, "long_win_rate": 51.2, "short_win_rate": 41.6, "long_target": 0.979, "long_stop": 0.899, "long_rr": 0.67})
+                if "/api/ai_prediction" in url:
+                    return 200, json.dumps({"covered": False})
+                if "/api/macro_pulse" in url:
+                    return 200, json.dumps(macro_severe)
+                if "/api/cn_quotes" in url:
+                    return 200, json.dumps({"market_status": "CLOSED", "hibernated": True, "quotes": {}})
+                return 404, "{}"
+
+            # 1. 核心美股 NVDA：含期权墙 + AI胜率 + S1普跌警告 + ZenoView 链接
+            e_nvda = dzb.build_zenoview_check_embed_dict("英伟达", store=store, cache_dir=td, http_get_fn=mock_http)
+            _assert_clean_embed(self, e_nvda)
+            nvda_txt = e_nvda["description"] + "\n" + "\n".join(f["value"] for f in e_nvda["fields"])
+            self.assertIn("NVDA · 英伟达", e_nvda["title"])
+            self.assertIn("$136.20", nvda_txt)
+            self.assertIn("CALL 墙压力", nvda_txt)
+            self.assertIn("64.2%", nvda_txt)
+            self.assertIn("全市场普跌 · S1 易击穿禁抄底", nvda_txt)
+            self.assertIn("https://zenoview.app", nvda_txt)
+
+            # 2. 池外美股 RBLX：优雅隐藏期权墙与 AI 卡片
+            e_rblx = dzb.build_zenoview_check_embed_dict("RBLX", store=store, cache_dir=td, http_get_fn=mock_http)
+            _assert_clean_embed(self, e_rblx)
+            rblx_names = [f["name"] for f in e_rblx["fields"]]
+            self.assertEqual(len(rblx_names), 1)
+            self.assertIn("撑压天梯", rblx_names[0])
+            self.assertIn("池外实时按需", e_rblx["description"])
+
+            # 3. A股个股 贵州茅台 (通过 gzmt 拼音查)：2位 ¥、零 $、无期权墙、不误触美股普跌警告
+            e_mt = dzb.build_zenoview_check_embed_dict("gzmt", store=store, cache_dir=td, http_get_fn=mock_http)
+            _assert_clean_embed(self, e_mt)
+            mt_all = e_mt["title"] + "\n" + e_mt["description"] + "\n" + "\n".join(f["name"] + f["value"] for f in e_mt["fields"])
+            self.assertIn("600519.SS · 贵州茅台", e_mt["title"])
+            self.assertIn("¥1533.41", mt_all)
+            self.assertNotIn("$", mt_all)
+            self.assertNotIn("CALL 墙", mt_all)
+            self.assertNotIn("全市场普跌", mt_all)
+
+            # 4. A股 ETF 588200：3位 ¥ (¥0.903)、零 $、AI 止盈也显示 3位 ¥0.979
+            e_etf = dzb.build_zenoview_check_embed_dict("588200", store=store, cache_dir=td, http_get_fn=mock_http)
+            _assert_clean_embed(self, e_etf)
+            etf_all = e_etf["title"] + "\n" + e_etf["description"] + "\n" + "\n".join(f["name"] + f["value"] for f in e_etf["fields"])
+            self.assertIn("¥0.903", etf_all)
+            self.assertIn("¥0.979", etf_all)
+            self.assertNotIn("$", etf_all)
+            self.assertNotIn("全市场普跌", etf_all)
+
+            # 5. 8789 503 繁忙 & 超时优雅降级
+            e_busy = dzb.build_zenoview_check_embed_dict("NVDA", store=store, cache_dir=td, http_get_fn=lambda u, t: (503, "{}"))
+            _assert_clean_embed(self, e_busy)
+            self.assertIn("3 秒后重试", e_busy["description"])
+
+            def _timeout_http(u, t):
+                raise TimeoutError("timed out")
+
+            e_to = dzb.build_zenoview_check_embed_dict("NVDA", store=store, cache_dir=td, http_get_fn=_timeout_http)
+            _assert_clean_embed(self, e_to)
+            self.assertIn("超时", e_to["title"])
+
+    def test_12_zenoview_top5_and_macro_alignment(self):
+        """验证 /top5 美股/A股切换与 /vix + /temp 合并 8789 /api/macro_pulse 一致性。"""
+        import discord_zenoview_bridge as dzb
+
+        with tempfile.TemporaryDirectory() as td:
+            static_dir = os.path.join(td, "zenoview_static")
+            os.makedirs(static_dir, exist_ok=True)
+            with open(os.path.join(static_dir, "universe_screener.json"), "w", encoding="utf-8") as f:
+                json.dump({
+                    "items": [
+                        {"symbol": "NVDA", "name": "NVDA", "sector": "科技", "asset_type": "stock", "zeno_score": 96, "tightness": 81, "stage": 2, "price": 135.5, "chg_1d": 2.4, "avg_dvol_20d": 2.5e10, "signal": "BUY"},
+                        {"symbol": "SQQQ", "name": "SQQQ", "sector": "反向对冲", "asset_type": "inverse_etf", "zeno_score": 99, "tightness": 90, "stage": 2, "price": 12.0, "chg_1d": 3.0, "avg_dvol_20d": 1e9, "signal": "BUY"},
+                    ]
+                }, f)
+            with open(os.path.join(static_dir, "cn_screener.json"), "w", encoding="utf-8") as f:
+                json.dump({
+                    "items": [
+                        {"symbol": "600519.SS", "name": "贵州茅台", "sector": "食品饮料", "asset_type": "stock", "is_etf": False, "decimals": 2, "currency": "CNY", "zeno_score": 93, "tightness": 89, "stage": 2, "price": 1533.41, "chg_1d": 0.52, "avg_dvol_20d": 6.0e9, "signal": None},
+                        {"symbol": "588200.SS", "name": "科创芯片ETF嘉实", "sector": "半导体与算力ETF", "asset_type": "etf", "is_etf": True, "decimals": 3, "currency": "CNY", "zeno_score": 88, "tightness": 72, "stage": 2, "price": 0.903, "chg_1d": 1.25, "avg_dvol_20d": 4.1e9, "signal": "BUY"},
+                    ]
+                }, f)
+            store = dzb.ZenoViewStaticStore(cache_dir=td, allow_remote_sync=False)
+
+            top_us = dzb.build_zenoview_top5_embed_dict("US", store=store, cache_dir=td)
+            _assert_clean_embed(self, top_us)
+            self.assertIn("NVDA", top_us["description"])
+            self.assertNotIn("SQQQ", top_us["description"])
+            self.assertNotIn("NVDA NVDA", top_us["description"])
+
+            top_cn = dzb.build_zenoview_top5_embed_dict("CN", store=store, cache_dir=td)
+            _assert_clean_embed(self, top_cn)
+            self.assertIn("贵州茅台", top_cn["description"])
+            self.assertIn("¥1533.41", top_cn["description"])
+            self.assertIn("¥0.903", top_cn["description"])
+            self.assertNotIn("$", top_cn["description"])
+
+            merged = dzb.merge_macro_pulse_into_snapshot(
+                {"weather": "多云"},
+                {
+                    "available": True,
+                    "updated_at_et": "2026-12-11 00:05:00",
+                    "session_code": "OVERNIGHT_23X5",
+                    "market_regime": "BEAR_DEFENSE",
+                    "vix_regime": {"vix_spot": 26.2, "vxn_spot": 29.8, "vxn_vix_spread": 3.6, "vix_term_ratio": 1.02, "vix_state": "BACKWARDATION_BRAKE"},
+                    "futures": {"nq": {"last": 25822.5, "pct_chg": -0.74, "vwap_diff_pct": -0.1}, "es": {"last": 7028.75, "pct_chg": -0.34, "vwap_diff_pct": -0.07}},
+                    "market_temperature": {"macro_bubble_score": 12.0, "intraday_bubble_score": 8.0, "macro_bottom_score": 35.0, "intraday_bottom_score": 15.0, "headline_cn": "宏观防守"},
+                },
+                {"regime": {"score": 28, "light": "RED", "status_label": "防守为主"}},
+            )
+            e_vix = bot.build_vix_embed_dict(merged)
+            e_temp = bot.build_temp_embed_dict(merged)
+            _assert_clean_embed(self, e_vix)
+            _assert_clean_embed(self, e_temp)
+            self.assertIn("25,822.50", e_temp["fields"][0]["value"])
+            self.assertEqual(merged["zenoview_regime"]["score"], 28)
+
 
 if __name__ == "__main__":
     unittest.main()

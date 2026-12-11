@@ -46,6 +46,11 @@ except Exception:
     discord_defensive_formatter = None
 
 try:
+    import discord_zenoview_bridge
+except Exception:
+    discord_zenoview_bridge = None
+
+try:
     import discord
     from discord import app_commands
     _DISCORD_PY_AVAILABLE = True
@@ -64,6 +69,7 @@ DEFAULT_KOL_COPY_LEDGER_PATH = os.path.join(BASE_DIR, "data_cache", "copy_trade_
 DEFAULT_MARK_WATCH_PATH = os.path.join(BASE_DIR, "data_cache", "mark_t_watch_state.json")
 DEFAULT_LIVE_QUOTES_PATH = os.path.join(BASE_DIR, "data_cache", "live_quotes.json")
 BOT_COOLDOWN_SECONDS = 3.0
+CHECK_COOLDOWN_SECONDS = 4.0
 AICHAT_COOLDOWN_SECONDS = 5.0
 AICHAT_DAILY_LIMIT = 500
 AICHAT_MAX_QUESTION_LEN = 800
@@ -2237,27 +2243,61 @@ if _DISCORD_PY_AVAILABLE:
         def _register_commands(self) -> None:
             bot_ref = self
 
-            @self.tree.command(name="check", description="用大白话秒查个股能不能买、关键支撑压力与真实体检")
-            @app_commands.describe(ticker="输入美股代码或中文名（支持模糊补全，如 NVDA / soxl / 黄金）")
-            @app_commands.checks.cooldown(1, BOT_COOLDOWN_SECONDS, key=lambda i: i.user.id)
+            @self.tree.command(name="check", description="直连 ZenoView 新看盘：秒查数千只美股 + 5000+ A股/韩股信号、撑压与体检")
+            @app_commands.describe(ticker="输入美股代码/中文名(NVDA/SOXL/RBLX/英伟达)或A股(600519/茅台/gzmt/588200)")
+            @app_commands.checks.cooldown(1, CHECK_COOLDOWN_SECONDS, key=lambda i: i.user.id)
             async def check_cmd(interaction: discord.Interaction, ticker: str):
+                await interaction.response.defer(thinking=True)
                 snap = load_radar_snapshot(bot_ref.snapshot_path)
-                lq = _load_live_quotes_safe(bot_ref.live_quotes_path)
-                emb = _embed_from_dict(build_check_embed_dict(ticker, snap, live_quotes=lq))
-                await interaction.response.send_message(embed=emb)
+                cache_root = os.path.dirname(os.path.abspath(bot_ref.snapshot_path))
+                if discord_zenoview_bridge is not None:
+                    st = discord_zenoview_bridge.get_static_store(cache_dir=cache_root)
+                    emb_dict = await asyncio.to_thread(
+                        discord_zenoview_bridge.build_zenoview_check_embed_dict,
+                        ticker,
+                        st,
+                        snap,
+                        None,
+                        discord_zenoview_bridge.DEFAULT_API_BASE,
+                        cache_root,
+                    )
+                else:
+                    lq = _load_live_quotes_safe(bot_ref.live_quotes_path)
+                    emb_dict = build_check_embed_dict(ticker, snap, live_quotes=lq)
+                await interaction.followup.send(embed=_embed_from_dict(emb_dict))
 
             @check_cmd.autocomplete("ticker")
             async def check_autocomplete(interaction: discord.Interaction, current: str):
                 snap = load_radar_snapshot(bot_ref.snapshot_path)
-                choices = build_autocomplete_choices(current, snap, limit=25)
+                if discord_zenoview_bridge is not None:
+                    cache_root = os.path.dirname(os.path.abspath(bot_ref.snapshot_path))
+                    st = discord_zenoview_bridge.get_static_store(cache_dir=cache_root)
+                    choices = discord_zenoview_bridge.build_zenoview_autocomplete_choices(
+                        current, store=st, snapshot=snap, limit=25
+                    )
+                else:
+                    choices = build_autocomplete_choices(current, snap, limit=25)
                 return [app_commands.Choice(name=label, value=val) for label, val in choices]
 
             @self.tree.command(name="vix", description="今天大盘安全吗？看恐慌温度、抄底灯亮了没和场外资金风向")
             @app_commands.checks.cooldown(1, BOT_COOLDOWN_SECONDS, key=lambda i: i.user.id)
             async def vix_cmd(interaction: discord.Interaction):
+                await interaction.response.defer()
                 snap = load_radar_snapshot(bot_ref.snapshot_path)
-                emb = _embed_from_dict(build_vix_embed_dict(snap))
-                await interaction.response.send_message(embed=emb)
+                if discord_zenoview_bridge is not None:
+                    cache_root = os.path.dirname(os.path.abspath(bot_ref.snapshot_path))
+                    st = discord_zenoview_bridge.get_static_store(cache_dir=cache_root)
+                    mp = await asyncio.to_thread(discord_zenoview_bridge.fetch_zenoview_macro_pulse)
+                    ov = st.get_market_overview()
+                    snap = discord_zenoview_bridge.merge_macro_pulse_into_snapshot(snap, mp, ov)
+                emb_dict = build_vix_embed_dict(snap)
+                reg = snap.get("zenoview_regime") if isinstance(snap, dict) else None
+                if isinstance(reg, dict) and reg.get("score") is not None:
+                    emb_dict["description"] = (
+                        f"{emb_dict.get('description', '')}\n"
+                        f"🎯 **ZenoView 市场态度**：**{reg.get('score')}/100**（{reg.get('status_label') or ''}）｜ 📊 {discord_zenoview_bridge.DEFAULT_WEB_URL}"
+                    )
+                await interaction.followup.send(embed=_embed_from_dict(emb_dict))
 
             @self.tree.command(name="def", description="一键查看防御因子动态撑压、拐头状态与全市场普跌预警")
             @app_commands.checks.cooldown(1, BOT_COOLDOWN_SECONDS, key=lambda i: i.user.id)
@@ -2266,12 +2306,32 @@ if _DISCORD_PY_AVAILABLE:
                 emb_dict = await asyncio.to_thread(build_def_embed_dict, None, bot_ref.snapshot_path)
                 await interaction.followup.send(embed=_embed_from_dict(emb_dict))
 
-            @self.tree.command(name="top5", description="大盘震荡期最抗跌、资金还在买的 5 只股票")
+            @self.tree.command(name="top5", description="ZenoView 新看盘强势领涨 Top 5（支持美股 / A股切换）")
+            @app_commands.describe(market="选择市场榜单：默认美股，可选 A股")
+            @app_commands.choices(
+                market=[
+                    app_commands.Choice(name="美股 (US)", value="US"),
+                    app_commands.Choice(name="A股 (CN)", value="CN"),
+                ]
+            )
             @app_commands.checks.cooldown(1, BOT_COOLDOWN_SECONDS, key=lambda i: i.user.id)
-            async def top5_cmd(interaction: discord.Interaction):
+            async def top5_cmd(interaction: discord.Interaction, market: Optional[app_commands.Choice[str]] = None):
+                await interaction.response.defer(thinking=True)
+                mkt_val = market.value if market is not None else "US"
+                if discord_zenoview_bridge is not None:
+                    cache_root = os.path.dirname(os.path.abspath(bot_ref.snapshot_path))
+                    st = discord_zenoview_bridge.get_static_store(cache_dir=cache_root)
+                    emb_dict = await asyncio.to_thread(
+                        discord_zenoview_bridge.build_zenoview_top5_embed_dict,
+                        mkt_val,
+                        st,
+                        cache_root,
+                    )
+                    if "尚未就绪" not in str(emb_dict.get("description") or ""):
+                        await interaction.followup.send(embed=_embed_from_dict(emb_dict))
+                        return
                 snap = load_radar_snapshot(bot_ref.snapshot_path)
-                emb = _embed_from_dict(build_top5_embed_dict(snap))
-                await interaction.response.send_message(embed=emb)
+                await interaction.followup.send(embed=_embed_from_dict(build_top5_embed_dict(snap)))
 
             @self.tree.command(name="ledger", description="最近 30 天群里发的提醒准不准？（做多与防接刀分开算账）")
             @app_commands.checks.cooldown(1, BOT_COOLDOWN_SECONDS, key=lambda i: i.user.id)
@@ -2283,9 +2343,20 @@ if _DISCORD_PY_AVAILABLE:
             @self.tree.command(name="temp", description="看纳指/标普期货先导、大盘与日内泡沫评分和抄底指数（不含BTC）")
             @app_commands.checks.cooldown(1, BOT_COOLDOWN_SECONDS, key=lambda i: i.user.id)
             async def temp_cmd(interaction: discord.Interaction):
+                await interaction.response.defer()
                 snap = load_radar_snapshot(bot_ref.snapshot_path)
-                emb = _embed_from_dict(build_temp_embed_dict(snap))
-                await interaction.response.send_message(embed=emb)
+                if discord_zenoview_bridge is not None:
+                    cache_root = os.path.dirname(os.path.abspath(bot_ref.snapshot_path))
+                    st = discord_zenoview_bridge.get_static_store(cache_dir=cache_root)
+                    mp = await asyncio.to_thread(discord_zenoview_bridge.fetch_zenoview_macro_pulse)
+                    ov = st.get_market_overview()
+                    snap = discord_zenoview_bridge.merge_macro_pulse_into_snapshot(snap, mp, ov)
+                emb_dict = build_temp_embed_dict(snap)
+                if discord_zenoview_bridge is not None:
+                    emb_dict["description"] = (
+                        f"{emb_dict.get('description', '')}\n📊 ZenoView 新看盘：{discord_zenoview_bridge.DEFAULT_WEB_URL}"
+                    )
+                await interaction.followup.send(embed=_embed_from_dict(emb_dict))
 
             @self.tree.command(name="copy", description="对比查看 $1,000 双轨模拟跟单账本（V5.4稳健 vs V5.5激进KOL狙击）")
             @app_commands.checks.cooldown(1, BOT_COOLDOWN_SECONDS, key=lambda i: i.user.id)
@@ -2405,6 +2476,11 @@ if _DISCORD_PY_AVAILABLE:
                     pass
 
         async def setup_hook(self) -> None:
+            # 后台预热 ZenoView 静态榜单与 5,000+ A股检索索引（零阻塞斜杠同步）
+            if discord_zenoview_bridge is not None:
+                cache_root = os.path.dirname(os.path.abspath(self.snapshot_path))
+                st = discord_zenoview_bridge.get_static_store(cache_dir=cache_root)
+                asyncio.create_task(asyncio.to_thread(st.ensure_static_files, False))
             # 注册持久化刷新按钮视图，机器人重启后历史 /mark 卡片上的“一键刷新”按钮仍可直接使用
             self.add_view(MarkRefreshView(self))
             if self.guild_id.isdigit():
