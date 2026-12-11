@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796956918.182,
-  "updated_at_et": "12-10 21:41 ET",
-  "updated_at_kst": "11:41 KST",
+  "updated_at_ts": 1796957130.563,
+  "updated_at_et": "12-10 21:45 ET",
+  "updated_at_kst": "11:45 KST",
   "macro_calendar": [
     {
       "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
@@ -2856,6 +2856,13 @@
         "pub_ts": 1796939341.0
       },
       {
+        "title": "CrowdStrike Stock Faces Another Big Test on Dec. 18 as the Zscaler Deal Looms Large",
+        "url": "https://www.barchart.com/story/news/9233123/crowdstrike-stock-faces-another-big-test-on-dec-18-as-the-zscaler-deal-looms-large?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 15:15 ET",
+        "pub_ts": 1796933702.0
+      },
+      {
         "title": "AI-Era Cybersecurity Demand Powers CrowdStrike Holdings (CRWD)",
         "url": "https://finance.yahoo.com/markets/stocks/articles/ai-era-cybersecurity-demand-powers-164910449.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2875,16 +2882,23 @@
         "source": "Yahoo Finance",
         "time": "12-09 11:40 ET",
         "pub_ts": 1796834424.0
-      },
-      {
-        "title": "Michael Burry Revealed a CrowdStrike Short on Tuesday. A 60-Year-Old Who Bought 1,000 Shares at $129 Just Watched It Fall 3%. Here’s What’s Left of His $122,000 Gain",
-        "url": "https://247wallst.com/investing/2026/12/09/michael-burry-revealed-a-crowdstrike-short-on-tuesday-a-60-year-old-who-bought-1000-shares-at-129-just-watched-it-fall-3-heres-whats-left-of-his-122000-gain/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 09:56 ET",
-        "pub_ts": 1796828211.0
       }
     ],
     "BTC-USD": [
+      {
+        "title": "Cloudflare CEO doubles down on Bitcoin warning without proof",
+        "url": "https://www.thestreet.com/investing/cloudflare-ceo-bitcoin-warning-without-proof-cybersecurity-cyber-threat?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 21:17 ET",
+        "pub_ts": 1796955420.0
+      },
+      {
+        "title": "Goldman Sachs 2027 Outlook Ties Selloff to AI Worries, Not the Fed",
+        "url": "https://beincrypto.com/goldman-sachs-2027-outlook-ai-risk/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 20:03 ET",
+        "pub_ts": 1796950980.0
+      },
       {
         "title": "Analyst sees Bitcoin crashing to $27K",
         "url": "https://www.thestreet.com/crypto/markets/analyst-sees-bitcoin-crashing-to-27k?.tsrc=rss",
@@ -2905,20 +2919,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 18:02 ET",
         "pub_ts": 1796943720.0
-      },
-      {
-        "title": "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/crypto-market-today-dec-10-bitcoin-falls-back-below-usd50-000-as-sticky-inflation-and-quantum-computing-fears-rattle-crypto/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 17:48 ET",
-        "pub_ts": 1796942918.0
-      },
-      {
-        "title": "GameStop Stock (GME) Looks Like an Even Better Buy After Q3 Collectibles Milestone",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-stock-gme-looks-even-224109809.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 17:41 ET",
-        "pub_ts": 1796942469.0
       }
     ],
     "COIN": [
@@ -2937,6 +2937,13 @@
         "pub_ts": 1796921335.0
       },
       {
+        "title": "Coinbase (COIN) Stock Sees Modest Fair Value Cut As Analysts Trim Growth Views",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-coin-stock-sees-modest-021118083.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 21:11 ET",
+        "pub_ts": 1796955078.0
+      },
+      {
         "title": "Coinbase (COIN) Already Runs a 24-Hour Market. What Does It Tell Us?",
         "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-coin-already-runs-24-020538877.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2949,13 +2956,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 14:46 ET",
         "pub_ts": 1796931963.0
-      },
-      {
-        "title": "Coinbase Flags Big Wallet Moves as It Sets Jan. 19 Quantum Target for Custodied Bitcoin",
-        "url": "https://unchainedcrypto.com/coinbase-flags-big-wallet-moves-as-it-sets-jan-19-quantum-target-for-custodied-bitcoin/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 14:30 ET",
-        "pub_ts": 1796931000.0
       }
     ],
     "LLY": [
@@ -3535,14 +3535,14 @@
   "ticker_news_ts": {
     "DIA": 1796956918.1823587,
     "IWM": 1796956918.1823587,
-    "SOXX": 1796955506.7832706,
+    "SOXX": 1796957130.5626256,
     "SPY": 1796956918.1823587,
     "QQQ": 1796956918.1823587,
-    "KORU": 1796955506.7832706,
-    "SOXL": 1796955506.7832706,
-    "SMH": 1796955506.7832706,
-    "KSTR": 1796955506.7832706,
-    "TLT": 1796955506.7832706,
+    "KORU": 1796957130.5626256,
+    "SOXL": 1796957130.5626256,
+    "SMH": 1796957130.5626256,
+    "KSTR": 1796957130.5626256,
+    "TLT": 1796957130.5626256,
     "SQQQ": 1796956689.5805986,
     "GLD": 1796956689.5805986,
     "IGV": 1796956004.3002138,
@@ -3551,9 +3551,9 @@
     "NVDA": 1796956689.5805986,
     "TSM": 1796956689.5805986,
     "AMD": 1796956689.5805986,
-    "AVGO": 1796955506.7832706,
+    "AVGO": 1796957130.5626256,
     "AMAT": 1796956689.5805986,
-    "QCOM": 1796955618.559339,
+    "QCOM": 1796957130.5626256,
     "MSFT": 1796956689.5805986,
     "GOOGL": 1796956689.5805986,
     "ASML": 1796956689.5805986,
@@ -3575,13 +3575,13 @@
     "AAOI": 1796956918.1823587,
     "LITE": 1796956918.1823587,
     "GLW": 1796956918.1823587,
-    "ASTS": 1796955618.559339,
+    "ASTS": 1796957130.5626256,
     "FN": 1796956918.1823587,
     "SPCX": 1796956918.1823587,
     "RKLB": 1796956004.3002138,
     "FLY": 1796956004.3002138,
     "LUNR": 1796956004.3002138,
-    "NASA": 1796955618.559339,
+    "NASA": 1796957130.5626256,
     "KO": 1796956004.3002138,
     "INTC": 1796956004.3002138,
     "AXP": 1796956004.3002138,
@@ -3596,27 +3596,27 @@
     "SKHY": 1796956004.3002138,
     "WDC": 1796956004.3002138,
     "STX": 1796956918.1823587,
-    "MSTR": 1796955506.7832706,
+    "MSTR": 1796957130.5626256,
     "SNDK": 1796956918.1823587,
-    "CRWD": 1796955506.7832706,
-    "BTC-USD": 1796955506.7832706,
-    "COIN": 1796955506.7832706,
-    "LLY": 1796955618.559339,
-    "ORCL": 1796955506.7832706,
-    "MRNA": 1796955618.559339,
-    "MCD": 1796955618.559339,
-    "NKE": 1796955618.559339,
-    "V": 1796955618.559339,
-    "JPM": 1796955618.559339,
+    "CRWD": 1796957130.5626256,
+    "BTC-USD": 1796957130.5626256,
+    "COIN": 1796957130.5626256,
+    "LLY": 1796957130.5626256,
+    "ORCL": 1796957130.5626256,
+    "MRNA": 1796957130.5626256,
+    "MCD": 1796957130.5626256,
+    "NKE": 1796957130.5626256,
+    "V": 1796957130.5626256,
+    "JPM": 1796957130.5626256,
     "WMT": 1796955618.559339,
-    "XOM": 1796955618.559339,
-    "PEP": 1796955618.559339,
+    "XOM": 1796957130.5626256,
+    "PEP": 1796957130.5626256,
     "CAT": 1796955618.559339,
     "ANT": 1796955618.559339,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796956918.1823587,
     "SKHYNIX": 1796956004.3002138,
-    "SAMSUNG": 1796955506.7832706,
+    "SAMSUNG": 1796957130.5626256,
     "AEHR": 1796956689.5805986
   },
   "opex_shield": {
