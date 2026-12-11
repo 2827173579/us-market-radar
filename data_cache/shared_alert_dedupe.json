@@ -374,7 +374,7 @@
     },
     "2026-12-11:BLUE_BAND:SAMSUNG:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796960129.3919969
+      "ts": 1796960487.681425
     },
     "2026-12-11:SR_ANCHOR:SKHYNIX:S2:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -547,9 +547,13 @@
     "JIN10_FLASH:20261211113040690800": {
       "device": "PC",
       "ts": 1796959907.4910882
+    },
+    "JIN10_FLASH:20261211113859260800": {
+      "device": "PC",
+      "ts": 1796960480.6623492
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796960319.9318473,
-  "updated_at": "2026-12-11T03:40:12.699126+00:00"
+  "last_heartbeat_ts": 1796960489.6138453,
+  "updated_at": "2026-12-11T03:41:29.613888+00:00"
 }
