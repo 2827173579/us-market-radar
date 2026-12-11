@@ -5926,6 +5926,143 @@ def fetch_intraday_5m_cached_for_session(
     return merged
 
 
+def _skip_legacy_html_enabled() -> bool:
+    """环境变量 RADAR_SKIP_LEGACY_HTML=1 时启用无头数据模式，仅跳过旧版 HTML 渲染与 GitHub Pages 推送。"""
+    return str(os.getenv("RADAR_SKIP_LEGACY_HTML", "0") or "0").strip().lower() in ("1", "true", "yes", "on")
+
+
+def _maybe_render_legacy_overview_html(
+    macro_data,
+    weather_info,
+    history_dict,
+    stocks_sorted,
+    now_str,
+    has_realtime,
+    cross_market_liquidity,
+    market_temperature,
+    ai_commentary,
+    apac_doc,
+    vix_regime,
+):
+    """无头模式 RADAR_SKIP_LEGACY_HTML=1 时跳过 macro_radar.html 与 stocks_radar.html 渲染。"""
+    if _skip_legacy_html_enabled():
+        return False
+    generate_macro_radar_html(
+        macro_data,
+        weather_info,
+        history_dict,
+        update_time_str=now_str,
+        has_realtime=has_realtime,
+        cross_market_liquidity=cross_market_liquidity,
+        market_temperature=market_temperature,
+        ai_commentary=ai_commentary,
+        apac_doc=apac_doc,
+    )
+    generate_stocks_radar_html(
+        stocks_sorted,
+        history_dict,
+        update_time_str=now_str,
+        has_realtime=has_realtime,
+        vix_regime=vix_regime,
+    )
+    return True
+
+
+def _maybe_render_legacy_terminal_html(
+    stocks_sorted,
+    macro_data,
+    weather_info,
+    now_str,
+    has_realtime,
+    target_watchlist,
+    terminal_notifications,
+    session_code,
+    session_name,
+    daily_sr_anchors,
+    apac_doc,
+    apac_ml_doc,
+    apac_intraday_doc,
+    round_idx,
+    is_first_run,
+    is_once,
+):
+    """无头模式 RADAR_SKIP_LEGACY_HTML=1 时跳过 futu_pro_terminal / index / predict_radar_5y HTML 渲染。"""
+    if _skip_legacy_html_enabled():
+        print("[*] skip_legacy_html=1: 已跳过 4 份旧版 HTML 渲染与 predict_radar_5y 同步，核心行情/AI/推演/告警/快照全量照常运行")
+        return False
+    try:
+        import importlib, create_futu_terminal
+        importlib.reload(create_futu_terminal)
+        _build_fn = create_futu_terminal.build_futu_terminal_html
+    except Exception:
+        _build_fn = build_futu_terminal_html
+    _should_rebuild_predict = should_rebuild_predict_html(
+        round_idx=round_idx,
+        is_first_run=is_first_run,
+        is_once=is_once,
+    )
+    futu_html = _build_fn(
+        stocks_sorted,
+        macro_data,
+        weather_info,
+        update_time_str=now_str,
+        has_realtime=has_realtime,
+        target_watchlist=target_watchlist,
+        terminal_notifications=terminal_notifications,
+        session_code=session_code,
+        session_name=session_name,
+        sync_side_effects=True,
+        daily_sr_anchors=daily_sr_anchors,
+        apac_doc=apac_doc,
+        apac_ml_doc=apac_ml_doc,
+        apac_intraday_doc=apac_intraday_doc,
+        rebuild_predict_html=_should_rebuild_predict,
+    )
+    with open(FUTU_HTML_FILE, "w", encoding="utf-8") as f:
+        f.write(futu_html)
+    index_html_path = os.path.join(SCRATCH_DIR, "index.html")
+    try:
+        with open(index_html_path, "w", encoding="utf-8") as f:
+            f.write(futu_html)
+    except Exception:
+        pass
+    print(f"✅ 富途牛牛专业全周期看盘终端已生成: {FUTU_HTML_FILE}")
+    if _should_rebuild_predict:
+        sync_live_prices_to_predict_html(macro_data, stocks_sorted, session_code)
+    else:
+        print(f"⚡ [第 {round_idx} 轮节流] predict_radar_5y.html 每 5 轮全量重绘一次，本轮跳过")
+    return True
+
+
+def _prediction_btc_history_status():
+    """无头模式下直接从 latest_ai_predictions.json 检查 BTC-USD 自然日及周末日线状态。"""
+    try:
+        p = os.path.join(SCRATCH_DIR, "data_cache", "latest_ai_predictions.json")
+        with open(p, encoding="utf-8") as f:
+            d = json.load(f)
+        btc = (d.get("time_cycle_projections") or {}).get("BTC-USD") or {}
+        hist = btc.get("history") or []
+        if not hist:
+            return "", False
+        dates = [str(h.get("date", ""))[:10] for h in hist if h.get("date")]
+        has_wknd = any(datetime.strptime(dt_s, "%Y-%m-%d").weekday() >= 5 for dt_s in dates if len(dt_s) == 10)
+        return (dates[-1] if dates else ""), has_wknd
+    except Exception:
+        return "", False
+
+
+def _should_skip_ml_refresh_for_day(exp_s, exp_btc_utc, marker, btc_marker, pred_day, page_day, btc_last_day, btc_has_wknd):
+    us_ok = bool((marker and marker >= exp_s) and (pred_day and pred_day >= exp_s))
+    if not _skip_legacy_html_enabled():
+        us_ok = us_ok and bool(page_day and page_day >= exp_s)
+    if _skip_legacy_html_enabled():
+        btc_pred_day, btc_pred_wknd = _prediction_btc_history_status()
+        btc_ok = bool((btc_marker and btc_marker >= exp_btc_utc) and (btc_pred_day and btc_pred_day >= exp_btc_utc) and btc_pred_wknd)
+    else:
+        btc_ok = bool((btc_marker and btc_marker >= exp_btc_utc) and (btc_last_day and btc_last_day >= exp_btc_utc) and btc_has_wknd)
+    return us_ok and btc_ok
+
+
 def should_rebuild_predict_html(round_idx, is_first_run=False, is_once=False, interval_rounds=5):
     """predict_radar_5y.html 每 5 轮全量同步一次（首轮或 --once 强制执行）。"""
     if is_first_run or is_once:
@@ -9936,18 +10073,19 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
     except Exception as _aip_err:
         print(f"  [!] 📈 亚太/A股独立盘中推演走廊静默降级: {_aip_err}")
 
-    generate_macro_radar_html(
-        macro_data,
-        weather_info,
-        history_dict,
-        update_time_str=now_str,
+    _maybe_render_legacy_overview_html(
+        macro_data=macro_data,
+        weather_info=weather_info,
+        history_dict=history_dict,
+        stocks_sorted=stocks_sorted,
+        now_str=now_str,
         has_realtime=has_realtime,
         cross_market_liquidity=cross_market_liquidity,
         market_temperature=_market_temperature,
         ai_commentary=_ai_commentary_safe,
         apac_doc=_apac_doc,
+        vix_regime=vix_regime,
     )
-    generate_stocks_radar_html(stocks_sorted, history_dict, update_time_str=now_str, has_realtime=has_realtime, vix_regime=vix_regime)
     
     target_watchlist = load_target_watchlist()
     terminal_notifications = generate_and_sync_notifications(macro_data, stocks_sorted, weather_info, now_str, session_code=session_code)
@@ -10218,31 +10356,24 @@ def run_radar_cycle(is_first_run=False, round_idx=1):
     except Exception as _kol_err:
         print(f"  [!] ⚡ V5.8 KOL 狙击引擎降级跳过: {_kol_err}")
 
-    try:
-        import importlib, create_futu_terminal
-        importlib.reload(create_futu_terminal)
-        _build_fn = create_futu_terminal.build_futu_terminal_html
-    except Exception:
-        _build_fn = build_futu_terminal_html
-    _should_rebuild_predict = should_rebuild_predict_html(
+    _maybe_render_legacy_terminal_html(
+        stocks_sorted=stocks_sorted,
+        macro_data=macro_data,
+        weather_info=weather_info,
+        now_str=now_str,
+        has_realtime=has_realtime,
+        target_watchlist=target_watchlist,
+        terminal_notifications=terminal_notifications,
+        session_code=session_code,
+        session_name=session_name,
+        daily_sr_anchors=_sr_anchors_map,
+        apac_doc=_apac_doc,
+        apac_ml_doc=_apac_ml_doc,
+        apac_intraday_doc=_apac_ip_doc,
         round_idx=round_idx,
         is_first_run=is_first_run,
         is_once=("--once" in sys.argv),
     )
-    futu_html = _build_fn(stocks_sorted, macro_data, weather_info, update_time_str=now_str, has_realtime=has_realtime, target_watchlist=target_watchlist, terminal_notifications=terminal_notifications, session_code=session_code, session_name=session_name, sync_side_effects=True, daily_sr_anchors=_sr_anchors_map, apac_doc=_apac_doc, apac_ml_doc=_apac_ml_doc, apac_intraday_doc=_apac_ip_doc, rebuild_predict_html=_should_rebuild_predict)
-    with open(FUTU_HTML_FILE, "w", encoding="utf-8") as f:
-        f.write(futu_html)
-    index_html_path = os.path.join(SCRATCH_DIR, "index.html")
-    try:
-        with open(index_html_path, "w", encoding="utf-8") as f:
-            f.write(futu_html)
-    except Exception:
-        pass
-    print(f"✅ 富途牛牛专业全周期看盘终端已生成: {FUTU_HTML_FILE}")
-    if _should_rebuild_predict:
-        sync_live_prices_to_predict_html(macro_data, stocks_sorted, session_code)
-    else:
-        print(f"⚡ [第 {round_idx} 轮节流] predict_radar_5y.html 每 5 轮全量重绘一次，本轮跳过")
 
     # 6.95 原子写入轻量只读快照 data_cache/latest_radar_snapshot.json 供独立 Discord Bot 秒查 (零额外 API)
     try:
@@ -10505,12 +10636,10 @@ def maybe_refresh_daily_ml_panel():
         except Exception:
             pass
         pred_day = _prediction_last_history_day()
-        page_day = _page_last_history_day()
-        btc_last_day, btc_has_wknd = _btc_history_status()
+        page_day = "" if _skip_legacy_html_enabled() else _page_last_history_day()
+        btc_last_day, btc_has_wknd = ("", False) if _skip_legacy_html_enabled() else _btc_history_status()
         # 只要美股收盘日线落后，或 BTC-USD 跨越 UTC 00:00 产生新自然日 K 线 / 缺少周末日线，就触发全量重算
-        us_ok = bool((marker and marker >= exp_s) and (pred_day and pred_day >= exp_s) and (page_day and page_day >= exp_s))
-        btc_ok = bool((btc_marker and btc_marker >= exp_btc_utc) and (btc_last_day and btc_last_day >= exp_btc_utc) and btc_has_wknd)
-        if us_ok and btc_ok:
+        if _should_skip_ml_refresh_for_day(exp_s, exp_btc_utc, marker, btc_marker, pred_day, page_day, btc_last_day, btc_has_wknd):
             return
 
         state = {}
@@ -10542,7 +10671,7 @@ def maybe_refresh_daily_ml_panel():
         except Exception:
             pass
         pred2 = _prediction_last_history_day()
-        page2 = _page_last_history_day()
+        page2 = pred2 if _skip_legacy_html_enabled() else _page_last_history_day()
         if proc.returncode == 0 and (marker2 >= exp_s or pred2 >= exp_s or page2 >= exp_s):
             state["success_day"] = exp_s
             state["btc_success_utc_day"] = exp_btc_utc
@@ -10695,92 +10824,95 @@ def main():
                 run_radar_cycle(is_first_run=False, round_idx=round_idx)
             except Exception as e:
                 print(f"[!] ⚠️ 守护进程自动拦截异常并继续运行: {e}")
-            # 周末休市：本地刷新照常，git commit/push 降频为每30分钟一次
-            try:
-                _wk_session, _ = get_us_market_session()
-                _weekend_quiet = (_wk_session == "WEEKEND")
-            except Exception:
-                _weekend_quiet = False
-            if _weekend_quiet:
-                _last_push_ts = globals().get("_LAST_GIT_PUSH_TS", 0.0)
-                if time.time() - _last_push_ts < 1800:
-                    try:
-                        import shutil as _wk_shutil
-                        if os.path.exists("futu_pro_terminal.html"):
-                            _wk_shutil.copyfile("futu_pro_terminal.html", "index.html")
-                    except Exception:
-                        pass
-                    print("[*] 周末休市：本地看板已刷新，Git commit/push 按30分钟降频，跳过本轮推送")
-                    round_idx += 1
-                    time.sleep(15.0)
-                    continue
-            # 云端同步持久化至 Git 仓库，令手机端 GitHub Pages 秒级保持最新
-            try:
-                import shutil
-                if os.path.exists("futu_pro_terminal.html"):
-                    shutil.copyfile("futu_pro_terminal.html", "index.html")
-                
-                # 配置带 PAT 的远程地址，确保触发 GitHub Pages 自动部署，规避 GITHUB_TOKEN 的防递归拦截
-                gh_token = os.getenv("GH_TOKEN") or os.getenv("GITHUB_TOKEN")
-                if gh_token:
-                    auth_url = f"https://x-access-token:{gh_token}@github.com/2827173579/us-market-radar.git"
-                    subprocess.run(["git", "remote", "set-url", "origin", auth_url], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, creationflags=WIN_NO_WINDOW)
-                
-                # 🛡️ 精准守门员机制：在准备执行 git add / commit / push 之前的那一刻，
-                # 调用 GitHub API 检查是否还有 in_progress 或 queued 的 Pages workflow。
-                # 若上一轮已 completed，则 0 秒延迟立即放行推送！
-                # 若上一轮还差最后十几秒没跑完，则每 8 秒轮询等待其变为 completed (最多 75 秒超时兜底)
+            if _skip_legacy_html_enabled():
+                print(f"[*] skip_legacy_html=1: 已跳过第 {round_idx} 轮旧版 GitHub Pages HTML 推送")
+            else:
+                # 周末休市：本地刷新照常，git commit/push 降频为每30分钟一次
                 try:
-                    pat_match = gh_token
-                    if not pat_match:
-                        rem_out = subprocess.check_output(["git", "remote", "get-url", "origin"], text=True, creationflags=WIN_NO_WINDOW)
-                        if "ghp_" in rem_out:
-                            pat_match = "ghp_" + rem_out.split("ghp_")[1].split("@")[0]
-                    if pat_match:
-                        check_url = "https://api.github.com/repos/2827173579/us-market-radar/actions/runs?per_page=1"
-                        req_chk = urllib.request.Request(check_url, headers={"Authorization": f"Bearer {pat_match}", "User-Agent": "TradeRadar-Gatekeeper"})
-                        wait_start = time.time()
-                        waited_any = False
-                        while time.time() - wait_start < 240:
-                            with urllib.request.urlopen(req_chk, timeout=10) as c_resp:
-                                c_data = json.loads(c_resp.read().decode("utf-8"))
-                            runs = c_data.get("workflow_runs", [])
-                            if runs and runs[0].get("status") in ["in_progress", "queued"]:
-                                waited_any = True
-                                print(f"[*] ⏳ 云端上一轮 Pages 正在部署中 (Run {runs[0].get('id')} / {runs[0].get('status')})，守门员等待其就绪以防踩踏 (已等 {int(time.time()-wait_start)}s)...")
-                                time.sleep(8)
-                            else:
-                                if waited_any:
-                                    print(f"[+] 🎯 云端上一轮 Pages 部署顺利就绪 (等待 {int(time.time()-wait_start)}s)，立即放行当前推送！")
+                    _wk_session, _ = get_us_market_session()
+                    _weekend_quiet = (_wk_session == "WEEKEND")
+                except Exception:
+                    _weekend_quiet = False
+                if _weekend_quiet:
+                    _last_push_ts = globals().get("_LAST_GIT_PUSH_TS", 0.0)
+                    if time.time() - _last_push_ts < 1800:
+                        try:
+                            import shutil as _wk_shutil
+                            if os.path.exists("futu_pro_terminal.html"):
+                                _wk_shutil.copyfile("futu_pro_terminal.html", "index.html")
+                        except Exception:
+                            pass
+                        print("[*] 周末休市：本地看板已刷新，Git commit/push 按30分钟降频，跳过本轮推送")
+                        round_idx += 1
+                        time.sleep(15.0)
+                        continue
+                # 云端同步持久化至 Git 仓库，令手机端 GitHub Pages 秒级保持最新
+                try:
+                    import shutil
+                    if os.path.exists("futu_pro_terminal.html"):
+                        shutil.copyfile("futu_pro_terminal.html", "index.html")
+                    
+                    # 配置带 PAT 的远程地址，确保触发 GitHub Pages 自动部署，规避 GITHUB_TOKEN 的防递归拦截
+                    gh_token = os.getenv("GH_TOKEN") or os.getenv("GITHUB_TOKEN")
+                    if gh_token:
+                        auth_url = f"https://x-access-token:{gh_token}@github.com/2827173579/us-market-radar.git"
+                        subprocess.run(["git", "remote", "set-url", "origin", auth_url], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, creationflags=WIN_NO_WINDOW)
+                    
+                    # 🛡️ 精准守门员机制：在准备执行 git add / commit / push 之前的那一刻，
+                    # 调用 GitHub API 检查是否还有 in_progress 或 queued 的 Pages workflow。
+                    # 若上一轮已 completed，则 0 秒延迟立即放行推送！
+                    # 若上一轮还差最后十几秒没跑完，则每 8 秒轮询等待其变为 completed (最多 75 秒超时兜底)
+                    try:
+                        pat_match = gh_token
+                        if not pat_match:
+                            rem_out = subprocess.check_output(["git", "remote", "get-url", "origin"], text=True, creationflags=WIN_NO_WINDOW)
+                            if "ghp_" in rem_out:
+                                pat_match = "ghp_" + rem_out.split("ghp_")[1].split("@")[0]
+                        if pat_match:
+                            check_url = "https://api.github.com/repos/2827173579/us-market-radar/actions/runs?per_page=1"
+                            req_chk = urllib.request.Request(check_url, headers={"Authorization": f"Bearer {pat_match}", "User-Agent": "TradeRadar-Gatekeeper"})
+                            wait_start = time.time()
+                            waited_any = False
+                            while time.time() - wait_start < 240:
+                                with urllib.request.urlopen(req_chk, timeout=10) as c_resp:
+                                    c_data = json.loads(c_resp.read().decode("utf-8"))
+                                runs = c_data.get("workflow_runs", [])
+                                if runs and runs[0].get("status") in ["in_progress", "queued"]:
+                                    waited_any = True
+                                    print(f"[*] ⏳ 云端上一轮 Pages 正在部署中 (Run {runs[0].get('id')} / {runs[0].get('status')})，守门员等待其就绪以防踩踏 (已等 {int(time.time()-wait_start)}s)...")
+                                    time.sleep(8)
                                 else:
-                                    print(f"[+] ⚡ 云端已处于空闲就绪状态 (0 秒等待)，直接放行推送！")
-                                break
-                except Exception as wait_err:
-                    pass
+                                    if waited_any:
+                                        print(f"[+] 🎯 云端上一轮 Pages 部署顺利就绪 (等待 {int(time.time()-wait_start)}s)，立即放行当前推送！")
+                                    else:
+                                        print(f"[+] ⚡ 云端已处于空闲就绪状态 (0 秒等待)，直接放行推送！")
+                                    break
+                    except Exception as wait_err:
+                        pass
 
-                subprocess.run(
-                    ["git", "add", "index.html", "futu_pro_terminal.html", "predict_radar_5y.html", "data_cache/latest_ai_predictions.json", "data_cache/live_prediction_scorecard.json", "data_cache/intraday_path_forecasts.json", "data_cache/latest_market_news.json", "data_cache/shared_alert_dedupe.json", ".terminal_notifications.json", ".options_cache.json", ".radar_alert_history.json", "macro_radar.html", "stocks_radar.html", ".gitignore"],
-                    check=False, creationflags=WIN_NO_WINDOW)
-                subprocess.run(
-                    ["git", "commit", "-m", f"⚡ [{'小米平板实盘同步' if ANDROID_MODE else '实盘同步'}] 第 {round_idx} 轮极速刷新 ({now_ts})"],
-                    check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, creationflags=WIN_NO_WINDOW
-                )
-                _head_before = subprocess.run(["git", "rev-parse", "HEAD"], check=False, capture_output=True, text=True, encoding="utf-8", errors="replace", creationflags=WIN_NO_WINDOW).stdout.strip()
-                subprocess.run(["git", "pull", "--rebase", "--autostash", "-X", "theirs", "origin", "main"], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, creationflags=WIN_NO_WINDOW)
-                _head_after = subprocess.run(["git", "rev-parse", "HEAD"], check=False, capture_output=True, text=True, encoding="utf-8", errors="replace", creationflags=WIN_NO_WINDOW).stdout.strip()
-                if _head_before and _head_after and _head_before != _head_after:
-                    _changed = subprocess.run(["git", "diff", "--name-only", _head_before, _head_after], check=False, capture_output=True, text=True, encoding="utf-8", errors="replace", creationflags=WIN_NO_WINDOW).stdout
-                    if any(_f.endswith(".py") for _f in _changed.splitlines()):
-                        print("[*] 检测到 git pull 更新了 .py 源码，立即热重启守护进程以加载新代码与 .env ...", flush=True)
-                        os.execv(sys.executable, [sys.executable] + sys.argv)
-                push_res = subprocess.run(["git", "push", "origin", "HEAD:main"], check=False, capture_output=True, text=True, encoding="utf-8", errors="replace", creationflags=WIN_NO_WINDOW)
-                if push_res.returncode == 0:
-                    print(f"[+] ✅ 成功推送第 {round_idx} 轮数据至 GitHub Pages (PAT 触发部署成功)！")
-                    globals()["_LAST_GIT_PUSH_TS"] = time.time()
-                else:
-                    print(f"[*] Git 推送反馈: {push_res.stderr.strip()[:100]}")
-            except Exception as e:
-                print(f"[!] Git 同步异常: {e}")
+                    subprocess.run(
+                        ["git", "add", "index.html", "futu_pro_terminal.html", "predict_radar_5y.html", "data_cache/latest_ai_predictions.json", "data_cache/live_prediction_scorecard.json", "data_cache/intraday_path_forecasts.json", "data_cache/latest_market_news.json", "data_cache/shared_alert_dedupe.json", ".terminal_notifications.json", ".options_cache.json", ".radar_alert_history.json", "macro_radar.html", "stocks_radar.html", ".gitignore"],
+                        check=False, creationflags=WIN_NO_WINDOW)
+                    subprocess.run(
+                        ["git", "commit", "-m", f"⚡ [{'小米平板实盘同步' if ANDROID_MODE else '实盘同步'}] 第 {round_idx} 轮极速刷新 ({now_ts})"],
+                        check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, creationflags=WIN_NO_WINDOW
+                    )
+                    _head_before = subprocess.run(["git", "rev-parse", "HEAD"], check=False, capture_output=True, text=True, encoding="utf-8", errors="replace", creationflags=WIN_NO_WINDOW).stdout.strip()
+                    subprocess.run(["git", "pull", "--rebase", "--autostash", "-X", "theirs", "origin", "main"], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, creationflags=WIN_NO_WINDOW)
+                    _head_after = subprocess.run(["git", "rev-parse", "HEAD"], check=False, capture_output=True, text=True, encoding="utf-8", errors="replace", creationflags=WIN_NO_WINDOW).stdout.strip()
+                    if _head_before and _head_after and _head_before != _head_after:
+                        _changed = subprocess.run(["git", "diff", "--name-only", _head_before, _head_after], check=False, capture_output=True, text=True, encoding="utf-8", errors="replace", creationflags=WIN_NO_WINDOW).stdout
+                        if any(_f.endswith(".py") for _f in _changed.splitlines()):
+                            print("[*] 检测到 git pull 更新了 .py 源码，立即热重启守护进程以加载新代码与 .env ...", flush=True)
+                            os.execv(sys.executable, [sys.executable] + sys.argv)
+                    push_res = subprocess.run(["git", "push", "origin", "HEAD:main"], check=False, capture_output=True, text=True, encoding="utf-8", errors="replace", creationflags=WIN_NO_WINDOW)
+                    if push_res.returncode == 0:
+                        print(f"[+] ✅ 成功推送第 {round_idx} 轮数据至 GitHub Pages (PAT 触发部署成功)！")
+                        globals()["_LAST_GIT_PUSH_TS"] = time.time()
+                    else:
+                        print(f"[*] Git 推送反馈: {push_res.stderr.strip()[:100]}")
+                except Exception as e:
+                    print(f"[!] Git 同步异常: {e}")
             round_idx += 1
             cost = time.time() - c_start
             # 🚀 方案 A 极速流水线并行：休眠压至 5.0 秒立即启动下一轮扫描
