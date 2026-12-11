@@ -1,83 +1,45 @@
 {
-  "updated_at_ts": 1796961332.403,
-  "updated_at_et": "12-10 22:55 ET",
-  "updated_at_kst": "12:55 KST",
+  "updated_at_ts": 1796961416.869,
+  "updated_at_et": "12-10 22:56 ET",
+  "updated_at_kst": "12:56 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI m/m",
-      "country": "USD",
+      "event_id": "1599971",
+      "name": "美国11月核心CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.3%",
-      "forecast": "0.2%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "2.6%",
+      "previous": "待公布",
       "forecast": "2.9%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "actual": "2.9%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "wscn"
     },
     {
-      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI m/m",
-      "country": "USD",
+      "event_id": "1599970",
+      "name": "美国11月CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.4%",
-      "forecast": "-0.1%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "3.7%",
+      "previous": "待公布",
       "forecast": "3.7%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "actual": "3.7%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
@@ -1001,8 +963,15 @@
         "title": "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
         "url": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures-fall-after.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 22:07 ET",
-        "pub_ts": 1796958469.0
+        "time": "12-10 22:55 ET",
+        "pub_ts": 1796961305.0
+      },
+      {
+        "title": "Tech’s Forward Earnings Estimates Topped 90% Growth, “Which We Have Just Never Seen Before,” Says Schwab’s Gordon. Can Nvidia Deliver?",
+        "url": "https://www.tikr.com/blog/techs-forward-earnings-estimates-topped-90-growth-which-we-have-just-never-seen-before-says-schwabs-gordon-can-nvidia-deliver?ref=yahoofinance&tlnk=yf-261210-52mxv39h&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 22:40 ET",
+        "pub_ts": 1796960411.0
       },
       {
         "title": "Nvidia-Linked Megaspeed Says Chinese Businessman's Activity Was 'Unrelated to the Company': Report Suggests Otherwise",
@@ -1024,16 +993,16 @@
         "source": "Yahoo Finance",
         "time": "12-10 20:35 ET",
         "pub_ts": 1796952902.0
-      },
-      {
-        "title": "Fund manager picks 5 stocks for 2027: Nvidia isn't one of them",
-        "url": "https://www.thestreet.com/investing/fund-manager-picks-5-stocks-for-2027-and-nvidia-isnt-one-of-them?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 20:24 ET",
-        "pub_ts": 1796952269.0
       }
     ],
     "TSM": [
+      {
+        "title": "Asia stocks tumble as AI funding fears hammer chipmakers",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-tumble-ai-funding-034638381.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 22:46 ET",
+        "pub_ts": 1796960798.0
+      },
       {
         "title": "Taiwan Semiconductor Manufacturing (TSM) is One of the Most Interesting Trillion Dollar Picks",
         "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-one-024810210.html?.tsrc=rss",
@@ -1061,13 +1030,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 16:23 ET",
         "pub_ts": 1796937780.0
-      },
-      {
-        "title": "Applied Materials Sinks 7%, Lam Research Down 6% as Fed Hike Deepens Chip Selloff",
-        "url": "https://www.tikr.com/blog/applied-materials-sinks-7-lam-research-down-6-as-fed-hike-deepens-chip-selloff?ref=yahoofinance&tlnk=yf-261210-rjfmpgp5&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 15:21 ET",
-        "pub_ts": 1796934105.0
       }
     ],
     "AMD": [
@@ -1234,6 +1196,13 @@
         "pub_ts": 1796941575.0
       },
       {
+        "title": "MSFT Stock Has the Most at Stake as OpenAI’s Sales Stall. Sam Altman Warned ‘Someone Is Going to Lose a Phenomenal Amount of Money’ on AI.",
+        "url": "https://www.barchart.com/story/news/9234523/msft-stock-has-the-most-at-stake-as-openais-sales-stall-sam-altman-warned-someone-is-going-to-lose-a-phenomenal-amount-of-money-on-ai?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 16:36 ET",
+        "pub_ts": 1796938615.0
+      },
+      {
         "title": "I’m 58, Took Microsoft’s Buyout and Retire Dec. 31 With $400,000 of Company Stock in My 401(k). Should I Roll It Into an IRA?",
         "url": "https://247wallst.com/investing/2026/12/10/im-58-took-microsofts-buyout-and-retire-dec-31-with-400000-of-company-stock-in-my-401k-should-i-roll-it-into-an-ira/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1246,13 +1215,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 12:45 ET",
         "pub_ts": 1796924733.0
-      },
-      {
-        "title": "Constellation Energy vs. GE Vernova: Which Energy Stock Comes Out Ahead?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/10/constellation-energy-vs-ge-vernova-which-energy-stock-comes-out-ahead/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 19:54 ET",
-        "pub_ts": 1796950472.0
       }
     ],
     "GOOGL": [
@@ -3542,28 +3504,28 @@
     "SMH": 1796960267.7685146,
     "KSTR": 1796960267.7685146,
     "TLT": 1796960267.7685146,
-    "SQQQ": 1796959853.5112042,
-    "GLD": 1796959853.5112042,
+    "SQQQ": 1796961416.8694327,
+    "GLD": 1796961416.8694327,
     "IGV": 1796960732.0015247,
-    "SOXS": 1796959853.5112042,
-    "VIXY": 1796959853.5112042,
-    "NVDA": 1796959853.5112042,
-    "TSM": 1796959853.5112042,
-    "AMD": 1796959853.5112042,
+    "SOXS": 1796961416.8694327,
+    "VIXY": 1796961416.8694327,
+    "NVDA": 1796961416.8694327,
+    "TSM": 1796961416.8694327,
+    "AMD": 1796961416.8694327,
     "AVGO": 1796960267.7685146,
-    "AMAT": 1796959853.5112042,
+    "AMAT": 1796961416.8694327,
     "QCOM": 1796960267.7685146,
-    "MSFT": 1796959853.5112042,
-    "GOOGL": 1796959853.5112042,
-    "ASML": 1796959853.5112042,
+    "MSFT": 1796961416.8694327,
+    "GOOGL": 1796961416.8694327,
+    "ASML": 1796961416.8694327,
     "KOSPI": 1796960732.0015247,
-    "META": 1796959853.5112042,
-    "AAPL": 1796959853.5112042,
-    "AMZN": 1796959853.5112042,
-    "PLTR": 1796959853.5112042,
-    "CRWV": 1796959853.5112042,
+    "META": 1796961416.8694327,
+    "AAPL": 1796961416.8694327,
+    "AMZN": 1796961416.8694327,
+    "PLTR": 1796961416.8694327,
+    "CRWV": 1796961416.8694327,
     "NBIS": 1796960053.9866657,
-    "NOW": 1796959853.5112042,
+    "NOW": 1796961416.8694327,
     "BE": 1796960053.9866657,
     "APLD": 1796960053.9866657,
     "VST": 1796960053.9866657,
@@ -3616,7 +3578,7 @@
     "TQQQ": 1796960053.9866657,
     "SKHYNIX": 1796960732.0015247,
     "SAMSUNG": 1796960267.7685146,
-    "AEHR": 1796959853.5112042
+    "AEHR": 1796961416.8694327
   },
   "opex_shield": {
     "date": "2026-12-10",
@@ -3633,10 +3595,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Core CPI m/m",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
+    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
+    "event_name": "美国11月核心CPI同比",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
