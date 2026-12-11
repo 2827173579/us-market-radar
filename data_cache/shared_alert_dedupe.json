@@ -342,7 +342,7 @@
     },
     "2026-12-10:XAUUSD/PEP:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796948144.0394008
+      "ts": 1796950979.5975142
     },
     "2026-12-11:BLUE_BAND:XAUUSD:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
@@ -419,9 +419,21 @@
     "2026-12-11:SR_ANCHOR:XAUUSD:R1:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796950602.5553164
+    },
+    "JIN10_FLASH:20261211085847386800": {
+      "device": "PC",
+      "ts": 1796950863.566461
+    },
+    "2026-12-11:SR_ANCHOR:SKHYNIX:S2:NEAR_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796950864.0747156
+    },
+    "2026-12-10:DEFENSIVE_FLIGHT:danger:SEVERE:+7.4": {
+      "device": "PC",
+      "ts": 1796950982.4607072
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796950789.2389128,
-  "updated_at": "2026-12-11T00:59:49.238956+00:00"
+  "last_heartbeat_ts": 1796950872.81687,
+  "updated_at": "2026-12-11T01:03:02.460758+00:00"
 }
