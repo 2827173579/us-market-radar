@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796964332.1,
-  "updated_at_et": "12-10 23:45 ET",
-  "updated_at_kst": "13:45 KST",
+  "updated_at_ts": 1796964703.171,
+  "updated_at_et": "12-10 23:51 ET",
+  "updated_at_kst": "13:51 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211124900468800",
+      "title": "布伦特原油回落至88美元/桶下方，为8月底以来首次，日内跌1.77%。",
+      "summary": "布伦特原油回落至88美元/桶下方，为8月底以来首次，日内跌1.77%。",
+      "keywords": [
+        "原油"
+      ],
+      "pub_ts": 1796964540.0,
+      "time_et": "12-10 23:49 ET",
+      "time_bj": "12:49 BJ",
+      "time_kst": "13:49 KST",
+      "time_display": "23:49 ET / 12:49 BJ"
+    },
     {
       "id": "20261211122146598800",
       "title": "2027年黄金怎么走？世界黄金协会给出三种情景",
@@ -386,20 +399,6 @@
       "time_bj": "08:44 BJ",
       "time_kst": "09:44 KST",
       "time_display": "19:44 ET / 08:44 BJ"
-    },
-    {
-      "id": "20261211083133601800",
-      "title": "美国总统特朗普：美联储正在扼杀市场。",
-      "summary": "美国总统特朗普：美联储正在扼杀市场。",
-      "keywords": [
-        "美联储",
-        "特朗普"
-      ],
-      "pub_ts": 1796949093.0,
-      "time_et": "12-10 19:31 ET",
-      "time_bj": "08:31 BJ",
-      "time_kst": "09:31 KST",
-      "time_display": "19:31 ET / 08:31 BJ"
     }
   ],
   "ticker_news": {
@@ -960,6 +959,13 @@
     ],
     "NVDA": [
       {
+        "title": "Could Planet Labs PBC (PL) Change Its Edge In Satellite Imaging With New AI?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/could-planet-labs-pbc-pl-043052355.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 23:30 ET",
+        "pub_ts": 1796963452.0
+      },
+      {
         "title": "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
         "url": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures-fall-after.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -986,13 +992,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 20:44 ET",
         "pub_ts": 1796953495.0
-      },
-      {
-        "title": "Millions of Retirees Will See a $1,570 Trump Bump-Driven Increase to Their Social Security Benefits in 2027",
-        "url": "https://www.fool.com/retirement/2026/12/10/millions-of-retirees-will-see-a-usd1-570-trump-bump-driven-increase-to-their-social-security-benefits-in-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 20:35 ET",
-        "pub_ts": 1796952902.0
       }
     ],
     "TSM": [
@@ -1478,6 +1477,13 @@
     ],
     "CRWV": [
       {
+        "title": "CRWV, NBIS, IREN In Focus: Broadcom Says It Won’t Pursue Standalone Neocloud Deals Unless Top 5 Chip Customers Are Behind Demand",
+        "url": "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-iren-in-focus-broadcom-says-it-won-t-pursue-standalone-neocloud-deals-unless-top-5-chip-customers-are-behind-demand/cN5FxuNR9UY?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 23:30 ET",
+        "pub_ts": 1796963455.0
+      },
+      {
         "title": "Jim Cramer: Neoclouds Are “the Most Endangered” in AI. CoreWeave and Nebius Have Nowhere to Hide",
         "url": "https://www.tikr.com/blog/jim-cramer-neoclouds-are-the-most-endangered-in-ai-coreweave-and-nebius-have-nowhere-to-hide?ref=yahoofinance&tlnk=yf-261210-g8498vv9&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1504,13 +1510,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 15:35 ET",
         "pub_ts": 1796934927.0
-      },
-      {
-        "title": "CoreWeave Sinks 5% as Nvidia Flags Neocloud Financing Delays: Cramer Calls Neoclouds “The Most Endangered”",
-        "url": "https://www.tikr.com/blog/coreweave-sinks-5-as-nvidia-flags-neocloud-financing-delays-cramer-calls-neoclouds-the-most-endangered?ref=yahoofinance&tlnk=yf-261210-7r2gjfwf&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 15:16 ET",
-        "pub_ts": 1796933769.0
       }
     ],
     "NBIS": [
@@ -3504,28 +3503,28 @@
     "SMH": 1796963401.1746655,
     "KSTR": 1796963401.1746655,
     "TLT": 1796963401.1746655,
-    "SQQQ": 1796962979.6841848,
-    "GLD": 1796962979.6841848,
+    "SQQQ": 1796964703.1711287,
+    "GLD": 1796964703.1711287,
     "IGV": 1796963887.0720005,
-    "SOXS": 1796962979.6841848,
-    "VIXY": 1796962979.6841848,
-    "NVDA": 1796962979.6841848,
-    "TSM": 1796962979.6841848,
-    "AMD": 1796962979.6841848,
+    "SOXS": 1796964703.1711287,
+    "VIXY": 1796964703.1711287,
+    "NVDA": 1796964703.1711287,
+    "TSM": 1796964703.1711287,
+    "AMD": 1796964703.1711287,
     "AVGO": 1796963401.1746655,
-    "AMAT": 1796962979.6841848,
+    "AMAT": 1796964703.1711287,
     "QCOM": 1796963401.1746655,
-    "MSFT": 1796962979.6841848,
-    "GOOGL": 1796962979.6841848,
-    "ASML": 1796962979.6841848,
+    "MSFT": 1796964703.1711287,
+    "GOOGL": 1796964703.1711287,
+    "ASML": 1796964703.1711287,
     "KOSPI": 1796963887.0720005,
-    "META": 1796962979.6841848,
-    "AAPL": 1796962979.6841848,
-    "AMZN": 1796962979.6841848,
-    "PLTR": 1796962979.6841848,
-    "CRWV": 1796962979.6841848,
+    "META": 1796964703.1711287,
+    "AAPL": 1796964703.1711287,
+    "AMZN": 1796964703.1711287,
+    "PLTR": 1796964703.1711287,
+    "CRWV": 1796964703.1711287,
     "NBIS": 1796963272.5605164,
-    "NOW": 1796962979.6841848,
+    "NOW": 1796964703.1711287,
     "BE": 1796963272.5605164,
     "APLD": 1796963272.5605164,
     "VST": 1796963272.5605164,
@@ -3578,7 +3577,7 @@
     "TQQQ": 1796963272.5605164,
     "SKHYNIX": 1796963887.0720005,
     "SAMSUNG": 1796963401.1746655,
-    "AEHR": 1796962979.6841848
+    "AEHR": 1796964703.1711287
   },
   "opex_shield": {
     "date": "2026-12-10",
