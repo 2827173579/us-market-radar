@@ -1,48 +1,100 @@
 {
-  "updated_at_ts": 1796949694.491,
-  "updated_at_et": "12-10 19:41 ET",
-  "updated_at_kst": "09:41 KST",
+  "updated_at_ts": 1796949969.067,
+  "updated_at_et": "12-10 19:46 ET",
+  "updated_at_kst": "09:46 KST",
   "macro_calendar": [
     {
-      "event_id": "1599971",
-      "name": "美国11月核心CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI m/m",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "2.9%",
-      "actual": "2.9%",
-      "unit": "%",
-      "status": "released",
+      "previous": "0.3%",
+      "forecast": "0.2%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     },
     {
-      "event_id": "1599970",
-      "name": "美国11月CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI y/y",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "3.7%",
-      "actual": "3.7%",
-      "unit": "%",
-      "status": "released",
+      "previous": "2.6%",
+      "forecast": "2.9%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI m/m",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "0.4%",
+      "forecast": "-0.1%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI y/y",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "3.7%",
+      "forecast": "3.7%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211084455626800",
+      "title": "【Anthropic将AI自动化研发风险评级从“低”上调至“不确定”】 12月11日讯，…",
+      "summary": "【Anthropic将AI自动化研发风险评级从“低”上调至“不确定”】 12月11日讯，Anthropic更新其8月发布的《风险报告》，将AI自动化研发风险评级从“低”上调至“不确定”，将“对齐”风险评级上调至“低”。Anthropic表示，此次风险评级调整的一个核心原因是安全问题。尽管我们采取的措施增强了安全防护能力，但正如我们在8月所指出的，目前任何前沿模型开发商都尚未建立足够强大的安全防护体系，无法阻止那些技术最先进、资源最充足的威胁行为者窃取模型权重或其他关键资产。我们尚未实现AI研发的完全自动化，也就是说，模型还无法从零开始、独立完成下一代模型的研发。不过，我们已经开始观察到一些案例：模型能够从头到尾自主开发出某项改进，而且其效果足以直接用于生产环境。如果不主动控制能力提升的节奏，AI研发进程可能进一步大幅加速，从而加剧一系列广泛的风险。",
+      "keywords": [
+        "Anthropic",
+        "AI"
+      ],
+      "pub_ts": 1796949895.0,
+      "time_et": "12-10 19:44 ET",
+      "time_bj": "08:44 BJ",
+      "time_kst": "09:44 KST",
+      "time_display": "19:44 ET / 08:44 BJ"
+    },
     {
       "id": "20261211083133601800",
       "title": "美国总统特朗普：美联储正在扼杀市场。",
@@ -394,19 +446,6 @@
       "time_bj": "03:01 BJ",
       "time_kst": "04:01 KST",
       "time_display": "14:01 ET / 03:01 BJ"
-    },
-    {
-      "id": "20261211025242708800",
-      "title": "据华尔街日报：英伟达(NVDA.O)拟调整海外业务模式。",
-      "summary": "据华尔街日报：英伟达(NVDA.O)拟调整海外业务模式。",
-      "keywords": [
-        "英伟达"
-      ],
-      "pub_ts": 1796928762.0,
-      "time_et": "12-10 13:52 ET",
-      "time_bj": "02:52 BJ",
-      "time_kst": "03:52 KST",
-      "time_display": "13:52 ET / 02:52 BJ"
     }
   ],
   "ticker_news": {
@@ -3602,10 +3641,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
-    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
-    "event_name": "美国11月核心CPI同比",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Core CPI m/m",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
