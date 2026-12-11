@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796951601.577,
-  "updated_at_et": "12-10 20:13 ET",
-  "updated_at_kst": "10:13 KST",
+  "updated_at_ts": 1796951890.391,
+  "updated_at_et": "12-10 20:18 ET",
+  "updated_at_kst": "10:18 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -978,8 +978,15 @@
         "title": "Dow Jones Futures: Market Dives In Ugly Day Two Fed Reaction; Nvidia Nears Lows As Recent Buys Buckle",
         "url": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures%3A-market.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 19:43 ET",
-        "pub_ts": 1796949797.0
+        "time": "12-10 20:01 ET",
+        "pub_ts": 1796950898.0
+      },
+      {
+        "title": "Nvidia’s stock gives back its Huang bump entirely",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-gives-back-huang-005542582.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 19:55 ET",
+        "pub_ts": 1796950542.0
       },
       {
         "title": "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus",
@@ -1001,16 +1008,16 @@
         "source": "Yahoo Finance",
         "time": "12-10 18:30 ET",
         "pub_ts": 1796945406.0
-      },
-      {
-        "title": "The Road Ahead for CEO Jensen Huang Will Likely Be a \"Roller-Coaster Ride.\" Here's What a $7,000 Investment in Nvidia Stock Could Be Worth in 1 Year, According to Wall Street.",
-        "url": "https://www.fool.com/investing/2026/12/10/the-road-ahead-for-ceo-jensen-huang-will-likely-be-a-roller-coaster-ride-here-s-what-a-usd7-000-investment-in-nvidia-stock-could-be-worth-in-1-year-according-to-wall-street/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 18:20 ET",
-        "pub_ts": 1796944801.0
       }
     ],
     "TSM": [
+      {
+        "title": "Pinnacle West: 3 Key Takeaways for Long-Term Investors",
+        "url": "https://www.fool.com/earnings/takeaways/2026/12/10/pinnacle-west-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 20:05 ET",
+        "pub_ts": 1796951101.0
+      },
       {
         "title": "SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers",
         "url": "https://finance.yahoo.com/m/fb0b38bf-8c37-340c-b360-5693ec734c70/spacex-gets-a-gift-as-tsmc.html?.tsrc=rss",
@@ -1038,13 +1045,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 12:12 ET",
         "pub_ts": 1796922735.0
-      },
-      {
-        "title": "TSMC's November sales slip from October, but Wedbush sees fourth-quarter growth on track",
-        "url": "https://www.proactiveinvestors.com/companies/news/1103335/tsmc-s-november-sales-slip-from-october-but-wedbush-sees-fourth-quarter-growth-on-track-1103335.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:20 ET",
-        "pub_ts": 1796916000.0
       }
     ],
     "AMD": [
@@ -1218,18 +1218,18 @@
         "pub_ts": 1796924733.0
       },
       {
+        "title": "Constellation Energy vs. GE Vernova: Which Energy Stock Comes Out Ahead?",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/10/constellation-energy-vs-ge-vernova-which-energy-stock-comes-out-ahead/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 19:54 ET",
+        "pub_ts": 1796950472.0
+      },
+      {
         "title": "Palantir CEO Alex Karp on AI's future",
         "url": "https://finance.yahoo.com/video/palantir-ceo-alex-karp-on-ais-future-221045532.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 17:10 ET",
         "pub_ts": 1796940645.0
-      },
-      {
-        "title": "Palantir CEO Alex Karp's latest AI offering fuels the open vs. closed model debate",
-        "url": "https://finance.yahoo.com/video/palantir-ceo-alex-karps-latest-ai-offering-fuels-the-open-vs-closed-model-debate-213220474.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 16:27 ET",
-        "pub_ts": 1796938058.0
       }
     ],
     "GOOGL": [
@@ -3519,28 +3519,28 @@
     "SMH": 1796950670.6587367,
     "KSTR": 1796950670.6587367,
     "TLT": 1796950670.6587367,
-    "SQQQ": 1796950183.360649,
-    "GLD": 1796950183.360649,
+    "SQQQ": 1796951890.3905509,
+    "GLD": 1796951890.3905509,
     "IGV": 1796951220.063137,
-    "SOXS": 1796950183.360649,
-    "VIXY": 1796950183.360649,
-    "NVDA": 1796950183.360649,
-    "TSM": 1796950183.360649,
-    "AMD": 1796950183.360649,
+    "SOXS": 1796951890.3905509,
+    "VIXY": 1796951890.3905509,
+    "NVDA": 1796951890.3905509,
+    "TSM": 1796951890.3905509,
+    "AMD": 1796951890.3905509,
     "AVGO": 1796950670.6587367,
-    "AMAT": 1796950183.360649,
+    "AMAT": 1796951890.3905509,
     "QCOM": 1796950841.580172,
-    "MSFT": 1796950183.360649,
-    "GOOGL": 1796950183.360649,
-    "ASML": 1796950183.360649,
+    "MSFT": 1796951890.3905509,
+    "GOOGL": 1796951890.3905509,
+    "ASML": 1796951890.3905509,
     "KOSPI": 1796951220.063137,
-    "META": 1796950183.360649,
-    "AAPL": 1796950183.360649,
-    "AMZN": 1796950183.360649,
-    "PLTR": 1796950183.360649,
-    "CRWV": 1796950183.360649,
+    "META": 1796951890.3905509,
+    "AAPL": 1796951890.3905509,
+    "AMZN": 1796951890.3905509,
+    "PLTR": 1796951890.3905509,
+    "CRWV": 1796951890.3905509,
     "NBIS": 1796950543.786967,
-    "NOW": 1796950183.360649,
+    "NOW": 1796951890.3905509,
     "BE": 1796950543.786967,
     "APLD": 1796950543.786967,
     "VST": 1796950543.786967,
@@ -3593,7 +3593,7 @@
     "TQQQ": 1796950543.786967,
     "SKHYNIX": 1796951220.063137,
     "SAMSUNG": 1796950670.6587367,
-    "AEHR": 1796950183.360649
+    "AEHR": 1796951890.3905509
   },
   "opex_shield": {
     "date": "2026-12-10",
