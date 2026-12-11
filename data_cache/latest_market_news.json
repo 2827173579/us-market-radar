@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796956576.567,
-  "updated_at_et": "12-10 21:36 ET",
-  "updated_at_kst": "11:36 KST",
+  "updated_at_ts": 1796956689.581,
+  "updated_at_et": "12-10 21:38 ET",
+  "updated_at_kst": "11:38 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -964,8 +964,8 @@
         "title": "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
         "url": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures-fall-after.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 20:51 ET",
-        "pub_ts": 1796953876.0
+        "time": "12-10 21:33 ET",
+        "pub_ts": 1796956436.0
       },
       {
         "title": "99% Upside for NVIDIA? Cantor Fitzgerald Thinks So, and Here’s How",
@@ -1331,6 +1331,13 @@
     ],
     "META": [
       {
+        "title": "Activists invoke new U.S. law to challenge Meta’s Louisiana data centre",
+        "url": "https://finance.yahoo.com/economy/policy/articles/activists-invoke-u-law-challenge-021909356.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 21:19 ET",
+        "pub_ts": 1796955549.0
+      },
+      {
         "title": "Meta's 2-for-1 Stock Split Arrives in January. Is It a Buy Before 2026 Is Over?",
         "url": "https://www.fool.com/investing/2026/12/10/meta-s-2-for-1-stock-split-arrives-in-january-is-it-a-buy-before-2026-is-over/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1357,13 +1364,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 13:35 ET",
         "pub_ts": 1796927700.0
-      },
-      {
-        "title": "Elon Musk sends a stark signal to Meta stock investors",
-        "url": "https://www.thestreet.com/investing/stocks/elon-musk-stark-signal-meta-stock-investors?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 13:33 ET",
-        "pub_ts": 1796927580.0
       }
     ],
     "AAPL": [
@@ -3505,28 +3505,28 @@
     "SMH": 1796955506.7832706,
     "KSTR": 1796955506.7832706,
     "TLT": 1796955506.7832706,
-    "SQQQ": 1796955184.373734,
-    "GLD": 1796955184.373734,
+    "SQQQ": 1796956689.5805986,
+    "GLD": 1796956689.5805986,
     "IGV": 1796956004.3002138,
-    "SOXS": 1796955184.373734,
-    "VIXY": 1796955184.373734,
-    "NVDA": 1796955184.373734,
-    "TSM": 1796955184.373734,
-    "AMD": 1796955184.373734,
+    "SOXS": 1796956689.5805986,
+    "VIXY": 1796956689.5805986,
+    "NVDA": 1796956689.5805986,
+    "TSM": 1796956689.5805986,
+    "AMD": 1796956689.5805986,
     "AVGO": 1796955506.7832706,
-    "AMAT": 1796955184.373734,
+    "AMAT": 1796956689.5805986,
     "QCOM": 1796955618.559339,
-    "MSFT": 1796955184.373734,
-    "GOOGL": 1796955184.373734,
-    "ASML": 1796955184.373734,
+    "MSFT": 1796956689.5805986,
+    "GOOGL": 1796956689.5805986,
+    "ASML": 1796956689.5805986,
     "KOSPI": 1796956004.3002138,
-    "META": 1796955184.373734,
-    "AAPL": 1796955184.373734,
-    "AMZN": 1796955184.373734,
-    "PLTR": 1796955184.373734,
-    "CRWV": 1796955184.373734,
+    "META": 1796956689.5805986,
+    "AAPL": 1796956689.5805986,
+    "AMZN": 1796956689.5805986,
+    "PLTR": 1796956689.5805986,
+    "CRWV": 1796956689.5805986,
     "NBIS": 1796955306.4939313,
-    "NOW": 1796955184.373734,
+    "NOW": 1796956689.5805986,
     "BE": 1796955306.4939313,
     "APLD": 1796955306.4939313,
     "VST": 1796955306.4939313,
@@ -3579,7 +3579,7 @@
     "TQQQ": 1796955306.4939313,
     "SKHYNIX": 1796956004.3002138,
     "SAMSUNG": 1796955506.7832706,
-    "AEHR": 1796955184.373734
+    "AEHR": 1796956689.5805986
   },
   "opex_shield": {
     "date": "2026-12-10",
