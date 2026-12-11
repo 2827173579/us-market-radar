@@ -383,9 +383,17 @@
     "2026-12-11:BLUE_BAND:SAMSUNG:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
       "ts": 1796948838.262303
+    },
+    "JIN10_FLASH:20261211082627967800": {
+      "device": "PC",
+      "ts": 1796948910.1856053
+    },
+    "2026-12-11:BLUE_BAND:KOSPI:BREAK_ABOVE_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796948987.7794397
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796948809.667473,
-  "updated_at": "2026-12-11T00:27:18.262375+00:00"
+  "last_heartbeat_ts": 1796948923.676926,
+  "updated_at": "2026-12-11T00:29:47.779506+00:00"
 }
