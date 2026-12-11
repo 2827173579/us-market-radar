@@ -325,3 +325,32 @@ def test_bare_apac_cn_etf_routes_to_tencent_qfq(monkeypatch) -> None:
         assert doc["meta"]["currency"] == "CNY"
         assert doc["meta"]["decimals"] == 3
         assert len(doc["bars"]) > 100
+
+
+def test_cn_v32b_strict_buy_trim_sell_order() -> None:
+    """验证 v3.2b 引擎主源与母仓镜像 SHA256 一致，且 A 股日线严格保持 BUY -> TRIM -> SELL 闭环无倒挂。"""
+    import hashlib
+    ws_dir = os.path.dirname(os.path.abspath(__file__))
+    root_eng = os.path.join(ws_dir, "zenoview_v2_engine.py")
+    web_eng = os.path.join(ws_dir, "web-terminal", "scripts", "zenoview_v2_engine.py")
+    h1 = hashlib.sha256(open(root_eng, "rb").read()).hexdigest()
+    h2 = hashlib.sha256(open(web_eng, "rb").read()).hexdigest()
+    assert h1 == h2, f"Engine mirror drift detected: {h1} != {h2}"
+
+    bench_df = _make_cn_df(days=280, start=3800.0, drift=0.0005)
+    df = _make_cn_df(days=280, start=1.200, drift=0.0020)
+    df.iloc[180:188, df.columns.get_loc("Close")] *= 1.16
+    df.iloc[180:188, df.columns.get_loc("High")] *= 1.18
+    df.iloc[180:188, df.columns.get_loc("Volume")] *= 3.5
+
+    res = compute_daily_indicators(df, spy_close=bench_df["Close"], include_bars=True, symbol="588200.SS")
+    assert res is not None
+    in_pos = False
+    for b in res["bars"]:
+        sig = b.get("signal")
+        if sig == "BUY":
+            in_pos = True
+        elif sig == "TRIM":
+            assert in_pos, f"TRIM before BUY detected on {b['time']}"
+        elif sig == "SELL":
+            in_pos = False
