@@ -2,22 +2,22 @@
   {
     "id": "DEF_FLIGHT_2026-12-10",
     "date_et": "2026-12-10",
-    "time": "12-10 20:50",
+    "time": "12-10 20:52",
     "category": "defensive_flight",
     "cat_label": "🚨 防御起飞",
     "level": "danger",
     "ticker": "DEFENSE",
     "name": "去杠杆风控",
     "cat": "系统警报",
-    "price": 7.4,
-    "pct_change": 7.4,
+    "price": 7.41,
+    "pct_change": 7.41,
     "title": "🚨 防御因子起飞 · 警惕机构盘中去杠杆踩踏 (+7.4%)",
     "desc": "防御避险资产(KO/PEP/MCD/LLY/TLT/GLD/VIXY)超额走强 +7.4%，科技成长显著弱势，机构正在盘中去杠杆避险，警惕踩踏风险！"
   },
   {
     "id": "TP_FLY_2026-12-10",
     "date_et": "2026-12-10",
-    "time": "12-10 20:50",
+    "time": "12-10 20:52",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
@@ -32,7 +32,7 @@
   {
     "id": "TP_MRNA_2026-12-10",
     "date_et": "2026-12-10",
-    "time": "12-10 20:50",
+    "time": "12-10 20:52",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
@@ -47,7 +47,7 @@
   {
     "id": "TP_VIXY_2026-12-10",
     "date_et": "2026-12-10",
-    "time": "12-10 20:50",
+    "time": "12-10 20:52",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
@@ -62,7 +62,7 @@
   {
     "id": "TP_SQQQ_2026-12-10",
     "date_et": "2026-12-10",
-    "time": "12-10 20:50",
+    "time": "12-10 20:52",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
@@ -77,7 +77,7 @@
   {
     "id": "TP_SOXS_2026-12-10",
     "date_et": "2026-12-10",
-    "time": "12-10 20:50",
+    "time": "12-10 20:52",
     "category": "take_profit",
     "cat_label": "🟣 冲顶减仓",
     "level": "purple",
@@ -92,15 +92,15 @@
   {
     "id": "WEATHER_暴雨空仓_2026-12-10",
     "date_et": "2026-12-10",
-    "time": "12-10 20:50",
+    "time": "12-10 20:52",
     "category": "macro_weather",
     "cat_label": "⛅ 宏观气象",
     "level": "info",
     "ticker": "SPY",
     "name": "美股大盘全景",
     "cat": "大盘气象",
-    "price": 724.75,
-    "pct_change": 0.05384265507822184,
+    "price": 703.42,
+    "pct_change": -2.9430838220075946,
     "title": "⛅ 宏观大盘司令塔：【暴雨空仓】",
     "desc": "科技基准与半导体共振破位下行，系统性流动性挤压，严禁盲目抄底。 ｜ 🚨 全市场系统性普跌预警（常规支撑S1/S2易失效·切勿盲目抄底） ｜ 🔴 真VIX期限倒挂刹车 (^VIX=26.2, 比值=1.01) ｜ 操盘军规：严格执行个股硬止损，碎股进攻全面暂停，保留充沛现金与防守底仓。 ｜ 🔄 风格主线：硬件休整、软件应用占优（严禁追高芯片，关注软件与高低切） ｜ 🚨 全市场系统性普跌预警：传统龙头与科技同步下杀，常规支撑(S1/S2)极易失效，严禁盲目抄底接飞刀！ ｜ 🔴 机构恐慌倒挂踩踏期：严禁左侧接飞刀，常规多头胜率锁死 <=48%"
   }
