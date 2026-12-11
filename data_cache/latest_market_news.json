@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796947148.156,
-  "updated_at_et": "12-10 18:59 ET",
-  "updated_at_kst": "08:59 KST",
+  "updated_at_ts": 1796947410.856,
+  "updated_at_et": "12-10 19:03 ET",
+  "updated_at_kst": "09:03 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,22 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211080053188800",
+      "title": "【韩国股指开盘跌近4%】 12月11日讯，韩国KOSPI指数开盘跌3.95%，三星电子跌…",
+      "summary": "【韩国股指开盘跌近4%】 12月11日讯，韩国KOSPI指数开盘跌3.95%，三星电子跌4.4%、海力士跌6%。日经225指数开盘下跌1.7%。隔夜美股三大股指均跌约3%。",
+      "keywords": [
+        "海力士",
+        "三星",
+        "KOSPI",
+        "美股"
+      ],
+      "pub_ts": 1796947253.0,
+      "time_et": "12-10 19:00 ET",
+      "time_bj": "08:00 BJ",
+      "time_kst": "09:00 KST",
+      "time_display": "19:00 ET / 08:00 BJ"
+    },
     {
       "id": "20261211075004212800",
       "title": "新闻交易员：市场怕的不是加息，而是美联储停不下来",
@@ -398,19 +414,6 @@
       "time_bj": "02:14 BJ",
       "time_kst": "03:14 KST",
       "time_display": "13:14 ET / 02:14 BJ"
-    },
-    {
-      "id": "20261211021122286800",
-      "title": "惠誉：预计2026年布伦特原油均价为90美元/桶，此前预期为87美元/桶。预计2027年…",
-      "summary": "惠誉：预计2026年布伦特原油均价为90美元/桶，此前预期为87美元/桶。预计2027年布伦特原油均价为80美元/桶，此前预期为70美元/桶。此外，小幅上调2028年布伦特原油价格预期。",
-      "keywords": [
-        "原油"
-      ],
-      "pub_ts": 1796926282.0,
-      "time_et": "12-10 13:11 ET",
-      "time_bj": "02:11 BJ",
-      "time_kst": "03:11 KST",
-      "time_display": "13:11 ET / 02:11 BJ"
     }
   ],
   "ticker_news": {
@@ -1600,6 +1603,13 @@
     ],
     "BE": [
       {
+        "title": "Bloom Energy (BE) Survey Finds More Than Half Of Firms Pursuing Onsite Power",
+        "url": "https://finance.yahoo.com/energy/articles/bloom-energy-survey-finds-more-232355394.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 18:23 ET",
+        "pub_ts": 1796945035.0
+      },
+      {
         "title": "2 Customers Made Up 69% of Bloom Energy's Revenue Last Quarter. Is That a Warning Sign or a Moat?",
         "url": "https://www.fool.com/investing/2026/12/10/2-customers-made-up-69-of-bloom-energys-revenue-last-quarter-is-that-a-warning-sign-or-a-moat/?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1626,13 +1636,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 13:57 ET",
         "pub_ts": 1796929041.0
-      },
-      {
-        "title": "SpaceX Sees “Line of Sight” to 10GW. Bloom Energy Has 4.3 Gigawatts Riding on It",
-        "url": "https://www.tikr.com/blog/spacex-sees-line-of-sight-to-10gw-bloom-energy-has-4-3-gigawatts-riding-on-it?ref=yahoofinance&tlnk=yf-261210-8699qcfw&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:07 ET",
-        "pub_ts": 1796915260.0
       }
     ],
     "APLD": [
@@ -2414,6 +2417,13 @@
     ],
     "CEG": [
       {
+        "title": "Prediction: 2 AI Power Stocks That Will Be Worth More at the End of 2027 Than They Are Today",
+        "url": "https://www.fool.com/investing/2026/12/10/prediction-2-ai-power-stocks-that-will-be-worth-more-at-the-end-of-2027-than-they-are-today/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 18:50 ET",
+        "pub_ts": 1796946602.0
+      },
+      {
         "title": "Do Long Term Nuclear Contracts Change The Bull Case For Constellation Energy Stock?",
         "url": "https://finance.yahoo.com/energy/articles/long-term-nuclear-contracts-change-171330233.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2440,13 +2450,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 08:01 ET",
         "pub_ts": 1796907711.0
-      },
-      {
-        "title": "Constellation Energy Corporation (CEG) Down 10.3% Since Last Earnings Report: Can It Rebound?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/constellation-energy-corporation-ceg-down-153006449.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 10:30 ET",
-        "pub_ts": 1796830206.0
       }
     ],
     "TSLA": [
@@ -3505,11 +3508,11 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796945804.4738128,
-    "IWM": 1796945804.4738128,
+    "DIA": 1796947410.8556542,
+    "IWM": 1796947410.8556542,
     "SOXX": 1796945883.791952,
-    "SPY": 1796945804.4738128,
-    "QQQ": 1796945804.4738128,
+    "SPY": 1796947410.8556542,
+    "QQQ": 1796947410.8556542,
     "KORU": 1796945883.791952,
     "SOXL": 1796945883.791952,
     "SMH": 1796945883.791952,
@@ -3535,21 +3538,21 @@
     "AMZN": 1796947076.790153,
     "PLTR": 1796947076.790153,
     "CRWV": 1796947076.790153,
-    "NBIS": 1796945804.4738128,
+    "NBIS": 1796947410.8556542,
     "NOW": 1796947076.790153,
-    "BE": 1796945804.4738128,
-    "APLD": 1796945804.4738128,
-    "VST": 1796945804.4738128,
-    "COHR": 1796945804.4738128,
-    "CRDO": 1796945804.4738128,
-    "MRVL": 1796945804.4738128,
-    "AXTI": 1796945804.4738128,
-    "AAOI": 1796945804.4738128,
-    "LITE": 1796945804.4738128,
-    "GLW": 1796945804.4738128,
+    "BE": 1796947410.8556542,
+    "APLD": 1796947410.8556542,
+    "VST": 1796947410.8556542,
+    "COHR": 1796947410.8556542,
+    "CRDO": 1796947410.8556542,
+    "MRVL": 1796947410.8556542,
+    "AXTI": 1796947410.8556542,
+    "AAOI": 1796947410.8556542,
+    "LITE": 1796947410.8556542,
+    "GLW": 1796947410.8556542,
     "ASTS": 1796946124.68804,
-    "FN": 1796945804.4738128,
-    "SPCX": 1796945804.4738128,
+    "FN": 1796947410.8556542,
+    "SPCX": 1796947410.8556542,
     "RKLB": 1796946431.6630979,
     "FLY": 1796946431.6630979,
     "LUNR": 1796946431.6630979,
@@ -3557,19 +3560,19 @@
     "KO": 1796946431.6630979,
     "INTC": 1796946431.6630979,
     "AXP": 1796946431.6630979,
-    "VRT": 1796945804.4738128,
-    "DELL": 1796945804.4738128,
-    "CEG": 1796945804.4738128,
-    "TSLA": 1796945804.4738128,
+    "VRT": 1796947410.8556542,
+    "DELL": 1796947410.8556542,
+    "CEG": 1796947410.8556542,
+    "TSLA": 1796947410.8556542,
     "HPE": 1796946431.6630979,
     "OKLO": 1796946431.6630979,
     "FPS": 1796946431.6630979,
     "MU": 1796946431.6630979,
     "SKHY": 1796946431.6630979,
     "WDC": 1796946539.1901555,
-    "STX": 1796945804.4738128,
+    "STX": 1796947410.8556542,
     "MSTR": 1796945883.791952,
-    "SNDK": 1796945804.4738128,
+    "SNDK": 1796947410.8556542,
     "CRWD": 1796945883.791952,
     "BTC-USD": 1796945883.791952,
     "COIN": 1796945883.791952,
@@ -3586,7 +3589,7 @@
     "CAT": 1796946124.68804,
     "ANT": 1796946124.68804,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796945804.4738128,
+    "TQQQ": 1796947410.8556542,
     "SKHYNIX": 1796946539.1901555,
     "SAMSUNG": 1796945883.791952,
     "AEHR": 1796947076.790153

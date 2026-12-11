@@ -22,7 +22,7 @@
     },
     "2026-12-10:XAUUSD:5M_ENTRY": {
       "device": "PC",
-      "ts": 1796929731.066328
+      "ts": 1796947456.0329597
     },
     "2026-12-10:DEFENSIVE_FLIGHT:danger:SEVERE:+5.6": {
       "device": "PC",
@@ -307,9 +307,29 @@
     "2026-12-10:DEFENSIVE_FLIGHT:neutral:NONE:+0.4": {
       "device": "PC",
       "ts": 1796947012.776074
+    },
+    "2026-12-11:BLUE_BAND:BTC-USD:RECLAIM_ABOVE_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796947458.8375885
+    },
+    "JIN10_FLASH:20261211080053188800": {
+      "device": "PC",
+      "ts": 1796947460.0721834
+    },
+    "2026-12-11:SR_ANCHOR:XAUUSD:S2:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796947460.85343
+    },
+    "2026-12-11:SR_ANCHOR:XAUUSD:S1:CONFIRMED_BREAK_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796947461.5047402
+    },
+    "2026-12-11:SR_ANCHOR:BTC-USD:S1:CONFIRMED_BREAK_SUPPORT": {
+      "device": "SR_SENTINEL",
+      "ts": 1796947462.5661163
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796947106.4494548,
-  "updated_at": "2026-12-10T23:58:26.449512+00:00"
+  "last_heartbeat_ts": 1796947173.0564072,
+  "updated_at": "2026-12-11T00:04:22.566180+00:00"
 }
