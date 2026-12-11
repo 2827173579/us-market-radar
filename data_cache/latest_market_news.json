@@ -1,48 +1,101 @@
 {
-  "updated_at_ts": 1796953427.367,
-  "updated_at_et": "12-10 20:43 ET",
-  "updated_at_kst": "10:43 KST",
+  "updated_at_ts": 1796953513.488,
+  "updated_at_et": "12-10 20:45 ET",
+  "updated_at_kst": "10:45 KST",
   "macro_calendar": [
     {
-      "event_id": "1599971",
-      "name": "美国11月核心CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI m/m",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "2.9%",
-      "actual": "2.9%",
-      "unit": "%",
-      "status": "released",
+      "previous": "0.3%",
+      "forecast": "0.2%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     },
     {
-      "event_id": "1599970",
-      "name": "美国11月CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI y/y",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "3.7%",
-      "actual": "3.7%",
-      "unit": "%",
-      "status": "released",
+      "previous": "2.6%",
+      "forecast": "2.9%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI m/m",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "0.4%",
+      "forecast": "-0.1%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI y/y",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "3.7%",
+      "forecast": "3.7%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211094344057800",
+      "title": "黄仁勋承诺收紧AI芯片管控：拟保留整套系统所有权，追踪最终用户",
+      "summary": "英伟达拟保留海外区域云服务系统所有权、追踪设备位置和最终用户，以遏制芯片转运；与此同时，黄仁勋周四在国会听证中仍未消除议员对安全许可及供应链监管的质疑。点击查看",
+      "keywords": [
+        "芯片",
+        "英伟达",
+        "AI"
+      ],
+      "pub_ts": 1796953424.0,
+      "time_et": "12-10 20:43 ET",
+      "time_bj": "09:43 BJ",
+      "time_kst": "10:43 KST",
+      "time_display": "20:43 ET / 09:43 BJ"
+    },
     {
       "id": "20261211093418385800",
       "title": "创业板指跌超3%，深成指跌2.15%，沪指跌1.2%。CPO、存储芯片、光纤概念跌幅居前…",
@@ -396,21 +449,6 @@
       "time_bj": "05:02 BJ",
       "time_kst": "06:02 KST",
       "time_display": "16:02 ET / 05:02 BJ"
-    },
-    {
-      "id": "20261211042953886800",
-      "title": "道指扩大跌幅至3%，标普500指数跌2.8%，纳指跌2.9%。",
-      "summary": "道指扩大跌幅至3%，标普500指数跌2.8%，纳指跌2.9%。",
-      "keywords": [
-        "标普",
-        "纳指",
-        "道指"
-      ],
-      "pub_ts": 1796934593.0,
-      "time_et": "12-10 15:29 ET",
-      "time_bj": "04:29 BJ",
-      "time_kst": "05:29 KST",
-      "time_display": "15:29 ET / 04:29 BJ"
     }
   ],
   "ticker_news": {
@@ -3606,10 +3644,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
-    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
-    "event_name": "美国11月核心CPI同比",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Core CPI m/m",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
