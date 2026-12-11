@@ -338,7 +338,7 @@
     },
     "2026-12-11:SR_ANCHOR:SAMSUNG:S2:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
-      "ts": 1796948109.4926925
+      "ts": 1796952214.7934196
     },
     "2026-12-10:XAUUSD/PEP:5M_ENTRY": {
       "device": "PC",
@@ -390,11 +390,11 @@
     },
     "2026-12-11:BLUE_BAND:KOSPI:BREAK_ABOVE_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796951278.1693594
+      "ts": 1796952260.587141
     },
     "2026-12-11:BLUE_BAND:KOSPI:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796951194.0611706
+      "ts": 1796952274.7587113
     },
     "JIN10_FLASH:20261211083133601800": {
       "device": "PC",
@@ -450,6 +450,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796952090.3883667,
-  "updated_at": "2026-12-11T01:21:30.388412+00:00"
+  "last_heartbeat_ts": 1796952205.6659389,
+  "updated_at": "2026-12-11T01:24:34.758756+00:00"
 }
