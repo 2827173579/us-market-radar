@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796962204.766,
-  "updated_at_et": "12-10 23:10 ET",
-  "updated_at_kst": "13:10 KST",
+  "updated_at_ts": 1796962325.002,
+  "updated_at_et": "12-10 23:12 ET",
+  "updated_at_kst": "13:12 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211121013858800",
+      "title": "资深交易员警惕两大市场异动｜MarketTalk",
+      "summary": "美元空头恐遭逼仓，白银警惕反向信号！资深交易员拆解加息后的市场变局，点击查看三分钟电报...",
+      "keywords": [
+        "加息"
+      ],
+      "pub_ts": 1796962213.0,
+      "time_et": "12-10 23:10 ET",
+      "time_bj": "12:10 BJ",
+      "time_kst": "13:10 KST",
+      "time_display": "23:10 ET / 12:10 BJ"
+    },
     {
       "id": "20261211120112740800",
       "title": "WTI原油跌破80美元/桶，日内跌1.67%。",
@@ -387,19 +400,6 @@
       "time_bj": "08:26 BJ",
       "time_kst": "09:26 KST",
       "time_display": "19:26 ET / 08:26 BJ"
-    },
-    {
-      "id": "20261211081509417800",
-      "title": "美元强势反扑，日元跌势难止！日本央行下周加息也未必救得了汇率？",
-      "summary": "日美利差扩大预期重新压制日元。市场已几乎完全消化日本央行下周加息，但投资者更关注持续紧缩的信号，否则日元可能进一步跌向163，日本干预风险也将上升。点击查看",
-      "keywords": [
-        "加息"
-      ],
-      "pub_ts": 1796948109.0,
-      "time_et": "12-10 19:15 ET",
-      "time_bj": "08:15 BJ",
-      "time_kst": "09:15 KST",
-      "time_display": "19:15 ET / 08:15 BJ"
     }
   ],
   "ticker_news": {
@@ -2625,6 +2625,13 @@
     ],
     "SKHY": [
       {
+        "title": "Asia stocks tumble as AI funding fears hammer chipmakers",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-tumble-ai-funding-034638381.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 22:46 ET",
+        "pub_ts": 1796960798.0
+      },
+      {
         "title": "SK Hynix Sinks 7%, GE Vernova Down 7% as AI Financing Fears and YMTC Expansion Hit Memory",
         "url": "https://www.tikr.com/blog/sk-hynix-sinks-7-ge-vernova-down-7-as-ai-financing-fears-and-ymtc-expansion-hit-memory?ref=yahoofinance&tlnk=yf-261210-xhfv34gx&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2651,13 +2658,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 19:15 ET",
         "pub_ts": 1796861735.0
-      },
-      {
-        "title": "Applied Materials vs. SK Hynix: Which Tech Stock Is a Better Buy for 2027?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/09/applied-materials-vs-sk-hynix-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 16:50 ET",
-        "pub_ts": 1796853002.0
       }
     ],
     "WDC": [
@@ -3506,7 +3506,7 @@
     "TLT": 1796961895.7837222,
     "SQQQ": 1796961416.8694327,
     "GLD": 1796961416.8694327,
-    "IGV": 1796960732.0015247,
+    "IGV": 1796962325.0015752,
     "SOXS": 1796961416.8694327,
     "VIXY": 1796961416.8694327,
     "NVDA": 1796961416.8694327,
@@ -3518,7 +3518,7 @@
     "MSFT": 1796961416.8694327,
     "GOOGL": 1796961416.8694327,
     "ASML": 1796961416.8694327,
-    "KOSPI": 1796960732.0015247,
+    "KOSPI": 1796962325.0015752,
     "META": 1796961416.8694327,
     "AAPL": 1796961416.8694327,
     "AMZN": 1796961416.8694327,
@@ -3539,23 +3539,23 @@
     "ASTS": 1796961895.7837222,
     "FN": 1796961609.4615612,
     "SPCX": 1796961609.4615612,
-    "RKLB": 1796960732.0015247,
-    "FLY": 1796960732.0015247,
-    "LUNR": 1796960732.0015247,
+    "RKLB": 1796962325.0015752,
+    "FLY": 1796962325.0015752,
+    "LUNR": 1796962325.0015752,
     "NASA": 1796961895.7837222,
-    "KO": 1796960732.0015247,
-    "INTC": 1796960732.0015247,
-    "AXP": 1796960732.0015247,
+    "KO": 1796962325.0015752,
+    "INTC": 1796962325.0015752,
+    "AXP": 1796962325.0015752,
     "VRT": 1796961609.4615612,
     "DELL": 1796961609.4615612,
     "CEG": 1796961609.4615612,
     "TSLA": 1796961609.4615612,
-    "HPE": 1796960732.0015247,
-    "OKLO": 1796960732.0015247,
-    "FPS": 1796960732.0015247,
-    "MU": 1796960732.0015247,
-    "SKHY": 1796960732.0015247,
-    "WDC": 1796960732.0015247,
+    "HPE": 1796962325.0015752,
+    "OKLO": 1796962325.0015752,
+    "FPS": 1796962325.0015752,
+    "MU": 1796962325.0015752,
+    "SKHY": 1796962325.0015752,
+    "WDC": 1796962325.0015752,
     "STX": 1796961609.4615612,
     "MSTR": 1796961895.7837222,
     "SNDK": 1796961609.4615612,
@@ -3576,7 +3576,7 @@
     "ANT": 1796962007.6768045,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796961609.4615612,
-    "SKHYNIX": 1796960732.0015247,
+    "SKHYNIX": 1796962325.0015752,
     "SAMSUNG": 1796961895.7837222,
     "AEHR": 1796961416.8694327
   },
