@@ -351,9 +351,17 @@
     "2026-12-11:SR_ANCHOR:KOSPI:S1:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
       "ts": 1796948147.9766748
+    },
+    "2026-12-11:BLUE_BAND:SKHYNIX:RECLAIM_ABOVE_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796948226.674521
+    },
+    "2026-12-11:BLUE_BAND:SKHYNIX:BREAK_BELOW_LOWER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796948231.1852367
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796947826.1305618,
-  "updated_at": "2026-12-11T00:15:47.976722+00:00"
+  "last_heartbeat_ts": 1796948164.4664028,
+  "updated_at": "2026-12-11T00:17:11.185282+00:00"
 }
