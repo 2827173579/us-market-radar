@@ -1,86 +1,62 @@
 {
-  "updated_at_ts": 1796955184.374,
-  "updated_at_et": "12-10 21:13 ET",
-  "updated_at_kst": "11:13 KST",
+  "updated_at_ts": 1796955306.494,
+  "updated_at_et": "12-10 21:15 ET",
+  "updated_at_kst": "11:15 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI m/m",
-      "country": "USD",
+      "event_id": "1599971",
+      "name": "美国11月核心CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.3%",
-      "forecast": "0.2%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "2.6%",
+      "previous": "待公布",
       "forecast": "2.9%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "actual": "2.9%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "wscn"
     },
     {
-      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI m/m",
-      "country": "USD",
+      "event_id": "1599970",
+      "name": "美国11月CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.4%",
-      "forecast": "-0.1%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "3.7%",
+      "previous": "待公布",
       "forecast": "3.7%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "actual": "3.7%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211101250855800",
+      "title": "美元豪取七周连涨，逼近特朗普胜选后的纪录！德银却警告反转风险",
+      "summary": "美国货币政策预期转鹰，加上AI投资持续吸引全球资本，美元迎来强劲上涨行情。但德银警告，一旦AI投资热潮逆转，美元或面临比互联网泡沫破裂时期更迅速的调整。点击查看",
+      "keywords": [
+        "特朗普",
+        "AI"
+      ],
+      "pub_ts": 1796955170.0,
+      "time_et": "12-10 21:12 ET",
+      "time_bj": "10:12 BJ",
+      "time_kst": "11:12 KST",
+      "time_display": "21:12 ET / 10:12 BJ"
+    },
     {
       "id": "20261211100057579800",
       "title": "台湾加权指数跌幅一度扩大至超5%，台股台积电下跌5%，鸿海科技下跌2.6%，联发科跌6.…",
@@ -430,20 +406,6 @@
       "time_bj": "06:18 BJ",
       "time_kst": "07:18 KST",
       "time_display": "17:18 ET / 06:18 BJ"
-    },
-    {
-      "id": "20261211060931279800",
-      "title": "冲突情况： 1. 特朗普拒绝从中东撤军，称美国正赢得对伊战争。 2. 伊朗革命卫队声称缴…",
-      "summary": "冲突情况： 1. 特朗普拒绝从中东撤军，称美国正赢得对伊战争。 2. 伊朗革命卫队声称缴获第三艘美军无人潜航器。 3. 据伊媒：伊朗在海峡上空成功击落了美国MQM-170无人机。 4. 胡塞武装军事发言人：我们的武装部队成功打击了位于吉赞萨姆塔地区的第十一旅营地。打击精准直接，造成沙特敌方军官和士兵大量死伤。 和平谈判： 1. 特朗普：我也想对伊朗友善 但有时友善并不管用。 其他情况： 1. 以色列新一届政府宣誓就职 埃森科特出任总理。 2. 埃森科特：将阻止伊朗获得核武器。 3. 内塔尼亚胡：我将继续支持推翻伊朗的任务。 4. 美媒曝美军高层曾警告对伊开战缺乏充分规划。 5. 伊朗外长：伊拉克库区保证绝不允许任何威胁伊朗的行动从当地发起。 6. 欧盟成员国同意将三名伊朗人和一个实体列入制裁名单，原因是针对法国超市的网络攻击。",
-      "keywords": [
-        "特朗普",
-        "中东"
-      ],
-      "pub_ts": 1796940571.0,
-      "time_et": "12-10 17:09 ET",
-      "time_bj": "06:09 BJ",
-      "time_kst": "07:09 KST",
-      "time_display": "17:09 ET / 06:09 BJ"
     }
   ],
   "ticker_news": {
@@ -1566,6 +1528,13 @@
         "pub_ts": 1796918590.0
       },
       {
+        "title": "Jim Cramer: Neoclouds Are “the Most Endangered” in AI. CoreWeave and Nebius Have Nowhere to Hide",
+        "url": "https://www.tikr.com/blog/jim-cramer-neoclouds-are-the-most-endangered-in-ai-coreweave-and-nebius-have-nowhere-to-hide?ref=yahoofinance&tlnk=yf-261210-g8498vv9&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 20:45 ET",
+        "pub_ts": 1796953525.0
+      },
+      {
         "title": "Vertiv Sinks 8%, Nebius Down as Nvidia Warns of Delays at AI Data Center Builders",
         "url": "https://www.tikr.com/blog/vertiv-sinks-8-nebius-down-as-nvidia-warns-of-delays-at-ai-data-center-builders?ref=yahoofinance&tlnk=yf-261210-4f223mpc&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1585,13 +1554,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 16:08 ET",
         "pub_ts": 1796936933.0
-      },
-      {
-        "title": "CoreWeave, Nebius and Iren Shares Fall as Nvidia Flags Neocloud Risks",
-        "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-nebius-iren-shares-fall-203527234.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 15:35 ET",
-        "pub_ts": 1796934927.0
       }
     ],
     "NOW": [
@@ -2077,6 +2039,13 @@
     ],
     "SPCX": [
       {
+        "title": "Musk Says Tesla Is Worth “1,000 Times” Its IPO Value. With the SpaceX Deal Dead, Here’s What It Must Earn",
+        "url": "https://www.tikr.com/blog/musk-says-tesla-is-worth-1000-times-its-ipo-value-with-the-spacex-deal-dead-heres-what-it-must-earn?ref=yahoofinance&tlnk=yf-261210-5382fxj9&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 20:47 ET",
+        "pub_ts": 1796953624.0
+      },
+      {
         "title": "AT&T CEO Says Elon Musk Will Be ‘Very Aggressive’ in Taking on Telecom Giants, Bets on Fiber to Give His Company an Edge Over Starlink",
         "url": "https://finance.yahoo.com/technology/articles/t-ceo-says-elon-musk-003007704.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2103,13 +2072,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 16:39 ET",
         "pub_ts": 1796938761.0
-      },
-      {
-        "title": "Musk Hoped to Give Kids Their First SpaceX Shares “Within a Week or So.” The Clock Runs Out Sunday",
-        "url": "https://www.tikr.com/blog/musk-hoped-to-give-kids-their-first-spacex-shares-within-a-week-or-so-the-clock-runs-out-sunday?ref=yahoofinance&tlnk=yf-261210-9qqp33j6&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 16:38 ET",
-        "pub_ts": 1796938696.0
       }
     ],
     "RKLB": [
@@ -2484,6 +2446,13 @@
     ],
     "TSLA": [
       {
+        "title": "Musk Says Tesla Is Worth “1,000 Times” Its IPO Value. With the SpaceX Deal Dead, Here’s What It Must Earn",
+        "url": "https://www.tikr.com/blog/musk-says-tesla-is-worth-1000-times-its-ipo-value-with-the-spacex-deal-dead-heres-what-it-must-earn?ref=yahoofinance&tlnk=yf-261210-5382fxj9&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 20:47 ET",
+        "pub_ts": 1796953624.0
+      },
+      {
         "title": "Gary Black Cites Warren Buffett Advice to Explain Tesla-SpaceX Merger Failure, Rejects Musk ‘Hater’ Label: ‘I Can’t Make the Math Work’",
         "url": "https://finance.yahoo.com/markets/stocks/articles/gary-black-cites-warren-buffett-233013028.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2510,13 +2479,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 17:41 ET",
         "pub_ts": 1796942460.0
-      },
-      {
-        "title": "SpaceX and Tesla Just Scrapped Their Merger. Why I Wouldn't Buy Either Stock Right Now.",
-        "url": "https://www.fool.com/investing/2026/12/10/spacex-and-tesla-just-scrapped-their-merger-why-i-wouldnt-buy-either-stock-right-now/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 16:39 ET",
-        "pub_ts": 1796938761.0
       }
     ],
     "HPE": [
@@ -2817,6 +2779,13 @@
     ],
     "SNDK": [
       {
+        "title": "SNDK Stock Extends Slide Overnight: SanDisk’s Consumer Demand Outlook Turns Cautious, CEO Says Growth Has ‘Turned Around’",
+        "url": "https://stocktwits.com/news-articles/markets/equity/sndk-stock-extends-slide-overnight-san-disk-s-consumer-demand-outlook-turns-cautious-ceo-says-growth-has-turned-around/cN5FtkZR9U0?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 20:50 ET",
+        "pub_ts": 1796953830.0
+      },
+      {
         "title": "Western Digital Falls 5%, Sandisk Down 7% as AI Financing Fears and Hawkish Fed Hit Storage",
         "url": "https://www.tikr.com/blog/western-digital-falls-5-sandisk-down-7-as-ai-financing-fears-and-hawkish-fed-hit-storage?ref=yahoofinance&tlnk=yf-261210-mmh463v3&.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2843,13 +2812,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 12:02 ET",
         "pub_ts": 1796922160.0
-      },
-      {
-        "title": "Sandisk Sinks 5% on YMTC Expansion Report as SemiAnalysis Sees NAND Peaking “Earlier Than DRAM”",
-        "url": "https://www.tikr.com/blog/sandisk-sinks-5-on-ymtc-expansion-report-as-semianalysis-sees-nand-peaking-earlier-than-dram?ref=yahoofinance&tlnk=yf-261210-pqx4vhjp&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 11:52 ET",
-        "pub_ts": 1796921548.0
       }
     ],
     "CRWD": [
@@ -3538,11 +3500,11 @@
     ]
   },
   "ticker_news_ts": {
-    "DIA": 1796953773.1736653,
-    "IWM": 1796953773.1736653,
+    "DIA": 1796955306.4939313,
+    "IWM": 1796955306.4939313,
     "SOXX": 1796953895.2909927,
-    "SPY": 1796953773.1736653,
-    "QQQ": 1796953773.1736653,
+    "SPY": 1796955306.4939313,
+    "QQQ": 1796955306.4939313,
     "KORU": 1796953895.2909927,
     "SOXL": 1796953895.2909927,
     "SMH": 1796953895.2909927,
@@ -3568,21 +3530,21 @@
     "AMZN": 1796955184.373734,
     "PLTR": 1796955184.373734,
     "CRWV": 1796955184.373734,
-    "NBIS": 1796953773.1736653,
+    "NBIS": 1796955306.4939313,
     "NOW": 1796955184.373734,
-    "BE": 1796953773.1736653,
-    "APLD": 1796953773.1736653,
-    "VST": 1796953773.1736653,
-    "COHR": 1796953773.1736653,
-    "CRDO": 1796953773.1736653,
-    "MRVL": 1796953773.1736653,
-    "AXTI": 1796953773.1736653,
-    "AAOI": 1796953773.1736653,
-    "LITE": 1796953773.1736653,
-    "GLW": 1796953773.1736653,
+    "BE": 1796955306.4939313,
+    "APLD": 1796955306.4939313,
+    "VST": 1796955306.4939313,
+    "COHR": 1796955306.4939313,
+    "CRDO": 1796955306.4939313,
+    "MRVL": 1796955306.4939313,
+    "AXTI": 1796955306.4939313,
+    "AAOI": 1796955306.4939313,
+    "LITE": 1796955306.4939313,
+    "GLW": 1796955306.4939313,
     "ASTS": 1796954065.6843038,
-    "FN": 1796953773.1736653,
-    "SPCX": 1796953773.1736653,
+    "FN": 1796955306.4939313,
+    "SPCX": 1796955306.4939313,
     "RKLB": 1796954380.6733394,
     "FLY": 1796954380.6733394,
     "LUNR": 1796954380.6733394,
@@ -3590,19 +3552,19 @@
     "KO": 1796954380.6733394,
     "INTC": 1796954380.6733394,
     "AXP": 1796954380.6733394,
-    "VRT": 1796953773.1736653,
-    "DELL": 1796953773.1736653,
-    "CEG": 1796953773.1736653,
-    "TSLA": 1796953773.1736653,
+    "VRT": 1796955306.4939313,
+    "DELL": 1796955306.4939313,
+    "CEG": 1796955306.4939313,
+    "TSLA": 1796955306.4939313,
     "HPE": 1796954380.6733394,
     "OKLO": 1796954380.6733394,
     "FPS": 1796954380.6733394,
     "MU": 1796954380.6733394,
     "SKHY": 1796954380.6733394,
     "WDC": 1796954380.6733394,
-    "STX": 1796953773.1736653,
+    "STX": 1796955306.4939313,
     "MSTR": 1796953895.2909927,
-    "SNDK": 1796953773.1736653,
+    "SNDK": 1796955306.4939313,
     "CRWD": 1796953895.2909927,
     "BTC-USD": 1796953895.2909927,
     "COIN": 1796953895.2909927,
@@ -3619,7 +3581,7 @@
     "CAT": 1796954065.6843038,
     "ANT": 1796954065.6843038,
     "XAUUSD": 1796479837.3760452,
-    "TQQQ": 1796953773.1736653,
+    "TQQQ": 1796955306.4939313,
     "SKHYNIX": 1796954380.6733394,
     "SAMSUNG": 1796953895.2909927,
     "AEHR": 1796955184.373734
@@ -3639,10 +3601,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Core CPI m/m",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
+    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
+    "event_name": "美国11月核心CPI同比",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
