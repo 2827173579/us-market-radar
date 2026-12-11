@@ -1,45 +1,83 @@
 {
-  "updated_at_ts": 1796954809.68,
-  "updated_at_et": "12-10 21:06 ET",
-  "updated_at_kst": "11:06 KST",
+  "updated_at_ts": 1796955184.374,
+  "updated_at_et": "12-10 21:13 ET",
+  "updated_at_kst": "11:13 KST",
   "macro_calendar": [
     {
-      "event_id": "1599971",
-      "name": "美国11月核心CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI m/m",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "2.9%",
-      "actual": "2.9%",
-      "unit": "%",
-      "status": "released",
+      "previous": "0.3%",
+      "forecast": "0.2%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     },
     {
-      "event_id": "1599970",
-      "name": "美国11月CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI y/y",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "3.7%",
-      "actual": "3.7%",
-      "unit": "%",
-      "status": "released",
+      "previous": "2.6%",
+      "forecast": "2.9%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI m/m",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "0.4%",
+      "forecast": "-0.1%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI y/y",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "3.7%",
+      "forecast": "3.7%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
@@ -969,8 +1007,15 @@
         "title": "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
         "url": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures-fall-after.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 20:38 ET",
-        "pub_ts": 1796953138.0
+        "time": "12-10 20:51 ET",
+        "pub_ts": 1796953876.0
+      },
+      {
+        "title": "99% Upside for NVIDIA? Cantor Fitzgerald Thinks So, and Here’s How",
+        "url": "https://www.tikr.com/blog/99-upside-for-nvidia-cantor-fitzgerald-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261210-pmqmmcfw&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 20:44 ET",
+        "pub_ts": 1796953495.0
       },
       {
         "title": "Millions of Retirees Will See a $1,570 Trump Bump-Driven Increase to Their Social Security Benefits in 2027",
@@ -992,13 +1037,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 19:55 ET",
         "pub_ts": 1796950542.0
-      },
-      {
-        "title": "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-dip-as-risks-around-ai-funding-emerge-amid-bets-for-more-rate-hikes-nvda-afrm-hims-cat-in-focus/cN5FqyUR9Ua?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 19:12 ET",
-        "pub_ts": 1796947945.0
       }
     ],
     "TSM": [
@@ -1484,6 +1522,13 @@
     ],
     "CRWV": [
       {
+        "title": "Jim Cramer: Neoclouds Are “the Most Endangered” in AI. CoreWeave and Nebius Have Nowhere to Hide",
+        "url": "https://www.tikr.com/blog/jim-cramer-neoclouds-are-the-most-endangered-in-ai-coreweave-and-nebius-have-nowhere-to-hide?ref=yahoofinance&tlnk=yf-261210-g8498vv9&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 20:45 ET",
+        "pub_ts": 1796953525.0
+      },
+      {
         "title": "Nvidia sends warning on CoreWeave stock after Bank of America nod",
         "url": "https://www.thestreet.com/investing/stocks/nvidia-sends-warning-on-coreweave-stock-after-bank-of-america-nod?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -1510,13 +1555,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 15:16 ET",
         "pub_ts": 1796933769.0
-      },
-      {
-        "title": "Elon Musk Just Warned That AI Data Center Money Is Running Out. Are Nebius and CoreWeave Stocks in Trouble?",
-        "url": "https://www.fool.com/investing/2026/12/10/elon-musk-just-warned-that-ai-data-center-money-is-running-out-are-nebius-and-coreweave-stocks-in-trouble/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 14:22 ET",
-        "pub_ts": 1796930559.0
       }
     ],
     "NBIS": [
@@ -3510,28 +3548,28 @@
     "SMH": 1796953895.2909927,
     "KSTR": 1796953895.2909927,
     "TLT": 1796953895.2909927,
-    "SQQQ": 1796953427.367026,
-    "GLD": 1796953427.367026,
+    "SQQQ": 1796955184.373734,
+    "GLD": 1796955184.373734,
     "IGV": 1796954380.6733394,
-    "SOXS": 1796953427.367026,
-    "VIXY": 1796953427.367026,
-    "NVDA": 1796953427.367026,
-    "TSM": 1796953427.367026,
-    "AMD": 1796953427.367026,
+    "SOXS": 1796955184.373734,
+    "VIXY": 1796955184.373734,
+    "NVDA": 1796955184.373734,
+    "TSM": 1796955184.373734,
+    "AMD": 1796955184.373734,
     "AVGO": 1796953895.2909927,
-    "AMAT": 1796953427.367026,
+    "AMAT": 1796955184.373734,
     "QCOM": 1796954065.6843038,
-    "MSFT": 1796953427.367026,
-    "GOOGL": 1796953427.367026,
-    "ASML": 1796953427.367026,
+    "MSFT": 1796955184.373734,
+    "GOOGL": 1796955184.373734,
+    "ASML": 1796955184.373734,
     "KOSPI": 1796954380.6733394,
-    "META": 1796953427.367026,
-    "AAPL": 1796953427.367026,
-    "AMZN": 1796953427.367026,
-    "PLTR": 1796953427.367026,
-    "CRWV": 1796953427.367026,
+    "META": 1796955184.373734,
+    "AAPL": 1796955184.373734,
+    "AMZN": 1796955184.373734,
+    "PLTR": 1796955184.373734,
+    "CRWV": 1796955184.373734,
     "NBIS": 1796953773.1736653,
-    "NOW": 1796953427.367026,
+    "NOW": 1796955184.373734,
     "BE": 1796953773.1736653,
     "APLD": 1796953773.1736653,
     "VST": 1796953773.1736653,
@@ -3584,7 +3622,7 @@
     "TQQQ": 1796953773.1736653,
     "SKHYNIX": 1796954380.6733394,
     "SAMSUNG": 1796953895.2909927,
-    "AEHR": 1796953427.367026
+    "AEHR": 1796955184.373734
   },
   "opex_shield": {
     "date": "2026-12-10",
@@ -3601,10 +3639,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
-    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
-    "event_name": "美国11月核心CPI同比",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Core CPI m/m",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
