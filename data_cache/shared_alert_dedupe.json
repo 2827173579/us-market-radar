@@ -399,9 +399,17 @@
     "JIN10_FLASH:20261211083133601800": {
       "device": "PC",
       "ts": 1796949361.8594384
+    },
+    "2026-12-11:BLUE_BAND:SAMSUNG:BREAK_ABOVE_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796949696.1423836
+    },
+    "2026-12-11:BLUE_BAND:SAMSUNG:FALL_BELOW_UPPER": {
+      "device": "BAND_SENTINEL",
+      "ts": 1796949710.8562071
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796949566.9849648,
-  "updated_at": "2026-12-11T00:39:26.985123+00:00"
+  "last_heartbeat_ts": 1796949649.3732057,
+  "updated_at": "2026-12-11T00:41:50.856254+00:00"
 }
