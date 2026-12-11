@@ -407,9 +407,13 @@
     "2026-12-11:BLUE_BAND:SAMSUNG:FALL_BELOW_UPPER": {
       "device": "BAND_SENTINEL",
       "ts": 1796949710.8562071
+    },
+    "JIN10_FLASH:20261211084455626800": {
+      "device": "PC",
+      "ts": 1796950007.855749
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796949722.0609066,
-  "updated_at": "2026-12-11T00:42:02.060959+00:00"
+  "last_heartbeat_ts": 1796950018.289401,
+  "updated_at": "2026-12-11T00:46:58.289462+00:00"
 }
