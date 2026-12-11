@@ -374,7 +374,7 @@
     },
     "2026-12-11:BLUE_BAND:SAMSUNG:BREAK_BELOW_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796963105.9573953
+      "ts": 1796964232.7572088
     },
     "2026-12-11:SR_ANCHOR:SKHYNIX:S2:CONFIRMED_BREAK_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -574,6 +574,6 @@
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796964039.5687196,
-  "updated_at": "2026-12-11T04:40:39.568764+00:00"
+  "last_heartbeat_ts": 1796964238.7708771,
+  "updated_at": "2026-12-11T04:43:58.770925+00:00"
 }
