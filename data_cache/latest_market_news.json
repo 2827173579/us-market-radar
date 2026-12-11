@@ -1,48 +1,100 @@
 {
-  "updated_at_ts": 1796949054.083,
-  "updated_at_et": "12-10 19:30 ET",
-  "updated_at_kst": "09:30 KST",
+  "updated_at_ts": 1796949317.961,
+  "updated_at_et": "12-10 19:35 ET",
+  "updated_at_kst": "09:35 KST",
   "macro_calendar": [
     {
-      "event_id": "1599971",
-      "name": "美国11月核心CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI m/m",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "2.9%",
-      "actual": "2.9%",
-      "unit": "%",
-      "status": "released",
+      "previous": "0.3%",
+      "forecast": "0.2%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     },
     {
-      "event_id": "1599970",
-      "name": "美国11月CPI同比",
-      "country": "美国",
+      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国Core CPI y/y",
+      "country": "USD",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "待公布",
-      "forecast": "3.7%",
-      "actual": "3.7%",
-      "unit": "%",
-      "status": "released",
+      "previous": "2.6%",
+      "forecast": "2.9%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
       "minutes_left": 0,
-      "impact_tone": "neutral",
-      "impact_note": "符合预期·通胀温和持平（中性博弈）",
-      "source": "wscn"
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI m/m",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "0.4%",
+      "forecast": "-0.1%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
+    },
+    {
+      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
+      "name": "美国CPI y/y",
+      "country": "USD",
+      "star": 5,
+      "pub_time_ts": 1796909400.0,
+      "pub_time_et": "12-10 08:30 ET",
+      "pub_time_bj": "21:30 BJ",
+      "pub_time_kst": "22:30 KST",
+      "previous": "3.7%",
+      "forecast": "3.7%",
+      "actual": "待公布",
+      "unit": "",
+      "status": "upcoming",
+      "minutes_left": 0,
+      "impact_tone": "pending",
+      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
+      "source": "forexfactory"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211083133601800",
+      "title": "美国总统特朗普：美联储正在扼杀市场。",
+      "summary": "美国总统特朗普：美联储正在扼杀市场。",
+      "keywords": [
+        "美联储",
+        "特朗普"
+      ],
+      "pub_ts": 1796949093.0,
+      "time_et": "12-10 19:31 ET",
+      "time_bj": "08:31 BJ",
+      "time_kst": "09:31 KST",
+      "time_display": "19:31 ET / 08:31 BJ"
+    },
     {
       "id": "20261211082627967800",
       "title": "埃森科特议会就职演说全文：誓言与内塔尼亚胡路线决裂！",
@@ -393,20 +445,6 @@
       "time_bj": "02:52 BJ",
       "time_kst": "03:52 KST",
       "time_display": "13:52 ET / 02:52 BJ"
-    },
-    {
-      "id": "20261211024329847800",
-      "title": "【英伟达盘中跌超5% 几乎回吐黄仁勋复职以来全部涨幅】 12月11日讯，英伟达(NVDA…",
-      "summary": "【英伟达盘中跌超5% 几乎回吐黄仁勋复职以来全部涨幅】 12月11日讯，英伟达(NVDA.O)周四盘中跌超5%，几乎抹去CEO黄仁勋上月复职以来的全部涨幅，股价跌至约125美元，势创11月20日以来最低收盘水平。消息面上，英伟达内部财务报告控制存在重大缺陷，加上AI基础设施投资前景及借贷成本引发担忧，持续对股价构成压力。与此同时，黄仁勋已抵达美国众议院接受问询，这是他10日以来第三次接受国会问询。",
-      "keywords": [
-        "英伟达",
-        "AI"
-      ],
-      "pub_ts": 1796928209.0,
-      "time_et": "12-10 13:43 ET",
-      "time_bj": "02:43 BJ",
-      "time_kst": "03:43 KST",
-      "time_display": "13:43 ET / 02:43 BJ"
     }
   ],
   "ticker_news": {
@@ -3039,6 +3077,13 @@
     ],
     "MCD": [
       {
+        "title": "McDonald's asks customers what menu and store changes it should make",
+        "url": "https://www.thestreet.com/restaurants/mcdonalds-customers-share-what-they-want-the-chain-to-change?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 19:17 ET",
+        "pub_ts": 1796948220.0
+      },
+      {
         "title": "McDonald’s sues a Missouri franchisee over unpaid bills",
         "url": "https://www.nrn.com/quick-service/mcdonald-s-sues-a-missouri-franchisee-over-unpaid-bills?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3065,13 +3110,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 06:32 ET",
         "pub_ts": 1796815959.0
-      },
-      {
-        "title": "McDonald's (MCD) Tests Value Menus And Digital Push On An Overvalued Narrative",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-mcd-tests-value-menus-061346836.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 01:13 ET",
-        "pub_ts": 1796796826.0
       }
     ],
     "NKE": [
@@ -3090,6 +3128,13 @@
         "pub_ts": 1796900400.0
       },
       {
+        "title": "Better Dividend Stock for Retirees: Nike vs. Brunswick",
+        "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-nike-vs-brunswick?ref=yahoofinancedividend&tlnk=yf-261210-cx48q2hf&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 18:06 ET",
+        "pub_ts": 1796943965.0
+      },
+      {
         "title": "Will Nike (NKE) Beat Estimates Again in Its Next Earnings Report?",
         "url": "https://finance.yahoo.com/markets/stocks/articles/nike-nke-beat-estimates-again-161001295.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3102,13 +3147,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 10:15 ET",
         "pub_ts": 1796915700.0
-      },
-      {
-        "title": "Nike (NKE) Stock May Be Reasonable As Moodys Cuts Its Rating",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nike-nke-stock-may-reasonable-151400417.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 10:14 ET",
-        "pub_ts": 1796915640.0
       }
     ],
     "V": [
@@ -3352,8 +3390,15 @@
         "title": "Dow Jones Futures: Market Dives In Ugly Day Two Fed Reaction; Nvidia Nears Lows As Recent Buys Buckle",
         "url": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures%3A-market.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 18:49 ET",
-        "pub_ts": 1796946569.0
+        "time": "12-10 19:24 ET",
+        "pub_ts": 1796948675.0
+      },
+      {
+        "title": "Dow Jones Suffers Worst Day in 5 Weeks as AI Funding Fears Meet Sticky Inflation",
+        "url": "https://beincrypto.com/dow-jones-worst-day-ai-funding-fears/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 19:01 ET",
+        "pub_ts": 1796947260.0
       },
       {
         "title": "Anthropic Is 9% Below Its High. Evercore Sees Another 38%",
@@ -3361,13 +3406,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 17:45 ET",
         "pub_ts": 1796942721.0
-      },
-      {
-        "title": "AMD Sinks 7% on AI Financing Fears After Nscale Pauses Anthropic’s $45 Billion Data Center",
-        "url": "https://www.tikr.com/blog/amd-sinks-7-on-ai-financing-fears-after-nscale-pauses-anthropics-45-billion-data-center?ref=yahoofinance&tlnk=yf-261210-q5j25p2g&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 16:40 ET",
-        "pub_ts": 1796938820.0
       }
     ],
     "XAUUSD": [
@@ -3521,7 +3559,7 @@
     "AMD": 1796948662.3781915,
     "AVGO": 1796949054.0830214,
     "AMAT": 1796948662.3781915,
-    "QCOM": 1796947775.3764327,
+    "QCOM": 1796949317.9611957,
     "MSFT": 1796948662.3781915,
     "GOOGL": 1796948662.3781915,
     "ASML": 1796948662.3781915,
@@ -3543,13 +3581,13 @@
     "AAOI": 1796948973.4765708,
     "LITE": 1796948973.4765708,
     "GLW": 1796948973.4765708,
-    "ASTS": 1796947775.3764327,
+    "ASTS": 1796949317.9611957,
     "FN": 1796948973.4765708,
     "SPCX": 1796948973.4765708,
     "RKLB": 1796948084.1950824,
     "FLY": 1796948084.1950824,
     "LUNR": 1796948084.1950824,
-    "NASA": 1796947775.3764327,
+    "NASA": 1796949317.9611957,
     "KO": 1796948084.1950824,
     "INTC": 1796948084.1950824,
     "AXP": 1796948084.1950824,
@@ -3569,18 +3607,18 @@
     "CRWD": 1796949054.0830214,
     "BTC-USD": 1796949054.0830214,
     "COIN": 1796949054.0830214,
-    "LLY": 1796947775.3764327,
+    "LLY": 1796949317.9611957,
     "ORCL": 1796949054.0830214,
-    "MRNA": 1796947775.3764327,
-    "MCD": 1796947775.3764327,
-    "NKE": 1796947775.3764327,
-    "V": 1796947775.3764327,
-    "JPM": 1796947775.3764327,
-    "WMT": 1796947775.3764327,
-    "XOM": 1796947775.3764327,
-    "PEP": 1796947775.3764327,
-    "CAT": 1796947775.3764327,
-    "ANT": 1796947775.3764327,
+    "MRNA": 1796949317.9611957,
+    "MCD": 1796949317.9611957,
+    "NKE": 1796949317.9611957,
+    "V": 1796949317.9611957,
+    "JPM": 1796949317.9611957,
+    "WMT": 1796949317.9611957,
+    "XOM": 1796949317.9611957,
+    "PEP": 1796949317.9611957,
+    "CAT": 1796949317.9611957,
+    "ANT": 1796949317.9611957,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796948973.4765708,
     "SKHYNIX": 1796948084.1950824,
@@ -3602,10 +3640,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "released",
-    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
-    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
-    "event_name": "美国11月核心CPI同比",
+    "level": "upcoming",
+    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
+    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
+    "event_name": "美国Core CPI m/m",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
