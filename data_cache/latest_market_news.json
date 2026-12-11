@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796960267.769,
-  "updated_at_et": "12-10 22:37 ET",
-  "updated_at_kst": "12:37 KST",
+  "updated_at_ts": 1796960451.876,
+  "updated_at_et": "12-10 22:40 ET",
+  "updated_at_kst": "12:40 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,24 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211113859260800",
+      "title": "整理：每日人工智能动态汇总（2026-12-11）",
+      "summary": "1. 中央经济工作会议：主动适应引领新一轮科技革命和产业变革。 2. 美国得州ERCOT推迟18个AI开发项目。 3. Anthropic将AI自动化研发风险评级从“低”上调至“不确定”。 4. AI钱荒前兆？Nscale考虑出售旗舰数据中心项目。 5. 英伟达拟保留芯片所有权并监控芯片流向。 6. 小摩和微软向美参议员警告AI带来的密码风险。 7. 英国要求AI实验室公开风险负责人，推动安全标准统一。 8. AI基础设施建设推高相关产品价格，电脑设备同比涨幅再创新高。 9. 宇树王兴兴称具身智能接近“GPT时刻”，机器人通用能力仍待检验。 10. SpaceX称拟投500亿美元的亚利桑那超级计算园区获县级批准。 11. Nscale因融资未落实分阶段停工，Anthropic西弗吉尼亚算力项目承压。 12. 商务部：中国将努力推动世贸组织与时俱进，积极探索制定人工智能等新兴领域的新规则。",
+      "keywords": [
+        "芯片",
+        "英伟达",
+        "微软",
+        "Anthropic",
+        "人工智能",
+        "AI"
+      ],
+      "pub_ts": 1796960339.0,
+      "time_et": "12-10 22:38 ET",
+      "time_bj": "11:38 BJ",
+      "time_kst": "12:38 KST",
+      "time_display": "22:38 ET / 11:38 BJ"
+    },
     {
       "id": "20261211113040690800",
       "title": "港股人工智能股持续反弹，MINIMAX-W(00100.HK)涨超17%，曦智科技-P(…",
@@ -383,20 +401,6 @@
       "time_bj": "08:00 BJ",
       "time_kst": "09:00 KST",
       "time_display": "19:00 ET / 08:00 BJ"
-    },
-    {
-      "id": "20261211075004212800",
-      "title": "新闻交易员：市场怕的不是加息，而是美联储停不下来",
-      "summary": "股市在交易加息，债市却在交易政策逆转，两边至少有一边定价过头。点击查看...",
-      "keywords": [
-        "美联储",
-        "加息"
-      ],
-      "pub_ts": 1796946604.0,
-      "time_et": "12-10 18:50 ET",
-      "time_bj": "07:50 BJ",
-      "time_kst": "08:50 KST",
-      "time_display": "18:50 ET / 07:50 BJ"
     }
   ],
   "ticker_news": {
@@ -3332,18 +3336,11 @@
         "pub_ts": 1796940645.0
       },
       {
-        "title": "Could Washington's AI pushback end up hindering open-weight models?",
-        "url": "https://finance.yahoo.com/video/could-washingtons-ai-pushback-end-up-hindering-open-weight-models-220504392.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 17:05 ET",
-        "pub_ts": 1796940304.0
-      },
-      {
         "title": "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
         "url": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures-fall-after.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 22:07 ET",
-        "pub_ts": 1796958469.0
+        "time": "12-10 22:27 ET",
+        "pub_ts": 1796959630.0
       },
       {
         "title": "What Can Investors Expect from Anthropic PBC (ANT) During 2027?",
@@ -3358,6 +3355,13 @@
         "source": "Yahoo Finance",
         "time": "12-10 19:58 ET",
         "pub_ts": 1796950682.0
+      },
+      {
+        "title": "Dow Jones Suffers Worst Day in 5 Weeks as AI Funding Fears Meet Sticky Inflation",
+        "url": "https://beincrypto.com/dow-jones-worst-day-ai-funding-fears/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 19:01 ET",
+        "pub_ts": 1796947260.0
       }
     ],
     "XAUUSD": [
@@ -3565,12 +3569,12 @@
     "MCD": 1796960267.7685146,
     "NKE": 1796960267.7685146,
     "V": 1796960267.7685146,
-    "JPM": 1796958803.5972373,
-    "WMT": 1796958803.5972373,
-    "XOM": 1796958803.5972373,
-    "PEP": 1796958803.5972373,
-    "CAT": 1796958803.5972373,
-    "ANT": 1796958803.5972373,
+    "JPM": 1796960451.8759377,
+    "WMT": 1796960451.8759377,
+    "XOM": 1796960451.8759377,
+    "PEP": 1796960451.8759377,
+    "CAT": 1796960451.8759377,
+    "ANT": 1796960451.8759377,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796960053.9866657,
     "SKHYNIX": 1796959148.381475,
