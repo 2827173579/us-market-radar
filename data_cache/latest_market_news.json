@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796958623.364,
-  "updated_at_et": "12-10 22:10 ET",
-  "updated_at_kst": "12:10 KST",
+  "updated_at_ts": 1796958700.465,
+  "updated_at_et": "12-10 22:11 ET",
+  "updated_at_kst": "12:11 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -2848,6 +2848,13 @@
     ],
     "BTC-USD": [
       {
+        "title": "Bitcoin dips below $47k, but set for first positive week in 10",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-dips-below-47k-set-024452951.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 21:44 ET",
+        "pub_ts": 1796957092.0
+      },
+      {
         "title": "Cloudflare CEO doubles down on Bitcoin warning without proof",
         "url": "https://www.thestreet.com/investing/cloudflare-ceo-bitcoin-warning-without-proof-cybersecurity-cyber-threat?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2874,13 +2881,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 19:17 ET",
         "pub_ts": 1796948256.0
-      },
-      {
-        "title": "'Rich Dad Poor Dad' author recommends crypto after selling entire portfolio",
-        "url": "https://www.thestreet.com/crypto/markets/rich-dad-poor-dad-author-recommends-crypto-after-selling-entire-portfolio?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 18:02 ET",
-        "pub_ts": 1796943720.0
       }
     ],
     "COIN": [
@@ -2922,6 +2922,13 @@
     ],
     "LLY": [
       {
+        "title": "Eli Lilly (LLY) Captivating Investor Interest With Interesting Prospects for the Coming Year",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-lly-captivating-investor-025448950.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 21:54 ET",
+        "pub_ts": 1796957688.0
+      },
+      {
         "title": "MBX Rattled Eli Lilly's Weight-Loss Kingdom — And Catapulted 64%. What's Next?",
         "url": "https://finance.yahoo.com/m/febf8eb8-f1a8-3c25-8a4c-87d88fa7edfc/mbx-rattled-eli-lilly%27s.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -2948,13 +2955,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 07:28 ET",
         "pub_ts": 1796905721.0
-      },
-      {
-        "title": "Eli Lilly Is Near a Record High. Novo Nordisk Is Down 70%. Here's My Honest Take on Both",
-        "url": "https://www.fool.com/investing/2026/12/09/eli-lilly-is-near-a-record-high-novo-nordisk-is-down-70-here-s-my-honest-take-on-both/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 12:44 ET",
-        "pub_ts": 1796838241.0
       }
     ],
     "ORCL": [
@@ -3033,6 +3033,13 @@
     ],
     "MCD": [
       {
+        "title": "Rich Parents Spend $1M on Tutors While Others Spend More at McDonald's and Amazon, Ramit Sethi Says",
+        "url": "https://finance.yahoo.com/small-business/articles/rich-parents-spend-1m-tutors-020006754.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 21:00 ET",
+        "pub_ts": 1796954406.0
+      },
+      {
         "title": "McDonald's asks customers what menu and store changes it should make",
         "url": "https://www.thestreet.com/restaurants/mcdonalds-customers-share-what-they-want-the-chain-to-change?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -3059,13 +3066,6 @@
         "source": "Yahoo Finance",
         "time": "12-09 13:53 ET",
         "pub_ts": 1796842415.0
-      },
-      {
-        "title": "Where Does Your Big Mac Money Go?",
-        "url": "https://www.trefis.com/stock/mcd/articles/631688/where-does-your-big-mac-money-go/2026-12-09?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-09 06:32 ET",
-        "pub_ts": 1796815959.0
       }
     ],
     "NKE": [
@@ -3075,13 +3075,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 07:00 ET",
         "pub_ts": 1796904000.0
-      },
-      {
-        "title": "How Arc'teryx gets people to buy $1K jackets in this economy: CEO",
-        "url": "https://finance.yahoo.com/video/arcteryx-gets-people-buy-1k-110000431.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 06:00 ET",
-        "pub_ts": 1796900400.0
       },
       {
         "title": "Better Dividend Stock for Retirees: Nike vs. Brunswick",
@@ -3103,6 +3096,13 @@
         "source": "Yahoo Finance",
         "time": "12-10 10:15 ET",
         "pub_ts": 1796915700.0
+      },
+      {
+        "title": "Nike (NKE) Stock May Be Reasonable As Moodys Cuts Its Rating",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nike-nke-stock-may-reasonable-151400417.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 10:14 ET",
+        "pub_ts": 1796915640.0
       }
     ],
     "V": [
@@ -3497,14 +3497,14 @@
   "ticker_news_ts": {
     "DIA": 1796958511.2635975,
     "IWM": 1796958511.2635975,
-    "SOXX": 1796957130.5626256,
+    "SOXX": 1796958700.4648857,
     "SPY": 1796958511.2635975,
     "QQQ": 1796958511.2635975,
-    "KORU": 1796957130.5626256,
-    "SOXL": 1796957130.5626256,
-    "SMH": 1796957130.5626256,
-    "KSTR": 1796957130.5626256,
-    "TLT": 1796957130.5626256,
+    "KORU": 1796958700.4648857,
+    "SOXL": 1796958700.4648857,
+    "SMH": 1796958700.4648857,
+    "KSTR": 1796958700.4648857,
+    "TLT": 1796958700.4648857,
     "SQQQ": 1796958217.2819529,
     "GLD": 1796958217.2819529,
     "IGV": 1796957558.470203,
@@ -3513,9 +3513,9 @@
     "NVDA": 1796958217.2819529,
     "TSM": 1796958217.2819529,
     "AMD": 1796958217.2819529,
-    "AVGO": 1796957130.5626256,
+    "AVGO": 1796958700.4648857,
     "AMAT": 1796958217.2819529,
-    "QCOM": 1796957130.5626256,
+    "QCOM": 1796958700.4648857,
     "MSFT": 1796958217.2819529,
     "GOOGL": 1796958217.2819529,
     "ASML": 1796958217.2819529,
@@ -3537,13 +3537,13 @@
     "AAOI": 1796958511.2635975,
     "LITE": 1796958511.2635975,
     "GLW": 1796958511.2635975,
-    "ASTS": 1796957130.5626256,
+    "ASTS": 1796958700.4648857,
     "FN": 1796958511.2635975,
     "SPCX": 1796958511.2635975,
     "RKLB": 1796957558.470203,
     "FLY": 1796957558.470203,
     "LUNR": 1796957558.470203,
-    "NASA": 1796957130.5626256,
+    "NASA": 1796958700.4648857,
     "KO": 1796957558.470203,
     "INTC": 1796957558.470203,
     "AXP": 1796957558.470203,
@@ -3558,17 +3558,17 @@
     "SKHY": 1796957558.470203,
     "WDC": 1796957558.470203,
     "STX": 1796958511.2635975,
-    "MSTR": 1796957130.5626256,
+    "MSTR": 1796958700.4648857,
     "SNDK": 1796958511.2635975,
-    "CRWD": 1796957130.5626256,
-    "BTC-USD": 1796957130.5626256,
-    "COIN": 1796957130.5626256,
-    "LLY": 1796957130.5626256,
-    "ORCL": 1796957130.5626256,
-    "MRNA": 1796957130.5626256,
-    "MCD": 1796957130.5626256,
-    "NKE": 1796957130.5626256,
-    "V": 1796957130.5626256,
+    "CRWD": 1796958700.4648857,
+    "BTC-USD": 1796958700.4648857,
+    "COIN": 1796958700.4648857,
+    "LLY": 1796958700.4648857,
+    "ORCL": 1796958700.4648857,
+    "MRNA": 1796958700.4648857,
+    "MCD": 1796958700.4648857,
+    "NKE": 1796958700.4648857,
+    "V": 1796958700.4648857,
     "JPM": 1796957130.5626256,
     "WMT": 1796957245.1984587,
     "XOM": 1796957130.5626256,
@@ -3578,7 +3578,7 @@
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796958511.2635975,
     "SKHYNIX": 1796957558.470203,
-    "SAMSUNG": 1796957130.5626256,
+    "SAMSUNG": 1796958700.4648857,
     "AEHR": 1796958217.2819529
   },
   "opex_shield": {
