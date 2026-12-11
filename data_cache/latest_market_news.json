@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796958700.465,
-  "updated_at_et": "12-10 22:11 ET",
-  "updated_at_kst": "12:11 KST",
+  "updated_at_ts": 1796958803.597,
+  "updated_at_et": "12-10 22:13 ET",
+  "updated_at_kst": "12:13 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -43,6 +43,19 @@
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211111116954800",
+      "title": "11月CPI印证点阵图鹰派必要性，美指这轮强势能持续何时？",
+      "summary": "11月CPI月率转负几乎全来自能源，核心离目标仍远，点阵图偏鹰确有依据。但GDP与GDI背离、失业者越来越难回去，裂口都在底层，美元强势全靠高息支撑...",
+      "keywords": [
+        "CPI"
+      ],
+      "pub_ts": 1796958676.0,
+      "time_et": "12-10 22:11 ET",
+      "time_bj": "11:11 BJ",
+      "time_kst": "12:11 KST",
+      "time_display": "22:11 ET / 11:11 BJ"
+    },
     {
       "id": "20261211110548372800",
       "title": "整理：每日存储市场要闻速递（2026-12-11）",
@@ -385,22 +398,6 @@
       "time_bj": "07:25 BJ",
       "time_kst": "08:25 KST",
       "time_display": "18:25 ET / 07:25 BJ"
-    },
-    {
-      "id": "20261211070553468800",
-      "title": "全球财经早餐 | 2026年12月11日",
-      "summary": "CPI未改美联储加息预期，美指创一年半新高，国际金暴跌近150美元，国际银重挫逾8%！特朗普又怒了，内塔尼亚胡时代正式落幕……昨日今晨，全球都发生了哪些大事？",
-      "keywords": [
-        "美联储",
-        "加息",
-        "CPI",
-        "特朗普"
-      ],
-      "pub_ts": 1796943953.0,
-      "time_et": "12-10 18:05 ET",
-      "time_bj": "07:05 BJ",
-      "time_kst": "08:05 KST",
-      "time_display": "18:05 ET / 07:05 BJ"
     }
   ],
   "ticker_news": {
@@ -3181,11 +3178,11 @@
     ],
     "WMT": [
       {
-        "title": "How Arc'teryx gets people to buy $1K jackets in this economy: CEO",
-        "url": "https://finance.yahoo.com/video/arcteryx-gets-people-buy-1k-110000431.html?.tsrc=rss",
+        "title": "Here is What Investors Need to Know About Walmart (WMT) Heading into 2027",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/investors-know-walmart-wmt-heading-025715247.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 06:00 ET",
-        "pub_ts": 1796900400.0
+        "time": "12-10 21:57 ET",
+        "pub_ts": 1796957835.0
       },
       {
         "title": "Lowe’s to sell appliances on Walmart’s marketplace",
@@ -3346,8 +3343,15 @@
         "title": "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
         "url": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures-fall-after.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 21:36 ET",
-        "pub_ts": 1796956619.0
+        "time": "12-10 22:07 ET",
+        "pub_ts": 1796958469.0
+      },
+      {
+        "title": "What Can Investors Expect from Anthropic PBC (ANT) During 2027?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/investors-expect-anthropic-pbc-ant-025133702.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 21:51 ET",
+        "pub_ts": 1796957493.0
       },
       {
         "title": "Invesco QQQ Is Set to Add Anthropic on Dec. 21. I Don't Think That's a Reason to Buy the Fund.",
@@ -3355,13 +3359,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 19:58 ET",
         "pub_ts": 1796950682.0
-      },
-      {
-        "title": "Dow Jones Suffers Worst Day in 5 Weeks as AI Funding Fears Meet Sticky Inflation",
-        "url": "https://beincrypto.com/dow-jones-worst-day-ai-funding-fears/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 19:01 ET",
-        "pub_ts": 1796947260.0
       }
     ],
     "XAUUSD": [
@@ -3569,12 +3566,12 @@
     "MCD": 1796958700.4648857,
     "NKE": 1796958700.4648857,
     "V": 1796958700.4648857,
-    "JPM": 1796957130.5626256,
-    "WMT": 1796957245.1984587,
-    "XOM": 1796957130.5626256,
-    "PEP": 1796957130.5626256,
-    "CAT": 1796957245.1984587,
-    "ANT": 1796957245.1984587,
+    "JPM": 1796958803.5972373,
+    "WMT": 1796958803.5972373,
+    "XOM": 1796958803.5972373,
+    "PEP": 1796958803.5972373,
+    "CAT": 1796958803.5972373,
+    "ANT": 1796958803.5972373,
     "XAUUSD": 1796479837.3760452,
     "TQQQ": 1796958511.2635975,
     "SKHYNIX": 1796957558.470203,
