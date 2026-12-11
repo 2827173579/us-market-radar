@@ -122,7 +122,7 @@
     },
     "2026-12-10:MRNA:TAKE_PROFIT": {
       "device": "PC",
-      "ts": 1796952549.0864859
+      "ts": 1796959902.3811414
     },
     "2026-12-10:DEFENSIVE_FLIGHT:danger:SEVERE:+5.7": {
       "device": "PC",
@@ -334,7 +334,7 @@
     },
     "2026-12-11:SR_ANCHOR:SKHYNIX:S2:NEAR_RESISTANCE": {
       "device": "SR_SENTINEL",
-      "ts": 1796948107.4203966
+      "ts": 1796959633.5969067
     },
     "2026-12-11:SR_ANCHOR:SAMSUNG:S2:NEAR_SUPPORT": {
       "device": "SR_SENTINEL",
@@ -382,7 +382,7 @@
     },
     "2026-12-11:BLUE_BAND:SAMSUNG:RECLAIM_ABOVE_LOWER": {
       "device": "BAND_SENTINEL",
-      "ts": 1796959393.3668208
+      "ts": 1796959782.4722273
     },
     "JIN10_FLASH:20261211082627967800": {
       "device": "PC",
@@ -539,9 +539,13 @@
     "2026-12-11:SR_ANCHOR:KOSPI:S1:CONFIRMED_BREAK_RESISTANCE": {
       "device": "SR_SENTINEL",
       "ts": 1796959422.007215
+    },
+    "2026-12-11:SR_ANCHOR:SAMSUNG:S2:NEAR_RESISTANCE": {
+      "device": "SR_SENTINEL",
+      "ts": 1796959634.6576335
     }
   },
   "device": "PC",
-  "last_heartbeat_ts": 1796959506.6635978,
-  "updated_at": "2026-12-11T03:25:11.892207+00:00"
+  "last_heartbeat_ts": 1796959611.1713204,
+  "updated_at": "2026-12-11T03:31:42.381186+00:00"
 }

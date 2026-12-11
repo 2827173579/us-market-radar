@@ -1,7 +1,7 @@
 {
-  "updated_at_ts": 1796959556.994,
-  "updated_at_et": "12-10 22:25 ET",
-  "updated_at_kst": "12:25 KST",
+  "updated_at_ts": 1796959853.511,
+  "updated_at_et": "12-10 22:30 ET",
+  "updated_at_kst": "12:30 KST",
   "macro_calendar": [
     {
       "event_id": "1599971",
@@ -960,8 +960,15 @@
         "title": "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
         "url": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures-fall-after.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "time": "12-10 21:50 ET",
-        "pub_ts": 1796957420.0
+        "time": "12-10 22:07 ET",
+        "pub_ts": 1796958469.0
+      },
+      {
+        "title": "Nvidia-Linked Megaspeed Says Chinese Businessman's Activity Was 'Unrelated to the Company': Report Suggests Otherwise",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-linked-megaspeed-says-chinese-020710192.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 21:07 ET",
+        "pub_ts": 1796954830.0
       },
       {
         "title": "99% Upside for NVIDIA? Cantor Fitzgerald Thinks So, and Here’s How",
@@ -983,13 +990,6 @@
         "source": "Yahoo Finance",
         "time": "12-10 20:24 ET",
         "pub_ts": 1796952269.0
-      },
-      {
-        "title": "Nvidia’s stock gives back its Huang bump entirely",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-gives-back-huang-005542582.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 19:55 ET",
-        "pub_ts": 1796950542.0
       }
     ],
     "TSM": [
@@ -1422,18 +1422,18 @@
         "pub_ts": 1796925682.0
       },
       {
+        "title": "Rich Parents Spend $1M on Tutors While Others Spend More at McDonald's and Amazon, Ramit Sethi Says",
+        "url": "https://finance.yahoo.com/small-business/articles/rich-parents-spend-1m-tutors-020006754.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "time": "12-10 21:00 ET",
+        "pub_ts": 1796954406.0
+      },
+      {
         "title": "Amazon Takes Aim at Apple's Turf With Major AI Push",
         "url": "https://finance.yahoo.com/technology/ai/articles/amazon-takes-aim-apples-turf-202324971.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "time": "12-10 15:23 ET",
         "pub_ts": 1796934204.0
-      },
-      {
-        "title": "Shippers Are Screaming: Freight Capacity Crunch is Here",
-        "url": "https://finance.yahoo.com/economy/articles/shippers-screaming-freight-capacity-crunch-194317007.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "time": "12-10 14:43 ET",
-        "pub_ts": 1796931797.0
       }
     ],
     "PLTR": [
@@ -3501,28 +3501,28 @@
     "SMH": 1796958700.4648857,
     "KSTR": 1796958700.4648857,
     "TLT": 1796958700.4648857,
-    "SQQQ": 1796958217.2819529,
-    "GLD": 1796958217.2819529,
+    "SQQQ": 1796959853.5112042,
+    "GLD": 1796959853.5112042,
     "IGV": 1796959148.381475,
-    "SOXS": 1796958217.2819529,
-    "VIXY": 1796958217.2819529,
-    "NVDA": 1796958217.2819529,
-    "TSM": 1796958217.2819529,
-    "AMD": 1796958217.2819529,
+    "SOXS": 1796959853.5112042,
+    "VIXY": 1796959853.5112042,
+    "NVDA": 1796959853.5112042,
+    "TSM": 1796959853.5112042,
+    "AMD": 1796959853.5112042,
     "AVGO": 1796958700.4648857,
-    "AMAT": 1796958217.2819529,
+    "AMAT": 1796959853.5112042,
     "QCOM": 1796958700.4648857,
-    "MSFT": 1796958217.2819529,
-    "GOOGL": 1796958217.2819529,
-    "ASML": 1796958217.2819529,
+    "MSFT": 1796959853.5112042,
+    "GOOGL": 1796959853.5112042,
+    "ASML": 1796959853.5112042,
     "KOSPI": 1796959148.381475,
-    "META": 1796958217.2819529,
-    "AAPL": 1796958217.2819529,
-    "AMZN": 1796958217.2819529,
-    "PLTR": 1796958217.2819529,
-    "CRWV": 1796958217.2819529,
+    "META": 1796959853.5112042,
+    "AAPL": 1796959853.5112042,
+    "AMZN": 1796959853.5112042,
+    "PLTR": 1796959853.5112042,
+    "CRWV": 1796959853.5112042,
     "NBIS": 1796958511.2635975,
-    "NOW": 1796958217.2819529,
+    "NOW": 1796959853.5112042,
     "BE": 1796958511.2635975,
     "APLD": 1796958511.2635975,
     "VST": 1796958511.2635975,
@@ -3575,7 +3575,7 @@
     "TQQQ": 1796958511.2635975,
     "SKHYNIX": 1796959148.381475,
     "SAMSUNG": 1796958700.4648857,
-    "AEHR": 1796958217.2819529
+    "AEHR": 1796959853.5112042
   },
   "opex_shield": {
     "date": "2026-12-10",
