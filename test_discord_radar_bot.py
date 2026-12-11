@@ -1145,6 +1145,89 @@ class TestDiscordRadarBot(unittest.TestCase):
             self.assertIn("25,822.50", e_temp["fields"][0]["value"])
             self.assertEqual(merged["zenoview_regime"]["score"], 28)
 
+    def test_14_public_guild_command_isolation_and_sync(self):
+        """验证朋友群仅同步 check/vix/def/top5/temp/mark/aichat（7个），彻底隐藏并拦截 ledger/copy/ai。"""
+        from types import SimpleNamespace
+
+        parsed = bot.parse_guild_id_list("1578482387917217874, bad_id; 1578482387917217874 99887766")
+        self.assertEqual(parsed, ["1578482387917217874", "99887766"])
+
+        client = bot.RadarBotClient(
+            guild_id="1569503976477433987",
+            public_guild_ids=["1578482387917217874", "1569503976477433987"],
+        )
+        self.assertEqual(client.public_guild_ids, ["1578482387917217874"])
+
+        prim_obj = discord.Object(id=1569503976477433987)
+        client.tree.copy_global_to(guild=prim_obj)
+        prim_cmds = {c.name for c in client.tree.get_commands(guild=prim_obj)}
+        self.assertEqual(
+            prim_cmds,
+            {"check", "vix", "def", "top5", "ledger", "temp", "copy", "mark", "ai", "aichat"},
+        )
+
+        pub_obj = client.apply_public_guild_scope("1578482387917217874")
+        pub_cmds = {c.name for c in client.tree.get_commands(guild=pub_obj)}
+        self.assertEqual(pub_cmds, bot.PUBLIC_GUILD_ALLOWED_COMMANDS)
+        self.assertTrue(bot.PRIVATE_ONLY_COMMANDS.isdisjoint(pub_cmds))
+
+        # 主群再次读取仍完整保留 10 个命令，绝不被朋友群隔离污染
+        prim_cmds_after = {c.name for c in client.tree.get_commands(guild=prim_obj)}
+        self.assertEqual(len(prim_cmds_after), 10)
+
+        # 运行时 Guild 校验防御
+        self.assertTrue(client._is_primary_guild_interaction(SimpleNamespace(guild_id=1569503976477433987)))
+        self.assertFalse(client._is_primary_guild_interaction(SimpleNamespace(guild_id=1578482387917217874)))
+        self.assertFalse(client._is_primary_guild_interaction(SimpleNamespace(guild_id=None)))
+
+    def test_15_jin10_extra_webhook_broadcast_isolation(self):
+        """验证金十新闻多群 Webhook 去重解析与隔离广播（朋友群失败绝不影响主群推送）。"""
+        from unittest.mock import patch
+        import jin10_news_sentinel as jns
+
+        with patch.dict(
+            os.environ,
+            {
+                "DISCORD_JIN10_WEBHOOK_URL": "https://discord.com/api/webhooks/111/primary",
+                "DISCORD_JIN10_EXTRA_WEBHOOK_URLS": (
+                    "https://discord.com/api/webhooks/111/primary,"
+                    "https://discord.com/api/webhooks/222/friend1 ; invalid_url\n"
+                    "https://discord.com/api/webhooks/222/friend1"
+                ),
+            },
+            clear=False,
+        ):
+            extras = jns.get_jin10_extra_webhook_urls()
+            self.assertEqual(extras, ["https://discord.com/api/webhooks/222/friend1"])
+
+        sent_urls = []
+
+        def fake_send(url, embed, username="金十·宏观快讯哨兵", timeout=3.0):
+            sent_urls.append(url)
+            if "friend_boom" in url:
+                raise RuntimeError("friend webhook 500")
+            return True
+
+        sample_emb = {"title": "测试快讯", "description": "美联储维持利率不变"}
+        with patch.object(jns, "send_discord_embed", side_effect=fake_send):
+            ok = jns.broadcast_discord_embed(
+                "https://discord.com/api/webhooks/111/primary",
+                [
+                    "https://discord.com/api/webhooks/222/friend_ok",
+                    "https://discord.com/api/webhooks/333/friend_boom",
+                ],
+                sample_emb,
+            )
+        self.assertTrue(ok)
+        self.assertEqual(
+            sent_urls,
+            [
+                "https://discord.com/api/webhooks/111/primary",
+                "https://discord.com/api/webhooks/222/friend_ok",
+                "https://discord.com/api/webhooks/333/friend_boom",
+            ],
+        )
+
     def test_13_zenoview_bridge_crypto_spot_and_collision_safe_search(self):
         """验证 Discord /check 加密货币现货解析、BTC/ETH 防撞车、BNB/SOL/ZEC 自动映射、无期权墙与不误触美股普跌。"""
         import discord_zenoview_bridge as dzb

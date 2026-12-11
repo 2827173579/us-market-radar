@@ -18,7 +18,7 @@ import re
 import sys
 import threading
 from datetime import datetime, timezone
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Optional, Sequence, Tuple
 
 try:
     import signal_ledger
@@ -74,6 +74,22 @@ AICHAT_COOLDOWN_SECONDS = 5.0
 AICHAT_DAILY_LIMIT = 500
 AICHAT_MAX_QUESTION_LEN = 800
 AICHAT_MAX_ANSWER_CHARS = 800
+
+PUBLIC_GUILD_ALLOWED_COMMANDS = frozenset({"check", "vix", "def", "top5", "temp", "mark", "aichat"})
+PRIVATE_ONLY_COMMANDS = frozenset({"ledger", "copy", "ai"})
+PRIVATE_GUILD_DENY_MSG = "🔒 该命令为管理员主群私有数据，当前服务器未开放。"
+
+
+def parse_guild_id_list(raw: str) -> List[str]:
+    """解析逗号/分号/空白分隔的 Discord Guild ID 列表，仅保留纯数字且保序去重。"""
+    out: List[str] = []
+    seen = set()
+    for part in re.split(r"[\s,;]+", str(raw or "").strip()):
+        gid = part.strip()
+        if gid and gid.isdigit() and gid not in seen:
+            seen.add(gid)
+            out.append(gid)
+    return out
 
 _AICHAT_DAILY_LOCK = threading.Lock()
 _AICHAT_DAILY_STATE: Dict[str, Any] = {"date_kst": "", "count": 0}
@@ -2225,10 +2241,15 @@ if _DISCORD_PY_AVAILABLE:
             kol_ledger_path: str = DEFAULT_KOL_COPY_LEDGER_PATH,
             mark_watch_path: str = DEFAULT_MARK_WATCH_PATH,
             live_quotes_path: str = DEFAULT_LIVE_QUOTES_PATH,
+            public_guild_ids: Optional[Sequence[str]] = None,
         ):
             intents = discord.Intents.default()
             super().__init__(intents=intents)
             self.guild_id = str(guild_id or "").strip()
+            self.public_guild_ids: List[str] = [
+                gid for gid in parse_guild_id_list(",".join(str(x) for x in (public_guild_ids or [])))
+                if gid != self.guild_id
+            ]
             self.snapshot_path = snapshot_path
             self.ledger_path = ledger_path
             self.copy_ledger_path = copy_ledger_path
@@ -2240,11 +2261,19 @@ if _DISCORD_PY_AVAILABLE:
             self.synced_count = 0
             self._register_commands()
 
+        def _is_primary_guild_interaction(self, interaction: discord.Interaction) -> bool:
+            if not self.guild_id.isdigit():
+                return True
+            igid = getattr(interaction, "guild_id", None)
+            if igid is None:
+                return False
+            return str(igid) == self.guild_id
+
         def _register_commands(self) -> None:
             bot_ref = self
 
-            @self.tree.command(name="check", description="直连 ZenoView 新看盘：秒查数千只美股 + 5000+ A股/韩股信号、撑压与体检")
-            @app_commands.describe(ticker="输入美股代码/中文名(NVDA/SOXL/RBLX/英伟达)或A股(600519/茅台/gzmt/588200)")
+            @self.tree.command(name="check", description="直连 ZenoView 新看盘：秒查美股 + 5000+ A股 + 加密货币现货信号、撑压与体检")
+            @app_commands.describe(ticker="输入美股(NVDA/SOXL)、A股(600519/茅台/588200)或加密货币(BTC-USD/SOL/比特币)")
             @app_commands.checks.cooldown(1, CHECK_COOLDOWN_SECONDS, key=lambda i: i.user.id)
             async def check_cmd(interaction: discord.Interaction, ticker: str):
                 await interaction.response.defer(thinking=True)
@@ -2336,6 +2365,9 @@ if _DISCORD_PY_AVAILABLE:
             @self.tree.command(name="ledger", description="最近 30 天群里发的提醒准不准？（做多与防接刀分开算账）")
             @app_commands.checks.cooldown(1, BOT_COOLDOWN_SECONDS, key=lambda i: i.user.id)
             async def ledger_cmd(interaction: discord.Interaction):
+                if not bot_ref._is_primary_guild_interaction(interaction):
+                    await interaction.response.send_message(PRIVATE_GUILD_DENY_MSG, ephemeral=True)
+                    return
                 snap = load_radar_snapshot(bot_ref.snapshot_path)
                 emb = _embed_from_dict(build_ledger_embed_dict(ledger_path=bot_ref.ledger_path, snapshot=snap))
                 await interaction.response.send_message(embed=emb)
@@ -2361,6 +2393,9 @@ if _DISCORD_PY_AVAILABLE:
             @self.tree.command(name="copy", description="对比查看 $1,000 双轨模拟跟单账本（V5.4稳健 vs V5.5激进KOL狙击）")
             @app_commands.checks.cooldown(1, BOT_COOLDOWN_SECONDS, key=lambda i: i.user.id)
             async def copy_cmd(interaction: discord.Interaction):
+                if not bot_ref._is_primary_guild_interaction(interaction):
+                    await interaction.response.send_message(PRIVATE_GUILD_DENY_MSG, ephemeral=True)
+                    return
                 snap = load_radar_snapshot(bot_ref.snapshot_path)
                 emb = _embed_from_dict(
                     build_copy_embed_dict(
@@ -2413,6 +2448,9 @@ if _DISCORD_PY_AVAILABLE:
                 refresh: bool = True,
                 private: bool = True,
             ):
+                if not bot_ref._is_primary_guild_interaction(interaction):
+                    await interaction.response.send_message(PRIVATE_GUILD_DENY_MSG, ephemeral=True)
+                    return
                 if ai_commentary_engine is None or not ai_commentary_engine.is_discord_owner(interaction.user.id):
                     await interaction.response.send_message(AI_OWNER_DENY_MSG, ephemeral=True)
                     return
@@ -2475,6 +2513,13 @@ if _DISCORD_PY_AVAILABLE:
                 except Exception:
                     pass
 
+        def apply_public_guild_scope(self, pub_guild_id: str) -> "discord.Object":
+            pub_obj = discord.Object(id=int(pub_guild_id))
+            self.tree.copy_global_to(guild=pub_obj)
+            for priv_name in PRIVATE_ONLY_COMMANDS:
+                self.tree.remove_command(priv_name, guild=pub_obj)
+            return pub_obj
+
         async def setup_hook(self) -> None:
             # 后台预热 ZenoView 静态榜单与 5,000+ A股检索索引（零阻塞斜杠同步）
             if discord_zenoview_bridge is not None:
@@ -2491,9 +2536,23 @@ if _DISCORD_PY_AVAILABLE:
                     self.synced_mode = f"GUILD:{self.guild_id}"
                     self.synced_count = len(synced)
                     print(f"[+] ✅ 已向 Guild ({self.guild_id}) 瞬时同步 {len(synced)} 个斜杠命令: {[c.name for c in synced]}")
+                    for pub_gid in self.public_guild_ids:
+                        try:
+                            pub_obj = self.apply_public_guild_scope(pub_gid)
+                            pub_synced = await self.tree.sync(guild=pub_obj)
+                            print(f"[+] ✅ 已向公开群 ({pub_gid}) 同步 {len(pub_synced)} 个隔离斜杠命令: {[c.name for c in pub_synced]}")
+                        except Exception as pub_exc:
+                            print(f"[!] ⚠️ 公开群 ({pub_gid}) 命令同步失败: {pub_exc}")
                     return
                 except Exception as exc:
                     print(f"[!] ⚠️ Guild ({self.guild_id}) 同步失败，回退全局同步: {exc}")
+            for pub_gid in self.public_guild_ids:
+                try:
+                    pub_obj = self.apply_public_guild_scope(pub_gid)
+                    pub_synced = await self.tree.sync(guild=pub_obj)
+                    print(f"[+] ✅ 已向公开群 ({pub_gid}) 同步 {len(pub_synced)} 个隔离斜杠命令: {[c.name for c in pub_synced]}")
+                except Exception as pub_exc:
+                    print(f"[!] ⚠️ 公开群 ({pub_gid}) 命令同步失败: {pub_exc}")
             synced = await self.tree.sync()
             self.synced_mode = "GLOBAL"
             self.synced_count = len(synced)
@@ -2519,9 +2578,11 @@ def main(
         load_env_values(env_path)
         token = os.environ.get("DISCORD_BOT_TOKEN", "").strip()
         guild_id = os.environ.get("DISCORD_GUILD_ID", "").strip()
+        pub_guilds_raw = os.environ.get("DISCORD_PUBLIC_GUILD_IDS", "").strip()
     else:
         token = str(env_override.get("DISCORD_BOT_TOKEN", "")).strip()
         guild_id = str(env_override.get("DISCORD_GUILD_ID", "")).strip()
+        pub_guilds_raw = str(env_override.get("DISCORD_PUBLIC_GUILD_IDS", "")).strip()
 
     if not token:
         print("=" * 68)
@@ -2538,7 +2599,12 @@ def main(
         return 1
 
     print(f"[*] 🚀 启动独立 Discord 双向交互机器人 (零行情 API 调用 · 只读快照={snapshot_path}) ...")
-    client = RadarBotClient(guild_id=guild_id, snapshot_path=snapshot_path, ledger_path=ledger_path)
+    client = RadarBotClient(
+        guild_id=guild_id,
+        snapshot_path=snapshot_path,
+        ledger_path=ledger_path,
+        public_guild_ids=parse_guild_id_list(pub_guilds_raw),
+    )
     try:
         client.run(token, log_handler=None)
     except discord.LoginFailure:

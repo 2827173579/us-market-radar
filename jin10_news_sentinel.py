@@ -128,6 +128,25 @@ def get_jin10_webhook_url() -> str:
     return os.environ.get("DISCORD_JIN10_WEBHOOK_URL", "").strip()
 
 
+def get_jin10_extra_webhook_urls(primary_url: Optional[str] = None) -> List[str]:
+    """读取额外公开/朋友群新闻频道 Webhook URL 列表（DISCORD_JIN10_EXTRA_WEBHOOK_URLS），保序去重且排除主群 URL。"""
+    raw = os.environ.get("DISCORD_JIN10_EXTRA_WEBHOOK_URLS", "").strip()
+    if not raw:
+        return []
+    prim = (primary_url if primary_url is not None else get_jin10_webhook_url()).strip()
+    out: List[str] = []
+    seen = set()
+    for part in re.split(r"[\s,;]+", raw):
+        u = part.strip()
+        if not u or not u.startswith(("https://", "http://")):
+            continue
+        if u == prim or u in seen:
+            continue
+        seen.add(u)
+        out.append(u)
+    return out
+
+
 def _get_tz(tz_name: str, fallback_hours: int):
     if ZoneInfo is not None:
         try:
@@ -747,6 +766,27 @@ def send_discord_embed(
         return resp.status_code in (200, 204)
     except Exception:
         return False
+
+
+def broadcast_discord_embed(
+    primary_url: str,
+    extra_urls: List[str],
+    embed: Dict[str, Any],
+    username: str = "金十·宏观快讯哨兵",
+    timeout: float = HTTP_TIMEOUT,
+) -> bool:
+    """先推送主群，再静默隔离广播至额外公开/朋友群新闻 Webhook；额外群失败绝不影响主群返回状态。"""
+    ok_primary = bool(primary_url) and send_discord_embed(primary_url, embed, username=username, timeout=timeout)
+    any_extra_ok = False
+    for extra in extra_urls or ():
+        if not extra or extra == primary_url:
+            continue
+        try:
+            if send_discord_embed(extra, embed, username=username, timeout=timeout):
+                any_extra_ok = True
+        except Exception:
+            continue
+    return ok_primary if primary_url else any_extra_ok
 
 
 # ==============================================================================
@@ -1612,7 +1652,8 @@ def run_jin10_sentinel_safe(
         return summary
     try:
         webhook_url = get_jin10_webhook_url()
-        if not webhook_url and not dry_run:
+        extra_urls = get_jin10_extra_webhook_urls(primary_url=webhook_url)
+        if not webhook_url and not extra_urls and not dry_run:
             print("[!] 未配置 DISCORD_JIN10_WEBHOOK_URL，本轮跳过金十推送，严禁串台至买点频道。")
             return summary
 
@@ -1627,7 +1668,7 @@ def run_jin10_sentinel_safe(
             if is_already_pushed(did, local_state):
                 continue
             embed = build_flash_embed(fl)
-            ok = True if dry_run else send_discord_embed(webhook_url, embed, timeout=timeout)
+            ok = True if dry_run else broadcast_discord_embed(webhook_url, extra_urls, embed, timeout=timeout)
             if ok and not dry_run:
                 mark_pushed(did, local_state, state_path=state_path)
             if ok:
@@ -1648,7 +1689,7 @@ def run_jin10_sentinel_safe(
             if is_already_pushed(did, local_state):
                 continue
             embed = build_countdown_embed(ev)
-            ok = True if dry_run else send_discord_embed(webhook_url, embed, username="金十·宏观防插针预警", timeout=timeout)
+            ok = True if dry_run else broadcast_discord_embed(webhook_url, extra_urls, embed, username="金十·宏观防插针预警", timeout=timeout)
             if ok and not dry_run:
                 mark_pushed(did, local_state, state_path=state_path)
             if ok:
@@ -1659,7 +1700,7 @@ def run_jin10_sentinel_safe(
             if is_already_pushed(did, local_state):
                 continue
             embed = build_actual_embed(ev)
-            ok = True if dry_run else send_discord_embed(webhook_url, embed, username="金十·重磅公布战报", timeout=timeout)
+            ok = True if dry_run else broadcast_discord_embed(webhook_url, extra_urls, embed, username="金十·重磅公布战报", timeout=timeout)
             if ok and not dry_run:
                 mark_pushed(did, local_state, state_path=state_path)
             if ok:
