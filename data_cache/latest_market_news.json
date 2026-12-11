@@ -1,86 +1,61 @@
 {
-  "updated_at_ts": 1796959271.962,
-  "updated_at_et": "12-10 22:21 ET",
-  "updated_at_kst": "12:21 KST",
+  "updated_at_ts": 1796959356.783,
+  "updated_at_et": "12-10 22:22 ET",
+  "updated_at_kst": "12:22 KST",
   "macro_calendar": [
     {
-      "event_id": "ff_Core CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI m/m",
-      "country": "USD",
+      "event_id": "1599971",
+      "name": "美国11月核心CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.3%",
-      "forecast": "0.2%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_Core CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国Core CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "2.6%",
+      "previous": "待公布",
       "forecast": "2.9%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "actual": "2.9%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "wscn"
     },
     {
-      "event_id": "ff_CPI m/m_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI m/m",
-      "country": "USD",
+      "event_id": "1599970",
+      "name": "美国11月CPI同比",
+      "country": "美国",
       "star": 5,
       "pub_time_ts": 1796909400.0,
       "pub_time_et": "12-10 08:30 ET",
       "pub_time_bj": "21:30 BJ",
       "pub_time_kst": "22:30 KST",
-      "previous": "0.4%",
-      "forecast": "-0.1%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
-      "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
-    },
-    {
-      "event_id": "ff_CPI y/y_2026-12-10T08:30:00-05:00",
-      "name": "美国CPI y/y",
-      "country": "USD",
-      "star": 5,
-      "pub_time_ts": 1796909400.0,
-      "pub_time_et": "12-10 08:30 ET",
-      "pub_time_bj": "21:30 BJ",
-      "pub_time_kst": "22:30 KST",
-      "previous": "3.7%",
+      "previous": "待公布",
       "forecast": "3.7%",
-      "actual": "待公布",
-      "unit": "",
-      "status": "upcoming",
+      "actual": "3.7%",
+      "unit": "%",
+      "status": "released",
       "minutes_left": 0,
-      "impact_tone": "pending",
-      "impact_note": "待公布（数据发布前后盘口易上下剧烈插针）",
-      "source": "forexfactory"
+      "impact_tone": "neutral",
+      "impact_note": "符合预期·通胀温和持平（中性博弈）",
+      "source": "wscn"
     }
   ],
   "macro_flashes": [
+    {
+      "id": "20261211112155453800",
+      "title": "整体通胀环比转负，金价为何暴跌近4%？｜黄金头条",
+      "summary": "美国11月整体通胀月率录得负值，金价却单日大跌近4%，看上去该松口气的消息，为什么没能让市场喘过气？这份“不买账”，背后究竟在定价什么？",
+      "keywords": [
+        "黄金"
+      ],
+      "pub_ts": 1796959315.0,
+      "time_et": "12-10 22:21 ET",
+      "time_bj": "11:21 BJ",
+      "time_kst": "12:21 KST",
+      "time_display": "22:21 ET / 11:21 BJ"
+    },
     {
       "id": "20261211111116954800",
       "title": "11月CPI印证点阵图鹰派必要性，美指这轮强势能持续何时？",
@@ -422,20 +397,6 @@
       "time_bj": "07:47 BJ",
       "time_kst": "08:47 KST",
       "time_display": "18:47 ET / 07:47 BJ"
-    },
-    {
-      "id": "20261211072508007800",
-      "title": "【美国得州ERCOT推迟18个AI开发项目】 12月11日讯，在美国得州州长格雷格·阿博…",
-      "summary": "【美国得州ERCOT推迟18个AI开发项目】 12月11日讯，在美国得州州长格雷格·阿博特下令审查数十亿美元规模的项目后，得克萨斯州电力可靠性委员会（ERCOT）推迟了18个与人工智能相关的开发项目。这一决定涉及约11吉瓦的预计电力需求。1吉瓦相当于一座传统核反应堆的发电容量。",
-      "keywords": [
-        "人工智能",
-        "AI"
-      ],
-      "pub_ts": 1796945108.0,
-      "time_et": "12-10 18:25 ET",
-      "time_bj": "07:25 BJ",
-      "time_kst": "08:25 KST",
-      "time_display": "18:25 ET / 07:25 BJ"
     }
   ],
   "ticker_news": {
@@ -3631,10 +3592,10 @@
     "detail": ""
   },
   "calendar_banner": {
-    "level": "upcoming",
-    "headline": "📅 今日美股重磅预告【美国Core CPI m/m】· 距公布约 0 分钟（12-10 08:30 ET / 22:30 KST）",
-    "detail": "前值 0.3% ｜ 预期 0.2% ｜ 临近公布前15分钟将自动触发防插针预警",
-    "event_name": "美国Core CPI m/m",
+    "level": "released",
+    "headline": "📊 今日重磅公布【美国11月核心CPI同比】· 公布值 2.9%（前值 待公布 / 预期 2.9%）",
+    "detail": "符合预期·通胀温和持平（中性博弈） · 12-10 08:30 ET / 22:30 KST",
+    "event_name": "美国11月核心CPI同比",
     "minutes_left": 0,
     "opex_shield": {
       "date": "2026-12-10",
