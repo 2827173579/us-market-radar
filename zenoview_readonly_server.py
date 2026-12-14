@@ -46,6 +46,7 @@ from zenoview_ondemand_cache import (
     validate_symbol,
 )
 from zenoview_options_hub import OptionsHubEngine
+from zenoview_options_plans import OptionsPlanEngine
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DEFAULT_CACHE_DIR = os.path.join(BASE_DIR, "data_cache")
@@ -352,6 +353,8 @@ STATIC_OPTIONS_PATHS = frozenset({
     "/api/options_wall",
     "/api/options_hub",
     "/api/options_hub/universe",
+    "/api/options_hub/feed",
+    "/api/options_hub/plan",
     "/api/quote",
     "/api/ai_prediction",
     "/api/intraday_forecast",
@@ -1001,6 +1004,8 @@ def create_zenoview_readonly_server(
     ai_copilot_engine: Optional[AiChartCopilotEngine] = None,
     masterclass_service: Optional[MasterclassService] = None,
     options_hub_engine: Optional[OptionsHubEngine] = None,
+    options_plan_engine: Optional[OptionsPlanEngine] = None,
+    enable_options_scanner: bool = False,
     admin_emails: Optional[Iterable[str]] = None,
 ) -> ThreadingHTTPServer:
     norm_host = str(host or "").strip().lower()
@@ -1030,6 +1035,11 @@ def create_zenoview_readonly_server(
     macro_reader = _MacroPulseReader(cache_root)
     ai_copilot = ai_copilot_engine or AiChartCopilotEngine(cache_dir=cache_root, max_concurrency=eff_ai_conc)
     options_hub = options_hub_engine or OptionsHubEngine(cache_dir=cache_root)
+    options_plans = options_plan_engine or OptionsPlanEngine(
+        hub_engine=options_hub,
+        cache_dir=cache_root,
+        enable_background_scanner=enable_options_scanner,
+    )
 
     eff_auth_required = (
         bool(auth_required)
@@ -1305,6 +1315,17 @@ def create_zenoview_readonly_server(
                 exp = (qs.get("expiry") or [""])[0]
                 mode_q = (qs.get("mode") or ["single"])[0]
                 status, body = options_hub.get_options_hub_bytes(symbol=sym, expiry=exp, mode=mode_q)
+                self._send_json_bytes(status, body)
+                return
+
+            if path_only == "/api/options_hub/feed":
+                status, body = options_plans.get_feed_bytes()
+                self._send_json_bytes(status, body)
+                return
+
+            if path_only == "/api/options_hub/plan":
+                sym = (qs.get("symbol") or [""])[0]
+                status, body = options_plans.get_plan_bytes(symbol=sym)
                 self._send_json_bytes(status, body)
                 return
 
@@ -1639,6 +1660,7 @@ def main() -> int:
         host=args.host,
         port=args.port,
         cache_dir=args.cache_dir,
+        enable_options_scanner=True,
     )
     print(f"[ZenoView ReadOnly] Listening strictly on http://{args.host}:{args.port} (cache={args.cache_dir})")
     try:
