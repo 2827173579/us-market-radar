@@ -920,8 +920,10 @@ def fetch_zenoview_check_bundle(
                     with open(lq_path, "r", encoding="utf-8") as f:
                         lq_all = json.load(f)
                     q_row = ((lq_all.get("q") or {}) if isinstance(lq_all, dict) else {}).get(sym)
-                    if isinstance(q_row, dict) and _opt_float(q_row.get("p")):
-                        live_quote = q_row
+                    if isinstance(q_row, dict) and (_opt_float(q_row.get("p")) or _opt_float(q_row.get("ep"))):
+                        live_quote = dict(q_row)
+                        if lq_all.get("session"):
+                            live_quote["_session"] = str(lq_all.get("session")).upper()
                 except Exception:
                     pass
             if live_quote is None and (deadline - time.monotonic()) > 0.4:
@@ -930,8 +932,10 @@ def fetch_zenoview_check_bundle(
                     if int(lc) == 200 and lb:
                         lq2 = json.loads(lb)
                         q_row = ((lq2.get("q") or {}) if isinstance(lq2, dict) else {}).get(sym)
-                        if isinstance(q_row, dict) and _opt_float(q_row.get("p")):
-                            live_quote = q_row
+                        if isinstance(q_row, dict) and (_opt_float(q_row.get("p")) or _opt_float(q_row.get("ep"))):
+                            live_quote = dict(q_row)
+                            if lq2.get("session"):
+                                live_quote["_session"] = str(lq2.get("session")).upper()
                 except Exception:
                     pass
 
@@ -1046,13 +1050,44 @@ def build_zenoview_check_embed_dict(
 
     live_p = _opt_float((live_q or {}).get("p"))
     live_c = _opt_float((live_q or {}).get("c"))
-    spot_px = live_p if (live_p and live_p > 0) else close_px
-    if live_c is not None:
-        chg_pct = live_c
-    elif spot_px and prev_px and prev_px > 0:
-        chg_pct = ((spot_px / prev_px) - 1.0) * 100.0
+    live_ep = _opt_float((live_q or {}).get("ep"))
+    live_ec = _opt_float((live_q or {}).get("ec"))
+    eff_sess = str((live_q or {}).get("_session") or (macro or {}).get("session_code") or "").upper()
+    is_us_ext_sess = (
+        (not cn_sym)
+        and (not apac_sym)
+        and (not crypto_sym)
+        and eff_sess in ("PRE_MARKET", "POST_MARKET", "AFTER_HOURS", "OVERNIGHT", "OVERNIGHT_23X5", "MAINTENANCE_PAUSE")
+        and (live_ep is not None and live_ep > 0)
+    )
+
+    reg_ref_px = live_p if (live_p and live_p > 0) else close_px
+    reg_ref_chg = live_c
+    if is_us_ext_sess:
+        spot_px = live_ep
+        if live_ec is not None:
+            chg_pct = live_ec
+        elif reg_ref_px and reg_ref_px > 0:
+            chg_pct = ((live_ep / reg_ref_px) - 1.0) * 100.0
+        else:
+            chg_pct = None
+        if eff_sess == "PRE_MARKET":
+            px_label = "盘前价"
+        elif eff_sess in ("POST_MARKET", "AFTER_HOURS"):
+            px_label = "盘后价"
+        elif eff_sess in ("OVERNIGHT", "OVERNIGHT_23X5"):
+            px_label = "夜盘价"
+        else:
+            px_label = "盘外价"
     else:
-        chg_pct = _opt_float(pool_row.get("chg_1d"))
+        spot_px = reg_ref_px
+        px_label = "现价"
+        if live_c is not None:
+            chg_pct = live_c
+        elif spot_px and prev_px and prev_px > 0:
+            chg_pct = ((spot_px / prev_px) - 1.0) * 100.0
+        else:
+            chg_pct = _opt_float(pool_row.get("chg_1d"))
 
     # 显示名称去重（避免 AAPL · AAPL）
     raw_name = str(
@@ -1126,8 +1161,14 @@ def build_zenoview_check_embed_dict(
     )
     market_tag = "加密货币" if crypto_sym else ("A股" if cn_sym else ("亚太" if apac_sym else "美股"))
 
+    reg_ref_part = ""
+    if is_us_ext_sess and reg_ref_px and reg_ref_px > 0:
+        reg_px_s = fmt_asset_price(reg_ref_px, sym, meta)
+        reg_chg_s = f" `{reg_ref_chg:+.2f}%`" if reg_ref_chg is not None else ""
+        reg_ref_part = f" ｜ 收盘 `{reg_px_s}`{reg_chg_s}"
+
     desc_lines = [
-        f"💰 **现价**：`{px_str}`（`{chg_str}`）｜ **{stage_txt}**{score_suffix}",
+        f"💰 **{px_label}**：`{px_str}`（`{chg_str}`）{reg_ref_part}｜ **{stage_txt}**{score_suffix}",
         sig_line,
         f"• **逐日体检**：好 **{len(good_list)}** / 坏 **{len(bad_list)}**（{evt_summary}）",
         f"• **均线与量能**：距 10EMA `{dist10_s}` ｜ 成交额 `{fmt_turnover(dvol_val, sym, meta)}`（{vol_desc}）",
@@ -1286,6 +1327,7 @@ def build_zenoview_top5_embed_dict(
         return _build_check_error_embed(title, "静态榜单尚未就绪，请稍后重试。", color=0x64748B, footer=footer)
 
     lq_map: Dict[str, Dict[str, Any]] = {}
+    lq_sess = ""
     if mkt_u == "US":
         lq_path = os.path.join(cache_dir or DEFAULT_CACHE_DIR, "live_quotes.json")
         if os.path.exists(lq_path):
@@ -1293,8 +1335,20 @@ def build_zenoview_top5_embed_dict(
                 with open(lq_path, "r", encoding="utf-8") as f:
                     lq_doc = json.load(f)
                 lq_map = lq_doc.get("q") if isinstance(lq_doc.get("q"), dict) else {}
+                if lq_doc.get("session"):
+                    lq_sess = str(lq_doc.get("session")).upper()
             except Exception:
                 lq_map = {}
+
+    is_us_ext_top5 = (
+        mkt_u == "US"
+        and lq_sess in ("PRE_MARKET", "POST_MARKET", "AFTER_HOURS", "OVERNIGHT", "OVERNIGHT_23X5", "MAINTENANCE_PAUSE")
+    )
+    top5_px_lbl = (
+        "盘前" if lq_sess == "PRE_MARKET"
+        else ("盘后" if lq_sess in ("POST_MARKET", "AFTER_HOURS")
+              else ("夜盘" if lq_sess in ("OVERNIGHT", "OVERNIGHT_23X5") else "现"))
+    ) if is_us_ext_top5 else "现"
 
     rows: List[str] = []
     for idx, it in enumerate(cands[:5], 1):
@@ -1303,10 +1357,20 @@ def build_zenoview_top5_embed_dict(
         nm_part = f" {nm}" if (nm and nm.upper() != sym) else ""
         sec = str(it.get("sector") or "")
         lq = lq_map.get(sym) if mkt_u == "US" else None
-        px = _opt_float((lq or {}).get("p")) or _opt_float(it.get("price"))
-        pct = _opt_float((lq or {}).get("c"))
-        if pct is None:
-            pct = _opt_float(it.get("chg_1d"))
+        lq_p = _opt_float((lq or {}).get("p"))
+        lq_ep = _opt_float((lq or {}).get("ep"))
+        if is_us_ext_top5 and lq_ep and lq_ep > 0:
+            px = lq_ep
+            pct = _opt_float((lq or {}).get("ec"))
+            if pct is None and lq_p and lq_p > 0:
+                pct = ((lq_ep / lq_p) - 1.0) * 100.0
+            row_px_lbl = top5_px_lbl
+        else:
+            px = lq_p or _opt_float(it.get("price"))
+            pct = _opt_float((lq or {}).get("c"))
+            if pct is None:
+                pct = _opt_float(it.get("chg_1d"))
+            row_px_lbl = "现"
         px_s = fmt_asset_price(px, sym, it)
         pct_s = f"{pct:+.2f}%" if pct is not None else "--"
         z_s = int(_opt_float(it.get("zeno_score")) or 0)
@@ -1316,7 +1380,7 @@ def build_zenoview_top5_embed_dict(
         sig_part = f" · 🚨 **{sig}**" if sig in ("BUY", "TRIM", "SELL") else ""
         rows.append(
             f"**{idx}. {sym}**{nm_part}（{sec}）{sig_part}\n"
-            f"现 `{px_s}` (`{pct_s}`) ｜ Zeno **{z_s}** · 紧度 {tg_s} · 第{stg}阶段"
+            f"{row_px_lbl} `{px_s}` (`{pct_s}`) ｜ Zeno **{z_s}** · 紧度 {tg_s} · 第{stg}阶段"
         )
 
     rows.append(f"📊 查看完整筛选榜单：{DEFAULT_WEB_URL}")
