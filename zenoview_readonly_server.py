@@ -45,6 +45,7 @@ from zenoview_ondemand_cache import (
     OnDemandCacheEngine,
     validate_symbol,
 )
+from zenoview_options_hub import OptionsHubEngine
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DEFAULT_CACHE_DIR = os.path.join(BASE_DIR, "data_cache")
@@ -349,6 +350,8 @@ STATIC_OPTIONS_PATHS = frozenset({
     "/healthz",
     "/api/chart",
     "/api/options_wall",
+    "/api/options_hub",
+    "/api/options_hub/universe",
     "/api/quote",
     "/api/ai_prediction",
     "/api/intraday_forecast",
@@ -997,6 +1000,7 @@ def create_zenoview_readonly_server(
     auth_rpm: Optional[int] = None,
     ai_copilot_engine: Optional[AiChartCopilotEngine] = None,
     masterclass_service: Optional[MasterclassService] = None,
+    options_hub_engine: Optional[OptionsHubEngine] = None,
     admin_emails: Optional[Iterable[str]] = None,
 ) -> ThreadingHTTPServer:
     norm_host = str(host or "").strip().lower()
@@ -1025,6 +1029,7 @@ def create_zenoview_readonly_server(
     apac_reader = _ApacWatchlistReader(cache_root)
     macro_reader = _MacroPulseReader(cache_root)
     ai_copilot = ai_copilot_engine or AiChartCopilotEngine(cache_dir=cache_root, max_concurrency=eff_ai_conc)
+    options_hub = options_hub_engine or OptionsHubEngine(cache_dir=cache_root)
 
     eff_auth_required = (
         bool(auth_required)
@@ -1287,6 +1292,19 @@ def create_zenoview_readonly_server(
             if path_only == "/api/options_wall":
                 sym = (qs.get("symbol") or [""])[0]
                 status, body = engine.get_options_wall_bytes(sym)
+                self._send_json_bytes(status, body)
+                return
+
+            if path_only == "/api/options_hub/universe":
+                status, body = options_hub.get_universe_bytes()
+                self._send_json_bytes(status, body)
+                return
+
+            if path_only == "/api/options_hub":
+                sym = (qs.get("symbol") or [""])[0]
+                exp = (qs.get("expiry") or [""])[0]
+                mode_q = (qs.get("mode") or ["single"])[0]
+                status, body = options_hub.get_options_hub_bytes(symbol=sym, expiry=exp, mode=mode_q)
                 self._send_json_bytes(status, body)
                 return
 
