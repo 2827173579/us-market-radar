@@ -70,7 +70,7 @@ class MasterclassAccessGuard:
         supabase_anon_key: str = "",
         env_whitelist_var: str = DEFAULT_MASTERCLASS_ENV_VAR,
         whitelist_emails: Optional[Iterable[str]] = None,
-        cache_ttl_sec: float = 45.0,
+        cache_ttl_sec: float = 300.0,
         rpc_caller: Optional[Callable[[str, str], bool]] = None,
     ) -> None:
         self.supabase_url = str(supabase_url or "").strip().rstrip("/")
