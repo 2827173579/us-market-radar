@@ -361,7 +361,7 @@ def _classify_stage(
         return 4
     if close_val < ema50_val and close_val >= ema200_val * 0.96:
         return 3
-    if close_val >= ema50_val and ema50_val <= ema200_val and slope_pct > -0.6:
+    if close_val >= ema50_val and ema50_val <= ema200_val and (slope_pct > -0.6 or close_val >= ema200_val):
         return 1
     return 4 if close_val < ema200_val else 3
 
@@ -394,15 +394,39 @@ def _compute_bar_health_and_checkup(
     vol_ma50: np.ndarray,
     dvol_ma20: np.ndarray,
     rs_ratio_arr: Optional[np.ndarray],
+    opens_arr: Optional[np.ndarray] = None,
+    highs_arr: Optional[np.ndarray] = None,
+    lows_arr: Optional[np.ndarray] = None,
+    closes_arr: Optional[np.ndarray] = None,
+    vols_arr: Optional[np.ndarray] = None,
+    dvols_arr: Optional[np.ndarray] = None,
+    rets_arr: Optional[np.ndarray] = None,
 ) -> Dict[str, Any]:
-    close = float(df["close"].iloc[idx])
-    open_v = float(df["open"].iloc[idx])
-    high = float(df["high"].iloc[idx])
-    low = float(df["low"].iloc[idx])
-    vol = float(df["volume"].iloc[idx])
-    prev_close = float(df["close"].iloc[idx - 1]) if idx > 0 else open_v
-    prev_high = float(df["high"].iloc[idx - 1]) if idx > 0 else high
-    prev_low = float(df["low"].iloc[idx - 1]) if idx > 0 else low
+    if opens_arr is None:
+        opens_arr = df["open"].to_numpy(dtype=np.float64)
+        highs_arr = df["high"].to_numpy(dtype=np.float64)
+        lows_arr = df["low"].to_numpy(dtype=np.float64)
+        closes_arr = df["close"].to_numpy(dtype=np.float64)
+        vols_arr = df["volume"].to_numpy(dtype=np.float64)
+        dvols_arr = closes_arr * vols_arr
+        n_df = len(closes_arr)
+        rets_arr = np.zeros(n_df, dtype=np.float64)
+        if n_df > 1:
+            pc = closes_arr[:-1]
+            vp = pc > 0
+            rets_arr[1:] = np.where(vp, ((closes_arr[1:] / np.where(vp, pc, 1.0)) - 1.0) * 100.0, 0.0)
+
+    assert highs_arr is not None and lows_arr is not None and closes_arr is not None
+    assert vols_arr is not None and dvols_arr is not None and rets_arr is not None
+
+    close = float(closes_arr[idx])
+    open_v = float(opens_arr[idx])
+    high = float(highs_arr[idx])
+    low = float(lows_arr[idx])
+    vol = float(vols_arr[idx])
+    prev_close = float(closes_arr[idx - 1]) if idx > 0 else open_v
+    prev_high = float(highs_arr[idx - 1]) if idx > 0 else high
+    prev_low = float(lows_arr[idx - 1]) if idx > 0 else low
 
     e10 = float(ema10[idx])
     e20 = float(ema20[idx])
@@ -415,103 +439,122 @@ def _compute_bar_health_and_checkup(
     e200_20d_ago = float(ema200[max(0, idx - 20)])
 
     atr = float(atr14[idx]) if atr14[idx] > 0 else max(close * 0.02, 1e-6)
+    prev_atr = float(atr14[idx - 1]) if idx > 0 and atr14[idx - 1] > 0 else atr
     vma50 = float(vol_ma50[idx])
     dvma20 = float(dvol_ma20[idx])
     dvol = close * vol
+    bar_range = max(high - low, 1e-6)
+    close_pos = (close - low) / bar_range
+    ret_1d_pct = ((close / prev_close) - 1.0) * 100.0 if prev_close > 0 else 0.0
 
     good: List[str] = []
     bad: List[str] = []
 
-    # 均线位置事件（含持续运行状态，避免盘整日出现 0/0 空白）
-    if close > e10 and prev_close <= prev_e10:
-        good.append("收盘重回 10 日线")
-    elif close > e10:
-        good.append("收盘站稳 10 日线")
-    elif close < e10 and prev_close >= prev_e10:
-        bad.append("收盘跌破 10 日线")
-    else:
-        bad.append("承压于 10 日线下方")
+    # 均线事件（严格事件驱动：仅记录首次上穿/下破，不连续多日复读持仓状态）
+    if idx > 0:
+        if close > e10 and prev_close <= prev_e10:
+            good.append("收盘重回 10 日线")
+        elif close < e10 and prev_close >= prev_e10:
+            bad.append("收盘跌破 10 日线")
 
-    if close > e20 and prev_close <= prev_e20:
-        good.append("站上 20 日线")
-    elif close > e20:
-        good.append("20 日均线保持支撑")
-    elif close < e20 and prev_close >= prev_e20:
-        bad.append("跌破 20 日线")
-    else:
-        bad.append("位于 20 日均线下方")
+        if close > e20 and prev_close <= prev_e20:
+            good.append("站上 20 日线")
+        elif close < e20 and prev_close >= prev_e20:
+            bad.append("跌破 20 日线")
 
-    if close > e50 and prev_close <= prev_e50:
-        good.append("突破 50 日中线")
-    elif close > e50:
-        good.append("站稳 50 日中线上方")
-    elif close < e50 and prev_close >= prev_e50:
-        bad.append("跌破 50 日中线")
-    else:
-        bad.append("承压于 50 日中线下方")
+        if close > e50 and prev_close <= prev_e50:
+            good.append("突破 50 日中线")
+        elif close < e50 and prev_close >= prev_e50:
+            bad.append("跌破 50 日中线")
 
-    if close > e200 and prev_close <= prev_e200:
-        good.append("站上 200 日牛熊线")
-    elif close < e200 and prev_close >= prev_e200:
-        bad.append("失守 200 日牛熊线")
+        if close > e200 and prev_close <= prev_e200:
+            good.append("站上 200 日牛熊线")
+        elif close < e200 and prev_close >= prev_e200:
+            bad.append("失守 200 日牛熊线")
 
-    ret_1d_pct = ((close / prev_close) - 1.0) * 100.0 if prev_close > 0 else 0.0
-    if ret_1d_pct >= 2.0:
-        good.append(f"日内强势收涨 (+{ret_1d_pct:.1f}%)")
-    elif ret_1d_pct <= -2.0:
-        bad.append(f"日内显著走弱 ({ret_1d_pct:.1f}%)")
+        bull_stack = close > e10 > e20 > e50
+        prev_bull_stack = prev_close > prev_e10 > prev_e20 > prev_e50
+        if bull_stack and not prev_bull_stack:
+            good.append("均线刚成多头排列 (10>20>50)")
 
-    bull_stack = close > e10 > e20 > e50
-    if bull_stack:
-        good.append("短期均线多头排列 (10>20>50)")
-
-    # 成交额与量价事件（兼容美元成交额倍率与股数倍率，消除暴涨后股数缩水盲区）
+    # 成交额与量价异动事件（严格 <= idx 因果窗口，兼容美元成交额倍率）
     vol_color, vol_tier = _classify_volume_bar(close, open_v, prev_close, dvol, dvma20)
     rvol_x = (vol / vma50) if vma50 > 0 else 1.0
     dvol_ratio = (dvol / dvma20) if dvma20 > 0 else 1.0
-    if vol_tier == "mega_up":
-        good.append(f"放量上攻 ({rvol_x:.1f}x 均量)")
+
+    # 50 日枢轴突破 / 52 周新高（严格仅看历史 [:idx]）
+    if idx >= 20:
+        prev_50_high = float(np.max(highs_arr[max(0, idx - 50) : idx]))
+        prev_252_high = float(np.max(highs_arr[max(0, idx - 252) : idx]))
+        if close > prev_50_high and prev_close <= prev_50_high:
+            good.append(f"枢轴突破 50 日新高 ({rvol_x:.1f}x)")
+        elif high >= prev_252_high * 0.999 and prev_high < prev_252_high * 0.999 and close > prev_close:
+            good.append("创 52 周新高")
+
+    prev_50_max_vol = float(np.max(vols_arr[max(0, idx - 50) : idx])) if idx >= 10 else 0.0
+    if idx >= 10 and vol > prev_50_max_vol > 0 and close > prev_close:
+        good.append(f"50 日最大量上涨 ({rvol_x:.1f}x)")
+    elif idx >= 10 and vol > prev_50_max_vol > 0 and close < prev_close:
+        bad.append(f"50 日最大量下跌 ({rvol_x:.1f}x)")
+    elif vol_tier == "mega_up":
+        good.append(f"放量上攻 ({rvol_x:.1f}x)")
     elif vol_tier == "mega_down":
-        bad.append(f"放量下跌 ({rvol_x:.1f}x 均量)")
-    elif vol_tier == "dry" and close >= prev_close * 0.992:
-        good.append("缩量地量整理")
+        bad.append(f"放量下跌 ({rvol_x:.1f}x)")
+    elif vol_tier == "dry" and close >= prev_close * 0.992 and close > e20 and abs(close - e10) / atr <= 1.2:
+        good.append("缩量地量企稳")
+
+    if idx >= 15:
+        r_start = max(1, idx - 50)
+        prior_rets_slice = rets_arr[r_start:idx]
+        valid_r_mask = closes_arr[r_start - 1 : idx - 1] > 0
+        if np.any(valid_r_mask):
+            valid_rets = prior_rets_slice[valid_r_mask]
+            if ret_1d_pct >= 3.0 and ret_1d_pct > float(np.max(valid_rets)):
+                good.append(f"50 日最大单日涨幅 (+{ret_1d_pct:.1f}%)")
+            elif ret_1d_pct <= -3.0 and ret_1d_pct < float(np.min(valid_rets)):
+                bad.append(f"50 日最大单日跌幅 ({ret_1d_pct:.1f}%)")
+            elif ret_1d_pct >= 4.0 and close_pos >= 0.65:
+                good.append(f"单日强势拉升 (+{ret_1d_pct:.1f}%)")
+            elif ret_1d_pct <= -4.0 and close_pos <= 0.35:
+                bad.append(f"单日显著杀跌 ({ret_1d_pct:.1f}%)")
+
+    # 向上 / 向下跳空未补
+    if idx > 0 and low > prev_high * 1.002 and close > prev_close:
+        good.append("向上跳空未补")
+    if idx > 0 and high < prev_low * 0.998:
+        bad.append("向下跳空未补")
+
+    # 相对强度线 50 日新高
+    if rs_ratio_arr is not None and idx >= 20:
+        prev_50_rs = float(np.max(rs_ratio_arr[max(0, idx - 50) : idx]))
+        if float(rs_ratio_arr[idx]) > prev_50_rs and close > prev_close:
+            good.append("相对强度线 50 日新高")
 
     # Pocket Pivot（收涨且量或成交额大于近 10 日下跌日最大量/最大成交额）
     pocket_pivot = False
     if idx >= 5 and close > prev_close and close >= e10 and vol > 0:
         win_start = max(1, idx - 10)
-        down_vols = [
-            float(df["volume"].iloc[k])
-            for k in range(win_start, idx)
-            if float(df["close"].iloc[k]) < float(df["close"].iloc[k - 1])
-        ]
-        down_dvols = [
-            float(df["close"].iloc[k]) * float(df["volume"].iloc[k])
-            for k in range(win_start, idx)
-            if float(df["close"].iloc[k]) < float(df["close"].iloc[k - 1])
-        ]
-        if (down_vols and vol > max(down_vols)) or (
-            down_dvols and dvol >= 1.10 * max(down_dvols) and dvol_ratio >= 1.15
-        ):
-            pocket_pivot = True
-            good.append("满足 Pocket Pivot 口袋支点")
-
-    # 向下跳空未补
-    if idx > 0 and high < prev_low * 0.998:
-        bad.append("向下跳空未补")
+        down_mask = closes_arr[win_start:idx] < closes_arr[win_start - 1 : idx - 1]
+        if np.any(down_mask):
+            max_down_vol = float(np.max(vols_arr[win_start:idx][down_mask]))
+            max_down_dvol = float(np.max(dvols_arr[win_start:idx][down_mask]))
+            if vol > max_down_vol or (dvol >= 1.10 * max_down_dvol and dvol_ratio >= 1.15):
+                pocket_pivot = True
+                good.append("满足 Pocket Pivot 口袋支点")
 
     # 外包反转日
     if idx > 0 and low < prev_low and high > prev_high and close > prev_close and close > open_v:
         good.append("外包日强势反包")
 
-    # 52 周新高测试
-    win_252 = df["high"].iloc[max(0, idx - 251) : idx + 1]
-    if len(win_252) >= 20 and high >= float(win_252.max()) * 0.999 and close > prev_close:
-        good.append("逼近或创区间新高")
+    # 高位放量长上影滞涨
+    upper_wick = high - max(open_v, close)
+    if rvol_x >= 1.5 and (upper_wick / bar_range) >= 0.55 and close_pos <= 0.35 and close > e20:
+        bad.append("放量长上影滞涨")
 
-    # 乖离过大警示
+    # 乖离过大警示（仅首次跨过 3.0 ATR 时触发，避免连续多日刷屏）
     ext_atr = (close - e10) / atr if atr > 0 else 0.0
-    if ext_atr >= 3.0:
+    prev_ext_atr = (prev_close - prev_e10) / prev_atr if prev_atr > 0 else 0.0
+    if ext_atr >= 3.0 and (idx == 0 or prev_ext_atr < 3.0):
         bad.append(f"距 10EMA 乖离偏高 (+{ext_atr:.1f} ATR)")
 
     stage = _classify_stage(close, e50, e200, e200_20d_ago)
@@ -522,7 +565,7 @@ def _compute_bar_health_and_checkup(
     if rs_ratio_arr is not None and idx >= 10:
         rs_up = bool(rs_ratio_arr[idx] >= rs_ratio_arr[idx - 10])
     else:
-        rs_up = close >= float(df["close"].iloc[max(0, idx - 10)])
+        rs_up = close >= float(closes_arr[max(0, idx - 10)])
     momentum_green = rs_up and e50 >= float(ema50[max(0, idx - 5)])
     vol_price_green = (close >= prev_close and rvol_x >= 0.85) or (
         close < prev_close and rvol_x <= 0.95
@@ -547,7 +590,7 @@ def _compute_bar_health_and_checkup(
         and (rvol_x >= 1.10 or dvol_ratio >= 1.15)
     )
     recent_below_stack = any(
-        float(df["close"].iloc[k]) <= float(ema50[k]) or float(ema10[k]) < float(ema20[k])
+        float(closes_arr[k]) <= float(ema50[k]) or float(ema10[k]) < float(ema20[k])
         for k in range(max(0, idx - 3), idx)
     )
     fresh_stage2_launch = bool(
@@ -576,10 +619,29 @@ def _compute_bar_health_and_checkup(
     )
     ema10_up = e10 > float(ema10[max(0, idx - 3)])
     ema20_ok = (e20 >= float(ema20[max(0, idx - 5)])) or (close > e20 and close > e50 and e10 > e20)
-    prior_10d_max = float(df["close"].iloc[max(0, idx - 10) : idx].max()) if idx > 0 else close
+    prior_10d_max = float(np.max(closes_arr[max(0, idx - 10) : idx])) if idx > 0 else close
     breakout_ok = (close >= prior_10d_max * 0.998) or reclaim_launch or fresh_stage2_launch
     thrust_ok = ret_1d_pct >= max(0.80, 0.45 * atr_pct)
-    raw_buy = bool(base_raw_buy and ema10_up and ema20_ok and breakout_ok and thrust_ok)
+
+    # V1-At200 早二阶段底部突破通道（纯因果零未来函数）：
+    # 仅针对 EMA50 尚未金叉 EMA200 的底部反转标的，要求短中多头排列 + 50EMA 企稳上拐 + 站上 200EMA + 强量破 20 日新高
+    e50_5d_ago = float(ema50[max(0, idx - 5)])
+    prior_20d_max = float(np.max(closes_arr[max(0, idx - 20) : idx])) if idx > 0 else close
+    vol_strong_s1 = bool((pocket_pivot and max(rvol_x, dvol_ratio) >= 1.25) or max(rvol_x, dvol_ratio) >= 1.50)
+    early_stage2_buy = bool(
+        stage != 2
+        and close > e10 > e20 > e50
+        and e50 >= e50_5d_ago
+        and close >= e200
+        and close > prev_close
+        and close_pos >= 0.60
+        and ext_atr <= 2.25
+        and vol_strong_s1
+        and close >= prior_20d_max * 0.998
+        and ema10_up
+        and thrust_ok
+    )
+    raw_buy = bool((base_raw_buy and ema10_up and ema20_ok and breakout_ok and thrust_ok) or early_stage2_buy)
 
     raw_trim = bool(
         close > e10
@@ -591,12 +653,17 @@ def _compute_bar_health_and_checkup(
             or (ext_atr >= 1.50 and high_ext_atr >= 2.10 and rvol_x >= 1.25 and close_pos < 0.45)
         )
     )
+    ma_good_state = int(close > e10) + int(close > e20) + int(close > e50) + int(close > e10 > e20 > e50)
+    ma_bad_state = int(close < e10) + int(close < e20) + int(close < e50)
+    sig_good_cnt = len(good) + ma_good_state
+    sig_bad_cnt = len(bad) + ma_bad_state
+
     break_20_depth_ok = (e20 - close) >= max(e20 * 0.006, 0.25 * atr)
     raw_sell = bool(
         (close < e20 and break_20_depth_ok and rvol_x >= 1.25 and close < prev_close and close_pos < 0.55)
         or (close < e50 and prev_close >= prev_e50)
-        or (close < e20 and break_20_depth_ok and len(bad) >= 3 and len(bad) > len(good))
-        or (close < e20 and prev_close < prev_e20 and close < prev_close and len(bad) >= 2)
+        or (close < e20 and break_20_depth_ok and sig_bad_cnt >= 3 and sig_bad_cnt > sig_good_cnt)
+        or (close < e20 and prev_close < prev_e20 and close < prev_close and sig_bad_cnt >= 2)
     )
     signal: Optional[str] = "BUY" if raw_buy else "TRIM" if raw_trim else "SELL" if raw_sell else None
 
@@ -606,7 +673,7 @@ def _compute_bar_health_and_checkup(
     momentum_score += 4.0 if close > e20 else -4.0
     momentum_score += 4.0 if close > e50 else -4.0
     momentum_score += 3.0 if close > e200 else -3.0
-    momentum_score += max(-5.0, min(5.0, (len(good) - len(bad)) * 1.5))
+    momentum_score += max(-5.0, min(5.0, (sig_good_cnt - sig_bad_cnt) * 1.5))
 
     entry_risk = 5.0
     if ext_atr > 1.5:
@@ -721,6 +788,21 @@ def compute_daily_indicators(
     dvol_ma20_arr = dvol_ma20_s.to_numpy(dtype=float)
 
     n_rows = len(df)
+    opens_arr = df["open"].to_numpy(dtype=np.float64)
+    highs_arr = df["high"].to_numpy(dtype=np.float64)
+    lows_arr = df["low"].to_numpy(dtype=np.float64)
+    closes_arr = df["close"].to_numpy(dtype=np.float64)
+    vols_arr = df["volume"].to_numpy(dtype=np.float64)
+    dvols_arr = closes_arr * vols_arr
+    rets_arr = np.zeros(n_rows, dtype=np.float64)
+    if n_rows > 1:
+        prev_c_arr = closes_arr[:-1]
+        valid_prev = prev_c_arr > 0
+        rets_arr[1:] = np.where(
+            valid_prev,
+            ((closes_arr[1:] / np.where(valid_prev, prev_c_arr, 1.0)) - 1.0) * 100.0,
+            0.0,
+        )
     start_bar_idx = max(0, n_rows - 260) if include_bars else max(0, n_rows - 95)
 
     bars_out: List[Dict[str, Any]] = []
@@ -742,7 +824,7 @@ def compute_daily_indicators(
     consec_bull_trend = 0
 
     for idx in range(n_rows):
-        c_v = float(close_s.iloc[idx])
+        c_v = float(closes_arr[idx])
         ev = _compute_bar_health_and_checkup(
             idx=idx,
             df=df,
@@ -754,6 +836,13 @@ def compute_daily_indicators(
             vol_ma50=vol_ma50_arr,
             dvol_ma20=dvol_ma20_arr,
             rs_ratio_arr=rs_ratio_arr,
+            opens_arr=opens_arr,
+            highs_arr=highs_arr,
+            lows_arr=lows_arr,
+            closes_arr=closes_arr,
+            vols_arr=vols_arr,
+            dvols_arr=dvols_arr,
+            rets_arr=rets_arr,
         )
         e10_v = float(ema10_arr[idx])
         e50_v = float(ema50_arr[idx])
@@ -954,6 +1043,7 @@ def compute_daily_indicators(
     rs_leading = bool(rs_new_high and dist_52wh < -2.0)
 
     assert last_bar_eval is not None
+    last_dt_str = df.index[-1].strftime("%Y-%m-%d")
     return {
         "price": _clean_float(last_close, 2),
         "chg_1d": _clean_float(_pct_change_n(close_s, 1), 2),
@@ -968,6 +1058,8 @@ def compute_daily_indicators(
         "health": cur_health,
         "health_bands": last_bar_eval["health_bands"],
         "signal": last_bar_eval["signal"],
+        "signal_date": last_dt_str if last_bar_eval["signal"] else None,
+        "last_bar_date": last_dt_str,
         "pocket_pivot": bool(last_bar_eval["pocket_pivot"]),
         "triple_green_days": int(tg_streak),
         "triple_green_90d_pct": _clean_float(tg_90d_pct, 1),
@@ -1545,24 +1637,91 @@ def build_chart_payload_v2(
 
     if tf_norm == "1d":
         ind = compute_daily_indicators(df, spy_close=spy_close, include_bars=True, symbol=sym_upper)
-        bars = ind["bars"] if ind else []
-        eff_sr = sr_ladder if sr_ladder is not None else (ind or {}).get("sr_ladder")
+        if ind is not None:
+            bars = ind["bars"]
+            eff_sr = sr_ladder if sr_ladder is not None else ind.get("sr_ladder")
+            return {
+                "symbol": sym_upper,
+                "tf": "1d",
+                "signal_daily_only": False,
+                "meta": {
+                    "name": meta.get("name") or sym_upper,
+                    "zeno_score": int(meta.get("zeno_score") or 50),
+                    "health": ind.get("health", meta.get("health") or "WATCH"),
+                    "stage": int(ind.get("stage", meta.get("stage") or 1)),
+                    "adr_20": ind.get("adr_20", 0.0),
+                    "rs_rating": int(meta.get("rs_rating") or 50),
+                    "triple_green_days": int(ind.get("triple_green_days", 0)),
+                },
+                "options_wall": options_wall,
+                "sr_ladder": eff_sr,
+                "bars": bars,
+            }
+
+        # 次新股兜底（上市 1~24 个交易日）：照常输出已有的日 K / 均线 / 成交额与基础撑压，绝不黑屏，仅标记次新股不出失真信号
+        norm_ipo = _normalize_ohlcv_df(df)
+        ipo_bars: List[Dict[str, Any]] = []
+        ipo_adr = 0.0
+        eff_sr = sr_ladder
+        if len(norm_ipo) > 0:
+            c_s = norm_ipo["close"]
+            o_s = norm_ipo["open"]
+            h_s = norm_ipo["high"]
+            l_s = norm_ipo["low"]
+            v_s = norm_ipo["volume"]
+            ema10_s = c_s.ewm(span=10, adjust=False).mean()
+            ema20_s = c_s.ewm(span=20, adjust=False).mean()
+            dvol_s = c_s * v_s
+            dvol_ma20_s = dvol_s.rolling(20, min_periods=1).mean()
+            ipo_adr = _clean_float((((h_s - l_s) / c_s.replace(0, np.nan)).fillna(0.0) * 100.0).mean(), 2)
+            eff_sr = sr_ladder if sr_ladder is not None else compute_sr_ladder(norm_ipo, symbol=sym_upper)
+            for idx in range(len(norm_ipo)):
+                c_v = float(c_s.iloc[idx])
+                o_v = float(o_s.iloc[idx])
+                v_v = float(v_s.iloc[idx])
+                dv_v = c_v * v_v
+                prv_c = float(c_s.iloc[idx - 1]) if idx > 0 else o_v
+                vc, vt = _classify_volume_bar(c_v, o_v, prv_c, dv_v, float(dvol_ma20_s.iloc[idx]))
+                ipo_bars.append(
+                    {
+                        "time": norm_ipo.index[idx].strftime("%Y-%m-%d"),
+                        "open": _clean_float(o_v, 2),
+                        "high": _clean_float(h_s.iloc[idx], 2),
+                        "low": _clean_float(l_s.iloc[idx], 2),
+                        "close": _clean_float(c_v, 2),
+                        "volume": int(round(v_v)),
+                        "dollar_vol": _clean_float(dv_v, 0),
+                        "vol_color": vc,
+                        "vol_tier": vt,
+                        "ema10": _clean_float(ema10_s.iloc[idx], 2),
+                        "ema20": _clean_float(ema20_s.iloc[idx], 2),
+                        "signal": None,
+                        "pocket_pivot": False,
+                        "checkup": {"good": [], "bad": []},
+                    }
+                )
         return {
             "symbol": sym_upper,
             "tf": "1d",
             "signal_daily_only": False,
+            "ipo_limited": len(norm_ipo) > 0,
+            "signal_notice": (
+                f"次新股仅上市 {len(norm_ipo)} 个交易日，趋势与买卖信号积累中"
+                if len(norm_ipo) > 0
+                else ""
+            ),
             "meta": {
                 "name": meta.get("name") or sym_upper,
                 "zeno_score": int(meta.get("zeno_score") or 50),
-                "health": (ind or {}).get("health", meta.get("health") or "WATCH"),
-                "stage": int((ind or {}).get("stage", meta.get("stage") or 1)),
-                "adr_20": (ind or {}).get("adr_20", 0.0),
+                "health": meta.get("health") or "WATCH",
+                "stage": int(meta.get("stage") or 1),
+                "adr_20": ipo_adr,
                 "rs_rating": int(meta.get("rs_rating") or 50),
-                "triple_green_days": int((ind or {}).get("triple_green_days", 0)),
+                "triple_green_days": 0,
             },
             "options_wall": options_wall,
             "sr_ladder": eff_sr,
-            "bars": bars,
+            "bars": ipo_bars,
         }
 
     if tf_norm == "1w":

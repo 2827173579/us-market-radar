@@ -30,7 +30,7 @@ import time
 import urllib.request
 from collections import deque
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
-from typing import Any, Callable, Deque, Dict, List, Optional, Set, Tuple
+from typing import Any, Callable, Deque, Dict, Iterable, List, Optional, Set, Tuple
 from urllib.parse import parse_qs, unquote, urlparse
 
 from zenoview_ai_chart_copilot import AiChartCopilotEngine
@@ -53,6 +53,7 @@ DEFAULT_PORT = 8789
 JWKS_CACHE_TTL_SEC = 6 * 3600
 DEFAULT_GUEST_RPM = 120
 DEFAULT_AUTH_RPM = 300
+DEFAULT_ADMIN_EMAILS = frozenset({"a18669358277@gmail.com"})
 
 # NIST P-256 (secp256r1) 曲线标准参数（纯标准库 ES256 验签，零外部加密库/零内存膨胀）
 _P256_P = 0xFFFFFFFF00000001000000000000000000000000FFFFFFFFFFFFFFFFFFFFFFFF
@@ -356,6 +357,7 @@ STATIC_OPTIONS_PATHS = frozenset({
     "/api/live_quotes_v2.json",
     "/api/cn_quotes",
     "/api/ai_chart_plan",
+    "/api/admin/ai_whitelist",
     "/api/masterclass/index",
     "/api/masterclass/lesson",
 })
@@ -995,6 +997,7 @@ def create_zenoview_readonly_server(
     auth_rpm: Optional[int] = None,
     ai_copilot_engine: Optional[AiChartCopilotEngine] = None,
     masterclass_service: Optional[MasterclassService] = None,
+    admin_emails: Optional[Iterable[str]] = None,
 ) -> ThreadingHTTPServer:
     norm_host = str(host or "").strip().lower()
     if norm_host not in ALLOWED_LOOPBACK_HOSTS:
@@ -1041,7 +1044,23 @@ def create_zenoview_readonly_server(
     )
     eff_guest_rpm = max(1, int(guest_rpm if guest_rpm is not None else (os.environ.get("ZENOVIEW_GUEST_RPM") or DEFAULT_GUEST_RPM)))
     eff_auth_rpm = max(1, int(auth_rpm if auth_rpm is not None else (os.environ.get("ZENOVIEW_AUTH_RPM") or DEFAULT_AUTH_RPM)))
+    env_admin = [
+        e.strip().lower()
+        for e in str(os.environ.get("ZENOVIEW_ADMIN_EMAILS") or "").split(",")
+        if e.strip()
+    ]
+    eff_admin_emails = frozenset(
+        ([str(e).strip().lower() for e in admin_emails if str(e).strip()] if admin_emails is not None else [])
+        or env_admin
+        or DEFAULT_ADMIN_EMAILS
+    )
     rate_limiter = _SlidingWindowRateLimiter(window_sec=60.0, max_keys=2000)
+
+    def _extract_email(claims_obj: Optional[Dict[str, Any]]) -> str:
+        if not isinstance(claims_obj, dict):
+            return ""
+        um = claims_obj.get("user_metadata") if isinstance(claims_obj.get("user_metadata"), dict) else {}
+        return str(claims_obj.get("email") or um.get("email") or "").strip().lower()
 
     class _ZenoReadOnlyHandler(BaseHTTPRequestHandler):
         def log_message(self, format: str, *args: Any) -> None:
@@ -1051,6 +1070,39 @@ def create_zenoview_readonly_server(
             peer_ip = str(self.client_address[0] or "").strip() if self.client_address else ""
             cf_ip = str(self.headers.get("CF-Connecting-IP") or "").strip()
             return (peer_ip in ("127.0.0.1", "::1")) and (not cf_ip)
+
+        def _require_admin(self, pre_claims: Optional[Dict[str, Any]] = None) -> Tuple[bool, int, bytes]:
+            if self._is_local_internal_request():
+                return True, 200, b""
+            auth_h = str(self.headers.get("Authorization") or "").strip()
+            claims_obj = pre_claims
+            ok_tok = bool(claims_obj)
+            if not ok_tok and auth_h.lower().startswith("bearer "):
+                tok = auth_h[7:].strip()
+                if tok:
+                    ok_tok, claims_obj = verifier.verify(tok)
+            if not ok_tok or not isinstance(claims_obj, dict):
+                return (
+                    False,
+                    401,
+                    json.dumps(
+                        {"error": "login_required", "message": "请先登录管理员账号"},
+                        ensure_ascii=False,
+                        separators=(",", ":"),
+                    ).encode("utf-8"),
+                )
+            em = _extract_email(claims_obj)
+            if not em or em not in eff_admin_emails:
+                return (
+                    False,
+                    403,
+                    json.dumps(
+                        {"error": "forbidden", "message": "仅管理员账号可操作"},
+                        ensure_ascii=False,
+                        separators=(",", ":"),
+                    ).encode("utf-8"),
+                )
+            return True, 200, b""
 
         def _client_ip(self) -> str:
             cf_ip = str(self.headers.get("CF-Connecting-IP") or "").strip()
@@ -1270,6 +1322,15 @@ def create_zenoview_readonly_server(
                 self._send_json_bytes(status, body)
                 return
 
+            if path_only == "/api/admin/ai_whitelist":
+                ok_adm, st_code, err_bytes = self._require_admin(req_claims)
+                if not ok_adm:
+                    self._send_json_bytes(st_code, err_bytes)
+                    return
+                snap = ai_copilot.get_whitelist_snapshot()
+                self._send_json_bytes(200, json.dumps(snap, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
+                return
+
             if path_only.startswith("/api/masterclass/"):
                 mc_claims = req_claims
                 if mc_claims is None and req_token:
@@ -1313,6 +1374,58 @@ def create_zenoview_readonly_server(
         def do_POST(self) -> None:
             parsed = urlparse(self.path)
             path_only = parsed.path
+            if path_only == "/api/admin/ai_whitelist":
+                ok_adm, st_code, err_bytes = self._require_admin()
+                if not ok_adm:
+                    self._send_json_bytes(st_code, err_bytes)
+                    return
+                try:
+                    content_len = int(self.headers.get("Content-Length") or 0)
+                except Exception:
+                    content_len = 0
+                if content_len <= 0 or content_len > 32768:
+                    self._send_json_bytes(
+                        413 if content_len > 32768 else 400,
+                        b'{"error":"invalid_body_length"}',
+                    )
+                    return
+                try:
+                    req_doc = json.loads(self.rfile.read(content_len).decode("utf-8"))
+                    if not isinstance(req_doc, dict):
+                        raise ValueError("not dict")
+                except Exception:
+                    self._send_json_bytes(400, b'{"error":"invalid_json"}')
+                    return
+                action = str(req_doc.get("action") or "").strip().lower()
+                if action == "add":
+                    emails_in = req_doc.get("emails")
+                    if not isinstance(emails_in, list):
+                        self._send_json_bytes(400, b'{"error":"invalid_emails"}')
+                        return
+                    note = str(req_doc.get("note") or "AI画图白名单")
+                    snap = ai_copilot.add_unlimited_emails([str(x) for x in emails_in], note=note)
+                    self._send_json_bytes(200, json.dumps({"ok": True, **snap}, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
+                    return
+                if action == "toggle":
+                    em = str(req_doc.get("email") or "").strip().lower()
+                    is_act = bool(req_doc.get("is_active", True))
+                    ok_chg, snap = ai_copilot.set_unlimited_email_active(em, is_act)
+                    if not ok_chg:
+                        self._send_json_bytes(400, json.dumps({"error": "cannot_modify", **snap}, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
+                        return
+                    self._send_json_bytes(200, json.dumps({"ok": True, **snap}, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
+                    return
+                if action == "delete":
+                    em = str(req_doc.get("email") or "").strip().lower()
+                    ok_del, snap = ai_copilot.delete_unlimited_email(em)
+                    if not ok_del:
+                        self._send_json_bytes(400, json.dumps({"error": "cannot_delete", **snap}, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
+                        return
+                    self._send_json_bytes(200, json.dumps({"ok": True, **snap}, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
+                    return
+                self._send_json_bytes(400, b'{"error":"unsupported_action"}')
+                return
+
             if path_only != "/api/ai_chart_plan":
                 self.send_response(405)
                 self.end_headers()

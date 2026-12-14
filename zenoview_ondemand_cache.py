@@ -36,7 +36,7 @@ from zenoview_tradfi_quotes import (
 VALID_TICKER_RE = re.compile(r"^[A-Z]{1,5}([.-][A-Z]{1,2})?$")
 VALID_TIMEFRAMES = frozenset({"1d", "1w", "4h", "65m", "60m", "15m", "5m", "1m"})
 CN_CODE_RE = re.compile(r"^(?:(SH|SZ|BJ))?(\d{6})(?:\.(SS|SZ|BJ))?$")
-_CN_ETF_PREFIXES = ("51", "56", "58", "159", "50", "52")
+_CN_ETF_PREFIXES = ("51", "56", "58", "15", "16", "18", "50", "52")
 CRYPTO_CANON_RE = re.compile(r"^([A-Z0-9]{2,10})-USD$")
 CRYPTO_USDT_RE = re.compile(r"^([A-Z0-9]{2,10})USDT$")
 CRYPTO_SLASH_RE = re.compile(r"^([A-Z0-9]{2,10})/(?:USDT|USD)$")
@@ -396,6 +396,25 @@ def _fetch_cn_tencent_daily_df(cn_sym: str, limit: int = 380, timeout: float = 6
             continue
     if not parsed:
         return pd.DataFrame(columns=["open", "high", "low", "close", "volume"]), dn
+    if (
+        is_cn_etf_code(cn_sym)
+        and isinstance(qt_map, dict)
+        and isinstance(qt_map.get(tc_sym), list)
+        and len(qt_map[tc_sym]) > 34
+    ):
+        qt_arr = qt_map[tc_sym]
+        qt_dt_raw = str(qt_arr[30] or "")[:8]
+        last_ts, last_o, last_h, last_l, last_c, last_v = parsed[-1]
+        if len(qt_dt_raw) == 8 and last_ts.strftime("%Y%m%d") == qt_dt_raw:
+            try:
+                qt_c = float(qt_arr[3] or 0.0)
+                qt_o = float(qt_arr[5] or 0.0)
+                qt_h = float(qt_arr[33] or 0.0)
+                qt_l = float(qt_arr[34] or 0.0)
+                if min(qt_o, qt_h, qt_l, qt_c) > 0 and abs(qt_c - last_c) / max(last_c, 1e-6) < 0.05:
+                    parsed[-1] = (last_ts, qt_o, max(qt_h, qt_o, qt_c), min(qt_l, qt_o, qt_c), qt_c, last_v)
+            except Exception:
+                pass
     df = pd.DataFrame(
         [{"open": o, "high": h, "low": l, "close": c, "volume": v} for _, o, h, l, c, v in parsed],
         index=pd.DatetimeIndex([dt for dt, *_ in parsed]),
@@ -811,6 +830,25 @@ def _fetch_cn_tencent_daily_df(cn_sym: str, limit: int = 380, timeout: float = 6
             continue
     if not parsed:
         return pd.DataFrame(columns=["open", "high", "low", "close", "volume"]), dn
+    if (
+        is_cn_etf_code(cn_sym)
+        and isinstance(qt_map, dict)
+        and isinstance(qt_map.get(tc_sym), list)
+        and len(qt_map[tc_sym]) > 34
+    ):
+        qt_arr = qt_map[tc_sym]
+        qt_dt_raw = str(qt_arr[30] or "")[:8]
+        last_ts, last_o, last_h, last_l, last_c, last_v = parsed[-1]
+        if len(qt_dt_raw) == 8 and last_ts.strftime("%Y%m%d") == qt_dt_raw:
+            try:
+                qt_c = float(qt_arr[3] or 0.0)
+                qt_o = float(qt_arr[5] or 0.0)
+                qt_h = float(qt_arr[33] or 0.0)
+                qt_l = float(qt_arr[34] or 0.0)
+                if min(qt_o, qt_h, qt_l, qt_c) > 0 and abs(qt_c - last_c) / max(last_c, 1e-6) < 0.05:
+                    parsed[-1] = (last_ts, qt_o, max(qt_h, qt_o, qt_c), min(qt_l, qt_o, qt_c), qt_c, last_v)
+            except Exception:
+                pass
     df = pd.DataFrame(
         [{"open": o, "high": h, "low": l, "close": c, "volume": v} for _, o, h, l, c, v in parsed],
         index=pd.DatetimeIndex([dt for dt, *_ in parsed]),

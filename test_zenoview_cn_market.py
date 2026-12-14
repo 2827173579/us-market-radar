@@ -24,7 +24,10 @@ from zenoview_cn_universe import (
 )
 from zenoview_ondemand_cache import (
     OnDemandCacheEngine,
+    _build_cn_intraday_payload,
     _clean_cn_intraday_auction_volumes,
+    _fetch_cn_tencent_daily_df,
+    is_cn_etf_code,
     is_cn_market_open_cst,
     validate_symbol,
 )
@@ -354,3 +357,146 @@ def test_cn_v32b_strict_buy_trim_sell_order() -> None:
             assert in_pos, f"TRIM before BUY detected on {b['time']}"
         elif sig == "SELL":
             in_pos = False
+
+
+def test_cn_lof_reit_3_decimals_and_tencent_today_qt_overlay() -> None:
+    """深市 LOF/基金/REITs (16/15/18 开头) 必须识别为 3 位小数，且沪市 ETF 当日 2 位 qfqday 自动回填 qt 3 位 OHLC。"""
+    for code in ("160632.SZ", "161725.SZ", "180101.SZ", "150019.SZ"):
+        assert is_cn_etf_code(code) is True
+        assert is_cn_etf_symbol(code) is True
+    for code in ("600519.SS", "000300.SS"):
+        assert is_cn_etf_code(code) is False
+        assert is_cn_etf_symbol(code) is False
+
+    idx = pd.to_datetime(["2026-12-14 14:50", "2026-12-14 14:55", "2026-12-14 15:00"])
+    intraday_df = pd.DataFrame(
+        {
+            "Open": [0.295, 0.301, 0.303],
+            "High": [0.302, 0.306, 0.306],
+            "Low": [0.294, 0.300, 0.302],
+            "Close": [0.301, 0.303, 0.303],
+            "Volume": [120000.0, 150000.0, 180000.0],
+        },
+        index=idx,
+    )
+    payload = _build_cn_intraday_payload("160632.SZ", "5m", intraday_df, daily_sr=None, display_name="酒LOF")
+    assert payload["meta"]["is_etf"] is True
+    assert payload["meta"]["decimals"] == 3
+    assert payload["bars"][0]["open"] == 0.295
+    assert payload["bars"][1]["high"] == 0.306
+    assert payload["bars"][2]["close"] == 0.303
+
+    qt_arr = [""] * 36
+    qt_arr[1] = "酒ETF鹏华"
+    qt_arr[3] = "0.484"
+    qt_arr[4] = "0.482"
+    qt_arr[5] = "0.479"
+    qt_arr[30] = "20261214150000"
+    qt_arr[33] = "0.491"
+    qt_arr[34] = "0.478"
+    mock_doc = {
+        "code": 0,
+        "data": {
+            "sh512690": {
+                "qfqday": [
+                    ["2026-12-11", "0.485", "0.482", "0.486", "0.476", "18751123.000"],
+                    ["2026-12-14", "0.48", "0.48", "0.49", "0.48", "15502212"],
+                ],
+                "qt": {"sh512690": qt_arr},
+            }
+        },
+    }
+
+    class _FakeResp:
+        def __init__(self, body: bytes):
+            self._body = body
+
+        def read(self) -> bytes:
+            return self._body
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *args):
+            return False
+
+    with patch("urllib.request.urlopen", return_value=_FakeResp(json.dumps(mock_doc).encode("utf-8"))):
+        df_daily, name = _fetch_cn_tencent_daily_df("512690.SS", limit=10)
+    assert name == "酒ETF鹏华"
+    last = df_daily.iloc[-1]
+    assert round(float(last["open"]), 4) == 0.479
+    assert round(float(last["high"]), 4) == 0.491
+    assert round(float(last["low"]), 4) == 0.478
+    assert round(float(last["close"]), 4) == 0.484
+
+
+def test_v1_at200_stage_guard_and_fake_breakout_hard_stop() -> None:
+    """验证 V1-At200 的 _classify_stage 仅修正底部站上 200EMA（不误伤高位见顶 stage=3/4），且假突破可正常触发硬止损退出。"""
+    from zenoview_v2_engine import _classify_stage
+
+    # 1) 底部反转刚站上 200EMA（EMA50 <= EMA200 且 200EMA 仍略微下行 -0.72%）-> 归为 stage 1 而非 stage 3
+    assert _classify_stage(close_val=0.459, ema50_val=0.433, ema200_val=0.455, ema200_prev20=0.4583) == 1
+    # 2) 高位见顶派发（EMA50 > EMA200 且跌破 50EMA，仍在 200EMA 附近）-> 严格维持 stage 3
+    assert _classify_stage(close_val=102.0, ema50_val=108.0, ema200_val=100.0, ema200_prev20=99.0) == 3
+    # 3) 高位 EMA50 > EMA200 但 200EMA 拐头下行（slope <= -0.15%）-> 维持 stage 3
+    assert _classify_stage(close_val=110.0, ema50_val=105.0, ema200_val=100.0, ema200_prev20=100.5) == 3
+    # 4) 熊市空头排列（Close < EMA50 < EMA200）-> 严格维持 stage 4
+    assert _classify_stage(close_val=0.410, ema50_val=0.430, ema200_val=0.460, ema200_prev20=0.465) == 4
+    # 5) 底部尚未站上 200EMA 且 200EMA 陡降（slope <= -0.6%）-> 维持 stage 4
+    assert _classify_stage(close_val=0.440, ema50_val=0.430, ema200_val=0.455, ema200_prev20=0.459) == 4
+
+    # 构造“长熊 -> 筑底（EMA50 < EMA200）-> 强量站上 200EMA 触发 V1-At200 BUY -> 温和回调不误杀 -> 假突破暴跌触发硬止损 SELL”
+    n = 260
+    dates = pd.bdate_range("2025-11-01", periods=n)
+    closes = np.empty(n, dtype=float)
+    opens = np.empty(n, dtype=float)
+    highs = np.empty(n, dtype=float)
+    lows = np.empty(n, dtype=float)
+    vols = np.full(n, 1_000_000.0, dtype=float)
+
+    # 前 160 日从 100 缓跌至 60，把 EMA200 拉在高位
+    for i in range(160):
+        closes[i] = 100.0 - 40.0 * (i / 159.0)
+    # 第 160~239 日在 62~69 缓步筑底抬高，使 EMA50 开始企稳上拐但仍低于 EMA200
+    for i in range(160, 240):
+        closes[i] = 62.0 + 7.5 * ((i - 160) / 79.0) + 0.4 * np.sin(i * 0.5)
+    # 240~248 蓄势横盘靠近 EMA200
+    for i in range(240, 249):
+        closes[i] = 72.5 + 0.18 * (i - 240)
+    # 第 249 日强放量中阳站上 EMA200（同时 EMA50 < EMA200，乖离在 2.25*ATR 内）
+    closes[249] = 75.8
+    vols[249] = 2_400_000.0
+    # 第 250 日温和回踩（仍在 buy_day_low 与 EMA10 上方，不该次日误杀）
+    closes[250] = 75.4
+    # 第 251 日小幅整理（仍不误杀）
+    closes[251] = 75.1
+    # 第 252 日放量跌破买入日最低价与 10EMA（假突破确认 -> 必须果断硬止损 SELL）
+    closes[252] = 70.0
+    vols[252] = 2_200_000.0
+    for i in range(253, n):
+        closes[i] = 68.0
+
+    for i in range(n):
+        opens[i] = closes[i - 1] if i > 0 else closes[i]
+        highs[i] = max(opens[i], closes[i]) * 1.012
+        lows[i] = min(opens[i], closes[i]) * 0.988
+    # 保证 249 日收盘强（close_pos >= 0.60）
+    opens[249] = 74.0
+    lows[249] = 73.8
+    highs[249] = 76.0
+
+    df = pd.DataFrame(
+        {"Open": opens, "High": highs, "Low": lows, "Close": closes, "Volume": vols},
+        index=dates,
+    )
+    res = compute_daily_indicators(df, include_bars=True, symbol="512690.SS")
+    assert res is not None
+    bars = res["bars"]
+    by_dt = {b["time"]: b for b in bars}
+    buy_dt = dates[249].strftime("%Y-%m-%d")
+    hold1_dt = dates[250].strftime("%Y-%m-%d")
+    sell_dt = dates[252].strftime("%Y-%m-%d")
+    assert by_dt[buy_dt]["ema50"] <= by_dt[buy_dt]["ema200"]
+    assert by_dt[buy_dt]["signal"] == "BUY"
+    assert by_dt[hold1_dt]["signal"] is None  # 温和回踩不次日误杀
+    assert by_dt[sell_dt]["signal"] == "SELL"  # 假突破跌破硬止损果断离场
