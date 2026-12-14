@@ -49,9 +49,12 @@ class _MockYahooTicker:
         return SimpleNamespace(calls=list(calls), puts=list(puts))
 
 
-def _write_bull_ctx(tmp_path, sym: str, spot: float, r1: float, r2: float, s1: float, sl: float):
+def _write_bull_ctx(tmp_path, sym: str, spot: float, r1: float, r2: float, s1: float, sl: float, macro_light: str = "green", macro_banner: str = ""):
     (tmp_path / "zenoview_dashboard.json").write_text(
-        json.dumps({"universe": [{"symbol": sym, "price": spot, "stage": 2, "zeno_score": 82, "ema10": spot * 0.99, "sma50": spot * 0.94, "atr14": spot * 0.025}]}),
+        json.dumps({
+            "market_stance": {"light": macro_light, "banner_text": macro_banner},
+            "universe": [{"symbol": sym, "price": spot, "stage": 2, "zeno_score": 82, "ema10": spot * 0.99, "sma50": spot * 0.94, "atr14": spot * 0.025}],
+        }),
         encoding="utf-8",
     )
     (tmp_path / "latest_radar_snapshot.json").write_text(
@@ -83,7 +86,7 @@ def test_dte_guard_and_10_to_35_preference(tmp_path):
         "2027-01-01": (
             [
                 {"contractSymbol": "NVDA_18D_BAD_SPREAD", "strike": 130.0, "bid": 4.0, "ask": 5.5, "lastPrice": 4.7, "impliedVolatility": 0.45, "openInterest": 2000, "volume": 500},
-                {"contractSymbol": "NVDA_18D_GOOD", "strike": 131.0, "bid": 5.10, "ask": 5.30, "lastPrice": 5.20, "impliedVolatility": 0.45, "openInterest": 2000, "volume": 500},
+                {"contractSymbol": "NVDA_18D_GOOD", "strike": 131.0, "bid": 4.65, "ask": 4.85, "lastPrice": 4.75, "impliedVolatility": 0.45, "openInterest": 2000, "volume": 500},
             ],
             [
                 {"contractSymbol": "NVDA_18D_P", "strike": 130.0, "bid": 4.80, "ask": 5.00, "lastPrice": 4.90, "impliedVolatility": 0.45, "openInterest": 2000, "volume": 500},
@@ -169,22 +172,36 @@ def test_theta_deduction_rr_guard_and_earnings_warning(tmp_path):
     # T2 价格必须严格低于“0 时间损耗”测算出的 BS 价
     zero_decay_t2 = bs_price_and_greeks(p["spot_t2"], p["strike"], p["dte"] / 365.0, 0.42, "C", r=0.042)["price"]
     assert p["opt_t2_price"] < zero_decay_t2
-    assert p["rr_t2"] >= 1.8
+    assert p["rr_t1"] >= 1.2
+    assert p["rr_blended"] >= 1.8
+    assert p["asset_noun"] == "正股"
+    assert p["min_qty"] == 1
+    assert any("盈亏平衡价" in r and "正股" in r for r in p["reasons"])
+    assert not any("Theta 验证" in r for r in p["reasons"])
 
-    # 若高价权利金导致即使跌破止损也亏损有限但目标涨幅极小 -> 构造低空间点差边界测 RR<1.8 观望
-    # 用极高 IV + 超近阻力限制涨幅测试 RR 过滤：spot=100, entry=12.0(高估), T2=102 -> opt_t2 < entry -> watch
-    narrow_chain = {
+    # 边界测试：T1 盈亏比 < 1.2 时即使 T2 很高也必须拦截进入 watch
+    _write_bull_ctx(tmp_path, "MU", spot=100.0, r1=102.0, r2=110.0, s1=96.0, sl=94.0, macro_light="red", macro_banner="市场调整中 · 防守为主")
+    t1_weak_chain = {
         "2027-01-01": (
-            [{"contractSymbol": "MU_OVERPRICED", "strike": 100.0, "bid": 15.0, "ask": 15.6, "lastPrice": 15.3, "impliedVolatility": 0.42, "openInterest": 1500, "volume": 300}],
+            [{"contractSymbol": "MU_T1_WEAK", "strike": 100.0, "bid": 4.2, "ask": 4.3, "lastPrice": 4.25, "impliedVolatility": 0.42, "openInterest": 1500, "volume": 300}],
             [],
         )
     }
-    hub2 = OptionsHubEngine(cache_dir=str(tmp_path), clock=clock, yf_ticker_factory=lambda s: _MockYahooTicker(100.0, narrow_chain))
-    plans2 = OptionsPlanEngine(hub_engine=hub2, cache_dir=str(tmp_path), clock=clock, earnings_fetcher=lambda s: None)
-    st2, doc2 = plans2.build_single_plan("MU")
-    assert st2 == 200
-    assert doc2["status"] == "watch"
-    assert ("盈亏比" in doc2["watch_reason"]) or ("目标" in doc2["watch_reason"])
+    hub_weak = OptionsHubEngine(cache_dir=str(tmp_path), clock=clock, yf_ticker_factory=lambda s: _MockYahooTicker(100.0, t1_weak_chain))
+    plans_weak = OptionsPlanEngine(hub_engine=hub_weak, cache_dir=str(tmp_path), clock=clock, earnings_fetcher=lambda s: None)
+    st_w, doc_w = plans_weak.build_single_plan("MU")
+    assert st_w == 200
+    assert doc_w["status"] == "watch"
+    assert "T1" in doc_w["watch_reason"]
+
+    # 宏观红灯下 CALL 必须打标 ⚠️ 大盘偏弱 · 轻仓试探
+    _write_bull_ctx(tmp_path, "AAPL", spot=100.0, r1=108.0, r2=116.0, s1=96.0, sl=94.0, macro_light="red", macro_banner="市场调整中 · 防守为主")
+    hub_red = OptionsHubEngine(cache_dir=str(tmp_path), clock=clock, yf_ticker_factory=lambda s: _MockYahooTicker(100.0, good_chain))
+    plans_red = OptionsPlanEngine(hub_engine=hub_red, cache_dir=str(tmp_path), clock=clock, earnings_fetcher=lambda s: None)
+    st_r, doc_r = plans_red.build_single_plan("AAPL")
+    assert st_r == 200
+    assert doc_r["status"] == "plan"
+    assert "大盘偏弱" in doc_r["primary_plan"]["macro_warning"]
 
 
 def test_binance_dynamic_unit_and_us_closed_feed_sorting(tmp_path):
@@ -290,9 +307,20 @@ def test_binance_dynamic_unit_and_us_closed_feed_sorting(tmp_path):
         assert all(rt_flags[:first_us_idx])
         assert not any(rt_flags[first_us_idx:])
 
+    # 币安卡片文案必须用「现货」而非「正股」，且千分位与 min_qty 正确
+    btc_cards = [p for p in feed["plans"] if p["symbol"] == "BTCUSDT"]
+    assert btc_cards
+    bc = btc_cards[0]
+    assert bc["asset_noun"] == "现货"
+    assert "现货" in bc["trigger_text"] and "正股" not in bc["trigger_text"]
+    assert "," in bc["trigger_text"]
+    assert any("现货" in r and "," in r and "正股" not in r for r in bc["reasons"])
+    assert bc["min_qty"] == 0.01
+
     # 美股卡片必须明确标注休市静态推演
     us_cards = [p for p in feed["plans"] if not p["is_realtime"]]
     assert us_cards and "休市" in us_cards[0]["market_status_badge"]
+    assert us_cards[0]["asset_noun"] == "正股"
     # XAUUSDT 因仅 2 DTE 必须进入 watch_list
     assert any(w["symbol"] == "XAUUSDT" and "< 7 DTE" in w["reason"] for w in feed["watch_list"])
 

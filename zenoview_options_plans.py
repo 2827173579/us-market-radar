@@ -74,7 +74,13 @@ MAX_SPREAD_PCT = 0.12
 MIN_US_OI_CONTRACTS = 100.0
 MIN_BINANCE_OI_CONTRACTS = 100.0
 MIN_BINANCE_NOTIONAL_USD = 50000.0
-MIN_REWARD_RISK_T2 = 1.8
+MIN_REWARD_RISK_T1 = 1.2
+MIN_REWARD_RISK_BLENDED = 1.8
+
+
+def _fmt_spot_comma(val: float, ref_spot: float) -> str:
+    digits = _price_digits_for_spot(ref_spot)
+    return f"{float(val):,.{digits}f}"
 
 _NY_TZ = ZoneInfo("America/New_York")
 
@@ -152,6 +158,8 @@ class OptionsPlanEngine:
         self._dash_by_sym: Dict[str, Dict[str, Any]] = {}
         self._snap_by_sym: Dict[str, Dict[str, Any]] = {}
         self._sr_by_sym: Dict[str, Dict[str, Any]] = {}
+        self._macro_light: str = ""
+        self._macro_banner: str = ""
 
         self._feed_lock = threading.Lock()
         self._binance_plans: Dict[str, Dict[str, Any]] = {}
@@ -213,10 +221,16 @@ class OptionsPlanEngine:
             dash_map: Dict[str, Dict[str, Any]] = {}
             snap_map: Dict[str, Dict[str, Any]] = {}
             sr_map: Dict[str, Dict[str, Any]] = {}
+            macro_light = ""
+            macro_banner = ""
             try:
                 if sig[0] >= 0:
                     with open(p_dash, "r", encoding="utf-8") as f:
                         doc = json.load(f)
+                    ms = doc.get("market_stance") if isinstance(doc, dict) else None
+                    if isinstance(ms, dict):
+                        macro_light = str(ms.get("light") or "").strip().lower()
+                        macro_banner = str(ms.get("banner_text") or ms.get("status_label") or "").strip()
                     for row in (doc.get("universe") or []) if isinstance(doc, dict) else []:
                         if isinstance(row, dict) and row.get("symbol"):
                             dash_map[str(row["symbol"]).upper()] = row
@@ -247,7 +261,17 @@ class OptionsPlanEngine:
             self._dash_by_sym = dash_map
             self._snap_by_sym = snap_map
             self._sr_by_sym = sr_map
+            self._macro_light = macro_light
+            self._macro_banner = macro_banner
             self._ctx_mtimes = sig
+
+    def _is_macro_defensive(self) -> bool:
+        self._reload_local_context()
+        return (
+            self._macro_light == "red"
+            or ("防守" in self._macro_banner)
+            or ("调整" in self._macro_banner)
+        )
 
     @staticmethod
     def _default_earnings_fetcher(symbol: str) -> Optional[Dict[str, Any]]:
@@ -516,6 +540,7 @@ class OptionsPlanEngine:
         call_wall = _finite_float(summary.get("call_wall"), 0.0)
         put_wall = _finite_float(summary.get("put_wall"), 0.0)
 
+        asset_noun = "正股" if market == "us" else "现货"
         if direction == "CALL":
             raw_stops = [
                 v
@@ -543,7 +568,7 @@ class OptionsPlanEngine:
             ]
             spot_t2 = max(spot_t1 * 1.015, min(raw_r2) if raw_r2 else default_t2)
             spot_t2 = min(spot * (1.0 + max_t2_pct), spot_t2)
-            trigger_text = f"正股站稳 {round(spot_stop * 1.005, _price_digits_for_spot(spot))} 上方顺势跟进"
+            trigger_text = f"{asset_noun}站稳 {_fmt_spot_comma(spot_stop * 1.005, spot)} 上方顺势跟进"
         else:
             raw_stops = [
                 v
@@ -571,7 +596,7 @@ class OptionsPlanEngine:
             ]
             spot_t2 = min(spot_t1 * 0.985, max(raw_s2) if raw_s2 else default_t2)
             spot_t2 = max(spot * (1.0 - max_t2_pct), spot_t2)
-            trigger_text = f"正股承压于 {round(spot_stop * 0.995, _price_digits_for_spot(spot))} 下方顺势跟随"
+            trigger_text = f"{asset_noun}承压于 {_fmt_spot_comma(spot_stop * 0.995, spot)} 下方顺势跟随"
 
         p_digits = _price_digits_for_spot(spot)
         return {
@@ -651,7 +676,11 @@ class OptionsPlanEngine:
         spot_t2 = levels["spot_t2"]
 
         best_scored: Optional[Tuple[float, Dict[str, Any]]] = None
-        best_rr_seen = 0.0
+        best_t1_seen = 0.0
+        best_blended_seen = 0.0
+        asset_noun = "正股" if market == "us" else "现货"
+        macro_defensive = self._is_macro_defensive()
+        macro_warning = "⚠️ 大盘偏弱 · 轻仓试探" if (macro_defensive and direction == "CALL") else ""
 
         for item in liquid_candidates:
             c = item["row"]
@@ -659,6 +688,7 @@ class OptionsPlanEngine:
             dte = item["dte"]
             strike = _finite_float(c["strike"], 0.0)
             iv = max(0.05, min(4.5, _finite_float(c.get("iv"), 0.35)))
+            min_qty = _finite_float(c.get("min_qty"), 1.0 if market == "us" else 0.01)
 
             t1_hold = round(min(2.0, max(0.5, dte * 0.20)), 1)
             t2_hold = round(min(4.0, max(1.0, dte * 0.35)), 1)
@@ -676,30 +706,46 @@ class OptionsPlanEngine:
 
             rr_t1 = (opt_t1 - entry_mid) / risk_per_quote
             rr_t2 = (opt_t2 - entry_mid) / risk_per_quote
-            best_rr_seen = max(best_rr_seen, rr_t2)
+            rr_blended = 0.5 * (rr_t1 + rr_t2)
+            if rr_blended > best_blended_seen or (rr_blended == best_blended_seen and rr_t1 > best_t1_seen):
+                best_t1_seen = rr_t1
+                best_blended_seen = rr_blended
 
-            if opt_t1 <= entry_mid or rr_t2 < MIN_REWARD_RISK_T2:
+            if opt_t1 <= entry_mid or rr_t1 < MIN_REWARD_RISK_T1 or rr_blended < MIN_REWARD_RISK_BLENDED:
                 continue
 
-            score = min(4.5, rr_t2) * 20.0 - abs(item["abs_delta"] - 0.50) * 30.0 - item["spread_pct"] * 80.0
+            macro_weight = (6.0 if direction == "PUT" else -6.0) if (macro_defensive and not is_hedge) else 0.0
+            score = min(4.5, rr_blended) * 20.0 - abs(item["abs_delta"] - 0.50) * 30.0 - item["spread_pct"] * 80.0 + macro_weight
             t1_roi = ((opt_t1 - entry_mid) / entry_mid) * 100.0
             t2_roi = ((opt_t2 - entry_mid) / entry_mid) * 100.0
             stop_drawdown_pct = ((opt_hard_stop - entry_mid) / entry_mid) * 100.0
             cost_1_contract_usd = entry_mid * unit_cost_scale
 
+            entry_per_unit = (entry_mid / multiplier) if quote_basis == "per_contract" else entry_mid
+            breakeven_spot = (strike + entry_per_unit) if side_code == "C" else max(0.0, strike - entry_per_unit)
+            breakeven_dist_pct = ((breakeven_spot - spot) / spot * 100.0) if side_code == "C" else ((spot - breakeven_spot) / spot * 100.0)
+            stop_dist_pct = abs(spot_stop - spot) / spot * 100.0
+
+            if breakeven_dist_pct > 0:
+                be_move_text = f"需{'涨' if side_code == 'C' else '跌'} {breakeven_dist_pct:.1f}%"
+            else:
+                be_move_text = f"实值缓冲 {abs(breakeven_dist_pct):.1f}%"
+
             reasons = [
                 f"趋势结构：{ctx['trend_label']}" if not is_hedge else "反向防守对冲视角（非主推顺势方向）",
                 f"选约逻辑：到期 {round(dte, 1)}D 避开末日剧烈衰减，Delta {round(item['abs_delta'], 2)}、点差 {round(item['spread_pct'] * 100, 1)}% 流动性良好",
-                f"Theta 验证：T1 已扣 {t1_hold}D / T2 已扣 {t2_hold}D 时间损耗后，盈亏比仍达 1 : {round(rr_t2, 2)}",
+                f"盈亏平衡价：${_fmt_spot_comma(breakeven_spot, spot)}（{be_move_text}） · 距{asset_noun}失效位 {stop_dist_pct:.1f}%",
             ]
 
             plan_obj = {
                 "symbol": symbol,
                 "display_name": hub_doc.get("display_name") or symbol,
                 "market": market,
+                "asset_noun": asset_noun,
                 "source": hub_doc.get("source"),
                 "is_realtime": bool((hub_doc.get("meta") or {}).get("is_realtime", False)),
                 "delay_badge": str((hub_doc.get("meta") or {}).get("delay_badge") or ""),
+                "macro_warning": macro_warning,
                 "direction": direction,
                 "side": side_code,
                 "is_hedge": is_hedge,
@@ -709,6 +755,7 @@ class OptionsPlanEngine:
                 "dte": round(dte, 1),
                 "strike": c["strike"],
                 "contract_multiplier": int(round(multiplier)) if abs(multiplier - round(multiplier)) < 1e-6 else multiplier,
+                "min_qty": min_qty,
                 "price_quote_basis": quote_basis,
                 "entry_price": _round_clean(entry_mid, opt_digits),
                 "bid": _round_clean(c["bid"], opt_digits),
@@ -723,6 +770,9 @@ class OptionsPlanEngine:
                 "spot_stop": spot_stop,
                 "spot_t1": spot_t1,
                 "spot_t2": spot_t2,
+                "breakeven_spot": _round_clean(breakeven_spot, p_digits),
+                "breakeven_dist_pct": round(breakeven_dist_pct, 2),
+                "stop_dist_pct": round(stop_dist_pct, 2),
                 "opt_stop_price": _round_clean(opt_hard_stop, opt_digits),
                 "opt_stop_pct": round(stop_drawdown_pct, 1),
                 "opt_t1_price": _round_clean(opt_t1, opt_digits),
@@ -733,6 +783,7 @@ class OptionsPlanEngine:
                 "t2_theta_days": t2_hold,
                 "rr_t1": round(rr_t1, 2),
                 "rr_t2": round(rr_t2, 2),
+                "rr_blended": round(rr_blended, 2),
                 "score": round(score, 2),
                 "reasons": reasons,
                 "compliance_note": "白盒量化结构推演 · 非投资建议",
@@ -741,7 +792,10 @@ class OptionsPlanEngine:
                 best_scored = (score, plan_obj)
 
         if best_scored is None:
-            return None, f"扣减持仓 Theta 后预期盈亏比 {round(best_rr_seen, 2)} < {MIN_REWARD_RISK_T2}，暂不满足出单门槛"
+            return None, (
+                f"扣减持仓 Theta 后 T1 盈亏比 {round(best_t1_seen, 2)} / 综合盈亏比 {round(best_blended_seen, 2)}，"
+                f"未同时满足 T1≥{MIN_REWARD_RISK_T1} 且综合≥{MIN_REWARD_RISK_BLENDED} 门槛"
+            )
         return best_scored[1], None
 
     def build_single_plan(self, raw_symbol: str) -> Tuple[int, Dict[str, Any]]:

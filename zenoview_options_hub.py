@@ -902,6 +902,7 @@ class OptionsHubEngine:
                     {"strike": strike, "t_years": t_years, "iv": mark_iv, "call_oi_u": 0.0, "put_oi_u": oi_u}
                 )
 
+            c_min_qty = max(0.001, _finite_float(s.get("minQty"), 0.01))
             if iso_exp == chain_expiry:
                 contracts_out.append(
                     {
@@ -925,6 +926,7 @@ class OptionsHubEngine:
                         "volume": _round_clean(vol_u, 2),
                         "gex": _round_clean(signed_gex, 2),
                         "contract_multiplier": int(round(c_unit)) if abs(c_unit - round(c_unit)) < 1e-6 else c_unit,
+                        "min_qty": c_min_qty,
                         "price_quote_basis": "per_contract",
                     }
                 )
@@ -1377,6 +1379,7 @@ class OptionsHubEngine:
                             "volume": int(round(vol_c)),
                             "gex": _round_clean(signed_gex, 2),
                             "contract_multiplier": 100,
+                            "min_qty": 1,
                             "price_quote_basis": "per_unit",
                         }
                     )
