@@ -37,7 +37,7 @@ except Exception:  # pragma: no cover
     messagebox = None  # type: ignore
 
 DEFAULT_SUPABASE_URL = "https://oiaweiwxwnuvhyfpsvab.supabase.co"
-DEFAULT_SSH_HOST = "ubuntu@84.12.188.107"
+DEFAULT_SSH_HOST = "ubuntu@193.123.76.138"
 DEFAULT_SSH_KEY = str(Path.home() / ".ssh" / "oracle_dubai.key")
 SECRET_CONFIG_PATH = Path.home() / ".zenoview_admin_secret.json"
 

@@ -1006,7 +1006,14 @@ def create_zenoview_readonly_server(
     cors_set = frozenset(allowed_origins) if allowed_origins is not None else ALLOWED_CORS_ORIGINS
     cache_root = os.path.realpath(cache_dir)
     charts_root = os.path.realpath(os.path.join(cache_root, "zenoview_charts"))
-    engine = ondemand_engine or OnDemandCacheEngine(cache_dir=cache_root)
+    eff_max_concurrent = max(1, min(16, int(os.environ.get("ZENOVIEW_MAX_CONCURRENT_FETCH") or 2)))
+    eff_sem_wait = max(1.0, min(30.0, float(os.environ.get("ZENOVIEW_SEMAPHORE_WAIT_SEC") or 4.0)))
+    eff_ai_conc = max(1, min(8, int(os.environ.get("ZENOVIEW_AI_MAX_CONCURRENCY") or 2)))
+    engine = ondemand_engine or OnDemandCacheEngine(
+        cache_dir=cache_root,
+        max_concurrent_fetch=eff_max_concurrent,
+        semaphore_wait_sec=eff_sem_wait,
+    )
     ai_reader = _AiPredictionsReader(
         os.path.join(cache_root, "latest_ai_predictions.json"),
         os.path.join(cache_root, "apac_ml_predictions.json"),
@@ -1017,7 +1024,7 @@ def create_zenoview_readonly_server(
     )
     apac_reader = _ApacWatchlistReader(cache_root)
     macro_reader = _MacroPulseReader(cache_root)
-    ai_copilot = ai_copilot_engine or AiChartCopilotEngine(cache_dir=cache_root)
+    ai_copilot = ai_copilot_engine or AiChartCopilotEngine(cache_dir=cache_root, max_concurrency=eff_ai_conc)
 
     eff_auth_required = (
         bool(auth_required)
