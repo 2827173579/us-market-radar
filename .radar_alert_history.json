@@ -70,8 +70,8 @@
       "last_notified_at": 0.0
     },
     "MSFT": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796286903.3046093
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "LUNR": {
       "state": "NORMAL",
@@ -87,7 +87,7 @@
     },
     "MSTR": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796478749.4894042
+      "last_notified_at": 1796691904.0636718
     },
     "BE": {
       "state": "NORMAL",
@@ -159,15 +159,15 @@
     },
     "BTC-USD": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796475433.4892132
+      "last_notified_at": 1796540676.8704388
     },
     "VRT": {
       "state": "NORMAL",
       "last_notified_at": 0.0
     },
     "GLD": {
-      "state": "WATCHLIST_ENTRY_READY",
-      "last_notified_at": 1796478578.3648036
+      "state": "NORMAL",
+      "last_notified_at": 0.0
     },
     "MU": {
       "state": "NORMAL",
@@ -187,7 +187,7 @@
     },
     "COIN": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796476308.8851807
+      "last_notified_at": 1796778475.1940908
     },
     "SOXX": {
       "state": "NORMAL",
@@ -199,7 +199,15 @@
     },
     "ORCL": {
       "state": "STOP_LOSS",
-      "last_notified_at": 1796475433.4892132
+      "last_notified_at": 1796691904.0636718
+    },
+    "MRNA": {
+      "state": "TAKE_PROFIT",
+      "last_notified_at": 1796967510.8879807
+    },
+    "PEP": {
+      "state": "WATCHLIST_ENTRY_READY",
+      "last_notified_at": 1796965557.004481
     }
   },
   "position_peaks": {}
