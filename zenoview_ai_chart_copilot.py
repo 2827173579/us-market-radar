@@ -492,6 +492,8 @@ def _build_default_trade_plan(
     if side == "short":
         entry = round(r1 if (r1 and r1 > close * 0.98) else close, digits)
         stop = round(r2 if (r2 and r2 > entry * 1.008) else entry * 1.035, digits)
+        if stop <= close:
+            stop = round(max(entry, close) * 1.015, digits)
         target = round(s1 if (s1 and s1 < entry * 0.985) else entry * 0.92, digits)
         risk = max(stop - entry, 1e-6)
         reward = max(entry - target, 0.0)
@@ -617,13 +619,13 @@ def sanitize_copilot_output(
     target = _clamp_px(tp_raw.get("target")) or fallback_tp["target"]
 
     if side == "long":
-        if not (target > entry > stop):
+        if not (target > entry > stop and stop < last_close):
             entry = fallback_tp["entry"]
             stop = fallback_tp["stop"]
             target = fallback_tp["target"]
         rr = round(max(target - entry, 0.0) / max(entry - stop, 1e-6), 2)
     else:
-        if not (target < entry < stop):
+        if not (target < entry < stop and stop > last_close):
             entry = fallback_tp["entry"]
             stop = fallback_tp["stop"]
             target = fallback_tp["target"]
@@ -1354,6 +1356,7 @@ class AiChartCopilotEngine:
                     "e20": _safe_float(b.get("ema20")),
                     "e50": _safe_float(b.get("ema50")),
                     "vwap": _safe_float(b.get("vwap")),
+                    "sess": b.get("session"),
                     "sig": b.get("signal"),
                 }
                 for b in bar_slice
@@ -1363,6 +1366,8 @@ class AiChartCopilotEngine:
                 "symbol": sym,
                 "tf": norm_tf,
                 "is_intraday": is_intraday,
+                "extended_hours": bool(chart_payload.get("extended_hours")),
+                "latest_session": bars[-1].get("session") if bars else None,
                 "mode": norm_mode,
                 "currency": "CNY" if is_cn else "USD",
                 "last_close": last_close,
@@ -1391,9 +1396,9 @@ class AiChartCopilotEngine:
             }
 
             intraday_rule = (
-                f"4) 当前是 {norm_tf} 分时短线图（is_intraday=true）：trade_plan 的入场/止损/止盈、zones 与 liquidity_lines 必须严格锚定近 36 根分时波段高低点（intraday_window）、分时未补 FVG、VWAP、PDH、PDL，贴近现价执行短线波段，严禁照搬远高于/远低于分时区间的日线 R2/S2 点位！"
+                f"4) 当前是 {norm_tf} 分时短线图（is_intraday=true）：trade_plan 的入场/止损/止盈、zones 与 liquidity_lines 必须严格锚定近 36 根分时波段高低点（intraday_window）、分时未补 FVG、VWAP、PDH、PDL，贴近现价执行短线波段，严禁照搬远高于/远低于分时区间的日线 R2/S2 点位；并严格以 last_close 为现价锚点：做多止损必须 < last_close，做空止损必须 > last_close，严禁画出已被现价击穿的失效止损！"
                 if is_intraday
-                else "4) start_time 请尽量直接填写 recent_bars 中的 t 值（字符串）。"
+                else "4) start_time 请尽量直接填写 recent_bars 中的 t 值（字符串）；并严格以 last_close 为现价锚点：做多止损必须 < last_close，做空止损必须 > last_close。"
             )
             system_prompt = (
                 "你是 ZenoView（芝诺视界）的量化图表分析副驾驶。严禁编造不存在的点位或指标！\n"

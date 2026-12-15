@@ -1297,7 +1297,13 @@ def create_zenoview_readonly_server(
                 tf = (qs.get("tf") or ["1d"])[0]
                 ext_raw = (qs.get("ext") or [""])[0].strip().lower()
                 extended = ext_raw in ("1", "true", "yes", "on")
-                status, body = engine.get_chart_bytes(sym, tf, extended=extended)
+                if extended:
+                    try:
+                        status, body = engine.get_chart_bytes(sym, tf, extended=True)
+                    except TypeError:
+                        status, body = engine.get_chart_bytes(sym, tf)
+                else:
+                    status, body = engine.get_chart_bytes(sym, tf)
                 self._send_json_bytes(status, body)
                 return
 
@@ -1563,6 +1569,12 @@ def create_zenoview_readonly_server(
             tf = str(req_doc.get("tf") or "1d").strip().lower()
             mode = str(req_doc.get("mode") or "trade_plan").strip().lower()
             prompt = str(req_doc.get("prompt") or "").strip()
+            ext_raw = req_doc.get("extended_hours") if "extended_hours" in req_doc else req_doc.get("ext")
+            extended = (
+                bool(ext_raw)
+                if isinstance(ext_raw, bool)
+                else str(ext_raw or "").strip().lower() in ("1", "true", "yes", "on")
+            )
             byok_raw = req_doc.get("byok")
             byok = byok_raw if isinstance(byok_raw, dict) else None
             if not sym:
@@ -1576,7 +1588,13 @@ def create_zenoview_readonly_server(
                 )
                 return
 
-            chart_status, chart_bytes = engine.get_chart_bytes(sym, tf)
+            if extended:
+                try:
+                    chart_status, chart_bytes = engine.get_chart_bytes(sym, tf, extended=True)
+                except TypeError:
+                    chart_status, chart_bytes = engine.get_chart_bytes(sym, tf)
+            else:
+                chart_status, chart_bytes = engine.get_chart_bytes(sym, tf)
             if chart_status != 200:
                 self._send_json_bytes(chart_status, chart_bytes)
                 return

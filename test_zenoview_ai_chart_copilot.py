@@ -800,3 +800,122 @@ def test_dynamic_ai_whitelist_and_admin_http_endpoints(tmp_path):
     finally:
         srv.shutdown()
         srv.server_close()
+
+
+def test_copilot_rejects_already_broken_stop_and_passes_extended_hours_context(tmp_path):
+    bars = _sample_bars(35)
+    for i, b in enumerate(bars):
+        b["time"] = f"2026-12-15 08:{20 + i:02d}"
+        b["session"] = "PRE"
+    last_close = bars[-1]["close"]
+    sr = {"r2": 145.0, "r1": 132.0, "s1": 114.0, "sl": 110.0, "s2": 104.0}
+    det = detect_chart_structures(bars, sr_ladder=sr)
+
+    # 1. 模型把做空止损画在现价下方 (stop < last_close) 时必须强制回退为 stop > last_close
+    bad_short = {
+        "bias": "bearish",
+        "headline": "旧收盘价空单误判",
+        "analysis": "测试拦截已被现价击穿的止损",
+        "trade_plan": {"side": "short", "entry": last_close - 1.5, "stop": last_close - 0.5, "target": last_close - 3.5},
+    }
+    clean_short = sanitize_copilot_output(
+        bad_short,
+        symbol="SNDK",
+        last_close=last_close,
+        sr_ladder=sr,
+        detected_structures=det,
+        tf="1m",
+        bars=bars,
+    )
+    tp_s = clean_short["overlays"]["trade_plan"]
+    assert tp_s["side"] == "short"
+    assert tp_s["target"] < tp_s["entry"] < tp_s["stop"]
+    assert tp_s["stop"] > last_close
+
+    # 2. 模型把做多止损画在现价上方 (stop > last_close) 时必须强制回退为 stop < last_close
+    bad_long = {
+        "bias": "bullish",
+        "headline": "多单止损高于现价错误",
+        "analysis": "测试拦截高于现价的多单止损",
+        "trade_plan": {"side": "long", "entry": last_close + 1.5, "stop": last_close + 0.5, "target": last_close + 3.5},
+    }
+    clean_long = sanitize_copilot_output(
+        bad_long,
+        symbol="SNDK",
+        last_close=last_close,
+        sr_ladder=sr,
+        detected_structures=det,
+        tf="1m",
+        bars=bars,
+    )
+    tp_l = clean_long["overlays"]["trade_plan"]
+    assert tp_l["side"] == "long"
+    assert tp_l["target"] > tp_l["entry"] > tp_l["stop"]
+    assert tp_l["stop"] < last_close
+
+    # 3. extended_hours=True 图表上下文应透传到 DeepSeek 上下文 JSON 中
+    captured_payloads = []
+
+    def fake_post(url: str, hdrs: Dict[str, str], body: Dict[str, Any], to: float):
+        captured_payloads.append(body)
+        return (
+            200,
+            json.dumps(
+                {
+                    "choices": [
+                        {
+                            "message": {
+                                "content": json.dumps(
+                                    {
+                                        "bias": "bullish",
+                                        "headline": "盘前结构跟进",
+                                        "analysis": "测试盘前上下文",
+                                        "key_points": ["要点1"],
+                                        "risk_warning": "严守止损",
+                                        "trade_plan": {
+                                            "side": "long",
+                                            "entry": last_close,
+                                            "stop": round(last_close - 2.0, 2),
+                                            "target": round(last_close + 4.0, 2),
+                                            "label": "盘前计划",
+                                        },
+                                    }
+                                )
+                            }
+                        }
+                    ]
+                }
+            ),
+        )
+
+    old_key = os.environ.get("DEEPSEEK_API_KEY")
+    os.environ["DEEPSEEK_API_KEY"] = "test-ds-key"
+    try:
+        copilot = AiChartCopilotEngine(cache_dir=str(tmp_path), http_post_fn=fake_post)
+        st, doc = copilot.analyze(
+            symbol="SNDK",
+            tf="1m",
+            mode="trade_plan",
+            user_prompt="",
+            user_id="u-ext",
+            user_email="ext@example.com",
+            chart_payload={
+                "symbol": "SNDK",
+                "tf": "1m",
+                "extended_hours": True,
+                "bars": bars,
+                "sr_ladder": sr,
+                "meta": {"stage": 2, "zeno_score": 60, "market": "US"},
+            },
+        )
+        assert st == 200
+        assert len(captured_payloads) == 1
+        user_msg = captured_payloads[0]["messages"][1]["content"]
+        assert '"extended_hours":true' in user_msg
+        assert '"latest_session":"PRE"' in user_msg
+        assert doc["overlays"]["trade_plan"]["stop"] < last_close
+    finally:
+        if old_key is None:
+            os.environ.pop("DEEPSEEK_API_KEY", None)
+        else:
+            os.environ["DEEPSEEK_API_KEY"] = old_key
