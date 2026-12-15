@@ -919,3 +919,199 @@ def test_copilot_rejects_already_broken_stop_and_passes_extended_hours_context(t
             os.environ.pop("DEEPSEEK_API_KEY", None)
         else:
             os.environ["DEEPSEEK_API_KEY"] = old_key
+
+
+def test_v41_flash_thinking_prominent_bsl_and_min_rr_guard(tmp_path, monkeypatch):
+    monkeypatch.setenv("DEEPSEEK_API_KEY", "ds-test-v41-key")
+
+    # 1. Construct 70 1m bars with an early major unbroken swing high (131.84) and a smaller late chop hump (130.38)
+    base_ts = 1797336000
+    bars_1m = []
+    for i in range(70):
+        px = 126.0 + i * 0.05
+        sess = "pre" if i < 10 else "reg"
+        if i == 25:
+            # Major unbroken prominent peak
+            o, h, l, c = 130.6, 131.84, 130.4, 131.2
+        elif i in (24, 26):
+            o, h, l, c = 130.0, 130.8, 129.8, 130.5
+        elif i == 27:
+            # Drop create bearish FVG below 129.8 -> leave open down to ~128.4
+            o, h, l, c = 130.4, 130.4, 128.4, 128.6
+        elif i == 28:
+            o, h, l, c = 128.6, 129.2, 128.3, 128.9
+        elif i == 52:
+            # Small minor hump inside chop (must NOT beat 131.84 prominent swing)
+            o, h, l, c = 129.9, 130.38, 129.7, 130.1
+        elif i >= 55:
+            # Climb steadily toward ~129.9 above VWAP 127.72 (strong_bull leader)
+            base_c = 128.8 + (i - 55) * 0.075
+            o, h, l, c = base_c - 0.08, base_c + 0.12, base_c - 0.15, base_c
+        else:
+            o, h, l, c = px - 0.1, px + 0.15, px - 0.15, px
+        bars_1m.append(
+            {
+                "time": base_ts + i * 60,
+                "open": round(o, 2),
+                "high": round(h, 2),
+                "low": round(l, 2),
+                "close": round(c, 2),
+                "ema10": round(c - 0.25, 2),
+                "ema20": round(c - 0.45, 2),
+                "vwap": 127.72,
+                "session": sess,
+            }
+        )
+
+    last_close = bars_1m[-1]["close"]
+    det = detect_chart_structures(
+        bars_1m,
+        sr_ladder={"r2": 159.77, "r1": 140.18, "s1": 117.98, "sl": 111.26, "s2": 104.14},
+        tf="1m",
+    )
+    bsl_prices = [lq["price"] for lq in det["liquidity_lines"] if lq["kind"] == "buyside_liquidity"]
+    assert bsl_prices and bsl_prices[0] == 131.84
+    assert len(det["fvgs"]) <= 2
+
+    # 2. Thinking mode enabled first + HTTP 400 fallback to non-thinking + R:R>=1.5 + aligned path + macro strong_bull exemption
+    payloads = []
+
+    def fake_post(url, headers, payload, timeout):
+        payloads.append(payload)
+        if len(payloads) == 1:
+            return 400, json.dumps({"error": "thinking unsupported mock"})
+        return (
+            200,
+            json.dumps(
+                {
+                    "choices": [
+                        {
+                            "message": {
+                                "content": json.dumps(
+                                    {
+                                        "bias": "bullish",
+                                        "headline": "领涨放量站稳VWAP，回踩接多",
+                                        "analysis": "1m分时强势运行于VWAP上方。",
+                                        "key_points": ["站稳VWAP", "上方BSL 131.84"],
+                                        "risk_warning": "大盘偏弱需紧止损",
+                                        "trade_plan": {
+                                            "side": "long",
+                                            "entry": round(last_close, 2),
+                                            "stop": round(last_close - 0.60, 2),
+                                            # Intentionally too narrow (R:R = 1.0 < 1.5) to test auto-upgrade >= 1.5
+                                            "target": round(last_close + 0.60, 2),
+                                            "label": "窄目标测试单",
+                                        },
+                                        "zones": [],
+                                        "liquidity_lines": [],
+                                        # Intentionally reversed downward path -> must be replaced to match long side
+                                        "projected_path": [
+                                            {"bar_offset": 0, "price": round(last_close, 2)},
+                                            {"bar_offset": 10, "price": round(last_close - 1.5, 2)},
+                                        ],
+                                    }
+                                )
+                            }
+                        }
+                    ]
+                }
+            ),
+        )
+
+    copilot = AiChartCopilotEngine(cache_dir=str(tmp_path), http_post_fn=fake_post)
+    st, doc = copilot.analyze(
+        symbol="ANT",
+        tf="1m",
+        mode="trade_plan",
+        user_prompt="",
+        user_id="uid-v41",
+        macro_pulse={"broad_selloff": {"level": "SEVERE", "note": "系统性防守"}},
+        chart_payload={
+            "symbol": "ANT",
+            "tf": "1m",
+            "extended_hours": True,
+            "bars": bars_1m,
+            "intraday_levels": {"vwap": 127.72, "pdh": 125.74, "pdl": 124.43},
+            "sr_ladder": {"r2": 159.77, "r1": 140.18, "s1": 117.98, "sl": 111.26, "s2": 104.14},
+            "meta": {"stage": 1, "zeno_score": 50, "market": "US"},
+        },
+    )
+    assert st == 200
+    assert len(payloads) == 2
+    # First attempt used DeepSeek thinking mode without temperature and max_tokens=4096
+    assert payloads[0]["thinking"] == {"type": "enabled"}
+    assert payloads[0]["max_tokens"] == 4096
+    assert "temperature" not in payloads[0]
+    # Fallback attempt disabled thinking and succeeded
+    assert payloads[1]["thinking"] == {"type": "disabled"}
+    assert doc["provider"] == "deepseek-flash"
+    # Enriched 1m context had 60 recent_bars and session/orb/pm/dist_vwap_pct/intraday_trend
+    ctx_json = json.loads(payloads[0]["messages"][1]["content"].split("标的完整量化上下文：\n", 1)[1])
+    assert len(ctx_json["recent_bars"]) == 60
+    assert ctx_json["intraday_window"]["intraday_trend"] == "strong_bull"
+    assert ctx_json["intraday_window"]["session_high"] == 131.84
+    assert ctx_json["intraday_window"]["orb_15m_high"] is not None
+    assert ctx_json["intraday_window"]["pm_high"] is not None
+    assert ctx_json["intraday_window"]["dist_vwap_pct"] > 0
+    # Strong intraday leader preserved bullish bias & long plan despite macro_risk_locked
+    assert doc["bias"] == "bullish"
+    tp = doc["overlays"]["trade_plan"]
+    assert tp["side"] == "long"
+    assert tp["rr"] >= 1.5
+    assert doc["overlays"]["projected_path"][-1]["price"] > tp["entry"]
+
+    # 3. Direct 200 on thinking attempt tags provider as deepseek-flash:thinking
+    copilot2 = AiChartCopilotEngine(
+        cache_dir=str(tmp_path / "c2"),
+        http_post_fn=lambda url, headers, payload, timeout: (
+            200,
+            json.dumps(
+                {
+                    "choices": [
+                        {
+                            "message": {
+                                "content": json.dumps(
+                                    {
+                                        "bias": "bullish",
+                                        "headline": "深度思考多单计划",
+                                        "analysis": "顺势回踩",
+                                        "key_points": ["VWAP支撑"],
+                                        "risk_warning": "严格止损",
+                                        "trade_plan": {
+                                            "side": "long",
+                                            "entry": round(last_close, 2),
+                                            "stop": round(last_close - 0.5, 2),
+                                            "target": round(last_close + 1.1, 2),
+                                            "label": "思考多单",
+                                        },
+                                        "zones": [],
+                                        "liquidity_lines": [],
+                                        "projected_path": [
+                                            {"bar_offset": 0, "price": round(last_close, 2)},
+                                            {"bar_offset": 8, "price": round(last_close + 1.1, 2)},
+                                        ],
+                                    }
+                                )
+                            }
+                        }
+                    ]
+                }
+            ),
+        ),
+    )
+    st2, doc2 = copilot2.analyze(
+        symbol="ANT",
+        tf="1m",
+        mode="trade_plan",
+        user_prompt="",
+        user_id="uid-v41-think",
+        chart_payload={
+            "symbol": "ANT",
+            "tf": "1m",
+            "bars": bars_1m,
+            "sr_ladder": {"r1": 140.18, "s1": 117.98},
+            "meta": {"stage": 1, "zeno_score": 50, "market": "US"},
+        },
+    )
+    assert st2 == 200
+    assert doc2["provider"] == "deepseek-flash:thinking"

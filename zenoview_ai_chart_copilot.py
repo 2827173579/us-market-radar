@@ -52,7 +52,7 @@ _CST_TZ = timezone(timedelta(hours=8))
 BYOK_PROVIDER_DEFAULTS: Dict[str, Dict[str, str]] = {
     "deepseek": {
         "url": "https://api.deepseek.com/v1/chat/completions",
-        "default_model": "deepseek-chat",
+        "default_model": "deepseek-flash",
         "style": "openai",
     },
     "openai": {
@@ -249,10 +249,11 @@ def detect_chart_structures(
         return {"fvgs": [], "liquidity_lines": []}
 
     norm_tf = str(tf or "1d").strip().lower()
+    is_short_intraday = _is_short_intraday_tf(norm_tf)
     if norm_tf in ("1m", "5m"):
         min_gap_pct = 0.0010
         swing_dist = 0.0012
-        eff_lookback = max(lookback, 60)
+        eff_lookback = max(lookback, 80)
     elif norm_tf in ("15m", "30m", "60m", "65m", "4h"):
         min_gap_pct = 0.0015
         swing_dist = 0.0020
@@ -312,38 +313,86 @@ def detect_chart_structures(
                         }
                     )
 
-    # 优先保留距当前现价最近的未补 FVG，最多 4 个
+    # 优先保留距当前现价最近的未补 FVG：1m/5m 最多保留上下各 1 个（合计 <= 2 个），大周期最多 4 个
     fvgs.sort(key=lambda z: abs(((z["top"] + z["bottom"]) * 0.5) - last_close))
-    fvgs = fvgs[:4]
+    if is_short_intraday:
+        above_fvgs = [z for z in fvgs if ((z["top"] + z["bottom"]) * 0.5) >= last_close]
+        below_fvgs = [z for z in fvgs if ((z["top"] + z["bottom"]) * 0.5) < last_close]
+        picked_fvgs: List[Dict[str, Any]] = []
+        if above_fvgs:
+            picked_fvgs.append(above_fvgs[0])
+        if below_fvgs:
+            picked_fvgs.append(below_fvgs[0])
+        if len(picked_fvgs) < 2:
+            for z in fvgs:
+                if z not in picked_fvgs:
+                    picked_fvgs.append(z)
+                    if len(picked_fvgs) >= 2:
+                        break
+        fvgs = picked_fvgs
+    else:
+        fvgs = fvgs[:4]
 
-    # 摆动高低点流动性线
+    # 显著且未被击穿的摆动高低点流动性线（优先显著度而非震荡区内部微小波峰）
     liq: List[Dict[str, Any]] = []
-    buy_swing: Optional[float] = None
-    sell_swing: Optional[float] = None
-    for i in range(2, n - 2):
+    rad = 3 if n >= 15 else 2
+    buy_candidates: List[Tuple[float, float]] = []
+    sell_candidates: List[Tuple[float, float]] = []
+    for i in range(rad, n - rad):
         hi = _safe_float(sub[i].get("high"))
         lo = _safe_float(sub[i].get("low"))
         if hi is not None:
             nbr_hi = [
-                _safe_float(sub[k].get("high"), -1.0) or -1.0 for k in (i - 2, i - 1, i + 1, i + 2)
+                _safe_float(sub[k].get("high"), -1.0) or -1.0
+                for k in range(i - rad, i + rad + 1)
+                if k != i
             ]
-            if hi >= max(nbr_hi) and hi > last_close * (1.0 + swing_dist):
-                if buy_swing is None or abs(hi - last_close) < abs(buy_swing - last_close):
-                    buy_swing = hi
+            sub_after_hi = max(
+                (_safe_float(sub[j].get("high"), -1.0) or -1.0 for j in range(i + 1, n)),
+                default=-1.0,
+            )
+            if (
+                hi >= max(nbr_hi)
+                and sub_after_hi <= hi * (1.0 + 1e-4)
+                and hi > last_close * (1.0 + swing_dist)
+            ):
+                local_lo = min(
+                    (_safe_float(sub[k].get("low"), hi) or hi)
+                    for k in range(max(0, i - 6), min(n, i + 7))
+                )
+                prominence = max(0.0, hi - local_lo)
+                buy_candidates.append((prominence, hi))
         if lo is not None:
             nbr_lo = [
-                _safe_float(sub[k].get("low"), 1e12) or 1e12 for k in (i - 2, i - 1, i + 1, i + 2)
+                _safe_float(sub[k].get("low"), 1e12) or 1e12
+                for k in range(i - rad, i + rad + 1)
+                if k != i
             ]
-            if lo <= min(nbr_lo) and lo < last_close * (1.0 - swing_dist):
-                if sell_swing is None or abs(lo - last_close) < abs(sell_swing - last_close):
-                    sell_swing = lo
+            sub_after_lo = min(
+                (_safe_float(sub[j].get("low"), 1e12) or 1e12 for j in range(i + 1, n)),
+                default=1e12,
+            )
+            if (
+                lo <= min(nbr_lo)
+                and sub_after_lo >= lo * (1.0 - 1e-4)
+                and 0 < lo < last_close * (1.0 - swing_dist)
+            ):
+                local_hi = max(
+                    (_safe_float(sub[k].get("high"), lo) or lo)
+                    for k in range(max(0, i - 6), min(n, i + 7))
+                )
+                prominence = max(0.0, local_hi - lo)
+                sell_candidates.append((prominence, lo))
 
-    is_short_intraday = _is_short_intraday_tf(norm_tf)
+    buy_swing: Optional[float] = max(buy_candidates, key=lambda x: (x[0], -abs(x[1] - last_close)))[1] if buy_candidates else None
+    sell_swing: Optional[float] = max(sell_candidates, key=lambda x: (x[0], -abs(x[1] - last_close)))[1] if sell_candidates else None
+
     r1_val = _safe_float(sr_ladder.get("r1")) if isinstance(sr_ladder, dict) else None
     s1_val = _safe_float(sr_ladder.get("s1")) if isinstance(sr_ladder, dict) else None
-    r1_near = r1_val is not None and (not is_short_intraday or abs(r1_val - last_close) / max(last_close, 1e-6) <= 0.06)
-    s1_near = s1_val is not None and (not is_short_intraday or abs(s1_val - last_close) / max(last_close, 1e-6) <= 0.06)
+    r1_near = r1_val is not None and (not is_short_intraday or abs(r1_val - last_close) / max(last_close, 1e-6) <= 0.04)
+    s1_near = s1_val is not None and (not is_short_intraday or abs(s1_val - last_close) / max(last_close, 1e-6) <= 0.04)
 
+    win_slice = sub[-60:] if is_short_intraday else sub[-36:]
     if buy_swing is not None:
         liq.append(
             {
@@ -352,16 +401,8 @@ def detect_chart_structures(
                 "price": round(buy_swing, digits),
             }
         )
-    elif r1_near and r1_val is not None:
-        liq.append(
-            {
-                "kind": "buyside_liquidity",
-                "label": "Buyside Liquidity (R1)",
-                "price": round(float(r1_val), digits),
-            }
-        )
-    elif len(sub) >= 6:
-        win_hi = max((_safe_float(b.get("high"), last_close) or last_close) for b in sub[-36:])
+    elif len(win_slice) >= 6:
+        win_hi = max((_safe_float(b.get("high"), last_close) or last_close) for b in win_slice)
         if win_hi > last_close * (1.0 + swing_dist * 0.5):
             liq.append(
                 {
@@ -370,6 +411,22 @@ def detect_chart_structures(
                     "price": round(win_hi, digits),
                 }
             )
+        elif r1_near and r1_val is not None:
+            liq.append(
+                {
+                    "kind": "buyside_liquidity",
+                    "label": "Buyside Liquidity (R1)",
+                    "price": round(float(r1_val), digits),
+                }
+            )
+    elif r1_near and r1_val is not None:
+        liq.append(
+            {
+                "kind": "buyside_liquidity",
+                "label": "Buyside Liquidity (R1)",
+                "price": round(float(r1_val), digits),
+            }
+        )
 
     if sell_swing is not None:
         liq.append(
@@ -379,16 +436,8 @@ def detect_chart_structures(
                 "price": round(sell_swing, digits),
             }
         )
-    elif s1_near and s1_val is not None:
-        liq.append(
-            {
-                "kind": "sellside_liquidity",
-                "label": "Sellside Liquidity (S1)",
-                "price": round(float(s1_val), digits),
-            }
-        )
-    elif len(sub) >= 6:
-        win_lo = min((_safe_float(b.get("low"), last_close) or last_close) for b in sub[-36:])
+    elif len(win_slice) >= 6:
+        win_lo = min((_safe_float(b.get("low"), last_close) or last_close) for b in win_slice)
         if 0 < win_lo < last_close * (1.0 - swing_dist * 0.5):
             liq.append(
                 {
@@ -397,14 +446,44 @@ def detect_chart_structures(
                     "price": round(win_lo, digits),
                 }
             )
+        elif s1_near and s1_val is not None:
+            liq.append(
+                {
+                    "kind": "sellside_liquidity",
+                    "label": "Sellside Liquidity (S1)",
+                    "price": round(float(s1_val), digits),
+                }
+            )
+    elif s1_near and s1_val is not None:
+        liq.append(
+            {
+                "kind": "sellside_liquidity",
+                "label": "Sellside Liquidity (S1)",
+                "price": round(float(s1_val), digits),
+            }
+        )
 
     return {"fvgs": fvgs, "liquidity_lines": liq[:3]}
 
 
-def _compute_intraday_window_stats(bars: Optional[List[Dict[str, Any]]], close: float) -> Optional[Dict[str, float]]:
+def _bar_day_key(bar: Dict[str, Any]) -> str:
+    t = bar.get("time")
+    if isinstance(t, (int, float)) and t > 1e8:
+        # Approximate US Eastern day bucket for grouping intraday sessions cleanly
+        return str(int((float(t) - 18000.0) // 86400.0))
+    s = str(t or "").strip()
+    return s[:10] if len(s) >= 10 else s
+
+
+def _compute_intraday_window_stats(
+    bars: Optional[List[Dict[str, Any]]],
+    close: float,
+    tf: str = "1d",
+    vwap: Optional[float] = None,
+) -> Optional[Dict[str, Any]]:
     if not bars or len(bars) < 10 or close <= 0:
         return None
-    win = bars[-36:]
+    win = bars[-60:]
     highs = [v for v in (_safe_float(b.get("high")) for b in win) if v is not None and v > 0]
     lows = [v for v in (_safe_float(b.get("low")) for b in win) if v is not None and v > 0]
     if not highs or not lows:
@@ -417,10 +496,80 @@ def _compute_intraday_window_stats(bars: Optional[List[Dict[str, Any]]], close: 
             ranges.append(bh - bl)
     raw_avg = sum(ranges) / len(ranges) if ranges else close * 0.003
     avg_range = max(raw_avg, close * 0.002)
+
+    latest_day = _bar_day_key(bars[-1])
+    day_bars = [b for b in bars[-420:] if _bar_day_key(b) == latest_day] if latest_day else list(win)
+    if not day_bars:
+        day_bars = list(win)
+    reg_bars = [b for b in day_bars if str(b.get("session") or "reg").strip().lower() == "reg"]
+    pre_bars = [b for b in day_bars if str(b.get("session") or "").strip().lower() == "pre"]
+
+    sess_src = reg_bars or day_bars
+    sess_highs = [v for v in (_safe_float(b.get("high")) for b in sess_src) if v is not None and v > 0]
+    sess_lows = [v for v in (_safe_float(b.get("low")) for b in sess_src) if v is not None and v > 0]
+    session_high = max(sess_highs) if sess_highs else max(highs)
+    session_low = min(sess_lows) if sess_lows else min(lows)
+
+    orb_n = 15 if str(tf or "").strip().lower() == "1m" else 3
+    orb_src = reg_bars[:orb_n] if len(reg_bars) >= 3 else []
+    orb_highs = [v for v in (_safe_float(b.get("high")) for b in orb_src) if v is not None and v > 0]
+    orb_lows = [v for v in (_safe_float(b.get("low")) for b in orb_src) if v is not None and v > 0]
+    orb_15m_high = max(orb_highs) if orb_highs else None
+    orb_15m_low = min(orb_lows) if orb_lows else None
+
+    pm_highs = [v for v in (_safe_float(b.get("high")) for b in pre_bars) if v is not None and v > 0]
+    pm_lows = [v for v in (_safe_float(b.get("low")) for b in pre_bars) if v is not None and v > 0]
+    pm_high = max(pm_highs) if pm_highs else None
+    pm_low = min(pm_lows) if pm_lows else None
+
+    vwap_eff = _safe_float(vwap)
+    if vwap_eff is None or vwap_eff <= 0:
+        for b in reversed(bars):
+            cand_v = _safe_float(b.get("vwap"))
+            if cand_v is not None and cand_v > 0:
+                vwap_eff = cand_v
+                break
+    dist_vwap_pct = (
+        round((close - vwap_eff) / vwap_eff * 100.0, 2) if (vwap_eff is not None and vwap_eff > 0) else None
+    )
+
+    ref_bar = reg_bars[0] if reg_bars else win[0]
+    ref_open = _safe_float(ref_bar.get("open")) or _safe_float(ref_bar.get("close")) or close
+    gain_pct = ((close - ref_open) / ref_open * 100.0) if ref_open > 0 else 0.0
+    e10 = _safe_float(bars[-1].get("ema10"))
+    e20 = _safe_float(bars[-1].get("ema20"))
+    above_vwap = dist_vwap_pct is not None and dist_vwap_pct > 0.45
+    below_vwap = dist_vwap_pct is not None and dist_vwap_pct < -0.45
+    above_emas = (e10 is None or close >= e10 * 0.999) and (e20 is None or close >= e20 * 0.998)
+    below_emas = (e10 is None or close <= e10 * 1.001) and (e20 is None or close <= e20 * 1.002)
+
+    if (above_vwap and gain_pct >= 2.0 and (above_emas or gain_pct >= 3.0)) or (
+        gain_pct >= 3.5 and (dist_vwap_pct is None or dist_vwap_pct >= 0.0)
+    ):
+        intraday_trend = "strong_bull"
+    elif gain_pct >= 0.6 and (dist_vwap_pct is None or dist_vwap_pct >= -0.15):
+        intraday_trend = "bull"
+    elif (below_vwap and gain_pct <= -2.0 and (below_emas or gain_pct <= -3.0)) or (
+        gain_pct <= -3.5 and (dist_vwap_pct is None or dist_vwap_pct <= 0.0)
+    ):
+        intraday_trend = "strong_bear"
+    elif gain_pct <= -0.6 and (dist_vwap_pct is None or dist_vwap_pct <= 0.15):
+        intraday_trend = "bear"
+    else:
+        intraday_trend = "neutral"
+
     return {
         "high": max(highs),
         "low": min(lows),
         "avg_bar_range": avg_range,
+        "session_high": session_high,
+        "session_low": session_low,
+        "orb_15m_high": orb_15m_high,
+        "orb_15m_low": orb_15m_low,
+        "pm_high": pm_high,
+        "pm_low": pm_low,
+        "dist_vwap_pct": dist_vwap_pct,
+        "intraday_trend": intraday_trend,
     }
 
 
@@ -446,7 +595,7 @@ def _build_default_trade_plan(
             stop = round(stop_raw, digits)
             if stop <= entry:
                 stop = round(entry * 1.005, digits)
-            min_reward = 1.5 * max(stop - entry, entry * 0.002)
+            min_reward = 1.8 * max(stop - entry, entry * 0.002)
             tgt_raw = max(lo_n * 0.998, close - 4.0 * avg_r)
             if tgt_raw >= entry - min_reward:
                 tgt_raw = entry - min_reward
@@ -467,7 +616,7 @@ def _build_default_trade_plan(
         stop = round(max(0.0001, stop_raw), digits)
         if stop >= entry:
             stop = round(max(0.0001, entry * 0.995), digits)
-        min_reward = 1.5 * max(entry - stop, entry * 0.002)
+        min_reward = 1.8 * max(entry - stop, entry * 0.002)
         tgt_raw = min(hi_n * 1.002, close + 4.0 * avg_r)
         if tgt_raw <= entry + min_reward:
             tgt_raw = entry + min_reward
@@ -555,11 +704,13 @@ def sanitize_copilot_output(
     macro_risk_locked: bool = False,
     bars: Optional[List[Dict[str, Any]]] = None,
     tf: str = "1d",
+    intraday_trend: Optional[str] = None,
 ) -> Dict[str, Any]:
     """校验并清洗 DeepSeek 返回的 JSON，防止越界价格/倒挂止盈止损/遗漏系统普跌风控。"""
     digits = _price_digits(last_close, symbol)
     norm_tf = str(tf or "1d").strip().lower()
-    if _is_short_intraday_tf(norm_tf):
+    is_short_intraday = _is_short_intraday_tf(norm_tf)
+    if is_short_intraday:
         lo_bound = max(0.0001, last_close * 0.75)
         hi_bound = max(last_close * 1.30, last_close + 0.01)
     elif _is_intraday_tf(norm_tf):
@@ -593,18 +744,23 @@ def sanitize_copilot_output(
                 key_points.append(s[:120])
 
     risk_warning = str(obj.get("risk_warning") or "严格遵守预设防守止损，单笔风险建议控制在总资金 1%–2% 以内。").strip()[:220]
+    strong_intraday_leader = is_short_intraday and intraday_trend == "strong_bull"
     if macro_risk_locked:
-        if bias == "bullish":
+        if bias == "bullish" and not strong_intraday_leader:
             bias = "neutral"
         if "普跌" not in risk_warning and "风控" not in risk_warning:
             risk_warning = "⚠️ 当前美股处于系统性普跌风控状态，S1 支撑易击穿，严禁激进左侧抄底；" + risk_warning
         risk_warning = risk_warning[:240]
 
-    # 清洗 trade_plan
+    # 清洗 trade_plan（确保方向与 bias 一致，且盈亏比 R:R >= 1.5）
     tp_raw = obj.get("trade_plan") if isinstance(obj.get("trade_plan"), dict) else {}
     side = str(tp_raw.get("side") or ("short" if bias == "bearish" else "long")).strip().lower()
     if side not in ("long", "short"):
         side = "long"
+    if bias == "bullish" and side != "long":
+        side = "long"
+    elif bias == "bearish" and side != "short":
+        side = "short"
 
     fallback_tp = _build_default_trade_plan(
         last_close,
@@ -623,13 +779,35 @@ def sanitize_copilot_output(
             entry = fallback_tp["entry"]
             stop = fallback_tp["stop"]
             target = fallback_tp["target"]
-        rr = round(max(target - entry, 0.0) / max(entry - stop, 1e-6), 2)
+        risk = max(entry - stop, 1e-6)
+        rr = round(max(target - entry, 0.0) / risk, 2)
+        if rr < 1.5:
+            adj_target = round(entry + 1.8 * risk, digits)
+            if lo_bound <= adj_target <= hi_bound and adj_target > entry:
+                target = adj_target
+                rr = round(max(target - entry, 0.0) / risk, 2)
+            if rr < 1.5:
+                entry = fallback_tp["entry"]
+                stop = fallback_tp["stop"]
+                target = fallback_tp["target"]
+                rr = round(max(target - entry, 0.0) / max(entry - stop, 1e-6), 2)
     else:
         if not (target < entry < stop and stop > last_close):
             entry = fallback_tp["entry"]
             stop = fallback_tp["stop"]
             target = fallback_tp["target"]
-        rr = round(max(entry - target, 0.0) / max(stop - entry, 1e-6), 2)
+        risk = max(stop - entry, 1e-6)
+        rr = round(max(entry - target, 0.0) / risk, 2)
+        if rr < 1.5:
+            adj_target = round(max(0.0001, entry - 1.8 * risk), digits)
+            if lo_bound <= adj_target <= hi_bound and adj_target < entry:
+                target = adj_target
+                rr = round(max(entry - target, 0.0) / risk, 2)
+            if rr < 1.5:
+                entry = fallback_tp["entry"]
+                stop = fallback_tp["stop"]
+                target = fallback_tp["target"]
+                rr = round(max(entry - target, 0.0) / max(stop - entry, 1e-6), 2)
 
     tp_label = str(tp_raw.get("label") or fallback_tp["label"]).strip()[:36]
     trade_plan = {
@@ -672,6 +850,21 @@ def sanitize_copilot_output(
                 break
     if not zones:
         zones = list(detected_structures.get("fvgs") or [])[:4]
+    if is_short_intraday and len(zones) > 2:
+        above_z = [z for z in zones if ((z["top"] + z["bottom"]) * 0.5) >= last_close]
+        below_z = [z for z in zones if ((z["top"] + z["bottom"]) * 0.5) < last_close]
+        compact_z: List[Dict[str, Any]] = []
+        if above_z:
+            compact_z.append(above_z[0])
+        if below_z:
+            compact_z.append(below_z[0])
+        if len(compact_z) < 2:
+            for z in zones:
+                if z not in compact_z:
+                    compact_z.append(z)
+                    if len(compact_z) >= 2:
+                        break
+        zones = compact_z
 
     # 清洗 liquidity_lines（最多 3 条）
     liq_lines: List[Dict[str, Any]] = []
@@ -698,7 +891,7 @@ def sanitize_copilot_output(
     if not liq_lines:
         liq_lines = list(detected_structures.get("liquidity_lines") or [])[:3]
 
-    # 清洗 projected_path（最多 5 个未来偏移点）
+    # 清洗 projected_path（最多 5 个未来偏移点，且终值方向必须与 trade_plan.side 一致）
     path_pts: List[Dict[str, Any]] = []
     raw_path = obj.get("projected_path")
     if isinstance(raw_path, list):
@@ -715,7 +908,15 @@ def sanitize_copilot_output(
                 off_int = (idx + 1) * 4
             off_int = max(0, min(28, off_int))
             path_pts.append({"bar_offset": off_int, "price": px})
-    if len(path_pts) < 2:
+    path_aligned = False
+    if len(path_pts) >= 2:
+        end_px = path_pts[-1]["price"]
+        start_px = path_pts[0]["price"]
+        if side == "long":
+            path_aligned = end_px > entry and end_px >= start_px
+        else:
+            path_aligned = end_px < entry and end_px <= start_px
+    if not path_aligned:
         mid_pullback = round(entry if side == "long" else (entry + last_close) * 0.5, digits)
         path_pts = [
             {"bar_offset": 0, "price": round(last_close, digits)},
@@ -747,8 +948,8 @@ class AiChartCopilotEngine:
         env_path: Optional[str] = None,
         daily_limit: int = 5,
         cache_ttl_sec: int = 600,
-        max_concurrency: int = 2,
-        timeout_sec: float = 22.0,
+        max_concurrency: int = 4,
+        timeout_sec: float = 55.0,
         http_post_fn: Optional[Callable[..., Tuple[int, str]]] = None,
         unlimited_emails: Optional[Iterable[str]] = None,
     ) -> None:
@@ -1010,23 +1211,27 @@ class AiChartCopilotEngine:
         }
         tried = []
         candidates = [(model, True), (model, False), (FALLBACK_DEEPSEEK_MODEL, False)]
-        for cand_model, use_no_think in candidates:
-            key = (cand_model, use_no_think)
+        for cand_model, use_thinking in candidates:
+            key = (cand_model, use_thinking)
             if key in tried:
                 continue
             tried.append(key)
+            enable_think = bool(use_thinking and cand_model != FALLBACK_DEEPSEEK_MODEL)
             payload: Dict[str, Any] = {
                 "model": cand_model,
                 "messages": [
                     {"role": "system", "content": system_prompt},
                     {"role": "user", "content": user_prompt},
                 ],
-                "temperature": 0.25,
-                "max_tokens": 1200,
+                "max_tokens": 4096 if enable_think else 1400,
                 "response_format": {"type": "json_object"},
             }
-            if use_no_think and cand_model != FALLBACK_DEEPSEEK_MODEL:
-                payload["thinking"] = {"type": "disabled"}
+            if enable_think:
+                payload["thinking"] = {"type": "enabled"}
+            else:
+                payload["temperature"] = 0.25
+                if cand_model != FALLBACK_DEEPSEEK_MODEL:
+                    payload["thinking"] = {"type": "disabled"}
             try:
                 status, raw = self._http_post(
                     DEFAULT_DEEPSEEK_URL,
@@ -1045,7 +1250,8 @@ class AiChartCopilotEngine:
                     text = str((msg or {}).get("content") or "").strip()
                     parsed = _extract_json_object(text)
                     if parsed is not None:
-                        return True, parsed, cand_model, ""
+                        tag = f"{cand_model}:thinking" if enable_think else cand_model
+                        return True, parsed, tag, ""
                     return False, None, cand_model, "invalid_model_json"
                 except Exception:
                     return False, None, cand_model, "invalid_api_json"
@@ -1324,6 +1530,7 @@ class AiChartCopilotEngine:
             is_cn = sym.endswith((".SS", ".SZ", ".BJ")) or market.startswith("CN")
             is_crypto = sym.endswith("-USD") or market == "CRYPTO"
             is_intraday = _is_intraday_tf(norm_tf)
+            is_short_intraday = _is_short_intraday_tf(norm_tf)
 
             vwap_val = _safe_float(intraday_levels.get("vwap"))
             if vwap_val is None:
@@ -1334,7 +1541,11 @@ class AiChartCopilotEngine:
                         break
             pdh_val = _safe_float(intraday_levels.get("pdh")) or _safe_float(meta.get("pdh"))
             pdl_val = _safe_float(intraday_levels.get("pdl")) or _safe_float(meta.get("pdl"))
-            intraday_stats = _compute_intraday_window_stats(bars, last_close) if is_intraday else None
+            intraday_stats = (
+                _compute_intraday_window_stats(bars, last_close, tf=norm_tf, vwap=vwap_val)
+                if is_intraday
+                else None
+            )
 
             broad_selloff = (macro_pulse or {}).get("broad_selloff") if isinstance(macro_pulse, dict) else None
             macro_risk_locked = (
@@ -1344,7 +1555,7 @@ class AiChartCopilotEngine:
                 and str(broad_selloff.get("level") or "").upper() == "SEVERE"
             )
 
-            bar_slice = bars[-36:] if is_intraday else bars[-26:]
+            bar_slice = bars[-60:] if is_short_intraday else (bars[-40:] if is_intraday else bars[-26:])
             recent_bars = [
                 {
                     "t": b.get("time"),
@@ -1362,6 +1573,39 @@ class AiChartCopilotEngine:
                 for b in bar_slice
             ]
 
+            px_digits = _price_digits(last_close, sym)
+            intraday_window_ctx = None
+            if intraday_stats:
+                intraday_window_ctx = {
+                    "high": round(intraday_stats["high"], px_digits),
+                    "low": round(intraday_stats["low"], px_digits),
+                    "avg_bar_range": round(intraday_stats["avg_bar_range"], px_digits),
+                    "session_high": round(intraday_stats["session_high"], px_digits),
+                    "session_low": round(intraday_stats["session_low"], px_digits),
+                    "orb_15m_high": (
+                        round(intraday_stats["orb_15m_high"], px_digits)
+                        if intraday_stats.get("orb_15m_high") is not None
+                        else None
+                    ),
+                    "orb_15m_low": (
+                        round(intraday_stats["orb_15m_low"], px_digits)
+                        if intraday_stats.get("orb_15m_low") is not None
+                        else None
+                    ),
+                    "pm_high": (
+                        round(intraday_stats["pm_high"], px_digits)
+                        if intraday_stats.get("pm_high") is not None
+                        else None
+                    ),
+                    "pm_low": (
+                        round(intraday_stats["pm_low"], px_digits)
+                        if intraday_stats.get("pm_low") is not None
+                        else None
+                    ),
+                    "dist_vwap_pct": intraday_stats.get("dist_vwap_pct"),
+                    "intraday_trend": intraday_stats.get("intraday_trend"),
+                }
+
             context_doc = {
                 "symbol": sym,
                 "tf": norm_tf,
@@ -1376,15 +1620,7 @@ class AiChartCopilotEngine:
                 "vwap": vwap_val,
                 "pdh": pdh_val,
                 "pdl": pdl_val,
-                "intraday_window": (
-                    {
-                        "high": round(intraday_stats["high"], _price_digits(last_close, sym)),
-                        "low": round(intraday_stats["low"], _price_digits(last_close, sym)),
-                        "avg_bar_range": round(intraday_stats["avg_bar_range"], _price_digits(last_close, sym)),
-                    }
-                    if intraday_stats
-                    else None
-                ),
+                "intraday_window": intraday_window_ctx,
                 "sr_ladder": sr_ladder,
                 "options_wall": options_wall if (options_wall and options_wall.get("has_options")) else None,
                 "ai_prediction_5y": ai_prediction if (ai_prediction and ai_prediction.get("covered")) else None,
@@ -1396,9 +1632,11 @@ class AiChartCopilotEngine:
             }
 
             intraday_rule = (
-                f"4) 当前是 {norm_tf} 分时短线图（is_intraday=true）：trade_plan 的入场/止损/止盈、zones 与 liquidity_lines 必须严格锚定近 36 根分时波段高低点（intraday_window）、分时未补 FVG、VWAP、PDH、PDL，贴近现价执行短线波段，严禁照搬远高于/远低于分时区间的日线 R2/S2 点位；并严格以 last_close 为现价锚点：做多止损必须 < last_close，做空止损必须 > last_close，严禁画出已被现价击穿的失效止损！"
+                f"4) 当前是 {norm_tf} 分时短线图（is_intraday=true）：必须综合近 60 根分时结构、intraday_window（session_high/low、orb_15m_high/low、pm_high/low、dist_vwap_pct、intraday_trend）、分时未补 FVG、VWAP、PDH/PDL；1m/5m 图表 zones 最多标出上下各 1 个（合计 <= 2 个），liquidity_lines 标出未被击穿的显著波段高/低点（BSL/SSL）；"
+                "若放量强于大盘（intraday_trend=\"strong_bull\" 且站稳 VWAP 之上），禁止因日线 macro_risk_locked 强行给逆势空单，应顺势低吸或提示回踩接多+紧止损；"
+                "严格以 last_close 为现价锚点：做多止损必须 < last_close，做空止损必须 > last_close，严禁画出已被现价击穿的失效止损，并优先给出 R:R >= 1.5（推荐 >= 1.8）计划。"
                 if is_intraday
-                else "4) start_time 请尽量直接填写 recent_bars 中的 t 值（字符串）；并严格以 last_close 为现价锚点：做多止损必须 < last_close，做空止损必须 > last_close。"
+                else "4) start_time 请尽量直接填写 recent_bars 中的 t 值（字符串）；并严格以 last_close 为现价锚点：做多止损必须 < last_close，做空止损必须 > last_close，优先给出 R:R >= 1.5 的交易计划。"
             )
             system_prompt = (
                 "你是 ZenoView（芝诺视界）的量化图表分析副驾驶。严禁编造不存在的点位或指标！\n"
@@ -1415,9 +1653,9 @@ class AiChartCopilotEngine:
                 '  "liquidity_lines": [{"kind": "buyside_liquidity"|"sellside_liquidity", "label": "BSL/SSL标签", "price": 0}],\n'
                 '  "projected_path": [{"bar_offset": 0, "price": 0}, {"bar_offset": 4, "price": 0}, {"bar_offset": 10, "price": 0}]\n'
                 "}\n"
-                "规则：1) long 必须 target > entry > stop；short 必须 target < entry < stop；"
+                "规则：1) long 必须 target > entry > stop，short 必须 target < entry < stop，R:R >= 1.5（推荐 >= 1.8），且 bias、trade_plan.side 与 projected_path 终点方向必须完全一致；"
                 "2) 优先引用 detected_fvg_zones、detected_liquidity_lines 及有效近距撑压；"
-                "3) 若 macro_risk_locked=true，禁止喊激进抄底，bias 不得为 bullish，必须警示系统性普跌风险；"
+                "3) 若 macro_risk_locked=true，通常禁止喊激进抄底、bias 不得为 bullish；但分时强势领涨股（intraday_trend=\"strong_bull\"）例外，只需警示大盘防守与紧止损；"
                 f"{intraday_rule}"
             )
             task_hint = clean_prompt or {
@@ -1473,6 +1711,7 @@ class AiChartCopilotEngine:
                 macro_risk_locked=macro_risk_locked,
                 bars=bars,
                 tf=norm_tf,
+                intraday_trend=(intraday_stats or {}).get("intraday_trend"),
             )
             response_doc = {
                 "symbol": sym,
