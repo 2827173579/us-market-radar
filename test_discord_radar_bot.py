@@ -1305,6 +1305,10 @@ class TestDiscordRadarBot(unittest.TestCase):
                 {"symbol": "NVDA", "name": "NVIDIA", "asset_type": "stock", "price": 136.0, "chg_1d": 0.9, "chg_1m": 8.0, "zeno_score": 80, "rs_rating": 81, "stage": 2, "avg_dvol_20d": 3e10},
                 {"symbol": "INTC", "name": "Intel", "asset_type": "stock", "price": 20.1, "chg_1d": -2.4, "chg_1m": -14.0, "zeno_score": 28, "rs_rating": 18, "stage": 4, "avg_dvol_20d": 8e8},
                 {"symbol": "SMCI", "name": "Supermicro", "asset_type": "stock", "price": 32.4, "chg_1d": -3.1, "chg_1m": -19.0, "zeno_score": 24, "rs_rating": 15, "stage": 4, "avg_dvol_20d": 7e8},
+                # 以下低成交额/低换手标的必须被过滤（即使分数高）
+                {"symbol": "GSAT", "name": "Globalstar", "asset_type": "stock", "price": 86.5, "chg_1d": 1.0, "chg_1m": 15.0, "zeno_score": 98, "rs_rating": 95, "stage": 2, "avg_dvol_20d": 68_000_000},
+                {"symbol": "SLAB", "name": "Silicon Labs", "asset_type": "stock", "price": 225.0, "chg_1d": 1.0, "chg_1m": 15.0, "zeno_score": 97, "rs_rating": 94, "stage": 2, "avg_dvol_20d": 103_000_000},
+                {"symbol": "MPWR", "name": "Monolithic", "asset_type": "stock", "price": 1358.0, "chg_1d": 1.0, "chg_1m": 15.0, "zeno_score": 96, "rs_rating": 93, "stage": 2, "avg_dvol_20d": 1_072_000_000},
                 # 以下三只不应混入硬科技赛道榜
                 {"symbol": "KO", "name": "Coca-Cola", "asset_type": "stock", "price": 68.0, "chg_1d": 0.5, "chg_1m": 2.0, "zeno_score": 99, "rs_rating": 99, "stage": 2, "avg_dvol_20d": 1e9},
                 {"symbol": "LMT", "name": "Lockheed", "asset_type": "stock", "price": 510.0, "chg_1d": 0.2, "chg_1m": 1.0, "zeno_score": 98, "rs_rating": 95, "stage": 2, "avg_dvol_20d": 1e9},
@@ -1342,9 +1346,11 @@ class TestDiscordRadarBot(unittest.TestCase):
             for sym in ("CRWV", "NBIS", "APLD"):
                 self.assertIn(sym, weak_txt)
             self.assertIn("盘前", weak_txt)
-            for excluded in ("KO", "LMT", "SOXS"):
+            for excluded in ("KO", "LMT", "SOXS", "GSAT", "SLAB", "MPWR"):
                 self.assertNotIn(excluded, top_txt)
                 self.assertNotIn(excluded, weak_txt)
+            self.assertIn("均额", top_txt)
+            self.assertIn("日均成交额 ≥ $2亿", emb["description"])
             self.assertLessEqual(len(top_txt), 1024)
             self.assertLessEqual(len(weak_txt), 1024)
             self.assertIn("BE/VST", all_txt)

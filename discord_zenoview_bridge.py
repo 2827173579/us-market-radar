@@ -1507,6 +1507,18 @@ HARD_TECH_TRACK_MAP: Dict[str, Tuple[str, str]] = {
     "GOOGL": ("算力云", "谷歌"),
 }
 
+HARD_TECH_MIN_AVG_DVOL_USD = 200_000_000.0
+HARD_TECH_MIN_AVG_SHARES = 2_000_000.0
+HARD_TECH_RADAR_LIQUID_WHITELIST = frozenset({"BE", "CRWV", "NBIS", "APLD"})
+
+
+def _fmt_dvol_short(dvol: float) -> str:
+    if dvol >= 1e8:
+        return f"${dvol / 1e8:.1f}亿"
+    if dvol >= 1e6:
+        return f"${dvol / 1e6:.0f}M"
+    return ""
+
 
 def _estimate_radar_zeno_score(tk_row: Dict[str, Any]) -> Tuple[int, int, int, str]:
     """针对仅存在于雷达快照中的标的（如 BE/CRWV/NBIS/APLD/SPCX/FLY），用其因果趋势因子推算 1..99 Zeno 代理分。"""
@@ -1602,8 +1614,14 @@ def build_zenoview_tech_rank_embed_dict(
             continue
 
         avg_dvol = (_opt_float((u_row or {}).get("avg_dvol_20d")) or 0.0) if u_row is not None else 0.0
-        if r_row is None and u_row is not None and 0 < avg_dvol < 15_000_000:
-            continue
+        if u_row is not None:
+            ref_px = _opt_float(u_row.get("price")) or 0.0
+            avg_shares = (avg_dvol / ref_px) if (avg_dvol > 0 and ref_px > 0) else 0.0
+            if avg_dvol < HARD_TECH_MIN_AVG_DVOL_USD or avg_shares < HARD_TECH_MIN_AVG_SHARES:
+                continue
+        else:
+            if sym not in HARD_TECH_RADAR_LIQUID_WHITELIST:
+                continue
 
         if u_row is not None:
             zeno_score = int(_opt_float(u_row.get("zeno_score")) or 50)
@@ -1686,16 +1704,19 @@ def build_zenoview_tech_rank_embed_dict(
             badge = f" · {c['risk_tag']}" if c["risk_tag"] else ""
             if is_weak and not badge and c["stage"] >= 3:
                 badge = f" · 第{c['stage']}阶段弱势"
+            dvol_s = _fmt_dvol_short(float(c.get("avg_dvol_20d") or 0.0))
+            dvol_part = f" · 均额 {dvol_s}" if dvol_s else ""
             lines.append(
                 f"**{idx}. {c['symbol']}** {c['name']} `[{c['track']}]`{badge}\n"
-                f"{c['px_lbl']} `{px_s}` (`{pct_s}`) ｜ Zeno **{c['zeno_score']}** · RS {c['rs_rating']} · 第{c['stage']}阶段"
+                f"{c['px_lbl']} `{px_s}` (`{pct_s}`) ｜ Zeno **{c['zeno_score']}** · RS {c['rs_rating']} · 第{c['stage']}阶段{dvol_part}"
             )
         return "\n".join(lines)[:1024]
 
     return {
         "title": title,
         "description": _strip_bare_hr(
-            f"📌 覆盖赛道：存储 · 半导体/CPU · 光通信 · 半导体设备 · 太空 · AI电力(BE/VST) · 算力云（共 {len(candidates)} 只核心股）\n"
+            f"📌 覆盖赛道：存储 · 半导体/CPU · 光通信 · 半导体设备 · 太空 · AI电力(BE/VST) · 算力云\n"
+            f"💧 流动性门槛：日均成交额 ≥ $2亿 且 日均量 ≥ 200万股（共 {len(candidates)} 只主流核心股）\n"
             f"📊 完整交互图谱：{DEFAULT_WEB_URL}"
         ),
         "color": 0x3B82F6,
