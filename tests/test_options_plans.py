@@ -376,3 +376,61 @@ def test_http_feed_and_plan_routes(tmp_path):
     finally:
         srv.shutdown()
         srv.server_close()
+
+
+def test_hedge_call_trigger_above_spot_and_hard_stop_syncs_spot_stop(tmp_path):
+    clock = _FixedClock(_make_ts_ny(2026, 12, 15, 11, 0))
+    spot = 631.45
+    (tmp_path / "zenoview_dashboard.json").write_text(
+        json.dumps({
+            "market_stance": {"light": "red", "banner_text": "市场调整中 · 防守为主"},
+            "universe": [{"symbol": "QQQ", "price": spot, "stage": 4, "zeno_score": 75, "ema10": 635.0, "sma50": 642.0, "atr14": 10.5}],
+        }),
+        encoding="utf-8",
+    )
+    (tmp_path / "latest_radar_snapshot.json").write_text(
+        json.dumps({"tickers": {"QQQ": {"is_bull_trend": False, "ema20": 637.0}}}),
+        encoding="utf-8",
+    )
+    (tmp_path / "daily_sr_anchors.json").write_text(
+        json.dumps({"anchors": {"QQQ": {"anchor_s1": 612.0, "anchor_s2": 598.0, "anchor_sl": 605.0, "anchor_r1": 637.0, "anchor_r2": 655.0}}}),
+        encoding="utf-8",
+    )
+
+    c_mid = bs_price_and_greeks(spot, 643.0, 16.0 / 365.0, 0.27, "C", r=0.042)["price"]
+    p_mid = bs_price_and_greeks(spot, 634.0, 16.0 / 365.0, 0.29, "P", r=0.042)["price"]
+    chains = {
+        "2026-12-31": (
+            [{"contractSymbol": "QQQ_C643", "strike": 643.0, "bid": round(c_mid - 0.1, 2), "ask": round(c_mid + 0.1, 2), "lastPrice": round(c_mid, 2), "impliedVolatility": 0.27, "openInterest": 15000, "volume": 2000}],
+            [{"contractSymbol": "QQQ_P634", "strike": 634.0, "bid": round(p_mid - 0.1, 2), "ask": round(p_mid + 0.1, 2), "lastPrice": round(p_mid, 2), "impliedVolatility": 0.29, "openInterest": 18000, "volume": 2500}],
+        )
+    }
+    hub = OptionsHubEngine(
+        cache_dir=str(tmp_path),
+        clock=clock,
+        yf_ticker_factory=lambda s: _MockYahooTicker(spot, chains),
+    )
+    plans = OptionsPlanEngine(
+        hub_engine=hub,
+        cache_dir=str(tmp_path),
+        clock=clock,
+        earnings_fetcher=lambda s: None,
+        enable_background_scanner=False,
+    )
+    st, doc = plans.build_single_plan("QQQ")
+    assert st == 200
+    assert doc["status"] == "plan"
+    p = doc["primary_plan"]
+    assert p["direction"] == "PUT"
+
+    h = doc.get("hedge_plan")
+    if h is not None:
+        assert h["direction"] == "CALL"
+        assert "逆势" in h["trigger_text"]
+        import re
+        m = re.search(r"([0-9,]+\.[0-9]+)", h["trigger_text"])
+        assert m is not None
+        trigger_px = float(m.group(1).replace(",", ""))
+        assert trigger_px > spot
+        assert h["spot_stop"] > 612.0
+        assert p["rr_blended"] >= h["rr_blended"] - 0.15

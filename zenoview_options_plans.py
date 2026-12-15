@@ -520,12 +520,44 @@ class OptionsPlanEngine:
         return best, None
 
     @staticmethod
+    def _solve_spot_for_opt_price(
+        target_opt_price: float,
+        low_spot: float,
+        high_spot: float,
+        strike: float,
+        t_yr: float,
+        iv: float,
+        side_code: str,
+        r: float,
+        quote_scale: float,
+    ) -> float:
+        lo = min(low_spot, high_spot)
+        hi = max(low_spot, high_spot)
+        if hi <= lo + 1e-6:
+            return lo
+        for _ in range(18):
+            mid = 0.5 * (lo + hi)
+            px = bs_price_and_greeks(mid, strike, t_yr, iv, side_code, r=r)["price"] * quote_scale
+            if side_code == "C":
+                if px < target_opt_price:
+                    lo = mid
+                else:
+                    hi = mid
+            else:
+                if px > target_opt_price:
+                    lo = mid
+                else:
+                    hi = mid
+        return 0.5 * (lo + hi)
+
+    @staticmethod
     def _compute_underlying_targets(
         direction: str,
         spot: float,
         ctx: Dict[str, Any],
         summary: Dict[str, Any],
         market: str = "us",
+        is_hedge: bool = False,
     ) -> Dict[str, float]:
         raw_atr = _finite_float(ctx.get("atr14"), 0.0)
         atr = min(spot * 0.045, max(raw_atr, spot * 0.012)) if raw_atr > 0 else spot * 0.02
@@ -536,6 +568,9 @@ class OptionsPlanEngine:
         max_stop_pct = 0.035 if market == "us" else 0.045
         max_t1_pct = max(0.022, min(0.060, exp_pct * 0.65))
         max_t2_pct = max(0.042, min(0.105, exp_pct * 1.15))
+        if is_hedge:
+            max_t1_pct = max(0.018, max_t1_pct * 0.72)
+            max_t2_pct = max(0.032, max_t2_pct * 0.72)
 
         call_wall = _finite_float(summary.get("call_wall"), 0.0)
         put_wall = _finite_float(summary.get("put_wall"), 0.0)
@@ -550,8 +585,9 @@ class OptionsPlanEngine:
             cand_stop = max((_finite_float(v) for v in raw_stops), default=spot - max(atr * 1.0, spot * 0.022))
             spot_stop = min(spot * (1.0 - min_stop_pct), max(spot * (1.0 - max_stop_pct), cand_stop))
             risk_dist = max(spot - spot_stop, spot * min_stop_pct)
+            eff_risk_dist = min(risk_dist, atr * 1.15)
 
-            default_t1 = min(spot * (1.0 + max_t1_pct), spot + max(risk_dist * 1.35, atr * 1.25))
+            default_t1 = min(spot * (1.0 + max_t1_pct), spot + max(eff_risk_dist * 1.35, atr * 1.25))
             raw_res = [
                 _finite_float(v)
                 for v in (ctx.get("r1"), call_wall, ctx.get("r2"))
@@ -560,7 +596,7 @@ class OptionsPlanEngine:
             spot_t1 = min(raw_res) if raw_res else default_t1
             spot_t1 = max(spot * 1.015, min(spot * (1.0 + max_t1_pct), spot_t1))
 
-            default_t2 = min(spot * (1.0 + max_t2_pct), max(spot_t1 * 1.02, spot + max(risk_dist * 2.4, atr * 2.2)))
+            default_t2 = min(spot * (1.0 + max_t2_pct), max(spot_t1 * 1.02, spot + max(eff_risk_dist * 2.4, atr * 2.2)))
             raw_r2 = [
                 _finite_float(v)
                 for v in (ctx.get("r2"), call_wall)
@@ -568,7 +604,16 @@ class OptionsPlanEngine:
             ]
             spot_t2 = max(spot_t1 * 1.015, min(raw_r2) if raw_r2 else default_t2)
             spot_t2 = min(spot * (1.0 + max_t2_pct), spot_t2)
-            trigger_text = f"{asset_noun}站稳 {_fmt_spot_comma(spot_stop * 1.005, spot)} 上方顺势跟进"
+            if is_hedge:
+                confirm_cands = [
+                    _finite_float(v)
+                    for v in (ctx.get("r1"), ctx.get("ema20"), call_wall)
+                    if v is not None and spot * 1.002 < _finite_float(v, 0.0) <= spot * 1.025
+                ]
+                confirm_px = min(confirm_cands) if confirm_cands else spot * 1.008
+                trigger_text = f"逆势博反弹：需{asset_noun}放量站稳 {_fmt_spot_comma(confirm_px, spot)} 上方再轻仓试探"
+            else:
+                trigger_text = f"{asset_noun}站稳 {_fmt_spot_comma(spot_stop * 1.005, spot)} 上方顺势跟进"
         else:
             raw_stops = [
                 v
@@ -578,8 +623,9 @@ class OptionsPlanEngine:
             cand_stop = min((_finite_float(v) for v in raw_stops), default=spot + max(atr * 1.0, spot * 0.022))
             spot_stop = max(spot * (1.0 + min_stop_pct), min(spot * (1.0 + max_stop_pct), cand_stop))
             risk_dist = max(spot_stop - spot, spot * min_stop_pct)
+            eff_risk_dist = min(risk_dist, atr * 1.15)
 
-            default_t1 = max(spot * (1.0 - max_t1_pct), spot - max(risk_dist * 1.35, atr * 1.25))
+            default_t1 = max(spot * (1.0 - max_t1_pct), spot - max(eff_risk_dist * 1.35, atr * 1.25))
             raw_sup = [
                 _finite_float(v)
                 for v in (ctx.get("s1"), put_wall, ctx.get("s2"))
@@ -588,7 +634,7 @@ class OptionsPlanEngine:
             spot_t1 = max(raw_sup) if raw_sup else default_t1
             spot_t1 = min(spot * 0.985, max(spot * (1.0 - max_t1_pct), spot_t1))
 
-            default_t2 = max(spot * (1.0 - max_t2_pct), min(spot_t1 * 0.98, spot - max(risk_dist * 2.4, atr * 2.2)))
+            default_t2 = max(spot * (1.0 - max_t2_pct), min(spot_t1 * 0.98, spot - max(eff_risk_dist * 2.4, atr * 2.2)))
             raw_s2 = [
                 _finite_float(v)
                 for v in (ctx.get("s2"), ctx.get("sl"), put_wall)
@@ -596,7 +642,16 @@ class OptionsPlanEngine:
             ]
             spot_t2 = min(spot_t1 * 0.985, max(raw_s2) if raw_s2 else default_t2)
             spot_t2 = max(spot * (1.0 - max_t2_pct), spot_t2)
-            trigger_text = f"{asset_noun}承压于 {_fmt_spot_comma(spot_stop * 0.995, spot)} 下方顺势跟随"
+            if is_hedge:
+                confirm_cands = [
+                    _finite_float(v)
+                    for v in (ctx.get("s1"), ctx.get("ema20"), put_wall)
+                    if v is not None and spot * 0.975 <= _finite_float(v, 0.0) < spot * 0.998
+                ]
+                confirm_px = max(confirm_cands) if confirm_cands else spot * 0.992
+                trigger_text = f"逆势防回撤：需{asset_noun}放量跌破 {_fmt_spot_comma(confirm_px, spot)} 下方再轻仓对冲"
+            else:
+                trigger_text = f"{asset_noun}承压于 {_fmt_spot_comma(spot_stop * 0.995, spot)} 下方顺势跟随"
 
         p_digits = _price_digits_for_spot(spot)
         return {
@@ -670,7 +725,7 @@ class OptionsPlanEngine:
         if not liquid_candidates:
             return None, "10–35 DTE 无同时满足 |Delta|∈[0.40,0.65]、点差<=12% 且高流动性条件的合约"
 
-        levels = self._compute_underlying_targets(direction, spot, ctx, summary, market=market)
+        levels = self._compute_underlying_targets(direction, spot, ctx, summary, market=market, is_hedge=is_hedge)
         spot_stop = levels["spot_stop"]
         spot_t1 = levels["spot_t1"]
         spot_t2 = levels["spot_t2"]
@@ -702,6 +757,21 @@ class OptionsPlanEngine:
             opt_t2 = bs_price_and_greeks(spot_t2, strike, t2_t_yr, iv, side_code, r=r)["price"] * quote_scale
             opt_stop_bs = bs_price_and_greeks(spot_stop, strike, stop_t_yr, iv, side_code, r=r)["price"] * quote_scale
             opt_hard_stop = max(opt_stop_bs, entry_mid * 0.65)
+            eff_spot_stop = spot_stop
+            eff_trigger_text = levels["trigger_text"]
+            if opt_stop_bs < entry_mid * 0.65:
+                solved_s = (
+                    self._solve_spot_for_opt_price(opt_hard_stop, spot_stop, spot, strike, stop_t_yr, iv, side_code, r, quote_scale)
+                    if side_code == "C"
+                    else self._solve_spot_for_opt_price(opt_hard_stop, spot, spot_stop, strike, stop_t_yr, iv, side_code, r, quote_scale)
+                )
+                eff_spot_stop = round(solved_s, p_digits)
+                if not is_hedge:
+                    eff_trigger_text = (
+                        f"{asset_noun}站稳 {_fmt_spot_comma(eff_spot_stop * 1.005, spot)} 上方顺势跟进"
+                        if direction == "CALL"
+                        else f"{asset_noun}承压于 {_fmt_spot_comma(eff_spot_stop * 0.995, spot)} 下方顺势跟随"
+                    )
             risk_per_quote = max(entry_mid - opt_hard_stop, entry_mid * 0.15)
 
             rr_t1 = (opt_t1 - entry_mid) / risk_per_quote
@@ -724,7 +794,7 @@ class OptionsPlanEngine:
             entry_per_unit = (entry_mid / multiplier) if quote_basis == "per_contract" else entry_mid
             breakeven_spot = (strike + entry_per_unit) if side_code == "C" else max(0.0, strike - entry_per_unit)
             breakeven_dist_pct = ((breakeven_spot - spot) / spot * 100.0) if side_code == "C" else ((spot - breakeven_spot) / spot * 100.0)
-            stop_dist_pct = abs(spot_stop - spot) / spot * 100.0
+            stop_dist_pct = abs(eff_spot_stop - spot) / spot * 100.0
 
             if breakeven_dist_pct > 0:
                 be_move_text = f"需{'涨' if side_code == 'C' else '跌'} {breakeven_dist_pct:.1f}%"
@@ -766,8 +836,8 @@ class OptionsPlanEngine:
                 "iv_pct": round(iv * 100.0, 1),
                 "oi": _round_clean(c["oi"], 2),
                 "oi_underlying": _round_clean(c["oi_underlying"], 2),
-                "trigger_text": levels["trigger_text"],
-                "spot_stop": spot_stop,
+                "trigger_text": eff_trigger_text,
+                "spot_stop": eff_spot_stop,
                 "spot_t1": spot_t1,
                 "spot_t2": spot_t2,
                 "breakeven_spot": _round_clean(breakeven_spot, p_digits),
