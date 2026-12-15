@@ -1440,3 +1440,54 @@ def test_us_intraday_extended_hours_prepost_sessions_and_rth_levels() -> None:
         assert d0["extended_hours"] is False and d1["extended_hours"] is True
         assert len(d1["bars"]) > len(d0["bars"])
         assert calls == [("NVDA", "5m", False), ("NVDA", "5m", True)]
+
+
+def test_prepost_bad_tick_despiker_cleans_isolated_spike_preserves_news_and_rth() -> None:
+    from zenoview_v2_engine import build_chart_payload_v2
+
+    idx = pd.DatetimeIndex(
+        [
+            "2026-12-15 08:50",
+            "2026-12-15 08:51",
+            "2026-12-15 08:52",  # 孤立 Form-T 向下插针毛刺 (433.97 -> 428.19 -> 433.90)
+            "2026-12-15 08:53",
+            "2026-12-15 08:54",  # 真实盘前突发利空下跌并维持在 425 一线（绝不可误抹）
+            "2026-12-15 08:55",
+            "2026-12-15 09:30",  # 常规盘开盘针刺/波动（绝不可触碰 RTH）
+            "2026-12-15 09:31",
+            "2026-12-15 09:32",
+        ]
+    ).tz_localize("America/New_York")
+    df = pd.DataFrame(
+        [
+            (433.90, 433.95, 433.85, 433.90, 0.0),
+            (433.80, 433.90, 433.75, 433.75, 0.0),
+            (433.97, 433.97, 428.19, 428.19, 0.0),
+            (433.90, 433.99, 433.90, 433.99, 0.0),
+            (433.90, 433.95, 424.90, 425.00, 0.0),
+            (425.00, 425.20, 424.60, 424.80, 0.0),
+            (425.10, 425.50, 424.90, 425.20, 100000.0),
+            (425.20, 425.30, 419.00, 419.50, 200000.0),
+            (425.10, 425.40, 424.80, 425.10, 150000.0),
+        ],
+        columns=["Open", "High", "Low", "Close", "Volume"],
+        index=idx,
+    )
+
+    payload = build_chart_payload_v2("MSFT", "1m", df, extended=True)
+    by_time = {b["time"]: b for b in payload["bars"]}
+
+    # 1. 08:52 孤立暗盘毛刺被抹平至邻近合法区间
+    b_spike = by_time["2026-12-15 08:52"]
+    assert b_spike["low"] >= 433.5
+    assert b_spike["close"] >= 433.5
+
+    # 2. 08:54 真实新闻跳空并持续在 425 一线未回跳 -> 完整保留
+    b_news = by_time["2026-12-15 08:54"]
+    assert b_news["low"] == 424.9
+    assert b_news["close"] == 425.0
+
+    # 3. 09:31 RTH 常规盘绝不被盘前去刺逻辑修改
+    b_rth = by_time["2026-12-15 09:31"]
+    assert b_rth["low"] == 419.0
+    assert b_rth["close"] == 419.5

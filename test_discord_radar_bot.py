@@ -1326,6 +1326,7 @@ class TestDiscordRadarBot(unittest.TestCase):
             radar_snap = {
                 "session_code": "PRE_MARKET",
                 "tickers": {
+                    "MU": {"last": 118.5, "ext_price": 120.2, "ext_pct": 1.43, "session_tag": "盘前", "rs_20d": 12.0, "is_crash_halt": True},
                     "BE": {"last": 176.61, "ext_price": 179.15, "ext_pct": 1.44, "session_tag": "盘前", "rs_20d": -0.94, "bias_ma50": -14.12, "rsi_14": 44.3, "is_cooling_halt": True},
                     "CRWV": {"last": 39.56, "ext_price": 40.38, "ext_pct": 2.07, "session_tag": "盘前", "rs_20d": -18.47, "bias_ma50": -28.16, "rsi_14": 38.2, "is_crash_halt": True},
                     "NBIS": {"last": 84.35, "ext_price": 86.47, "ext_pct": 2.51, "session_tag": "盘前", "rs_20d": -20.14, "bias_ma50": -38.77, "rsi_14": 37.8, "is_cooling_halt": True},

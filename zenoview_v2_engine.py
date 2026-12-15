@@ -1567,13 +1567,80 @@ def _classify_us_intraday_session(dt: pd.Timestamp) -> str:
     return "OVERNIGHT"
 
 
+def _despike_extended_hours_ohlc(norm: pd.DataFrame) -> pd.DataFrame:
+    """
+    清理美股盘前 (04:00-09:30 ET) 与盘后 (16:00-20:00 ET) 的单根 Form-T/暗盘毛刺针刺：
+    仅当某根盘前/盘后 K 线的前后同日紧邻两根价格高度一致、而该根出现极端孤立插针时修正，绝不触碰常规盘 (RTH) 与真实新闻持续跳空。
+    """
+    n = len(norm)
+    if n < 3:
+        return norm
+
+    opens = norm["open"].to_numpy(dtype=np.float64, copy=True)
+    highs = norm["high"].to_numpy(dtype=np.float64, copy=True)
+    lows = norm["low"].to_numpy(dtype=np.float64, copy=True)
+    closes = norm["close"].to_numpy(dtype=np.float64, copy=True)
+    mins = norm.index.hour * 60 + norm.index.minute
+    dates = norm.index.date
+    ranges = np.maximum(highs - lows, 0.0)
+
+    for i in range(1, n - 1):
+        m = int(mins[i])
+        if 570 <= m < 960 or m < 240 or m >= 1200:
+            continue
+        if dates[i - 1] != dates[i] or dates[i + 1] != dates[i]:
+            continue
+
+        nb_mid = (closes[i - 1] + opens[i + 1]) / 2.0
+        if nb_mid <= 0:
+            continue
+        if abs(closes[i - 1] - opens[i + 1]) / nb_mid > 0.008:
+            continue
+
+        nb_lo = min(lows[i - 1], lows[i + 1])
+        nb_hi = max(highs[i - 1], highs[i + 1])
+
+        local_ranges = [
+            ranges[j]
+            for j in range(max(0, i - 6), min(n, i + 7))
+            if j != i and dates[j] == dates[i] and (int(mins[j]) < 570 or int(mins[j]) >= 960)
+        ]
+        med_rng = float(np.median(local_ranges)) if local_ranges else max(nb_mid * 0.003, 0.02)
+        dev_thr = max(nb_mid * 0.008, med_rng * 4.0)
+
+        if lows[i] < nb_lo - dev_thr:
+            safe_lo = min(nb_lo, closes[i - 1], opens[i + 1])
+            if opens[i] < nb_lo - dev_thr:
+                opens[i] = closes[i - 1]
+            if closes[i] < nb_lo - dev_thr:
+                closes[i] = nb_mid
+            lows[i] = min(opens[i], closes[i], safe_lo)
+            highs[i] = max(highs[i], opens[i], closes[i])
+
+        if highs[i] > nb_hi + dev_thr:
+            safe_hi = max(nb_hi, closes[i - 1], opens[i + 1])
+            if opens[i] > nb_hi + dev_thr:
+                opens[i] = closes[i - 1]
+            if closes[i] > nb_hi + dev_thr:
+                closes[i] = nb_mid
+            highs[i] = max(opens[i], closes[i], safe_hi)
+            lows[i] = min(lows[i], opens[i], closes[i])
+
+    out = norm.copy()
+    out["open"] = opens
+    out["high"] = highs
+    out["low"] = lows
+    out["close"] = closes
+    return out
+
+
 def _resample_intraday_eth(norm: pd.DataFrame, tf_norm: str) -> pd.DataFrame:
     """按美东全时段 (04:00–20:00 ET：盘前+常规盘+盘后) 对齐过滤与聚合分时 K 线。"""
     if len(norm) == 0:
         return norm
     mins = norm.index.hour * 60 + norm.index.minute
     eth = norm[(mins >= 240) & (mins < 1200)]
-    work = eth if len(eth) > 0 else norm
+    work = _despike_extended_hours_ohlc(eth if len(eth) > 0 else norm)
 
     if tf_norm in ("1m", "5m", "65m"):
         return work

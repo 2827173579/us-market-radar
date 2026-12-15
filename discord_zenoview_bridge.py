@@ -1630,13 +1630,6 @@ def build_zenoview_tech_rank_embed_dict(
             chg_1m = _opt_float(u_row.get("chg_1m")) or 0.0
             sig = str(u_row.get("signal") or "").upper()
             risk_tag = f"🚨 {sig}" if sig in ("BUY", "TRIM", "SELL") else ""
-            if r_row is not None:
-                if bool(r_row.get("is_crash_halt")):
-                    zeno_score = min(zeno_score, 32)
-                    risk_tag = "🚨 暴跌熔断"
-                elif bool(r_row.get("is_cooling_halt")):
-                    zeno_score = min(zeno_score, 38)
-                    risk_tag = "🧊 大跌冷却"
         else:
             assert r_row is not None
             zeno_score, rs_rating, stage, risk_tag = _estimate_radar_zeno_score(r_row)
@@ -1687,7 +1680,7 @@ def build_zenoview_tech_rank_embed_dict(
     if len(candidates) < 5:
         return _build_check_error_embed(title, "硬科技赛道静态榜单尚未就绪，请稍后重试。", color=0x64748B, footer=footer)
 
-    strong_pool = [c for c in candidates if not c["is_crash"]] or list(candidates)
+    strong_pool = list(candidates)
     strong_pool.sort(key=lambda x: (-x["zeno_score"], -x["rs_rating"], -x["chg_1m"], -x["avg_dvol_20d"]))
     top5 = strong_pool[:5]
     top_syms = {c["symbol"] for c in top5}
