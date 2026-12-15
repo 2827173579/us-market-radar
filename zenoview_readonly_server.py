@@ -1295,7 +1295,9 @@ def create_zenoview_readonly_server(
             if path_only == "/api/chart":
                 sym = (qs.get("symbol") or [""])[0]
                 tf = (qs.get("tf") or ["1d"])[0]
-                status, body = engine.get_chart_bytes(sym, tf)
+                ext_raw = (qs.get("ext") or [""])[0].strip().lower()
+                extended = ext_raw in ("1", "true", "yes", "on")
+                status, body = engine.get_chart_bytes(sym, tf, extended=extended)
                 self._send_json_bytes(status, body)
                 return
 

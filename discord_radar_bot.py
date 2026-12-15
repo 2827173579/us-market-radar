@@ -75,7 +75,7 @@ AICHAT_DAILY_LIMIT = 500
 AICHAT_MAX_QUESTION_LEN = 800
 AICHAT_MAX_ANSWER_CHARS = 800
 
-PUBLIC_GUILD_ALLOWED_COMMANDS = frozenset({"check", "vix", "def", "top5", "temp", "mark", "aichat"})
+PUBLIC_GUILD_ALLOWED_COMMANDS = frozenset({"check", "vix", "def", "top5", "tech5", "temp", "mark", "aichat"})
 PRIVATE_ONLY_COMMANDS = frozenset({"ledger", "copy", "ai"})
 PRIVATE_GUILD_DENY_MSG = "🔒 该命令为管理员主群私有数据，当前服务器未开放。"
 
@@ -2335,12 +2335,13 @@ if _DISCORD_PY_AVAILABLE:
                 emb_dict = await asyncio.to_thread(build_def_embed_dict, None, bot_ref.snapshot_path)
                 await interaction.followup.send(embed=_embed_from_dict(emb_dict))
 
-            @self.tree.command(name="top5", description="ZenoView 新看盘强势领涨 Top 5（支持美股 / A股切换）")
-            @app_commands.describe(market="选择市场榜单：默认美股，可选 A股")
+            @self.tree.command(name="top5", description="ZenoView 新看盘强势领涨 Top 5（支持美股 / A股 / AI硬科技红黑榜）")
+            @app_commands.describe(market="选择市场榜单：默认美股，可选 A股 或 AI硬科技红黑榜")
             @app_commands.choices(
                 market=[
                     app_commands.Choice(name="美股 (US)", value="US"),
                     app_commands.Choice(name="A股 (CN)", value="CN"),
+                    app_commands.Choice(name="AI硬科技红黑榜 (最强5+最弱5)", value="TECH"),
                 ]
             )
             @app_commands.checks.cooldown(1, BOT_COOLDOWN_SECONDS, key=lambda i: i.user.id)
@@ -2350,6 +2351,16 @@ if _DISCORD_PY_AVAILABLE:
                 if discord_zenoview_bridge is not None:
                     cache_root = os.path.dirname(os.path.abspath(bot_ref.snapshot_path))
                     st = discord_zenoview_bridge.get_static_store(cache_dir=cache_root)
+                    if mkt_val == "TECH":
+                        snap = load_radar_snapshot(bot_ref.snapshot_path)
+                        emb_dict = await asyncio.to_thread(
+                            discord_zenoview_bridge.build_zenoview_tech_rank_embed_dict,
+                            st,
+                            cache_root,
+                            snap,
+                        )
+                        await interaction.followup.send(embed=_embed_from_dict(emb_dict))
+                        return
                     emb_dict = await asyncio.to_thread(
                         discord_zenoview_bridge.build_zenoview_top5_embed_dict,
                         mkt_val,
@@ -2361,6 +2372,24 @@ if _DISCORD_PY_AVAILABLE:
                         return
                 snap = load_radar_snapshot(bot_ref.snapshot_path)
                 await interaction.followup.send(embed=_embed_from_dict(build_top5_embed_dict(snap)))
+
+            @self.tree.command(name="tech5", description="AI硬科技红黑榜：存储/半导体CPU/光通信/设备/太空/BE·VST电力/算力云 最强5 vs 最弱5")
+            @app_commands.checks.cooldown(1, BOT_COOLDOWN_SECONDS, key=lambda i: i.user.id)
+            async def tech5_cmd(interaction: discord.Interaction):
+                await interaction.response.defer(thinking=True)
+                if discord_zenoview_bridge is None:
+                    await interaction.followup.send("❌ 硬科技榜单模块暂未加载。", ephemeral=True)
+                    return
+                cache_root = os.path.dirname(os.path.abspath(bot_ref.snapshot_path))
+                st = discord_zenoview_bridge.get_static_store(cache_dir=cache_root)
+                snap = load_radar_snapshot(bot_ref.snapshot_path)
+                emb_dict = await asyncio.to_thread(
+                    discord_zenoview_bridge.build_zenoview_tech_rank_embed_dict,
+                    st,
+                    cache_root,
+                    snap,
+                )
+                await interaction.followup.send(embed=_embed_from_dict(emb_dict))
 
             @self.tree.command(name="ledger", description="最近 30 天群里发的提醒准不准？（做多与防接刀分开算账）")
             @app_commands.checks.cooldown(1, BOT_COOLDOWN_SECONDS, key=lambda i: i.user.id)

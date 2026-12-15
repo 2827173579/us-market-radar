@@ -1393,6 +1393,321 @@ def build_zenoview_top5_embed_dict(
     }
 
 
+HARD_TECH_TRACK_MAP: Dict[str, Tuple[str, str]] = {
+    # 1. 存储 / HBM / NAND / HDD
+    "MU": ("存储", "美光科技"),
+    "SNDK": ("存储", "闪迪"),
+    "WDC": ("存储", "西部数据"),
+    "STX": ("存储", "希捷科技"),
+    "SKHY": ("存储", "SK海力士"),
+    "NTAP": ("存储", "NetApp"),
+    "PSTG": ("存储", "Pure Storage"),
+    "SIMO": ("存储", "慧荣科技"),
+    # 2. 半导体 / CPU / GPU / ASIC
+    "NVDA": ("半导体/CPU", "英伟达"),
+    "AMD": ("半导体/CPU", "AMD"),
+    "INTC": ("半导体/CPU", "英特尔"),
+    "ARM": ("半导体/CPU", "ARM"),
+    "AVGO": ("半导体/CPU", "博通"),
+    "TSM": ("半导体/CPU", "台积电"),
+    "QCOM": ("半导体/CPU", "高通"),
+    "MRVL": ("半导体/CPU", "迈威尔"),
+    "TXN": ("半导体/CPU", "德州仪器"),
+    "ADI": ("半导体/CPU", "亚德诺"),
+    "NXPI": ("半导体/CPU", "恩智浦"),
+    "MCHP": ("半导体/CPU", "微芯科技"),
+    "ON": ("半导体/CPU", "安森美"),
+    "MPWR": ("半导体/CPU", "芯源系统"),
+    "SWKS": ("半导体/CPU", "思佳讯"),
+    "GFS": ("半导体/CPU", "格芯"),
+    "UMC": ("半导体/CPU", "联电"),
+    "LSCC": ("半导体/CPU", "莱迪思"),
+    "SLAB": ("半导体/CPU", "芯科科技"),
+    "SMTC": ("半导体/CPU", "升特"),
+    "TSEM": ("半导体/CPU", "高塔半导体"),
+    "RMBS": ("半导体/CPU", "Rambus"),
+    "SITM": ("半导体/CPU", "SiTime"),
+    "AMKR": ("半导体/CPU", "安靠封装"),
+    # 3. 光通信 / 高速互联
+    "COHR": ("光通信", "Coherent"),
+    "LITE": ("光通信", "Lumentum"),
+    "FN": ("光通信", "Fabrinet"),
+    "GLW": ("光通信", "康宁"),
+    "AAOI": ("光通信", "AOI"),
+    "AXTI": ("光通信", "AXTI"),
+    "CRDO": ("光通信", "Credo"),
+    "ALAB": ("光通信", "Astera Labs"),
+    "CIEN": ("光通信", "Ciena"),
+    "ANET": ("光通信", "Arista"),
+    "VIAV": ("光通信", "Viavi"),
+    "IPGP": ("光通信", "IPG光电"),
+    "MTSI": ("光通信", "MACOM"),
+    "CLS": ("光通信", "Celestica"),
+    "JBL": ("光通信", "捷普"),
+    # 4. 半导体设备 / 材料
+    "ASML": ("半导体设备", "阿斯麦"),
+    "AMAT": ("半导体设备", "应用材料"),
+    "LRCX": ("半导体设备", "泛林集团"),
+    "KLAC": ("半导体设备", "科磊"),
+    "TER": ("半导体设备", "泰瑞达"),
+    "ENTG": ("半导体设备", "英特格"),
+    "ONTO": ("半导体设备", "Onto"),
+    "ACLS": ("半导体设备", "Axcelis"),
+    "AEHR": ("半导体设备", "Aehr Test"),
+    "CAMT": ("半导体设备", "Camtek"),
+    "NVMI": ("半导体设备", "Nova"),
+    "COHU": ("半导体设备", "Cohu"),
+    "ICHR": ("半导体设备", "Ichor"),
+    "KLIC": ("半导体设备", "库力索法"),
+    "UCTT": ("半导体设备", "超科林"),
+    "VECO": ("半导体设备", "维易科"),
+    "FORM": ("半导体设备", "FormFactor"),
+    "PLAB": ("半导体设备", "Photronics"),
+    # 5. 太空 / 商业航天
+    "RKLB": ("太空", "Rocket Lab"),
+    "ASTS": ("太空", "AST卫星"),
+    "LUNR": ("太空", "Intuitive"),
+    "SPCX": ("太空", "SpaceX"),
+    "FLY": ("太空", "Firefly"),
+    "PL": ("太空", "Planet Labs"),
+    "IRDM": ("太空", "铱星"),
+    "GSAT": ("太空", "全球星"),
+    "SATS": ("太空", "EchoStar"),
+    "RDW": ("太空", "Redwire"),
+    "BKSY": ("太空", "BlackSky"),
+    # 6. AI电力 / 能源 (BE / VST 等)
+    "BE": ("AI电力", "Bloom Energy"),
+    "VST": ("AI电力", "Vistra"),
+    "CEG": ("AI电力", "星座能源"),
+    "GEV": ("AI电力", "GE Vernova"),
+    "OKLO": ("AI电力", "Oklo"),
+    "SMR": ("AI电力", "NuScale"),
+    "TLN": ("AI电力", "Talen"),
+    "NRG": ("AI电力", "NRG能源"),
+    "ETN": ("AI电力", "伊顿"),
+    "VRT": ("AI电力", "Vertiv"),
+    "FPS": ("AI电力", "Forgent"),
+    "NNE": ("AI电力", "Nano Nuclear"),
+    # 7. 算力云服务 / AI 服务器基建
+    "CRWV": ("算力云", "CoreWeave"),
+    "NBIS": ("算力云", "Nebius"),
+    "APLD": ("算力云", "Applied Digital"),
+    "IREN": ("算力云", "Iris Energy"),
+    "CIFR": ("算力云", "Cipher"),
+    "WULF": ("算力云", "TeraWulf"),
+    "CORZ": ("算力云", "Core Scientific"),
+    "CLSK": ("算力云", "CleanSpark"),
+    "HUT": ("算力云", "Hut 8"),
+    "ORCL": ("算力云", "甲骨文"),
+    "SMCI": ("算力云", "超微电脑"),
+    "DELL": ("算力云", "戴尔科技"),
+    "HPE": ("算力云", "慧与科技"),
+    "MSFT": ("算力云", "微软"),
+    "AMZN": ("算力云", "亚马逊"),
+    "GOOGL": ("算力云", "谷歌"),
+}
+
+
+def _estimate_radar_zeno_score(tk_row: Dict[str, Any]) -> Tuple[int, int, int, str]:
+    """针对仅存在于雷达快照中的标的（如 BE/CRWV/NBIS/APLD/SPCX/FLY），用其因果趋势因子推算 1..99 Zeno 代理分。"""
+    rs_20d = _opt_float(tk_row.get("rs_20d")) or 0.0
+    bias_ma50 = _opt_float(tk_row.get("bias_ma50")) or 0.0
+    rsi_14 = _opt_float(tk_row.get("rsi_14")) or 50.0
+    is_bull = bool(tk_row.get("is_bull_trend"))
+    is_crash = bool(tk_row.get("is_crash_halt"))
+    is_cool = bool(tk_row.get("is_cooling_halt"))
+    is_broken = bool(tk_row.get("is_broken_bearish"))
+
+    raw = (
+        50.0
+        + max(-25.0, min(25.0, rs_20d * 1.1))
+        + max(-18.0, min(18.0, bias_ma50 * 0.6))
+        + max(-10.0, min(10.0, (rsi_14 - 50.0) * 0.4))
+    )
+    if is_bull:
+        raw += 8.0
+    if is_crash:
+        raw -= 10.0
+    elif is_cool or is_broken:
+        raw -= 6.0
+
+    zeno_score = int(max(1, min(99, round(raw))))
+    rs_proxy = int(max(1, min(99, round(50.0 + rs_20d * 1.8))))
+    stage = 2 if is_bull else (4 if (is_crash or is_cool or is_broken or bias_ma50 <= -12.0) else (3 if bias_ma50 < 0 else 1))
+    tag = (
+        "🚨 暴跌熔断"
+        if is_crash
+        else ("🧊 大跌冷却" if is_cool else ("⚠️ 空头破位" if is_broken else ("🚀 多头强势" if is_bull else "")))
+    )
+    return zeno_score, rs_proxy, stage, tag
+
+
+def build_zenoview_tech_rank_embed_dict(
+    store: Optional[ZenoViewStaticStore] = None,
+    cache_dir: str = DEFAULT_CACHE_DIR,
+    snapshot: Optional[Dict[str, Any]] = None,
+) -> Dict[str, Any]:
+    """构建 AI 硬科技红黑榜 Embed：严格限定存储/半导体CPU/光通信/设备/太空/AI电力(BE·VST)/算力云，输出最强 Top 5 与最弱 Bottom 5。"""
+    st = store or get_static_store(cache_dir=cache_dir)
+    now_iso = datetime.now(timezone.utc).isoformat()
+    title = "⚡ AI硬科技红黑榜 · 最强 Top 5 vs 最弱 Bottom 5"
+    footer = "ZenoView 硬科技雷达 (存储/芯片CPU/光通信/设备/太空/BE·VST电力/算力云 · 零未来因子 · 非投资建议)"
+
+    snap_doc: Dict[str, Any] = dict(snapshot) if isinstance(snapshot, dict) else {}
+    if not snap_doc:
+        snap_path = os.path.join(cache_dir or DEFAULT_CACHE_DIR, "latest_radar_snapshot.json")
+        if os.path.exists(snap_path):
+            try:
+                with open(snap_path, "r", encoding="utf-8") as f:
+                    loaded = json.load(f)
+                if isinstance(loaded, dict):
+                    snap_doc = loaded
+            except Exception:
+                snap_doc = {}
+    radar_tickers = snap_doc.get("tickers") if isinstance(snap_doc.get("tickers"), dict) else {}
+
+    lq_map: Dict[str, Dict[str, Any]] = {}
+    lq_sess = str(snap_doc.get("session_code") or "").upper()
+    lq_path = os.path.join(cache_dir or DEFAULT_CACHE_DIR, "live_quotes.json")
+    if os.path.exists(lq_path):
+        try:
+            with open(lq_path, "r", encoding="utf-8") as f:
+                lq_doc = json.load(f)
+            lq_map = lq_doc.get("q") if isinstance(lq_doc.get("q"), dict) else {}
+            if lq_doc.get("session"):
+                lq_sess = str(lq_doc.get("session")).upper()
+        except Exception:
+            lq_map = {}
+
+    is_ext_sess = lq_sess in ("PRE_MARKET", "POST_MARKET", "AFTER_HOURS", "OVERNIGHT", "OVERNIGHT_23X5", "MAINTENANCE_PAUSE")
+    ext_lbl = (
+        "盘前"
+        if lq_sess == "PRE_MARKET"
+        else ("盘后" if lq_sess in ("POST_MARKET", "AFTER_HOURS") else ("夜盘" if lq_sess in ("OVERNIGHT", "OVERNIGHT_23X5") else "现"))
+    )
+
+    us_by_sym: Dict[str, Dict[str, Any]] = {}
+    for row in st.get_us_items():
+        if not isinstance(row, dict):
+            continue
+        sym = str(row.get("symbol") or "").strip().upper()
+        if sym in HARD_TECH_TRACK_MAP and str(row.get("asset_type") or "stock") not in ("inverse_etf", "etf"):
+            us_by_sym[sym] = row
+
+    candidates: List[Dict[str, Any]] = []
+    for sym, (track_lbl, cn_name) in HARD_TECH_TRACK_MAP.items():
+        u_row = us_by_sym.get(sym)
+        r_row = radar_tickers.get(sym) if isinstance(radar_tickers.get(sym), dict) else None
+        if u_row is None and r_row is None:
+            continue
+
+        avg_dvol = (_opt_float((u_row or {}).get("avg_dvol_20d")) or 0.0) if u_row is not None else 0.0
+        if r_row is None and u_row is not None and 0 < avg_dvol < 15_000_000:
+            continue
+
+        if u_row is not None:
+            zeno_score = int(_opt_float(u_row.get("zeno_score")) or 50)
+            rs_rating = int(_opt_float(u_row.get("rs_rating")) or 50)
+            stage = int(_opt_float(u_row.get("stage")) or 1)
+            chg_1m = _opt_float(u_row.get("chg_1m")) or 0.0
+            sig = str(u_row.get("signal") or "").upper()
+            risk_tag = f"🚨 {sig}" if sig in ("BUY", "TRIM", "SELL") else ""
+            if r_row is not None:
+                if bool(r_row.get("is_crash_halt")):
+                    zeno_score = min(zeno_score, 32)
+                    risk_tag = "🚨 暴跌熔断"
+                elif bool(r_row.get("is_cooling_halt")):
+                    zeno_score = min(zeno_score, 38)
+                    risk_tag = "🧊 大跌冷却"
+        else:
+            assert r_row is not None
+            zeno_score, rs_rating, stage, risk_tag = _estimate_radar_zeno_score(r_row)
+            chg_1m = _opt_float(r_row.get("rs_20d")) or 0.0
+
+        lq = lq_map.get(sym) if isinstance(lq_map.get(sym), dict) else {}
+        px: Optional[float] = None
+        pct: Optional[float] = None
+        row_lbl = "现"
+        if is_ext_sess:
+            ep = _opt_float(lq.get("ep")) or _opt_float((r_row or {}).get("ext_price"))
+            base_p = _opt_float(lq.get("p")) or _opt_float((r_row or {}).get("last")) or _opt_float((u_row or {}).get("price"))
+            if ep and ep > 0:
+                px = ep
+                pct = _opt_float(lq.get("ec"))
+                if pct is None:
+                    pct = _opt_float((r_row or {}).get("ext_pct"))
+                if pct is None and base_p and base_p > 0:
+                    pct = ((ep / base_p) - 1.0) * 100.0
+                row_lbl = str((r_row or {}).get("session_tag") or ext_lbl)
+        if px is None:
+            px = _opt_float(lq.get("p")) or _opt_float((r_row or {}).get("last")) or _opt_float((r_row or {}).get("price")) or _opt_float((u_row or {}).get("price"))
+            pct = _opt_float(lq.get("c"))
+            if pct is None:
+                pct = _opt_float((r_row or {}).get("pct_change"))
+            if pct is None:
+                pct = _opt_float((u_row or {}).get("chg_1d"))
+
+        candidates.append(
+            {
+                "symbol": sym,
+                "name": cn_name,
+                "track": track_lbl,
+                "zeno_score": zeno_score,
+                "rs_rating": rs_rating,
+                "stage": stage,
+                "chg_1m": chg_1m,
+                "chg_1d": pct if pct is not None else 0.0,
+                "avg_dvol_20d": avg_dvol,
+                "price": px,
+                "pct": pct,
+                "px_lbl": row_lbl,
+                "risk_tag": risk_tag,
+                "is_crash": bool((r_row or {}).get("is_crash_halt")),
+            }
+        )
+
+    if len(candidates) < 5:
+        return _build_check_error_embed(title, "硬科技赛道静态榜单尚未就绪，请稍后重试。", color=0x64748B, footer=footer)
+
+    strong_pool = [c for c in candidates if not c["is_crash"]] or list(candidates)
+    strong_pool.sort(key=lambda x: (-x["zeno_score"], -x["rs_rating"], -x["chg_1m"], -x["avg_dvol_20d"]))
+    top5 = strong_pool[:5]
+    top_syms = {c["symbol"] for c in top5}
+
+    weak_pool = [c for c in candidates if c["symbol"] not in top_syms]
+    weak_pool.sort(key=lambda x: (x["zeno_score"], x["rs_rating"], x["chg_1m"], x["chg_1d"]))
+    bottom5 = weak_pool[:5]
+
+    def _fmt_rows(items: List[Dict[str, Any]], is_weak: bool) -> str:
+        lines: List[str] = []
+        for idx, c in enumerate(items, 1):
+            px_s = fmt_asset_price(c["price"], c["symbol"])
+            pct_s = f"{c['pct']:+.2f}%" if c["pct"] is not None else "--"
+            badge = f" · {c['risk_tag']}" if c["risk_tag"] else ""
+            if is_weak and not badge and c["stage"] >= 3:
+                badge = f" · 第{c['stage']}阶段弱势"
+            lines.append(
+                f"**{idx}. {c['symbol']}** {c['name']} `[{c['track']}]`{badge}\n"
+                f"{c['px_lbl']} `{px_s}` (`{pct_s}`) ｜ Zeno **{c['zeno_score']}** · RS {c['rs_rating']} · 第{c['stage']}阶段"
+            )
+        return "\n".join(lines)[:1024]
+
+    return {
+        "title": title,
+        "description": _strip_bare_hr(
+            f"📌 覆盖赛道：存储 · 半导体/CPU · 光通信 · 半导体设备 · 太空 · AI电力(BE/VST) · 算力云（共 {len(candidates)} 只核心股）\n"
+            f"📊 完整交互图谱：{DEFAULT_WEB_URL}"
+        ),
+        "color": 0x3B82F6,
+        "fields": [
+            {"name": "🔥 最强 Top 5 · 领涨核心", "value": _fmt_rows(top5, False), "inline": False},
+            {"name": "🗑️ 最弱 Bottom 5 · 破位避雷", "value": _fmt_rows(bottom5, True), "inline": False},
+        ],
+        "timestamp": now_iso,
+        "footer": {"text": footer},
+    }
+
+
 def merge_macro_pulse_into_snapshot(
     snapshot: Optional[Dict[str, Any]],
     macro_pulse: Optional[Dict[str, Any]],

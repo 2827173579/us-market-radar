@@ -473,10 +473,10 @@ class TestDiscordRadarBot(unittest.TestCase):
         rc = bot.main(env_override={})
         self.assertEqual(rc, 0)
 
-        # 离线构建 Client 确认 10 个斜杠命令注册完毕 (含 V5.0 /temp, V5.1 /ai, /aichat, V5.4 /copy, /mark, /def)
+        # 离线构建 Client 确认 11 个斜杠命令注册完毕 (含 /tech5)
         client = bot.RadarBotClient(guild_id="1569503976477433987")
         cmd_names = {c.name for c in client.tree.get_commands()}
-        self.assertEqual(cmd_names, {"check", "vix", "def", "top5", "ledger", "temp", "ai", "aichat", "copy", "mark"})
+        self.assertEqual(cmd_names, {"check", "vix", "def", "top5", "tech5", "ledger", "temp", "ai", "aichat", "copy", "mark"})
 
         # 静态安全审计：零外部行情 API 导入、零硬编码密钥/Webhook
         bot_src = pathlib.Path(bot.__file__).read_text(encoding="utf-8")
@@ -1146,7 +1146,7 @@ class TestDiscordRadarBot(unittest.TestCase):
             self.assertEqual(merged["zenoview_regime"]["score"], 28)
 
     def test_14_public_guild_command_isolation_and_sync(self):
-        """验证朋友群仅同步 check/vix/def/top5/temp/mark/aichat（7个），彻底隐藏并拦截 ledger/copy/ai。"""
+        """验证朋友群仅同步 check/vix/def/top5/tech5/temp/mark/aichat（8个），彻底隐藏并拦截 ledger/copy/ai。"""
         from types import SimpleNamespace
 
         parsed = bot.parse_guild_id_list("1578482387917217874, bad_id; 1578482387917217874 99887766")
@@ -1163,17 +1163,18 @@ class TestDiscordRadarBot(unittest.TestCase):
         prim_cmds = {c.name for c in client.tree.get_commands(guild=prim_obj)}
         self.assertEqual(
             prim_cmds,
-            {"check", "vix", "def", "top5", "ledger", "temp", "copy", "mark", "ai", "aichat"},
+            {"check", "vix", "def", "top5", "tech5", "ledger", "temp", "copy", "mark", "ai", "aichat"},
         )
 
         pub_obj = client.apply_public_guild_scope("1578482387917217874")
         pub_cmds = {c.name for c in client.tree.get_commands(guild=pub_obj)}
         self.assertEqual(pub_cmds, bot.PUBLIC_GUILD_ALLOWED_COMMANDS)
+        self.assertIn("tech5", pub_cmds)
         self.assertTrue(bot.PRIVATE_ONLY_COMMANDS.isdisjoint(pub_cmds))
 
-        # 主群再次读取仍完整保留 10 个命令，绝不被朋友群隔离污染
+        # 主群再次读取仍完整保留 11 个命令，绝不被朋友群隔离污染
         prim_cmds_after = {c.name for c in client.tree.get_commands(guild=prim_obj)}
-        self.assertEqual(len(prim_cmds_after), 10)
+        self.assertEqual(len(prim_cmds_after), 11)
 
         # 运行时 Guild 校验防御
         self.assertTrue(client._is_primary_guild_interaction(SimpleNamespace(guild_id=1569503976477433987)))
@@ -1286,6 +1287,67 @@ class TestDiscordRadarBot(unittest.TestCase):
             self.assertIn("币安 24H 现货", sol_all)
             self.assertNotIn("CALL 墙", sol_all)
             self.assertNotIn("全市场普跌", sol_all)
+
+    def test_16_hard_tech_top5_bottom5_embed_scope_and_fusion(self):
+        """验证 AI硬科技红黑榜：融合 Screener + 雷达独占股 (BE/CRWV/NBIS/APLD)，剔除非科技/传统军工/反向ETF，并输出无重叠最强5 vs 最弱5。"""
+        import discord_zenoview_bridge as dzb
+
+        with tempfile.TemporaryDirectory() as td:
+            static_dir = os.path.join(td, "zenoview_static")
+            os.makedirs(static_dir, exist_ok=True)
+            universe_items = [
+                {"symbol": "MU", "name": "Micron", "asset_type": "stock", "price": 118.5, "chg_1d": 3.4, "chg_1m": 18.0, "zeno_score": 95, "rs_rating": 92, "stage": 2, "avg_dvol_20d": 2e9, "signal": "BUY"},
+                {"symbol": "SNDK", "name": "SanDisk", "asset_type": "stock", "price": 62.1, "chg_1d": 2.1, "chg_1m": 15.0, "zeno_score": 91, "rs_rating": 88, "stage": 2, "avg_dvol_20d": 5e8},
+                {"symbol": "LITE", "name": "Lumentum", "asset_type": "stock", "price": 94.0, "chg_1d": 4.2, "chg_1m": 22.0, "zeno_score": 89, "rs_rating": 90, "stage": 2, "avg_dvol_20d": 4e8},
+                {"symbol": "LRCX", "name": "Lam Research", "asset_type": "stock", "price": 84.3, "chg_1d": 1.8, "chg_1m": 12.0, "zeno_score": 87, "rs_rating": 84, "stage": 2, "avg_dvol_20d": 1e9},
+                {"symbol": "RKLB", "name": "Rocket Lab", "asset_type": "stock", "price": 26.8, "chg_1d": 5.1, "chg_1m": 24.0, "zeno_score": 86, "rs_rating": 89, "stage": 2, "avg_dvol_20d": 6e8},
+                {"symbol": "VST", "name": "Vistra", "asset_type": "stock", "price": 142.0, "chg_1d": 1.2, "chg_1m": 6.0, "zeno_score": 82, "rs_rating": 78, "stage": 2, "avg_dvol_20d": 9e8},
+                {"symbol": "NVDA", "name": "NVIDIA", "asset_type": "stock", "price": 136.0, "chg_1d": 0.9, "chg_1m": 8.0, "zeno_score": 80, "rs_rating": 81, "stage": 2, "avg_dvol_20d": 3e10},
+                {"symbol": "INTC", "name": "Intel", "asset_type": "stock", "price": 20.1, "chg_1d": -2.4, "chg_1m": -14.0, "zeno_score": 28, "rs_rating": 18, "stage": 4, "avg_dvol_20d": 8e8},
+                {"symbol": "SMCI", "name": "Supermicro", "asset_type": "stock", "price": 32.4, "chg_1d": -3.1, "chg_1m": -19.0, "zeno_score": 24, "rs_rating": 15, "stage": 4, "avg_dvol_20d": 7e8},
+                # 以下三只不应混入硬科技赛道榜
+                {"symbol": "KO", "name": "Coca-Cola", "asset_type": "stock", "price": 68.0, "chg_1d": 0.5, "chg_1m": 2.0, "zeno_score": 99, "rs_rating": 99, "stage": 2, "avg_dvol_20d": 1e9},
+                {"symbol": "LMT", "name": "Lockheed", "asset_type": "stock", "price": 510.0, "chg_1d": 0.2, "chg_1m": 1.0, "zeno_score": 98, "rs_rating": 95, "stage": 2, "avg_dvol_20d": 1e9},
+                {"symbol": "SOXS", "name": "Direxion 3x Bear", "asset_type": "inverse_etf", "price": 12.0, "chg_1d": -8.0, "chg_1m": -30.0, "zeno_score": 1, "rs_rating": 1, "stage": 4, "avg_dvol_20d": 1e9},
+            ]
+            with open(os.path.join(static_dir, "universe_screener.json"), "w", encoding="utf-8") as f:
+                json.dump({"items": universe_items}, f)
+            with open(os.path.join(static_dir, "market_overview.json"), "w", encoding="utf-8") as f:
+                json.dump({"regime": {"score": 52}}, f)
+            with open(os.path.join(static_dir, "cn_screener.json"), "w", encoding="utf-8") as f:
+                json.dump({"items": []}, f)
+            with open(os.path.join(static_dir, "cn_symbol_directory.json"), "w", encoding="utf-8") as f:
+                json.dump({"items": []}, f)
+
+            radar_snap = {
+                "session_code": "PRE_MARKET",
+                "tickers": {
+                    "BE": {"last": 176.61, "ext_price": 179.15, "ext_pct": 1.44, "session_tag": "盘前", "rs_20d": -0.94, "bias_ma50": -14.12, "rsi_14": 44.3, "is_cooling_halt": True},
+                    "CRWV": {"last": 39.56, "ext_price": 40.38, "ext_pct": 2.07, "session_tag": "盘前", "rs_20d": -18.47, "bias_ma50": -28.16, "rsi_14": 38.2, "is_crash_halt": True},
+                    "NBIS": {"last": 84.35, "ext_price": 86.47, "ext_pct": 2.51, "session_tag": "盘前", "rs_20d": -20.14, "bias_ma50": -38.77, "rsi_14": 37.8, "is_cooling_halt": True},
+                    "APLD": {"last": 10.32, "ext_price": 10.48, "ext_pct": 1.55, "session_tag": "盘前", "rs_20d": -28.27, "bias_ma50": -38.30, "rsi_14": 33.5, "is_crash_halt": True},
+                },
+            }
+
+            store = dzb.ZenoViewStaticStore(cache_dir=td, allow_remote_sync=False)
+            emb = dzb.build_zenoview_tech_rank_embed_dict(store=store, cache_dir=td, snapshot=radar_snap)
+            _assert_clean_embed(self, emb)
+            self.assertEqual(len(emb["fields"]), 2)
+            top_txt = emb["fields"][0]["value"]
+            weak_txt = emb["fields"][1]["value"]
+            all_txt = emb["title"] + "\n" + emb["description"] + "\n" + top_txt + "\n" + weak_txt
+
+            for sym in ("MU", "SNDK", "LITE", "LRCX", "RKLB"):
+                self.assertIn(sym, top_txt)
+            for sym in ("CRWV", "NBIS", "APLD"):
+                self.assertIn(sym, weak_txt)
+            self.assertIn("盘前", weak_txt)
+            for excluded in ("KO", "LMT", "SOXS"):
+                self.assertNotIn(excluded, top_txt)
+                self.assertNotIn(excluded, weak_txt)
+            self.assertLessEqual(len(top_txt), 1024)
+            self.assertLessEqual(len(weak_txt), 1024)
+            self.assertIn("BE/VST", all_txt)
 
 
 if __name__ == "__main__":

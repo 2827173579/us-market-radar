@@ -1625,7 +1625,7 @@ def _get_cached_hs300_close(cache_root: Optional[Path] = None) -> Optional["pd.S
     return None
 
 
-def _default_chart_fetcher(symbol: str, tf: str) -> Tuple["pd.DataFrame", Optional["pd.Series"]]:
+def _default_chart_fetcher(symbol: str, tf: str, extended: bool = False) -> Tuple["pd.DataFrame", Optional["pd.Series"]]:
     import yfinance as yf
     from zenoview_v2_engine import normalize_yf_symbol
 
@@ -1671,6 +1671,7 @@ def _default_chart_fetcher(symbol: str, tf: str) -> Tuple["pd.DataFrame", Option
         return df, None
 
     yf_sym = _resolve_apac_yf_symbol(sym_u) if is_apac_symbol(sym_u) else normalize_yf_symbol(sym_u)
+    prepost_flag = bool(extended) and (not is_apac_symbol(sym_u))
     if tf == "1d":
         df = yf.download(yf_sym, period="18mo", interval="1d", auto_adjust=False, progress=False, threads=False)
         spy_close = None if is_apac_symbol(sym_u) else _get_cached_spy_close()
@@ -1679,19 +1680,19 @@ def _default_chart_fetcher(symbol: str, tf: str) -> Tuple["pd.DataFrame", Option
         df = yf.download(yf_sym, period="3y", interval="1wk", auto_adjust=False, progress=False, threads=False)
         return df, None
     if tf == "4h":
-        df = yf.download(yf_sym, period="6mo", interval="60m", auto_adjust=False, progress=False, threads=False)
+        df = yf.download(yf_sym, period="6mo", interval="60m", prepost=prepost_flag, auto_adjust=False, progress=False, threads=False)
         return df, None
     if tf == "65m":
-        df = yf.download(yf_sym, period="60d", interval="60m", auto_adjust=False, progress=False, threads=False)
+        df = yf.download(yf_sym, period="60d", interval="60m", prepost=prepost_flag, auto_adjust=False, progress=False, threads=False)
         return df, None
     if tf == "15m":
-        df = yf.download(yf_sym, period="60d", interval="15m", auto_adjust=False, progress=False, threads=False)
+        df = yf.download(yf_sym, period="60d", interval="15m", prepost=prepost_flag, auto_adjust=False, progress=False, threads=False)
         return df, None
     if tf == "5m":
-        df = yf.download(yf_sym, period="5d", interval="5m", auto_adjust=False, progress=False, threads=False)
+        df = yf.download(yf_sym, period="5d", interval="5m", prepost=prepost_flag, auto_adjust=False, progress=False, threads=False)
         return df, None
     # 1m 分时（安全落于 Yahoo 7d 上限内）
-    df = yf.download(yf_sym, period="5d", interval="1m", auto_adjust=False, progress=False, threads=False)
+    df = yf.download(yf_sym, period="5d", interval="1m", prepost=prepost_flag, auto_adjust=False, progress=False, threads=False)
     return df, None
 
 
@@ -2211,7 +2212,7 @@ class OnDemandCacheEngine:
             "bars": intra_bars,
         }
 
-    def get_chart_bytes(self, raw_symbol: str, raw_tf: str = "1d") -> Tuple[int, bytes]:
+    def get_chart_bytes(self, raw_symbol: str, raw_tf: str = "1d", extended: bool = False) -> Tuple[int, bytes]:
         sym = validate_symbol(raw_symbol)
         tf = validate_timeframe(raw_tf)
         if not sym or not tf:
@@ -2245,7 +2246,20 @@ class OnDemandCacheEngine:
             ttl = self.chart_intra_ttl_sec
         else:
             ttl = DEFAULT_CHART_TTL_BY_TF.get(tf, self.chart_intra_ttl_sec)
-        key = f"chart_{sym}_{tf}"
+        key = (
+            f"chart_{sym}_{tf}_ext"
+            if (
+                extended
+                and tf not in ("1d", "1w")
+                and (not sym_crypto)
+                and (not sym_cn)
+                and (not is_cn_etf_apac)
+                and (spec is None)
+                and (not is_apac_symbol(sym))
+            )
+            else f"chart_{sym}_{tf}"
+        )
+        eff_extended = key.endswith("_ext")
 
         def _produce() -> bytes:
             from zenoview_v2_engine import build_chart_payload_v2
@@ -2253,7 +2267,13 @@ class OnDemandCacheEngine:
             df = None
             spy_close = None
             try:
-                df, spy_close = self.chart_fetcher(sym, tf)
+                if eff_extended:
+                    try:
+                        df, spy_close = self.chart_fetcher(sym, tf, extended=True)
+                    except TypeError:
+                        df, spy_close = self.chart_fetcher(sym, tf)
+                else:
+                    df, spy_close = self.chart_fetcher(sym, tf)
             except Exception:
                 if spec is None:
                     raise
@@ -2327,6 +2347,7 @@ class OnDemandCacheEngine:
                 meta=spec or cn_meta or crypto_meta,
                 spy_close=spy_close,
                 sr_ladder=daily_sr,
+                extended=eff_extended,
             )
             if sym_crypto and isinstance(payload.get("meta"), dict):
                 last_c = float(df["close"].iloc[-1])

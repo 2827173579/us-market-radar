@@ -1555,6 +1555,62 @@ def compute_sector_rrg(
     }
 
 
+def _classify_us_intraday_session(dt: pd.Timestamp) -> str:
+    """按美东时间段分类分时 K 线所属时段：PRE (04:00-09:30) / RTH (09:30-16:00) / POST (16:00-20:00)。"""
+    mins = dt.hour * 60 + dt.minute
+    if 240 <= mins < 570:
+        return "PRE"
+    if 570 <= mins < 960:
+        return "RTH"
+    if 960 <= mins < 1200:
+        return "POST"
+    return "OVERNIGHT"
+
+
+def _resample_intraday_eth(norm: pd.DataFrame, tf_norm: str) -> pd.DataFrame:
+    """按美东全时段 (04:00–20:00 ET：盘前+常规盘+盘后) 对齐过滤与聚合分时 K 线。"""
+    if len(norm) == 0:
+        return norm
+    mins = norm.index.hour * 60 + norm.index.minute
+    eth = norm[(mins >= 240) & (mins < 1200)]
+    work = eth if len(eth) > 0 else norm
+
+    if tf_norm in ("1m", "5m", "65m"):
+        return work
+
+    if tf_norm == "15m":
+        bucket_idx = [
+            pd.Timestamp(dt.date()) + pd.Timedelta(minutes=((dt.hour * 60 + dt.minute) // 15) * 15)
+            for dt in work.index
+        ]
+    elif tf_norm == "4h":
+        bucket_idx = []
+        for dt in work.index:
+            m = dt.hour * 60 + dt.minute
+            if m < 570:
+                anchor = 240
+            elif m < 810:
+                anchor = 570
+            elif m < 960:
+                anchor = 810
+            else:
+                anchor = 960
+            bucket_idx.append(pd.Timestamp(dt.date()) + pd.Timedelta(minutes=anchor))
+    else:
+        return work
+
+    grouped = work.groupby(pd.DatetimeIndex(bucket_idx), sort=True).agg(
+        {
+            "open": "first",
+            "high": "max",
+            "low": "min",
+            "close": "last",
+            "volume": "sum",
+        }
+    )
+    return grouped.dropna(subset=["close"])
+
+
 def _resample_intraday_rth(norm: pd.DataFrame, tf_norm: str) -> pd.DataFrame:
     """按美东常规交易时段 (09:30–16:00 ET) 对齐过滤与聚合分时 K 线。"""
     if len(norm) == 0:
@@ -1751,6 +1807,7 @@ def build_chart_payload_v2(
     spy_close: Optional[pd.Series] = None,
     options_wall: Optional[Dict[str, Any]] = None,
     sr_ladder: Optional[Dict[str, Any]] = None,
+    extended: bool = False,
 ) -> Dict[str, Any]:
     """
     构造 v2 看盘接口 /api/chart 响应：
@@ -1970,7 +2027,7 @@ def build_chart_payload_v2(
 
     # 分时图铁律（1m / 5m / 15m / 65m / 4h）：严禁输出日线信号、健康三线或体检结果
     norm = _normalize_ohlcv_df(df)
-    aligned = _resample_intraday_rth(norm, tf_norm)
+    aligned = _resample_intraday_eth(norm, tf_norm) if extended else _resample_intraday_rth(norm, tf_norm)
     eff_sr = sr_ladder if sr_ladder is not None else compute_sr_ladder(norm, symbol=sym_upper)
     bars_intraday: List[Dict[str, Any]] = []
     vwap_val: Optional[float] = None
@@ -1978,22 +2035,29 @@ def build_chart_payload_v2(
     pdl_val: Optional[float] = None
 
     if len(aligned) > 0:
-        max_bars = 300 if tf_norm == "1m" else 240
+        max_bars = (480 if tf_norm == "1m" else 360) if extended else (300 if tf_norm == "1m" else 240)
         tail = aligned.iloc[-max_bars:]
         dates = pd.Series(tail.index.date, index=tail.index)
         last_day = dates.iloc[-1]
         today_df = tail[dates == last_day]
         prev_days_df = tail[dates < last_day]
         if len(prev_days_df) > 0:
-            prev_day = pd.Series(prev_days_df.index.date, index=prev_days_df.index).iloc[-1]
-            p_df = prev_days_df[pd.Series(prev_days_df.index.date, index=prev_days_df.index) == prev_day]
-            pdh_val = _clean_float(p_df["high"].max(), 2)
-            pdl_val = _clean_float(p_df["low"].min(), 2)
+            prev_dates = pd.Series(prev_days_df.index.date, index=prev_days_df.index)
+            prev_day = prev_dates.iloc[-1]
+            p_df = prev_days_df[prev_dates == prev_day]
+            p_mins = p_df.index.hour * 60 + p_df.index.minute
+            p_rth = p_df[(p_mins >= 570) & (p_mins < 960)]
+            p_ref = p_rth if len(p_rth) > 0 else p_df
+            pdh_val = _clean_float(p_ref["high"].max(), 2)
+            pdl_val = _clean_float(p_ref["low"].min(), 2)
         if len(today_df) > 0:
-            tp = (today_df["high"] + today_df["low"] + today_df["close"]) / 3.0
-            v_sum = float(today_df["volume"].sum())
+            t_mins = today_df.index.hour * 60 + today_df.index.minute
+            t_rth = today_df[(t_mins >= 570) & (t_mins < 960)]
+            vwap_df = t_rth if len(t_rth) > 0 else today_df
+            tp = (vwap_df["high"] + vwap_df["low"] + vwap_df["close"]) / 3.0
+            v_sum = float(vwap_df["volume"].sum())
             if v_sum > 0:
-                vwap_val = _clean_float((tp * today_df["volume"]).sum() / v_sum, 2)
+                vwap_val = _clean_float((tp * vwap_df["volume"]).sum() / v_sum, 2)
 
         for dt, row in tail.iterrows():
             c_v = float(row["close"])
@@ -2008,6 +2072,7 @@ def build_chart_payload_v2(
                     "volume": int(round(v_v)),
                     "dollar_vol": _clean_float(c_v * v_v, 0),
                     "vol_color": "NEUTRAL",
+                    "session": _classify_us_intraday_session(dt),
                     "signal": None,
                     "pocket_pivot": False,
                     "checkup": {"good": [], "bad": []},
@@ -2017,6 +2082,7 @@ def build_chart_payload_v2(
     return {
         "symbol": sym_upper,
         "tf": tf_norm,
+        "extended_hours": bool(extended),
         "signal_daily_only": True,
         "signal_notice": "信号与逐日体检仅支持日线",
         "signals": [],

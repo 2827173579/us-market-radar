@@ -1370,3 +1370,73 @@ def test_new_ipo_short_window_checkup_causal_and_no_50_200_rules() -> None:
     assert payload_3["checkup_mode"] == "ipo_wait"
     assert all(b["checkup"] == {"good": [], "bad": []} for b in payload_3["bars"])
     assert all(b["signal"] is None for b in payload_3["bars"])
+
+
+def test_us_intraday_extended_hours_prepost_sessions_and_rth_levels() -> None:
+    import json
+    import tempfile
+    from zenoview_ondemand_cache import OnDemandCacheEngine
+    from zenoview_v2_engine import build_chart_payload_v2
+
+    # 构造连续 2 个美股交易日、覆盖 04:00–19:55 ET 的 5 分钟数据（次日包含盘前+常规盘前1小时）
+    times = list(pd.date_range("2026-12-14 04:00", "2026-12-14 19:55", freq="5min", tz="America/New_York")) + list(
+        pd.date_range("2026-12-15 04:00", "2026-12-15 10:30", freq="5min", tz="America/New_York")
+    )
+    rows = []
+    for ts in times:
+        m = ts.hour * 60 + ts.minute
+        # 刻意在昨日盘前/盘后造极端高/低毛刺，验证 RTH 锚定 PDH/PDL 不受盘前盘后毛刺污染
+        if ts.day == 14 and m < 570:
+            rows.append((130.0, 150.0, 129.0, 131.0, 1000.0))
+        elif ts.day == 14 and m >= 960:
+            rows.append((110.0, 112.0, 90.0, 111.0, 1200.0))
+        elif ts.day == 14:
+            rows.append((120.0, 125.0, 115.0, 122.0, 50_000.0))
+        elif m < 570:
+            rows.append((123.0, 124.0, 122.5, 123.5, 2_000.0))
+        else:
+            rows.append((124.0, 124.5, 123.0, 124.2, 30_000.0))
+    df_eth = pd.DataFrame(rows, columns=["Open", "High", "Low", "Close", "Volume"], index=pd.DatetimeIndex(times))
+
+    # 1. extended=False：保持原常规盘 (09:30–16:00 ET)
+    p_rth = build_chart_payload_v2("NVDA", "5m", df_eth, extended=False)
+    assert p_rth["extended_hours"] is False
+    assert all(b["session"] == "RTH" for b in p_rth["bars"])
+    assert p_rth["intraday_levels"]["pdh"] == 125.0
+    assert p_rth["intraday_levels"]["pdl"] == 115.0
+
+    # 2. extended=True：输出 PRE / RTH / POST 三时段标签，且昨日 PDH/PDL 仍严格取自常规盘
+    p_ext = build_chart_payload_v2("NVDA", "5m", df_eth, extended=True)
+    assert p_ext["extended_hours"] is True
+    sessions = {b["session"] for b in p_ext["bars"]}
+    assert {"PRE", "RTH", "POST"}.issubset(sessions)
+    assert p_ext["bars"][0]["session"] == "PRE"
+    assert any(b["time"].startswith("2026-12-15 08:") and b["session"] == "PRE" for b in p_ext["bars"])
+    assert p_ext["intraday_levels"]["pdh"] == 125.0
+    assert p_ext["intraday_levels"]["pdl"] == 115.0
+
+    # 3. 4H 扩展时段聚合成 04:00 / 09:30 / 13:30 / 16:00 四档，不跨时段混合
+    p_4h_ext = build_chart_payload_v2("NVDA", "4h", df_eth, extended=True)
+    bar_times_4h = [b["time"] for b in p_4h_ext["bars"]]
+    assert "2026-12-14 04:00" in bar_times_4h
+    assert "2026-12-14 09:30" in bar_times_4h
+    assert "2026-12-14 13:30" in bar_times_4h
+    assert "2026-12-14 16:00" in bar_times_4h
+
+    # 4. OnDemandCacheEngine 对 ext=True/False 严格分键缓存并兼容 2-arg 与 3-arg fetcher
+    with tempfile.TemporaryDirectory() as td:
+        calls = []
+
+        def fetcher_3arg(sym: str, tf: str, extended: bool = False):
+            calls.append((sym, tf, extended))
+            return df_eth, None
+
+        eng = OnDemandCacheEngine(cache_dir=td, chart_fetcher=fetcher_3arg)
+        st0, b0 = eng.get_chart_bytes("NVDA", "5m", extended=False)
+        st1, b1 = eng.get_chart_bytes("NVDA", "5m", extended=True)
+        assert st0 == 200 and st1 == 200
+        d0 = json.loads(b0.decode("utf-8"))
+        d1 = json.loads(b1.decode("utf-8"))
+        assert d0["extended_hours"] is False and d1["extended_hours"] is True
+        assert len(d1["bars"]) > len(d0["bars"])
+        assert calls == [("NVDA", "5m", False), ("NVDA", "5m", True)]
