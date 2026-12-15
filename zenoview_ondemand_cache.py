@@ -1785,6 +1785,7 @@ class OnDemandCacheEngine:
         self._inflight: Dict[str, _InFlightSlot] = {}
         self._mem_index: Dict[str, float] = {}
         self._sr_ladder_cache: Dict[str, Dict[str, Any]] = {}
+        self._daily_meta_cache: Dict[str, Dict[str, Any]] = {}
         self._executor = ThreadPoolExecutor(max_workers=max(2, int(max_concurrent_fetch) + 1), thread_name_prefix="zv-ondemand")
 
     def _get_daily_sr_ladder(self, sym: str) -> Optional[Dict[str, Any]]:
@@ -1810,6 +1811,72 @@ class OnDemandCacheEngine:
         if len(self._sr_ladder_cache) > 200:
             oldest_key = next(iter(self._sr_ladder_cache))
             self._sr_ladder_cache.pop(oldest_key, None)
+
+    @staticmethod
+    def _extract_daily_meta_fields(raw_meta: Any) -> Optional[Dict[str, Any]]:
+        if not isinstance(raw_meta, dict):
+            return None
+        out: Dict[str, Any] = {}
+        zs = raw_meta.get("zeno_score")
+        if isinstance(zs, (int, float)) and not isinstance(zs, bool):
+            zs_i = int(round(float(zs)))
+            if 0 <= zs_i <= 100:
+                out["zeno_score"] = zs_i
+        st_raw = raw_meta.get("stage")
+        if isinstance(st_raw, (int, float)) and not isinstance(st_raw, bool):
+            st_i = int(st_raw)
+            if 1 <= st_i <= 4:
+                out["stage"] = st_i
+        elif isinstance(st_raw, str):
+            m = re.search(r"([1-4])", st_raw)
+            if m:
+                out["stage"] = int(m.group(1))
+        rs = raw_meta.get("rs_rating")
+        if isinstance(rs, (int, float)) and not isinstance(rs, bool):
+            out["rs_rating"] = int(round(float(rs)))
+        for k in ("name", "health"):
+            val = raw_meta.get(k)
+            if isinstance(val, str) and val.strip():
+                out[k] = val.strip()
+        adr_val = raw_meta.get("adr_20") if raw_meta.get("adr_20") is not None else raw_meta.get("adr20_pct")
+        if isinstance(adr_val, (int, float)) and not isinstance(adr_val, bool):
+            out["adr_20"] = round(float(adr_val), 2)
+        return out or None
+
+    def _remember_daily_meta(self, sym: str, meta: Any) -> None:
+        cleaned = self._extract_daily_meta_fields(meta)
+        if not cleaned:
+            return
+        self._daily_meta_cache[sym] = cleaned
+        if len(self._daily_meta_cache) > 400:
+            oldest_key = next(iter(self._daily_meta_cache))
+            self._daily_meta_cache.pop(oldest_key, None)
+
+    def _get_daily_meta(self, sym: str) -> Optional[Dict[str, Any]]:
+        cached = self._daily_meta_cache.get(sym)
+        if cached is not None:
+            return cached
+        static_path = self.root / "zenoview_charts" / f"{sym}.json"
+        if static_path.exists():
+            try:
+                obj = json.loads(static_path.read_bytes().decode("utf-8"))
+                cleaned = self._extract_daily_meta_fields(obj.get("meta") if isinstance(obj, dict) else None)
+                if cleaned:
+                    self._remember_daily_meta(sym, cleaned)
+                    return cleaned
+            except Exception:
+                pass
+        cpath_1d = self._cache_file(f"chart_{sym}_1d")
+        if cpath_1d.exists():
+            try:
+                obj = json.loads(cpath_1d.read_bytes().decode("utf-8"))
+                cleaned = self._extract_daily_meta_fields(obj.get("meta") if isinstance(obj, dict) else None)
+                if cleaned:
+                    self._remember_daily_meta(sym, cleaned)
+                    return cleaned
+            except Exception:
+                pass
+        return None
 
     def _cache_file(self, cache_key: str) -> Path:
         safe = re.sub(r"[^A-Za-z0-9_.\-]", "_", cache_key)
@@ -2340,11 +2407,18 @@ class OnDemandCacheEngine:
                 if spy_close is None:
                     spy_close = _get_cached_hs300_close(self.ondemand_dir)
 
+            daily_meta = self._get_daily_meta(sym) if tf != "1d" else None
+            override_meta = spec or cn_meta or crypto_meta
+            if daily_meta and override_meta:
+                merged_meta = {**daily_meta, **override_meta}
+            else:
+                merged_meta = override_meta or daily_meta
+
             payload = build_chart_payload_v2(
                 sym,
                 tf,
                 df,
-                meta=spec or cn_meta or crypto_meta,
+                meta=merged_meta,
                 spy_close=spy_close,
                 sr_ladder=daily_sr,
                 extended=eff_extended,
@@ -2394,6 +2468,7 @@ class OnDemandCacheEngine:
                             sr_obj["hunt_zone"] = [round(float(sr_obj["hunt_zone"][0]), 3), round(float(sr_obj["hunt_zone"][1]), 3)]
             if tf == "1d":
                 self._remember_sr_ladder(sym, payload.get("sr_ladder"))
+                self._remember_daily_meta(sym, payload.get("meta"))
             return _to_json_bytes(payload)
 
         return self._run_with_singleflight_and_semaphore(

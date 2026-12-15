@@ -1017,7 +1017,7 @@ def create_zenoview_readonly_server(
     charts_root = os.path.realpath(os.path.join(cache_root, "zenoview_charts"))
     eff_max_concurrent = max(1, min(16, int(os.environ.get("ZENOVIEW_MAX_CONCURRENT_FETCH") or 2)))
     eff_sem_wait = max(1.0, min(30.0, float(os.environ.get("ZENOVIEW_SEMAPHORE_WAIT_SEC") or 4.0)))
-    eff_ai_conc = max(1, min(8, int(os.environ.get("ZENOVIEW_AI_MAX_CONCURRENCY") or 2)))
+    eff_ai_conc = max(1, min(8, int(os.environ.get("ZENOVIEW_AI_MAX_CONCURRENCY") or 4)))
     engine = ondemand_engine or OnDemandCacheEngine(
         cache_dir=cache_root,
         max_concurrent_fetch=eff_max_concurrent,
@@ -1611,6 +1611,22 @@ def create_zenoview_readonly_server(
                     ).encode("utf-8"),
                 )
                 return
+
+            if isinstance(chart_payload, dict):
+                raw_zs = req_doc.get("zeno_score")
+                raw_st = req_doc.get("stage")
+                meta_obj = chart_payload.get("meta")
+                if not isinstance(meta_obj, dict):
+                    meta_obj = {}
+                    chart_payload["meta"] = meta_obj
+                if isinstance(raw_zs, (int, float)) and not isinstance(raw_zs, bool):
+                    zs_int = int(round(float(raw_zs)))
+                    if 0 <= zs_int <= 100:
+                        meta_obj["zeno_score"] = zs_int
+                if isinstance(raw_st, (int, float)) and not isinstance(raw_st, bool):
+                    st_int = int(round(float(raw_st)))
+                    if 1 <= st_int <= 4:
+                        meta_obj["stage"] = st_int
 
             options_wall = None
             try:

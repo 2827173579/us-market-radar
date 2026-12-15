@@ -1115,3 +1115,143 @@ def test_v41_flash_thinking_prominent_bsl_and_min_rr_guard(tmp_path, monkeypatch
     )
     assert st2 == 200
     assert doc2["provider"] == "deepseek-flash:thinking"
+
+
+def test_no_raw_field_prompt_and_intraday_meta_sync(tmp_path, monkeypatch):
+    monkeypatch.setenv("DEEPSEEK_API_KEY", "ds-test-meta-sync")
+    captured = {}
+
+    def fake_post(url, headers, payload, timeout):
+        captured["system"] = payload["messages"][0]["content"]
+        captured["user"] = payload["messages"][1]["content"]
+        return (
+            200,
+            json.dumps(
+                {
+                    "choices": [
+                        {
+                            "message": {
+                                "content": json.dumps(
+                                    {
+                                        "bias": "bearish",
+                                        "headline": "反抽VWAP承压看空",
+                                        "analysis": "分时结构偏弱，依托上方压制做空。",
+                                        "key_points": ["反抽受阻", "第4阶段弱势"],
+                                        "risk_warning": "站稳VWAP止损",
+                                        "trade_plan": {
+                                            "side": "short",
+                                            "entry": 120.0,
+                                            "stop": 121.0,
+                                            "target": 118.0,
+                                            "label": "反抽短空",
+                                        },
+                                        "zones": [],
+                                        "liquidity_lines": [],
+                                        "projected_path": [
+                                            {"bar_offset": 0, "price": 120.0},
+                                            {"bar_offset": 8, "price": 118.0},
+                                        ],
+                                    }
+                                )
+                            }
+                        }
+                    ]
+                }
+            ),
+        )
+
+    stale_1m_payload = {
+        "symbol": "MU",
+        "tf": "1m",
+        "bars": _sample_bars(35),
+        "sr_ladder": {"r2": 145.0, "r1": 132.0, "s1": 112.0, "sl": 108.0, "s2": 102.0},
+        "meta": {"stage": 1, "zeno_score": 50, "market": "US"},
+    }
+    copilot = AiChartCopilotEngine(cache_dir=str(tmp_path), http_post_fn=fake_post)
+    srv = create_zenoview_readonly_server(
+        host="127.0.0.1",
+        port=0,
+        cache_dir=str(tmp_path),
+        ondemand_engine=_DummyOnDemandEngine(stale_1m_payload),
+        jwt_verifier=_DummyVerifier(),
+        ai_copilot_engine=copilot,
+    )
+    th = threading.Thread(target=srv.serve_forever, daemon=True)
+    th.start()
+    port = srv.server_address[1]
+    try:
+        req = urllib.request.Request(
+            f"http://127.0.0.1:{port}/api/ai_chart_plan",
+            data=json.dumps(
+                {
+                    "symbol": "MU",
+                    "tf": "1m",
+                    "mode": "trade_plan",
+                    "zeno_score": 73,
+                    "stage": 4,
+                }
+            ).encode("utf-8"),
+            headers={"Content-Type": "application/json"},
+            method="POST",
+        )
+        with urllib.request.urlopen(req, timeout=5) as resp:
+            assert resp.status == 200
+            doc = json.loads(resp.read().decode("utf-8"))
+        assert doc["provider"] == "deepseek-flash:thinking"
+        assert "严禁照抄输入 JSON 的内部英文字段名或枚举值" in captured["system"]
+        assert "BEAR_DEFENSE" in captured["system"]
+        ctx_json = json.loads(captured["user"].split("标的完整量化上下文：\n", 1)[1])
+        assert ctx_json["zeno_score"] == 73
+        assert ctx_json["stage"] == 4
+    finally:
+        srv.shutdown()
+        srv.server_close()
+
+    # Verify OnDemandCacheEngine inherits daily meta from static zenoview_charts/MU.json for 1m chart
+    import pandas as pd
+    from zenoview_ondemand_cache import OnDemandCacheEngine
+
+    static_dir = tmp_path / "zenoview_charts"
+    static_dir.mkdir(parents=True, exist_ok=True)
+    (static_dir / "MU.json").write_text(
+        json.dumps(
+            {
+                "meta": {
+                    "name": "美光科技",
+                    "zeno_score": 66,
+                    "stage": "第4阶段 下跌",
+                    "health": "观察",
+                    "rs_rating": 61,
+                    "adr20_pct": 7.15,
+                }
+            },
+            ensure_ascii=False,
+        ),
+        encoding="utf-8",
+    )
+
+    idx = pd.date_range("2026-12-15 09:30", periods=40, freq="1min", tz="America/New_York")
+    df_1m = pd.DataFrame(
+        {
+            "open": [760.0 + i * 0.1 for i in range(40)],
+            "high": [760.4 + i * 0.1 for i in range(40)],
+            "low": [759.6 + i * 0.1 for i in range(40)],
+            "close": [760.2 + i * 0.1 for i in range(40)],
+            "volume": [100000 for _ in range(40)],
+        },
+        index=idx,
+    )
+    od = OnDemandCacheEngine(
+        cache_dir=str(tmp_path),
+        chart_fetcher=lambda sym, tf, extended=False: (df_1m, None),
+    )
+    dm = od._get_daily_meta("MU")
+    assert dm is not None
+    assert dm["zeno_score"] == 66
+    assert dm["stage"] == 4
+    st_code, raw_bytes = od.get_chart_bytes("MU", "1m", extended=True)
+    assert st_code == 200
+    payload_1m = json.loads(raw_bytes.decode("utf-8"))
+    assert payload_1m["meta"]["zeno_score"] == 66
+    assert payload_1m["meta"]["stage"] == 4
+    assert payload_1m["meta"]["name"] == "美光科技"

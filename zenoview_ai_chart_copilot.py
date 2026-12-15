@@ -1657,6 +1657,7 @@ class AiChartCopilotEngine:
                 "2) 优先引用 detected_fvg_zones、detected_liquidity_lines 及有效近距撑压；"
                 "3) 若 macro_risk_locked=true，通常禁止喊激进抄底、bias 不得为 bullish；但分时强势领涨股（intraday_trend=\"strong_bull\"）例外，只需警示大盘防守与紧止损；"
                 f"{intraday_rule}"
+                "\n5) headline、analysis、key_points 与 risk_warning 必须使用自然中文交易术语，严禁照抄输入 JSON 的内部英文字段名或枚举值（如 intraday_trend、strong_bear、strong_bull、session_low、session_high、dist_vwap_pct、BEAR_DEFENSE、macro_risk_locked、orb_15m 等），应译为「分时强空头/强势领涨/盘中低点/盘中高点/偏离VWAP/大盘防守体制/开盘15分钟区间」等自然表达；常用交易缩写如 VWAP、FVG、BSL、SSL、PDH、PDL、Put墙/Call墙可保留。"
             )
             task_hint = clean_prompt or {
                 "trade_plan": f"请结合当前 {norm_tf} 周期结构、关键位与 FVG 缺口，给出清晰的交易计划框（入场/止损/目标）及预期路径。",
