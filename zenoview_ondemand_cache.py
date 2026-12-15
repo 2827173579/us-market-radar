@@ -573,6 +573,7 @@ def _build_cn_intraday_payload(
             })
 
     d_name = str(display_name or _get_cn_display_name(cn_sym) or cn_sym)
+    tf_sr = _compute_intraday_sr_ladder(tail if len(tail) >= 5 else norm, cn_sym, tf, digits=digits, fallback_sr=daily_sr)
     return {
         "symbol": cn_sym,
         "tf": tf,
@@ -596,7 +597,7 @@ def _build_cn_intraday_payload(
         },
         "has_options": False,
         "options_wall": None,
-        "sr_ladder": daily_sr,
+        "sr_ladder": tf_sr,
         "bars": bars_out,
     }
 
@@ -1007,6 +1008,7 @@ def _build_cn_intraday_payload(
             })
 
     d_name = str(display_name or _get_cn_display_name(cn_sym) or cn_sym)
+    tf_sr = _compute_intraday_sr_ladder(tail if len(tail) >= 5 else norm, cn_sym, tf, digits=digits, fallback_sr=daily_sr)
     return {
         "symbol": cn_sym,
         "tf": tf,
@@ -1030,7 +1032,7 @@ def _build_cn_intraday_payload(
         },
         "has_options": False,
         "options_wall": None,
-        "sr_ladder": daily_sr,
+        "sr_ladder": tf_sr,
         "bars": bars_out,
     }
 
@@ -1143,6 +1145,7 @@ def _build_kr_perp_intraday_payload(
                 "checkup": {"good": [], "bad": []},
             })
 
+    tf_sr = _compute_intraday_sr_ladder(tail if len(tail) >= 5 else norm, sym, tf, digits=2, fallback_sr=daily_sr)
     return {
         "symbol": sym,
         "tf": tf,
@@ -1163,7 +1166,7 @@ def _build_kr_perp_intraday_payload(
             "rs_rating": 50,
         },
         "options_wall": None,
-        "sr_ladder": daily_sr,
+        "sr_ladder": tf_sr,
         "bars": bars_out,
     }
 
@@ -1248,16 +1251,18 @@ def _apply_crypto_decimals_overlay(payload: Dict[str, Any], df: "pd.DataFrame", 
             b.update(ov)
 
 
-def _compute_crypto_sr_ladder_precise(df: "pd.DataFrame", sym: str, digits: int) -> Optional[Dict[str, Any]]:
+def _compute_crypto_sr_ladder_precise(
+    df: "pd.DataFrame", sym: str, digits: int, tf: str = "1d"
+) -> Optional[Dict[str, Any]]:
     from zenoview_v2_engine import compute_sr_ladder
 
     if digits <= 3:
-        return compute_sr_ladder(df, symbol=sym)
+        return compute_sr_ladder(df, symbol=sym, tf=tf)
     scaled = df.copy()
     for col in ("open", "high", "low", "close", "Open", "High", "Low", "Close"):
         if col in scaled.columns:
             scaled[col] = scaled[col].astype(float) * 100.0
-    sr = compute_sr_ladder(scaled, symbol=sym)
+    sr = compute_sr_ladder(scaled, symbol=sym, tf=tf)
     if not isinstance(sr, dict):
         return None
     out = dict(sr)
@@ -1268,6 +1273,24 @@ def _compute_crypto_sr_ladder_precise(df: "pd.DataFrame", sym: str, digits: int)
     if isinstance(hz, list) and len(hz) == 2:
         out["hunt_zone"] = [round(float(hz[0]) / 100.0, digits), round(float(hz[1]) / 100.0, digits)]
     return out
+
+
+def _compute_intraday_sr_ladder(
+    df: "pd.DataFrame",
+    sym: str,
+    tf: str,
+    digits: int = 2,
+    fallback_sr: Optional[Dict[str, Any]] = None,
+) -> Optional[Dict[str, Any]]:
+    sr = _compute_crypto_sr_ladder_precise(df, sym, digits, tf=tf)
+    if isinstance(sr, dict) and digits == 3:
+        for k in ("r2", "r1", "s1", "s2", "sl", "poc", "anchor_close"):
+            if isinstance(sr.get(k), (int, float)):
+                sr[k] = round(float(sr[k]), 3)
+        hz = sr.get("hunt_zone")
+        if isinstance(hz, list) and len(hz) == 2:
+            sr["hunt_zone"] = [round(float(hz[0]), 3), round(float(hz[1]), 3)]
+    return sr if sr is not None else fallback_sr
 
 
 def _binance_spot_get_json(path_and_query: str, timeout: float = 5.0) -> Any:
@@ -1449,6 +1472,7 @@ def _build_crypto_intraday_payload(
             })
 
     d_name = CRYPTO_DISPLAY_NAMES.get(sym, sym)
+    tf_sr = _compute_intraday_sr_ladder(tail if len(tail) >= 5 else norm, sym, tf, digits=digits, fallback_sr=daily_sr)
     return {
         "symbol": sym,
         "tf": tf,
@@ -1472,7 +1496,7 @@ def _build_crypto_intraday_payload(
         },
         "has_options": False,
         "options_wall": None,
-        "sr_ladder": daily_sr,
+        "sr_ladder": tf_sr,
         "bars": bars_out,
     }
 
@@ -2420,7 +2444,7 @@ class OnDemandCacheEngine:
                 df,
                 meta=merged_meta,
                 spy_close=spy_close,
-                sr_ladder=daily_sr,
+                sr_ladder=daily_sr if tf == "1w" else None,
                 extended=eff_extended,
             )
             if sym_crypto and isinstance(payload.get("meta"), dict):

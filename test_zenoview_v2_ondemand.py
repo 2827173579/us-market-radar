@@ -1491,3 +1491,82 @@ def test_prepost_bad_tick_despiker_cleans_isolated_spike_preserves_news_and_rth(
     b_rth = by_time["2026-12-15 09:31"]
     assert b_rth["low"] == 419.0
     assert b_rth["close"] == 419.5
+
+
+def test_intraday_sr_ladder_is_per_timeframe_not_overwritten_by_daily(tmp_path):
+    import math
+
+    idx_1d = pd.date_range("2026-06-01", periods=140, freq="B", tz="America/New_York")
+    df_1d = pd.DataFrame(
+        {
+            "Open": [700.0 + (i % 25) * 4.0 for i in range(140)],
+            "High": [712.0 + (i % 25) * 4.5 for i in range(140)],
+            "Low": [690.0 + (i % 25) * 3.5 for i in range(140)],
+            "Close": [705.0 + (i % 25) * 4.0 for i in range(140)],
+            "Volume": [25_000_000 for _ in range(140)],
+        },
+        index=idx_1d,
+    )
+    # Keep last close around 766.0 while daily range spans 690..820
+    df_1d.iloc[-1, df_1d.columns.get_loc("Close")] = 766.0
+
+    idx_1m = pd.date_range("2026-12-15 09:30", periods=180, freq="1min", tz="America/New_York")
+    df_1m = pd.DataFrame(
+        {
+            "Open": [761.0 + math.sin(i * 0.25) * 3.5 for i in range(180)],
+            "High": [762.0 + math.sin(i * 0.25) * 3.8 + 0.6 for i in range(180)],
+            "Low": [760.0 + math.sin(i * 0.25) * 3.8 - 0.6 for i in range(180)],
+            "Close": [761.2 + math.sin(i * 0.25) * 3.5 for i in range(180)],
+            "Volume": [180_000 for _ in range(180)],
+        },
+        index=idx_1m,
+    )
+    df_1m.iloc[-1, df_1m.columns.get_loc("Close")] = 763.0
+
+    idx_5m = pd.date_range("2026-12-12 09:30", periods=120, freq="5min", tz="America/New_York")
+    df_5m = pd.DataFrame(
+        {
+            "Open": [758.0 + math.sin(i * 0.20) * 6.5 for i in range(120)],
+            "High": [759.5 + math.sin(i * 0.20) * 7.0 + 1.0 for i in range(120)],
+            "Low": [756.5 + math.sin(i * 0.20) * 7.0 - 1.0 for i in range(120)],
+            "Close": [758.2 + math.sin(i * 0.20) * 6.5 for i in range(120)],
+            "Volume": [450_000 for _ in range(120)],
+        },
+        index=idx_5m,
+    )
+    df_5m.iloc[-1, df_5m.columns.get_loc("Close")] = 763.0
+
+    def fake_fetcher(sym, tf, extended=False):
+        if tf == "1d":
+            return df_1d, None
+        if tf == "1m":
+            return df_1m, None
+        if tf == "5m":
+            return df_5m, None
+        raise AssertionError(f"unexpected tf={tf}")
+
+    engine = OnDemandCacheEngine(cache_dir=str(tmp_path), chart_fetcher=fake_fetcher)
+    # 1. Warm 1d cache first (populates _sr_ladder_cache["MU"] with wide daily R1/S1)
+    st_1d, b_1d = engine.get_chart_bytes("MU", "1d")
+    assert st_1d == 200
+    sr_1d = json.loads(b_1d.decode("utf-8"))["sr_ladder"]
+    assert sr_1d["tf"] == "1d"
+
+    # 2. Intraday 1m and 5m must compute their own tight timeframe S/R rather than reusing daily cache
+    st_1m, b_1m = engine.get_chart_bytes("MU", "1m", extended=True)
+    st_5m, b_5m = engine.get_chart_bytes("MU", "5m", extended=True)
+    assert st_1m == 200 and st_5m == 200
+    doc_1m = json.loads(b_1m.decode("utf-8"))
+    doc_5m = json.loads(b_5m.decode("utf-8"))
+    sr_1m = doc_1m["sr_ladder"]
+    sr_5m = doc_5m["sr_ladder"]
+
+    assert sr_1m["tf"] == "1m"
+    assert sr_5m["tf"] == "5m"
+    c_1m = doc_1m["bars"][-1]["close"]
+    c_5m = doc_5m["bars"][-1]["close"]
+    assert sr_1m["r2"] > sr_1m["r1"] > c_1m > sr_1m["s1"] > sr_1m["s2"] > 0
+    assert sr_5m["r2"] > sr_5m["r1"] > c_5m > sr_5m["s1"] > sr_5m["s2"] > 0
+    assert sr_1m["buffer_pct"] < sr_1d["buffer_pct"]
+    assert (sr_1m["r1"] - sr_1m["s1"]) < (sr_1d["r1"] - sr_1d["s1"])
+    assert sr_1m != sr_5m and sr_1m != sr_1d

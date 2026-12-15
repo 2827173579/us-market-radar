@@ -99,11 +99,94 @@ def _cluster_sr_candidates(
     return reps
 
 
-def compute_sr_ladder(raw_df: pd.DataFrame, symbol: str = "") -> Optional[Dict[str, Any]]:
+def _sr_tf_params(symbol: str, tf: str = "1d") -> Dict[str, Any]:
+    """按资产波动分档与 K 线周期返回撑压天梯聚类与 SL 止损约束参数。"""
+    base = _sr_tier_params(symbol)
+    tf_norm = str(tf or "1d").strip().lower() or "1d"
+    if tf_norm in ("1d", "1w"):
+        return {
+            **base,
+            "tf": tf_norm,
+            "tol_min_pct": 0.010,
+            "tol_max_pct": 0.020,
+            "near_floor_pct": 0.008,
+            "fallback_r1_pct": 0.020,
+            "sl_hunt_pad": 0.003,
+            "round_pad_pct": 0.010,
+        }
+    if tf_norm == "1m":
+        return {
+            **base,
+            "tf": tf_norm,
+            "tol_min_pct": 0.0012,
+            "tol_max_pct": 0.0045,
+            "near_floor_pct": 0.0010,
+            "fallback_r1_pct": 0.0035,
+            "min_r2_gap_pct": 0.0035,
+            "r2_atr_cap": 6.5,
+            "r2_r1_cap_mult": 1.025,
+            "buffer_pct": round(max(0.08, base["buffer_pct"] * 0.22), 2),
+            "sl_min_pct": 0.0020,
+            "sl_max_pct": 0.0080,
+            "sl_hunt_pad": 0.0008,
+            "round_pad_pct": 0.0015,
+        }
+    if tf_norm == "5m":
+        return {
+            **base,
+            "tf": tf_norm,
+            "tol_min_pct": 0.0020,
+            "tol_max_pct": 0.0070,
+            "near_floor_pct": 0.0018,
+            "fallback_r1_pct": 0.0060,
+            "min_r2_gap_pct": 0.0060,
+            "r2_atr_cap": 6.0,
+            "r2_r1_cap_mult": 1.045,
+            "buffer_pct": round(max(0.12, base["buffer_pct"] * 0.35), 2),
+            "sl_min_pct": 0.0035,
+            "sl_max_pct": 0.0150,
+            "sl_hunt_pad": 0.0012,
+            "round_pad_pct": 0.0025,
+        }
+    if tf_norm in ("15m", "30m"):
+        return {
+            **base,
+            "tf": tf_norm,
+            "tol_min_pct": 0.0035,
+            "tol_max_pct": 0.0100,
+            "near_floor_pct": 0.0030,
+            "fallback_r1_pct": 0.0090,
+            "min_r2_gap_pct": 0.0100,
+            "r2_atr_cap": 5.5,
+            "r2_r1_cap_mult": 1.065,
+            "buffer_pct": round(max(0.18, base["buffer_pct"] * 0.50), 2),
+            "sl_min_pct": 0.0055,
+            "sl_max_pct": 0.0220,
+            "sl_hunt_pad": 0.0015,
+            "round_pad_pct": 0.0040,
+        }
+    return {
+        **base,
+        "tf": tf_norm,
+        "tol_min_pct": 0.0060,
+        "tol_max_pct": 0.0150,
+        "near_floor_pct": 0.0050,
+        "fallback_r1_pct": 0.0140,
+        "min_r2_gap_pct": max(0.014, base["min_r2_gap_pct"] * 0.65),
+        "r2_r1_cap_mult": 1.0 + (base["r2_r1_cap_mult"] - 1.0) * 0.70,
+        "buffer_pct": round(max(0.25, base["buffer_pct"] * 0.70), 2),
+        "sl_min_pct": base["sl_min_pct"] * 0.65,
+        "sl_max_pct": base["sl_max_pct"] * 0.70,
+        "sl_hunt_pad": 0.0020,
+        "round_pad_pct": 0.0060,
+    }
+
+
+def compute_sr_ladder(raw_df: pd.DataFrame, symbol: str = "", tf: str = "1d") -> Optional[Dict[str, Any]]:
     """
-    纯白盒撑压天梯计算模块（聚类分层版）：综合 20D/60D/120D 波段高低点、局部拐点、
-    60 日成交密集区 (Volume Profile POC / HVN) 与 EMA 均线，同侧近点聚类避免压力/支撑挤成一团，
-    R1/R2 强弱分层拉开间距，SL 实用锚定 S1 猎杀区下沿下方。
+    纯白盒撑压天梯计算模块（聚类分层版）：综合 20/60/120 根波段高低点、局部拐点、
+    60 根成交密集区 (Volume Profile POC / HVN) 与 EMA 均线，并按周期 (1m/5m/15m/65m/4h/1d/1w) 缩放间距，
+    同侧近点聚类避免压力/支撑挤成一团，R1/R2 强弱分层拉开间距，SL 实用锚定 S1 猎杀区下沿下方。
     """
     df = _normalize_ohlcv_df(raw_df)
     if len(df) < 5:
@@ -120,8 +203,9 @@ def compute_sr_ladder(raw_df: pd.DataFrame, symbol: str = "") -> Optional[Dict[s
 
     digits = 3 if close < 10 else 2
     step = round(10.0 ** (-digits), digits)
-    params = _sr_tier_params(symbol)
-    buffer_pct = params["buffer_pct"]
+    params = _sr_tf_params(symbol, tf=tf)
+    tf_norm = str(params["tf"])
+    buffer_pct = float(params["buffer_pct"])
 
     prev_close_s = close_s.shift(1).fillna(open_s)
     tr_s = pd.concat(
@@ -135,9 +219,9 @@ def compute_sr_ladder(raw_df: pd.DataFrame, symbol: str = "") -> Optional[Dict[s
     atr14_raw = float(tr_s.tail(14).mean()) if len(tr_s) > 0 else 0.0
     atr14 = atr14_raw if (math.isfinite(atr14_raw) and atr14_raw > 0) else max(close * 0.025, 0.05)
 
-    cluster_tol = min(max(0.65 * atr14, close * 0.010), close * 0.020)
+    cluster_tol = min(max(0.65 * atr14, close * params["tol_min_pct"]), close * params["tol_max_pct"])
     cluster_tol = max(cluster_tol, step * 2.0)
-    near_floor = max(0.35 * atr14, close * 0.008, step * 2.0)
+    near_floor = max(0.35 * atr14, close * params["near_floor_pct"], step * 2.0)
 
     # 1. 近 60 日 Volume Profile (POC & Top-3 HVN)
     tail60 = df.tail(min(60, len(df)))
@@ -200,7 +284,7 @@ def compute_sr_ladder(raw_df: pd.DataFrame, symbol: str = "") -> Optional[Dict[s
     if res_clusters:
         r1_val = res_clusters[0][0]
     else:
-        r1_val = close + max(atr14 * 1.15, close * 0.020)
+        r1_val = close + max(atr14 * 1.15, close * params["fallback_r1_pct"])
 
     r2_min_tier1 = r1_val + max(1.0 * atr14, r1_val * params["min_r2_gap_pct"])
     r2_min_tier2 = r1_val + max(1.5 * atr14, r1_val * params["min_r2_gap_pct"])
@@ -224,7 +308,7 @@ def compute_sr_ladder(raw_df: pd.DataFrame, symbol: str = "") -> Optional[Dict[s
     if sup_clusters:
         s1_val = sup_clusters[0][0]
     else:
-        s1_val = max(close * 0.5, close - max(atr14 * 1.15, close * 0.020))
+        s1_val = max(close * 0.5, close - max(atr14 * 1.15, close * params["fallback_r1_pct"]))
 
     s2_max_tier1 = s1_val - max(1.0 * atr14, s1_val * params["min_r2_gap_pct"])
     s2_max_tier2 = s1_val - max(1.5 * atr14, s1_val * params["min_r2_gap_pct"])
@@ -246,11 +330,11 @@ def compute_sr_ladder(raw_df: pd.DataFrame, symbol: str = "") -> Optional[Dict[s
 
     # 5. 四舍五入后强保证 R2 > R1 > anchor_close > S1 > S2 > 0
     if r1 <= anchor_close:
-        r1 = round(anchor_close + max(step * 2.0, anchor_close * 0.01), digits)
+        r1 = round(anchor_close + max(step * 2.0, anchor_close * params["round_pad_pct"]), digits)
     if r2 <= r1:
         r2 = round(r1 + max(step * 2.0, r1 * params["min_r2_gap_pct"]), digits)
     if s1 >= anchor_close:
-        s1 = round(max(step * 4.0, anchor_close - max(step * 2.0, anchor_close * 0.01)), digits)
+        s1 = round(max(step * 4.0, anchor_close - max(step * 2.0, anchor_close * params["round_pad_pct"])), digits)
     if s2 >= s1:
         s2 = round(max(step * 2.0, s1 - max(step * 2.0, s1 * params["min_r2_gap_pct"])), digits)
 
@@ -262,9 +346,10 @@ def compute_sr_ladder(raw_df: pd.DataFrame, symbol: str = "") -> Optional[Dict[s
     sl_dist = min(max(0.9 * atr14, s1 * params["sl_min_pct"]), s1 * params["sl_max_pct"])
     sl = round(max(step, s1 - sl_dist), digits)
     if sl >= hunt_low:
-        sl = round(max(step, hunt_low - max(step, s1 * 0.003)), digits)
+        sl = round(max(step, hunt_low - max(step, s1 * params["sl_hunt_pad"])), digits)
 
     return {
+        "tf": tf_norm,
         "r2": _clean_float(r2, digits),
         "r1": _clean_float(r1, digits),
         "s1": _clean_float(s1, digits),
@@ -2095,7 +2180,8 @@ def build_chart_payload_v2(
     # 分时图铁律（1m / 5m / 15m / 65m / 4h）：严禁输出日线信号、健康三线或体检结果
     norm = _normalize_ohlcv_df(df)
     aligned = _resample_intraday_eth(norm, tf_norm) if extended else _resample_intraday_rth(norm, tf_norm)
-    eff_sr = sr_ladder if sr_ladder is not None else compute_sr_ladder(norm, symbol=sym_upper)
+    sr_src = aligned if len(aligned) >= 5 else norm
+    eff_sr = sr_ladder if sr_ladder is not None else compute_sr_ladder(sr_src, symbol=sym_upper, tf=tf_norm)
     bars_intraday: List[Dict[str, Any]] = []
     vwap_val: Optional[float] = None
     pdh_val: Optional[float] = None
