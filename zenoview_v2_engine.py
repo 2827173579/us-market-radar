@@ -1614,6 +1614,135 @@ def _resample_daily_to_weekly(norm: pd.DataFrame) -> pd.DataFrame:
     return agg[["open", "high", "low", "close", "volume"]].sort_index()
 
 
+def _compute_ipo_short_window_checkup(
+    idx: int,
+    opens_arr: np.ndarray,
+    highs_arr: np.ndarray,
+    lows_arr: np.ndarray,
+    closes_arr: np.ndarray,
+    vols_arr: np.ndarray,
+    dvols_arr: np.ndarray,
+    ema10_arr: np.ndarray,
+    ema20_arr: np.ndarray,
+    atr_arr: np.ndarray,
+) -> Dict[str, Any]:
+    """
+    次新股（上市 5~24 个交易日）纯因果短周期逐日体检：
+    仅依赖 [:idx] 与 10/20 日均线、短周期量价基准、上市高低与 K 线形态，严格跳过 50/200 日线规则。
+    """
+    if idx <= 0:
+        return {"good": [], "bad": [], "pocket_pivot": False}
+
+    close = float(closes_arr[idx])
+    open_v = float(opens_arr[idx])
+    high = float(highs_arr[idx])
+    low = float(lows_arr[idx])
+    vol = float(vols_arr[idx])
+    dvol = float(dvols_arr[idx])
+    prev_close = float(closes_arr[idx - 1])
+    prev_high = float(highs_arr[idx - 1])
+    prev_low = float(lows_arr[idx - 1])
+
+    bar_range = max(high - low, 1e-6)
+    close_pos = (close - low) / bar_range
+    ret_1d_pct = ((close / prev_close) - 1.0) * 100.0 if prev_close > 0 else 0.0
+
+    e10 = float(ema10_arr[idx])
+    e20 = float(ema20_arr[idx])
+    prev_e10 = float(ema10_arr[idx - 1])
+    prev_e20 = float(ema20_arr[idx - 1])
+    atr = float(atr_arr[idx]) if atr_arr[idx] > 0 else max(close * 0.02, 1e-6)
+    prev_atr = float(atr_arr[idx - 1]) if atr_arr[idx - 1] > 0 else atr
+
+    rvol_short = 1.0
+    dvol_ratio_short = 1.0
+    has_vol_baseline = False
+    if idx >= 3:
+        base_vols = vols_arr[max(1, idx - 10) : idx]
+        base_dvols = dvols_arr[max(1, idx - 10) : idx]
+        if len(base_vols) >= 2:
+            has_vol_baseline = True
+            mean_vol = float(np.mean(base_vols))
+            mean_dvol = float(np.mean(base_dvols))
+            rvol_short = (vol / mean_vol) if mean_vol > 0 else 1.0
+            dvol_ratio_short = (dvol / mean_dvol) if mean_dvol > 0 else 1.0
+
+    good: List[str] = []
+    bad: List[str] = []
+
+    # 1. 10/20 日均线事件（严格首次上穿/下破）
+    if idx >= 3:
+        if close > e10 and prev_close <= prev_e10:
+            good.append("收盘重回 10 日线")
+        elif close < e10 and prev_close >= prev_e10:
+            bad.append("收盘跌破 10 日线")
+
+    if idx >= 5:
+        if close > e20 and prev_close <= prev_e20:
+            good.append("站上 20 日线")
+        elif close < e20 and prev_close >= prev_e20:
+            bad.append("跌破 20 日线")
+
+        if (close > e10 > e20) and not (prev_close > prev_e10 > prev_e20):
+            good.append("短期均线多头排列 (10>20)")
+
+        # 2. 上市以来新高 / 新低（仅看 [:idx]）
+        prev_ipo_high = float(np.max(highs_arr[:idx]))
+        prev_ipo_low = float(np.min(lows_arr[:idx]))
+        if close > prev_ipo_high and prev_close <= prev_ipo_high:
+            good.append("收盘创上市新高")
+        if close < prev_ipo_low and prev_close >= prev_ipo_low:
+            bad.append("收盘创上市新低")
+
+    # 3. 短周期量价异动
+    if idx >= 3 and has_vol_baseline:
+        if max(rvol_short, dvol_ratio_short) >= 1.45 and close > prev_close and close >= open_v:
+            good.append(f"放量上攻 ({rvol_short:.1f}x)")
+        elif max(rvol_short, dvol_ratio_short) >= 1.45 and close < prev_close and close <= open_v:
+            bad.append(f"放量下跌 ({rvol_short:.1f}x)")
+        elif dvol_ratio_short <= 0.60 and close >= prev_close * 0.992 and close > e10:
+            good.append("缩量地量企稳")
+
+    # 4. Pocket Pivot 口袋支点
+    pocket_pivot = False
+    if idx >= 5 and close > prev_close and close >= e10 and vol > 0:
+        win_start = max(1, idx - 10)
+        down_mask = closes_arr[win_start:idx] < closes_arr[win_start - 1 : idx - 1]
+        if np.any(down_mask):
+            max_down_vol = float(np.max(vols_arr[win_start:idx][down_mask]))
+            max_down_dvol = float(np.max(dvols_arr[win_start:idx][down_mask]))
+            if vol > max_down_vol or (dvol >= 1.10 * max_down_dvol and dvol_ratio_short >= 1.15):
+                pocket_pivot = True
+                good.append("满足 Pocket Pivot 口袋支点")
+
+    # 5. 单日强弱与 K 线形态
+    if ret_1d_pct >= 4.0 and close_pos >= 0.70:
+        good.append(f"单日强势拉升 (+{ret_1d_pct:.1f}%)")
+    elif ret_1d_pct <= -4.0 and close_pos <= 0.30:
+        bad.append(f"单日显著杀跌 ({ret_1d_pct:.1f}%)")
+
+    if low > prev_high * 1.002 and close > prev_close:
+        good.append("向上跳空未补")
+    if high < prev_low * 0.998:
+        bad.append("向下跳空未补")
+
+    if low < prev_low and high > prev_high and close > prev_close and close > open_v:
+        good.append("外包日强势反包")
+
+    if idx >= 3 and has_vol_baseline:
+        upper_wick = high - max(open_v, close)
+        if rvol_short >= 1.35 and (upper_wick / bar_range) >= 0.55 and close_pos <= 0.35 and close > e10:
+            bad.append("放量长上影滞涨")
+
+    if idx >= 5:
+        ext_atr = (close - e10) / atr if atr > 0 else 0.0
+        prev_ext_atr = (prev_close - prev_e10) / prev_atr if prev_atr > 0 else 0.0
+        if ext_atr >= 3.0 and prev_ext_atr < 3.0:
+            bad.append(f"距 10EMA 乖离偏高 (+{ext_atr:.1f} ATR)")
+
+    return {"good": good, "bad": bad, "pocket_pivot": pocket_pivot}
+
+
 def build_chart_payload_v2(
     symbol: str,
     tf: str,
@@ -1658,12 +1787,15 @@ def build_chart_payload_v2(
                 "bars": bars,
             }
 
-        # 次新股兜底（上市 1~24 个交易日）：照常输出已有的日 K / 均线 / 成交额与基础撑压，绝不黑屏，仅标记次新股不出失真信号
+        # 次新股兜底（上市 1~24 个交易日）：照常输出已有的日 K / 均线 / 成交额与基础撑压，
+        # 上市 >= 5 个交易日开启纯因果短周期逐日体检（跳过 50/200 日线规则），趋势买卖信号仍需满 25 日。
         norm_ipo = _normalize_ohlcv_df(df)
         ipo_bars: List[Dict[str, Any]] = []
         ipo_adr = 0.0
         eff_sr = sr_ladder
-        if len(norm_ipo) > 0:
+        ipo_days = int(len(norm_ipo))
+        ipo_short_enabled = ipo_days >= 5
+        if ipo_days > 0:
             c_s = norm_ipo["close"]
             o_s = norm_ipo["open"]
             h_s = norm_ipo["high"]
@@ -1671,44 +1803,89 @@ def build_chart_payload_v2(
             v_s = norm_ipo["volume"]
             ema10_s = c_s.ewm(span=10, adjust=False).mean()
             ema20_s = c_s.ewm(span=20, adjust=False).mean()
+            prev_c_s = c_s.shift(1).fillna(o_s)
+            tr_s = pd.concat(
+                [
+                    (h_s - l_s).abs(),
+                    (h_s - prev_c_s).abs(),
+                    (l_s - prev_c_s).abs(),
+                ],
+                axis=1,
+            ).max(axis=1)
+            atr14_s = tr_s.rolling(14, min_periods=1).mean()
             dvol_s = c_s * v_s
             dvol_ma20_s = dvol_s.rolling(20, min_periods=1).mean()
             ipo_adr = _clean_float((((h_s - l_s) / c_s.replace(0, np.nan)).fillna(0.0) * 100.0).mean(), 2)
             eff_sr = sr_ladder if sr_ladder is not None else compute_sr_ladder(norm_ipo, symbol=sym_upper)
-            for idx in range(len(norm_ipo)):
-                c_v = float(c_s.iloc[idx])
-                o_v = float(o_s.iloc[idx])
-                v_v = float(v_s.iloc[idx])
-                dv_v = c_v * v_v
-                prv_c = float(c_s.iloc[idx - 1]) if idx > 0 else o_v
+
+            opens_arr = o_s.to_numpy(dtype=np.float64)
+            highs_arr = h_s.to_numpy(dtype=np.float64)
+            lows_arr = l_s.to_numpy(dtype=np.float64)
+            closes_arr = c_s.to_numpy(dtype=np.float64)
+            vols_arr = v_s.to_numpy(dtype=np.float64)
+            dvols_arr = dvol_s.to_numpy(dtype=np.float64)
+            ema10_arr = ema10_s.to_numpy(dtype=np.float64)
+            ema20_arr = ema20_s.to_numpy(dtype=np.float64)
+            atr14_arr = atr14_s.to_numpy(dtype=np.float64)
+
+            for idx in range(ipo_days):
+                c_v = float(closes_arr[idx])
+                o_v = float(opens_arr[idx])
+                v_v = float(vols_arr[idx])
+                dv_v = float(dvols_arr[idx])
+                prv_c = float(closes_arr[idx - 1]) if idx > 0 else o_v
                 vc, vt = _classify_volume_bar(c_v, o_v, prv_c, dv_v, float(dvol_ma20_s.iloc[idx]))
+                if ipo_short_enabled:
+                    chk_res = _compute_ipo_short_window_checkup(
+                        idx=idx,
+                        opens_arr=opens_arr,
+                        highs_arr=highs_arr,
+                        lows_arr=lows_arr,
+                        closes_arr=closes_arr,
+                        vols_arr=vols_arr,
+                        dvols_arr=dvols_arr,
+                        ema10_arr=ema10_arr,
+                        ema20_arr=ema20_arr,
+                        atr_arr=atr14_arr,
+                    )
+                    chk_payload = {"good": chk_res["good"], "bad": chk_res["bad"]}
+                    is_pp = bool(chk_res["pocket_pivot"])
+                else:
+                    chk_payload = {"good": [], "bad": []}
+                    is_pp = False
                 ipo_bars.append(
                     {
                         "time": norm_ipo.index[idx].strftime("%Y-%m-%d"),
                         "open": _clean_float(o_v, 2),
-                        "high": _clean_float(h_s.iloc[idx], 2),
-                        "low": _clean_float(l_s.iloc[idx], 2),
+                        "high": _clean_float(highs_arr[idx], 2),
+                        "low": _clean_float(lows_arr[idx], 2),
                         "close": _clean_float(c_v, 2),
                         "volume": int(round(v_v)),
                         "dollar_vol": _clean_float(dv_v, 0),
                         "vol_color": vc,
                         "vol_tier": vt,
-                        "ema10": _clean_float(ema10_s.iloc[idx], 2),
-                        "ema20": _clean_float(ema20_s.iloc[idx], 2),
+                        "ema10": _clean_float(ema10_arr[idx], 2),
+                        "ema20": _clean_float(ema20_arr[idx], 2),
                         "signal": None,
-                        "pocket_pivot": False,
-                        "checkup": {"good": [], "bad": []},
+                        "pocket_pivot": is_pp,
+                        "checkup": chk_payload,
                     }
                 )
         return {
             "symbol": sym_upper,
             "tf": "1d",
             "signal_daily_only": False,
-            "ipo_limited": len(norm_ipo) > 0,
+            "ipo_limited": ipo_days > 0,
+            "ipo_trading_days": ipo_days,
+            "checkup_mode": "ipo_short" if ipo_short_enabled else "ipo_wait",
             "signal_notice": (
-                f"次新股仅上市 {len(norm_ipo)} 个交易日，趋势与买卖信号积累中"
-                if len(norm_ipo) > 0
-                else ""
+                f"次新股仅上市 {ipo_days} 个交易日，已开启短周期体检（跳过 50/200 日线），满 25 日开启趋势买卖信号"
+                if ipo_short_enabled
+                else (
+                    f"次新股仅上市 {ipo_days} 个交易日，满 5 日开启短周期体检、满 25 日开启趋势买卖信号"
+                    if ipo_days > 0
+                    else ""
+                )
             ),
             "meta": {
                 "name": meta.get("name") or sym_upper,

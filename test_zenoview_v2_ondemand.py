@@ -1271,3 +1271,102 @@ def test_crypto_spot_validation_klines_precision_and_options_shortcircuit() -> N
         with patch("zenoview_ondemand_cache._binance_spot_get_json", side_effect=mock_fallback):
             q_zec = _fetch_binance_spot_quote("ZEC-USD")
         assert q_zec["symbol"] == "ZEC-USD" and q_zec["p"] == 42.35 and q_zec["source"] == "BINANCE_SPOT"
+
+
+def test_new_ipo_under_25_bars_renders_daily_chart_and_signal_date() -> None:
+    from zenoview_v2_engine import build_chart_payload_v2, compute_daily_indicators
+
+    # 1. 次新股（仅 16 个交易日，类似 ANT）：日 K 必须正常渲染，禁止返回空 bars=[]
+    dates_16 = pd.bdate_range("2026-11-20", periods=16)
+    closes_16 = np.linspace(102.0, 121.64, 16)
+    df_ipo = pd.DataFrame(
+        {
+            "Open": closes_16 - 1.2,
+            "High": closes_16 + 2.4,
+            "Low": closes_16 - 2.1,
+            "Close": closes_16,
+            "Volume": np.full(16, 4_500_000.0),
+        },
+        index=dates_16,
+    )
+    payload_ipo = build_chart_payload_v2("ANT", "1d", df_ipo, meta={"name": "Anthropic, PBC"})
+    assert payload_ipo["ipo_limited"] is True
+    assert len(payload_ipo["bars"]) == 16
+    assert all(b["signal"] is None for b in payload_ipo["bars"])
+    assert payload_ipo["bars"][-1]["ema10"] is not None
+    assert payload_ipo["sr_ladder"] is not None
+    assert payload_ipo["meta"]["adr_20"] > 0
+
+    # 2. 成熟标的（60 日）：应返回 last_bar_date，若有 signal 则必带 signal_date
+    df_mature = _sample_daily_df(60)
+    ind = compute_daily_indicators(df_mature, include_bars=False, symbol="NVDA")
+    assert ind is not None
+    assert ind["last_bar_date"] == df_mature.index[-1].strftime("%Y-%m-%d")
+    if ind["signal"]:
+        assert ind["signal_date"] == ind["last_bar_date"]
+    else:
+        assert ind["signal_date"] is None
+
+
+def test_new_ipo_short_window_checkup_causal_and_no_50_200_rules() -> None:
+    from zenoview_v2_engine import build_chart_payload_v2
+
+    # 构造 17 日次新股行情（贴近 ANT：首日高换手、随后回落至均线下方、再放量站上 10/20 日线并创上市新高）
+    dates_17 = pd.bdate_range("2026-11-19", periods=17)
+    closes_17 = np.array(
+        [
+            110.0, 91.0, 92.0, 82.0, 79.0, 88.0, 102.0, 104.0, 106.0,
+            118.0, 125.0, 117.0, 114.0, 117.0, 118.5, 121.0, 126.5,
+        ],
+        dtype=float,
+    )
+    opens_17 = closes_17 - np.array([2.0, 4.0, -1.0, 3.0, 2.0, -5.0, -6.0, -1.5, -1.0, -5.0, -3.0, 3.0, 2.0, -1.5, -1.0, -2.0, -3.5])
+    highs_17 = np.maximum(opens_17, closes_17) + 2.0
+    lows_17 = np.minimum(opens_17, closes_17) - 1.8
+    vols_17 = np.array(
+        [
+            8_000_000, 2_500_000, 1_900_000, 1_700_000, 1_600_000,
+            2_100_000, 2_800_000, 1_800_000, 1_650_000, 3_600_000,
+            3_900_000, 1_800_000, 1_200_000, 1_500_000, 1_400_000,
+            1_900_000, 4_200_000,
+        ],
+        dtype=float,
+    )
+    df_17 = pd.DataFrame(
+        {
+            "Open": opens_17,
+            "High": highs_17,
+            "Low": lows_17,
+            "Close": closes_17,
+            "Volume": vols_17,
+        },
+        index=dates_17,
+    )
+
+    payload_17 = build_chart_payload_v2("ANT", "1d", df_17, meta={"name": "Anthropic, PBC"})
+    assert payload_17["ipo_limited"] is True
+    assert payload_17["ipo_trading_days"] == 17
+    assert payload_17["checkup_mode"] == "ipo_short"
+    assert all(b["signal"] is None for b in payload_17["bars"])
+    assert payload_17["bars"][0]["checkup"] == {"good": [], "bad": []}
+
+    all_events = [
+        evt
+        for b in payload_17["bars"]
+        for evt in (b["checkup"]["good"] + b["checkup"]["bad"])
+    ]
+    assert len(all_events) > 0
+    assert all("50 日" not in evt and "200 日" not in evt for evt in all_events)
+
+    # 严格因果检验：截断至前 12 日的结果必须与 17 日前 12 根 K 线的体检完全一致
+    payload_12 = build_chart_payload_v2("ANT", "1d", df_17.iloc[:12], meta={"name": "Anthropic, PBC"})
+    for idx in range(12):
+        assert payload_12["bars"][idx]["checkup"] == payload_17["bars"][idx]["checkup"]
+
+    # 不足 5 日的超新次新股：暂不开启短周期体检，保持空事件与 ipo_wait 模式
+    payload_3 = build_chart_payload_v2("ANT", "1d", df_17.iloc[:3], meta={"name": "Anthropic, PBC"})
+    assert payload_3["ipo_limited"] is True
+    assert payload_3["ipo_trading_days"] == 3
+    assert payload_3["checkup_mode"] == "ipo_wait"
+    assert all(b["checkup"] == {"good": [], "bad": []} for b in payload_3["bars"])
+    assert all(b["signal"] is None for b in payload_3["bars"])
