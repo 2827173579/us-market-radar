@@ -74,6 +74,156 @@ class TestBinanceKolMonitor(unittest.TestCase):
             r4 = bkm.poll_single_kol(None, kol_cfg, state, poll_interval=20)
             self.assertEqual(r4["pushed"], 0)
 
+    def test_04_qwer22_dual_scope_cold_start_and_shared_cache(self):
+        import json
+        import tempfile
+        import os
+
+        leaders_doc = {
+            "liuyuan_private": {
+                "name": "鎏渊（私域）",
+                "marginBalance": 353018.32,
+                "positions": [
+                    {"symbol": "BTCUSDT", "side": "SHORT", "quantity": "20", "entryPrice": "49688.09", "leverage": 69, "markPrice": "45400", "marginUsdt": 13160, "unrealizedPnl": 85761},
+                    {"symbol": "NVDAUSDT", "side": "LONG", "quantity": "7500", "entryPrice": "145.44", "leverage": 19, "markPrice": "123.89", "marginUsdt": 48905, "unrealizedPnl": -161625},
+                ],
+            },
+            "liuyuan": {
+                "name": "鎏渊",
+                "marginBalance": 824408.48,
+                "positions": [
+                    {"symbol": "BTCUSDT", "side": "SHORT", "quantity": "30", "entryPrice": "58220.94", "leverage": 49, "markPrice": "45400", "marginUsdt": 27748, "unrealizedPnl": 384628},
+                ],
+            },
+        }
+
+        sent = []
+        fetch_cnt = {"n": 0}
+
+        def fake_fetch(session, url=bkm.QWER22_LEADER_POSITIONS_URL, timeout=12):
+            fetch_cnt["n"] += 1
+            return leaders_doc
+
+        def fake_post(session, url, embed, username=None, **kwargs):
+            sent.append({"username": username, "embed": embed})
+            return True
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            cfg_path = os.path.join(tmpdir, "cfg.json")
+            state_path = os.path.join(tmpdir, "state.json")
+            with open(cfg_path, "w", encoding="utf-8") as f:
+                json.dump({
+                    "poll_interval_seconds": 20,
+                    "kols": [
+                        {"id": "liuyuan_private", "name": "鎏渊 · 私域", "source": "qwer22_positions", "leader_key": "liuyuan_private", "account_scope": "private", "webhook_url": "https://discord.com/api/webhooks/test/shared", "enabled": True},
+                        {"id": "liuyuan_public", "name": "鎏渊 · 公域", "source": "qwer22_positions", "leader_key": "liuyuan", "account_scope": "public", "webhook_url": "https://discord.com/api/webhooks/test/shared", "enabled": True},
+                    ],
+                }, f)
+
+            with patch.object(bkm, "fetch_qwer22_leaders", side_effect=fake_fetch), \
+                 patch.object(bkm, "post_discord_embed", side_effect=fake_post):
+                res = bkm.run_once(cfg_path, state_path, dry_run=False)
+                self.assertEqual(len(res), 2)
+                self.assertEqual(fetch_cnt["n"], 1)  # 同轮共享缓存仅请求 1 次
+                self.assertEqual(len(sent), 2)
+
+                priv_card = sent[0]
+                pub_card = sent[1]
+                self.assertIn("私域", priv_card["username"])
+                self.assertIn("🔒", priv_card["embed"]["title"])
+                self.assertIn("私域", priv_card["embed"]["author"]["name"])
+                self.assertIn("私域盘", priv_card["embed"]["footer"]["text"])
+
+                self.assertIn("公域", pub_card["username"])
+                self.assertIn("🌐", pub_card["embed"]["title"])
+                self.assertIn("公域", pub_card["embed"]["author"]["name"])
+                self.assertIn("公域盘", pub_card["embed"]["footer"]["text"])
+
+                # 第2轮仓位未变：0 推送
+                res2 = bkm.run_once(cfg_path, state_path, dry_run=False)
+                self.assertEqual([r["pushed"] for r in res2], [0, 0])
+
+    def test_05_qwer22_diff_open_add_reduce_close_and_empty_debounce(self):
+        state = {"schema_version": "binance-kol-v1", "kols": {}}
+        kol_cfg = {
+            "id": "liuyuan_private",
+            "name": "鎏渊 · 私域",
+            "source": "qwer22_positions",
+            "leader_key": "liuyuan_private",
+            "account_scope": "private",
+            "webhook_url": "https://discord.com/api/webhooks/test/shared",
+            "send_startup_card": True,
+        }
+        sent = []
+
+        def fake_post(session, url, embed, username=None, **kwargs):
+            sent.append({"username": username, "embed": embed})
+            return True
+
+        snap1 = {
+            "liuyuan_private": {
+                "marginBalance": 350000.0,
+                "positions": [
+                    {"symbol": "BTCUSDT", "side": "SHORT", "quantity": "20", "entryPrice": "50000", "leverage": 69, "markPrice": "46000", "marginUsdt": 13000, "unrealizedPnl": 80000},
+                    {"symbol": "ETHUSDT", "side": "SHORT", "quantity": "600", "entryPrice": "1500", "leverage": 69, "markPrice": "1400", "marginUsdt": 12000, "unrealizedPnl": 60000},
+                ],
+            }
+        }
+        # 变动：BTC 加仓 20->30, ETH 减仓 600->300, 新增 SOL LONG 500
+        snap2 = {
+            "liuyuan_private": {
+                "marginBalance": 360000.0,
+                "positions": [
+                    {"symbol": "BTCUSDT", "side": "SHORT", "quantity": "30", "entryPrice": "48666.66", "leverage": 69, "markPrice": "46000", "marginUsdt": 19500, "unrealizedPnl": 80000},
+                    {"symbol": "ETHUSDT", "side": "SHORT", "quantity": "300", "entryPrice": "1500", "leverage": 69, "markPrice": "1400", "marginUsdt": 6000, "unrealizedPnl": 30000},
+                    {"symbol": "SOLUSDT", "side": "LONG", "quantity": "500", "entryPrice": "60", "leverage": 20, "markPrice": "60", "marginUsdt": 1500, "unrealizedPnl": 0},
+                ],
+            }
+        }
+        # 瞬时抖动全空数组：第1轮不触发平仓；第2轮恢复则 0 误报
+        snap_empty = {"liuyuan_private": {"marginBalance": 360000.0, "positions": []}}
+        # 正常单个清仓 SOL
+        snap3 = {
+            "liuyuan_private": {
+                "marginBalance": 360000.0,
+                "positions": [
+                    {"symbol": "BTCUSDT", "side": "SHORT", "quantity": "30", "entryPrice": "48666.66", "leverage": 69, "markPrice": "46000", "marginUsdt": 19500, "unrealizedPnl": 80000},
+                    {"symbol": "ETHUSDT", "side": "SHORT", "quantity": "300", "entryPrice": "1500", "leverage": 69, "markPrice": "1400", "marginUsdt": 6000, "unrealizedPnl": 30000},
+                ],
+            }
+        }
+
+        with patch.object(bkm, "post_discord_embed", side_effect=fake_post):
+            with patch.object(bkm, "fetch_qwer22_leaders", return_value=snap1):
+                r1 = bkm.poll_single_kol(None, kol_cfg, state, poll_interval=20)
+                self.assertEqual(r1["pushed"], 1)
+
+            with patch.object(bkm, "fetch_qwer22_leaders", return_value=snap2):
+                r2 = bkm.poll_single_kol(None, kol_cfg, state, poll_interval=20)
+                self.assertEqual(r2["pushed"], 3)
+                titles = [x["embed"]["title"] for x in sent[-3:]]
+                self.assertTrue(any("加仓做空" in t and "BTCUSDT" in t for t in titles))
+                self.assertTrue(any("减仓平空" in t and "ETHUSDT" in t for t in titles))
+                self.assertTrue(any("新开多单" in t and "SOLUSDT" in t for t in titles))
+
+            # 全空抖动第1轮防抖拦截
+            with patch.object(bkm, "fetch_qwer22_leaders", return_value=snap_empty):
+                r_glitch = bkm.poll_single_kol(None, kol_cfg, state, poll_interval=20)
+                self.assertEqual(r_glitch["status"], "empty_confirm_pending")
+                self.assertEqual(r_glitch["pushed"], 0)
+
+            # 下轮恢复正常 0 误报
+            with patch.object(bkm, "fetch_qwer22_leaders", return_value=snap2):
+                r_recover = bkm.poll_single_kol(None, kol_cfg, state, poll_interval=20)
+                self.assertEqual(r_recover["pushed"], 0)
+
+            # 单个清仓 SOL 立即触发
+            with patch.object(bkm, "fetch_qwer22_leaders", return_value=snap3):
+                r3 = bkm.poll_single_kol(None, kol_cfg, state, poll_interval=20)
+                self.assertEqual(r3["pushed"], 1)
+                self.assertIn("全部平多", sent[-1]["embed"]["title"])
+                self.assertIn("SOLUSDT", sent[-1]["embed"]["title"])
+
 
 if __name__ == "__main__":
     unittest.main()

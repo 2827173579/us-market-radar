@@ -33,6 +33,8 @@ BINANCE_DETAIL_URL = "https://www.binance.com/bapi/futures/v1/friendly/future/co
 BINANCE_POSITIONS_URL = "https://www.binance.com/bapi/futures/v1/friendly/future/copy-trade/lead-data/positions"
 BINANCE_ORDER_HISTORY_URL = "https://www.binance.com/bapi/futures/v1/friendly/future/copy-trade/lead-portfolio/order-history"
 BINANCE_LEAD_PAGE_URL = "https://www.binance.com/zh-CN/copy-trading/lead-details/{portfolio_id}"
+QWER22_LEADER_POSITIONS_URL = "https://www.qwer22.com/api/ao-ying/leader-positions"
+QWER22_PAGE_URL = "https://www.qwer22.com/ao-ying"
 
 CST_TZ = timezone(timedelta(hours=8))
 KST_TZ = timezone(timedelta(hours=9))
@@ -268,6 +270,310 @@ def fetch_kol_order_history(
     return data.get("list") or []
 
 
+def fetch_qwer22_leaders(
+    session: requests.Session,
+    url: str = QWER22_LEADER_POSITIONS_URL,
+    timeout: int = 12,
+) -> Dict[str, Any]:
+    r = session.get(
+        url,
+        headers={
+            "User-Agent": DEFAULT_HEADERS["User-Agent"],
+            "Accept": "application/json",
+        },
+        timeout=timeout,
+    )
+    r.raise_for_status()
+    doc = r.json()
+    if not isinstance(doc, dict):
+        raise RuntimeError("qwer22 leader-positions response is not dict")
+    leaders = doc.get("leaders")
+    if not isinstance(leaders, dict):
+        raise RuntimeError("qwer22 response missing 'leaders' dict")
+    return leaders
+
+
+def normalize_qwer22_positions(raw_positions: List[Dict[str, Any]]) -> Dict[str, Dict[str, Any]]:
+    """标准化 qwer22 持仓列表为 {SYMBOL|SIDE: {...}} 快照字典。"""
+    out: Dict[str, Dict[str, Any]] = {}
+    for p in raw_positions or []:
+        if not isinstance(p, dict):
+            continue
+        sym = str(p.get("symbol") or "").strip().upper()
+        side = str(p.get("side") or "").strip().upper()
+        qty = abs(_safe_float(p.get("quantity"), 0.0))
+        if not sym or side not in ("LONG", "SHORT") or qty <= 1e-8:
+            continue
+        key = f"{sym}|{side}"
+        out[key] = {
+            "symbol": sym,
+            "side": side,
+            "quantity": qty,
+            "entryPrice": _safe_float(p.get("entryPrice"), 0.0),
+            "markPrice": _safe_float(p.get("markPrice"), 0.0),
+            "leverage": _safe_int(p.get("leverage"), 0),
+            "marginUsdt": _safe_float(p.get("marginUsdt"), 0.0),
+            "unrealizedPnl": _safe_float(p.get("unrealizedPnl"), 0.0),
+            "returnRate": _safe_float(p.get("returnRate"), 0.0),
+            "openedAt": str(p.get("openedAt") or ""),
+        }
+    return out
+
+
+def diff_position_snapshots(
+    prev_map: Dict[str, Dict[str, Any]],
+    curr_map: Dict[str, Dict[str, Any]],
+) -> List[Dict[str, Any]]:
+    """对比前后持仓快照，精准输出新开/加仓/减仓/清仓增量事件列表。"""
+    events: List[Dict[str, Any]] = []
+    for key in sorted(set(prev_map.keys()) | set(curr_map.keys())):
+        prev = prev_map.get(key)
+        curr = curr_map.get(key)
+
+        if prev is None and curr is not None:
+            sym = curr["symbol"]
+            side = curr["side"]
+            qty = curr["quantity"]
+            ref_px = curr["entryPrice"] or curr["markPrice"]
+            events.append({
+                "event_type": f"OPEN_{side}",
+                "symbol": sym,
+                "side": side,
+                "prev_qty": 0.0,
+                "curr_qty": qty,
+                "delta_qty": qty,
+                "ref_price": ref_px,
+                "avg_entry": curr["entryPrice"],
+                "mark_price": curr["markPrice"],
+                "notional_usd": qty * ref_px,
+                "leverage": curr["leverage"],
+                "margin_usdt": curr["marginUsdt"],
+                "est_pnl": None,
+                "curr_upnl": curr["unrealizedPnl"],
+            })
+            continue
+
+        if prev is not None and curr is None:
+            sym = prev["symbol"]
+            side = prev["side"]
+            qty = prev["quantity"]
+            ref_px = prev["markPrice"] or prev["entryPrice"]
+            events.append({
+                "event_type": f"CLOSE_{side}",
+                "symbol": sym,
+                "side": side,
+                "prev_qty": qty,
+                "curr_qty": 0.0,
+                "delta_qty": qty,
+                "ref_price": ref_px,
+                "avg_entry": prev["entryPrice"],
+                "mark_price": prev["markPrice"],
+                "notional_usd": qty * ref_px,
+                "leverage": prev["leverage"],
+                "margin_usdt": 0.0,
+                "est_pnl": prev["unrealizedPnl"],
+                "curr_upnl": 0.0,
+            })
+            continue
+
+        assert prev is not None and curr is not None
+        prev_q = _safe_float(prev.get("quantity"), 0.0)
+        curr_q = _safe_float(curr.get("quantity"), 0.0)
+        diff_q = curr_q - prev_q
+        if abs(diff_q) <= max(1e-6, prev_q * 0.001):
+            continue
+
+        sym = curr["symbol"]
+        side = curr["side"]
+        mark_px = curr["markPrice"] or prev["markPrice"] or curr["entryPrice"]
+        if diff_q > 0:
+            est_fill = 0.0
+            if curr["entryPrice"] > 0 and prev["entryPrice"] > 0:
+                cand = (curr_q * curr["entryPrice"] - prev_q * prev["entryPrice"]) / diff_q
+                anchor = mark_px or curr["entryPrice"]
+                if anchor > 0 and (0.5 * anchor <= cand <= 1.5 * anchor):
+                    est_fill = cand
+            ref_px = est_fill or mark_px or curr["entryPrice"]
+            events.append({
+                "event_type": f"ADD_{side}",
+                "symbol": sym,
+                "side": side,
+                "prev_qty": prev_q,
+                "curr_qty": curr_q,
+                "delta_qty": diff_q,
+                "ref_price": ref_px,
+                "avg_entry": curr["entryPrice"],
+                "mark_price": mark_px,
+                "notional_usd": diff_q * ref_px,
+                "leverage": curr["leverage"],
+                "margin_usdt": curr["marginUsdt"],
+                "est_pnl": None,
+                "curr_upnl": curr["unrealizedPnl"],
+            })
+        else:
+            reduce_q = abs(diff_q)
+            ratio = min(1.0, reduce_q / prev_q) if prev_q > 0 else 1.0
+            ref_px = mark_px or curr["entryPrice"] or prev["entryPrice"]
+            events.append({
+                "event_type": f"REDUCE_{side}",
+                "symbol": sym,
+                "side": side,
+                "prev_qty": prev_q,
+                "curr_qty": curr_q,
+                "delta_qty": reduce_q,
+                "ref_price": ref_px,
+                "avg_entry": curr["entryPrice"],
+                "mark_price": mark_px,
+                "notional_usd": reduce_q * ref_px,
+                "leverage": curr["leverage"],
+                "margin_usdt": curr["marginUsdt"],
+                "est_pnl": _safe_float(prev.get("unrealizedPnl"), 0.0) * ratio,
+                "curr_upnl": curr["unrealizedPnl"],
+            })
+    return events
+
+
+def _qwer22_scope_meta(kol_cfg: Dict[str, Any], leader_key: str) -> Dict[str, str]:
+    scope = str(kol_cfg.get("account_scope") or ("private" if "private" in leader_key else "public")).strip().lower()
+    is_priv = scope == "private"
+    icon = "🔒" if is_priv else "🌐"
+    tag = "私域盘" if is_priv else "公域盘"
+    short_tag = "私域" if is_priv else "公域"
+    kol_name = str(kol_cfg.get("name") or f"鎏渊 · {short_tag}").strip()
+    username = str(kol_cfg.get("username") or f"{icon} 鎏渊【{short_tag}】带单监控").strip()
+    return {
+        "scope": scope,
+        "icon": icon,
+        "tag": tag,
+        "short_tag": short_tag,
+        "kol_name": kol_name,
+        "author_name": f"{icon} {tag} · {kol_name}",
+        "username": username,
+    }
+
+
+def _classify_diff_event(event_type: str, est_pnl: Optional[float] = None) -> Dict[str, Any]:
+    pnl_v = _safe_float(est_pnl, 0.0)
+    close_color = 0x10B981 if pnl_v >= 0 else 0xEF4444
+    mapping = {
+        "OPEN_LONG": {"label": "新开多单", "emoji": "🟢", "color": 0x22C55E, "is_close": False},
+        "ADD_LONG": {"label": "加仓做多", "emoji": "🟢", "color": 0x16A34A, "is_close": False},
+        "REDUCE_LONG": {"label": "减仓平多", "emoji": "🟡", "color": 0xF59E0B, "is_close": True},
+        "CLOSE_LONG": {"label": "全部平多", "emoji": "🟡", "color": close_color, "is_close": True},
+        "OPEN_SHORT": {"label": "新开空单", "emoji": "🔴", "color": 0xEF4444, "is_close": False},
+        "ADD_SHORT": {"label": "加仓做空", "emoji": "🔴", "color": 0xDC2626, "is_close": False},
+        "REDUCE_SHORT": {"label": "减仓平空", "emoji": "🔵", "color": 0x38BDF8, "is_close": True},
+        "CLOSE_SHORT": {"label": "全部平空", "emoji": "🔵", "color": close_color, "is_close": True},
+    }
+    return mapping.get(event_type, {"label": event_type, "emoji": "⚪", "color": 0x94A3B8, "is_close": False})
+
+
+def build_qwer22_diff_embed(
+    scope_meta: Dict[str, str],
+    event: Dict[str, Any],
+    margin_balance: float,
+    curr_positions: Dict[str, Dict[str, Any]],
+    source_url: str = QWER22_PAGE_URL,
+) -> Dict[str, Any]:
+    act = _classify_diff_event(event["event_type"], event.get("est_pnl"))
+    sym = event["symbol"]
+    base_asset = sym[:-4] if sym.endswith("USDT") else sym
+    notional = _safe_float(event.get("notional_usd"), 0.0)
+    margin_pct = f"{(notional / margin_balance * 100.0):.1f}% 保证金" if margin_balance > 0 else "—"
+
+    qty_text = (
+        f"{fmt_qty(event['delta_qty'])} {base_asset}"
+        if event["prev_qty"] <= 0
+        else f"{fmt_qty(event['prev_qty'])} → {fmt_qty(event['curr_qty'])} {base_asset} (Δ {fmt_qty(event['delta_qty'])})"
+    )
+
+    fields = [
+        {"name": "账户区分", "value": f"**{scope_meta['icon']} {scope_meta['tag']}**", "inline": True},
+        {"name": "合约标的", "value": f"`{sym}` ({event['leverage']}x)", "inline": True},
+        {"name": "参考价格", "value": f"**{fmt_price(event['ref_price'])}** USDT", "inline": True},
+        {"name": "仓位变动", "value": qty_text, "inline": True},
+        {"name": "估算变动名义", "value": f"**{fmt_usd(notional)}**", "inline": True},
+        {"name": "保证金 / 占比", "value": f"{fmt_usd(margin_balance)} · {margin_pct}", "inline": True},
+    ]
+
+    if event.get("avg_entry", 0.0) > 0 and event["event_type"] not in ("CLOSE_LONG", "CLOSE_SHORT"):
+        fields.append({
+            "name": "最新持仓均价",
+            "value": f"{fmt_price(event['avg_entry'])} USDT · 现浮盈 {fmt_usd(event.get('curr_upnl', 0.0), signed=True)}",
+            "inline": False,
+        })
+    if event.get("est_pnl") is not None:
+        pnl_v = _safe_float(event["est_pnl"], 0.0)
+        pnl_emoji = "💰" if pnl_v >= 0 else "🩸"
+        fields.append({
+            "name": "估算平仓盈亏（变动前浮盈折算）",
+            "value": f"{pnl_emoji} **{fmt_usd(pnl_v, signed=True)}**",
+            "inline": False,
+        })
+
+    if curr_positions:
+        pos_lines = []
+        for p in list(curr_positions.values())[:6]:
+            s_cn = "多" if p["side"] == "LONG" else "空"
+            pos_lines.append(
+                f"`{p['symbol']}` {s_cn} {p['leverage']}x · 数量 {fmt_qty(p['quantity'])} · 均价 {fmt_price(p['entryPrice'])} · 浮盈 {fmt_usd(p['unrealizedPnl'], signed=True)}"
+            )
+        fields.append({"name": f"当前{scope_meta['tag']}全部持仓 ({len(curr_positions)})", "value": "\n".join(pos_lines), "inline": False})
+
+    return {
+        "author": {"name": scope_meta["author_name"]},
+        "title": f"{act['emoji']} 【{scope_meta['icon']} {scope_meta['kol_name']}】{act['label']} · {sym}",
+        "url": source_url,
+        "color": act["color"],
+        "fields": fields,
+        "footer": {
+            "text": f"账户类型：{scope_meta['icon']} {scope_meta['tag']} · 20s 持仓快照增量监控 · 仅供数据跟踪，不构成投资建议"
+        },
+        "timestamp": datetime.now(timezone.utc).isoformat(),
+    }
+
+
+def build_qwer22_startup_embed(
+    scope_meta: Dict[str, str],
+    margin_balance: float,
+    curr_positions: Dict[str, Dict[str, Any]],
+    poll_interval: int,
+    source_url: str = QWER22_PAGE_URL,
+) -> Dict[str, Any]:
+    total_upnl = sum(_safe_float(p.get("unrealizedPnl"), 0.0) for p in curr_positions.values())
+    pos_lines = []
+    for p in list(curr_positions.values())[:10]:
+        s_cn = "🟢 多" if p["side"] == "LONG" else "🔴 空"
+        pos_lines.append(
+            f"{s_cn} `{p['symbol']}` **{fmt_qty(p['quantity'])}** ({p['leverage']}x) · 均价 {fmt_price(p['entryPrice'])} · 浮盈 **{fmt_usd(p['unrealizedPnl'], signed=True)}**"
+        )
+
+    fields = [
+        {"name": "账户类型", "value": f"**{scope_meta['icon']} {scope_meta['tag']}**", "inline": True},
+        {"name": "保证金余额", "value": f"**{fmt_usd(margin_balance)}**", "inline": True},
+        {"name": "当前持仓总浮盈", "value": f"**{fmt_usd(total_upnl, signed=True)}**", "inline": True},
+        {
+            "name": f"当前持仓基线 ({len(curr_positions)} 笔 · 已记录快照，仅推送此后加减仓/开平)",
+            "value": "\n".join(pos_lines) if pos_lines else "当前空仓观望中",
+            "inline": False,
+        },
+    ]
+    return {
+        "author": {"name": scope_meta["author_name"]},
+        "title": f"📡 {scope_meta['icon']} 【{scope_meta['kol_name']}】持仓监控已上线",
+        "url": source_url,
+        "description": (
+            f"每 **{poll_interval} 秒**对比 `{scope_meta['tag']}` 实时仓位快照，自动推送新开仓、加仓、减仓与清仓提醒。"
+        ),
+        "color": 0x14B8A6 if scope_meta["scope"] == "private" else 0x3B82F6,
+        "fields": fields,
+        "footer": {
+            "text": f"账户类型：{scope_meta['icon']} {scope_meta['tag']} · qwer22 持仓增量监控 · 仅供数据跟踪，不构成投资建议"
+        },
+        "timestamp": datetime.now(timezone.utc).isoformat(),
+    }
+
+
 def build_trade_embed(
     kol_name: str,
     portfolio_id: str,
@@ -452,6 +758,130 @@ def save_json_atomic(path: str, data: Any) -> None:
     os.replace(tmp, path)
 
 
+def poll_qwer22_kol(
+    session: requests.Session,
+    kol_cfg: Dict[str, Any],
+    state: Dict[str, Any],
+    poll_interval: int,
+    summary_webhook_url: str = "",
+    dry_run: bool = False,
+    shared_cache: Optional[Dict[str, Any]] = None,
+) -> Dict[str, Any]:
+    """基于 qwer22 leader-positions 快照的持仓增量监控（用于私域/公域双通道区分）。"""
+    leader_key = str(kol_cfg.get("leader_key") or "").strip()
+    if not leader_key:
+        return {"status": "invalid_leader_key", "pushed": 0}
+
+    scope_meta = _qwer22_scope_meta(kol_cfg, leader_key)
+    kol_name = scope_meta["kol_name"]
+    webhook_url = str(kol_cfg.get("webhook_url") or "").strip()
+    min_notional = _safe_float(kol_cfg.get("min_notional_usd"), 0.0)
+    send_startup = bool(kol_cfg.get("send_startup_card", True))
+    source_url = str(kol_cfg.get("source_url") or QWER22_PAGE_URL).strip()
+    feed_url = str(kol_cfg.get("feed_url") or QWER22_LEADER_POSITIONS_URL).strip()
+
+    leaders = None
+    if isinstance(shared_cache, dict) and feed_url in shared_cache:
+        leaders = shared_cache[feed_url]
+    if leaders is None:
+        leaders = fetch_qwer22_leaders(session, url=feed_url)
+        if isinstance(shared_cache, dict):
+            shared_cache[feed_url] = leaders
+
+    leader_obj = leaders.get(leader_key)
+    if not isinstance(leader_obj, dict):
+        raise RuntimeError(f"leader_key '{leader_key}' not found in qwer22 response")
+
+    margin_bal = _safe_float(leader_obj.get("marginBalance"), 0.0)
+    raw_positions = leader_obj.get("positions")
+    if margin_bal <= 0 or not isinstance(raw_positions, list):
+        return {"status": "stale_skipped", "kol": kol_name, "pushed": 0}
+
+    curr_map = normalize_qwer22_positions(raw_positions)
+    state_key = f"qwer22:{leader_key}"
+    kol_states = state.setdefault("kols", {})
+    ks = kol_states.get(state_key)
+
+    if ks is None:
+        kol_states[state_key] = {
+            "name": kol_name,
+            "source": "qwer22_positions",
+            "leader_key": leader_key,
+            "account_scope": scope_meta["scope"],
+            "positions": curr_map,
+            "empty_streak": 0,
+            "initialized_at": datetime.now(CST_TZ).isoformat(),
+            "last_poll_at": datetime.now(CST_TZ).isoformat(),
+            "margin_balance_usd": round(margin_bal, 2),
+            "total_alerts_pushed": 0,
+        }
+        startup_pushed = 0
+        if send_startup and webhook_url:
+            embed = build_qwer22_startup_embed(scope_meta, margin_bal, curr_map, poll_interval, source_url=source_url)
+            if post_discord_embed(
+                session,
+                webhook_url,
+                embed,
+                username=scope_meta["username"],
+                dry_run=dry_run,
+            ):
+                startup_pushed = 1
+        print(f"[+] 🆕 初始化 qwer22 基线 [{kol_name} ({leader_key})]: 当前 {len(curr_map)} 个仓位, 上线卡={startup_pushed}")
+        return {"status": "initialized", "kol": kol_name, "pushed": startup_pushed, "events": 0}
+
+    prev_map = ks.get("positions") if isinstance(ks.get("positions"), dict) else {}
+
+    if len(prev_map) >= 2 and len(curr_map) == 0:
+        streak = _safe_int(ks.get("empty_streak"), 0) + 1
+        ks["empty_streak"] = streak
+        ks["last_poll_at"] = datetime.now(CST_TZ).isoformat()
+        if streak < 2:
+            print(f"[!] [{kol_name}] 检测到持仓突变为 0（防抖确认 {streak}/2），本轮暂不触发清仓")
+            return {"status": "empty_confirm_pending", "kol": kol_name, "pushed": 0, "events": 0}
+    else:
+        ks["empty_streak"] = 0
+
+    events = diff_position_snapshots(prev_map, curr_map)
+    pushed = 0
+    for ev in events:
+        if min_notional > 0 and ev["notional_usd"] < min_notional:
+            continue
+        embed = build_qwer22_diff_embed(scope_meta, ev, margin_bal, curr_map, source_url=source_url)
+        sent_main = False
+        if webhook_url:
+            sent_main = post_discord_embed(
+                session,
+                webhook_url,
+                embed,
+                username=scope_meta["username"],
+                dry_run=dry_run,
+            )
+        if summary_webhook_url and summary_webhook_url != webhook_url:
+            try:
+                post_discord_embed(
+                    session,
+                    summary_webhook_url,
+                    embed,
+                    username=scope_meta["username"],
+                    dry_run=dry_run,
+                )
+            except Exception as e_sum:
+                print(f"  [!] 汇总频道推送失败: {e_sum}")
+        if sent_main:
+            pushed += 1
+        time.sleep(0.35)
+
+    ks["name"] = kol_name
+    ks["positions"] = curr_map
+    ks["empty_streak"] = 0
+    ks["last_poll_at"] = datetime.now(CST_TZ).isoformat()
+    ks["margin_balance_usd"] = round(margin_bal, 2)
+    ks["total_alerts_pushed"] = _safe_int(ks.get("total_alerts_pushed"), 0) + pushed
+    if events:
+        print(f"[+] 🔔 [{kol_name}] 检测到 {len(events)} 处仓位变动 -> 推送 {pushed} 张卡片")
+    return {"status": "ok", "kol": kol_name, "pushed": pushed, "events": len(events)}
+
+
 def poll_single_kol(
     session: requests.Session,
     kol_cfg: Dict[str, Any],
@@ -459,8 +889,21 @@ def poll_single_kol(
     poll_interval: int,
     summary_webhook_url: str = "",
     dry_run: bool = False,
+    shared_cache: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
     """执行单个 KOL 的一轮轮询、增量识别、拆单聚合并推送。返回本轮统计。"""
+    source = str(kol_cfg.get("source") or "binance_public").strip().lower()
+    if source == "qwer22_positions":
+        return poll_qwer22_kol(
+            session=session,
+            kol_cfg=kol_cfg,
+            state=state,
+            poll_interval=poll_interval,
+            summary_webhook_url=summary_webhook_url,
+            dry_run=dry_run,
+            shared_cache=shared_cache,
+        )
+
     pid = extract_portfolio_id(kol_cfg.get("portfolio_id", ""))
     if not pid:
         return {"status": "invalid_portfolio_id", "pushed": 0}
@@ -560,6 +1003,7 @@ def run_once(config_path: str, state_path: str, dry_run: bool = False) -> List[D
 
     state = load_json_file(state_path, {"schema_version": "binance-kol-v1", "kols": {}})
     session = requests.Session()
+    shared_cache: Dict[str, Any] = {}
     results = []
 
     for kol_cfg in kols:
@@ -573,6 +1017,7 @@ def run_once(config_path: str, state_path: str, dry_run: bool = False) -> List[D
                 poll_interval=poll_interval,
                 summary_webhook_url=summary_webhook,
                 dry_run=dry_run,
+                shared_cache=shared_cache,
             )
             results.append(res)
         except Exception as e:
