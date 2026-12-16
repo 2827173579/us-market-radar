@@ -64,6 +64,26 @@ def _is_us_rth_now_et(now_utc: Optional[float] = None) -> bool:
     return 930 <= hhmm <= 1605
 
 
+def _is_us_overnight_now_et(now_utc: Optional[float] = None) -> bool:
+    """
+    严格判断当前是否处于美股夜盘（20:00–04:00 ET）或周末。
+    美股盘前（04:00–09:30 ET）、正盘（09:30–16:00 ET）、盘后（16:00–20:00 ET）
+    均返回 False，确保优先使用美股官方盘前/正盘/盘后实时行情，绝不被币安永续误覆盖。
+    """
+    from datetime import datetime, timezone
+    from zoneinfo import ZoneInfo
+
+    dt = (
+        datetime.fromtimestamp(float(now_utc), tz=timezone.utc)
+        if now_utc is not None
+        else datetime.now(timezone.utc)
+    ).astimezone(ZoneInfo("America/New_York"))
+    if dt.weekday() >= 5:
+        return True
+    hhmm = dt.hour * 100 + dt.minute
+    return hhmm < 400 or hhmm >= 2000
+
+
 def _fetch_binance_fapi_ticker_quote(sym: str, timeout: float = 3.5) -> Optional[Dict[str, Any]]:
     """拉取币安 24H 永续实时最新价（适用于 SKHYNIX/SAMSUNG 及美股 28 只 TradFi 永续夜盘实时报价）。"""
     import urllib.request
@@ -108,7 +128,7 @@ def _stitch_binance_overnight_bars(
     sym_u = str(sym or "").strip().upper()
     if sym_u not in BINANCE_US_TRADFI_PERPS or tf not in ("1m", "5m", "15m", "65m", "4h"):
         return payload
-    if _is_us_rth_now_et():
+    if not _is_us_overnight_now_et():
         return payload
     if not isinstance(payload, dict):
         return payload
@@ -2526,7 +2546,7 @@ class OnDemandCacheEngine:
             ttl = self.chart_1d_ttl_sec
         elif self.chart_intra_ttl_sec != DEFAULT_CHART_INTRA_TTL_SEC:
             ttl = self.chart_intra_ttl_sec
-        elif sym in BINANCE_US_TRADFI_PERPS and not _is_us_rth_now_et():
+        elif sym in BINANCE_US_TRADFI_PERPS and _is_us_overnight_now_et():
             ttl = 20.0 if tf in ("1m", "5m") else (45.0 if tf == "15m" else 90.0)
         else:
             ttl = DEFAULT_CHART_TTL_BY_TF.get(tf, self.chart_intra_ttl_sec)
@@ -2884,7 +2904,7 @@ class OnDemandCacheEngine:
                 return _to_json_bytes(self.quote_fetcher(sym))
             return self._run_with_singleflight_and_semaphore(key, 5.0, _produce_kr_perp, use_semaphore=False)
 
-        if sym in BINANCE_US_TRADFI_PERPS and not _is_us_rth_now_et():
+        if sym in BINANCE_US_TRADFI_PERPS and _is_us_overnight_now_et():
             key = f"quote_{sym}_overnight"
             def _produce_overnight() -> bytes:
                 q = _fetch_binance_fapi_ticker_quote(sym)

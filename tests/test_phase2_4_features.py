@@ -16,13 +16,19 @@ def test_binance_us_tradfi_perps_contains_core_symbols():
         assert sym in zoc.BINANCE_US_TRADFI_PERPS
 
 
-def test_is_us_rth_now_et_weekdays_and_weekends():
-    # Wednesday 2026-06-10 14:30 UTC == 10:30 ET (EDT) -> RTH True
+def test_is_us_rth_and_overnight_et_all_sessions():
+    # Wednesday 2026-06-10 08:45 UTC == 04:45 EDT (Pre-market) -> RTH False, Overnight False!
+    assert zoc._is_us_rth_now_et(datetime(2026, 6, 10, 8, 45, tzinfo=timezone.utc).timestamp()) is False
+    assert zoc._is_us_overnight_now_et(datetime(2026, 6, 10, 8, 45, tzinfo=timezone.utc).timestamp()) is False
+    # Wednesday 2026-06-10 14:30 UTC == 10:30 EDT (RTH) -> RTH True, Overnight False
     assert zoc._is_us_rth_now_et(datetime(2026, 6, 10, 14, 30, tzinfo=timezone.utc).timestamp()) is True
-    # Wednesday 2026-06-10 02:30 UTC == Tuesday 22:30 ET -> Overnight -> RTH False
-    assert zoc._is_us_rth_now_et(datetime(2026, 6, 10, 2, 30, tzinfo=timezone.utc).timestamp()) is False
-    # Saturday 2026-06-13 15:00 UTC -> Weekend -> RTH False
-    assert zoc._is_us_rth_now_et(datetime(2026, 6, 13, 15, 0, tzinfo=timezone.utc).timestamp()) is False
+    assert zoc._is_us_overnight_now_et(datetime(2026, 6, 10, 14, 30, tzinfo=timezone.utc).timestamp()) is False
+    # Wednesday 2026-06-10 21:30 UTC == 17:30 EDT (After-hours) -> RTH False, Overnight False!
+    assert zoc._is_us_overnight_now_et(datetime(2026, 6, 10, 21, 30, tzinfo=timezone.utc).timestamp()) is False
+    # Wednesday 2026-06-10 02:30 UTC == Tuesday 22:30 EDT (Overnight) -> Overnight True
+    assert zoc._is_us_overnight_now_et(datetime(2026, 6, 10, 2, 30, tzinfo=timezone.utc).timestamp()) is True
+    # Saturday 2026-06-13 15:00 UTC (Weekend) -> Overnight True
+    assert zoc._is_us_overnight_now_et(datetime(2026, 6, 13, 15, 0, tzinfo=timezone.utc).timestamp()) is True
 
 
 def test_stitch_binance_overnight_bars_merges_and_deduplicates(monkeypatch):
@@ -44,7 +50,7 @@ def test_stitch_binance_overnight_bars_merges_and_deduplicates(monkeypatch):
         def __exit__(self, *args):
             return False
 
-    monkeypatch.setattr(zoc, "_is_us_rth_now_et", lambda *a, **kw: False)
+    monkeypatch.setattr(zoc, "_is_us_overnight_now_et", lambda *a, **kw: True)
     import urllib.request
 
     monkeypatch.setattr(
