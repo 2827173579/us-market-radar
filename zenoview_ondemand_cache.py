@@ -41,6 +41,164 @@ CRYPTO_CANON_RE = re.compile(r"^([A-Z0-9]{2,10})-USD$")
 CRYPTO_USDT_RE = re.compile(r"^([A-Z0-9]{2,10})USDT$")
 CRYPTO_SLASH_RE = re.compile(r"^([A-Z0-9]{2,10})/(?:USDT|USD)$")
 _CRYPTO_RESERVED_TRADFI = frozenset({"SAMSUNG", "SKHYNIX"})
+BINANCE_US_TRADFI_PERPS = frozenset({
+    "AAPL", "AMD", "AMZN", "ARM", "AVGO", "BABA", "COIN", "CRCL",
+    "GOOGL", "HOOD", "INTC", "META", "MRVL", "MSFT", "MSTR", "MU",
+    "NFLX", "NVDA", "ORCL", "PLTR", "QQQ", "SMCI", "SNDK", "SOXL",
+    "SOXS", "SPY", "TSLA", "TSM",
+})
+
+
+def _is_us_rth_now_et(now_utc: Optional[float] = None) -> bool:
+    from datetime import datetime, timezone
+    from zoneinfo import ZoneInfo
+
+    dt = (
+        datetime.fromtimestamp(float(now_utc), tz=timezone.utc)
+        if now_utc is not None
+        else datetime.now(timezone.utc)
+    ).astimezone(ZoneInfo("America/New_York"))
+    if dt.weekday() >= 5:
+        return False
+    hhmm = dt.hour * 100 + dt.minute
+    return 930 <= hhmm <= 1605
+
+
+def _fetch_binance_fapi_ticker_quote(sym: str, timeout: float = 3.5) -> Optional[Dict[str, Any]]:
+    """拉取币安 24H 永续实时最新价（适用于 SKHYNIX/SAMSUNG 及美股 28 只 TradFi 永续夜盘实时报价）。"""
+    import urllib.request
+
+    sym_u = str(sym or "").strip().upper()
+    if sym_u not in BINANCE_US_TRADFI_PERPS and sym_u not in _CRYPTO_RESERVED_TRADFI:
+        return None
+    bsym = f"{sym_u}USDT"
+    url = f"https://fapi.binance.com/fapi/v1/ticker/24hr?symbol={bsym}"
+    req = urllib.request.Request(url, headers={"User-Agent": "ZenoView/3.4", "Accept": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=float(timeout)) as resp:
+            doc = json.loads(resp.read().decode("utf-8"))
+        last_px = float(doc.get("lastPrice") or 0.0)
+        chg_pct = float(doc.get("priceChangePercent") or 0.0)
+        if not (math.isfinite(last_px) and last_px > 0):
+            return None
+        return {
+            "symbol": sym_u,
+            "p": round(last_px, 3 if last_px < 10 else 2),
+            "c": round(chg_pct, 2),
+            "source": "binance_24h_perp",
+            "session": "OVERNIGHT",
+            "realtime": True,
+            "ts": int(time.time()),
+        }
+    except Exception:
+        return None
+
+
+def _stitch_binance_overnight_bars(
+    payload: Dict[str, Any],
+    sym: str,
+    tf: str,
+    daily_sr: Optional[Dict[str, Any]] = None,
+    timeout: float = 4.5,
+) -> Dict[str, Any]:
+    """
+    美股非正盘时段（含夜盘 20:00–04:00 ET 及周末）为支持币安 TradFi 24H 永续的标的
+    无缝续接实时币安永续 K 线，消除夜盘停在收盘快照的割裂感，并重算当周期撑压天梯。
+    """
+    sym_u = str(sym or "").strip().upper()
+    if sym_u not in BINANCE_US_TRADFI_PERPS or tf not in ("1m", "5m", "15m", "65m", "4h"):
+        return payload
+    if _is_us_rth_now_et():
+        return payload
+    if not isinstance(payload, dict):
+        return payload
+    bars = payload.get("bars")
+    if not isinstance(bars, list):
+        return payload
+
+    import urllib.request
+    from datetime import datetime, timezone
+    from zoneinfo import ZoneInfo
+    import pandas as pd
+
+    iv_map = {"1m": ("1m", 120), "5m": ("5m", 120), "15m": ("15m", 120), "65m": ("1h", 96), "4h": ("4h", 60)}
+    iv, lim = iv_map.get(tf, ("15m", 120))
+    url = f"https://fapi.binance.com/fapi/v1/klines?symbol={sym_u}USDT&interval={iv}&limit={lim}"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "ZenoView/3.4", "Accept": "application/json"})
+        with urllib.request.urlopen(req, timeout=float(timeout)) as resp:
+            rows = json.loads(resp.read().decode("utf-8"))
+        if not isinstance(rows, list) or not rows:
+            return payload
+    except Exception:
+        return payload
+
+    et_tz = ZoneInfo("America/New_York")
+    last_bar_time = str(bars[-1].get("time") or "") if bars else ""
+    digits = 3 if (bars and float(bars[-1].get("close") or 100.0) < 10.0) else 2
+
+    added = 0
+    for row in rows:
+        if not isinstance(row, list) or len(row) < 6:
+            continue
+        try:
+            dt_et = datetime.fromtimestamp(int(row[0]) / 1000.0, tz=timezone.utc).astimezone(et_tz)
+            t_str = dt_et.strftime("%Y-%m-%dT%H:%M:%S")
+            if last_bar_time and t_str < last_bar_time:
+                continue
+            o_v, h_v, l_v, c_v, v_v = float(row[1]), float(row[2]), float(row[3]), float(row[4]), float(row[5] or 0.0)
+            if c_v <= 0:
+                continue
+            new_bar = {
+                "time": t_str,
+                "open": round(o_v, digits),
+                "high": round(h_v, digits),
+                "low": round(l_v, digits),
+                "close": round(c_v, digits),
+                "volume": round(max(0.0, v_v), 2),
+                "dollar_vol": round(max(0.0, v_v) * c_v, 2),
+                "vol_color": "NEUTRAL",
+                "session": "OVERNIGHT",
+                "signal": None,
+                "pocket_pivot": False,
+                "triple_green": False,
+            }
+            if bars and str(bars[-1].get("time") or "") == t_str:
+                bars[-1] = new_bar
+            else:
+                bars.append(new_bar)
+                added += 1
+        except Exception:
+            continue
+
+    if added > 0 or (bars and bars[-1].get("session") == "OVERNIGHT"):
+        if len(bars) > 360:
+            del bars[:-360]
+        payload["live_feed"] = {
+            "source": "binance_24h_perp",
+            "overnight_bars": added,
+            "realtime": True,
+        }
+        try:
+            tail_df = pd.DataFrame(
+                [
+                    {
+                        "open": float(b["open"]),
+                        "high": float(b["high"]),
+                        "low": float(b["low"]),
+                        "close": float(b["close"]),
+                        "volume": float(b.get("volume") or 0.0),
+                    }
+                    for b in bars[-180:]
+                ]
+            )
+            new_sr = _compute_intraday_sr_ladder(tail_df, sym_u, tf, digits=digits, fallback_sr=payload.get("sr_ladder"))
+            if new_sr is not None:
+                payload["sr_ladder"] = new_sr
+            _attach_sr_confluence(payload, daily_sr)
+        except Exception:
+            pass
+    return payload
 _CRYPTO_BLOCKED_BASES = frozenset({"USD", "USDT", "USDC", "BUSD", "FDUSD", "TUSD", "USDP"})
 BINANCE_SPOT_BASES: Tuple[str, ...] = (
     "https://api.binance.com",
@@ -2355,19 +2513,21 @@ class OnDemandCacheEngine:
 
         sym_cn = is_cn_symbol(sym)
         sym_crypto = is_crypto_symbol(sym)
-        if sym_crypto:
+        if sym_crypto or is_kr_perp:
             if tf in ("1d", "1w"):
-                ttl = self.chart_1d_ttl_sec if self.chart_1d_ttl_sec != DEFAULT_CHART_1D_TTL_SEC else 600.0
+                ttl = self.chart_1d_ttl_sec if self.chart_1d_ttl_sec != DEFAULT_CHART_1D_TTL_SEC else 300.0
             elif self.chart_intra_ttl_sec != DEFAULT_CHART_INTRA_TTL_SEC:
                 ttl = self.chart_intra_ttl_sec
             else:
-                ttl = 60.0 if tf in ("1m", "5m") else (300.0 if tf == "4h" else 180.0)
+                ttl = 15.0 if tf in ("1m", "5m") else (30.0 if tf == "15m" else (120.0 if tf == "4h" else 60.0))
         elif (sym_cn or is_cn_etf_apac) and tf not in ("1d", "1w"):
             ttl = DEFAULT_CHART_TTL_BY_TF.get(tf, 300.0)
         elif tf in ("1d", "1w"):
             ttl = self.chart_1d_ttl_sec
         elif self.chart_intra_ttl_sec != DEFAULT_CHART_INTRA_TTL_SEC:
             ttl = self.chart_intra_ttl_sec
+        elif sym in BINANCE_US_TRADFI_PERPS and not _is_us_rth_now_et():
+            ttl = 20.0 if tf in ("1m", "5m") else (45.0 if tf == "15m" else 90.0)
         else:
             ttl = DEFAULT_CHART_TTL_BY_TF.get(tf, self.chart_intra_ttl_sec)
         key = (
@@ -2528,6 +2688,8 @@ class OnDemandCacheEngine:
                 self._remember_sr_ladder(sym, payload.get("sr_ladder"))
                 self._remember_daily_meta(sym, payload.get("meta"))
             elif tf != "1w":
+                if sym in BINANCE_US_TRADFI_PERPS and not sym_crypto and not sym_cn and spec is None:
+                    _stitch_binance_overnight_bars(payload, sym, tf, daily_sr=daily_sr)
                 _attach_sr_confluence(payload, daily_sr)
             return _to_json_bytes(payload)
 
@@ -2713,6 +2875,24 @@ class OnDemandCacheEngine:
                     _CN_QUOTES_MEM[sym] = fresh
                 return _to_json_bytes(fresh)
             return self._run_with_singleflight_and_semaphore(key, 8.0, _produce_cn, use_semaphore=False)
+        if sym in _CRYPTO_RESERVED_TRADFI:
+            key = f"quote_{sym}_perp"
+            def _produce_kr_perp() -> bytes:
+                q = _fetch_binance_fapi_ticker_quote(sym)
+                if q is not None:
+                    return _to_json_bytes(q)
+                return _to_json_bytes(self.quote_fetcher(sym))
+            return self._run_with_singleflight_and_semaphore(key, 5.0, _produce_kr_perp, use_semaphore=False)
+
+        if sym in BINANCE_US_TRADFI_PERPS and not _is_us_rth_now_et():
+            key = f"quote_{sym}_overnight"
+            def _produce_overnight() -> bytes:
+                q = _fetch_binance_fapi_ticker_quote(sym)
+                if q is not None:
+                    return _to_json_bytes(q)
+                return _to_json_bytes(self.quote_fetcher(sym))
+            return self._run_with_singleflight_and_semaphore(key, 5.0, _produce_overnight, use_semaphore=False)
+
         key = f"quote_{sym}"
 
         def _produce() -> bytes:

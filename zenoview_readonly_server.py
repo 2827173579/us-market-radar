@@ -47,6 +47,7 @@ from zenoview_ondemand_cache import (
 )
 from zenoview_options_hub import OptionsHubEngine
 from zenoview_options_plans import OptionsPlanEngine
+from zenoview_premarket_brief import PremarketBriefService
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DEFAULT_CACHE_DIR = os.path.join(BASE_DIR, "data_cache")
@@ -367,6 +368,7 @@ STATIC_OPTIONS_PATHS = frozenset({
     "/api/masterclass/index",
     "/api/masterclass/lesson",
     "/api/hunt_alerts/check",
+    "/api/premarket_brief",
 })
 
 
@@ -1042,6 +1044,24 @@ def create_zenoview_readonly_server(
         enable_background_scanner=enable_options_scanner,
     )
 
+    def _brief_chart_fetcher(sym_b: str, tf_b: str, ext_b: bool) -> Optional[Dict[str, Any]]:
+        try:
+            st_b, raw_b = (
+                engine.get_chart_bytes(sym_b, tf_b, extended=ext_b)
+                if ext_b
+                else engine.get_chart_bytes(sym_b, tf_b)
+            )
+            if st_b != 200:
+                return None
+            return json.loads(raw_b.decode("utf-8"))
+        except Exception:
+            return None
+
+    premarket_brief_svc = PremarketBriefService(
+        cache_dir=cache_root,
+        chart_fetcher=_brief_chart_fetcher,
+    )
+
     eff_auth_required = (
         bool(auth_required)
         if auth_required is not None
@@ -1341,6 +1361,13 @@ def create_zenoview_readonly_server(
             if path_only == "/api/quote":
                 sym = (qs.get("symbol") or [""])[0]
                 status, body = engine.get_quote_bytes(sym)
+                self._send_json_bytes(status, body)
+                return
+
+            if path_only == "/api/premarket_brief":
+                force_raw = str((qs.get("refresh") or [""])[0] or "").strip().lower()
+                force_flag = force_raw in ("1", "true", "yes")
+                status, body = premarket_brief_svc.get_brief_bytes(force=force_flag)
                 self._send_json_bytes(status, body)
                 return
 

@@ -17,6 +17,8 @@ import os
 import re
 import sys
 import threading
+import time
+import urllib.request
 from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional, Sequence, Tuple
 
@@ -76,7 +78,7 @@ AICHAT_MAX_QUESTION_LEN = 800
 AICHAT_MAX_ANSWER_CHARS = 800
 
 PUBLIC_GUILD_ALLOWED_COMMANDS = frozenset({"check", "vix", "def", "top5", "tech5", "temp", "mark", "aichat"})
-PRIVATE_ONLY_COMMANDS = frozenset({"ledger", "copy", "ai", "resonance"})
+PRIVATE_ONLY_COMMANDS = frozenset({"ledger", "copy", "ai", "resonance", "brief"})
 PRIVATE_GUILD_DENY_MSG = "🔒 该命令为管理员主群私有数据，当前服务器未开放。"
 
 
@@ -2664,6 +2666,43 @@ if _DISCORD_PY_AVAILABLE:
                     await interaction.followup.send(embed=emb, ephemeral=True)
                     return
 
+            @self.tree.command(
+                name="brief",
+                description="查看今日《ZenoView 盘前作战图》（核心9标多空猎杀区、止损与日分共振）",
+            )
+            @app_commands.describe(
+                refresh="是否强制实时刷新（默认使用10分钟缓存）",
+                private="仅自己可见（默认公开展示到当前频道）",
+            )
+            async def brief_cmd(
+                interaction: discord.Interaction,
+                refresh: bool = False,
+                private: bool = False,
+            ):
+                if not bot_ref._is_primary_guild_interaction(interaction):
+                    await interaction.response.send_message(PRIVATE_GUILD_DENY_MSG, ephemeral=True)
+                    return
+                await interaction.response.defer(ephemeral=private)
+                try:
+                    import zenoview_premarket_brief as zpb
+
+                    def _load_brief() -> Dict[str, Any]:
+                        url = "http://127.0.0.1:8789/api/premarket_brief" + ("?refresh=1" if refresh else "")
+                        req = urllib.request.Request(url, headers={"Accept": "application/json"})
+                        try:
+                            with urllib.request.urlopen(req, timeout=20) as resp:
+                                if int(getattr(resp, "status", 200)) == 200:
+                                    return json.loads(resp.read().decode("utf-8"))
+                        except Exception:
+                            pass
+                        return zpb.build_premarket_brief()
+
+                    brief_doc = await asyncio.to_thread(_load_brief)
+                    emb = _embed_from_dict(zpb.format_premarket_brief_discord_embed(brief_doc))
+                    await interaction.followup.send(embed=emb, ephemeral=private)
+                except Exception as exc:
+                    await interaction.followup.send(f"❌ 生成盘前作战图失败: {exc}", ephemeral=True)
+
             @self.tree.error
             async def on_tree_error(interaction: discord.Interaction, error: app_commands.AppCommandError):
                 if isinstance(error, app_commands.CommandOnCooldown):
@@ -2768,6 +2807,36 @@ if _DISCORD_PY_AVAILABLE:
                         print(f"[+] ⚡ 已推送日分共振卡 ({len(events)} 标的 -> {sent_cnt}/{len(target_ids)} 频道)")
                 except Exception as loop_exc:
                     print(f"[!] ⚠️ 日分共振巡检异常: {loop_exc}")
+
+                # 每日美东 08:30（周一至周五）定时推送《ZenoView 盘前作战图》到 #豆泥量化策略
+                try:
+                    import zenoview_premarket_brief as zpb
+
+                    should_send, et_day = zpb.should_send_scheduled_brief()
+                    if should_send:
+                        def _fetch_scheduled_brief() -> Dict[str, Any]:
+                            url = "http://127.0.0.1:8789/api/premarket_brief?refresh=1"
+                            req = urllib.request.Request(url, headers={"Accept": "application/json"})
+                            try:
+                                with urllib.request.urlopen(req, timeout=25) as resp:
+                                    if int(getattr(resp, "status", 200)) == 200:
+                                        return json.loads(resp.read().decode("utf-8"))
+                            except Exception:
+                                pass
+                            return zpb.build_premarket_brief()
+
+                        brief_doc = await asyncio.to_thread(_fetch_scheduled_brief)
+                        emb_brief = _embed_from_dict(zpb.format_premarket_brief_discord_embed(brief_doc))
+                        ch_brief = self.get_channel(int(zpb.DEFAULT_BRIEF_CHANNEL_ID))
+                        if ch_brief is None:
+                            ch_brief = await self.fetch_channel(int(zpb.DEFAULT_BRIEF_CHANNEL_ID))
+                        if ch_brief is not None and hasattr(ch_brief, "send"):
+                            await ch_brief.send(embed=emb_brief)
+                            zpb.mark_scheduled_brief_sent(et_day)
+                            print(f"[+] 🗺️ 已自动推送 {et_day} 《ZenoView 盘前作战图》 -> 频道 {zpb.DEFAULT_BRIEF_CHANNEL_ID}")
+                except Exception as brief_exc:
+                    print(f"[!] ⚠️ 盘前作战图定时检查异常: {brief_exc}")
+
                 await asyncio.sleep(interval_sec)
 
         async def on_ready(self) -> None:
