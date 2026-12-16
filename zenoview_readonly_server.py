@@ -343,7 +343,7 @@ ALLOWED_CORS_ORIGINS = frozenset({
     "http://127.0.0.1:5173",
 })
 
-CHART_SYMBOL_RE = re.compile(r"^[A-Z0-9.\-^]{1,12}$")
+CHART_SYMBOL_RE = re.compile(r"^[A-Z0-9.\-^]{1,18}$")
 
 STATIC_OPTIONS_PATHS = frozenset({
     "/live_quotes.json",

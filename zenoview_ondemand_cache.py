@@ -37,9 +37,9 @@ VALID_TICKER_RE = re.compile(r"^[A-Z]{1,5}([.-][A-Z]{1,2})?$")
 VALID_TIMEFRAMES = frozenset({"1d", "1w", "4h", "65m", "60m", "15m", "5m", "1m"})
 CN_CODE_RE = re.compile(r"^(?:(SH|SZ|BJ))?(\d{6})(?:\.(SS|SZ|BJ))?$")
 _CN_ETF_PREFIXES = ("51", "56", "58", "15", "16", "18", "50", "52")
-CRYPTO_CANON_RE = re.compile(r"^([A-Z0-9]{2,10})-USD$")
-CRYPTO_USDT_RE = re.compile(r"^([A-Z0-9]{2,10})USDT$")
-CRYPTO_SLASH_RE = re.compile(r"^([A-Z0-9]{2,10})/(?:USDT|USD)$")
+CRYPTO_CANON_RE = re.compile(r"^([A-Z0-9]{2,14})-USD$")
+CRYPTO_USDT_RE = re.compile(r"^([A-Z0-9]{2,14})USDT$")
+CRYPTO_SLASH_RE = re.compile(r"^([A-Z0-9]{2,14})/(?:USDT|USD)$")
 _CRYPTO_RESERVED_TRADFI = frozenset({"SAMSUNG", "SKHYNIX"})
 BINANCE_US_TRADFI_PERPS = frozenset({
     "AAPL", "AMD", "AMZN", "ARM", "AVGO", "BABA", "COIN", "CRCL",
@@ -1525,13 +1525,25 @@ def _binance_spot_get_json(path_and_query: str, timeout: float = 5.0) -> Any:
     raise RuntimeError("binance spot fetch failed")
 
 
+def _binance_fapi_get_json(path_and_query: str, timeout: float = 5.0) -> Any:
+    import urllib.request
+
+    url = f"https://fapi.binance.com{path_and_query}"
+    req = urllib.request.Request(
+        url,
+        headers={"User-Agent": "ZenoView/3.4", "Accept": "application/json"},
+    )
+    with urllib.request.urlopen(req, timeout=float(timeout)) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
 def _fetch_binance_spot_klines_df(
     binance_pair: str,
     tf: str,
     limit: Optional[int] = None,
     timeout: float = 6.0,
 ) -> "pd.DataFrame":
-    """拉取币安公开现货 K 线；日/周线用 quoteAssetVolume/close 折算量以确保 close*vol 精确等于 USDT 成交额。"""
+    """拉取币安公开 K 线（优先现货 /api/v3/klines，若仅上合约如 ICNTUSDT/EVAAUSDT 则自动降级币安永续 /fapi/v1/klines）。"""
     import pandas as pd
 
     iv_map = {
@@ -1546,10 +1558,30 @@ def _fetch_binance_spot_klines_df(
     }
     iv, def_lim = iv_map.get(tf, ("1d", 300))
     lim = int(limit or def_lim)
-    raw = _binance_spot_get_json(
-        f"/api/v3/klines?symbol={binance_pair}&interval={iv}&limit={lim}",
-        timeout=timeout,
-    )
+    raw: Any = None
+    try:
+        raw = _binance_spot_get_json(
+            f"/api/v3/klines?symbol={binance_pair}&interval={iv}&limit={lim}",
+            timeout=timeout,
+        )
+    except Exception:
+        raw = None
+    if not isinstance(raw, list) or not raw:
+        # 自动回退币安 USDT-M 永续合约（覆盖 Alpha / 仅合约山寨币如 ICNTUSDT、EVAAUSDT、1000PEPEUSDT）
+        fapi_candidates = [binance_pair]
+        if not binance_pair.startswith("1000"):
+            fapi_candidates.append(f"1000{binance_pair}")
+        for cand_pair in fapi_candidates:
+            try:
+                f_raw = _binance_fapi_get_json(
+                    f"/fapi/v1/klines?symbol={cand_pair}&interval={iv}&limit={lim}",
+                    timeout=timeout,
+                )
+                if isinstance(f_raw, list) and f_raw:
+                    raw = f_raw
+                    break
+            except Exception:
+                continue
     if not isinstance(raw, list) or not raw:
         return pd.DataFrame(columns=["open", "high", "low", "close", "volume"])
 
@@ -1718,6 +1750,7 @@ def _fetch_binance_spot_quote(sym: str, timeout: float = 4.0) -> Dict[str, Any]:
         return {"symbol": sym, "error": "invalid_crypto_pair"}
     price: Optional[float] = None
     chg_pct: Optional[float] = None
+    source_tag = "BINANCE_SPOT"
     try:
         doc24 = _binance_spot_get_json(f"/api/v3/ticker/24hr?symbol={pair}", timeout=timeout)
         if isinstance(doc24, dict):
@@ -1729,11 +1762,32 @@ def _fetch_binance_spot_quote(sym: str, timeout: float = 4.0) -> Dict[str, Any]:
     except Exception:
         pass
     if price is None:
-        docp = _binance_spot_get_json(f"/api/v3/ticker/price?symbol={pair}", timeout=timeout)
-        if isinstance(docp, dict):
-            p_raw = float(docp.get("price") or 0.0)
-            if p_raw > 0:
-                price = p_raw
+        try:
+            docp = _binance_spot_get_json(f"/api/v3/ticker/price?symbol={pair}", timeout=timeout)
+            if isinstance(docp, dict):
+                p_raw = float(docp.get("price") or 0.0)
+                if p_raw > 0:
+                    price = p_raw
+        except Exception:
+            pass
+    if price is None:
+        # 现货无该币种时，自动回退币安 USDT-M 永续实时报价（覆盖 ICNTUSDT / EVAAUSDT 等山寨永续）
+        fapi_candidates = [pair]
+        if not pair.startswith("1000"):
+            fapi_candidates.append(f"1000{pair}")
+        for cand_pair in fapi_candidates:
+            try:
+                fdoc = _binance_fapi_get_json(f"/fapi/v1/ticker/24hr?symbol={cand_pair}", timeout=timeout)
+                if isinstance(fdoc, dict):
+                    p_raw = float(fdoc.get("lastPrice") or 0.0)
+                    if p_raw > 0:
+                        price = p_raw
+                        if fdoc.get("priceChangePercent") is not None:
+                            chg_pct = float(fdoc["priceChangePercent"])
+                        source_tag = "binance_24h_perp"
+                        break
+            except Exception:
+                continue
     if price is None or price <= 0:
         return {"symbol": sym, "error": "quote_unavailable"}
     digits = _crypto_decimals_for_price(price)
@@ -1744,7 +1798,8 @@ def _fetch_binance_spot_quote(sym: str, timeout: float = 4.0) -> Dict[str, Any]:
         "currency": "USD",
         "decimals": digits,
         "market": "CRYPTO",
-        "source": "BINANCE_SPOT",
+        "source": source_tag,
+        "realtime": True,
         "ts": int(time.time()),
     }
 
