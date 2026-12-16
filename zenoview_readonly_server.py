@@ -366,6 +366,7 @@ STATIC_OPTIONS_PATHS = frozenset({
     "/api/admin/ai_whitelist",
     "/api/masterclass/index",
     "/api/masterclass/lesson",
+    "/api/hunt_alerts/check",
 })
 
 
@@ -1341,6 +1342,131 @@ def create_zenoview_readonly_server(
                 sym = (qs.get("symbol") or [""])[0]
                 status, body = engine.get_quote_bytes(sym)
                 self._send_json_bytes(status, body)
+                return
+
+            if path_only == "/api/hunt_alerts/check":
+                raw_syms = (qs.get("symbols") or [""])[0]
+                tf_q = str((qs.get("tf") or ["15m"])[0] or "15m").strip().lower()
+                if tf_q not in ("5m", "15m", "65m", "4h", "1d"):
+                    tf_q = "15m"
+                sym_list: List[str] = []
+                for part in raw_syms.split(","):
+                    s_clean = part.strip().upper()
+                    if s_clean and CHART_SYMBOL_RE.match(s_clean) and s_clean not in sym_list:
+                        sym_list.append(s_clean)
+                    if len(sym_list) >= 10:
+                        break
+                items_out: List[Dict[str, Any]] = []
+                for sym_item in sym_list:
+                    try:
+                        st_code, raw_b = engine.get_chart_bytes(sym_item, tf_q)
+                        if st_code != 200:
+                            continue
+                        doc = json.loads(raw_b.decode("utf-8"))
+                        bars = doc.get("bars") or []
+                        sr = doc.get("sr_ladder")
+                        if not bars or not isinstance(sr, dict):
+                            continue
+                        price = _num_or_none(bars[-1].get("close"), 4)
+                        if price is None or price <= 0:
+                            continue
+                        hz = sr.get("hunt_zone")
+                        shz = sr.get("short_hunt_zone")
+                        r1_v = _num_or_none(sr.get("r1"), 4)
+                        s1_v = _num_or_none(sr.get("s1"), 4)
+                        buf_p = float(sr.get("buffer_pct") or 0.8)
+                        if not (isinstance(shz, list) and len(shz) == 2) and r1_v is not None:
+                            shz = [r1_v, round(r1_v * (1.0 + buf_p / 100.0), 4)]
+                        in_long = False
+                        long_dist_pct = None
+                        if isinstance(hz, list) and len(hz) == 2:
+                            lo, hi = float(hz[0]), float(hz[1])
+                            if lo <= price <= hi:
+                                in_long = True
+                                long_dist_pct = 0.0
+                            else:
+                                edge = hi if price > hi else lo
+                                long_dist_pct = round(abs(price - edge) / price * 100.0, 2)
+                                if long_dist_pct <= 0.25:
+                                    in_long = True
+                        in_short = False
+                        short_dist_pct = None
+                        if isinstance(shz, list) and len(shz) == 2:
+                            slo, shi = float(shz[0]), float(shz[1])
+                            if slo <= price <= shi:
+                                in_short = True
+                                short_dist_pct = 0.0
+                            else:
+                                edge = slo if price < slo else shi
+                                short_dist_pct = round(abs(price - edge) / price * 100.0, 2)
+                                if short_dist_pct <= 0.25:
+                                    in_short = True
+                        confs = doc.get("sr_confluence") if isinstance(doc.get("sr_confluence"), list) else []
+                        alerts_for_sym: List[Dict[str, Any]] = []
+                        if in_long and isinstance(hz, list) and len(hz) == 2:
+                            alerts_for_sym.append({
+                                "kind": "long_hunt",
+                                "side": "long",
+                                "symbol": sym_item,
+                                "tf": tf_q,
+                                "price": price,
+                                "zone": [hz[0], hz[1]],
+                                "sl": sr.get("sl"),
+                                "title": f"{sym_item} 触及做多猎杀区 ({tf_q})",
+                                "detail": f"现价 {price} 已进入 S1 猎杀带 {hz[0]}–{hz[1]}（防守 SL {sr.get('sl')}）",
+                            })
+                        if in_short and isinstance(shz, list) and len(shz) == 2:
+                            alerts_for_sym.append({
+                                "kind": "short_hunt",
+                                "side": "short",
+                                "symbol": sym_item,
+                                "tf": tf_q,
+                                "price": price,
+                                "zone": [shz[0], shz[1]],
+                                "sl": sr.get("short_sl"),
+                                "title": f"{sym_item} 触及做空猎杀区 ({tf_q})",
+                                "detail": f"现价 {price} 已进入 R1 做空猎杀带 {shz[0]}–{shz[1]}（空头止损 {sr.get('short_sl')}）",
+                            })
+                        for cf in confs:
+                            if isinstance(cf, dict) and cf.get("price_in_or_near"):
+                                c_side = str(cf.get("side") or "support")
+                                side_cn = "支撑共振" if c_side == "support" else "压力共振"
+                                cz = cf.get("zone") or []
+                                alerts_for_sym.append({
+                                    "kind": f"confluence_{c_side}",
+                                    "side": "long" if c_side == "support" else "short",
+                                    "symbol": sym_item,
+                                    "tf": tf_q,
+                                    "price": price,
+                                    "zone": cz,
+                                    "title": f"{sym_item} 日K×{tf_q} {side_cn}",
+                                    "detail": f"{cf.get('daily_key')} ({cf.get('daily_level')}) 与 {tf_q} {cf.get('intraday_key')} ({cf.get('intraday_level')}) 重合，现价 {price}",
+                                })
+                        items_out.append({
+                            "symbol": sym_item,
+                            "tf": tf_q,
+                            "price": price,
+                            "in_long_hunt": in_long,
+                            "long_dist_pct": long_dist_pct,
+                            "in_short_hunt": in_short,
+                            "short_dist_pct": short_dist_pct,
+                            "hunt_zone": hz,
+                            "short_hunt_zone": shz,
+                            "sr_confluence": confs,
+                            "alerts": alerts_for_sym,
+                        })
+                    except Exception:
+                        continue
+                resp_body = json.dumps(
+                    {
+                        "ok": True,
+                        "tf": tf_q,
+                        "checked_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+                        "items": items_out,
+                    },
+                    ensure_ascii=False,
+                ).encode("utf-8")
+                self._send_json_bytes(200, resp_body)
                 return
 
             if path_only == "/api/ai_prediction":

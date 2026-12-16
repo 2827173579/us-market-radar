@@ -348,6 +348,16 @@ def compute_sr_ladder(raw_df: pd.DataFrame, symbol: str = "", tf: str = "1d") ->
     if sl >= hunt_low:
         sl = round(max(step, hunt_low - max(step, s1 * params["sl_hunt_pad"])), digits)
 
+    # 7. 镜像计算做空猎杀区（R1 上沿缓冲带）与空头止损位 short_sl
+    short_hunt_high = round(r1 * (1.0 + buffer_pct / 100.0), digits)
+    if short_hunt_high <= r1:
+        short_hunt_high = round(r1 + step, digits)
+
+    short_sl_dist = min(max(0.9 * atr14, r1 * params["sl_min_pct"]), r1 * params["sl_max_pct"])
+    short_sl = round(r1 + short_sl_dist, digits)
+    if short_sl <= short_hunt_high:
+        short_sl = round(short_hunt_high + max(step, r1 * params["sl_hunt_pad"]), digits)
+
     return {
         "tf": tf_norm,
         "r2": _clean_float(r2, digits),
@@ -355,11 +365,94 @@ def compute_sr_ladder(raw_df: pd.DataFrame, symbol: str = "", tf: str = "1d") ->
         "s1": _clean_float(s1, digits),
         "s2": _clean_float(s2, digits),
         "sl": _clean_float(sl, digits),
+        "short_sl": _clean_float(short_sl, digits),
         "poc": _clean_float(round(poc_raw, digits), digits),
         "hunt_zone": [_clean_float(hunt_low, digits), _clean_float(s1, digits)],
+        "short_hunt_zone": [_clean_float(r1, digits), _clean_float(short_hunt_high, digits)],
         "buffer_pct": _clean_float(buffer_pct, 2),
         "anchor_close": _clean_float(anchor_close, digits),
     }
+
+
+def compute_sr_confluence(
+    intraday_sr: Optional[Dict[str, Any]],
+    daily_sr: Optional[Dict[str, Any]],
+    current_price: Optional[float] = None,
+    *,
+    tol_pct: float = 0.60,
+    near_price_pct: float = 0.50,
+) -> List[Dict[str, Any]]:
+    """
+    计算分钟级 (1m/5m/15m/65m/4h) 与日K (1d) 撑压天梯的共振区：
+    - 支撑共振：分钟级 S1 与日K S1 / SL / S2 价差 <= tol_pct
+    - 压力共振：分钟级 R1 与日K R1 / R2 价差 <= tol_pct
+    """
+    if not isinstance(intraday_sr, dict) or not isinstance(daily_sr, dict):
+        return []
+    intra_tf = str(intraday_sr.get("tf") or "").strip().lower()
+    if intra_tf in ("1d", "1w"):
+        return []
+
+    price = None
+    try:
+        cand_p = current_price if current_price is not None else intraday_sr.get("anchor_close")
+        if cand_p is not None and math.isfinite(float(cand_p)) and float(cand_p) > 0:
+            price = float(cand_p)
+    except Exception:
+        price = None
+
+    digits = 3 if (price is not None and price < 10.0) else 2
+    out: List[Dict[str, Any]] = []
+
+    def _check_side(
+        side: str,
+        intra_key: str,
+        daily_candidates: Sequence[Tuple[str, str]],
+    ) -> None:
+        raw_iv = intraday_sr.get(intra_key)
+        if not isinstance(raw_iv, (int, float)) or not math.isfinite(float(raw_iv)) or float(raw_iv) <= 0:
+            return
+        iv = float(raw_iv)
+        best: Optional[Dict[str, Any]] = None
+        for d_field, d_label in daily_candidates:
+            raw_dv = daily_sr.get(d_field)
+            if not isinstance(raw_dv, (int, float)) or not math.isfinite(float(raw_dv)) or float(raw_dv) <= 0:
+                continue
+            dv = float(raw_dv)
+            mid = (iv + dv) / 2.0
+            diff_pct = abs(iv - dv) / mid * 100.0 if mid > 0 else 999.0
+            if diff_pct <= tol_pct:
+                z_lo, z_hi = min(iv, dv), max(iv, dv)
+                p_dist_pct = None
+                in_or_near = False
+                if price is not None and price > 0:
+                    if z_lo <= price <= z_hi:
+                        p_dist_pct = 0.0
+                        in_or_near = True
+                    else:
+                        edge = z_lo if price < z_lo else z_hi
+                        p_dist_pct = round(abs(price - edge) / price * 100.0, 2)
+                        in_or_near = p_dist_pct <= near_price_pct
+                rec = {
+                    "side": side,
+                    "intraday_tf": intra_tf or "intraday",
+                    "intraday_key": intra_key.upper(),
+                    "intraday_level": _clean_float(iv, digits),
+                    "daily_key": d_label,
+                    "daily_level": _clean_float(dv, digits),
+                    "zone": [_clean_float(z_lo, digits), _clean_float(z_hi, digits)],
+                    "diff_pct": round(diff_pct, 2),
+                    "price_dist_pct": p_dist_pct,
+                    "price_in_or_near": bool(in_or_near),
+                }
+                if best is None or diff_pct < best["diff_pct"]:
+                    best = rec
+        if best is not None:
+            out.append(best)
+
+    _check_side("support", "s1", (("s1", "日K S1"), ("sl", "日K SL"), ("s2", "日K S2")))
+    _check_side("resistance", "r1", (("r1", "日K R1"), ("r2", "日K R2")))
+    return out
 
 
 def normalize_yf_symbol(symbol: str) -> str:

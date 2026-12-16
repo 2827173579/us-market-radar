@@ -1266,12 +1266,13 @@ def _compute_crypto_sr_ladder_precise(
     if not isinstance(sr, dict):
         return None
     out = dict(sr)
-    for k in ("r2", "r1", "s1", "s2", "sl", "poc", "anchor_close"):
+    for k in ("r2", "r1", "s1", "s2", "sl", "short_sl", "poc", "anchor_close"):
         if isinstance(out.get(k), (int, float)):
             out[k] = round(float(out[k]) / 100.0, digits)
-    hz = out.get("hunt_zone")
-    if isinstance(hz, list) and len(hz) == 2:
-        out["hunt_zone"] = [round(float(hz[0]) / 100.0, digits), round(float(hz[1]) / 100.0, digits)]
+    for zk in ("hunt_zone", "short_hunt_zone"):
+        hz = out.get(zk)
+        if isinstance(hz, list) and len(hz) == 2:
+            out[zk] = [round(float(hz[0]) / 100.0, digits), round(float(hz[1]) / 100.0, digits)]
     return out
 
 
@@ -1284,13 +1285,45 @@ def _compute_intraday_sr_ladder(
 ) -> Optional[Dict[str, Any]]:
     sr = _compute_crypto_sr_ladder_precise(df, sym, digits, tf=tf)
     if isinstance(sr, dict) and digits == 3:
-        for k in ("r2", "r1", "s1", "s2", "sl", "poc", "anchor_close"):
+        for k in ("r2", "r1", "s1", "s2", "sl", "short_sl", "poc", "anchor_close"):
             if isinstance(sr.get(k), (int, float)):
                 sr[k] = round(float(sr[k]), 3)
-        hz = sr.get("hunt_zone")
-        if isinstance(hz, list) and len(hz) == 2:
-            sr["hunt_zone"] = [round(float(hz[0]), 3), round(float(hz[1]), 3)]
+        for zk in ("hunt_zone", "short_hunt_zone"):
+            hz = sr.get(zk)
+            if isinstance(hz, list) and len(hz) == 2:
+                sr[zk] = [round(float(hz[0]), 3), round(float(hz[1]), 3)]
     return sr if sr is not None else fallback_sr
+
+
+def _attach_sr_confluence(
+    payload: Dict[str, Any],
+    daily_sr: Optional[Dict[str, Any]],
+) -> Dict[str, Any]:
+    if not isinstance(payload, dict) or not isinstance(daily_sr, dict):
+        return payload
+    tf = str(payload.get("tf") or "").strip().lower()
+    if tf in ("1d", "1w"):
+        return payload
+    sr_ladder = payload.get("sr_ladder")
+    if not isinstance(sr_ladder, dict):
+        return payload
+    bars = payload.get("bars") or []
+    cur_price = None
+    if isinstance(bars, list) and bars:
+        try:
+            cur_price = float(bars[-1].get("close"))
+        except Exception:
+            cur_price = None
+    try:
+        from zenoview_v2_engine import compute_sr_confluence
+        payload["sr_confluence"] = compute_sr_confluence(
+            sr_ladder,
+            daily_sr,
+            current_price=cur_price,
+        )
+    except Exception:
+        pass
+    return payload
 
 
 def _binance_spot_get_json(path_and_query: str, timeout: float = 5.0) -> Any:
@@ -2387,16 +2420,16 @@ class OnDemandCacheEngine:
 
             daily_sr = None if tf == "1d" else self._get_daily_sr_ladder(sym)
             if sym_crypto and tf not in ("1d", "1w"):
-                payload = _build_crypto_intraday_payload(sym, tf, df, daily_sr)
+                payload = _attach_sr_confluence(_build_crypto_intraday_payload(sym, tf, df, daily_sr), daily_sr)
                 return _to_json_bytes(payload)
 
             if is_kr_perp and tf not in ("1d", "1w"):
-                payload = _build_kr_perp_intraday_payload(sym, tf, df, spec, daily_sr)
+                payload = _attach_sr_confluence(_build_kr_perp_intraday_payload(sym, tf, df, spec, daily_sr), daily_sr)
                 return _to_json_bytes(payload)
 
             if (sym_cn or is_cn_etf_apac) and tf not in ("1d", "1w"):
                 cn_disp = spec["name"] if is_cn_etf_apac else _get_cn_display_name(sym)
-                payload = _build_cn_intraday_payload(sym, tf, df, daily_sr, cn_disp)
+                payload = _attach_sr_confluence(_build_cn_intraday_payload(sym, tf, df, daily_sr, cn_disp), daily_sr)
                 return _to_json_bytes(payload)
 
             crypto_meta = None
@@ -2485,14 +2518,17 @@ class OnDemandCacheEngine:
                     _apply_apac_decimals_overlay(payload, df, tf, 3)
                     sr_obj = payload.get("sr_ladder")
                     if isinstance(sr_obj, dict):
-                        for k in ("r2", "r1", "s1", "s2", "sl", "poc"):
+                        for k in ("r2", "r1", "s1", "s2", "sl", "short_sl", "poc"):
                             if isinstance(sr_obj.get(k), (int, float)):
                                 sr_obj[k] = round(float(sr_obj[k]), 3)
-                        if isinstance(sr_obj.get("hunt_zone"), list) and len(sr_obj["hunt_zone"]) == 2:
-                            sr_obj["hunt_zone"] = [round(float(sr_obj["hunt_zone"][0]), 3), round(float(sr_obj["hunt_zone"][1]), 3)]
+                        for zk in ("hunt_zone", "short_hunt_zone"):
+                            if isinstance(sr_obj.get(zk), list) and len(sr_obj[zk]) == 2:
+                                sr_obj[zk] = [round(float(sr_obj[zk][0]), 3), round(float(sr_obj[zk][1]), 3)]
             if tf == "1d":
                 self._remember_sr_ladder(sym, payload.get("sr_ladder"))
                 self._remember_daily_meta(sym, payload.get("meta"))
+            elif tf != "1w":
+                _attach_sr_confluence(payload, daily_sr)
             return _to_json_bytes(payload)
 
         return self._run_with_singleflight_and_semaphore(

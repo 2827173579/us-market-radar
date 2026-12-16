@@ -76,7 +76,7 @@ AICHAT_MAX_QUESTION_LEN = 800
 AICHAT_MAX_ANSWER_CHARS = 800
 
 PUBLIC_GUILD_ALLOWED_COMMANDS = frozenset({"check", "vix", "def", "top5", "tech5", "temp", "mark", "aichat"})
-PRIVATE_ONLY_COMMANDS = frozenset({"ledger", "copy", "ai"})
+PRIVATE_ONLY_COMMANDS = frozenset({"ledger", "copy", "ai", "resonance"})
 PRIVATE_GUILD_DENY_MSG = "🔒 该命令为管理员主群私有数据，当前服务器未开放。"
 
 
@@ -2520,6 +2520,150 @@ if _DISCORD_PY_AVAILABLE:
                 emb = _embed_from_dict(resp["embed"])
                 await interaction.followup.send(embed=emb, ephemeral=private)
 
+            @self.tree.command(name="resonance", description="日K×分钟级撑压共振雷达：查看监控池、增删标的、一键静音与干跑检测")
+            @app_commands.describe(
+                action="操作类型：查看状态 / 添加标的 / 移除标的 / 静音 / 干跑体检",
+                symbol="股票代码（如 MU、SOXL、SKHYNIX；add/remove 时必填）",
+                mode="监控时段：美股日盘(rth) / 24H含夜盘(24h)",
+                minutes="静音分钟数（mute 时填，0=立即解除静音）",
+            )
+            @app_commands.choices(
+                action=[
+                    app_commands.Choice(name="查看状态 (status)", value="status"),
+                    app_commands.Choice(name="添加标的 (add)", value="add"),
+                    app_commands.Choice(name="移除标的 (remove)", value="remove"),
+                    app_commands.Choice(name="一键静音/恢复 (mute)", value="mute"),
+                    app_commands.Choice(name="立即干跑检测 (scan)", value="scan"),
+                ],
+                mode=[
+                    app_commands.Choice(name="美股日盘+盘前 (rth)", value="rth"),
+                    app_commands.Choice(name="夜盘+全天 24H (24h)", value="24h"),
+                ],
+            )
+            async def resonance_cmd(
+                interaction: discord.Interaction,
+                action: str = "status",
+                symbol: str = "",
+                mode: str = "rth",
+                minutes: int = 120,
+            ):
+                if not bot_ref._is_primary_guild_interaction(interaction):
+                    await interaction.response.send_message(PRIVATE_GUILD_DENY_MSG, ephemeral=True)
+                    return
+                try:
+                    import zenoview_resonance_monitor as zrm
+                except Exception as exc:
+                    await interaction.response.send_message(f"❌ 共振模块加载失败: {exc}", ephemeral=True)
+                    return
+
+                engine_res = getattr(bot_ref, "resonance_engine", None) or zrm.ResonanceMonitorEngine()
+                cfg = engine_res.get_config()
+
+                is_owner = bool(
+                    (ai_commentary_engine is not None and ai_commentary_engine.is_discord_owner(interaction.user.id))
+                    or getattr(getattr(interaction.user, "guild_permissions", None), "administrator", False)
+                )
+
+                if action in ("add", "remove", "mute", "scan") and not is_owner:
+                    await interaction.response.send_message("🔒 仅群主/管理员可修改共振雷达配置。", ephemeral=True)
+                    return
+
+                if action == "status":
+                    mute_until = float(cfg.get("mute_until_ts") or 0.0)
+                    now_ts = time.time()
+                    mute_txt = f"静音中（还剩 {int((mute_until - now_ts) / 60) + 1} 分钟）" if mute_until > now_ts else "运行中 ✅"
+                    ch_txt = "、".join(f"<#{cid}>" for cid in cfg.get("target_channel_ids", []))
+                    today_key = zrm._et_date_str()
+                    today_cnt = (engine_res.state.get("daily_counts") or {}).get(today_key) or {}
+                    cnt_txt = ", ".join(f"{k}:{v}" for k, v in today_cnt.items()) if today_cnt else "今日 0 条"
+                    emb = discord.Embed(
+                        title="⚡ ZenoView 日K × 分钟级撑压共振雷达",
+                        color=0x10B981,
+                        description=(
+                            f"**状态**：{mute_txt}\n"
+                            f"**推送频道**：{ch_txt}\n"
+                            f"**美股盘前+正盘池 (08:00–16:00 ET)**：`{', '.join(cfg.get('rth_symbols', [])) or '--'}`\n"
+                            f"**夜盘+全天 24H 池**：`{', '.join(cfg.get('always_on_symbols', [])) or '--'}`\n"
+                            f"**防刷屏护栏**：差 `≤{cfg.get('tol_pct')}%` · 贴近 `≤{cfg.get('near_price_pct')}%` · "
+                            f"单票4h冷却/日限{cfg.get('max_alerts_per_symbol_per_day')}条 · 15m同波合并\n"
+                            f"**今日已触发**：`{cnt_txt}`"
+                        ),
+                    )
+                    await interaction.response.send_message(embed=emb, ephemeral=True)
+                    return
+
+                if action == "add":
+                    sym_u = str(symbol or "").strip().upper()
+                    if sym_u in ("SKHY", "SK海力士", "海力士"):
+                        sym_u = "SKHYNIX"
+                    if not sym_u or not zrm.SYMBOL_RE.match(sym_u):
+                        await interaction.response.send_message("❌ 请输入有效股票代码（如 `MU`、`SOXL`、`SKHYNIX`）。", ephemeral=True)
+                        return
+                    rth_list = [s for s in cfg.get("rth_symbols", []) if s != sym_u]
+                    always_list = [s for s in cfg.get("always_on_symbols", []) if s != sym_u]
+                    if mode == "24h":
+                        always_list.append(sym_u)
+                    else:
+                        rth_list.append(sym_u)
+                    cfg["rth_symbols"] = rth_list
+                    cfg["always_on_symbols"] = always_list
+                    engine_res.update_config(cfg)
+                    pool_cn = "夜盘+全天 24H 池" if mode == "24h" else "美股日盘池"
+                    await interaction.response.send_message(f"✅ 已将 `{sym_u}` 加入 **{pool_cn}**。", ephemeral=True)
+                    return
+
+                if action == "remove":
+                    sym_u = str(symbol or "").strip().upper()
+                    if sym_u in ("SKHY", "SK海力士", "海力士"):
+                        sym_u = "SKHYNIX"
+                    before = set(cfg.get("rth_symbols", [])) | set(cfg.get("always_on_symbols", []))
+                    if sym_u not in before:
+                        await interaction.response.send_message(f"⚠️ `{sym_u}` 当前不在监控池中。", ephemeral=True)
+                        return
+                    cfg["rth_symbols"] = [s for s in cfg.get("rth_symbols", []) if s != sym_u]
+                    cfg["always_on_symbols"] = [s for s in cfg.get("always_on_symbols", []) if s != sym_u]
+                    engine_res.update_config(cfg)
+                    await interaction.response.send_message(f"✅ 已从共振监控池移除 `{sym_u}`。", ephemeral=True)
+                    return
+
+                if action == "mute":
+                    mins = max(0, min(1440, int(minutes)))
+                    cfg["mute_until_ts"] = (time.time() + mins * 60.0) if mins > 0 else 0.0
+                    engine_res.update_config(cfg)
+                    if mins == 0:
+                        await interaction.response.send_message("🔔 已解除静音，日分共振雷达恢复推送。", ephemeral=True)
+                    else:
+                        await interaction.response.send_message(f"🔕 已静音 **{mins} 分钟**（期间不推任何共振卡）。", ephemeral=True)
+                    return
+
+                if action == "scan":
+                    await interaction.response.defer(ephemeral=True)
+                    _, results = await asyncio.to_thread(engine_res.scan_once, dry_run=True)
+                    lines = []
+                    for r in results:
+                        sym_r = r.get("symbol")
+                        px = r.get("price")
+                        confs = r.get("confluences") or []
+                        if not r.get("ok"):
+                            lines.append(f"• `{sym_r}`：暂缺日K/分时数据")
+                        elif not confs:
+                            lines.append(f"• `{sym_r}` (`{px}`)：暂无日/分重合（差 > {cfg.get('tol_pct')}%）")
+                        else:
+                            for cf in confs:
+                                side_cn = "🟢支撑" if cf.get("side") == "support" else "🔴压力"
+                                near_tag = "🔥已贴近" if cf.get("price_in_or_near") else f"距 {cf.get('price_dist_pct')}%"
+                                lines.append(
+                                    f"• `{sym_r}` (`{px}`) {side_cn} {cf.get('daily_key')}≈{cf.get('tf')}{cf.get('intraday_key')} "
+                                    f"`{cf.get('zone')}` (差{cf.get('diff_pct')}%, {near_tag})"
+                                )
+                    emb = discord.Embed(
+                        title="🔍 日K × 分钟级共振干跑体检（不发群）",
+                        description="\n".join(lines) if lines else "无数据",
+                        color=0x38BDF8,
+                    )
+                    await interaction.followup.send(embed=emb, ephemeral=True)
+                    return
+
             @self.tree.error
             async def on_tree_error(interaction: discord.Interaction, error: app_commands.AppCommandError):
                 if isinstance(error, app_commands.CommandOnCooldown):
@@ -2587,6 +2731,45 @@ if _DISCORD_PY_AVAILABLE:
             self.synced_count = len(synced)
             print(f"[+] ✅ 已全局同步 {len(synced)} 个斜杠命令: {[c.name for c in synced]}")
 
+        async def _resonance_monitor_loop(self) -> None:
+            await self.wait_until_ready()
+            await asyncio.sleep(20)
+            try:
+                import zenoview_resonance_monitor as zrm
+            except Exception as exc:
+                print(f"[!] ⚠️ 日分共振雷达模块加载失败: {exc}")
+                return
+
+            if getattr(self, "resonance_engine", None) is None:
+                self.resonance_engine = zrm.ResonanceMonitorEngine()
+            print("[+] ⚡ ZenoView 日K×分钟级共振后台监控已启动（5 层防刷屏）")
+
+            while not self.is_closed():
+                interval_sec = 120
+                try:
+                    cfg = self.resonance_engine.get_config()
+                    interval_sec = max(60, min(600, int(cfg.get("scan_interval_sec") or 120)))
+                    events, _ = await asyncio.to_thread(self.resonance_engine.scan_once, dry_run=False)
+                    if events:
+                        emb_dict = zrm.format_resonance_discord_embed_dict(events)
+                        emb = _embed_from_dict(emb_dict)
+                        target_ids = cfg.get("target_channel_ids") or zrm.DEFAULT_TARGET_CHANNEL_IDS
+                        sent_cnt = 0
+                        for cid in target_ids:
+                            try:
+                                ch = self.get_channel(int(cid))
+                                if ch is None:
+                                    ch = await self.fetch_channel(int(cid))
+                                if ch is not None and hasattr(ch, "send"):
+                                    await ch.send(embed=emb)
+                                    sent_cnt += 1
+                            except Exception as send_exc:
+                                print(f"[!] ⚠️ 共振卡发送到频道 {cid} 失败: {send_exc}")
+                        print(f"[+] ⚡ 已推送日分共振卡 ({len(events)} 标的 -> {sent_cnt}/{len(target_ids)} 频道)")
+                except Exception as loop_exc:
+                    print(f"[!] ⚠️ 日分共振巡检异常: {loop_exc}")
+                await asyncio.sleep(interval_sec)
+
         async def on_ready(self) -> None:
             user_str = str(self.user) if self.user else "Unknown"
             user_id = getattr(self.user, "id", "--")
@@ -2594,6 +2777,8 @@ if _DISCORD_PY_AVAILABLE:
                 f"[+] 🤖 Discord 交互机器人已上线: {user_str} (ID: {user_id}) | "
                 f"命令同步: {self.synced_mode} ({self.synced_count} 个) | 只读快照: {self.snapshot_path}"
             )
+            if getattr(self, "_resonance_task", None) is None or self._resonance_task.done():
+                self._resonance_task = asyncio.create_task(self._resonance_monitor_loop())
 
 
 def main(

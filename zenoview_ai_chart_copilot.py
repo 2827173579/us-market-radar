@@ -1232,15 +1232,32 @@ class AiChartCopilotEngine:
                 payload["temperature"] = 0.25
                 if cand_model != FALLBACK_DEEPSEEK_MODEL:
                     payload["thinking"] = {"type": "disabled"}
-            try:
-                status, raw = self._http_post(
-                    DEFAULT_DEEPSEEK_URL,
-                    headers,
-                    payload,
-                    self.timeout_sec,
-                )
-            except Exception as exc:
-                return False, None, cand_model, f"network_error:{type(exc).__name__}"
+            status = 0
+            raw = ""
+            last_net_err: Optional[str] = None
+            for attempt in range(2):
+                try:
+                    status, raw = self._http_post(
+                        DEFAULT_DEEPSEEK_URL,
+                        headers,
+                        payload,
+                        self.timeout_sec,
+                    )
+                    last_net_err = None
+                except Exception as exc:
+                    last_net_err = f"network_error:{type(exc).__name__}"
+                    if attempt == 0:
+                        time.sleep(0.8)
+                        continue
+                    return False, None, cand_model, last_net_err
+
+                if status in (429, 502, 503, 504) and attempt == 0:
+                    time.sleep(0.9)
+                    continue
+                break
+
+            if last_net_err:
+                return False, None, cand_model, last_net_err
 
             if status == 200:
                 try:
